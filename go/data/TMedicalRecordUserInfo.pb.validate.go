@@ -361,6 +361,8 @@ func (m *GetTMedicalRecordUserInfoRequest) validate(all bool) error {
 
 	// no validation rules for Id
 
+	// no validation rules for PatientId
+
 	if len(errors) > 0 {
 		return GetTMedicalRecordUserInfoRequestMultiError(errors)
 	}

@@ -307,6 +307,10 @@
                 "content": {
                   "type": "string",
                   "title": "报告内容（json）"
+                },
+                "phone": {
+                  "type": "string",
+                  "title": "患者手机号"
                 }
               },
               "title": "报告主体"
@@ -959,6 +963,10 @@
         "content": {
           "type": "string",
           "title": "报告内容（json）"
+        },
+        "phone": {
+          "type": "string",
+          "title": "患者手机号"
         }
       },
       "title": "报告主体"

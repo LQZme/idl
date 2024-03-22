@@ -7203,6 +7203,26 @@ public final class MedicalRecordUserInfo {
      * @return The id.
      */
     long getId();
+
+    /**
+     * <pre>
+     *患者id
+     * </pre>
+     *
+     * <code>string patientId = 2;</code>
+     * @return The patientId.
+     */
+    java.lang.String getPatientId();
+    /**
+     * <pre>
+     *患者id
+     * </pre>
+     *
+     * <code>string patientId = 2;</code>
+     * @return The bytes for patientId.
+     */
+    com.google.protobuf.ByteString
+        getPatientIdBytes();
   }
   /**
    * Protobuf type {@code data.medical.GetTMedicalRecordUserInfoRequest}
@@ -7217,6 +7237,7 @@ public final class MedicalRecordUserInfo {
       super(builder);
     }
     private GetTMedicalRecordUserInfoRequest() {
+      patientId_ = "";
     }
 
     @java.lang.Override
@@ -7254,6 +7275,53 @@ public final class MedicalRecordUserInfo {
       return id_;
     }
 
+    public static final int PATIENTID_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object patientId_ = "";
+    /**
+     * <pre>
+     *患者id
+     * </pre>
+     *
+     * <code>string patientId = 2;</code>
+     * @return The patientId.
+     */
+    @java.lang.Override
+    public java.lang.String getPatientId() {
+      java.lang.Object ref = patientId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        patientId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *患者id
+     * </pre>
+     *
+     * <code>string patientId = 2;</code>
+     * @return The bytes for patientId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPatientIdBytes() {
+      java.lang.Object ref = patientId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        patientId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -7271,6 +7339,9 @@ public final class MedicalRecordUserInfo {
       if (id_ != 0L) {
         output.writeInt64(1, id_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, patientId_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -7283,6 +7354,9 @@ public final class MedicalRecordUserInfo {
       if (id_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(1, id_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, patientId_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -7301,6 +7375,8 @@ public final class MedicalRecordUserInfo {
 
       if (getId()
           != other.getId()) return false;
+      if (!getPatientId()
+          .equals(other.getPatientId())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -7315,6 +7391,8 @@ public final class MedicalRecordUserInfo {
       hash = (37 * hash) + ID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getId());
+      hash = (37 * hash) + PATIENTID_FIELD_NUMBER;
+      hash = (53 * hash) + getPatientId().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -7447,6 +7525,7 @@ public final class MedicalRecordUserInfo {
         super.clear();
         bitField0_ = 0;
         id_ = 0L;
+        patientId_ = "";
         return this;
       }
 
@@ -7482,6 +7561,9 @@ public final class MedicalRecordUserInfo {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.id_ = id_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.patientId_ = patientId_;
         }
       }
 
@@ -7532,6 +7614,11 @@ public final class MedicalRecordUserInfo {
         if (other.getId() != 0L) {
           setId(other.getId());
         }
+        if (!other.getPatientId().isEmpty()) {
+          patientId_ = other.patientId_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -7563,6 +7650,11 @@ public final class MedicalRecordUserInfo {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
+              case 18: {
+                patientId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -7620,6 +7712,98 @@ public final class MedicalRecordUserInfo {
       public Builder clearId() {
         bitField0_ = (bitField0_ & ~0x00000001);
         id_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object patientId_ = "";
+      /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>string patientId = 2;</code>
+       * @return The patientId.
+       */
+      public java.lang.String getPatientId() {
+        java.lang.Object ref = patientId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          patientId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>string patientId = 2;</code>
+       * @return The bytes for patientId.
+       */
+      public com.google.protobuf.ByteString
+          getPatientIdBytes() {
+        java.lang.Object ref = patientId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          patientId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>string patientId = 2;</code>
+       * @param value The patientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        patientId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>string patientId = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPatientId() {
+        patientId_ = getDefaultInstance().getPatientId();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>string patientId = 2;</code>
+       * @param value The bytes for patientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        patientId_ = value;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -24188,75 +24372,75 @@ public final class MedicalRecordUserInfo {
       "e\030\034 \001(\t\022\030\n\020archivesUserName\030\035 \001(\t\022\030\n\020out" +
       "patientNumber\030\036 \001(\t\022\027\n\017inpatientNumber\030\037" +
       " \001(\t\022\022\n\ncreateTime\030  \001(\t\022\022\n\nupdateTime\030!" +
-      " \001(\t\022\017\n\007address\030\" \001(\t\".\n GetTMedicalReco" +
-      "rdUserInfoRequest\022\n\n\002id\030\001 \001(\003\"%\n\022UserInf" +
-      "oSubRequest\022\017\n\007thirdId\030\001 \001(\t\"\225\005\n#CreateT" +
-      "MedicalRecordUserInfoRequest\022\021\n\tpatientI" +
-      "d\030\001 \001(\t\022\022\n\nhealthCode\030\002 \001(\t\022\022\n\nidCardCod" +
-      "e\030\003 \001(\t\022\022\n\nidCardType\030\004 \001(\t\022\030\n\020healthCar" +
-      "dNumber\030\005 \001(\t\022\022\n\ninsureType\030\006 \001(\t\022\014\n\004nam" +
-      "e\030\007 \001(\t\022\020\n\010birthday\030\010 \001(\t\022\013\n\003sex\030\t \001(\t\022\025" +
-      "\n\rmaritalStatus\030\n \001(\t\022\016\n\006nation\030\013 \001(\t\022\022\n" +
-      "\nemployment\030\014 \001(\t\022\023\n\013companyName\030\r \001(\t\022\024" +
-      "\n\014companyPhone\030\016 \001(\t\022\023\n\013addressType\030\017 \001(" +
-      "\t\022\020\n\010province\030\020 \001(\t\022\014\n\004city\030\021 \001(\t\022\016\n\006cou" +
-      "nty\030\022 \001(\t\022\017\n\007village\030\023 \001(\t\022\016\n\006hamlet\030\024 \001" +
-      "(\t\022\023\n\013houseNumber\030\025 \001(\t\022\022\n\npostalCode\030\026 " +
-      "\001(\t\022\r\n\005phone\030\027 \001(\t\022\024\n\014contactsName\030\030 \001(\t" +
-      "\022\025\n\rcontactsPhone\030\031 \001(\t\022\024\n\014archivesDate\030" +
-      "\032 \001(\t\022\037\n\027medicalOrganizationCode\030\033 \001(\t\022\030" +
-      "\n\020archivesUserName\030\034 \001(\t\022\030\n\020outpatientNu" +
-      "mber\030\035 \001(\t\022\027\n\017inpatientNumber\030\036 \001(\t\022\017\n\007a" +
-      "ddress\030\037 \001(\t\"6\n$CreateTMedicalRecordUser" +
-      "InfoResponse\022\016\n\006result\030\001 \001(\005\"\241\005\n#UpdateT" +
-      "MedicalRecordUserInfoRequest\022\n\n\002id\030\001 \001(\003" +
-      "\022\021\n\tpatientId\030\002 \001(\t\022\022\n\nhealthCode\030\003 \001(\t\022" +
-      "\022\n\nidCardCode\030\004 \001(\t\022\022\n\nidCardType\030\005 \001(\t\022" +
-      "\030\n\020healthCardNumber\030\006 \001(\t\022\022\n\ninsureType\030" +
-      "\007 \001(\t\022\014\n\004name\030\010 \001(\t\022\020\n\010birthday\030\t \001(\t\022\013\n" +
-      "\003sex\030\n \001(\t\022\025\n\rmaritalStatus\030\013 \001(\t\022\016\n\006nat" +
-      "ion\030\014 \001(\t\022\022\n\nemployment\030\r \001(\t\022\023\n\013company" +
-      "Name\030\016 \001(\t\022\024\n\014companyPhone\030\017 \001(\t\022\023\n\013addr" +
-      "essType\030\020 \001(\t\022\020\n\010province\030\021 \001(\t\022\014\n\004city\030" +
-      "\022 \001(\t\022\016\n\006county\030\023 \001(\t\022\017\n\007village\030\024 \001(\t\022\016" +
-      "\n\006hamlet\030\025 \001(\t\022\023\n\013houseNumber\030\026 \001(\t\022\022\n\np" +
-      "ostalCode\030\027 \001(\t\022\r\n\005phone\030\030 \001(\t\022\024\n\014contac" +
-      "tsName\030\031 \001(\t\022\025\n\rcontactsPhone\030\032 \001(\t\022\024\n\014a" +
-      "rchivesDate\030\033 \001(\t\022\037\n\027medicalOrganization" +
-      "Code\030\034 \001(\t\022\030\n\020archivesUserName\030\035 \001(\t\022\030\n\020" +
-      "outpatientNumber\030\036 \001(\t\022\027\n\017inpatientNumbe" +
-      "r\030\037 \001(\t\022\017\n\007address\030  \001(\t\"6\n$UpdateTMedic" +
-      "alRecordUserInfoResponse\022\016\n\006result\030\001 \001(\005" +
-      "\"\254\001\n\"QueryTMedicalRecordUserInfoRequest\022" +
-      "\n\n\002id\030\001 \001(\003\022\021\n\tpatientId\030\002 \001(\t\022\021\n\tstartT" +
-      "ime\030\003 \001(\t\022\017\n\007endTime\030\004 \001(\t\022\017\n\007pageNum\030\005 " +
-      "\001(\005\022\020\n\010pageSize\030\006 \001(\005\022\022\n\nidCardCode\030\007 \001(" +
-      "\t\022\014\n\004name\030\010 \001(\t\"g\n!ListMedicalRecordUser" +
-      "InfoResponse\0223\n\005items\030\001 \003(\0132$.data.medic" +
-      "al.TMedicalRecordUserInfo\022\r\n\005count\030\002 \001(\003" +
-      "2\243\006\n\034MedicalRecordUserInfoService\022\234\001\n\031Ge" +
-      "tTMedicalRecordUserInfo\022..data.medical.G" +
-      "etTMedicalRecordUserInfoRequest\032$.data.m" +
-      "edical.TMedicalRecordUserInfo\")\202\323\344\223\002#\022!/" +
-      "v1/medical/record/user/info/{id}\022\256\001\n\034Cre" +
-      "ateTMedicalRecordUserInfo\0221.data.medical" +
-      ".CreateTMedicalRecordUserInfoRequest\0322.d" +
-      "ata.medical.CreateTMedicalRecordUserInfo" +
-      "Response\"\'\202\323\344\223\002!\"\034/v1/medical/record/use" +
-      "r/info:\001*\022\256\001\n\034UpdateTMedicalRecordUserIn" +
-      "fo\0221.data.medical.UpdateTMedicalRecordUs" +
-      "erInfoRequest\0322.data.medical.UpdateTMedi" +
-      "calRecordUserInfoResponse\"\'\202\323\344\223\002!\032\034/v1/m" +
-      "edical/record/user/info:\001*\022\251\001\n\033QueryTMed" +
-      "icalRecordUserInfo\0220.data.medical.QueryT" +
-      "MedicalRecordUserInfoRequest\032/.data.medi" +
-      "cal.ListMedicalRecordUserInfoResponse\"\'\202" +
-      "\323\344\223\002!\"\034/v1/medical/record/user/list:\001*\022V" +
-      "\n\013subUserInfo\022 .data.medical.UserInfoSub" +
-      "Request\032!.data.medical.UserInfoSubRespon" +
-      "se\"\0000\001BM\n\014data.medicalB\025MedicalRecordUse" +
-      "rInfoZ&gitlab.yzygs.com/physician/idl/go" +
-      "/datab\006proto3"
+      " \001(\t\022\017\n\007address\030\" \001(\t\"A\n GetTMedicalReco" +
+      "rdUserInfoRequest\022\n\n\002id\030\001 \001(\003\022\021\n\tpatient" +
+      "Id\030\002 \001(\t\"%\n\022UserInfoSubRequest\022\017\n\007thirdI" +
+      "d\030\001 \001(\t\"\225\005\n#CreateTMedicalRecordUserInfo" +
+      "Request\022\021\n\tpatientId\030\001 \001(\t\022\022\n\nhealthCode" +
+      "\030\002 \001(\t\022\022\n\nidCardCode\030\003 \001(\t\022\022\n\nidCardType" +
+      "\030\004 \001(\t\022\030\n\020healthCardNumber\030\005 \001(\t\022\022\n\ninsu" +
+      "reType\030\006 \001(\t\022\014\n\004name\030\007 \001(\t\022\020\n\010birthday\030\010" +
+      " \001(\t\022\013\n\003sex\030\t \001(\t\022\025\n\rmaritalStatus\030\n \001(\t" +
+      "\022\016\n\006nation\030\013 \001(\t\022\022\n\nemployment\030\014 \001(\t\022\023\n\013" +
+      "companyName\030\r \001(\t\022\024\n\014companyPhone\030\016 \001(\t\022" +
+      "\023\n\013addressType\030\017 \001(\t\022\020\n\010province\030\020 \001(\t\022\014" +
+      "\n\004city\030\021 \001(\t\022\016\n\006county\030\022 \001(\t\022\017\n\007village\030" +
+      "\023 \001(\t\022\016\n\006hamlet\030\024 \001(\t\022\023\n\013houseNumber\030\025 \001" +
+      "(\t\022\022\n\npostalCode\030\026 \001(\t\022\r\n\005phone\030\027 \001(\t\022\024\n" +
+      "\014contactsName\030\030 \001(\t\022\025\n\rcontactsPhone\030\031 \001" +
+      "(\t\022\024\n\014archivesDate\030\032 \001(\t\022\037\n\027medicalOrgan" +
+      "izationCode\030\033 \001(\t\022\030\n\020archivesUserName\030\034 " +
+      "\001(\t\022\030\n\020outpatientNumber\030\035 \001(\t\022\027\n\017inpatie" +
+      "ntNumber\030\036 \001(\t\022\017\n\007address\030\037 \001(\t\"6\n$Creat" +
+      "eTMedicalRecordUserInfoResponse\022\016\n\006resul" +
+      "t\030\001 \001(\005\"\241\005\n#UpdateTMedicalRecordUserInfo" +
+      "Request\022\n\n\002id\030\001 \001(\003\022\021\n\tpatientId\030\002 \001(\t\022\022" +
+      "\n\nhealthCode\030\003 \001(\t\022\022\n\nidCardCode\030\004 \001(\t\022\022" +
+      "\n\nidCardType\030\005 \001(\t\022\030\n\020healthCardNumber\030\006" +
+      " \001(\t\022\022\n\ninsureType\030\007 \001(\t\022\014\n\004name\030\010 \001(\t\022\020" +
+      "\n\010birthday\030\t \001(\t\022\013\n\003sex\030\n \001(\t\022\025\n\rmarital" +
+      "Status\030\013 \001(\t\022\016\n\006nation\030\014 \001(\t\022\022\n\nemployme" +
+      "nt\030\r \001(\t\022\023\n\013companyName\030\016 \001(\t\022\024\n\014company" +
+      "Phone\030\017 \001(\t\022\023\n\013addressType\030\020 \001(\t\022\020\n\010prov" +
+      "ince\030\021 \001(\t\022\014\n\004city\030\022 \001(\t\022\016\n\006county\030\023 \001(\t" +
+      "\022\017\n\007village\030\024 \001(\t\022\016\n\006hamlet\030\025 \001(\t\022\023\n\013hou" +
+      "seNumber\030\026 \001(\t\022\022\n\npostalCode\030\027 \001(\t\022\r\n\005ph" +
+      "one\030\030 \001(\t\022\024\n\014contactsName\030\031 \001(\t\022\025\n\rconta" +
+      "ctsPhone\030\032 \001(\t\022\024\n\014archivesDate\030\033 \001(\t\022\037\n\027" +
+      "medicalOrganizationCode\030\034 \001(\t\022\030\n\020archive" +
+      "sUserName\030\035 \001(\t\022\030\n\020outpatientNumber\030\036 \001(" +
+      "\t\022\027\n\017inpatientNumber\030\037 \001(\t\022\017\n\007address\030  " +
+      "\001(\t\"6\n$UpdateTMedicalRecordUserInfoRespo" +
+      "nse\022\016\n\006result\030\001 \001(\005\"\254\001\n\"QueryTMedicalRec" +
+      "ordUserInfoRequest\022\n\n\002id\030\001 \001(\003\022\021\n\tpatien" +
+      "tId\030\002 \001(\t\022\021\n\tstartTime\030\003 \001(\t\022\017\n\007endTime\030" +
+      "\004 \001(\t\022\017\n\007pageNum\030\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005" +
+      "\022\022\n\nidCardCode\030\007 \001(\t\022\014\n\004name\030\010 \001(\t\"g\n!Li" +
+      "stMedicalRecordUserInfoResponse\0223\n\005items" +
+      "\030\001 \003(\0132$.data.medical.TMedicalRecordUser" +
+      "Info\022\r\n\005count\030\002 \001(\0032\243\006\n\034MedicalRecordUse" +
+      "rInfoService\022\234\001\n\031GetTMedicalRecordUserIn" +
+      "fo\022..data.medical.GetTMedicalRecordUserI" +
+      "nfoRequest\032$.data.medical.TMedicalRecord" +
+      "UserInfo\")\202\323\344\223\002#\022!/v1/medical/record/use" +
+      "r/info/{id}\022\256\001\n\034CreateTMedicalRecordUser" +
+      "Info\0221.data.medical.CreateTMedicalRecord" +
+      "UserInfoRequest\0322.data.medical.CreateTMe" +
+      "dicalRecordUserInfoResponse\"\'\202\323\344\223\002!\"\034/v1" +
+      "/medical/record/user/info:\001*\022\256\001\n\034UpdateT" +
+      "MedicalRecordUserInfo\0221.data.medical.Upd" +
+      "ateTMedicalRecordUserInfoRequest\0322.data." +
+      "medical.UpdateTMedicalRecordUserInfoResp" +
+      "onse\"\'\202\323\344\223\002!\032\034/v1/medical/record/user/in" +
+      "fo:\001*\022\251\001\n\033QueryTMedicalRecordUserInfo\0220." +
+      "data.medical.QueryTMedicalRecordUserInfo" +
+      "Request\032/.data.medical.ListMedicalRecord" +
+      "UserInfoResponse\"\'\202\323\344\223\002!\"\034/v1/medical/re" +
+      "cord/user/list:\001*\022V\n\013subUserInfo\022 .data." +
+      "medical.UserInfoSubRequest\032!.data.medica" +
+      "l.UserInfoSubResponse\"\0000\001BM\n\014data.medica" +
+      "lB\025MedicalRecordUserInfoZ&gitlab.yzygs.c" +
+      "om/physician/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -24280,7 +24464,7 @@ public final class MedicalRecordUserInfo {
     internal_static_data_medical_GetTMedicalRecordUserInfoRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_GetTMedicalRecordUserInfoRequest_descriptor,
-        new java.lang.String[] { "Id", });
+        new java.lang.String[] { "Id", "PatientId", });
     internal_static_data_medical_UserInfoSubRequest_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_data_medical_UserInfoSubRequest_fieldAccessorTable = new

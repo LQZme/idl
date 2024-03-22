@@ -1,0 +1,33 @@
+syntax = "proto3";
+
+package apollo.report;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/report";
+option java_package = "apollo.report";
+option java_outer_classname = "ReportOuterClass";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+service ReportService {
+  // 报告列表
+  rpc List(google.protobuf.Empty) returns(ListResponse) {
+    option (google.api.http) = {
+      get: "/v1/report"
+    };
+  };
+}
+
+message ListResponse {
+  repeated ReportItem items = 1;
+}
+
+message ReportItem {
+  int64 id = 1;
+  string report_version = 2; // 报告版本
+  string report_name = 3; // 报告名称
+}
+
+message MechanismCheckReq {
+  string mechanism_code = 1; //机构code
+  string check_type = 2; //检查类型
+}

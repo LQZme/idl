@@ -1,0 +1,2360 @@
+package openapiV1;
+
+import static io.grpc.MethodDescriptor.generateFullMethodName;
+
+/**
+ */
+@javax.annotation.Generated(
+    value = "by gRPC proto compiler (version 1.50.1)",
+    comments = "Source: openapi/v1/openapi.proto")
+@io.grpc.stub.annotations.GrpcGenerated
+public final class OpenapiGrpc {
+
+  private OpenapiGrpc() {}
+
+  public static final String SERVICE_NAME = "openapi.v1.Openapi";
+
+  // Static method descriptors that strictly reflect the proto.
+  private static volatile io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.AuthRequest,
+      openapiV1.OpenapiV1Class.AuthResponse> getAuthMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "Auth",
+      requestType = openapiV1.OpenapiV1Class.AuthRequest.class,
+      responseType = openapiV1.OpenapiV1Class.AuthResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.AuthRequest,
+      openapiV1.OpenapiV1Class.AuthResponse> getAuthMethod() {
+    io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.AuthRequest, openapiV1.OpenapiV1Class.AuthResponse> getAuthMethod;
+    if ((getAuthMethod = OpenapiGrpc.getAuthMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getAuthMethod = OpenapiGrpc.getAuthMethod) == null) {
+          OpenapiGrpc.getAuthMethod = getAuthMethod =
+              io.grpc.MethodDescriptor.<openapiV1.OpenapiV1Class.AuthRequest, openapiV1.OpenapiV1Class.AuthResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Auth"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  openapiV1.OpenapiV1Class.AuthRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  openapiV1.OpenapiV1Class.AuthResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("Auth"))
+              .build();
+        }
+      }
+    }
+    return getAuthMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest,
+      data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoResponse> getPatientCreateMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "PatientCreate",
+      requestType = data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest.class,
+      responseType = data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest,
+      data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoResponse> getPatientCreateMethod() {
+    io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest, data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoResponse> getPatientCreateMethod;
+    if ((getPatientCreateMethod = OpenapiGrpc.getPatientCreateMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getPatientCreateMethod = OpenapiGrpc.getPatientCreateMethod) == null) {
+          OpenapiGrpc.getPatientCreateMethod = getPatientCreateMethod =
+              io.grpc.MethodDescriptor.<data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest, data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "PatientCreate"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("PatientCreate"))
+              .build();
+        }
+      }
+    }
+    return getPatientCreateMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoRequest,
+      data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse> getPatientUpdateMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "PatientUpdate",
+      requestType = data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoRequest.class,
+      responseType = data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoRequest,
+      data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse> getPatientUpdateMethod() {
+    io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoRequest, data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse> getPatientUpdateMethod;
+    if ((getPatientUpdateMethod = OpenapiGrpc.getPatientUpdateMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getPatientUpdateMethod = OpenapiGrpc.getPatientUpdateMethod) == null) {
+          OpenapiGrpc.getPatientUpdateMethod = getPatientUpdateMethod =
+              io.grpc.MethodDescriptor.<data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoRequest, data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "PatientUpdate"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("PatientUpdate"))
+              .build();
+        }
+      }
+    }
+    return getPatientUpdateMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest,
+      data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> getPatientGetMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "PatientGet",
+      requestType = data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest.class,
+      responseType = data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest,
+      data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> getPatientGetMethod() {
+    io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> getPatientGetMethod;
+    if ((getPatientGetMethod = OpenapiGrpc.getPatientGetMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getPatientGetMethod = OpenapiGrpc.getPatientGetMethod) == null) {
+          OpenapiGrpc.getPatientGetMethod = getPatientGetMethod =
+              io.grpc.MethodDescriptor.<data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "PatientGet"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("PatientGet"))
+              .build();
+        }
+      }
+    }
+    return getPatientGetMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest,
+      data.medical.MedicalRecordUserInfo.ListMedicalRecordUserInfoResponse> getPatientListMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "PatientList",
+      requestType = data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest.class,
+      responseType = data.medical.MedicalRecordUserInfo.ListMedicalRecordUserInfoResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest,
+      data.medical.MedicalRecordUserInfo.ListMedicalRecordUserInfoResponse> getPatientListMethod() {
+    io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest, data.medical.MedicalRecordUserInfo.ListMedicalRecordUserInfoResponse> getPatientListMethod;
+    if ((getPatientListMethod = OpenapiGrpc.getPatientListMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getPatientListMethod = OpenapiGrpc.getPatientListMethod) == null) {
+          OpenapiGrpc.getPatientListMethod = getPatientListMethod =
+              io.grpc.MethodDescriptor.<data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest, data.medical.MedicalRecordUserInfo.ListMedicalRecordUserInfoResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "PatientList"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.MedicalRecordUserInfo.ListMedicalRecordUserInfoResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("PatientList"))
+              .build();
+        }
+      }
+    }
+    return getPatientListMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequest,
+      data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientResponse> getPatientMedicalRecordCreateMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "PatientMedicalRecordCreate",
+      requestType = data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequest.class,
+      responseType = data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequest,
+      data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientResponse> getPatientMedicalRecordCreateMethod() {
+    io.grpc.MethodDescriptor<data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequest, data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientResponse> getPatientMedicalRecordCreateMethod;
+    if ((getPatientMedicalRecordCreateMethod = OpenapiGrpc.getPatientMedicalRecordCreateMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getPatientMedicalRecordCreateMethod = OpenapiGrpc.getPatientMedicalRecordCreateMethod) == null) {
+          OpenapiGrpc.getPatientMedicalRecordCreateMethod = getPatientMedicalRecordCreateMethod =
+              io.grpc.MethodDescriptor.<data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequest, data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "PatientMedicalRecordCreate"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("PatientMedicalRecordCreate"))
+              .build();
+        }
+      }
+    }
+    return getPatientMedicalRecordCreateMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<data.medical.MedicalRecordOutpatient.UpdateTMedicalRecordOutpatientRequest,
+      data.medical.MedicalRecordOutpatient.UpdateTMedicalRecordOutpatientResponse> getPatientMedicalRecordUpdateMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "PatientMedicalRecordUpdate",
+      requestType = data.medical.MedicalRecordOutpatient.UpdateTMedicalRecordOutpatientRequest.class,
+      responseType = data.medical.MedicalRecordOutpatient.UpdateTMedicalRecordOutpatientResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<data.medical.MedicalRecordOutpatient.UpdateTMedicalRecordOutpatientRequest,
+      data.medical.MedicalRecordOutpatient.UpdateTMedicalRecordOutpatientResponse> getPatientMedicalRecordUpdateMethod() {
+    io.grpc.MethodDescriptor<data.medical.MedicalRecordOutpatient.UpdateTMedicalRecordOutpatientRequest, data.medical.MedicalRecordOutpatient.UpdateTMedicalRecordOutpatientResponse> getPatientMedicalRecordUpdateMethod;
+    if ((getPatientMedicalRecordUpdateMethod = OpenapiGrpc.getPatientMedicalRecordUpdateMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getPatientMedicalRecordUpdateMethod = OpenapiGrpc.getPatientMedicalRecordUpdateMethod) == null) {
+          OpenapiGrpc.getPatientMedicalRecordUpdateMethod = getPatientMedicalRecordUpdateMethod =
+              io.grpc.MethodDescriptor.<data.medical.MedicalRecordOutpatient.UpdateTMedicalRecordOutpatientRequest, data.medical.MedicalRecordOutpatient.UpdateTMedicalRecordOutpatientResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "PatientMedicalRecordUpdate"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.MedicalRecordOutpatient.UpdateTMedicalRecordOutpatientRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.MedicalRecordOutpatient.UpdateTMedicalRecordOutpatientResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("PatientMedicalRecordUpdate"))
+              .build();
+        }
+      }
+    }
+    return getPatientMedicalRecordUpdateMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<data.medical.MedicalRecordOutpatient.GetTMedicalRecordOutpatientRequest,
+      data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient> getPatientMedicalRecordGetMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "PatientMedicalRecordGet",
+      requestType = data.medical.MedicalRecordOutpatient.GetTMedicalRecordOutpatientRequest.class,
+      responseType = data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<data.medical.MedicalRecordOutpatient.GetTMedicalRecordOutpatientRequest,
+      data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient> getPatientMedicalRecordGetMethod() {
+    io.grpc.MethodDescriptor<data.medical.MedicalRecordOutpatient.GetTMedicalRecordOutpatientRequest, data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient> getPatientMedicalRecordGetMethod;
+    if ((getPatientMedicalRecordGetMethod = OpenapiGrpc.getPatientMedicalRecordGetMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getPatientMedicalRecordGetMethod = OpenapiGrpc.getPatientMedicalRecordGetMethod) == null) {
+          OpenapiGrpc.getPatientMedicalRecordGetMethod = getPatientMedicalRecordGetMethod =
+              io.grpc.MethodDescriptor.<data.medical.MedicalRecordOutpatient.GetTMedicalRecordOutpatientRequest, data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "PatientMedicalRecordGet"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.MedicalRecordOutpatient.GetTMedicalRecordOutpatientRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("PatientMedicalRecordGet"))
+              .build();
+        }
+      }
+    }
+    return getPatientMedicalRecordGetMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<data.medical.MedicalRecordOutpatient.QueryTMedicalRecordOutpatientRequest,
+      data.medical.MedicalRecordOutpatient.ListMedicalRecordOutpatientResponse> getPatientMedicalRecordListMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "PatientMedicalRecordList",
+      requestType = data.medical.MedicalRecordOutpatient.QueryTMedicalRecordOutpatientRequest.class,
+      responseType = data.medical.MedicalRecordOutpatient.ListMedicalRecordOutpatientResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<data.medical.MedicalRecordOutpatient.QueryTMedicalRecordOutpatientRequest,
+      data.medical.MedicalRecordOutpatient.ListMedicalRecordOutpatientResponse> getPatientMedicalRecordListMethod() {
+    io.grpc.MethodDescriptor<data.medical.MedicalRecordOutpatient.QueryTMedicalRecordOutpatientRequest, data.medical.MedicalRecordOutpatient.ListMedicalRecordOutpatientResponse> getPatientMedicalRecordListMethod;
+    if ((getPatientMedicalRecordListMethod = OpenapiGrpc.getPatientMedicalRecordListMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getPatientMedicalRecordListMethod = OpenapiGrpc.getPatientMedicalRecordListMethod) == null) {
+          OpenapiGrpc.getPatientMedicalRecordListMethod = getPatientMedicalRecordListMethod =
+              io.grpc.MethodDescriptor.<data.medical.MedicalRecordOutpatient.QueryTMedicalRecordOutpatientRequest, data.medical.MedicalRecordOutpatient.ListMedicalRecordOutpatientResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "PatientMedicalRecordList"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.MedicalRecordOutpatient.QueryTMedicalRecordOutpatientRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.MedicalRecordOutpatient.ListMedicalRecordOutpatientResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("PatientMedicalRecordList"))
+              .build();
+        }
+      }
+    }
+    return getPatientMedicalRecordListMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest,
+      com.google.protobuf.Empty> getMedicalRecordFileMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "MedicalRecordFile",
+      requestType = zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest,
+      com.google.protobuf.Empty> getMedicalRecordFileMethod() {
+    io.grpc.MethodDescriptor<zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest, com.google.protobuf.Empty> getMedicalRecordFileMethod;
+    if ((getMedicalRecordFileMethod = OpenapiGrpc.getMedicalRecordFileMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getMedicalRecordFileMethod = OpenapiGrpc.getMedicalRecordFileMethod) == null) {
+          OpenapiGrpc.getMedicalRecordFileMethod = getMedicalRecordFileMethod =
+              io.grpc.MethodDescriptor.<zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "MedicalRecordFile"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("MedicalRecordFile"))
+              .build();
+        }
+      }
+    }
+    return getMedicalRecordFileMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<apollo.check_dict.CheckDictClass.MechanismCheckDictRequest,
+      apollo.check_dict.CheckDictClass.CheckDictListResponse> getCheckTypeFromMechanismMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "CheckTypeFromMechanism",
+      requestType = apollo.check_dict.CheckDictClass.MechanismCheckDictRequest.class,
+      responseType = apollo.check_dict.CheckDictClass.CheckDictListResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.check_dict.CheckDictClass.MechanismCheckDictRequest,
+      apollo.check_dict.CheckDictClass.CheckDictListResponse> getCheckTypeFromMechanismMethod() {
+    io.grpc.MethodDescriptor<apollo.check_dict.CheckDictClass.MechanismCheckDictRequest, apollo.check_dict.CheckDictClass.CheckDictListResponse> getCheckTypeFromMechanismMethod;
+    if ((getCheckTypeFromMechanismMethod = OpenapiGrpc.getCheckTypeFromMechanismMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getCheckTypeFromMechanismMethod = OpenapiGrpc.getCheckTypeFromMechanismMethod) == null) {
+          OpenapiGrpc.getCheckTypeFromMechanismMethod = getCheckTypeFromMechanismMethod =
+              io.grpc.MethodDescriptor.<apollo.check_dict.CheckDictClass.MechanismCheckDictRequest, apollo.check_dict.CheckDictClass.CheckDictListResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CheckTypeFromMechanism"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.check_dict.CheckDictClass.MechanismCheckDictRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.check_dict.CheckDictClass.CheckDictListResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("CheckTypeFromMechanism"))
+              .build();
+        }
+      }
+    }
+    return getCheckTypeFromMechanismMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<apollo.report.ReportOuterClass.MechanismCheckReq,
+      apollo.report.ReportOuterClass.ListResponse> getCheckReportFromMechanismMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "CheckReportFromMechanism",
+      requestType = apollo.report.ReportOuterClass.MechanismCheckReq.class,
+      responseType = apollo.report.ReportOuterClass.ListResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.report.ReportOuterClass.MechanismCheckReq,
+      apollo.report.ReportOuterClass.ListResponse> getCheckReportFromMechanismMethod() {
+    io.grpc.MethodDescriptor<apollo.report.ReportOuterClass.MechanismCheckReq, apollo.report.ReportOuterClass.ListResponse> getCheckReportFromMechanismMethod;
+    if ((getCheckReportFromMechanismMethod = OpenapiGrpc.getCheckReportFromMechanismMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getCheckReportFromMechanismMethod = OpenapiGrpc.getCheckReportFromMechanismMethod) == null) {
+          OpenapiGrpc.getCheckReportFromMechanismMethod = getCheckReportFromMechanismMethod =
+              io.grpc.MethodDescriptor.<apollo.report.ReportOuterClass.MechanismCheckReq, apollo.report.ReportOuterClass.ListResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CheckReportFromMechanism"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.report.ReportOuterClass.MechanismCheckReq.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.report.ReportOuterClass.ListResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("CheckReportFromMechanism"))
+              .build();
+        }
+      }
+    }
+    return getCheckReportFromMechanismMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateRequest,
+      apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateResponse> getCreatePatientCheckMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "CreatePatientCheck",
+      requestType = apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateRequest.class,
+      responseType = apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateRequest,
+      apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateResponse> getCreatePatientCheckMethod() {
+    io.grpc.MethodDescriptor<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateRequest, apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateResponse> getCreatePatientCheckMethod;
+    if ((getCreatePatientCheckMethod = OpenapiGrpc.getCreatePatientCheckMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getCreatePatientCheckMethod = OpenapiGrpc.getCreatePatientCheckMethod) == null) {
+          OpenapiGrpc.getCreatePatientCheckMethod = getCreatePatientCheckMethod =
+              io.grpc.MethodDescriptor.<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateRequest, apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CreatePatientCheck"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("CreatePatientCheck"))
+              .build();
+        }
+      }
+    }
+    return getCreatePatientCheckMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID,
+      com.google.protobuf.Empty> getCancelPatientCheckMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "CancelPatientCheck",
+      requestType = apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID,
+      com.google.protobuf.Empty> getCancelPatientCheckMethod() {
+    io.grpc.MethodDescriptor<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID, com.google.protobuf.Empty> getCancelPatientCheckMethod;
+    if ((getCancelPatientCheckMethod = OpenapiGrpc.getCancelPatientCheckMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getCancelPatientCheckMethod = OpenapiGrpc.getCancelPatientCheckMethod) == null) {
+          OpenapiGrpc.getCancelPatientCheckMethod = getCancelPatientCheckMethod =
+              io.grpc.MethodDescriptor.<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CancelPatientCheck"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("CancelPatientCheck"))
+              .build();
+        }
+      }
+    }
+    return getCancelPatientCheckMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<device.Check.CheckIdRequest,
+      device.Check.CheckRecordVo> getCheckInfoMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "CheckInfo",
+      requestType = device.Check.CheckIdRequest.class,
+      responseType = device.Check.CheckRecordVo.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<device.Check.CheckIdRequest,
+      device.Check.CheckRecordVo> getCheckInfoMethod() {
+    io.grpc.MethodDescriptor<device.Check.CheckIdRequest, device.Check.CheckRecordVo> getCheckInfoMethod;
+    if ((getCheckInfoMethod = OpenapiGrpc.getCheckInfoMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getCheckInfoMethod = OpenapiGrpc.getCheckInfoMethod) == null) {
+          OpenapiGrpc.getCheckInfoMethod = getCheckInfoMethod =
+              io.grpc.MethodDescriptor.<device.Check.CheckIdRequest, device.Check.CheckRecordVo>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CheckInfo"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Check.CheckIdRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Check.CheckRecordVo.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("CheckInfo"))
+              .build();
+        }
+      }
+    }
+    return getCheckInfoMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<device.Check.ClinicCheckQueryDtoRequest,
+      device.Check.CheckInfoListVoPageResponse> getCheckListMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "CheckList",
+      requestType = device.Check.ClinicCheckQueryDtoRequest.class,
+      responseType = device.Check.CheckInfoListVoPageResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<device.Check.ClinicCheckQueryDtoRequest,
+      device.Check.CheckInfoListVoPageResponse> getCheckListMethod() {
+    io.grpc.MethodDescriptor<device.Check.ClinicCheckQueryDtoRequest, device.Check.CheckInfoListVoPageResponse> getCheckListMethod;
+    if ((getCheckListMethod = OpenapiGrpc.getCheckListMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getCheckListMethod = OpenapiGrpc.getCheckListMethod) == null) {
+          OpenapiGrpc.getCheckListMethod = getCheckListMethod =
+              io.grpc.MethodDescriptor.<device.Check.ClinicCheckQueryDtoRequest, device.Check.CheckInfoListVoPageResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CheckList"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Check.ClinicCheckQueryDtoRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Check.CheckInfoListVoPageResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("CheckList"))
+              .build();
+        }
+      }
+    }
+    return getCheckListMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<data.medical.InfraredMedicalReportClass.GetListRequest,
+      data.medical.InfraredMedicalReportClass.GetListResponse> getGetListMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetList",
+      requestType = data.medical.InfraredMedicalReportClass.GetListRequest.class,
+      responseType = data.medical.InfraredMedicalReportClass.GetListResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<data.medical.InfraredMedicalReportClass.GetListRequest,
+      data.medical.InfraredMedicalReportClass.GetListResponse> getGetListMethod() {
+    io.grpc.MethodDescriptor<data.medical.InfraredMedicalReportClass.GetListRequest, data.medical.InfraredMedicalReportClass.GetListResponse> getGetListMethod;
+    if ((getGetListMethod = OpenapiGrpc.getGetListMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getGetListMethod = OpenapiGrpc.getGetListMethod) == null) {
+          OpenapiGrpc.getGetListMethod = getGetListMethod =
+              io.grpc.MethodDescriptor.<data.medical.InfraredMedicalReportClass.GetListRequest, data.medical.InfraredMedicalReportClass.GetListResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetList"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.InfraredMedicalReportClass.GetListRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.InfraredMedicalReportClass.GetListResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("GetList"))
+              .build();
+        }
+      }
+    }
+    return getGetListMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<data.medical.InfraredCheck.GetTInfraredCheckRequest,
+      data.medical.InfraredCheck.ListInfraredCheckResponse> getInfraredImageMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "InfraredImage",
+      requestType = data.medical.InfraredCheck.GetTInfraredCheckRequest.class,
+      responseType = data.medical.InfraredCheck.ListInfraredCheckResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<data.medical.InfraredCheck.GetTInfraredCheckRequest,
+      data.medical.InfraredCheck.ListInfraredCheckResponse> getInfraredImageMethod() {
+    io.grpc.MethodDescriptor<data.medical.InfraredCheck.GetTInfraredCheckRequest, data.medical.InfraredCheck.ListInfraredCheckResponse> getInfraredImageMethod;
+    if ((getInfraredImageMethod = OpenapiGrpc.getInfraredImageMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getInfraredImageMethod = OpenapiGrpc.getInfraredImageMethod) == null) {
+          OpenapiGrpc.getInfraredImageMethod = getInfraredImageMethod =
+              io.grpc.MethodDescriptor.<data.medical.InfraredCheck.GetTInfraredCheckRequest, data.medical.InfraredCheck.ListInfraredCheckResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "InfraredImage"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.InfraredCheck.GetTInfraredCheckRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.InfraredCheck.ListInfraredCheckResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("InfraredImage"))
+              .build();
+        }
+      }
+    }
+    return getInfraredImageMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<data.medical.AlgoRecord.GetTAlgoRecordRequest,
+      data.medical.AlgoRecord.TAlgoRecord> getGetTAlgoRecordMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetTAlgoRecord",
+      requestType = data.medical.AlgoRecord.GetTAlgoRecordRequest.class,
+      responseType = data.medical.AlgoRecord.TAlgoRecord.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<data.medical.AlgoRecord.GetTAlgoRecordRequest,
+      data.medical.AlgoRecord.TAlgoRecord> getGetTAlgoRecordMethod() {
+    io.grpc.MethodDescriptor<data.medical.AlgoRecord.GetTAlgoRecordRequest, data.medical.AlgoRecord.TAlgoRecord> getGetTAlgoRecordMethod;
+    if ((getGetTAlgoRecordMethod = OpenapiGrpc.getGetTAlgoRecordMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getGetTAlgoRecordMethod = OpenapiGrpc.getGetTAlgoRecordMethod) == null) {
+          OpenapiGrpc.getGetTAlgoRecordMethod = getGetTAlgoRecordMethod =
+              io.grpc.MethodDescriptor.<data.medical.AlgoRecord.GetTAlgoRecordRequest, data.medical.AlgoRecord.TAlgoRecord>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetTAlgoRecord"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.AlgoRecord.GetTAlgoRecordRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.AlgoRecord.TAlgoRecord.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("GetTAlgoRecord"))
+              .build();
+        }
+      }
+    }
+    return getGetTAlgoRecordMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<com.google.protobuf.Empty,
+      apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanTypeResp> getExternalTreatmentPlanTypeGetMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "ExternalTreatmentPlanTypeGet",
+      requestType = com.google.protobuf.Empty.class,
+      responseType = apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanTypeResp.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<com.google.protobuf.Empty,
+      apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanTypeResp> getExternalTreatmentPlanTypeGetMethod() {
+    io.grpc.MethodDescriptor<com.google.protobuf.Empty, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanTypeResp> getExternalTreatmentPlanTypeGetMethod;
+    if ((getExternalTreatmentPlanTypeGetMethod = OpenapiGrpc.getExternalTreatmentPlanTypeGetMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getExternalTreatmentPlanTypeGetMethod = OpenapiGrpc.getExternalTreatmentPlanTypeGetMethod) == null) {
+          OpenapiGrpc.getExternalTreatmentPlanTypeGetMethod = getExternalTreatmentPlanTypeGetMethod =
+              io.grpc.MethodDescriptor.<com.google.protobuf.Empty, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanTypeResp>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ExternalTreatmentPlanTypeGet"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanTypeResp.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("ExternalTreatmentPlanTypeGet"))
+              .build();
+        }
+      }
+    }
+    return getExternalTreatmentPlanTypeGetMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest,
+      apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse> getExternalTreatmentPlanMechanismMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "ExternalTreatmentPlanMechanism",
+      requestType = apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest.class,
+      responseType = apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest,
+      apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse> getExternalTreatmentPlanMechanismMethod() {
+    io.grpc.MethodDescriptor<apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest, apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse> getExternalTreatmentPlanMechanismMethod;
+    if ((getExternalTreatmentPlanMechanismMethod = OpenapiGrpc.getExternalTreatmentPlanMechanismMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getExternalTreatmentPlanMechanismMethod = OpenapiGrpc.getExternalTreatmentPlanMechanismMethod) == null) {
+          OpenapiGrpc.getExternalTreatmentPlanMechanismMethod = getExternalTreatmentPlanMechanismMethod =
+              io.grpc.MethodDescriptor.<apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest, apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ExternalTreatmentPlanMechanism"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("ExternalTreatmentPlanMechanism"))
+              .build();
+        }
+      }
+    }
+    return getExternalTreatmentPlanMechanismMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanRequest,
+      apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanResponse> getExternalTreatmentPlanListMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "ExternalTreatmentPlanList",
+      requestType = apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanRequest.class,
+      responseType = apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanRequest,
+      apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanResponse> getExternalTreatmentPlanListMethod() {
+    io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanRequest, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanResponse> getExternalTreatmentPlanListMethod;
+    if ((getExternalTreatmentPlanListMethod = OpenapiGrpc.getExternalTreatmentPlanListMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getExternalTreatmentPlanListMethod = OpenapiGrpc.getExternalTreatmentPlanListMethod) == null) {
+          OpenapiGrpc.getExternalTreatmentPlanListMethod = getExternalTreatmentPlanListMethod =
+              io.grpc.MethodDescriptor.<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanRequest, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ExternalTreatmentPlanList"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("ExternalTreatmentPlanList"))
+              .build();
+        }
+      }
+    }
+    return getExternalTreatmentPlanListMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanInfoReq,
+      apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan> getExternalTreatmentPlanInfoMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "ExternalTreatmentPlanInfo",
+      requestType = apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanInfoReq.class,
+      responseType = apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanInfoReq,
+      apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan> getExternalTreatmentPlanInfoMethod() {
+    io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanInfoReq, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan> getExternalTreatmentPlanInfoMethod;
+    if ((getExternalTreatmentPlanInfoMethod = OpenapiGrpc.getExternalTreatmentPlanInfoMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getExternalTreatmentPlanInfoMethod = OpenapiGrpc.getExternalTreatmentPlanInfoMethod) == null) {
+          OpenapiGrpc.getExternalTreatmentPlanInfoMethod = getExternalTreatmentPlanInfoMethod =
+              io.grpc.MethodDescriptor.<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanInfoReq, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ExternalTreatmentPlanInfo"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanInfoReq.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("ExternalTreatmentPlanInfo"))
+              .build();
+        }
+      }
+    }
+    return getExternalTreatmentPlanInfoMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan,
+      apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan> getExternalTreatmentPlanCreateMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "ExternalTreatmentPlanCreate",
+      requestType = apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.class,
+      responseType = apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan,
+      apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan> getExternalTreatmentPlanCreateMethod() {
+    io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan> getExternalTreatmentPlanCreateMethod;
+    if ((getExternalTreatmentPlanCreateMethod = OpenapiGrpc.getExternalTreatmentPlanCreateMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getExternalTreatmentPlanCreateMethod = OpenapiGrpc.getExternalTreatmentPlanCreateMethod) == null) {
+          OpenapiGrpc.getExternalTreatmentPlanCreateMethod = getExternalTreatmentPlanCreateMethod =
+              io.grpc.MethodDescriptor.<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ExternalTreatmentPlanCreate"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("ExternalTreatmentPlanCreate"))
+              .build();
+        }
+      }
+    }
+    return getExternalTreatmentPlanCreateMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanCancelReq,
+      com.google.protobuf.Empty> getExternalTreatmentPlanCancelMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "ExternalTreatmentPlanCancel",
+      requestType = apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanCancelReq.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanCancelReq,
+      com.google.protobuf.Empty> getExternalTreatmentPlanCancelMethod() {
+    io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanCancelReq, com.google.protobuf.Empty> getExternalTreatmentPlanCancelMethod;
+    if ((getExternalTreatmentPlanCancelMethod = OpenapiGrpc.getExternalTreatmentPlanCancelMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getExternalTreatmentPlanCancelMethod = OpenapiGrpc.getExternalTreatmentPlanCancelMethod) == null) {
+          OpenapiGrpc.getExternalTreatmentPlanCancelMethod = getExternalTreatmentPlanCancelMethod =
+              io.grpc.MethodDescriptor.<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanCancelReq, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ExternalTreatmentPlanCancel"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanCancelReq.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("ExternalTreatmentPlanCancel"))
+              .build();
+        }
+      }
+    }
+    return getExternalTreatmentPlanCancelMethod;
+  }
+
+  /**
+   * Creates a new async stub that supports all call types for the service
+   */
+  public static OpenapiStub newStub(io.grpc.Channel channel) {
+    io.grpc.stub.AbstractStub.StubFactory<OpenapiStub> factory =
+      new io.grpc.stub.AbstractStub.StubFactory<OpenapiStub>() {
+        @java.lang.Override
+        public OpenapiStub newStub(io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+          return new OpenapiStub(channel, callOptions);
+        }
+      };
+    return OpenapiStub.newStub(factory, channel);
+  }
+
+  /**
+   * Creates a new blocking-style stub that supports unary and streaming output calls on the service
+   */
+  public static OpenapiBlockingStub newBlockingStub(
+      io.grpc.Channel channel) {
+    io.grpc.stub.AbstractStub.StubFactory<OpenapiBlockingStub> factory =
+      new io.grpc.stub.AbstractStub.StubFactory<OpenapiBlockingStub>() {
+        @java.lang.Override
+        public OpenapiBlockingStub newStub(io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+          return new OpenapiBlockingStub(channel, callOptions);
+        }
+      };
+    return OpenapiBlockingStub.newStub(factory, channel);
+  }
+
+  /**
+   * Creates a new ListenableFuture-style stub that supports unary calls on the service
+   */
+  public static OpenapiFutureStub newFutureStub(
+      io.grpc.Channel channel) {
+    io.grpc.stub.AbstractStub.StubFactory<OpenapiFutureStub> factory =
+      new io.grpc.stub.AbstractStub.StubFactory<OpenapiFutureStub>() {
+        @java.lang.Override
+        public OpenapiFutureStub newStub(io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+          return new OpenapiFutureStub(channel, callOptions);
+        }
+      };
+    return OpenapiFutureStub.newStub(factory, channel);
+  }
+
+  /**
+   */
+  public static abstract class OpenapiImplBase implements io.grpc.BindableService {
+
+    /**
+     * <pre>
+     *认证
+     * </pre>
+     */
+    public void auth(openapiV1.OpenapiV1Class.AuthRequest request,
+        io.grpc.stub.StreamObserver<openapiV1.OpenapiV1Class.AuthResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getAuthMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     *创建患者主索引
+     * </pre>
+     */
+    public void patientCreate(data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest request,
+        io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getPatientCreateMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     *修改患者信息
+     * </pre>
+     */
+    public void patientUpdate(data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoRequest request,
+        io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getPatientUpdateMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     *获取患者详情
+     * </pre>
+     */
+    public void patientGet(data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest request,
+        io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getPatientGetMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     *获取患者列表
+     * </pre>
+     */
+    public void patientList(data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest request,
+        io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.ListMedicalRecordUserInfoResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getPatientListMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     *创建患者病历
+     * </pre>
+     */
+    public void patientMedicalRecordCreate(data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequest request,
+        io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getPatientMedicalRecordCreateMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     *更新患者病历
+     * </pre>
+     */
+    public void patientMedicalRecordUpdate(data.medical.MedicalRecordOutpatient.UpdateTMedicalRecordOutpatientRequest request,
+        io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatient.UpdateTMedicalRecordOutpatientResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getPatientMedicalRecordUpdateMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     *获取患者病历详情
+     * </pre>
+     */
+    public void patientMedicalRecordGet(data.medical.MedicalRecordOutpatient.GetTMedicalRecordOutpatientRequest request,
+        io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getPatientMedicalRecordGetMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     *获取患者历史病例列表
+     * </pre>
+     */
+    public void patientMedicalRecordList(data.medical.MedicalRecordOutpatient.QueryTMedicalRecordOutpatientRequest request,
+        io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatient.ListMedicalRecordOutpatientResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getPatientMedicalRecordListMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     *病例归档
+     * </pre>
+     */
+    public void medicalRecordFile(zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getMedicalRecordFileMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     *检查
+     *根据机构号获取支持的检查类型
+     * </pre>
+     */
+    public void checkTypeFromMechanism(apollo.check_dict.CheckDictClass.MechanismCheckDictRequest request,
+        io.grpc.stub.StreamObserver<apollo.check_dict.CheckDictClass.CheckDictListResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCheckTypeFromMechanismMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     *根据机构号获取某个类型检查配置的报告列表
+     * </pre>
+     */
+    public void checkReportFromMechanism(apollo.report.ReportOuterClass.MechanismCheckReq request,
+        io.grpc.stub.StreamObserver<apollo.report.ReportOuterClass.ListResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCheckReportFromMechanismMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     *开立检查
+     * </pre>
+     */
+    public void createPatientCheck(apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateRequest request,
+        io.grpc.stub.StreamObserver<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreatePatientCheckMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     *取消检查
+     * </pre>
+     */
+    public void cancelPatientCheck(apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCancelPatientCheckMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     *根据检查号检查详情
+     * </pre>
+     */
+    public void checkInfo(device.Check.CheckIdRequest request,
+        io.grpc.stub.StreamObserver<device.Check.CheckRecordVo> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCheckInfoMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     *根据患者号和机构号获取患者做过的检查，支持检查类型、事件等条件筛选
+     * </pre>
+     */
+    public void checkList(device.Check.ClinicCheckQueryDtoRequest request,
+        io.grpc.stub.StreamObserver<device.Check.CheckInfoListVoPageResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCheckListMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     *根据检查号获取检查生成的报告列表
+     * </pre>
+     */
+    public void getList(data.medical.InfraredMedicalReportClass.GetListRequest request,
+        io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.GetListResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetListMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     *根据检查号红外检查原始图像数据
+     * </pre>
+     */
+    public void infraredImage(data.medical.InfraredCheck.GetTInfraredCheckRequest request,
+        io.grpc.stub.StreamObserver<data.medical.InfraredCheck.ListInfraredCheckResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getInfraredImageMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     *根据检查号和算法标志获取算法结果
+     * </pre>
+     */
+    public void getTAlgoRecord(data.medical.AlgoRecord.GetTAlgoRecordRequest request,
+        io.grpc.stub.StreamObserver<data.medical.AlgoRecord.TAlgoRecord> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetTAlgoRecordMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     *外治
+     *获取全部外治类型
+     * </pre>
+     */
+    public void externalTreatmentPlanTypeGet(com.google.protobuf.Empty request,
+        io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanTypeResp> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getExternalTreatmentPlanTypeGetMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     *获取机构支持的外治方案列表
+     * </pre>
+     */
+    public void externalTreatmentPlanMechanism(apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest request,
+        io.grpc.stub.StreamObserver<apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getExternalTreatmentPlanMechanismMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 搜索外治方案
+     * </pre>
+     */
+    public void externalTreatmentPlanList(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanRequest request,
+        io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getExternalTreatmentPlanListMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     *获取机构支持的外治详情
+     * </pre>
+     */
+    public void externalTreatmentPlanInfo(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanInfoReq request,
+        io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getExternalTreatmentPlanInfoMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     *创建外治订单
+     * </pre>
+     */
+    public void externalTreatmentPlanCreate(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan request,
+        io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getExternalTreatmentPlanCreateMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     *取消外治订单
+     * </pre>
+     */
+    public void externalTreatmentPlanCancel(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanCancelReq request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getExternalTreatmentPlanCancelMethod(), responseObserver);
+    }
+
+    @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
+      return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
+          .addMethod(
+            getAuthMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                openapiV1.OpenapiV1Class.AuthRequest,
+                openapiV1.OpenapiV1Class.AuthResponse>(
+                  this, METHODID_AUTH)))
+          .addMethod(
+            getPatientCreateMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest,
+                data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoResponse>(
+                  this, METHODID_PATIENT_CREATE)))
+          .addMethod(
+            getPatientUpdateMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoRequest,
+                data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse>(
+                  this, METHODID_PATIENT_UPDATE)))
+          .addMethod(
+            getPatientGetMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest,
+                data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo>(
+                  this, METHODID_PATIENT_GET)))
+          .addMethod(
+            getPatientListMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest,
+                data.medical.MedicalRecordUserInfo.ListMedicalRecordUserInfoResponse>(
+                  this, METHODID_PATIENT_LIST)))
+          .addMethod(
+            getPatientMedicalRecordCreateMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequest,
+                data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientResponse>(
+                  this, METHODID_PATIENT_MEDICAL_RECORD_CREATE)))
+          .addMethod(
+            getPatientMedicalRecordUpdateMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                data.medical.MedicalRecordOutpatient.UpdateTMedicalRecordOutpatientRequest,
+                data.medical.MedicalRecordOutpatient.UpdateTMedicalRecordOutpatientResponse>(
+                  this, METHODID_PATIENT_MEDICAL_RECORD_UPDATE)))
+          .addMethod(
+            getPatientMedicalRecordGetMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                data.medical.MedicalRecordOutpatient.GetTMedicalRecordOutpatientRequest,
+                data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient>(
+                  this, METHODID_PATIENT_MEDICAL_RECORD_GET)))
+          .addMethod(
+            getPatientMedicalRecordListMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                data.medical.MedicalRecordOutpatient.QueryTMedicalRecordOutpatientRequest,
+                data.medical.MedicalRecordOutpatient.ListMedicalRecordOutpatientResponse>(
+                  this, METHODID_PATIENT_MEDICAL_RECORD_LIST)))
+          .addMethod(
+            getMedicalRecordFileMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest,
+                com.google.protobuf.Empty>(
+                  this, METHODID_MEDICAL_RECORD_FILE)))
+          .addMethod(
+            getCheckTypeFromMechanismMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.check_dict.CheckDictClass.MechanismCheckDictRequest,
+                apollo.check_dict.CheckDictClass.CheckDictListResponse>(
+                  this, METHODID_CHECK_TYPE_FROM_MECHANISM)))
+          .addMethod(
+            getCheckReportFromMechanismMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.report.ReportOuterClass.MechanismCheckReq,
+                apollo.report.ReportOuterClass.ListResponse>(
+                  this, METHODID_CHECK_REPORT_FROM_MECHANISM)))
+          .addMethod(
+            getCreatePatientCheckMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateRequest,
+                apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateResponse>(
+                  this, METHODID_CREATE_PATIENT_CHECK)))
+          .addMethod(
+            getCancelPatientCheckMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID,
+                com.google.protobuf.Empty>(
+                  this, METHODID_CANCEL_PATIENT_CHECK)))
+          .addMethod(
+            getCheckInfoMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                device.Check.CheckIdRequest,
+                device.Check.CheckRecordVo>(
+                  this, METHODID_CHECK_INFO)))
+          .addMethod(
+            getCheckListMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                device.Check.ClinicCheckQueryDtoRequest,
+                device.Check.CheckInfoListVoPageResponse>(
+                  this, METHODID_CHECK_LIST)))
+          .addMethod(
+            getGetListMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                data.medical.InfraredMedicalReportClass.GetListRequest,
+                data.medical.InfraredMedicalReportClass.GetListResponse>(
+                  this, METHODID_GET_LIST)))
+          .addMethod(
+            getInfraredImageMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                data.medical.InfraredCheck.GetTInfraredCheckRequest,
+                data.medical.InfraredCheck.ListInfraredCheckResponse>(
+                  this, METHODID_INFRARED_IMAGE)))
+          .addMethod(
+            getGetTAlgoRecordMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                data.medical.AlgoRecord.GetTAlgoRecordRequest,
+                data.medical.AlgoRecord.TAlgoRecord>(
+                  this, METHODID_GET_TALGO_RECORD)))
+          .addMethod(
+            getExternalTreatmentPlanTypeGetMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                com.google.protobuf.Empty,
+                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanTypeResp>(
+                  this, METHODID_EXTERNAL_TREATMENT_PLAN_TYPE_GET)))
+          .addMethod(
+            getExternalTreatmentPlanMechanismMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest,
+                apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse>(
+                  this, METHODID_EXTERNAL_TREATMENT_PLAN_MECHANISM)))
+          .addMethod(
+            getExternalTreatmentPlanListMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanRequest,
+                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanResponse>(
+                  this, METHODID_EXTERNAL_TREATMENT_PLAN_LIST)))
+          .addMethod(
+            getExternalTreatmentPlanInfoMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanInfoReq,
+                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan>(
+                  this, METHODID_EXTERNAL_TREATMENT_PLAN_INFO)))
+          .addMethod(
+            getExternalTreatmentPlanCreateMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan,
+                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan>(
+                  this, METHODID_EXTERNAL_TREATMENT_PLAN_CREATE)))
+          .addMethod(
+            getExternalTreatmentPlanCancelMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanCancelReq,
+                com.google.protobuf.Empty>(
+                  this, METHODID_EXTERNAL_TREATMENT_PLAN_CANCEL)))
+          .build();
+    }
+  }
+
+  /**
+   */
+  public static final class OpenapiStub extends io.grpc.stub.AbstractAsyncStub<OpenapiStub> {
+    private OpenapiStub(
+        io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+      super(channel, callOptions);
+    }
+
+    @java.lang.Override
+    protected OpenapiStub build(
+        io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+      return new OpenapiStub(channel, callOptions);
+    }
+
+    /**
+     * <pre>
+     *认证
+     * </pre>
+     */
+    public void auth(openapiV1.OpenapiV1Class.AuthRequest request,
+        io.grpc.stub.StreamObserver<openapiV1.OpenapiV1Class.AuthResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getAuthMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *创建患者主索引
+     * </pre>
+     */
+    public void patientCreate(data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest request,
+        io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getPatientCreateMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *修改患者信息
+     * </pre>
+     */
+    public void patientUpdate(data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoRequest request,
+        io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getPatientUpdateMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *获取患者详情
+     * </pre>
+     */
+    public void patientGet(data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest request,
+        io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getPatientGetMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *获取患者列表
+     * </pre>
+     */
+    public void patientList(data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest request,
+        io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.ListMedicalRecordUserInfoResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getPatientListMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *创建患者病历
+     * </pre>
+     */
+    public void patientMedicalRecordCreate(data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequest request,
+        io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getPatientMedicalRecordCreateMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *更新患者病历
+     * </pre>
+     */
+    public void patientMedicalRecordUpdate(data.medical.MedicalRecordOutpatient.UpdateTMedicalRecordOutpatientRequest request,
+        io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatient.UpdateTMedicalRecordOutpatientResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getPatientMedicalRecordUpdateMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *获取患者病历详情
+     * </pre>
+     */
+    public void patientMedicalRecordGet(data.medical.MedicalRecordOutpatient.GetTMedicalRecordOutpatientRequest request,
+        io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getPatientMedicalRecordGetMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *获取患者历史病例列表
+     * </pre>
+     */
+    public void patientMedicalRecordList(data.medical.MedicalRecordOutpatient.QueryTMedicalRecordOutpatientRequest request,
+        io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatient.ListMedicalRecordOutpatientResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getPatientMedicalRecordListMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *病例归档
+     * </pre>
+     */
+    public void medicalRecordFile(zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getMedicalRecordFileMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *检查
+     *根据机构号获取支持的检查类型
+     * </pre>
+     */
+    public void checkTypeFromMechanism(apollo.check_dict.CheckDictClass.MechanismCheckDictRequest request,
+        io.grpc.stub.StreamObserver<apollo.check_dict.CheckDictClass.CheckDictListResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getCheckTypeFromMechanismMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *根据机构号获取某个类型检查配置的报告列表
+     * </pre>
+     */
+    public void checkReportFromMechanism(apollo.report.ReportOuterClass.MechanismCheckReq request,
+        io.grpc.stub.StreamObserver<apollo.report.ReportOuterClass.ListResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getCheckReportFromMechanismMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *开立检查
+     * </pre>
+     */
+    public void createPatientCheck(apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateRequest request,
+        io.grpc.stub.StreamObserver<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getCreatePatientCheckMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *取消检查
+     * </pre>
+     */
+    public void cancelPatientCheck(apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getCancelPatientCheckMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *根据检查号检查详情
+     * </pre>
+     */
+    public void checkInfo(device.Check.CheckIdRequest request,
+        io.grpc.stub.StreamObserver<device.Check.CheckRecordVo> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getCheckInfoMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *根据患者号和机构号获取患者做过的检查，支持检查类型、事件等条件筛选
+     * </pre>
+     */
+    public void checkList(device.Check.ClinicCheckQueryDtoRequest request,
+        io.grpc.stub.StreamObserver<device.Check.CheckInfoListVoPageResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getCheckListMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *根据检查号获取检查生成的报告列表
+     * </pre>
+     */
+    public void getList(data.medical.InfraredMedicalReportClass.GetListRequest request,
+        io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.GetListResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetListMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *根据检查号红外检查原始图像数据
+     * </pre>
+     */
+    public void infraredImage(data.medical.InfraredCheck.GetTInfraredCheckRequest request,
+        io.grpc.stub.StreamObserver<data.medical.InfraredCheck.ListInfraredCheckResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getInfraredImageMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *根据检查号和算法标志获取算法结果
+     * </pre>
+     */
+    public void getTAlgoRecord(data.medical.AlgoRecord.GetTAlgoRecordRequest request,
+        io.grpc.stub.StreamObserver<data.medical.AlgoRecord.TAlgoRecord> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetTAlgoRecordMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *外治
+     *获取全部外治类型
+     * </pre>
+     */
+    public void externalTreatmentPlanTypeGet(com.google.protobuf.Empty request,
+        io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanTypeResp> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getExternalTreatmentPlanTypeGetMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *获取机构支持的外治方案列表
+     * </pre>
+     */
+    public void externalTreatmentPlanMechanism(apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest request,
+        io.grpc.stub.StreamObserver<apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getExternalTreatmentPlanMechanismMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 搜索外治方案
+     * </pre>
+     */
+    public void externalTreatmentPlanList(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanRequest request,
+        io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getExternalTreatmentPlanListMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *获取机构支持的外治详情
+     * </pre>
+     */
+    public void externalTreatmentPlanInfo(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanInfoReq request,
+        io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getExternalTreatmentPlanInfoMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *创建外治订单
+     * </pre>
+     */
+    public void externalTreatmentPlanCreate(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan request,
+        io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getExternalTreatmentPlanCreateMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *取消外治订单
+     * </pre>
+     */
+    public void externalTreatmentPlanCancel(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanCancelReq request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getExternalTreatmentPlanCancelMethod(), getCallOptions()), request, responseObserver);
+    }
+  }
+
+  /**
+   */
+  public static final class OpenapiBlockingStub extends io.grpc.stub.AbstractBlockingStub<OpenapiBlockingStub> {
+    private OpenapiBlockingStub(
+        io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+      super(channel, callOptions);
+    }
+
+    @java.lang.Override
+    protected OpenapiBlockingStub build(
+        io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+      return new OpenapiBlockingStub(channel, callOptions);
+    }
+
+    /**
+     * <pre>
+     *认证
+     * </pre>
+     */
+    public openapiV1.OpenapiV1Class.AuthResponse auth(openapiV1.OpenapiV1Class.AuthRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getAuthMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *创建患者主索引
+     * </pre>
+     */
+    public data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoResponse patientCreate(data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getPatientCreateMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *修改患者信息
+     * </pre>
+     */
+    public data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse patientUpdate(data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getPatientUpdateMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *获取患者详情
+     * </pre>
+     */
+    public data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo patientGet(data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getPatientGetMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *获取患者列表
+     * </pre>
+     */
+    public data.medical.MedicalRecordUserInfo.ListMedicalRecordUserInfoResponse patientList(data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getPatientListMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *创建患者病历
+     * </pre>
+     */
+    public data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientResponse patientMedicalRecordCreate(data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getPatientMedicalRecordCreateMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *更新患者病历
+     * </pre>
+     */
+    public data.medical.MedicalRecordOutpatient.UpdateTMedicalRecordOutpatientResponse patientMedicalRecordUpdate(data.medical.MedicalRecordOutpatient.UpdateTMedicalRecordOutpatientRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getPatientMedicalRecordUpdateMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *获取患者病历详情
+     * </pre>
+     */
+    public data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient patientMedicalRecordGet(data.medical.MedicalRecordOutpatient.GetTMedicalRecordOutpatientRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getPatientMedicalRecordGetMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *获取患者历史病例列表
+     * </pre>
+     */
+    public data.medical.MedicalRecordOutpatient.ListMedicalRecordOutpatientResponse patientMedicalRecordList(data.medical.MedicalRecordOutpatient.QueryTMedicalRecordOutpatientRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getPatientMedicalRecordListMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *病例归档
+     * </pre>
+     */
+    public com.google.protobuf.Empty medicalRecordFile(zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getMedicalRecordFileMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *检查
+     *根据机构号获取支持的检查类型
+     * </pre>
+     */
+    public apollo.check_dict.CheckDictClass.CheckDictListResponse checkTypeFromMechanism(apollo.check_dict.CheckDictClass.MechanismCheckDictRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getCheckTypeFromMechanismMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *根据机构号获取某个类型检查配置的报告列表
+     * </pre>
+     */
+    public apollo.report.ReportOuterClass.ListResponse checkReportFromMechanism(apollo.report.ReportOuterClass.MechanismCheckReq request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getCheckReportFromMechanismMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *开立检查
+     * </pre>
+     */
+    public apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateResponse createPatientCheck(apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getCreatePatientCheckMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *取消检查
+     * </pre>
+     */
+    public com.google.protobuf.Empty cancelPatientCheck(apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getCancelPatientCheckMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *根据检查号检查详情
+     * </pre>
+     */
+    public device.Check.CheckRecordVo checkInfo(device.Check.CheckIdRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getCheckInfoMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *根据患者号和机构号获取患者做过的检查，支持检查类型、事件等条件筛选
+     * </pre>
+     */
+    public device.Check.CheckInfoListVoPageResponse checkList(device.Check.ClinicCheckQueryDtoRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getCheckListMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *根据检查号获取检查生成的报告列表
+     * </pre>
+     */
+    public data.medical.InfraredMedicalReportClass.GetListResponse getList(data.medical.InfraredMedicalReportClass.GetListRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetListMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *根据检查号红外检查原始图像数据
+     * </pre>
+     */
+    public data.medical.InfraredCheck.ListInfraredCheckResponse infraredImage(data.medical.InfraredCheck.GetTInfraredCheckRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getInfraredImageMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *根据检查号和算法标志获取算法结果
+     * </pre>
+     */
+    public data.medical.AlgoRecord.TAlgoRecord getTAlgoRecord(data.medical.AlgoRecord.GetTAlgoRecordRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetTAlgoRecordMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *外治
+     *获取全部外治类型
+     * </pre>
+     */
+    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanTypeResp externalTreatmentPlanTypeGet(com.google.protobuf.Empty request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getExternalTreatmentPlanTypeGetMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *获取机构支持的外治方案列表
+     * </pre>
+     */
+    public apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse externalTreatmentPlanMechanism(apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getExternalTreatmentPlanMechanismMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 搜索外治方案
+     * </pre>
+     */
+    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanResponse externalTreatmentPlanList(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getExternalTreatmentPlanListMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *获取机构支持的外治详情
+     * </pre>
+     */
+    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan externalTreatmentPlanInfo(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanInfoReq request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getExternalTreatmentPlanInfoMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *创建外治订单
+     * </pre>
+     */
+    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan externalTreatmentPlanCreate(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getExternalTreatmentPlanCreateMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *取消外治订单
+     * </pre>
+     */
+    public com.google.protobuf.Empty externalTreatmentPlanCancel(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanCancelReq request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getExternalTreatmentPlanCancelMethod(), getCallOptions(), request);
+    }
+  }
+
+  /**
+   */
+  public static final class OpenapiFutureStub extends io.grpc.stub.AbstractFutureStub<OpenapiFutureStub> {
+    private OpenapiFutureStub(
+        io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+      super(channel, callOptions);
+    }
+
+    @java.lang.Override
+    protected OpenapiFutureStub build(
+        io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+      return new OpenapiFutureStub(channel, callOptions);
+    }
+
+    /**
+     * <pre>
+     *认证
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<openapiV1.OpenapiV1Class.AuthResponse> auth(
+        openapiV1.OpenapiV1Class.AuthRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getAuthMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     *创建患者主索引
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoResponse> patientCreate(
+        data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getPatientCreateMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     *修改患者信息
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse> patientUpdate(
+        data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getPatientUpdateMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     *获取患者详情
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> patientGet(
+        data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getPatientGetMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     *获取患者列表
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordUserInfo.ListMedicalRecordUserInfoResponse> patientList(
+        data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getPatientListMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     *创建患者病历
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientResponse> patientMedicalRecordCreate(
+        data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getPatientMedicalRecordCreateMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     *更新患者病历
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordOutpatient.UpdateTMedicalRecordOutpatientResponse> patientMedicalRecordUpdate(
+        data.medical.MedicalRecordOutpatient.UpdateTMedicalRecordOutpatientRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getPatientMedicalRecordUpdateMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     *获取患者病历详情
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient> patientMedicalRecordGet(
+        data.medical.MedicalRecordOutpatient.GetTMedicalRecordOutpatientRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getPatientMedicalRecordGetMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     *获取患者历史病例列表
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordOutpatient.ListMedicalRecordOutpatientResponse> patientMedicalRecordList(
+        data.medical.MedicalRecordOutpatient.QueryTMedicalRecordOutpatientRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getPatientMedicalRecordListMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     *病例归档
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> medicalRecordFile(
+        zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getMedicalRecordFileMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     *检查
+     *根据机构号获取支持的检查类型
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.check_dict.CheckDictClass.CheckDictListResponse> checkTypeFromMechanism(
+        apollo.check_dict.CheckDictClass.MechanismCheckDictRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getCheckTypeFromMechanismMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     *根据机构号获取某个类型检查配置的报告列表
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.report.ReportOuterClass.ListResponse> checkReportFromMechanism(
+        apollo.report.ReportOuterClass.MechanismCheckReq request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getCheckReportFromMechanismMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     *开立检查
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateResponse> createPatientCheck(
+        apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getCreatePatientCheckMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     *取消检查
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> cancelPatientCheck(
+        apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getCancelPatientCheckMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     *根据检查号检查详情
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<device.Check.CheckRecordVo> checkInfo(
+        device.Check.CheckIdRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getCheckInfoMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     *根据患者号和机构号获取患者做过的检查，支持检查类型、事件等条件筛选
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<device.Check.CheckInfoListVoPageResponse> checkList(
+        device.Check.ClinicCheckQueryDtoRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getCheckListMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     *根据检查号获取检查生成的报告列表
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<data.medical.InfraredMedicalReportClass.GetListResponse> getList(
+        data.medical.InfraredMedicalReportClass.GetListRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetListMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     *根据检查号红外检查原始图像数据
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<data.medical.InfraredCheck.ListInfraredCheckResponse> infraredImage(
+        data.medical.InfraredCheck.GetTInfraredCheckRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getInfraredImageMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     *根据检查号和算法标志获取算法结果
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<data.medical.AlgoRecord.TAlgoRecord> getTAlgoRecord(
+        data.medical.AlgoRecord.GetTAlgoRecordRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetTAlgoRecordMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     *外治
+     *获取全部外治类型
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanTypeResp> externalTreatmentPlanTypeGet(
+        com.google.protobuf.Empty request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getExternalTreatmentPlanTypeGetMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     *获取机构支持的外治方案列表
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse> externalTreatmentPlanMechanism(
+        apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getExternalTreatmentPlanMechanismMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * 搜索外治方案
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanResponse> externalTreatmentPlanList(
+        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getExternalTreatmentPlanListMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     *获取机构支持的外治详情
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan> externalTreatmentPlanInfo(
+        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanInfoReq request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getExternalTreatmentPlanInfoMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     *创建外治订单
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan> externalTreatmentPlanCreate(
+        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getExternalTreatmentPlanCreateMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     *取消外治订单
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> externalTreatmentPlanCancel(
+        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanCancelReq request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getExternalTreatmentPlanCancelMethod(), getCallOptions()), request);
+    }
+  }
+
+  private static final int METHODID_AUTH = 0;
+  private static final int METHODID_PATIENT_CREATE = 1;
+  private static final int METHODID_PATIENT_UPDATE = 2;
+  private static final int METHODID_PATIENT_GET = 3;
+  private static final int METHODID_PATIENT_LIST = 4;
+  private static final int METHODID_PATIENT_MEDICAL_RECORD_CREATE = 5;
+  private static final int METHODID_PATIENT_MEDICAL_RECORD_UPDATE = 6;
+  private static final int METHODID_PATIENT_MEDICAL_RECORD_GET = 7;
+  private static final int METHODID_PATIENT_MEDICAL_RECORD_LIST = 8;
+  private static final int METHODID_MEDICAL_RECORD_FILE = 9;
+  private static final int METHODID_CHECK_TYPE_FROM_MECHANISM = 10;
+  private static final int METHODID_CHECK_REPORT_FROM_MECHANISM = 11;
+  private static final int METHODID_CREATE_PATIENT_CHECK = 12;
+  private static final int METHODID_CANCEL_PATIENT_CHECK = 13;
+  private static final int METHODID_CHECK_INFO = 14;
+  private static final int METHODID_CHECK_LIST = 15;
+  private static final int METHODID_GET_LIST = 16;
+  private static final int METHODID_INFRARED_IMAGE = 17;
+  private static final int METHODID_GET_TALGO_RECORD = 18;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_TYPE_GET = 19;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_MECHANISM = 20;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_LIST = 21;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_INFO = 22;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_CREATE = 23;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_CANCEL = 24;
+
+  private static final class MethodHandlers<Req, Resp> implements
+      io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
+      io.grpc.stub.ServerCalls.ServerStreamingMethod<Req, Resp>,
+      io.grpc.stub.ServerCalls.ClientStreamingMethod<Req, Resp>,
+      io.grpc.stub.ServerCalls.BidiStreamingMethod<Req, Resp> {
+    private final OpenapiImplBase serviceImpl;
+    private final int methodId;
+
+    MethodHandlers(OpenapiImplBase serviceImpl, int methodId) {
+      this.serviceImpl = serviceImpl;
+      this.methodId = methodId;
+    }
+
+    @java.lang.Override
+    @java.lang.SuppressWarnings("unchecked")
+    public void invoke(Req request, io.grpc.stub.StreamObserver<Resp> responseObserver) {
+      switch (methodId) {
+        case METHODID_AUTH:
+          serviceImpl.auth((openapiV1.OpenapiV1Class.AuthRequest) request,
+              (io.grpc.stub.StreamObserver<openapiV1.OpenapiV1Class.AuthResponse>) responseObserver);
+          break;
+        case METHODID_PATIENT_CREATE:
+          serviceImpl.patientCreate((data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest) request,
+              (io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoResponse>) responseObserver);
+          break;
+        case METHODID_PATIENT_UPDATE:
+          serviceImpl.patientUpdate((data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoRequest) request,
+              (io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse>) responseObserver);
+          break;
+        case METHODID_PATIENT_GET:
+          serviceImpl.patientGet((data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest) request,
+              (io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo>) responseObserver);
+          break;
+        case METHODID_PATIENT_LIST:
+          serviceImpl.patientList((data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest) request,
+              (io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.ListMedicalRecordUserInfoResponse>) responseObserver);
+          break;
+        case METHODID_PATIENT_MEDICAL_RECORD_CREATE:
+          serviceImpl.patientMedicalRecordCreate((data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequest) request,
+              (io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientResponse>) responseObserver);
+          break;
+        case METHODID_PATIENT_MEDICAL_RECORD_UPDATE:
+          serviceImpl.patientMedicalRecordUpdate((data.medical.MedicalRecordOutpatient.UpdateTMedicalRecordOutpatientRequest) request,
+              (io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatient.UpdateTMedicalRecordOutpatientResponse>) responseObserver);
+          break;
+        case METHODID_PATIENT_MEDICAL_RECORD_GET:
+          serviceImpl.patientMedicalRecordGet((data.medical.MedicalRecordOutpatient.GetTMedicalRecordOutpatientRequest) request,
+              (io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient>) responseObserver);
+          break;
+        case METHODID_PATIENT_MEDICAL_RECORD_LIST:
+          serviceImpl.patientMedicalRecordList((data.medical.MedicalRecordOutpatient.QueryTMedicalRecordOutpatientRequest) request,
+              (io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatient.ListMedicalRecordOutpatientResponse>) responseObserver);
+          break;
+        case METHODID_MEDICAL_RECORD_FILE:
+          serviceImpl.medicalRecordFile((zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
+        case METHODID_CHECK_TYPE_FROM_MECHANISM:
+          serviceImpl.checkTypeFromMechanism((apollo.check_dict.CheckDictClass.MechanismCheckDictRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.check_dict.CheckDictClass.CheckDictListResponse>) responseObserver);
+          break;
+        case METHODID_CHECK_REPORT_FROM_MECHANISM:
+          serviceImpl.checkReportFromMechanism((apollo.report.ReportOuterClass.MechanismCheckReq) request,
+              (io.grpc.stub.StreamObserver<apollo.report.ReportOuterClass.ListResponse>) responseObserver);
+          break;
+        case METHODID_CREATE_PATIENT_CHECK:
+          serviceImpl.createPatientCheck((apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateResponse>) responseObserver);
+          break;
+        case METHODID_CANCEL_PATIENT_CHECK:
+          serviceImpl.cancelPatientCheck((apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
+        case METHODID_CHECK_INFO:
+          serviceImpl.checkInfo((device.Check.CheckIdRequest) request,
+              (io.grpc.stub.StreamObserver<device.Check.CheckRecordVo>) responseObserver);
+          break;
+        case METHODID_CHECK_LIST:
+          serviceImpl.checkList((device.Check.ClinicCheckQueryDtoRequest) request,
+              (io.grpc.stub.StreamObserver<device.Check.CheckInfoListVoPageResponse>) responseObserver);
+          break;
+        case METHODID_GET_LIST:
+          serviceImpl.getList((data.medical.InfraredMedicalReportClass.GetListRequest) request,
+              (io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.GetListResponse>) responseObserver);
+          break;
+        case METHODID_INFRARED_IMAGE:
+          serviceImpl.infraredImage((data.medical.InfraredCheck.GetTInfraredCheckRequest) request,
+              (io.grpc.stub.StreamObserver<data.medical.InfraredCheck.ListInfraredCheckResponse>) responseObserver);
+          break;
+        case METHODID_GET_TALGO_RECORD:
+          serviceImpl.getTAlgoRecord((data.medical.AlgoRecord.GetTAlgoRecordRequest) request,
+              (io.grpc.stub.StreamObserver<data.medical.AlgoRecord.TAlgoRecord>) responseObserver);
+          break;
+        case METHODID_EXTERNAL_TREATMENT_PLAN_TYPE_GET:
+          serviceImpl.externalTreatmentPlanTypeGet((com.google.protobuf.Empty) request,
+              (io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanTypeResp>) responseObserver);
+          break;
+        case METHODID_EXTERNAL_TREATMENT_PLAN_MECHANISM:
+          serviceImpl.externalTreatmentPlanMechanism((apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse>) responseObserver);
+          break;
+        case METHODID_EXTERNAL_TREATMENT_PLAN_LIST:
+          serviceImpl.externalTreatmentPlanList((apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanResponse>) responseObserver);
+          break;
+        case METHODID_EXTERNAL_TREATMENT_PLAN_INFO:
+          serviceImpl.externalTreatmentPlanInfo((apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanInfoReq) request,
+              (io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan>) responseObserver);
+          break;
+        case METHODID_EXTERNAL_TREATMENT_PLAN_CREATE:
+          serviceImpl.externalTreatmentPlanCreate((apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan) request,
+              (io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan>) responseObserver);
+          break;
+        case METHODID_EXTERNAL_TREATMENT_PLAN_CANCEL:
+          serviceImpl.externalTreatmentPlanCancel((apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanCancelReq) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
+        default:
+          throw new AssertionError();
+      }
+    }
+
+    @java.lang.Override
+    @java.lang.SuppressWarnings("unchecked")
+    public io.grpc.stub.StreamObserver<Req> invoke(
+        io.grpc.stub.StreamObserver<Resp> responseObserver) {
+      switch (methodId) {
+        default:
+          throw new AssertionError();
+      }
+    }
+  }
+
+  private static abstract class OpenapiBaseDescriptorSupplier
+      implements io.grpc.protobuf.ProtoFileDescriptorSupplier, io.grpc.protobuf.ProtoServiceDescriptorSupplier {
+    OpenapiBaseDescriptorSupplier() {}
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.FileDescriptor getFileDescriptor() {
+      return openapiV1.OpenapiV1Class.getDescriptor();
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.ServiceDescriptor getServiceDescriptor() {
+      return getFileDescriptor().findServiceByName("Openapi");
+    }
+  }
+
+  private static final class OpenapiFileDescriptorSupplier
+      extends OpenapiBaseDescriptorSupplier {
+    OpenapiFileDescriptorSupplier() {}
+  }
+
+  private static final class OpenapiMethodDescriptorSupplier
+      extends OpenapiBaseDescriptorSupplier
+      implements io.grpc.protobuf.ProtoMethodDescriptorSupplier {
+    private final String methodName;
+
+    OpenapiMethodDescriptorSupplier(String methodName) {
+      this.methodName = methodName;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.MethodDescriptor getMethodDescriptor() {
+      return getServiceDescriptor().findMethodByName(methodName);
+    }
+  }
+
+  private static volatile io.grpc.ServiceDescriptor serviceDescriptor;
+
+  public static io.grpc.ServiceDescriptor getServiceDescriptor() {
+    io.grpc.ServiceDescriptor result = serviceDescriptor;
+    if (result == null) {
+      synchronized (OpenapiGrpc.class) {
+        result = serviceDescriptor;
+        if (result == null) {
+          serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
+              .setSchemaDescriptor(new OpenapiFileDescriptorSupplier())
+              .addMethod(getAuthMethod())
+              .addMethod(getPatientCreateMethod())
+              .addMethod(getPatientUpdateMethod())
+              .addMethod(getPatientGetMethod())
+              .addMethod(getPatientListMethod())
+              .addMethod(getPatientMedicalRecordCreateMethod())
+              .addMethod(getPatientMedicalRecordUpdateMethod())
+              .addMethod(getPatientMedicalRecordGetMethod())
+              .addMethod(getPatientMedicalRecordListMethod())
+              .addMethod(getMedicalRecordFileMethod())
+              .addMethod(getCheckTypeFromMechanismMethod())
+              .addMethod(getCheckReportFromMechanismMethod())
+              .addMethod(getCreatePatientCheckMethod())
+              .addMethod(getCancelPatientCheckMethod())
+              .addMethod(getCheckInfoMethod())
+              .addMethod(getCheckListMethod())
+              .addMethod(getGetListMethod())
+              .addMethod(getInfraredImageMethod())
+              .addMethod(getGetTAlgoRecordMethod())
+              .addMethod(getExternalTreatmentPlanTypeGetMethod())
+              .addMethod(getExternalTreatmentPlanMechanismMethod())
+              .addMethod(getExternalTreatmentPlanListMethod())
+              .addMethod(getExternalTreatmentPlanInfoMethod())
+              .addMethod(getExternalTreatmentPlanCreateMethod())
+              .addMethod(getExternalTreatmentPlanCancelMethod())
+              .build();
+        }
+      }
+    }
+    return result;
+  }
+}
