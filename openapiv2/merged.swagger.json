@@ -25214,7 +25214,10 @@
 					"type": "boolean"
 				},
 				"content": {
-					"type": "string"
+					"items": {
+						"type": "string"
+					},
+					"type": "array"
 				},
 				"main_suit": {
 					"items": {
@@ -25224,8 +25227,11 @@
 					"type": "array"
 				},
 				"main_suit_free_input_content": {
+					"items": {
+						"type": "string"
+					},
 					"title": "用户自定义输入的主诉",
-					"type": "string"
+					"type": "array"
 				},
 				"operation_status": {
 					"items": {
