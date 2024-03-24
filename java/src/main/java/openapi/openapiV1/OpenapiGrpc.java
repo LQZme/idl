@@ -387,29 +387,29 @@ public final class OpenapiGrpc {
     return getCheckReportFromMechanismMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateRequest,
-      apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateResponse> getCreatePatientCheckMethod;
+  private static volatile io.grpc.MethodDescriptor<data.medical.MedicalRecordInspect.CreateTMedicalRecordInspectRequest,
+      data.medical.MedicalRecordInspect.CreateTMedicalRecordInspectResponse> getCreatePatientCheckMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "CreatePatientCheck",
-      requestType = apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateRequest.class,
-      responseType = apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateResponse.class,
+      requestType = data.medical.MedicalRecordInspect.CreateTMedicalRecordInspectRequest.class,
+      responseType = data.medical.MedicalRecordInspect.CreateTMedicalRecordInspectResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateRequest,
-      apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateResponse> getCreatePatientCheckMethod() {
-    io.grpc.MethodDescriptor<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateRequest, apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateResponse> getCreatePatientCheckMethod;
+  public static io.grpc.MethodDescriptor<data.medical.MedicalRecordInspect.CreateTMedicalRecordInspectRequest,
+      data.medical.MedicalRecordInspect.CreateTMedicalRecordInspectResponse> getCreatePatientCheckMethod() {
+    io.grpc.MethodDescriptor<data.medical.MedicalRecordInspect.CreateTMedicalRecordInspectRequest, data.medical.MedicalRecordInspect.CreateTMedicalRecordInspectResponse> getCreatePatientCheckMethod;
     if ((getCreatePatientCheckMethod = OpenapiGrpc.getCreatePatientCheckMethod) == null) {
       synchronized (OpenapiGrpc.class) {
         if ((getCreatePatientCheckMethod = OpenapiGrpc.getCreatePatientCheckMethod) == null) {
           OpenapiGrpc.getCreatePatientCheckMethod = getCreatePatientCheckMethod =
-              io.grpc.MethodDescriptor.<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateRequest, apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateResponse>newBuilder()
+              io.grpc.MethodDescriptor.<data.medical.MedicalRecordInspect.CreateTMedicalRecordInspectRequest, data.medical.MedicalRecordInspect.CreateTMedicalRecordInspectResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CreatePatientCheck"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateRequest.getDefaultInstance()))
+                  data.medical.MedicalRecordInspect.CreateTMedicalRecordInspectRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateResponse.getDefaultInstance()))
+                  data.medical.MedicalRecordInspect.CreateTMedicalRecordInspectResponse.getDefaultInstance()))
               .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("CreatePatientCheck"))
               .build();
         }
@@ -418,29 +418,29 @@ public final class OpenapiGrpc {
     return getCreatePatientCheckMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID,
-      com.google.protobuf.Empty> getCancelPatientCheckMethod;
+  private static volatile io.grpc.MethodDescriptor<device.Check.CheckIdStatusRequest,
+      device.Check.CheckIdStatusResponse> getCancelPatientCheckMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "CancelPatientCheck",
-      requestType = apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID.class,
-      responseType = com.google.protobuf.Empty.class,
+      requestType = device.Check.CheckIdStatusRequest.class,
+      responseType = device.Check.CheckIdStatusResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID,
-      com.google.protobuf.Empty> getCancelPatientCheckMethod() {
-    io.grpc.MethodDescriptor<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID, com.google.protobuf.Empty> getCancelPatientCheckMethod;
+  public static io.grpc.MethodDescriptor<device.Check.CheckIdStatusRequest,
+      device.Check.CheckIdStatusResponse> getCancelPatientCheckMethod() {
+    io.grpc.MethodDescriptor<device.Check.CheckIdStatusRequest, device.Check.CheckIdStatusResponse> getCancelPatientCheckMethod;
     if ((getCancelPatientCheckMethod = OpenapiGrpc.getCancelPatientCheckMethod) == null) {
       synchronized (OpenapiGrpc.class) {
         if ((getCancelPatientCheckMethod = OpenapiGrpc.getCancelPatientCheckMethod) == null) {
           OpenapiGrpc.getCancelPatientCheckMethod = getCancelPatientCheckMethod =
-              io.grpc.MethodDescriptor.<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID, com.google.protobuf.Empty>newBuilder()
+              io.grpc.MethodDescriptor.<device.Check.CheckIdStatusRequest, device.Check.CheckIdStatusResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CancelPatientCheck"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID.getDefaultInstance()))
+                  device.Check.CheckIdStatusRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  com.google.protobuf.Empty.getDefaultInstance()))
+                  device.Check.CheckIdStatusResponse.getDefaultInstance()))
               .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("CancelPatientCheck"))
               .build();
         }
@@ -964,8 +964,8 @@ public final class OpenapiGrpc {
      *开立检查
      * </pre>
      */
-    public void createPatientCheck(apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateRequest request,
-        io.grpc.stub.StreamObserver<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateResponse> responseObserver) {
+    public void createPatientCheck(data.medical.MedicalRecordInspect.CreateTMedicalRecordInspectRequest request,
+        io.grpc.stub.StreamObserver<data.medical.MedicalRecordInspect.CreateTMedicalRecordInspectResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreatePatientCheckMethod(), responseObserver);
     }
 
@@ -974,8 +974,8 @@ public final class OpenapiGrpc {
      *取消检查
      * </pre>
      */
-    public void cancelPatientCheck(apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+    public void cancelPatientCheck(device.Check.CheckIdStatusRequest request,
+        io.grpc.stub.StreamObserver<device.Check.CheckIdStatusResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCancelPatientCheckMethod(), responseObserver);
     }
 
@@ -1180,15 +1180,15 @@ public final class OpenapiGrpc {
             getCreatePatientCheckMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateRequest,
-                apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateResponse>(
+                data.medical.MedicalRecordInspect.CreateTMedicalRecordInspectRequest,
+                data.medical.MedicalRecordInspect.CreateTMedicalRecordInspectResponse>(
                   this, METHODID_CREATE_PATIENT_CHECK)))
           .addMethod(
             getCancelPatientCheckMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID,
-                com.google.protobuf.Empty>(
+                device.Check.CheckIdStatusRequest,
+                device.Check.CheckIdStatusResponse>(
                   this, METHODID_CANCEL_PATIENT_CHECK)))
           .addMethod(
             getCheckInfoMethod(),
@@ -1423,8 +1423,8 @@ public final class OpenapiGrpc {
      *开立检查
      * </pre>
      */
-    public void createPatientCheck(apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateRequest request,
-        io.grpc.stub.StreamObserver<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateResponse> responseObserver) {
+    public void createPatientCheck(data.medical.MedicalRecordInspect.CreateTMedicalRecordInspectRequest request,
+        io.grpc.stub.StreamObserver<data.medical.MedicalRecordInspect.CreateTMedicalRecordInspectResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getCreatePatientCheckMethod(), getCallOptions()), request, responseObserver);
     }
@@ -1434,8 +1434,8 @@ public final class OpenapiGrpc {
      *取消检查
      * </pre>
      */
-    public void cancelPatientCheck(apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+    public void cancelPatientCheck(device.Check.CheckIdStatusRequest request,
+        io.grpc.stub.StreamObserver<device.Check.CheckIdStatusResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getCancelPatientCheckMethod(), getCallOptions()), request, responseObserver);
     }
@@ -1703,7 +1703,7 @@ public final class OpenapiGrpc {
      *开立检查
      * </pre>
      */
-    public apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateResponse createPatientCheck(apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateRequest request) {
+    public data.medical.MedicalRecordInspect.CreateTMedicalRecordInspectResponse createPatientCheck(data.medical.MedicalRecordInspect.CreateTMedicalRecordInspectRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getCreatePatientCheckMethod(), getCallOptions(), request);
     }
@@ -1713,7 +1713,7 @@ public final class OpenapiGrpc {
      *取消检查
      * </pre>
      */
-    public com.google.protobuf.Empty cancelPatientCheck(apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID request) {
+    public device.Check.CheckIdStatusResponse cancelPatientCheck(device.Check.CheckIdStatusRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getCancelPatientCheckMethod(), getCallOptions(), request);
     }
@@ -1982,8 +1982,8 @@ public final class OpenapiGrpc {
      *开立检查
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateResponse> createPatientCheck(
-        apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateRequest request) {
+    public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordInspect.CreateTMedicalRecordInspectResponse> createPatientCheck(
+        data.medical.MedicalRecordInspect.CreateTMedicalRecordInspectRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getCreatePatientCheckMethod(), getCallOptions()), request);
     }
@@ -1993,8 +1993,8 @@ public final class OpenapiGrpc {
      *取消检查
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> cancelPatientCheck(
-        apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID request) {
+    public com.google.common.util.concurrent.ListenableFuture<device.Check.CheckIdStatusResponse> cancelPatientCheck(
+        device.Check.CheckIdStatusRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getCancelPatientCheckMethod(), getCallOptions()), request);
     }
@@ -2214,12 +2214,12 @@ public final class OpenapiGrpc {
               (io.grpc.stub.StreamObserver<apollo.report.ReportOuterClass.ListResponse>) responseObserver);
           break;
         case METHODID_CREATE_PATIENT_CHECK:
-          serviceImpl.createPatientCheck((apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateRequest) request,
-              (io.grpc.stub.StreamObserver<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateResponse>) responseObserver);
+          serviceImpl.createPatientCheck((data.medical.MedicalRecordInspect.CreateTMedicalRecordInspectRequest) request,
+              (io.grpc.stub.StreamObserver<data.medical.MedicalRecordInspect.CreateTMedicalRecordInspectResponse>) responseObserver);
           break;
         case METHODID_CANCEL_PATIENT_CHECK:
-          serviceImpl.cancelPatientCheck((apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID) request,
-              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          serviceImpl.cancelPatientCheck((device.Check.CheckIdStatusRequest) request,
+              (io.grpc.stub.StreamObserver<device.Check.CheckIdStatusResponse>) responseObserver);
           break;
         case METHODID_CHECK_INFO:
           serviceImpl.checkInfo((device.Check.CheckIdRequest) request,

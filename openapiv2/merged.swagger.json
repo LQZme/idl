@@ -949,7 +949,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/examination_medical_adviceCreateRequest"
+							"$ref": "#/definitions/medicalCreateTMedicalRecordInspectRequest"
 						}
 					}
 				],
@@ -957,7 +957,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/examination_medical_adviceCreateResponse"
+							"$ref": "#/definitions/medicalCreateTMedicalRecordInspectResponse"
 						}
 					},
 					"default": {
@@ -978,8 +978,17 @@
 				"operationId": "Openapi_CancelPatientCheck",
 				"parameters": [
 					{
+						"description": "检查id",
 						"in": "query",
-						"name": "check_id",
+						"name": "checkId",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "检查状态  检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布",
+						"format": "int64",
+						"in": "query",
+						"name": "checkStatus",
 						"required": false,
 						"type": "string"
 					}
@@ -988,8 +997,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"properties": {},
-							"type": "object"
+							"$ref": "#/definitions/deviceCheckIdStatusResponse"
 						}
 					},
 					"default": {

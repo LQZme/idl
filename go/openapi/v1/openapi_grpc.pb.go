@@ -9,7 +9,6 @@ package v1
 import (
 	context "context"
 	check_dict "gitlab.yzygs.com/physician/idl/go/apollo/check_dict"
-	examination_medical_advice "gitlab.yzygs.com/physician/idl/go/apollo/examination_medical_advice"
 	external_treatment_medical_advice "gitlab.yzygs.com/physician/idl/go/apollo/external_treatment_medical_advice"
 	external_treatment_plan "gitlab.yzygs.com/physician/idl/go/apollo/external_treatment_plan"
 	report "gitlab.yzygs.com/physician/idl/go/apollo/report"
@@ -57,9 +56,9 @@ type OpenapiClient interface {
 	// 根据机构号获取某个类型检查配置的报告列表
 	CheckReportFromMechanism(ctx context.Context, in *report.MechanismCheckReq, opts ...grpc.CallOption) (*report.ListResponse, error)
 	// 开立检查
-	CreatePatientCheck(ctx context.Context, in *examination_medical_advice.CreateRequest, opts ...grpc.CallOption) (*examination_medical_advice.CreateResponse, error)
+	CreatePatientCheck(ctx context.Context, in *data.CreateTMedicalRecordInspectRequest, opts ...grpc.CallOption) (*data.CreateTMedicalRecordInspectResponse, error)
 	// 取消检查
-	CancelPatientCheck(ctx context.Context, in *examination_medical_advice.CheckID, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	CancelPatientCheck(ctx context.Context, in *device.CheckIdStatusRequest, opts ...grpc.CallOption) (*device.CheckIdStatusResponse, error)
 	// 根据检查号检查详情
 	CheckInfo(ctx context.Context, in *device.CheckIdRequest, opts ...grpc.CallOption) (*device.CheckRecordVo, error)
 	// 根据患者号和机构号获取患者做过的检查，支持检查类型、事件等条件筛选
@@ -201,8 +200,8 @@ func (c *openapiClient) CheckReportFromMechanism(ctx context.Context, in *report
 	return out, nil
 }
 
-func (c *openapiClient) CreatePatientCheck(ctx context.Context, in *examination_medical_advice.CreateRequest, opts ...grpc.CallOption) (*examination_medical_advice.CreateResponse, error) {
-	out := new(examination_medical_advice.CreateResponse)
+func (c *openapiClient) CreatePatientCheck(ctx context.Context, in *data.CreateTMedicalRecordInspectRequest, opts ...grpc.CallOption) (*data.CreateTMedicalRecordInspectResponse, error) {
+	out := new(data.CreateTMedicalRecordInspectResponse)
 	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/CreatePatientCheck", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -210,8 +209,8 @@ func (c *openapiClient) CreatePatientCheck(ctx context.Context, in *examination_
 	return out, nil
 }
 
-func (c *openapiClient) CancelPatientCheck(ctx context.Context, in *examination_medical_advice.CheckID, opts ...grpc.CallOption) (*emptypb.Empty, error) {
-	out := new(emptypb.Empty)
+func (c *openapiClient) CancelPatientCheck(ctx context.Context, in *device.CheckIdStatusRequest, opts ...grpc.CallOption) (*device.CheckIdStatusResponse, error) {
+	out := new(device.CheckIdStatusResponse)
 	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/CancelPatientCheck", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -348,9 +347,9 @@ type OpenapiServer interface {
 	// 根据机构号获取某个类型检查配置的报告列表
 	CheckReportFromMechanism(context.Context, *report.MechanismCheckReq) (*report.ListResponse, error)
 	// 开立检查
-	CreatePatientCheck(context.Context, *examination_medical_advice.CreateRequest) (*examination_medical_advice.CreateResponse, error)
+	CreatePatientCheck(context.Context, *data.CreateTMedicalRecordInspectRequest) (*data.CreateTMedicalRecordInspectResponse, error)
 	// 取消检查
-	CancelPatientCheck(context.Context, *examination_medical_advice.CheckID) (*emptypb.Empty, error)
+	CancelPatientCheck(context.Context, *device.CheckIdStatusRequest) (*device.CheckIdStatusResponse, error)
 	// 根据检查号检查详情
 	CheckInfo(context.Context, *device.CheckIdRequest) (*device.CheckRecordVo, error)
 	// 根据患者号和机构号获取患者做过的检查，支持检查类型、事件等条件筛选
@@ -417,10 +416,10 @@ func (UnimplementedOpenapiServer) CheckTypeFromMechanism(context.Context, *check
 func (UnimplementedOpenapiServer) CheckReportFromMechanism(context.Context, *report.MechanismCheckReq) (*report.ListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CheckReportFromMechanism not implemented")
 }
-func (UnimplementedOpenapiServer) CreatePatientCheck(context.Context, *examination_medical_advice.CreateRequest) (*examination_medical_advice.CreateResponse, error) {
+func (UnimplementedOpenapiServer) CreatePatientCheck(context.Context, *data.CreateTMedicalRecordInspectRequest) (*data.CreateTMedicalRecordInspectResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreatePatientCheck not implemented")
 }
-func (UnimplementedOpenapiServer) CancelPatientCheck(context.Context, *examination_medical_advice.CheckID) (*emptypb.Empty, error) {
+func (UnimplementedOpenapiServer) CancelPatientCheck(context.Context, *device.CheckIdStatusRequest) (*device.CheckIdStatusResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CancelPatientCheck not implemented")
 }
 func (UnimplementedOpenapiServer) CheckInfo(context.Context, *device.CheckIdRequest) (*device.CheckRecordVo, error) {
@@ -686,7 +685,7 @@ func _Openapi_CheckReportFromMechanism_Handler(srv interface{}, ctx context.Cont
 }
 
 func _Openapi_CreatePatientCheck_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(examination_medical_advice.CreateRequest)
+	in := new(data.CreateTMedicalRecordInspectRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -698,13 +697,13 @@ func _Openapi_CreatePatientCheck_Handler(srv interface{}, ctx context.Context, d
 		FullMethod: "/openapi.v1.Openapi/CreatePatientCheck",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(OpenapiServer).CreatePatientCheck(ctx, req.(*examination_medical_advice.CreateRequest))
+		return srv.(OpenapiServer).CreatePatientCheck(ctx, req.(*data.CreateTMedicalRecordInspectRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
 func _Openapi_CancelPatientCheck_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(examination_medical_advice.CheckID)
+	in := new(device.CheckIdStatusRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -716,7 +715,7 @@ func _Openapi_CancelPatientCheck_Handler(srv interface{}, ctx context.Context, d
 		FullMethod: "/openapi.v1.Openapi/CancelPatientCheck",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(OpenapiServer).CancelPatientCheck(ctx, req.(*examination_medical_advice.CheckID))
+		return srv.(OpenapiServer).CancelPatientCheck(ctx, req.(*device.CheckIdStatusRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
