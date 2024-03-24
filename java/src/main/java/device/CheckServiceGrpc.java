@@ -204,6 +204,37 @@ public final class CheckServiceGrpc {
     return getGetDeviceCheckAliasMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<device.Check.CheckIdRequest,
+      device.Check.CheckRecordVo> getGetRecordByIdMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetRecordById",
+      requestType = device.Check.CheckIdRequest.class,
+      responseType = device.Check.CheckRecordVo.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<device.Check.CheckIdRequest,
+      device.Check.CheckRecordVo> getGetRecordByIdMethod() {
+    io.grpc.MethodDescriptor<device.Check.CheckIdRequest, device.Check.CheckRecordVo> getGetRecordByIdMethod;
+    if ((getGetRecordByIdMethod = CheckServiceGrpc.getGetRecordByIdMethod) == null) {
+      synchronized (CheckServiceGrpc.class) {
+        if ((getGetRecordByIdMethod = CheckServiceGrpc.getGetRecordByIdMethod) == null) {
+          CheckServiceGrpc.getGetRecordByIdMethod = getGetRecordByIdMethod =
+              io.grpc.MethodDescriptor.<device.Check.CheckIdRequest, device.Check.CheckRecordVo>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetRecordById"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Check.CheckIdRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Check.CheckRecordVo.getDefaultInstance()))
+              .setSchemaDescriptor(new CheckServiceMethodDescriptorSupplier("GetRecordById"))
+              .build();
+        }
+      }
+    }
+    return getGetRecordByIdMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<device.Check.CheckIdStatusRequest,
       device.Check.CheckIdStatusResponse> getUpdateStatusByCheckIdMethod;
 
@@ -410,6 +441,16 @@ public final class CheckServiceGrpc {
 
     /**
      * <pre>
+     * 根据检查id获取检查详情
+     * </pre>
+     */
+    public void getRecordById(device.Check.CheckIdRequest request,
+        io.grpc.stub.StreamObserver<device.Check.CheckRecordVo> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetRecordByIdMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      * 根据检查id修改检查状态
      * </pre>
      */
@@ -482,6 +523,13 @@ public final class CheckServiceGrpc {
                 device.Check.DeviceSnRequest,
                 device.Check.CheckAliasVoResponse>(
                   this, METHODID_GET_DEVICE_CHECK_ALIAS)))
+          .addMethod(
+            getGetRecordByIdMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                device.Check.CheckIdRequest,
+                device.Check.CheckRecordVo>(
+                  this, METHODID_GET_RECORD_BY_ID)))
           .addMethod(
             getUpdateStatusByCheckIdMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -588,6 +636,17 @@ public final class CheckServiceGrpc {
         io.grpc.stub.StreamObserver<device.Check.CheckAliasVoResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetDeviceCheckAliasMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 根据检查id获取检查详情
+     * </pre>
+     */
+    public void getRecordById(device.Check.CheckIdRequest request,
+        io.grpc.stub.StreamObserver<device.Check.CheckRecordVo> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetRecordByIdMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -699,6 +758,16 @@ public final class CheckServiceGrpc {
     public device.Check.CheckAliasVoResponse getDeviceCheckAlias(device.Check.DeviceSnRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetDeviceCheckAliasMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 根据检查id获取检查详情
+     * </pre>
+     */
+    public device.Check.CheckRecordVo getRecordById(device.Check.CheckIdRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetRecordByIdMethod(), getCallOptions(), request);
     }
 
     /**
@@ -817,6 +886,17 @@ public final class CheckServiceGrpc {
 
     /**
      * <pre>
+     * 根据检查id获取检查详情
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<device.Check.CheckRecordVo> getRecordById(
+        device.Check.CheckIdRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetRecordByIdMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      * 根据检查id修改检查状态
      * </pre>
      */
@@ -855,9 +935,10 @@ public final class CheckServiceGrpc {
   private static final int METHODID_CREATE_CLINIC_CHECK_RECORD = 3;
   private static final int METHODID_CREATE_DEVICE_CHECK_RECORD = 4;
   private static final int METHODID_GET_DEVICE_CHECK_ALIAS = 5;
-  private static final int METHODID_UPDATE_STATUS_BY_CHECK_ID = 6;
-  private static final int METHODID_GET_LAST_CHECK = 7;
-  private static final int METHODID_GET_LAST_CHECK_ALL_STATUS = 8;
+  private static final int METHODID_GET_RECORD_BY_ID = 6;
+  private static final int METHODID_UPDATE_STATUS_BY_CHECK_ID = 7;
+  private static final int METHODID_GET_LAST_CHECK = 8;
+  private static final int METHODID_GET_LAST_CHECK_ALL_STATUS = 9;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -899,6 +980,10 @@ public final class CheckServiceGrpc {
         case METHODID_GET_DEVICE_CHECK_ALIAS:
           serviceImpl.getDeviceCheckAlias((device.Check.DeviceSnRequest) request,
               (io.grpc.stub.StreamObserver<device.Check.CheckAliasVoResponse>) responseObserver);
+          break;
+        case METHODID_GET_RECORD_BY_ID:
+          serviceImpl.getRecordById((device.Check.CheckIdRequest) request,
+              (io.grpc.stub.StreamObserver<device.Check.CheckRecordVo>) responseObserver);
           break;
         case METHODID_UPDATE_STATUS_BY_CHECK_ID:
           serviceImpl.updateStatusByCheckId((device.Check.CheckIdStatusRequest) request,
@@ -979,6 +1064,7 @@ public final class CheckServiceGrpc {
               .addMethod(getCreateClinicCheckRecordMethod())
               .addMethod(getCreateDeviceCheckRecordMethod())
               .addMethod(getGetDeviceCheckAliasMethod())
+              .addMethod(getGetRecordByIdMethod())
               .addMethod(getUpdateStatusByCheckIdMethod())
               .addMethod(getGetLastCheckMethod())
               .addMethod(getGetLastCheckAllStatusMethod())
