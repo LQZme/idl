@@ -13,6 +13,7 @@ import "data/TMedicalRecordOutpatient.proto";
 import "data/TInfraredCheck.proto";
 import "data/TAlgoRecord.proto";
 import "data/TInfraredMedicalReport.proto";
+import "data/TMedicalRecordInspect.proto";
 import "apollo/external_treatment_plan/external_treatment_plan.proto";
 import "apollo/external_treatment_medical_advice/external_treatment_medical_advice.proto";
 import "zeus/medical_record/medical_record.proto";
@@ -110,7 +111,7 @@ service Openapi{
   };
 
   //开立检查
-  rpc CreatePatientCheck(apollo.examination_medical_advice.CreateRequest) returns(apollo.examination_medical_advice.CreateResponse){
+  rpc CreatePatientCheck(data.medical.CreateTMedicalRecordInspectRequest) returns(data.medical.CreateTMedicalRecordInspectResponse){
     option (google.api.http) = {
       post: "/openapi/v1/check"
       body:"*"
@@ -118,7 +119,7 @@ service Openapi{
   };
 
   //取消检查
-  rpc CancelPatientCheck(apollo.examination_medical_advice.CheckID) returns (google.protobuf.Empty) {
+  rpc CancelPatientCheck(device.CheckIdStatusRequest) returns (device.CheckIdStatusResponse) {
     option (google.api.http) = {
       get: "/openapi/v1/check/cancel"
     };
