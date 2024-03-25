@@ -80,7 +80,10 @@ service CheckService {
         };
     };
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> d7cca02b060e5bcb8aa81ceae2ee2cb5dc68ea32
 }
 
 
