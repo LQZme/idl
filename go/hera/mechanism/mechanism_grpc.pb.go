@@ -22,8 +22,10 @@ const _ = grpc.SupportPackageIsVersion7
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type MechanismServiceClient interface {
-	// 获取机构列表
+	// 获取当前用户下的机构列表
 	ListMechanism(ctx context.Context, in *ListMechanismRequest, opts ...grpc.CallOption) (*ListMechanismResponse, error)
+	// 获取全部机构列表
+	ListMechanismAll(ctx context.Context, in *ListMechanismRequest, opts ...grpc.CallOption) (*ListMechanismResponse, error)
 }
 
 type mechanismServiceClient struct {
@@ -43,12 +45,23 @@ func (c *mechanismServiceClient) ListMechanism(ctx context.Context, in *ListMech
 	return out, nil
 }
 
+func (c *mechanismServiceClient) ListMechanismAll(ctx context.Context, in *ListMechanismRequest, opts ...grpc.CallOption) (*ListMechanismResponse, error) {
+	out := new(ListMechanismResponse)
+	err := c.cc.Invoke(ctx, "/hera.mechanism.MechanismService/ListMechanismAll", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // MechanismServiceServer is the server API for MechanismService service.
 // All implementations must embed UnimplementedMechanismServiceServer
 // for forward compatibility
 type MechanismServiceServer interface {
-	// 获取机构列表
+	// 获取当前用户下的机构列表
 	ListMechanism(context.Context, *ListMechanismRequest) (*ListMechanismResponse, error)
+	// 获取全部机构列表
+	ListMechanismAll(context.Context, *ListMechanismRequest) (*ListMechanismResponse, error)
 	mustEmbedUnimplementedMechanismServiceServer()
 }
 
@@ -58,6 +71,9 @@ type UnimplementedMechanismServiceServer struct {
 
 func (UnimplementedMechanismServiceServer) ListMechanism(context.Context, *ListMechanismRequest) (*ListMechanismResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ListMechanism not implemented")
+}
+func (UnimplementedMechanismServiceServer) ListMechanismAll(context.Context, *ListMechanismRequest) (*ListMechanismResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method ListMechanismAll not implemented")
 }
 func (UnimplementedMechanismServiceServer) mustEmbedUnimplementedMechanismServiceServer() {}
 
@@ -90,6 +106,24 @@ func _MechanismService_ListMechanism_Handler(srv interface{}, ctx context.Contex
 	return interceptor(ctx, in, info, handler)
 }
 
+func _MechanismService_ListMechanismAll_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ListMechanismRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MechanismServiceServer).ListMechanismAll(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/hera.mechanism.MechanismService/ListMechanismAll",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MechanismServiceServer).ListMechanismAll(ctx, req.(*ListMechanismRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // MechanismService_ServiceDesc is the grpc.ServiceDesc for MechanismService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -100,6 +134,10 @@ var MechanismService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "ListMechanism",
 			Handler:    _MechanismService_ListMechanism_Handler,
+		},
+		{
+			MethodName: "ListMechanismAll",
+			Handler:    _MechanismService_ListMechanismAll_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

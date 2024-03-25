@@ -46,6 +46,37 @@ public final class MechanismServiceGrpc {
     return getListMechanismMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<hera.mechanism.MechanismOuterClass.ListMechanismRequest,
+      hera.mechanism.MechanismOuterClass.ListMechanismResponse> getListMechanismAllMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "ListMechanismAll",
+      requestType = hera.mechanism.MechanismOuterClass.ListMechanismRequest.class,
+      responseType = hera.mechanism.MechanismOuterClass.ListMechanismResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<hera.mechanism.MechanismOuterClass.ListMechanismRequest,
+      hera.mechanism.MechanismOuterClass.ListMechanismResponse> getListMechanismAllMethod() {
+    io.grpc.MethodDescriptor<hera.mechanism.MechanismOuterClass.ListMechanismRequest, hera.mechanism.MechanismOuterClass.ListMechanismResponse> getListMechanismAllMethod;
+    if ((getListMechanismAllMethod = MechanismServiceGrpc.getListMechanismAllMethod) == null) {
+      synchronized (MechanismServiceGrpc.class) {
+        if ((getListMechanismAllMethod = MechanismServiceGrpc.getListMechanismAllMethod) == null) {
+          MechanismServiceGrpc.getListMechanismAllMethod = getListMechanismAllMethod =
+              io.grpc.MethodDescriptor.<hera.mechanism.MechanismOuterClass.ListMechanismRequest, hera.mechanism.MechanismOuterClass.ListMechanismResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ListMechanismAll"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  hera.mechanism.MechanismOuterClass.ListMechanismRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  hera.mechanism.MechanismOuterClass.ListMechanismResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new MechanismServiceMethodDescriptorSupplier("ListMechanismAll"))
+              .build();
+        }
+      }
+    }
+    return getListMechanismAllMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -96,12 +127,22 @@ public final class MechanismServiceGrpc {
 
     /**
      * <pre>
-     * 获取机构列表
+     * 获取当前用户下的机构列表
      * </pre>
      */
     public void listMechanism(hera.mechanism.MechanismOuterClass.ListMechanismRequest request,
         io.grpc.stub.StreamObserver<hera.mechanism.MechanismOuterClass.ListMechanismResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getListMechanismMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 获取全部机构列表
+     * </pre>
+     */
+    public void listMechanismAll(hera.mechanism.MechanismOuterClass.ListMechanismRequest request,
+        io.grpc.stub.StreamObserver<hera.mechanism.MechanismOuterClass.ListMechanismResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getListMechanismAllMethod(), responseObserver);
     }
 
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
@@ -113,6 +154,13 @@ public final class MechanismServiceGrpc {
                 hera.mechanism.MechanismOuterClass.ListMechanismRequest,
                 hera.mechanism.MechanismOuterClass.ListMechanismResponse>(
                   this, METHODID_LIST_MECHANISM)))
+          .addMethod(
+            getListMechanismAllMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                hera.mechanism.MechanismOuterClass.ListMechanismRequest,
+                hera.mechanism.MechanismOuterClass.ListMechanismResponse>(
+                  this, METHODID_LIST_MECHANISM_ALL)))
           .build();
     }
   }
@@ -133,13 +181,24 @@ public final class MechanismServiceGrpc {
 
     /**
      * <pre>
-     * 获取机构列表
+     * 获取当前用户下的机构列表
      * </pre>
      */
     public void listMechanism(hera.mechanism.MechanismOuterClass.ListMechanismRequest request,
         io.grpc.stub.StreamObserver<hera.mechanism.MechanismOuterClass.ListMechanismResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getListMechanismMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 获取全部机构列表
+     * </pre>
+     */
+    public void listMechanismAll(hera.mechanism.MechanismOuterClass.ListMechanismRequest request,
+        io.grpc.stub.StreamObserver<hera.mechanism.MechanismOuterClass.ListMechanismResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getListMechanismAllMethod(), getCallOptions()), request, responseObserver);
     }
   }
 
@@ -159,12 +218,22 @@ public final class MechanismServiceGrpc {
 
     /**
      * <pre>
-     * 获取机构列表
+     * 获取当前用户下的机构列表
      * </pre>
      */
     public hera.mechanism.MechanismOuterClass.ListMechanismResponse listMechanism(hera.mechanism.MechanismOuterClass.ListMechanismRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getListMechanismMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 获取全部机构列表
+     * </pre>
+     */
+    public hera.mechanism.MechanismOuterClass.ListMechanismResponse listMechanismAll(hera.mechanism.MechanismOuterClass.ListMechanismRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getListMechanismAllMethod(), getCallOptions(), request);
     }
   }
 
@@ -184,7 +253,7 @@ public final class MechanismServiceGrpc {
 
     /**
      * <pre>
-     * 获取机构列表
+     * 获取当前用户下的机构列表
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<hera.mechanism.MechanismOuterClass.ListMechanismResponse> listMechanism(
@@ -192,9 +261,21 @@ public final class MechanismServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getListMechanismMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 获取全部机构列表
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<hera.mechanism.MechanismOuterClass.ListMechanismResponse> listMechanismAll(
+        hera.mechanism.MechanismOuterClass.ListMechanismRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getListMechanismAllMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_LIST_MECHANISM = 0;
+  private static final int METHODID_LIST_MECHANISM_ALL = 1;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -215,6 +296,10 @@ public final class MechanismServiceGrpc {
       switch (methodId) {
         case METHODID_LIST_MECHANISM:
           serviceImpl.listMechanism((hera.mechanism.MechanismOuterClass.ListMechanismRequest) request,
+              (io.grpc.stub.StreamObserver<hera.mechanism.MechanismOuterClass.ListMechanismResponse>) responseObserver);
+          break;
+        case METHODID_LIST_MECHANISM_ALL:
+          serviceImpl.listMechanismAll((hera.mechanism.MechanismOuterClass.ListMechanismRequest) request,
               (io.grpc.stub.StreamObserver<hera.mechanism.MechanismOuterClass.ListMechanismResponse>) responseObserver);
           break;
         default:
@@ -279,6 +364,7 @@ public final class MechanismServiceGrpc {
           serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
               .setSchemaDescriptor(new MechanismServiceFileDescriptorSupplier())
               .addMethod(getListMechanismMethod())
+              .addMethod(getListMechanismAllMethod())
               .build();
         }
       }
