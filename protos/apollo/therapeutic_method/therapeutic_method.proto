@@ -15,7 +15,7 @@ service TherapeuticMethodService {
       get: "/v1/therapeutic_method"
     };
   };
-  // 获取列表
+  // 搜索
   rpc Search(SearchRequest) returns(ListResponse) {
     option (google.api.http) = {
       get: "/v1/therapeutic_method/search"

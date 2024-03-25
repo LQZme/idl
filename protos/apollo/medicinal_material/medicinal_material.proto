@@ -36,7 +36,7 @@ service MedicinalMaterialService {
     };
   };
 
-  // 搜索列表
+  // 搜索
   rpc Search(SearchRequest) returns(ListResponse) {
     option (google.api.http) = {
       get: "/v1/medicinal_material/search"
