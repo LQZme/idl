@@ -103,7 +103,7 @@
     },
     "/v1/therapeutic_method/search": {
       "get": {
-        "summary": "获取列表",
+        "summary": "搜索",
         "operationId": "TherapeuticMethodService_Search",
         "responses": {
           "200": {

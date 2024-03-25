@@ -230,7 +230,7 @@ public final class TherapeuticMethodServiceGrpc {
 
     /**
      * <pre>
-     * 获取列表
+     * 搜索
      * </pre>
      */
     public void search(apollo.therapeutic_method.TherapeuticMethodOuterClass.SearchRequest request,
@@ -336,7 +336,7 @@ public final class TherapeuticMethodServiceGrpc {
 
     /**
      * <pre>
-     * 获取列表
+     * 搜索
      * </pre>
      */
     public void search(apollo.therapeutic_method.TherapeuticMethodOuterClass.SearchRequest request,
@@ -405,7 +405,7 @@ public final class TherapeuticMethodServiceGrpc {
 
     /**
      * <pre>
-     * 获取列表
+     * 搜索
      * </pre>
      */
     public apollo.therapeutic_method.TherapeuticMethodOuterClass.ListResponse search(apollo.therapeutic_method.TherapeuticMethodOuterClass.SearchRequest request) {
@@ -471,7 +471,7 @@ public final class TherapeuticMethodServiceGrpc {
 
     /**
      * <pre>
-     * 获取列表
+     * 搜索
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<apollo.therapeutic_method.TherapeuticMethodOuterClass.ListResponse> search(

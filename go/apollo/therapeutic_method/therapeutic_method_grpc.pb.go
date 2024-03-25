@@ -25,7 +25,7 @@ const _ = grpc.SupportPackageIsVersion7
 type TherapeuticMethodServiceClient interface {
 	// 获取列表
 	List(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*ListResponse, error)
-	// 获取列表
+	// 搜索
 	Search(ctx context.Context, in *SearchRequest, opts ...grpc.CallOption) (*ListResponse, error)
 	// 创建
 	Create(ctx context.Context, in *TherapeuticMethod, opts ...grpc.CallOption) (*TherapeuticMethod, error)
@@ -94,7 +94,7 @@ func (c *therapeuticMethodServiceClient) Delete(ctx context.Context, in *DeleteR
 type TherapeuticMethodServiceServer interface {
 	// 获取列表
 	List(context.Context, *emptypb.Empty) (*ListResponse, error)
-	// 获取列表
+	// 搜索
 	Search(context.Context, *SearchRequest) (*ListResponse, error)
 	// 创建
 	Create(context.Context, *TherapeuticMethod) (*TherapeuticMethod, error)

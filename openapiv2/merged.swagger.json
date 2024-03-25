@@ -7280,7 +7280,7 @@
 						}
 					}
 				},
-				"summary": "搜索列表",
+				"summary": "搜索",
 				"tags": [
 					"MedicinalMaterialService"
 				]
@@ -9706,7 +9706,7 @@
 						}
 					}
 				},
-				"summary": "获取列表",
+				"summary": "搜索",
 				"tags": [
 					"TherapeuticMethodService"
 				]
