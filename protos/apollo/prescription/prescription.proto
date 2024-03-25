@@ -78,6 +78,8 @@ message DrugInfo {
   string unit = 4; // 单位
   int64 quantity = 5; // 数量
   string machining_type = 9; // 加工类型, 中药材煎法id
+  int64 max_limit_quantity = 15; // 最高限制数量
+  int64 toxicity = 16; // 毒性 0无 1无毒 2小毒 3大毒 4有毒
 }
 
 message GetPrescriptionRequest {
@@ -172,7 +174,9 @@ message GetCompatibilityResponse {
 }
 
 message CompatibilityInfo {
-  string first_code = 1;
-  string second_code = 2;
+  string first_drug_code = 1;
+  string first_drug_name = 4;
+  string second_drug_code = 2;
+  string second_drug_name = 5;
   string attribute = 3;
 }
