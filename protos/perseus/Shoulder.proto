@@ -181,7 +181,7 @@ message West {
 
 message CHNItem {
   string item = 1;
-  int32 syndrome = 2;
+  string syndrome = 2;
   string name = 3;
 }
 
