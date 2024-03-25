@@ -26179,10 +26179,16 @@
 				"attribute": {
 					"type": "string"
 				},
-				"first_code": {
+				"first_drug_code": {
 					"type": "string"
 				},
-				"second_code": {
+				"first_drug_name": {
+					"type": "string"
+				},
+				"second_drug_code": {
+					"type": "string"
+				},
+				"second_drug_name": {
 					"type": "string"
 				}
 			},
@@ -26231,6 +26237,11 @@
 					"title": "加工类型, 中药材煎法id",
 					"type": "string"
 				},
+				"max_limit_quantity": {
+					"format": "int64",
+					"title": "最高限制数量",
+					"type": "string"
+				},
 				"prescription_id": {
 					"format": "int64",
 					"title": "处方id",
@@ -26239,6 +26250,11 @@
 				"quantity": {
 					"format": "int64",
 					"title": "数量",
+					"type": "string"
+				},
+				"toxicity": {
+					"format": "int64",
+					"title": "毒性 0无 1无毒 2小毒 3大毒 4有毒",
 					"type": "string"
 				},
 				"unit": {

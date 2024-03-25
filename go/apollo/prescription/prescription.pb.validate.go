@@ -367,6 +367,10 @@ func (m *DrugInfo) validate(all bool) error {
 
 	// no validation rules for MachiningType
 
+	// no validation rules for MaxLimitQuantity
+
+	// no validation rules for Toxicity
+
 	if len(errors) > 0 {
 		return DrugInfoMultiError(errors)
 	}
@@ -1983,9 +1987,13 @@ func (m *CompatibilityInfo) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for FirstCode
+	// no validation rules for FirstDrugCode
 
-	// no validation rules for SecondCode
+	// no validation rules for FirstDrugName
+
+	// no validation rules for SecondDrugCode
+
+	// no validation rules for SecondDrugName
 
 	// no validation rules for Attribute
 
