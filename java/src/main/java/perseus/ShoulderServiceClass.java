@@ -14308,10 +14308,16 @@ public final class ShoulderServiceClass {
         getItemBytes();
 
     /**
-     * <code>int32 syndrome = 2;</code>
+     * <code>string syndrome = 2;</code>
      * @return The syndrome.
      */
-    int getSyndrome();
+    java.lang.String getSyndrome();
+    /**
+     * <code>string syndrome = 2;</code>
+     * @return The bytes for syndrome.
+     */
+    com.google.protobuf.ByteString
+        getSyndromeBytes();
 
     /**
      * <code>string name = 3;</code>
@@ -14339,6 +14345,7 @@ public final class ShoulderServiceClass {
     }
     private CHNItem() {
       item_ = "";
+      syndrome_ = "";
       name_ = "";
     }
 
@@ -14402,14 +14409,42 @@ public final class ShoulderServiceClass {
     }
 
     public static final int SYNDROME_FIELD_NUMBER = 2;
-    private int syndrome_ = 0;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object syndrome_ = "";
     /**
-     * <code>int32 syndrome = 2;</code>
+     * <code>string syndrome = 2;</code>
      * @return The syndrome.
      */
     @java.lang.Override
-    public int getSyndrome() {
-      return syndrome_;
+    public java.lang.String getSyndrome() {
+      java.lang.Object ref = syndrome_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        syndrome_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string syndrome = 2;</code>
+     * @return The bytes for syndrome.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getSyndromeBytes() {
+      java.lang.Object ref = syndrome_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        syndrome_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int NAME_FIELD_NUMBER = 3;
@@ -14468,8 +14503,8 @@ public final class ShoulderServiceClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(item_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, item_);
       }
-      if (syndrome_ != 0) {
-        output.writeInt32(2, syndrome_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(syndrome_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, syndrome_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, name_);
@@ -14486,9 +14521,8 @@ public final class ShoulderServiceClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(item_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, item_);
       }
-      if (syndrome_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(2, syndrome_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(syndrome_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, syndrome_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, name_);
@@ -14510,8 +14544,8 @@ public final class ShoulderServiceClass {
 
       if (!getItem()
           .equals(other.getItem())) return false;
-      if (getSyndrome()
-          != other.getSyndrome()) return false;
+      if (!getSyndrome()
+          .equals(other.getSyndrome())) return false;
       if (!getName()
           .equals(other.getName())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -14528,7 +14562,7 @@ public final class ShoulderServiceClass {
       hash = (37 * hash) + ITEM_FIELD_NUMBER;
       hash = (53 * hash) + getItem().hashCode();
       hash = (37 * hash) + SYNDROME_FIELD_NUMBER;
-      hash = (53 * hash) + getSyndrome();
+      hash = (53 * hash) + getSyndrome().hashCode();
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -14663,7 +14697,7 @@ public final class ShoulderServiceClass {
         super.clear();
         bitField0_ = 0;
         item_ = "";
-        syndrome_ = 0;
+        syndrome_ = "";
         name_ = "";
         return this;
       }
@@ -14758,8 +14792,10 @@ public final class ShoulderServiceClass {
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (other.getSyndrome() != 0) {
-          setSyndrome(other.getSyndrome());
+        if (!other.getSyndrome().isEmpty()) {
+          syndrome_ = other.syndrome_;
+          bitField0_ |= 0x00000002;
+          onChanged();
         }
         if (!other.getName().isEmpty()) {
           name_ = other.name_;
@@ -14797,11 +14833,11 @@ public final class ShoulderServiceClass {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
-              case 16: {
-                syndrome_ = input.readInt32();
+              case 18: {
+                syndrome_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 16
+              } // case 18
               case 26: {
                 name_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000004;
@@ -14896,34 +14932,74 @@ public final class ShoulderServiceClass {
         return this;
       }
 
-      private int syndrome_ ;
+      private java.lang.Object syndrome_ = "";
       /**
-       * <code>int32 syndrome = 2;</code>
+       * <code>string syndrome = 2;</code>
        * @return The syndrome.
        */
-      @java.lang.Override
-      public int getSyndrome() {
-        return syndrome_;
+      public java.lang.String getSyndrome() {
+        java.lang.Object ref = syndrome_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          syndrome_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
-       * <code>int32 syndrome = 2;</code>
+       * <code>string syndrome = 2;</code>
+       * @return The bytes for syndrome.
+       */
+      public com.google.protobuf.ByteString
+          getSyndromeBytes() {
+        java.lang.Object ref = syndrome_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          syndrome_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string syndrome = 2;</code>
        * @param value The syndrome to set.
        * @return This builder for chaining.
        */
-      public Builder setSyndrome(int value) {
-
+      public Builder setSyndrome(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         syndrome_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>int32 syndrome = 2;</code>
+       * <code>string syndrome = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearSyndrome() {
+        syndrome_ = getDefaultInstance().getSyndrome();
         bitField0_ = (bitField0_ & ~0x00000002);
-        syndrome_ = 0;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string syndrome = 2;</code>
+       * @param value The bytes for syndrome to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSyndromeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        syndrome_ = value;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -15968,7 +16044,7 @@ public final class ShoulderServiceClass {
       "\030\005 \001(\005\022\016\n\006remark\030\006 \001(\t\"#\n\004Sign\022\014\n\004item\030\001" +
       " \001(\t\022\r\n\005yType\030\002 \001(\t\"$\n\004West\022\014\n\004item\030\001 \001(" +
       "\t\022\016\n\006result\030\002 \001(\t\"7\n\007CHNItem\022\014\n\004item\030\001 \001" +
-      "(\t\022\020\n\010syndrome\030\002 \001(\005\022\014\n\004name\030\003 \001(\t\"5\n\010We" +
+      "(\t\022\020\n\010syndrome\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\"5\n\010We" +
       "stItem\022\014\n\004item\030\001 \001(\t\022\r\n\005cycle\030\002 \001(\005\022\014\n\004n" +
       "ame\030\003 \001(\t2\322\010\n\017ShoulderService\022n\n\rpainLab" +
       "elList\022\033.perseus.painLabelListQuery\032#.pe" +

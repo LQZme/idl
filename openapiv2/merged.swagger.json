@@ -25563,8 +25563,7 @@
 					"type": "string"
 				},
 				"syndrome": {
-					"format": "int32",
-					"type": "integer"
+					"type": "string"
 				}
 			},
 			"type": "object"
