@@ -7435,6 +7435,37 @@
 				]
 			}
 		},
+		"/v1/medicine_diagnosis/search": {
+			"get": {
+				"operationId": "MedicineDiagnosisService_Search",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "search_body",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicine_diagnosisListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "搜索",
+				"tags": [
+					"MedicineDiagnosisService"
+				]
+			}
+		},
 		"/v1/medicine_diagnosis/{id}": {
 			"delete": {
 				"operationId": "MedicineDiagnosisService_Delete",
@@ -9456,6 +9487,37 @@
 				]
 			}
 		},
+		"/v1/syndrome/search": {
+			"get": {
+				"operationId": "SyndromeService_Search",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "search_body",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/syndromeListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "搜索",
+				"tags": [
+					"SyndromeService"
+				]
+			}
+		},
 		"/v1/syndrome/{id}": {
 			"delete": {
 				"operationId": "SyndromeService_Delete",
@@ -9614,6 +9676,37 @@
 					}
 				},
 				"summary": "更新",
+				"tags": [
+					"TherapeuticMethodService"
+				]
+			}
+		},
+		"/v1/therapeutic_method/search": {
+			"get": {
+				"operationId": "TherapeuticMethodService_Search",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "search_body",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/therapeutic_methodListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取列表",
 				"tags": [
 					"TherapeuticMethodService"
 				]

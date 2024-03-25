@@ -46,6 +46,37 @@ public final class MedicineDiagnosisServiceGrpc {
     return getListMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.SearchRequest,
+      apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListResponse> getSearchMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "Search",
+      requestType = apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.SearchRequest.class,
+      responseType = apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.SearchRequest,
+      apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListResponse> getSearchMethod() {
+    io.grpc.MethodDescriptor<apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.SearchRequest, apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListResponse> getSearchMethod;
+    if ((getSearchMethod = MedicineDiagnosisServiceGrpc.getSearchMethod) == null) {
+      synchronized (MedicineDiagnosisServiceGrpc.class) {
+        if ((getSearchMethod = MedicineDiagnosisServiceGrpc.getSearchMethod) == null) {
+          MedicineDiagnosisServiceGrpc.getSearchMethod = getSearchMethod =
+              io.grpc.MethodDescriptor.<apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.SearchRequest, apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Search"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.SearchRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new MedicineDiagnosisServiceMethodDescriptorSupplier("Search"))
+              .build();
+        }
+      }
+    }
+    return getSearchMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.MedicineDiagnosis,
       apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.MedicineDiagnosis> getCreateMethod;
 
@@ -199,6 +230,16 @@ public final class MedicineDiagnosisServiceGrpc {
 
     /**
      * <pre>
+     * 搜索
+     * </pre>
+     */
+    public void search(apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.SearchRequest request,
+        io.grpc.stub.StreamObserver<apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getSearchMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      * 创建
      * </pre>
      */
@@ -236,6 +277,13 @@ public final class MedicineDiagnosisServiceGrpc {
                 apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListRequest,
                 apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListResponse>(
                   this, METHODID_LIST)))
+          .addMethod(
+            getSearchMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.SearchRequest,
+                apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListResponse>(
+                  this, METHODID_SEARCH)))
           .addMethod(
             getCreateMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -284,6 +332,17 @@ public final class MedicineDiagnosisServiceGrpc {
         io.grpc.stub.StreamObserver<apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getListMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 搜索
+     * </pre>
+     */
+    public void search(apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.SearchRequest request,
+        io.grpc.stub.StreamObserver<apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getSearchMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -346,6 +405,16 @@ public final class MedicineDiagnosisServiceGrpc {
 
     /**
      * <pre>
+     * 搜索
+     * </pre>
+     */
+    public apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListResponse search(apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.SearchRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getSearchMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
      * 创建
      * </pre>
      */
@@ -402,6 +471,17 @@ public final class MedicineDiagnosisServiceGrpc {
 
     /**
      * <pre>
+     * 搜索
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListResponse> search(
+        apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.SearchRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getSearchMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      * 创建
      * </pre>
      */
@@ -435,9 +515,10 @@ public final class MedicineDiagnosisServiceGrpc {
   }
 
   private static final int METHODID_LIST = 0;
-  private static final int METHODID_CREATE = 1;
-  private static final int METHODID_UPDATE = 2;
-  private static final int METHODID_DELETE = 3;
+  private static final int METHODID_SEARCH = 1;
+  private static final int METHODID_CREATE = 2;
+  private static final int METHODID_UPDATE = 3;
+  private static final int METHODID_DELETE = 4;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -458,6 +539,10 @@ public final class MedicineDiagnosisServiceGrpc {
       switch (methodId) {
         case METHODID_LIST:
           serviceImpl.list((apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListResponse>) responseObserver);
+          break;
+        case METHODID_SEARCH:
+          serviceImpl.search((apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.SearchRequest) request,
               (io.grpc.stub.StreamObserver<apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListResponse>) responseObserver);
           break;
         case METHODID_CREATE:
@@ -534,6 +619,7 @@ public final class MedicineDiagnosisServiceGrpc {
           serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
               .setSchemaDescriptor(new MedicineDiagnosisServiceFileDescriptorSupplier())
               .addMethod(getListMethod())
+              .addMethod(getSearchMethod())
               .addMethod(getCreateMethod())
               .addMethod(getUpdateMethod())
               .addMethod(getDeleteMethod())

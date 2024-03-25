@@ -101,6 +101,37 @@
         ]
       }
     },
+    "/v1/therapeutic_method/search": {
+      "get": {
+        "summary": "获取列表",
+        "operationId": "TherapeuticMethodService_Search",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/therapeutic_methodListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "search_body",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "TherapeuticMethodService"
+        ]
+      }
+    },
     "/v1/therapeutic_method/{id}": {
       "delete": {
         "summary": "删除",
