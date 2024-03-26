@@ -127,6 +127,24 @@ message InfraredMedicalReport{
 
   // 报告内容（json）
   string content = 31;
+
+
+
+  // 门诊，住院号（t_medical_record_inspect-outpatient_no）
+  string outpatient_no = 32;
+
+  // 科室（t_medical_record_inspect-outpatient_no-medical_department_name）
+  string medical_department_name = 33;
+
+  // 检查部位（t_medical_record_inspect-remark）
+  string check_position = 34;
+
+  // 临床诊断：中医诊断名称 + 西医诊断名称，逗号分割（t_medical_record_outpatient-first_tmc_disease_name + t_medical_record_outpatient-first_western_medicine_name）
+  string inspection_result = 35;
+
+  // 床号，暂无数据
+  string bedNumber = 36;
+
 }
 
 message Syndrome {
