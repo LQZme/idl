@@ -307,6 +307,26 @@
                 "content": {
                   "type": "string",
                   "title": "报告内容（json）"
+                },
+                "outpatient_no": {
+                  "type": "string",
+                  "title": "门诊，住院号（t_medical_record_inspect-outpatient_no）"
+                },
+                "medical_department_name": {
+                  "type": "string",
+                  "title": "科室（t_medical_record_inspect-outpatient_no-medical_department_name）"
+                },
+                "check_position": {
+                  "type": "string",
+                  "title": "检查部位（t_medical_record_inspect-remark）"
+                },
+                "inspection_result": {
+                  "type": "string",
+                  "title": "临床诊断：中医诊断名称 + 西医诊断名称，逗号分割（t_medical_record_outpatient-first_tmc_disease_name + t_medical_record_outpatient-first_western_medicine_name）"
+                },
+                "bedNumber": {
+                  "type": "string",
+                  "title": "床号，暂无数据"
                 }
               },
               "title": "报告主体"
@@ -959,6 +979,26 @@
         "content": {
           "type": "string",
           "title": "报告内容（json）"
+        },
+        "outpatient_no": {
+          "type": "string",
+          "title": "门诊，住院号（t_medical_record_inspect-outpatient_no）"
+        },
+        "medical_department_name": {
+          "type": "string",
+          "title": "科室（t_medical_record_inspect-outpatient_no-medical_department_name）"
+        },
+        "check_position": {
+          "type": "string",
+          "title": "检查部位（t_medical_record_inspect-remark）"
+        },
+        "inspection_result": {
+          "type": "string",
+          "title": "临床诊断：中医诊断名称 + 西医诊断名称，逗号分割（t_medical_record_outpatient-first_tmc_disease_name + t_medical_record_outpatient-first_western_medicine_name）"
+        },
+        "bedNumber": {
+          "type": "string",
+          "title": "床号，暂无数据"
         }
       },
       "title": "报告主体"

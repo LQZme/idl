@@ -4938,6 +4938,10 @@
 									"title": "申请时间",
 									"type": "string"
 								},
+								"bedNumber": {
+									"title": "床号，暂无数据",
+									"type": "string"
+								},
 								"check_list": {
 									"description": "检查所见(不支持修改)",
 									"items": {
@@ -4946,6 +4950,10 @@
 									},
 									"title": "病理生理状态检查与提示",
 									"type": "array"
+								},
+								"check_position": {
+									"title": "检查部位（t_medical_record_inspect-remark）",
+									"type": "string"
 								},
 								"check_time": {
 									"title": "检查时间",
@@ -4996,8 +5004,20 @@
 									"format": "int64",
 									"type": "string"
 								},
+								"inspection_result": {
+									"title": "临床诊断：中医诊断名称 + 西医诊断名称，逗号分割（t_medical_record_outpatient-first_tmc_disease_name + t_medical_record_outpatient-first_western_medicine_name）",
+									"type": "string"
+								},
 								"last_update_time": {
 									"title": "最后更新时间",
+									"type": "string"
+								},
+								"medical_department_name": {
+									"title": "科室（t_medical_record_inspect-outpatient_no-medical_department_name）",
+									"type": "string"
+								},
+								"outpatient_no": {
+									"title": "门诊，住院号（t_medical_record_inspect-outpatient_no）",
 									"type": "string"
 								},
 								"patient_age": {
@@ -17867,6 +17887,10 @@
 					"title": "申请时间",
 					"type": "string"
 				},
+				"bedNumber": {
+					"title": "床号，暂无数据",
+					"type": "string"
+				},
 				"check_id": {
 					"title": "检查id",
 					"type": "string"
@@ -17879,6 +17903,10 @@
 					},
 					"title": "病理生理状态检查与提示",
 					"type": "array"
+				},
+				"check_position": {
+					"title": "检查部位（t_medical_record_inspect-remark）",
+					"type": "string"
 				},
 				"check_time": {
 					"title": "检查时间",
@@ -17929,8 +17957,20 @@
 					"format": "int64",
 					"type": "string"
 				},
+				"inspection_result": {
+					"title": "临床诊断：中医诊断名称 + 西医诊断名称，逗号分割（t_medical_record_outpatient-first_tmc_disease_name + t_medical_record_outpatient-first_western_medicine_name）",
+					"type": "string"
+				},
 				"last_update_time": {
 					"title": "最后更新时间",
+					"type": "string"
+				},
+				"medical_department_name": {
+					"title": "科室（t_medical_record_inspect-outpatient_no-medical_department_name）",
+					"type": "string"
+				},
+				"outpatient_no": {
+					"title": "门诊，住院号（t_medical_record_inspect-outpatient_no）",
 					"type": "string"
 				},
 				"patient_age": {
