@@ -16,6 +16,29 @@
     "application/json"
   ],
   "paths": {
+    "/v1/tongue_ai_dict": {
+      "get": {
+        "summary": "列表",
+        "operationId": "TongueAiDictService_List",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/tongue_ai_dictListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "tags": [
+          "TongueAiDictService"
+        ]
+      }
+    },
     "/v1/tongue_ai_dict/{code}": {
       "get": {
         "summary": "获取",
@@ -73,6 +96,18 @@
           "items": {
             "type": "object",
             "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    },
+    "tongue_ai_dictListResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/tongue_ai_dictTongueAiDict"
           }
         }
       }
