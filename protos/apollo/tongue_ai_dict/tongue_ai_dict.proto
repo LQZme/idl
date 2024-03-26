@@ -18,7 +18,7 @@ service TongueAiDictService {
   // 列表
   rpc List(google.protobuf.Empty) returns(ListResponse) {
     option (google.api.http) = {
-      get: "/v1/tongue_ai_dict/"
+      get: "/v1/tongue_ai_dict"
     };
   }
 }
