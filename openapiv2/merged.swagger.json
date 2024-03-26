@@ -9745,6 +9745,29 @@
 				]
 			}
 		},
+		"/v1/tongue_ai_dict": {
+			"get": {
+				"operationId": "TongueAiDictService_List",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/tongue_ai_dictListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "列表",
+				"tags": [
+					"TongueAiDictService"
+				]
+			}
+		},
 		"/v1/tongue_ai_dict/{code}": {
 			"get": {
 				"operationId": "TongueAiDictService_Get",
@@ -27405,6 +27428,18 @@
 			"title": "中医治则治法字典表",
 			"type": "object"
 		},
+		"tongue_ai_dictListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/tongue_ai_dictTongueAiDict",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"tongue_ai_dictTongueAiDict": {
 			"properties": {
 				"code": {
@@ -27416,7 +27451,11 @@
 					"type": "string"
 				},
 				"name": {
-					"title": "名称",
+					"title": "舌诊标签完整名称",
+					"type": "string"
+				},
+				"short_name": {
+					"title": "简短名称",
 					"type": "string"
 				}
 			},
