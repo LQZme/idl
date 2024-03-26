@@ -598,7 +598,7 @@ public final class TongueAiDictOuterClass {
 
     /**
      * <pre>
-     * 名称
+     * 舌诊标签完整名称
      * </pre>
      *
      * <code>string name = 3;</code>
@@ -607,7 +607,7 @@ public final class TongueAiDictOuterClass {
     java.lang.String getName();
     /**
      * <pre>
-     * 名称
+     * 舌诊标签完整名称
      * </pre>
      *
      * <code>string name = 3;</code>
@@ -615,6 +615,26 @@ public final class TongueAiDictOuterClass {
      */
     com.google.protobuf.ByteString
         getNameBytes();
+
+    /**
+     * <pre>
+     * 简短名称
+     * </pre>
+     *
+     * <code>string short_name = 4;</code>
+     * @return The shortName.
+     */
+    java.lang.String getShortName();
+    /**
+     * <pre>
+     * 简短名称
+     * </pre>
+     *
+     * <code>string short_name = 4;</code>
+     * @return The bytes for shortName.
+     */
+    com.google.protobuf.ByteString
+        getShortNameBytes();
   }
   /**
    * Protobuf type {@code apollo.tongue_ai_dict.TongueAiDict}
@@ -631,6 +651,7 @@ public final class TongueAiDictOuterClass {
     private TongueAiDict() {
       code_ = "";
       name_ = "";
+      shortName_ = "";
     }
 
     @java.lang.Override
@@ -716,7 +737,7 @@ public final class TongueAiDictOuterClass {
     private volatile java.lang.Object name_ = "";
     /**
      * <pre>
-     * 名称
+     * 舌诊标签完整名称
      * </pre>
      *
      * <code>string name = 3;</code>
@@ -737,7 +758,7 @@ public final class TongueAiDictOuterClass {
     }
     /**
      * <pre>
-     * 名称
+     * 舌诊标签完整名称
      * </pre>
      *
      * <code>string name = 3;</code>
@@ -752,6 +773,53 @@ public final class TongueAiDictOuterClass {
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         name_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int SHORT_NAME_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object shortName_ = "";
+    /**
+     * <pre>
+     * 简短名称
+     * </pre>
+     *
+     * <code>string short_name = 4;</code>
+     * @return The shortName.
+     */
+    @java.lang.Override
+    public java.lang.String getShortName() {
+      java.lang.Object ref = shortName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        shortName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 简短名称
+     * </pre>
+     *
+     * <code>string short_name = 4;</code>
+     * @return The bytes for shortName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getShortNameBytes() {
+      java.lang.Object ref = shortName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        shortName_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -781,6 +849,9 @@ public final class TongueAiDictOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, name_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(shortName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, shortName_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -799,6 +870,9 @@ public final class TongueAiDictOuterClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, name_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(shortName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, shortName_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -821,6 +895,8 @@ public final class TongueAiDictOuterClass {
           .equals(other.getCode())) return false;
       if (!getName()
           .equals(other.getName())) return false;
+      if (!getShortName()
+          .equals(other.getShortName())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -839,6 +915,8 @@ public final class TongueAiDictOuterClass {
       hash = (53 * hash) + getCode().hashCode();
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
+      hash = (37 * hash) + SHORT_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getShortName().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -973,6 +1051,7 @@ public final class TongueAiDictOuterClass {
         id_ = 0L;
         code_ = "";
         name_ = "";
+        shortName_ = "";
         return this;
       }
 
@@ -1014,6 +1093,9 @@ public final class TongueAiDictOuterClass {
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.name_ = name_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.shortName_ = shortName_;
         }
       }
 
@@ -1074,6 +1156,11 @@ public final class TongueAiDictOuterClass {
           bitField0_ |= 0x00000004;
           onChanged();
         }
+        if (!other.getShortName().isEmpty()) {
+          shortName_ = other.shortName_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -1115,6 +1202,11 @@ public final class TongueAiDictOuterClass {
                 bitField0_ |= 0x00000004;
                 break;
               } // case 26
+              case 34: {
+                shortName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1259,7 +1351,7 @@ public final class TongueAiDictOuterClass {
       private java.lang.Object name_ = "";
       /**
        * <pre>
-       * 名称
+       * 舌诊标签完整名称
        * </pre>
        *
        * <code>string name = 3;</code>
@@ -1279,7 +1371,7 @@ public final class TongueAiDictOuterClass {
       }
       /**
        * <pre>
-       * 名称
+       * 舌诊标签完整名称
        * </pre>
        *
        * <code>string name = 3;</code>
@@ -1300,7 +1392,7 @@ public final class TongueAiDictOuterClass {
       }
       /**
        * <pre>
-       * 名称
+       * 舌诊标签完整名称
        * </pre>
        *
        * <code>string name = 3;</code>
@@ -1317,7 +1409,7 @@ public final class TongueAiDictOuterClass {
       }
       /**
        * <pre>
-       * 名称
+       * 舌诊标签完整名称
        * </pre>
        *
        * <code>string name = 3;</code>
@@ -1331,7 +1423,7 @@ public final class TongueAiDictOuterClass {
       }
       /**
        * <pre>
-       * 名称
+       * 舌诊标签完整名称
        * </pre>
        *
        * <code>string name = 3;</code>
@@ -1344,6 +1436,98 @@ public final class TongueAiDictOuterClass {
         checkByteStringIsUtf8(value);
         name_ = value;
         bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object shortName_ = "";
+      /**
+       * <pre>
+       * 简短名称
+       * </pre>
+       *
+       * <code>string short_name = 4;</code>
+       * @return The shortName.
+       */
+      public java.lang.String getShortName() {
+        java.lang.Object ref = shortName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          shortName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 简短名称
+       * </pre>
+       *
+       * <code>string short_name = 4;</code>
+       * @return The bytes for shortName.
+       */
+      public com.google.protobuf.ByteString
+          getShortNameBytes() {
+        java.lang.Object ref = shortName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          shortName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 简短名称
+       * </pre>
+       *
+       * <code>string short_name = 4;</code>
+       * @param value The shortName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setShortName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        shortName_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 简短名称
+       * </pre>
+       *
+       * <code>string short_name = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearShortName() {
+        shortName_ = getDefaultInstance().getShortName();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 简短名称
+       * </pre>
+       *
+       * <code>string short_name = 4;</code>
+       * @param value The bytes for shortName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setShortNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        shortName_ = value;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -1433,14 +1617,15 @@ public final class TongueAiDictOuterClass {
       "\n*apollo/tongue_ai_dict/tongue_ai_dict.p" +
       "roto\022\025apollo.tongue_ai_dict\032\034google/api/" +
       "annotations.proto\"\032\n\nGetRequest\022\014\n\004code\030" +
-      "\001 \001(\t\"6\n\014TongueAiDict\022\n\n\002id\030\001 \001(\003\022\014\n\004cod" +
-      "e\030\002 \001(\t\022\014\n\004name\030\003 \001(\t2\207\001\n\023TongueAiDictSe" +
-      "rvice\022p\n\003Get\022!.apollo.tongue_ai_dict.Get" +
-      "Request\032#.apollo.tongue_ai_dict.TongueAi" +
-      "Dict\"!\202\323\344\223\002\033\022\031/v1/tongue_ai_dict/{code}B" +
-      "f\n\023apollo.tongueAiDictB\026TongueAiDictOute" +
-      "rClassZ7gitlab.yzygs.com/physician/idl/g" +
-      "o/apollo/tongue_ai_dictb\006proto3"
+      "\001 \001(\t\"J\n\014TongueAiDict\022\n\n\002id\030\001 \001(\003\022\014\n\004cod" +
+      "e\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\022\n\nshort_name\030\004 \001(" +
+      "\t2\207\001\n\023TongueAiDictService\022p\n\003Get\022!.apoll" +
+      "o.tongue_ai_dict.GetRequest\032#.apollo.ton" +
+      "gue_ai_dict.TongueAiDict\"!\202\323\344\223\002\033\022\031/v1/to" +
+      "ngue_ai_dict/{code}Bf\n\023apollo.tongueAiDi" +
+      "ctB\026TongueAiDictOuterClassZ7gitlab.yzygs" +
+      ".com/physician/idl/go/apollo/tongue_ai_d" +
+      "ictb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1458,7 +1643,7 @@ public final class TongueAiDictOuterClass {
     internal_static_apollo_tongue_ai_dict_TongueAiDict_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_tongue_ai_dict_TongueAiDict_descriptor,
-        new java.lang.String[] { "Id", "Code", "Name", });
+        new java.lang.String[] { "Id", "Code", "Name", "ShortName", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

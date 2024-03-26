@@ -90,7 +90,11 @@
         },
         "name": {
           "type": "string",
-          "title": "名称"
+          "title": "舌诊标签完整名称"
+        },
+        "short_name": {
+          "type": "string",
+          "title": "简短名称"
         }
       }
     }

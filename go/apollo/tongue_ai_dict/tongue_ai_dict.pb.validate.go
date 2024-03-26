@@ -164,6 +164,8 @@ func (m *TongueAiDict) validate(all bool) error {
 
 	// no validation rules for Name
 
+	// no validation rules for ShortName
+
 	if len(errors) > 0 {
 		return TongueAiDictMultiError(errors)
 	}
