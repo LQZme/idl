@@ -24,5 +24,6 @@ message GetRequest {
 message TongueAiDict {
   int64 id = 1;
   string code = 2; // 编码
-  string name = 3; // 名称
+  string name = 3; // 舌诊标签完整名称
+  string short_name = 4; // 简短名称
 }
