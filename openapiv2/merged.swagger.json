@@ -24601,6 +24601,10 @@
 					"title": "现病史",
 					"type": "string"
 				},
+				"department": {
+					"title": "科室",
+					"type": "string"
+				},
 				"dept_id": {
 					"title": "科室id",
 					"type": "string"
