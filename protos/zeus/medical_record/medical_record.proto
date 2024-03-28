@@ -57,6 +57,10 @@ message CreateMedicalRecordRequest {
   string patient_id = 6;
   string outpatient_id  = 7; //门诊ID
   string inpatient_id = 8; //住院ID
+  string id_card = 9; //身份证号
+  string ward = 11; //病区
+  string hospital_bed = 12; //病床号
+  string department = 13; //科室
 }
 
 message GetMedicalRecordResponse {
