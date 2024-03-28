@@ -187,7 +187,7 @@ message TMedicalRecordInspect {
   //检查部位备注
   string remark = 68;
   //病情摘要
-  string disease_abstract = 69;
+  string diseaseAbstract = 69;
   //检查目的
   string objective = 70;
   //门诊流水号
@@ -343,7 +343,7 @@ message CreateTMedicalRecordInspectRequest {
   //检查部位备注
   string remark = 65;
   //病情摘要
-  string disease_abstract = 66;
+  string diseaseAbstract = 66;
   //检查目的
   string objective = 67;
   //门诊流水号
@@ -504,7 +504,7 @@ message UpdateTMedicalRecordInspectRequest {
   //检查部位备注
   string remark = 66;
   //病情摘要
-  string disease_abstract = 67;
+  string diseaseAbstract = 67;
   //检查目的
   string objective = 68;
   //门诊流水号
