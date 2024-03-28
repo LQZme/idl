@@ -416,7 +416,7 @@
           "type": "string",
           "title": "检查部位备注"
         },
-        "disease_abstract": {
+        "diseaseAbstract": {
           "type": "string",
           "title": "病情摘要"
         },
@@ -794,7 +794,7 @@
           "type": "string",
           "title": "检查部位备注"
         },
-        "disease_abstract": {
+        "diseaseAbstract": {
           "type": "string",
           "title": "病情摘要"
         },
@@ -1098,7 +1098,7 @@
           "type": "string",
           "title": "检查部位备注"
         },
-        "disease_abstract": {
+        "diseaseAbstract": {
           "type": "string",
           "title": "病情摘要"
         },
