@@ -12321,12 +12321,12 @@
 		},
 		"examination_medical_adviceExaminationMedicalAdvice": {
 			"properties": {
-				"apply_doctor": {
-					"title": "申请医生",
+				"apply_department": {
+					"title": "申请科室",
 					"type": "string"
 				},
-				"chinese_medicine_diagnosis": {
-					"title": "中医诊断",
+				"apply_doctor": {
+					"title": "申请医生",
 					"type": "string"
 				},
 				"create_time": {
@@ -12338,11 +12338,11 @@
 					"type": "string"
 				},
 				"department": {
-					"title": "科室名称",
+					"title": "执行科室名称",
 					"type": "string"
 				},
 				"department_code": {
-					"title": "科室编码",
+					"title": "执行科室编码",
 					"type": "string"
 				},
 				"disease_condition_summary": {
@@ -12394,10 +12394,6 @@
 				},
 				"update_time": {
 					"title": "更新时间",
-					"type": "string"
-				},
-				"western_medicine_main_diagnosis": {
-					"title": "西医主要诊断",
 					"type": "string"
 				}
 			},
