@@ -130,20 +130,34 @@ message InfraredMedicalReport{
 
 
 
-  // 门诊，住院号（t_medical_record_inspect-outpatient_no）
+  // 门诊流水号
   string outpatient_no = 32;
 
-  // 科室（t_medical_record_inspect-outpatient_no-medical_department_name）
-  string medical_department_name = 33;
+  // 住院号（
+  string inpatient_number = 33;
 
-  // 检查部位（t_medical_record_inspect-remark）
-  string check_position = 34;
 
-  // 临床诊断：中医诊断名称 + 西医诊断名称，逗号分割（t_medical_record_outpatient-first_tmc_disease_name + t_medical_record_outpatient-first_western_medicine_name）
-  string inspection_result = 35;
+  // 科室
+  string medical_department_name = 34;
 
-  // 床号，暂无数据
+
+  // 病区
+  string hospital_area_name = 35;
+
+  // 病床号
   string bedNumber = 36;
+
+  //检查申请医生
+  string inspectMedicalDoctorName = 37;
+
+  // 临床诊断：中医诊断 + 西医诊断 逗号分割
+  string inspection_result = 38;
+
+  // 检查部位
+  string check_position = 39;
+
+
+
 
 }
 
