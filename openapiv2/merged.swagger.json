@@ -24642,6 +24642,10 @@
 					"title": "身高(cm)",
 					"type": "number"
 				},
+				"hospital_bed": {
+					"title": "病床号",
+					"type": "string"
+				},
 				"id": {
 					"format": "int64",
 					"title": "主键",
@@ -24749,6 +24753,10 @@
 				},
 				"visit_time": {
 					"title": "就诊时间",
+					"type": "string"
+				},
+				"ward": {
+					"title": "病区",
 					"type": "string"
 				},
 				"weight": {
