@@ -1069,6 +1069,14 @@
         },
         "patient_id": {
           "type": "string"
+        },
+        "outpatient_id": {
+          "type": "string",
+          "title": "门诊ID"
+        },
+        "inpatient_id": {
+          "type": "string",
+          "title": "住院ID"
         }
       }
     }
