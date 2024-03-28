@@ -15271,12 +15271,12 @@
 					"title": "诊断机构名称",
 					"type": "string"
 				},
-				"diseaseCoding": {
-					"title": "疾病诊断编码 ICD-10",
+				"diseaseAbstract": {
+					"title": "病情摘要",
 					"type": "string"
 				},
-				"disease_abstract": {
-					"title": "病情摘要",
+				"diseaseCoding": {
+					"title": "疾病诊断编码 ICD-10",
 					"type": "string"
 				},
 				"electronicNumber": {
@@ -19359,12 +19359,12 @@
 					"title": "诊断机构名称",
 					"type": "string"
 				},
-				"diseaseCoding": {
-					"title": "疾病诊断编码 ICD-10",
+				"diseaseAbstract": {
+					"title": "病情摘要",
 					"type": "string"
 				},
-				"disease_abstract": {
-					"title": "病情摘要",
+				"diseaseCoding": {
+					"title": "疾病诊断编码 ICD-10",
 					"type": "string"
 				},
 				"electronicNumber": {
@@ -22517,12 +22517,12 @@
 					"title": "诊断机构名称",
 					"type": "string"
 				},
-				"diseaseCoding": {
-					"title": "疾病诊断编码 ICD-10",
+				"diseaseAbstract": {
+					"title": "病情摘要",
 					"type": "string"
 				},
-				"disease_abstract": {
-					"title": "病情摘要",
+				"diseaseCoding": {
+					"title": "疾病诊断编码 ICD-10",
 					"type": "string"
 				},
 				"electronicNumber": {
