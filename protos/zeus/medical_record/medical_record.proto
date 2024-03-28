@@ -34,7 +34,7 @@ service MedicalRecordService {
       get: "/v1/medical_record/{id}"
     };
   }
-  // 根据门诊流水号获取病历详情
+  // 根据获取病历详情
   rpc GetByOutpatientNo(apollo.medical_record.GetByOutpatientNoRequest) returns(GetMedicalRecordResponse) {
     option (google.api.http) = {
       get: "/v1/medical_record/{outpatient_no}"

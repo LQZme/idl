@@ -43,6 +43,7 @@ message CreateMedicalRecordRequest {
   string doctor = 5; // 医生
   string patient_id = 6; // 患者id
   string outpatient_id = 8; //门诊号
+  string inpatient_id = 13; //住院ID
   string mechanism_code = 9; // 机构code
   string mechanism_name = 10; //机构名称
   string ward = 11; //病区
