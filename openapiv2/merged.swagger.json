@@ -4970,7 +4970,7 @@
 									"type": "string"
 								},
 								"bedNumber": {
-									"title": "床号，暂无数据",
+									"title": "病床号",
 									"type": "string"
 								},
 								"check_list": {
@@ -4983,7 +4983,7 @@
 									"type": "array"
 								},
 								"check_position": {
-									"title": "检查部位（t_medical_record_inspect-remark）",
+									"title": "检查部位",
 									"type": "string"
 								},
 								"check_time": {
@@ -5031,12 +5031,24 @@
 									"title": "中医脏腑经络分区温度",
 									"type": "array"
 								},
+								"hospital_area_name": {
+									"title": "病区",
+									"type": "string"
+								},
 								"id": {
 									"format": "int64",
 									"type": "string"
 								},
+								"inpatient_number": {
+									"title": "住院号（",
+									"type": "string"
+								},
+								"inspectMedicalDoctorName": {
+									"title": "检查申请医生",
+									"type": "string"
+								},
 								"inspection_result": {
-									"title": "临床诊断：中医诊断名称 + 西医诊断名称，逗号分割（t_medical_record_outpatient-first_tmc_disease_name + t_medical_record_outpatient-first_western_medicine_name）",
+									"title": "临床诊断：中医诊断 + 西医诊断 逗号分割",
 									"type": "string"
 								},
 								"last_update_time": {
@@ -5044,11 +5056,11 @@
 									"type": "string"
 								},
 								"medical_department_name": {
-									"title": "科室（t_medical_record_inspect-outpatient_no-medical_department_name）",
+									"title": "科室",
 									"type": "string"
 								},
 								"outpatient_no": {
-									"title": "门诊，住院号（t_medical_record_inspect-outpatient_no）",
+									"title": "门诊流水号",
 									"type": "string"
 								},
 								"patient_age": {
@@ -15272,6 +15284,10 @@
 					"title": "检查申请科室",
 					"type": "string"
 				},
+				"inspectMedicalDoctorName": {
+					"title": "检查申请医生",
+					"type": "string"
+				},
 				"inspectMethodName": {
 					"title": "检查方法名称",
 					"type": "string"
@@ -15340,6 +15356,10 @@
 				},
 				"medicalDepartmentName": {
 					"title": "科室名称",
+					"type": "string"
+				},
+				"medicalDoctorName": {
+					"title": "执行医生",
 					"type": "string"
 				},
 				"medicalOrganizationCode": {
@@ -15466,8 +15486,16 @@
 					"title": "症状开始时间",
 					"type": "string"
 				},
+				"tmcDiseaseName": {
+					"title": "中医诊断",
+					"type": "string"
+				},
 				"wardNumber": {
 					"title": "病房号",
+					"type": "string"
+				},
+				"westernMedicineName": {
+					"title": "中医诊断",
 					"type": "string"
 				}
 			},
@@ -15999,6 +16027,10 @@
 					"title": "辅助检查结果",
 					"type": "string"
 				},
+				"bedRoom": {
+					"title": "床号",
+					"type": "string"
+				},
 				"birthday": {
 					"title": "出生日期",
 					"type": "string"
@@ -16086,6 +16118,10 @@
 				},
 				"homeEmr": {
 					"title": "********素问业务字段**********\n家族史",
+					"type": "string"
+				},
+				"hospitalAreaName": {
+					"title": "病区名称",
 					"type": "string"
 				},
 				"isAllergic": {
@@ -17919,7 +17955,7 @@
 					"type": "string"
 				},
 				"bedNumber": {
-					"title": "床号，暂无数据",
+					"title": "病床号",
 					"type": "string"
 				},
 				"check_id": {
@@ -17936,7 +17972,7 @@
 					"type": "array"
 				},
 				"check_position": {
-					"title": "检查部位（t_medical_record_inspect-remark）",
+					"title": "检查部位",
 					"type": "string"
 				},
 				"check_time": {
@@ -17984,12 +18020,24 @@
 					"title": "中医脏腑经络分区温度",
 					"type": "array"
 				},
+				"hospital_area_name": {
+					"title": "病区",
+					"type": "string"
+				},
 				"id": {
 					"format": "int64",
 					"type": "string"
 				},
+				"inpatient_number": {
+					"title": "住院号（",
+					"type": "string"
+				},
+				"inspectMedicalDoctorName": {
+					"title": "检查申请医生",
+					"type": "string"
+				},
 				"inspection_result": {
-					"title": "临床诊断：中医诊断名称 + 西医诊断名称，逗号分割（t_medical_record_outpatient-first_tmc_disease_name + t_medical_record_outpatient-first_western_medicine_name）",
+					"title": "临床诊断：中医诊断 + 西医诊断 逗号分割",
 					"type": "string"
 				},
 				"last_update_time": {
@@ -17997,11 +18045,11 @@
 					"type": "string"
 				},
 				"medical_department_name": {
-					"title": "科室（t_medical_record_inspect-outpatient_no-medical_department_name）",
+					"title": "科室",
 					"type": "string"
 				},
 				"outpatient_no": {
-					"title": "门诊，住院号（t_medical_record_inspect-outpatient_no）",
+					"title": "门诊流水号",
 					"type": "string"
 				},
 				"patient_age": {
@@ -19329,6 +19377,10 @@
 					"title": "检查申请科室",
 					"type": "string"
 				},
+				"inspectMedicalDoctorName": {
+					"title": "检查申请医生",
+					"type": "string"
+				},
 				"inspectMethodName": {
 					"title": "检查方法名称",
 					"type": "string"
@@ -19396,7 +19448,11 @@
 					"type": "string"
 				},
 				"medicalDepartmentName": {
-					"title": "科室名称",
+					"title": "执行科室名称",
+					"type": "string"
+				},
+				"medicalDoctorName": {
+					"title": "执行医生",
 					"type": "string"
 				},
 				"medicalOrganizationCode": {
@@ -19520,12 +19576,20 @@
 					"title": "症状开始时间",
 					"type": "string"
 				},
+				"tmcDiseaseName": {
+					"title": "中医诊断",
+					"type": "string"
+				},
 				"updateTime": {
 					"title": "更新时间",
 					"type": "string"
 				},
 				"wardNumber": {
 					"title": "病房号",
+					"type": "string"
+				},
+				"westernMedicineName": {
+					"title": "中医诊断",
 					"type": "string"
 				}
 			},
@@ -19579,6 +19643,10 @@
 				},
 				"auxiliaryInspectionResult": {
 					"title": "辅助检查结果",
+					"type": "string"
+				},
+				"bedRoom": {
+					"title": "床号",
 					"type": "string"
 				},
 				"birthday": {
@@ -19672,6 +19740,10 @@
 				},
 				"homeEmr": {
 					"title": "********素问业务字段**********\n家族史",
+					"type": "string"
+				},
+				"hospitalAreaName": {
+					"title": "病区名称",
 					"type": "string"
 				},
 				"id": {
@@ -22463,6 +22535,10 @@
 					"title": "检查申请科室",
 					"type": "string"
 				},
+				"inspectMedicalDoctorName": {
+					"title": "检查申请医生",
+					"type": "string"
+				},
 				"inspectMethodName": {
 					"title": "检查方法名称",
 					"type": "string"
@@ -22531,6 +22607,10 @@
 				},
 				"medicalDepartmentName": {
 					"title": "科室名称",
+					"type": "string"
+				},
+				"medicalDoctorName": {
+					"title": "执行医生",
 					"type": "string"
 				},
 				"medicalOrganizationCode": {
@@ -22657,8 +22737,16 @@
 					"title": "症状开始时间",
 					"type": "string"
 				},
+				"tmcDiseaseName": {
+					"title": "中医诊断",
+					"type": "string"
+				},
 				"wardNumber": {
 					"title": "病房号",
+					"type": "string"
+				},
+				"westernMedicineName": {
+					"title": "中医诊断",
 					"type": "string"
 				}
 			},
@@ -23195,6 +23283,10 @@
 					"title": "辅助检查结果",
 					"type": "string"
 				},
+				"bedRoom": {
+					"title": "床号",
+					"type": "string"
+				},
 				"birthday": {
 					"title": "出生日期 yyyy-mm-dd",
 					"type": "string"
@@ -23282,6 +23374,10 @@
 				},
 				"homeEmr": {
 					"title": "********素问业务字段**********\n家族史",
+					"type": "string"
+				},
+				"hospitalAreaName": {
+					"title": "病区名称",
 					"type": "string"
 				},
 				"id": {
