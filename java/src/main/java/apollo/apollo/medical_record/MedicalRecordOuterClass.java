@@ -8108,6 +8108,26 @@ public final class MedicalRecordOuterClass {
      */
     com.google.protobuf.ByteString
         getHospitalBedBytes();
+
+    /**
+     * <pre>
+     *科室
+     * </pre>
+     *
+     * <code>string department = 55;</code>
+     * @return The department.
+     */
+    java.lang.String getDepartment();
+    /**
+     * <pre>
+     *科室
+     * </pre>
+     *
+     * <code>string department = 55;</code>
+     * @return The bytes for department.
+     */
+    com.google.protobuf.ByteString
+        getDepartmentBytes();
   }
   /**
    * <pre>
@@ -8166,6 +8186,7 @@ public final class MedicalRecordOuterClass {
       qiboStatus_ = "";
       ward_ = "";
       hospitalBed_ = "";
+      department_ = "";
     }
 
     @java.lang.Override
@@ -10239,6 +10260,53 @@ public final class MedicalRecordOuterClass {
       }
     }
 
+    public static final int DEPARTMENT_FIELD_NUMBER = 55;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object department_ = "";
+    /**
+     * <pre>
+     *科室
+     * </pre>
+     *
+     * <code>string department = 55;</code>
+     * @return The department.
+     */
+    @java.lang.Override
+    public java.lang.String getDepartment() {
+      java.lang.Object ref = department_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        department_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *科室
+     * </pre>
+     *
+     * <code>string department = 55;</code>
+     * @return The bytes for department.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDepartmentBytes() {
+      java.lang.Object ref = department_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        department_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -10411,6 +10479,9 @@ public final class MedicalRecordOuterClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(ward_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 54, ward_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(department_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 55, department_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -10593,6 +10664,9 @@ public final class MedicalRecordOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(ward_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(54, ward_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(department_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(55, department_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -10718,6 +10792,8 @@ public final class MedicalRecordOuterClass {
           .equals(other.getWard())) return false;
       if (!getHospitalBed()
           .equals(other.getHospitalBed())) return false;
+      if (!getDepartment()
+          .equals(other.getDepartment())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -10848,6 +10924,8 @@ public final class MedicalRecordOuterClass {
       hash = (53 * hash) + getWard().hashCode();
       hash = (37 * hash) + HOSPITAL_BED_FIELD_NUMBER;
       hash = (53 * hash) + getHospitalBed().hashCode();
+      hash = (37 * hash) + DEPARTMENT_FIELD_NUMBER;
+      hash = (53 * hash) + getDepartment().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -11037,6 +11115,7 @@ public final class MedicalRecordOuterClass {
         qiboStatus_ = "";
         ward_ = "";
         hospitalBed_ = "";
+        department_ = "";
         return this;
       }
 
@@ -11233,6 +11312,9 @@ public final class MedicalRecordOuterClass {
         }
         if (((from_bitField1_ & 0x00100000) != 0)) {
           result.hospitalBed_ = hospitalBed_;
+        }
+        if (((from_bitField1_ & 0x00200000) != 0)) {
+          result.department_ = department_;
         }
       }
 
@@ -11517,6 +11599,11 @@ public final class MedicalRecordOuterClass {
         if (!other.getHospitalBed().isEmpty()) {
           hospitalBed_ = other.hospitalBed_;
           bitField1_ |= 0x00100000;
+          onChanged();
+        }
+        if (!other.getDepartment().isEmpty()) {
+          department_ = other.department_;
+          bitField1_ |= 0x00200000;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -11810,6 +11897,11 @@ public final class MedicalRecordOuterClass {
                 bitField1_ |= 0x00080000;
                 break;
               } // case 434
+              case 442: {
+                department_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00200000;
+                break;
+              } // case 442
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -16019,6 +16111,98 @@ public final class MedicalRecordOuterClass {
         onChanged();
         return this;
       }
+
+      private java.lang.Object department_ = "";
+      /**
+       * <pre>
+       *科室
+       * </pre>
+       *
+       * <code>string department = 55;</code>
+       * @return The department.
+       */
+      public java.lang.String getDepartment() {
+        java.lang.Object ref = department_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          department_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *科室
+       * </pre>
+       *
+       * <code>string department = 55;</code>
+       * @return The bytes for department.
+       */
+      public com.google.protobuf.ByteString
+          getDepartmentBytes() {
+        java.lang.Object ref = department_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          department_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *科室
+       * </pre>
+       *
+       * <code>string department = 55;</code>
+       * @param value The department to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDepartment(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        department_ = value;
+        bitField1_ |= 0x00200000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *科室
+       * </pre>
+       *
+       * <code>string department = 55;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDepartment() {
+        department_ = getDefaultInstance().getDepartment();
+        bitField1_ = (bitField1_ & ~0x00200000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *科室
+       * </pre>
+       *
+       * <code>string department = 55;</code>
+       * @param value The bytes for department to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDepartmentBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        department_ = value;
+        bitField1_ |= 0x00200000;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -16149,7 +16333,7 @@ public final class MedicalRecordOuterClass {
       "RecordListResponse\022\r\n\005total\030\001 \001(\003\0223\n\005ite" +
       "ms\030\002 \003(\0132$.apollo.medical_record.Medical" +
       "Record\"(\n\032DeleteMedicalRecordRequest\022\n\n\002" +
-      "id\030\001 \001(\003\"\353\t\n\rMedicalRecord\022\n\n\002id\030\025 \001(\003\022\025" +
+      "id\030\001 \001(\003\"\377\t\n\rMedicalRecord\022\n\n\002id\030\025 \001(\003\022\025" +
       "\n\routpatient_id\030\026 \001(\t\022\024\n\014inpatient_id\030\027 " +
       "\001(\t\022\025\n\routpatient_no\030\030 \001(\t\022\031\n\021medical_re" +
       "cord_id\030\031 \001(\t\022\017\n\007dept_id\030\032 \001(\t\022\021\n\tdept_n" +
@@ -16180,28 +16364,29 @@ public final class MedicalRecordOuterClass {
       "\001(\t\022\026\n\016mechanism_name\030. \001(\t\022\023\n\013doctor_co" +
       "de\030/ \001(\t\022\021\n\tmain_suit\0300 \001(\t\022\030\n\020operation" +
       "_status\0301 \001(\t\022\023\n\013qibo_status\0303 \001(\t\022\014\n\004wa" +
-      "rd\0306 \001(\t\022\024\n\014hospital_bed\0305 \001(\t2\317\005\n\024Medic" +
-      "alRecordService\022p\n\023CreateMedicalRecord\0221" +
-      ".apollo.medical_record.CreateMedicalReco" +
-      "rdRequest\032$.apollo.medical_record.Medica" +
-      "lRecord\"\000\022\201\001\n\024GetMedicalRecordList\0222.apo" +
-      "llo.medical_record.GetMedicalRecordListR" +
-      "equest\0323.apollo.medical_record.GetMedica" +
-      "lRecordListResponse\"\000\022c\n\023UpdateMedicalRe" +
-      "cord\022$.apollo.medical_record.MedicalReco" +
-      "rd\032$.apollo.medical_record.MedicalRecord" +
-      "\"\000\022\201\001\n\023DeleteMedicalRecord\0221.apollo.medi" +
-      "cal_record.DeleteMedicalRecordRequest\032\026." +
-      "google.protobuf.Empty\"\037\202\323\344\223\002\031*\027/v1/medic" +
-      "al_record/{id}\022j\n\020GetMedicalRecord\022..apo" +
-      "llo.medical_record.GetMedicalRecordReque" +
-      "st\032$.apollo.medical_record.MedicalRecord" +
-      "\"\000\022l\n\021GetByOutpatientNo\022/.apollo.medical" +
-      "_record.GetByOutpatientNoRequest\032$.apoll" +
-      "o.medical_record.MedicalRecord\"\000Bi\n\025apol" +
-      "lo.medical_recordB\027MedicalRecordOuterCla" +
-      "ssZ7gitlab.yzygs.com/physician/idl/go/ap" +
-      "ollo/medical_recordb\006proto3"
+      "rd\0306 \001(\t\022\024\n\014hospital_bed\0305 \001(\t\022\022\n\ndepart" +
+      "ment\0307 \001(\t2\317\005\n\024MedicalRecordService\022p\n\023C" +
+      "reateMedicalRecord\0221.apollo.medical_reco" +
+      "rd.CreateMedicalRecordRequest\032$.apollo.m" +
+      "edical_record.MedicalRecord\"\000\022\201\001\n\024GetMed" +
+      "icalRecordList\0222.apollo.medical_record.G" +
+      "etMedicalRecordListRequest\0323.apollo.medi" +
+      "cal_record.GetMedicalRecordListResponse\"" +
+      "\000\022c\n\023UpdateMedicalRecord\022$.apollo.medica" +
+      "l_record.MedicalRecord\032$.apollo.medical_" +
+      "record.MedicalRecord\"\000\022\201\001\n\023DeleteMedical" +
+      "Record\0221.apollo.medical_record.DeleteMed" +
+      "icalRecordRequest\032\026.google.protobuf.Empt" +
+      "y\"\037\202\323\344\223\002\031*\027/v1/medical_record/{id}\022j\n\020Ge" +
+      "tMedicalRecord\022..apollo.medical_record.G" +
+      "etMedicalRecordRequest\032$.apollo.medical_" +
+      "record.MedicalRecord\"\000\022l\n\021GetByOutpatien" +
+      "tNo\022/.apollo.medical_record.GetByOutpati" +
+      "entNoRequest\032$.apollo.medical_record.Med" +
+      "icalRecord\"\000Bi\n\025apollo.medical_recordB\027M" +
+      "edicalRecordOuterClassZ7gitlab.yzygs.com" +
+      "/physician/idl/go/apollo/medical_recordb" +
+      "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -16250,7 +16435,7 @@ public final class MedicalRecordOuterClass {
     internal_static_apollo_medical_record_MedicalRecord_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_medical_record_MedicalRecord_descriptor,
-        new java.lang.String[] { "Id", "OutpatientId", "InpatientId", "OutpatientNo", "MedicalRecordId", "DeptId", "DeptName", "PatientId", "Name", "Phone", "Gender", "Birthday", "Height", "Weight", "Temperature", "BloodSugar", "SystolicPressure", "DiastolicPressure", "Breath", "FamilyHistory", "MaritalReproductiveHistory", "AllergyHistory", "DiagnosisTreatmentSign", "OnsetSolarTerm", "TreatmentRecommendations", "Doctor", "ChiefComplaint", "CurrentMedicalHistory", "PastHistory", "PulseCondition", "TongueImage", "HeartRate", "PhysicalExamination", "AuxiliaryExamination", "WesternMedicineDiagnosis", "WesternMedicineMainDiagnosis", "ChineseMedicineDiagnosis", "ChineseMedicineMainDiagnosis", "SyndromeType", "TherapeuticMethod", "VisitTime", "Status", "Age", "CreateTime", "MechanismCode", "UpdateTime", "MechanismName", "DoctorCode", "MainSuit", "OperationStatus", "QiboStatus", "Ward", "HospitalBed", });
+        new java.lang.String[] { "Id", "OutpatientId", "InpatientId", "OutpatientNo", "MedicalRecordId", "DeptId", "DeptName", "PatientId", "Name", "Phone", "Gender", "Birthday", "Height", "Weight", "Temperature", "BloodSugar", "SystolicPressure", "DiastolicPressure", "Breath", "FamilyHistory", "MaritalReproductiveHistory", "AllergyHistory", "DiagnosisTreatmentSign", "OnsetSolarTerm", "TreatmentRecommendations", "Doctor", "ChiefComplaint", "CurrentMedicalHistory", "PastHistory", "PulseCondition", "TongueImage", "HeartRate", "PhysicalExamination", "AuxiliaryExamination", "WesternMedicineDiagnosis", "WesternMedicineMainDiagnosis", "ChineseMedicineDiagnosis", "ChineseMedicineMainDiagnosis", "SyndromeType", "TherapeuticMethod", "VisitTime", "Status", "Age", "CreateTime", "MechanismCode", "UpdateTime", "MechanismName", "DoctorCode", "MainSuit", "OperationStatus", "QiboStatus", "Ward", "HospitalBed", "Department", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

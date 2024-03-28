@@ -294,6 +294,10 @@
         "hospital_bed": {
           "type": "string",
           "title": "病床号"
+        },
+        "department": {
+          "type": "string",
+          "title": "科室"
         }
       },
       "title": "病历"
