@@ -55,6 +55,8 @@ message CreateMedicalRecordRequest {
   string phone = 4; // 手机号
   string doctor = 5; // 医生
   string patient_id = 6;
+  string outpatient_id  = 7; //门诊ID
+  string inpatient_id = 8; //住院ID
 }
 
 message GetMedicalRecordResponse {
