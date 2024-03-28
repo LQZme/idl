@@ -7586,7 +7586,7 @@
 						}
 					}
 				},
-				"summary": "根据门诊流水号获取病历详情",
+				"summary": "根据获取病历详情",
 				"tags": [
 					"MedicalRecordService"
 				]
@@ -10292,6 +10292,10 @@
 				},
 				"examination_name": {
 					"title": "检查名称",
+					"type": "string"
+				},
+				"exec_department": {
+					"title": "执行科室",
 					"type": "string"
 				},
 				"part": {
@@ -13764,6 +13768,10 @@
 		},
 		"fast_medical_recordFastCreateCheckMedicalRequest": {
 			"properties": {
+				"billing_department": {
+					"title": "开单科室",
+					"type": "string"
+				},
 				"birthday": {
 					"title": "生日",
 					"type": "string"
@@ -13775,6 +13783,18 @@
 				"gender": {
 					"format": "int64",
 					"title": "性别, 1男 2女",
+					"type": "string"
+				},
+				"hospital_bed": {
+					"title": "病床号",
+					"type": "string"
+				},
+				"id_card": {
+					"title": "身份证号",
+					"type": "string"
+				},
+				"inpatient_id": {
+					"title": "住院ID",
 					"type": "string"
 				},
 				"items": {
@@ -13806,8 +13826,12 @@
 					"title": "手机号",
 					"type": "string"
 				},
+				"ward": {
+					"title": "病区",
+					"type": "string"
+				},
 				"western_medicine_diagnosis": {
-					"title": "西医主要诊断",
+					"title": "西医诊断",
 					"type": "string"
 				}
 			},

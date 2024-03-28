@@ -224,7 +224,7 @@
     },
     "/v1/medical_record/{outpatient_no}": {
       "get": {
-        "summary": "根据门诊流水号获取病历详情",
+        "summary": "根据获取病历详情",
         "operationId": "MedicalRecordService_GetByOutpatientNo",
         "responses": {
           "200": {

@@ -279,6 +279,8 @@ func (m *CreateMedicalRecordRequest) validate(all bool) error {
 
 	// no validation rules for OutpatientId
 
+	// no validation rules for InpatientId
+
 	// no validation rules for MechanismCode
 
 	// no validation rules for MechanismName
