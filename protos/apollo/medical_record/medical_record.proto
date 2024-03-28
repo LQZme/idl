@@ -50,6 +50,7 @@ message CreateMedicalRecordRequest {
   string hospital_bed = 12; //病床号
   string western_medicine_diagnosis = 14; // 西医诊断
   string chinese_medicine_diagnosis = 15; // 中医诊断
+  string department = 16; //科室
 }
 
 message GetMedicalRecordListRequest {
