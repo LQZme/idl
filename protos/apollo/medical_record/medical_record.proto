@@ -122,4 +122,6 @@ message MedicalRecord {
   string main_suit = 48;
   string operation_status = 49;
   string qibo_status = 51;
+  string ward = 54; //病区
+  string hospital_bed = 53; //病床号
 }
