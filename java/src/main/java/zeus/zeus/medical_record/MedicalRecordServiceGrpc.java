@@ -250,7 +250,7 @@ public final class MedicalRecordServiceGrpc {
 
     /**
      * <pre>
-     * 根据门诊流水号获取病历详情
+     * 根据获取病历详情
      * </pre>
      */
     public void getByOutpatientNo(apollo.medical_record.MedicalRecordOuterClass.GetByOutpatientNoRequest request,
@@ -358,7 +358,7 @@ public final class MedicalRecordServiceGrpc {
 
     /**
      * <pre>
-     * 根据门诊流水号获取病历详情
+     * 根据获取病历详情
      * </pre>
      */
     public void getByOutpatientNo(apollo.medical_record.MedicalRecordOuterClass.GetByOutpatientNoRequest request,
@@ -425,7 +425,7 @@ public final class MedicalRecordServiceGrpc {
 
     /**
      * <pre>
-     * 根据门诊流水号获取病历详情
+     * 根据获取病历详情
      * </pre>
      */
     public zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse getByOutpatientNo(apollo.medical_record.MedicalRecordOuterClass.GetByOutpatientNoRequest request) {
@@ -493,7 +493,7 @@ public final class MedicalRecordServiceGrpc {
 
     /**
      * <pre>
-     * 根据门诊流水号获取病历详情
+     * 根据获取病历详情
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse> getByOutpatientNo(
