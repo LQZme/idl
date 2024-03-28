@@ -58,6 +58,13 @@ service CheckService {
         };
     };
 
+    // 根据检查id获取检查详情
+    rpc GetRecordById(CheckIdRequest) returns (CheckRecordVo) {
+        option (google.api.http) = {
+            get: "/infrared-check/clinicCheck/getRecordById"
+        };
+    };
+
     // 根据检查id修改检查状态
     rpc UpdateStatusByCheckId(CheckIdStatusRequest) returns (CheckIdStatusResponse) {
         option (google.api.http) = {
@@ -379,6 +386,11 @@ message CheckIdStatusResponse{
     // 修改成功与否
     bool flag = 1;
 }
+
+message CheckIdRequest{
+  string checkId = 1;
+}
+
 
 
 
