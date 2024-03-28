@@ -286,6 +286,14 @@
         },
         "qibo_status": {
           "type": "string"
+        },
+        "ward": {
+          "type": "string",
+          "title": "病区"
+        },
+        "hospital_bed": {
+          "type": "string",
+          "title": "病床号"
         }
       },
       "title": "病历"
