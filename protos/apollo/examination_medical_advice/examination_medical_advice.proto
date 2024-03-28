@@ -36,18 +36,17 @@ message ExaminationMedicalAdvice {
 //  int64 price = 6; // 单价（分）
 //  int64 total_price = 7; // 总价（分）
   string part = 8; // 检查部位
-  string department_code = 9; // 科室编码
-  string department = 10; // 科室名称
+  string department_code = 9; // 执行科室编码
+  string department = 10; // 执行科室名称
   string disease_condition_summary = 11; // 病情摘要
   string purpose = 12; // 目的
   string create_time = 13; // 创建时间
   string update_time = 14; // 更新时间
   string creator = 16; // 创建人
   string examination_no = 17; // 检查单号
-  string western_medicine_main_diagnosis = 18; // 西医主要诊断
-  string chinese_medicine_diagnosis = 19; // 中医诊断
   string outpatient_no = 20; //病历流水号
   string apply_doctor =21; //申请医生
+  string apply_department = 22; //申请科室
 }
 
 message GetResponse {
