@@ -74,7 +74,7 @@ message TMedicalRecordInspect {
   string ageMonth = 11;
   //电话号码
   string phone = 12;
-  //科室名称
+  //执行科室名称
   string medicalDepartmentName = 13;
   //科室id
   string medicalDepartmentId = 14;
@@ -192,6 +192,18 @@ message TMedicalRecordInspect {
   string objective = 70;
   //门诊流水号
   string outpatientNo = 71;
+
+  //检查申请医生
+  string inspectMedicalDoctorName = 72;
+
+  //执行医生
+  string medicalDoctorName = 73;
+
+  // 中医诊断
+  string tmcDiseaseName = 74;
+
+  // 中医诊断
+  string westernMedicineName = 75;
 }
 
 
@@ -338,6 +350,18 @@ message CreateTMedicalRecordInspectRequest {
   string outpatientNo = 68;
 
   string medicalOrganizationName = 69;
+
+  //检查申请医生
+  string inspectMedicalDoctorName = 70;
+
+  //执行医生
+  string medicalDoctorName = 71;
+
+  // 中医诊断
+  string tmcDiseaseName = 72;
+
+  // 中医诊断
+  string westernMedicineName = 73;
 }
 
 message CreateTMedicalRecordInspectResponse {
@@ -487,6 +511,19 @@ message UpdateTMedicalRecordInspectRequest {
   string outpatientNo = 69;
 
   string medicalOrganizationName= 70;
+
+  //检查申请医生
+  string inspectMedicalDoctorName = 71;
+
+  //执行医生
+  string medicalDoctorName = 72;
+
+  // 中医诊断
+  string tmcDiseaseName = 73;
+
+  // 中医诊断
+  string westernMedicineName = 74;
+
 }
 
 message UpdateTMedicalRecordInspectResponse {
