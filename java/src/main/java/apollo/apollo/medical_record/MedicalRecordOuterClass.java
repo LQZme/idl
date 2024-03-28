@@ -15410,11 +15410,7 @@ public final class MedicalRecordOuterClass {
       "edicalRecordListResponse\022\r\n\005total\030\001 \001(\003\022" +
       "3\n\005items\030\002 \003(\0132$.apollo.medical_record.M" +
       "edicalRecord\"(\n\032DeleteMedicalRecordReque" +
-<<<<<<< HEAD
-      "st\022\n\n\002id\030\001 \001(\003\"\307\t\n\rMedicalRecord\022\n\n\002id\030\025" +
-=======
       "st\022\n\n\002id\030\001 \001(\003\"\353\t\n\rMedicalRecord\022\n\n\002id\030\025" +
->>>>>>> e994625cf641ef6f0ef251f3b4db301cb7b23428
       " \001(\003\022\025\n\routpatient_id\030\026 \001(\t\022\024\n\014inpatient" +
       "_id\030\027 \001(\t\022\025\n\routpatient_no\030\030 \001(\t\022\031\n\021medi" +
       "cal_record_id\030\031 \001(\t\022\017\n\007dept_id\030\032 \001(\t\022\021\n\t" +
@@ -15445,29 +15441,6 @@ public final class MedicalRecordOuterClass {
       "ime\030- \001(\t\022\026\n\016mechanism_name\030. \001(\t\022\023\n\013doc" +
       "tor_code\030/ \001(\t\022\021\n\tmain_suit\0300 \001(\t\022\030\n\020ope" +
       "ration_status\0301 \001(\t\022\023\n\013qibo_status\0303 \001(\t" +
-<<<<<<< HEAD
-      "2\317\005\n\024MedicalRecordService\022p\n\023CreateMedic" +
-      "alRecord\0221.apollo.medical_record.CreateM" +
-      "edicalRecordRequest\032$.apollo.medical_rec" +
-      "ord.MedicalRecord\"\000\022\201\001\n\024GetMedicalRecord" +
-      "List\0222.apollo.medical_record.GetMedicalR" +
-      "ecordListRequest\0323.apollo.medical_record" +
-      ".GetMedicalRecordListResponse\"\000\022c\n\023Updat" +
-      "eMedicalRecord\022$.apollo.medical_record.M" +
-      "edicalRecord\032$.apollo.medical_record.Med" +
-      "icalRecord\"\000\022\201\001\n\023DeleteMedicalRecord\0221.a" +
-      "pollo.medical_record.DeleteMedicalRecord" +
-      "Request\032\026.google.protobuf.Empty\"\037\202\323\344\223\002\031*" +
-      "\027/v1/medical_record/{id}\022j\n\020GetMedicalRe" +
-      "cord\022..apollo.medical_record.GetMedicalR" +
-      "ecordRequest\032$.apollo.medical_record.Med" +
-      "icalRecord\"\000\022l\n\021GetByOutpatientNo\022/.apol" +
-      "lo.medical_record.GetByOutpatientNoReque" +
-      "st\032$.apollo.medical_record.MedicalRecord" +
-      "\"\000Bi\n\025apollo.medical_recordB\027MedicalReco" +
-      "rdOuterClassZ7gitlab.yzygs.com/physician" +
-      "/idl/go/apollo/medical_recordb\006proto3"
-=======
       "\022\014\n\004ward\0306 \001(\t\022\024\n\014hospital_bed\0305 \001(\t2\317\005\n" +
       "\024MedicalRecordService\022p\n\023CreateMedicalRe" +
       "cord\0221.apollo.medical_record.CreateMedic" +
@@ -15490,7 +15463,6 @@ public final class MedicalRecordOuterClass {
       "\n\025apollo.medical_recordB\027MedicalRecordOu" +
       "terClassZ7gitlab.yzygs.com/physician/idl" +
       "/go/apollo/medical_recordb\006proto3"
->>>>>>> e994625cf641ef6f0ef251f3b4db301cb7b23428
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
