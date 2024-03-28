@@ -48,6 +48,8 @@ message CreateMedicalRecordRequest {
   string mechanism_name = 10; //机构名称
   string ward = 11; //病区
   string hospital_bed = 12; //病床号
+  string western_medicine_diagnosis = 14; // 西医诊断
+  string chinese_medicine_diagnosis = 15; // 中医诊断
 }
 
 message GetMedicalRecordListRequest {

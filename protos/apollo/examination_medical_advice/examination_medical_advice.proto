@@ -46,6 +46,8 @@ message ExaminationMedicalAdvice {
   string examination_no = 17; // 检查单号
   string western_medicine_main_diagnosis = 18; // 西医主要诊断
   string chinese_medicine_diagnosis = 19; // 中医诊断
+  string outpatient_no = 20; //病历流水号
+  string apply_doctor =21; //申请医生
 }
 
 message GetResponse {
