@@ -28312,8 +28312,16 @@
 					"title": "性别, 1男 2女",
 					"type": "string"
 				},
+				"inpatient_id": {
+					"title": "住院ID",
+					"type": "string"
+				},
 				"name": {
 					"title": "名字",
+					"type": "string"
+				},
+				"outpatient_id": {
+					"title": "门诊ID",
 					"type": "string"
 				},
 				"patient_id": {
