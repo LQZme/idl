@@ -106,6 +106,14 @@
         "chinese_medicine_diagnosis": {
           "type": "string",
           "title": "中医诊断"
+        },
+        "outpatient_no": {
+          "type": "string",
+          "title": "病历流水号"
+        },
+        "apply_doctor": {
+          "type": "string",
+          "title": "申请医生"
         }
       },
       "title": "检查项目医嘱表"
