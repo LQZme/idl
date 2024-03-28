@@ -219,7 +219,7 @@
         },
         "medicalDepartmentName": {
           "type": "string",
-          "title": "科室名称"
+          "title": "执行科室名称"
         },
         "medicalDepartmentId": {
           "type": "string",
@@ -457,6 +457,22 @@
         "outpatientNo": {
           "type": "string",
           "title": "门诊流水号"
+        },
+        "inspectMedicalDoctorName": {
+          "type": "string",
+          "title": "检查申请医生"
+        },
+        "medicalDoctorName": {
+          "type": "string",
+          "title": "执行医生"
+        },
+        "tmcDiseaseName": {
+          "type": "string",
+          "title": "中医诊断"
+        },
+        "westernMedicineName": {
+          "type": "string",
+          "title": "中医诊断"
         }
       }
     },
