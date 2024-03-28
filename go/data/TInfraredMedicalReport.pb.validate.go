@@ -1328,13 +1328,19 @@ func (m *InfraredMedicalReport) validate(all bool) error {
 
 	// no validation rules for OutpatientNo
 
+	// no validation rules for InpatientNumber
+
 	// no validation rules for MedicalDepartmentName
 
-	// no validation rules for CheckPosition
+	// no validation rules for HospitalAreaName
+
+	// no validation rules for BedNumber
+
+	// no validation rules for InspectMedicalDoctorName
 
 	// no validation rules for InspectionResult
 
-	// no validation rules for BedNumber
+	// no validation rules for CheckPosition
 
 	if len(errors) > 0 {
 		return InfraredMedicalReportMultiError(errors)

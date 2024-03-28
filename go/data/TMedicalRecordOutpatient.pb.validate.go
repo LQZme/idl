@@ -424,6 +424,10 @@ func (m *TMedicalRecordOutpatient) validate(all bool) error {
 
 	// no validation rules for Bmi
 
+	// no validation rules for HospitalAreaName
+
+	// no validation rules for BedRoom
+
 	if len(errors) > 0 {
 		return TMedicalRecordOutpatientMultiError(errors)
 	}
@@ -761,6 +765,10 @@ func (m *CreateTMedicalRecordOutpatientRequest) validate(all bool) error {
 	// no validation rules for Weight
 
 	// no validation rules for Bmi
+
+	// no validation rules for HospitalAreaName
+
+	// no validation rules for BedRoom
 
 	if len(errors) > 0 {
 		return CreateTMedicalRecordOutpatientRequestMultiError(errors)
@@ -1102,6 +1110,10 @@ func (m *UpdateTMedicalRecordOutpatientRequest) validate(all bool) error {
 	// no validation rules for Weight
 
 	// no validation rules for Bmi
+
+	// no validation rules for HospitalAreaName
+
+	// no validation rules for BedRoom
 
 	if len(errors) > 0 {
 		return UpdateTMedicalRecordOutpatientRequestMultiError(errors)
