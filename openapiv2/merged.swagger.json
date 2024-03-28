@@ -12113,6 +12113,10 @@
 		},
 		"examination_medical_adviceExaminationMedicalAdvice": {
 			"properties": {
+				"apply_doctor": {
+					"title": "申请医生",
+					"type": "string"
+				},
 				"chinese_medicine_diagnosis": {
 					"title": "中医诊断",
 					"type": "string"
@@ -12156,6 +12160,10 @@
 				"medical_record_id": {
 					"format": "int64",
 					"title": "病历id",
+					"type": "string"
+				},
+				"outpatient_no": {
+					"title": "病历流水号",
 					"type": "string"
 				},
 				"part": {

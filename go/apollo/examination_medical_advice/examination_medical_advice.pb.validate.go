@@ -365,6 +365,10 @@ func (m *ExaminationMedicalAdvice) validate(all bool) error {
 
 	// no validation rules for ChineseMedicineDiagnosis
 
+	// no validation rules for OutpatientNo
+
+	// no validation rules for ApplyDoctor
+
 	if len(errors) > 0 {
 		return ExaminationMedicalAdviceMultiError(errors)
 	}
