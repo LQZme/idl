@@ -109,6 +109,16 @@ func (m *FastCreateCheckMedicalRequest) validate(all bool) error {
 
 	// no validation rules for OutpatientId
 
+	// no validation rules for InpatientId
+
+	// no validation rules for IdCard
+
+	// no validation rules for Ward
+
+	// no validation rules for HospitalBed
+
+	// no validation rules for BillingDepartment
+
 	if len(errors) > 0 {
 		return FastCreateCheckMedicalRequestMultiError(errors)
 	}
@@ -800,6 +810,8 @@ func (m *FastCreateCheckMedicalRequest_Items) validate(all bool) error {
 	// no validation rules for Total
 
 	// no validation rules for Unit
+
+	// no validation rules for ExecDepartment
 
 	if len(errors) > 0 {
 		return FastCreateCheckMedicalRequest_ItemsMultiError(errors)

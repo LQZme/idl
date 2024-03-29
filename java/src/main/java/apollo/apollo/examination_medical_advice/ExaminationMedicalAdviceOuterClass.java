@@ -1969,7 +1969,7 @@ public final class ExaminationMedicalAdviceOuterClass {
 
     /**
      * <pre>
-     * 科室编码
+     * 执行科室编码
      * </pre>
      *
      * <code>string department_code = 9;</code>
@@ -1978,7 +1978,7 @@ public final class ExaminationMedicalAdviceOuterClass {
     java.lang.String getDepartmentCode();
     /**
      * <pre>
-     * 科室编码
+     * 执行科室编码
      * </pre>
      *
      * <code>string department_code = 9;</code>
@@ -1989,7 +1989,7 @@ public final class ExaminationMedicalAdviceOuterClass {
 
     /**
      * <pre>
-     * 科室名称
+     * 执行科室名称
      * </pre>
      *
      * <code>string department = 10;</code>
@@ -1998,7 +1998,7 @@ public final class ExaminationMedicalAdviceOuterClass {
     java.lang.String getDepartment();
     /**
      * <pre>
-     * 科室名称
+     * 执行科室名称
      * </pre>
      *
      * <code>string department = 10;</code>
@@ -2129,43 +2129,63 @@ public final class ExaminationMedicalAdviceOuterClass {
 
     /**
      * <pre>
-     * 西医主要诊断
+     *病历流水号
      * </pre>
      *
-     * <code>string western_medicine_main_diagnosis = 18;</code>
-     * @return The westernMedicineMainDiagnosis.
+     * <code>string outpatient_no = 20;</code>
+     * @return The outpatientNo.
      */
-    java.lang.String getWesternMedicineMainDiagnosis();
+    java.lang.String getOutpatientNo();
     /**
      * <pre>
-     * 西医主要诊断
+     *病历流水号
      * </pre>
      *
-     * <code>string western_medicine_main_diagnosis = 18;</code>
-     * @return The bytes for westernMedicineMainDiagnosis.
+     * <code>string outpatient_no = 20;</code>
+     * @return The bytes for outpatientNo.
      */
     com.google.protobuf.ByteString
-        getWesternMedicineMainDiagnosisBytes();
+        getOutpatientNoBytes();
 
     /**
      * <pre>
-     * 中医诊断
+     *申请医生
      * </pre>
      *
-     * <code>string chinese_medicine_diagnosis = 19;</code>
-     * @return The chineseMedicineDiagnosis.
+     * <code>string apply_doctor = 21;</code>
+     * @return The applyDoctor.
      */
-    java.lang.String getChineseMedicineDiagnosis();
+    java.lang.String getApplyDoctor();
     /**
      * <pre>
-     * 中医诊断
+     *申请医生
      * </pre>
      *
-     * <code>string chinese_medicine_diagnosis = 19;</code>
-     * @return The bytes for chineseMedicineDiagnosis.
+     * <code>string apply_doctor = 21;</code>
+     * @return The bytes for applyDoctor.
      */
     com.google.protobuf.ByteString
-        getChineseMedicineDiagnosisBytes();
+        getApplyDoctorBytes();
+
+    /**
+     * <pre>
+     *申请科室
+     * </pre>
+     *
+     * <code>string apply_department = 22;</code>
+     * @return The applyDepartment.
+     */
+    java.lang.String getApplyDepartment();
+    /**
+     * <pre>
+     *申请科室
+     * </pre>
+     *
+     * <code>string apply_department = 22;</code>
+     * @return The bytes for applyDepartment.
+     */
+    com.google.protobuf.ByteString
+        getApplyDepartmentBytes();
   }
   /**
    * <pre>
@@ -2196,8 +2216,9 @@ public final class ExaminationMedicalAdviceOuterClass {
       updateTime_ = "";
       creator_ = "";
       examinationNo_ = "";
-      westernMedicineMainDiagnosis_ = "";
-      chineseMedicineDiagnosis_ = "";
+      outpatientNo_ = "";
+      applyDoctor_ = "";
+      applyDepartment_ = "";
     }
 
     @java.lang.Override
@@ -2456,7 +2477,7 @@ public final class ExaminationMedicalAdviceOuterClass {
     private volatile java.lang.Object departmentCode_ = "";
     /**
      * <pre>
-     * 科室编码
+     * 执行科室编码
      * </pre>
      *
      * <code>string department_code = 9;</code>
@@ -2477,7 +2498,7 @@ public final class ExaminationMedicalAdviceOuterClass {
     }
     /**
      * <pre>
-     * 科室编码
+     * 执行科室编码
      * </pre>
      *
      * <code>string department_code = 9;</code>
@@ -2503,7 +2524,7 @@ public final class ExaminationMedicalAdviceOuterClass {
     private volatile java.lang.Object department_ = "";
     /**
      * <pre>
-     * 科室名称
+     * 执行科室名称
      * </pre>
      *
      * <code>string department = 10;</code>
@@ -2524,7 +2545,7 @@ public final class ExaminationMedicalAdviceOuterClass {
     }
     /**
      * <pre>
-     * 科室名称
+     * 执行科室名称
      * </pre>
      *
      * <code>string department = 10;</code>
@@ -2827,94 +2848,141 @@ public final class ExaminationMedicalAdviceOuterClass {
       }
     }
 
-    public static final int WESTERN_MEDICINE_MAIN_DIAGNOSIS_FIELD_NUMBER = 18;
+    public static final int OUTPATIENT_NO_FIELD_NUMBER = 20;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object westernMedicineMainDiagnosis_ = "";
+    private volatile java.lang.Object outpatientNo_ = "";
     /**
      * <pre>
-     * 西医主要诊断
+     *病历流水号
      * </pre>
      *
-     * <code>string western_medicine_main_diagnosis = 18;</code>
-     * @return The westernMedicineMainDiagnosis.
+     * <code>string outpatient_no = 20;</code>
+     * @return The outpatientNo.
      */
     @java.lang.Override
-    public java.lang.String getWesternMedicineMainDiagnosis() {
-      java.lang.Object ref = westernMedicineMainDiagnosis_;
+    public java.lang.String getOutpatientNo() {
+      java.lang.Object ref = outpatientNo_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        westernMedicineMainDiagnosis_ = s;
+        outpatientNo_ = s;
         return s;
       }
     }
     /**
      * <pre>
-     * 西医主要诊断
+     *病历流水号
      * </pre>
      *
-     * <code>string western_medicine_main_diagnosis = 18;</code>
-     * @return The bytes for westernMedicineMainDiagnosis.
+     * <code>string outpatient_no = 20;</code>
+     * @return The bytes for outpatientNo.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getWesternMedicineMainDiagnosisBytes() {
-      java.lang.Object ref = westernMedicineMainDiagnosis_;
+        getOutpatientNoBytes() {
+      java.lang.Object ref = outpatientNo_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        westernMedicineMainDiagnosis_ = b;
+        outpatientNo_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
     }
 
-    public static final int CHINESE_MEDICINE_DIAGNOSIS_FIELD_NUMBER = 19;
+    public static final int APPLY_DOCTOR_FIELD_NUMBER = 21;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object chineseMedicineDiagnosis_ = "";
+    private volatile java.lang.Object applyDoctor_ = "";
     /**
      * <pre>
-     * 中医诊断
+     *申请医生
      * </pre>
      *
-     * <code>string chinese_medicine_diagnosis = 19;</code>
-     * @return The chineseMedicineDiagnosis.
+     * <code>string apply_doctor = 21;</code>
+     * @return The applyDoctor.
      */
     @java.lang.Override
-    public java.lang.String getChineseMedicineDiagnosis() {
-      java.lang.Object ref = chineseMedicineDiagnosis_;
+    public java.lang.String getApplyDoctor() {
+      java.lang.Object ref = applyDoctor_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        chineseMedicineDiagnosis_ = s;
+        applyDoctor_ = s;
         return s;
       }
     }
     /**
      * <pre>
-     * 中医诊断
+     *申请医生
      * </pre>
      *
-     * <code>string chinese_medicine_diagnosis = 19;</code>
-     * @return The bytes for chineseMedicineDiagnosis.
+     * <code>string apply_doctor = 21;</code>
+     * @return The bytes for applyDoctor.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getChineseMedicineDiagnosisBytes() {
-      java.lang.Object ref = chineseMedicineDiagnosis_;
+        getApplyDoctorBytes() {
+      java.lang.Object ref = applyDoctor_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        chineseMedicineDiagnosis_ = b;
+        applyDoctor_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int APPLY_DEPARTMENT_FIELD_NUMBER = 22;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object applyDepartment_ = "";
+    /**
+     * <pre>
+     *申请科室
+     * </pre>
+     *
+     * <code>string apply_department = 22;</code>
+     * @return The applyDepartment.
+     */
+    @java.lang.Override
+    public java.lang.String getApplyDepartment() {
+      java.lang.Object ref = applyDepartment_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        applyDepartment_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *申请科室
+     * </pre>
+     *
+     * <code>string apply_department = 22;</code>
+     * @return The bytes for applyDepartment.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getApplyDepartmentBytes() {
+      java.lang.Object ref = applyDepartment_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        applyDepartment_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -2980,11 +3048,14 @@ public final class ExaminationMedicalAdviceOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(examinationNo_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 17, examinationNo_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(westernMedicineMainDiagnosis_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 18, westernMedicineMainDiagnosis_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNo_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 20, outpatientNo_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(chineseMedicineDiagnosis_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 19, chineseMedicineDiagnosis_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(applyDoctor_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 21, applyDoctor_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(applyDepartment_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 22, applyDepartment_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -3043,11 +3114,14 @@ public final class ExaminationMedicalAdviceOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(examinationNo_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(17, examinationNo_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(westernMedicineMainDiagnosis_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(18, westernMedicineMainDiagnosis_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNo_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(20, outpatientNo_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(chineseMedicineDiagnosis_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(19, chineseMedicineDiagnosis_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(applyDoctor_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(21, applyDoctor_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(applyDepartment_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(22, applyDepartment_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -3094,10 +3168,12 @@ public final class ExaminationMedicalAdviceOuterClass {
           .equals(other.getCreator())) return false;
       if (!getExaminationNo()
           .equals(other.getExaminationNo())) return false;
-      if (!getWesternMedicineMainDiagnosis()
-          .equals(other.getWesternMedicineMainDiagnosis())) return false;
-      if (!getChineseMedicineDiagnosis()
-          .equals(other.getChineseMedicineDiagnosis())) return false;
+      if (!getOutpatientNo()
+          .equals(other.getOutpatientNo())) return false;
+      if (!getApplyDoctor()
+          .equals(other.getApplyDoctor())) return false;
+      if (!getApplyDepartment()
+          .equals(other.getApplyDepartment())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -3142,10 +3218,12 @@ public final class ExaminationMedicalAdviceOuterClass {
       hash = (53 * hash) + getCreator().hashCode();
       hash = (37 * hash) + EXAMINATION_NO_FIELD_NUMBER;
       hash = (53 * hash) + getExaminationNo().hashCode();
-      hash = (37 * hash) + WESTERN_MEDICINE_MAIN_DIAGNOSIS_FIELD_NUMBER;
-      hash = (53 * hash) + getWesternMedicineMainDiagnosis().hashCode();
-      hash = (37 * hash) + CHINESE_MEDICINE_DIAGNOSIS_FIELD_NUMBER;
-      hash = (53 * hash) + getChineseMedicineDiagnosis().hashCode();
+      hash = (37 * hash) + OUTPATIENT_NO_FIELD_NUMBER;
+      hash = (53 * hash) + getOutpatientNo().hashCode();
+      hash = (37 * hash) + APPLY_DOCTOR_FIELD_NUMBER;
+      hash = (53 * hash) + getApplyDoctor().hashCode();
+      hash = (37 * hash) + APPLY_DEPARTMENT_FIELD_NUMBER;
+      hash = (53 * hash) + getApplyDepartment().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -3296,8 +3374,9 @@ public final class ExaminationMedicalAdviceOuterClass {
         updateTime_ = "";
         creator_ = "";
         examinationNo_ = "";
-        westernMedicineMainDiagnosis_ = "";
-        chineseMedicineDiagnosis_ = "";
+        outpatientNo_ = "";
+        applyDoctor_ = "";
+        applyDepartment_ = "";
         return this;
       }
 
@@ -3377,10 +3456,13 @@ public final class ExaminationMedicalAdviceOuterClass {
           result.examinationNo_ = examinationNo_;
         }
         if (((from_bitField0_ & 0x00008000) != 0)) {
-          result.westernMedicineMainDiagnosis_ = westernMedicineMainDiagnosis_;
+          result.outpatientNo_ = outpatientNo_;
         }
         if (((from_bitField0_ & 0x00010000) != 0)) {
-          result.chineseMedicineDiagnosis_ = chineseMedicineDiagnosis_;
+          result.applyDoctor_ = applyDoctor_;
+        }
+        if (((from_bitField0_ & 0x00020000) != 0)) {
+          result.applyDepartment_ = applyDepartment_;
         }
       }
 
@@ -3497,14 +3579,19 @@ public final class ExaminationMedicalAdviceOuterClass {
           bitField0_ |= 0x00004000;
           onChanged();
         }
-        if (!other.getWesternMedicineMainDiagnosis().isEmpty()) {
-          westernMedicineMainDiagnosis_ = other.westernMedicineMainDiagnosis_;
+        if (!other.getOutpatientNo().isEmpty()) {
+          outpatientNo_ = other.outpatientNo_;
           bitField0_ |= 0x00008000;
           onChanged();
         }
-        if (!other.getChineseMedicineDiagnosis().isEmpty()) {
-          chineseMedicineDiagnosis_ = other.chineseMedicineDiagnosis_;
+        if (!other.getApplyDoctor().isEmpty()) {
+          applyDoctor_ = other.applyDoctor_;
           bitField0_ |= 0x00010000;
+          onChanged();
+        }
+        if (!other.getApplyDepartment().isEmpty()) {
+          applyDepartment_ = other.applyDepartment_;
+          bitField0_ |= 0x00020000;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -3608,16 +3695,21 @@ public final class ExaminationMedicalAdviceOuterClass {
                 bitField0_ |= 0x00004000;
                 break;
               } // case 138
-              case 146: {
-                westernMedicineMainDiagnosis_ = input.readStringRequireUtf8();
+              case 162: {
+                outpatientNo_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00008000;
                 break;
-              } // case 146
-              case 154: {
-                chineseMedicineDiagnosis_ = input.readStringRequireUtf8();
+              } // case 162
+              case 170: {
+                applyDoctor_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00010000;
                 break;
-              } // case 154
+              } // case 170
+              case 178: {
+                applyDepartment_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00020000;
+                break;
+              } // case 178
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -4131,7 +4223,7 @@ public final class ExaminationMedicalAdviceOuterClass {
       private java.lang.Object departmentCode_ = "";
       /**
        * <pre>
-       * 科室编码
+       * 执行科室编码
        * </pre>
        *
        * <code>string department_code = 9;</code>
@@ -4151,7 +4243,7 @@ public final class ExaminationMedicalAdviceOuterClass {
       }
       /**
        * <pre>
-       * 科室编码
+       * 执行科室编码
        * </pre>
        *
        * <code>string department_code = 9;</code>
@@ -4172,7 +4264,7 @@ public final class ExaminationMedicalAdviceOuterClass {
       }
       /**
        * <pre>
-       * 科室编码
+       * 执行科室编码
        * </pre>
        *
        * <code>string department_code = 9;</code>
@@ -4189,7 +4281,7 @@ public final class ExaminationMedicalAdviceOuterClass {
       }
       /**
        * <pre>
-       * 科室编码
+       * 执行科室编码
        * </pre>
        *
        * <code>string department_code = 9;</code>
@@ -4203,7 +4295,7 @@ public final class ExaminationMedicalAdviceOuterClass {
       }
       /**
        * <pre>
-       * 科室编码
+       * 执行科室编码
        * </pre>
        *
        * <code>string department_code = 9;</code>
@@ -4223,7 +4315,7 @@ public final class ExaminationMedicalAdviceOuterClass {
       private java.lang.Object department_ = "";
       /**
        * <pre>
-       * 科室名称
+       * 执行科室名称
        * </pre>
        *
        * <code>string department = 10;</code>
@@ -4243,7 +4335,7 @@ public final class ExaminationMedicalAdviceOuterClass {
       }
       /**
        * <pre>
-       * 科室名称
+       * 执行科室名称
        * </pre>
        *
        * <code>string department = 10;</code>
@@ -4264,7 +4356,7 @@ public final class ExaminationMedicalAdviceOuterClass {
       }
       /**
        * <pre>
-       * 科室名称
+       * 执行科室名称
        * </pre>
        *
        * <code>string department = 10;</code>
@@ -4281,7 +4373,7 @@ public final class ExaminationMedicalAdviceOuterClass {
       }
       /**
        * <pre>
-       * 科室名称
+       * 执行科室名称
        * </pre>
        *
        * <code>string department = 10;</code>
@@ -4295,7 +4387,7 @@ public final class ExaminationMedicalAdviceOuterClass {
       }
       /**
        * <pre>
-       * 科室名称
+       * 执行科室名称
        * </pre>
        *
        * <code>string department = 10;</code>
@@ -4864,22 +4956,22 @@ public final class ExaminationMedicalAdviceOuterClass {
         return this;
       }
 
-      private java.lang.Object westernMedicineMainDiagnosis_ = "";
+      private java.lang.Object outpatientNo_ = "";
       /**
        * <pre>
-       * 西医主要诊断
+       *病历流水号
        * </pre>
        *
-       * <code>string western_medicine_main_diagnosis = 18;</code>
-       * @return The westernMedicineMainDiagnosis.
+       * <code>string outpatient_no = 20;</code>
+       * @return The outpatientNo.
        */
-      public java.lang.String getWesternMedicineMainDiagnosis() {
-        java.lang.Object ref = westernMedicineMainDiagnosis_;
+      public java.lang.String getOutpatientNo() {
+        java.lang.Object ref = outpatientNo_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          westernMedicineMainDiagnosis_ = s;
+          outpatientNo_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -4887,20 +4979,20 @@ public final class ExaminationMedicalAdviceOuterClass {
       }
       /**
        * <pre>
-       * 西医主要诊断
+       *病历流水号
        * </pre>
        *
-       * <code>string western_medicine_main_diagnosis = 18;</code>
-       * @return The bytes for westernMedicineMainDiagnosis.
+       * <code>string outpatient_no = 20;</code>
+       * @return The bytes for outpatientNo.
        */
       public com.google.protobuf.ByteString
-          getWesternMedicineMainDiagnosisBytes() {
-        java.lang.Object ref = westernMedicineMainDiagnosis_;
+          getOutpatientNoBytes() {
+        java.lang.Object ref = outpatientNo_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          westernMedicineMainDiagnosis_ = b;
+          outpatientNo_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -4908,70 +5000,70 @@ public final class ExaminationMedicalAdviceOuterClass {
       }
       /**
        * <pre>
-       * 西医主要诊断
+       *病历流水号
        * </pre>
        *
-       * <code>string western_medicine_main_diagnosis = 18;</code>
-       * @param value The westernMedicineMainDiagnosis to set.
+       * <code>string outpatient_no = 20;</code>
+       * @param value The outpatientNo to set.
        * @return This builder for chaining.
        */
-      public Builder setWesternMedicineMainDiagnosis(
+      public Builder setOutpatientNo(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        westernMedicineMainDiagnosis_ = value;
+        outpatientNo_ = value;
         bitField0_ |= 0x00008000;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 西医主要诊断
+       *病历流水号
        * </pre>
        *
-       * <code>string western_medicine_main_diagnosis = 18;</code>
+       * <code>string outpatient_no = 20;</code>
        * @return This builder for chaining.
        */
-      public Builder clearWesternMedicineMainDiagnosis() {
-        westernMedicineMainDiagnosis_ = getDefaultInstance().getWesternMedicineMainDiagnosis();
+      public Builder clearOutpatientNo() {
+        outpatientNo_ = getDefaultInstance().getOutpatientNo();
         bitField0_ = (bitField0_ & ~0x00008000);
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 西医主要诊断
+       *病历流水号
        * </pre>
        *
-       * <code>string western_medicine_main_diagnosis = 18;</code>
-       * @param value The bytes for westernMedicineMainDiagnosis to set.
+       * <code>string outpatient_no = 20;</code>
+       * @param value The bytes for outpatientNo to set.
        * @return This builder for chaining.
        */
-      public Builder setWesternMedicineMainDiagnosisBytes(
+      public Builder setOutpatientNoBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        westernMedicineMainDiagnosis_ = value;
+        outpatientNo_ = value;
         bitField0_ |= 0x00008000;
         onChanged();
         return this;
       }
 
-      private java.lang.Object chineseMedicineDiagnosis_ = "";
+      private java.lang.Object applyDoctor_ = "";
       /**
        * <pre>
-       * 中医诊断
+       *申请医生
        * </pre>
        *
-       * <code>string chinese_medicine_diagnosis = 19;</code>
-       * @return The chineseMedicineDiagnosis.
+       * <code>string apply_doctor = 21;</code>
+       * @return The applyDoctor.
        */
-      public java.lang.String getChineseMedicineDiagnosis() {
-        java.lang.Object ref = chineseMedicineDiagnosis_;
+      public java.lang.String getApplyDoctor() {
+        java.lang.Object ref = applyDoctor_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          chineseMedicineDiagnosis_ = s;
+          applyDoctor_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -4979,20 +5071,20 @@ public final class ExaminationMedicalAdviceOuterClass {
       }
       /**
        * <pre>
-       * 中医诊断
+       *申请医生
        * </pre>
        *
-       * <code>string chinese_medicine_diagnosis = 19;</code>
-       * @return The bytes for chineseMedicineDiagnosis.
+       * <code>string apply_doctor = 21;</code>
+       * @return The bytes for applyDoctor.
        */
       public com.google.protobuf.ByteString
-          getChineseMedicineDiagnosisBytes() {
-        java.lang.Object ref = chineseMedicineDiagnosis_;
+          getApplyDoctorBytes() {
+        java.lang.Object ref = applyDoctor_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          chineseMedicineDiagnosis_ = b;
+          applyDoctor_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -5000,50 +5092,142 @@ public final class ExaminationMedicalAdviceOuterClass {
       }
       /**
        * <pre>
-       * 中医诊断
+       *申请医生
        * </pre>
        *
-       * <code>string chinese_medicine_diagnosis = 19;</code>
-       * @param value The chineseMedicineDiagnosis to set.
+       * <code>string apply_doctor = 21;</code>
+       * @param value The applyDoctor to set.
        * @return This builder for chaining.
        */
-      public Builder setChineseMedicineDiagnosis(
+      public Builder setApplyDoctor(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        chineseMedicineDiagnosis_ = value;
+        applyDoctor_ = value;
         bitField0_ |= 0x00010000;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 中医诊断
+       *申请医生
        * </pre>
        *
-       * <code>string chinese_medicine_diagnosis = 19;</code>
+       * <code>string apply_doctor = 21;</code>
        * @return This builder for chaining.
        */
-      public Builder clearChineseMedicineDiagnosis() {
-        chineseMedicineDiagnosis_ = getDefaultInstance().getChineseMedicineDiagnosis();
+      public Builder clearApplyDoctor() {
+        applyDoctor_ = getDefaultInstance().getApplyDoctor();
         bitField0_ = (bitField0_ & ~0x00010000);
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 中医诊断
+       *申请医生
        * </pre>
        *
-       * <code>string chinese_medicine_diagnosis = 19;</code>
-       * @param value The bytes for chineseMedicineDiagnosis to set.
+       * <code>string apply_doctor = 21;</code>
+       * @param value The bytes for applyDoctor to set.
        * @return This builder for chaining.
        */
-      public Builder setChineseMedicineDiagnosisBytes(
+      public Builder setApplyDoctorBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        chineseMedicineDiagnosis_ = value;
+        applyDoctor_ = value;
         bitField0_ |= 0x00010000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object applyDepartment_ = "";
+      /**
+       * <pre>
+       *申请科室
+       * </pre>
+       *
+       * <code>string apply_department = 22;</code>
+       * @return The applyDepartment.
+       */
+      public java.lang.String getApplyDepartment() {
+        java.lang.Object ref = applyDepartment_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          applyDepartment_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *申请科室
+       * </pre>
+       *
+       * <code>string apply_department = 22;</code>
+       * @return The bytes for applyDepartment.
+       */
+      public com.google.protobuf.ByteString
+          getApplyDepartmentBytes() {
+        java.lang.Object ref = applyDepartment_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          applyDepartment_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *申请科室
+       * </pre>
+       *
+       * <code>string apply_department = 22;</code>
+       * @param value The applyDepartment to set.
+       * @return This builder for chaining.
+       */
+      public Builder setApplyDepartment(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        applyDepartment_ = value;
+        bitField0_ |= 0x00020000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *申请科室
+       * </pre>
+       *
+       * <code>string apply_department = 22;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearApplyDepartment() {
+        applyDepartment_ = getDefaultInstance().getApplyDepartment();
+        bitField0_ = (bitField0_ & ~0x00020000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *申请科室
+       * </pre>
+       *
+       * <code>string apply_department = 22;</code>
+       * @param value The bytes for applyDepartment to set.
+       * @return This builder for chaining.
+       */
+      public Builder setApplyDepartmentBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        applyDepartment_ = value;
+        bitField0_ |= 0x00020000;
         onChanged();
         return this;
       }
@@ -6617,7 +6801,7 @@ public final class ExaminationMedicalAdviceOuterClass {
       "edicalAdvice\"q\n\016CreateResponse\022J\n\005items\030" +
       "\001 \003(\0132;.apollo.examination_medical_advic" +
       "e.ExaminationMedicalAdvice\022\023\n\013update_tim" +
-      "e\030\002 \001(\t\"\241\003\n\030ExaminationMedicalAdvice\022\n\n\002" +
+      "e\030\002 \001(\t\"\233\003\n\030ExaminationMedicalAdvice\022\n\n\002" +
       "id\030\001 \001(\003\022\031\n\021medical_record_id\030\017 \001(\003\022\030\n\020e" +
       "xamination_code\030\002 \001(\t\022\030\n\020examination_nam" +
       "e\030\003 \001(\t\022\r\n\005total\030\004 \001(\003\022\014\n\004unit\030\005 \001(\t\022\014\n\004" +
@@ -6625,23 +6809,23 @@ public final class ExaminationMedicalAdviceOuterClass {
       "epartment\030\n \001(\t\022!\n\031disease_condition_sum" +
       "mary\030\013 \001(\t\022\017\n\007purpose\030\014 \001(\t\022\023\n\013create_ti" +
       "me\030\r \001(\t\022\023\n\013update_time\030\016 \001(\t\022\017\n\007creator" +
-      "\030\020 \001(\t\022\026\n\016examination_no\030\021 \001(\t\022\'\n\037wester" +
-      "n_medicine_main_diagnosis\030\022 \001(\t\022\"\n\032chine" +
-      "se_medicine_diagnosis\030\023 \001(\t\"n\n\013GetRespon" +
-      "se\022J\n\005items\030\001 \003(\0132;.apollo.examination_m" +
-      "edical_advice.ExaminationMedicalAdvice\022\023" +
-      "\n\013update_time\030\002 \001(\t\"\'\n\nGetRequest\022\031\n\021med" +
-      "ical_record_id\030\001 \001(\0032\372\001\n\037ExaminationMedi" +
-      "calAdviceService\022o\n\006Create\0220.apollo.exam" +
-      "ination_medical_advice.CreateRequest\0321.a" +
-      "pollo.examination_medical_advice.CreateR" +
-      "esponse\"\000\022f\n\003Get\022-.apollo.examination_me" +
-      "dical_advice.GetRequest\032..apollo.examina" +
-      "tion_medical_advice.GetResponse\"\000B\214\001\n!ap" +
-      "ollo.examination_medical_adviceB\"Examina" +
-      "tionMedicalAdviceOuterClassZCgitlab.yzyg" +
-      "s.com/physician/idl/go/apollo/examinatio" +
-      "n_medical_adviceb\006proto3"
+      "\030\020 \001(\t\022\026\n\016examination_no\030\021 \001(\t\022\025\n\routpat" +
+      "ient_no\030\024 \001(\t\022\024\n\014apply_doctor\030\025 \001(\t\022\030\n\020a" +
+      "pply_department\030\026 \001(\t\"n\n\013GetResponse\022J\n\005" +
+      "items\030\001 \003(\0132;.apollo.examination_medical" +
+      "_advice.ExaminationMedicalAdvice\022\023\n\013upda" +
+      "te_time\030\002 \001(\t\"\'\n\nGetRequest\022\031\n\021medical_r" +
+      "ecord_id\030\001 \001(\0032\372\001\n\037ExaminationMedicalAdv" +
+      "iceService\022o\n\006Create\0220.apollo.examinatio" +
+      "n_medical_advice.CreateRequest\0321.apollo." +
+      "examination_medical_advice.CreateRespons" +
+      "e\"\000\022f\n\003Get\022-.apollo.examination_medical_" +
+      "advice.GetRequest\032..apollo.examination_m" +
+      "edical_advice.GetResponse\"\000B\214\001\n!apollo.e" +
+      "xamination_medical_adviceB\"ExaminationMe" +
+      "dicalAdviceOuterClassZCgitlab.yzygs.com/" +
+      "physician/idl/go/apollo/examination_medi" +
+      "cal_adviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -6665,7 +6849,7 @@ public final class ExaminationMedicalAdviceOuterClass {
     internal_static_apollo_examination_medical_advice_ExaminationMedicalAdvice_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_examination_medical_advice_ExaminationMedicalAdvice_descriptor,
-        new java.lang.String[] { "Id", "MedicalRecordId", "ExaminationCode", "ExaminationName", "Total", "Unit", "Part", "DepartmentCode", "Department", "DiseaseConditionSummary", "Purpose", "CreateTime", "UpdateTime", "Creator", "ExaminationNo", "WesternMedicineMainDiagnosis", "ChineseMedicineDiagnosis", });
+        new java.lang.String[] { "Id", "MedicalRecordId", "ExaminationCode", "ExaminationName", "Total", "Unit", "Part", "DepartmentCode", "Department", "DiseaseConditionSummary", "Purpose", "CreateTime", "UpdateTime", "Creator", "ExaminationNo", "OutpatientNo", "ApplyDoctor", "ApplyDepartment", });
     internal_static_apollo_examination_medical_advice_GetResponse_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_apollo_examination_medical_advice_GetResponse_fieldAccessorTable = new

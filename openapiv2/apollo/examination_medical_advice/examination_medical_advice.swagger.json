@@ -69,11 +69,11 @@
         },
         "department_code": {
           "type": "string",
-          "title": "科室编码"
+          "title": "执行科室编码"
         },
         "department": {
           "type": "string",
-          "title": "科室名称"
+          "title": "执行科室名称"
         },
         "disease_condition_summary": {
           "type": "string",
@@ -99,13 +99,17 @@
           "type": "string",
           "title": "检查单号"
         },
-        "western_medicine_main_diagnosis": {
+        "outpatient_no": {
           "type": "string",
-          "title": "西医主要诊断"
+          "title": "病历流水号"
         },
-        "chinese_medicine_diagnosis": {
+        "apply_doctor": {
           "type": "string",
-          "title": "中医诊断"
+          "title": "申请医生"
+        },
+        "apply_department": {
+          "type": "string",
+          "title": "申请科室"
         }
       },
       "title": "检查项目医嘱表"

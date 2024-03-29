@@ -7586,7 +7586,7 @@
 						}
 					}
 				},
-				"summary": "根据门诊流水号获取病历详情",
+				"summary": "根据获取病历详情",
 				"tags": [
 					"MedicalRecordService"
 				]
@@ -10294,6 +10294,10 @@
 					"title": "检查名称",
 					"type": "string"
 				},
+				"exec_department": {
+					"title": "执行科室",
+					"type": "string"
+				},
 				"part": {
 					"title": "部位",
 					"type": "string"
@@ -12317,8 +12321,12 @@
 		},
 		"examination_medical_adviceExaminationMedicalAdvice": {
 			"properties": {
-				"chinese_medicine_diagnosis": {
-					"title": "中医诊断",
+				"apply_department": {
+					"title": "申请科室",
+					"type": "string"
+				},
+				"apply_doctor": {
+					"title": "申请医生",
 					"type": "string"
 				},
 				"create_time": {
@@ -12330,11 +12338,11 @@
 					"type": "string"
 				},
 				"department": {
-					"title": "科室名称",
+					"title": "执行科室名称",
 					"type": "string"
 				},
 				"department_code": {
-					"title": "科室编码",
+					"title": "执行科室编码",
 					"type": "string"
 				},
 				"disease_condition_summary": {
@@ -12362,6 +12370,10 @@
 					"title": "病历id",
 					"type": "string"
 				},
+				"outpatient_no": {
+					"title": "病历流水号",
+					"type": "string"
+				},
 				"part": {
 					"description": "检查部位",
 					"title": "int64 price = 6; // 单价（分）\n int64 total_price = 7; // 总价（分）",
@@ -12382,10 +12394,6 @@
 				},
 				"update_time": {
 					"title": "更新时间",
-					"type": "string"
-				},
-				"western_medicine_main_diagnosis": {
-					"title": "西医主要诊断",
 					"type": "string"
 				}
 			},
@@ -13764,6 +13772,10 @@
 		},
 		"fast_medical_recordFastCreateCheckMedicalRequest": {
 			"properties": {
+				"billing_department": {
+					"title": "开单科室",
+					"type": "string"
+				},
 				"birthday": {
 					"title": "生日",
 					"type": "string"
@@ -13775,6 +13787,18 @@
 				"gender": {
 					"format": "int64",
 					"title": "性别, 1男 2女",
+					"type": "string"
+				},
+				"hospital_bed": {
+					"title": "病床号",
+					"type": "string"
+				},
+				"id_card": {
+					"title": "身份证号",
+					"type": "string"
+				},
+				"inpatient_id": {
+					"title": "住院ID",
 					"type": "string"
 				},
 				"items": {
@@ -13806,8 +13830,12 @@
 					"title": "手机号",
 					"type": "string"
 				},
+				"ward": {
+					"title": "病区",
+					"type": "string"
+				},
 				"western_medicine_diagnosis": {
-					"title": "西医主要诊断",
+					"title": "西医诊断",
 					"type": "string"
 				}
 			},
@@ -15239,12 +15267,12 @@
 					"title": "诊断机构名称",
 					"type": "string"
 				},
-				"diseaseCoding": {
-					"title": "疾病诊断编码 ICD-10",
+				"diseaseAbstract": {
+					"title": "病情摘要",
 					"type": "string"
 				},
-				"disease_abstract": {
-					"title": "病情摘要",
+				"diseaseCoding": {
+					"title": "疾病诊断编码 ICD-10",
 					"type": "string"
 				},
 				"electronicNumber": {
@@ -19327,12 +19355,12 @@
 					"title": "诊断机构名称",
 					"type": "string"
 				},
-				"diseaseCoding": {
-					"title": "疾病诊断编码 ICD-10",
+				"diseaseAbstract": {
+					"title": "病情摘要",
 					"type": "string"
 				},
-				"disease_abstract": {
-					"title": "病情摘要",
+				"diseaseCoding": {
+					"title": "疾病诊断编码 ICD-10",
 					"type": "string"
 				},
 				"electronicNumber": {
@@ -22485,12 +22513,12 @@
 					"title": "诊断机构名称",
 					"type": "string"
 				},
-				"diseaseCoding": {
-					"title": "疾病诊断编码 ICD-10",
+				"diseaseAbstract": {
+					"title": "病情摘要",
 					"type": "string"
 				},
-				"disease_abstract": {
-					"title": "病情摘要",
+				"diseaseCoding": {
+					"title": "疾病诊断编码 ICD-10",
 					"type": "string"
 				},
 				"electronicNumber": {
@@ -25093,6 +25121,10 @@
 				},
 				"current_medical_history": {
 					"title": "现病史",
+					"type": "string"
+				},
+				"department": {
+					"title": "科室",
 					"type": "string"
 				},
 				"dept_id": {
@@ -28303,6 +28335,10 @@
 					"title": "生日",
 					"type": "string"
 				},
+				"department": {
+					"title": "科室",
+					"type": "string"
+				},
 				"doctor": {
 					"title": "医生",
 					"type": "string"
@@ -28312,8 +28348,24 @@
 					"title": "性别, 1男 2女",
 					"type": "string"
 				},
+				"hospital_bed": {
+					"title": "病床号",
+					"type": "string"
+				},
+				"id_card": {
+					"title": "身份证号",
+					"type": "string"
+				},
+				"inpatient_id": {
+					"title": "住院ID",
+					"type": "string"
+				},
 				"name": {
 					"title": "名字",
+					"type": "string"
+				},
+				"outpatient_id": {
+					"title": "门诊ID",
 					"type": "string"
 				},
 				"patient_id": {
@@ -28321,6 +28373,10 @@
 				},
 				"phone": {
 					"title": "手机号",
+					"type": "string"
+				},
+				"ward": {
+					"title": "病区",
 					"type": "string"
 				}
 			},

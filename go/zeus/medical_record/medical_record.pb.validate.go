@@ -69,6 +69,18 @@ func (m *CreateMedicalRecordRequest) validate(all bool) error {
 
 	// no validation rules for PatientId
 
+	// no validation rules for OutpatientId
+
+	// no validation rules for InpatientId
+
+	// no validation rules for IdCard
+
+	// no validation rules for Ward
+
+	// no validation rules for HospitalBed
+
+	// no validation rules for Department
+
 	if len(errors) > 0 {
 		return CreateMedicalRecordRequestMultiError(errors)
 	}

@@ -125,6 +125,10 @@
         "unit": {
           "type": "string",
           "title": "单位"
+        },
+        "exec_department": {
+          "type": "string",
+          "title": "执行科室"
         }
       }
     },
@@ -216,7 +220,7 @@
         },
         "western_medicine_diagnosis": {
           "type": "string",
-          "title": "西医主要诊断"
+          "title": "西医诊断"
         },
         "chinese_medicine_diagnosis": {
           "type": "string",
@@ -238,6 +242,26 @@
         "outpatient_id": {
           "type": "string",
           "title": "门诊号"
+        },
+        "inpatient_id": {
+          "type": "string",
+          "title": "住院ID"
+        },
+        "id_card": {
+          "type": "string",
+          "title": "身份证号"
+        },
+        "ward": {
+          "type": "string",
+          "title": "病区"
+        },
+        "hospital_bed": {
+          "type": "string",
+          "title": "病床号"
+        },
+        "billing_department": {
+          "type": "string",
+          "title": "开单科室"
         }
       }
     },

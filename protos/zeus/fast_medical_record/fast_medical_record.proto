@@ -43,12 +43,18 @@ message FastCreateCheckMedicalRequest {
     string purpose = 7; // 检查目的
     int64 total = 8; // 数量
     string unit = 9; // 单位
+    string exec_department = 10; //执行科室
   }
-  string western_medicine_diagnosis = 10; // 西医主要诊断
+  string western_medicine_diagnosis = 10; // 西医诊断
   string chinese_medicine_diagnosis = 11; // 中医诊断
   repeated Items items = 6;  // 检查项目
   int64 medical_record_id = 7; // 病历id
   string outpatient_id = 8; //门诊号
+  string inpatient_id = 13; //住院ID
+  string id_card = 12; //身份证号
+  string ward = 14; //病区
+  string hospital_bed = 15; //病床号
+  string billing_department = 16; //开单科室
 }
 
 message FastCreateExternalTreatmentMedicalRequest {
