@@ -769,11 +769,11 @@
           },
           "title": "处方药品详情"
         },
-        "tmcDecoctionMethodName": {
+        "tmc_decoction_method_name": {
           "type": "string",
           "title": "处方加工名称"
         },
-        "tmcUseMethodName": {
+        "tmc_use_method_name": {
           "type": "string",
           "title": "药品加工名称"
         }

@@ -13101,7 +13101,7 @@ public final class PatientOuterClass {
      *处方加工名称
      * </pre>
      *
-     * <code>string tmcDecoctionMethodName = 38;</code>
+     * <code>string tmc_decoction_method_name = 38;</code>
      * @return The tmcDecoctionMethodName.
      */
     java.lang.String getTmcDecoctionMethodName();
@@ -13110,7 +13110,7 @@ public final class PatientOuterClass {
      *处方加工名称
      * </pre>
      *
-     * <code>string tmcDecoctionMethodName = 38;</code>
+     * <code>string tmc_decoction_method_name = 38;</code>
      * @return The bytes for tmcDecoctionMethodName.
      */
     com.google.protobuf.ByteString
@@ -13121,7 +13121,7 @@ public final class PatientOuterClass {
      *药品加工名称
      * </pre>
      *
-     * <code>string tmcUseMethodName = 39;</code>
+     * <code>string tmc_use_method_name = 39;</code>
      * @return The tmcUseMethodName.
      */
     java.lang.String getTmcUseMethodName();
@@ -13130,7 +13130,7 @@ public final class PatientOuterClass {
      *药品加工名称
      * </pre>
      *
-     * <code>string tmcUseMethodName = 39;</code>
+     * <code>string tmc_use_method_name = 39;</code>
      * @return The bytes for tmcUseMethodName.
      */
     com.google.protobuf.ByteString
@@ -14402,7 +14402,7 @@ public final class PatientOuterClass {
       return items_.get(index);
     }
 
-    public static final int TMCDECOCTIONMETHODNAME_FIELD_NUMBER = 38;
+    public static final int TMC_DECOCTION_METHOD_NAME_FIELD_NUMBER = 38;
     @SuppressWarnings("serial")
     private volatile java.lang.Object tmcDecoctionMethodName_ = "";
     /**
@@ -14410,7 +14410,7 @@ public final class PatientOuterClass {
      *处方加工名称
      * </pre>
      *
-     * <code>string tmcDecoctionMethodName = 38;</code>
+     * <code>string tmc_decoction_method_name = 38;</code>
      * @return The tmcDecoctionMethodName.
      */
     @java.lang.Override
@@ -14431,7 +14431,7 @@ public final class PatientOuterClass {
      *处方加工名称
      * </pre>
      *
-     * <code>string tmcDecoctionMethodName = 38;</code>
+     * <code>string tmc_decoction_method_name = 38;</code>
      * @return The bytes for tmcDecoctionMethodName.
      */
     @java.lang.Override
@@ -14449,7 +14449,7 @@ public final class PatientOuterClass {
       }
     }
 
-    public static final int TMCUSEMETHODNAME_FIELD_NUMBER = 39;
+    public static final int TMC_USE_METHOD_NAME_FIELD_NUMBER = 39;
     @SuppressWarnings("serial")
     private volatile java.lang.Object tmcUseMethodName_ = "";
     /**
@@ -14457,7 +14457,7 @@ public final class PatientOuterClass {
      *药品加工名称
      * </pre>
      *
-     * <code>string tmcUseMethodName = 39;</code>
+     * <code>string tmc_use_method_name = 39;</code>
      * @return The tmcUseMethodName.
      */
     @java.lang.Override
@@ -14478,7 +14478,7 @@ public final class PatientOuterClass {
      *药品加工名称
      * </pre>
      *
-     * <code>string tmcUseMethodName = 39;</code>
+     * <code>string tmc_use_method_name = 39;</code>
      * @return The bytes for tmcUseMethodName.
      */
     @java.lang.Override
@@ -14825,9 +14825,9 @@ public final class PatientOuterClass {
         hash = (37 * hash) + ITEMS_FIELD_NUMBER;
         hash = (53 * hash) + getItemsList().hashCode();
       }
-      hash = (37 * hash) + TMCDECOCTIONMETHODNAME_FIELD_NUMBER;
+      hash = (37 * hash) + TMC_DECOCTION_METHOD_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getTmcDecoctionMethodName().hashCode();
-      hash = (37 * hash) + TMCUSEMETHODNAME_FIELD_NUMBER;
+      hash = (37 * hash) + TMC_USE_METHOD_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getTmcUseMethodName().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -18087,7 +18087,7 @@ public final class PatientOuterClass {
        *处方加工名称
        * </pre>
        *
-       * <code>string tmcDecoctionMethodName = 38;</code>
+       * <code>string tmc_decoction_method_name = 38;</code>
        * @return The tmcDecoctionMethodName.
        */
       public java.lang.String getTmcDecoctionMethodName() {
@@ -18107,7 +18107,7 @@ public final class PatientOuterClass {
        *处方加工名称
        * </pre>
        *
-       * <code>string tmcDecoctionMethodName = 38;</code>
+       * <code>string tmc_decoction_method_name = 38;</code>
        * @return The bytes for tmcDecoctionMethodName.
        */
       public com.google.protobuf.ByteString
@@ -18128,7 +18128,7 @@ public final class PatientOuterClass {
        *处方加工名称
        * </pre>
        *
-       * <code>string tmcDecoctionMethodName = 38;</code>
+       * <code>string tmc_decoction_method_name = 38;</code>
        * @param value The tmcDecoctionMethodName to set.
        * @return This builder for chaining.
        */
@@ -18145,7 +18145,7 @@ public final class PatientOuterClass {
        *处方加工名称
        * </pre>
        *
-       * <code>string tmcDecoctionMethodName = 38;</code>
+       * <code>string tmc_decoction_method_name = 38;</code>
        * @return This builder for chaining.
        */
       public Builder clearTmcDecoctionMethodName() {
@@ -18159,7 +18159,7 @@ public final class PatientOuterClass {
        *处方加工名称
        * </pre>
        *
-       * <code>string tmcDecoctionMethodName = 38;</code>
+       * <code>string tmc_decoction_method_name = 38;</code>
        * @param value The bytes for tmcDecoctionMethodName to set.
        * @return This builder for chaining.
        */
@@ -18179,7 +18179,7 @@ public final class PatientOuterClass {
        *药品加工名称
        * </pre>
        *
-       * <code>string tmcUseMethodName = 39;</code>
+       * <code>string tmc_use_method_name = 39;</code>
        * @return The tmcUseMethodName.
        */
       public java.lang.String getTmcUseMethodName() {
@@ -18199,7 +18199,7 @@ public final class PatientOuterClass {
        *药品加工名称
        * </pre>
        *
-       * <code>string tmcUseMethodName = 39;</code>
+       * <code>string tmc_use_method_name = 39;</code>
        * @return The bytes for tmcUseMethodName.
        */
       public com.google.protobuf.ByteString
@@ -18220,7 +18220,7 @@ public final class PatientOuterClass {
        *药品加工名称
        * </pre>
        *
-       * <code>string tmcUseMethodName = 39;</code>
+       * <code>string tmc_use_method_name = 39;</code>
        * @param value The tmcUseMethodName to set.
        * @return This builder for chaining.
        */
@@ -18237,7 +18237,7 @@ public final class PatientOuterClass {
        *药品加工名称
        * </pre>
        *
-       * <code>string tmcUseMethodName = 39;</code>
+       * <code>string tmc_use_method_name = 39;</code>
        * @return This builder for chaining.
        */
       public Builder clearTmcUseMethodName() {
@@ -18251,7 +18251,7 @@ public final class PatientOuterClass {
        *药品加工名称
        * </pre>
        *
-       * <code>string tmcUseMethodName = 39;</code>
+       * <code>string tmc_use_method_name = 39;</code>
        * @param value The bytes for tmcUseMethodName to set.
        * @return This builder for chaining.
        */
@@ -19115,7 +19115,7 @@ public final class PatientOuterClass {
       "\022\020\n\010is_first\030\034 \001(\t\022@\n\025chinese_prescripti" +
       "ons\030\032 \003(\0132!.zeus.patient.ChinesePrescrip" +
       "tion\0224\n\010inspects\030\033 \003(\0132\".zeus.patient.Me" +
-      "dicalRecordInspect\"\331\006\n\023ChinesePrescripti" +
+      "dicalRecordInspect\"\337\006\n\023ChinesePrescripti" +
       "on\022\024\n\014outpatientNo\030\001 \001(\t\022!\n\031medical_orga" +
       "nization_code\030\002 \001(\t\022\031\n\021outpatient_number" +
       "\030\003 \001(\t\022\033\n\023prescription_number\030\004 \001(\t\022\031\n\021p" +
@@ -19135,26 +19135,26 @@ public final class PatientOuterClass {
       " \001(\t\022!\n\031prescription_grant_doctor\030# \001(\t\022" +
       "\031\n\021prescription_note\030$ \001(\t\022H\n\005items\030% \003(" +
       "\01329.data.medical.TMedicalRecordOutpatien" +
-      "tChinesePrescription\022\036\n\026tmcDecoctionMeth" +
-      "odName\030& \001(\t\022\030\n\020tmcUseMethodName\030\' \001(\t\"a" +
-      "\n\024MedicalRecordInspect\0229\n\014inspect_info\030\001" +
-      " \001(\0132#.data.medical.TMedicalRecordInspec" +
-      "t\022\016\n\006status\030\002 \001(\0032\370\003\n\016PatientService\022l\n\013" +
-      "PatientList\022 .zeus.patient.PatientListRe" +
-      "quest\032!.zeus.patient.PatientListResponse" +
-      "\"\030\202\323\344\223\002\022\022\020/v1/patient/list\022\266\001\n\033Outpatien" +
-      "tMedicalRecordList\0220.zeus.patient.Outpat" +
-      "ientMedicalRecordListRequest\0321.zeus.pati" +
-      "ent.OutpatientMedicalRecordListResponse\"" +
-      "2\202\323\344\223\002,\022*/v1/outpatient/medical_record/{" +
-      "patient_id}\022\276\001\n\033OutpatientMedicalRecordI" +
-      "nfo\0220.zeus.patient.OutpatientMedicalReco" +
-      "rdInfoRequest\032%.zeus.patient.OutpatientM" +
-      "edicalRecord\"F\202\323\344\223\002@\022>/v1/outpatient/med" +
-      "ical_record/{patient_id}/{medical_record" +
-      "_id}BQ\n\014zeus.patientB\021PatientOuterClassZ" +
-      ".gitlab.yzygs.com/physician/idl/go/zeus/" +
-      "patientb\006proto3"
+      "tChinesePrescription\022!\n\031tmc_decoction_me" +
+      "thod_name\030& \001(\t\022\033\n\023tmc_use_method_name\030\'" +
+      " \001(\t\"a\n\024MedicalRecordInspect\0229\n\014inspect_" +
+      "info\030\001 \001(\0132#.data.medical.TMedicalRecord" +
+      "Inspect\022\016\n\006status\030\002 \001(\0032\370\003\n\016PatientServi" +
+      "ce\022l\n\013PatientList\022 .zeus.patient.Patient" +
+      "ListRequest\032!.zeus.patient.PatientListRe" +
+      "sponse\"\030\202\323\344\223\002\022\022\020/v1/patient/list\022\266\001\n\033Out" +
+      "patientMedicalRecordList\0220.zeus.patient." +
+      "OutpatientMedicalRecordListRequest\0321.zeu" +
+      "s.patient.OutpatientMedicalRecordListRes" +
+      "ponse\"2\202\323\344\223\002,\022*/v1/outpatient/medical_re" +
+      "cord/{patient_id}\022\276\001\n\033OutpatientMedicalR" +
+      "ecordInfo\0220.zeus.patient.OutpatientMedic" +
+      "alRecordInfoRequest\032%.zeus.patient.Outpa" +
+      "tientMedicalRecord\"F\202\323\344\223\002@\022>/v1/outpatie" +
+      "nt/medical_record/{patient_id}/{medical_" +
+      "record_id}BQ\n\014zeus.patientB\021PatientOuter" +
+      "ClassZ.gitlab.yzygs.com/physician/idl/go" +
+      "/zeus/patientb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

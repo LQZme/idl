@@ -159,9 +159,9 @@ message ChinesePrescription{
   //处方药品详情
   repeated data.medical.TMedicalRecordOutpatientChinesePrescription items = 37;
   //处方加工名称
-  string tmcDecoctionMethodName = 38;
+  string tmc_decoction_method_name = 38;
   //药品加工名称
-  string tmcUseMethodName = 39;
+  string tmc_use_method_name = 39;
 }
 
 message MedicalRecordInspect {
