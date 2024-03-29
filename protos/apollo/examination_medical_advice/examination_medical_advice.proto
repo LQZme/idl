@@ -13,6 +13,12 @@ service ExaminationMedicalAdviceService {
   rpc Create(CreateRequest) returns(CreateResponse) {};
   // 获取
   rpc Get(GetRequest) returns(GetResponse) {};
+  // 获取检查部位列表
+  rpc GetSiteList(GetSiteListRequest) returns(GetSiteListResponse) {
+    option (google.api.http) = {
+      get: "/v1/inspection_site"
+    };
+  };
 }
 
 message CreateRequest {
@@ -57,4 +63,23 @@ message GetResponse {
 
 message GetRequest {
   int64 medical_record_id = 1; // 病历id
+}
+
+message InspectionSite {
+  int64 id = 1;
+  string site = 2; // 部位
+  string creator = 3; // 创建人
+  string create_time = 4; // 创建时间
+  string update_time = 5; // 更新时间
+}
+
+message GetSiteListResponse {
+  repeated InspectionSite items = 1;
+  int64 total = 2;
+}
+
+message GetSiteListRequest {
+  string site = 1; // 部位
+  int64 page = 2;
+  int64 page_size = 3;
 }
