@@ -847,8 +847,6 @@ func (m *GetSiteListResponse) validate(all bool) error {
 
 	}
 
-	// no validation rules for Total
-
 	if len(errors) > 0 {
 		return GetSiteListResponseMultiError(errors)
 	}
@@ -952,10 +950,6 @@ func (m *GetSiteListRequest) validate(all bool) error {
 	var errors []error
 
 	// no validation rules for Site
-
-	// no validation rules for Page
-
-	// no validation rules for PageSize
 
 	if len(errors) > 0 {
 		return GetSiteListRequestMultiError(errors)
