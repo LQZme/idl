@@ -149,7 +149,7 @@ func RegisterExaminationMedicalAdviceServiceHandlerServer(ctx context.Context, m
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.examination_medical_advice.ExaminationMedicalAdviceService/Create", runtime.WithHTTPPathPattern("/apollo.examination_medical_advice.ExaminationMedicalAdviceService/Create"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.examination_medical_advice.ExaminationMedicalAdviceService/Create", runtime.WithHTTPPathPattern("/v1/examination_medical_advice"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -263,7 +263,7 @@ func RegisterExaminationMedicalAdviceServiceHandlerClient(ctx context.Context, m
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.examination_medical_advice.ExaminationMedicalAdviceService/Create", runtime.WithHTTPPathPattern("/apollo.examination_medical_advice.ExaminationMedicalAdviceService/Create"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.examination_medical_advice.ExaminationMedicalAdviceService/Create", runtime.WithHTTPPathPattern("/v1/examination_medical_advice"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -327,7 +327,7 @@ func RegisterExaminationMedicalAdviceServiceHandlerClient(ctx context.Context, m
 }
 
 var (
-	pattern_ExaminationMedicalAdviceService_Create_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"apollo.examination_medical_advice.ExaminationMedicalAdviceService", "Create"}, ""))
+	pattern_ExaminationMedicalAdviceService_Create_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "examination_medical_advice"}, ""))
 
 	pattern_ExaminationMedicalAdviceService_Get_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"apollo.examination_medical_advice.ExaminationMedicalAdviceService", "Get"}, ""))
 

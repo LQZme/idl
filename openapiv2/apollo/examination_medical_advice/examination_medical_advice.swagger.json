@@ -16,6 +16,39 @@
     "application/json"
   ],
   "paths": {
+    "/v1/examination_medical_advice": {
+      "post": {
+        "summary": "创建检查项目",
+        "operationId": "ExaminationMedicalAdviceService_Create",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/examination_medical_adviceCreateResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/examination_medical_adviceCreateRequest"
+            }
+          }
+        ],
+        "tags": [
+          "ExaminationMedicalAdviceService"
+        ]
+      }
+    },
     "/v1/inspection_site": {
       "get": {
         "summary": "获取检查部位列表",
@@ -50,6 +83,23 @@
     }
   },
   "definitions": {
+    "examination_medical_adviceCreateRequest": {
+      "type": "object",
+      "properties": {
+        "medical_record_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "病历id"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/examination_medical_adviceExaminationMedicalAdvice"
+          }
+        }
+      }
+    },
     "examination_medical_adviceCreateResponse": {
       "type": "object",
       "properties": {
