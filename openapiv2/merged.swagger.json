@@ -25806,20 +25806,12 @@
 					"title": "性别代码 GB/T2261.1",
 					"type": "string"
 				},
-				"tmcDecoctionMethodName": {
-					"title": "处方加工名称",
-					"type": "string"
-				},
 				"tmcDisease_code": {
 					"title": "中医病名代码GB/T15657",
 					"type": "string"
 				},
 				"tmcSymptoms_code": {
 					"title": "中医症候代码GB/T15657",
-					"type": "string"
-				},
-				"tmcUseMethodName": {
-					"title": "药品加工名称",
 					"type": "string"
 				},
 				"tmc_decoction_count": {
@@ -25830,8 +25822,16 @@
 					"title": "中药饮片煎煮法",
 					"type": "string"
 				},
+				"tmc_decoction_method_name": {
+					"title": "处方加工名称",
+					"type": "string"
+				},
 				"tmc_use_method": {
 					"title": "中药用药方法",
+					"type": "string"
+				},
+				"tmc_use_method_name": {
+					"title": "药品加工名称",
 					"type": "string"
 				}
 			},
