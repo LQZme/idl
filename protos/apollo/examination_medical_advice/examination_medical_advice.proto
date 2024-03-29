@@ -10,7 +10,12 @@ import "google/api/annotations.proto";
 
 service ExaminationMedicalAdviceService {
   // 创建检查项目
-  rpc Create(CreateRequest) returns(CreateResponse) {};
+  rpc Create(CreateRequest) returns(CreateResponse) {
+    option (google.api.http) = {
+      post: "/v1/examination_medical_advice"
+      body: "*"
+    };
+  };
   // 获取
   rpc Get(GetRequest) returns(GetResponse) {};
   // 获取检查部位列表
