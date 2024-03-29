@@ -129,6 +129,10 @@ message TMedicalRecordOutpatientChinesePrescription {
   int32 subSno = 44;
   //药物id
   string drugId = 45;
+  //处方加工类型code
+  string prescriptionDecoctionMethod = 46;
+  //处方加工类型名称
+  string prescriptionDecoctionName = 47;
 }
 
 
@@ -232,6 +236,10 @@ message CreateTMedicalRecordOutpatientChinesePrescriptionRequest {
   string drugId = 42;
   //主键id
   int64 id = 43;
+  //处方加工类型code
+  string prescriptionDecoctionMethod = 44;
+  //处方加工类型名称
+  string prescriptionDecoctionName = 45;
 
 }
 
@@ -333,6 +341,10 @@ message UpdateTMedicalRecordOutpatientChinesePrescriptionRequest {
   int32 subSno = 42;
   //药物id
   string drugId = 43;
+  //处方加工类型code
+  string prescriptionDecoctionMethod = 44;
+  //处方加工类型名称
+  string prescriptionDecoctionName = 45;
 }
 
 message UpdateTMedicalRecordOutpatientChinesePrescriptionResponse {
