@@ -15618,6 +15618,14 @@
 					"title": "处方有效天数",
 					"type": "integer"
 				},
+				"prescriptionDecoctionMethod": {
+					"title": "处方加工类型code",
+					"type": "string"
+				},
+				"prescriptionDecoctionName": {
+					"title": "处方加工类型名称",
+					"type": "string"
+				},
 				"prescriptionDepartmentId": {
 					"title": "处方开立科室id",
 					"type": "string"
@@ -19978,6 +19986,14 @@
 					"title": "处方有效天数",
 					"type": "integer"
 				},
+				"prescriptionDecoctionMethod": {
+					"title": "处方加工类型code",
+					"type": "string"
+				},
+				"prescriptionDecoctionName": {
+					"title": "处方加工类型名称",
+					"type": "string"
+				},
 				"prescriptionDepartmentId": {
 					"title": "处方开立科室id",
 					"type": "string"
@@ -22846,6 +22862,14 @@
 					"format": "int32",
 					"title": "处方有效天数",
 					"type": "integer"
+				},
+				"prescriptionDecoctionMethod": {
+					"title": "处方加工类型code",
+					"type": "string"
+				},
+				"prescriptionDecoctionName": {
+					"title": "处方加工类型名称",
+					"type": "string"
 				},
 				"prescriptionDepartmentId": {
 					"title": "处方开立科室id",

@@ -646,6 +646,14 @@
         "drugId": {
           "type": "string",
           "title": "药物id"
+        },
+        "prescriptionDecoctionMethod": {
+          "type": "string",
+          "title": "处方加工类型code"
+        },
+        "prescriptionDecoctionName": {
+          "type": "string",
+          "title": "处方加工类型名称"
         }
       }
     },

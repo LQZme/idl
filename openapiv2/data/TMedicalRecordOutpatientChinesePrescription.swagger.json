@@ -338,6 +338,14 @@
           "type": "string",
           "format": "int64",
           "title": "主键id"
+        },
+        "prescriptionDecoctionMethod": {
+          "type": "string",
+          "title": "处方加工类型code"
+        },
+        "prescriptionDecoctionName": {
+          "type": "string",
+          "title": "处方加工类型名称"
         }
       }
     },
@@ -590,6 +598,14 @@
         "drugId": {
           "type": "string",
           "title": "药物id"
+        },
+        "prescriptionDecoctionMethod": {
+          "type": "string",
+          "title": "处方加工类型code"
+        },
+        "prescriptionDecoctionName": {
+          "type": "string",
+          "title": "处方加工类型名称"
         }
       }
     },
@@ -783,6 +799,14 @@
         "drugId": {
           "type": "string",
           "title": "药物id"
+        },
+        "prescriptionDecoctionMethod": {
+          "type": "string",
+          "title": "处方加工类型code"
+        },
+        "prescriptionDecoctionName": {
+          "type": "string",
+          "title": "处方加工类型名称"
         }
       }
     },
