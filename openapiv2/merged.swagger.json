@@ -11388,6 +11388,11 @@
 					"title": "申请时间",
 					"type": "string"
 				},
+				"bedNumber": {
+					"format": "int64",
+					"title": "病床号",
+					"type": "string"
+				},
 				"checkId": {
 					"title": "检查id",
 					"type": "string"
@@ -11414,6 +11419,10 @@
 					"title": "机构名称",
 					"type": "string"
 				},
+				"diseaseAbstract": {
+					"title": "病情摘要",
+					"type": "string"
+				},
 				"errorMessage": {
 					"title": "当检查状态为40报告生成失败时  显示失败原因",
 					"type": "string"
@@ -11423,9 +11432,41 @@
 					"title": "性别 0.未知性别 1.男性 2.女性 9.未说明的性别",
 					"type": "string"
 				},
+				"hospitalAreaName": {
+					"title": "病区名称",
+					"type": "string"
+				},
 				"id": {
 					"format": "int64",
 					"title": "id",
+					"type": "string"
+				},
+				"inpatientNumber": {
+					"title": "住院号",
+					"type": "string"
+				},
+				"inspectMedicalDepartmentName": {
+					"title": "申请科室",
+					"type": "string"
+				},
+				"inspectMedicalDoctorName": {
+					"title": "申请医生",
+					"type": "string"
+				},
+				"medicalDepartmentName": {
+					"title": "执行科室",
+					"type": "string"
+				},
+				"medicalDoctorName": {
+					"title": "执行医生",
+					"type": "string"
+				},
+				"objective": {
+					"title": "检查目的",
+					"type": "string"
+				},
+				"outpatientNumber": {
+					"title": "门诊号",
 					"type": "string"
 				},
 				"patientId": {
@@ -11445,12 +11486,24 @@
 					"title": "检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别)",
 					"type": "string"
 				},
+				"remark": {
+					"title": "检查部位备注",
+					"type": "string"
+				},
+				"tmcDiseaseName": {
+					"title": "中医诊断",
+					"type": "string"
+				},
 				"username": {
 					"title": "用户名",
 					"type": "string"
 				},
 				"visitNo": {
 					"title": "就诊单号",
+					"type": "string"
+				},
+				"westernMedicineName": {
+					"title": "西医诊断",
 					"type": "string"
 				}
 			},
