@@ -138,6 +138,45 @@ message CheckRecordVo {
   optional string errorMessage = 18;
   //机构名称
   optional string clinicName = 19;
+
+  //门诊号
+  optional string outpatientNumber = 20;
+
+  //住院号
+  optional string inpatientNumber = 21;
+
+  //病区名称
+  optional string hospitalAreaName = 22;
+
+  //病床号
+  optional int64 bedNumber = 23;
+
+  //申请科室
+  optional string inspectMedicalDepartmentName = 24;
+
+  //申请医生
+  optional string inspectMedicalDoctorName = 25;
+
+  //执行科室
+  optional string medicalDepartmentName = 26;
+
+  //执行医生
+  optional string medicalDoctorName = 27;
+
+  //检查目的
+  optional string objective = 28;
+
+  //中医诊断
+  optional string tmcDiseaseName = 29;
+
+  //西医诊断
+  optional string westernMedicineName = 30;
+
+  //病情摘要
+  optional string diseaseAbstract = 31;
+
+  //检查部位备注
+  optional string remark = 32;
 }
 
 message CreateTInfraredCheckResponse {
