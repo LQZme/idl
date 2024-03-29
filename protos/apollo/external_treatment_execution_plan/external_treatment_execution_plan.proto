@@ -25,11 +25,30 @@ service ExternalTreatmentExecutionPlanService {
     };
   };
   // 获取列表
-  rpc List(ListRequest) returns(ListResponse) {};
+  rpc List(ListRequest) returns(ListResponse) {
+    option (google.api.http) = {
+      get: "/v1/external_treatment_execution_plan"
+    };
+  };
   // 获取各项目执行情况列表
-  rpc ListExecRecord(ListExecRecordRequest) returns (ListExecRecordResponse) {};
+  rpc ListExecRecord(ListExecRecordRequest) returns (ListExecRecordResponse) {
+    option (google.api.http) = {
+      get: "/v1/external_treatment_execution_plan/record"
+    };
+  };
+  // 获取该机构所有已开始的执行列表
+  rpc ListAllExecRecord(ListAllRecordRequest) returns (ListExecRecordResponse) {
+    option (google.api.http) = {
+      get: "/v1/external_treatment_execution_plan/all_record"
+    };
+  };
   // 执行某项目
-  rpc Exec(ExecRequest) returns(google.protobuf.Empty) {};
+  rpc Exec(ExecRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/v1/external_treatment_execution_plan/record/{id}"
+      body: "*"
+    };
+  };
   // 获取打印时项目执行情况
   rpc PrintSituation(PrintSituationRequest) returns(PrintSituationResponse) {
     option (google.api.http) = {
@@ -44,6 +63,13 @@ service ExternalTreatmentExecutionPlanService {
   };
   // 生成补偿记录
   rpc SaveOrderCompensation(OrderCompensation) returns(OrderCompensation) {};
+  // 作废
+  rpc Invalid(InvalidRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/v1/external_treatment_execution_plan/record/invalid"
+      body: "*"
+    };
+  };
 }
 
 // 外治订单表
@@ -56,7 +82,7 @@ message ExternalTreatmentOrder {
   string phone = 6; // 手机号
   string diagnosis = 7; // 诊断（取自问诊病历的中医诊断）
   string create_time = 8; // 创建时间
-  int64 status = 9; // 状态 1正常 2已退费
+  int64 status = 9; // 状态 1正常 2已完成 3全作废
   string doctor = 10; // 开方医生
   string medical_advice_time = 11; // 医嘱开立时间
   string remark = 12; // 备注（取自问诊病历外治医嘱）
@@ -81,6 +107,7 @@ message ExternalTreatmentOrderExecRecord {
   string step = 14; // 操作步骤详情
   string mechanism_code = 16; // 机构code
   string patient_name = 17; // 患者姓名
+  int64 invalid_status = 18; // 作废状态 1未作废 2已作废 3不可作废
 }
 
 message CreateRequest {
@@ -134,6 +161,16 @@ message ListExecRecordRequest {
   int64 page = 8;
   int64 page_size = 9;
   int64 position = 10; // 外治订单详情列表位置，1执行列表 2历史列表
+}
+
+message ListAllRecordRequest {
+  int64 status = 1; // 执行状态，1未开始 2待执行 3执行中 4已完成 5已撤回
+  string mechanism_code = 2; // 机构code
+  string patient_name =3; // 患者姓名
+  string plan_name = 4; // 项目名称
+  int64 mine = 5; // 是否仅看我的，1是 2否
+  int64 page = 6;
+  int64 page_size = 7;
 }
 
 message ListExecRecordResponse {
@@ -199,4 +236,8 @@ message OrderCompensation {
   string result = 7; // 补偿结果
   string create_time = 8; // 创建时间
   string update_time = 9; // 更新时间
+}
+
+message InvalidRequest {
+  repeated int64 ids = 1; // 待作废的执行记录id列表
 }

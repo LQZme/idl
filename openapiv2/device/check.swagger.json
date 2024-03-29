@@ -643,6 +643,59 @@
         "clinicName": {
           "type": "string",
           "title": "机构名称"
+        },
+        "outpatientNumber": {
+          "type": "string",
+          "title": "门诊号"
+        },
+        "inpatientNumber": {
+          "type": "string",
+          "title": "住院号"
+        },
+        "hospitalAreaName": {
+          "type": "string",
+          "title": "病区名称"
+        },
+        "bedNumber": {
+          "type": "string",
+          "format": "int64",
+          "title": "病床号"
+        },
+        "inspectMedicalDepartmentName": {
+          "type": "string",
+          "title": "申请科室"
+        },
+        "inspectMedicalDoctorName": {
+          "type": "string",
+          "title": "申请医生"
+        },
+        "medicalDepartmentName": {
+          "type": "string",
+          "title": "执行科室"
+        },
+        "medicalDoctorName": {
+          "type": "string",
+          "title": "执行医生"
+        },
+        "objective": {
+          "type": "string",
+          "title": "检查目的"
+        },
+        "tmcDiseaseName": {
+          "type": "string",
+          "title": "中医诊断"
+        },
+        "westernMedicineName": {
+          "type": "string",
+          "title": "西医诊断"
+        },
+        "diseaseAbstract": {
+          "type": "string",
+          "title": "病情摘要"
+        },
+        "remark": {
+          "type": "string",
+          "title": "检查部位备注"
         }
       },
       "title": "检查记录信息"
