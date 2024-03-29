@@ -54,7 +54,8 @@ message FastCreateCheckMedicalRequest {
   string id_card = 12; //身份证号
   string ward = 14; //病区
   string hospital_bed = 15; //病床号
-  string billing_department = 16; //开单科室
+  string apply_department = 16; //申请科室
+  string apply_doctor = 17; //申请医生
 }
 
 message FastCreateExternalTreatmentMedicalRequest {
