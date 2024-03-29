@@ -259,9 +259,13 @@
           "type": "string",
           "title": "病床号"
         },
-        "billing_department": {
+        "apply_department": {
           "type": "string",
-          "title": "开单科室"
+          "title": "申请科室"
+        },
+        "apply_doctor": {
+          "type": "string",
+          "title": "申请医生"
         }
       }
     },

@@ -13964,8 +13964,12 @@
 		},
 		"fast_medical_recordFastCreateCheckMedicalRequest": {
 			"properties": {
-				"billing_department": {
-					"title": "开单科室",
+				"apply_department": {
+					"title": "申请科室",
+					"type": "string"
+				},
+				"apply_doctor": {
+					"title": "申请医生",
 					"type": "string"
 				},
 				"birthday": {

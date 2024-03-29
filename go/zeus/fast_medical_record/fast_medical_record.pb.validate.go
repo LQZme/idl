@@ -117,7 +117,9 @@ func (m *FastCreateCheckMedicalRequest) validate(all bool) error {
 
 	// no validation rules for HospitalBed
 
-	// no validation rules for BillingDepartment
+	// no validation rules for ApplyDepartment
+
+	// no validation rules for ApplyDoctor
 
 	if len(errors) > 0 {
 		return FastCreateCheckMedicalRequestMultiError(errors)

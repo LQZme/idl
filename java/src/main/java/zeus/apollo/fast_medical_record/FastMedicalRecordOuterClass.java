@@ -304,23 +304,43 @@ public final class FastMedicalRecordOuterClass {
 
     /**
      * <pre>
-     *开单科室
+     *申请科室
      * </pre>
      *
-     * <code>string billing_department = 16;</code>
-     * @return The billingDepartment.
+     * <code>string apply_department = 16;</code>
+     * @return The applyDepartment.
      */
-    java.lang.String getBillingDepartment();
+    java.lang.String getApplyDepartment();
     /**
      * <pre>
-     *开单科室
+     *申请科室
      * </pre>
      *
-     * <code>string billing_department = 16;</code>
-     * @return The bytes for billingDepartment.
+     * <code>string apply_department = 16;</code>
+     * @return The bytes for applyDepartment.
      */
     com.google.protobuf.ByteString
-        getBillingDepartmentBytes();
+        getApplyDepartmentBytes();
+
+    /**
+     * <pre>
+     *申请医生
+     * </pre>
+     *
+     * <code>string apply_doctor = 17;</code>
+     * @return The applyDoctor.
+     */
+    java.lang.String getApplyDoctor();
+    /**
+     * <pre>
+     *申请医生
+     * </pre>
+     *
+     * <code>string apply_doctor = 17;</code>
+     * @return The bytes for applyDoctor.
+     */
+    com.google.protobuf.ByteString
+        getApplyDoctorBytes();
   }
   /**
    * Protobuf type {@code apollo.fast_medical_record.FastCreateCheckMedicalRequest}
@@ -347,7 +367,8 @@ public final class FastMedicalRecordOuterClass {
       idCard_ = "";
       ward_ = "";
       hospitalBed_ = "";
-      billingDepartment_ = "";
+      applyDepartment_ = "";
+      applyDoctor_ = "";
     }
 
     @java.lang.Override
@@ -3131,47 +3152,94 @@ public final class FastMedicalRecordOuterClass {
       }
     }
 
-    public static final int BILLING_DEPARTMENT_FIELD_NUMBER = 16;
+    public static final int APPLY_DEPARTMENT_FIELD_NUMBER = 16;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object billingDepartment_ = "";
+    private volatile java.lang.Object applyDepartment_ = "";
     /**
      * <pre>
-     *开单科室
+     *申请科室
      * </pre>
      *
-     * <code>string billing_department = 16;</code>
-     * @return The billingDepartment.
+     * <code>string apply_department = 16;</code>
+     * @return The applyDepartment.
      */
     @java.lang.Override
-    public java.lang.String getBillingDepartment() {
-      java.lang.Object ref = billingDepartment_;
+    public java.lang.String getApplyDepartment() {
+      java.lang.Object ref = applyDepartment_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        billingDepartment_ = s;
+        applyDepartment_ = s;
         return s;
       }
     }
     /**
      * <pre>
-     *开单科室
+     *申请科室
      * </pre>
      *
-     * <code>string billing_department = 16;</code>
-     * @return The bytes for billingDepartment.
+     * <code>string apply_department = 16;</code>
+     * @return The bytes for applyDepartment.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getBillingDepartmentBytes() {
-      java.lang.Object ref = billingDepartment_;
+        getApplyDepartmentBytes() {
+      java.lang.Object ref = applyDepartment_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        billingDepartment_ = b;
+        applyDepartment_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int APPLY_DOCTOR_FIELD_NUMBER = 17;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object applyDoctor_ = "";
+    /**
+     * <pre>
+     *申请医生
+     * </pre>
+     *
+     * <code>string apply_doctor = 17;</code>
+     * @return The applyDoctor.
+     */
+    @java.lang.Override
+    public java.lang.String getApplyDoctor() {
+      java.lang.Object ref = applyDoctor_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        applyDoctor_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *申请医生
+     * </pre>
+     *
+     * <code>string apply_doctor = 17;</code>
+     * @return The bytes for applyDoctor.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getApplyDoctorBytes() {
+      java.lang.Object ref = applyDoctor_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        applyDoctor_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -3234,8 +3302,11 @@ public final class FastMedicalRecordOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hospitalBed_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 15, hospitalBed_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(billingDepartment_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 16, billingDepartment_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(applyDepartment_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 16, applyDepartment_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(applyDoctor_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 17, applyDoctor_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -3291,8 +3362,11 @@ public final class FastMedicalRecordOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hospitalBed_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(15, hospitalBed_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(billingDepartment_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(16, billingDepartment_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(applyDepartment_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(16, applyDepartment_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(applyDoctor_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(17, applyDoctor_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -3337,8 +3411,10 @@ public final class FastMedicalRecordOuterClass {
           .equals(other.getWard())) return false;
       if (!getHospitalBed()
           .equals(other.getHospitalBed())) return false;
-      if (!getBillingDepartment()
-          .equals(other.getBillingDepartment())) return false;
+      if (!getApplyDepartment()
+          .equals(other.getApplyDepartment())) return false;
+      if (!getApplyDoctor()
+          .equals(other.getApplyDoctor())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -3382,8 +3458,10 @@ public final class FastMedicalRecordOuterClass {
       hash = (53 * hash) + getWard().hashCode();
       hash = (37 * hash) + HOSPITAL_BED_FIELD_NUMBER;
       hash = (53 * hash) + getHospitalBed().hashCode();
-      hash = (37 * hash) + BILLING_DEPARTMENT_FIELD_NUMBER;
-      hash = (53 * hash) + getBillingDepartment().hashCode();
+      hash = (37 * hash) + APPLY_DEPARTMENT_FIELD_NUMBER;
+      hash = (53 * hash) + getApplyDepartment().hashCode();
+      hash = (37 * hash) + APPLY_DOCTOR_FIELD_NUMBER;
+      hash = (53 * hash) + getApplyDoctor().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -3535,7 +3613,8 @@ public final class FastMedicalRecordOuterClass {
         idCard_ = "";
         ward_ = "";
         hospitalBed_ = "";
-        billingDepartment_ = "";
+        applyDepartment_ = "";
+        applyDoctor_ = "";
         return this;
       }
 
@@ -3622,7 +3701,10 @@ public final class FastMedicalRecordOuterClass {
           result.hospitalBed_ = hospitalBed_;
         }
         if (((from_bitField0_ & 0x00004000) != 0)) {
-          result.billingDepartment_ = billingDepartment_;
+          result.applyDepartment_ = applyDepartment_;
+        }
+        if (((from_bitField0_ & 0x00008000) != 0)) {
+          result.applyDoctor_ = applyDoctor_;
         }
       }
 
@@ -3757,9 +3839,14 @@ public final class FastMedicalRecordOuterClass {
           bitField0_ |= 0x00002000;
           onChanged();
         }
-        if (!other.getBillingDepartment().isEmpty()) {
-          billingDepartment_ = other.billingDepartment_;
+        if (!other.getApplyDepartment().isEmpty()) {
+          applyDepartment_ = other.applyDepartment_;
           bitField0_ |= 0x00004000;
+          onChanged();
+        }
+        if (!other.getApplyDoctor().isEmpty()) {
+          applyDoctor_ = other.applyDoctor_;
+          bitField0_ |= 0x00008000;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -3867,10 +3954,15 @@ public final class FastMedicalRecordOuterClass {
                 break;
               } // case 122
               case 130: {
-                billingDepartment_ = input.readStringRequireUtf8();
+                applyDepartment_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00004000;
                 break;
               } // case 130
+              case 138: {
+                applyDoctor_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00008000;
+                break;
+              } // case 138
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -5300,22 +5392,22 @@ public final class FastMedicalRecordOuterClass {
         return this;
       }
 
-      private java.lang.Object billingDepartment_ = "";
+      private java.lang.Object applyDepartment_ = "";
       /**
        * <pre>
-       *开单科室
+       *申请科室
        * </pre>
        *
-       * <code>string billing_department = 16;</code>
-       * @return The billingDepartment.
+       * <code>string apply_department = 16;</code>
+       * @return The applyDepartment.
        */
-      public java.lang.String getBillingDepartment() {
-        java.lang.Object ref = billingDepartment_;
+      public java.lang.String getApplyDepartment() {
+        java.lang.Object ref = applyDepartment_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          billingDepartment_ = s;
+          applyDepartment_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -5323,20 +5415,20 @@ public final class FastMedicalRecordOuterClass {
       }
       /**
        * <pre>
-       *开单科室
+       *申请科室
        * </pre>
        *
-       * <code>string billing_department = 16;</code>
-       * @return The bytes for billingDepartment.
+       * <code>string apply_department = 16;</code>
+       * @return The bytes for applyDepartment.
        */
       public com.google.protobuf.ByteString
-          getBillingDepartmentBytes() {
-        java.lang.Object ref = billingDepartment_;
+          getApplyDepartmentBytes() {
+        java.lang.Object ref = applyDepartment_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          billingDepartment_ = b;
+          applyDepartment_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -5344,50 +5436,142 @@ public final class FastMedicalRecordOuterClass {
       }
       /**
        * <pre>
-       *开单科室
+       *申请科室
        * </pre>
        *
-       * <code>string billing_department = 16;</code>
-       * @param value The billingDepartment to set.
+       * <code>string apply_department = 16;</code>
+       * @param value The applyDepartment to set.
        * @return This builder for chaining.
        */
-      public Builder setBillingDepartment(
+      public Builder setApplyDepartment(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        billingDepartment_ = value;
+        applyDepartment_ = value;
         bitField0_ |= 0x00004000;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       *开单科室
+       *申请科室
        * </pre>
        *
-       * <code>string billing_department = 16;</code>
+       * <code>string apply_department = 16;</code>
        * @return This builder for chaining.
        */
-      public Builder clearBillingDepartment() {
-        billingDepartment_ = getDefaultInstance().getBillingDepartment();
+      public Builder clearApplyDepartment() {
+        applyDepartment_ = getDefaultInstance().getApplyDepartment();
         bitField0_ = (bitField0_ & ~0x00004000);
         onChanged();
         return this;
       }
       /**
        * <pre>
-       *开单科室
+       *申请科室
        * </pre>
        *
-       * <code>string billing_department = 16;</code>
-       * @param value The bytes for billingDepartment to set.
+       * <code>string apply_department = 16;</code>
+       * @param value The bytes for applyDepartment to set.
        * @return This builder for chaining.
        */
-      public Builder setBillingDepartmentBytes(
+      public Builder setApplyDepartmentBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        billingDepartment_ = value;
+        applyDepartment_ = value;
         bitField0_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object applyDoctor_ = "";
+      /**
+       * <pre>
+       *申请医生
+       * </pre>
+       *
+       * <code>string apply_doctor = 17;</code>
+       * @return The applyDoctor.
+       */
+      public java.lang.String getApplyDoctor() {
+        java.lang.Object ref = applyDoctor_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          applyDoctor_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *申请医生
+       * </pre>
+       *
+       * <code>string apply_doctor = 17;</code>
+       * @return The bytes for applyDoctor.
+       */
+      public com.google.protobuf.ByteString
+          getApplyDoctorBytes() {
+        java.lang.Object ref = applyDoctor_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          applyDoctor_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *申请医生
+       * </pre>
+       *
+       * <code>string apply_doctor = 17;</code>
+       * @param value The applyDoctor to set.
+       * @return This builder for chaining.
+       */
+      public Builder setApplyDoctor(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        applyDoctor_ = value;
+        bitField0_ |= 0x00008000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *申请医生
+       * </pre>
+       *
+       * <code>string apply_doctor = 17;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearApplyDoctor() {
+        applyDoctor_ = getDefaultInstance().getApplyDoctor();
+        bitField0_ = (bitField0_ & ~0x00008000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *申请医生
+       * </pre>
+       *
+       * <code>string apply_doctor = 17;</code>
+       * @param value The bytes for applyDoctor to set.
+       * @return This builder for chaining.
+       */
+      public Builder setApplyDoctorBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        applyDoctor_ = value;
+        bitField0_ |= 0x00008000;
         onChanged();
         return this;
       }
@@ -12921,7 +13105,7 @@ public final class FastMedicalRecordOuterClass {
       "\n2zeus/fast_medical_record/fast_medical_" +
       "record.proto\022\032apollo.fast_medical_record" +
       "\032\033google/protobuf/empty.proto\032\034google/ap" +
-      "i/annotations.proto\"\206\005\n\035FastCreateCheckM" +
+      "i/annotations.proto\"\232\005\n\035FastCreateCheckM" +
       "edicalRequest\022\014\n\004name\030\001 \001(\t\022\016\n\006gender\030\002 " +
       "\001(\003\022\020\n\010birthday\030\003 \001(\t\022\r\n\005phone\030\004 \001(\t\022\022\n\n" +
       "patient_id\030\005 \001(\t\022\"\n\032western_medicine_dia" +
@@ -12931,50 +13115,51 @@ public final class FastMedicalRecordOuterClass {
       "st.Items\022\031\n\021medical_record_id\030\007 \001(\003\022\025\n\ro" +
       "utpatient_id\030\010 \001(\t\022\024\n\014inpatient_id\030\r \001(\t" +
       "\022\017\n\007id_card\030\014 \001(\t\022\014\n\004ward\030\016 \001(\t\022\024\n\014hospi" +
-      "tal_bed\030\017 \001(\t\022\032\n\022billing_department\030\020 \001(" +
-      "\t\032\340\001\n\005Items\022\022\n\ndepartment\030\001 \001(\t\022\027\n\017depar" +
-      "tment_code\030\002 \001(\t\022!\n\031disease_condition_su" +
-      "mmary\030\003 \001(\t\022\030\n\020examination_code\030\004 \001(\t\022\030\n" +
-      "\020examination_name\030\005 \001(\t\022\014\n\004part\030\006 \001(\t\022\017\n" +
-      "\007purpose\030\007 \001(\t\022\r\n\005total\030\010 \001(\003\022\014\n\004unit\030\t " +
-      "\001(\t\022\027\n\017exec_department\030\n \001(\t\"\244\003\n)FastCre" +
-      "ateExternalTreatmentMedicalRequest\022\014\n\004na" +
-      "me\030\001 \001(\t\022\016\n\006gender\030\002 \001(\003\022\020\n\010birthday\030\003 \001" +
-      "(\t\022\r\n\005phone\030\004 \001(\t\022\022\n\npatient_id\030\005 \001(\t\022G\n" +
-      "\005items\030\006 \003(\01328.apollo.fast_medical_recor" +
-      "d.ExternalTreatmentPlanRequest\022\031\n\021medica" +
-      "l_record_id\030\007 \001(\003\022\026\n\016medical_advice\030\014 \001(" +
-      "\t\022\r\n\005price\030\r \001(\003\022\n\n\002id\030\010 \001(\003\022\025\n\routpatie" +
-      "nt_id\030\t \001(\t\022\026\n\016mechanism_code\030\n \001(\t\022\026\n\016m" +
-      "echanism_name\030\013 \001(\t\022\"\n\032western_medicine_" +
-      "diagnosis\030\016 \001(\t\022\"\n\032chinese_medicine_diag" +
-      "nosis\030\017 \001(\t\"\270\001\n\034ExternalTreatmentPlanReq" +
-      "uest\022X\n\032external_treatment_project\030\001 \001(\013" +
-      "24.apollo.fast_medical_record.ExternalTr" +
-      "eatmentProject\022>\n\tmaterials\030\002 \003(\0132+.apol" +
-      "lo.fast_medical_record.ProjectMaterial\"\340" +
-      "\001\n\030ExternalTreatmentProject\022,\n$external_" +
-      "treatment_medical_advice_id\030\002 \001(\003\022\022\n\npro" +
-      "ject_id\030\003 \001(\t\022\014\n\004name\030\004 \001(\t\022\014\n\004type\030\005 \001(" +
-      "\t\022\021\n\tfrequency\030\006 \001(\t\022\014\n\004days\030\007 \001(\003\022\r\n\005to" +
-      "tal\030\010 \001(\003\022#\n\033external_treat_exec_plan_id" +
-      "\030\t \001(\003\022\021\n\tplan_info\030\n \001(\t\"\233\001\n\017ProjectMat" +
-      "erial\022\n\n\002id\030\001 \001(\003\022%\n\035external_treatment_" +
-      "project_id\030\002 \001(\003\022\014\n\004code\030\010 \001(\t\022\014\n\004name\030\003" +
-      " \001(\t\022\014\n\004type\030\004 \001(\t\022\016\n\006dosage\030\005 \001(\003\022\r\n\005to" +
-      "tal\030\006 \001(\003\022\014\n\004unit\030\007 \001(\t2\341\002\n\030FastMedicalR" +
-      "ecordService\022\216\001\n\026FastCreateCheckMedical\022" +
-      "9.apollo.fast_medical_record.FastCreateC" +
-      "heckMedicalRequest\032\026.google.protobuf.Emp" +
-      "ty\"!\202\323\344\223\002\033\"\026/v1/fast_check_medical:\001*\022\263\001" +
-      "\n\"FastCreateExternalTreatmentMedical\022E.a" +
-      "pollo.fast_medical_record.FastCreateExte" +
-      "rnalTreatmentMedicalRequest\032\026.google.pro" +
-      "tobuf.Empty\".\202\323\344\223\002(\"#/v1/fast_external_t" +
-      "reatment_medical:\001*Bu\n\032apollo.fast_medic" +
-      "al_recordB\033FastMedicalRecordOuterClassZ:" +
-      "gitlab.yzygs.com/physician/idl/go/zeus/f" +
-      "ast_medical_recordb\006proto3"
+      "tal_bed\030\017 \001(\t\022\030\n\020apply_department\030\020 \001(\t\022" +
+      "\024\n\014apply_doctor\030\021 \001(\t\032\340\001\n\005Items\022\022\n\ndepar" +
+      "tment\030\001 \001(\t\022\027\n\017department_code\030\002 \001(\t\022!\n\031" +
+      "disease_condition_summary\030\003 \001(\t\022\030\n\020exami" +
+      "nation_code\030\004 \001(\t\022\030\n\020examination_name\030\005 " +
+      "\001(\t\022\014\n\004part\030\006 \001(\t\022\017\n\007purpose\030\007 \001(\t\022\r\n\005to" +
+      "tal\030\010 \001(\003\022\014\n\004unit\030\t \001(\t\022\027\n\017exec_departme" +
+      "nt\030\n \001(\t\"\244\003\n)FastCreateExternalTreatment" +
+      "MedicalRequest\022\014\n\004name\030\001 \001(\t\022\016\n\006gender\030\002" +
+      " \001(\003\022\020\n\010birthday\030\003 \001(\t\022\r\n\005phone\030\004 \001(\t\022\022\n" +
+      "\npatient_id\030\005 \001(\t\022G\n\005items\030\006 \003(\01328.apoll" +
+      "o.fast_medical_record.ExternalTreatmentP" +
+      "lanRequest\022\031\n\021medical_record_id\030\007 \001(\003\022\026\n" +
+      "\016medical_advice\030\014 \001(\t\022\r\n\005price\030\r \001(\003\022\n\n\002" +
+      "id\030\010 \001(\003\022\025\n\routpatient_id\030\t \001(\t\022\026\n\016mecha" +
+      "nism_code\030\n \001(\t\022\026\n\016mechanism_name\030\013 \001(\t\022" +
+      "\"\n\032western_medicine_diagnosis\030\016 \001(\t\022\"\n\032c" +
+      "hinese_medicine_diagnosis\030\017 \001(\t\"\270\001\n\034Exte" +
+      "rnalTreatmentPlanRequest\022X\n\032external_tre" +
+      "atment_project\030\001 \001(\01324.apollo.fast_medic" +
+      "al_record.ExternalTreatmentProject\022>\n\tma" +
+      "terials\030\002 \003(\0132+.apollo.fast_medical_reco" +
+      "rd.ProjectMaterial\"\340\001\n\030ExternalTreatment" +
+      "Project\022,\n$external_treatment_medical_ad" +
+      "vice_id\030\002 \001(\003\022\022\n\nproject_id\030\003 \001(\t\022\014\n\004nam" +
+      "e\030\004 \001(\t\022\014\n\004type\030\005 \001(\t\022\021\n\tfrequency\030\006 \001(\t" +
+      "\022\014\n\004days\030\007 \001(\003\022\r\n\005total\030\010 \001(\003\022#\n\033externa" +
+      "l_treat_exec_plan_id\030\t \001(\003\022\021\n\tplan_info\030" +
+      "\n \001(\t\"\233\001\n\017ProjectMaterial\022\n\n\002id\030\001 \001(\003\022%\n" +
+      "\035external_treatment_project_id\030\002 \001(\003\022\014\n\004" +
+      "code\030\010 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004 \001(\t\022\016" +
+      "\n\006dosage\030\005 \001(\003\022\r\n\005total\030\006 \001(\003\022\014\n\004unit\030\007 " +
+      "\001(\t2\341\002\n\030FastMedicalRecordService\022\216\001\n\026Fas" +
+      "tCreateCheckMedical\0229.apollo.fast_medica" +
+      "l_record.FastCreateCheckMedicalRequest\032\026" +
+      ".google.protobuf.Empty\"!\202\323\344\223\002\033\"\026/v1/fast" +
+      "_check_medical:\001*\022\263\001\n\"FastCreateExternal" +
+      "TreatmentMedical\022E.apollo.fast_medical_r" +
+      "ecord.FastCreateExternalTreatmentMedical" +
+      "Request\032\026.google.protobuf.Empty\".\202\323\344\223\002(\"" +
+      "#/v1/fast_external_treatment_medical:\001*B" +
+      "u\n\032apollo.fast_medical_recordB\033FastMedic" +
+      "alRecordOuterClassZ:gitlab.yzygs.com/phy" +
+      "sician/idl/go/zeus/fast_medical_recordb\006" +
+      "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -12987,7 +13172,7 @@ public final class FastMedicalRecordOuterClass {
     internal_static_apollo_fast_medical_record_FastCreateCheckMedicalRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_fast_medical_record_FastCreateCheckMedicalRequest_descriptor,
-        new java.lang.String[] { "Name", "Gender", "Birthday", "Phone", "PatientId", "WesternMedicineDiagnosis", "ChineseMedicineDiagnosis", "Items", "MedicalRecordId", "OutpatientId", "InpatientId", "IdCard", "Ward", "HospitalBed", "BillingDepartment", });
+        new java.lang.String[] { "Name", "Gender", "Birthday", "Phone", "PatientId", "WesternMedicineDiagnosis", "ChineseMedicineDiagnosis", "Items", "MedicalRecordId", "OutpatientId", "InpatientId", "IdCard", "Ward", "HospitalBed", "ApplyDepartment", "ApplyDoctor", });
     internal_static_apollo_fast_medical_record_FastCreateCheckMedicalRequest_Items_descriptor =
       internal_static_apollo_fast_medical_record_FastCreateCheckMedicalRequest_descriptor.getNestedTypes().get(0);
     internal_static_apollo_fast_medical_record_FastCreateCheckMedicalRequest_Items_fieldAccessorTable = new
