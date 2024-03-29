@@ -13095,6 +13095,46 @@ public final class PatientOuterClass {
      */
     data.medical.MedicalRecordOutpatientChinesePrescription.TMedicalRecordOutpatientChinesePrescriptionOrBuilder getItemsOrBuilder(
         int index);
+
+    /**
+     * <pre>
+     *处方加工名称
+     * </pre>
+     *
+     * <code>string tmcDecoctionMethodName = 38;</code>
+     * @return The tmcDecoctionMethodName.
+     */
+    java.lang.String getTmcDecoctionMethodName();
+    /**
+     * <pre>
+     *处方加工名称
+     * </pre>
+     *
+     * <code>string tmcDecoctionMethodName = 38;</code>
+     * @return The bytes for tmcDecoctionMethodName.
+     */
+    com.google.protobuf.ByteString
+        getTmcDecoctionMethodNameBytes();
+
+    /**
+     * <pre>
+     *药品加工名称
+     * </pre>
+     *
+     * <code>string tmcUseMethodName = 39;</code>
+     * @return The tmcUseMethodName.
+     */
+    java.lang.String getTmcUseMethodName();
+    /**
+     * <pre>
+     *药品加工名称
+     * </pre>
+     *
+     * <code>string tmcUseMethodName = 39;</code>
+     * @return The bytes for tmcUseMethodName.
+     */
+    com.google.protobuf.ByteString
+        getTmcUseMethodNameBytes();
   }
   /**
    * Protobuf type {@code zeus.patient.ChinesePrescription}
@@ -13134,6 +13174,8 @@ public final class PatientOuterClass {
       prescriptionGrantDoctor_ = "";
       prescriptionNote_ = "";
       items_ = java.util.Collections.emptyList();
+      tmcDecoctionMethodName_ = "";
+      tmcUseMethodName_ = "";
     }
 
     @java.lang.Override
@@ -14360,6 +14402,100 @@ public final class PatientOuterClass {
       return items_.get(index);
     }
 
+    public static final int TMCDECOCTIONMETHODNAME_FIELD_NUMBER = 38;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object tmcDecoctionMethodName_ = "";
+    /**
+     * <pre>
+     *处方加工名称
+     * </pre>
+     *
+     * <code>string tmcDecoctionMethodName = 38;</code>
+     * @return The tmcDecoctionMethodName.
+     */
+    @java.lang.Override
+    public java.lang.String getTmcDecoctionMethodName() {
+      java.lang.Object ref = tmcDecoctionMethodName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        tmcDecoctionMethodName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *处方加工名称
+     * </pre>
+     *
+     * <code>string tmcDecoctionMethodName = 38;</code>
+     * @return The bytes for tmcDecoctionMethodName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getTmcDecoctionMethodNameBytes() {
+      java.lang.Object ref = tmcDecoctionMethodName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        tmcDecoctionMethodName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int TMCUSEMETHODNAME_FIELD_NUMBER = 39;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object tmcUseMethodName_ = "";
+    /**
+     * <pre>
+     *药品加工名称
+     * </pre>
+     *
+     * <code>string tmcUseMethodName = 39;</code>
+     * @return The tmcUseMethodName.
+     */
+    @java.lang.Override
+    public java.lang.String getTmcUseMethodName() {
+      java.lang.Object ref = tmcUseMethodName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        tmcUseMethodName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *药品加工名称
+     * </pre>
+     *
+     * <code>string tmcUseMethodName = 39;</code>
+     * @return The bytes for tmcUseMethodName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getTmcUseMethodNameBytes() {
+      java.lang.Object ref = tmcUseMethodName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        tmcUseMethodName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -14452,6 +14588,12 @@ public final class PatientOuterClass {
       for (int i = 0; i < items_.size(); i++) {
         output.writeMessage(37, items_.get(i));
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(tmcDecoctionMethodName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 38, tmcDecoctionMethodName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(tmcUseMethodName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 39, tmcUseMethodName_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -14541,6 +14683,12 @@ public final class PatientOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(37, items_.get(i));
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(tmcDecoctionMethodName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(38, tmcDecoctionMethodName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(tmcUseMethodName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(39, tmcUseMethodName_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -14608,6 +14756,10 @@ public final class PatientOuterClass {
           .equals(other.getPrescriptionNote())) return false;
       if (!getItemsList()
           .equals(other.getItemsList())) return false;
+      if (!getTmcDecoctionMethodName()
+          .equals(other.getTmcDecoctionMethodName())) return false;
+      if (!getTmcUseMethodName()
+          .equals(other.getTmcUseMethodName())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -14673,6 +14825,10 @@ public final class PatientOuterClass {
         hash = (37 * hash) + ITEMS_FIELD_NUMBER;
         hash = (53 * hash) + getItemsList().hashCode();
       }
+      hash = (37 * hash) + TMCDECOCTIONMETHODNAME_FIELD_NUMBER;
+      hash = (53 * hash) + getTmcDecoctionMethodName().hashCode();
+      hash = (37 * hash) + TMCUSEMETHODNAME_FIELD_NUMBER;
+      hash = (53 * hash) + getTmcUseMethodName().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -14836,6 +14992,8 @@ public final class PatientOuterClass {
           itemsBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x02000000);
+        tmcDecoctionMethodName_ = "";
+        tmcUseMethodName_ = "";
         return this;
       }
 
@@ -14956,6 +15114,12 @@ public final class PatientOuterClass {
         }
         if (((from_bitField0_ & 0x01000000) != 0)) {
           result.prescriptionNote_ = prescriptionNote_;
+        }
+        if (((from_bitField0_ & 0x04000000) != 0)) {
+          result.tmcDecoctionMethodName_ = tmcDecoctionMethodName_;
+        }
+        if (((from_bitField0_ & 0x08000000) != 0)) {
+          result.tmcUseMethodName_ = tmcUseMethodName_;
         }
       }
 
@@ -15152,6 +15316,16 @@ public final class PatientOuterClass {
             }
           }
         }
+        if (!other.getTmcDecoctionMethodName().isEmpty()) {
+          tmcDecoctionMethodName_ = other.tmcDecoctionMethodName_;
+          bitField0_ |= 0x04000000;
+          onChanged();
+        }
+        if (!other.getTmcUseMethodName().isEmpty()) {
+          tmcUseMethodName_ = other.tmcUseMethodName_;
+          bitField0_ |= 0x08000000;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -15316,6 +15490,16 @@ public final class PatientOuterClass {
                 }
                 break;
               } // case 298
+              case 306: {
+                tmcDecoctionMethodName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x04000000;
+                break;
+              } // case 306
+              case 314: {
+                tmcUseMethodName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x08000000;
+                break;
+              } // case 314
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -17896,6 +18080,190 @@ public final class PatientOuterClass {
         }
         return itemsBuilder_;
       }
+
+      private java.lang.Object tmcDecoctionMethodName_ = "";
+      /**
+       * <pre>
+       *处方加工名称
+       * </pre>
+       *
+       * <code>string tmcDecoctionMethodName = 38;</code>
+       * @return The tmcDecoctionMethodName.
+       */
+      public java.lang.String getTmcDecoctionMethodName() {
+        java.lang.Object ref = tmcDecoctionMethodName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          tmcDecoctionMethodName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *处方加工名称
+       * </pre>
+       *
+       * <code>string tmcDecoctionMethodName = 38;</code>
+       * @return The bytes for tmcDecoctionMethodName.
+       */
+      public com.google.protobuf.ByteString
+          getTmcDecoctionMethodNameBytes() {
+        java.lang.Object ref = tmcDecoctionMethodName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          tmcDecoctionMethodName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *处方加工名称
+       * </pre>
+       *
+       * <code>string tmcDecoctionMethodName = 38;</code>
+       * @param value The tmcDecoctionMethodName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTmcDecoctionMethodName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        tmcDecoctionMethodName_ = value;
+        bitField0_ |= 0x04000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *处方加工名称
+       * </pre>
+       *
+       * <code>string tmcDecoctionMethodName = 38;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTmcDecoctionMethodName() {
+        tmcDecoctionMethodName_ = getDefaultInstance().getTmcDecoctionMethodName();
+        bitField0_ = (bitField0_ & ~0x04000000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *处方加工名称
+       * </pre>
+       *
+       * <code>string tmcDecoctionMethodName = 38;</code>
+       * @param value The bytes for tmcDecoctionMethodName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTmcDecoctionMethodNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        tmcDecoctionMethodName_ = value;
+        bitField0_ |= 0x04000000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object tmcUseMethodName_ = "";
+      /**
+       * <pre>
+       *药品加工名称
+       * </pre>
+       *
+       * <code>string tmcUseMethodName = 39;</code>
+       * @return The tmcUseMethodName.
+       */
+      public java.lang.String getTmcUseMethodName() {
+        java.lang.Object ref = tmcUseMethodName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          tmcUseMethodName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *药品加工名称
+       * </pre>
+       *
+       * <code>string tmcUseMethodName = 39;</code>
+       * @return The bytes for tmcUseMethodName.
+       */
+      public com.google.protobuf.ByteString
+          getTmcUseMethodNameBytes() {
+        java.lang.Object ref = tmcUseMethodName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          tmcUseMethodName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *药品加工名称
+       * </pre>
+       *
+       * <code>string tmcUseMethodName = 39;</code>
+       * @param value The tmcUseMethodName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTmcUseMethodName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        tmcUseMethodName_ = value;
+        bitField0_ |= 0x08000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *药品加工名称
+       * </pre>
+       *
+       * <code>string tmcUseMethodName = 39;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTmcUseMethodName() {
+        tmcUseMethodName_ = getDefaultInstance().getTmcUseMethodName();
+        bitField0_ = (bitField0_ & ~0x08000000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *药品加工名称
+       * </pre>
+       *
+       * <code>string tmcUseMethodName = 39;</code>
+       * @param value The bytes for tmcUseMethodName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTmcUseMethodNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        tmcUseMethodName_ = value;
+        bitField0_ |= 0x08000000;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -18747,7 +19115,7 @@ public final class PatientOuterClass {
       "\022\020\n\010is_first\030\034 \001(\t\022@\n\025chinese_prescripti" +
       "ons\030\032 \003(\0132!.zeus.patient.ChinesePrescrip" +
       "tion\0224\n\010inspects\030\033 \003(\0132\".zeus.patient.Me" +
-      "dicalRecordInspect\"\237\006\n\023ChinesePrescripti" +
+      "dicalRecordInspect\"\331\006\n\023ChinesePrescripti" +
       "on\022\024\n\014outpatientNo\030\001 \001(\t\022!\n\031medical_orga" +
       "nization_code\030\002 \001(\t\022\031\n\021outpatient_number" +
       "\030\003 \001(\t\022\033\n\023prescription_number\030\004 \001(\t\022\031\n\021p" +
@@ -18767,24 +19135,26 @@ public final class PatientOuterClass {
       " \001(\t\022!\n\031prescription_grant_doctor\030# \001(\t\022" +
       "\031\n\021prescription_note\030$ \001(\t\022H\n\005items\030% \003(" +
       "\01329.data.medical.TMedicalRecordOutpatien" +
-      "tChinesePrescription\"a\n\024MedicalRecordIns" +
-      "pect\0229\n\014inspect_info\030\001 \001(\0132#.data.medica" +
-      "l.TMedicalRecordInspect\022\016\n\006status\030\002 \001(\0032" +
-      "\370\003\n\016PatientService\022l\n\013PatientList\022 .zeus" +
-      ".patient.PatientListRequest\032!.zeus.patie" +
-      "nt.PatientListResponse\"\030\202\323\344\223\002\022\022\020/v1/pati" +
-      "ent/list\022\266\001\n\033OutpatientMedicalRecordList" +
-      "\0220.zeus.patient.OutpatientMedicalRecordL" +
-      "istRequest\0321.zeus.patient.OutpatientMedi" +
-      "calRecordListResponse\"2\202\323\344\223\002,\022*/v1/outpa" +
-      "tient/medical_record/{patient_id}\022\276\001\n\033Ou" +
-      "tpatientMedicalRecordInfo\0220.zeus.patient" +
-      ".OutpatientMedicalRecordInfoRequest\032%.ze" +
-      "us.patient.OutpatientMedicalRecord\"F\202\323\344\223" +
-      "\002@\022>/v1/outpatient/medical_record/{patie" +
-      "nt_id}/{medical_record_id}BQ\n\014zeus.patie" +
-      "ntB\021PatientOuterClassZ.gitlab.yzygs.com/" +
-      "physician/idl/go/zeus/patientb\006proto3"
+      "tChinesePrescription\022\036\n\026tmcDecoctionMeth" +
+      "odName\030& \001(\t\022\030\n\020tmcUseMethodName\030\' \001(\t\"a" +
+      "\n\024MedicalRecordInspect\0229\n\014inspect_info\030\001" +
+      " \001(\0132#.data.medical.TMedicalRecordInspec" +
+      "t\022\016\n\006status\030\002 \001(\0032\370\003\n\016PatientService\022l\n\013" +
+      "PatientList\022 .zeus.patient.PatientListRe" +
+      "quest\032!.zeus.patient.PatientListResponse" +
+      "\"\030\202\323\344\223\002\022\022\020/v1/patient/list\022\266\001\n\033Outpatien" +
+      "tMedicalRecordList\0220.zeus.patient.Outpat" +
+      "ientMedicalRecordListRequest\0321.zeus.pati" +
+      "ent.OutpatientMedicalRecordListResponse\"" +
+      "2\202\323\344\223\002,\022*/v1/outpatient/medical_record/{" +
+      "patient_id}\022\276\001\n\033OutpatientMedicalRecordI" +
+      "nfo\0220.zeus.patient.OutpatientMedicalReco" +
+      "rdInfoRequest\032%.zeus.patient.OutpatientM" +
+      "edicalRecord\"F\202\323\344\223\002@\022>/v1/outpatient/med" +
+      "ical_record/{patient_id}/{medical_record" +
+      "_id}BQ\n\014zeus.patientB\021PatientOuterClassZ" +
+      ".gitlab.yzygs.com/physician/idl/go/zeus/" +
+      "patientb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -18840,7 +19210,7 @@ public final class PatientOuterClass {
     internal_static_zeus_patient_ChinesePrescription_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_patient_ChinesePrescription_descriptor,
-        new java.lang.String[] { "OutpatientNo", "MedicalOrganizationCode", "OutpatientNumber", "PrescriptionNumber", "PrescriptionType", "PrescriptionCreateDate", "PrescriptionDays", "PrescriptionDepartmentName", "PrescriptionDepartmentId", "PatientName", "PatientId", "Sex", "AgeYear", "TmcDiseaseCode", "TmcSymptomsCode", "TmcDecoctionCount", "TmcDecoctionMethod", "TmcUseMethod", "Method", "PrescriptionDrugsDoctor", "PrescriptionExamineDoctor", "PrescriptionFormulaDoctor", "PrescriptionCheckDoctor", "PrescriptionGrantDoctor", "PrescriptionNote", "Items", });
+        new java.lang.String[] { "OutpatientNo", "MedicalOrganizationCode", "OutpatientNumber", "PrescriptionNumber", "PrescriptionType", "PrescriptionCreateDate", "PrescriptionDays", "PrescriptionDepartmentName", "PrescriptionDepartmentId", "PatientName", "PatientId", "Sex", "AgeYear", "TmcDiseaseCode", "TmcSymptomsCode", "TmcDecoctionCount", "TmcDecoctionMethod", "TmcUseMethod", "Method", "PrescriptionDrugsDoctor", "PrescriptionExamineDoctor", "PrescriptionFormulaDoctor", "PrescriptionCheckDoctor", "PrescriptionGrantDoctor", "PrescriptionNote", "Items", "TmcDecoctionMethodName", "TmcUseMethodName", });
     internal_static_zeus_patient_MedicalRecordInspect_descriptor =
       getDescriptor().getMessageTypes().get(8);
     internal_static_zeus_patient_MedicalRecordInspect_fieldAccessorTable = new

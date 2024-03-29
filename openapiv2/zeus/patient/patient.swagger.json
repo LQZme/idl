@@ -768,6 +768,14 @@
             "$ref": "#/definitions/medicalTMedicalRecordOutpatientChinesePrescription"
           },
           "title": "处方药品详情"
+        },
+        "tmcDecoctionMethodName": {
+          "type": "string",
+          "title": "处方加工名称"
+        },
+        "tmcUseMethodName": {
+          "type": "string",
+          "title": "药品加工名称"
         }
       }
     },
