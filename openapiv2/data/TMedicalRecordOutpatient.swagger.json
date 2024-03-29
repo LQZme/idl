@@ -419,6 +419,14 @@
           "type": "number",
           "format": "double",
           "title": "BMI"
+        },
+        "hospitalAreaName": {
+          "type": "string",
+          "title": "病区名称"
+        },
+        "bedRoom": {
+          "type": "string",
+          "title": "床号"
         }
       }
     },
@@ -805,6 +813,14 @@
           "type": "number",
           "format": "double",
           "title": "BMI"
+        },
+        "hospitalAreaName": {
+          "type": "string",
+          "title": "病区名称"
+        },
+        "bedRoom": {
+          "type": "string",
+          "title": "床号"
         }
       }
     },
@@ -1079,6 +1095,14 @@
           "type": "number",
           "format": "double",
           "title": "BMI"
+        },
+        "hospitalAreaName": {
+          "type": "string",
+          "title": "病区名称"
+        },
+        "bedRoom": {
+          "type": "string",
+          "title": "床号"
         }
       }
     },

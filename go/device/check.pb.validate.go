@@ -2208,3 +2208,105 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = CheckIdStatusResponseValidationError{}
+
+// Validate checks the field values on CheckIdRequest with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *CheckIdRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CheckIdRequest with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in CheckIdRequestMultiError,
+// or nil if none found.
+func (m *CheckIdRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CheckIdRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for CheckId
+
+	if len(errors) > 0 {
+		return CheckIdRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// CheckIdRequestMultiError is an error wrapping multiple validation errors
+// returned by CheckIdRequest.ValidateAll() if the designated constraints
+// aren't met.
+type CheckIdRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CheckIdRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CheckIdRequestMultiError) AllErrors() []error { return m }
+
+// CheckIdRequestValidationError is the validation error returned by
+// CheckIdRequest.Validate if the designated constraints aren't met.
+type CheckIdRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CheckIdRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CheckIdRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CheckIdRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CheckIdRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CheckIdRequestValidationError) ErrorName() string { return "CheckIdRequestValidationError" }
+
+// Error satisfies the builtin error interface
+func (e CheckIdRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCheckIdRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CheckIdRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CheckIdRequestValidationError{}

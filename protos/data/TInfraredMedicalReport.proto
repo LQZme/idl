@@ -48,6 +48,86 @@ service InfraredMedicalReportService {
   }
 }
 
+//脑卒中报告初始化结构
+message Brain {
+  string risk_level = 1; // 风险等级
+  string check_description = 2; //检查建议
+  string heat = 3; //热量
+  string ischemic_site = 4; //区域
+}
+
+//胸腺报告初始化结构
+message BreastExamReport {
+  LeftBreast left = 1;
+  RightBreast right = 2;
+  repeated AxillaryLymphNode axillary_lymph_nodes = 3;
+  string risk = 4;
+  string recommend = 5;
+  ArmpitOtherDesc armpit_other_desc = 6;
+  repeated Artery artery_checked = 7;
+  Position position = 8;
+  string radio_Value = 9;
+  string skin_lesions = 10;
+  string depressed = 11;
+  string degreeNum = 12;
+  string compareState = 13;
+}
+
+message LeftBreast {
+  string impression = 1;
+  repeated HeatSource heat_source = 2;
+  string nipple_areola = 3;
+  string armpit = 4;
+}
+
+message RightBreast {
+  string impression = 1;
+  repeated HeatSource heat_source = 2;
+  string nipple_areola = 3;
+  string armpit = 4;
+}
+
+message HeatSource {
+  string label = 1;
+  string value = 2;
+}
+
+message AxillaryLymphNode {
+  int32 id = 1;
+  string risk_level = 2;
+  string artery_description = 3;
+}
+
+message ArmpitOtherDesc {
+  string symmetry_description = 1;
+  string uniform_description = 2;
+  string gradient_description = 3;
+}
+
+message Artery {
+
+}
+
+message Position {
+
+}
+
+// 风险等级对应描述及解决方案字典
+message RiskDict {
+  int64 id = 1;
+  string code = 2; // 字典code
+  string risk_level = 3; // 风险等级
+  string check_description = 4; //检查建议
+  string check_project_description = 5; // 检查项目及风险因素介绍
+  string danger_description = 6; // 脑卒中可干预的危险因素
+  string diet_recommend = 7; // 脑供血不足饮食推荐
+  string day_suggestion = 8; // 日常建议
+  string drug_description = 9; // 药物
+  string surgery_description = 10; //介入手术
+  string science = 11; //科普
+  string heat = 12; //热量
+}
+
 message GetRequest{
   string check_id = 1;
 }
@@ -127,6 +207,38 @@ message InfraredMedicalReport{
 
   // 报告内容（json）
   string content = 31;
+
+
+
+  // 门诊流水号
+  string outpatient_no = 32;
+
+  // 住院号（
+  string inpatient_number = 33;
+
+
+  // 科室
+  string medical_department_name = 34;
+
+
+  // 病区
+  string hospital_area_name = 35;
+
+  // 病床号
+  string bedNumber = 36;
+
+  //检查申请医生
+  string inspectMedicalDoctorName = 37;
+
+  // 临床诊断：中医诊断 + 西医诊断 逗号分割
+  string inspection_result = 38;
+
+  // 检查部位
+  string check_position = 39;
+
+
+
+
 }
 
 message Syndrome {
