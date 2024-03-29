@@ -19378,7 +19378,7 @@ public final class InfraredMedicalReportClass {
      * 病床号
      * </pre>
      *
-     * <code>string bedNumber = 36;</code>
+     * <code>string bed_number = 36;</code>
      * @return The bedNumber.
      */
     java.lang.String getBedNumber();
@@ -19387,7 +19387,7 @@ public final class InfraredMedicalReportClass {
      * 病床号
      * </pre>
      *
-     * <code>string bedNumber = 36;</code>
+     * <code>string bed_number = 36;</code>
      * @return The bytes for bedNumber.
      */
     com.google.protobuf.ByteString
@@ -19398,7 +19398,7 @@ public final class InfraredMedicalReportClass {
      *检查申请医生
      * </pre>
      *
-     * <code>string inspectMedicalDoctorName = 37;</code>
+     * <code>string inspect_medical_doctor_name = 37;</code>
      * @return The inspectMedicalDoctorName.
      */
     java.lang.String getInspectMedicalDoctorName();
@@ -19407,7 +19407,7 @@ public final class InfraredMedicalReportClass {
      *检查申请医生
      * </pre>
      *
-     * <code>string inspectMedicalDoctorName = 37;</code>
+     * <code>string inspect_medical_doctor_name = 37;</code>
      * @return The bytes for inspectMedicalDoctorName.
      */
     com.google.protobuf.ByteString
@@ -21180,7 +21180,7 @@ public final class InfraredMedicalReportClass {
       }
     }
 
-    public static final int BEDNUMBER_FIELD_NUMBER = 36;
+    public static final int BED_NUMBER_FIELD_NUMBER = 36;
     @SuppressWarnings("serial")
     private volatile java.lang.Object bedNumber_ = "";
     /**
@@ -21188,7 +21188,7 @@ public final class InfraredMedicalReportClass {
      * 病床号
      * </pre>
      *
-     * <code>string bedNumber = 36;</code>
+     * <code>string bed_number = 36;</code>
      * @return The bedNumber.
      */
     @java.lang.Override
@@ -21209,7 +21209,7 @@ public final class InfraredMedicalReportClass {
      * 病床号
      * </pre>
      *
-     * <code>string bedNumber = 36;</code>
+     * <code>string bed_number = 36;</code>
      * @return The bytes for bedNumber.
      */
     @java.lang.Override
@@ -21227,7 +21227,7 @@ public final class InfraredMedicalReportClass {
       }
     }
 
-    public static final int INSPECTMEDICALDOCTORNAME_FIELD_NUMBER = 37;
+    public static final int INSPECT_MEDICAL_DOCTOR_NAME_FIELD_NUMBER = 37;
     @SuppressWarnings("serial")
     private volatile java.lang.Object inspectMedicalDoctorName_ = "";
     /**
@@ -21235,7 +21235,7 @@ public final class InfraredMedicalReportClass {
      *检查申请医生
      * </pre>
      *
-     * <code>string inspectMedicalDoctorName = 37;</code>
+     * <code>string inspect_medical_doctor_name = 37;</code>
      * @return The inspectMedicalDoctorName.
      */
     @java.lang.Override
@@ -21256,7 +21256,7 @@ public final class InfraredMedicalReportClass {
      *检查申请医生
      * </pre>
      *
-     * <code>string inspectMedicalDoctorName = 37;</code>
+     * <code>string inspect_medical_doctor_name = 37;</code>
      * @return The bytes for inspectMedicalDoctorName.
      */
     @java.lang.Override
@@ -21837,9 +21837,9 @@ public final class InfraredMedicalReportClass {
       hash = (53 * hash) + getMedicalDepartmentName().hashCode();
       hash = (37 * hash) + HOSPITAL_AREA_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getHospitalAreaName().hashCode();
-      hash = (37 * hash) + BEDNUMBER_FIELD_NUMBER;
+      hash = (37 * hash) + BED_NUMBER_FIELD_NUMBER;
       hash = (53 * hash) + getBedNumber().hashCode();
-      hash = (37 * hash) + INSPECTMEDICALDOCTORNAME_FIELD_NUMBER;
+      hash = (37 * hash) + INSPECT_MEDICAL_DOCTOR_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getInspectMedicalDoctorName().hashCode();
       hash = (37 * hash) + INSPECTION_RESULT_FIELD_NUMBER;
       hash = (53 * hash) + getInspectionResult().hashCode();
@@ -28283,7 +28283,7 @@ public final class InfraredMedicalReportClass {
        * 病床号
        * </pre>
        *
-       * <code>string bedNumber = 36;</code>
+       * <code>string bed_number = 36;</code>
        * @return The bedNumber.
        */
       public java.lang.String getBedNumber() {
@@ -28303,7 +28303,7 @@ public final class InfraredMedicalReportClass {
        * 病床号
        * </pre>
        *
-       * <code>string bedNumber = 36;</code>
+       * <code>string bed_number = 36;</code>
        * @return The bytes for bedNumber.
        */
       public com.google.protobuf.ByteString
@@ -28324,7 +28324,7 @@ public final class InfraredMedicalReportClass {
        * 病床号
        * </pre>
        *
-       * <code>string bedNumber = 36;</code>
+       * <code>string bed_number = 36;</code>
        * @param value The bedNumber to set.
        * @return This builder for chaining.
        */
@@ -28341,7 +28341,7 @@ public final class InfraredMedicalReportClass {
        * 病床号
        * </pre>
        *
-       * <code>string bedNumber = 36;</code>
+       * <code>string bed_number = 36;</code>
        * @return This builder for chaining.
        */
       public Builder clearBedNumber() {
@@ -28355,7 +28355,7 @@ public final class InfraredMedicalReportClass {
        * 病床号
        * </pre>
        *
-       * <code>string bedNumber = 36;</code>
+       * <code>string bed_number = 36;</code>
        * @param value The bytes for bedNumber to set.
        * @return This builder for chaining.
        */
@@ -28375,7 +28375,7 @@ public final class InfraredMedicalReportClass {
        *检查申请医生
        * </pre>
        *
-       * <code>string inspectMedicalDoctorName = 37;</code>
+       * <code>string inspect_medical_doctor_name = 37;</code>
        * @return The inspectMedicalDoctorName.
        */
       public java.lang.String getInspectMedicalDoctorName() {
@@ -28395,7 +28395,7 @@ public final class InfraredMedicalReportClass {
        *检查申请医生
        * </pre>
        *
-       * <code>string inspectMedicalDoctorName = 37;</code>
+       * <code>string inspect_medical_doctor_name = 37;</code>
        * @return The bytes for inspectMedicalDoctorName.
        */
       public com.google.protobuf.ByteString
@@ -28416,7 +28416,7 @@ public final class InfraredMedicalReportClass {
        *检查申请医生
        * </pre>
        *
-       * <code>string inspectMedicalDoctorName = 37;</code>
+       * <code>string inspect_medical_doctor_name = 37;</code>
        * @param value The inspectMedicalDoctorName to set.
        * @return This builder for chaining.
        */
@@ -28433,7 +28433,7 @@ public final class InfraredMedicalReportClass {
        *检查申请医生
        * </pre>
        *
-       * <code>string inspectMedicalDoctorName = 37;</code>
+       * <code>string inspect_medical_doctor_name = 37;</code>
        * @return This builder for chaining.
        */
       public Builder clearInspectMedicalDoctorName() {
@@ -28447,7 +28447,7 @@ public final class InfraredMedicalReportClass {
        *检查申请医生
        * </pre>
        *
-       * <code>string inspectMedicalDoctorName = 37;</code>
+       * <code>string inspect_medical_doctor_name = 37;</code>
        * @param value The bytes for inspectMedicalDoctorName to set.
        * @return This builder for chaining.
        */
@@ -30001,7 +30001,7 @@ public final class InfraredMedicalReportClass {
       "2#.data.medical.InfraredMedicalReport\0221\n" +
       "\014check_record\030\002 \001(\0132\033.data.medical.Check" +
       "RecordVo\0227\n\ncheck_info\030\003 \003(\0132#.data.medi" +
-      "cal.InfraredCheckResponse\"\331\t\n\025InfraredMe" +
+      "cal.InfraredCheckResponse\"\335\t\n\025InfraredMe" +
       "dicalReport\022\n\n\002id\030\001 \001(\003\022\021\n\treport_id\030\002 \001" +
       "(\t\022\020\n\010check_id\030\003 \001(\t\022\023\n\013report_time\030\004 \001(" +
       "\t\022\021\n\tdoctor_id\030\005 \001(\t\022\023\n\013doctor_name\030\006 \001(" +
@@ -30030,30 +30030,30 @@ public final class InfraredMedicalReportClass {
       "\n\007content\030\037 \001(\t\022\025\n\routpatient_no\030  \001(\t\022\030" +
       "\n\020inpatient_number\030! \001(\t\022\037\n\027medical_depa" +
       "rtment_name\030\" \001(\t\022\032\n\022hospital_area_name\030" +
-      "# \001(\t\022\021\n\tbedNumber\030$ \001(\t\022 \n\030inspectMedic" +
-      "alDoctorName\030% \001(\t\022\031\n\021inspection_result\030" +
-      "& \001(\t\022\026\n\016check_position\030\' \001(\t\"K\n\010Syndrom" +
-      "e\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022\023\n\013perform" +
-      "ance\030\003 \001(\t\022\016\n\006notice\030\004 \001(\t2\207\005\n\034InfraredM" +
-      "edicalReportService\022j\n\003Get\022\030.data.medica" +
-      "l.GetRequest\032\031.data.medical.GetResponse\"" +
-      ".\202\323\344\223\002(\022&/v1/infrared/medical/report/{ch" +
-      "eck_id}\022z\n\006GetOne\022\033.data.medical.GetOneR" +
-      "equest\032\034.data.medical.GetOneResponse\"5\202\323" +
-      "\344\223\002/\022-/v1/infrared/medical/report/{check" +
-      "_id}/{type}\022{\n\007GetList\022\034.data.medical.Ge" +
-      "tListRequest\032\035.data.medical.GetListRespo" +
-      "nse\"3\202\323\344\223\002-\022+/v1/infrared/medical/report" +
-      "/list/{check_id}\022z\n\006Create\022#.data.medica" +
-      "l.InfraredMedicalReport\032#.data.medical.I" +
-      "nfraredMedicalReport\"&\202\323\344\223\002 \"\033/v1/infrar" +
-      "ed/medical/report:\001*\022\205\001\n\006Update\022#.data.m" +
-      "edical.InfraredMedicalReport\032#.data.medi" +
-      "cal.InfraredMedicalReport\"1\202\323\344\223\002+\"&/v1/i" +
-      "nfrared/medical/report/{check_id}:\001*BR\n\014" +
-      "data.medicalB\032InfraredMedicalReportClass" +
-      "Z&gitlab.yzygs.com/physician/idl/go/data" +
-      "b\006proto3"
+      "# \001(\t\022\022\n\nbed_number\030$ \001(\t\022#\n\033inspect_med" +
+      "ical_doctor_name\030% \001(\t\022\031\n\021inspection_res" +
+      "ult\030& \001(\t\022\026\n\016check_position\030\' \001(\t\"K\n\010Syn" +
+      "drome\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022\023\n\013per" +
+      "formance\030\003 \001(\t\022\016\n\006notice\030\004 \001(\t2\207\005\n\034Infra" +
+      "redMedicalReportService\022j\n\003Get\022\030.data.me" +
+      "dical.GetRequest\032\031.data.medical.GetRespo" +
+      "nse\".\202\323\344\223\002(\022&/v1/infrared/medical/report" +
+      "/{check_id}\022z\n\006GetOne\022\033.data.medical.Get" +
+      "OneRequest\032\034.data.medical.GetOneResponse" +
+      "\"5\202\323\344\223\002/\022-/v1/infrared/medical/report/{c" +
+      "heck_id}/{type}\022{\n\007GetList\022\034.data.medica" +
+      "l.GetListRequest\032\035.data.medical.GetListR" +
+      "esponse\"3\202\323\344\223\002-\022+/v1/infrared/medical/re" +
+      "port/list/{check_id}\022z\n\006Create\022#.data.me" +
+      "dical.InfraredMedicalReport\032#.data.medic" +
+      "al.InfraredMedicalReport\"&\202\323\344\223\002 \"\033/v1/in" +
+      "frared/medical/report:\001*\022\205\001\n\006Update\022#.da" +
+      "ta.medical.InfraredMedicalReport\032#.data." +
+      "medical.InfraredMedicalReport\"1\202\323\344\223\002+\"&/" +
+      "v1/infrared/medical/report/{check_id}:\001*" +
+      "BR\n\014data.medicalB\032InfraredMedicalReportC" +
+      "lassZ&gitlab.yzygs.com/physician/idl/go/" +
+      "datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

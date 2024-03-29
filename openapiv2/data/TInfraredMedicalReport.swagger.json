@@ -324,11 +324,11 @@
                   "type": "string",
                   "title": "病区"
                 },
-                "bedNumber": {
+                "bed_number": {
                   "type": "string",
                   "title": "病床号"
                 },
-                "inspectMedicalDoctorName": {
+                "inspect_medical_doctor_name": {
                   "type": "string",
                   "title": "检查申请医生"
                 },
@@ -1008,11 +1008,11 @@
           "type": "string",
           "title": "病区"
         },
-        "bedNumber": {
+        "bed_number": {
           "type": "string",
           "title": "病床号"
         },
-        "inspectMedicalDoctorName": {
+        "inspect_medical_doctor_name": {
           "type": "string",
           "title": "检查申请医生"
         },

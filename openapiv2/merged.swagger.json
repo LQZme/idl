@@ -5003,7 +5003,7 @@
 									"title": "申请时间",
 									"type": "string"
 								},
-								"bedNumber": {
+								"bed_number": {
 									"title": "病床号",
 									"type": "string"
 								},
@@ -5077,7 +5077,7 @@
 									"title": "住院号（",
 									"type": "string"
 								},
-								"inspectMedicalDoctorName": {
+								"inspect_medical_doctor_name": {
 									"title": "检查申请医生",
 									"type": "string"
 								},
@@ -18160,7 +18160,7 @@
 					"title": "申请时间",
 					"type": "string"
 				},
-				"bedNumber": {
+				"bed_number": {
 					"title": "病床号",
 					"type": "string"
 				},
@@ -18238,7 +18238,7 @@
 					"title": "住院号（",
 					"type": "string"
 				},
-				"inspectMedicalDoctorName": {
+				"inspect_medical_doctor_name": {
 					"title": "检查申请医生",
 					"type": "string"
 				},
