@@ -7998,12 +7998,6 @@ public final class ExaminationMedicalAdviceOuterClass {
      */
     apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.InspectionSiteOrBuilder getItemsOrBuilder(
         int index);
-
-    /**
-     * <code>int64 total = 2;</code>
-     * @return The total.
-     */
-    long getTotal();
   }
   /**
    * Protobuf type {@code apollo.examination_medical_advice.GetSiteListResponse}
@@ -8082,17 +8076,6 @@ public final class ExaminationMedicalAdviceOuterClass {
       return items_.get(index);
     }
 
-    public static final int TOTAL_FIELD_NUMBER = 2;
-    private long total_ = 0L;
-    /**
-     * <code>int64 total = 2;</code>
-     * @return The total.
-     */
-    @java.lang.Override
-    public long getTotal() {
-      return total_;
-    }
-
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -8110,9 +8093,6 @@ public final class ExaminationMedicalAdviceOuterClass {
       for (int i = 0; i < items_.size(); i++) {
         output.writeMessage(1, items_.get(i));
       }
-      if (total_ != 0L) {
-        output.writeInt64(2, total_);
-      }
       getUnknownFields().writeTo(output);
     }
 
@@ -8125,10 +8105,6 @@ public final class ExaminationMedicalAdviceOuterClass {
       for (int i = 0; i < items_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(1, items_.get(i));
-      }
-      if (total_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(2, total_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -8147,8 +8123,6 @@ public final class ExaminationMedicalAdviceOuterClass {
 
       if (!getItemsList()
           .equals(other.getItemsList())) return false;
-      if (getTotal()
-          != other.getTotal()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -8164,9 +8138,6 @@ public final class ExaminationMedicalAdviceOuterClass {
         hash = (37 * hash) + ITEMS_FIELD_NUMBER;
         hash = (53 * hash) + getItemsList().hashCode();
       }
-      hash = (37 * hash) + TOTAL_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getTotal());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -8305,7 +8276,6 @@ public final class ExaminationMedicalAdviceOuterClass {
           itemsBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);
-        total_ = 0L;
         return this;
       }
 
@@ -8352,9 +8322,6 @@ public final class ExaminationMedicalAdviceOuterClass {
 
       private void buildPartial0(apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetSiteListResponse result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.total_ = total_;
-        }
       }
 
       @java.lang.Override
@@ -8427,9 +8394,6 @@ public final class ExaminationMedicalAdviceOuterClass {
             }
           }
         }
-        if (other.getTotal() != 0L) {
-          setTotal(other.getTotal());
-        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -8469,11 +8433,6 @@ public final class ExaminationMedicalAdviceOuterClass {
                 }
                 break;
               } // case 10
-              case 16: {
-                total_ = input.readInt64();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 16
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -8730,38 +8689,6 @@ public final class ExaminationMedicalAdviceOuterClass {
         }
         return itemsBuilder_;
       }
-
-      private long total_ ;
-      /**
-       * <code>int64 total = 2;</code>
-       * @return The total.
-       */
-      @java.lang.Override
-      public long getTotal() {
-        return total_;
-      }
-      /**
-       * <code>int64 total = 2;</code>
-       * @param value The total to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTotal(long value) {
-
-        total_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int64 total = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearTotal() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        total_ = 0L;
-        onChanged();
-        return this;
-      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -8849,18 +8776,6 @@ public final class ExaminationMedicalAdviceOuterClass {
      */
     com.google.protobuf.ByteString
         getSiteBytes();
-
-    /**
-     * <code>int64 page = 2;</code>
-     * @return The page.
-     */
-    long getPage();
-
-    /**
-     * <code>int64 page_size = 3;</code>
-     * @return The pageSize.
-     */
-    long getPageSize();
   }
   /**
    * Protobuf type {@code apollo.examination_medical_advice.GetSiteListRequest}
@@ -8945,28 +8860,6 @@ public final class ExaminationMedicalAdviceOuterClass {
       }
     }
 
-    public static final int PAGE_FIELD_NUMBER = 2;
-    private long page_ = 0L;
-    /**
-     * <code>int64 page = 2;</code>
-     * @return The page.
-     */
-    @java.lang.Override
-    public long getPage() {
-      return page_;
-    }
-
-    public static final int PAGE_SIZE_FIELD_NUMBER = 3;
-    private long pageSize_ = 0L;
-    /**
-     * <code>int64 page_size = 3;</code>
-     * @return The pageSize.
-     */
-    @java.lang.Override
-    public long getPageSize() {
-      return pageSize_;
-    }
-
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -8984,12 +8877,6 @@ public final class ExaminationMedicalAdviceOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(site_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, site_);
       }
-      if (page_ != 0L) {
-        output.writeInt64(2, page_);
-      }
-      if (pageSize_ != 0L) {
-        output.writeInt64(3, pageSize_);
-      }
       getUnknownFields().writeTo(output);
     }
 
@@ -9001,14 +8888,6 @@ public final class ExaminationMedicalAdviceOuterClass {
       size = 0;
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(site_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, site_);
-      }
-      if (page_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(2, page_);
-      }
-      if (pageSize_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(3, pageSize_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -9027,10 +8906,6 @@ public final class ExaminationMedicalAdviceOuterClass {
 
       if (!getSite()
           .equals(other.getSite())) return false;
-      if (getPage()
-          != other.getPage()) return false;
-      if (getPageSize()
-          != other.getPageSize()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -9044,12 +8919,6 @@ public final class ExaminationMedicalAdviceOuterClass {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + SITE_FIELD_NUMBER;
       hash = (53 * hash) + getSite().hashCode();
-      hash = (37 * hash) + PAGE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getPage());
-      hash = (37 * hash) + PAGE_SIZE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getPageSize());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -9182,8 +9051,6 @@ public final class ExaminationMedicalAdviceOuterClass {
         super.clear();
         bitField0_ = 0;
         site_ = "";
-        page_ = 0L;
-        pageSize_ = 0L;
         return this;
       }
 
@@ -9219,12 +9086,6 @@ public final class ExaminationMedicalAdviceOuterClass {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.site_ = site_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.page_ = page_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.pageSize_ = pageSize_;
         }
       }
 
@@ -9277,12 +9138,6 @@ public final class ExaminationMedicalAdviceOuterClass {
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (other.getPage() != 0L) {
-          setPage(other.getPage());
-        }
-        if (other.getPageSize() != 0L) {
-          setPageSize(other.getPageSize());
-        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -9314,16 +9169,6 @@ public final class ExaminationMedicalAdviceOuterClass {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
-              case 16: {
-                page_ = input.readInt64();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 16
-              case 24: {
-                pageSize_ = input.readInt64();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 24
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -9429,70 +9274,6 @@ public final class ExaminationMedicalAdviceOuterClass {
         checkByteStringIsUtf8(value);
         site_ = value;
         bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-
-      private long page_ ;
-      /**
-       * <code>int64 page = 2;</code>
-       * @return The page.
-       */
-      @java.lang.Override
-      public long getPage() {
-        return page_;
-      }
-      /**
-       * <code>int64 page = 2;</code>
-       * @param value The page to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPage(long value) {
-
-        page_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int64 page = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPage() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        page_ = 0L;
-        onChanged();
-        return this;
-      }
-
-      private long pageSize_ ;
-      /**
-       * <code>int64 page_size = 3;</code>
-       * @return The pageSize.
-       */
-      @java.lang.Override
-      public long getPageSize() {
-        return pageSize_;
-      }
-      /**
-       * <code>int64 page_size = 3;</code>
-       * @param value The pageSize to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPageSize(long value) {
-
-        pageSize_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int64 page_size = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPageSize() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        pageSize_ = 0L;
         onChanged();
         return this;
       }
@@ -9635,25 +9416,24 @@ public final class ExaminationMedicalAdviceOuterClass {
       "\001(\t\"\'\n\nGetRequest\022\031\n\021medical_record_id\030\001" +
       " \001(\003\"e\n\016InspectionSite\022\n\n\002id\030\001 \001(\003\022\014\n\004si" +
       "te\030\002 \001(\t\022\017\n\007creator\030\003 \001(\t\022\023\n\013create_time" +
-      "\030\004 \001(\t\022\023\n\013update_time\030\005 \001(\t\"f\n\023GetSiteLi" +
+      "\030\004 \001(\t\022\023\n\013update_time\030\005 \001(\t\"W\n\023GetSiteLi" +
       "stResponse\022@\n\005items\030\001 \003(\01321.apollo.exami" +
-      "nation_medical_advice.InspectionSite\022\r\n\005" +
-      "total\030\002 \001(\003\"C\n\022GetSiteListRequest\022\014\n\004sit" +
-      "e\030\001 \001(\t\022\014\n\004page\030\002 \001(\003\022\021\n\tpage_size\030\003 \001(\003" +
-      "2\226\003\n\037ExaminationMedicalAdviceService\022o\n\006" +
-      "Create\0220.apollo.examination_medical_advi" +
-      "ce.CreateRequest\0321.apollo.examination_me" +
-      "dical_advice.CreateResponse\"\000\022f\n\003Get\022-.a" +
-      "pollo.examination_medical_advice.GetRequ" +
-      "est\032..apollo.examination_medical_advice." +
-      "GetResponse\"\000\022\231\001\n\013GetSiteList\0225.apollo.e" +
-      "xamination_medical_advice.GetSiteListReq" +
-      "uest\0326.apollo.examination_medical_advice" +
-      ".GetSiteListResponse\"\033\202\323\344\223\002\025\022\023/v1/inspec" +
-      "tion_siteB\214\001\n!apollo.examination_medical" +
-      "_adviceB\"ExaminationMedicalAdviceOuterCl" +
-      "assZCgitlab.yzygs.com/physician/idl/go/a" +
-      "pollo/examination_medical_adviceb\006proto3"
+      "nation_medical_advice.InspectionSite\"\"\n\022" +
+      "GetSiteListRequest\022\014\n\004site\030\001 \001(\t2\226\003\n\037Exa" +
+      "minationMedicalAdviceService\022o\n\006Create\0220" +
+      ".apollo.examination_medical_advice.Creat" +
+      "eRequest\0321.apollo.examination_medical_ad" +
+      "vice.CreateResponse\"\000\022f\n\003Get\022-.apollo.ex" +
+      "amination_medical_advice.GetRequest\032..ap" +
+      "ollo.examination_medical_advice.GetRespo" +
+      "nse\"\000\022\231\001\n\013GetSiteList\0225.apollo.examinati" +
+      "on_medical_advice.GetSiteListRequest\0326.a" +
+      "pollo.examination_medical_advice.GetSite" +
+      "ListResponse\"\033\202\323\344\223\002\025\022\023/v1/inspection_sit" +
+      "eB\214\001\n!apollo.examination_medical_adviceB" +
+      "\"ExaminationMedicalAdviceOuterClassZCgit" +
+      "lab.yzygs.com/physician/idl/go/apollo/ex" +
+      "amination_medical_adviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -9702,13 +9482,13 @@ public final class ExaminationMedicalAdviceOuterClass {
     internal_static_apollo_examination_medical_advice_GetSiteListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_examination_medical_advice_GetSiteListResponse_descriptor,
-        new java.lang.String[] { "Items", "Total", });
+        new java.lang.String[] { "Items", });
     internal_static_apollo_examination_medical_advice_GetSiteListRequest_descriptor =
       getDescriptor().getMessageTypes().get(7);
     internal_static_apollo_examination_medical_advice_GetSiteListRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_examination_medical_advice_GetSiteListRequest_descriptor,
-        new java.lang.String[] { "Site", "Page", "PageSize", });
+        new java.lang.String[] { "Site", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

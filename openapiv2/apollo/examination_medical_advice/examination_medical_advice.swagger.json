@@ -41,20 +41,6 @@
             "in": "query",
             "required": false,
             "type": "string"
-          },
-          {
-            "name": "page",
-            "in": "query",
-            "required": false,
-            "type": "string",
-            "format": "int64"
-          },
-          {
-            "name": "page_size",
-            "in": "query",
-            "required": false,
-            "type": "string",
-            "format": "int64"
           }
         ],
         "tags": [
@@ -186,10 +172,6 @@
             "type": "object",
             "$ref": "#/definitions/examination_medical_adviceInspectionSite"
           }
-        },
-        "total": {
-          "type": "string",
-          "format": "int64"
         }
       }
     },

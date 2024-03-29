@@ -5430,20 +5430,6 @@
 						"name": "site",
 						"required": false,
 						"type": "string"
-					},
-					{
-						"format": "int64",
-						"in": "query",
-						"name": "page",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"format": "int64",
-						"in": "query",
-						"name": "page_size",
-						"required": false,
-						"type": "string"
 					}
 				],
 				"responses": {
@@ -12557,10 +12543,6 @@
 						"type": "object"
 					},
 					"type": "array"
-				},
-				"total": {
-					"format": "int64",
-					"type": "string"
 				}
 			},
 			"type": "object"
