@@ -5420,6 +5420,52 @@
 				]
 			}
 		},
+		"/v1/inspection_site": {
+			"get": {
+				"operationId": "ExaminationMedicalAdviceService_GetSiteList",
+				"parameters": [
+					{
+						"description": "部位",
+						"in": "query",
+						"name": "site",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page_size",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/examination_medical_adviceGetSiteListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取检查部位列表",
+				"tags": [
+					"ExaminationMedicalAdviceService"
+				]
+			}
+		},
 		"/v1/mechanism/menu/list": {
 			"get": {
 				"operationId": "MechanismOptInfoService_mechanismMenuList",
@@ -12495,6 +12541,47 @@
 						"type": "object"
 					},
 					"type": "array"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"examination_medical_adviceGetSiteListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/examination_medical_adviceInspectionSite",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"examination_medical_adviceInspectionSite": {
+			"properties": {
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"creator": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"site": {
+					"title": "部位",
+					"type": "string"
 				},
 				"update_time": {
 					"title": "更新时间",
