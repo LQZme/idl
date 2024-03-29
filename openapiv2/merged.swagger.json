@@ -15618,14 +15618,6 @@
 					"title": "处方有效天数",
 					"type": "integer"
 				},
-				"prescriptionDecoctionMethod": {
-					"title": "处方加工类型code",
-					"type": "string"
-				},
-				"prescriptionDecoctionName": {
-					"title": "处方加工类型名称",
-					"type": "string"
-				},
 				"prescriptionDepartmentId": {
 					"title": "处方开立科室id",
 					"type": "string"
@@ -15689,7 +15681,11 @@
 					"type": "string"
 				},
 				"tmcDecoctionMethod": {
-					"title": "中药饮片煎煮法",
+					"title": "处方加工code",
+					"type": "string"
+				},
+				"tmcDecoctionMethodName": {
+					"title": "处方加工名称",
 					"type": "string"
 				},
 				"tmcDecoctionPrescription": {
@@ -15705,7 +15701,11 @@
 					"type": "string"
 				},
 				"tmcUseMethod": {
-					"title": "中药用药方法",
+					"title": "药品加工code",
+					"type": "string"
+				},
+				"tmcUseMethodName": {
+					"title": "药品加工名称",
 					"type": "string"
 				},
 				"westernDiseaseCoding": {
@@ -19986,14 +19986,6 @@
 					"title": "处方有效天数",
 					"type": "integer"
 				},
-				"prescriptionDecoctionMethod": {
-					"title": "处方加工类型code",
-					"type": "string"
-				},
-				"prescriptionDecoctionName": {
-					"title": "处方加工类型名称",
-					"type": "string"
-				},
 				"prescriptionDepartmentId": {
 					"title": "处方开立科室id",
 					"type": "string"
@@ -20057,7 +20049,11 @@
 					"type": "string"
 				},
 				"tmcDecoctionMethod": {
-					"title": "中药饮片煎煮法",
+					"title": "处方加工code",
+					"type": "string"
+				},
+				"tmcDecoctionMethodName": {
+					"title": "处方加工名称",
 					"type": "string"
 				},
 				"tmcDecoctionPrescription": {
@@ -20073,7 +20069,11 @@
 					"type": "string"
 				},
 				"tmcUseMethod": {
-					"title": "中药用药方法",
+					"title": "药品加工code",
+					"type": "string"
+				},
+				"tmcUseMethodName": {
+					"title": "药品加工名称",
 					"type": "string"
 				},
 				"updateTime": {
@@ -22863,14 +22863,6 @@
 					"title": "处方有效天数",
 					"type": "integer"
 				},
-				"prescriptionDecoctionMethod": {
-					"title": "处方加工类型code",
-					"type": "string"
-				},
-				"prescriptionDecoctionName": {
-					"title": "处方加工类型名称",
-					"type": "string"
-				},
 				"prescriptionDepartmentId": {
 					"title": "处方开立科室id",
 					"type": "string"
@@ -22934,7 +22926,11 @@
 					"type": "string"
 				},
 				"tmcDecoctionMethod": {
-					"title": "中药饮片煎煮法",
+					"title": "处方加工code",
+					"type": "string"
+				},
+				"tmcDecoctionMethodName": {
+					"title": "处方加工名称",
 					"type": "string"
 				},
 				"tmcDecoctionPrescription": {
@@ -22950,7 +22946,11 @@
 					"type": "string"
 				},
 				"tmcUseMethod": {
-					"title": "中药用药方法",
+					"title": "药品加工code",
+					"type": "string"
+				},
+				"tmcUseMethodName": {
+					"title": "药品加工名称",
 					"type": "string"
 				},
 				"westernDiseaseCoding": {
