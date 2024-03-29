@@ -9419,21 +9419,22 @@ public final class ExaminationMedicalAdviceOuterClass {
       "\030\004 \001(\t\022\023\n\013update_time\030\005 \001(\t\"W\n\023GetSiteLi" +
       "stResponse\022@\n\005items\030\001 \003(\01321.apollo.exami" +
       "nation_medical_advice.InspectionSite\"\"\n\022" +
-      "GetSiteListRequest\022\014\n\004site\030\001 \001(\t2\226\003\n\037Exa" +
-      "minationMedicalAdviceService\022o\n\006Create\0220" +
-      ".apollo.examination_medical_advice.Creat" +
-      "eRequest\0321.apollo.examination_medical_ad" +
-      "vice.CreateResponse\"\000\022f\n\003Get\022-.apollo.ex" +
-      "amination_medical_advice.GetRequest\032..ap" +
-      "ollo.examination_medical_advice.GetRespo" +
-      "nse\"\000\022\231\001\n\013GetSiteList\0225.apollo.examinati" +
-      "on_medical_advice.GetSiteListRequest\0326.a" +
-      "pollo.examination_medical_advice.GetSite" +
-      "ListResponse\"\033\202\323\344\223\002\025\022\023/v1/inspection_sit" +
-      "eB\214\001\n!apollo.examination_medical_adviceB" +
-      "\"ExaminationMedicalAdviceOuterClassZCgit" +
-      "lab.yzygs.com/physician/idl/go/apollo/ex" +
-      "amination_medical_adviceb\006proto3"
+      "GetSiteListRequest\022\014\n\004site\030\001 \001(\t2\300\003\n\037Exa" +
+      "minationMedicalAdviceService\022\230\001\n\006Create\022" +
+      "0.apollo.examination_medical_advice.Crea" +
+      "teRequest\0321.apollo.examination_medical_a" +
+      "dvice.CreateResponse\")\202\323\344\223\002#\"\036/v1/examin" +
+      "ation_medical_advice:\001*\022f\n\003Get\022-.apollo." +
+      "examination_medical_advice.GetRequest\032.." +
+      "apollo.examination_medical_advice.GetRes" +
+      "ponse\"\000\022\231\001\n\013GetSiteList\0225.apollo.examina" +
+      "tion_medical_advice.GetSiteListRequest\0326" +
+      ".apollo.examination_medical_advice.GetSi" +
+      "teListResponse\"\033\202\323\344\223\002\025\022\023/v1/inspection_s" +
+      "iteB\214\001\n!apollo.examination_medical_advic" +
+      "eB\"ExaminationMedicalAdviceOuterClassZCg" +
+      "itlab.yzygs.com/physician/idl/go/apollo/" +
+      "examination_medical_adviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
