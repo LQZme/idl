@@ -6,7 +6,7 @@ option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/examination_medica
 option java_package = "apollo.examination_medical_advice";
 option java_outer_classname = "ExaminationMedicalAdviceOuterClass";
 import "google/protobuf/empty.proto";
-
+import "google/api/annotations.proto";
 
 service ExaminationMedicalAdviceService {
   // 创建检查项目
@@ -40,8 +40,8 @@ message ExaminationMedicalAdvice {
   string examination_name = 3; // 检查项目名称
   int64 total = 4; // 次数
   string unit = 5; // 单位
-//  int64 price = 6; // 单价（分）
-//  int64 total_price = 7; // 总价（分）
+  //  int64 price = 6; // 单价（分）
+  //  int64 total_price = 7; // 总价（分）
   string part = 8; // 检查部位
   string department_code = 9; // 执行科室编码
   string department = 10; // 执行科室名称
@@ -52,7 +52,7 @@ message ExaminationMedicalAdvice {
   string creator = 16; // 创建人
   string examination_no = 17; // 检查单号
   string outpatient_no = 20; //病历流水号
-  string apply_doctor =21; //申请医生
+  string apply_doctor = 21; //申请医生
   string apply_department = 22; //申请科室
 }
 
