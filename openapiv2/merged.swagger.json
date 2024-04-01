@@ -27971,12 +27971,20 @@
 				"create_time": {
 					"type": "string"
 				},
-				"doctor": {
-					"title": "医生",
+				"doctor_id": {
+					"title": "医生id",
+					"type": "string"
+				},
+				"doctor_name": {
+					"title": "医生姓名",
 					"type": "string"
 				},
 				"patient_id": {
 					"title": "患者id",
+					"type": "string"
+				},
+				"patient_name": {
+					"title": "患者姓名",
 					"type": "string"
 				},
 				"quote_content": {

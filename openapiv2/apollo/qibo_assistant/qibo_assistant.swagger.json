@@ -66,13 +66,21 @@
           "type": "string",
           "title": "内容"
         },
-        "doctor": {
+        "doctor_id": {
           "type": "string",
-          "title": "医生"
+          "title": "医生id"
+        },
+        "doctor_name": {
+          "type": "string",
+          "title": "医生姓名"
         },
         "patient_id": {
           "type": "string",
           "title": "患者id"
+        },
+        "patient_name": {
+          "type": "string",
+          "title": "患者姓名"
         },
         "create_time": {
           "type": "string"
