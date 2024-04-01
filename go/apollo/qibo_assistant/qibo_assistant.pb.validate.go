@@ -61,9 +61,13 @@ func (m *QuestionInfo) validate(all bool) error {
 
 	// no validation rules for Content
 
-	// no validation rules for Doctor
+	// no validation rules for DoctorId
+
+	// no validation rules for DoctorName
 
 	// no validation rules for PatientId
+
+	// no validation rules for PatientName
 
 	// no validation rules for Size
 
@@ -311,7 +315,7 @@ func (m *AssistantItem) validate(all bool) error {
 
 	// no validation rules for DoctorId
 
-	// no validation rules for DoctorName
+	// no validation rules for Doctor
 
 	// no validation rules for PatientId
 
