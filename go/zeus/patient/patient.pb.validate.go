@@ -1092,6 +1092,10 @@ func (m *ChinesePrescription) validate(all bool) error {
 
 	}
 
+	// no validation rules for TmcDecoctionMethodName
+
+	// no validation rules for TmcUseMethodName
+
 	if len(errors) > 0 {
 		return ChinesePrescriptionMultiError(errors)
 	}

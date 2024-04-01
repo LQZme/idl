@@ -103,7 +103,7 @@
     },
     "/v1/medicinal_material/search": {
       "get": {
-        "summary": "搜索列表",
+        "summary": "搜索",
         "operationId": "MedicinalMaterialService_Search",
         "responses": {
           "200": {

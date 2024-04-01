@@ -7280,7 +7280,7 @@
 						}
 					}
 				},
-				"summary": "搜索列表",
+				"summary": "搜索",
 				"tags": [
 					"MedicinalMaterialService"
 				]
@@ -7430,6 +7430,37 @@
 					}
 				},
 				"summary": "更新",
+				"tags": [
+					"MedicineDiagnosisService"
+				]
+			}
+		},
+		"/v1/medicine_diagnosis/search": {
+			"get": {
+				"operationId": "MedicineDiagnosisService_Search",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "search_body",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicine_diagnosisListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "搜索",
 				"tags": [
 					"MedicineDiagnosisService"
 				]
@@ -9456,6 +9487,37 @@
 				]
 			}
 		},
+		"/v1/syndrome/search": {
+			"get": {
+				"operationId": "SyndromeService_Search",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "search_body",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/syndromeListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "搜索",
+				"tags": [
+					"SyndromeService"
+				]
+			}
+		},
 		"/v1/syndrome/{id}": {
 			"delete": {
 				"operationId": "SyndromeService_Delete",
@@ -9619,6 +9681,37 @@
 				]
 			}
 		},
+		"/v1/therapeutic_method/search": {
+			"get": {
+				"operationId": "TherapeuticMethodService_Search",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "search_body",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/therapeutic_methodListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "搜索",
+				"tags": [
+					"TherapeuticMethodService"
+				]
+			}
+		},
 		"/v1/therapeutic_method/{id}": {
 			"delete": {
 				"operationId": "TherapeuticMethodService_Delete",
@@ -9649,6 +9742,29 @@
 				"summary": "删除",
 				"tags": [
 					"TherapeuticMethodService"
+				]
+			}
+		},
+		"/v1/tongue_ai_dict": {
+			"get": {
+				"operationId": "TongueAiDictService_List",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/tongue_ai_dictListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "列表",
+				"tags": [
+					"TongueAiDictService"
 				]
 			}
 		},
@@ -15565,7 +15681,11 @@
 					"type": "string"
 				},
 				"tmcDecoctionMethod": {
-					"title": "中药饮片煎煮法",
+					"title": "处方加工code",
+					"type": "string"
+				},
+				"tmcDecoctionMethodName": {
+					"title": "处方加工名称",
 					"type": "string"
 				},
 				"tmcDecoctionPrescription": {
@@ -15581,7 +15701,11 @@
 					"type": "string"
 				},
 				"tmcUseMethod": {
-					"title": "中药用药方法",
+					"title": "药品加工code",
+					"type": "string"
+				},
+				"tmcUseMethodName": {
+					"title": "药品加工名称",
 					"type": "string"
 				},
 				"westernDiseaseCoding": {
@@ -19925,7 +20049,11 @@
 					"type": "string"
 				},
 				"tmcDecoctionMethod": {
-					"title": "中药饮片煎煮法",
+					"title": "处方加工code",
+					"type": "string"
+				},
+				"tmcDecoctionMethodName": {
+					"title": "处方加工名称",
 					"type": "string"
 				},
 				"tmcDecoctionPrescription": {
@@ -19941,7 +20069,11 @@
 					"type": "string"
 				},
 				"tmcUseMethod": {
-					"title": "中药用药方法",
+					"title": "药品加工code",
+					"type": "string"
+				},
+				"tmcUseMethodName": {
+					"title": "药品加工名称",
 					"type": "string"
 				},
 				"updateTime": {
@@ -22794,7 +22926,11 @@
 					"type": "string"
 				},
 				"tmcDecoctionMethod": {
-					"title": "中药饮片煎煮法",
+					"title": "处方加工code",
+					"type": "string"
+				},
+				"tmcDecoctionMethodName": {
+					"title": "处方加工名称",
 					"type": "string"
 				},
 				"tmcDecoctionPrescription": {
@@ -22810,7 +22946,11 @@
 					"type": "string"
 				},
 				"tmcUseMethod": {
-					"title": "中药用药方法",
+					"title": "药品加工code",
+					"type": "string"
+				},
+				"tmcUseMethodName": {
+					"title": "药品加工名称",
 					"type": "string"
 				},
 				"westernDiseaseCoding": {
@@ -25682,8 +25822,16 @@
 					"title": "中药饮片煎煮法",
 					"type": "string"
 				},
+				"tmc_decoction_method_name": {
+					"title": "处方加工名称",
+					"type": "string"
+				},
 				"tmc_use_method": {
 					"title": "中药用药方法",
+					"type": "string"
+				},
+				"tmc_use_method_name": {
+					"title": "药品加工名称",
 					"type": "string"
 				}
 			},
@@ -26179,10 +26327,16 @@
 				"attribute": {
 					"type": "string"
 				},
-				"first_code": {
+				"first_drug_code": {
 					"type": "string"
 				},
-				"second_code": {
+				"first_drug_name": {
+					"type": "string"
+				},
+				"second_drug_code": {
+					"type": "string"
+				},
+				"second_drug_name": {
 					"type": "string"
 				}
 			},
@@ -26231,6 +26385,11 @@
 					"title": "加工类型, 中药材煎法id",
 					"type": "string"
 				},
+				"max_limit_quantity": {
+					"format": "int64",
+					"title": "最高限制数量",
+					"type": "string"
+				},
 				"prescription_id": {
 					"format": "int64",
 					"title": "处方id",
@@ -26239,6 +26398,11 @@
 				"quantity": {
 					"format": "int64",
 					"title": "数量",
+					"type": "string"
+				},
+				"toxicity": {
+					"format": "int64",
+					"title": "毒性 0无 1无毒 2小毒 3大毒 4有毒",
 					"type": "string"
 				},
 				"unit": {
@@ -27296,6 +27460,18 @@
 			"title": "中医治则治法字典表",
 			"type": "object"
 		},
+		"tongue_ai_dictListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/tongue_ai_dictTongueAiDict",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"tongue_ai_dictTongueAiDict": {
 			"properties": {
 				"code": {
@@ -27307,7 +27483,11 @@
 					"type": "string"
 				},
 				"name": {
-					"title": "名称",
+					"title": "舌诊标签完整名称",
+					"type": "string"
+				},
+				"short_name": {
+					"title": "简短名称",
 					"type": "string"
 				}
 			},

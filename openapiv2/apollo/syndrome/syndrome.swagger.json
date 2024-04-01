@@ -101,6 +101,37 @@
         ]
       }
     },
+    "/v1/syndrome/search": {
+      "get": {
+        "summary": "搜索",
+        "operationId": "SyndromeService_Search",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/syndromeListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "search_body",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "SyndromeService"
+        ]
+      }
+    },
     "/v1/syndrome/{id}": {
       "delete": {
         "summary": "删除",

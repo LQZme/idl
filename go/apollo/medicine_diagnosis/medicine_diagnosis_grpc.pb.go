@@ -25,6 +25,8 @@ const _ = grpc.SupportPackageIsVersion7
 type MedicineDiagnosisServiceClient interface {
 	// 获取列表
 	List(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*ListResponse, error)
+	// 搜索
+	Search(ctx context.Context, in *SearchRequest, opts ...grpc.CallOption) (*ListResponse, error)
 	// 创建
 	Create(ctx context.Context, in *MedicineDiagnosis, opts ...grpc.CallOption) (*MedicineDiagnosis, error)
 	// 更新
@@ -44,6 +46,15 @@ func NewMedicineDiagnosisServiceClient(cc grpc.ClientConnInterface) MedicineDiag
 func (c *medicineDiagnosisServiceClient) List(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*ListResponse, error) {
 	out := new(ListResponse)
 	err := c.cc.Invoke(ctx, "/apollo.medicine_diagnosis.MedicineDiagnosisService/List", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *medicineDiagnosisServiceClient) Search(ctx context.Context, in *SearchRequest, opts ...grpc.CallOption) (*ListResponse, error) {
+	out := new(ListResponse)
+	err := c.cc.Invoke(ctx, "/apollo.medicine_diagnosis.MedicineDiagnosisService/Search", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -83,6 +94,8 @@ func (c *medicineDiagnosisServiceClient) Delete(ctx context.Context, in *DeleteR
 type MedicineDiagnosisServiceServer interface {
 	// 获取列表
 	List(context.Context, *ListRequest) (*ListResponse, error)
+	// 搜索
+	Search(context.Context, *SearchRequest) (*ListResponse, error)
 	// 创建
 	Create(context.Context, *MedicineDiagnosis) (*MedicineDiagnosis, error)
 	// 更新
@@ -98,6 +111,9 @@ type UnimplementedMedicineDiagnosisServiceServer struct {
 
 func (UnimplementedMedicineDiagnosisServiceServer) List(context.Context, *ListRequest) (*ListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
+}
+func (UnimplementedMedicineDiagnosisServiceServer) Search(context.Context, *SearchRequest) (*ListResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method Search not implemented")
 }
 func (UnimplementedMedicineDiagnosisServiceServer) Create(context.Context, *MedicineDiagnosis) (*MedicineDiagnosis, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Create not implemented")
@@ -136,6 +152,24 @@ func _MedicineDiagnosisService_List_Handler(srv interface{}, ctx context.Context
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(MedicineDiagnosisServiceServer).List(ctx, req.(*ListRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _MedicineDiagnosisService_Search_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(SearchRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MedicineDiagnosisServiceServer).Search(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.medicine_diagnosis.MedicineDiagnosisService/Search",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MedicineDiagnosisServiceServer).Search(ctx, req.(*SearchRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -204,6 +238,10 @@ var MedicineDiagnosisService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "List",
 			Handler:    _MedicineDiagnosisService_List_Handler,
+		},
+		{
+			MethodName: "Search",
+			Handler:    _MedicineDiagnosisService_Search_Handler,
 		},
 		{
 			MethodName: "Create",
