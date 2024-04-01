@@ -12432,6 +12432,10 @@
 					"format": "int64",
 					"title": "病历id",
 					"type": "string"
+				},
+				"phone": {
+					"title": "病历手机号",
+					"type": "string"
 				}
 			},
 			"type": "object"
