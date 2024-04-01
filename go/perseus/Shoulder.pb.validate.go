@@ -1765,6 +1765,8 @@ func (m *ExternalTreatment) validate(all bool) error {
 
 	// no validation rules for Remark
 
+	// no validation rules for MatchingAcupoint
+
 	if len(errors) > 0 {
 		return ExternalTreatmentMultiError(errors)
 	}

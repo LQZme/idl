@@ -368,6 +368,9 @@
         },
         "remark": {
           "type": "string"
+        },
+        "matching_acupoint": {
+          "type": "string"
         }
       }
     },

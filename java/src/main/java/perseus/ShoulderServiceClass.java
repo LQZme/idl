@@ -11744,6 +11744,18 @@ public final class ShoulderServiceClass {
      */
     com.google.protobuf.ByteString
         getRemarkBytes();
+
+    /**
+     * <code>string matching_acupoint = 7;</code>
+     * @return The matchingAcupoint.
+     */
+    java.lang.String getMatchingAcupoint();
+    /**
+     * <code>string matching_acupoint = 7;</code>
+     * @return The bytes for matchingAcupoint.
+     */
+    com.google.protobuf.ByteString
+        getMatchingAcupointBytes();
   }
   /**
    * Protobuf type {@code perseus.ExternalTreatment}
@@ -11763,6 +11775,7 @@ public final class ShoulderServiceClass {
       desc_ = "";
       mainAcupoint_ = "";
       remark_ = "";
+      matchingAcupoint_ = "";
     }
 
     @java.lang.Override
@@ -11991,6 +12004,45 @@ public final class ShoulderServiceClass {
       }
     }
 
+    public static final int MATCHING_ACUPOINT_FIELD_NUMBER = 7;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object matchingAcupoint_ = "";
+    /**
+     * <code>string matching_acupoint = 7;</code>
+     * @return The matchingAcupoint.
+     */
+    @java.lang.Override
+    public java.lang.String getMatchingAcupoint() {
+      java.lang.Object ref = matchingAcupoint_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        matchingAcupoint_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string matching_acupoint = 7;</code>
+     * @return The bytes for matchingAcupoint.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMatchingAcupointBytes() {
+      java.lang.Object ref = matchingAcupoint_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        matchingAcupoint_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -12023,6 +12075,9 @@ public final class ShoulderServiceClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(remark_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 6, remark_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(matchingAcupoint_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, matchingAcupoint_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -12051,6 +12106,9 @@ public final class ShoulderServiceClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(remark_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, remark_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(matchingAcupoint_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, matchingAcupoint_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -12078,6 +12136,8 @@ public final class ShoulderServiceClass {
           != other.getType()) return false;
       if (!getRemark()
           .equals(other.getRemark())) return false;
+      if (!getMatchingAcupoint()
+          .equals(other.getMatchingAcupoint())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -12101,6 +12161,8 @@ public final class ShoulderServiceClass {
       hash = (53 * hash) + getType();
       hash = (37 * hash) + REMARK_FIELD_NUMBER;
       hash = (53 * hash) + getRemark().hashCode();
+      hash = (37 * hash) + MATCHING_ACUPOINT_FIELD_NUMBER;
+      hash = (53 * hash) + getMatchingAcupoint().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -12238,6 +12300,7 @@ public final class ShoulderServiceClass {
         mainAcupoint_ = "";
         type_ = 0;
         remark_ = "";
+        matchingAcupoint_ = "";
         return this;
       }
 
@@ -12288,6 +12351,9 @@ public final class ShoulderServiceClass {
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
           result.remark_ = remark_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.matchingAcupoint_ = matchingAcupoint_;
         }
       }
 
@@ -12363,6 +12429,11 @@ public final class ShoulderServiceClass {
           bitField0_ |= 0x00000020;
           onChanged();
         }
+        if (!other.getMatchingAcupoint().isEmpty()) {
+          matchingAcupoint_ = other.matchingAcupoint_;
+          bitField0_ |= 0x00000040;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -12419,6 +12490,11 @@ public final class ShoulderServiceClass {
                 bitField0_ |= 0x00000020;
                 break;
               } // case 50
+              case 58: {
+                matchingAcupoint_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 58
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -12824,6 +12900,78 @@ public final class ShoulderServiceClass {
         checkByteStringIsUtf8(value);
         remark_ = value;
         bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object matchingAcupoint_ = "";
+      /**
+       * <code>string matching_acupoint = 7;</code>
+       * @return The matchingAcupoint.
+       */
+      public java.lang.String getMatchingAcupoint() {
+        java.lang.Object ref = matchingAcupoint_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          matchingAcupoint_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string matching_acupoint = 7;</code>
+       * @return The bytes for matchingAcupoint.
+       */
+      public com.google.protobuf.ByteString
+          getMatchingAcupointBytes() {
+        java.lang.Object ref = matchingAcupoint_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          matchingAcupoint_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string matching_acupoint = 7;</code>
+       * @param value The matchingAcupoint to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMatchingAcupoint(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        matchingAcupoint_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string matching_acupoint = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMatchingAcupoint() {
+        matchingAcupoint_ = getDefaultInstance().getMatchingAcupoint();
+        bitField0_ = (bitField0_ & ~0x00000040);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string matching_acupoint = 7;</code>
+       * @param value The bytes for matchingAcupoint to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMatchingAcupointBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        matchingAcupoint_ = value;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -16038,45 +16186,45 @@ public final class ShoulderServiceClass {
       "\n\004code\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\014\n\004unit\030\003 \001(\t" +
       "\022\020\n\010quantity\030\004 \001(\005\"V\n\rTreatmentPlan\022E\n\032g" +
       "ranular_prescription_info\030\001 \001(\0132!.perseu" +
-      "s.GranularPrescriptionInfo\"r\n\021ExternalTr" +
-      "eatment\022\014\n\004code\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\014\n\004d" +
-      "esc\030\003 \001(\t\022\025\n\rmain_acupoint\030\004 \001(\t\022\014\n\004type" +
-      "\030\005 \001(\005\022\016\n\006remark\030\006 \001(\t\"#\n\004Sign\022\014\n\004item\030\001" +
-      " \001(\t\022\r\n\005yType\030\002 \001(\t\"$\n\004West\022\014\n\004item\030\001 \001(" +
-      "\t\022\016\n\006result\030\002 \001(\t\"7\n\007CHNItem\022\014\n\004item\030\001 \001" +
-      "(\t\022\020\n\010syndrome\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\"5\n\010We" +
-      "stItem\022\014\n\004item\030\001 \001(\t\022\r\n\005cycle\030\002 \001(\005\022\014\n\004n" +
-      "ame\030\003 \001(\t2\322\010\n\017ShoulderService\022n\n\rpainLab" +
-      "elList\022\033.perseus.painLabelListQuery\032#.pe" +
-      "rseus.painLabelListQueryResponse\"\033\202\323\344\223\002\025" +
-      "\022\023/v1/pain/label/list\022s\n\016InspectRecords\022" +
-      "\033.perseus.painLabelListQuery\032\".perseus.S" +
-      "houlderInspectVOResponse\" \202\323\344\223\002\032\022\030/inqui" +
-      "ry/inspect/records\022\200\001\n\017SaveInspectList\022(" +
-      ".perseus.ShoulderInspectAddReqDTORequest" +
-      "\032\035.perseus.ShoulderFlagResponse\"$\202\323\344\223\002\036\"" +
-      "\031/inquiry/inspect/saveList:\001*\022x\n\016Suggest" +
-      "Inspect\022\033.perseus.painLabelListQuery\032\".p" +
-      "erseus.ShoulderInspectVOResponse\"%\202\323\344\223\002\037" +
-      "\022\035/inquiry/inspect/algo/suggest\022y\n\020Diagn" +
-      "osisRecords\022\033.perseus.painLabelListQuery" +
-      "\032$.perseus.ShoulderDiagnosisVOResponse\"\"" +
-      "\202\323\344\223\002\034\022\032/inquiry/diagnosis/records\022\177\n\021Sa" +
-      "veDiagnosisList\022#.perseus.ShoulderDiagno" +
-      "sisAddReqDTO\032\035.perseus.ShoulderFlagRespo" +
-      "nse\"&\202\323\344\223\002 \"\033/inquiry/diagnosis/saveList" +
-      ":\001*\022~\n\020SuggestDiagnosis\022\033.perseus.painLa" +
-      "belListQuery\032$.perseus.ShoulderDiagnosis" +
-      "VOResponse\"\'\202\323\344\223\002!\022\037/inquiry/diagnosis/a" +
-      "lgo/suggest\022m\n\014TreatRecords\022\033.perseus.pa" +
-      "inLabelListQuery\032 .perseus.ShoulderTreat" +
-      "VOResponse\"\036\202\323\344\223\002\030\022\026/inquiry/treat/recor" +
-      "ds\022r\n\027DeleteByMedicalRecordId\022\033.perseus." +
-      "painLabelListQuery\032\035.perseus.ShoulderFla" +
-      "gResponse\"\033\202\323\344\223\002\025\022\023/inquiry/delete/allBJ" +
-      "\n\007perseusB\024ShoulderServiceClassZ)gitlab." +
-      "yzygs.com/physician/idl/go/perseusb\006prot" +
-      "o3"
+      "s.GranularPrescriptionInfo\"\215\001\n\021ExternalT" +
+      "reatment\022\014\n\004code\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\014\n\004" +
+      "desc\030\003 \001(\t\022\025\n\rmain_acupoint\030\004 \001(\t\022\014\n\004typ" +
+      "e\030\005 \001(\005\022\016\n\006remark\030\006 \001(\t\022\031\n\021matching_acup" +
+      "oint\030\007 \001(\t\"#\n\004Sign\022\014\n\004item\030\001 \001(\t\022\r\n\005yTyp" +
+      "e\030\002 \001(\t\"$\n\004West\022\014\n\004item\030\001 \001(\t\022\016\n\006result\030" +
+      "\002 \001(\t\"7\n\007CHNItem\022\014\n\004item\030\001 \001(\t\022\020\n\010syndro" +
+      "me\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\"5\n\010WestItem\022\014\n\004it" +
+      "em\030\001 \001(\t\022\r\n\005cycle\030\002 \001(\005\022\014\n\004name\030\003 \001(\t2\322\010" +
+      "\n\017ShoulderService\022n\n\rpainLabelList\022\033.per" +
+      "seus.painLabelListQuery\032#.perseus.painLa" +
+      "belListQueryResponse\"\033\202\323\344\223\002\025\022\023/v1/pain/l" +
+      "abel/list\022s\n\016InspectRecords\022\033.perseus.pa" +
+      "inLabelListQuery\032\".perseus.ShoulderInspe" +
+      "ctVOResponse\" \202\323\344\223\002\032\022\030/inquiry/inspect/r" +
+      "ecords\022\200\001\n\017SaveInspectList\022(.perseus.Sho" +
+      "ulderInspectAddReqDTORequest\032\035.perseus.S" +
+      "houlderFlagResponse\"$\202\323\344\223\002\036\"\031/inquiry/in" +
+      "spect/saveList:\001*\022x\n\016SuggestInspect\022\033.pe" +
+      "rseus.painLabelListQuery\032\".perseus.Shoul" +
+      "derInspectVOResponse\"%\202\323\344\223\002\037\022\035/inquiry/i" +
+      "nspect/algo/suggest\022y\n\020DiagnosisRecords\022" +
+      "\033.perseus.painLabelListQuery\032$.perseus.S" +
+      "houlderDiagnosisVOResponse\"\"\202\323\344\223\002\034\022\032/inq" +
+      "uiry/diagnosis/records\022\177\n\021SaveDiagnosisL" +
+      "ist\022#.perseus.ShoulderDiagnosisAddReqDTO" +
+      "\032\035.perseus.ShoulderFlagResponse\"&\202\323\344\223\002 \"" +
+      "\033/inquiry/diagnosis/saveList:\001*\022~\n\020Sugge" +
+      "stDiagnosis\022\033.perseus.painLabelListQuery" +
+      "\032$.perseus.ShoulderDiagnosisVOResponse\"\'" +
+      "\202\323\344\223\002!\022\037/inquiry/diagnosis/algo/suggest\022" +
+      "m\n\014TreatRecords\022\033.perseus.painLabelListQ" +
+      "uery\032 .perseus.ShoulderTreatVOResponse\"\036" +
+      "\202\323\344\223\002\030\022\026/inquiry/treat/records\022r\n\027Delete" +
+      "ByMedicalRecordId\022\033.perseus.painLabelLis" +
+      "tQuery\032\035.perseus.ShoulderFlagResponse\"\033\202" +
+      "\323\344\223\002\025\022\023/inquiry/delete/allBJ\n\007perseusB\024S" +
+      "houlderServiceClassZ)gitlab.yzygs.com/ph" +
+      "ysician/idl/go/perseusb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -16162,7 +16310,7 @@ public final class ShoulderServiceClass {
     internal_static_perseus_ExternalTreatment_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_ExternalTreatment_descriptor,
-        new java.lang.String[] { "Code", "Name", "Desc", "MainAcupoint", "Type", "Remark", });
+        new java.lang.String[] { "Code", "Name", "Desc", "MainAcupoint", "Type", "Remark", "MatchingAcupoint", });
     internal_static_perseus_Sign_descriptor =
       getDescriptor().getMessageTypes().get(13);
     internal_static_perseus_Sign_fieldAccessorTable = new

@@ -26533,6 +26533,9 @@
 				"main_acupoint": {
 					"type": "string"
 				},
+				"matching_acupoint": {
+					"type": "string"
+				},
 				"name": {
 					"type": "string"
 				},
