@@ -146,6 +146,38 @@
         ]
       }
     },
+    "/v1/qibo/last_checks": {
+      "get": {
+        "summary": "获取最近一次各检查结果",
+        "operationId": "QiboConsultationService_GetLastChecks",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/qibo_consultationGetLastChecksStatusResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "patient_id",
+            "description": "患者id",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "QiboConsultationService"
+        ]
+      }
+    },
     "/v1/qibo/treatment_recommend": {
       "post": {
         "summary": "治疗推荐",
@@ -801,6 +833,25 @@
       },
       "additionalProperties": {}
     },
+    "qibo_consultationCheckInfo": {
+      "type": "object",
+      "properties": {
+        "check_id": {
+          "type": "string",
+          "title": "检查号"
+        },
+        "status": {
+          "type": "string",
+          "format": "int64",
+          "title": "状态 -1未做检查，1报告生成中，2报告已发布"
+        },
+        "check_type": {
+          "type": "string",
+          "format": "int64",
+          "title": "检查项目  2 舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)"
+        }
+      }
+    },
     "qibo_consultationConsultationRequest": {
       "type": "object",
       "properties": {
@@ -837,7 +888,10 @@
           "format": "int64"
         },
         "content": {
-          "type": "string"
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
         },
         "tongue": {
           "type": "array",
@@ -853,6 +907,13 @@
         },
         "ai_recommend": {
           "type": "boolean"
+        },
+        "main_suit_free_input_content": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "用户自定义输入的主诉"
         }
       }
     },
@@ -906,6 +967,18 @@
           "items": {
             "type": "object",
             "$ref": "#/definitions/qibo_consultationDiagnosisItem"
+          }
+        }
+      }
+    },
+    "qibo_consultationGetLastChecksStatusResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationCheckInfo"
           }
         }
       }
@@ -974,6 +1047,19 @@
         "update_time": {
           "type": "string",
           "title": "更新时间"
+        },
+        "patient_id": {
+          "type": "string",
+          "title": "患者id"
+        },
+        "patient_name": {
+          "type": "string",
+          "title": "患者姓名"
+        },
+        "patient_age": {
+          "type": "string",
+          "format": "int64",
+          "title": "患者年龄"
         }
       },
       "title": "岐伯推荐内容点赞/点踩记录表"
@@ -1105,6 +1191,21 @@
             "type": "string"
           },
           "title": "脉象"
+        },
+        "coding": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "int64"
+          }
+        },
+        "external_treats": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
+          },
+          "title": "外治方案列表"
         }
       }
     },

@@ -502,8 +502,6 @@ func (m *ConsultationRequest) validate(all bool) error {
 
 	// no validation rules for Age
 
-	// no validation rules for Content
-
 	// no validation rules for AiRecommend
 
 	if len(errors) > 0 {
@@ -1296,6 +1294,40 @@ func (m *Recommend) validate(all bool) error {
 
 	// no validation rules for Score
 
+	for idx, item := range m.GetExternalTreats() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, RecommendValidationError{
+						field:  fmt.Sprintf("ExternalTreats[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, RecommendValidationError{
+						field:  fmt.Sprintf("ExternalTreats[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return RecommendValidationError{
+					field:  fmt.Sprintf("ExternalTreats[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
 	if len(errors) > 0 {
 		return RecommendMultiError(errors)
 	}
@@ -1589,6 +1621,12 @@ func (m *QiboFeedbackRecord) validate(all bool) error {
 
 	// no validation rules for UpdateTime
 
+	// no validation rules for PatientId
+
+	// no validation rules for PatientName
+
+	// no validation rules for PatientAge
+
 	if len(errors) > 0 {
 		return QiboFeedbackRecordMultiError(errors)
 	}
@@ -1668,3 +1706,349 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = QiboFeedbackRecordValidationError{}
+
+// Validate checks the field values on GetLastChecksStatusRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GetLastChecksStatusRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetLastChecksStatusRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetLastChecksStatusRequestMultiError, or nil if none found.
+func (m *GetLastChecksStatusRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetLastChecksStatusRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for PatientId
+
+	if len(errors) > 0 {
+		return GetLastChecksStatusRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetLastChecksStatusRequestMultiError is an error wrapping multiple
+// validation errors returned by GetLastChecksStatusRequest.ValidateAll() if
+// the designated constraints aren't met.
+type GetLastChecksStatusRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetLastChecksStatusRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetLastChecksStatusRequestMultiError) AllErrors() []error { return m }
+
+// GetLastChecksStatusRequestValidationError is the validation error returned
+// by GetLastChecksStatusRequest.Validate if the designated constraints aren't met.
+type GetLastChecksStatusRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetLastChecksStatusRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetLastChecksStatusRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetLastChecksStatusRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetLastChecksStatusRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetLastChecksStatusRequestValidationError) ErrorName() string {
+	return "GetLastChecksStatusRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetLastChecksStatusRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetLastChecksStatusRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetLastChecksStatusRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetLastChecksStatusRequestValidationError{}
+
+// Validate checks the field values on GetLastChecksStatusResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GetLastChecksStatusResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetLastChecksStatusResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetLastChecksStatusResponseMultiError, or nil if none found.
+func (m *GetLastChecksStatusResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetLastChecksStatusResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, GetLastChecksStatusResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, GetLastChecksStatusResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return GetLastChecksStatusResponseValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return GetLastChecksStatusResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetLastChecksStatusResponseMultiError is an error wrapping multiple
+// validation errors returned by GetLastChecksStatusResponse.ValidateAll() if
+// the designated constraints aren't met.
+type GetLastChecksStatusResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetLastChecksStatusResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetLastChecksStatusResponseMultiError) AllErrors() []error { return m }
+
+// GetLastChecksStatusResponseValidationError is the validation error returned
+// by GetLastChecksStatusResponse.Validate if the designated constraints
+// aren't met.
+type GetLastChecksStatusResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetLastChecksStatusResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetLastChecksStatusResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetLastChecksStatusResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetLastChecksStatusResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetLastChecksStatusResponseValidationError) ErrorName() string {
+	return "GetLastChecksStatusResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetLastChecksStatusResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetLastChecksStatusResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetLastChecksStatusResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetLastChecksStatusResponseValidationError{}
+
+// Validate checks the field values on CheckInfo with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *CheckInfo) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CheckInfo with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in CheckInfoMultiError, or nil
+// if none found.
+func (m *CheckInfo) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CheckInfo) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for CheckId
+
+	// no validation rules for Status
+
+	// no validation rules for CheckType
+
+	if len(errors) > 0 {
+		return CheckInfoMultiError(errors)
+	}
+
+	return nil
+}
+
+// CheckInfoMultiError is an error wrapping multiple validation errors returned
+// by CheckInfo.ValidateAll() if the designated constraints aren't met.
+type CheckInfoMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CheckInfoMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CheckInfoMultiError) AllErrors() []error { return m }
+
+// CheckInfoValidationError is the validation error returned by
+// CheckInfo.Validate if the designated constraints aren't met.
+type CheckInfoValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CheckInfoValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CheckInfoValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CheckInfoValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CheckInfoValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CheckInfoValidationError) ErrorName() string { return "CheckInfoValidationError" }
+
+// Error satisfies the builtin error interface
+func (e CheckInfoValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCheckInfo.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CheckInfoValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CheckInfoValidationError{}

@@ -16,7 +16,6 @@ import (
 	"github.com/grpc-ecosystem/grpc-gateway/v2/runtime"
 	"github.com/grpc-ecosystem/grpc-gateway/v2/utilities"
 	"gitlab.yzygs.com/physician/idl/go/apollo/check_dict"
-	"gitlab.yzygs.com/physician/idl/go/apollo/examination_medical_advice"
 	"gitlab.yzygs.com/physician/idl/go/apollo/external_treatment_medical_advice"
 	"gitlab.yzygs.com/physician/idl/go/apollo/external_treatment_plan"
 	"gitlab.yzygs.com/physician/idl/go/apollo/report"
@@ -597,7 +596,7 @@ func local_request_Openapi_CheckReportFromMechanism_0(ctx context.Context, marsh
 }
 
 func request_Openapi_CreatePatientCheck_0(ctx context.Context, marshaler runtime.Marshaler, client OpenapiClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq examination_medical_advice.CreateRequest
+	var protoReq data.CreateTMedicalRecordInspectRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -614,7 +613,7 @@ func request_Openapi_CreatePatientCheck_0(ctx context.Context, marshaler runtime
 }
 
 func local_request_Openapi_CreatePatientCheck_0(ctx context.Context, marshaler runtime.Marshaler, server OpenapiServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq examination_medical_advice.CreateRequest
+	var protoReq data.CreateTMedicalRecordInspectRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -635,7 +634,7 @@ var (
 )
 
 func request_Openapi_CancelPatientCheck_0(ctx context.Context, marshaler runtime.Marshaler, client OpenapiClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq examination_medical_advice.CheckID
+	var protoReq device.CheckIdStatusRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
@@ -651,7 +650,7 @@ func request_Openapi_CancelPatientCheck_0(ctx context.Context, marshaler runtime
 }
 
 func local_request_Openapi_CancelPatientCheck_0(ctx context.Context, marshaler runtime.Marshaler, server OpenapiServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq examination_medical_advice.CheckID
+	var protoReq device.CheckIdStatusRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {

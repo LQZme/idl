@@ -7,6 +7,7 @@ option java_package = "apollo.qibo_consultation";
 option java_outer_classname = "QiboConsultationClass";
 import "google/api/annotations.proto";
 import "apollo/assisted_consultation/assisted_consultation.proto";
+import "apollo/external_treatment_plan/external_treatment_plan.proto";
 
 // 岐伯问诊服务
 service QiboConsultationService {
@@ -43,6 +44,12 @@ service QiboConsultationService {
       body: "*"
     };
   }
+  // 获取最近一次各检查结果
+  rpc GetLastChecks(GetLastChecksStatusRequest) returns(GetLastChecksStatusResponse) {
+    option (google.api.http) = {
+      get: "/v1/qibo/last_checks"
+    };
+  }
 }
 
 message MainSuitRequest{
@@ -64,10 +71,11 @@ message ConsultationRequest{
    repeated item operation_status = 3;//首次发送时为空数组
    int64 sex = 4;//0男1女
    int64 age = 5;
-   string content = 6;
+   repeated string content = 6;
    repeated string tongue = 7;
    repeated string pulse = 8;
    bool ai_recommend = 9;
+   repeated string main_suit_free_input_content = 10; // 用户自定义输入的主诉
 }
 
 message ConsultationResponse{
@@ -117,6 +125,8 @@ message Recommend {
   repeated string coated_tongue = 16; // 舌苔
   repeated string tongue_quality = 17; // 舌质
   repeated string pulse_pattern = 18; // 脉象
+  repeated int64 coding = 20;
+  repeated apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19; // 外治方案列表
 }
 
 message DiagnosisItem {
@@ -140,4 +150,21 @@ message QiboFeedbackRecord {
   string mechanism_name = 6; //机构名称
   string create_time = 7; // 创建时间
   string update_time = 9; // 更新时间
+  string patient_id = 10; // 患者id
+  string patient_name = 11; // 患者姓名
+  int64 patient_age = 12; // 患者年龄
+}
+
+message GetLastChecksStatusRequest {
+  string patient_id = 1; // 患者id
+}
+
+message GetLastChecksStatusResponse {
+  repeated CheckInfo items = 1;
+}
+
+message CheckInfo {
+  string check_id = 1; // 检查号
+  int64 status = 2; // 状态 -1未做检查，1报告生成中，2报告已发布
+  int64 check_type = 3; // 检查项目  2 舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
 }

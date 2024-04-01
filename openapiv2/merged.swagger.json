@@ -641,6 +641,38 @@
 				]
 			}
 		},
+		"/infrared-check/clinicCheck/getRecordById": {
+			"get": {
+				"operationId": "CheckService_GetRecordById",
+				"parameters": [
+					{
+						"description": "检查id",
+						"in": "query",
+						"name": "checkId",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceCheckRecordVo"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据检查id获取检查详情",
+				"tags": [
+					"CheckService"
+				]
+			}
+		},
 		"/infrared-check/clinicCheck/list": {
 			"post": {
 				"operationId": "CheckService_QueryClinicCheckList",
@@ -917,7 +949,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/examination_medical_adviceCreateRequest"
+							"$ref": "#/definitions/medicalCreateTMedicalRecordInspectRequest"
 						}
 					}
 				],
@@ -925,7 +957,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/examination_medical_adviceCreateResponse"
+							"$ref": "#/definitions/medicalCreateTMedicalRecordInspectResponse"
 						}
 					},
 					"default": {
@@ -946,8 +978,17 @@
 				"operationId": "Openapi_CancelPatientCheck",
 				"parameters": [
 					{
+						"description": "检查id",
 						"in": "query",
-						"name": "check_id",
+						"name": "checkId",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "检查状态  检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布",
+						"format": "int64",
+						"in": "query",
+						"name": "checkStatus",
 						"required": false,
 						"type": "string"
 					}
@@ -956,8 +997,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"properties": {},
-							"type": "object"
+							"$ref": "#/definitions/deviceCheckIdStatusResponse"
 						}
 					},
 					"default": {
@@ -10021,6 +10061,38 @@
 					}
 				},
 				"summary": "点赞/点踩",
+				"tags": [
+					"QiboConsultationService"
+				]
+			}
+		},
+		"/v1/qibo/last_checks": {
+			"get": {
+				"operationId": "QiboConsultationService_GetLastChecks",
+				"parameters": [
+					{
+						"description": "患者id",
+						"in": "query",
+						"name": "patient_id",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/qibo_consultationGetLastChecksStatusResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取最近一次各检查结果",
 				"tags": [
 					"QiboConsultationService"
 				]
@@ -27977,6 +28049,25 @@
 			},
 			"type": "object"
 		},
+		"qibo_consultationCheckInfo": {
+			"properties": {
+				"check_id": {
+					"title": "检查号",
+					"type": "string"
+				},
+				"check_type": {
+					"format": "int64",
+					"title": "检查项目  2 舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)",
+					"type": "string"
+				},
+				"status": {
+					"format": "int64",
+					"title": "状态 -1未做检查，1报告生成中，2报告已发布",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"qibo_consultationConsultationRequest": {
 			"properties": {
 				"age": {
@@ -27987,13 +28078,23 @@
 					"type": "boolean"
 				},
 				"content": {
-					"type": "string"
+					"items": {
+						"type": "string"
+					},
+					"type": "array"
 				},
 				"main_suit": {
 					"items": {
 						"$ref": "#/definitions/qibo_consultationitem",
 						"type": "object"
 					},
+					"type": "array"
+				},
+				"main_suit_free_input_content": {
+					"items": {
+						"type": "string"
+					},
+					"title": "用户自定义输入的主诉",
 					"type": "array"
 				},
 				"operation_status": {
@@ -28086,6 +28187,18 @@
 			},
 			"type": "object"
 		},
+		"qibo_consultationGetLastChecksStatusResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/qibo_consultationCheckInfo",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"qibo_consultationMainSuitItem": {
 			"properties": {
 				"code": {
@@ -28137,6 +28250,19 @@
 					"title": "病历内容",
 					"type": "string"
 				},
+				"patient_age": {
+					"format": "int64",
+					"title": "患者年龄",
+					"type": "string"
+				},
+				"patient_id": {
+					"title": "患者id",
+					"type": "string"
+				},
+				"patient_name": {
+					"title": "患者姓名",
+					"type": "string"
+				},
 				"status": {
 					"format": "int64",
 					"title": "状态, 1无 2赞 3踩",
@@ -28178,6 +28304,13 @@
 					"title": "舌苔",
 					"type": "array"
 				},
+				"coding": {
+					"items": {
+						"format": "int64",
+						"type": "string"
+					},
+					"type": "array"
+				},
 				"diet_therapy": {
 					"items": {
 						"type": "string"
@@ -28204,6 +28337,14 @@
 						"type": "string"
 					},
 					"title": "外治方案",
+					"type": "array"
+				},
+				"external_treats": {
+					"items": {
+						"$ref": "#/definitions/external_treatment_planExternalTreatmentPlan",
+						"type": "object"
+					},
+					"title": "外治方案列表",
 					"type": "array"
 				},
 				"main_suit": {
@@ -28850,9 +28991,9 @@
 		"v1AuthResponse": {
 			"properties": {
 				"expiredTime": {
-					"format": "int64",
+					"format": "float",
 					"title": "token有效时长",
-					"type": "string"
+					"type": "number"
 				},
 				"token": {
 					"title": "认证token，加入http请求的Authorization中，Authorization: Bearer ${token}",
