@@ -20,7 +20,7 @@ message QuestionInfo {
   string type = 1; // 类型
   string content = 2; // 内容
   string doctor_id = 3; // 医生id
-  string doctor_name = 4; // 医生姓名
+  string doctor = 4; // 医生姓名
   string patient_id = 5; // 患者id
   string patient_name = 6; // 患者姓名
   int64 size = 7; // 页数
