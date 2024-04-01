@@ -165,6 +165,7 @@ message ExternalTreatment {
   string main_acupoint = 4;
   int32 type = 5;
   string remark = 6;
+  string matching_acupoint = 7;
 }
 
 
