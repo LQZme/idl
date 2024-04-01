@@ -433,9 +433,13 @@ func (m *Question) validate(all bool) error {
 
 	// no validation rules for SessionId
 
-	// no validation rules for Doctor
+	// no validation rules for DoctorId
+
+	// no validation rules for DoctorName
 
 	// no validation rules for PatientId
+
+	// no validation rules for PatientName
 
 	// no validation rules for MessageId
 
