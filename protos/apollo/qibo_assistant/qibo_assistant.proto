@@ -34,12 +34,14 @@ message AssistantLog {
 
 message AssistantItem {
   string content= 1; // 内容
-  string doctor = 2; // 医生
-  string patient_id = 3; // 患者id
-  string create_time = 4;
-  string role = 5;
-  int64 status = 6; // 状态，1进行中 -1停止
-  string quote_content = 7; //引用内容
+  string doctor_id = 2; // 医生id
+  string doctor_name = 3; // 医生姓名
+  string patient_id = 4; // 患者id
+  string patient_name = 5; // 患者姓名
+  string create_time = 6;
+  string role = 7;
+  int64 status = 8; // 状态，1进行中 -1停止
+  string quote_content = 9; //引用内容
 }
 
 message Question {
