@@ -19,10 +19,12 @@ service QiboAssistantService {
 message QuestionInfo {
   string type = 1; // 类型
   string content = 2; // 内容
-  string doctor = 3; // 医生
-  string patient_id = 4; // 患者id
-  int64 size = 5; // 页数
-  int64 page = 6; // 页码
+  string doctor_id = 3; // 医生id
+  string doctor_name = 4; // 医生姓名
+  string patient_id = 5; // 患者id
+  string patient_name = 6; // 患者姓名
+  int64 size = 7; // 页数
+  int64 page = 8; // 页码
 }
 
 message AssistantLog {
@@ -35,7 +37,7 @@ message AssistantLog {
 message AssistantItem {
   string content= 1; // 内容
   string doctor_id = 2; // 医生id
-  string doctor_name = 3; // 医生姓名
+  string doctor = 3; // 医生姓名
   string patient_id = 4; // 患者id
   string patient_name = 5; // 患者姓名
   string create_time = 6;
