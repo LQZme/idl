@@ -138,7 +138,7 @@
           "type": "string",
           "title": "医生id"
         },
-        "doctor_name": {
+        "doctor": {
           "type": "string",
           "title": "医生姓名"
         },

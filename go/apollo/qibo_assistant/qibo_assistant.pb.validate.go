@@ -63,7 +63,7 @@ func (m *QuestionInfo) validate(all bool) error {
 
 	// no validation rules for DoctorId
 
-	// no validation rules for DoctorName
+	// no validation rules for Doctor
 
 	// no validation rules for PatientId
 

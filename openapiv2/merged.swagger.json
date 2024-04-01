@@ -28032,12 +28032,12 @@
 					"title": "内容",
 					"type": "string"
 				},
-				"doctor_id": {
-					"title": "医生id",
+				"doctor": {
+					"title": "医生姓名",
 					"type": "string"
 				},
-				"doctor_name": {
-					"title": "医生姓名",
+				"doctor_id": {
+					"title": "医生id",
 					"type": "string"
 				},
 				"page": {
