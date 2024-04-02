@@ -11,6 +11,7 @@ import (
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
+	emptypb "google.golang.org/protobuf/types/known/emptypb"
 )
 
 // This is a compile-time assertion to ensure that this generated file
@@ -24,6 +25,8 @@ const _ = grpc.SupportPackageIsVersion7
 type TongueAiDictServiceClient interface {
 	// 获取
 	Get(ctx context.Context, in *GetRequest, opts ...grpc.CallOption) (*TongueAiDict, error)
+	// 列表
+	List(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*ListResponse, error)
 }
 
 type tongueAiDictServiceClient struct {
@@ -43,12 +46,23 @@ func (c *tongueAiDictServiceClient) Get(ctx context.Context, in *GetRequest, opt
 	return out, nil
 }
 
+func (c *tongueAiDictServiceClient) List(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*ListResponse, error) {
+	out := new(ListResponse)
+	err := c.cc.Invoke(ctx, "/apollo.tongue_ai_dict.TongueAiDictService/List", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // TongueAiDictServiceServer is the server API for TongueAiDictService service.
 // All implementations must embed UnimplementedTongueAiDictServiceServer
 // for forward compatibility
 type TongueAiDictServiceServer interface {
 	// 获取
 	Get(context.Context, *GetRequest) (*TongueAiDict, error)
+	// 列表
+	List(context.Context, *emptypb.Empty) (*ListResponse, error)
 	mustEmbedUnimplementedTongueAiDictServiceServer()
 }
 
@@ -58,6 +72,9 @@ type UnimplementedTongueAiDictServiceServer struct {
 
 func (UnimplementedTongueAiDictServiceServer) Get(context.Context, *GetRequest) (*TongueAiDict, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Get not implemented")
+}
+func (UnimplementedTongueAiDictServiceServer) List(context.Context, *emptypb.Empty) (*ListResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
 }
 func (UnimplementedTongueAiDictServiceServer) mustEmbedUnimplementedTongueAiDictServiceServer() {}
 
@@ -90,6 +107,24 @@ func _TongueAiDictService_Get_Handler(srv interface{}, ctx context.Context, dec 
 	return interceptor(ctx, in, info, handler)
 }
 
+func _TongueAiDictService_List_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(emptypb.Empty)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(TongueAiDictServiceServer).List(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.tongue_ai_dict.TongueAiDictService/List",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(TongueAiDictServiceServer).List(ctx, req.(*emptypb.Empty))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // TongueAiDictService_ServiceDesc is the grpc.ServiceDesc for TongueAiDictService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -100,6 +135,10 @@ var TongueAiDictService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "Get",
 			Handler:    _TongueAiDictService_Get_Handler,
+		},
+		{
+			MethodName: "List",
+			Handler:    _TongueAiDictService_List_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

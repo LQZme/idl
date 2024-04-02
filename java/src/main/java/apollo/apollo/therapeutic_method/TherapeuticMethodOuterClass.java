@@ -14,6 +14,558 @@ public final class TherapeuticMethodOuterClass {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
+  public interface SearchRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.therapeutic_method.SearchRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string search_body = 1;</code>
+     * @return The searchBody.
+     */
+    java.lang.String getSearchBody();
+    /**
+     * <code>string search_body = 1;</code>
+     * @return The bytes for searchBody.
+     */
+    com.google.protobuf.ByteString
+        getSearchBodyBytes();
+  }
+  /**
+   * Protobuf type {@code apollo.therapeutic_method.SearchRequest}
+   */
+  public static final class SearchRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.therapeutic_method.SearchRequest)
+      SearchRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use SearchRequest.newBuilder() to construct.
+    private SearchRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private SearchRequest() {
+      searchBody_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new SearchRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.therapeutic_method.TherapeuticMethodOuterClass.internal_static_apollo_therapeutic_method_SearchRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.therapeutic_method.TherapeuticMethodOuterClass.internal_static_apollo_therapeutic_method_SearchRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.therapeutic_method.TherapeuticMethodOuterClass.SearchRequest.class, apollo.therapeutic_method.TherapeuticMethodOuterClass.SearchRequest.Builder.class);
+    }
+
+    public static final int SEARCH_BODY_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object searchBody_ = "";
+    /**
+     * <code>string search_body = 1;</code>
+     * @return The searchBody.
+     */
+    @java.lang.Override
+    public java.lang.String getSearchBody() {
+      java.lang.Object ref = searchBody_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        searchBody_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string search_body = 1;</code>
+     * @return The bytes for searchBody.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getSearchBodyBytes() {
+      java.lang.Object ref = searchBody_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        searchBody_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(searchBody_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, searchBody_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(searchBody_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, searchBody_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.therapeutic_method.TherapeuticMethodOuterClass.SearchRequest)) {
+        return super.equals(obj);
+      }
+      apollo.therapeutic_method.TherapeuticMethodOuterClass.SearchRequest other = (apollo.therapeutic_method.TherapeuticMethodOuterClass.SearchRequest) obj;
+
+      if (!getSearchBody()
+          .equals(other.getSearchBody())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + SEARCH_BODY_FIELD_NUMBER;
+      hash = (53 * hash) + getSearchBody().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.therapeutic_method.TherapeuticMethodOuterClass.SearchRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.therapeutic_method.TherapeuticMethodOuterClass.SearchRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.therapeutic_method.TherapeuticMethodOuterClass.SearchRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.therapeutic_method.TherapeuticMethodOuterClass.SearchRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.therapeutic_method.TherapeuticMethodOuterClass.SearchRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.therapeutic_method.TherapeuticMethodOuterClass.SearchRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.therapeutic_method.TherapeuticMethodOuterClass.SearchRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.therapeutic_method.TherapeuticMethodOuterClass.SearchRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.therapeutic_method.TherapeuticMethodOuterClass.SearchRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.therapeutic_method.TherapeuticMethodOuterClass.SearchRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.therapeutic_method.TherapeuticMethodOuterClass.SearchRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.therapeutic_method.TherapeuticMethodOuterClass.SearchRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.therapeutic_method.TherapeuticMethodOuterClass.SearchRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.therapeutic_method.SearchRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.therapeutic_method.SearchRequest)
+        apollo.therapeutic_method.TherapeuticMethodOuterClass.SearchRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.therapeutic_method.TherapeuticMethodOuterClass.internal_static_apollo_therapeutic_method_SearchRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.therapeutic_method.TherapeuticMethodOuterClass.internal_static_apollo_therapeutic_method_SearchRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.therapeutic_method.TherapeuticMethodOuterClass.SearchRequest.class, apollo.therapeutic_method.TherapeuticMethodOuterClass.SearchRequest.Builder.class);
+      }
+
+      // Construct using apollo.therapeutic_method.TherapeuticMethodOuterClass.SearchRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        searchBody_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.therapeutic_method.TherapeuticMethodOuterClass.internal_static_apollo_therapeutic_method_SearchRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.therapeutic_method.TherapeuticMethodOuterClass.SearchRequest getDefaultInstanceForType() {
+        return apollo.therapeutic_method.TherapeuticMethodOuterClass.SearchRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.therapeutic_method.TherapeuticMethodOuterClass.SearchRequest build() {
+        apollo.therapeutic_method.TherapeuticMethodOuterClass.SearchRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.therapeutic_method.TherapeuticMethodOuterClass.SearchRequest buildPartial() {
+        apollo.therapeutic_method.TherapeuticMethodOuterClass.SearchRequest result = new apollo.therapeutic_method.TherapeuticMethodOuterClass.SearchRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.therapeutic_method.TherapeuticMethodOuterClass.SearchRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.searchBody_ = searchBody_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.therapeutic_method.TherapeuticMethodOuterClass.SearchRequest) {
+          return mergeFrom((apollo.therapeutic_method.TherapeuticMethodOuterClass.SearchRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.therapeutic_method.TherapeuticMethodOuterClass.SearchRequest other) {
+        if (other == apollo.therapeutic_method.TherapeuticMethodOuterClass.SearchRequest.getDefaultInstance()) return this;
+        if (!other.getSearchBody().isEmpty()) {
+          searchBody_ = other.searchBody_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                searchBody_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object searchBody_ = "";
+      /**
+       * <code>string search_body = 1;</code>
+       * @return The searchBody.
+       */
+      public java.lang.String getSearchBody() {
+        java.lang.Object ref = searchBody_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          searchBody_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string search_body = 1;</code>
+       * @return The bytes for searchBody.
+       */
+      public com.google.protobuf.ByteString
+          getSearchBodyBytes() {
+        java.lang.Object ref = searchBody_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          searchBody_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string search_body = 1;</code>
+       * @param value The searchBody to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSearchBody(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        searchBody_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string search_body = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSearchBody() {
+        searchBody_ = getDefaultInstance().getSearchBody();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string search_body = 1;</code>
+       * @param value The bytes for searchBody to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSearchBodyBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        searchBody_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.therapeutic_method.SearchRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.therapeutic_method.SearchRequest)
+    private static final apollo.therapeutic_method.TherapeuticMethodOuterClass.SearchRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.therapeutic_method.TherapeuticMethodOuterClass.SearchRequest();
+    }
+
+    public static apollo.therapeutic_method.TherapeuticMethodOuterClass.SearchRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<SearchRequest>
+        PARSER = new com.google.protobuf.AbstractParser<SearchRequest>() {
+      @java.lang.Override
+      public SearchRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<SearchRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<SearchRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.therapeutic_method.TherapeuticMethodOuterClass.SearchRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface TherapeuticMethodOrBuilder extends
       // @@protoc_insertion_point(interface_extends:apollo.therapeutic_method.TherapeuticMethod)
       com.google.protobuf.MessageOrBuilder {
@@ -3140,6 +3692,11 @@ public final class TherapeuticMethodOuterClass {
   }
 
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_therapeutic_method_SearchRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_therapeutic_method_SearchRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_therapeutic_method_TherapeuticMethod_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -3166,30 +3723,34 @@ public final class TherapeuticMethodOuterClass {
       "\n2apollo/therapeutic_method/therapeutic_" +
       "method.proto\022\031apollo.therapeutic_method\032" +
       "\033google/protobuf/empty.proto\032\034google/api" +
-      "/annotations.proto\"\242\001\n\021TherapeuticMethod" +
-      "\022\n\n\002id\030\001 \001(\003\022\014\n\004type\030\002 \001(\t\022\014\n\004code\030\003 \001(\t" +
-      "\022\014\n\004name\030\004 \001(\t\022\r\n\005alias\030\005 \001(\t\022\016\n\006status\030" +
-      "\006 \001(\003\022\016\n\006remark\030\007 \001(\t\022\023\n\013create_time\030\010 \001" +
-      "(\t\022\023\n\013update_time\030\t \001(\t\"K\n\014ListResponse\022" +
-      ";\n\005items\030\001 \003(\0132,.apollo.therapeutic_meth" +
-      "od.TherapeuticMethod\"\033\n\rDeleteRequest\022\n\n" +
-      "\002id\030\001 \001(\0032\210\004\n\030TherapeuticMethodService\022g" +
-      "\n\004List\022\026.google.protobuf.Empty\032\'.apollo." +
-      "therapeutic_method.ListResponse\"\036\202\323\344\223\002\030\022" +
-      "\026/v1/therapeutic_method\022\207\001\n\006Create\022,.apo" +
-      "llo.therapeutic_method.TherapeuticMethod" +
-      "\032,.apollo.therapeutic_method.Therapeutic" +
-      "Method\"!\202\323\344\223\002\033\"\026/v1/therapeutic_method:\001" +
-      "*\022\207\001\n\006Update\022,.apollo.therapeutic_method" +
-      ".TherapeuticMethod\032,.apollo.therapeutic_" +
-      "method.TherapeuticMethod\"!\202\323\344\223\002\033\032\026/v1/th" +
-      "erapeutic_method:\001*\022o\n\006Delete\022(.apollo.t" +
-      "herapeutic_method.DeleteRequest\032\026.google" +
-      ".protobuf.Empty\"#\202\323\344\223\002\035*\033/v1/therapeutic" +
-      "_method/{id}Bu\n\031apollo.therapeutic_metho" +
-      "dB\033TherapeuticMethodOuterClassZ;gitlab.y" +
-      "zygs.com/physician/idl/go/apollo/therape" +
-      "utic_methodb\006proto3"
+      "/annotations.proto\"$\n\rSearchRequest\022\023\n\013s" +
+      "earch_body\030\001 \001(\t\"\242\001\n\021TherapeuticMethod\022\n" +
+      "\n\002id\030\001 \001(\003\022\014\n\004type\030\002 \001(\t\022\014\n\004code\030\003 \001(\t\022\014" +
+      "\n\004name\030\004 \001(\t\022\r\n\005alias\030\005 \001(\t\022\016\n\006status\030\006 " +
+      "\001(\003\022\016\n\006remark\030\007 \001(\t\022\023\n\013create_time\030\010 \001(\t" +
+      "\022\023\n\013update_time\030\t \001(\t\"K\n\014ListResponse\022;\n" +
+      "\005items\030\001 \003(\0132,.apollo.therapeutic_method" +
+      ".TherapeuticMethod\"\033\n\rDeleteRequest\022\n\n\002i" +
+      "d\030\001 \001(\0032\215\005\n\030TherapeuticMethodService\022g\n\004" +
+      "List\022\026.google.protobuf.Empty\032\'.apollo.th" +
+      "erapeutic_method.ListResponse\"\036\202\323\344\223\002\030\022\026/" +
+      "v1/therapeutic_method\022\202\001\n\006Search\022(.apoll" +
+      "o.therapeutic_method.SearchRequest\032\'.apo" +
+      "llo.therapeutic_method.ListResponse\"%\202\323\344" +
+      "\223\002\037\022\035/v1/therapeutic_method/search\022\207\001\n\006C" +
+      "reate\022,.apollo.therapeutic_method.Therap" +
+      "euticMethod\032,.apollo.therapeutic_method." +
+      "TherapeuticMethod\"!\202\323\344\223\002\033\"\026/v1/therapeut" +
+      "ic_method:\001*\022\207\001\n\006Update\022,.apollo.therape" +
+      "utic_method.TherapeuticMethod\032,.apollo.t" +
+      "herapeutic_method.TherapeuticMethod\"!\202\323\344" +
+      "\223\002\033\032\026/v1/therapeutic_method:\001*\022o\n\006Delete" +
+      "\022(.apollo.therapeutic_method.DeleteReque" +
+      "st\032\026.google.protobuf.Empty\"#\202\323\344\223\002\035*\033/v1/" +
+      "therapeutic_method/{id}Bu\n\031apollo.therap" +
+      "eutic_methodB\033TherapeuticMethodOuterClas" +
+      "sZ;gitlab.yzygs.com/physician/idl/go/apo" +
+      "llo/therapeutic_methodb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -3197,20 +3758,26 @@ public final class TherapeuticMethodOuterClass {
           com.google.protobuf.EmptyProto.getDescriptor(),
           com.google.api.AnnotationsProto.getDescriptor(),
         });
-    internal_static_apollo_therapeutic_method_TherapeuticMethod_descriptor =
+    internal_static_apollo_therapeutic_method_SearchRequest_descriptor =
       getDescriptor().getMessageTypes().get(0);
+    internal_static_apollo_therapeutic_method_SearchRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_therapeutic_method_SearchRequest_descriptor,
+        new java.lang.String[] { "SearchBody", });
+    internal_static_apollo_therapeutic_method_TherapeuticMethod_descriptor =
+      getDescriptor().getMessageTypes().get(1);
     internal_static_apollo_therapeutic_method_TherapeuticMethod_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_therapeutic_method_TherapeuticMethod_descriptor,
         new java.lang.String[] { "Id", "Type", "Code", "Name", "Alias", "Status", "Remark", "CreateTime", "UpdateTime", });
     internal_static_apollo_therapeutic_method_ListResponse_descriptor =
-      getDescriptor().getMessageTypes().get(1);
+      getDescriptor().getMessageTypes().get(2);
     internal_static_apollo_therapeutic_method_ListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_therapeutic_method_ListResponse_descriptor,
         new java.lang.String[] { "Items", });
     internal_static_apollo_therapeutic_method_DeleteRequest_descriptor =
-      getDescriptor().getMessageTypes().get(2);
+      getDescriptor().getMessageTypes().get(3);
     internal_static_apollo_therapeutic_method_DeleteRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_therapeutic_method_DeleteRequest_descriptor,

@@ -11,7 +11,6 @@ import (
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
-	emptypb "google.golang.org/protobuf/types/known/emptypb"
 )
 
 // This is a compile-time assertion to ensure that this generated file
@@ -24,7 +23,7 @@ const _ = grpc.SupportPackageIsVersion7
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type SystemDictServiceClient interface {
 	// 获取配置项字典列表
-	List(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*SystemDictResponse, error)
+	List(ctx context.Context, in *SystemDictServiceRequest, opts ...grpc.CallOption) (*SystemDictResponse, error)
 }
 
 type systemDictServiceClient struct {
@@ -35,7 +34,7 @@ func NewSystemDictServiceClient(cc grpc.ClientConnInterface) SystemDictServiceCl
 	return &systemDictServiceClient{cc}
 }
 
-func (c *systemDictServiceClient) List(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*SystemDictResponse, error) {
+func (c *systemDictServiceClient) List(ctx context.Context, in *SystemDictServiceRequest, opts ...grpc.CallOption) (*SystemDictResponse, error) {
 	out := new(SystemDictResponse)
 	err := c.cc.Invoke(ctx, "/apollo.system_dict.SystemDictService/List", in, out, opts...)
 	if err != nil {
@@ -49,7 +48,7 @@ func (c *systemDictServiceClient) List(ctx context.Context, in *emptypb.Empty, o
 // for forward compatibility
 type SystemDictServiceServer interface {
 	// 获取配置项字典列表
-	List(context.Context, *emptypb.Empty) (*SystemDictResponse, error)
+	List(context.Context, *SystemDictServiceRequest) (*SystemDictResponse, error)
 	mustEmbedUnimplementedSystemDictServiceServer()
 }
 
@@ -57,7 +56,7 @@ type SystemDictServiceServer interface {
 type UnimplementedSystemDictServiceServer struct {
 }
 
-func (UnimplementedSystemDictServiceServer) List(context.Context, *emptypb.Empty) (*SystemDictResponse, error) {
+func (UnimplementedSystemDictServiceServer) List(context.Context, *SystemDictServiceRequest) (*SystemDictResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
 }
 func (UnimplementedSystemDictServiceServer) mustEmbedUnimplementedSystemDictServiceServer() {}
@@ -74,7 +73,7 @@ func RegisterSystemDictServiceServer(s grpc.ServiceRegistrar, srv SystemDictServ
 }
 
 func _SystemDictService_List_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(emptypb.Empty)
+	in := new(SystemDictServiceRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -86,7 +85,7 @@ func _SystemDictService_List_Handler(srv interface{}, ctx context.Context, dec f
 		FullMethod: "/apollo.system_dict.SystemDictService/List",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(SystemDictServiceServer).List(ctx, req.(*emptypb.Empty))
+		return srv.(SystemDictServiceServer).List(ctx, req.(*SystemDictServiceRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }

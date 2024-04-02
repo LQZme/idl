@@ -1,0 +1,29 @@
+syntax = "proto3";
+
+package apollo.risk_dict;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/risk_dict";
+option java_package = "apollo.risk_dict";
+option java_outer_classname = "RiskDictClass";
+import "google/protobuf/empty.proto";
+import "google/protobuf/struct.proto";
+import "google/api/annotations.proto";
+import "data/TInfraredMedicalReport.proto";
+
+
+service RiskDictService {
+  // 脑卒中风险等级对应描述及解决方案列表
+  rpc RiskDict(RiskDictRequest) returns(RiskDictResponse) {
+    option (google.api.http) = {
+      get: "/v1/risk_dict"
+    };
+  }
+}
+
+message RiskDictResponse {
+  repeated data.medical.RiskDict items = 1;
+}
+
+message RiskDictRequest {
+  string code  = 1;
+}

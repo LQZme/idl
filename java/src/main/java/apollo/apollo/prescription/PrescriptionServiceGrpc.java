@@ -170,6 +170,37 @@ public final class PrescriptionServiceGrpc {
     return getGetCollectedPrescriptionMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest,
+      apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse> getGetCompatibilityMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetCompatibility",
+      requestType = apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest.class,
+      responseType = apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest,
+      apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse> getGetCompatibilityMethod() {
+    io.grpc.MethodDescriptor<apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest, apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse> getGetCompatibilityMethod;
+    if ((getGetCompatibilityMethod = PrescriptionServiceGrpc.getGetCompatibilityMethod) == null) {
+      synchronized (PrescriptionServiceGrpc.class) {
+        if ((getGetCompatibilityMethod = PrescriptionServiceGrpc.getGetCompatibilityMethod) == null) {
+          PrescriptionServiceGrpc.getGetCompatibilityMethod = getGetCompatibilityMethod =
+              io.grpc.MethodDescriptor.<apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest, apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetCompatibility"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new PrescriptionServiceMethodDescriptorSupplier("GetCompatibility"))
+              .build();
+        }
+      }
+    }
+    return getGetCompatibilityMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -268,6 +299,16 @@ public final class PrescriptionServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetCollectedPrescriptionMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 获取所有药材配伍情况
+     * </pre>
+     */
+    public void getCompatibility(apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest request,
+        io.grpc.stub.StreamObserver<apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetCompatibilityMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -305,6 +346,13 @@ public final class PrescriptionServiceGrpc {
                 apollo.prescription.PrescriptionOuterClass.GetCollectedPrescriptionRequest,
                 apollo.prescription.PrescriptionOuterClass.GetCollectedPrescriptionResponse>(
                   this, METHODID_GET_COLLECTED_PRESCRIPTION)))
+          .addMethod(
+            getGetCompatibilityMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest,
+                apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse>(
+                  this, METHODID_GET_COMPATIBILITY)))
           .build();
     }
   }
@@ -377,6 +425,17 @@ public final class PrescriptionServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetCollectedPrescriptionMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 获取所有药材配伍情况
+     * </pre>
+     */
+    public void getCompatibility(apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest request,
+        io.grpc.stub.StreamObserver<apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetCompatibilityMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -441,6 +500,16 @@ public final class PrescriptionServiceGrpc {
     public apollo.prescription.PrescriptionOuterClass.GetCollectedPrescriptionResponse getCollectedPrescription(apollo.prescription.PrescriptionOuterClass.GetCollectedPrescriptionRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetCollectedPrescriptionMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 获取所有药材配伍情况
+     * </pre>
+     */
+    public apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse getCompatibility(apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetCompatibilityMethod(), getCallOptions(), request);
     }
   }
 
@@ -512,6 +581,17 @@ public final class PrescriptionServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetCollectedPrescriptionMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 获取所有药材配伍情况
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse> getCompatibility(
+        apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetCompatibilityMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_CREATE_UPDATE_PRESCRIPTION = 0;
@@ -519,6 +599,7 @@ public final class PrescriptionServiceGrpc {
   private static final int METHODID_DELETE_PRESCRIPTION = 2;
   private static final int METHODID_COLLECT_PRESCRIPTION = 3;
   private static final int METHODID_GET_COLLECTED_PRESCRIPTION = 4;
+  private static final int METHODID_GET_COMPATIBILITY = 5;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -556,6 +637,10 @@ public final class PrescriptionServiceGrpc {
         case METHODID_GET_COLLECTED_PRESCRIPTION:
           serviceImpl.getCollectedPrescription((apollo.prescription.PrescriptionOuterClass.GetCollectedPrescriptionRequest) request,
               (io.grpc.stub.StreamObserver<apollo.prescription.PrescriptionOuterClass.GetCollectedPrescriptionResponse>) responseObserver);
+          break;
+        case METHODID_GET_COMPATIBILITY:
+          serviceImpl.getCompatibility((apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -623,6 +708,7 @@ public final class PrescriptionServiceGrpc {
               .addMethod(getDeletePrescriptionMethod())
               .addMethod(getCollectPrescriptionMethod())
               .addMethod(getGetCollectedPrescriptionMethod())
+              .addMethod(getGetCompatibilityMethod())
               .build();
         }
       }

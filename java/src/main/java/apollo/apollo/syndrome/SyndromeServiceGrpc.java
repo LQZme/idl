@@ -46,6 +46,37 @@ public final class SyndromeServiceGrpc {
     return getListMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.syndrome.SyndromeOuterClass.SearchRequest,
+      apollo.syndrome.SyndromeOuterClass.ListResponse> getSearchMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "Search",
+      requestType = apollo.syndrome.SyndromeOuterClass.SearchRequest.class,
+      responseType = apollo.syndrome.SyndromeOuterClass.ListResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.syndrome.SyndromeOuterClass.SearchRequest,
+      apollo.syndrome.SyndromeOuterClass.ListResponse> getSearchMethod() {
+    io.grpc.MethodDescriptor<apollo.syndrome.SyndromeOuterClass.SearchRequest, apollo.syndrome.SyndromeOuterClass.ListResponse> getSearchMethod;
+    if ((getSearchMethod = SyndromeServiceGrpc.getSearchMethod) == null) {
+      synchronized (SyndromeServiceGrpc.class) {
+        if ((getSearchMethod = SyndromeServiceGrpc.getSearchMethod) == null) {
+          SyndromeServiceGrpc.getSearchMethod = getSearchMethod =
+              io.grpc.MethodDescriptor.<apollo.syndrome.SyndromeOuterClass.SearchRequest, apollo.syndrome.SyndromeOuterClass.ListResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Search"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.syndrome.SyndromeOuterClass.SearchRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.syndrome.SyndromeOuterClass.ListResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new SyndromeServiceMethodDescriptorSupplier("Search"))
+              .build();
+        }
+      }
+    }
+    return getSearchMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<apollo.syndrome.SyndromeOuterClass.Syndrome,
       apollo.syndrome.SyndromeOuterClass.Syndrome> getCreateMethod;
 
@@ -199,6 +230,16 @@ public final class SyndromeServiceGrpc {
 
     /**
      * <pre>
+     * 搜索
+     * </pre>
+     */
+    public void search(apollo.syndrome.SyndromeOuterClass.SearchRequest request,
+        io.grpc.stub.StreamObserver<apollo.syndrome.SyndromeOuterClass.ListResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getSearchMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      * 创建
      * </pre>
      */
@@ -236,6 +277,13 @@ public final class SyndromeServiceGrpc {
                 com.google.protobuf.Empty,
                 apollo.syndrome.SyndromeOuterClass.ListResponse>(
                   this, METHODID_LIST)))
+          .addMethod(
+            getSearchMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.syndrome.SyndromeOuterClass.SearchRequest,
+                apollo.syndrome.SyndromeOuterClass.ListResponse>(
+                  this, METHODID_SEARCH)))
           .addMethod(
             getCreateMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -284,6 +332,17 @@ public final class SyndromeServiceGrpc {
         io.grpc.stub.StreamObserver<apollo.syndrome.SyndromeOuterClass.ListResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getListMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 搜索
+     * </pre>
+     */
+    public void search(apollo.syndrome.SyndromeOuterClass.SearchRequest request,
+        io.grpc.stub.StreamObserver<apollo.syndrome.SyndromeOuterClass.ListResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getSearchMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -346,6 +405,16 @@ public final class SyndromeServiceGrpc {
 
     /**
      * <pre>
+     * 搜索
+     * </pre>
+     */
+    public apollo.syndrome.SyndromeOuterClass.ListResponse search(apollo.syndrome.SyndromeOuterClass.SearchRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getSearchMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
      * 创建
      * </pre>
      */
@@ -402,6 +471,17 @@ public final class SyndromeServiceGrpc {
 
     /**
      * <pre>
+     * 搜索
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.syndrome.SyndromeOuterClass.ListResponse> search(
+        apollo.syndrome.SyndromeOuterClass.SearchRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getSearchMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      * 创建
      * </pre>
      */
@@ -435,9 +515,10 @@ public final class SyndromeServiceGrpc {
   }
 
   private static final int METHODID_LIST = 0;
-  private static final int METHODID_CREATE = 1;
-  private static final int METHODID_UPDATE = 2;
-  private static final int METHODID_DELETE = 3;
+  private static final int METHODID_SEARCH = 1;
+  private static final int METHODID_CREATE = 2;
+  private static final int METHODID_UPDATE = 3;
+  private static final int METHODID_DELETE = 4;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -458,6 +539,10 @@ public final class SyndromeServiceGrpc {
       switch (methodId) {
         case METHODID_LIST:
           serviceImpl.list((com.google.protobuf.Empty) request,
+              (io.grpc.stub.StreamObserver<apollo.syndrome.SyndromeOuterClass.ListResponse>) responseObserver);
+          break;
+        case METHODID_SEARCH:
+          serviceImpl.search((apollo.syndrome.SyndromeOuterClass.SearchRequest) request,
               (io.grpc.stub.StreamObserver<apollo.syndrome.SyndromeOuterClass.ListResponse>) responseObserver);
           break;
         case METHODID_CREATE:
@@ -534,6 +619,7 @@ public final class SyndromeServiceGrpc {
           serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
               .setSchemaDescriptor(new SyndromeServiceFileDescriptorSupplier())
               .addMethod(getListMethod())
+              .addMethod(getSearchMethod())
               .addMethod(getCreateMethod())
               .addMethod(getUpdateMethod())
               .addMethod(getDeleteMethod())

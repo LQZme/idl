@@ -15,6 +15,12 @@ service MedicineDiagnosisService {
       get: "/v1/medicine_diagnosis"
     };
   };
+  // 搜索
+  rpc Search(SearchRequest) returns(ListResponse) {
+    option (google.api.http) = {
+      get: "/v1/medicine_diagnosis/search"
+    };
+  };
   // 创建
   rpc Create(MedicineDiagnosis) returns(MedicineDiagnosis) {
     option (google.api.http) = {
@@ -35,6 +41,10 @@ service MedicineDiagnosisService {
       delete: "/v1/medicine_diagnosis/{id}"
     };
   };
+}
+
+message SearchRequest {
+  string search_body = 1;
 }
 
 // 诊断字典表

@@ -854,9 +854,9 @@ type CheckRecordVo struct {
 	Age *int64 `protobuf:"varint,9,opt,name=age,proto3,oneof" json:"age,omitempty"`
 	// 检查类别 1.红外检查 2.舌面检查
 	CheckType *int64 `protobuf:"varint,10,opt,name=checkType,proto3,oneof" json:"checkType,omitempty"`
-	// 检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
+	// 检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别)
 	Project *int64 `protobuf:"varint,11,opt,name=project,proto3,oneof" json:"project,omitempty"`
-	// 检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
+	// 检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别)
 	ProjectName *string `protobuf:"bytes,12,opt,name=projectName,proto3,oneof" json:"projectName,omitempty"`
 	// 检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
 	CheckStatus *int64 `protobuf:"varint,13,opt,name=checkStatus,proto3,oneof" json:"checkStatus,omitempty"`
@@ -1124,7 +1124,7 @@ type CheckRecord struct {
 	Age *int64 `protobuf:"varint,9,opt,name=age,proto3,oneof" json:"age,omitempty"`
 	// 检查类别 1.红外检查 2.舌面检查
 	CheckType *int64 `protobuf:"varint,10,opt,name=checkType,proto3,oneof" json:"checkType,omitempty"`
-	// 检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
+	// 检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别)
 	Project *int64 `protobuf:"varint,11,opt,name=project,proto3,oneof" json:"project,omitempty"`
 	// 检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
 	CheckStatus *int64 `protobuf:"varint,12,opt,name=checkStatus,proto3,oneof" json:"checkStatus,omitempty"`
@@ -1400,7 +1400,7 @@ type CheckAliasVo struct {
 	Id int32 `protobuf:"varint,1,opt,name=id,proto3" json:"id,omitempty"`
 	// 机构code
 	ClinicCode string `protobuf:"bytes,2,opt,name=clinicCode,proto3" json:"clinicCode,omitempty"`
-	// 设备实际识别的服务code
+	// 设备实际识别的服务code  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别)
 	Project int64 `protobuf:"varint,3,opt,name=project,proto3" json:"project,omitempty"`
 	// 设备实际识别的服务名称
 	ProjectName string `protobuf:"bytes,4,opt,name=projectName,proto3" json:"projectName,omitempty"`
@@ -1557,7 +1557,7 @@ type CheckLastRequest struct {
 	VisitNo *string `protobuf:"bytes,3,opt,name=visitNo,proto3,oneof" json:"visitNo,omitempty"`
 	// 检查类别 1.红外检查 2.舌面检查
 	CheckType *int32 `protobuf:"varint,4,opt,name=checkType,proto3,oneof" json:"checkType,omitempty"`
-	// 检查项目 2舌面检查  5 全身检查 6 头面检查
+	// 检查项目 2舌面检查  5 全身检查 6 头面检查  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别)
 	Project *int32 `protobuf:"varint,5,opt,name=project,proto3,oneof" json:"project,omitempty"`
 }
 

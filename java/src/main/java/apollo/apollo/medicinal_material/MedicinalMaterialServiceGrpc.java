@@ -260,7 +260,7 @@ public final class MedicinalMaterialServiceGrpc {
 
     /**
      * <pre>
-     * 搜索列表
+     * 搜索
      * </pre>
      */
     public void search(apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest request,
@@ -369,7 +369,7 @@ public final class MedicinalMaterialServiceGrpc {
 
     /**
      * <pre>
-     * 搜索列表
+     * 搜索
      * </pre>
      */
     public void search(apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest request,
@@ -435,7 +435,7 @@ public final class MedicinalMaterialServiceGrpc {
 
     /**
      * <pre>
-     * 搜索列表
+     * 搜索
      * </pre>
      */
     public apollo.medicinal_material.MedicinalMaterialOuterClass.ListResponse search(apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest request) {
@@ -504,7 +504,7 @@ public final class MedicinalMaterialServiceGrpc {
 
     /**
      * <pre>
-     * 搜索列表
+     * 搜索
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<apollo.medicinal_material.MedicinalMaterialOuterClass.ListResponse> search(

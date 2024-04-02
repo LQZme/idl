@@ -551,7 +551,7 @@
 						"type": "integer"
 					},
 					{
-						"description": "检查项目 2舌面检查  5 全身检查 6 头面检查",
+						"description": "检查项目 2舌面检查  5 全身检查 6 头面检查  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别)",
 						"format": "int32",
 						"in": "query",
 						"name": "project",
@@ -613,7 +613,7 @@
 						"type": "integer"
 					},
 					{
-						"description": "检查项目 2舌面检查  5 全身检查 6 头面检查",
+						"description": "检查项目 2舌面检查  5 全身检查 6 头面检查  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别)",
 						"format": "int32",
 						"in": "query",
 						"name": "project",
@@ -1137,6 +1137,82 @@
 				]
 			}
 		},
+		"/v1/answer_info": {
+			"get": {
+				"operationId": "SurveyService_AnswerInfo",
+				"parameters": [
+					{
+						"description": "问卷唯一标识",
+						"in": "query",
+						"name": "survey_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "患者ID",
+						"in": "query",
+						"name": "patient_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "答案关联检查id",
+						"in": "query",
+						"name": "tripartite_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "检查编号",
+						"in": "query",
+						"name": "check_id",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/surveyAnswerInfoResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "答案详情",
+				"tags": [
+					"SurveyService"
+				]
+			}
+		},
+		"/v1/artery_source": {
+			"get": {
+				"operationId": "MammaryDictService_ArterySource",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/mammary_dictArterySourceResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "血管列表",
+				"tags": [
+					"MammaryDictService"
+				]
+			}
+		},
 		"/v1/assistant/question": {
 			"post": {
 				"operationId": "QiboAssistantService_Question",
@@ -1342,6 +1418,207 @@
 				]
 			}
 		},
+		"/v1/body_position": {
+			"get": {
+				"operationId": "BodyPositionService_List",
+				"parameters": [
+					{
+						"description": "体位名称",
+						"in": "query",
+						"name": "position_name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "状态 1启用 -1停用",
+						"format": "int64",
+						"in": "query",
+						"name": "status",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page_size",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/body_positionListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "体位列表",
+				"tags": [
+					"BodyPositionService"
+				]
+			},
+			"post": {
+				"operationId": "BodyPositionService_Save",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/body_positionBodyPositionRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/body_positionBodyPositionResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建",
+				"tags": [
+					"BodyPositionService"
+				]
+			}
+		},
+		"/v1/body_position/{position_code}": {
+			"put": {
+				"operationId": "BodyPositionService_ChangeStatus",
+				"parameters": [
+					{
+						"description": "体位code",
+						"in": "path",
+						"name": "position_code",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"properties": {
+								"operator": {
+									"title": "创建人",
+									"type": "string"
+								},
+								"status": {
+									"format": "int64",
+									"title": "状态 1启用 -1停用",
+									"type": "string"
+								}
+							},
+							"type": "object"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "启用、停用",
+				"tags": [
+					"BodyPositionService"
+				]
+			}
+		},
+		"/v1/body_position_check": {
+			"get": {
+				"operationId": "BodyPositionCheckService_list",
+				"parameters": [
+					{
+						"description": "检查code",
+						"in": "query",
+						"name": "check_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/body_position_checkBodyPositionCheckListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "关联列表",
+				"tags": [
+					"BodyPositionCheckService"
+				]
+			},
+			"post": {
+				"operationId": "BodyPositionCheckService_save",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/body_position_checkBodyPositionCheckSaveRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "保存体位",
+				"tags": [
+					"BodyPositionCheckService"
+				]
+			}
+		},
 		"/v1/check_dict": {
 			"get": {
 				"operationId": "CheckDictService_List",
@@ -1542,6 +1819,70 @@
 				"summary": "启用、停用",
 				"tags": [
 					"CheckDictService"
+				]
+			}
+		},
+		"/v1/check_info": {
+			"get": {
+				"operationId": "CheckDictService_Info",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "check_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/check_dictCheckDictInfoResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取检查详情",
+				"tags": [
+					"CheckDictService"
+				]
+			}
+		},
+		"/v1/compatibility": {
+			"post": {
+				"operationId": "PrescriptionService_GetCompatibility",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/prescriptionGetCompatibilityRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/prescriptionGetCompatibilityResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取所有药材配伍情况",
+				"tags": [
+					"PrescriptionService"
 				]
 			}
 		},
@@ -4012,7 +4353,66 @@
 						}
 					}
 				},
-				"summary": "获取机构列表",
+				"summary": "获取当前用户下的机构列表",
+				"tags": [
+					"MechanismService"
+				]
+			}
+		},
+		"/v1/global/mechanism_all": {
+			"get": {
+				"operationId": "MechanismService_ListMechanismAll",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "namespace",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page_size",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构编码",
+						"in": "query",
+						"name": "code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构名称",
+						"in": "query",
+						"name": "name",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/mechanismListMechanismResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取全部机构列表",
 				"tags": [
 					"MechanismService"
 				]
@@ -4055,6 +4455,22 @@
 		"/v1/global_config_list": {
 			"get": {
 				"operationId": "MechanismConfigService_GlobalConfigList",
+				"parameters": [
+					{
+						"description": "项目名称",
+						"in": "query",
+						"name": "check_name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "操作人",
+						"in": "query",
+						"name": "operator",
+						"required": false,
+						"type": "string"
+					}
+				],
 				"responses": {
 					"200": {
 						"description": "A successful response.",
@@ -4072,6 +4488,29 @@
 				"summary": "获取全局配置列表",
 				"tags": [
 					"MechanismConfigService"
+				]
+			}
+		},
+		"/v1/heat_source": {
+			"get": {
+				"operationId": "MammaryDictService_HeatSource",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/mammary_dictHeatSourceResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "热源列表列表",
+				"tags": [
+					"MammaryDictService"
 				]
 			}
 		},
@@ -4422,6 +4861,10 @@
 									"title": "患者性别",
 									"type": "string"
 								},
+								"phone": {
+									"title": "患者手机号",
+									"type": "string"
+								},
 								"positive_list": {
 									"items": {
 										"$ref": "#/definitions/western_algorithmPositiveListItem",
@@ -4727,6 +5170,29 @@
 				]
 			}
 		},
+		"/v1/mammary_risk": {
+			"get": {
+				"operationId": "MammaryDictService_MammaryRisk",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/mammary_dictMammaryRiskResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "分险等级列表",
+				"tags": [
+					"MammaryDictService"
+				]
+			}
+		},
 		"/v1/mechanism_authorize_change/{mechanism_code}": {
 			"put": {
 				"operationId": "MechanismConfigService_MechanismAuthorizeChangeStatus",
@@ -4744,6 +5210,10 @@
 						"required": true,
 						"schema": {
 							"properties": {
+								"operator": {
+									"title": "操作人",
+									"type": "string"
+								},
 								"status": {
 									"format": "int64",
 									"title": "状态 1启用 -1停用",
@@ -6810,7 +7280,7 @@
 						}
 					}
 				},
-				"summary": "搜索列表",
+				"summary": "搜索",
 				"tags": [
 					"MedicinalMaterialService"
 				]
@@ -6960,6 +7430,37 @@
 					}
 				},
 				"summary": "更新",
+				"tags": [
+					"MedicineDiagnosisService"
+				]
+			}
+		},
+		"/v1/medicine_diagnosis/search": {
+			"get": {
+				"operationId": "MedicineDiagnosisService_Search",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "search_body",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicine_diagnosisListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "搜索",
 				"tags": [
 					"MedicineDiagnosisService"
 				]
@@ -8218,6 +8719,63 @@
 				]
 			}
 		},
+		"/v1/relevance_report": {
+			"put": {
+				"operationId": "MechanismConfigService_RelevanceReport",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/mechanism_configRelevanceReportRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "机构配置管理报告",
+				"tags": [
+					"MechanismConfigService"
+				]
+			}
+		},
+		"/v1/report": {
+			"get": {
+				"operationId": "ReportService_List",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/reportListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "报告列表",
+				"tags": [
+					"ReportService"
+				]
+			}
+		},
 		"/v1/resident/health/info": {
 			"post": {
 				"operationId": "ResidentHealthRecordsUserInfoService_CreateTResidentHealthRecordsUserInfo",
@@ -8473,6 +9031,94 @@
 				"summary": "分页居民健康档案个人基本信息",
 				"tags": [
 					"ResidentHealthRecordsUserInfoService"
+				]
+			}
+		},
+		"/v1/risk_dict": {
+			"get": {
+				"operationId": "RiskDictService_RiskDict",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/risk_dictRiskDictResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "脑卒中风险等级对应描述及解决方案列表",
+				"tags": [
+					"RiskDictService"
+				]
+			}
+		},
+		"/v1/survey_list": {
+			"get": {
+				"operationId": "SurveyService_SurveyAll",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/surveySurveyAllResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "问卷列表",
+				"tags": [
+					"SurveyService"
+				]
+			}
+		},
+		"/v1/survey_question": {
+			"post": {
+				"operationId": "SurveyService_SurveyQuestionCreate",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/surveySurveyQuestionCreateRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "问卷提交",
+				"tags": [
+					"SurveyService"
 				]
 			}
 		},
@@ -8841,6 +9487,37 @@
 				]
 			}
 		},
+		"/v1/syndrome/search": {
+			"get": {
+				"operationId": "SyndromeService_Search",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "search_body",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/syndromeListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "搜索",
+				"tags": [
+					"SyndromeService"
+				]
+			}
+		},
 		"/v1/syndrome/{id}": {
 			"delete": {
 				"operationId": "SyndromeService_Delete",
@@ -8877,6 +9554,28 @@
 		"/v1/system_dict": {
 			"get": {
 				"operationId": "SystemDictService_List",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page_size",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"in": "query",
+						"name": "dict_name",
+						"required": false,
+						"type": "string"
+					}
+				],
 				"responses": {
 					"200": {
 						"description": "A successful response.",
@@ -8982,6 +9681,37 @@
 				]
 			}
 		},
+		"/v1/therapeutic_method/search": {
+			"get": {
+				"operationId": "TherapeuticMethodService_Search",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "search_body",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/therapeutic_methodListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "搜索",
+				"tags": [
+					"TherapeuticMethodService"
+				]
+			}
+		},
 		"/v1/therapeutic_method/{id}": {
 			"delete": {
 				"operationId": "TherapeuticMethodService_Delete",
@@ -9012,6 +9742,29 @@
 				"summary": "删除",
 				"tags": [
 					"TherapeuticMethodService"
+				]
+			}
+		},
+		"/v1/tongue_ai_dict": {
+			"get": {
+				"operationId": "TongueAiDictService_List",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/tongue_ai_dictListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "列表",
+				"tags": [
+					"TongueAiDictService"
 				]
 			}
 		},
@@ -9308,19 +10061,31 @@
 		}
 	},
 	"definitions": {
-		"SystemDictResponseNested": {
+		"SurveyQuestionCreateRequestAnswerData": {
 			"properties": {
-				"dict_items": {
-					"items": {
-						"$ref": "#/definitions/system_dictDictItem",
-						"type": "object"
-					},
-					"type": "array"
-				},
-				"dict_type": {
+				"answer_content": {
+					"title": "答案序列化",
 					"type": "string"
 				},
-				"type_name": {
+				"check_id": {
+					"title": "检查编号",
+					"type": "string"
+				},
+				"outpatient_no": {
+					"title": "就诊号",
+					"type": "string"
+				},
+				"patient_id": {
+					"title": "患者ID",
+					"type": "string"
+				},
+				"survey_code": {
+					"title": "问卷唯一标识",
+					"type": "string"
+				},
+				"survey_id": {
+					"format": "int64",
+					"title": "问卷主表ID",
 					"type": "string"
 				}
 			},
@@ -9880,6 +10645,275 @@
 			},
 			"type": "object"
 		},
+		"body_positionBodyPosition": {
+			"properties": {
+				"id": {
+					"format": "int64",
+					"title": "id",
+					"type": "string"
+				},
+				"img": {
+					"title": "图片地址",
+					"type": "string"
+				},
+				"operation_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"operator": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"position_code": {
+					"title": "体位code",
+					"type": "string"
+				},
+				"position_name": {
+					"title": "体位名称",
+					"type": "string"
+				},
+				"remark": {
+					"title": "描述",
+					"type": "string"
+				},
+				"status": {
+					"format": "int64",
+					"title": "状态 1启用 -1停用",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"body_positionBodyPositionRequest": {
+			"properties": {
+				"id": {
+					"format": "int64",
+					"title": "id 创建传0",
+					"type": "string"
+				},
+				"img": {
+					"title": "图片地址",
+					"type": "string"
+				},
+				"operator": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"position_code": {
+					"title": "体位标识",
+					"type": "string"
+				},
+				"position_name": {
+					"title": "体位名称",
+					"type": "string"
+				},
+				"remark": {
+					"title": "备注",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"body_positionBodyPositionResponse": {
+			"properties": {
+				"id": {
+					"format": "int64",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"body_positionListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/body_positionBodyPosition",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"title": "总数",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"body_position_checkBodyPositionBody": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/body_position_checkBodyPositionCheckItem",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"position_code": {
+					"title": "体位code",
+					"type": "string"
+				},
+				"position_name": {
+					"title": "体位名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"body_position_checkBodyPositionCheck": {
+			"properties": {
+				"CheckStep": {
+					"format": "int64",
+					"title": "检查步骤 1检前 2检中 3检后",
+					"type": "string"
+				},
+				"audio_url": {
+					"title": "音频地址",
+					"type": "string"
+				},
+				"check_code": {
+					"title": "检查code",
+					"type": "string"
+				},
+				"hint": {
+					"title": "提示语",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"img_url": {
+					"title": "图片地址",
+					"type": "string"
+				},
+				"operation_time": {
+					"title": "更新时间",
+					"type": "string"
+				},
+				"operator": {
+					"title": "更新人",
+					"type": "string"
+				},
+				"position_code": {
+					"title": "体位code",
+					"type": "string"
+				},
+				"remark": {
+					"title": "描述",
+					"type": "string"
+				},
+				"video_url": {
+					"title": "视频地址",
+					"type": "string"
+				}
+			},
+			"title": "体位关联检查表",
+			"type": "object"
+		},
+		"body_position_checkBodyPositionCheckItem": {
+			"properties": {
+				"CheckStep": {
+					"format": "int64",
+					"title": "检查步骤 1检前 2检中 3检后",
+					"type": "string"
+				},
+				"audio_url": {
+					"title": "音频地址",
+					"type": "string"
+				},
+				"check_code": {
+					"title": "检查code",
+					"type": "string"
+				},
+				"hint": {
+					"title": "提示语",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"img_url": {
+					"title": "图片地址",
+					"type": "string"
+				},
+				"operation_time": {
+					"title": "更新时间",
+					"type": "string"
+				},
+				"operator": {
+					"title": "更新人",
+					"type": "string"
+				},
+				"position_code": {
+					"title": "体位code",
+					"type": "string"
+				},
+				"position_img": {
+					"title": "体位图片",
+					"type": "string"
+				},
+				"position_name": {
+					"title": "体位名称",
+					"type": "string"
+				},
+				"remark": {
+					"title": "描述",
+					"type": "string"
+				},
+				"video_url": {
+					"title": "视频地址",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"body_position_checkBodyPositionCheckListResponse": {
+			"properties": {
+				"check_after": {
+					"items": {
+						"$ref": "#/definitions/body_position_checkBodyPositionCheckItem",
+						"type": "object"
+					},
+					"title": "检后",
+					"type": "array"
+				},
+				"check_before": {
+					"items": {
+						"$ref": "#/definitions/body_position_checkBodyPositionCheckItem",
+						"type": "object"
+					},
+					"title": "检前",
+					"type": "array"
+				},
+				"check_during": {
+					"items": {
+						"$ref": "#/definitions/body_position_checkBodyPositionBody",
+						"type": "object"
+					},
+					"title": "检中",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"body_position_checkBodyPositionCheckSaveRequest": {
+			"properties": {
+				"check_code": {
+					"title": "检查code",
+					"type": "string"
+				},
+				"items": {
+					"items": {
+						"$ref": "#/definitions/body_position_checkBodyPositionCheck",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"check_dictCheckDict": {
 			"properties": {
 				"check_code": {
@@ -9910,12 +10944,20 @@
 				"remark": {
 					"title": "备注",
 					"type": "string"
+				},
+				"survey_codes": {
+					"title": "问卷code",
+					"type": "string"
 				}
 			},
 			"type": "object"
 		},
 		"check_dictCheckDictCreateRequest": {
 			"properties": {
+				"check_code": {
+					"title": "唯一标识",
+					"type": "string"
+				},
 				"check_name": {
 					"title": "检查名称",
 					"type": "string"
@@ -9927,6 +10969,96 @@
 				"remark": {
 					"title": "备注",
 					"type": "string"
+				},
+				"survey_codes": {
+					"items": {
+						"type": "string"
+					},
+					"title": "问卷code",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"check_dictCheckDictInfoResponse": {
+			"properties": {
+				"check_code": {
+					"title": "唯一标识",
+					"type": "string"
+				},
+				"check_name": {
+					"title": "检查名称",
+					"type": "string"
+				},
+				"enable": {
+					"format": "int64",
+					"title": "状态 1开启 -1停用",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"operation_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"operator": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"remark": {
+					"title": "备注",
+					"type": "string"
+				},
+				"survey_codes": {
+					"items": {
+						"type": "string"
+					},
+					"title": "问卷code",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"check_dictCheckDictList": {
+			"properties": {
+				"check_code": {
+					"title": "唯一标识",
+					"type": "string"
+				},
+				"check_name": {
+					"title": "检查名称",
+					"type": "string"
+				},
+				"enable": {
+					"format": "int64",
+					"title": "状态 1开启 -1停用",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"operation_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"operator": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"relation_body_position": {
+					"title": "关联体位",
+					"type": "string"
+				},
+				"remark": {
+					"title": "备注",
+					"type": "string"
+				},
+				"survey_codes": {
+					"title": "问卷code",
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -9935,7 +11067,7 @@
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/check_dictCheckDict",
+						"$ref": "#/definitions/check_dictCheckDictList",
 						"type": "object"
 					},
 					"type": "array"
@@ -9958,6 +11090,10 @@
 					"title": "检查名称",
 					"type": "string"
 				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
 				"operator": {
 					"title": "创建人",
 					"type": "string"
@@ -9965,6 +11101,13 @@
 				"remark": {
 					"title": "备注",
 					"type": "string"
+				},
+				"survey_codes": {
+					"items": {
+						"type": "string"
+					},
+					"title": "问卷code",
+					"type": "array"
 				}
 			},
 			"type": "object"
@@ -10190,7 +11333,7 @@
 				},
 				"project": {
 					"format": "int64",
-					"title": "设备实际识别的服务code",
+					"title": "设备实际识别的服务code  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别)",
 					"type": "string"
 				},
 				"projectName": {
@@ -10310,7 +11453,7 @@
 				},
 				"project": {
 					"format": "int64",
-					"title": "检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)",
+					"title": "检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别)",
 					"type": "string"
 				},
 				"username": {
@@ -10394,11 +11537,11 @@
 				},
 				"project": {
 					"format": "int64",
-					"title": "检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)",
+					"title": "检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别)",
 					"type": "string"
 				},
 				"projectName": {
-					"title": "检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)",
+					"title": "检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别)",
 					"type": "string"
 				},
 				"username": {
@@ -11288,6 +12431,10 @@
 				"medical_record_id": {
 					"format": "int64",
 					"title": "病历id",
+					"type": "string"
+				},
+				"phone": {
+					"title": "病历手机号",
 					"type": "string"
 				}
 			},
@@ -13171,6 +14318,134 @@
 			},
 			"type": "object"
 		},
+		"mammary_dictArterySource": {
+			"properties": {
+				"artery_description": {
+					"title": "血管描述",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"risk_level": {
+					"title": "分险等级",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"mammary_dictArterySourceResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/mammary_dictArterySource",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"mammary_dictHeatSource": {
+			"properties": {
+				"area": {
+					"title": "区域",
+					"type": "string"
+				},
+				"heat_code": {
+					"title": "区域编号",
+					"type": "string"
+				},
+				"heat_description": {
+					"title": "热描述规则",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"risk_level": {
+					"title": "风险等级",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"mammary_dictHeatSourceResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/mammary_dictHeatSource",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"mammary_dictMammaryDict": {
+			"properties": {
+				"check_description": {
+					"title": "建议检查描述",
+					"type": "string"
+				},
+				"check_item": {
+					"title": "建议检查项",
+					"type": "string"
+				},
+				"gradient_description": {
+					"title": "渐变性描述",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"level_name": {
+					"title": "等级名称",
+					"type": "string"
+				},
+				"popular_content": {
+					"title": "科普内容",
+					"type": "string"
+				},
+				"risk_level": {
+					"title": "分险等级",
+					"type": "string"
+				},
+				"risk_level_number": {
+					"format": "int64",
+					"title": "分险等级num",
+					"type": "string"
+				},
+				"solution": {
+					"title": "解决方案",
+					"type": "string"
+				},
+				"symmetry_description": {
+					"title": "对称性描述",
+					"type": "string"
+				},
+				"uniform_description": {
+					"title": "均匀性描述",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"mammary_dictMammaryRiskResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/mammary_dictMammaryDict",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"mechanismListMechanismResponse": {
 			"properties": {
 				"items": {
@@ -13195,6 +14470,10 @@
 						"type": "object"
 					},
 					"type": "array"
+				},
+				"operator": {
+					"title": "操作人",
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -13232,6 +14511,14 @@
 				"mechanism_code": {
 					"title": "机构code",
 					"type": "string"
+				},
+				"mechanism_name": {
+					"title": "机构名称",
+					"type": "string"
+				},
+				"operator": {
+					"title": "操作人",
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -13245,14 +14532,6 @@
 					},
 					"title": "配置列表",
 					"type": "array"
-				},
-				"dict_name": {
-					"title": "字典名称",
-					"type": "string"
-				},
-				"dict_type": {
-					"title": "字典类型  'check' 检查",
-					"type": "string"
 				}
 			},
 			"type": "object"
@@ -13274,6 +14553,35 @@
 				"config_value": {
 					"title": "配置值",
 					"type": "string"
+				},
+				"dict_name": {
+					"title": "字典名称",
+					"type": "string"
+				},
+				"dict_type": {
+					"title": "字典类型  'check' 检查",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"title": "id",
+					"type": "string"
+				},
+				"operation_time": {
+					"title": "操作时间",
+					"type": "string"
+				},
+				"operator": {
+					"title": "操作人",
+					"type": "string"
+				},
+				"report_versions": {
+					"items": {
+						"$ref": "#/definitions/mechanism_configReportVersion",
+						"type": "object"
+					},
+					"title": "关联报告 = 4;",
+					"type": "array"
 				}
 			},
 			"type": "object"
@@ -13282,35 +14590,10 @@
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/mechanism_configGetMechanismConfigResponseNested",
-						"type": "object"
-					},
-					"type": "array"
-				}
-			},
-			"type": "object"
-		},
-		"mechanism_configGetMechanismConfigResponseNested": {
-			"properties": {
-				"config_items": {
-					"items": {
 						"$ref": "#/definitions/mechanism_configConfigItems",
 						"type": "object"
 					},
-					"title": "配置列表",
 					"type": "array"
-				},
-				"dict_name": {
-					"title": "字典名称",
-					"type": "string"
-				},
-				"dict_type": {
-					"title": "字典类型  'check' 检查",
-					"type": "string"
-				},
-				"mechanism_code": {
-					"title": "机构code",
-					"type": "string"
 				}
 			},
 			"type": "object"
@@ -13319,43 +14602,30 @@
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/mechanism_configGlobalMechanismConfigResponseNested",
-						"type": "object"
-					},
-					"type": "array"
-				}
-			},
-			"type": "object"
-		},
-		"mechanism_configGlobalMechanismConfigResponseNested": {
-			"properties": {
-				"config_items": {
-					"items": {
 						"$ref": "#/definitions/mechanism_configConfigItems",
 						"type": "object"
 					},
-					"title": "配置列表",
 					"type": "array"
-				},
-				"dict_name": {
-					"title": "字典名称",
-					"type": "string"
-				},
-				"dict_type": {
-					"title": "字典类型  'check' 检查",
-					"type": "string"
 				}
 			},
 			"type": "object"
 		},
-		"mechanism_configMechanismAuthorize": {
+		"mechanism_configMechanismAuthorizeItems": {
 			"properties": {
+				"config_item": {
+					"title": "配置项列表",
+					"type": "string"
+				},
 				"id": {
 					"format": "int64",
 					"type": "string"
 				},
 				"mechanism_code": {
 					"title": "机构code",
+					"type": "string"
+				},
+				"mechanism_name": {
+					"title": "机构名称",
 					"type": "string"
 				},
 				"operation_time": {
@@ -13372,14 +14642,13 @@
 					"type": "string"
 				}
 			},
-			"title": "机构授权表",
 			"type": "object"
 		},
 		"mechanism_configMechanismAuthorizeListResponse": {
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/mechanism_configMechanismAuthorize",
+						"$ref": "#/definitions/mechanism_configMechanismAuthorizeItems",
 						"type": "object"
 					},
 					"type": "array"
@@ -13391,7 +14660,7 @@
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/mechanism_configMechanismConfigListResponseNested",
+						"$ref": "#/definitions/mechanism_configConfigItems",
 						"type": "object"
 					},
 					"type": "array"
@@ -13403,22 +14672,39 @@
 			},
 			"type": "object"
 		},
-		"mechanism_configMechanismConfigListResponseNested": {
+		"mechanism_configRelevanceReportRequest": {
 			"properties": {
-				"config_items": {
-					"items": {
-						"$ref": "#/definitions/mechanism_configConfigItems",
-						"type": "object"
-					},
-					"title": "配置列表",
-					"type": "array"
-				},
-				"dict_name": {
-					"title": "字典名称",
+				"id": {
+					"format": "int64",
+					"title": "配置id",
 					"type": "string"
 				},
-				"dict_type": {
-					"title": "字典类型  'check' 检查",
+				"operator": {
+					"title": "操作人",
+					"type": "string"
+				},
+				"report_ids": {
+					"items": {
+						"type": "string"
+					},
+					"title": "关联报告",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"mechanism_configReportVersion": {
+			"properties": {
+				"report_name": {
+					"title": "报告名称",
+					"type": "string"
+				},
+				"report_version": {
+					"title": "报告版本",
+					"type": "string"
+				},
+				"report_version_id": {
+					"title": "报告id",
 					"type": "string"
 				}
 			},
@@ -14399,7 +15685,11 @@
 					"type": "string"
 				},
 				"tmcDecoctionMethod": {
-					"title": "中药饮片煎煮法",
+					"title": "处方加工code",
+					"type": "string"
+				},
+				"tmcDecoctionMethodName": {
+					"title": "处方加工名称",
 					"type": "string"
 				},
 				"tmcDecoctionPrescription": {
@@ -14415,7 +15705,11 @@
 					"type": "string"
 				},
 				"tmcUseMethod": {
-					"title": "中药用药方法",
+					"title": "药品加工code",
+					"type": "string"
+				},
+				"tmcUseMethodName": {
+					"title": "药品加工名称",
 					"type": "string"
 				},
 				"westernDiseaseCoding": {
@@ -16751,6 +18045,10 @@
 					"title": "患者性别",
 					"type": "string"
 				},
+				"phone": {
+					"title": "患者手机号",
+					"type": "string"
+				},
 				"positive_list": {
 					"items": {
 						"$ref": "#/definitions/western_algorithmPositiveListItem",
@@ -17675,6 +18973,60 @@
 					"type": "string"
 				}
 			},
+			"type": "object"
+		},
+		"medicalRiskDict": {
+			"properties": {
+				"check_description": {
+					"title": "检查建议",
+					"type": "string"
+				},
+				"check_project_description": {
+					"title": "检查项目及风险因素介绍",
+					"type": "string"
+				},
+				"code": {
+					"title": "字典code",
+					"type": "string"
+				},
+				"danger_description": {
+					"title": "脑卒中可干预的危险因素",
+					"type": "string"
+				},
+				"day_suggestion": {
+					"title": "日常建议",
+					"type": "string"
+				},
+				"diet_recommend": {
+					"title": "脑供血不足饮食推荐",
+					"type": "string"
+				},
+				"drug_description": {
+					"title": "药物",
+					"type": "string"
+				},
+				"heat": {
+					"title": "热量",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"risk_level": {
+					"title": "风险等级",
+					"type": "string"
+				},
+				"science": {
+					"title": "科普",
+					"type": "string"
+				},
+				"surgery_description": {
+					"title": "介入手术",
+					"type": "string"
+				}
+			},
+			"title": "风险等级对应描述及解决方案字典",
 			"type": "object"
 		},
 		"medicalTAlgoRecord": {
@@ -18701,7 +20053,11 @@
 					"type": "string"
 				},
 				"tmcDecoctionMethod": {
-					"title": "中药饮片煎煮法",
+					"title": "处方加工code",
+					"type": "string"
+				},
+				"tmcDecoctionMethodName": {
+					"title": "处方加工名称",
 					"type": "string"
 				},
 				"tmcDecoctionPrescription": {
@@ -18717,7 +20073,11 @@
 					"type": "string"
 				},
 				"tmcUseMethod": {
-					"title": "中药用药方法",
+					"title": "药品加工code",
+					"type": "string"
+				},
+				"tmcUseMethodName": {
+					"title": "药品加工名称",
 					"type": "string"
 				},
 				"updateTime": {
@@ -21570,7 +22930,11 @@
 					"type": "string"
 				},
 				"tmcDecoctionMethod": {
-					"title": "中药饮片煎煮法",
+					"title": "处方加工code",
+					"type": "string"
+				},
+				"tmcDecoctionMethodName": {
+					"title": "处方加工名称",
 					"type": "string"
 				},
 				"tmcDecoctionPrescription": {
@@ -21586,7 +22950,11 @@
 					"type": "string"
 				},
 				"tmcUseMethod": {
-					"title": "中药用药方法",
+					"title": "药品加工code",
+					"type": "string"
+				},
+				"tmcUseMethodName": {
+					"title": "药品加工名称",
 					"type": "string"
 				},
 				"westernDiseaseCoding": {
@@ -24018,6 +25386,11 @@
 					"title": "厂商",
 					"type": "string"
 				},
+				"max_limit_quantity": {
+					"format": "int64",
+					"title": "最高限制数量",
+					"type": "string"
+				},
 				"medicinal_material_id": {
 					"title": "药材ID",
 					"type": "string"
@@ -24040,6 +25413,11 @@
 				},
 				"specification": {
 					"title": "规格",
+					"type": "string"
+				},
+				"toxicity": {
+					"format": "int64",
+					"title": "毒性 0无 1无毒 2小毒 3大毒 4有毒",
 					"type": "string"
 				},
 				"type": {
@@ -24448,8 +25826,16 @@
 					"title": "中药饮片煎煮法",
 					"type": "string"
 				},
+				"tmc_decoction_method_name": {
+					"title": "处方加工名称",
+					"type": "string"
+				},
 				"tmc_use_method": {
 					"title": "中药用药方法",
+					"type": "string"
+				},
+				"tmc_use_method_name": {
+					"title": "药品加工名称",
 					"type": "string"
 				}
 			},
@@ -24940,6 +26326,26 @@
 			},
 			"type": "object"
 		},
+		"prescriptionCompatibilityInfo": {
+			"properties": {
+				"attribute": {
+					"type": "string"
+				},
+				"first_drug_code": {
+					"type": "string"
+				},
+				"first_drug_name": {
+					"type": "string"
+				},
+				"second_drug_code": {
+					"type": "string"
+				},
+				"second_drug_name": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"prescriptionCreateUpdateResponse": {
 			"properties": {
 				"create_time": {
@@ -24983,6 +26389,11 @@
 					"title": "加工类型, 中药材煎法id",
 					"type": "string"
 				},
+				"max_limit_quantity": {
+					"format": "int64",
+					"title": "最高限制数量",
+					"type": "string"
+				},
 				"prescription_id": {
 					"format": "int64",
 					"title": "处方id",
@@ -24991,6 +26402,11 @@
 				"quantity": {
 					"format": "int64",
 					"title": "数量",
+					"type": "string"
+				},
+				"toxicity": {
+					"format": "int64",
+					"title": "毒性 0无 1无毒 2小毒 3大毒 4有毒",
 					"type": "string"
 				},
 				"unit": {
@@ -25009,6 +26425,31 @@
 						"type": "object"
 					},
 					"title": "收藏处方列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"prescriptionGetCompatibilityRequest": {
+			"properties": {
+				"drugs": {
+					"items": {
+						"$ref": "#/definitions/prescriptionDrugInfo",
+						"type": "object"
+					},
+					"title": "药材列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"prescriptionGetCompatibilityResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/prescriptionCompatibilityInfo",
+						"type": "object"
+					},
 					"type": "array"
 				}
 			},
@@ -25654,6 +27095,47 @@
 			"title": "地区item表",
 			"type": "object"
 		},
+		"reportListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/reportReportItem",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"reportReportItem": {
+			"properties": {
+				"report_name": {
+					"title": "报告名称",
+					"type": "string"
+				},
+				"report_version": {
+					"title": "报告版本",
+					"type": "string"
+				},
+				"report_version_id": {
+					"format": "int64",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"risk_dictRiskDictResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/medicalRiskDict",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"rpcStatus": {
 			"properties": {
 				"code": {
@@ -25669,6 +27151,112 @@
 				},
 				"message": {
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"surveyAnswerInfoResponse": {
+			"properties": {
+				"answer_content": {
+					"title": "答案序列化",
+					"type": "string"
+				},
+				"check_id": {
+					"title": "检查编号",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"medical_record_id": {
+					"format": "int64",
+					"title": "病例表id",
+					"type": "string"
+				},
+				"patient_id": {
+					"title": "患者ID",
+					"type": "string"
+				},
+				"survey_code": {
+					"title": "问卷唯一标识",
+					"type": "string"
+				},
+				"survey_id": {
+					"format": "int64",
+					"title": "问卷主表ID",
+					"type": "string"
+				},
+				"tripartite_id": {
+					"title": "答案关联检查id",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"surveySurveyAllResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/surveySurveyInfo",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"surveySurveyInfo": {
+			"properties": {
+				"check_id": {
+					"title": "检查id",
+					"type": "string"
+				},
+				"create_date": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"creator_id": {
+					"title": "创建人员ID",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"status": {
+					"format": "int64",
+					"title": "'0暂存 1 发布 2已结束 3已失效'",
+					"type": "string"
+				},
+				"survey_code": {
+					"title": "问卷唯一标识",
+					"type": "string"
+				},
+				"survey_description": {
+					"title": "描述",
+					"type": "string"
+				},
+				"survey_name": {
+					"title": "主题",
+					"type": "string"
+				},
+				"update_date": {
+					"title": "更新时间",
+					"type": "string"
+				}
+			},
+			"title": "调查问卷主表",
+			"type": "object"
+		},
+		"surveySurveyQuestionCreateRequest": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/SurveyQuestionCreateRequestAnswerData",
+						"type": "object"
+					},
+					"type": "array"
 				}
 			},
 			"type": "object"
@@ -25786,7 +27374,19 @@
 				"dict_name": {
 					"type": "string"
 				},
+				"dict_type": {
+					"type": "string"
+				},
 				"remark": {
+					"type": "string"
+				},
+				"survey": {
+					"items": {
+						"type": "string"
+					},
+					"type": "array"
+				},
+				"type_name": {
 					"type": "string"
 				}
 			},
@@ -25796,10 +27396,15 @@
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/SystemDictResponseNested",
+						"$ref": "#/definitions/system_dictDictItem",
 						"type": "object"
 					},
 					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"title": "总数",
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -25859,6 +27464,18 @@
 			"title": "中医治则治法字典表",
 			"type": "object"
 		},
+		"tongue_ai_dictListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/tongue_ai_dictTongueAiDict",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"tongue_ai_dictTongueAiDict": {
 			"properties": {
 				"code": {
@@ -25870,7 +27487,11 @@
 					"type": "string"
 				},
 				"name": {
-					"title": "名称",
+					"title": "舌诊标签完整名称",
+					"type": "string"
+				},
+				"short_name": {
+					"title": "简短名称",
 					"type": "string"
 				}
 			},

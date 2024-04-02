@@ -25,6 +25,8 @@ const _ = grpc.SupportPackageIsVersion7
 type CheckDictServiceClient interface {
 	// 获取方案列表
 	List(ctx context.Context, in *CheckDictRequest, opts ...grpc.CallOption) (*CheckDictListResponse, error)
+	// 获取检查详情
+	Info(ctx context.Context, in *CheckDictInfoRequest, opts ...grpc.CallOption) (*CheckDictInfoResponse, error)
 	// 启用、停用
 	ChangeStatus(ctx context.Context, in *CheckDictStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 创建
@@ -46,6 +48,15 @@ func NewCheckDictServiceClient(cc grpc.ClientConnInterface) CheckDictServiceClie
 func (c *checkDictServiceClient) List(ctx context.Context, in *CheckDictRequest, opts ...grpc.CallOption) (*CheckDictListResponse, error) {
 	out := new(CheckDictListResponse)
 	err := c.cc.Invoke(ctx, "/apollo.check_dict.CheckDictService/List", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *checkDictServiceClient) Info(ctx context.Context, in *CheckDictInfoRequest, opts ...grpc.CallOption) (*CheckDictInfoResponse, error) {
+	out := new(CheckDictInfoResponse)
+	err := c.cc.Invoke(ctx, "/apollo.check_dict.CheckDictService/Info", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -94,6 +105,8 @@ func (c *checkDictServiceClient) Delete(ctx context.Context, in *DeleteRequest, 
 type CheckDictServiceServer interface {
 	// 获取方案列表
 	List(context.Context, *CheckDictRequest) (*CheckDictListResponse, error)
+	// 获取检查详情
+	Info(context.Context, *CheckDictInfoRequest) (*CheckDictInfoResponse, error)
 	// 启用、停用
 	ChangeStatus(context.Context, *CheckDictStatusRequest) (*emptypb.Empty, error)
 	// 创建
@@ -111,6 +124,9 @@ type UnimplementedCheckDictServiceServer struct {
 
 func (UnimplementedCheckDictServiceServer) List(context.Context, *CheckDictRequest) (*CheckDictListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
+}
+func (UnimplementedCheckDictServiceServer) Info(context.Context, *CheckDictInfoRequest) (*CheckDictInfoResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method Info not implemented")
 }
 func (UnimplementedCheckDictServiceServer) ChangeStatus(context.Context, *CheckDictStatusRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ChangeStatus not implemented")
@@ -151,6 +167,24 @@ func _CheckDictService_List_Handler(srv interface{}, ctx context.Context, dec fu
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(CheckDictServiceServer).List(ctx, req.(*CheckDictRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _CheckDictService_Info_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(CheckDictInfoRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(CheckDictServiceServer).Info(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.check_dict.CheckDictService/Info",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(CheckDictServiceServer).Info(ctx, req.(*CheckDictInfoRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -237,6 +271,10 @@ var CheckDictService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "List",
 			Handler:    _CheckDictService_List_Handler,
+		},
+		{
+			MethodName: "Info",
+			Handler:    _CheckDictService_Info_Handler,
 		},
 		{
 			MethodName: "ChangeStatus",
