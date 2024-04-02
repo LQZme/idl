@@ -61,6 +61,18 @@ message CheckDict {
   string  operation_time = 6;   //创建时间
 }
 
+message CheckDictList {
+  int64   id = 8;
+  string  check_code = 1;       //唯一标识
+  int64   enable = 2;           // 状态 1开启 -1停用
+  string  check_name = 3;       // 检查名称
+  string  remark = 4;           //备注
+  string  operator = 5;         //创建人
+  string  survey_codes = 7;     //问卷code
+  string  operation_time = 6;   //创建时间
+  string  relation_body_position = 9; //关联体位
+}
+
 message CheckDictInfoResponse{
   int64   id = 8;
   string  check_code = 1;       //唯一标识
@@ -105,7 +117,7 @@ message CheckDictRequest {
 
 message CheckDictListResponse {
   int64 total = 1; // 总数
-  repeated CheckDict items = 2;
+  repeated CheckDictList items = 2;
 }
 
 message DeleteRequest {

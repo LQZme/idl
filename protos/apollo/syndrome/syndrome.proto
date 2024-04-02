@@ -15,6 +15,12 @@ service SyndromeService {
       get: "/v1/syndrome"
     };
   };
+  // 搜索
+  rpc Search(SearchRequest) returns(ListResponse) {
+    option (google.api.http) = {
+      get: "/v1/syndrome/search"
+    };
+  };
   // 创建
   rpc Create(Syndrome) returns(Syndrome) {
     option (google.api.http) = {
@@ -35,6 +41,10 @@ service SyndromeService {
       delete: "/v1/syndrome/{id}"
     };
   };
+}
+
+message SearchRequest {
+  string search_body = 1;
 }
 
 // 证候字典表

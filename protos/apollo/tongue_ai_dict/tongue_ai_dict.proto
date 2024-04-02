@@ -6,7 +6,7 @@ option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/tongue_ai_dict";
 option java_package = "apollo.tongueAiDict";
 option java_outer_classname = "TongueAiDictOuterClass";
 import "google/api/annotations.proto";
-
+import "google/protobuf/empty.proto";
 
 service TongueAiDictService {
   // 获取
@@ -15,14 +15,25 @@ service TongueAiDictService {
       get: "/v1/tongue_ai_dict/{code}"
     };
   };
+  // 列表
+  rpc List(google.protobuf.Empty) returns(ListResponse) {
+    option (google.api.http) = {
+      get: "/v1/tongue_ai_dict"
+    };
+  }
 }
 
 message GetRequest {
   string code = 1;
 }
 
+message ListResponse {
+  repeated TongueAiDict items = 1;
+}
+
 message TongueAiDict {
   int64 id = 1;
   string code = 2; // 编码
-  string name = 3; // 名称
+  string name = 3; // 舌诊标签完整名称
+  string short_name = 4; // 简短名称
 }

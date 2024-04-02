@@ -10,10 +10,16 @@ import "google/api/annotations.proto";
 import "apollo/external_treatment_plan/external_treatment_plan.proto";
 
 service MechanismService {
-  // 获取机构列表
+  // 获取当前用户下的机构列表
   rpc ListMechanism(ListMechanismRequest) returns(ListMechanismResponse) {
     option (google.api.http) = {
       get: "/v1/global/mechanism"
+    };
+  };
+  // 获取全部机构列表
+  rpc ListMechanismAll(ListMechanismRequest) returns(ListMechanismResponse) {
+    option (google.api.http) = {
+      get: "/v1/global/mechanism_all"
     };
   };
 }
