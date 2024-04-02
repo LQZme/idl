@@ -4144,6 +4144,2076 @@ public final class Perseus {
 
   }
 
+  public interface MechanismMenuListOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:perseus.MechanismMenuList)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     *机构id
+     * </pre>
+     *
+     * <code>int32 mechanismId = 1;</code>
+     * @return The mechanismId.
+     */
+    int getMechanismId();
+  }
+  /**
+   * Protobuf type {@code perseus.MechanismMenuList}
+   */
+  public static final class MechanismMenuList extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:perseus.MechanismMenuList)
+      MechanismMenuListOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use MechanismMenuList.newBuilder() to construct.
+    private MechanismMenuList(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private MechanismMenuList() {
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new MechanismMenuList();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return perseus.Perseus.internal_static_perseus_MechanismMenuList_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return perseus.Perseus.internal_static_perseus_MechanismMenuList_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              perseus.Perseus.MechanismMenuList.class, perseus.Perseus.MechanismMenuList.Builder.class);
+    }
+
+    public static final int MECHANISMID_FIELD_NUMBER = 1;
+    private int mechanismId_ = 0;
+    /**
+     * <pre>
+     *机构id
+     * </pre>
+     *
+     * <code>int32 mechanismId = 1;</code>
+     * @return The mechanismId.
+     */
+    @java.lang.Override
+    public int getMechanismId() {
+      return mechanismId_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (mechanismId_ != 0) {
+        output.writeInt32(1, mechanismId_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (mechanismId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(1, mechanismId_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof perseus.Perseus.MechanismMenuList)) {
+        return super.equals(obj);
+      }
+      perseus.Perseus.MechanismMenuList other = (perseus.Perseus.MechanismMenuList) obj;
+
+      if (getMechanismId()
+          != other.getMechanismId()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + MECHANISMID_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismId();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static perseus.Perseus.MechanismMenuList parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.Perseus.MechanismMenuList parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.Perseus.MechanismMenuList parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.Perseus.MechanismMenuList parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.Perseus.MechanismMenuList parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.Perseus.MechanismMenuList parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.Perseus.MechanismMenuList parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static perseus.Perseus.MechanismMenuList parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static perseus.Perseus.MechanismMenuList parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static perseus.Perseus.MechanismMenuList parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static perseus.Perseus.MechanismMenuList parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static perseus.Perseus.MechanismMenuList parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(perseus.Perseus.MechanismMenuList prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code perseus.MechanismMenuList}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:perseus.MechanismMenuList)
+        perseus.Perseus.MechanismMenuListOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return perseus.Perseus.internal_static_perseus_MechanismMenuList_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return perseus.Perseus.internal_static_perseus_MechanismMenuList_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                perseus.Perseus.MechanismMenuList.class, perseus.Perseus.MechanismMenuList.Builder.class);
+      }
+
+      // Construct using perseus.Perseus.MechanismMenuList.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        mechanismId_ = 0;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return perseus.Perseus.internal_static_perseus_MechanismMenuList_descriptor;
+      }
+
+      @java.lang.Override
+      public perseus.Perseus.MechanismMenuList getDefaultInstanceForType() {
+        return perseus.Perseus.MechanismMenuList.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public perseus.Perseus.MechanismMenuList build() {
+        perseus.Perseus.MechanismMenuList result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public perseus.Perseus.MechanismMenuList buildPartial() {
+        perseus.Perseus.MechanismMenuList result = new perseus.Perseus.MechanismMenuList(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(perseus.Perseus.MechanismMenuList result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.mechanismId_ = mechanismId_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof perseus.Perseus.MechanismMenuList) {
+          return mergeFrom((perseus.Perseus.MechanismMenuList)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(perseus.Perseus.MechanismMenuList other) {
+        if (other == perseus.Perseus.MechanismMenuList.getDefaultInstance()) return this;
+        if (other.getMechanismId() != 0) {
+          setMechanismId(other.getMechanismId());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                mechanismId_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private int mechanismId_ ;
+      /**
+       * <pre>
+       *机构id
+       * </pre>
+       *
+       * <code>int32 mechanismId = 1;</code>
+       * @return The mechanismId.
+       */
+      @java.lang.Override
+      public int getMechanismId() {
+        return mechanismId_;
+      }
+      /**
+       * <pre>
+       *机构id
+       * </pre>
+       *
+       * <code>int32 mechanismId = 1;</code>
+       * @param value The mechanismId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismId(int value) {
+
+        mechanismId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构id
+       * </pre>
+       *
+       * <code>int32 mechanismId = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        mechanismId_ = 0;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:perseus.MechanismMenuList)
+    }
+
+    // @@protoc_insertion_point(class_scope:perseus.MechanismMenuList)
+    private static final perseus.Perseus.MechanismMenuList DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new perseus.Perseus.MechanismMenuList();
+    }
+
+    public static perseus.Perseus.MechanismMenuList getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<MechanismMenuList>
+        PARSER = new com.google.protobuf.AbstractParser<MechanismMenuList>() {
+      @java.lang.Override
+      public MechanismMenuList parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<MechanismMenuList> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<MechanismMenuList> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public perseus.Perseus.MechanismMenuList getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface MechanismMenuListResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:perseus.MechanismMenuListResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     *菜单集合
+     * </pre>
+     *
+     * <code>repeated .perseus.MechanismMenuListResponseResult menuList = 1;</code>
+     */
+    java.util.List<perseus.Perseus.MechanismMenuListResponseResult> 
+        getMenuListList();
+    /**
+     * <pre>
+     *菜单集合
+     * </pre>
+     *
+     * <code>repeated .perseus.MechanismMenuListResponseResult menuList = 1;</code>
+     */
+    perseus.Perseus.MechanismMenuListResponseResult getMenuList(int index);
+    /**
+     * <pre>
+     *菜单集合
+     * </pre>
+     *
+     * <code>repeated .perseus.MechanismMenuListResponseResult menuList = 1;</code>
+     */
+    int getMenuListCount();
+    /**
+     * <pre>
+     *菜单集合
+     * </pre>
+     *
+     * <code>repeated .perseus.MechanismMenuListResponseResult menuList = 1;</code>
+     */
+    java.util.List<? extends perseus.Perseus.MechanismMenuListResponseResultOrBuilder> 
+        getMenuListOrBuilderList();
+    /**
+     * <pre>
+     *菜单集合
+     * </pre>
+     *
+     * <code>repeated .perseus.MechanismMenuListResponseResult menuList = 1;</code>
+     */
+    perseus.Perseus.MechanismMenuListResponseResultOrBuilder getMenuListOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code perseus.MechanismMenuListResponse}
+   */
+  public static final class MechanismMenuListResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:perseus.MechanismMenuListResponse)
+      MechanismMenuListResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use MechanismMenuListResponse.newBuilder() to construct.
+    private MechanismMenuListResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private MechanismMenuListResponse() {
+      menuList_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new MechanismMenuListResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return perseus.Perseus.internal_static_perseus_MechanismMenuListResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return perseus.Perseus.internal_static_perseus_MechanismMenuListResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              perseus.Perseus.MechanismMenuListResponse.class, perseus.Perseus.MechanismMenuListResponse.Builder.class);
+    }
+
+    public static final int MENULIST_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private java.util.List<perseus.Perseus.MechanismMenuListResponseResult> menuList_;
+    /**
+     * <pre>
+     *菜单集合
+     * </pre>
+     *
+     * <code>repeated .perseus.MechanismMenuListResponseResult menuList = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<perseus.Perseus.MechanismMenuListResponseResult> getMenuListList() {
+      return menuList_;
+    }
+    /**
+     * <pre>
+     *菜单集合
+     * </pre>
+     *
+     * <code>repeated .perseus.MechanismMenuListResponseResult menuList = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends perseus.Perseus.MechanismMenuListResponseResultOrBuilder> 
+        getMenuListOrBuilderList() {
+      return menuList_;
+    }
+    /**
+     * <pre>
+     *菜单集合
+     * </pre>
+     *
+     * <code>repeated .perseus.MechanismMenuListResponseResult menuList = 1;</code>
+     */
+    @java.lang.Override
+    public int getMenuListCount() {
+      return menuList_.size();
+    }
+    /**
+     * <pre>
+     *菜单集合
+     * </pre>
+     *
+     * <code>repeated .perseus.MechanismMenuListResponseResult menuList = 1;</code>
+     */
+    @java.lang.Override
+    public perseus.Perseus.MechanismMenuListResponseResult getMenuList(int index) {
+      return menuList_.get(index);
+    }
+    /**
+     * <pre>
+     *菜单集合
+     * </pre>
+     *
+     * <code>repeated .perseus.MechanismMenuListResponseResult menuList = 1;</code>
+     */
+    @java.lang.Override
+    public perseus.Perseus.MechanismMenuListResponseResultOrBuilder getMenuListOrBuilder(
+        int index) {
+      return menuList_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      for (int i = 0; i < menuList_.size(); i++) {
+        output.writeMessage(1, menuList_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      for (int i = 0; i < menuList_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, menuList_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof perseus.Perseus.MechanismMenuListResponse)) {
+        return super.equals(obj);
+      }
+      perseus.Perseus.MechanismMenuListResponse other = (perseus.Perseus.MechanismMenuListResponse) obj;
+
+      if (!getMenuListList()
+          .equals(other.getMenuListList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (getMenuListCount() > 0) {
+        hash = (37 * hash) + MENULIST_FIELD_NUMBER;
+        hash = (53 * hash) + getMenuListList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static perseus.Perseus.MechanismMenuListResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.Perseus.MechanismMenuListResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.Perseus.MechanismMenuListResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.Perseus.MechanismMenuListResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.Perseus.MechanismMenuListResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.Perseus.MechanismMenuListResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.Perseus.MechanismMenuListResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static perseus.Perseus.MechanismMenuListResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static perseus.Perseus.MechanismMenuListResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static perseus.Perseus.MechanismMenuListResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static perseus.Perseus.MechanismMenuListResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static perseus.Perseus.MechanismMenuListResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(perseus.Perseus.MechanismMenuListResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code perseus.MechanismMenuListResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:perseus.MechanismMenuListResponse)
+        perseus.Perseus.MechanismMenuListResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return perseus.Perseus.internal_static_perseus_MechanismMenuListResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return perseus.Perseus.internal_static_perseus_MechanismMenuListResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                perseus.Perseus.MechanismMenuListResponse.class, perseus.Perseus.MechanismMenuListResponse.Builder.class);
+      }
+
+      // Construct using perseus.Perseus.MechanismMenuListResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        if (menuListBuilder_ == null) {
+          menuList_ = java.util.Collections.emptyList();
+        } else {
+          menuList_ = null;
+          menuListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000001);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return perseus.Perseus.internal_static_perseus_MechanismMenuListResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public perseus.Perseus.MechanismMenuListResponse getDefaultInstanceForType() {
+        return perseus.Perseus.MechanismMenuListResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public perseus.Perseus.MechanismMenuListResponse build() {
+        perseus.Perseus.MechanismMenuListResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public perseus.Perseus.MechanismMenuListResponse buildPartial() {
+        perseus.Perseus.MechanismMenuListResponse result = new perseus.Perseus.MechanismMenuListResponse(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(perseus.Perseus.MechanismMenuListResponse result) {
+        if (menuListBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0)) {
+            menuList_ = java.util.Collections.unmodifiableList(menuList_);
+            bitField0_ = (bitField0_ & ~0x00000001);
+          }
+          result.menuList_ = menuList_;
+        } else {
+          result.menuList_ = menuListBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(perseus.Perseus.MechanismMenuListResponse result) {
+        int from_bitField0_ = bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof perseus.Perseus.MechanismMenuListResponse) {
+          return mergeFrom((perseus.Perseus.MechanismMenuListResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(perseus.Perseus.MechanismMenuListResponse other) {
+        if (other == perseus.Perseus.MechanismMenuListResponse.getDefaultInstance()) return this;
+        if (menuListBuilder_ == null) {
+          if (!other.menuList_.isEmpty()) {
+            if (menuList_.isEmpty()) {
+              menuList_ = other.menuList_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+            } else {
+              ensureMenuListIsMutable();
+              menuList_.addAll(other.menuList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.menuList_.isEmpty()) {
+            if (menuListBuilder_.isEmpty()) {
+              menuListBuilder_.dispose();
+              menuListBuilder_ = null;
+              menuList_ = other.menuList_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              menuListBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getMenuListFieldBuilder() : null;
+            } else {
+              menuListBuilder_.addAllMessages(other.menuList_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                perseus.Perseus.MechanismMenuListResponseResult m =
+                    input.readMessage(
+                        perseus.Perseus.MechanismMenuListResponseResult.parser(),
+                        extensionRegistry);
+                if (menuListBuilder_ == null) {
+                  ensureMenuListIsMutable();
+                  menuList_.add(m);
+                } else {
+                  menuListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.util.List<perseus.Perseus.MechanismMenuListResponseResult> menuList_ =
+        java.util.Collections.emptyList();
+      private void ensureMenuListIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          menuList_ = new java.util.ArrayList<perseus.Perseus.MechanismMenuListResponseResult>(menuList_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          perseus.Perseus.MechanismMenuListResponseResult, perseus.Perseus.MechanismMenuListResponseResult.Builder, perseus.Perseus.MechanismMenuListResponseResultOrBuilder> menuListBuilder_;
+
+      /**
+       * <pre>
+       *菜单集合
+       * </pre>
+       *
+       * <code>repeated .perseus.MechanismMenuListResponseResult menuList = 1;</code>
+       */
+      public java.util.List<perseus.Perseus.MechanismMenuListResponseResult> getMenuListList() {
+        if (menuListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(menuList_);
+        } else {
+          return menuListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       *菜单集合
+       * </pre>
+       *
+       * <code>repeated .perseus.MechanismMenuListResponseResult menuList = 1;</code>
+       */
+      public int getMenuListCount() {
+        if (menuListBuilder_ == null) {
+          return menuList_.size();
+        } else {
+          return menuListBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       *菜单集合
+       * </pre>
+       *
+       * <code>repeated .perseus.MechanismMenuListResponseResult menuList = 1;</code>
+       */
+      public perseus.Perseus.MechanismMenuListResponseResult getMenuList(int index) {
+        if (menuListBuilder_ == null) {
+          return menuList_.get(index);
+        } else {
+          return menuListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       *菜单集合
+       * </pre>
+       *
+       * <code>repeated .perseus.MechanismMenuListResponseResult menuList = 1;</code>
+       */
+      public Builder setMenuList(
+          int index, perseus.Perseus.MechanismMenuListResponseResult value) {
+        if (menuListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureMenuListIsMutable();
+          menuList_.set(index, value);
+          onChanged();
+        } else {
+          menuListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *菜单集合
+       * </pre>
+       *
+       * <code>repeated .perseus.MechanismMenuListResponseResult menuList = 1;</code>
+       */
+      public Builder setMenuList(
+          int index, perseus.Perseus.MechanismMenuListResponseResult.Builder builderForValue) {
+        if (menuListBuilder_ == null) {
+          ensureMenuListIsMutable();
+          menuList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          menuListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *菜单集合
+       * </pre>
+       *
+       * <code>repeated .perseus.MechanismMenuListResponseResult menuList = 1;</code>
+       */
+      public Builder addMenuList(perseus.Perseus.MechanismMenuListResponseResult value) {
+        if (menuListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureMenuListIsMutable();
+          menuList_.add(value);
+          onChanged();
+        } else {
+          menuListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *菜单集合
+       * </pre>
+       *
+       * <code>repeated .perseus.MechanismMenuListResponseResult menuList = 1;</code>
+       */
+      public Builder addMenuList(
+          int index, perseus.Perseus.MechanismMenuListResponseResult value) {
+        if (menuListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureMenuListIsMutable();
+          menuList_.add(index, value);
+          onChanged();
+        } else {
+          menuListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *菜单集合
+       * </pre>
+       *
+       * <code>repeated .perseus.MechanismMenuListResponseResult menuList = 1;</code>
+       */
+      public Builder addMenuList(
+          perseus.Perseus.MechanismMenuListResponseResult.Builder builderForValue) {
+        if (menuListBuilder_ == null) {
+          ensureMenuListIsMutable();
+          menuList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          menuListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *菜单集合
+       * </pre>
+       *
+       * <code>repeated .perseus.MechanismMenuListResponseResult menuList = 1;</code>
+       */
+      public Builder addMenuList(
+          int index, perseus.Perseus.MechanismMenuListResponseResult.Builder builderForValue) {
+        if (menuListBuilder_ == null) {
+          ensureMenuListIsMutable();
+          menuList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          menuListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *菜单集合
+       * </pre>
+       *
+       * <code>repeated .perseus.MechanismMenuListResponseResult menuList = 1;</code>
+       */
+      public Builder addAllMenuList(
+          java.lang.Iterable<? extends perseus.Perseus.MechanismMenuListResponseResult> values) {
+        if (menuListBuilder_ == null) {
+          ensureMenuListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, menuList_);
+          onChanged();
+        } else {
+          menuListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *菜单集合
+       * </pre>
+       *
+       * <code>repeated .perseus.MechanismMenuListResponseResult menuList = 1;</code>
+       */
+      public Builder clearMenuList() {
+        if (menuListBuilder_ == null) {
+          menuList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          menuListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *菜单集合
+       * </pre>
+       *
+       * <code>repeated .perseus.MechanismMenuListResponseResult menuList = 1;</code>
+       */
+      public Builder removeMenuList(int index) {
+        if (menuListBuilder_ == null) {
+          ensureMenuListIsMutable();
+          menuList_.remove(index);
+          onChanged();
+        } else {
+          menuListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *菜单集合
+       * </pre>
+       *
+       * <code>repeated .perseus.MechanismMenuListResponseResult menuList = 1;</code>
+       */
+      public perseus.Perseus.MechanismMenuListResponseResult.Builder getMenuListBuilder(
+          int index) {
+        return getMenuListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       *菜单集合
+       * </pre>
+       *
+       * <code>repeated .perseus.MechanismMenuListResponseResult menuList = 1;</code>
+       */
+      public perseus.Perseus.MechanismMenuListResponseResultOrBuilder getMenuListOrBuilder(
+          int index) {
+        if (menuListBuilder_ == null) {
+          return menuList_.get(index);  } else {
+          return menuListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       *菜单集合
+       * </pre>
+       *
+       * <code>repeated .perseus.MechanismMenuListResponseResult menuList = 1;</code>
+       */
+      public java.util.List<? extends perseus.Perseus.MechanismMenuListResponseResultOrBuilder> 
+           getMenuListOrBuilderList() {
+        if (menuListBuilder_ != null) {
+          return menuListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(menuList_);
+        }
+      }
+      /**
+       * <pre>
+       *菜单集合
+       * </pre>
+       *
+       * <code>repeated .perseus.MechanismMenuListResponseResult menuList = 1;</code>
+       */
+      public perseus.Perseus.MechanismMenuListResponseResult.Builder addMenuListBuilder() {
+        return getMenuListFieldBuilder().addBuilder(
+            perseus.Perseus.MechanismMenuListResponseResult.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *菜单集合
+       * </pre>
+       *
+       * <code>repeated .perseus.MechanismMenuListResponseResult menuList = 1;</code>
+       */
+      public perseus.Perseus.MechanismMenuListResponseResult.Builder addMenuListBuilder(
+          int index) {
+        return getMenuListFieldBuilder().addBuilder(
+            index, perseus.Perseus.MechanismMenuListResponseResult.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *菜单集合
+       * </pre>
+       *
+       * <code>repeated .perseus.MechanismMenuListResponseResult menuList = 1;</code>
+       */
+      public java.util.List<perseus.Perseus.MechanismMenuListResponseResult.Builder> 
+           getMenuListBuilderList() {
+        return getMenuListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          perseus.Perseus.MechanismMenuListResponseResult, perseus.Perseus.MechanismMenuListResponseResult.Builder, perseus.Perseus.MechanismMenuListResponseResultOrBuilder> 
+          getMenuListFieldBuilder() {
+        if (menuListBuilder_ == null) {
+          menuListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              perseus.Perseus.MechanismMenuListResponseResult, perseus.Perseus.MechanismMenuListResponseResult.Builder, perseus.Perseus.MechanismMenuListResponseResultOrBuilder>(
+                  menuList_,
+                  ((bitField0_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          menuList_ = null;
+        }
+        return menuListBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:perseus.MechanismMenuListResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:perseus.MechanismMenuListResponse)
+    private static final perseus.Perseus.MechanismMenuListResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new perseus.Perseus.MechanismMenuListResponse();
+    }
+
+    public static perseus.Perseus.MechanismMenuListResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<MechanismMenuListResponse>
+        PARSER = new com.google.protobuf.AbstractParser<MechanismMenuListResponse>() {
+      @java.lang.Override
+      public MechanismMenuListResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<MechanismMenuListResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<MechanismMenuListResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public perseus.Perseus.MechanismMenuListResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface MechanismMenuListResponseResultOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:perseus.MechanismMenuListResponseResult)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     *菜单id
+     * </pre>
+     *
+     * <code>int32 id = 1;</code>
+     * @return The id.
+     */
+    int getId();
+
+    /**
+     * <pre>
+     *菜单名称
+     * </pre>
+     *
+     * <code>string name = 2;</code>
+     * @return The name.
+     */
+    java.lang.String getName();
+    /**
+     * <pre>
+     *菜单名称
+     * </pre>
+     *
+     * <code>string name = 2;</code>
+     * @return The bytes for name.
+     */
+    com.google.protobuf.ByteString
+        getNameBytes();
+  }
+  /**
+   * Protobuf type {@code perseus.MechanismMenuListResponseResult}
+   */
+  public static final class MechanismMenuListResponseResult extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:perseus.MechanismMenuListResponseResult)
+      MechanismMenuListResponseResultOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use MechanismMenuListResponseResult.newBuilder() to construct.
+    private MechanismMenuListResponseResult(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private MechanismMenuListResponseResult() {
+      name_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new MechanismMenuListResponseResult();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return perseus.Perseus.internal_static_perseus_MechanismMenuListResponseResult_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return perseus.Perseus.internal_static_perseus_MechanismMenuListResponseResult_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              perseus.Perseus.MechanismMenuListResponseResult.class, perseus.Perseus.MechanismMenuListResponseResult.Builder.class);
+    }
+
+    public static final int ID_FIELD_NUMBER = 1;
+    private int id_ = 0;
+    /**
+     * <pre>
+     *菜单id
+     * </pre>
+     *
+     * <code>int32 id = 1;</code>
+     * @return The id.
+     */
+    @java.lang.Override
+    public int getId() {
+      return id_;
+    }
+
+    public static final int NAME_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object name_ = "";
+    /**
+     * <pre>
+     *菜单名称
+     * </pre>
+     *
+     * <code>string name = 2;</code>
+     * @return The name.
+     */
+    @java.lang.Override
+    public java.lang.String getName() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        name_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *菜单名称
+     * </pre>
+     *
+     * <code>string name = 2;</code>
+     * @return The bytes for name.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getNameBytes() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        name_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (id_ != 0) {
+        output.writeInt32(1, id_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, name_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (id_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(1, id_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, name_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof perseus.Perseus.MechanismMenuListResponseResult)) {
+        return super.equals(obj);
+      }
+      perseus.Perseus.MechanismMenuListResponseResult other = (perseus.Perseus.MechanismMenuListResponseResult) obj;
+
+      if (getId()
+          != other.getId()) return false;
+      if (!getName()
+          .equals(other.getName())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + getId();
+      hash = (37 * hash) + NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getName().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static perseus.Perseus.MechanismMenuListResponseResult parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.Perseus.MechanismMenuListResponseResult parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.Perseus.MechanismMenuListResponseResult parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.Perseus.MechanismMenuListResponseResult parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.Perseus.MechanismMenuListResponseResult parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.Perseus.MechanismMenuListResponseResult parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.Perseus.MechanismMenuListResponseResult parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static perseus.Perseus.MechanismMenuListResponseResult parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static perseus.Perseus.MechanismMenuListResponseResult parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static perseus.Perseus.MechanismMenuListResponseResult parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static perseus.Perseus.MechanismMenuListResponseResult parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static perseus.Perseus.MechanismMenuListResponseResult parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(perseus.Perseus.MechanismMenuListResponseResult prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code perseus.MechanismMenuListResponseResult}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:perseus.MechanismMenuListResponseResult)
+        perseus.Perseus.MechanismMenuListResponseResultOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return perseus.Perseus.internal_static_perseus_MechanismMenuListResponseResult_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return perseus.Perseus.internal_static_perseus_MechanismMenuListResponseResult_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                perseus.Perseus.MechanismMenuListResponseResult.class, perseus.Perseus.MechanismMenuListResponseResult.Builder.class);
+      }
+
+      // Construct using perseus.Perseus.MechanismMenuListResponseResult.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        id_ = 0;
+        name_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return perseus.Perseus.internal_static_perseus_MechanismMenuListResponseResult_descriptor;
+      }
+
+      @java.lang.Override
+      public perseus.Perseus.MechanismMenuListResponseResult getDefaultInstanceForType() {
+        return perseus.Perseus.MechanismMenuListResponseResult.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public perseus.Perseus.MechanismMenuListResponseResult build() {
+        perseus.Perseus.MechanismMenuListResponseResult result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public perseus.Perseus.MechanismMenuListResponseResult buildPartial() {
+        perseus.Perseus.MechanismMenuListResponseResult result = new perseus.Perseus.MechanismMenuListResponseResult(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(perseus.Perseus.MechanismMenuListResponseResult result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.id_ = id_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.name_ = name_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof perseus.Perseus.MechanismMenuListResponseResult) {
+          return mergeFrom((perseus.Perseus.MechanismMenuListResponseResult)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(perseus.Perseus.MechanismMenuListResponseResult other) {
+        if (other == perseus.Perseus.MechanismMenuListResponseResult.getDefaultInstance()) return this;
+        if (other.getId() != 0) {
+          setId(other.getId());
+        }
+        if (!other.getName().isEmpty()) {
+          name_ = other.name_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                id_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 18: {
+                name_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private int id_ ;
+      /**
+       * <pre>
+       *菜单id
+       * </pre>
+       *
+       * <code>int32 id = 1;</code>
+       * @return The id.
+       */
+      @java.lang.Override
+      public int getId() {
+        return id_;
+      }
+      /**
+       * <pre>
+       *菜单id
+       * </pre>
+       *
+       * <code>int32 id = 1;</code>
+       * @param value The id to set.
+       * @return This builder for chaining.
+       */
+      public Builder setId(int value) {
+
+        id_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *菜单id
+       * </pre>
+       *
+       * <code>int32 id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        id_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object name_ = "";
+      /**
+       * <pre>
+       *菜单名称
+       * </pre>
+       *
+       * <code>string name = 2;</code>
+       * @return The name.
+       */
+      public java.lang.String getName() {
+        java.lang.Object ref = name_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          name_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *菜单名称
+       * </pre>
+       *
+       * <code>string name = 2;</code>
+       * @return The bytes for name.
+       */
+      public com.google.protobuf.ByteString
+          getNameBytes() {
+        java.lang.Object ref = name_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          name_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *菜单名称
+       * </pre>
+       *
+       * <code>string name = 2;</code>
+       * @param value The name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        name_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *菜单名称
+       * </pre>
+       *
+       * <code>string name = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearName() {
+        name_ = getDefaultInstance().getName();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *菜单名称
+       * </pre>
+       *
+       * <code>string name = 2;</code>
+       * @param value The bytes for name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        name_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:perseus.MechanismMenuListResponseResult)
+    }
+
+    // @@protoc_insertion_point(class_scope:perseus.MechanismMenuListResponseResult)
+    private static final perseus.Perseus.MechanismMenuListResponseResult DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new perseus.Perseus.MechanismMenuListResponseResult();
+    }
+
+    public static perseus.Perseus.MechanismMenuListResponseResult getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<MechanismMenuListResponseResult>
+        PARSER = new com.google.protobuf.AbstractParser<MechanismMenuListResponseResult>() {
+      @java.lang.Override
+      public MechanismMenuListResponseResult parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<MechanismMenuListResponseResult> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<MechanismMenuListResponseResult> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public perseus.Perseus.MechanismMenuListResponseResult getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_perseus_MechanismOptInfoInit_descriptor;
   private static final 
@@ -4164,6 +6234,21 @@ public final class Perseus {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_perseus_MechanismOptInfoPageResponseResult_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_perseus_MechanismMenuList_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_perseus_MechanismMenuList_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_perseus_MechanismMenuListResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_perseus_MechanismMenuListResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_perseus_MechanismMenuListResponseResult_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_perseus_MechanismMenuListResponseResult_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -4187,15 +6272,23 @@ public final class Perseus {
       "esult\022\023\n\013mechanismId\030\001 \001(\005\022\025\n\rmechanismC" +
       "ode\030\002 \001(\t\022\025\n\rmechanismName\030\003 \001(\t\022\034\n\024mech" +
       "anismMenuOptName\030\004 \001(\t\022\023\n\013updaterName\030\005 " +
-      "\001(\t\022\022\n\nupdateTime\030\006 \001(\t2\367\001\n\027MechanismOpt" +
-      "InfoService\022]\n\004init\022\035.perseus.MechanismO" +
-      "ptInfoInit\032\026.google.protobuf.Empty\"\036\202\323\344\223" +
-      "\002\030\022\026/v1/mechanism/opt/init\022}\n\020mechanismO" +
-      "ptPage\022\".perseus.MechanismOptInfoPageQue" +
-      "ry\032%.perseus.MechanismOptInfoPageRespons" +
-      "e\"\036\202\323\344\223\002\030\022\026/v1/mechanism/opt/pageB=\n\007per" +
-      "seusB\007PerseusZ)gitlab.yzygs.com/physicia" +
-      "n/idl/go/perseusb\006proto3"
+      "\001(\t\022\022\n\nupdateTime\030\006 \001(\t\"(\n\021MechanismMenu" +
+      "List\022\023\n\013mechanismId\030\001 \001(\005\"W\n\031MechanismMe" +
+      "nuListResponse\022:\n\010menuList\030\001 \003(\0132(.perse" +
+      "us.MechanismMenuListResponseResult\";\n\037Me" +
+      "chanismMenuListResponseResult\022\n\n\002id\030\001 \001(" +
+      "\005\022\014\n\004name\030\002 \001(\t2\360\002\n\027MechanismOptInfoServ" +
+      "ice\022]\n\004init\022\035.perseus.MechanismOptInfoIn" +
+      "it\032\026.google.protobuf.Empty\"\036\202\323\344\223\002\030\022\026/v1/" +
+      "mechanism/opt/init\022}\n\020mechanismOptPage\022\"" +
+      ".perseus.MechanismOptInfoPageQuery\032%.per" +
+      "seus.MechanismOptInfoPageResponse\"\036\202\323\344\223\002" +
+      "\030\022\026/v1/mechanism/opt/page\022w\n\021mechanismMe" +
+      "nuList\022\032.perseus.MechanismMenuList\032%.per" +
+      "seus.MechanismOptInfoPageResponse\"\037\202\323\344\223\002" +
+      "\031\022\027/v1/mechanism/menu/listB=\n\007perseusB\007P" +
+      "erseusZ)gitlab.yzygs.com/physician/idl/g" +
+      "o/perseusb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -4228,6 +6321,24 @@ public final class Perseus {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_MechanismOptInfoPageResponseResult_descriptor,
         new java.lang.String[] { "MechanismId", "MechanismCode", "MechanismName", "MechanismMenuOptName", "UpdaterName", "UpdateTime", });
+    internal_static_perseus_MechanismMenuList_descriptor =
+      getDescriptor().getMessageTypes().get(4);
+    internal_static_perseus_MechanismMenuList_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_perseus_MechanismMenuList_descriptor,
+        new java.lang.String[] { "MechanismId", });
+    internal_static_perseus_MechanismMenuListResponse_descriptor =
+      getDescriptor().getMessageTypes().get(5);
+    internal_static_perseus_MechanismMenuListResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_perseus_MechanismMenuListResponse_descriptor,
+        new java.lang.String[] { "MenuList", });
+    internal_static_perseus_MechanismMenuListResponseResult_descriptor =
+      getDescriptor().getMessageTypes().get(6);
+    internal_static_perseus_MechanismMenuListResponseResult_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_perseus_MechanismMenuListResponseResult_descriptor,
+        new java.lang.String[] { "Id", "Name", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);
