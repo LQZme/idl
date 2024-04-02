@@ -1,0 +1,677 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "data/TMedicalRecordUserInfo.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "MedicalRecordUserInfoService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/medical/record/user/info": {
+      "post": {
+        "summary": "添加患者基本信息数据",
+        "operationId": "MedicalRecordUserInfoService_CreateTMedicalRecordUserInfo",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalCreateTMedicalRecordUserInfoResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalCreateTMedicalRecordUserInfoRequest"
+            }
+          }
+        ],
+        "tags": [
+          "MedicalRecordUserInfoService"
+        ]
+      },
+      "put": {
+        "summary": "更新患者基本信息数据",
+        "operationId": "MedicalRecordUserInfoService_UpdateTMedicalRecordUserInfo",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalUpdateTMedicalRecordUserInfoResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalUpdateTMedicalRecordUserInfoRequest"
+            }
+          }
+        ],
+        "tags": [
+          "MedicalRecordUserInfoService"
+        ]
+      }
+    },
+    "/v1/medical/record/user/info/{id}": {
+      "get": {
+        "summary": "通过主键id获取患者基本信息数据",
+        "operationId": "MedicalRecordUserInfoService_GetTMedicalRecordUserInfo",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalTMedicalRecordUserInfo"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "description": "主键id",
+            "in": "path",
+            "required": true,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "patientId",
+            "description": "患者id",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "MedicalRecordUserInfoService"
+        ]
+      }
+    },
+    "/v1/medical/record/user/list": {
+      "post": {
+        "summary": "分页时间维度查询患者基本信息数据列表",
+        "operationId": "MedicalRecordUserInfoService_QueryTMedicalRecordUserInfo",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalListMedicalRecordUserInfoResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalQueryTMedicalRecordUserInfoRequest"
+            }
+          }
+        ],
+        "tags": [
+          "MedicalRecordUserInfoService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "medicalCreateTMedicalRecordUserInfoRequest": {
+      "type": "object",
+      "properties": {
+        "patientId": {
+          "type": "string",
+          "title": "病人id"
+        },
+        "healthCode": {
+          "type": "string",
+          "title": "健康档案编号"
+        },
+        "idCardCode": {
+          "type": "string",
+          "title": "身份证号"
+        },
+        "idCardType": {
+          "type": "string",
+          "title": "身份证号类型 CV02.01.101"
+        },
+        "healthCardNumber": {
+          "type": "string",
+          "title": "居民健康卡号"
+        },
+        "insureType": {
+          "type": "string",
+          "title": "医疗保险编码 CV02.01.204"
+        },
+        "name": {
+          "type": "string",
+          "title": "患者姓名"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "患者出生年月日 yyyy-MM-dd"
+        },
+        "sex": {
+          "type": "string",
+          "title": "性别 GB/T 2261.1"
+        },
+        "maritalStatus": {
+          "type": "string",
+          "title": "婚姻状况 GB/T2261.2"
+        },
+        "nation": {
+          "type": "string",
+          "title": "民族GB/T3304"
+        },
+        "employment": {
+          "type": "string",
+          "title": "职业GB/T2261.4"
+        },
+        "companyName": {
+          "type": "string",
+          "title": "患者所在公司名称"
+        },
+        "companyPhone": {
+          "type": "string",
+          "title": "患者所在公司电话(包括国际国内区号,和分机号)"
+        },
+        "addressType": {
+          "type": "string",
+          "title": "地址类别代码CV02.01.205"
+        },
+        "province": {
+          "type": "string",
+          "title": "省(自治区,直辖市)"
+        },
+        "city": {
+          "type": "string",
+          "title": "市(地区,州)"
+        },
+        "county": {
+          "type": "string",
+          "title": "县(区)"
+        },
+        "village": {
+          "type": "string",
+          "title": "乡(镇,街道办事处)"
+        },
+        "hamlet": {
+          "type": "string",
+          "title": "村(街,路,弄等)"
+        },
+        "houseNumber": {
+          "type": "string",
+          "title": "门牌号"
+        },
+        "postalCode": {
+          "type": "string",
+          "title": "邮政编码"
+        },
+        "phone": {
+          "type": "string",
+          "title": "患者手机号"
+        },
+        "contactsName": {
+          "type": "string",
+          "title": "联系人姓名"
+        },
+        "contactsPhone": {
+          "type": "string",
+          "title": "联系人手机号"
+        },
+        "archivesDate": {
+          "type": "string",
+          "title": "建档日期"
+        },
+        "medicalOrganizationCode": {
+          "type": "string",
+          "title": "建档医疗组织机构代码 WS218-2002"
+        },
+        "archivesUserName": {
+          "type": "string",
+          "title": "建档者姓名"
+        },
+        "outpatientNumber": {
+          "type": "string",
+          "title": "门诊号"
+        },
+        "inpatientNumber": {
+          "type": "string",
+          "title": "住院号"
+        },
+        "address": {
+          "type": "string",
+          "title": "详细地址"
+        }
+      }
+    },
+    "medicalCreateTMedicalRecordUserInfoResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "integer",
+          "format": "int32",
+          "title": "创建结果"
+        }
+      }
+    },
+    "medicalListMedicalRecordUserInfoResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalTMedicalRecordUserInfo"
+          },
+          "title": "list"
+        },
+        "count": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "medicalQueryTMedicalRecordUserInfoRequest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "主键"
+        },
+        "patientId": {
+          "type": "string",
+          "title": "病人id"
+        },
+        "startTime": {
+          "type": "string",
+          "title": "创建日期-开始时间 yyyy-MM-dd HH:mm:ss"
+        },
+        "endTime": {
+          "type": "string",
+          "title": "创建日期-结束时间 yyyy-MM-dd HH:mm:ss"
+        },
+        "pageNum": {
+          "type": "integer",
+          "format": "int32",
+          "title": "页数"
+        },
+        "pageSize": {
+          "type": "integer",
+          "format": "int32",
+          "title": "条数"
+        },
+        "idCardCode": {
+          "type": "string",
+          "title": "身份证"
+        },
+        "name": {
+          "type": "string",
+          "title": "姓名"
+        }
+      }
+    },
+    "medicalTMedicalRecordUserInfo": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "主键"
+        },
+        "patientId": {
+          "type": "string",
+          "title": "病人id"
+        },
+        "healthCode": {
+          "type": "string",
+          "title": "健康档案编号"
+        },
+        "idCardCode": {
+          "type": "string",
+          "title": "身份证号"
+        },
+        "idCardType": {
+          "type": "string",
+          "title": "身份证号类型 CV02.01.101"
+        },
+        "healthCardNumber": {
+          "type": "string",
+          "title": "居民健康卡号"
+        },
+        "insureType": {
+          "type": "string",
+          "title": "医疗保险编码 CV02.01.204"
+        },
+        "name": {
+          "type": "string",
+          "title": "患者姓名"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "患者出生年月日 yyyy-MM-dd"
+        },
+        "sex": {
+          "type": "string",
+          "title": "性别 GB/T 2261.1"
+        },
+        "maritalStatus": {
+          "type": "string",
+          "title": "婚姻状况 GB/T2261.2"
+        },
+        "nation": {
+          "type": "string",
+          "title": "民族GB/T3304"
+        },
+        "employment": {
+          "type": "string",
+          "title": "职业GB/T2261.4"
+        },
+        "companyName": {
+          "type": "string",
+          "title": "患者所在公司名称"
+        },
+        "companyPhone": {
+          "type": "string",
+          "title": "患者所在公司电话(包括国际国内区号,和分机号)"
+        },
+        "addressType": {
+          "type": "string",
+          "title": "地址类别代码CV02.01.205"
+        },
+        "province": {
+          "type": "string",
+          "title": "省(自治区,直辖市)"
+        },
+        "city": {
+          "type": "string",
+          "title": "市(地区,州)"
+        },
+        "county": {
+          "type": "string",
+          "title": "县(区)"
+        },
+        "village": {
+          "type": "string",
+          "title": "乡(镇,街道办事处)"
+        },
+        "hamlet": {
+          "type": "string",
+          "title": "村(街,路,弄等)"
+        },
+        "houseNumber": {
+          "type": "string",
+          "title": "门牌号"
+        },
+        "postalCode": {
+          "type": "string",
+          "title": "邮政编码"
+        },
+        "phone": {
+          "type": "string",
+          "title": "患者手机号"
+        },
+        "contactsName": {
+          "type": "string",
+          "title": "联系人姓名"
+        },
+        "contactsPhone": {
+          "type": "string",
+          "title": "联系人手机号"
+        },
+        "archivesDate": {
+          "type": "string",
+          "title": "建档日期"
+        },
+        "medicalOrganizationCode": {
+          "type": "string",
+          "title": "建档医疗组织机构代码 WS218-2002"
+        },
+        "archivesUserName": {
+          "type": "string",
+          "title": "建档者姓名"
+        },
+        "outpatientNumber": {
+          "type": "string",
+          "title": "门诊号"
+        },
+        "inpatientNumber": {
+          "type": "string",
+          "title": "住院号"
+        },
+        "createTime": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "updateTime": {
+          "type": "string",
+          "title": "更新时间"
+        },
+        "address": {
+          "type": "string",
+          "title": "详细地址"
+        }
+      }
+    },
+    "medicalUpdateTMedicalRecordUserInfoRequest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "主键"
+        },
+        "patientId": {
+          "type": "string",
+          "title": "病人id"
+        },
+        "healthCode": {
+          "type": "string",
+          "title": "健康档案编号"
+        },
+        "idCardCode": {
+          "type": "string",
+          "title": "身份证号"
+        },
+        "idCardType": {
+          "type": "string",
+          "title": "身份证号类型 CV02.01.101"
+        },
+        "healthCardNumber": {
+          "type": "string",
+          "title": "居民健康卡号"
+        },
+        "insureType": {
+          "type": "string",
+          "title": "医疗保险编码 CV02.01.204"
+        },
+        "name": {
+          "type": "string",
+          "title": "患者姓名"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "患者出生年月日 yyyy-MM-dd"
+        },
+        "sex": {
+          "type": "string",
+          "title": "性别 GB/T 2261.1"
+        },
+        "maritalStatus": {
+          "type": "string",
+          "title": "婚姻状况 GB/T2261.2"
+        },
+        "nation": {
+          "type": "string",
+          "title": "民族GB/T3304"
+        },
+        "employment": {
+          "type": "string",
+          "title": "职业GB/T2261.4"
+        },
+        "companyName": {
+          "type": "string",
+          "title": "患者所在公司名称"
+        },
+        "companyPhone": {
+          "type": "string",
+          "title": "患者所在公司电话(包括国际国内区号,和分机号)"
+        },
+        "addressType": {
+          "type": "string",
+          "title": "地址类别代码CV02.01.205"
+        },
+        "province": {
+          "type": "string",
+          "title": "省(自治区,直辖市)"
+        },
+        "city": {
+          "type": "string",
+          "title": "市(地区,州)"
+        },
+        "county": {
+          "type": "string",
+          "title": "县(区)"
+        },
+        "village": {
+          "type": "string",
+          "title": "乡(镇,街道办事处)"
+        },
+        "hamlet": {
+          "type": "string",
+          "title": "村(街,路,弄等)"
+        },
+        "houseNumber": {
+          "type": "string",
+          "title": "门牌号"
+        },
+        "postalCode": {
+          "type": "string",
+          "title": "邮政编码"
+        },
+        "phone": {
+          "type": "string",
+          "title": "患者手机号"
+        },
+        "contactsName": {
+          "type": "string",
+          "title": "联系人姓名"
+        },
+        "contactsPhone": {
+          "type": "string",
+          "title": "联系人手机号"
+        },
+        "archivesDate": {
+          "type": "string",
+          "title": "建档日期"
+        },
+        "medicalOrganizationCode": {
+          "type": "string",
+          "title": "建档医疗组织机构代码 WS218-2002"
+        },
+        "archivesUserName": {
+          "type": "string",
+          "title": "建档者姓名"
+        },
+        "outpatientNumber": {
+          "type": "string",
+          "title": "门诊号"
+        },
+        "inpatientNumber": {
+          "type": "string",
+          "title": "住院号"
+        },
+        "address": {
+          "type": "string",
+          "title": "详细地址"
+        }
+      }
+    },
+    "medicalUpdateTMedicalRecordUserInfoResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "integer",
+          "format": "int32",
+          "title": "更新结果"
+        }
+      }
+    },
+    "medicalUserInfoSubResponse": {
+      "type": "object",
+      "properties": {
+        "userInfo": {
+          "$ref": "#/definitions/medicalTMedicalRecordUserInfo"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}

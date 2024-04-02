@@ -1,0 +1,1001 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "device/check.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "CheckService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/infrared-check/clinicCheck/createRecord": {
+      "post": {
+        "summary": "外部his,素问检查创建接口",
+        "operationId": "CheckService_CreateClinicCheckRecord",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/deviceCreateCheckResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/deviceCheckRecord"
+            }
+          }
+        ],
+        "tags": [
+          "CheckService"
+        ]
+      }
+    },
+    "/infrared-check/clinicCheck/getLastCheck": {
+      "get": {
+        "summary": "根据条件查询最近一次检查的接口",
+        "operationId": "CheckService_GetLastCheck",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/deviceCheckRecordVo"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "patientId",
+            "description": "患者id",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "clinicCode",
+            "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "visitNo",
+            "description": "就诊单号",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "checkType",
+            "description": "检查类别 1.红外检查 2.舌面检查",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          },
+          {
+            "name": "project",
+            "description": "检查项目 2舌面检查  5 全身检查 6 头面检查  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别)",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "tags": [
+          "CheckService"
+        ]
+      }
+    },
+    "/infrared-check/clinicCheck/getLastCheckAllStatus": {
+      "get": {
+        "summary": "根据条件查询所有状态下最近一次检查的接口",
+        "operationId": "CheckService_GetLastCheckAllStatus",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/deviceCheckRecordVo"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "patientId",
+            "description": "患者id",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "clinicCode",
+            "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "visitNo",
+            "description": "就诊单号",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "checkType",
+            "description": "检查类别 1.红外检查 2.舌面检查",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          },
+          {
+            "name": "project",
+            "description": "检查项目 2舌面检查  5 全身检查 6 头面检查  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别)",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "tags": [
+          "CheckService"
+        ]
+      }
+    },
+    "/infrared-check/clinicCheck/getRecordById": {
+      "get": {
+        "summary": "根据检查id获取检查详情",
+        "operationId": "CheckService_GetRecordById",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/deviceCheckRecordVo"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "checkId",
+            "description": "检查id",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "CheckService"
+        ]
+      }
+    },
+    "/infrared-check/clinicCheck/list": {
+      "post": {
+        "summary": "素问前台红外舌面检查列表",
+        "operationId": "CheckService_QueryClinicCheckList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/deviceCheckInfoListVoPageResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/deviceClinicCheckQueryDtoRequest"
+            }
+          }
+        ],
+        "tags": [
+          "CheckService"
+        ]
+      }
+    },
+    "/infrared-check/deviceCheck/createRecord": {
+      "post": {
+        "summary": "设备检查创建接口",
+        "operationId": "CheckService_CreateDeviceCheckRecord",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/deviceCheckRecordVo"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/deviceCreateCheckRecordInsertDtoRequest"
+            }
+          }
+        ],
+        "tags": [
+          "CheckService"
+        ]
+      }
+    },
+    "/infrared-check/deviceCheck/getCheckAlias": {
+      "get": {
+        "summary": "设备端拉取所属机构服务别名列表接口",
+        "operationId": "CheckService_GetDeviceCheckAlias",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/deviceCheckAliasVoResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "sn",
+            "description": "设备sn号",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "CheckService"
+        ]
+      }
+    },
+    "/infrared-check/deviceCheck/list": {
+      "post": {
+        "summary": "设备端红外舌面检查列表",
+        "operationId": "CheckService_QueryDeviceCheckList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/deviceCheckInfoListVoPageResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/deviceDeviceCheckQueryDtoRequest"
+            }
+          }
+        ],
+        "tags": [
+          "CheckService"
+        ]
+      }
+    },
+    "/infrared-check/infrared/upload": {
+      "post": {
+        "summary": "红外图像上传处理接口",
+        "operationId": "CheckService_UploadInfrared",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/deviceInfraredVoResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/deviceInfraredDataRequest"
+            }
+          }
+        ],
+        "tags": [
+          "CheckService"
+        ]
+      }
+    },
+    "/infrared-check/updateStatusByCheckId": {
+      "post": {
+        "summary": "根据检查id修改检查状态",
+        "operationId": "CheckService_UpdateStatusByCheckId",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/deviceCheckIdStatusResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/deviceCheckIdStatusRequest"
+            }
+          }
+        ],
+        "tags": [
+          "CheckService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "deviceCheckAliasVo": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "format": "int32",
+          "title": "id"
+        },
+        "clinicCode": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "project": {
+          "type": "string",
+          "format": "int64",
+          "title": "设备实际识别的服务code  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别)"
+        },
+        "projectName": {
+          "type": "string",
+          "title": "设备实际识别的服务名称"
+        },
+        "aliasCode": {
+          "type": "string",
+          "title": "设备显示的服务别名code"
+        },
+        "aliasName": {
+          "type": "string",
+          "title": "设备显示的服务别名名称"
+        }
+      }
+    },
+    "deviceCheckAliasVoResponse": {
+      "type": "object",
+      "properties": {
+        "checkAliasVo": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/deviceCheckAliasVo"
+          },
+          "title": "数组"
+        }
+      }
+    },
+    "deviceCheckIdStatusRequest": {
+      "type": "object",
+      "properties": {
+        "checkId": {
+          "type": "string",
+          "title": "检查id"
+        },
+        "checkStatus": {
+          "type": "string",
+          "format": "int64",
+          "title": "检查状态  检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布"
+        }
+      }
+    },
+    "deviceCheckIdStatusResponse": {
+      "type": "object",
+      "properties": {
+        "flag": {
+          "type": "boolean",
+          "title": "修改成功与否"
+        }
+      }
+    },
+    "deviceCheckInfoListVoPageResponse": {
+      "type": "object",
+      "properties": {
+        "current": {
+          "type": "string",
+          "format": "int64",
+          "title": "当前页"
+        },
+        "size": {
+          "type": "string",
+          "format": "int64",
+          "title": "每页显示条数"
+        },
+        "total": {
+          "type": "string",
+          "format": "int64",
+          "title": "总数"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/deviceCheckRecordVo"
+          },
+          "title": "数组"
+        }
+      },
+      "title": "红外舌面检查列表返回vo"
+    },
+    "deviceCheckRecord": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "id"
+        },
+        "clinicCode": {
+          "type": "string",
+          "title": "诊所code"
+        },
+        "patientId": {
+          "type": "string",
+          "title": "患者id"
+        },
+        "checkId": {
+          "type": "string",
+          "title": "检查id"
+        },
+        "visitNo": {
+          "type": "string",
+          "title": "就诊单号"
+        },
+        "username": {
+          "type": "string",
+          "title": "用户名"
+        },
+        "phone": {
+          "type": "string",
+          "title": "电话号"
+        },
+        "gender": {
+          "type": "string",
+          "format": "int64",
+          "title": "性别 0.未知性别 1.男性 2.女性 9.未说明的性别"
+        },
+        "age": {
+          "type": "string",
+          "format": "int64",
+          "title": "年龄"
+        },
+        "checkType": {
+          "type": "string",
+          "format": "int64",
+          "title": "检查类别 1.红外检查 2.舌面检查"
+        },
+        "project": {
+          "type": "string",
+          "format": "int64",
+          "title": "检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别)"
+        },
+        "checkStatus": {
+          "type": "string",
+          "format": "int64",
+          "title": "检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布"
+        }
+      },
+      "title": "外部his,素问检查创建实体"
+    },
+    "deviceCheckRecordVo": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "id"
+        },
+        "clinicCode": {
+          "type": "string",
+          "title": "诊所code"
+        },
+        "patientId": {
+          "type": "string",
+          "title": "患者id"
+        },
+        "checkId": {
+          "type": "string",
+          "title": "检查id"
+        },
+        "visitNo": {
+          "type": "string",
+          "title": "就诊单号"
+        },
+        "username": {
+          "type": "string",
+          "title": "用户名"
+        },
+        "phone": {
+          "type": "string",
+          "title": "电话号"
+        },
+        "gender": {
+          "type": "string",
+          "format": "int64",
+          "title": "性别 0.未知性别 1.男性 2.女性 9.未说明的性别"
+        },
+        "age": {
+          "type": "string",
+          "format": "int64",
+          "title": "年龄"
+        },
+        "checkType": {
+          "type": "string",
+          "format": "int64",
+          "title": "检查类别 1.红外检查 2.舌面检查"
+        },
+        "project": {
+          "type": "string",
+          "format": "int64",
+          "title": "检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别)"
+        },
+        "projectName": {
+          "type": "string",
+          "title": "检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别)"
+        },
+        "checkStatus": {
+          "type": "string",
+          "format": "int64",
+          "title": "检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布"
+        },
+        "applicationTime": {
+          "type": "string",
+          "title": "申请时间"
+        },
+        "checkTime": {
+          "type": "string",
+          "title": "检查时间"
+        },
+        "aliasCode": {
+          "type": "string",
+          "title": "前端实际展示的项目code   (此字段为外部his自己内部的检测名称别名，如果是素问内部检查和project属性一致)"
+        },
+        "aliasName": {
+          "type": "string",
+          "title": "前端实际展示的项目名称   (此字段为外部his自己内部的检测名称别名，如果是素问内部检查和projectName属性一致)"
+        },
+        "errorMessage": {
+          "type": "string",
+          "title": "当检查状态为40报告生成失败时  显示失败原因"
+        },
+        "clinicName": {
+          "type": "string",
+          "title": "机构名称"
+        }
+      },
+      "title": "检查记录信息"
+    },
+    "deviceClinicCheckQueryDtoRequest": {
+      "type": "object",
+      "properties": {
+        "search": {
+          "type": "string",
+          "title": "搜索条件 姓名，手机号或就诊号"
+        },
+        "checkId": {
+          "type": "string",
+          "title": "检查id"
+        },
+        "patientId": {
+          "type": "string",
+          "title": "患者id"
+        },
+        "checkStatus": {
+          "type": "string",
+          "format": "int64",
+          "title": "检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布"
+        },
+        "clinicCode": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "checkType": {
+          "type": "string",
+          "format": "int64",
+          "title": "检查类别 0.全部  1.红外检查  2.舌面检查"
+        },
+        "startTime": {
+          "type": "string",
+          "title": "开始时间  2023-09-11 15:33"
+        },
+        "endTime": {
+          "type": "string",
+          "title": "结束时间  2023-09-11 19:33"
+        },
+        "current": {
+          "type": "integer",
+          "format": "int32",
+          "title": "当前页  必填"
+        },
+        "size": {
+          "type": "integer",
+          "format": "int32",
+          "title": "每页显示条数  必填"
+        }
+      },
+      "title": "素问前台红外舌面检查请求参数"
+    },
+    "deviceCreateCheckRecordInsertDtoRequest": {
+      "type": "object",
+      "properties": {
+        "sn": {
+          "type": "string",
+          "title": "设备sn号  必填"
+        },
+        "checkRecord": {
+          "$ref": "#/definitions/deviceCheckRecord",
+          "title": "创建实体"
+        }
+      },
+      "title": "设备检查创建实体"
+    },
+    "deviceCreateCheckResponse": {
+      "type": "object",
+      "properties": {
+        "flag": {
+          "type": "boolean",
+          "title": "创建成功与否"
+        }
+      }
+    },
+    "deviceDeviceCheckQueryDtoRequest": {
+      "type": "object",
+      "properties": {
+        "sn": {
+          "type": "string",
+          "title": "设备sn号  必填"
+        },
+        "username": {
+          "type": "string",
+          "title": "用户名"
+        },
+        "phone": {
+          "type": "string",
+          "title": "电话号"
+        },
+        "checkType": {
+          "type": "string",
+          "format": "int64",
+          "title": "检查类别 1.红外检查 2.舌面检查"
+        },
+        "checkStatus": {
+          "type": "string",
+          "format": "int64",
+          "title": "检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布"
+        },
+        "startTime": {
+          "type": "string",
+          "title": "开始时间  2023-09-11 15:33"
+        },
+        "endTime": {
+          "type": "string",
+          "title": "结束时间  2023-09-11 19:33"
+        },
+        "current": {
+          "type": "integer",
+          "format": "int32",
+          "title": "当前页  必填"
+        },
+        "size": {
+          "type": "integer",
+          "format": "int32",
+          "title": "每页显示条数  必填"
+        }
+      },
+      "title": "设备端红外舌面检查请求参数"
+    },
+    "deviceEnvironParamRequest": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "integer",
+          "format": "int32",
+          "title": "参数类型 0：温度，1：湿度"
+        },
+        "typeText": {
+          "type": "string",
+          "title": "参数类型文本 0：温度，1：湿度"
+        },
+        "paramName": {
+          "type": "string",
+          "title": "参数名称"
+        },
+        "paramValue": {
+          "type": "string",
+          "title": "参数值"
+        },
+        "asDefault": {
+          "type": "boolean",
+          "title": "标记是否作为当前环境默认使用的传感器值"
+        }
+      },
+      "title": "环境信息"
+    },
+    "deviceInfraredDataRequest": {
+      "type": "object",
+      "properties": {
+        "msgId": {
+          "type": "string",
+          "title": "消息id，不能为空"
+        },
+        "temperatures": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "title": "图像温度数组不能为空,List\u003cint64\u003e"
+        },
+        "temperatureCoefficient": {
+          "type": "integer",
+          "format": "int32",
+          "title": "温度系数,不能为空  示例：如温度为23.35℃，  温度系数为100  则图像温度数组中的温度点为2335 温度系数为100"
+        },
+        "imageWidth": {
+          "type": "integer",
+          "format": "int32",
+          "title": "图像宽度，不能为空，单位为像素"
+        },
+        "imageHeight": {
+          "type": "integer",
+          "format": "int32",
+          "title": "图像高度，不能为空，单位为像素"
+        },
+        "positionType": {
+          "type": "string",
+          "title": "体位类型 mianbuQian 代表 面部前位 mianbuHou 代表 面部后位 cemianZuo 代表 侧面左位 cemianYou 代表 侧面右位 jushouQian 代表 举手前位 xiongbuQian 代表 胸部前位 xiongbuHou 代表 胸部后位 jushouHou 代表 举手后位 zhengtiHou 代表 整体后位 zhengtiQian 代表 整体前位 zhengtiZuo 代表 整体左位 zhengtiYou 代表 整体右位"
+        },
+        "acquisitionTime": {
+          "type": "string",
+          "title": "采集时间 格式: yyyy-MM-dd HH:mm:ss  非必传，如果不传值默认为请求时间"
+        },
+        "environParams": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/deviceEnvironParamRequest"
+          },
+          "title": "环境参数类"
+        },
+        "sn": {
+          "type": "string",
+          "title": "设备sn号"
+        },
+        "checkId": {
+          "type": "string",
+          "title": "检查id"
+        },
+        "temperaturesRaw": {
+          "type": "string",
+          "title": "zip且base64编码之后的温度数组，结构为{\"temp_array\":[[]]}json字符串"
+        }
+      },
+      "title": "红外图像上传参数"
+    },
+    "deviceInfraredVoResponse": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "id  返回为空"
+        },
+        "msgId": {
+          "type": "string",
+          "title": "消息id"
+        },
+        "temperaturesUrl": {
+          "type": "string",
+          "title": "温度数组文件路径"
+        },
+        "grayscaleUrl": {
+          "type": "string",
+          "title": "灰度数组文件路径"
+        },
+        "imageUrl": {
+          "type": "string",
+          "title": "灰度生成图像"
+        },
+        "imageWidth": {
+          "type": "string",
+          "format": "int64",
+          "title": "图像宽度px"
+        },
+        "imageHeight": {
+          "type": "string",
+          "format": "int64",
+          "title": "图像高度px"
+        },
+        "positionType": {
+          "type": "string",
+          "title": "体位类型"
+        },
+        "positionName": {
+          "type": "string",
+          "title": "体位名称"
+        },
+        "createTime": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "temperatureCoefficient": {
+          "type": "string",
+          "format": "int64",
+          "title": "温度系数"
+        },
+        "uniqueId": {
+          "type": "string",
+          "title": "生成唯一id做幂等"
+        },
+        "acquisitionTime": {
+          "type": "string",
+          "title": "采集时间 非必传，如果不传值默认为请求时间"
+        },
+        "environParams": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/deviceEnvironParamRequest"
+          },
+          "title": "环境参数数据"
+        },
+        "checkRecordVo": {
+          "$ref": "#/definitions/deviceCheckRecordVo",
+          "title": "检查记录信息"
+        },
+        "temMax": {
+          "type": "number",
+          "format": "double",
+          "title": "温度最大值"
+        },
+        "temMin": {
+          "type": "number",
+          "format": "double",
+          "title": "温度最小值"
+        },
+        "grayMax": {
+          "type": "integer",
+          "format": "int32",
+          "title": "灰度最大值"
+        },
+        "grayMin": {
+          "type": "integer",
+          "format": "int32",
+          "title": "灰度最小值"
+        },
+        "temAvg": {
+          "type": "number",
+          "format": "double",
+          "title": "温度平均值"
+        },
+        "temPosDev": {
+          "type": "number",
+          "format": "double",
+          "title": "温度 最高温度-平均温度"
+        },
+        "temNegDev": {
+          "type": "number",
+          "format": "double",
+          "title": "温度 平均温度-最低温度"
+        },
+        "temRange": {
+          "type": "number",
+          "format": "double",
+          "title": "温度 最高温度-最低温度"
+        }
+      },
+      "title": "红外图像上传返回参数"
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}
