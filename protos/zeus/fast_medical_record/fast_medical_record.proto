@@ -7,10 +7,11 @@ option java_package = "apollo.fast_medical_record";
 option java_outer_classname = "FastMedicalRecordOuterClass";
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
+import "apollo/medical_record/medical_record.proto";
 
 service FastMedicalRecordService {
   // 快速新开检查病历
-  rpc FastCreateCheckMedical(FastCreateCheckMedicalRequest) returns (google.protobuf.Empty) {
+  rpc FastCreateCheckMedical(FastCreateCheckMedicalRequest) returns (apollo.medical_record.MedicalRecord) {
     option (google.api.http) = {
       post: "/v1/fast_check_medical"
       body: "*"
