@@ -1,0 +1,386 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "data/TMedicalRecordUserMedicalExpense.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "MedicalRecordUserMedicalExpenseService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/medical/record/user/expense/info": {
+      "post": {
+        "summary": "添加医疗费用记录数据",
+        "operationId": "MedicalRecordUserMedicalExpenseService_CreateTMedicalRecordUserMedicalExpense",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalCreateTMedicalRecordUserMedicalExpenseResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalCreateTMedicalRecordUserMedicalExpenseRequest"
+            }
+          }
+        ],
+        "tags": [
+          "MedicalRecordUserMedicalExpenseService"
+        ]
+      },
+      "put": {
+        "summary": "更新医疗费用记录数据",
+        "operationId": "MedicalRecordUserMedicalExpenseService_UpdateTMedicalRecordUserMedicalExpense",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalUpdateTMedicalRecordUserMedicalExpenseResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalUpdateTMedicalRecordUserMedicalExpenseRequest"
+            }
+          }
+        ],
+        "tags": [
+          "MedicalRecordUserMedicalExpenseService"
+        ]
+      }
+    },
+    "/v1/medical/record/user/expense/info/{id}": {
+      "get": {
+        "summary": "通过主键id获取医疗费用记录数据",
+        "operationId": "MedicalRecordUserMedicalExpenseService_GetTMedicalRecordUserMedicalExpense",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalTMedicalRecordUserMedicalExpense"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "MedicalRecordUserMedicalExpenseService"
+        ]
+      }
+    },
+    "/v1/medical/record/user/expense/list": {
+      "post": {
+        "summary": "分页时间维度查询医疗费用记录数据",
+        "operationId": "MedicalRecordUserMedicalExpenseService_QueryTMedicalRecordUserMedicalExpense",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalListMedicalRecordUserMedicalExpenseResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalQueryTMedicalRecordUserMedicalExpenseRequest"
+            }
+          }
+        ],
+        "tags": [
+          "MedicalRecordUserMedicalExpenseService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "medicalCreateTMedicalRecordUserMedicalExpenseRequest": {
+      "type": "object",
+      "properties": {
+        "patientId": {
+          "type": "string",
+          "title": "病人id"
+        },
+        "healthCardNumber": {
+          "type": "string",
+          "title": "居民健康卡号"
+        },
+        "outpatientNumber": {
+          "type": "string",
+          "title": "门(急)诊号"
+        },
+        "inpatientNumber": {
+          "type": "string",
+          "title": "住院号"
+        },
+        "medicalPaymentMethod": {
+          "type": "string",
+          "title": "医疗付费方式CV07.10.005"
+        },
+        "outpatientExpenses": {
+          "type": "number",
+          "format": "double",
+          "title": "门诊费用金额"
+        },
+        "hospitalizationExpenses": {
+          "type": "number",
+          "format": "double",
+          "title": "住院费用金额"
+        },
+        "personalExpenses": {
+          "type": "number",
+          "format": "double",
+          "title": "个人承担费用金额"
+        }
+      }
+    },
+    "medicalCreateTMedicalRecordUserMedicalExpenseResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "integer",
+          "format": "int32",
+          "title": "添加结果"
+        }
+      }
+    },
+    "medicalListMedicalRecordUserMedicalExpenseResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalTMedicalRecordUserMedicalExpense"
+          },
+          "title": "list"
+        },
+        "count": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "medicalQueryTMedicalRecordUserMedicalExpenseRequest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "主键"
+        },
+        "patientId": {
+          "type": "string",
+          "title": "病人id"
+        },
+        "startTime": {
+          "type": "string",
+          "title": "创建日期-开始时间 yyyy-MM-dd HH:mm:ss"
+        },
+        "endTime": {
+          "type": "string",
+          "title": "创建日期-结束时间 yyyy-MM-dd HH:mm:ss"
+        },
+        "pageNum": {
+          "type": "integer",
+          "format": "int32",
+          "title": "页数"
+        },
+        "pageSize": {
+          "type": "integer",
+          "format": "int32",
+          "title": "条数"
+        }
+      }
+    },
+    "medicalTMedicalRecordUserMedicalExpense": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "主键id"
+        },
+        "patientId": {
+          "type": "string",
+          "title": "病人id"
+        },
+        "healthCardNumber": {
+          "type": "string",
+          "title": "居民健康卡号"
+        },
+        "outpatientNumber": {
+          "type": "string",
+          "title": "门(急)诊号"
+        },
+        "inpatientNumber": {
+          "type": "string",
+          "title": "住院号"
+        },
+        "medicalPaymentMethod": {
+          "type": "string",
+          "title": "医疗付费方式CV07.10.005"
+        },
+        "outpatientExpenses": {
+          "type": "number",
+          "format": "double",
+          "title": "门诊费用金额"
+        },
+        "hospitalizationExpenses": {
+          "type": "number",
+          "format": "double",
+          "title": "住院费用金额"
+        },
+        "personalExpenses": {
+          "type": "number",
+          "format": "double",
+          "title": "个人承担费用金额"
+        },
+        "createTime": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "updateTime": {
+          "type": "string",
+          "title": "更新时间"
+        }
+      }
+    },
+    "medicalUpdateTMedicalRecordUserMedicalExpenseRequest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "主键id"
+        },
+        "patientId": {
+          "type": "string",
+          "title": "病人id"
+        },
+        "healthCardNumber": {
+          "type": "string",
+          "title": "居民健康卡号"
+        },
+        "outpatientNumber": {
+          "type": "string",
+          "title": "门(急)诊号"
+        },
+        "inpatientNumber": {
+          "type": "string",
+          "title": "住院号"
+        },
+        "medicalPaymentMethod": {
+          "type": "string",
+          "title": "医疗付费方式CV07.10.005"
+        },
+        "outpatientExpenses": {
+          "type": "number",
+          "format": "double",
+          "title": "门诊费用金额"
+        },
+        "hospitalizationExpenses": {
+          "type": "number",
+          "format": "double",
+          "title": "住院费用金额"
+        },
+        "personalExpenses": {
+          "type": "number",
+          "format": "double",
+          "title": "个人承担费用金额"
+        }
+      }
+    },
+    "medicalUpdateTMedicalRecordUserMedicalExpenseResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "integer",
+          "format": "int32",
+          "title": "更新结果"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}

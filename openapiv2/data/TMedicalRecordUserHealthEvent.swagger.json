@@ -1,0 +1,581 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "data/TMedicalRecordUserHealthEvent.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "MedicalRecordUserHealthEventService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/medical/record/user/health/event/info": {
+      "post": {
+        "summary": "添加卫生事件数据",
+        "operationId": "MedicalRecordUserHealthEventService_CreateTMedicalRecordUserHealthEvent",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalCreateTMedicalRecordUserHealthEventResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalCreateTMedicalRecordUserHealthEventRequest"
+            }
+          }
+        ],
+        "tags": [
+          "MedicalRecordUserHealthEventService"
+        ]
+      },
+      "put": {
+        "summary": "更新卫生事件数据",
+        "operationId": "MedicalRecordUserHealthEventService_UpdateTMedicalRecordUserHealthEvent",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalUpdateTMedicalRecordUserHealthEventResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalUpdateTMedicalRecordUserHealthEventRequest"
+            }
+          }
+        ],
+        "tags": [
+          "MedicalRecordUserHealthEventService"
+        ]
+      }
+    },
+    "/v1/medical/record/user/health/event/list": {
+      "post": {
+        "summary": "分页时间维度查询卫生事件数据",
+        "operationId": "MedicalRecordUserHealthEventService_QueryTMedicalRecordUserHealthEvent",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalListMedicalRecordUserHealthEventResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalQueryTMedicalRecordUserHealthEventRequest"
+            }
+          }
+        ],
+        "tags": [
+          "MedicalRecordUserHealthEventService"
+        ]
+      }
+    },
+    "/v1/medical/record/user/health/event/{id}": {
+      "get": {
+        "summary": "通过主键id获取卫生事件数据",
+        "operationId": "MedicalRecordUserHealthEventService_GetTMedicalRecordUserHealthEvent",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalTMedicalRecordUserHealthEvent"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "MedicalRecordUserHealthEventService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "medicalCreateTMedicalRecordUserHealthEventRequest": {
+      "type": "object",
+      "properties": {
+        "patientId": {
+          "type": "string",
+          "title": "病人id"
+        },
+        "healthCardNumber": {
+          "type": "string",
+          "title": "居民健康卡号"
+        },
+        "medicalOrganizationCode": {
+          "type": "string",
+          "title": "医疗机构组织机构代码 WS218-2002"
+        },
+        "medicalDepartmentName": {
+          "type": "string",
+          "title": "医疗机构科室名称"
+        },
+        "userType": {
+          "type": "string",
+          "title": "患者类型代码 CV09.00.404"
+        },
+        "outpatientNumber": {
+          "type": "string",
+          "title": "门(急)诊号"
+        },
+        "inpatientNumber": {
+          "type": "string",
+          "title": "住院号"
+        },
+        "diagnosisDate": {
+          "type": "string",
+          "title": "就诊日期时间"
+        },
+        "hospitalizedDate": {
+          "type": "string",
+          "title": "入院日期时间"
+        },
+        "dischargeDate": {
+          "type": "string",
+          "title": "出院日期时间"
+        },
+        "sickenDate": {
+          "type": "string",
+          "title": "发病日期时间"
+        },
+        "westernMedicineCode": {
+          "type": "string",
+          "title": "西医诊断编码 ICD-10"
+        },
+        "tmcDiseaseCode": {
+          "type": "string",
+          "title": "中医病名代码 GB/T15657"
+        },
+        "tmcSymptomsCode": {
+          "type": "string",
+          "title": "中医症候代码 GB/T15657"
+        },
+        "otherWesternMedicineCode": {
+          "type": "string",
+          "title": "其他西医诊断编码ICD-10"
+        },
+        "operationCode": {
+          "type": "string",
+          "title": "手术及操作编码 ICD-9-CM-3"
+        },
+        "drugName": {
+          "type": "string",
+          "title": "关键药物名称"
+        },
+        "drugUse": {
+          "type": "string",
+          "title": "关键药物用法"
+        },
+        "drugReactions": {
+          "type": "string",
+          "title": "药物不良反应情况"
+        },
+        "tcmCode": {
+          "type": "string",
+          "title": "中药使用类别代码 CV06.00.101"
+        },
+        "causeOfDeath": {
+          "type": "string",
+          "title": "根本死因代码ICD-10"
+        },
+        "outcomeOfTheCondition": {
+          "type": "string",
+          "title": "病情转归代码CV05.10.010"
+        },
+        "responsibleName": {
+          "type": "string",
+          "title": "责任医师名称"
+        },
+        "diagnosisContent": {
+          "type": "string",
+          "title": "就诊原因"
+        },
+        "otherDisposals": {
+          "type": "string",
+          "title": "其他医院处置"
+        }
+      }
+    },
+    "medicalCreateTMedicalRecordUserHealthEventResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "integer",
+          "format": "int32",
+          "title": "添加结果"
+        }
+      }
+    },
+    "medicalListMedicalRecordUserHealthEventResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalTMedicalRecordUserHealthEvent"
+          },
+          "title": "list"
+        },
+        "count": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "medicalQueryTMedicalRecordUserHealthEventRequest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "主键id"
+        },
+        "patientId": {
+          "type": "string",
+          "title": "病人id"
+        },
+        "startTime": {
+          "type": "string",
+          "title": "创建日期-开始时间 yyyy-MM-dd hh:mm:ss"
+        },
+        "endTime": {
+          "type": "string",
+          "title": "创建日期-结束时间 yyyy-MM-dd hh:mm:ss"
+        },
+        "pageNum": {
+          "type": "integer",
+          "format": "int32",
+          "title": "页数"
+        },
+        "pageSize": {
+          "type": "integer",
+          "format": "int32",
+          "title": "条数"
+        }
+      }
+    },
+    "medicalTMedicalRecordUserHealthEvent": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "主键id"
+        },
+        "patientId": {
+          "type": "string",
+          "title": "病人id"
+        },
+        "healthCardNumber": {
+          "type": "string",
+          "title": "居民健康卡号"
+        },
+        "medicalOrganizationCode": {
+          "type": "string",
+          "title": "医疗机构组织机构代码 WS218-2002"
+        },
+        "medicalDepartmentName": {
+          "type": "string",
+          "title": "医疗机构科室名称"
+        },
+        "userType": {
+          "type": "string",
+          "title": "患者类型代码 CV09.00.404"
+        },
+        "outpatientNumber": {
+          "type": "string",
+          "title": "门(急)诊号"
+        },
+        "inpatientNumber": {
+          "type": "string",
+          "title": "住院号"
+        },
+        "diagnosisDate": {
+          "type": "string",
+          "title": "就诊日期时间"
+        },
+        "hospitalizedDate": {
+          "type": "string",
+          "title": "入院日期时间"
+        },
+        "dischargeDate": {
+          "type": "string",
+          "title": "出院日期时间"
+        },
+        "sickenDate": {
+          "type": "string",
+          "title": "发病日期时间"
+        },
+        "westernMedicineCode": {
+          "type": "string",
+          "title": "西医诊断编码 ICD-10"
+        },
+        "tmcDiseaseCode": {
+          "type": "string",
+          "title": "中医病名代码 GB/T15657"
+        },
+        "tmcSymptomsCode": {
+          "type": "string",
+          "title": "中医症候代码 GB/T15657"
+        },
+        "otherWesternMedicineCode": {
+          "type": "string",
+          "title": "其他西医诊断编码ICD-10"
+        },
+        "operationCode": {
+          "type": "string",
+          "title": "手术及操作编码 ICD-9-CM-3"
+        },
+        "drugName": {
+          "type": "string",
+          "title": "关键药物名称"
+        },
+        "drugUse": {
+          "type": "string",
+          "title": "关键药物用法"
+        },
+        "drugReactions": {
+          "type": "string",
+          "title": "药物不良反应情况"
+        },
+        "tcmCode": {
+          "type": "string",
+          "title": "中药使用类别代码 CV06.00.101"
+        },
+        "causeOfDeath": {
+          "type": "string",
+          "title": "根本死因代码ICD-10"
+        },
+        "outcomeOfTheCondition": {
+          "type": "string",
+          "title": "病情转归代码CV05.10.010"
+        },
+        "responsibleName": {
+          "type": "string",
+          "title": "责任医师名称"
+        },
+        "diagnosisContent": {
+          "type": "string",
+          "title": "就诊原因"
+        },
+        "otherDisposals": {
+          "type": "string",
+          "title": "其他医院处置"
+        },
+        "createTime": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "updateTime": {
+          "type": "string",
+          "title": "更新时间"
+        }
+      }
+    },
+    "medicalUpdateTMedicalRecordUserHealthEventRequest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "主键id"
+        },
+        "patientId": {
+          "type": "string",
+          "title": "病人id"
+        },
+        "healthCardNumber": {
+          "type": "string",
+          "title": "居民健康卡号"
+        },
+        "medicalOrganizationCode": {
+          "type": "string",
+          "title": "医疗机构组织机构代码 WS218-2002"
+        },
+        "medicalDepartmentName": {
+          "type": "string",
+          "title": "医疗机构科室名称"
+        },
+        "userType": {
+          "type": "string",
+          "title": "患者类型代码 CV09.00.404"
+        },
+        "outpatientNumber": {
+          "type": "string",
+          "title": "门(急)诊号"
+        },
+        "inpatientNumber": {
+          "type": "string",
+          "title": "住院号"
+        },
+        "diagnosisDate": {
+          "type": "string",
+          "title": "就诊日期时间"
+        },
+        "hospitalizedDate": {
+          "type": "string",
+          "title": "入院日期时间"
+        },
+        "dischargeDate": {
+          "type": "string",
+          "title": "出院日期时间"
+        },
+        "sickenDate": {
+          "type": "string",
+          "title": "发病日期时间"
+        },
+        "westernMedicineCode": {
+          "type": "string",
+          "title": "西医诊断编码 ICD-10"
+        },
+        "tmcDiseaseCode": {
+          "type": "string",
+          "title": "中医病名代码 GB/T15657"
+        },
+        "tmcSymptomsCode": {
+          "type": "string",
+          "title": "中医症候代码 GB/T15657"
+        },
+        "otherWesternMedicineCode": {
+          "type": "string",
+          "title": "其他西医诊断编码ICD-10"
+        },
+        "operationCode": {
+          "type": "string",
+          "title": "手术及操作编码 ICD-9-CM-3"
+        },
+        "drugName": {
+          "type": "string",
+          "title": "关键药物名称"
+        },
+        "drugUse": {
+          "type": "string",
+          "title": "关键药物用法"
+        },
+        "drugReactions": {
+          "type": "string",
+          "title": "药物不良反应情况"
+        },
+        "tcmCode": {
+          "type": "string",
+          "title": "中药使用类别代码 CV06.00.101"
+        },
+        "causeOfDeath": {
+          "type": "string",
+          "title": "根本死因代码ICD-10"
+        },
+        "outcomeOfTheCondition": {
+          "type": "string",
+          "title": "病情转归代码CV05.10.010"
+        },
+        "responsibleName": {
+          "type": "string",
+          "title": "责任医师名称"
+        },
+        "diagnosisContent": {
+          "type": "string",
+          "title": "就诊原因"
+        },
+        "otherDisposals": {
+          "type": "string",
+          "title": "其他医院处置"
+        }
+      }
+    },
+    "medicalUpdateTMedicalRecordUserHealthEventResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "integer",
+          "format": "int32",
+          "title": "更新结果"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}

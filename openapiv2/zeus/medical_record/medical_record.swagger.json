@@ -1,0 +1,1098 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "zeus/medical_record/medical_record.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "MedicalRecordService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/medical_record": {
+      "get": {
+        "summary": "病历列表",
+        "operationId": "MedicalRecordService_GetMedicalRecordList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medical_recordGetMedicalRecordListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "page",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "page_size",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "filter",
+            "description": "名字/手机号",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "description": "状态, 1待诊 2接诊中 3已完成",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "start_time",
+            "description": "开始时间",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "end_time",
+            "description": "结束时间",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "mechanism_code",
+            "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "patient_id",
+            "description": "患者id",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "MedicalRecordService"
+        ]
+      },
+      "post": {
+        "summary": "新建病历",
+        "operationId": "MedicalRecordService_CreateMedicalRecord",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medical_recordMedicalRecord"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/zeusmedical_recordCreateMedicalRecordRequest"
+            }
+          }
+        ],
+        "tags": [
+          "MedicalRecordService"
+        ]
+      }
+    },
+    "/v1/medical_record/{id}": {
+      "get": {
+        "summary": "获取病历详情",
+        "operationId": "MedicalRecordService_GetMedicalRecord",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medical_recordGetMedicalRecordResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "MedicalRecordService"
+        ]
+      },
+      "put": {
+        "summary": "更新病历",
+        "operationId": "MedicalRecordService_UpdateMedicalRecord",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medical_recordUpdateMedicalRecordResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "description": "病历id",
+            "in": "path",
+            "required": true,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "type": "object",
+              "properties": {
+                "medical_record": {
+                  "$ref": "#/definitions/medical_recordMedicalRecord",
+                  "title": "病历基础信息"
+                },
+                "prescriptions": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo"
+                  },
+                  "title": "处方列表"
+                },
+                "external_treatment_medical_advice": {
+                  "$ref": "#/definitions/external_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail",
+                  "title": "外治方案"
+                },
+                "patient": {
+                  "$ref": "#/definitions/patientPatient",
+                  "title": "患者信息"
+                }
+              }
+            }
+          }
+        ],
+        "tags": [
+          "MedicalRecordService"
+        ]
+      }
+    },
+    "/v1/medical_record/{outpatient_no}": {
+      "get": {
+        "summary": "根据获取病历详情",
+        "operationId": "MedicalRecordService_GetByOutpatientNo",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medical_recordGetMedicalRecordResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "outpatient_no",
+            "description": "门诊流水号",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "MedicalRecordService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "apolloexternal_treatment_medical_adviceCreateUpdateResponse": {
+      "type": "object",
+      "properties": {
+        "detail": {
+          "$ref": "#/definitions/external_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail",
+          "title": "外治医嘱详情信息"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
+        }
+      }
+    },
+    "apolloprescriptionCreateUpdateResponse": {
+      "type": "object",
+      "properties": {
+        "detail": {
+          "$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo",
+          "title": "处方和药材信息"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
+        }
+      }
+    },
+    "examination_medical_adviceExaminationMedicalAdvice": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "medical_record_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "病历id"
+        },
+        "examination_code": {
+          "type": "string",
+          "title": "检查项目编码"
+        },
+        "examination_name": {
+          "type": "string",
+          "title": "检查项目名称"
+        },
+        "total": {
+          "type": "string",
+          "format": "int64",
+          "title": "次数"
+        },
+        "unit": {
+          "type": "string",
+          "title": "单位"
+        },
+        "part": {
+          "type": "string",
+          "description": "检查部位",
+          "title": "int64 price = 6; // 单价（分）\n int64 total_price = 7; // 总价（分）"
+        },
+        "department_code": {
+          "type": "string",
+          "title": "执行科室编码"
+        },
+        "department": {
+          "type": "string",
+          "title": "执行科室名称"
+        },
+        "disease_condition_summary": {
+          "type": "string",
+          "title": "病情摘要"
+        },
+        "purpose": {
+          "type": "string",
+          "title": "目的"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
+        },
+        "creator": {
+          "type": "string",
+          "title": "创建人"
+        },
+        "examination_no": {
+          "type": "string",
+          "title": "检查单号"
+        },
+        "outpatient_no": {
+          "type": "string",
+          "title": "病历流水号"
+        },
+        "apply_doctor": {
+          "type": "string",
+          "title": "申请医生"
+        },
+        "apply_department": {
+          "type": "string",
+          "title": "申请科室"
+        }
+      },
+      "title": "检查项目医嘱表"
+    },
+    "examination_medical_adviceGetResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/examination_medical_adviceExaminationMedicalAdvice"
+          }
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
+        }
+      }
+    },
+    "external_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "medical_record_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "病历id"
+        },
+        "medical_advice": {
+          "type": "string",
+          "title": "医嘱事项"
+        },
+        "price": {
+          "type": "string",
+          "format": "int64",
+          "title": "总价(分)"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_medical_adviceExternalTreatmentPlanRequest"
+          },
+          "title": "外治项目列表"
+        }
+      }
+    },
+    "external_treatment_medical_adviceExternalTreatmentPlanRequest": {
+      "type": "object",
+      "properties": {
+        "external_treatment_project": {
+          "$ref": "#/definitions/external_treatment_medical_adviceExternalTreatmentProject",
+          "title": "外治项目"
+        },
+        "materials": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_medical_adviceProjectMaterial"
+          },
+          "title": "材料列表"
+        }
+      }
+    },
+    "external_treatment_medical_adviceExternalTreatmentProject": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "external_treatment_medical_advice_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "外治医嘱id"
+        },
+        "project_id": {
+          "type": "string",
+          "title": "项目id"
+        },
+        "name": {
+          "type": "string",
+          "title": "项目名称"
+        },
+        "type": {
+          "type": "string",
+          "title": "项目类型"
+        },
+        "frequency": {
+          "type": "string",
+          "title": "频率"
+        },
+        "days": {
+          "type": "string",
+          "format": "int64",
+          "title": "天数"
+        },
+        "total": {
+          "type": "string",
+          "format": "int64",
+          "title": "总数（次）"
+        },
+        "external_treat_exec_plan_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "外治执行记录id"
+        },
+        "plan_info": {
+          "type": "string",
+          "title": "方案详情"
+        }
+      },
+      "title": "外治项目表"
+    },
+    "external_treatment_medical_adviceProjectMaterial": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "external_treatment_project_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "外治项目id"
+        },
+        "code": {
+          "type": "string",
+          "title": "材料编码"
+        },
+        "name": {
+          "type": "string",
+          "title": "材料名称"
+        },
+        "type": {
+          "type": "string",
+          "title": "类型"
+        },
+        "dosage": {
+          "type": "string",
+          "format": "int64",
+          "title": "用量"
+        },
+        "total": {
+          "type": "string",
+          "format": "int64",
+          "title": "总数"
+        },
+        "unit": {
+          "type": "string",
+          "title": "单位"
+        }
+      },
+      "title": "项目材料表"
+    },
+    "medical_recordGetMedicalRecordListResponse": {
+      "type": "object",
+      "properties": {
+        "total": {
+          "type": "string",
+          "format": "int64",
+          "title": "总数"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medical_recordMedicalRecord"
+          },
+          "title": "病历列表"
+        }
+      }
+    },
+    "medical_recordGetMedicalRecordResponse": {
+      "type": "object",
+      "properties": {
+        "medical_record": {
+          "$ref": "#/definitions/medical_recordMedicalRecord",
+          "title": "病历基础信息"
+        },
+        "prescriptions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo"
+          },
+          "title": "处方列表"
+        },
+        "external_treatment_medical_advice": {
+          "$ref": "#/definitions/external_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail",
+          "title": "外治方案"
+        },
+        "patient": {
+          "$ref": "#/definitions/patientPatient",
+          "title": "患者信息"
+        },
+        "examinations": {
+          "$ref": "#/definitions/examination_medical_adviceGetResponse",
+          "title": "检查项目列表"
+        }
+      }
+    },
+    "medical_recordMedicalRecord": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "主键"
+        },
+        "outpatient_id": {
+          "type": "string",
+          "title": "门诊ID"
+        },
+        "inpatient_id": {
+          "type": "string",
+          "title": "住院ID"
+        },
+        "outpatient_no": {
+          "type": "string",
+          "title": "门诊流水号"
+        },
+        "medical_record_id": {
+          "type": "string",
+          "title": "病历ID"
+        },
+        "dept_id": {
+          "type": "string",
+          "title": "科室id"
+        },
+        "dept_name": {
+          "type": "string",
+          "title": "科室name"
+        },
+        "patient_id": {
+          "type": "string",
+          "title": "患者id 患者表中的patient_id字段"
+        },
+        "name": {
+          "type": "string",
+          "title": "姓名"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        },
+        "gender": {
+          "type": "string",
+          "format": "int64",
+          "title": "性别, 1男 2女"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "生日（出生日期）"
+        },
+        "height": {
+          "type": "number",
+          "format": "float",
+          "title": "身高(cm)"
+        },
+        "weight": {
+          "type": "number",
+          "format": "float",
+          "title": "体重(kg)"
+        },
+        "temperature": {
+          "type": "number",
+          "format": "float",
+          "title": "体温(°C)"
+        },
+        "blood_sugar": {
+          "type": "number",
+          "format": "float",
+          "title": "血糖(mmo/L)"
+        },
+        "systolic_pressure": {
+          "type": "string",
+          "format": "int64",
+          "title": "收缩压(mmHg)"
+        },
+        "diastolic_pressure": {
+          "type": "string",
+          "format": "int64",
+          "title": "舒张压(mmHg)"
+        },
+        "breath": {
+          "type": "string",
+          "format": "int64",
+          "title": "呼吸(次)"
+        },
+        "family_history": {
+          "type": "string",
+          "title": "家族史"
+        },
+        "marital_reproductive_history": {
+          "type": "string",
+          "title": "婚育史"
+        },
+        "allergy_history": {
+          "type": "string",
+          "title": "过敏史"
+        },
+        "diagnosis_treatment_sign": {
+          "type": "string",
+          "format": "int64",
+          "title": "诊疗标识 1初诊 2复诊"
+        },
+        "onset_solar_term": {
+          "type": "string",
+          "title": "发病节气"
+        },
+        "treatment_recommendations": {
+          "type": "string",
+          "title": "治疗建议"
+        },
+        "doctor": {
+          "type": "string",
+          "title": "医生"
+        },
+        "chief_complaint": {
+          "type": "string",
+          "title": "主诉"
+        },
+        "current_medical_history": {
+          "type": "string",
+          "title": "现病史"
+        },
+        "past_history": {
+          "type": "string",
+          "title": "既往史"
+        },
+        "pulse_condition": {
+          "type": "string",
+          "title": "脉象"
+        },
+        "tongue_image": {
+          "type": "string",
+          "title": "舌象"
+        },
+        "heart_rate": {
+          "type": "string",
+          "format": "int64",
+          "title": "心率(次/分)"
+        },
+        "physical_examination": {
+          "type": "string",
+          "title": "体格检查"
+        },
+        "auxiliary_examination": {
+          "type": "string",
+          "title": "辅助检查"
+        },
+        "western_medicine_diagnosis": {
+          "type": "string",
+          "title": "西医诊断"
+        },
+        "western_medicine_main_diagnosis": {
+          "type": "string",
+          "title": "西医主要诊断"
+        },
+        "chinese_medicine_diagnosis": {
+          "type": "string",
+          "title": "中医诊断"
+        },
+        "chinese_medicine_main_diagnosis": {
+          "type": "string",
+          "title": "中医主要诊断"
+        },
+        "syndrome_type": {
+          "type": "string",
+          "title": "证型"
+        },
+        "therapeutic_method": {
+          "type": "string",
+          "title": "治法"
+        },
+        "visit_time": {
+          "type": "string",
+          "title": "就诊时间"
+        },
+        "status": {
+          "type": "string",
+          "format": "int64",
+          "title": "状态, 1待诊 2接诊中 3已完成"
+        },
+        "age": {
+          "type": "string",
+          "format": "int64",
+          "title": "年龄"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
+        },
+        "mechanism_name": {
+          "type": "string",
+          "title": "机构名称"
+        },
+        "doctor_code": {
+          "type": "string",
+          "title": "接诊医生code"
+        },
+        "main_suit": {
+          "type": "string"
+        },
+        "operation_status": {
+          "type": "string"
+        },
+        "qibo_status": {
+          "type": "string"
+        },
+        "ward": {
+          "type": "string",
+          "title": "病区"
+        },
+        "hospital_bed": {
+          "type": "string",
+          "title": "病床号"
+        },
+        "department": {
+          "type": "string",
+          "title": "科室"
+        }
+      },
+      "title": "病历"
+    },
+    "medical_recordUpdateMedicalRecordResponse": {
+      "type": "object",
+      "properties": {
+        "medical_record": {
+          "$ref": "#/definitions/medical_recordMedicalRecord",
+          "title": "病历基础信息"
+        },
+        "prescriptions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/apolloprescriptionCreateUpdateResponse"
+          },
+          "title": "处理后的处方列表(展示用)"
+        },
+        "external_treatment_medical_advice": {
+          "$ref": "#/definitions/apolloexternal_treatment_medical_adviceCreateUpdateResponse",
+          "title": "外治方案"
+        },
+        "patient": {
+          "$ref": "#/definitions/patientPatient",
+          "title": "患者信息"
+        }
+      }
+    },
+    "patientPatient": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "name": {
+          "type": "string",
+          "title": "姓名"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        },
+        "gender": {
+          "type": "string",
+          "format": "int64",
+          "title": "性别, 1男 2女"
+        },
+        "id_card": {
+          "type": "string",
+          "title": "身份证号"
+        },
+        "occupation": {
+          "type": "string",
+          "title": "职业"
+        },
+        "province": {
+          "type": "string",
+          "title": "省"
+        },
+        "city": {
+          "type": "string",
+          "title": "市"
+        },
+        "county": {
+          "type": "string",
+          "title": "县"
+        },
+        "province_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "省id"
+        },
+        "city_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "市id"
+        },
+        "county_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "县id"
+        },
+        "address": {
+          "type": "string",
+          "title": "详细住址"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "生日（出生日期）"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "outpatient_id": {
+          "type": "string",
+          "title": "门诊ID"
+        },
+        "inpatient_id": {
+          "type": "string",
+          "title": "住院ID"
+        },
+        "patient_id": {
+          "type": "string",
+          "title": "患者ID"
+        }
+      },
+      "title": "患者表"
+    },
+    "prescriptionDrugInfo": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "prescription_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "处方id"
+        },
+        "his_drug_id": {
+          "type": "string",
+          "title": "药材id(his)"
+        },
+        "his_drug_name": {
+          "type": "string",
+          "title": "药材名称(his)"
+        },
+        "center_drug_id": {
+          "type": "string",
+          "title": "药材id(算法中台)"
+        },
+        "center_drug_name": {
+          "type": "string",
+          "title": "药材名称(算法中台)"
+        },
+        "unit": {
+          "type": "string",
+          "title": "单位"
+        },
+        "quantity": {
+          "type": "string",
+          "format": "int64",
+          "title": "数量"
+        },
+        "machining_type": {
+          "type": "string",
+          "title": "加工类型, 中药材煎法id"
+        }
+      },
+      "title": "处方药材信息表（关联表）"
+    },
+    "prescriptionPrescriptionBasicAndDrugInfo": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "medical_record_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "病历id"
+        },
+        "prescription_name": {
+          "type": "string",
+          "title": "处方名称"
+        },
+        "machining_type": {
+          "type": "string",
+          "title": "加工类型，中药服法id"
+        },
+        "dosage_total": {
+          "type": "string",
+          "format": "int64",
+          "title": "总剂数"
+        },
+        "daily_dosage": {
+          "type": "string",
+          "format": "int64",
+          "title": "每日剂数"
+        },
+        "daily_frequency": {
+          "type": "string",
+          "format": "int64",
+          "title": "分几次服用"
+        },
+        "desc": {
+          "type": "string",
+          "title": "处方说明"
+        },
+        "prescription_no": {
+          "type": "string",
+          "title": "处方编号"
+        },
+        "drugs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/prescriptionDrugInfo"
+          },
+          "title": "药材信息列表"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    },
+    "zeusmedical_recordCreateMedicalRecordRequest": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "名字"
+        },
+        "gender": {
+          "type": "string",
+          "format": "int64",
+          "title": "性别, 1男 2女"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "生日"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        },
+        "doctor": {
+          "type": "string",
+          "title": "医生"
+        },
+        "patient_id": {
+          "type": "string"
+        },
+        "outpatient_id": {
+          "type": "string",
+          "title": "门诊ID"
+        },
+        "inpatient_id": {
+          "type": "string",
+          "title": "住院ID"
+        },
+        "id_card": {
+          "type": "string",
+          "title": "身份证号"
+        },
+        "ward": {
+          "type": "string",
+          "title": "病区"
+        },
+        "hospital_bed": {
+          "type": "string",
+          "title": "病床号"
+        },
+        "department": {
+          "type": "string",
+          "title": "科室"
+        }
+      }
+    }
+  }
+}

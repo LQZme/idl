@@ -1,0 +1,911 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "apollo/assisted_consultation/assisted_consultation.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "AssistedConsultationService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/assisted_consultation/consultation": {
+      "get": {
+        "summary": "获取问诊列表",
+        "operationId": "AssistedConsultationService_GetConsultationList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/assisted_consultationConsultationListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "disease_name",
+            "description": "病/症名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "disease_code",
+            "description": "病/症编码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "disease_type",
+            "description": "病/症类型 B-病 Z-症",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "AssistedConsultationService"
+        ]
+      }
+    },
+    "/v1/assisted_consultation/disease": {
+      "get": {
+        "summary": "获取疾病列表",
+        "operationId": "AssistedConsultationService_GetDiseaseList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/assisted_consultationDiseaseListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "tags": [
+          "AssistedConsultationService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "assisted_consultationConsultationListResponse": {
+      "type": "object",
+      "properties": {
+        "disease_name": {
+          "type": "string",
+          "title": "病/症名称"
+        },
+        "disease_code": {
+          "type": "string",
+          "title": "病/症编码"
+        },
+        "disease_type": {
+          "type": "string",
+          "title": "病/症类型 B-病 Z-症"
+        },
+        "disease_option_info": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/assisted_consultationDiseaseOptionInfo"
+          },
+          "title": "选项信息列表"
+        }
+      }
+    },
+    "assisted_consultationData": {
+      "type": "object",
+      "properties": {
+        "drug_id": {
+          "type": "string",
+          "title": "药材id"
+        },
+        "code": {
+          "type": "string",
+          "title": "药材编码"
+        },
+        "name": {
+          "type": "string",
+          "title": "药材名称"
+        },
+        "unit": {
+          "type": "string",
+          "title": "单位"
+        },
+        "quantity": {
+          "type": "number",
+          "format": "float",
+          "title": "数量"
+        }
+      }
+    },
+    "assisted_consultationDisease": {
+      "type": "object",
+      "properties": {
+        "disease_name": {
+          "type": "string",
+          "title": "病/症名称"
+        },
+        "disease_code": {
+          "type": "string",
+          "title": "病/症编码"
+        },
+        "disease_type": {
+          "type": "string",
+          "title": "病/症类型 B-病 Z-症"
+        }
+      }
+    },
+    "assisted_consultationDiseaseInfo": {
+      "type": "object",
+      "properties": {
+        "disease_name": {
+          "type": "string",
+          "title": "病/症名称"
+        },
+        "syndrome": {
+          "type": "string",
+          "title": "证候"
+        },
+        "result_score": {
+          "type": "number",
+          "format": "float",
+          "title": "分值"
+        },
+        "disease_code": {
+          "type": "string",
+          "title": "病症编码"
+        },
+        "syndrome_code": {
+          "type": "string",
+          "title": "证候编码"
+        },
+        "symptoms_explanation": {
+          "type": "string",
+          "title": "病症解释"
+        },
+        "etiology_and_pathogenesis": {
+          "type": "string",
+          "title": "病因病机"
+        },
+        "clinical_manifestation": {
+          "type": "string",
+          "title": "临床表现"
+        },
+        "therapeutic_principle": {
+          "type": "string",
+          "title": "治则"
+        },
+        "reference_files": {
+          "type": "string",
+          "title": "参考文献"
+        }
+      }
+    },
+    "assisted_consultationDiseaseInfoAndTreatmentPlan": {
+      "type": "object",
+      "properties": {
+        "disease_name": {
+          "type": "string",
+          "title": "病/症名称"
+        },
+        "syndrome": {
+          "type": "string",
+          "title": "证候"
+        },
+        "result_score": {
+          "type": "number",
+          "format": "float",
+          "title": "分值"
+        },
+        "disease_code": {
+          "type": "string",
+          "title": "病症编码"
+        },
+        "syndrome_code": {
+          "type": "string",
+          "title": "证候编码"
+        },
+        "symptoms_explanation": {
+          "type": "string",
+          "title": "病症解释"
+        },
+        "etiology_and_pathogenesis": {
+          "type": "string",
+          "title": "病因病机"
+        },
+        "clinical_manifestation": {
+          "type": "string",
+          "title": "临床表现"
+        },
+        "therapeutic_principle": {
+          "type": "string",
+          "title": "治则"
+        },
+        "reference_files": {
+          "type": "string",
+          "title": "参考文献"
+        },
+        "treatment_plans": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/assisted_consultationTreatmentPlan"
+          },
+          "title": "治疗方案列表"
+        },
+        "external_treats": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
+          },
+          "title": "外治方案列表"
+        }
+      }
+    },
+    "assisted_consultationDiseaseListResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/assisted_consultationDisease"
+          },
+          "title": "疾病列表"
+        }
+      }
+    },
+    "assisted_consultationDiseaseOptionInfo": {
+      "type": "object",
+      "properties": {
+        "symptom_classification": {
+          "type": "string",
+          "format": "int64",
+          "title": "症状分类 1-主症 2-次症 3-兼症"
+        },
+        "question": {
+          "type": "string",
+          "title": "问题"
+        },
+        "question_code": {
+          "type": "string",
+          "title": "问题编码"
+        },
+        "question_type": {
+          "type": "string",
+          "format": "int64",
+          "title": "问题类型 1-单选 2-多选"
+        },
+        "option_name_list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/assisted_consultationOptionName"
+          },
+          "title": "选项名称列表"
+        }
+      }
+    },
+    "assisted_consultationGetDiseaseInfoAndTreatmentPlanResponse": {
+      "type": "object",
+      "properties": {
+        "data": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/assisted_consultationDiseaseInfoAndTreatmentPlan"
+          }
+        },
+        "single": {
+          "type": "string",
+          "format": "int64",
+          "title": "1:合参结果；2:单纯问诊结果"
+        },
+        "single_consultation_data": {
+          "$ref": "#/definitions/assisted_consultationSingleConsultationResp"
+        }
+      }
+    },
+    "assisted_consultationGetDiseaseInfoResponse": {
+      "type": "object",
+      "properties": {
+        "diseases": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/assisted_consultationDiseaseInfo"
+          }
+        }
+      }
+    },
+    "assisted_consultationGranularPrescriptionInfo": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "title": "方剂id"
+        },
+        "name": {
+          "type": "string",
+          "title": "方剂名称"
+        },
+        "add_or_subtract": {
+          "type": "string",
+          "title": "随证加减"
+        },
+        "data": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/assisted_consultationData"
+          },
+          "title": "药材信息"
+        }
+      }
+    },
+    "assisted_consultationOptionName": {
+      "type": "object",
+      "properties": {
+        "option_name": {
+          "type": "string",
+          "title": "选项名称"
+        },
+        "option_code": {
+          "type": "string",
+          "title": "选项编码"
+        }
+      }
+    },
+    "assisted_consultationSingleConsultationDiseaseInfo": {
+      "type": "object",
+      "properties": {
+        "symptom_code": {
+          "type": "string"
+        },
+        "symptom_name": {
+          "type": "string"
+        },
+        "treatment_plan": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/assisted_consultationTreatmentPlan"
+          }
+        }
+      }
+    },
+    "assisted_consultationSingleConsultationResp": {
+      "type": "object",
+      "properties": {
+        "disease_info": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/assisted_consultationSingleConsultationDiseaseInfo"
+          }
+        },
+        "external_treatment": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
+          },
+          "title": "方案列表"
+        }
+      }
+    },
+    "assisted_consultationTreatmentPlan": {
+      "type": "object",
+      "properties": {
+        "granular_prescription_info": {
+          "$ref": "#/definitions/assisted_consultationGranularPrescriptionInfo",
+          "title": "颗粒处方信息"
+        },
+        "tea_substitute": {
+          "type": "string",
+          "title": "代茶饮"
+        },
+        "medicated_food": {
+          "type": "string",
+          "title": "药膳"
+        },
+        "ointment": {
+          "type": "string",
+          "title": "膏方"
+        },
+        "electroacupuncture": {
+          "type": "string",
+          "title": "电针"
+        },
+        "cupping_and_scraping": {
+          "type": "string",
+          "title": "拔罐刮痧"
+        },
+        "moxibustion": {
+          "type": "string",
+          "title": "灸疗"
+        },
+        "acupoint_sticking": {
+          "type": "string",
+          "title": "穴位贴"
+        },
+        "energy_chamber": {
+          "type": "string",
+          "title": "能量舱"
+        },
+        "manual_massage": {
+          "type": "string",
+          "title": "人工按摩"
+        },
+        "reference_files": {
+          "type": "string",
+          "title": "参考文献"
+        }
+      }
+    },
+    "external_treatment_planCustomStep": {
+      "type": "object",
+      "properties": {
+        "content": {
+          "type": "string",
+          "title": "项目介绍内容"
+        },
+        "picture_or_video": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "图片或视频"
+        }
+      }
+    },
+    "external_treatment_planExternalTreatmentPlan": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "title": "编码"
+        },
+        "name": {
+          "type": "string",
+          "title": "项目名称"
+        },
+        "desc": {
+          "type": "string",
+          "title": "项目介绍(方法、服务介绍)"
+        },
+        "disease_code": {
+          "type": "string",
+          "title": "病症编码"
+        },
+        "disease": {
+          "type": "string",
+          "title": "病名"
+        },
+        "dialectical_classification": {
+          "type": "string",
+          "title": "辩证分型"
+        },
+        "dialectical_classification_code": {
+          "type": "string",
+          "title": "辩证分型编码"
+        },
+        "main_acupoint": {
+          "type": "string",
+          "title": "主穴"
+        },
+        "matching_acupoint": {
+          "type": "string",
+          "title": "配穴"
+        },
+        "physique": {
+          "type": "string",
+          "title": "体质"
+        },
+        "syndrome": {
+          "type": "string",
+          "title": "证候"
+        },
+        "total_duration": {
+          "type": "string",
+          "format": "int64",
+          "title": "总时长（分钟）"
+        },
+        "classic_original": {
+          "type": "string",
+          "title": "经典原文"
+        },
+        "type": {
+          "type": "string",
+          "format": "int64",
+          "title": "项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义"
+        },
+        "creator": {
+          "type": "string",
+          "title": "创建人"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "status": {
+          "type": "string",
+          "format": "int64",
+          "title": "状态， 1启用 -1停用"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        },
+        "remark": {
+          "type": "string",
+          "title": "备注"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "attribute": {
+          "type": "string",
+          "format": "int64",
+          "title": "项目属性， 1官方 2机构自定义 3知识库"
+        },
+        "therapeutic_method": {
+          "type": "string",
+          "title": "治法"
+        },
+        "updater": {
+          "type": "string",
+          "title": "更新人"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
+        },
+        "service_name": {
+          "type": "string",
+          "title": "服务名称"
+        },
+        "services": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planServiceInfo"
+          },
+          "title": "服务列表"
+        },
+        "massage_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planMassageStep"
+          },
+          "title": "古法经络按摩操作列表"
+        },
+        "pot_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planPotStep"
+          },
+          "title": "纳米国瓷能量罐操作列表"
+        },
+        "moxibustion_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planMoxibustionStep"
+          },
+          "title": "智能红外光灸操作列表"
+        },
+        "physical_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planPhysicalStep"
+          },
+          "title": "九象特色体质调理操作列表"
+        },
+        "pat_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planPatStep"
+          },
+          "title": "自然拍打法操作列表"
+        },
+        "life_energy_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planFiveSStep"
+          },
+          "title": "生命能量5S疗法操作列表"
+        },
+        "regulate_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planFiveSStep"
+          },
+          "title": "九象5S特色调理操作列表"
+        },
+        "custom_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planCustomStep"
+          },
+          "title": "自定义操作列表"
+        }
+      }
+    },
+    "external_treatment_planFiveSStep": {
+      "type": "object",
+      "properties": {
+        "content": {
+          "type": "string",
+          "title": "步骤内容"
+        },
+        "position": {
+          "type": "string",
+          "title": "体位"
+        },
+        "techniques": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "手法"
+        },
+        "operation_direction": {
+          "type": "string",
+          "title": "操作方向"
+        },
+        "duration": {
+          "type": "string",
+          "format": "int64",
+          "title": "时长（分钟）"
+        },
+        "efficacy": {
+          "type": "string",
+          "title": "功效"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        }
+      },
+      "title": "生命能量5s疗法和九象5S特色调理"
+    },
+    "external_treatment_planMassageStep": {
+      "type": "object",
+      "properties": {
+        "content": {
+          "type": "string",
+          "title": "步骤内容"
+        },
+        "key_acupoint": {
+          "type": "string",
+          "title": "重点穴位"
+        },
+        "position": {
+          "type": "string",
+          "title": "体位"
+        },
+        "techniques": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "手法"
+        },
+        "operation_direction": {
+          "type": "string",
+          "title": "操作方向"
+        },
+        "duration": {
+          "type": "string",
+          "format": "int64",
+          "title": "时长（分钟）"
+        },
+        "efficacy": {
+          "type": "string",
+          "title": "功效"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        }
+      }
+    },
+    "external_treatment_planMoxibustionStep": {
+      "type": "object",
+      "properties": {
+        "content": {
+          "type": "string",
+          "title": "步骤内容"
+        },
+        "part": {
+          "type": "string",
+          "title": "部位"
+        },
+        "operation": {
+          "type": "string",
+          "title": "操作"
+        },
+        "efficacy": {
+          "type": "string",
+          "title": "功效"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        }
+      },
+      "title": "智能红外光灸步骤表"
+    },
+    "external_treatment_planPatStep": {
+      "type": "object",
+      "properties": {
+        "content": {
+          "type": "string",
+          "title": "步骤内容"
+        },
+        "key_acupoint": {
+          "type": "string",
+          "title": "重点穴位"
+        },
+        "position": {
+          "type": "string",
+          "title": "体位"
+        },
+        "techniques": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "手法"
+        },
+        "operation_direction": {
+          "type": "string",
+          "title": "操作方向"
+        },
+        "duration": {
+          "type": "string",
+          "format": "int64",
+          "title": "时长（分钟）"
+        },
+        "efficacy": {
+          "type": "string",
+          "title": "功效"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        }
+      }
+    },
+    "external_treatment_planPhysicalStep": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "步骤名称"
+        },
+        "content": {
+          "type": "string",
+          "title": "步骤内容"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        }
+      },
+      "title": "九象特色体质调理步骤表"
+    },
+    "external_treatment_planPotStep": {
+      "type": "object",
+      "properties": {
+        "content": {
+          "type": "string",
+          "title": "步骤内容"
+        },
+        "acupoint_extraction": {
+          "type": "string",
+          "title": "取穴"
+        },
+        "techniques": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "手法"
+        },
+        "duration": {
+          "type": "string",
+          "format": "int64",
+          "title": "时长（分钟）"
+        },
+        "efficacy": {
+          "type": "string",
+          "title": "功效"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        }
+      }
+    },
+    "external_treatment_planServiceInfo": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "服务详情"
+        },
+        "details": {
+          "type": "string",
+          "title": "详情"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        },
+        "remark": {
+          "type": "string",
+          "title": "备注"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}
