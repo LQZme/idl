@@ -23,10 +23,20 @@ public final class Perseus {
      *机构编码
      * </pre>
      *
-     * <code>int32 mechanismCode = 1;</code>
+     * <code>string mechanismCode = 1;</code>
      * @return The mechanismCode.
      */
-    int getMechanismCode();
+    java.lang.String getMechanismCode();
+    /**
+     * <pre>
+     *机构编码
+     * </pre>
+     *
+     * <code>string mechanismCode = 1;</code>
+     * @return The bytes for mechanismCode.
+     */
+    com.google.protobuf.ByteString
+        getMechanismCodeBytes();
   }
   /**
    * Protobuf type {@code perseus.MechanismOptInfoInit}
@@ -41,6 +51,7 @@ public final class Perseus {
       super(builder);
     }
     private MechanismOptInfoInit() {
+      mechanismCode_ = "";
     }
 
     @java.lang.Override
@@ -64,18 +75,50 @@ public final class Perseus {
     }
 
     public static final int MECHANISMCODE_FIELD_NUMBER = 1;
-    private int mechanismCode_ = 0;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismCode_ = "";
     /**
      * <pre>
      *机构编码
      * </pre>
      *
-     * <code>int32 mechanismCode = 1;</code>
+     * <code>string mechanismCode = 1;</code>
      * @return The mechanismCode.
      */
     @java.lang.Override
-    public int getMechanismCode() {
-      return mechanismCode_;
+    public java.lang.String getMechanismCode() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *机构编码
+     * </pre>
+     *
+     * <code>string mechanismCode = 1;</code>
+     * @return The bytes for mechanismCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismCodeBytes() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     private byte memoizedIsInitialized = -1;
@@ -92,8 +135,8 @@ public final class Perseus {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (mechanismCode_ != 0) {
-        output.writeInt32(1, mechanismCode_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, mechanismCode_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -104,9 +147,8 @@ public final class Perseus {
       if (size != -1) return size;
 
       size = 0;
-      if (mechanismCode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1, mechanismCode_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, mechanismCode_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -123,8 +165,8 @@ public final class Perseus {
       }
       perseus.Perseus.MechanismOptInfoInit other = (perseus.Perseus.MechanismOptInfoInit) obj;
 
-      if (getMechanismCode()
-          != other.getMechanismCode()) return false;
+      if (!getMechanismCode()
+          .equals(other.getMechanismCode())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -137,7 +179,7 @@ public final class Perseus {
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + MECHANISMCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getMechanismCode();
+      hash = (53 * hash) + getMechanismCode().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -269,7 +311,7 @@ public final class Perseus {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        mechanismCode_ = 0;
+        mechanismCode_ = "";
         return this;
       }
 
@@ -352,8 +394,10 @@ public final class Perseus {
 
       public Builder mergeFrom(perseus.Perseus.MechanismOptInfoInit other) {
         if (other == perseus.Perseus.MechanismOptInfoInit.getDefaultInstance()) return this;
-        if (other.getMechanismCode() != 0) {
-          setMechanismCode(other.getMechanismCode());
+        if (!other.getMechanismCode().isEmpty()) {
+          mechanismCode_ = other.mechanismCode_;
+          bitField0_ |= 0x00000001;
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -381,11 +425,11 @@ public final class Perseus {
               case 0:
                 done = true;
                 break;
-              case 8: {
-                mechanismCode_ = input.readInt32();
+              case 10: {
+                mechanismCode_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
+              } // case 10
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -403,30 +447,60 @@ public final class Perseus {
       }
       private int bitField0_;
 
-      private int mechanismCode_ ;
+      private java.lang.Object mechanismCode_ = "";
       /**
        * <pre>
        *机构编码
        * </pre>
        *
-       * <code>int32 mechanismCode = 1;</code>
+       * <code>string mechanismCode = 1;</code>
        * @return The mechanismCode.
        */
-      @java.lang.Override
-      public int getMechanismCode() {
-        return mechanismCode_;
+      public java.lang.String getMechanismCode() {
+        java.lang.Object ref = mechanismCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
        *机构编码
        * </pre>
        *
-       * <code>int32 mechanismCode = 1;</code>
+       * <code>string mechanismCode = 1;</code>
+       * @return The bytes for mechanismCode.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismCodeBytes() {
+        java.lang.Object ref = mechanismCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *机构编码
+       * </pre>
+       *
+       * <code>string mechanismCode = 1;</code>
        * @param value The mechanismCode to set.
        * @return This builder for chaining.
        */
-      public Builder setMechanismCode(int value) {
-
+      public Builder setMechanismCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         mechanismCode_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
@@ -437,12 +511,30 @@ public final class Perseus {
        *机构编码
        * </pre>
        *
-       * <code>int32 mechanismCode = 1;</code>
+       * <code>string mechanismCode = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearMechanismCode() {
+        mechanismCode_ = getDefaultInstance().getMechanismCode();
         bitField0_ = (bitField0_ & ~0x00000001);
-        mechanismCode_ = 0;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构编码
+       * </pre>
+       *
+       * <code>string mechanismCode = 1;</code>
+       * @param value The bytes for mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -528,7 +620,7 @@ public final class Perseus {
       "s\032\034google/api/annotations.proto\032\033google/" +
       "protobuf/empty.proto\032\036google/protobuf/wr" +
       "appers.proto\"-\n\024MechanismOptInfoInit\022\025\n\r" +
-      "mechanismCode\030\001 \001(\0052x\n\027MechanismOptInfoS" +
+      "mechanismCode\030\001 \001(\t2x\n\027MechanismOptInfoS" +
       "ervice\022]\n\004init\022\035.perseus.MechanismOptInf" +
       "oInit\032\026.google.protobuf.Empty\"\036\202\323\344\223\002\030\022\026/" +
       "v1/mechanism/opt/initB=\n\007perseusB\007Perseu" +
