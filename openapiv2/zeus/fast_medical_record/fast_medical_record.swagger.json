@@ -1,0 +1,413 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "zeus/fast_medical_record/fast_medical_record.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "FastMedicalRecordService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/fast_check_medical": {
+      "post": {
+        "summary": "快速新开检查病历",
+        "operationId": "FastMedicalRecordService_FastCreateCheckMedical",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/fast_medical_recordFastCreateCheckMedicalRequest"
+            }
+          }
+        ],
+        "tags": [
+          "FastMedicalRecordService"
+        ]
+      }
+    },
+    "/v1/fast_external_treatment_medical": {
+      "post": {
+        "summary": "快速新开外治病历",
+        "operationId": "FastMedicalRecordService_FastCreateExternalTreatmentMedical",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/fast_medical_recordFastCreateExternalTreatmentMedicalRequest"
+            }
+          }
+        ],
+        "tags": [
+          "FastMedicalRecordService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "FastCreateCheckMedicalRequestItems": {
+      "type": "object",
+      "properties": {
+        "department": {
+          "type": "string",
+          "title": "机构名称"
+        },
+        "department_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "disease_condition_summary": {
+          "type": "string",
+          "title": "病情摘要"
+        },
+        "examination_code": {
+          "type": "string",
+          "title": "检查code"
+        },
+        "examination_name": {
+          "type": "string",
+          "title": "检查名称"
+        },
+        "part": {
+          "type": "string",
+          "title": "部位"
+        },
+        "purpose": {
+          "type": "string",
+          "title": "检查目的"
+        },
+        "total": {
+          "type": "string",
+          "format": "int64",
+          "title": "数量"
+        },
+        "unit": {
+          "type": "string",
+          "title": "单位"
+        },
+        "exec_department": {
+          "type": "string",
+          "title": "执行科室"
+        }
+      }
+    },
+    "fast_medical_recordExternalTreatmentPlanRequest": {
+      "type": "object",
+      "properties": {
+        "external_treatment_project": {
+          "$ref": "#/definitions/fast_medical_recordExternalTreatmentProject",
+          "title": "外治项目"
+        },
+        "materials": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/fast_medical_recordProjectMaterial"
+          },
+          "title": "材料列表"
+        }
+      }
+    },
+    "fast_medical_recordExternalTreatmentProject": {
+      "type": "object",
+      "properties": {
+        "external_treatment_medical_advice_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "外治医嘱id"
+        },
+        "project_id": {
+          "type": "string",
+          "title": "项目id"
+        },
+        "name": {
+          "type": "string",
+          "title": "项目名称"
+        },
+        "type": {
+          "type": "string",
+          "title": "项目类型"
+        },
+        "frequency": {
+          "type": "string",
+          "title": "频率"
+        },
+        "days": {
+          "type": "string",
+          "format": "int64",
+          "title": "天数"
+        },
+        "total": {
+          "type": "string",
+          "format": "int64",
+          "title": "总数（次）"
+        },
+        "external_treat_exec_plan_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "外治执行记录id"
+        },
+        "plan_info": {
+          "type": "string",
+          "title": "方案详情"
+        }
+      }
+    },
+    "fast_medical_recordFastCreateCheckMedicalRequest": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "姓名"
+        },
+        "gender": {
+          "type": "string",
+          "format": "int64",
+          "title": "性别, 1男 2女"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "生日"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        },
+        "patient_id": {
+          "type": "string",
+          "title": "患者id"
+        },
+        "western_medicine_diagnosis": {
+          "type": "string",
+          "title": "西医诊断"
+        },
+        "chinese_medicine_diagnosis": {
+          "type": "string",
+          "title": "中医诊断"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/FastCreateCheckMedicalRequestItems"
+          },
+          "title": "检查项目"
+        },
+        "medical_record_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "病历id"
+        },
+        "outpatient_id": {
+          "type": "string",
+          "title": "门诊号"
+        },
+        "inpatient_id": {
+          "type": "string",
+          "title": "住院ID"
+        },
+        "id_card": {
+          "type": "string",
+          "title": "身份证号"
+        },
+        "ward": {
+          "type": "string",
+          "title": "病区"
+        },
+        "hospital_bed": {
+          "type": "string",
+          "title": "病床号"
+        },
+        "apply_department": {
+          "type": "string",
+          "title": "申请科室"
+        },
+        "apply_doctor": {
+          "type": "string",
+          "title": "申请医生"
+        }
+      }
+    },
+    "fast_medical_recordFastCreateExternalTreatmentMedicalRequest": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "姓名"
+        },
+        "gender": {
+          "type": "string",
+          "format": "int64",
+          "title": "性别, 1男 2女"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "生日"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        },
+        "patient_id": {
+          "type": "string",
+          "title": "患者id"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/fast_medical_recordExternalTreatmentPlanRequest"
+          },
+          "title": "外治项目"
+        },
+        "medical_record_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "病历ids"
+        },
+        "medical_advice": {
+          "type": "string",
+          "title": "医嘱事项"
+        },
+        "price": {
+          "type": "string",
+          "format": "int64",
+          "title": "总价(分)"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "outpatient_id": {
+          "type": "string",
+          "title": "门诊号"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "mechanism_name": {
+          "type": "string",
+          "title": "机构名称"
+        },
+        "western_medicine_diagnosis": {
+          "type": "string",
+          "title": "西医主要诊断"
+        },
+        "chinese_medicine_diagnosis": {
+          "type": "string",
+          "title": "中医诊断"
+        }
+      }
+    },
+    "fast_medical_recordProjectMaterial": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "external_treatment_project_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "外治项目id"
+        },
+        "code": {
+          "type": "string",
+          "title": "材料编码"
+        },
+        "name": {
+          "type": "string",
+          "title": "材料名称"
+        },
+        "type": {
+          "type": "string",
+          "title": "类型"
+        },
+        "dosage": {
+          "type": "string",
+          "format": "int64",
+          "title": "用量"
+        },
+        "total": {
+          "type": "string",
+          "format": "int64",
+          "title": "总数"
+        },
+        "unit": {
+          "type": "string",
+          "title": "单位"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}
