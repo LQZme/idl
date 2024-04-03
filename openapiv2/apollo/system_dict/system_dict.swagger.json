@@ -34,6 +34,28 @@
             }
           }
         },
+        "parameters": [
+          {
+            "name": "page",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "page_size",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "dict_name",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
         "tags": [
           "SystemDictService"
         ]
@@ -41,24 +63,6 @@
     }
   },
   "definitions": {
-    "SystemDictResponseNested": {
-      "type": "object",
-      "properties": {
-        "dict_type": {
-          "type": "string"
-        },
-        "type_name": {
-          "type": "string"
-        },
-        "dict_items": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/system_dictDictItem"
-          }
-        }
-      }
-    },
     "protobufAny": {
       "type": "object",
       "properties": {
@@ -98,6 +102,18 @@
         },
         "remark": {
           "type": "string"
+        },
+        "survey": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "dict_type": {
+          "type": "string"
+        },
+        "type_name": {
+          "type": "string"
         }
       }
     },
@@ -108,8 +124,13 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/SystemDictResponseNested"
+            "$ref": "#/definitions/system_dictDictItem"
           }
+        },
+        "total": {
+          "type": "string",
+          "format": "int64",
+          "title": "总数"
         }
       }
     }

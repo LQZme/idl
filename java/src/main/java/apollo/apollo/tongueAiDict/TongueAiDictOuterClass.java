@@ -566,6 +566,788 @@ public final class TongueAiDictOuterClass {
 
   }
 
+  public interface ListResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.tongue_ai_dict.ListResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>repeated .apollo.tongue_ai_dict.TongueAiDict items = 1;</code>
+     */
+    java.util.List<apollo.tongueAiDict.TongueAiDictOuterClass.TongueAiDict> 
+        getItemsList();
+    /**
+     * <code>repeated .apollo.tongue_ai_dict.TongueAiDict items = 1;</code>
+     */
+    apollo.tongueAiDict.TongueAiDictOuterClass.TongueAiDict getItems(int index);
+    /**
+     * <code>repeated .apollo.tongue_ai_dict.TongueAiDict items = 1;</code>
+     */
+    int getItemsCount();
+    /**
+     * <code>repeated .apollo.tongue_ai_dict.TongueAiDict items = 1;</code>
+     */
+    java.util.List<? extends apollo.tongueAiDict.TongueAiDictOuterClass.TongueAiDictOrBuilder> 
+        getItemsOrBuilderList();
+    /**
+     * <code>repeated .apollo.tongue_ai_dict.TongueAiDict items = 1;</code>
+     */
+    apollo.tongueAiDict.TongueAiDictOuterClass.TongueAiDictOrBuilder getItemsOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code apollo.tongue_ai_dict.ListResponse}
+   */
+  public static final class ListResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.tongue_ai_dict.ListResponse)
+      ListResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use ListResponse.newBuilder() to construct.
+    private ListResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private ListResponse() {
+      items_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new ListResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.tongueAiDict.TongueAiDictOuterClass.internal_static_apollo_tongue_ai_dict_ListResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.tongueAiDict.TongueAiDictOuterClass.internal_static_apollo_tongue_ai_dict_ListResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.tongueAiDict.TongueAiDictOuterClass.ListResponse.class, apollo.tongueAiDict.TongueAiDictOuterClass.ListResponse.Builder.class);
+    }
+
+    public static final int ITEMS_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private java.util.List<apollo.tongueAiDict.TongueAiDictOuterClass.TongueAiDict> items_;
+    /**
+     * <code>repeated .apollo.tongue_ai_dict.TongueAiDict items = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<apollo.tongueAiDict.TongueAiDictOuterClass.TongueAiDict> getItemsList() {
+      return items_;
+    }
+    /**
+     * <code>repeated .apollo.tongue_ai_dict.TongueAiDict items = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends apollo.tongueAiDict.TongueAiDictOuterClass.TongueAiDictOrBuilder> 
+        getItemsOrBuilderList() {
+      return items_;
+    }
+    /**
+     * <code>repeated .apollo.tongue_ai_dict.TongueAiDict items = 1;</code>
+     */
+    @java.lang.Override
+    public int getItemsCount() {
+      return items_.size();
+    }
+    /**
+     * <code>repeated .apollo.tongue_ai_dict.TongueAiDict items = 1;</code>
+     */
+    @java.lang.Override
+    public apollo.tongueAiDict.TongueAiDictOuterClass.TongueAiDict getItems(int index) {
+      return items_.get(index);
+    }
+    /**
+     * <code>repeated .apollo.tongue_ai_dict.TongueAiDict items = 1;</code>
+     */
+    @java.lang.Override
+    public apollo.tongueAiDict.TongueAiDictOuterClass.TongueAiDictOrBuilder getItemsOrBuilder(
+        int index) {
+      return items_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      for (int i = 0; i < items_.size(); i++) {
+        output.writeMessage(1, items_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      for (int i = 0; i < items_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, items_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.tongueAiDict.TongueAiDictOuterClass.ListResponse)) {
+        return super.equals(obj);
+      }
+      apollo.tongueAiDict.TongueAiDictOuterClass.ListResponse other = (apollo.tongueAiDict.TongueAiDictOuterClass.ListResponse) obj;
+
+      if (!getItemsList()
+          .equals(other.getItemsList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (getItemsCount() > 0) {
+        hash = (37 * hash) + ITEMS_FIELD_NUMBER;
+        hash = (53 * hash) + getItemsList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.tongueAiDict.TongueAiDictOuterClass.ListResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.tongueAiDict.TongueAiDictOuterClass.ListResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.tongueAiDict.TongueAiDictOuterClass.ListResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.tongueAiDict.TongueAiDictOuterClass.ListResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.tongueAiDict.TongueAiDictOuterClass.ListResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.tongueAiDict.TongueAiDictOuterClass.ListResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.tongueAiDict.TongueAiDictOuterClass.ListResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.tongueAiDict.TongueAiDictOuterClass.ListResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.tongueAiDict.TongueAiDictOuterClass.ListResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.tongueAiDict.TongueAiDictOuterClass.ListResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.tongueAiDict.TongueAiDictOuterClass.ListResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.tongueAiDict.TongueAiDictOuterClass.ListResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.tongueAiDict.TongueAiDictOuterClass.ListResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.tongue_ai_dict.ListResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.tongue_ai_dict.ListResponse)
+        apollo.tongueAiDict.TongueAiDictOuterClass.ListResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.tongueAiDict.TongueAiDictOuterClass.internal_static_apollo_tongue_ai_dict_ListResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.tongueAiDict.TongueAiDictOuterClass.internal_static_apollo_tongue_ai_dict_ListResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.tongueAiDict.TongueAiDictOuterClass.ListResponse.class, apollo.tongueAiDict.TongueAiDictOuterClass.ListResponse.Builder.class);
+      }
+
+      // Construct using apollo.tongueAiDict.TongueAiDictOuterClass.ListResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        if (itemsBuilder_ == null) {
+          items_ = java.util.Collections.emptyList();
+        } else {
+          items_ = null;
+          itemsBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000001);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.tongueAiDict.TongueAiDictOuterClass.internal_static_apollo_tongue_ai_dict_ListResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.tongueAiDict.TongueAiDictOuterClass.ListResponse getDefaultInstanceForType() {
+        return apollo.tongueAiDict.TongueAiDictOuterClass.ListResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.tongueAiDict.TongueAiDictOuterClass.ListResponse build() {
+        apollo.tongueAiDict.TongueAiDictOuterClass.ListResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.tongueAiDict.TongueAiDictOuterClass.ListResponse buildPartial() {
+        apollo.tongueAiDict.TongueAiDictOuterClass.ListResponse result = new apollo.tongueAiDict.TongueAiDictOuterClass.ListResponse(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(apollo.tongueAiDict.TongueAiDictOuterClass.ListResponse result) {
+        if (itemsBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0)) {
+            items_ = java.util.Collections.unmodifiableList(items_);
+            bitField0_ = (bitField0_ & ~0x00000001);
+          }
+          result.items_ = items_;
+        } else {
+          result.items_ = itemsBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(apollo.tongueAiDict.TongueAiDictOuterClass.ListResponse result) {
+        int from_bitField0_ = bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.tongueAiDict.TongueAiDictOuterClass.ListResponse) {
+          return mergeFrom((apollo.tongueAiDict.TongueAiDictOuterClass.ListResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.tongueAiDict.TongueAiDictOuterClass.ListResponse other) {
+        if (other == apollo.tongueAiDict.TongueAiDictOuterClass.ListResponse.getDefaultInstance()) return this;
+        if (itemsBuilder_ == null) {
+          if (!other.items_.isEmpty()) {
+            if (items_.isEmpty()) {
+              items_ = other.items_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+            } else {
+              ensureItemsIsMutable();
+              items_.addAll(other.items_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.items_.isEmpty()) {
+            if (itemsBuilder_.isEmpty()) {
+              itemsBuilder_.dispose();
+              itemsBuilder_ = null;
+              items_ = other.items_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              itemsBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getItemsFieldBuilder() : null;
+            } else {
+              itemsBuilder_.addAllMessages(other.items_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                apollo.tongueAiDict.TongueAiDictOuterClass.TongueAiDict m =
+                    input.readMessage(
+                        apollo.tongueAiDict.TongueAiDictOuterClass.TongueAiDict.parser(),
+                        extensionRegistry);
+                if (itemsBuilder_ == null) {
+                  ensureItemsIsMutable();
+                  items_.add(m);
+                } else {
+                  itemsBuilder_.addMessage(m);
+                }
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.util.List<apollo.tongueAiDict.TongueAiDictOuterClass.TongueAiDict> items_ =
+        java.util.Collections.emptyList();
+      private void ensureItemsIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          items_ = new java.util.ArrayList<apollo.tongueAiDict.TongueAiDictOuterClass.TongueAiDict>(items_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.tongueAiDict.TongueAiDictOuterClass.TongueAiDict, apollo.tongueAiDict.TongueAiDictOuterClass.TongueAiDict.Builder, apollo.tongueAiDict.TongueAiDictOuterClass.TongueAiDictOrBuilder> itemsBuilder_;
+
+      /**
+       * <code>repeated .apollo.tongue_ai_dict.TongueAiDict items = 1;</code>
+       */
+      public java.util.List<apollo.tongueAiDict.TongueAiDictOuterClass.TongueAiDict> getItemsList() {
+        if (itemsBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(items_);
+        } else {
+          return itemsBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .apollo.tongue_ai_dict.TongueAiDict items = 1;</code>
+       */
+      public int getItemsCount() {
+        if (itemsBuilder_ == null) {
+          return items_.size();
+        } else {
+          return itemsBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .apollo.tongue_ai_dict.TongueAiDict items = 1;</code>
+       */
+      public apollo.tongueAiDict.TongueAiDictOuterClass.TongueAiDict getItems(int index) {
+        if (itemsBuilder_ == null) {
+          return items_.get(index);
+        } else {
+          return itemsBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .apollo.tongue_ai_dict.TongueAiDict items = 1;</code>
+       */
+      public Builder setItems(
+          int index, apollo.tongueAiDict.TongueAiDictOuterClass.TongueAiDict value) {
+        if (itemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureItemsIsMutable();
+          items_.set(index, value);
+          onChanged();
+        } else {
+          itemsBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.tongue_ai_dict.TongueAiDict items = 1;</code>
+       */
+      public Builder setItems(
+          int index, apollo.tongueAiDict.TongueAiDictOuterClass.TongueAiDict.Builder builderForValue) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          itemsBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.tongue_ai_dict.TongueAiDict items = 1;</code>
+       */
+      public Builder addItems(apollo.tongueAiDict.TongueAiDictOuterClass.TongueAiDict value) {
+        if (itemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureItemsIsMutable();
+          items_.add(value);
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.tongue_ai_dict.TongueAiDict items = 1;</code>
+       */
+      public Builder addItems(
+          int index, apollo.tongueAiDict.TongueAiDictOuterClass.TongueAiDict value) {
+        if (itemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureItemsIsMutable();
+          items_.add(index, value);
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.tongue_ai_dict.TongueAiDict items = 1;</code>
+       */
+      public Builder addItems(
+          apollo.tongueAiDict.TongueAiDictOuterClass.TongueAiDict.Builder builderForValue) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.add(builderForValue.build());
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.tongue_ai_dict.TongueAiDict items = 1;</code>
+       */
+      public Builder addItems(
+          int index, apollo.tongueAiDict.TongueAiDictOuterClass.TongueAiDict.Builder builderForValue) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.tongue_ai_dict.TongueAiDict items = 1;</code>
+       */
+      public Builder addAllItems(
+          java.lang.Iterable<? extends apollo.tongueAiDict.TongueAiDictOuterClass.TongueAiDict> values) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, items_);
+          onChanged();
+        } else {
+          itemsBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.tongue_ai_dict.TongueAiDict items = 1;</code>
+       */
+      public Builder clearItems() {
+        if (itemsBuilder_ == null) {
+          items_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          itemsBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.tongue_ai_dict.TongueAiDict items = 1;</code>
+       */
+      public Builder removeItems(int index) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.remove(index);
+          onChanged();
+        } else {
+          itemsBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.tongue_ai_dict.TongueAiDict items = 1;</code>
+       */
+      public apollo.tongueAiDict.TongueAiDictOuterClass.TongueAiDict.Builder getItemsBuilder(
+          int index) {
+        return getItemsFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .apollo.tongue_ai_dict.TongueAiDict items = 1;</code>
+       */
+      public apollo.tongueAiDict.TongueAiDictOuterClass.TongueAiDictOrBuilder getItemsOrBuilder(
+          int index) {
+        if (itemsBuilder_ == null) {
+          return items_.get(index);  } else {
+          return itemsBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .apollo.tongue_ai_dict.TongueAiDict items = 1;</code>
+       */
+      public java.util.List<? extends apollo.tongueAiDict.TongueAiDictOuterClass.TongueAiDictOrBuilder> 
+           getItemsOrBuilderList() {
+        if (itemsBuilder_ != null) {
+          return itemsBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(items_);
+        }
+      }
+      /**
+       * <code>repeated .apollo.tongue_ai_dict.TongueAiDict items = 1;</code>
+       */
+      public apollo.tongueAiDict.TongueAiDictOuterClass.TongueAiDict.Builder addItemsBuilder() {
+        return getItemsFieldBuilder().addBuilder(
+            apollo.tongueAiDict.TongueAiDictOuterClass.TongueAiDict.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .apollo.tongue_ai_dict.TongueAiDict items = 1;</code>
+       */
+      public apollo.tongueAiDict.TongueAiDictOuterClass.TongueAiDict.Builder addItemsBuilder(
+          int index) {
+        return getItemsFieldBuilder().addBuilder(
+            index, apollo.tongueAiDict.TongueAiDictOuterClass.TongueAiDict.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .apollo.tongue_ai_dict.TongueAiDict items = 1;</code>
+       */
+      public java.util.List<apollo.tongueAiDict.TongueAiDictOuterClass.TongueAiDict.Builder> 
+           getItemsBuilderList() {
+        return getItemsFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.tongueAiDict.TongueAiDictOuterClass.TongueAiDict, apollo.tongueAiDict.TongueAiDictOuterClass.TongueAiDict.Builder, apollo.tongueAiDict.TongueAiDictOuterClass.TongueAiDictOrBuilder> 
+          getItemsFieldBuilder() {
+        if (itemsBuilder_ == null) {
+          itemsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.tongueAiDict.TongueAiDictOuterClass.TongueAiDict, apollo.tongueAiDict.TongueAiDictOuterClass.TongueAiDict.Builder, apollo.tongueAiDict.TongueAiDictOuterClass.TongueAiDictOrBuilder>(
+                  items_,
+                  ((bitField0_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          items_ = null;
+        }
+        return itemsBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.tongue_ai_dict.ListResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.tongue_ai_dict.ListResponse)
+    private static final apollo.tongueAiDict.TongueAiDictOuterClass.ListResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.tongueAiDict.TongueAiDictOuterClass.ListResponse();
+    }
+
+    public static apollo.tongueAiDict.TongueAiDictOuterClass.ListResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<ListResponse>
+        PARSER = new com.google.protobuf.AbstractParser<ListResponse>() {
+      @java.lang.Override
+      public ListResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<ListResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<ListResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.tongueAiDict.TongueAiDictOuterClass.ListResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface TongueAiDictOrBuilder extends
       // @@protoc_insertion_point(interface_extends:apollo.tongue_ai_dict.TongueAiDict)
       com.google.protobuf.MessageOrBuilder {
@@ -598,7 +1380,7 @@ public final class TongueAiDictOuterClass {
 
     /**
      * <pre>
-     * 名称
+     * 舌诊标签完整名称
      * </pre>
      *
      * <code>string name = 3;</code>
@@ -607,7 +1389,7 @@ public final class TongueAiDictOuterClass {
     java.lang.String getName();
     /**
      * <pre>
-     * 名称
+     * 舌诊标签完整名称
      * </pre>
      *
      * <code>string name = 3;</code>
@@ -615,6 +1397,26 @@ public final class TongueAiDictOuterClass {
      */
     com.google.protobuf.ByteString
         getNameBytes();
+
+    /**
+     * <pre>
+     * 简短名称
+     * </pre>
+     *
+     * <code>string short_name = 4;</code>
+     * @return The shortName.
+     */
+    java.lang.String getShortName();
+    /**
+     * <pre>
+     * 简短名称
+     * </pre>
+     *
+     * <code>string short_name = 4;</code>
+     * @return The bytes for shortName.
+     */
+    com.google.protobuf.ByteString
+        getShortNameBytes();
   }
   /**
    * Protobuf type {@code apollo.tongue_ai_dict.TongueAiDict}
@@ -631,6 +1433,7 @@ public final class TongueAiDictOuterClass {
     private TongueAiDict() {
       code_ = "";
       name_ = "";
+      shortName_ = "";
     }
 
     @java.lang.Override
@@ -716,7 +1519,7 @@ public final class TongueAiDictOuterClass {
     private volatile java.lang.Object name_ = "";
     /**
      * <pre>
-     * 名称
+     * 舌诊标签完整名称
      * </pre>
      *
      * <code>string name = 3;</code>
@@ -737,7 +1540,7 @@ public final class TongueAiDictOuterClass {
     }
     /**
      * <pre>
-     * 名称
+     * 舌诊标签完整名称
      * </pre>
      *
      * <code>string name = 3;</code>
@@ -752,6 +1555,53 @@ public final class TongueAiDictOuterClass {
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         name_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int SHORT_NAME_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object shortName_ = "";
+    /**
+     * <pre>
+     * 简短名称
+     * </pre>
+     *
+     * <code>string short_name = 4;</code>
+     * @return The shortName.
+     */
+    @java.lang.Override
+    public java.lang.String getShortName() {
+      java.lang.Object ref = shortName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        shortName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 简短名称
+     * </pre>
+     *
+     * <code>string short_name = 4;</code>
+     * @return The bytes for shortName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getShortNameBytes() {
+      java.lang.Object ref = shortName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        shortName_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -781,6 +1631,9 @@ public final class TongueAiDictOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, name_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(shortName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, shortName_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -799,6 +1652,9 @@ public final class TongueAiDictOuterClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, name_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(shortName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, shortName_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -821,6 +1677,8 @@ public final class TongueAiDictOuterClass {
           .equals(other.getCode())) return false;
       if (!getName()
           .equals(other.getName())) return false;
+      if (!getShortName()
+          .equals(other.getShortName())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -839,6 +1697,8 @@ public final class TongueAiDictOuterClass {
       hash = (53 * hash) + getCode().hashCode();
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
+      hash = (37 * hash) + SHORT_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getShortName().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -973,6 +1833,7 @@ public final class TongueAiDictOuterClass {
         id_ = 0L;
         code_ = "";
         name_ = "";
+        shortName_ = "";
         return this;
       }
 
@@ -1014,6 +1875,9 @@ public final class TongueAiDictOuterClass {
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.name_ = name_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.shortName_ = shortName_;
         }
       }
 
@@ -1074,6 +1938,11 @@ public final class TongueAiDictOuterClass {
           bitField0_ |= 0x00000004;
           onChanged();
         }
+        if (!other.getShortName().isEmpty()) {
+          shortName_ = other.shortName_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -1115,6 +1984,11 @@ public final class TongueAiDictOuterClass {
                 bitField0_ |= 0x00000004;
                 break;
               } // case 26
+              case 34: {
+                shortName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1259,7 +2133,7 @@ public final class TongueAiDictOuterClass {
       private java.lang.Object name_ = "";
       /**
        * <pre>
-       * 名称
+       * 舌诊标签完整名称
        * </pre>
        *
        * <code>string name = 3;</code>
@@ -1279,7 +2153,7 @@ public final class TongueAiDictOuterClass {
       }
       /**
        * <pre>
-       * 名称
+       * 舌诊标签完整名称
        * </pre>
        *
        * <code>string name = 3;</code>
@@ -1300,7 +2174,7 @@ public final class TongueAiDictOuterClass {
       }
       /**
        * <pre>
-       * 名称
+       * 舌诊标签完整名称
        * </pre>
        *
        * <code>string name = 3;</code>
@@ -1317,7 +2191,7 @@ public final class TongueAiDictOuterClass {
       }
       /**
        * <pre>
-       * 名称
+       * 舌诊标签完整名称
        * </pre>
        *
        * <code>string name = 3;</code>
@@ -1331,7 +2205,7 @@ public final class TongueAiDictOuterClass {
       }
       /**
        * <pre>
-       * 名称
+       * 舌诊标签完整名称
        * </pre>
        *
        * <code>string name = 3;</code>
@@ -1344,6 +2218,98 @@ public final class TongueAiDictOuterClass {
         checkByteStringIsUtf8(value);
         name_ = value;
         bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object shortName_ = "";
+      /**
+       * <pre>
+       * 简短名称
+       * </pre>
+       *
+       * <code>string short_name = 4;</code>
+       * @return The shortName.
+       */
+      public java.lang.String getShortName() {
+        java.lang.Object ref = shortName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          shortName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 简短名称
+       * </pre>
+       *
+       * <code>string short_name = 4;</code>
+       * @return The bytes for shortName.
+       */
+      public com.google.protobuf.ByteString
+          getShortNameBytes() {
+        java.lang.Object ref = shortName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          shortName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 简短名称
+       * </pre>
+       *
+       * <code>string short_name = 4;</code>
+       * @param value The shortName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setShortName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        shortName_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 简短名称
+       * </pre>
+       *
+       * <code>string short_name = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearShortName() {
+        shortName_ = getDefaultInstance().getShortName();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 简短名称
+       * </pre>
+       *
+       * <code>string short_name = 4;</code>
+       * @param value The bytes for shortName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setShortNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        shortName_ = value;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -1417,6 +2383,11 @@ public final class TongueAiDictOuterClass {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_tongue_ai_dict_GetRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_tongue_ai_dict_ListResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_tongue_ai_dict_ListResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_tongue_ai_dict_TongueAiDict_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -1432,20 +2403,27 @@ public final class TongueAiDictOuterClass {
     java.lang.String[] descriptorData = {
       "\n*apollo/tongue_ai_dict/tongue_ai_dict.p" +
       "roto\022\025apollo.tongue_ai_dict\032\034google/api/" +
-      "annotations.proto\"\032\n\nGetRequest\022\014\n\004code\030" +
-      "\001 \001(\t\"6\n\014TongueAiDict\022\n\n\002id\030\001 \001(\003\022\014\n\004cod" +
-      "e\030\002 \001(\t\022\014\n\004name\030\003 \001(\t2\207\001\n\023TongueAiDictSe" +
-      "rvice\022p\n\003Get\022!.apollo.tongue_ai_dict.Get" +
-      "Request\032#.apollo.tongue_ai_dict.TongueAi" +
-      "Dict\"!\202\323\344\223\002\033\022\031/v1/tongue_ai_dict/{code}B" +
-      "f\n\023apollo.tongueAiDictB\026TongueAiDictOute" +
-      "rClassZ7gitlab.yzygs.com/physician/idl/g" +
-      "o/apollo/tongue_ai_dictb\006proto3"
+      "annotations.proto\032\033google/protobuf/empty" +
+      ".proto\"\032\n\nGetRequest\022\014\n\004code\030\001 \001(\t\"B\n\014Li" +
+      "stResponse\0222\n\005items\030\001 \003(\0132#.apollo.tongu" +
+      "e_ai_dict.TongueAiDict\"J\n\014TongueAiDict\022\n" +
+      "\n\002id\030\001 \001(\003\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\022" +
+      "\n\nshort_name\030\004 \001(\t2\350\001\n\023TongueAiDictServi" +
+      "ce\022p\n\003Get\022!.apollo.tongue_ai_dict.GetReq" +
+      "uest\032#.apollo.tongue_ai_dict.TongueAiDic" +
+      "t\"!\202\323\344\223\002\033\022\031/v1/tongue_ai_dict/{code}\022_\n\004" +
+      "List\022\026.google.protobuf.Empty\032#.apollo.to" +
+      "ngue_ai_dict.ListResponse\"\032\202\323\344\223\002\024\022\022/v1/t" +
+      "ongue_ai_dictBf\n\023apollo.tongueAiDictB\026To" +
+      "ngueAiDictOuterClassZ7gitlab.yzygs.com/p" +
+      "hysician/idl/go/apollo/tongue_ai_dictb\006p" +
+      "roto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           com.google.api.AnnotationsProto.getDescriptor(),
+          com.google.protobuf.EmptyProto.getDescriptor(),
         });
     internal_static_apollo_tongue_ai_dict_GetRequest_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -1453,18 +2431,25 @@ public final class TongueAiDictOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_tongue_ai_dict_GetRequest_descriptor,
         new java.lang.String[] { "Code", });
-    internal_static_apollo_tongue_ai_dict_TongueAiDict_descriptor =
+    internal_static_apollo_tongue_ai_dict_ListResponse_descriptor =
       getDescriptor().getMessageTypes().get(1);
+    internal_static_apollo_tongue_ai_dict_ListResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_tongue_ai_dict_ListResponse_descriptor,
+        new java.lang.String[] { "Items", });
+    internal_static_apollo_tongue_ai_dict_TongueAiDict_descriptor =
+      getDescriptor().getMessageTypes().get(2);
     internal_static_apollo_tongue_ai_dict_TongueAiDict_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_tongue_ai_dict_TongueAiDict_descriptor,
-        new java.lang.String[] { "Id", "Code", "Name", });
+        new java.lang.String[] { "Id", "Code", "Name", "ShortName", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);
     com.google.protobuf.Descriptors.FileDescriptor
         .internalUpdateFileDescriptor(descriptor, registry);
     com.google.api.AnnotationsProto.getDescriptor();
+    com.google.protobuf.EmptyProto.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

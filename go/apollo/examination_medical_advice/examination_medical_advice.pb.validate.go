@@ -59,6 +59,8 @@ func (m *CreateRequest) validate(all bool) error {
 
 	// no validation rules for MedicalRecordId
 
+	// no validation rules for Phone
+
 	for idx, item := range m.GetItems() {
 		_, _ = idx, item
 

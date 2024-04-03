@@ -25,6 +25,8 @@ const _ = grpc.SupportPackageIsVersion7
 type TherapeuticMethodServiceClient interface {
 	// 获取列表
 	List(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*ListResponse, error)
+	// 搜索
+	Search(ctx context.Context, in *SearchRequest, opts ...grpc.CallOption) (*ListResponse, error)
 	// 创建
 	Create(ctx context.Context, in *TherapeuticMethod, opts ...grpc.CallOption) (*TherapeuticMethod, error)
 	// 更新
@@ -44,6 +46,15 @@ func NewTherapeuticMethodServiceClient(cc grpc.ClientConnInterface) TherapeuticM
 func (c *therapeuticMethodServiceClient) List(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*ListResponse, error) {
 	out := new(ListResponse)
 	err := c.cc.Invoke(ctx, "/apollo.therapeutic_method.TherapeuticMethodService/List", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *therapeuticMethodServiceClient) Search(ctx context.Context, in *SearchRequest, opts ...grpc.CallOption) (*ListResponse, error) {
+	out := new(ListResponse)
+	err := c.cc.Invoke(ctx, "/apollo.therapeutic_method.TherapeuticMethodService/Search", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -83,6 +94,8 @@ func (c *therapeuticMethodServiceClient) Delete(ctx context.Context, in *DeleteR
 type TherapeuticMethodServiceServer interface {
 	// 获取列表
 	List(context.Context, *emptypb.Empty) (*ListResponse, error)
+	// 搜索
+	Search(context.Context, *SearchRequest) (*ListResponse, error)
 	// 创建
 	Create(context.Context, *TherapeuticMethod) (*TherapeuticMethod, error)
 	// 更新
@@ -98,6 +111,9 @@ type UnimplementedTherapeuticMethodServiceServer struct {
 
 func (UnimplementedTherapeuticMethodServiceServer) List(context.Context, *emptypb.Empty) (*ListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
+}
+func (UnimplementedTherapeuticMethodServiceServer) Search(context.Context, *SearchRequest) (*ListResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method Search not implemented")
 }
 func (UnimplementedTherapeuticMethodServiceServer) Create(context.Context, *TherapeuticMethod) (*TherapeuticMethod, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Create not implemented")
@@ -136,6 +152,24 @@ func _TherapeuticMethodService_List_Handler(srv interface{}, ctx context.Context
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(TherapeuticMethodServiceServer).List(ctx, req.(*emptypb.Empty))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _TherapeuticMethodService_Search_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(SearchRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(TherapeuticMethodServiceServer).Search(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.therapeutic_method.TherapeuticMethodService/Search",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(TherapeuticMethodServiceServer).Search(ctx, req.(*SearchRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -204,6 +238,10 @@ var TherapeuticMethodService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "List",
 			Handler:    _TherapeuticMethodService_List_Handler,
+		},
+		{
+			MethodName: "Search",
+			Handler:    _TherapeuticMethodService_Search_Handler,
 		},
 		{
 			MethodName: "Create",

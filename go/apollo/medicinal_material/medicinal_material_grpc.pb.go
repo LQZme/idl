@@ -31,7 +31,7 @@ type MedicinalMaterialServiceClient interface {
 	Update(ctx context.Context, in *MedicinalMaterial, opts ...grpc.CallOption) (*MedicinalMaterial, error)
 	// 删除
 	Delete(ctx context.Context, in *DeleteRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
-	// 搜索列表
+	// 搜索
 	Search(ctx context.Context, in *SearchRequest, opts ...grpc.CallOption) (*ListResponse, error)
 }
 
@@ -100,7 +100,7 @@ type MedicinalMaterialServiceServer interface {
 	Update(context.Context, *MedicinalMaterial) (*MedicinalMaterial, error)
 	// 删除
 	Delete(context.Context, *DeleteRequest) (*emptypb.Empty, error)
-	// 搜索列表
+	// 搜索
 	Search(context.Context, *SearchRequest) (*ListResponse, error)
 	mustEmbedUnimplementedMedicinalMaterialServiceServer()
 }

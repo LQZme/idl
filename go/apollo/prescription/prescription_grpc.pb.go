@@ -33,6 +33,8 @@ type PrescriptionServiceClient interface {
 	CollectPrescription(ctx context.Context, in *CollectPrescriptionRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 获取已收藏的处方
 	GetCollectedPrescription(ctx context.Context, in *GetCollectedPrescriptionRequest, opts ...grpc.CallOption) (*GetCollectedPrescriptionResponse, error)
+	// 获取所有药材配伍情况
+	GetCompatibility(ctx context.Context, in *GetCompatibilityRequest, opts ...grpc.CallOption) (*GetCompatibilityResponse, error)
 }
 
 type prescriptionServiceClient struct {
@@ -88,6 +90,15 @@ func (c *prescriptionServiceClient) GetCollectedPrescription(ctx context.Context
 	return out, nil
 }
 
+func (c *prescriptionServiceClient) GetCompatibility(ctx context.Context, in *GetCompatibilityRequest, opts ...grpc.CallOption) (*GetCompatibilityResponse, error) {
+	out := new(GetCompatibilityResponse)
+	err := c.cc.Invoke(ctx, "/apollo.prescription.PrescriptionService/GetCompatibility", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // PrescriptionServiceServer is the server API for PrescriptionService service.
 // All implementations must embed UnimplementedPrescriptionServiceServer
 // for forward compatibility
@@ -102,6 +113,8 @@ type PrescriptionServiceServer interface {
 	CollectPrescription(context.Context, *CollectPrescriptionRequest) (*emptypb.Empty, error)
 	// 获取已收藏的处方
 	GetCollectedPrescription(context.Context, *GetCollectedPrescriptionRequest) (*GetCollectedPrescriptionResponse, error)
+	// 获取所有药材配伍情况
+	GetCompatibility(context.Context, *GetCompatibilityRequest) (*GetCompatibilityResponse, error)
 	mustEmbedUnimplementedPrescriptionServiceServer()
 }
 
@@ -123,6 +136,9 @@ func (UnimplementedPrescriptionServiceServer) CollectPrescription(context.Contex
 }
 func (UnimplementedPrescriptionServiceServer) GetCollectedPrescription(context.Context, *GetCollectedPrescriptionRequest) (*GetCollectedPrescriptionResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetCollectedPrescription not implemented")
+}
+func (UnimplementedPrescriptionServiceServer) GetCompatibility(context.Context, *GetCompatibilityRequest) (*GetCompatibilityResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetCompatibility not implemented")
 }
 func (UnimplementedPrescriptionServiceServer) mustEmbedUnimplementedPrescriptionServiceServer() {}
 
@@ -227,6 +243,24 @@ func _PrescriptionService_GetCollectedPrescription_Handler(srv interface{}, ctx 
 	return interceptor(ctx, in, info, handler)
 }
 
+func _PrescriptionService_GetCompatibility_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetCompatibilityRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(PrescriptionServiceServer).GetCompatibility(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.prescription.PrescriptionService/GetCompatibility",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(PrescriptionServiceServer).GetCompatibility(ctx, req.(*GetCompatibilityRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // PrescriptionService_ServiceDesc is the grpc.ServiceDesc for PrescriptionService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -253,6 +287,10 @@ var PrescriptionService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetCollectedPrescription",
 			Handler:    _PrescriptionService_GetCollectedPrescription_Handler,
+		},
+		{
+			MethodName: "GetCompatibility",
+			Handler:    _PrescriptionService_GetCompatibility_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

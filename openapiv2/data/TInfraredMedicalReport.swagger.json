@@ -306,6 +306,7 @@
                 },
                 "content": {
                   "type": "string",
+                  "description": "string phone = 32;//患者手机号",
                   "title": "报告内容（json）"
                 },
                 "outpatient_no": {
@@ -1043,6 +1044,7 @@
         },
         "content": {
           "type": "string",
+          "description": "string phone = 32;//患者手机号",
           "title": "报告内容（json）"
         },
         "outpatient_no": {

@@ -149,6 +149,10 @@ func (m *TMedicalRecordOutpatientChinesePrescription) validate(all bool) error {
 
 	// no validation rules for DrugId
 
+	// no validation rules for TmcDecoctionMethodName
+
+	// no validation rules for TmcUseMethodName
+
 	if len(errors) > 0 {
 		return TMedicalRecordOutpatientChinesePrescriptionMultiError(errors)
 	}
@@ -613,6 +617,10 @@ func (m *CreateTMedicalRecordOutpatientChinesePrescriptionRequest) validate(all 
 	// no validation rules for DrugId
 
 	// no validation rules for Id
+
+	// no validation rules for TmcDecoctionMethodName
+
+	// no validation rules for TmcUseMethodName
 
 	if len(errors) > 0 {
 		return CreateTMedicalRecordOutpatientChinesePrescriptionRequestMultiError(errors)
@@ -1089,6 +1097,10 @@ func (m *UpdateTMedicalRecordOutpatientChinesePrescriptionRequest) validate(all 
 	// no validation rules for SubSno
 
 	// no validation rules for DrugId
+
+	// no validation rules for TmcDecoctionMethodName
+
+	// no validation rules for TmcUseMethodName
 
 	if len(errors) > 0 {
 		return UpdateTMedicalRecordOutpatientChinesePrescriptionRequestMultiError(errors)

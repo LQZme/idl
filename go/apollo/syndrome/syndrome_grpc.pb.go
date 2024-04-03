@@ -25,6 +25,8 @@ const _ = grpc.SupportPackageIsVersion7
 type SyndromeServiceClient interface {
 	// 获取列表
 	List(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*ListResponse, error)
+	// 搜索
+	Search(ctx context.Context, in *SearchRequest, opts ...grpc.CallOption) (*ListResponse, error)
 	// 创建
 	Create(ctx context.Context, in *Syndrome, opts ...grpc.CallOption) (*Syndrome, error)
 	// 更新
@@ -44,6 +46,15 @@ func NewSyndromeServiceClient(cc grpc.ClientConnInterface) SyndromeServiceClient
 func (c *syndromeServiceClient) List(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*ListResponse, error) {
 	out := new(ListResponse)
 	err := c.cc.Invoke(ctx, "/apollo.syndrome.SyndromeService/List", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *syndromeServiceClient) Search(ctx context.Context, in *SearchRequest, opts ...grpc.CallOption) (*ListResponse, error) {
+	out := new(ListResponse)
+	err := c.cc.Invoke(ctx, "/apollo.syndrome.SyndromeService/Search", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -83,6 +94,8 @@ func (c *syndromeServiceClient) Delete(ctx context.Context, in *DeleteRequest, o
 type SyndromeServiceServer interface {
 	// 获取列表
 	List(context.Context, *emptypb.Empty) (*ListResponse, error)
+	// 搜索
+	Search(context.Context, *SearchRequest) (*ListResponse, error)
 	// 创建
 	Create(context.Context, *Syndrome) (*Syndrome, error)
 	// 更新
@@ -98,6 +111,9 @@ type UnimplementedSyndromeServiceServer struct {
 
 func (UnimplementedSyndromeServiceServer) List(context.Context, *emptypb.Empty) (*ListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
+}
+func (UnimplementedSyndromeServiceServer) Search(context.Context, *SearchRequest) (*ListResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method Search not implemented")
 }
 func (UnimplementedSyndromeServiceServer) Create(context.Context, *Syndrome) (*Syndrome, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Create not implemented")
@@ -135,6 +151,24 @@ func _SyndromeService_List_Handler(srv interface{}, ctx context.Context, dec fun
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(SyndromeServiceServer).List(ctx, req.(*emptypb.Empty))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _SyndromeService_Search_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(SearchRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(SyndromeServiceServer).Search(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.syndrome.SyndromeService/Search",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(SyndromeServiceServer).Search(ctx, req.(*SearchRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -203,6 +237,10 @@ var SyndromeService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "List",
 			Handler:    _SyndromeService_List_Handler,
+		},
+		{
+			MethodName: "Search",
+			Handler:    _SyndromeService_Search_Handler,
 		},
 		{
 			MethodName: "Create",

@@ -1156,7 +1156,7 @@ type InfraredMedicalReport struct {
 	// 报告显示名称，eg：红外检查报告1.0
 	DisplayName string `protobuf:"bytes,30,opt,name=display_name,json=displayName,proto3" json:"display_name,omitempty"`
 	// 报告内容（json）
-	Content string `protobuf:"bytes,31,opt,name=content,proto3" json:"content,omitempty"`
+	Content string `protobuf:"bytes,31,opt,name=content,proto3" json:"content,omitempty"` //string phone = 32;//患者手机号
 	// 门诊流水号
 	OutpatientNo string `protobuf:"bytes,32,opt,name=outpatient_no,json=outpatientNo,proto3" json:"outpatient_no,omitempty"`
 	// 住院号（

@@ -36,7 +36,7 @@ service MedicinalMaterialService {
     };
   };
 
-  // 搜索列表
+  // 搜索
   rpc Search(SearchRequest) returns(ListResponse) {
     option (google.api.http) = {
       get: "/v1/medicinal_material/search"
@@ -60,6 +60,8 @@ message MedicinalMaterial {
   string update_time = 12; // 更新时间
   string pinyin_mf = 13; //拼音声目
   string pinyin = 14; //拼音全拼
+  int64 max_limit_quantity = 15; // 最高限制数量
+  int64 toxicity = 16; // 毒性 0无 1无毒 2小毒 3大毒 4有毒
 }
 
 message ListResponse {

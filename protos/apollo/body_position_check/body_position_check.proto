@@ -1,0 +1,77 @@
+syntax = "proto3";
+
+package apollo.body_position_check;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/body_position_check";
+option java_package = "apollo.body_position_check";
+option java_outer_classname = "BodyPositionCheckOuterClass";
+import "google/api/annotations.proto";
+import "google/protobuf/empty.proto";
+
+service BodyPositionCheckService {
+  // 保存体位
+  rpc save(BodyPositionCheckSaveRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/body_position_check"
+      body: "*"
+    };
+  };
+  // 关联列表
+  rpc list(BodyPositionCheckListRequest) returns(BodyPositionCheckListResponse) {
+    option (google.api.http) = {
+      get: "/v1/body_position_check"
+    };
+  };
+}
+
+//体位关联检查表
+message BodyPositionCheck {
+  int64   id = 1;
+  string  position_code = 2;  //体位code
+  string  check_code = 3;  //检查code
+  string  hint = 4;   //提示语
+  string  video_url = 5;   //视频地址
+  string  img_url = 6;   //图片地址
+  string  audio_url = 11;   //音频地址
+  string  remark = 7;   //描述
+  int64 CheckStep = 8; //检查步骤 1检前 2检中 3检后
+  string  operator = 9; //更新人
+  string  operation_time = 10; //更新时间
+}
+
+message BodyPositionCheckListRequest {
+  string  check_code = 1;  //检查code
+}
+
+message BodyPositionCheckListResponse {
+  repeated BodyPositionCheckItem check_before = 1;   //  检前
+  repeated BodyPositionBody check_during = 2; // 检中
+  repeated BodyPositionCheckItem check_after = 3; // 检后
+}
+
+message BodyPositionBody {
+  string  position_code = 1;  //体位code
+  string  position_name = 2; //体位名称
+  repeated BodyPositionCheckItem items = 3;
+}
+
+message BodyPositionCheckSaveRequest{
+  repeated BodyPositionCheck items = 1;
+  string  check_code = 2;  //检查code
+}
+
+message BodyPositionCheckItem {
+  int64   id = 1;
+  string  position_code = 2;  //体位code
+  string  check_code = 3;  //检查code
+  string  hint = 4;   //提示语
+  string  video_url = 5;   //视频地址
+  string  img_url = 6;   //图片地址
+  string  audio_url = 13;   //音频地址
+  string  remark = 7;   //描述
+  string  operator = 8; //更新人
+  string  operation_time = 9; //更新时间
+  string  position_name = 10; //体位名称
+  string  position_img = 11; //体位图片
+  int64 CheckStep = 12; //检查步骤 1检前 2检中 3检后
+}

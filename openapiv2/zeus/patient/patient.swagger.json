@@ -591,11 +591,11 @@
         },
         "tmcDecoctionMethod": {
           "type": "string",
-          "title": "中药饮片煎煮法"
+          "title": "处方加工code"
         },
         "tmcUseMethod": {
           "type": "string",
-          "title": "中药用药方法"
+          "title": "药品加工code"
         },
         "method": {
           "type": "string",
@@ -662,6 +662,14 @@
         "drugId": {
           "type": "string",
           "title": "药物id"
+        },
+        "tmcDecoctionMethodName": {
+          "type": "string",
+          "title": "处方加工名称"
+        },
+        "tmcUseMethodName": {
+          "type": "string",
+          "title": "药品加工名称"
         }
       }
     },
@@ -776,6 +784,14 @@
             "$ref": "#/definitions/medicalTMedicalRecordOutpatientChinesePrescription"
           },
           "title": "处方药品详情"
+        },
+        "tmc_decoction_method_name": {
+          "type": "string",
+          "title": "处方加工名称"
+        },
+        "tmc_use_method_name": {
+          "type": "string",
+          "title": "药品加工名称"
         }
       }
     },

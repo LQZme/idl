@@ -28,7 +28,8 @@ service ExaminationMedicalAdviceService {
 
 message CreateRequest {
   int64 medical_record_id = 1; // 病历id
-  repeated ExaminationMedicalAdvice items = 2;
+  string phone = 2; // 病历手机号
+  repeated ExaminationMedicalAdvice items = 3;
 }
 
 message CreateResponse {

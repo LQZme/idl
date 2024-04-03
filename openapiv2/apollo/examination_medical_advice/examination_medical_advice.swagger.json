@@ -91,6 +91,10 @@
           "format": "int64",
           "title": "病历id"
         },
+        "phone": {
+          "type": "string",
+          "title": "病历手机号"
+        },
         "items": {
           "type": "array",
           "items": {

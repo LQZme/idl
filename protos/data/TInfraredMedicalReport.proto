@@ -207,8 +207,7 @@ message InfraredMedicalReport{
 
   // 报告内容（json）
   string content = 31;
-
-
+  //string phone = 32;//患者手机号
 
   // 门诊流水号
   string outpatient_no = 32;
