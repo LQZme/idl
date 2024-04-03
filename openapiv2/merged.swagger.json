@@ -4164,8 +4164,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"properties": {},
-							"type": "object"
+							"$ref": "#/definitions/medical_recordMedicalRecord"
 						}
 					},
 					"default": {
