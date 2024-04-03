@@ -430,6 +430,23 @@ message CheckIdRequest{
   string checkId = 1;
 }
 
+enum CheckStatus{
+    //待检查
+    WAIT_CHECK = 0;
+    //已检查
+    DONE_CHECK = 10;
+    //已取消
+    CANCELLED = 20;
+    //报告生成中
+    REPORT_GENERATE =30;
+    //报告生成失败
+    REPORT_FAIL = 40;
+    //报告待编制
+    REPORT_EDITED = 50;
+    //报告已发布
+    REPORT_PUBLIC = 60;
+}
+
 
 
 
