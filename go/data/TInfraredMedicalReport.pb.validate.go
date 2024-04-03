@@ -2661,6 +2661,8 @@ func (m *InfraredMedicalReport) validate(all bool) error {
 
 	// no validation rules for CheckPosition
 
+	// no validation rules for Phone
+
 	if len(errors) > 0 {
 		return InfraredMedicalReportMultiError(errors)
 	}
