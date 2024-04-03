@@ -113,7 +113,7 @@ func RegisterFastMedicalRecordServiceHandlerServer(ctx context.Context, mux *run
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.fast_medical_record.FastMedicalRecordService/FastCreateCheckMedical", runtime.WithHTTPPathPattern("/v1/fast_check_medical"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.fast_medical_record.FastMedicalRecordService/FastCreateCheckMedical", runtime.WithHTTPPathPattern("/v1/fast_check_medical"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -138,7 +138,7 @@ func RegisterFastMedicalRecordServiceHandlerServer(ctx context.Context, mux *run
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.fast_medical_record.FastMedicalRecordService/FastCreateExternalTreatmentMedical", runtime.WithHTTPPathPattern("/v1/fast_external_treatment_medical"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.fast_medical_record.FastMedicalRecordService/FastCreateExternalTreatmentMedical", runtime.WithHTTPPathPattern("/v1/fast_external_treatment_medical"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -202,7 +202,7 @@ func RegisterFastMedicalRecordServiceHandlerClient(ctx context.Context, mux *run
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.fast_medical_record.FastMedicalRecordService/FastCreateCheckMedical", runtime.WithHTTPPathPattern("/v1/fast_check_medical"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.fast_medical_record.FastMedicalRecordService/FastCreateCheckMedical", runtime.WithHTTPPathPattern("/v1/fast_check_medical"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -224,7 +224,7 @@ func RegisterFastMedicalRecordServiceHandlerClient(ctx context.Context, mux *run
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.fast_medical_record.FastMedicalRecordService/FastCreateExternalTreatmentMedical", runtime.WithHTTPPathPattern("/v1/fast_external_treatment_medical"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.fast_medical_record.FastMedicalRecordService/FastCreateExternalTreatmentMedical", runtime.WithHTTPPathPattern("/v1/fast_external_treatment_medical"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return

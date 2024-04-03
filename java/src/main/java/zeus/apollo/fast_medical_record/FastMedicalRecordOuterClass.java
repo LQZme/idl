@@ -15,7 +15,7 @@ public final class FastMedicalRecordOuterClass {
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
   public interface FastCreateCheckMedicalRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:zeus.fast_medical_record.FastCreateCheckMedicalRequest)
+      // @@protoc_insertion_point(interface_extends:apollo.fast_medical_record.FastCreateCheckMedicalRequest)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -153,7 +153,7 @@ public final class FastMedicalRecordOuterClass {
      * 检查项目
      * </pre>
      *
-     * <code>repeated .zeus.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
+     * <code>repeated .apollo.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
      */
     java.util.List<apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest.Items> 
         getItemsList();
@@ -162,7 +162,7 @@ public final class FastMedicalRecordOuterClass {
      * 检查项目
      * </pre>
      *
-     * <code>repeated .zeus.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
+     * <code>repeated .apollo.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
      */
     apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest.Items getItems(int index);
     /**
@@ -170,7 +170,7 @@ public final class FastMedicalRecordOuterClass {
      * 检查项目
      * </pre>
      *
-     * <code>repeated .zeus.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
+     * <code>repeated .apollo.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
      */
     int getItemsCount();
     /**
@@ -178,7 +178,7 @@ public final class FastMedicalRecordOuterClass {
      * 检查项目
      * </pre>
      *
-     * <code>repeated .zeus.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
+     * <code>repeated .apollo.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
      */
     java.util.List<? extends apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest.ItemsOrBuilder> 
         getItemsOrBuilderList();
@@ -187,7 +187,7 @@ public final class FastMedicalRecordOuterClass {
      * 检查项目
      * </pre>
      *
-     * <code>repeated .zeus.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
+     * <code>repeated .apollo.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
      */
     apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest.ItemsOrBuilder getItemsOrBuilder(
         int index);
@@ -343,11 +343,11 @@ public final class FastMedicalRecordOuterClass {
         getApplyDoctorBytes();
   }
   /**
-   * Protobuf type {@code zeus.fast_medical_record.FastCreateCheckMedicalRequest}
+   * Protobuf type {@code apollo.fast_medical_record.FastCreateCheckMedicalRequest}
    */
   public static final class FastCreateCheckMedicalRequest extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:zeus.fast_medical_record.FastCreateCheckMedicalRequest)
+      // @@protoc_insertion_point(message_implements:apollo.fast_medical_record.FastCreateCheckMedicalRequest)
       FastCreateCheckMedicalRequestOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use FastCreateCheckMedicalRequest.newBuilder() to construct.
@@ -380,19 +380,19 @@ public final class FastMedicalRecordOuterClass {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_zeus_fast_medical_record_FastCreateCheckMedicalRequest_descriptor;
+      return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_apollo_fast_medical_record_FastCreateCheckMedicalRequest_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_zeus_fast_medical_record_FastCreateCheckMedicalRequest_fieldAccessorTable
+      return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_apollo_fast_medical_record_FastCreateCheckMedicalRequest_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest.class, apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest.Builder.class);
     }
 
     public interface ItemsOrBuilder extends
-        // @@protoc_insertion_point(interface_extends:zeus.fast_medical_record.FastCreateCheckMedicalRequest.Items)
+        // @@protoc_insertion_point(interface_extends:apollo.fast_medical_record.FastCreateCheckMedicalRequest.Items)
         com.google.protobuf.MessageOrBuilder {
 
       /**
@@ -586,11 +586,11 @@ public final class FastMedicalRecordOuterClass {
           getExecDepartmentBytes();
     }
     /**
-     * Protobuf type {@code zeus.fast_medical_record.FastCreateCheckMedicalRequest.Items}
+     * Protobuf type {@code apollo.fast_medical_record.FastCreateCheckMedicalRequest.Items}
      */
     public static final class Items extends
         com.google.protobuf.GeneratedMessageV3 implements
-        // @@protoc_insertion_point(message_implements:zeus.fast_medical_record.FastCreateCheckMedicalRequest.Items)
+        // @@protoc_insertion_point(message_implements:apollo.fast_medical_record.FastCreateCheckMedicalRequest.Items)
         ItemsOrBuilder {
     private static final long serialVersionUID = 0L;
       // Use Items.newBuilder() to construct.
@@ -618,13 +618,13 @@ public final class FastMedicalRecordOuterClass {
 
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_zeus_fast_medical_record_FastCreateCheckMedicalRequest_Items_descriptor;
+        return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_apollo_fast_medical_record_FastCreateCheckMedicalRequest_Items_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_zeus_fast_medical_record_FastCreateCheckMedicalRequest_Items_fieldAccessorTable
+        return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_apollo_fast_medical_record_FastCreateCheckMedicalRequest_Items_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest.Items.class, apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest.Items.Builder.class);
       }
@@ -1316,21 +1316,21 @@ public final class FastMedicalRecordOuterClass {
         return builder;
       }
       /**
-       * Protobuf type {@code zeus.fast_medical_record.FastCreateCheckMedicalRequest.Items}
+       * Protobuf type {@code apollo.fast_medical_record.FastCreateCheckMedicalRequest.Items}
        */
       public static final class Builder extends
           com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-          // @@protoc_insertion_point(builder_implements:zeus.fast_medical_record.FastCreateCheckMedicalRequest.Items)
+          // @@protoc_insertion_point(builder_implements:apollo.fast_medical_record.FastCreateCheckMedicalRequest.Items)
           apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest.ItemsOrBuilder {
         public static final com.google.protobuf.Descriptors.Descriptor
             getDescriptor() {
-          return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_zeus_fast_medical_record_FastCreateCheckMedicalRequest_Items_descriptor;
+          return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_apollo_fast_medical_record_FastCreateCheckMedicalRequest_Items_descriptor;
         }
 
         @java.lang.Override
         protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
             internalGetFieldAccessorTable() {
-          return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_zeus_fast_medical_record_FastCreateCheckMedicalRequest_Items_fieldAccessorTable
+          return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_apollo_fast_medical_record_FastCreateCheckMedicalRequest_Items_fieldAccessorTable
               .ensureFieldAccessorsInitialized(
                   apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest.Items.class, apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest.Items.Builder.class);
         }
@@ -1365,7 +1365,7 @@ public final class FastMedicalRecordOuterClass {
         @java.lang.Override
         public com.google.protobuf.Descriptors.Descriptor
             getDescriptorForType() {
-          return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_zeus_fast_medical_record_FastCreateCheckMedicalRequest_Items_descriptor;
+          return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_apollo_fast_medical_record_FastCreateCheckMedicalRequest_Items_descriptor;
         }
 
         @java.lang.Override
@@ -2493,10 +2493,10 @@ public final class FastMedicalRecordOuterClass {
         }
 
 
-        // @@protoc_insertion_point(builder_scope:zeus.fast_medical_record.FastCreateCheckMedicalRequest.Items)
+        // @@protoc_insertion_point(builder_scope:apollo.fast_medical_record.FastCreateCheckMedicalRequest.Items)
       }
 
-      // @@protoc_insertion_point(class_scope:zeus.fast_medical_record.FastCreateCheckMedicalRequest.Items)
+      // @@protoc_insertion_point(class_scope:apollo.fast_medical_record.FastCreateCheckMedicalRequest.Items)
       private static final apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest.Items DEFAULT_INSTANCE;
       static {
         DEFAULT_INSTANCE = new apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest.Items();
@@ -2849,7 +2849,7 @@ public final class FastMedicalRecordOuterClass {
      * 检查项目
      * </pre>
      *
-     * <code>repeated .zeus.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
+     * <code>repeated .apollo.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
      */
     @java.lang.Override
     public java.util.List<apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest.Items> getItemsList() {
@@ -2860,7 +2860,7 @@ public final class FastMedicalRecordOuterClass {
      * 检查项目
      * </pre>
      *
-     * <code>repeated .zeus.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
+     * <code>repeated .apollo.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
      */
     @java.lang.Override
     public java.util.List<? extends apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest.ItemsOrBuilder> 
@@ -2872,7 +2872,7 @@ public final class FastMedicalRecordOuterClass {
      * 检查项目
      * </pre>
      *
-     * <code>repeated .zeus.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
+     * <code>repeated .apollo.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
      */
     @java.lang.Override
     public int getItemsCount() {
@@ -2883,7 +2883,7 @@ public final class FastMedicalRecordOuterClass {
      * 检查项目
      * </pre>
      *
-     * <code>repeated .zeus.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
+     * <code>repeated .apollo.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
      */
     @java.lang.Override
     public apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest.Items getItems(int index) {
@@ -2894,7 +2894,7 @@ public final class FastMedicalRecordOuterClass {
      * 检查项目
      * </pre>
      *
-     * <code>repeated .zeus.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
+     * <code>repeated .apollo.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
      */
     @java.lang.Override
     public apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest.ItemsOrBuilder getItemsOrBuilder(
@@ -3560,21 +3560,21 @@ public final class FastMedicalRecordOuterClass {
       return builder;
     }
     /**
-     * Protobuf type {@code zeus.fast_medical_record.FastCreateCheckMedicalRequest}
+     * Protobuf type {@code apollo.fast_medical_record.FastCreateCheckMedicalRequest}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:zeus.fast_medical_record.FastCreateCheckMedicalRequest)
+        // @@protoc_insertion_point(builder_implements:apollo.fast_medical_record.FastCreateCheckMedicalRequest)
         apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequestOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_zeus_fast_medical_record_FastCreateCheckMedicalRequest_descriptor;
+        return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_apollo_fast_medical_record_FastCreateCheckMedicalRequest_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_zeus_fast_medical_record_FastCreateCheckMedicalRequest_fieldAccessorTable
+        return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_apollo_fast_medical_record_FastCreateCheckMedicalRequest_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest.class, apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest.Builder.class);
       }
@@ -3621,7 +3621,7 @@ public final class FastMedicalRecordOuterClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_zeus_fast_medical_record_FastCreateCheckMedicalRequest_descriptor;
+        return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_apollo_fast_medical_record_FastCreateCheckMedicalRequest_descriptor;
       }
 
       @java.lang.Override
@@ -4593,7 +4593,7 @@ public final class FastMedicalRecordOuterClass {
        * 检查项目
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
+       * <code>repeated .apollo.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
        */
       public java.util.List<apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest.Items> getItemsList() {
         if (itemsBuilder_ == null) {
@@ -4607,7 +4607,7 @@ public final class FastMedicalRecordOuterClass {
        * 检查项目
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
+       * <code>repeated .apollo.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
        */
       public int getItemsCount() {
         if (itemsBuilder_ == null) {
@@ -4621,7 +4621,7 @@ public final class FastMedicalRecordOuterClass {
        * 检查项目
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
+       * <code>repeated .apollo.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
        */
       public apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest.Items getItems(int index) {
         if (itemsBuilder_ == null) {
@@ -4635,7 +4635,7 @@ public final class FastMedicalRecordOuterClass {
        * 检查项目
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
+       * <code>repeated .apollo.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
        */
       public Builder setItems(
           int index, apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest.Items value) {
@@ -4656,7 +4656,7 @@ public final class FastMedicalRecordOuterClass {
        * 检查项目
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
+       * <code>repeated .apollo.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
        */
       public Builder setItems(
           int index, apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest.Items.Builder builderForValue) {
@@ -4674,7 +4674,7 @@ public final class FastMedicalRecordOuterClass {
        * 检查项目
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
+       * <code>repeated .apollo.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
        */
       public Builder addItems(apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest.Items value) {
         if (itemsBuilder_ == null) {
@@ -4694,7 +4694,7 @@ public final class FastMedicalRecordOuterClass {
        * 检查项目
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
+       * <code>repeated .apollo.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
        */
       public Builder addItems(
           int index, apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest.Items value) {
@@ -4715,7 +4715,7 @@ public final class FastMedicalRecordOuterClass {
        * 检查项目
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
+       * <code>repeated .apollo.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
        */
       public Builder addItems(
           apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest.Items.Builder builderForValue) {
@@ -4733,7 +4733,7 @@ public final class FastMedicalRecordOuterClass {
        * 检查项目
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
+       * <code>repeated .apollo.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
        */
       public Builder addItems(
           int index, apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest.Items.Builder builderForValue) {
@@ -4751,7 +4751,7 @@ public final class FastMedicalRecordOuterClass {
        * 检查项目
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
+       * <code>repeated .apollo.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
        */
       public Builder addAllItems(
           java.lang.Iterable<? extends apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest.Items> values) {
@@ -4770,7 +4770,7 @@ public final class FastMedicalRecordOuterClass {
        * 检查项目
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
+       * <code>repeated .apollo.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
        */
       public Builder clearItems() {
         if (itemsBuilder_ == null) {
@@ -4787,7 +4787,7 @@ public final class FastMedicalRecordOuterClass {
        * 检查项目
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
+       * <code>repeated .apollo.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
        */
       public Builder removeItems(int index) {
         if (itemsBuilder_ == null) {
@@ -4804,7 +4804,7 @@ public final class FastMedicalRecordOuterClass {
        * 检查项目
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
+       * <code>repeated .apollo.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
        */
       public apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest.Items.Builder getItemsBuilder(
           int index) {
@@ -4815,7 +4815,7 @@ public final class FastMedicalRecordOuterClass {
        * 检查项目
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
+       * <code>repeated .apollo.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
        */
       public apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest.ItemsOrBuilder getItemsOrBuilder(
           int index) {
@@ -4829,7 +4829,7 @@ public final class FastMedicalRecordOuterClass {
        * 检查项目
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
+       * <code>repeated .apollo.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
        */
       public java.util.List<? extends apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest.ItemsOrBuilder> 
            getItemsOrBuilderList() {
@@ -4844,7 +4844,7 @@ public final class FastMedicalRecordOuterClass {
        * 检查项目
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
+       * <code>repeated .apollo.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
        */
       public apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest.Items.Builder addItemsBuilder() {
         return getItemsFieldBuilder().addBuilder(
@@ -4855,7 +4855,7 @@ public final class FastMedicalRecordOuterClass {
        * 检查项目
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
+       * <code>repeated .apollo.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
        */
       public apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest.Items.Builder addItemsBuilder(
           int index) {
@@ -4867,7 +4867,7 @@ public final class FastMedicalRecordOuterClass {
        * 检查项目
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
+       * <code>repeated .apollo.fast_medical_record.FastCreateCheckMedicalRequest.Items items = 6;</code>
        */
       public java.util.List<apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest.Items.Builder> 
            getItemsBuilderList() {
@@ -5588,10 +5588,10 @@ public final class FastMedicalRecordOuterClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:zeus.fast_medical_record.FastCreateCheckMedicalRequest)
+      // @@protoc_insertion_point(builder_scope:apollo.fast_medical_record.FastCreateCheckMedicalRequest)
     }
 
-    // @@protoc_insertion_point(class_scope:zeus.fast_medical_record.FastCreateCheckMedicalRequest)
+    // @@protoc_insertion_point(class_scope:apollo.fast_medical_record.FastCreateCheckMedicalRequest)
     private static final apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest();
@@ -5640,7 +5640,7 @@ public final class FastMedicalRecordOuterClass {
   }
 
   public interface FastCreateExternalTreatmentMedicalRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:zeus.fast_medical_record.FastCreateExternalTreatmentMedicalRequest)
+      // @@protoc_insertion_point(interface_extends:apollo.fast_medical_record.FastCreateExternalTreatmentMedicalRequest)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -5738,7 +5738,7 @@ public final class FastMedicalRecordOuterClass {
      * 外治项目
      * </pre>
      *
-     * <code>repeated .zeus.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
+     * <code>repeated .apollo.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
      */
     java.util.List<apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentPlanRequest> 
         getItemsList();
@@ -5747,7 +5747,7 @@ public final class FastMedicalRecordOuterClass {
      * 外治项目
      * </pre>
      *
-     * <code>repeated .zeus.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
+     * <code>repeated .apollo.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
      */
     apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentPlanRequest getItems(int index);
     /**
@@ -5755,7 +5755,7 @@ public final class FastMedicalRecordOuterClass {
      * 外治项目
      * </pre>
      *
-     * <code>repeated .zeus.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
+     * <code>repeated .apollo.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
      */
     int getItemsCount();
     /**
@@ -5763,7 +5763,7 @@ public final class FastMedicalRecordOuterClass {
      * 外治项目
      * </pre>
      *
-     * <code>repeated .zeus.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
+     * <code>repeated .apollo.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
      */
     java.util.List<? extends apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentPlanRequestOrBuilder> 
         getItemsOrBuilderList();
@@ -5772,7 +5772,7 @@ public final class FastMedicalRecordOuterClass {
      * 外治项目
      * </pre>
      *
-     * <code>repeated .zeus.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
+     * <code>repeated .apollo.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
      */
     apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentPlanRequestOrBuilder getItemsOrBuilder(
         int index);
@@ -5924,11 +5924,11 @@ public final class FastMedicalRecordOuterClass {
         getChineseMedicineDiagnosisBytes();
   }
   /**
-   * Protobuf type {@code zeus.fast_medical_record.FastCreateExternalTreatmentMedicalRequest}
+   * Protobuf type {@code apollo.fast_medical_record.FastCreateExternalTreatmentMedicalRequest}
    */
   public static final class FastCreateExternalTreatmentMedicalRequest extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:zeus.fast_medical_record.FastCreateExternalTreatmentMedicalRequest)
+      // @@protoc_insertion_point(message_implements:apollo.fast_medical_record.FastCreateExternalTreatmentMedicalRequest)
       FastCreateExternalTreatmentMedicalRequestOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use FastCreateExternalTreatmentMedicalRequest.newBuilder() to construct.
@@ -5958,13 +5958,13 @@ public final class FastMedicalRecordOuterClass {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_zeus_fast_medical_record_FastCreateExternalTreatmentMedicalRequest_descriptor;
+      return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_apollo_fast_medical_record_FastCreateExternalTreatmentMedicalRequest_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_zeus_fast_medical_record_FastCreateExternalTreatmentMedicalRequest_fieldAccessorTable
+      return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_apollo_fast_medical_record_FastCreateExternalTreatmentMedicalRequest_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateExternalTreatmentMedicalRequest.class, apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateExternalTreatmentMedicalRequest.Builder.class);
     }
@@ -6180,7 +6180,7 @@ public final class FastMedicalRecordOuterClass {
      * 外治项目
      * </pre>
      *
-     * <code>repeated .zeus.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
+     * <code>repeated .apollo.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
      */
     @java.lang.Override
     public java.util.List<apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentPlanRequest> getItemsList() {
@@ -6191,7 +6191,7 @@ public final class FastMedicalRecordOuterClass {
      * 外治项目
      * </pre>
      *
-     * <code>repeated .zeus.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
+     * <code>repeated .apollo.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
      */
     @java.lang.Override
     public java.util.List<? extends apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentPlanRequestOrBuilder> 
@@ -6203,7 +6203,7 @@ public final class FastMedicalRecordOuterClass {
      * 外治项目
      * </pre>
      *
-     * <code>repeated .zeus.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
+     * <code>repeated .apollo.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
      */
     @java.lang.Override
     public int getItemsCount() {
@@ -6214,7 +6214,7 @@ public final class FastMedicalRecordOuterClass {
      * 外治项目
      * </pre>
      *
-     * <code>repeated .zeus.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
+     * <code>repeated .apollo.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
      */
     @java.lang.Override
     public apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentPlanRequest getItems(int index) {
@@ -6225,7 +6225,7 @@ public final class FastMedicalRecordOuterClass {
      * 外治项目
      * </pre>
      *
-     * <code>repeated .zeus.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
+     * <code>repeated .apollo.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
      */
     @java.lang.Override
     public apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentPlanRequestOrBuilder getItemsOrBuilder(
@@ -6864,21 +6864,21 @@ public final class FastMedicalRecordOuterClass {
       return builder;
     }
     /**
-     * Protobuf type {@code zeus.fast_medical_record.FastCreateExternalTreatmentMedicalRequest}
+     * Protobuf type {@code apollo.fast_medical_record.FastCreateExternalTreatmentMedicalRequest}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:zeus.fast_medical_record.FastCreateExternalTreatmentMedicalRequest)
+        // @@protoc_insertion_point(builder_implements:apollo.fast_medical_record.FastCreateExternalTreatmentMedicalRequest)
         apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateExternalTreatmentMedicalRequestOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_zeus_fast_medical_record_FastCreateExternalTreatmentMedicalRequest_descriptor;
+        return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_apollo_fast_medical_record_FastCreateExternalTreatmentMedicalRequest_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_zeus_fast_medical_record_FastCreateExternalTreatmentMedicalRequest_fieldAccessorTable
+        return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_apollo_fast_medical_record_FastCreateExternalTreatmentMedicalRequest_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateExternalTreatmentMedicalRequest.class, apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateExternalTreatmentMedicalRequest.Builder.class);
       }
@@ -6924,7 +6924,7 @@ public final class FastMedicalRecordOuterClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_zeus_fast_medical_record_FastCreateExternalTreatmentMedicalRequest_descriptor;
+        return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_apollo_fast_medical_record_FastCreateExternalTreatmentMedicalRequest_descriptor;
       }
 
       @java.lang.Override
@@ -7695,7 +7695,7 @@ public final class FastMedicalRecordOuterClass {
        * 外治项目
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
+       * <code>repeated .apollo.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
        */
       public java.util.List<apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentPlanRequest> getItemsList() {
         if (itemsBuilder_ == null) {
@@ -7709,7 +7709,7 @@ public final class FastMedicalRecordOuterClass {
        * 外治项目
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
+       * <code>repeated .apollo.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
        */
       public int getItemsCount() {
         if (itemsBuilder_ == null) {
@@ -7723,7 +7723,7 @@ public final class FastMedicalRecordOuterClass {
        * 外治项目
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
+       * <code>repeated .apollo.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
        */
       public apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentPlanRequest getItems(int index) {
         if (itemsBuilder_ == null) {
@@ -7737,7 +7737,7 @@ public final class FastMedicalRecordOuterClass {
        * 外治项目
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
+       * <code>repeated .apollo.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
        */
       public Builder setItems(
           int index, apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentPlanRequest value) {
@@ -7758,7 +7758,7 @@ public final class FastMedicalRecordOuterClass {
        * 外治项目
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
+       * <code>repeated .apollo.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
        */
       public Builder setItems(
           int index, apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentPlanRequest.Builder builderForValue) {
@@ -7776,7 +7776,7 @@ public final class FastMedicalRecordOuterClass {
        * 外治项目
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
+       * <code>repeated .apollo.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
        */
       public Builder addItems(apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentPlanRequest value) {
         if (itemsBuilder_ == null) {
@@ -7796,7 +7796,7 @@ public final class FastMedicalRecordOuterClass {
        * 外治项目
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
+       * <code>repeated .apollo.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
        */
       public Builder addItems(
           int index, apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentPlanRequest value) {
@@ -7817,7 +7817,7 @@ public final class FastMedicalRecordOuterClass {
        * 外治项目
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
+       * <code>repeated .apollo.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
        */
       public Builder addItems(
           apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentPlanRequest.Builder builderForValue) {
@@ -7835,7 +7835,7 @@ public final class FastMedicalRecordOuterClass {
        * 外治项目
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
+       * <code>repeated .apollo.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
        */
       public Builder addItems(
           int index, apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentPlanRequest.Builder builderForValue) {
@@ -7853,7 +7853,7 @@ public final class FastMedicalRecordOuterClass {
        * 外治项目
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
+       * <code>repeated .apollo.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
        */
       public Builder addAllItems(
           java.lang.Iterable<? extends apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentPlanRequest> values) {
@@ -7872,7 +7872,7 @@ public final class FastMedicalRecordOuterClass {
        * 外治项目
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
+       * <code>repeated .apollo.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
        */
       public Builder clearItems() {
         if (itemsBuilder_ == null) {
@@ -7889,7 +7889,7 @@ public final class FastMedicalRecordOuterClass {
        * 外治项目
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
+       * <code>repeated .apollo.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
        */
       public Builder removeItems(int index) {
         if (itemsBuilder_ == null) {
@@ -7906,7 +7906,7 @@ public final class FastMedicalRecordOuterClass {
        * 外治项目
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
+       * <code>repeated .apollo.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
        */
       public apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentPlanRequest.Builder getItemsBuilder(
           int index) {
@@ -7917,7 +7917,7 @@ public final class FastMedicalRecordOuterClass {
        * 外治项目
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
+       * <code>repeated .apollo.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
        */
       public apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentPlanRequestOrBuilder getItemsOrBuilder(
           int index) {
@@ -7931,7 +7931,7 @@ public final class FastMedicalRecordOuterClass {
        * 外治项目
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
+       * <code>repeated .apollo.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
        */
       public java.util.List<? extends apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentPlanRequestOrBuilder> 
            getItemsOrBuilderList() {
@@ -7946,7 +7946,7 @@ public final class FastMedicalRecordOuterClass {
        * 外治项目
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
+       * <code>repeated .apollo.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
        */
       public apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentPlanRequest.Builder addItemsBuilder() {
         return getItemsFieldBuilder().addBuilder(
@@ -7957,7 +7957,7 @@ public final class FastMedicalRecordOuterClass {
        * 外治项目
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
+       * <code>repeated .apollo.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
        */
       public apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentPlanRequest.Builder addItemsBuilder(
           int index) {
@@ -7969,7 +7969,7 @@ public final class FastMedicalRecordOuterClass {
        * 外治项目
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
+       * <code>repeated .apollo.fast_medical_record.ExternalTreatmentPlanRequest items = 6;</code>
        */
       public java.util.List<apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentPlanRequest.Builder> 
            getItemsBuilderList() {
@@ -8674,10 +8674,10 @@ public final class FastMedicalRecordOuterClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:zeus.fast_medical_record.FastCreateExternalTreatmentMedicalRequest)
+      // @@protoc_insertion_point(builder_scope:apollo.fast_medical_record.FastCreateExternalTreatmentMedicalRequest)
     }
 
-    // @@protoc_insertion_point(class_scope:zeus.fast_medical_record.FastCreateExternalTreatmentMedicalRequest)
+    // @@protoc_insertion_point(class_scope:apollo.fast_medical_record.FastCreateExternalTreatmentMedicalRequest)
     private static final apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateExternalTreatmentMedicalRequest DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateExternalTreatmentMedicalRequest();
@@ -8726,7 +8726,7 @@ public final class FastMedicalRecordOuterClass {
   }
 
   public interface ExternalTreatmentPlanRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:zeus.fast_medical_record.ExternalTreatmentPlanRequest)
+      // @@protoc_insertion_point(interface_extends:apollo.fast_medical_record.ExternalTreatmentPlanRequest)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -8734,7 +8734,7 @@ public final class FastMedicalRecordOuterClass {
      * 外治项目
      * </pre>
      *
-     * <code>.zeus.fast_medical_record.ExternalTreatmentProject external_treatment_project = 1;</code>
+     * <code>.apollo.fast_medical_record.ExternalTreatmentProject external_treatment_project = 1;</code>
      * @return Whether the externalTreatmentProject field is set.
      */
     boolean hasExternalTreatmentProject();
@@ -8743,7 +8743,7 @@ public final class FastMedicalRecordOuterClass {
      * 外治项目
      * </pre>
      *
-     * <code>.zeus.fast_medical_record.ExternalTreatmentProject external_treatment_project = 1;</code>
+     * <code>.apollo.fast_medical_record.ExternalTreatmentProject external_treatment_project = 1;</code>
      * @return The externalTreatmentProject.
      */
     apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentProject getExternalTreatmentProject();
@@ -8752,7 +8752,7 @@ public final class FastMedicalRecordOuterClass {
      * 外治项目
      * </pre>
      *
-     * <code>.zeus.fast_medical_record.ExternalTreatmentProject external_treatment_project = 1;</code>
+     * <code>.apollo.fast_medical_record.ExternalTreatmentProject external_treatment_project = 1;</code>
      */
     apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentProjectOrBuilder getExternalTreatmentProjectOrBuilder();
 
@@ -8761,7 +8761,7 @@ public final class FastMedicalRecordOuterClass {
      * 材料列表
      * </pre>
      *
-     * <code>repeated .zeus.fast_medical_record.ProjectMaterial materials = 2;</code>
+     * <code>repeated .apollo.fast_medical_record.ProjectMaterial materials = 2;</code>
      */
     java.util.List<apollo.fast_medical_record.FastMedicalRecordOuterClass.ProjectMaterial> 
         getMaterialsList();
@@ -8770,7 +8770,7 @@ public final class FastMedicalRecordOuterClass {
      * 材料列表
      * </pre>
      *
-     * <code>repeated .zeus.fast_medical_record.ProjectMaterial materials = 2;</code>
+     * <code>repeated .apollo.fast_medical_record.ProjectMaterial materials = 2;</code>
      */
     apollo.fast_medical_record.FastMedicalRecordOuterClass.ProjectMaterial getMaterials(int index);
     /**
@@ -8778,7 +8778,7 @@ public final class FastMedicalRecordOuterClass {
      * 材料列表
      * </pre>
      *
-     * <code>repeated .zeus.fast_medical_record.ProjectMaterial materials = 2;</code>
+     * <code>repeated .apollo.fast_medical_record.ProjectMaterial materials = 2;</code>
      */
     int getMaterialsCount();
     /**
@@ -8786,7 +8786,7 @@ public final class FastMedicalRecordOuterClass {
      * 材料列表
      * </pre>
      *
-     * <code>repeated .zeus.fast_medical_record.ProjectMaterial materials = 2;</code>
+     * <code>repeated .apollo.fast_medical_record.ProjectMaterial materials = 2;</code>
      */
     java.util.List<? extends apollo.fast_medical_record.FastMedicalRecordOuterClass.ProjectMaterialOrBuilder> 
         getMaterialsOrBuilderList();
@@ -8795,17 +8795,17 @@ public final class FastMedicalRecordOuterClass {
      * 材料列表
      * </pre>
      *
-     * <code>repeated .zeus.fast_medical_record.ProjectMaterial materials = 2;</code>
+     * <code>repeated .apollo.fast_medical_record.ProjectMaterial materials = 2;</code>
      */
     apollo.fast_medical_record.FastMedicalRecordOuterClass.ProjectMaterialOrBuilder getMaterialsOrBuilder(
         int index);
   }
   /**
-   * Protobuf type {@code zeus.fast_medical_record.ExternalTreatmentPlanRequest}
+   * Protobuf type {@code apollo.fast_medical_record.ExternalTreatmentPlanRequest}
    */
   public static final class ExternalTreatmentPlanRequest extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:zeus.fast_medical_record.ExternalTreatmentPlanRequest)
+      // @@protoc_insertion_point(message_implements:apollo.fast_medical_record.ExternalTreatmentPlanRequest)
       ExternalTreatmentPlanRequestOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use ExternalTreatmentPlanRequest.newBuilder() to construct.
@@ -8825,13 +8825,13 @@ public final class FastMedicalRecordOuterClass {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_zeus_fast_medical_record_ExternalTreatmentPlanRequest_descriptor;
+      return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_apollo_fast_medical_record_ExternalTreatmentPlanRequest_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_zeus_fast_medical_record_ExternalTreatmentPlanRequest_fieldAccessorTable
+      return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_apollo_fast_medical_record_ExternalTreatmentPlanRequest_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentPlanRequest.class, apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentPlanRequest.Builder.class);
     }
@@ -8843,7 +8843,7 @@ public final class FastMedicalRecordOuterClass {
      * 外治项目
      * </pre>
      *
-     * <code>.zeus.fast_medical_record.ExternalTreatmentProject external_treatment_project = 1;</code>
+     * <code>.apollo.fast_medical_record.ExternalTreatmentProject external_treatment_project = 1;</code>
      * @return Whether the externalTreatmentProject field is set.
      */
     @java.lang.Override
@@ -8855,7 +8855,7 @@ public final class FastMedicalRecordOuterClass {
      * 外治项目
      * </pre>
      *
-     * <code>.zeus.fast_medical_record.ExternalTreatmentProject external_treatment_project = 1;</code>
+     * <code>.apollo.fast_medical_record.ExternalTreatmentProject external_treatment_project = 1;</code>
      * @return The externalTreatmentProject.
      */
     @java.lang.Override
@@ -8867,7 +8867,7 @@ public final class FastMedicalRecordOuterClass {
      * 外治项目
      * </pre>
      *
-     * <code>.zeus.fast_medical_record.ExternalTreatmentProject external_treatment_project = 1;</code>
+     * <code>.apollo.fast_medical_record.ExternalTreatmentProject external_treatment_project = 1;</code>
      */
     @java.lang.Override
     public apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentProjectOrBuilder getExternalTreatmentProjectOrBuilder() {
@@ -8882,7 +8882,7 @@ public final class FastMedicalRecordOuterClass {
      * 材料列表
      * </pre>
      *
-     * <code>repeated .zeus.fast_medical_record.ProjectMaterial materials = 2;</code>
+     * <code>repeated .apollo.fast_medical_record.ProjectMaterial materials = 2;</code>
      */
     @java.lang.Override
     public java.util.List<apollo.fast_medical_record.FastMedicalRecordOuterClass.ProjectMaterial> getMaterialsList() {
@@ -8893,7 +8893,7 @@ public final class FastMedicalRecordOuterClass {
      * 材料列表
      * </pre>
      *
-     * <code>repeated .zeus.fast_medical_record.ProjectMaterial materials = 2;</code>
+     * <code>repeated .apollo.fast_medical_record.ProjectMaterial materials = 2;</code>
      */
     @java.lang.Override
     public java.util.List<? extends apollo.fast_medical_record.FastMedicalRecordOuterClass.ProjectMaterialOrBuilder> 
@@ -8905,7 +8905,7 @@ public final class FastMedicalRecordOuterClass {
      * 材料列表
      * </pre>
      *
-     * <code>repeated .zeus.fast_medical_record.ProjectMaterial materials = 2;</code>
+     * <code>repeated .apollo.fast_medical_record.ProjectMaterial materials = 2;</code>
      */
     @java.lang.Override
     public int getMaterialsCount() {
@@ -8916,7 +8916,7 @@ public final class FastMedicalRecordOuterClass {
      * 材料列表
      * </pre>
      *
-     * <code>repeated .zeus.fast_medical_record.ProjectMaterial materials = 2;</code>
+     * <code>repeated .apollo.fast_medical_record.ProjectMaterial materials = 2;</code>
      */
     @java.lang.Override
     public apollo.fast_medical_record.FastMedicalRecordOuterClass.ProjectMaterial getMaterials(int index) {
@@ -8927,7 +8927,7 @@ public final class FastMedicalRecordOuterClass {
      * 材料列表
      * </pre>
      *
-     * <code>repeated .zeus.fast_medical_record.ProjectMaterial materials = 2;</code>
+     * <code>repeated .apollo.fast_medical_record.ProjectMaterial materials = 2;</code>
      */
     @java.lang.Override
     public apollo.fast_medical_record.FastMedicalRecordOuterClass.ProjectMaterialOrBuilder getMaterialsOrBuilder(
@@ -9111,21 +9111,21 @@ public final class FastMedicalRecordOuterClass {
       return builder;
     }
     /**
-     * Protobuf type {@code zeus.fast_medical_record.ExternalTreatmentPlanRequest}
+     * Protobuf type {@code apollo.fast_medical_record.ExternalTreatmentPlanRequest}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:zeus.fast_medical_record.ExternalTreatmentPlanRequest)
+        // @@protoc_insertion_point(builder_implements:apollo.fast_medical_record.ExternalTreatmentPlanRequest)
         apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentPlanRequestOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_zeus_fast_medical_record_ExternalTreatmentPlanRequest_descriptor;
+        return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_apollo_fast_medical_record_ExternalTreatmentPlanRequest_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_zeus_fast_medical_record_ExternalTreatmentPlanRequest_fieldAccessorTable
+        return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_apollo_fast_medical_record_ExternalTreatmentPlanRequest_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentPlanRequest.class, apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentPlanRequest.Builder.class);
       }
@@ -9162,7 +9162,7 @@ public final class FastMedicalRecordOuterClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_zeus_fast_medical_record_ExternalTreatmentPlanRequest_descriptor;
+        return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_apollo_fast_medical_record_ExternalTreatmentPlanRequest_descriptor;
       }
 
       @java.lang.Override
@@ -9353,7 +9353,7 @@ public final class FastMedicalRecordOuterClass {
        * 外治项目
        * </pre>
        *
-       * <code>.zeus.fast_medical_record.ExternalTreatmentProject external_treatment_project = 1;</code>
+       * <code>.apollo.fast_medical_record.ExternalTreatmentProject external_treatment_project = 1;</code>
        * @return Whether the externalTreatmentProject field is set.
        */
       public boolean hasExternalTreatmentProject() {
@@ -9364,7 +9364,7 @@ public final class FastMedicalRecordOuterClass {
        * 外治项目
        * </pre>
        *
-       * <code>.zeus.fast_medical_record.ExternalTreatmentProject external_treatment_project = 1;</code>
+       * <code>.apollo.fast_medical_record.ExternalTreatmentProject external_treatment_project = 1;</code>
        * @return The externalTreatmentProject.
        */
       public apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentProject getExternalTreatmentProject() {
@@ -9379,7 +9379,7 @@ public final class FastMedicalRecordOuterClass {
        * 外治项目
        * </pre>
        *
-       * <code>.zeus.fast_medical_record.ExternalTreatmentProject external_treatment_project = 1;</code>
+       * <code>.apollo.fast_medical_record.ExternalTreatmentProject external_treatment_project = 1;</code>
        */
       public Builder setExternalTreatmentProject(apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentProject value) {
         if (externalTreatmentProjectBuilder_ == null) {
@@ -9399,7 +9399,7 @@ public final class FastMedicalRecordOuterClass {
        * 外治项目
        * </pre>
        *
-       * <code>.zeus.fast_medical_record.ExternalTreatmentProject external_treatment_project = 1;</code>
+       * <code>.apollo.fast_medical_record.ExternalTreatmentProject external_treatment_project = 1;</code>
        */
       public Builder setExternalTreatmentProject(
           apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentProject.Builder builderForValue) {
@@ -9417,7 +9417,7 @@ public final class FastMedicalRecordOuterClass {
        * 外治项目
        * </pre>
        *
-       * <code>.zeus.fast_medical_record.ExternalTreatmentProject external_treatment_project = 1;</code>
+       * <code>.apollo.fast_medical_record.ExternalTreatmentProject external_treatment_project = 1;</code>
        */
       public Builder mergeExternalTreatmentProject(apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentProject value) {
         if (externalTreatmentProjectBuilder_ == null) {
@@ -9440,7 +9440,7 @@ public final class FastMedicalRecordOuterClass {
        * 外治项目
        * </pre>
        *
-       * <code>.zeus.fast_medical_record.ExternalTreatmentProject external_treatment_project = 1;</code>
+       * <code>.apollo.fast_medical_record.ExternalTreatmentProject external_treatment_project = 1;</code>
        */
       public Builder clearExternalTreatmentProject() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -9457,7 +9457,7 @@ public final class FastMedicalRecordOuterClass {
        * 外治项目
        * </pre>
        *
-       * <code>.zeus.fast_medical_record.ExternalTreatmentProject external_treatment_project = 1;</code>
+       * <code>.apollo.fast_medical_record.ExternalTreatmentProject external_treatment_project = 1;</code>
        */
       public apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentProject.Builder getExternalTreatmentProjectBuilder() {
         bitField0_ |= 0x00000001;
@@ -9469,7 +9469,7 @@ public final class FastMedicalRecordOuterClass {
        * 外治项目
        * </pre>
        *
-       * <code>.zeus.fast_medical_record.ExternalTreatmentProject external_treatment_project = 1;</code>
+       * <code>.apollo.fast_medical_record.ExternalTreatmentProject external_treatment_project = 1;</code>
        */
       public apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentProjectOrBuilder getExternalTreatmentProjectOrBuilder() {
         if (externalTreatmentProjectBuilder_ != null) {
@@ -9484,7 +9484,7 @@ public final class FastMedicalRecordOuterClass {
        * 外治项目
        * </pre>
        *
-       * <code>.zeus.fast_medical_record.ExternalTreatmentProject external_treatment_project = 1;</code>
+       * <code>.apollo.fast_medical_record.ExternalTreatmentProject external_treatment_project = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentProject, apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentProject.Builder, apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentProjectOrBuilder> 
@@ -9517,7 +9517,7 @@ public final class FastMedicalRecordOuterClass {
        * 材料列表
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.ProjectMaterial materials = 2;</code>
+       * <code>repeated .apollo.fast_medical_record.ProjectMaterial materials = 2;</code>
        */
       public java.util.List<apollo.fast_medical_record.FastMedicalRecordOuterClass.ProjectMaterial> getMaterialsList() {
         if (materialsBuilder_ == null) {
@@ -9531,7 +9531,7 @@ public final class FastMedicalRecordOuterClass {
        * 材料列表
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.ProjectMaterial materials = 2;</code>
+       * <code>repeated .apollo.fast_medical_record.ProjectMaterial materials = 2;</code>
        */
       public int getMaterialsCount() {
         if (materialsBuilder_ == null) {
@@ -9545,7 +9545,7 @@ public final class FastMedicalRecordOuterClass {
        * 材料列表
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.ProjectMaterial materials = 2;</code>
+       * <code>repeated .apollo.fast_medical_record.ProjectMaterial materials = 2;</code>
        */
       public apollo.fast_medical_record.FastMedicalRecordOuterClass.ProjectMaterial getMaterials(int index) {
         if (materialsBuilder_ == null) {
@@ -9559,7 +9559,7 @@ public final class FastMedicalRecordOuterClass {
        * 材料列表
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.ProjectMaterial materials = 2;</code>
+       * <code>repeated .apollo.fast_medical_record.ProjectMaterial materials = 2;</code>
        */
       public Builder setMaterials(
           int index, apollo.fast_medical_record.FastMedicalRecordOuterClass.ProjectMaterial value) {
@@ -9580,7 +9580,7 @@ public final class FastMedicalRecordOuterClass {
        * 材料列表
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.ProjectMaterial materials = 2;</code>
+       * <code>repeated .apollo.fast_medical_record.ProjectMaterial materials = 2;</code>
        */
       public Builder setMaterials(
           int index, apollo.fast_medical_record.FastMedicalRecordOuterClass.ProjectMaterial.Builder builderForValue) {
@@ -9598,7 +9598,7 @@ public final class FastMedicalRecordOuterClass {
        * 材料列表
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.ProjectMaterial materials = 2;</code>
+       * <code>repeated .apollo.fast_medical_record.ProjectMaterial materials = 2;</code>
        */
       public Builder addMaterials(apollo.fast_medical_record.FastMedicalRecordOuterClass.ProjectMaterial value) {
         if (materialsBuilder_ == null) {
@@ -9618,7 +9618,7 @@ public final class FastMedicalRecordOuterClass {
        * 材料列表
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.ProjectMaterial materials = 2;</code>
+       * <code>repeated .apollo.fast_medical_record.ProjectMaterial materials = 2;</code>
        */
       public Builder addMaterials(
           int index, apollo.fast_medical_record.FastMedicalRecordOuterClass.ProjectMaterial value) {
@@ -9639,7 +9639,7 @@ public final class FastMedicalRecordOuterClass {
        * 材料列表
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.ProjectMaterial materials = 2;</code>
+       * <code>repeated .apollo.fast_medical_record.ProjectMaterial materials = 2;</code>
        */
       public Builder addMaterials(
           apollo.fast_medical_record.FastMedicalRecordOuterClass.ProjectMaterial.Builder builderForValue) {
@@ -9657,7 +9657,7 @@ public final class FastMedicalRecordOuterClass {
        * 材料列表
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.ProjectMaterial materials = 2;</code>
+       * <code>repeated .apollo.fast_medical_record.ProjectMaterial materials = 2;</code>
        */
       public Builder addMaterials(
           int index, apollo.fast_medical_record.FastMedicalRecordOuterClass.ProjectMaterial.Builder builderForValue) {
@@ -9675,7 +9675,7 @@ public final class FastMedicalRecordOuterClass {
        * 材料列表
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.ProjectMaterial materials = 2;</code>
+       * <code>repeated .apollo.fast_medical_record.ProjectMaterial materials = 2;</code>
        */
       public Builder addAllMaterials(
           java.lang.Iterable<? extends apollo.fast_medical_record.FastMedicalRecordOuterClass.ProjectMaterial> values) {
@@ -9694,7 +9694,7 @@ public final class FastMedicalRecordOuterClass {
        * 材料列表
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.ProjectMaterial materials = 2;</code>
+       * <code>repeated .apollo.fast_medical_record.ProjectMaterial materials = 2;</code>
        */
       public Builder clearMaterials() {
         if (materialsBuilder_ == null) {
@@ -9711,7 +9711,7 @@ public final class FastMedicalRecordOuterClass {
        * 材料列表
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.ProjectMaterial materials = 2;</code>
+       * <code>repeated .apollo.fast_medical_record.ProjectMaterial materials = 2;</code>
        */
       public Builder removeMaterials(int index) {
         if (materialsBuilder_ == null) {
@@ -9728,7 +9728,7 @@ public final class FastMedicalRecordOuterClass {
        * 材料列表
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.ProjectMaterial materials = 2;</code>
+       * <code>repeated .apollo.fast_medical_record.ProjectMaterial materials = 2;</code>
        */
       public apollo.fast_medical_record.FastMedicalRecordOuterClass.ProjectMaterial.Builder getMaterialsBuilder(
           int index) {
@@ -9739,7 +9739,7 @@ public final class FastMedicalRecordOuterClass {
        * 材料列表
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.ProjectMaterial materials = 2;</code>
+       * <code>repeated .apollo.fast_medical_record.ProjectMaterial materials = 2;</code>
        */
       public apollo.fast_medical_record.FastMedicalRecordOuterClass.ProjectMaterialOrBuilder getMaterialsOrBuilder(
           int index) {
@@ -9753,7 +9753,7 @@ public final class FastMedicalRecordOuterClass {
        * 材料列表
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.ProjectMaterial materials = 2;</code>
+       * <code>repeated .apollo.fast_medical_record.ProjectMaterial materials = 2;</code>
        */
       public java.util.List<? extends apollo.fast_medical_record.FastMedicalRecordOuterClass.ProjectMaterialOrBuilder> 
            getMaterialsOrBuilderList() {
@@ -9768,7 +9768,7 @@ public final class FastMedicalRecordOuterClass {
        * 材料列表
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.ProjectMaterial materials = 2;</code>
+       * <code>repeated .apollo.fast_medical_record.ProjectMaterial materials = 2;</code>
        */
       public apollo.fast_medical_record.FastMedicalRecordOuterClass.ProjectMaterial.Builder addMaterialsBuilder() {
         return getMaterialsFieldBuilder().addBuilder(
@@ -9779,7 +9779,7 @@ public final class FastMedicalRecordOuterClass {
        * 材料列表
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.ProjectMaterial materials = 2;</code>
+       * <code>repeated .apollo.fast_medical_record.ProjectMaterial materials = 2;</code>
        */
       public apollo.fast_medical_record.FastMedicalRecordOuterClass.ProjectMaterial.Builder addMaterialsBuilder(
           int index) {
@@ -9791,7 +9791,7 @@ public final class FastMedicalRecordOuterClass {
        * 材料列表
        * </pre>
        *
-       * <code>repeated .zeus.fast_medical_record.ProjectMaterial materials = 2;</code>
+       * <code>repeated .apollo.fast_medical_record.ProjectMaterial materials = 2;</code>
        */
       public java.util.List<apollo.fast_medical_record.FastMedicalRecordOuterClass.ProjectMaterial.Builder> 
            getMaterialsBuilderList() {
@@ -9824,10 +9824,10 @@ public final class FastMedicalRecordOuterClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:zeus.fast_medical_record.ExternalTreatmentPlanRequest)
+      // @@protoc_insertion_point(builder_scope:apollo.fast_medical_record.ExternalTreatmentPlanRequest)
     }
 
-    // @@protoc_insertion_point(class_scope:zeus.fast_medical_record.ExternalTreatmentPlanRequest)
+    // @@protoc_insertion_point(class_scope:apollo.fast_medical_record.ExternalTreatmentPlanRequest)
     private static final apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentPlanRequest DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentPlanRequest();
@@ -9876,7 +9876,7 @@ public final class FastMedicalRecordOuterClass {
   }
 
   public interface ExternalTreatmentProjectOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:zeus.fast_medical_record.ExternalTreatmentProject)
+      // @@protoc_insertion_point(interface_extends:apollo.fast_medical_record.ExternalTreatmentProject)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -10020,11 +10020,11 @@ public final class FastMedicalRecordOuterClass {
         getPlanInfoBytes();
   }
   /**
-   * Protobuf type {@code zeus.fast_medical_record.ExternalTreatmentProject}
+   * Protobuf type {@code apollo.fast_medical_record.ExternalTreatmentProject}
    */
   public static final class ExternalTreatmentProject extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:zeus.fast_medical_record.ExternalTreatmentProject)
+      // @@protoc_insertion_point(message_implements:apollo.fast_medical_record.ExternalTreatmentProject)
       ExternalTreatmentProjectOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use ExternalTreatmentProject.newBuilder() to construct.
@@ -10048,13 +10048,13 @@ public final class FastMedicalRecordOuterClass {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_zeus_fast_medical_record_ExternalTreatmentProject_descriptor;
+      return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_apollo_fast_medical_record_ExternalTreatmentProject_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_zeus_fast_medical_record_ExternalTreatmentProject_fieldAccessorTable
+      return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_apollo_fast_medical_record_ExternalTreatmentProject_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentProject.class, apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentProject.Builder.class);
     }
@@ -10599,21 +10599,21 @@ public final class FastMedicalRecordOuterClass {
       return builder;
     }
     /**
-     * Protobuf type {@code zeus.fast_medical_record.ExternalTreatmentProject}
+     * Protobuf type {@code apollo.fast_medical_record.ExternalTreatmentProject}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:zeus.fast_medical_record.ExternalTreatmentProject)
+        // @@protoc_insertion_point(builder_implements:apollo.fast_medical_record.ExternalTreatmentProject)
         apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentProjectOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_zeus_fast_medical_record_ExternalTreatmentProject_descriptor;
+        return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_apollo_fast_medical_record_ExternalTreatmentProject_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_zeus_fast_medical_record_ExternalTreatmentProject_fieldAccessorTable
+        return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_apollo_fast_medical_record_ExternalTreatmentProject_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentProject.class, apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentProject.Builder.class);
       }
@@ -10647,7 +10647,7 @@ public final class FastMedicalRecordOuterClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_zeus_fast_medical_record_ExternalTreatmentProject_descriptor;
+        return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_apollo_fast_medical_record_ExternalTreatmentProject_descriptor;
       }
 
       @java.lang.Override
@@ -11520,10 +11520,10 @@ public final class FastMedicalRecordOuterClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:zeus.fast_medical_record.ExternalTreatmentProject)
+      // @@protoc_insertion_point(builder_scope:apollo.fast_medical_record.ExternalTreatmentProject)
     }
 
-    // @@protoc_insertion_point(class_scope:zeus.fast_medical_record.ExternalTreatmentProject)
+    // @@protoc_insertion_point(class_scope:apollo.fast_medical_record.ExternalTreatmentProject)
     private static final apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentProject DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new apollo.fast_medical_record.FastMedicalRecordOuterClass.ExternalTreatmentProject();
@@ -11572,7 +11572,7 @@ public final class FastMedicalRecordOuterClass {
   }
 
   public interface ProjectMaterialOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:zeus.fast_medical_record.ProjectMaterial)
+      // @@protoc_insertion_point(interface_extends:apollo.fast_medical_record.ProjectMaterial)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -11692,11 +11692,11 @@ public final class FastMedicalRecordOuterClass {
         getUnitBytes();
   }
   /**
-   * Protobuf type {@code zeus.fast_medical_record.ProjectMaterial}
+   * Protobuf type {@code apollo.fast_medical_record.ProjectMaterial}
    */
   public static final class ProjectMaterial extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:zeus.fast_medical_record.ProjectMaterial)
+      // @@protoc_insertion_point(message_implements:apollo.fast_medical_record.ProjectMaterial)
       ProjectMaterialOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use ProjectMaterial.newBuilder() to construct.
@@ -11719,13 +11719,13 @@ public final class FastMedicalRecordOuterClass {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_zeus_fast_medical_record_ProjectMaterial_descriptor;
+      return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_apollo_fast_medical_record_ProjectMaterial_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_zeus_fast_medical_record_ProjectMaterial_fieldAccessorTable
+      return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_apollo_fast_medical_record_ProjectMaterial_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               apollo.fast_medical_record.FastMedicalRecordOuterClass.ProjectMaterial.class, apollo.fast_medical_record.FastMedicalRecordOuterClass.ProjectMaterial.Builder.class);
     }
@@ -12209,21 +12209,21 @@ public final class FastMedicalRecordOuterClass {
       return builder;
     }
     /**
-     * Protobuf type {@code zeus.fast_medical_record.ProjectMaterial}
+     * Protobuf type {@code apollo.fast_medical_record.ProjectMaterial}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:zeus.fast_medical_record.ProjectMaterial)
+        // @@protoc_insertion_point(builder_implements:apollo.fast_medical_record.ProjectMaterial)
         apollo.fast_medical_record.FastMedicalRecordOuterClass.ProjectMaterialOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_zeus_fast_medical_record_ProjectMaterial_descriptor;
+        return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_apollo_fast_medical_record_ProjectMaterial_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_zeus_fast_medical_record_ProjectMaterial_fieldAccessorTable
+        return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_apollo_fast_medical_record_ProjectMaterial_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 apollo.fast_medical_record.FastMedicalRecordOuterClass.ProjectMaterial.class, apollo.fast_medical_record.FastMedicalRecordOuterClass.ProjectMaterial.Builder.class);
       }
@@ -12256,7 +12256,7 @@ public final class FastMedicalRecordOuterClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_zeus_fast_medical_record_ProjectMaterial_descriptor;
+        return apollo.fast_medical_record.FastMedicalRecordOuterClass.internal_static_apollo_fast_medical_record_ProjectMaterial_descriptor;
       }
 
       @java.lang.Override
@@ -13012,10 +13012,10 @@ public final class FastMedicalRecordOuterClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:zeus.fast_medical_record.ProjectMaterial)
+      // @@protoc_insertion_point(builder_scope:apollo.fast_medical_record.ProjectMaterial)
     }
 
-    // @@protoc_insertion_point(class_scope:zeus.fast_medical_record.ProjectMaterial)
+    // @@protoc_insertion_point(class_scope:apollo.fast_medical_record.ProjectMaterial)
     private static final apollo.fast_medical_record.FastMedicalRecordOuterClass.ProjectMaterial DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new apollo.fast_medical_record.FastMedicalRecordOuterClass.ProjectMaterial();
@@ -13064,35 +13064,35 @@ public final class FastMedicalRecordOuterClass {
   }
 
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_zeus_fast_medical_record_FastCreateCheckMedicalRequest_descriptor;
+    internal_static_apollo_fast_medical_record_FastCreateCheckMedicalRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_zeus_fast_medical_record_FastCreateCheckMedicalRequest_fieldAccessorTable;
+      internal_static_apollo_fast_medical_record_FastCreateCheckMedicalRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_zeus_fast_medical_record_FastCreateCheckMedicalRequest_Items_descriptor;
+    internal_static_apollo_fast_medical_record_FastCreateCheckMedicalRequest_Items_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_zeus_fast_medical_record_FastCreateCheckMedicalRequest_Items_fieldAccessorTable;
+      internal_static_apollo_fast_medical_record_FastCreateCheckMedicalRequest_Items_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_zeus_fast_medical_record_FastCreateExternalTreatmentMedicalRequest_descriptor;
+    internal_static_apollo_fast_medical_record_FastCreateExternalTreatmentMedicalRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_zeus_fast_medical_record_FastCreateExternalTreatmentMedicalRequest_fieldAccessorTable;
+      internal_static_apollo_fast_medical_record_FastCreateExternalTreatmentMedicalRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_zeus_fast_medical_record_ExternalTreatmentPlanRequest_descriptor;
+    internal_static_apollo_fast_medical_record_ExternalTreatmentPlanRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_zeus_fast_medical_record_ExternalTreatmentPlanRequest_fieldAccessorTable;
+      internal_static_apollo_fast_medical_record_ExternalTreatmentPlanRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_zeus_fast_medical_record_ExternalTreatmentProject_descriptor;
+    internal_static_apollo_fast_medical_record_ExternalTreatmentProject_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_zeus_fast_medical_record_ExternalTreatmentProject_fieldAccessorTable;
+      internal_static_apollo_fast_medical_record_ExternalTreatmentProject_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_zeus_fast_medical_record_ProjectMaterial_descriptor;
+    internal_static_apollo_fast_medical_record_ProjectMaterial_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_zeus_fast_medical_record_ProjectMaterial_fieldAccessorTable;
+      internal_static_apollo_fast_medical_record_ProjectMaterial_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -13103,107 +13103,107 @@ public final class FastMedicalRecordOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n2zeus/fast_medical_record/fast_medical_" +
-      "record.proto\022\030zeus.fast_medical_record\032\033" +
-      "google/protobuf/empty.proto\032\034google/api/" +
-      "annotations.proto\032*apollo/medical_record" +
-      "/medical_record.proto\"\230\005\n\035FastCreateChec" +
+      "record.proto\022\032apollo.fast_medical_record" +
+      "\032\033google/protobuf/empty.proto\032\034google/ap" +
+      "i/annotations.proto\032(zeus/medical_record" +
+      "/medical_record.proto\"\232\005\n\035FastCreateChec" +
       "kMedicalRequest\022\014\n\004name\030\001 \001(\t\022\016\n\006gender\030" +
       "\002 \001(\003\022\020\n\010birthday\030\003 \001(\t\022\r\n\005phone\030\004 \001(\t\022\022" +
       "\n\npatient_id\030\005 \001(\t\022\"\n\032western_medicine_d" +
       "iagnosis\030\n \001(\t\022\"\n\032chinese_medicine_diagn" +
-      "osis\030\013 \001(\t\022L\n\005items\030\006 \003(\0132=.zeus.fast_me" +
-      "dical_record.FastCreateCheckMedicalReque" +
-      "st.Items\022\031\n\021medical_record_id\030\007 \001(\003\022\025\n\ro" +
-      "utpatient_id\030\010 \001(\t\022\024\n\014inpatient_id\030\r \001(\t" +
-      "\022\017\n\007id_card\030\014 \001(\t\022\014\n\004ward\030\016 \001(\t\022\024\n\014hospi" +
-      "tal_bed\030\017 \001(\t\022\030\n\020apply_department\030\020 \001(\t\022" +
-      "\024\n\014apply_doctor\030\021 \001(\t\032\340\001\n\005Items\022\022\n\ndepar" +
-      "tment\030\001 \001(\t\022\027\n\017department_code\030\002 \001(\t\022!\n\031" +
-      "disease_condition_summary\030\003 \001(\t\022\030\n\020exami" +
-      "nation_code\030\004 \001(\t\022\030\n\020examination_name\030\005 " +
-      "\001(\t\022\014\n\004part\030\006 \001(\t\022\017\n\007purpose\030\007 \001(\t\022\r\n\005to" +
-      "tal\030\010 \001(\003\022\014\n\004unit\030\t \001(\t\022\027\n\017exec_departme" +
-      "nt\030\n \001(\t\"\242\003\n)FastCreateExternalTreatment" +
-      "MedicalRequest\022\014\n\004name\030\001 \001(\t\022\016\n\006gender\030\002" +
-      " \001(\003\022\020\n\010birthday\030\003 \001(\t\022\r\n\005phone\030\004 \001(\t\022\022\n" +
-      "\npatient_id\030\005 \001(\t\022E\n\005items\030\006 \003(\01326.zeus." +
-      "fast_medical_record.ExternalTreatmentPla" +
-      "nRequest\022\031\n\021medical_record_id\030\007 \001(\003\022\026\n\016m" +
-      "edical_advice\030\014 \001(\t\022\r\n\005price\030\r \001(\003\022\n\n\002id" +
-      "\030\010 \001(\003\022\025\n\routpatient_id\030\t \001(\t\022\026\n\016mechani" +
-      "sm_code\030\n \001(\t\022\026\n\016mechanism_name\030\013 \001(\t\022\"\n" +
-      "\032western_medicine_diagnosis\030\016 \001(\t\022\"\n\032chi" +
-      "nese_medicine_diagnosis\030\017 \001(\t\"\264\001\n\034Extern" +
-      "alTreatmentPlanRequest\022V\n\032external_treat" +
-      "ment_project\030\001 \001(\01322.zeus.fast_medical_r" +
-      "ecord.ExternalTreatmentProject\022<\n\tmateri" +
-      "als\030\002 \003(\0132).zeus.fast_medical_record.Pro" +
-      "jectMaterial\"\340\001\n\030ExternalTreatmentProjec" +
-      "t\022,\n$external_treatment_medical_advice_i" +
-      "d\030\002 \001(\003\022\022\n\nproject_id\030\003 \001(\t\022\014\n\004name\030\004 \001(" +
-      "\t\022\014\n\004type\030\005 \001(\t\022\021\n\tfrequency\030\006 \001(\t\022\014\n\004da" +
-      "ys\030\007 \001(\003\022\r\n\005total\030\010 \001(\003\022#\n\033external_trea" +
-      "t_exec_plan_id\030\t \001(\003\022\021\n\tplan_info\030\n \001(\t\"" +
-      "\233\001\n\017ProjectMaterial\022\n\n\002id\030\001 \001(\003\022%\n\035exter" +
-      "nal_treatment_project_id\030\002 \001(\003\022\014\n\004code\030\010" +
-      " \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004 \001(\t\022\016\n\006dosa" +
-      "ge\030\005 \001(\003\022\r\n\005total\030\006 \001(\003\022\014\n\004unit\030\007 \001(\t2\353\002" +
-      "\n\030FastMedicalRecordService\022\232\001\n\026FastCreat" +
-      "eCheckMedical\0227.zeus.fast_medical_record" +
-      ".FastCreateCheckMedicalRequest\032$.apollo." +
-      "medical_record.MedicalRecord\"!\202\323\344\223\002\033\"\026/v" +
-      "1/fast_check_medical:\001*\022\261\001\n\"FastCreateEx" +
-      "ternalTreatmentMedical\022C.zeus.fast_medic" +
-      "al_record.FastCreateExternalTreatmentMed" +
-      "icalRequest\032\026.google.protobuf.Empty\".\202\323\344" +
-      "\223\002(\"#/v1/fast_external_treatment_medical" +
-      ":\001*Bu\n\032apollo.fast_medical_recordB\033FastM" +
-      "edicalRecordOuterClassZ:gitlab.yzygs.com" +
-      "/physician/idl/go/zeus/fast_medical_reco" +
-      "rdb\006proto3"
+      "osis\030\013 \001(\t\022N\n\005items\030\006 \003(\0132?.apollo.fast_" +
+      "medical_record.FastCreateCheckMedicalReq" +
+      "uest.Items\022\031\n\021medical_record_id\030\007 \001(\003\022\025\n" +
+      "\routpatient_id\030\010 \001(\t\022\024\n\014inpatient_id\030\r \001" +
+      "(\t\022\017\n\007id_card\030\014 \001(\t\022\014\n\004ward\030\016 \001(\t\022\024\n\014hos" +
+      "pital_bed\030\017 \001(\t\022\030\n\020apply_department\030\020 \001(" +
+      "\t\022\024\n\014apply_doctor\030\021 \001(\t\032\340\001\n\005Items\022\022\n\ndep" +
+      "artment\030\001 \001(\t\022\027\n\017department_code\030\002 \001(\t\022!" +
+      "\n\031disease_condition_summary\030\003 \001(\t\022\030\n\020exa" +
+      "mination_code\030\004 \001(\t\022\030\n\020examination_name\030" +
+      "\005 \001(\t\022\014\n\004part\030\006 \001(\t\022\017\n\007purpose\030\007 \001(\t\022\r\n\005" +
+      "total\030\010 \001(\003\022\014\n\004unit\030\t \001(\t\022\027\n\017exec_depart" +
+      "ment\030\n \001(\t\"\244\003\n)FastCreateExternalTreatme" +
+      "ntMedicalRequest\022\014\n\004name\030\001 \001(\t\022\016\n\006gender" +
+      "\030\002 \001(\003\022\020\n\010birthday\030\003 \001(\t\022\r\n\005phone\030\004 \001(\t\022" +
+      "\022\n\npatient_id\030\005 \001(\t\022G\n\005items\030\006 \003(\01328.apo" +
+      "llo.fast_medical_record.ExternalTreatmen" +
+      "tPlanRequest\022\031\n\021medical_record_id\030\007 \001(\003\022" +
+      "\026\n\016medical_advice\030\014 \001(\t\022\r\n\005price\030\r \001(\003\022\n" +
+      "\n\002id\030\010 \001(\003\022\025\n\routpatient_id\030\t \001(\t\022\026\n\016mec" +
+      "hanism_code\030\n \001(\t\022\026\n\016mechanism_name\030\013 \001(" +
+      "\t\022\"\n\032western_medicine_diagnosis\030\016 \001(\t\022\"\n" +
+      "\032chinese_medicine_diagnosis\030\017 \001(\t\"\270\001\n\034Ex" +
+      "ternalTreatmentPlanRequest\022X\n\032external_t" +
+      "reatment_project\030\001 \001(\01324.apollo.fast_med" +
+      "ical_record.ExternalTreatmentProject\022>\n\t" +
+      "materials\030\002 \003(\0132+.apollo.fast_medical_re" +
+      "cord.ProjectMaterial\"\340\001\n\030ExternalTreatme" +
+      "ntProject\022,\n$external_treatment_medical_" +
+      "advice_id\030\002 \001(\003\022\022\n\nproject_id\030\003 \001(\t\022\014\n\004n" +
+      "ame\030\004 \001(\t\022\014\n\004type\030\005 \001(\t\022\021\n\tfrequency\030\006 \001" +
+      "(\t\022\014\n\004days\030\007 \001(\003\022\r\n\005total\030\010 \001(\003\022#\n\033exter" +
+      "nal_treat_exec_plan_id\030\t \001(\003\022\021\n\tplan_inf" +
+      "o\030\n \001(\t\"\233\001\n\017ProjectMaterial\022\n\n\002id\030\001 \001(\003\022" +
+      "%\n\035external_treatment_project_id\030\002 \001(\003\022\014" +
+      "\n\004code\030\010 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004 \001(\t" +
+      "\022\016\n\006dosage\030\005 \001(\003\022\r\n\005total\030\006 \001(\003\022\014\n\004unit\030" +
+      "\007 \001(\t2\370\002\n\030FastMedicalRecordService\022\245\001\n\026F" +
+      "astCreateCheckMedical\0229.apollo.fast_medi" +
+      "cal_record.FastCreateCheckMedicalRequest" +
+      "\032-.zeus.medical_record.GetMedicalRecordR" +
+      "esponse\"!\202\323\344\223\002\033\"\026/v1/fast_check_medical:" +
+      "\001*\022\263\001\n\"FastCreateExternalTreatmentMedica" +
+      "l\022E.apollo.fast_medical_record.FastCreat" +
+      "eExternalTreatmentMedicalRequest\032\026.googl" +
+      "e.protobuf.Empty\".\202\323\344\223\002(\"#/v1/fast_exter" +
+      "nal_treatment_medical:\001*Bu\n\032apollo.fast_" +
+      "medical_recordB\033FastMedicalRecordOuterCl" +
+      "assZ:gitlab.yzygs.com/physician/idl/go/z" +
+      "eus/fast_medical_recordb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           com.google.protobuf.EmptyProto.getDescriptor(),
           com.google.api.AnnotationsProto.getDescriptor(),
-          apollo.medical_record.MedicalRecordOuterClass.getDescriptor(),
+          zeus.medical_record.MedicalRecordOuterClass.getDescriptor(),
         });
-    internal_static_zeus_fast_medical_record_FastCreateCheckMedicalRequest_descriptor =
+    internal_static_apollo_fast_medical_record_FastCreateCheckMedicalRequest_descriptor =
       getDescriptor().getMessageTypes().get(0);
-    internal_static_zeus_fast_medical_record_FastCreateCheckMedicalRequest_fieldAccessorTable = new
+    internal_static_apollo_fast_medical_record_FastCreateCheckMedicalRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_zeus_fast_medical_record_FastCreateCheckMedicalRequest_descriptor,
+        internal_static_apollo_fast_medical_record_FastCreateCheckMedicalRequest_descriptor,
         new java.lang.String[] { "Name", "Gender", "Birthday", "Phone", "PatientId", "WesternMedicineDiagnosis", "ChineseMedicineDiagnosis", "Items", "MedicalRecordId", "OutpatientId", "InpatientId", "IdCard", "Ward", "HospitalBed", "ApplyDepartment", "ApplyDoctor", });
-    internal_static_zeus_fast_medical_record_FastCreateCheckMedicalRequest_Items_descriptor =
-      internal_static_zeus_fast_medical_record_FastCreateCheckMedicalRequest_descriptor.getNestedTypes().get(0);
-    internal_static_zeus_fast_medical_record_FastCreateCheckMedicalRequest_Items_fieldAccessorTable = new
+    internal_static_apollo_fast_medical_record_FastCreateCheckMedicalRequest_Items_descriptor =
+      internal_static_apollo_fast_medical_record_FastCreateCheckMedicalRequest_descriptor.getNestedTypes().get(0);
+    internal_static_apollo_fast_medical_record_FastCreateCheckMedicalRequest_Items_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_zeus_fast_medical_record_FastCreateCheckMedicalRequest_Items_descriptor,
+        internal_static_apollo_fast_medical_record_FastCreateCheckMedicalRequest_Items_descriptor,
         new java.lang.String[] { "Department", "DepartmentCode", "DiseaseConditionSummary", "ExaminationCode", "ExaminationName", "Part", "Purpose", "Total", "Unit", "ExecDepartment", });
-    internal_static_zeus_fast_medical_record_FastCreateExternalTreatmentMedicalRequest_descriptor =
+    internal_static_apollo_fast_medical_record_FastCreateExternalTreatmentMedicalRequest_descriptor =
       getDescriptor().getMessageTypes().get(1);
-    internal_static_zeus_fast_medical_record_FastCreateExternalTreatmentMedicalRequest_fieldAccessorTable = new
+    internal_static_apollo_fast_medical_record_FastCreateExternalTreatmentMedicalRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_zeus_fast_medical_record_FastCreateExternalTreatmentMedicalRequest_descriptor,
+        internal_static_apollo_fast_medical_record_FastCreateExternalTreatmentMedicalRequest_descriptor,
         new java.lang.String[] { "Name", "Gender", "Birthday", "Phone", "PatientId", "Items", "MedicalRecordId", "MedicalAdvice", "Price", "Id", "OutpatientId", "MechanismCode", "MechanismName", "WesternMedicineDiagnosis", "ChineseMedicineDiagnosis", });
-    internal_static_zeus_fast_medical_record_ExternalTreatmentPlanRequest_descriptor =
+    internal_static_apollo_fast_medical_record_ExternalTreatmentPlanRequest_descriptor =
       getDescriptor().getMessageTypes().get(2);
-    internal_static_zeus_fast_medical_record_ExternalTreatmentPlanRequest_fieldAccessorTable = new
+    internal_static_apollo_fast_medical_record_ExternalTreatmentPlanRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_zeus_fast_medical_record_ExternalTreatmentPlanRequest_descriptor,
+        internal_static_apollo_fast_medical_record_ExternalTreatmentPlanRequest_descriptor,
         new java.lang.String[] { "ExternalTreatmentProject", "Materials", });
-    internal_static_zeus_fast_medical_record_ExternalTreatmentProject_descriptor =
+    internal_static_apollo_fast_medical_record_ExternalTreatmentProject_descriptor =
       getDescriptor().getMessageTypes().get(3);
-    internal_static_zeus_fast_medical_record_ExternalTreatmentProject_fieldAccessorTable = new
+    internal_static_apollo_fast_medical_record_ExternalTreatmentProject_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_zeus_fast_medical_record_ExternalTreatmentProject_descriptor,
+        internal_static_apollo_fast_medical_record_ExternalTreatmentProject_descriptor,
         new java.lang.String[] { "ExternalTreatmentMedicalAdviceId", "ProjectId", "Name", "Type", "Frequency", "Days", "Total", "ExternalTreatExecPlanId", "PlanInfo", });
-    internal_static_zeus_fast_medical_record_ProjectMaterial_descriptor =
+    internal_static_apollo_fast_medical_record_ProjectMaterial_descriptor =
       getDescriptor().getMessageTypes().get(4);
-    internal_static_zeus_fast_medical_record_ProjectMaterial_fieldAccessorTable = new
+    internal_static_apollo_fast_medical_record_ProjectMaterial_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_zeus_fast_medical_record_ProjectMaterial_descriptor,
+        internal_static_apollo_fast_medical_record_ProjectMaterial_descriptor,
         new java.lang.String[] { "Id", "ExternalTreatmentProjectId", "Code", "Name", "Type", "Dosage", "Total", "Unit", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
@@ -13212,7 +13212,7 @@ public final class FastMedicalRecordOuterClass {
         .internalUpdateFileDescriptor(descriptor, registry);
     com.google.protobuf.EmptyProto.getDescriptor();
     com.google.api.AnnotationsProto.getDescriptor();
-    apollo.medical_record.MedicalRecordOuterClass.getDescriptor();
+    zeus.medical_record.MedicalRecordOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

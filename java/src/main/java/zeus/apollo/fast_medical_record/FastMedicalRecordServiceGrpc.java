@@ -12,32 +12,32 @@ public final class FastMedicalRecordServiceGrpc {
 
   private FastMedicalRecordServiceGrpc() {}
 
-  public static final String SERVICE_NAME = "zeus.fast_medical_record.FastMedicalRecordService";
+  public static final String SERVICE_NAME = "apollo.fast_medical_record.FastMedicalRecordService";
 
   // Static method descriptors that strictly reflect the proto.
   private static volatile io.grpc.MethodDescriptor<apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest,
-      apollo.medical_record.MedicalRecordOuterClass.MedicalRecord> getFastCreateCheckMedicalMethod;
+      zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse> getFastCreateCheckMedicalMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "FastCreateCheckMedical",
       requestType = apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest.class,
-      responseType = apollo.medical_record.MedicalRecordOuterClass.MedicalRecord.class,
+      responseType = zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest,
-      apollo.medical_record.MedicalRecordOuterClass.MedicalRecord> getFastCreateCheckMedicalMethod() {
-    io.grpc.MethodDescriptor<apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest, apollo.medical_record.MedicalRecordOuterClass.MedicalRecord> getFastCreateCheckMedicalMethod;
+      zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse> getFastCreateCheckMedicalMethod() {
+    io.grpc.MethodDescriptor<apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest, zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse> getFastCreateCheckMedicalMethod;
     if ((getFastCreateCheckMedicalMethod = FastMedicalRecordServiceGrpc.getFastCreateCheckMedicalMethod) == null) {
       synchronized (FastMedicalRecordServiceGrpc.class) {
         if ((getFastCreateCheckMedicalMethod = FastMedicalRecordServiceGrpc.getFastCreateCheckMedicalMethod) == null) {
           FastMedicalRecordServiceGrpc.getFastCreateCheckMedicalMethod = getFastCreateCheckMedicalMethod =
-              io.grpc.MethodDescriptor.<apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest, apollo.medical_record.MedicalRecordOuterClass.MedicalRecord>newBuilder()
+              io.grpc.MethodDescriptor.<apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest, zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "FastCreateCheckMedical"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.medical_record.MedicalRecordOuterClass.MedicalRecord.getDefaultInstance()))
+                  zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse.getDefaultInstance()))
               .setSchemaDescriptor(new FastMedicalRecordServiceMethodDescriptorSupplier("FastCreateCheckMedical"))
               .build();
         }
@@ -131,7 +131,7 @@ public final class FastMedicalRecordServiceGrpc {
      * </pre>
      */
     public void fastCreateCheckMedical(apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest request,
-        io.grpc.stub.StreamObserver<apollo.medical_record.MedicalRecordOuterClass.MedicalRecord> responseObserver) {
+        io.grpc.stub.StreamObserver<zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getFastCreateCheckMedicalMethod(), responseObserver);
     }
 
@@ -152,7 +152,7 @@ public final class FastMedicalRecordServiceGrpc {
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest,
-                apollo.medical_record.MedicalRecordOuterClass.MedicalRecord>(
+                zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse>(
                   this, METHODID_FAST_CREATE_CHECK_MEDICAL)))
           .addMethod(
             getFastCreateExternalTreatmentMedicalMethod(),
@@ -185,7 +185,7 @@ public final class FastMedicalRecordServiceGrpc {
      * </pre>
      */
     public void fastCreateCheckMedical(apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest request,
-        io.grpc.stub.StreamObserver<apollo.medical_record.MedicalRecordOuterClass.MedicalRecord> responseObserver) {
+        io.grpc.stub.StreamObserver<zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getFastCreateCheckMedicalMethod(), getCallOptions()), request, responseObserver);
     }
@@ -221,7 +221,7 @@ public final class FastMedicalRecordServiceGrpc {
      * 快速新开检查病历
      * </pre>
      */
-    public apollo.medical_record.MedicalRecordOuterClass.MedicalRecord fastCreateCheckMedical(apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest request) {
+    public zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse fastCreateCheckMedical(apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getFastCreateCheckMedicalMethod(), getCallOptions(), request);
     }
@@ -256,7 +256,7 @@ public final class FastMedicalRecordServiceGrpc {
      * 快速新开检查病历
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<apollo.medical_record.MedicalRecordOuterClass.MedicalRecord> fastCreateCheckMedical(
+    public com.google.common.util.concurrent.ListenableFuture<zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse> fastCreateCheckMedical(
         apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getFastCreateCheckMedicalMethod(), getCallOptions()), request);
@@ -296,7 +296,7 @@ public final class FastMedicalRecordServiceGrpc {
       switch (methodId) {
         case METHODID_FAST_CREATE_CHECK_MEDICAL:
           serviceImpl.fastCreateCheckMedical((apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateCheckMedicalRequest) request,
-              (io.grpc.stub.StreamObserver<apollo.medical_record.MedicalRecordOuterClass.MedicalRecord>) responseObserver);
+              (io.grpc.stub.StreamObserver<zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse>) responseObserver);
           break;
         case METHODID_FAST_CREATE_EXTERNAL_TREATMENT_MEDICAL:
           serviceImpl.fastCreateExternalTreatmentMedical((apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateExternalTreatmentMedicalRequest) request,

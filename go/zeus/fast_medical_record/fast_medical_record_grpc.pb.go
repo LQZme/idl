@@ -8,7 +8,7 @@ package fast_medical_record
 
 import (
 	context "context"
-	medical_record "gitlab.yzygs.com/physician/idl/go/apollo/medical_record"
+	medical_record "gitlab.yzygs.com/physician/idl/go/zeus/medical_record"
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
@@ -25,7 +25,7 @@ const _ = grpc.SupportPackageIsVersion7
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type FastMedicalRecordServiceClient interface {
 	// 快速新开检查病历
-	FastCreateCheckMedical(ctx context.Context, in *FastCreateCheckMedicalRequest, opts ...grpc.CallOption) (*medical_record.MedicalRecord, error)
+	FastCreateCheckMedical(ctx context.Context, in *FastCreateCheckMedicalRequest, opts ...grpc.CallOption) (*medical_record.GetMedicalRecordResponse, error)
 	// 快速新开外治病历
 	FastCreateExternalTreatmentMedical(ctx context.Context, in *FastCreateExternalTreatmentMedicalRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
@@ -38,9 +38,9 @@ func NewFastMedicalRecordServiceClient(cc grpc.ClientConnInterface) FastMedicalR
 	return &fastMedicalRecordServiceClient{cc}
 }
 
-func (c *fastMedicalRecordServiceClient) FastCreateCheckMedical(ctx context.Context, in *FastCreateCheckMedicalRequest, opts ...grpc.CallOption) (*medical_record.MedicalRecord, error) {
-	out := new(medical_record.MedicalRecord)
-	err := c.cc.Invoke(ctx, "/zeus.fast_medical_record.FastMedicalRecordService/FastCreateCheckMedical", in, out, opts...)
+func (c *fastMedicalRecordServiceClient) FastCreateCheckMedical(ctx context.Context, in *FastCreateCheckMedicalRequest, opts ...grpc.CallOption) (*medical_record.GetMedicalRecordResponse, error) {
+	out := new(medical_record.GetMedicalRecordResponse)
+	err := c.cc.Invoke(ctx, "/apollo.fast_medical_record.FastMedicalRecordService/FastCreateCheckMedical", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -49,7 +49,7 @@ func (c *fastMedicalRecordServiceClient) FastCreateCheckMedical(ctx context.Cont
 
 func (c *fastMedicalRecordServiceClient) FastCreateExternalTreatmentMedical(ctx context.Context, in *FastCreateExternalTreatmentMedicalRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
-	err := c.cc.Invoke(ctx, "/zeus.fast_medical_record.FastMedicalRecordService/FastCreateExternalTreatmentMedical", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/apollo.fast_medical_record.FastMedicalRecordService/FastCreateExternalTreatmentMedical", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -61,7 +61,7 @@ func (c *fastMedicalRecordServiceClient) FastCreateExternalTreatmentMedical(ctx 
 // for forward compatibility
 type FastMedicalRecordServiceServer interface {
 	// 快速新开检查病历
-	FastCreateCheckMedical(context.Context, *FastCreateCheckMedicalRequest) (*medical_record.MedicalRecord, error)
+	FastCreateCheckMedical(context.Context, *FastCreateCheckMedicalRequest) (*medical_record.GetMedicalRecordResponse, error)
 	// 快速新开外治病历
 	FastCreateExternalTreatmentMedical(context.Context, *FastCreateExternalTreatmentMedicalRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedFastMedicalRecordServiceServer()
@@ -71,7 +71,7 @@ type FastMedicalRecordServiceServer interface {
 type UnimplementedFastMedicalRecordServiceServer struct {
 }
 
-func (UnimplementedFastMedicalRecordServiceServer) FastCreateCheckMedical(context.Context, *FastCreateCheckMedicalRequest) (*medical_record.MedicalRecord, error) {
+func (UnimplementedFastMedicalRecordServiceServer) FastCreateCheckMedical(context.Context, *FastCreateCheckMedicalRequest) (*medical_record.GetMedicalRecordResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method FastCreateCheckMedical not implemented")
 }
 func (UnimplementedFastMedicalRecordServiceServer) FastCreateExternalTreatmentMedical(context.Context, *FastCreateExternalTreatmentMedicalRequest) (*emptypb.Empty, error) {
@@ -101,7 +101,7 @@ func _FastMedicalRecordService_FastCreateCheckMedical_Handler(srv interface{}, c
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/zeus.fast_medical_record.FastMedicalRecordService/FastCreateCheckMedical",
+		FullMethod: "/apollo.fast_medical_record.FastMedicalRecordService/FastCreateCheckMedical",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(FastMedicalRecordServiceServer).FastCreateCheckMedical(ctx, req.(*FastCreateCheckMedicalRequest))
@@ -119,7 +119,7 @@ func _FastMedicalRecordService_FastCreateExternalTreatmentMedical_Handler(srv in
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/zeus.fast_medical_record.FastMedicalRecordService/FastCreateExternalTreatmentMedical",
+		FullMethod: "/apollo.fast_medical_record.FastMedicalRecordService/FastCreateExternalTreatmentMedical",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(FastMedicalRecordServiceServer).FastCreateExternalTreatmentMedical(ctx, req.(*FastCreateExternalTreatmentMedicalRequest))
@@ -131,7 +131,7 @@ func _FastMedicalRecordService_FastCreateExternalTreatmentMedical_Handler(srv in
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
 var FastMedicalRecordService_ServiceDesc = grpc.ServiceDesc{
-	ServiceName: "zeus.fast_medical_record.FastMedicalRecordService",
+	ServiceName: "apollo.fast_medical_record.FastMedicalRecordService",
 	HandlerType: (*FastMedicalRecordServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
