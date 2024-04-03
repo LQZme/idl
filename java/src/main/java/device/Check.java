@@ -15,26 +15,26 @@ public final class Check {
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
   /**
-   * Protobuf enum {@code device.CheckStatus}
+   * Protobuf enum {@code device.Check_Status}
    */
-  public enum CheckStatus
+  public enum Check_Status
       implements com.google.protobuf.ProtocolMessageEnum {
     /**
      * <pre>
      *待检查
      * </pre>
      *
-     * <code>WAIT_CHECK = 0;</code>
+     * <code>WAITING = 0;</code>
      */
-    WAIT_CHECK(0),
+    WAITING(0),
     /**
      * <pre>
      *已检查
      * </pre>
      *
-     * <code>DONE_CHECK = 10;</code>
+     * <code>DONE = 10;</code>
      */
-    DONE_CHECK(10),
+    DONE(10),
     /**
      * <pre>
      *已取消
@@ -48,33 +48,33 @@ public final class Check {
      *报告生成中
      * </pre>
      *
-     * <code>REPORT_GENERATE = 30;</code>
+     * <code>REPORT_GENERATING = 30;</code>
      */
-    REPORT_GENERATE(30),
+    REPORT_GENERATING(30),
     /**
      * <pre>
      *报告生成失败
      * </pre>
      *
-     * <code>REPORT_FAIL = 40;</code>
+     * <code>REPORT_GENERATE_FAILED = 40;</code>
      */
-    REPORT_FAIL(40),
+    REPORT_GENERATE_FAILED(40),
     /**
      * <pre>
      *报告待编制
      * </pre>
      *
-     * <code>REPORT_EDITED = 50;</code>
+     * <code>REPORT_WAITING_EDITE = 50;</code>
      */
-    REPORT_EDITED(50),
+    REPORT_WAITING_EDITE(50),
     /**
      * <pre>
      *报告已发布
      * </pre>
      *
-     * <code>REPORT_PUBLIC = 60;</code>
+     * <code>REPORT_PUBLISHED = 60;</code>
      */
-    REPORT_PUBLIC(60),
+    REPORT_PUBLISHED(60),
     UNRECOGNIZED(-1),
     ;
 
@@ -83,17 +83,17 @@ public final class Check {
      *待检查
      * </pre>
      *
-     * <code>WAIT_CHECK = 0;</code>
+     * <code>WAITING = 0;</code>
      */
-    public static final int WAIT_CHECK_VALUE = 0;
+    public static final int WAITING_VALUE = 0;
     /**
      * <pre>
      *已检查
      * </pre>
      *
-     * <code>DONE_CHECK = 10;</code>
+     * <code>DONE = 10;</code>
      */
-    public static final int DONE_CHECK_VALUE = 10;
+    public static final int DONE_VALUE = 10;
     /**
      * <pre>
      *已取消
@@ -107,33 +107,33 @@ public final class Check {
      *报告生成中
      * </pre>
      *
-     * <code>REPORT_GENERATE = 30;</code>
+     * <code>REPORT_GENERATING = 30;</code>
      */
-    public static final int REPORT_GENERATE_VALUE = 30;
+    public static final int REPORT_GENERATING_VALUE = 30;
     /**
      * <pre>
      *报告生成失败
      * </pre>
      *
-     * <code>REPORT_FAIL = 40;</code>
+     * <code>REPORT_GENERATE_FAILED = 40;</code>
      */
-    public static final int REPORT_FAIL_VALUE = 40;
+    public static final int REPORT_GENERATE_FAILED_VALUE = 40;
     /**
      * <pre>
      *报告待编制
      * </pre>
      *
-     * <code>REPORT_EDITED = 50;</code>
+     * <code>REPORT_WAITING_EDITE = 50;</code>
      */
-    public static final int REPORT_EDITED_VALUE = 50;
+    public static final int REPORT_WAITING_EDITE_VALUE = 50;
     /**
      * <pre>
      *报告已发布
      * </pre>
      *
-     * <code>REPORT_PUBLIC = 60;</code>
+     * <code>REPORT_PUBLISHED = 60;</code>
      */
-    public static final int REPORT_PUBLIC_VALUE = 60;
+    public static final int REPORT_PUBLISHED_VALUE = 60;
 
 
     public final int getNumber() {
@@ -150,7 +150,7 @@ public final class Check {
      * @deprecated Use {@link #forNumber(int)} instead.
      */
     @java.lang.Deprecated
-    public static CheckStatus valueOf(int value) {
+    public static Check_Status valueOf(int value) {
       return forNumber(value);
     }
 
@@ -158,28 +158,28 @@ public final class Check {
      * @param value The numeric wire value of the corresponding enum entry.
      * @return The enum associated with the given numeric wire value.
      */
-    public static CheckStatus forNumber(int value) {
+    public static Check_Status forNumber(int value) {
       switch (value) {
-        case 0: return WAIT_CHECK;
-        case 10: return DONE_CHECK;
+        case 0: return WAITING;
+        case 10: return DONE;
         case 20: return CANCELLED;
-        case 30: return REPORT_GENERATE;
-        case 40: return REPORT_FAIL;
-        case 50: return REPORT_EDITED;
-        case 60: return REPORT_PUBLIC;
+        case 30: return REPORT_GENERATING;
+        case 40: return REPORT_GENERATE_FAILED;
+        case 50: return REPORT_WAITING_EDITE;
+        case 60: return REPORT_PUBLISHED;
         default: return null;
       }
     }
 
-    public static com.google.protobuf.Internal.EnumLiteMap<CheckStatus>
+    public static com.google.protobuf.Internal.EnumLiteMap<Check_Status>
         internalGetValueMap() {
       return internalValueMap;
     }
     private static final com.google.protobuf.Internal.EnumLiteMap<
-        CheckStatus> internalValueMap =
-          new com.google.protobuf.Internal.EnumLiteMap<CheckStatus>() {
-            public CheckStatus findValueByNumber(int number) {
-              return CheckStatus.forNumber(number);
+        Check_Status> internalValueMap =
+          new com.google.protobuf.Internal.EnumLiteMap<Check_Status>() {
+            public Check_Status findValueByNumber(int number) {
+              return Check_Status.forNumber(number);
             }
           };
 
@@ -200,9 +200,9 @@ public final class Check {
       return device.Check.getDescriptor().getEnumTypes().get(0);
     }
 
-    private static final CheckStatus[] VALUES = values();
+    private static final Check_Status[] VALUES = values();
 
-    public static CheckStatus valueOf(
+    public static Check_Status valueOf(
         com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
       if (desc.getType() != getDescriptor()) {
         throw new java.lang.IllegalArgumentException(
@@ -216,11 +216,11 @@ public final class Check {
 
     private final int value;
 
-    private CheckStatus(int value) {
+    private Check_Status(int value) {
       this.value = value;
     }
 
-    // @@protoc_insertion_point(enum_scope:device.CheckStatus)
+    // @@protoc_insertion_point(enum_scope:device.Check_Status)
   }
 
   public interface ClinicCheckQueryDtoRequestOrBuilder extends
@@ -30920,45 +30920,46 @@ public final class Check {
       "\n_patientIdB\r\n\013_clinicCodeB\n\n\010_visitNoB\014" +
       "\n\n_checkTypeB\n\n\010_project\"%\n\025CheckIdStatu" +
       "sResponse\022\014\n\004flag\030\001 \001(\010\"!\n\016CheckIdReques" +
-      "t\022\017\n\007checkId\030\001 \001(\t*\210\001\n\013CheckStatus\022\016\n\nWA" +
-      "IT_CHECK\020\000\022\016\n\nDONE_CHECK\020\n\022\r\n\tCANCELLED\020" +
-      "\024\022\023\n\017REPORT_GENERATE\020\036\022\017\n\013REPORT_FAIL\020(\022" +
-      "\021\n\rREPORT_EDITED\0202\022\021\n\rREPORT_PUBLIC\020<2\257\n" +
-      "\n\014CheckService\022u\n\016UploadInfrared\022\033.devic" +
-      "e.InfraredDataRequest\032\032.device.InfraredV" +
-      "oResponse\"*\202\323\344\223\002$\"\037/infrared-check/infra" +
-      "red/upload:\001*\022\214\001\n\024QueryClinicCheckList\022\"" +
-      ".device.ClinicCheckQueryDtoRequest\032#.dev" +
-      "ice.CheckInfoListVoPageResponse\"+\202\323\344\223\002%\"" +
-      " /infrared-check/clinicCheck/list:\001*\022\214\001\n" +
-      "\024QueryDeviceCheckList\022\".device.DeviceChe" +
-      "ckQueryDtoRequest\032#.device.CheckInfoList" +
-      "VoPageResponse\"+\202\323\344\223\002%\" /infrared-check/" +
-      "deviceCheck/list:\001*\022\200\001\n\027CreateClinicChec" +
-      "kRecord\022\023.device.CheckRecord\032\033.device.Cr" +
-      "eateCheckResponse\"3\202\323\344\223\002-\"(/infrared-che" +
-      "ck/clinicCheck/createRecord:\001*\022\220\001\n\027Creat" +
-      "eDeviceCheckRecord\022).device.CreateCheckR" +
-      "ecordInsertDtoRequest\032\025.device.CheckReco" +
-      "rdVo\"3\202\323\344\223\002-\"(/infrared-check/deviceChec" +
-      "k/createRecord:\001*\022\177\n\023GetDeviceCheckAlias" +
-      "\022\027.device.DeviceSnRequest\032\034.device.Check" +
-      "AliasVoResponse\"1\202\323\344\223\002+\022)/infrared-check" +
-      "/deviceCheck/getCheckAlias\022q\n\rGetRecordB" +
-      "yId\022\026.device.CheckIdRequest\032\025.device.Che" +
-      "ckRecordVo\"1\202\323\344\223\002+\022)/infrared-check/clin" +
-      "icCheck/getRecordById\022\206\001\n\025UpdateStatusBy" +
-      "CheckId\022\034.device.CheckIdStatusRequest\032\035." +
-      "device.CheckIdStatusResponse\"0\202\323\344\223\002*\"%/i" +
-      "nfrared-check/updateStatusByCheckId:\001*\022q" +
-      "\n\014GetLastCheck\022\030.device.CheckLastRequest" +
-      "\032\025.device.CheckRecordVo\"0\202\323\344\223\002*\022(/infrar" +
-      "ed-check/clinicCheck/getLastCheck\022\203\001\n\025Ge" +
-      "tLastCheckAllStatus\022\030.device.CheckLastRe" +
-      "quest\032\025.device.CheckRecordVo\"9\202\323\344\223\0023\0221/i" +
-      "nfrared-check/clinicCheck/getLastCheckAl" +
-      "lStatusB9\n\006deviceB\005CheckZ(gitlab.yzygs.c" +
-      "om/physician/idl/go/deviceb\006proto3"
+      "t\022\017\n\007checkId\030\001 \001(\t*\227\001\n\014Check_Status\022\013\n\007W" +
+      "AITING\020\000\022\010\n\004DONE\020\n\022\r\n\tCANCELLED\020\024\022\025\n\021REP" +
+      "ORT_GENERATING\020\036\022\032\n\026REPORT_GENERATE_FAIL" +
+      "ED\020(\022\030\n\024REPORT_WAITING_EDITE\0202\022\024\n\020REPORT" +
+      "_PUBLISHED\020<2\257\n\n\014CheckService\022u\n\016UploadI" +
+      "nfrared\022\033.device.InfraredDataRequest\032\032.d" +
+      "evice.InfraredVoResponse\"*\202\323\344\223\002$\"\037/infra" +
+      "red-check/infrared/upload:\001*\022\214\001\n\024QueryCl" +
+      "inicCheckList\022\".device.ClinicCheckQueryD" +
+      "toRequest\032#.device.CheckInfoListVoPageRe" +
+      "sponse\"+\202\323\344\223\002%\" /infrared-check/clinicCh" +
+      "eck/list:\001*\022\214\001\n\024QueryDeviceCheckList\022\".d" +
+      "evice.DeviceCheckQueryDtoRequest\032#.devic" +
+      "e.CheckInfoListVoPageResponse\"+\202\323\344\223\002%\" /" +
+      "infrared-check/deviceCheck/list:\001*\022\200\001\n\027C" +
+      "reateClinicCheckRecord\022\023.device.CheckRec" +
+      "ord\032\033.device.CreateCheckResponse\"3\202\323\344\223\002-" +
+      "\"(/infrared-check/clinicCheck/createReco" +
+      "rd:\001*\022\220\001\n\027CreateDeviceCheckRecord\022).devi" +
+      "ce.CreateCheckRecordInsertDtoRequest\032\025.d" +
+      "evice.CheckRecordVo\"3\202\323\344\223\002-\"(/infrared-c" +
+      "heck/deviceCheck/createRecord:\001*\022\177\n\023GetD" +
+      "eviceCheckAlias\022\027.device.DeviceSnRequest" +
+      "\032\034.device.CheckAliasVoResponse\"1\202\323\344\223\002+\022)" +
+      "/infrared-check/deviceCheck/getCheckAlia" +
+      "s\022q\n\rGetRecordById\022\026.device.CheckIdReque" +
+      "st\032\025.device.CheckRecordVo\"1\202\323\344\223\002+\022)/infr" +
+      "ared-check/clinicCheck/getRecordById\022\206\001\n" +
+      "\025UpdateStatusByCheckId\022\034.device.CheckIdS" +
+      "tatusRequest\032\035.device.CheckIdStatusRespo" +
+      "nse\"0\202\323\344\223\002*\"%/infrared-check/updateStatu" +
+      "sByCheckId:\001*\022q\n\014GetLastCheck\022\030.device.C" +
+      "heckLastRequest\032\025.device.CheckRecordVo\"0" +
+      "\202\323\344\223\002*\022(/infrared-check/clinicCheck/getL" +
+      "astCheck\022\203\001\n\025GetLastCheckAllStatus\022\030.dev" +
+      "ice.CheckLastRequest\032\025.device.CheckRecor" +
+      "dVo\"9\202\323\344\223\0023\0221/infrared-check/clinicCheck" +
+      "/getLastCheckAllStatusB9\n\006deviceB\005CheckZ" +
+      "(gitlab.yzygs.com/physician/idl/go/devic" +
+      "eb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
