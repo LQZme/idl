@@ -179,7 +179,7 @@ service Openapi{
     };
   };
   //获取机构支持的外治详情
-  rpc ExternalTreatmentPlanInfo(apollo.external_treatment_plan.ExternalTreatmentPlanInfoReq) returns(apollo.external_treatment_plan.ExternalTreatmentPlan) {
+  rpc ExternalTreatmentPlanInfo(apollo.external_treatment_plan.ExternalTreatmentPlanInfoReq) returns(apollo.external_treatment_plan.ListPlanResponse) {
     option (google.api.http) = {
       get: "/openapi/v1/external_treatment_plan/info"
     };

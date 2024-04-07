@@ -9,6 +9,18 @@ import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
 
 service ExternalTreatmentPlanService {
+  // 获取全部外治类型
+  rpc GetTypeList(google.protobuf.Empty) returns(ExternalTreatmentPlanTypeResp) {
+    option (google.api.http) = {
+      get: "/v1/external_treatment_plan/type"
+    };
+  }
+  // 获取机构支持的外治详情
+  rpc Info(ExternalTreatmentPlanInfoReq) returns(ListPlanResponse) {
+    option (google.api.http) = {
+      get: "/v1/external_treatment_plan/info"
+    };
+  };
   // 根据方案编码获取方案详情
   rpc GetByCode(GetPlanByCodeRequest) returns(ExternalTreatmentPlan) {
     option (google.api.http) = {
@@ -308,9 +320,13 @@ message ExternalTreatmentPlanTypeResp {
   repeated  ExternalTreatmentPlanType type = 1;
 }
 
-
 message ExternalTreatmentPlanType {
-  string name = 1; //类型名
+  int64 code = 1; // 编码
+  string name = 2; // 类型名
+  int64 status = 3; // 状态 1启用 -1停用
+  string creator = 4; // 创建人
+  string create_time = 5; // 创建时间
+  string update_time = 6; // 更新时间
 }
 
 message ExternalTreatmentPlanCancelReq{
