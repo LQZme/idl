@@ -205,7 +205,7 @@
     "/v1/external_treatment_plan/info": {
       "get": {
         "summary": "获取机构支持的外治详情",
-        "operationId": "ExternalTreatmentPlanService_Info",
+        "operationId": "ExternalTreatmentPlanService_GetDetails",
         "responses": {
           "200": {
             "description": "A successful response.",

@@ -4819,7 +4819,7 @@
 		},
 		"/v1/external_treatment_plan/info": {
 			"get": {
-				"operationId": "ExternalTreatmentPlanService_Info",
+				"operationId": "ExternalTreatmentPlanService_GetDetails",
 				"parameters": [
 					{
 						"description": "机构code",
