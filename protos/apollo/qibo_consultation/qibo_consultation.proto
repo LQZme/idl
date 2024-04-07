@@ -80,6 +80,7 @@ message ConsultationRequest{
 
 message ConsultationResponse{
   repeated item items = 1;
+  string mark = 2; // 问诊结束标记
 }
 
 message item {
