@@ -914,6 +914,18 @@
             "type": "string"
           },
           "title": "用户自定义输入的主诉"
+        },
+        "main_suit_input_keyword": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "present_history_input_keyword": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
         }
       }
     },
