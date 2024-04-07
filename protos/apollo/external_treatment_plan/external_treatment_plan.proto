@@ -321,12 +321,13 @@ message ExternalTreatmentPlanTypeResp {
 }
 
 message ExternalTreatmentPlanType {
-  int64 code = 1; // 编码
-  string name = 2; // 类型名
-  int64 status = 3; // 状态 1启用 -1停用
-  string creator = 4; // 创建人
-  string create_time = 5; // 创建时间
-  string update_time = 6; // 更新时间
+  int64 id = 1;
+  int64 code = 2; // 编码
+  string name = 3; // 类型名
+  int64 status = 4; // 状态 1启用 -1停用
+  string creator = 5; // 创建人
+  string create_time = 6; // 创建时间
+  string update_time = 7; // 更新时间
 }
 
 message ExternalTreatmentPlanCancelReq{
