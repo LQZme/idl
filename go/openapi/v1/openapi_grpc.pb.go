@@ -77,7 +77,7 @@ type OpenapiClient interface {
 	// 搜索外治方案
 	ExternalTreatmentPlanList(ctx context.Context, in *external_treatment_plan.ListPlanRequest, opts ...grpc.CallOption) (*external_treatment_plan.ListPlanResponse, error)
 	// 获取机构支持的外治详情
-	ExternalTreatmentPlanInfo(ctx context.Context, in *external_treatment_plan.ExternalTreatmentPlanInfoReq, opts ...grpc.CallOption) (*external_treatment_plan.ExternalTreatmentPlan, error)
+	ExternalTreatmentPlanInfo(ctx context.Context, in *external_treatment_plan.ExternalTreatmentPlanInfoReq, opts ...grpc.CallOption) (*external_treatment_plan.ListPlanResponse, error)
 	// 创建外治订单
 	ExternalTreatmentPlanCreate(ctx context.Context, in *external_treatment_plan.ExternalTreatmentPlan, opts ...grpc.CallOption) (*external_treatment_plan.ExternalTreatmentPlan, error)
 	// 取消外治订单
@@ -290,8 +290,8 @@ func (c *openapiClient) ExternalTreatmentPlanList(ctx context.Context, in *exter
 	return out, nil
 }
 
-func (c *openapiClient) ExternalTreatmentPlanInfo(ctx context.Context, in *external_treatment_plan.ExternalTreatmentPlanInfoReq, opts ...grpc.CallOption) (*external_treatment_plan.ExternalTreatmentPlan, error) {
-	out := new(external_treatment_plan.ExternalTreatmentPlan)
+func (c *openapiClient) ExternalTreatmentPlanInfo(ctx context.Context, in *external_treatment_plan.ExternalTreatmentPlanInfoReq, opts ...grpc.CallOption) (*external_treatment_plan.ListPlanResponse, error) {
+	out := new(external_treatment_plan.ListPlanResponse)
 	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/ExternalTreatmentPlanInfo", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -368,7 +368,7 @@ type OpenapiServer interface {
 	// 搜索外治方案
 	ExternalTreatmentPlanList(context.Context, *external_treatment_plan.ListPlanRequest) (*external_treatment_plan.ListPlanResponse, error)
 	// 获取机构支持的外治详情
-	ExternalTreatmentPlanInfo(context.Context, *external_treatment_plan.ExternalTreatmentPlanInfoReq) (*external_treatment_plan.ExternalTreatmentPlan, error)
+	ExternalTreatmentPlanInfo(context.Context, *external_treatment_plan.ExternalTreatmentPlanInfoReq) (*external_treatment_plan.ListPlanResponse, error)
 	// 创建外治订单
 	ExternalTreatmentPlanCreate(context.Context, *external_treatment_plan.ExternalTreatmentPlan) (*external_treatment_plan.ExternalTreatmentPlan, error)
 	// 取消外治订单
@@ -446,7 +446,7 @@ func (UnimplementedOpenapiServer) ExternalTreatmentPlanMechanism(context.Context
 func (UnimplementedOpenapiServer) ExternalTreatmentPlanList(context.Context, *external_treatment_plan.ListPlanRequest) (*external_treatment_plan.ListPlanResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ExternalTreatmentPlanList not implemented")
 }
-func (UnimplementedOpenapiServer) ExternalTreatmentPlanInfo(context.Context, *external_treatment_plan.ExternalTreatmentPlanInfoReq) (*external_treatment_plan.ExternalTreatmentPlan, error) {
+func (UnimplementedOpenapiServer) ExternalTreatmentPlanInfo(context.Context, *external_treatment_plan.ExternalTreatmentPlanInfoReq) (*external_treatment_plan.ListPlanResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ExternalTreatmentPlanInfo not implemented")
 }
 func (UnimplementedOpenapiServer) ExternalTreatmentPlanCreate(context.Context, *external_treatment_plan.ExternalTreatmentPlan) (*external_treatment_plan.ExternalTreatmentPlan, error) {

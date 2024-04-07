@@ -23,6 +23,10 @@ const _ = grpc.SupportPackageIsVersion7
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type ExternalTreatmentPlanServiceClient interface {
+	// 获取全部外治类型
+	GetTypeList(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*ExternalTreatmentPlanTypeResp, error)
+	// 获取机构支持的外治详情
+	Info(ctx context.Context, in *ExternalTreatmentPlanInfoReq, opts ...grpc.CallOption) (*ListPlanResponse, error)
 	// 根据方案编码获取方案详情
 	GetByCode(ctx context.Context, in *GetPlanByCodeRequest, opts ...grpc.CallOption) (*ExternalTreatmentPlan, error)
 	// 获取方案列表
@@ -43,6 +47,24 @@ type externalTreatmentPlanServiceClient struct {
 
 func NewExternalTreatmentPlanServiceClient(cc grpc.ClientConnInterface) ExternalTreatmentPlanServiceClient {
 	return &externalTreatmentPlanServiceClient{cc}
+}
+
+func (c *externalTreatmentPlanServiceClient) GetTypeList(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*ExternalTreatmentPlanTypeResp, error) {
+	out := new(ExternalTreatmentPlanTypeResp)
+	err := c.cc.Invoke(ctx, "/apollo.external_treatment_plan.ExternalTreatmentPlanService/GetTypeList", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *externalTreatmentPlanServiceClient) Info(ctx context.Context, in *ExternalTreatmentPlanInfoReq, opts ...grpc.CallOption) (*ListPlanResponse, error) {
+	out := new(ListPlanResponse)
+	err := c.cc.Invoke(ctx, "/apollo.external_treatment_plan.ExternalTreatmentPlanService/Info", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
 }
 
 func (c *externalTreatmentPlanServiceClient) GetByCode(ctx context.Context, in *GetPlanByCodeRequest, opts ...grpc.CallOption) (*ExternalTreatmentPlan, error) {
@@ -103,6 +125,10 @@ func (c *externalTreatmentPlanServiceClient) Update(ctx context.Context, in *Ext
 // All implementations must embed UnimplementedExternalTreatmentPlanServiceServer
 // for forward compatibility
 type ExternalTreatmentPlanServiceServer interface {
+	// 获取全部外治类型
+	GetTypeList(context.Context, *emptypb.Empty) (*ExternalTreatmentPlanTypeResp, error)
+	// 获取机构支持的外治详情
+	Info(context.Context, *ExternalTreatmentPlanInfoReq) (*ListPlanResponse, error)
 	// 根据方案编码获取方案详情
 	GetByCode(context.Context, *GetPlanByCodeRequest) (*ExternalTreatmentPlan, error)
 	// 获取方案列表
@@ -122,6 +148,12 @@ type ExternalTreatmentPlanServiceServer interface {
 type UnimplementedExternalTreatmentPlanServiceServer struct {
 }
 
+func (UnimplementedExternalTreatmentPlanServiceServer) GetTypeList(context.Context, *emptypb.Empty) (*ExternalTreatmentPlanTypeResp, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetTypeList not implemented")
+}
+func (UnimplementedExternalTreatmentPlanServiceServer) Info(context.Context, *ExternalTreatmentPlanInfoReq) (*ListPlanResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method Info not implemented")
+}
 func (UnimplementedExternalTreatmentPlanServiceServer) GetByCode(context.Context, *GetPlanByCodeRequest) (*ExternalTreatmentPlan, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetByCode not implemented")
 }
@@ -152,6 +184,42 @@ type UnsafeExternalTreatmentPlanServiceServer interface {
 
 func RegisterExternalTreatmentPlanServiceServer(s grpc.ServiceRegistrar, srv ExternalTreatmentPlanServiceServer) {
 	s.RegisterService(&ExternalTreatmentPlanService_ServiceDesc, srv)
+}
+
+func _ExternalTreatmentPlanService_GetTypeList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(emptypb.Empty)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ExternalTreatmentPlanServiceServer).GetTypeList(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.external_treatment_plan.ExternalTreatmentPlanService/GetTypeList",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ExternalTreatmentPlanServiceServer).GetTypeList(ctx, req.(*emptypb.Empty))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _ExternalTreatmentPlanService_Info_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ExternalTreatmentPlanInfoReq)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ExternalTreatmentPlanServiceServer).Info(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.external_treatment_plan.ExternalTreatmentPlanService/Info",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ExternalTreatmentPlanServiceServer).Info(ctx, req.(*ExternalTreatmentPlanInfoReq))
+	}
+	return interceptor(ctx, in, info, handler)
 }
 
 func _ExternalTreatmentPlanService_GetByCode_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
@@ -269,6 +337,14 @@ var ExternalTreatmentPlanService_ServiceDesc = grpc.ServiceDesc{
 	ServiceName: "apollo.external_treatment_plan.ExternalTreatmentPlanService",
 	HandlerType: (*ExternalTreatmentPlanServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
+		{
+			MethodName: "GetTypeList",
+			Handler:    _ExternalTreatmentPlanService_GetTypeList_Handler,
+		},
+		{
+			MethodName: "Info",
+			Handler:    _ExternalTreatmentPlanService_Info_Handler,
+		},
 		{
 			MethodName: "GetByCode",
 			Handler:    _ExternalTreatmentPlanService_GetByCode_Handler,
