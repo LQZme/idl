@@ -710,6 +710,10 @@
     "external_treatment_planExternalTreatmentPlanType": {
       "type": "object",
       "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
         "code": {
           "type": "string",
           "format": "int64",

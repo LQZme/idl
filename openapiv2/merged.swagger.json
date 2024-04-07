@@ -15310,6 +15310,10 @@
 					"title": "创建人",
 					"type": "string"
 				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
 				"name": {
 					"title": "类型名",
 					"type": "string"
