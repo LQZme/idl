@@ -28496,6 +28496,10 @@
 						"type": "object"
 					},
 					"type": "array"
+				},
+				"mark": {
+					"title": "问诊结束标记",
+					"type": "string"
 				}
 			},
 			"type": "object"

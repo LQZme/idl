@@ -640,6 +640,8 @@ func (m *ConsultationResponse) validate(all bool) error {
 
 	}
 
+	// no validation rules for Mark
+
 	if len(errors) > 0 {
 		return ConsultationResponseMultiError(errors)
 	}
