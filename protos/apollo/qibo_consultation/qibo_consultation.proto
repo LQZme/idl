@@ -76,6 +76,8 @@ message ConsultationRequest{
    repeated string pulse = 8;
    bool ai_recommend = 9;
    repeated string main_suit_free_input_content = 10; // 用户自定义输入的主诉
+   repeated string main_suit_input_keyword = 11;
+   repeated string present_history_input_keyword = 12;
 }
 
 message ConsultationResponse{
