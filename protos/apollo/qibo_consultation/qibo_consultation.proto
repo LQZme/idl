@@ -50,6 +50,12 @@ service QiboConsultationService {
       get: "/v1/qibo/last_checks"
     };
   }
+  // 主诉分词
+  rpc Participle(ParticipleRequest) returns(ParticipleResponse) {
+    option (google.api.http) = {
+      get: "/v1/qibo/participle"
+    };
+  }
 }
 
 message MainSuitRequest{
@@ -170,4 +176,12 @@ message CheckInfo {
   string check_id = 1; // 检查号
   int64 status = 2; // 状态 -1未做检查，1报告生成中，2报告已发布
   int64 check_type = 3; // 检查项目  2 舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
+}
+
+message ParticipleRequest {
+  repeated string chief_complaints = 1; // 主诉
+}
+
+message ParticipleResponse {
+  map<string, MainSuitResponse> result = 1;
 }
