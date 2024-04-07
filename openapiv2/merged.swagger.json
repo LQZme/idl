@@ -1317,7 +1317,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
+							"$ref": "#/definitions/external_treatment_planListPlanResponse"
 						}
 					},
 					"default": {
@@ -4812,6 +4812,68 @@
 					}
 				},
 				"summary": "批量启用、停用",
+				"tags": [
+					"ExternalTreatmentPlanService"
+				]
+			}
+		},
+		"/v1/external_treatment_plan/info": {
+			"get": {
+				"operationId": "ExternalTreatmentPlanService_Info",
+				"parameters": [
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "外治方案code",
+						"in": "query",
+						"name": "plan_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/external_treatment_planListPlanResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取机构支持的外治详情",
+				"tags": [
+					"ExternalTreatmentPlanService"
+				]
+			}
+		},
+		"/v1/external_treatment_plan/type": {
+			"get": {
+				"operationId": "ExternalTreatmentPlanService_GetTypeList",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/external_treatment_planExternalTreatmentPlanTypeResp"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取全部外治类型",
 				"tags": [
 					"ExternalTreatmentPlanService"
 				]
@@ -15235,8 +15297,30 @@
 		},
 		"external_treatment_planExternalTreatmentPlanType": {
 			"properties": {
+				"code": {
+					"format": "int64",
+					"title": "编码",
+					"type": "string"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"creator": {
+					"title": "创建人",
+					"type": "string"
+				},
 				"name": {
 					"title": "类型名",
+					"type": "string"
+				},
+				"status": {
+					"format": "int64",
+					"title": "状态 1启用 -1停用",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
 					"type": "string"
 				}
 			},

@@ -448,7 +448,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
+              "$ref": "#/definitions/external_treatment_planListPlanResponse"
             }
           },
           "default": {
@@ -2217,9 +2217,31 @@
     "external_treatment_planExternalTreatmentPlanType": {
       "type": "object",
       "properties": {
+        "code": {
+          "type": "string",
+          "format": "int64",
+          "title": "编码"
+        },
         "name": {
           "type": "string",
           "title": "类型名"
+        },
+        "status": {
+          "type": "string",
+          "format": "int64",
+          "title": "状态 1启用 -1停用"
+        },
+        "creator": {
+          "type": "string",
+          "title": "创建人"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
         }
       }
     },
