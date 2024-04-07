@@ -16,7 +16,7 @@ service ExternalTreatmentPlanService {
     };
   }
   // 获取机构支持的外治详情
-  rpc Info(ExternalTreatmentPlanInfoReq) returns(ListPlanResponse) {
+  rpc GetDetails(ExternalTreatmentPlanInfoReq) returns(ListPlanResponse) {
     option (google.api.http) = {
       get: "/v1/external_treatment_plan/info"
     };
