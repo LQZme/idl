@@ -1122,6 +1122,100 @@ func (x *CheckInfo) GetCheckType() int64 {
 	return 0
 }
 
+type ParticipleRequest struct {
+	state         protoimpl.MessageState
+	sizeCache     protoimpl.SizeCache
+	unknownFields protoimpl.UnknownFields
+
+	ChiefComplaints []string `protobuf:"bytes,1,rep,name=chief_complaints,json=chiefComplaints,proto3" json:"chief_complaints,omitempty"` // 主诉
+}
+
+func (x *ParticipleRequest) Reset() {
+	*x = ParticipleRequest{}
+	if protoimpl.UnsafeEnabled {
+		mi := &file_apollo_qibo_consultation_qibo_consultation_proto_msgTypes[13]
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		ms.StoreMessageInfo(mi)
+	}
+}
+
+func (x *ParticipleRequest) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*ParticipleRequest) ProtoMessage() {}
+
+func (x *ParticipleRequest) ProtoReflect() protoreflect.Message {
+	mi := &file_apollo_qibo_consultation_qibo_consultation_proto_msgTypes[13]
+	if protoimpl.UnsafeEnabled && x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use ParticipleRequest.ProtoReflect.Descriptor instead.
+func (*ParticipleRequest) Descriptor() ([]byte, []int) {
+	return file_apollo_qibo_consultation_qibo_consultation_proto_rawDescGZIP(), []int{13}
+}
+
+func (x *ParticipleRequest) GetChiefComplaints() []string {
+	if x != nil {
+		return x.ChiefComplaints
+	}
+	return nil
+}
+
+type ParticipleResponse struct {
+	state         protoimpl.MessageState
+	sizeCache     protoimpl.SizeCache
+	unknownFields protoimpl.UnknownFields
+
+	Result map[string]*MainSuitResponse `protobuf:"bytes,1,rep,name=result,proto3" json:"result,omitempty" protobuf_key:"bytes,1,opt,name=key,proto3" protobuf_val:"bytes,2,opt,name=value,proto3"`
+}
+
+func (x *ParticipleResponse) Reset() {
+	*x = ParticipleResponse{}
+	if protoimpl.UnsafeEnabled {
+		mi := &file_apollo_qibo_consultation_qibo_consultation_proto_msgTypes[14]
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		ms.StoreMessageInfo(mi)
+	}
+}
+
+func (x *ParticipleResponse) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*ParticipleResponse) ProtoMessage() {}
+
+func (x *ParticipleResponse) ProtoReflect() protoreflect.Message {
+	mi := &file_apollo_qibo_consultation_qibo_consultation_proto_msgTypes[14]
+	if protoimpl.UnsafeEnabled && x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use ParticipleResponse.ProtoReflect.Descriptor instead.
+func (*ParticipleResponse) Descriptor() ([]byte, []int) {
+	return file_apollo_qibo_consultation_qibo_consultation_proto_rawDescGZIP(), []int{14}
+}
+
+func (x *ParticipleResponse) GetResult() map[string]*MainSuitResponse {
+	if x != nil {
+		return x.Result
+	}
+	return nil
+}
+
 var File_apollo_qibo_consultation_qibo_consultation_proto protoreflect.FileDescriptor
 
 var file_apollo_qibo_consultation_qibo_consultation_proto_rawDesc = []byte{
@@ -1347,7 +1441,24 @@ var file_apollo_qibo_consultation_qibo_consultation_proto_rawDesc = []byte{
 	0x74, 0x61, 0x74, 0x75, 0x73, 0x18, 0x02, 0x20, 0x01, 0x28, 0x03, 0x52, 0x06, 0x73, 0x74, 0x61,
 	0x74, 0x75, 0x73, 0x12, 0x1d, 0x0a, 0x0a, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x5f, 0x74, 0x79, 0x70,
 	0x65, 0x18, 0x03, 0x20, 0x01, 0x28, 0x03, 0x52, 0x09, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x54, 0x79,
-	0x70, 0x65, 0x32, 0xa3, 0x07, 0x0a, 0x17, 0x51, 0x69, 0x62, 0x6f, 0x43, 0x6f, 0x6e, 0x73, 0x75,
+	0x70, 0x65, 0x22, 0x3e, 0x0a, 0x11, 0x50, 0x61, 0x72, 0x74, 0x69, 0x63, 0x69, 0x70, 0x6c, 0x65,
+	0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74, 0x12, 0x29, 0x0a, 0x10, 0x63, 0x68, 0x69, 0x65, 0x66,
+	0x5f, 0x63, 0x6f, 0x6d, 0x70, 0x6c, 0x61, 0x69, 0x6e, 0x74, 0x73, 0x18, 0x01, 0x20, 0x03, 0x28,
+	0x09, 0x52, 0x0f, 0x63, 0x68, 0x69, 0x65, 0x66, 0x43, 0x6f, 0x6d, 0x70, 0x6c, 0x61, 0x69, 0x6e,
+	0x74, 0x73, 0x22, 0xcd, 0x01, 0x0a, 0x12, 0x50, 0x61, 0x72, 0x74, 0x69, 0x63, 0x69, 0x70, 0x6c,
+	0x65, 0x52, 0x65, 0x73, 0x70, 0x6f, 0x6e, 0x73, 0x65, 0x12, 0x50, 0x0a, 0x06, 0x72, 0x65, 0x73,
+	0x75, 0x6c, 0x74, 0x18, 0x01, 0x20, 0x03, 0x28, 0x0b, 0x32, 0x38, 0x2e, 0x61, 0x70, 0x6f, 0x6c,
+	0x6c, 0x6f, 0x2e, 0x71, 0x69, 0x62, 0x6f, 0x5f, 0x63, 0x6f, 0x6e, 0x73, 0x75, 0x6c, 0x74, 0x61,
+	0x74, 0x69, 0x6f, 0x6e, 0x2e, 0x50, 0x61, 0x72, 0x74, 0x69, 0x63, 0x69, 0x70, 0x6c, 0x65, 0x52,
+	0x65, 0x73, 0x70, 0x6f, 0x6e, 0x73, 0x65, 0x2e, 0x52, 0x65, 0x73, 0x75, 0x6c, 0x74, 0x45, 0x6e,
+	0x74, 0x72, 0x79, 0x52, 0x06, 0x72, 0x65, 0x73, 0x75, 0x6c, 0x74, 0x1a, 0x65, 0x0a, 0x0b, 0x52,
+	0x65, 0x73, 0x75, 0x6c, 0x74, 0x45, 0x6e, 0x74, 0x72, 0x79, 0x12, 0x10, 0x0a, 0x03, 0x6b, 0x65,
+	0x79, 0x18, 0x01, 0x20, 0x01, 0x28, 0x09, 0x52, 0x03, 0x6b, 0x65, 0x79, 0x12, 0x40, 0x0a, 0x05,
+	0x76, 0x61, 0x6c, 0x75, 0x65, 0x18, 0x02, 0x20, 0x01, 0x28, 0x0b, 0x32, 0x2a, 0x2e, 0x61, 0x70,
+	0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x71, 0x69, 0x62, 0x6f, 0x5f, 0x63, 0x6f, 0x6e, 0x73, 0x75, 0x6c,
+	0x74, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x2e, 0x4d, 0x61, 0x69, 0x6e, 0x53, 0x75, 0x69, 0x74, 0x52,
+	0x65, 0x73, 0x70, 0x6f, 0x6e, 0x73, 0x65, 0x52, 0x05, 0x76, 0x61, 0x6c, 0x75, 0x65, 0x3a, 0x02,
+	0x38, 0x01, 0x32, 0xaa, 0x08, 0x0a, 0x17, 0x51, 0x69, 0x62, 0x6f, 0x43, 0x6f, 0x6e, 0x73, 0x75,
 	0x6c, 0x74, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x53, 0x65, 0x72, 0x76, 0x69, 0x63, 0x65, 0x12, 0x8f,
 	0x01, 0x0a, 0x0c, 0x43, 0x6f, 0x6e, 0x73, 0x75, 0x6c, 0x74, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x12,
 	0x2d, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x71, 0x69, 0x62, 0x6f, 0x5f, 0x63, 0x6f,
@@ -1405,14 +1516,23 @@ var file_apollo_qibo_consultation_qibo_consultation_proto_rawDesc = []byte{
 	0x65, 0x74, 0x4c, 0x61, 0x73, 0x74, 0x43, 0x68, 0x65, 0x63, 0x6b, 0x73, 0x53, 0x74, 0x61, 0x74,
 	0x75, 0x73, 0x52, 0x65, 0x73, 0x70, 0x6f, 0x6e, 0x73, 0x65, 0x22, 0x1c, 0x82, 0xd3, 0xe4, 0x93,
 	0x02, 0x16, 0x12, 0x14, 0x2f, 0x76, 0x31, 0x2f, 0x71, 0x69, 0x62, 0x6f, 0x2f, 0x6c, 0x61, 0x73,
-	0x74, 0x5f, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x73, 0x42, 0x6d, 0x0a, 0x18, 0x61, 0x70, 0x6f, 0x6c,
-	0x6c, 0x6f, 0x2e, 0x71, 0x69, 0x62, 0x6f, 0x5f, 0x63, 0x6f, 0x6e, 0x73, 0x75, 0x6c, 0x74, 0x61,
-	0x74, 0x69, 0x6f, 0x6e, 0x42, 0x15, 0x51, 0x69, 0x62, 0x6f, 0x43, 0x6f, 0x6e, 0x73, 0x75, 0x6c,
-	0x74, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x43, 0x6c, 0x61, 0x73, 0x73, 0x5a, 0x3a, 0x67, 0x69, 0x74,
-	0x6c, 0x61, 0x62, 0x2e, 0x79, 0x7a, 0x79, 0x67, 0x73, 0x2e, 0x63, 0x6f, 0x6d, 0x2f, 0x70, 0x68,
-	0x79, 0x73, 0x69, 0x63, 0x69, 0x61, 0x6e, 0x2f, 0x69, 0x64, 0x6c, 0x2f, 0x67, 0x6f, 0x2f, 0x61,
-	0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2f, 0x71, 0x69, 0x62, 0x6f, 0x5f, 0x63, 0x6f, 0x6e, 0x73, 0x75,
-	0x6c, 0x74, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x62, 0x06, 0x70, 0x72, 0x6f, 0x74, 0x6f, 0x33,
+	0x74, 0x5f, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x73, 0x12, 0x84, 0x01, 0x0a, 0x0a, 0x50, 0x61, 0x72,
+	0x74, 0x69, 0x63, 0x69, 0x70, 0x6c, 0x65, 0x12, 0x2b, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f,
+	0x2e, 0x71, 0x69, 0x62, 0x6f, 0x5f, 0x63, 0x6f, 0x6e, 0x73, 0x75, 0x6c, 0x74, 0x61, 0x74, 0x69,
+	0x6f, 0x6e, 0x2e, 0x50, 0x61, 0x72, 0x74, 0x69, 0x63, 0x69, 0x70, 0x6c, 0x65, 0x52, 0x65, 0x71,
+	0x75, 0x65, 0x73, 0x74, 0x1a, 0x2c, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x71, 0x69,
+	0x62, 0x6f, 0x5f, 0x63, 0x6f, 0x6e, 0x73, 0x75, 0x6c, 0x74, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x2e,
+	0x50, 0x61, 0x72, 0x74, 0x69, 0x63, 0x69, 0x70, 0x6c, 0x65, 0x52, 0x65, 0x73, 0x70, 0x6f, 0x6e,
+	0x73, 0x65, 0x22, 0x1b, 0x82, 0xd3, 0xe4, 0x93, 0x02, 0x15, 0x12, 0x13, 0x2f, 0x76, 0x31, 0x2f,
+	0x71, 0x69, 0x62, 0x6f, 0x2f, 0x70, 0x61, 0x72, 0x74, 0x69, 0x63, 0x69, 0x70, 0x6c, 0x65, 0x42,
+	0x6d, 0x0a, 0x18, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x71, 0x69, 0x62, 0x6f, 0x5f, 0x63,
+	0x6f, 0x6e, 0x73, 0x75, 0x6c, 0x74, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x42, 0x15, 0x51, 0x69, 0x62,
+	0x6f, 0x43, 0x6f, 0x6e, 0x73, 0x75, 0x6c, 0x74, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x43, 0x6c, 0x61,
+	0x73, 0x73, 0x5a, 0x3a, 0x67, 0x69, 0x74, 0x6c, 0x61, 0x62, 0x2e, 0x79, 0x7a, 0x79, 0x67, 0x73,
+	0x2e, 0x63, 0x6f, 0x6d, 0x2f, 0x70, 0x68, 0x79, 0x73, 0x69, 0x63, 0x69, 0x61, 0x6e, 0x2f, 0x69,
+	0x64, 0x6c, 0x2f, 0x67, 0x6f, 0x2f, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2f, 0x71, 0x69, 0x62,
+	0x6f, 0x5f, 0x63, 0x6f, 0x6e, 0x73, 0x75, 0x6c, 0x74, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x62, 0x06,
+	0x70, 0x72, 0x6f, 0x74, 0x6f, 0x33,
 }
 
 var (
@@ -1427,23 +1547,26 @@ func file_apollo_qibo_consultation_qibo_consultation_proto_rawDescGZIP() []byte 
 	return file_apollo_qibo_consultation_qibo_consultation_proto_rawDescData
 }
 
-var file_apollo_qibo_consultation_qibo_consultation_proto_msgTypes = make([]protoimpl.MessageInfo, 13)
+var file_apollo_qibo_consultation_qibo_consultation_proto_msgTypes = make([]protoimpl.MessageInfo, 16)
 var file_apollo_qibo_consultation_qibo_consultation_proto_goTypes = []interface{}{
-	(*MainSuitRequest)(nil),                               // 0: apollo.qibo_consultation.MainSuitRequest
-	(*MainSuitResponse)(nil),                              // 1: apollo.qibo_consultation.MainSuitResponse
-	(*MainSuitItem)(nil),                                  // 2: apollo.qibo_consultation.MainSuitItem
-	(*ConsultationRequest)(nil),                           // 3: apollo.qibo_consultation.ConsultationRequest
-	(*ConsultationResponse)(nil),                          // 4: apollo.qibo_consultation.ConsultationResponse
-	(*Item)(nil),                                          // 5: apollo.qibo_consultation.item
-	(*TreatmentRecommendResponse)(nil),                    // 6: apollo.qibo_consultation.TreatmentRecommendResponse
-	(*Recommend)(nil),                                     // 7: apollo.qibo_consultation.Recommend
-	(*DiagnosisItem)(nil),                                 // 8: apollo.qibo_consultation.DiagnosisItem
-	(*QiboFeedbackRecord)(nil),                            // 9: apollo.qibo_consultation.QiboFeedbackRecord
-	(*GetLastChecksStatusRequest)(nil),                    // 10: apollo.qibo_consultation.GetLastChecksStatusRequest
-	(*GetLastChecksStatusResponse)(nil),                   // 11: apollo.qibo_consultation.GetLastChecksStatusResponse
-	(*CheckInfo)(nil),                                     // 12: apollo.qibo_consultation.CheckInfo
-	(*external_treatment_plan.ExternalTreatmentPlan)(nil), // 13: apollo.external_treatment_plan.ExternalTreatmentPlan
-	(*assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse)(nil), // 14: apollo.assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse
+	(*MainSuitRequest)(nil),             // 0: apollo.qibo_consultation.MainSuitRequest
+	(*MainSuitResponse)(nil),            // 1: apollo.qibo_consultation.MainSuitResponse
+	(*MainSuitItem)(nil),                // 2: apollo.qibo_consultation.MainSuitItem
+	(*ConsultationRequest)(nil),         // 3: apollo.qibo_consultation.ConsultationRequest
+	(*ConsultationResponse)(nil),        // 4: apollo.qibo_consultation.ConsultationResponse
+	(*Item)(nil),                        // 5: apollo.qibo_consultation.item
+	(*TreatmentRecommendResponse)(nil),  // 6: apollo.qibo_consultation.TreatmentRecommendResponse
+	(*Recommend)(nil),                   // 7: apollo.qibo_consultation.Recommend
+	(*DiagnosisItem)(nil),               // 8: apollo.qibo_consultation.DiagnosisItem
+	(*QiboFeedbackRecord)(nil),          // 9: apollo.qibo_consultation.QiboFeedbackRecord
+	(*GetLastChecksStatusRequest)(nil),  // 10: apollo.qibo_consultation.GetLastChecksStatusRequest
+	(*GetLastChecksStatusResponse)(nil), // 11: apollo.qibo_consultation.GetLastChecksStatusResponse
+	(*CheckInfo)(nil),                   // 12: apollo.qibo_consultation.CheckInfo
+	(*ParticipleRequest)(nil),           // 13: apollo.qibo_consultation.ParticipleRequest
+	(*ParticipleResponse)(nil),          // 14: apollo.qibo_consultation.ParticipleResponse
+	nil,                                 // 15: apollo.qibo_consultation.ParticipleResponse.ResultEntry
+	(*external_treatment_plan.ExternalTreatmentPlan)(nil),                // 16: apollo.external_treatment_plan.ExternalTreatmentPlan
+	(*assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse)(nil), // 17: apollo.assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse
 }
 var file_apollo_qibo_consultation_qibo_consultation_proto_depIdxs = []int32{
 	2,  // 0: apollo.qibo_consultation.MainSuitResponse.items:type_name -> apollo.qibo_consultation.MainSuitItem
@@ -1461,27 +1584,31 @@ var file_apollo_qibo_consultation_qibo_consultation_proto_depIdxs = []int32{
 	8,  // 12: apollo.qibo_consultation.Recommend.chinese_disease_name:type_name -> apollo.qibo_consultation.DiagnosisItem
 	8,  // 13: apollo.qibo_consultation.Recommend.western_disease_name:type_name -> apollo.qibo_consultation.DiagnosisItem
 	8,  // 14: apollo.qibo_consultation.Recommend.prescription_info:type_name -> apollo.qibo_consultation.DiagnosisItem
-	13, // 15: apollo.qibo_consultation.Recommend.external_treats:type_name -> apollo.external_treatment_plan.ExternalTreatmentPlan
+	16, // 15: apollo.qibo_consultation.Recommend.external_treats:type_name -> apollo.external_treatment_plan.ExternalTreatmentPlan
 	8,  // 16: apollo.qibo_consultation.DiagnosisItem.data:type_name -> apollo.qibo_consultation.DiagnosisItem
 	8,  // 17: apollo.qibo_consultation.DiagnosisItem.decocting_method:type_name -> apollo.qibo_consultation.DiagnosisItem
 	12, // 18: apollo.qibo_consultation.GetLastChecksStatusResponse.items:type_name -> apollo.qibo_consultation.CheckInfo
-	3,  // 19: apollo.qibo_consultation.QiboConsultationService.Consultation:input_type -> apollo.qibo_consultation.ConsultationRequest
-	0,  // 20: apollo.qibo_consultation.QiboConsultationService.MainSuit:input_type -> apollo.qibo_consultation.MainSuitRequest
-	3,  // 21: apollo.qibo_consultation.QiboConsultationService.Diagnosis:input_type -> apollo.qibo_consultation.ConsultationRequest
-	3,  // 22: apollo.qibo_consultation.QiboConsultationService.TreatmentRecommend:input_type -> apollo.qibo_consultation.ConsultationRequest
-	9,  // 23: apollo.qibo_consultation.QiboConsultationService.Feedback:input_type -> apollo.qibo_consultation.QiboFeedbackRecord
-	10, // 24: apollo.qibo_consultation.QiboConsultationService.GetLastChecks:input_type -> apollo.qibo_consultation.GetLastChecksStatusRequest
-	4,  // 25: apollo.qibo_consultation.QiboConsultationService.Consultation:output_type -> apollo.qibo_consultation.ConsultationResponse
-	1,  // 26: apollo.qibo_consultation.QiboConsultationService.MainSuit:output_type -> apollo.qibo_consultation.MainSuitResponse
-	14, // 27: apollo.qibo_consultation.QiboConsultationService.Diagnosis:output_type -> apollo.assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse
-	6,  // 28: apollo.qibo_consultation.QiboConsultationService.TreatmentRecommend:output_type -> apollo.qibo_consultation.TreatmentRecommendResponse
-	9,  // 29: apollo.qibo_consultation.QiboConsultationService.Feedback:output_type -> apollo.qibo_consultation.QiboFeedbackRecord
-	11, // 30: apollo.qibo_consultation.QiboConsultationService.GetLastChecks:output_type -> apollo.qibo_consultation.GetLastChecksStatusResponse
-	25, // [25:31] is the sub-list for method output_type
-	19, // [19:25] is the sub-list for method input_type
-	19, // [19:19] is the sub-list for extension type_name
-	19, // [19:19] is the sub-list for extension extendee
-	0,  // [0:19] is the sub-list for field type_name
+	15, // 19: apollo.qibo_consultation.ParticipleResponse.result:type_name -> apollo.qibo_consultation.ParticipleResponse.ResultEntry
+	1,  // 20: apollo.qibo_consultation.ParticipleResponse.ResultEntry.value:type_name -> apollo.qibo_consultation.MainSuitResponse
+	3,  // 21: apollo.qibo_consultation.QiboConsultationService.Consultation:input_type -> apollo.qibo_consultation.ConsultationRequest
+	0,  // 22: apollo.qibo_consultation.QiboConsultationService.MainSuit:input_type -> apollo.qibo_consultation.MainSuitRequest
+	3,  // 23: apollo.qibo_consultation.QiboConsultationService.Diagnosis:input_type -> apollo.qibo_consultation.ConsultationRequest
+	3,  // 24: apollo.qibo_consultation.QiboConsultationService.TreatmentRecommend:input_type -> apollo.qibo_consultation.ConsultationRequest
+	9,  // 25: apollo.qibo_consultation.QiboConsultationService.Feedback:input_type -> apollo.qibo_consultation.QiboFeedbackRecord
+	10, // 26: apollo.qibo_consultation.QiboConsultationService.GetLastChecks:input_type -> apollo.qibo_consultation.GetLastChecksStatusRequest
+	13, // 27: apollo.qibo_consultation.QiboConsultationService.Participle:input_type -> apollo.qibo_consultation.ParticipleRequest
+	4,  // 28: apollo.qibo_consultation.QiboConsultationService.Consultation:output_type -> apollo.qibo_consultation.ConsultationResponse
+	1,  // 29: apollo.qibo_consultation.QiboConsultationService.MainSuit:output_type -> apollo.qibo_consultation.MainSuitResponse
+	17, // 30: apollo.qibo_consultation.QiboConsultationService.Diagnosis:output_type -> apollo.assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse
+	6,  // 31: apollo.qibo_consultation.QiboConsultationService.TreatmentRecommend:output_type -> apollo.qibo_consultation.TreatmentRecommendResponse
+	9,  // 32: apollo.qibo_consultation.QiboConsultationService.Feedback:output_type -> apollo.qibo_consultation.QiboFeedbackRecord
+	11, // 33: apollo.qibo_consultation.QiboConsultationService.GetLastChecks:output_type -> apollo.qibo_consultation.GetLastChecksStatusResponse
+	14, // 34: apollo.qibo_consultation.QiboConsultationService.Participle:output_type -> apollo.qibo_consultation.ParticipleResponse
+	28, // [28:35] is the sub-list for method output_type
+	21, // [21:28] is the sub-list for method input_type
+	21, // [21:21] is the sub-list for extension type_name
+	21, // [21:21] is the sub-list for extension extendee
+	0,  // [0:21] is the sub-list for field type_name
 }
 
 func init() { file_apollo_qibo_consultation_qibo_consultation_proto_init() }
@@ -1646,6 +1773,30 @@ func file_apollo_qibo_consultation_qibo_consultation_proto_init() {
 				return nil
 			}
 		}
+		file_apollo_qibo_consultation_qibo_consultation_proto_msgTypes[13].Exporter = func(v interface{}, i int) interface{} {
+			switch v := v.(*ParticipleRequest); i {
+			case 0:
+				return &v.state
+			case 1:
+				return &v.sizeCache
+			case 2:
+				return &v.unknownFields
+			default:
+				return nil
+			}
+		}
+		file_apollo_qibo_consultation_qibo_consultation_proto_msgTypes[14].Exporter = func(v interface{}, i int) interface{} {
+			switch v := v.(*ParticipleResponse); i {
+			case 0:
+				return &v.state
+			case 1:
+				return &v.sizeCache
+			case 2:
+				return &v.unknownFields
+			default:
+				return nil
+			}
+		}
 	}
 	type x struct{}
 	out := protoimpl.TypeBuilder{
@@ -1653,7 +1804,7 @@ func file_apollo_qibo_consultation_qibo_consultation_proto_init() {
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
 			RawDescriptor: file_apollo_qibo_consultation_qibo_consultation_proto_rawDesc,
 			NumEnums:      0,
-			NumMessages:   13,
+			NumMessages:   16,
 			NumExtensions: 0,
 			NumServices:   1,
 		},

@@ -10237,6 +10237,42 @@
 				]
 			}
 		},
+		"/v1/qibo/participle": {
+			"get": {
+				"operationId": "QiboConsultationService_Participle",
+				"parameters": [
+					{
+						"collectionFormat": "multi",
+						"description": "主诉",
+						"in": "query",
+						"items": {
+							"type": "string"
+						},
+						"name": "chief_complaints",
+						"required": false,
+						"type": "array"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/qibo_consultationParticipleResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "主诉分词",
+				"tags": [
+					"QiboConsultationService"
+				]
+			}
+		},
 		"/v1/qibo/treatment_recommend": {
 			"post": {
 				"operationId": "QiboConsultationService_TreatmentRecommend",
@@ -28591,6 +28627,17 @@
 						"type": "object"
 					},
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"qibo_consultationParticipleResponse": {
+			"properties": {
+				"result": {
+					"additionalProperties": {
+						"$ref": "#/definitions/qibo_consultationMainSuitResponse"
+					},
+					"type": "object"
 				}
 			},
 			"type": "object"
