@@ -21,6 +21,7 @@ import "apollo/check_dict/check_dict.proto";
 import "apollo/report/report.proto";
 import "apollo/examination_medical_advice/examination_medical_advice.proto";
 import "device/check.proto";
+import "apollo/mechanism_config/mechanism_config.proto"
 
 service Openapi{
   //认证
