@@ -97,14 +97,14 @@ service Openapi{
 
   //检查
   //根据机构号获取支持的检查类型
-  rpc CheckTypeFromMechanism(apollo.check_dict.MechanismCheckDictRequest) returns (apollo.check_dict.CheckDictListResponse) {
+  rpc CheckTypeFromMechanism(apollo.mechanism_config.MechanismConfigListRequest) returns (apollo.mechanism_config.MechanismConfigListResponse) {
     option (google.api.http) = {
       get: "/openapi/v1/check/mechanism"
     };
   }
 
   //根据机构号获取某个类型检查配置的报告列表
-  rpc CheckReportFromMechanism(apollo.report.MechanismCheckReq) returns(apollo.report.ListResponse){
+  rpc CheckReportFromMechanism(apollo.mechanism_config.MechanismConfigListRequest) returns(apollo.mechanism_config.MechanismConfigListResponse){
     option (google.api.http) = {
       get: "/openapi/v1/check/mechanism/report"
     };
