@@ -59,6 +59,8 @@ func (m *SearchRequest) validate(all bool) error {
 
 	// no validation rules for SearchBody
 
+	// no validation rules for Type
+
 	if len(errors) > 0 {
 		return SearchRequestMultiError(errors)
 	}
