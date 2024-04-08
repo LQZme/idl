@@ -18,6 +18,7 @@ import (
 	"gitlab.yzygs.com/physician/idl/go/apollo/external_treatment_medical_advice"
 	"gitlab.yzygs.com/physician/idl/go/apollo/external_treatment_plan"
 	"gitlab.yzygs.com/physician/idl/go/apollo/mechanism_config"
+	"gitlab.yzygs.com/physician/idl/go/apollo/report"
 	"gitlab.yzygs.com/physician/idl/go/data"
 	"gitlab.yzygs.com/physician/idl/go/device"
 	medical_record_0 "gitlab.yzygs.com/physician/idl/go/zeus/medical_record"
@@ -563,7 +564,7 @@ var (
 )
 
 func request_Openapi_CheckReportFromMechanism_0(ctx context.Context, marshaler runtime.Marshaler, client OpenapiClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq mechanism_config.MechanismConfigListRequest
+	var protoReq report.MechanismCheckReq
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
@@ -579,7 +580,7 @@ func request_Openapi_CheckReportFromMechanism_0(ctx context.Context, marshaler r
 }
 
 func local_request_Openapi_CheckReportFromMechanism_0(ctx context.Context, marshaler runtime.Marshaler, server OpenapiServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq mechanism_config.MechanismConfigListRequest
+	var protoReq report.MechanismCheckReq
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {

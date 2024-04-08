@@ -1087,13 +1087,20 @@
 						"name": "mechanism_code",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "检查类型",
+						"in": "query",
+						"name": "check_type",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/mechanism_configMechanismConfigListResponse"
+							"$ref": "#/definitions/apolloreportListResponse"
 						}
 					},
 					"default": {
@@ -11830,6 +11837,18 @@
 				"update_time": {
 					"title": "更新时间",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"apolloreportListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/reportReportItem",
+						"type": "object"
+					},
+					"type": "array"
 				}
 			},
 			"type": "object"

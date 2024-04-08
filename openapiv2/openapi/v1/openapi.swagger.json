@@ -231,7 +231,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/mechanism_configMechanismConfigListResponse"
+              "$ref": "#/definitions/apolloreportListResponse"
             }
           },
           "default": {
@@ -245,6 +245,13 @@
           {
             "name": "mechanism_code",
             "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "check_type",
+            "description": "检查类型",
             "in": "query",
             "required": false,
             "type": "string"
@@ -1537,6 +1544,18 @@
     }
   },
   "definitions": {
+    "apolloreportListResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/reportReportItem"
+          }
+        }
+      }
+    },
     "datamedicalCheckRecordVo": {
       "type": "object",
       "properties": {
@@ -4602,6 +4621,23 @@
         }
       },
       "additionalProperties": {}
+    },
+    "reportReportItem": {
+      "type": "object",
+      "properties": {
+        "report_version_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "report_version": {
+          "type": "string",
+          "title": "报告版本"
+        },
+        "report_name": {
+          "type": "string",
+          "title": "报告名称"
+        }
+      }
     },
     "rpcStatus": {
       "type": "object",
