@@ -8401,6 +8401,14 @@
 						"name": "search_body",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "诊断类型",
+						"format": "int64",
+						"in": "query",
+						"name": "type",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
