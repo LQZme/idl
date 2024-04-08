@@ -180,7 +180,7 @@
     },
     "/v1/qibo/participle": {
       "get": {
-        "summary": "主诉分词",
+        "summary": "主诉、现病史分词",
         "operationId": "QiboConsultationService_Participle",
         "responses": {
           "200": {
@@ -198,8 +198,8 @@
         },
         "parameters": [
           {
-            "name": "chief_complaints",
-            "description": "主诉",
+            "name": "contents",
+            "description": "分词内容",
             "in": "query",
             "required": false,
             "type": "array",
@@ -207,6 +207,14 @@
               "type": "string"
             },
             "collectionFormat": "multi"
+          },
+          {
+            "name": "source",
+            "description": "分词来源，1主诉 2现病史",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
           }
         ],
         "tags": [

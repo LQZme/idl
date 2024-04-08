@@ -345,7 +345,7 @@ public final class QiboConsultationServiceGrpc {
 
     /**
      * <pre>
-     * 主诉分词
+     * 主诉、现病史分词
      * </pre>
      */
     public void participle(apollo.qibo_consultation.QiboConsultationClass.ParticipleRequest request,
@@ -490,7 +490,7 @@ public final class QiboConsultationServiceGrpc {
 
     /**
      * <pre>
-     * 主诉分词
+     * 主诉、现病史分词
      * </pre>
      */
     public void participle(apollo.qibo_consultation.QiboConsultationClass.ParticipleRequest request,
@@ -576,7 +576,7 @@ public final class QiboConsultationServiceGrpc {
 
     /**
      * <pre>
-     * 主诉分词
+     * 主诉、现病史分词
      * </pre>
      */
     public apollo.qibo_consultation.QiboConsultationClass.ParticipleResponse participle(apollo.qibo_consultation.QiboConsultationClass.ParticipleRequest request) {
@@ -667,7 +667,7 @@ public final class QiboConsultationServiceGrpc {
 
     /**
      * <pre>
-     * 主诉分词
+     * 主诉、现病史分词
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<apollo.qibo_consultation.QiboConsultationClass.ParticipleResponse> participle(
