@@ -12,13 +12,13 @@ service ExternalTreatmentPlanService {
   // 获取全部外治类型
   rpc GetTypeList(google.protobuf.Empty) returns(ExternalTreatmentPlanTypeResp) {
     option (google.api.http) = {
-      get: "/v1/external_treatment_plan/type"
+      get: "/v1/external_treatment_plan/fetch/type"
     };
   };
   // 获取机构支持的外治详情
   rpc GetDetails(ExternalTreatmentPlanInfoReq) returns(ListPlanResponse) {
     option (google.api.http) = {
-      get: "/v1/external_treatment_plan/info"
+      get: "/v1/external_treatment_plan/fetch/info"
     };
   };
   // 根据方案编码获取方案详情
