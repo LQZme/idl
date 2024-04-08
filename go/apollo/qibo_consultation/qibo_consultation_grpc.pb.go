@@ -34,7 +34,7 @@ type QiboConsultationServiceClient interface {
 	Feedback(ctx context.Context, in *QiboFeedbackRecord, opts ...grpc.CallOption) (*QiboFeedbackRecord, error)
 	// 获取最近一次各检查结果
 	GetLastChecks(ctx context.Context, in *GetLastChecksStatusRequest, opts ...grpc.CallOption) (*GetLastChecksStatusResponse, error)
-	// 主诉分词
+	// 主诉、现病史分词
 	Participle(ctx context.Context, in *ParticipleRequest, opts ...grpc.CallOption) (*ParticipleResponse, error)
 }
 
@@ -124,7 +124,7 @@ type QiboConsultationServiceServer interface {
 	Feedback(context.Context, *QiboFeedbackRecord) (*QiboFeedbackRecord, error)
 	// 获取最近一次各检查结果
 	GetLastChecks(context.Context, *GetLastChecksStatusRequest) (*GetLastChecksStatusResponse, error)
-	// 主诉分词
+	// 主诉、现病史分词
 	Participle(context.Context, *ParticipleRequest) (*ParticipleResponse, error)
 	mustEmbedUnimplementedQiboConsultationServiceServer()
 }

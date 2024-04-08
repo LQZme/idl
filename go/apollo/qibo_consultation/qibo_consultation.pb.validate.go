@@ -2077,6 +2077,8 @@ func (m *ParticipleRequest) validate(all bool) error {
 
 	var errors []error
 
+	// no validation rules for Source
+
 	if len(errors) > 0 {
 		return ParticipleRequestMultiError(errors)
 	}

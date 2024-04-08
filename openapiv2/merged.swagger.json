@@ -10243,14 +10243,22 @@
 				"parameters": [
 					{
 						"collectionFormat": "multi",
-						"description": "主诉",
+						"description": "分词内容",
 						"in": "query",
 						"items": {
 							"type": "string"
 						},
-						"name": "chief_complaints",
+						"name": "contents",
 						"required": false,
 						"type": "array"
+					},
+					{
+						"description": "分词来源，1主诉 2现病史",
+						"format": "int64",
+						"in": "query",
+						"name": "source",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -10267,7 +10275,7 @@
 						}
 					}
 				},
-				"summary": "主诉分词",
+				"summary": "主诉、现病史分词",
 				"tags": [
 					"QiboConsultationService"
 				]

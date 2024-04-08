@@ -23546,44 +23546,54 @@ public final class QiboConsultationClass {
 
     /**
      * <pre>
-     * 主诉
+     * 分词内容
      * </pre>
      *
-     * <code>repeated string chief_complaints = 1;</code>
-     * @return A list containing the chiefComplaints.
+     * <code>repeated string contents = 1;</code>
+     * @return A list containing the contents.
      */
     java.util.List<java.lang.String>
-        getChiefComplaintsList();
+        getContentsList();
     /**
      * <pre>
-     * 主诉
+     * 分词内容
      * </pre>
      *
-     * <code>repeated string chief_complaints = 1;</code>
-     * @return The count of chiefComplaints.
+     * <code>repeated string contents = 1;</code>
+     * @return The count of contents.
      */
-    int getChiefComplaintsCount();
+    int getContentsCount();
     /**
      * <pre>
-     * 主诉
+     * 分词内容
      * </pre>
      *
-     * <code>repeated string chief_complaints = 1;</code>
+     * <code>repeated string contents = 1;</code>
      * @param index The index of the element to return.
-     * @return The chiefComplaints at the given index.
+     * @return The contents at the given index.
      */
-    java.lang.String getChiefComplaints(int index);
+    java.lang.String getContents(int index);
     /**
      * <pre>
-     * 主诉
+     * 分词内容
      * </pre>
      *
-     * <code>repeated string chief_complaints = 1;</code>
+     * <code>repeated string contents = 1;</code>
      * @param index The index of the value to return.
-     * @return The bytes of the chiefComplaints at the given index.
+     * @return The bytes of the contents at the given index.
      */
     com.google.protobuf.ByteString
-        getChiefComplaintsBytes(int index);
+        getContentsBytes(int index);
+
+    /**
+     * <pre>
+     * 分词来源，1主诉 2现病史
+     * </pre>
+     *
+     * <code>int64 source = 2;</code>
+     * @return The source.
+     */
+    long getSource();
   }
   /**
    * Protobuf type {@code apollo.qibo_consultation.ParticipleRequest}
@@ -23598,7 +23608,7 @@ public final class QiboConsultationClass {
       super(builder);
     }
     private ParticipleRequest() {
-      chiefComplaints_ =
+      contents_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
     }
 
@@ -23622,57 +23632,72 @@ public final class QiboConsultationClass {
               apollo.qibo_consultation.QiboConsultationClass.ParticipleRequest.class, apollo.qibo_consultation.QiboConsultationClass.ParticipleRequest.Builder.class);
     }
 
-    public static final int CHIEF_COMPLAINTS_FIELD_NUMBER = 1;
+    public static final int CONTENTS_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private com.google.protobuf.LazyStringArrayList chiefComplaints_ =
+    private com.google.protobuf.LazyStringArrayList contents_ =
         com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <pre>
-     * 主诉
+     * 分词内容
      * </pre>
      *
-     * <code>repeated string chief_complaints = 1;</code>
-     * @return A list containing the chiefComplaints.
+     * <code>repeated string contents = 1;</code>
+     * @return A list containing the contents.
      */
     public com.google.protobuf.ProtocolStringList
-        getChiefComplaintsList() {
-      return chiefComplaints_;
+        getContentsList() {
+      return contents_;
     }
     /**
      * <pre>
-     * 主诉
+     * 分词内容
      * </pre>
      *
-     * <code>repeated string chief_complaints = 1;</code>
-     * @return The count of chiefComplaints.
+     * <code>repeated string contents = 1;</code>
+     * @return The count of contents.
      */
-    public int getChiefComplaintsCount() {
-      return chiefComplaints_.size();
+    public int getContentsCount() {
+      return contents_.size();
     }
     /**
      * <pre>
-     * 主诉
+     * 分词内容
      * </pre>
      *
-     * <code>repeated string chief_complaints = 1;</code>
+     * <code>repeated string contents = 1;</code>
      * @param index The index of the element to return.
-     * @return The chiefComplaints at the given index.
+     * @return The contents at the given index.
      */
-    public java.lang.String getChiefComplaints(int index) {
-      return chiefComplaints_.get(index);
+    public java.lang.String getContents(int index) {
+      return contents_.get(index);
     }
     /**
      * <pre>
-     * 主诉
+     * 分词内容
      * </pre>
      *
-     * <code>repeated string chief_complaints = 1;</code>
+     * <code>repeated string contents = 1;</code>
      * @param index The index of the value to return.
-     * @return The bytes of the chiefComplaints at the given index.
+     * @return The bytes of the contents at the given index.
      */
     public com.google.protobuf.ByteString
-        getChiefComplaintsBytes(int index) {
-      return chiefComplaints_.getByteString(index);
+        getContentsBytes(int index) {
+      return contents_.getByteString(index);
+    }
+
+    public static final int SOURCE_FIELD_NUMBER = 2;
+    private long source_ = 0L;
+    /**
+     * <pre>
+     * 分词来源，1主诉 2现病史
+     * </pre>
+     *
+     * <code>int64 source = 2;</code>
+     * @return The source.
+     */
+    @java.lang.Override
+    public long getSource() {
+      return source_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -23689,8 +23714,11 @@ public final class QiboConsultationClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < chiefComplaints_.size(); i++) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, chiefComplaints_.getRaw(i));
+      for (int i = 0; i < contents_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, contents_.getRaw(i));
+      }
+      if (source_ != 0L) {
+        output.writeInt64(2, source_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -23703,11 +23731,15 @@ public final class QiboConsultationClass {
       size = 0;
       {
         int dataSize = 0;
-        for (int i = 0; i < chiefComplaints_.size(); i++) {
-          dataSize += computeStringSizeNoTag(chiefComplaints_.getRaw(i));
+        for (int i = 0; i < contents_.size(); i++) {
+          dataSize += computeStringSizeNoTag(contents_.getRaw(i));
         }
         size += dataSize;
-        size += 1 * getChiefComplaintsList().size();
+        size += 1 * getContentsList().size();
+      }
+      if (source_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(2, source_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -23724,8 +23756,10 @@ public final class QiboConsultationClass {
       }
       apollo.qibo_consultation.QiboConsultationClass.ParticipleRequest other = (apollo.qibo_consultation.QiboConsultationClass.ParticipleRequest) obj;
 
-      if (!getChiefComplaintsList()
-          .equals(other.getChiefComplaintsList())) return false;
+      if (!getContentsList()
+          .equals(other.getContentsList())) return false;
+      if (getSource()
+          != other.getSource()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -23737,10 +23771,13 @@ public final class QiboConsultationClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getChiefComplaintsCount() > 0) {
-        hash = (37 * hash) + CHIEF_COMPLAINTS_FIELD_NUMBER;
-        hash = (53 * hash) + getChiefComplaintsList().hashCode();
+      if (getContentsCount() > 0) {
+        hash = (37 * hash) + CONTENTS_FIELD_NUMBER;
+        hash = (53 * hash) + getContentsList().hashCode();
       }
+      hash = (37 * hash) + SOURCE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getSource());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -23872,8 +23909,9 @@ public final class QiboConsultationClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        chiefComplaints_ =
+        contents_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
+        source_ = 0L;
         return this;
       }
 
@@ -23908,8 +23946,11 @@ public final class QiboConsultationClass {
       private void buildPartial0(apollo.qibo_consultation.QiboConsultationClass.ParticipleRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          chiefComplaints_.makeImmutable();
-          result.chiefComplaints_ = chiefComplaints_;
+          contents_.makeImmutable();
+          result.contents_ = contents_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.source_ = source_;
         }
       }
 
@@ -23957,15 +23998,18 @@ public final class QiboConsultationClass {
 
       public Builder mergeFrom(apollo.qibo_consultation.QiboConsultationClass.ParticipleRequest other) {
         if (other == apollo.qibo_consultation.QiboConsultationClass.ParticipleRequest.getDefaultInstance()) return this;
-        if (!other.chiefComplaints_.isEmpty()) {
-          if (chiefComplaints_.isEmpty()) {
-            chiefComplaints_ = other.chiefComplaints_;
+        if (!other.contents_.isEmpty()) {
+          if (contents_.isEmpty()) {
+            contents_ = other.contents_;
             bitField0_ |= 0x00000001;
           } else {
-            ensureChiefComplaintsIsMutable();
-            chiefComplaints_.addAll(other.chiefComplaints_);
+            ensureContentsIsMutable();
+            contents_.addAll(other.contents_);
           }
           onChanged();
+        }
+        if (other.getSource() != 0L) {
+          setSource(other.getSource());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -23995,10 +24039,15 @@ public final class QiboConsultationClass {
                 break;
               case 10: {
                 java.lang.String s = input.readStringRequireUtf8();
-                ensureChiefComplaintsIsMutable();
-                chiefComplaints_.add(s);
+                ensureContentsIsMutable();
+                contents_.add(s);
                 break;
               } // case 10
+              case 16: {
+                source_ = input.readInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -24016,128 +24065,128 @@ public final class QiboConsultationClass {
       }
       private int bitField0_;
 
-      private com.google.protobuf.LazyStringArrayList chiefComplaints_ =
+      private com.google.protobuf.LazyStringArrayList contents_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-      private void ensureChiefComplaintsIsMutable() {
-        if (!chiefComplaints_.isModifiable()) {
-          chiefComplaints_ = new com.google.protobuf.LazyStringArrayList(chiefComplaints_);
+      private void ensureContentsIsMutable() {
+        if (!contents_.isModifiable()) {
+          contents_ = new com.google.protobuf.LazyStringArrayList(contents_);
         }
         bitField0_ |= 0x00000001;
       }
       /**
        * <pre>
-       * 主诉
+       * 分词内容
        * </pre>
        *
-       * <code>repeated string chief_complaints = 1;</code>
-       * @return A list containing the chiefComplaints.
+       * <code>repeated string contents = 1;</code>
+       * @return A list containing the contents.
        */
       public com.google.protobuf.ProtocolStringList
-          getChiefComplaintsList() {
-        chiefComplaints_.makeImmutable();
-        return chiefComplaints_;
+          getContentsList() {
+        contents_.makeImmutable();
+        return contents_;
       }
       /**
        * <pre>
-       * 主诉
+       * 分词内容
        * </pre>
        *
-       * <code>repeated string chief_complaints = 1;</code>
-       * @return The count of chiefComplaints.
+       * <code>repeated string contents = 1;</code>
+       * @return The count of contents.
        */
-      public int getChiefComplaintsCount() {
-        return chiefComplaints_.size();
+      public int getContentsCount() {
+        return contents_.size();
       }
       /**
        * <pre>
-       * 主诉
+       * 分词内容
        * </pre>
        *
-       * <code>repeated string chief_complaints = 1;</code>
+       * <code>repeated string contents = 1;</code>
        * @param index The index of the element to return.
-       * @return The chiefComplaints at the given index.
+       * @return The contents at the given index.
        */
-      public java.lang.String getChiefComplaints(int index) {
-        return chiefComplaints_.get(index);
+      public java.lang.String getContents(int index) {
+        return contents_.get(index);
       }
       /**
        * <pre>
-       * 主诉
+       * 分词内容
        * </pre>
        *
-       * <code>repeated string chief_complaints = 1;</code>
+       * <code>repeated string contents = 1;</code>
        * @param index The index of the value to return.
-       * @return The bytes of the chiefComplaints at the given index.
+       * @return The bytes of the contents at the given index.
        */
       public com.google.protobuf.ByteString
-          getChiefComplaintsBytes(int index) {
-        return chiefComplaints_.getByteString(index);
+          getContentsBytes(int index) {
+        return contents_.getByteString(index);
       }
       /**
        * <pre>
-       * 主诉
+       * 分词内容
        * </pre>
        *
-       * <code>repeated string chief_complaints = 1;</code>
+       * <code>repeated string contents = 1;</code>
        * @param index The index to set the value at.
-       * @param value The chiefComplaints to set.
+       * @param value The contents to set.
        * @return This builder for chaining.
        */
-      public Builder setChiefComplaints(
+      public Builder setContents(
           int index, java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        ensureChiefComplaintsIsMutable();
-        chiefComplaints_.set(index, value);
+        ensureContentsIsMutable();
+        contents_.set(index, value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 主诉
+       * 分词内容
        * </pre>
        *
-       * <code>repeated string chief_complaints = 1;</code>
-       * @param value The chiefComplaints to add.
+       * <code>repeated string contents = 1;</code>
+       * @param value The contents to add.
        * @return This builder for chaining.
        */
-      public Builder addChiefComplaints(
+      public Builder addContents(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        ensureChiefComplaintsIsMutable();
-        chiefComplaints_.add(value);
+        ensureContentsIsMutable();
+        contents_.add(value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 主诉
+       * 分词内容
        * </pre>
        *
-       * <code>repeated string chief_complaints = 1;</code>
-       * @param values The chiefComplaints to add.
+       * <code>repeated string contents = 1;</code>
+       * @param values The contents to add.
        * @return This builder for chaining.
        */
-      public Builder addAllChiefComplaints(
+      public Builder addAllContents(
           java.lang.Iterable<java.lang.String> values) {
-        ensureChiefComplaintsIsMutable();
+        ensureContentsIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, chiefComplaints_);
+            values, contents_);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 主诉
+       * 分词内容
        * </pre>
        *
-       * <code>repeated string chief_complaints = 1;</code>
+       * <code>repeated string contents = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearChiefComplaints() {
-        chiefComplaints_ =
+      public Builder clearContents() {
+        contents_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000001);;
         onChanged();
@@ -24145,20 +24194,64 @@ public final class QiboConsultationClass {
       }
       /**
        * <pre>
-       * 主诉
+       * 分词内容
        * </pre>
        *
-       * <code>repeated string chief_complaints = 1;</code>
-       * @param value The bytes of the chiefComplaints to add.
+       * <code>repeated string contents = 1;</code>
+       * @param value The bytes of the contents to add.
        * @return This builder for chaining.
        */
-      public Builder addChiefComplaintsBytes(
+      public Builder addContentsBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        ensureChiefComplaintsIsMutable();
-        chiefComplaints_.add(value);
+        ensureContentsIsMutable();
+        contents_.add(value);
         bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private long source_ ;
+      /**
+       * <pre>
+       * 分词来源，1主诉 2现病史
+       * </pre>
+       *
+       * <code>int64 source = 2;</code>
+       * @return The source.
+       */
+      @java.lang.Override
+      public long getSource() {
+        return source_;
+      }
+      /**
+       * <pre>
+       * 分词来源，1主诉 2现病史
+       * </pre>
+       *
+       * <code>int64 source = 2;</code>
+       * @param value The source to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSource(long value) {
+
+        source_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 分词来源，1主诉 2现病史
+       * </pre>
+       *
+       * <code>int64 source = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSource() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        source_ = 0L;
         onChanged();
         return this;
       }
@@ -25099,43 +25192,43 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
       "ChecksStatusResponse\0222\n\005items\030\001 \003(\0132#.ap" +
       "ollo.qibo_consultation.CheckInfo\"A\n\tChec" +
       "kInfo\022\020\n\010check_id\030\001 \001(\t\022\016\n\006status\030\002 \001(\003\022" +
-      "\022\n\ncheck_type\030\003 \001(\003\"-\n\021ParticipleRequest" +
-      "\022\030\n\020chief_complaints\030\001 \003(\t\"\271\001\n\022Participl" +
-      "eResponse\022H\n\006result\030\001 \003(\01328.apollo.qibo_" +
-      "consultation.ParticipleResponse.ResultEn" +
-      "try\032Y\n\013ResultEntry\022\013\n\003key\030\001 \001(\t\0229\n\005value" +
-      "\030\002 \001(\0132*.apollo.qibo_consultation.MainSu" +
-      "itResponse:\0028\0012\252\010\n\027QiboConsultationServi" +
-      "ce\022\217\001\n\014Consultation\022-.apollo.qibo_consul" +
-      "tation.ConsultationRequest\032..apollo.qibo" +
-      "_consultation.ConsultationResponse\" \202\323\344\223" +
-      "\002\032\"\025/v1/qibo/consultation:\001*\022\212\001\n\010MainSui" +
-      "t\022).apollo.qibo_consultation.MainSuitReq" +
-      "uest\032*.apollo.qibo_consultation.MainSuit" +
-      "Response\"\'\202\323\344\223\002!\022\037/v1/qibo/consultation/" +
-      "main_suit\022\237\001\n\tDiagnosis\022-.apollo.qibo_co" +
-      "nsultation.ConsultationRequest\032D.apollo." +
-      "assisted_consultation.GetDiseaseInfoAndT" +
-      "reatmentPlanResponse\"\035\202\323\344\223\002\027\"\022/v1/qibo/d" +
-      "iagnosis:\001*\022\242\001\n\022TreatmentRecommend\022-.apo" +
-      "llo.qibo_consultation.ConsultationReques" +
-      "t\0324.apollo.qibo_consultation.TreatmentRe" +
-      "commendResponse\"\'\202\323\344\223\002!\"\034/v1/qibo/treatm" +
-      "ent_recommend:\001*\022\204\001\n\010Feedback\022,.apollo.q" +
-      "ibo_consultation.QiboFeedbackRecord\032,.ap" +
-      "ollo.qibo_consultation.QiboFeedbackRecor" +
-      "d\"\034\202\323\344\223\002\026\"\021/v1/qibo/feedback:\001*\022\232\001\n\rGetL" +
-      "astChecks\0224.apollo.qibo_consultation.Get" +
-      "LastChecksStatusRequest\0325.apollo.qibo_co" +
-      "nsultation.GetLastChecksStatusResponse\"\034" +
-      "\202\323\344\223\002\026\022\024/v1/qibo/last_checks\022\204\001\n\nPartici" +
-      "ple\022+.apollo.qibo_consultation.Participl" +
-      "eRequest\032,.apollo.qibo_consultation.Part" +
-      "icipleResponse\"\033\202\323\344\223\002\025\022\023/v1/qibo/partici" +
-      "pleBm\n\030apollo.qibo_consultationB\025QiboCon" +
-      "sultationClassZ:gitlab.yzygs.com/physici" +
-      "an/idl/go/apollo/qibo_consultationb\006prot" +
-      "o3"
+      "\022\n\ncheck_type\030\003 \001(\003\"5\n\021ParticipleRequest" +
+      "\022\020\n\010contents\030\001 \003(\t\022\016\n\006source\030\002 \001(\003\"\271\001\n\022P" +
+      "articipleResponse\022H\n\006result\030\001 \003(\01328.apol" +
+      "lo.qibo_consultation.ParticipleResponse." +
+      "ResultEntry\032Y\n\013ResultEntry\022\013\n\003key\030\001 \001(\t\022" +
+      "9\n\005value\030\002 \001(\0132*.apollo.qibo_consultatio" +
+      "n.MainSuitResponse:\0028\0012\252\010\n\027QiboConsultat" +
+      "ionService\022\217\001\n\014Consultation\022-.apollo.qib" +
+      "o_consultation.ConsultationRequest\032..apo" +
+      "llo.qibo_consultation.ConsultationRespon" +
+      "se\" \202\323\344\223\002\032\"\025/v1/qibo/consultation:\001*\022\212\001\n" +
+      "\010MainSuit\022).apollo.qibo_consultation.Mai" +
+      "nSuitRequest\032*.apollo.qibo_consultation." +
+      "MainSuitResponse\"\'\202\323\344\223\002!\022\037/v1/qibo/consu" +
+      "ltation/main_suit\022\237\001\n\tDiagnosis\022-.apollo" +
+      ".qibo_consultation.ConsultationRequest\032D" +
+      ".apollo.assisted_consultation.GetDisease" +
+      "InfoAndTreatmentPlanResponse\"\035\202\323\344\223\002\027\"\022/v" +
+      "1/qibo/diagnosis:\001*\022\242\001\n\022TreatmentRecomme" +
+      "nd\022-.apollo.qibo_consultation.Consultati" +
+      "onRequest\0324.apollo.qibo_consultation.Tre" +
+      "atmentRecommendResponse\"\'\202\323\344\223\002!\"\034/v1/qib" +
+      "o/treatment_recommend:\001*\022\204\001\n\010Feedback\022,." +
+      "apollo.qibo_consultation.QiboFeedbackRec" +
+      "ord\032,.apollo.qibo_consultation.QiboFeedb" +
+      "ackRecord\"\034\202\323\344\223\002\026\"\021/v1/qibo/feedback:\001*\022" +
+      "\232\001\n\rGetLastChecks\0224.apollo.qibo_consulta" +
+      "tion.GetLastChecksStatusRequest\0325.apollo" +
+      ".qibo_consultation.GetLastChecksStatusRe" +
+      "sponse\"\034\202\323\344\223\002\026\022\024/v1/qibo/last_checks\022\204\001\n" +
+      "\nParticiple\022+.apollo.qibo_consultation.P" +
+      "articipleRequest\032,.apollo.qibo_consultat" +
+      "ion.ParticipleResponse\"\033\202\323\344\223\002\025\022\023/v1/qibo" +
+      "/participleBm\n\030apollo.qibo_consultationB" +
+      "\025QiboConsultationClassZ:gitlab.yzygs.com" +
+      "/physician/idl/go/apollo/qibo_consultati" +
+      "onb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -25227,7 +25320,7 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
     internal_static_apollo_qibo_consultation_ParticipleRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_qibo_consultation_ParticipleRequest_descriptor,
-        new java.lang.String[] { "ChiefComplaints", });
+        new java.lang.String[] { "Contents", "Source", });
     internal_static_apollo_qibo_consultation_ParticipleResponse_descriptor =
       getDescriptor().getMessageTypes().get(14);
     internal_static_apollo_qibo_consultation_ParticipleResponse_fieldAccessorTable = new
