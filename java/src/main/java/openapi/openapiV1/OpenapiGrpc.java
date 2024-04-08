@@ -790,6 +790,37 @@ public final class OpenapiGrpc {
     return getExternalTreatmentPlanCancelMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.CreateRequest,
+      apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ExternalTreatmentOrder> getExternalTreatmentExecPlanCreateMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "ExternalTreatmentExecPlanCreate",
+      requestType = apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.CreateRequest.class,
+      responseType = apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ExternalTreatmentOrder.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.CreateRequest,
+      apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ExternalTreatmentOrder> getExternalTreatmentExecPlanCreateMethod() {
+    io.grpc.MethodDescriptor<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.CreateRequest, apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ExternalTreatmentOrder> getExternalTreatmentExecPlanCreateMethod;
+    if ((getExternalTreatmentExecPlanCreateMethod = OpenapiGrpc.getExternalTreatmentExecPlanCreateMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getExternalTreatmentExecPlanCreateMethod = OpenapiGrpc.getExternalTreatmentExecPlanCreateMethod) == null) {
+          OpenapiGrpc.getExternalTreatmentExecPlanCreateMethod = getExternalTreatmentExecPlanCreateMethod =
+              io.grpc.MethodDescriptor.<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.CreateRequest, apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ExternalTreatmentOrder>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ExternalTreatmentExecPlanCreate"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.CreateRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ExternalTreatmentOrder.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("ExternalTreatmentExecPlanCreate"))
+              .build();
+        }
+      }
+    }
+    return getExternalTreatmentExecPlanCreateMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -1072,7 +1103,7 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
-     *创建外治订单
+     *创建外治方案
      * </pre>
      */
     public void externalTreatmentPlanCreate(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan request,
@@ -1082,12 +1113,22 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
-     *取消外治订单
+     *停用外治方案
      * </pre>
      */
     public void externalTreatmentPlanCancel(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanCancelReq request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getExternalTreatmentPlanCancelMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 创建外治订单
+     * </pre>
+     */
+    public void externalTreatmentExecPlanCreate(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.CreateRequest request,
+        io.grpc.stub.StreamObserver<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ExternalTreatmentOrder> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getExternalTreatmentExecPlanCreateMethod(), responseObserver);
     }
 
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
@@ -1267,6 +1308,13 @@ public final class OpenapiGrpc {
                 apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanCancelReq,
                 com.google.protobuf.Empty>(
                   this, METHODID_EXTERNAL_TREATMENT_PLAN_CANCEL)))
+          .addMethod(
+            getExternalTreatmentExecPlanCreateMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.CreateRequest,
+                apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ExternalTreatmentOrder>(
+                  this, METHODID_EXTERNAL_TREATMENT_EXEC_PLAN_CREATE)))
           .build();
     }
   }
@@ -1542,7 +1590,7 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
-     *创建外治订单
+     *创建外治方案
      * </pre>
      */
     public void externalTreatmentPlanCreate(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan request,
@@ -1553,13 +1601,24 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
-     *取消外治订单
+     *停用外治方案
      * </pre>
      */
     public void externalTreatmentPlanCancel(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanCancelReq request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getExternalTreatmentPlanCancelMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 创建外治订单
+     * </pre>
+     */
+    public void externalTreatmentExecPlanCreate(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.CreateRequest request,
+        io.grpc.stub.StreamObserver<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ExternalTreatmentOrder> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getExternalTreatmentExecPlanCreateMethod(), getCallOptions()), request, responseObserver);
     }
   }
 
@@ -1811,7 +1870,7 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
-     *创建外治订单
+     *创建外治方案
      * </pre>
      */
     public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan externalTreatmentPlanCreate(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan request) {
@@ -1821,12 +1880,22 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
-     *取消外治订单
+     *停用外治方案
      * </pre>
      */
     public com.google.protobuf.Empty externalTreatmentPlanCancel(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanCancelReq request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getExternalTreatmentPlanCancelMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 创建外治订单
+     * </pre>
+     */
+    public apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ExternalTreatmentOrder externalTreatmentExecPlanCreate(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.CreateRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getExternalTreatmentExecPlanCreateMethod(), getCallOptions(), request);
     }
   }
 
@@ -2101,7 +2170,7 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
-     *创建外治订单
+     *创建外治方案
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan> externalTreatmentPlanCreate(
@@ -2112,13 +2181,24 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
-     *取消外治订单
+     *停用外治方案
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> externalTreatmentPlanCancel(
         apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanCancelReq request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getExternalTreatmentPlanCancelMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * 创建外治订单
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ExternalTreatmentOrder> externalTreatmentExecPlanCreate(
+        apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.CreateRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getExternalTreatmentExecPlanCreateMethod(), getCallOptions()), request);
     }
   }
 
@@ -2147,6 +2227,7 @@ public final class OpenapiGrpc {
   private static final int METHODID_EXTERNAL_TREATMENT_PLAN_INFO = 22;
   private static final int METHODID_EXTERNAL_TREATMENT_PLAN_CREATE = 23;
   private static final int METHODID_EXTERNAL_TREATMENT_PLAN_CANCEL = 24;
+  private static final int METHODID_EXTERNAL_TREATMENT_EXEC_PLAN_CREATE = 25;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -2265,6 +2346,10 @@ public final class OpenapiGrpc {
           serviceImpl.externalTreatmentPlanCancel((apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanCancelReq) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
+        case METHODID_EXTERNAL_TREATMENT_EXEC_PLAN_CREATE:
+          serviceImpl.externalTreatmentExecPlanCreate((apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.CreateRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ExternalTreatmentOrder>) responseObserver);
+          break;
         default:
           throw new AssertionError();
       }
@@ -2351,6 +2436,7 @@ public final class OpenapiGrpc {
               .addMethod(getExternalTreatmentPlanInfoMethod())
               .addMethod(getExternalTreatmentPlanCreateMethod())
               .addMethod(getExternalTreatmentPlanCancelMethod())
+              .addMethod(getExternalTreatmentExecPlanCreateMethod())
               .build();
         }
       }

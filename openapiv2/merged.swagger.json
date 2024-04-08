@@ -1215,6 +1215,39 @@
 				]
 			}
 		},
+		"/openapi/v1/external_treatment_execution_plan": {
+			"post": {
+				"operationId": "Openapi_ExternalTreatmentExecPlanCreate",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/apolloexternal_treatment_execution_planCreateRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/external_treatment_execution_planExternalTreatmentOrder"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建外治订单",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
 		"/openapi/v1/external_treatment_plan": {
 			"post": {
 				"operationId": "Openapi_ExternalTreatmentPlanCreate",
@@ -1242,7 +1275,7 @@
 						}
 					}
 				},
-				"summary": "创建外治订单",
+				"summary": "创建外治方案",
 				"tags": [
 					"Openapi"
 				]
@@ -1275,7 +1308,7 @@
 						}
 					}
 				},
-				"summary": "取消外治订单",
+				"summary": "停用外治方案",
 				"tags": [
 					"Openapi"
 				]
@@ -11790,6 +11823,35 @@
 				"total": {
 					"format": "int64",
 					"title": "总数",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"apolloexternal_treatment_execution_planCreateRequest": {
+			"properties": {
+				"implement_ids": {
+					"items": {
+						"format": "int64",
+						"type": "string"
+					},
+					"title": "该订单下的项目列表",
+					"type": "array"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"order_no": {
+					"title": "订单编号（his）",
+					"type": "string"
+				},
+				"outpatient_no": {
+					"title": "门诊流水号",
+					"type": "string"
+				},
+				"patient_id": {
+					"title": "患者id 患者表中的patient_id字段",
 					"type": "string"
 				}
 			},

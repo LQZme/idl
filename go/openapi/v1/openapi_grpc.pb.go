@@ -8,6 +8,7 @@ package v1
 
 import (
 	context "context"
+	external_treatment_execution_plan "gitlab.yzygs.com/physician/idl/go/apollo/external_treatment_execution_plan"
 	external_treatment_medical_advice "gitlab.yzygs.com/physician/idl/go/apollo/external_treatment_medical_advice"
 	external_treatment_plan "gitlab.yzygs.com/physician/idl/go/apollo/external_treatment_plan"
 	mechanism_config "gitlab.yzygs.com/physician/idl/go/apollo/mechanism_config"
@@ -78,10 +79,12 @@ type OpenapiClient interface {
 	ExternalTreatmentPlanList(ctx context.Context, in *external_treatment_plan.ListPlanRequest, opts ...grpc.CallOption) (*external_treatment_plan.ListPlanResponse, error)
 	// 获取机构支持的外治详情
 	ExternalTreatmentPlanInfo(ctx context.Context, in *external_treatment_plan.ExternalTreatmentPlanInfoReq, opts ...grpc.CallOption) (*external_treatment_plan.ListPlanResponse, error)
-	// 创建外治订单
+	// 创建外治方案
 	ExternalTreatmentPlanCreate(ctx context.Context, in *external_treatment_plan.ExternalTreatmentPlan, opts ...grpc.CallOption) (*external_treatment_plan.ExternalTreatmentPlan, error)
-	// 取消外治订单
+	// 停用外治方案
 	ExternalTreatmentPlanCancel(ctx context.Context, in *external_treatment_plan.ExternalTreatmentPlanCancelReq, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 创建外治订单
+	ExternalTreatmentExecPlanCreate(ctx context.Context, in *external_treatment_execution_plan.CreateRequest, opts ...grpc.CallOption) (*external_treatment_execution_plan.ExternalTreatmentOrder, error)
 }
 
 type openapiClient struct {
@@ -317,6 +320,15 @@ func (c *openapiClient) ExternalTreatmentPlanCancel(ctx context.Context, in *ext
 	return out, nil
 }
 
+func (c *openapiClient) ExternalTreatmentExecPlanCreate(ctx context.Context, in *external_treatment_execution_plan.CreateRequest, opts ...grpc.CallOption) (*external_treatment_execution_plan.ExternalTreatmentOrder, error) {
+	out := new(external_treatment_execution_plan.ExternalTreatmentOrder)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/ExternalTreatmentExecPlanCreate", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // OpenapiServer is the server API for Openapi service.
 // All implementations must embed UnimplementedOpenapiServer
 // for forward compatibility
@@ -369,10 +381,12 @@ type OpenapiServer interface {
 	ExternalTreatmentPlanList(context.Context, *external_treatment_plan.ListPlanRequest) (*external_treatment_plan.ListPlanResponse, error)
 	// 获取机构支持的外治详情
 	ExternalTreatmentPlanInfo(context.Context, *external_treatment_plan.ExternalTreatmentPlanInfoReq) (*external_treatment_plan.ListPlanResponse, error)
-	// 创建外治订单
+	// 创建外治方案
 	ExternalTreatmentPlanCreate(context.Context, *external_treatment_plan.ExternalTreatmentPlan) (*external_treatment_plan.ExternalTreatmentPlan, error)
-	// 取消外治订单
+	// 停用外治方案
 	ExternalTreatmentPlanCancel(context.Context, *external_treatment_plan.ExternalTreatmentPlanCancelReq) (*emptypb.Empty, error)
+	// 创建外治订单
+	ExternalTreatmentExecPlanCreate(context.Context, *external_treatment_execution_plan.CreateRequest) (*external_treatment_execution_plan.ExternalTreatmentOrder, error)
 	mustEmbedUnimplementedOpenapiServer()
 }
 
@@ -454,6 +468,9 @@ func (UnimplementedOpenapiServer) ExternalTreatmentPlanCreate(context.Context, *
 }
 func (UnimplementedOpenapiServer) ExternalTreatmentPlanCancel(context.Context, *external_treatment_plan.ExternalTreatmentPlanCancelReq) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ExternalTreatmentPlanCancel not implemented")
+}
+func (UnimplementedOpenapiServer) ExternalTreatmentExecPlanCreate(context.Context, *external_treatment_execution_plan.CreateRequest) (*external_treatment_execution_plan.ExternalTreatmentOrder, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method ExternalTreatmentExecPlanCreate not implemented")
 }
 func (UnimplementedOpenapiServer) mustEmbedUnimplementedOpenapiServer() {}
 
@@ -918,6 +935,24 @@ func _Openapi_ExternalTreatmentPlanCancel_Handler(srv interface{}, ctx context.C
 	return interceptor(ctx, in, info, handler)
 }
 
+func _Openapi_ExternalTreatmentExecPlanCreate_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(external_treatment_execution_plan.CreateRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).ExternalTreatmentExecPlanCreate(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/ExternalTreatmentExecPlanCreate",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).ExternalTreatmentExecPlanCreate(ctx, req.(*external_treatment_execution_plan.CreateRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // Openapi_ServiceDesc is the grpc.ServiceDesc for Openapi service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -1024,6 +1059,10 @@ var Openapi_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "ExternalTreatmentPlanCancel",
 			Handler:    _Openapi_ExternalTreatmentPlanCancel_Handler,
+		},
+		{
+			MethodName: "ExternalTreatmentExecPlanCreate",
+			Handler:    _Openapi_ExternalTreatmentExecPlanCreate_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
