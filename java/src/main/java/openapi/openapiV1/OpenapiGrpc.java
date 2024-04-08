@@ -325,29 +325,29 @@ public final class OpenapiGrpc {
     return getMedicalRecordFileMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<apollo.check_dict.CheckDictClass.MechanismCheckDictRequest,
-      apollo.check_dict.CheckDictClass.CheckDictListResponse> getCheckTypeFromMechanismMethod;
+  private static volatile io.grpc.MethodDescriptor<apollo.mechanism_config.MechanismConfigClass.MechanismConfigListRequest,
+      apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse> getCheckTypeFromMechanismMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "CheckTypeFromMechanism",
-      requestType = apollo.check_dict.CheckDictClass.MechanismCheckDictRequest.class,
-      responseType = apollo.check_dict.CheckDictClass.CheckDictListResponse.class,
+      requestType = apollo.mechanism_config.MechanismConfigClass.MechanismConfigListRequest.class,
+      responseType = apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.check_dict.CheckDictClass.MechanismCheckDictRequest,
-      apollo.check_dict.CheckDictClass.CheckDictListResponse> getCheckTypeFromMechanismMethod() {
-    io.grpc.MethodDescriptor<apollo.check_dict.CheckDictClass.MechanismCheckDictRequest, apollo.check_dict.CheckDictClass.CheckDictListResponse> getCheckTypeFromMechanismMethod;
+  public static io.grpc.MethodDescriptor<apollo.mechanism_config.MechanismConfigClass.MechanismConfigListRequest,
+      apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse> getCheckTypeFromMechanismMethod() {
+    io.grpc.MethodDescriptor<apollo.mechanism_config.MechanismConfigClass.MechanismConfigListRequest, apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse> getCheckTypeFromMechanismMethod;
     if ((getCheckTypeFromMechanismMethod = OpenapiGrpc.getCheckTypeFromMechanismMethod) == null) {
       synchronized (OpenapiGrpc.class) {
         if ((getCheckTypeFromMechanismMethod = OpenapiGrpc.getCheckTypeFromMechanismMethod) == null) {
           OpenapiGrpc.getCheckTypeFromMechanismMethod = getCheckTypeFromMechanismMethod =
-              io.grpc.MethodDescriptor.<apollo.check_dict.CheckDictClass.MechanismCheckDictRequest, apollo.check_dict.CheckDictClass.CheckDictListResponse>newBuilder()
+              io.grpc.MethodDescriptor.<apollo.mechanism_config.MechanismConfigClass.MechanismConfigListRequest, apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CheckTypeFromMechanism"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.check_dict.CheckDictClass.MechanismCheckDictRequest.getDefaultInstance()))
+                  apollo.mechanism_config.MechanismConfigClass.MechanismConfigListRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.check_dict.CheckDictClass.CheckDictListResponse.getDefaultInstance()))
+                  apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.getDefaultInstance()))
               .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("CheckTypeFromMechanism"))
               .build();
         }
@@ -356,29 +356,29 @@ public final class OpenapiGrpc {
     return getCheckTypeFromMechanismMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<apollo.report.ReportOuterClass.MechanismCheckReq,
-      apollo.report.ReportOuterClass.ListResponse> getCheckReportFromMechanismMethod;
+  private static volatile io.grpc.MethodDescriptor<apollo.mechanism_config.MechanismConfigClass.MechanismConfigListRequest,
+      apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse> getCheckReportFromMechanismMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "CheckReportFromMechanism",
-      requestType = apollo.report.ReportOuterClass.MechanismCheckReq.class,
-      responseType = apollo.report.ReportOuterClass.ListResponse.class,
+      requestType = apollo.mechanism_config.MechanismConfigClass.MechanismConfigListRequest.class,
+      responseType = apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.report.ReportOuterClass.MechanismCheckReq,
-      apollo.report.ReportOuterClass.ListResponse> getCheckReportFromMechanismMethod() {
-    io.grpc.MethodDescriptor<apollo.report.ReportOuterClass.MechanismCheckReq, apollo.report.ReportOuterClass.ListResponse> getCheckReportFromMechanismMethod;
+  public static io.grpc.MethodDescriptor<apollo.mechanism_config.MechanismConfigClass.MechanismConfigListRequest,
+      apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse> getCheckReportFromMechanismMethod() {
+    io.grpc.MethodDescriptor<apollo.mechanism_config.MechanismConfigClass.MechanismConfigListRequest, apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse> getCheckReportFromMechanismMethod;
     if ((getCheckReportFromMechanismMethod = OpenapiGrpc.getCheckReportFromMechanismMethod) == null) {
       synchronized (OpenapiGrpc.class) {
         if ((getCheckReportFromMechanismMethod = OpenapiGrpc.getCheckReportFromMechanismMethod) == null) {
           OpenapiGrpc.getCheckReportFromMechanismMethod = getCheckReportFromMechanismMethod =
-              io.grpc.MethodDescriptor.<apollo.report.ReportOuterClass.MechanismCheckReq, apollo.report.ReportOuterClass.ListResponse>newBuilder()
+              io.grpc.MethodDescriptor.<apollo.mechanism_config.MechanismConfigClass.MechanismConfigListRequest, apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CheckReportFromMechanism"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.report.ReportOuterClass.MechanismCheckReq.getDefaultInstance()))
+                  apollo.mechanism_config.MechanismConfigClass.MechanismConfigListRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.report.ReportOuterClass.ListResponse.getDefaultInstance()))
+                  apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.getDefaultInstance()))
               .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("CheckReportFromMechanism"))
               .build();
         }
@@ -944,8 +944,8 @@ public final class OpenapiGrpc {
      *根据机构号获取支持的检查类型
      * </pre>
      */
-    public void checkTypeFromMechanism(apollo.check_dict.CheckDictClass.MechanismCheckDictRequest request,
-        io.grpc.stub.StreamObserver<apollo.check_dict.CheckDictClass.CheckDictListResponse> responseObserver) {
+    public void checkTypeFromMechanism(apollo.mechanism_config.MechanismConfigClass.MechanismConfigListRequest request,
+        io.grpc.stub.StreamObserver<apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCheckTypeFromMechanismMethod(), responseObserver);
     }
 
@@ -954,8 +954,8 @@ public final class OpenapiGrpc {
      *根据机构号获取某个类型检查配置的报告列表
      * </pre>
      */
-    public void checkReportFromMechanism(apollo.report.ReportOuterClass.MechanismCheckReq request,
-        io.grpc.stub.StreamObserver<apollo.report.ReportOuterClass.ListResponse> responseObserver) {
+    public void checkReportFromMechanism(apollo.mechanism_config.MechanismConfigClass.MechanismConfigListRequest request,
+        io.grpc.stub.StreamObserver<apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCheckReportFromMechanismMethod(), responseObserver);
     }
 
@@ -1166,15 +1166,15 @@ public final class OpenapiGrpc {
             getCheckTypeFromMechanismMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                apollo.check_dict.CheckDictClass.MechanismCheckDictRequest,
-                apollo.check_dict.CheckDictClass.CheckDictListResponse>(
+                apollo.mechanism_config.MechanismConfigClass.MechanismConfigListRequest,
+                apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse>(
                   this, METHODID_CHECK_TYPE_FROM_MECHANISM)))
           .addMethod(
             getCheckReportFromMechanismMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                apollo.report.ReportOuterClass.MechanismCheckReq,
-                apollo.report.ReportOuterClass.ListResponse>(
+                apollo.mechanism_config.MechanismConfigClass.MechanismConfigListRequest,
+                apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse>(
                   this, METHODID_CHECK_REPORT_FROM_MECHANISM)))
           .addMethod(
             getCreatePatientCheckMethod(),
@@ -1401,8 +1401,8 @@ public final class OpenapiGrpc {
      *根据机构号获取支持的检查类型
      * </pre>
      */
-    public void checkTypeFromMechanism(apollo.check_dict.CheckDictClass.MechanismCheckDictRequest request,
-        io.grpc.stub.StreamObserver<apollo.check_dict.CheckDictClass.CheckDictListResponse> responseObserver) {
+    public void checkTypeFromMechanism(apollo.mechanism_config.MechanismConfigClass.MechanismConfigListRequest request,
+        io.grpc.stub.StreamObserver<apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getCheckTypeFromMechanismMethod(), getCallOptions()), request, responseObserver);
     }
@@ -1412,8 +1412,8 @@ public final class OpenapiGrpc {
      *根据机构号获取某个类型检查配置的报告列表
      * </pre>
      */
-    public void checkReportFromMechanism(apollo.report.ReportOuterClass.MechanismCheckReq request,
-        io.grpc.stub.StreamObserver<apollo.report.ReportOuterClass.ListResponse> responseObserver) {
+    public void checkReportFromMechanism(apollo.mechanism_config.MechanismConfigClass.MechanismConfigListRequest request,
+        io.grpc.stub.StreamObserver<apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getCheckReportFromMechanismMethod(), getCallOptions()), request, responseObserver);
     }
@@ -1683,7 +1683,7 @@ public final class OpenapiGrpc {
      *根据机构号获取支持的检查类型
      * </pre>
      */
-    public apollo.check_dict.CheckDictClass.CheckDictListResponse checkTypeFromMechanism(apollo.check_dict.CheckDictClass.MechanismCheckDictRequest request) {
+    public apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse checkTypeFromMechanism(apollo.mechanism_config.MechanismConfigClass.MechanismConfigListRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getCheckTypeFromMechanismMethod(), getCallOptions(), request);
     }
@@ -1693,7 +1693,7 @@ public final class OpenapiGrpc {
      *根据机构号获取某个类型检查配置的报告列表
      * </pre>
      */
-    public apollo.report.ReportOuterClass.ListResponse checkReportFromMechanism(apollo.report.ReportOuterClass.MechanismCheckReq request) {
+    public apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse checkReportFromMechanism(apollo.mechanism_config.MechanismConfigClass.MechanismConfigListRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getCheckReportFromMechanismMethod(), getCallOptions(), request);
     }
@@ -1960,8 +1960,8 @@ public final class OpenapiGrpc {
      *根据机构号获取支持的检查类型
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<apollo.check_dict.CheckDictClass.CheckDictListResponse> checkTypeFromMechanism(
-        apollo.check_dict.CheckDictClass.MechanismCheckDictRequest request) {
+    public com.google.common.util.concurrent.ListenableFuture<apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse> checkTypeFromMechanism(
+        apollo.mechanism_config.MechanismConfigClass.MechanismConfigListRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getCheckTypeFromMechanismMethod(), getCallOptions()), request);
     }
@@ -1971,8 +1971,8 @@ public final class OpenapiGrpc {
      *根据机构号获取某个类型检查配置的报告列表
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<apollo.report.ReportOuterClass.ListResponse> checkReportFromMechanism(
-        apollo.report.ReportOuterClass.MechanismCheckReq request) {
+    public com.google.common.util.concurrent.ListenableFuture<apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse> checkReportFromMechanism(
+        apollo.mechanism_config.MechanismConfigClass.MechanismConfigListRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getCheckReportFromMechanismMethod(), getCallOptions()), request);
     }
@@ -2206,12 +2206,12 @@ public final class OpenapiGrpc {
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_CHECK_TYPE_FROM_MECHANISM:
-          serviceImpl.checkTypeFromMechanism((apollo.check_dict.CheckDictClass.MechanismCheckDictRequest) request,
-              (io.grpc.stub.StreamObserver<apollo.check_dict.CheckDictClass.CheckDictListResponse>) responseObserver);
+          serviceImpl.checkTypeFromMechanism((apollo.mechanism_config.MechanismConfigClass.MechanismConfigListRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse>) responseObserver);
           break;
         case METHODID_CHECK_REPORT_FROM_MECHANISM:
-          serviceImpl.checkReportFromMechanism((apollo.report.ReportOuterClass.MechanismCheckReq) request,
-              (io.grpc.stub.StreamObserver<apollo.report.ReportOuterClass.ListResponse>) responseObserver);
+          serviceImpl.checkReportFromMechanism((apollo.mechanism_config.MechanismConfigClass.MechanismConfigListRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse>) responseObserver);
           break;
         case METHODID_CREATE_PATIENT_CHECK:
           serviceImpl.createPatientCheck((data.medical.MedicalRecordInspect.CreateTMedicalRecordInspectRequest) request,

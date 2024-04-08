@@ -1050,20 +1050,7 @@
 				"operationId": "Openapi_CheckTypeFromMechanism",
 				"parameters": [
 					{
-						"format": "int64",
-						"in": "query",
-						"name": "page",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"format": "int64",
-						"in": "query",
-						"name": "page_size",
-						"required": false,
-						"type": "string"
-					},
-					{
+						"description": "机构code",
 						"in": "query",
 						"name": "mechanism_code",
 						"required": false,
@@ -1074,7 +1061,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/check_dictCheckDictListResponse"
+							"$ref": "#/definitions/mechanism_configMechanismConfigListResponse"
 						}
 					},
 					"default": {
@@ -1100,20 +1087,13 @@
 						"name": "mechanism_code",
 						"required": false,
 						"type": "string"
-					},
-					{
-						"description": "检查类型",
-						"in": "query",
-						"name": "check_type",
-						"required": false,
-						"type": "string"
 					}
 				],
 				"responses": {
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/apolloreportListResponse"
+							"$ref": "#/definitions/mechanism_configMechanismConfigListResponse"
 						}
 					},
 					"default": {
@@ -11850,18 +11830,6 @@
 				"update_time": {
 					"title": "更新时间",
 					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"apolloreportListResponse": {
-			"properties": {
-				"items": {
-					"items": {
-						"$ref": "#/definitions/reportReportItem",
-						"type": "object"
-					},
-					"type": "array"
 				}
 			},
 			"type": "object"
