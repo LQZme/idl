@@ -8,10 +8,9 @@ package v1
 
 import (
 	context "context"
-	check_dict "gitlab.yzygs.com/physician/idl/go/apollo/check_dict"
 	external_treatment_medical_advice "gitlab.yzygs.com/physician/idl/go/apollo/external_treatment_medical_advice"
 	external_treatment_plan "gitlab.yzygs.com/physician/idl/go/apollo/external_treatment_plan"
-	report "gitlab.yzygs.com/physician/idl/go/apollo/report"
+	mechanism_config "gitlab.yzygs.com/physician/idl/go/apollo/mechanism_config"
 	data "gitlab.yzygs.com/physician/idl/go/data"
 	device "gitlab.yzygs.com/physician/idl/go/device"
 	medical_record "gitlab.yzygs.com/physician/idl/go/zeus/medical_record"
@@ -52,9 +51,9 @@ type OpenapiClient interface {
 	MedicalRecordFile(ctx context.Context, in *medical_record.UpdateMedicalRecordRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 检查
 	// 根据机构号获取支持的检查类型
-	CheckTypeFromMechanism(ctx context.Context, in *check_dict.MechanismCheckDictRequest, opts ...grpc.CallOption) (*check_dict.CheckDictListResponse, error)
+	CheckTypeFromMechanism(ctx context.Context, in *mechanism_config.MechanismConfigListRequest, opts ...grpc.CallOption) (*mechanism_config.MechanismConfigListResponse, error)
 	// 根据机构号获取某个类型检查配置的报告列表
-	CheckReportFromMechanism(ctx context.Context, in *report.MechanismCheckReq, opts ...grpc.CallOption) (*report.ListResponse, error)
+	CheckReportFromMechanism(ctx context.Context, in *mechanism_config.MechanismConfigListRequest, opts ...grpc.CallOption) (*mechanism_config.MechanismConfigListResponse, error)
 	// 开立检查
 	CreatePatientCheck(ctx context.Context, in *data.CreateTMedicalRecordInspectRequest, opts ...grpc.CallOption) (*data.CreateTMedicalRecordInspectResponse, error)
 	// 取消检查
@@ -182,8 +181,8 @@ func (c *openapiClient) MedicalRecordFile(ctx context.Context, in *medical_recor
 	return out, nil
 }
 
-func (c *openapiClient) CheckTypeFromMechanism(ctx context.Context, in *check_dict.MechanismCheckDictRequest, opts ...grpc.CallOption) (*check_dict.CheckDictListResponse, error) {
-	out := new(check_dict.CheckDictListResponse)
+func (c *openapiClient) CheckTypeFromMechanism(ctx context.Context, in *mechanism_config.MechanismConfigListRequest, opts ...grpc.CallOption) (*mechanism_config.MechanismConfigListResponse, error) {
+	out := new(mechanism_config.MechanismConfigListResponse)
 	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/CheckTypeFromMechanism", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -191,8 +190,8 @@ func (c *openapiClient) CheckTypeFromMechanism(ctx context.Context, in *check_di
 	return out, nil
 }
 
-func (c *openapiClient) CheckReportFromMechanism(ctx context.Context, in *report.MechanismCheckReq, opts ...grpc.CallOption) (*report.ListResponse, error) {
-	out := new(report.ListResponse)
+func (c *openapiClient) CheckReportFromMechanism(ctx context.Context, in *mechanism_config.MechanismConfigListRequest, opts ...grpc.CallOption) (*mechanism_config.MechanismConfigListResponse, error) {
+	out := new(mechanism_config.MechanismConfigListResponse)
 	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/CheckReportFromMechanism", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -343,9 +342,9 @@ type OpenapiServer interface {
 	MedicalRecordFile(context.Context, *medical_record.UpdateMedicalRecordRequest) (*emptypb.Empty, error)
 	// 检查
 	// 根据机构号获取支持的检查类型
-	CheckTypeFromMechanism(context.Context, *check_dict.MechanismCheckDictRequest) (*check_dict.CheckDictListResponse, error)
+	CheckTypeFromMechanism(context.Context, *mechanism_config.MechanismConfigListRequest) (*mechanism_config.MechanismConfigListResponse, error)
 	// 根据机构号获取某个类型检查配置的报告列表
-	CheckReportFromMechanism(context.Context, *report.MechanismCheckReq) (*report.ListResponse, error)
+	CheckReportFromMechanism(context.Context, *mechanism_config.MechanismConfigListRequest) (*mechanism_config.MechanismConfigListResponse, error)
 	// 开立检查
 	CreatePatientCheck(context.Context, *data.CreateTMedicalRecordInspectRequest) (*data.CreateTMedicalRecordInspectResponse, error)
 	// 取消检查
@@ -410,10 +409,10 @@ func (UnimplementedOpenapiServer) PatientMedicalRecordList(context.Context, *dat
 func (UnimplementedOpenapiServer) MedicalRecordFile(context.Context, *medical_record.UpdateMedicalRecordRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method MedicalRecordFile not implemented")
 }
-func (UnimplementedOpenapiServer) CheckTypeFromMechanism(context.Context, *check_dict.MechanismCheckDictRequest) (*check_dict.CheckDictListResponse, error) {
+func (UnimplementedOpenapiServer) CheckTypeFromMechanism(context.Context, *mechanism_config.MechanismConfigListRequest) (*mechanism_config.MechanismConfigListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CheckTypeFromMechanism not implemented")
 }
-func (UnimplementedOpenapiServer) CheckReportFromMechanism(context.Context, *report.MechanismCheckReq) (*report.ListResponse, error) {
+func (UnimplementedOpenapiServer) CheckReportFromMechanism(context.Context, *mechanism_config.MechanismConfigListRequest) (*mechanism_config.MechanismConfigListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CheckReportFromMechanism not implemented")
 }
 func (UnimplementedOpenapiServer) CreatePatientCheck(context.Context, *data.CreateTMedicalRecordInspectRequest) (*data.CreateTMedicalRecordInspectResponse, error) {
@@ -649,7 +648,7 @@ func _Openapi_MedicalRecordFile_Handler(srv interface{}, ctx context.Context, de
 }
 
 func _Openapi_CheckTypeFromMechanism_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(check_dict.MechanismCheckDictRequest)
+	in := new(mechanism_config.MechanismConfigListRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -661,13 +660,13 @@ func _Openapi_CheckTypeFromMechanism_Handler(srv interface{}, ctx context.Contex
 		FullMethod: "/openapi.v1.Openapi/CheckTypeFromMechanism",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(OpenapiServer).CheckTypeFromMechanism(ctx, req.(*check_dict.MechanismCheckDictRequest))
+		return srv.(OpenapiServer).CheckTypeFromMechanism(ctx, req.(*mechanism_config.MechanismConfigListRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
 func _Openapi_CheckReportFromMechanism_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(report.MechanismCheckReq)
+	in := new(mechanism_config.MechanismConfigListRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -679,7 +678,7 @@ func _Openapi_CheckReportFromMechanism_Handler(srv interface{}, ctx context.Cont
 		FullMethod: "/openapi.v1.Openapi/CheckReportFromMechanism",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(OpenapiServer).CheckReportFromMechanism(ctx, req.(*report.MechanismCheckReq))
+		return srv.(OpenapiServer).CheckReportFromMechanism(ctx, req.(*mechanism_config.MechanismConfigListRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
