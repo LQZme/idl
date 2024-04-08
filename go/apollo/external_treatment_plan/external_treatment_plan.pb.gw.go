@@ -630,7 +630,7 @@ func RegisterExternalTreatmentPlanServiceHandlerServer(ctx context.Context, mux 
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.external_treatment_plan.ExternalTreatmentPlanService/GetTypeList", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/type"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.external_treatment_plan.ExternalTreatmentPlanService/GetTypeList", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/fetch/type"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -655,7 +655,7 @@ func RegisterExternalTreatmentPlanServiceHandlerServer(ctx context.Context, mux 
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.external_treatment_plan.ExternalTreatmentPlanService/GetDetails", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/info"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.external_treatment_plan.ExternalTreatmentPlanService/GetDetails", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/fetch/info"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -1062,7 +1062,7 @@ func RegisterExternalTreatmentPlanServiceHandlerClient(ctx context.Context, mux 
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.external_treatment_plan.ExternalTreatmentPlanService/GetTypeList", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/type"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.external_treatment_plan.ExternalTreatmentPlanService/GetTypeList", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/fetch/type"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -1084,7 +1084,7 @@ func RegisterExternalTreatmentPlanServiceHandlerClient(ctx context.Context, mux 
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.external_treatment_plan.ExternalTreatmentPlanService/GetDetails", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/info"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.external_treatment_plan.ExternalTreatmentPlanService/GetDetails", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/fetch/info"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -1236,9 +1236,9 @@ func RegisterExternalTreatmentPlanServiceHandlerClient(ctx context.Context, mux 
 }
 
 var (
-	pattern_ExternalTreatmentPlanService_GetTypeList_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "external_treatment_plan", "type"}, ""))
+	pattern_ExternalTreatmentPlanService_GetTypeList_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"v1", "external_treatment_plan", "fetch", "type"}, ""))
 
-	pattern_ExternalTreatmentPlanService_GetDetails_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "external_treatment_plan", "info"}, ""))
+	pattern_ExternalTreatmentPlanService_GetDetails_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"v1", "external_treatment_plan", "fetch", "info"}, ""))
 
 	pattern_ExternalTreatmentPlanService_GetByCode_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "external_treatment_plan", "plan_code"}, ""))
 

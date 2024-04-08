@@ -202,7 +202,7 @@
         ]
       }
     },
-    "/v1/external_treatment_plan/info": {
+    "/v1/external_treatment_plan/fetch/info": {
       "get": {
         "summary": "获取机构支持的外治详情",
         "operationId": "ExternalTreatmentPlanService_GetDetails",
@@ -241,7 +241,7 @@
         ]
       }
     },
-    "/v1/external_treatment_plan/type": {
+    "/v1/external_treatment_plan/fetch/type": {
       "get": {
         "summary": "获取全部外治类型",
         "operationId": "ExternalTreatmentPlanService_GetTypeList",

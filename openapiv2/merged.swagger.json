@@ -4817,7 +4817,7 @@
 				]
 			}
 		},
-		"/v1/external_treatment_plan/info": {
+		"/v1/external_treatment_plan/fetch/info": {
 			"get": {
 				"operationId": "ExternalTreatmentPlanService_GetDetails",
 				"parameters": [
@@ -4856,7 +4856,7 @@
 				]
 			}
 		},
-		"/v1/external_treatment_plan/type": {
+		"/v1/external_treatment_plan/fetch/type": {
 			"get": {
 				"operationId": "ExternalTreatmentPlanService_GetTypeList",
 				"responses": {
