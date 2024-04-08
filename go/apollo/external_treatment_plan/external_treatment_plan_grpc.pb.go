@@ -619,9 +619,9 @@ var ExternalTreatmentPlanAllocationService_ServiceDesc = grpc.ServiceDesc{
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type ExternalTreatmentExecPlanServiceClient interface {
-	// 增加执行计划
+	//增加执行计划
 	AddExecPlan(ctx context.Context, in *ExternalTreatExecPlan, opts ...grpc.CallOption) (*emptypb.Empty, error)
-	// 删除执行计划
+	//删除执行计划
 	RemoveExecPlan(ctx context.Context, in *DeletePlanRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
@@ -655,9 +655,9 @@ func (c *externalTreatmentExecPlanServiceClient) RemoveExecPlan(ctx context.Cont
 // All implementations must embed UnimplementedExternalTreatmentExecPlanServiceServer
 // for forward compatibility
 type ExternalTreatmentExecPlanServiceServer interface {
-	// 增加执行计划
+	//增加执行计划
 	AddExecPlan(context.Context, *ExternalTreatExecPlan) (*emptypb.Empty, error)
-	// 删除执行计划
+	//删除执行计划
 	RemoveExecPlan(context.Context, *DeletePlanRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedExternalTreatmentExecPlanServiceServer()
 }
