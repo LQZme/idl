@@ -50,7 +50,7 @@ service QiboConsultationService {
       get: "/v1/qibo/last_checks"
     };
   }
-  // 主诉分词
+  // 主诉、现病史分词
   rpc Participle(ParticipleRequest) returns(ParticipleResponse) {
     option (google.api.http) = {
       get: "/v1/qibo/participle"
@@ -179,7 +179,8 @@ message CheckInfo {
 }
 
 message ParticipleRequest {
-  repeated string chief_complaints = 1; // 主诉
+  repeated string contents = 1; // 分词内容
+  int64 source = 2; // 分词来源，1主诉 2现病史
 }
 
 message ParticipleResponse {
