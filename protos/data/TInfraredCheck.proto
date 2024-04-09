@@ -149,7 +149,7 @@ message CheckRecordVo {
   optional string hospitalAreaName = 22;
 
   //病床号
-  optional int64 bedNumber = 23;
+  optional string bedNumber = 23;
 
   //申请科室
   optional string inspectMedicalDepartmentName = 24;
