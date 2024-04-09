@@ -234,8 +234,7 @@
           "title": "病房号"
         },
         "bedNumber": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "病床号"
         },
         "electronicNumber": {
