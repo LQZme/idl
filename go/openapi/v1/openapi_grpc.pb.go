@@ -8,9 +8,10 @@ package v1
 
 import (
 	context "context"
-	check_dict "gitlab.yzygs.com/physician/idl/go/apollo/check_dict"
+	external_treatment_execution_plan "gitlab.yzygs.com/physician/idl/go/apollo/external_treatment_execution_plan"
 	external_treatment_medical_advice "gitlab.yzygs.com/physician/idl/go/apollo/external_treatment_medical_advice"
 	external_treatment_plan "gitlab.yzygs.com/physician/idl/go/apollo/external_treatment_plan"
+	mechanism_config "gitlab.yzygs.com/physician/idl/go/apollo/mechanism_config"
 	report "gitlab.yzygs.com/physician/idl/go/apollo/report"
 	data "gitlab.yzygs.com/physician/idl/go/data"
 	device "gitlab.yzygs.com/physician/idl/go/device"
@@ -52,7 +53,7 @@ type OpenapiClient interface {
 	MedicalRecordFile(ctx context.Context, in *medical_record.UpdateMedicalRecordRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 检查
 	// 根据机构号获取支持的检查类型
-	CheckTypeFromMechanism(ctx context.Context, in *check_dict.MechanismCheckDictRequest, opts ...grpc.CallOption) (*check_dict.CheckDictListResponse, error)
+	CheckTypeFromMechanism(ctx context.Context, in *mechanism_config.MechanismConfigListRequest, opts ...grpc.CallOption) (*mechanism_config.MechanismConfigListResponse, error)
 	// 根据机构号获取某个类型检查配置的报告列表
 	CheckReportFromMechanism(ctx context.Context, in *report.MechanismCheckReq, opts ...grpc.CallOption) (*report.ListResponse, error)
 	// 开立检查
@@ -77,11 +78,13 @@ type OpenapiClient interface {
 	// 搜索外治方案
 	ExternalTreatmentPlanList(ctx context.Context, in *external_treatment_plan.ListPlanRequest, opts ...grpc.CallOption) (*external_treatment_plan.ListPlanResponse, error)
 	// 获取机构支持的外治详情
-	ExternalTreatmentPlanInfo(ctx context.Context, in *external_treatment_plan.ExternalTreatmentPlanInfoReq, opts ...grpc.CallOption) (*external_treatment_plan.ExternalTreatmentPlan, error)
-	// 创建外治订单
+	ExternalTreatmentPlanInfo(ctx context.Context, in *external_treatment_plan.ExternalTreatmentPlanInfoReq, opts ...grpc.CallOption) (*external_treatment_plan.ListPlanResponse, error)
+	// 创建外治方案
 	ExternalTreatmentPlanCreate(ctx context.Context, in *external_treatment_plan.ExternalTreatmentPlan, opts ...grpc.CallOption) (*external_treatment_plan.ExternalTreatmentPlan, error)
-	// 取消外治订单
+	// 停用外治方案
 	ExternalTreatmentPlanCancel(ctx context.Context, in *external_treatment_plan.ExternalTreatmentPlanCancelReq, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 创建外治订单
+	ExternalTreatmentExecPlanCreate(ctx context.Context, in *external_treatment_execution_plan.CreateRequest, opts ...grpc.CallOption) (*external_treatment_execution_plan.ExternalTreatmentOrder, error)
 }
 
 type openapiClient struct {
@@ -182,8 +185,8 @@ func (c *openapiClient) MedicalRecordFile(ctx context.Context, in *medical_recor
 	return out, nil
 }
 
-func (c *openapiClient) CheckTypeFromMechanism(ctx context.Context, in *check_dict.MechanismCheckDictRequest, opts ...grpc.CallOption) (*check_dict.CheckDictListResponse, error) {
-	out := new(check_dict.CheckDictListResponse)
+func (c *openapiClient) CheckTypeFromMechanism(ctx context.Context, in *mechanism_config.MechanismConfigListRequest, opts ...grpc.CallOption) (*mechanism_config.MechanismConfigListResponse, error) {
+	out := new(mechanism_config.MechanismConfigListResponse)
 	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/CheckTypeFromMechanism", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -290,8 +293,8 @@ func (c *openapiClient) ExternalTreatmentPlanList(ctx context.Context, in *exter
 	return out, nil
 }
 
-func (c *openapiClient) ExternalTreatmentPlanInfo(ctx context.Context, in *external_treatment_plan.ExternalTreatmentPlanInfoReq, opts ...grpc.CallOption) (*external_treatment_plan.ExternalTreatmentPlan, error) {
-	out := new(external_treatment_plan.ExternalTreatmentPlan)
+func (c *openapiClient) ExternalTreatmentPlanInfo(ctx context.Context, in *external_treatment_plan.ExternalTreatmentPlanInfoReq, opts ...grpc.CallOption) (*external_treatment_plan.ListPlanResponse, error) {
+	out := new(external_treatment_plan.ListPlanResponse)
 	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/ExternalTreatmentPlanInfo", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -311,6 +314,15 @@ func (c *openapiClient) ExternalTreatmentPlanCreate(ctx context.Context, in *ext
 func (c *openapiClient) ExternalTreatmentPlanCancel(ctx context.Context, in *external_treatment_plan.ExternalTreatmentPlanCancelReq, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/ExternalTreatmentPlanCancel", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *openapiClient) ExternalTreatmentExecPlanCreate(ctx context.Context, in *external_treatment_execution_plan.CreateRequest, opts ...grpc.CallOption) (*external_treatment_execution_plan.ExternalTreatmentOrder, error) {
+	out := new(external_treatment_execution_plan.ExternalTreatmentOrder)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/ExternalTreatmentExecPlanCreate", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -343,7 +355,7 @@ type OpenapiServer interface {
 	MedicalRecordFile(context.Context, *medical_record.UpdateMedicalRecordRequest) (*emptypb.Empty, error)
 	// 检查
 	// 根据机构号获取支持的检查类型
-	CheckTypeFromMechanism(context.Context, *check_dict.MechanismCheckDictRequest) (*check_dict.CheckDictListResponse, error)
+	CheckTypeFromMechanism(context.Context, *mechanism_config.MechanismConfigListRequest) (*mechanism_config.MechanismConfigListResponse, error)
 	// 根据机构号获取某个类型检查配置的报告列表
 	CheckReportFromMechanism(context.Context, *report.MechanismCheckReq) (*report.ListResponse, error)
 	// 开立检查
@@ -368,11 +380,13 @@ type OpenapiServer interface {
 	// 搜索外治方案
 	ExternalTreatmentPlanList(context.Context, *external_treatment_plan.ListPlanRequest) (*external_treatment_plan.ListPlanResponse, error)
 	// 获取机构支持的外治详情
-	ExternalTreatmentPlanInfo(context.Context, *external_treatment_plan.ExternalTreatmentPlanInfoReq) (*external_treatment_plan.ExternalTreatmentPlan, error)
-	// 创建外治订单
+	ExternalTreatmentPlanInfo(context.Context, *external_treatment_plan.ExternalTreatmentPlanInfoReq) (*external_treatment_plan.ListPlanResponse, error)
+	// 创建外治方案
 	ExternalTreatmentPlanCreate(context.Context, *external_treatment_plan.ExternalTreatmentPlan) (*external_treatment_plan.ExternalTreatmentPlan, error)
-	// 取消外治订单
+	// 停用外治方案
 	ExternalTreatmentPlanCancel(context.Context, *external_treatment_plan.ExternalTreatmentPlanCancelReq) (*emptypb.Empty, error)
+	// 创建外治订单
+	ExternalTreatmentExecPlanCreate(context.Context, *external_treatment_execution_plan.CreateRequest) (*external_treatment_execution_plan.ExternalTreatmentOrder, error)
 	mustEmbedUnimplementedOpenapiServer()
 }
 
@@ -410,7 +424,7 @@ func (UnimplementedOpenapiServer) PatientMedicalRecordList(context.Context, *dat
 func (UnimplementedOpenapiServer) MedicalRecordFile(context.Context, *medical_record.UpdateMedicalRecordRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method MedicalRecordFile not implemented")
 }
-func (UnimplementedOpenapiServer) CheckTypeFromMechanism(context.Context, *check_dict.MechanismCheckDictRequest) (*check_dict.CheckDictListResponse, error) {
+func (UnimplementedOpenapiServer) CheckTypeFromMechanism(context.Context, *mechanism_config.MechanismConfigListRequest) (*mechanism_config.MechanismConfigListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CheckTypeFromMechanism not implemented")
 }
 func (UnimplementedOpenapiServer) CheckReportFromMechanism(context.Context, *report.MechanismCheckReq) (*report.ListResponse, error) {
@@ -446,7 +460,7 @@ func (UnimplementedOpenapiServer) ExternalTreatmentPlanMechanism(context.Context
 func (UnimplementedOpenapiServer) ExternalTreatmentPlanList(context.Context, *external_treatment_plan.ListPlanRequest) (*external_treatment_plan.ListPlanResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ExternalTreatmentPlanList not implemented")
 }
-func (UnimplementedOpenapiServer) ExternalTreatmentPlanInfo(context.Context, *external_treatment_plan.ExternalTreatmentPlanInfoReq) (*external_treatment_plan.ExternalTreatmentPlan, error) {
+func (UnimplementedOpenapiServer) ExternalTreatmentPlanInfo(context.Context, *external_treatment_plan.ExternalTreatmentPlanInfoReq) (*external_treatment_plan.ListPlanResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ExternalTreatmentPlanInfo not implemented")
 }
 func (UnimplementedOpenapiServer) ExternalTreatmentPlanCreate(context.Context, *external_treatment_plan.ExternalTreatmentPlan) (*external_treatment_plan.ExternalTreatmentPlan, error) {
@@ -454,6 +468,9 @@ func (UnimplementedOpenapiServer) ExternalTreatmentPlanCreate(context.Context, *
 }
 func (UnimplementedOpenapiServer) ExternalTreatmentPlanCancel(context.Context, *external_treatment_plan.ExternalTreatmentPlanCancelReq) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ExternalTreatmentPlanCancel not implemented")
+}
+func (UnimplementedOpenapiServer) ExternalTreatmentExecPlanCreate(context.Context, *external_treatment_execution_plan.CreateRequest) (*external_treatment_execution_plan.ExternalTreatmentOrder, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method ExternalTreatmentExecPlanCreate not implemented")
 }
 func (UnimplementedOpenapiServer) mustEmbedUnimplementedOpenapiServer() {}
 
@@ -649,7 +666,7 @@ func _Openapi_MedicalRecordFile_Handler(srv interface{}, ctx context.Context, de
 }
 
 func _Openapi_CheckTypeFromMechanism_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(check_dict.MechanismCheckDictRequest)
+	in := new(mechanism_config.MechanismConfigListRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -661,7 +678,7 @@ func _Openapi_CheckTypeFromMechanism_Handler(srv interface{}, ctx context.Contex
 		FullMethod: "/openapi.v1.Openapi/CheckTypeFromMechanism",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(OpenapiServer).CheckTypeFromMechanism(ctx, req.(*check_dict.MechanismCheckDictRequest))
+		return srv.(OpenapiServer).CheckTypeFromMechanism(ctx, req.(*mechanism_config.MechanismConfigListRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -918,6 +935,24 @@ func _Openapi_ExternalTreatmentPlanCancel_Handler(srv interface{}, ctx context.C
 	return interceptor(ctx, in, info, handler)
 }
 
+func _Openapi_ExternalTreatmentExecPlanCreate_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(external_treatment_execution_plan.CreateRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).ExternalTreatmentExecPlanCreate(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/ExternalTreatmentExecPlanCreate",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).ExternalTreatmentExecPlanCreate(ctx, req.(*external_treatment_execution_plan.CreateRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // Openapi_ServiceDesc is the grpc.ServiceDesc for Openapi service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -1024,6 +1059,10 @@ var Openapi_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "ExternalTreatmentPlanCancel",
 			Handler:    _Openapi_ExternalTreatmentPlanCancel_Handler,
+		},
+		{
+			MethodName: "ExternalTreatmentExecPlanCreate",
+			Handler:    _Openapi_ExternalTreatmentExecPlanCreate_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

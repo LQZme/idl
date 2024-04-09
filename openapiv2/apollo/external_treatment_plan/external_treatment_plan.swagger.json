@@ -202,6 +202,68 @@
         ]
       }
     },
+    "/v1/external_treatment_plan/fetch/info": {
+      "get": {
+        "summary": "获取机构支持的外治详情",
+        "operationId": "ExternalTreatmentPlanService_GetDetails",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/external_treatment_planListPlanResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "mechanism_code",
+            "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "plan_code",
+            "description": "外治方案code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "ExternalTreatmentPlanService"
+        ]
+      }
+    },
+    "/v1/external_treatment_plan/fetch/type": {
+      "get": {
+        "summary": "获取全部外治类型",
+        "operationId": "ExternalTreatmentPlanService_GetTypeList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/external_treatment_planExternalTreatmentPlanTypeResp"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "tags": [
+          "ExternalTreatmentPlanService"
+        ]
+      }
+    },
     "/v1/external_treatment_plan/{code}": {
       "put": {
         "summary": "启用、停用",
@@ -644,6 +706,53 @@
         }
       },
       "title": "外治方案机构授权表"
+    },
+    "external_treatment_planExternalTreatmentPlanType": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "code": {
+          "type": "string",
+          "format": "int64",
+          "title": "编码"
+        },
+        "name": {
+          "type": "string",
+          "title": "类型名"
+        },
+        "status": {
+          "type": "string",
+          "format": "int64",
+          "title": "状态 1启用 -1停用"
+        },
+        "creator": {
+          "type": "string",
+          "title": "创建人"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
+        }
+      }
+    },
+    "external_treatment_planExternalTreatmentPlanTypeResp": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planExternalTreatmentPlanType"
+          }
+        }
+      }
     },
     "external_treatment_planFiveSStep": {
       "type": "object",

@@ -3239,7 +3239,19 @@ func (m *ExternalTreatmentPlanType) validate(all bool) error {
 
 	var errors []error
 
+	// no validation rules for Id
+
+	// no validation rules for Code
+
 	// no validation rules for Name
+
+	// no validation rules for Status
+
+	// no validation rules for Creator
+
+	// no validation rules for CreateTime
+
+	// no validation rules for UpdateTime
 
 	if len(errors) > 0 {
 		return ExternalTreatmentPlanTypeMultiError(errors)

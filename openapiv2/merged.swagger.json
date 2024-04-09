@@ -1050,20 +1050,7 @@
 				"operationId": "Openapi_CheckTypeFromMechanism",
 				"parameters": [
 					{
-						"format": "int64",
-						"in": "query",
-						"name": "page",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"format": "int64",
-						"in": "query",
-						"name": "page_size",
-						"required": false,
-						"type": "string"
-					},
-					{
+						"description": "机构code",
 						"in": "query",
 						"name": "mechanism_code",
 						"required": false,
@@ -1074,7 +1061,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/check_dictCheckDictListResponse"
+							"$ref": "#/definitions/mechanism_configMechanismConfigListResponse"
 						}
 					},
 					"default": {
@@ -1228,6 +1215,39 @@
 				]
 			}
 		},
+		"/openapi/v1/external_treatment_execution_plan": {
+			"post": {
+				"operationId": "Openapi_ExternalTreatmentExecPlanCreate",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/apolloexternal_treatment_execution_planCreateRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/external_treatment_execution_planExternalTreatmentOrder"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建外治订单",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
 		"/openapi/v1/external_treatment_plan": {
 			"post": {
 				"operationId": "Openapi_ExternalTreatmentPlanCreate",
@@ -1255,7 +1275,7 @@
 						}
 					}
 				},
-				"summary": "创建外治订单",
+				"summary": "创建外治方案",
 				"tags": [
 					"Openapi"
 				]
@@ -1288,7 +1308,7 @@
 						}
 					}
 				},
-				"summary": "取消外治订单",
+				"summary": "停用外治方案",
 				"tags": [
 					"Openapi"
 				]
@@ -1317,7 +1337,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
+							"$ref": "#/definitions/external_treatment_planListPlanResponse"
 						}
 					},
 					"default": {
@@ -4812,6 +4832,68 @@
 					}
 				},
 				"summary": "批量启用、停用",
+				"tags": [
+					"ExternalTreatmentPlanService"
+				]
+			}
+		},
+		"/v1/external_treatment_plan/fetch/info": {
+			"get": {
+				"operationId": "ExternalTreatmentPlanService_GetDetails",
+				"parameters": [
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "外治方案code",
+						"in": "query",
+						"name": "plan_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/external_treatment_planListPlanResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取机构支持的外治详情",
+				"tags": [
+					"ExternalTreatmentPlanService"
+				]
+			}
+		},
+		"/v1/external_treatment_plan/fetch/type": {
+			"get": {
+				"operationId": "ExternalTreatmentPlanService_GetTypeList",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/external_treatment_planExternalTreatmentPlanTypeResp"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取全部外治类型",
 				"tags": [
 					"ExternalTreatmentPlanService"
 				]
@@ -11790,6 +11872,35 @@
 			},
 			"type": "object"
 		},
+		"apolloexternal_treatment_execution_planCreateRequest": {
+			"properties": {
+				"implement_ids": {
+					"items": {
+						"format": "int64",
+						"type": "string"
+					},
+					"title": "该订单下的项目列表",
+					"type": "array"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"order_no": {
+					"title": "订单编号（his）",
+					"type": "string"
+				},
+				"outpatient_no": {
+					"title": "门诊流水号",
+					"type": "string"
+				},
+				"patient_id": {
+					"title": "患者id 患者表中的patient_id字段",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"apolloexternal_treatment_medical_adviceCreateUpdateResponse": {
 			"properties": {
 				"create_time": {
@@ -15279,8 +15390,34 @@
 		},
 		"external_treatment_planExternalTreatmentPlanType": {
 			"properties": {
+				"code": {
+					"format": "int64",
+					"title": "编码",
+					"type": "string"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"creator": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
 				"name": {
 					"title": "类型名",
+					"type": "string"
+				},
+				"status": {
+					"format": "int64",
+					"title": "状态 1启用 -1停用",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
 					"type": "string"
 				}
 			},
