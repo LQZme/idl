@@ -16324,7 +16324,6 @@
 					"type": "string"
 				},
 				"bedNumber": {
-					"format": "int64",
 					"title": "病床号",
 					"type": "string"
 				},

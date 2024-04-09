@@ -6391,7 +6391,7 @@ public final class InfraredCheck {
      *病床号
      * </pre>
      *
-     * <code>optional int64 bedNumber = 23;</code>
+     * <code>optional string bedNumber = 23;</code>
      * @return Whether the bedNumber field is set.
      */
     boolean hasBedNumber();
@@ -6400,10 +6400,20 @@ public final class InfraredCheck {
      *病床号
      * </pre>
      *
-     * <code>optional int64 bedNumber = 23;</code>
+     * <code>optional string bedNumber = 23;</code>
      * @return The bedNumber.
      */
-    long getBedNumber();
+    java.lang.String getBedNumber();
+    /**
+     * <pre>
+     *病床号
+     * </pre>
+     *
+     * <code>optional string bedNumber = 23;</code>
+     * @return The bytes for bedNumber.
+     */
+    com.google.protobuf.ByteString
+        getBedNumberBytes();
 
     /**
      * <pre>
@@ -6699,6 +6709,7 @@ public final class InfraredCheck {
       outpatientNumber_ = "";
       inpatientNumber_ = "";
       hospitalAreaName_ = "";
+      bedNumber_ = "";
       inspectMedicalDepartmentName_ = "";
       inspectMedicalDoctorName_ = "";
       medicalDepartmentName_ = "";
@@ -7634,13 +7645,14 @@ public final class InfraredCheck {
     }
 
     public static final int BEDNUMBER_FIELD_NUMBER = 23;
-    private long bedNumber_ = 0L;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object bedNumber_ = "";
     /**
      * <pre>
      *病床号
      * </pre>
      *
-     * <code>optional int64 bedNumber = 23;</code>
+     * <code>optional string bedNumber = 23;</code>
      * @return Whether the bedNumber field is set.
      */
     @java.lang.Override
@@ -7652,12 +7664,43 @@ public final class InfraredCheck {
      *病床号
      * </pre>
      *
-     * <code>optional int64 bedNumber = 23;</code>
+     * <code>optional string bedNumber = 23;</code>
      * @return The bedNumber.
      */
     @java.lang.Override
-    public long getBedNumber() {
-      return bedNumber_;
+    public java.lang.String getBedNumber() {
+      java.lang.Object ref = bedNumber_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        bedNumber_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *病床号
+     * </pre>
+     *
+     * <code>optional string bedNumber = 23;</code>
+     * @return The bytes for bedNumber.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getBedNumberBytes() {
+      java.lang.Object ref = bedNumber_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        bedNumber_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int INSPECTMEDICALDEPARTMENTNAME_FIELD_NUMBER = 24;
@@ -8272,7 +8315,7 @@ public final class InfraredCheck {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 22, hospitalAreaName_);
       }
       if (((bitField0_ & 0x00000020) != 0)) {
-        output.writeInt64(23, bedNumber_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 23, bedNumber_);
       }
       if (((bitField0_ & 0x00000040) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 24, inspectMedicalDepartmentName_);
@@ -8383,8 +8426,7 @@ public final class InfraredCheck {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(22, hospitalAreaName_);
       }
       if (((bitField0_ & 0x00000020) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(23, bedNumber_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(23, bedNumber_);
       }
       if (((bitField0_ & 0x00000040) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(24, inspectMedicalDepartmentName_);
@@ -8489,8 +8531,8 @@ public final class InfraredCheck {
       }
       if (hasBedNumber() != other.hasBedNumber()) return false;
       if (hasBedNumber()) {
-        if (getBedNumber()
-            != other.getBedNumber()) return false;
+        if (!getBedNumber()
+            .equals(other.getBedNumber())) return false;
       }
       if (hasInspectMedicalDepartmentName() != other.hasInspectMedicalDepartmentName()) return false;
       if (hasInspectMedicalDepartmentName()) {
@@ -8610,8 +8652,7 @@ public final class InfraredCheck {
       }
       if (hasBedNumber()) {
         hash = (37 * hash) + BEDNUMBER_FIELD_NUMBER;
-        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-            getBedNumber());
+        hash = (53 * hash) + getBedNumber().hashCode();
       }
       if (hasInspectMedicalDepartmentName()) {
         hash = (37 * hash) + INSPECTMEDICALDEPARTMENTNAME_FIELD_NUMBER;
@@ -8806,7 +8847,7 @@ public final class InfraredCheck {
         outpatientNumber_ = "";
         inpatientNumber_ = "";
         hospitalAreaName_ = "";
-        bedNumber_ = 0L;
+        bedNumber_ = "";
         inspectMedicalDepartmentName_ = "";
         inspectMedicalDoctorName_ = "";
         medicalDepartmentName_ = "";
@@ -9107,7 +9148,9 @@ public final class InfraredCheck {
           onChanged();
         }
         if (other.hasBedNumber()) {
-          setBedNumber(other.getBedNumber());
+          bedNumber_ = other.bedNumber_;
+          bitField0_ |= 0x00400000;
+          onChanged();
         }
         if (other.hasInspectMedicalDepartmentName()) {
           inspectMedicalDepartmentName_ = other.inspectMedicalDepartmentName_;
@@ -9290,11 +9333,11 @@ public final class InfraredCheck {
                 bitField0_ |= 0x00200000;
                 break;
               } // case 178
-              case 184: {
-                bedNumber_ = input.readInt64();
+              case 186: {
+                bedNumber_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00400000;
                 break;
-              } // case 184
+              } // case 186
               case 194: {
                 inspectMedicalDepartmentName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00800000;
@@ -11148,16 +11191,15 @@ public final class InfraredCheck {
         return this;
       }
 
-      private long bedNumber_ ;
+      private java.lang.Object bedNumber_ = "";
       /**
        * <pre>
        *病床号
        * </pre>
        *
-       * <code>optional int64 bedNumber = 23;</code>
+       * <code>optional string bedNumber = 23;</code>
        * @return Whether the bedNumber field is set.
        */
-      @java.lang.Override
       public boolean hasBedNumber() {
         return ((bitField0_ & 0x00400000) != 0);
       }
@@ -11166,24 +11208,54 @@ public final class InfraredCheck {
        *病床号
        * </pre>
        *
-       * <code>optional int64 bedNumber = 23;</code>
+       * <code>optional string bedNumber = 23;</code>
        * @return The bedNumber.
        */
-      @java.lang.Override
-      public long getBedNumber() {
-        return bedNumber_;
+      public java.lang.String getBedNumber() {
+        java.lang.Object ref = bedNumber_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          bedNumber_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
        *病床号
        * </pre>
        *
-       * <code>optional int64 bedNumber = 23;</code>
+       * <code>optional string bedNumber = 23;</code>
+       * @return The bytes for bedNumber.
+       */
+      public com.google.protobuf.ByteString
+          getBedNumberBytes() {
+        java.lang.Object ref = bedNumber_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          bedNumber_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *病床号
+       * </pre>
+       *
+       * <code>optional string bedNumber = 23;</code>
        * @param value The bedNumber to set.
        * @return This builder for chaining.
        */
-      public Builder setBedNumber(long value) {
-
+      public Builder setBedNumber(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         bedNumber_ = value;
         bitField0_ |= 0x00400000;
         onChanged();
@@ -11194,12 +11266,30 @@ public final class InfraredCheck {
        *病床号
        * </pre>
        *
-       * <code>optional int64 bedNumber = 23;</code>
+       * <code>optional string bedNumber = 23;</code>
        * @return This builder for chaining.
        */
       public Builder clearBedNumber() {
+        bedNumber_ = getDefaultInstance().getBedNumber();
         bitField0_ = (bitField0_ & ~0x00400000);
-        bedNumber_ = 0L;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *病床号
+       * </pre>
+       *
+       * <code>optional string bedNumber = 23;</code>
+       * @param value The bytes for bedNumber to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBedNumberBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        bedNumber_ = value;
+        bitField0_ |= 0x00400000;
         onChanged();
         return this;
       }
@@ -18742,7 +18832,7 @@ public final class InfraredCheck {
       "cName\030\023 \001(\tH\001\210\001\001\022\035\n\020outpatientNumber\030\024 \001" +
       "(\tH\002\210\001\001\022\034\n\017inpatientNumber\030\025 \001(\tH\003\210\001\001\022\035\n" +
       "\020hospitalAreaName\030\026 \001(\tH\004\210\001\001\022\026\n\tbedNumbe" +
-      "r\030\027 \001(\003H\005\210\001\001\022)\n\034inspectMedicalDepartment" +
+      "r\030\027 \001(\tH\005\210\001\001\022)\n\034inspectMedicalDepartment" +
       "Name\030\030 \001(\tH\006\210\001\001\022%\n\030inspectMedicalDoctorN" +
       "ame\030\031 \001(\tH\007\210\001\001\022\"\n\025medicalDepartmentName\030" +
       "\032 \001(\tH\010\210\001\001\022\036\n\021medicalDoctorName\030\033 \001(\tH\t\210" +
