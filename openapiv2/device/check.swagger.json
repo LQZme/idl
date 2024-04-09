@@ -658,7 +658,6 @@
         },
         "bedNumber": {
           "type": "string",
-          "format": "int64",
           "title": "病床号"
         },
         "inspectMedicalDepartmentName": {
