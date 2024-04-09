@@ -243,7 +243,7 @@ message CreateTMedicalRecordInspectRequest {
   //病房号
   string wardNumber = 15;
   //病床号
-  int32 bedNumber = 16;
+  string bedNumber = 16;
   //电子申请单编号
   string electronicNumber = 17;
   //检查申请机构名称
