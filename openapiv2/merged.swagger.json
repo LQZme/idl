@@ -16877,9 +16877,8 @@
 					"type": "string"
 				},
 				"bedNumber": {
-					"format": "int32",
 					"title": "病床号",
-					"type": "integer"
+					"type": "string"
 				},
 				"checkMark": {
 					"format": "int32",
@@ -24196,9 +24195,8 @@
 					"type": "string"
 				},
 				"bedNumber": {
-					"format": "int32",
 					"title": "病床号",
-					"type": "integer"
+					"type": "string"
 				},
 				"checkMark": {
 					"format": "int32",
