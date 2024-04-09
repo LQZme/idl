@@ -853,6 +853,8 @@ func (m *Item) validate(all bool) error {
 
 	}
 
+	// no validation rules for Source
+
 	if len(errors) > 0 {
 		return ItemMultiError(errors)
 	}
