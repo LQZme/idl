@@ -28917,6 +28917,11 @@
 					"title": "enum enum_position{\n   default = 0;\n   follow_main_suit = -1;//跟着所属主诉的位置\n   MainSuit = 1;//主诉\n   current_medical_history = 2;//现病史\n   physical_examination = 3;//体格检查\n }",
 					"type": "string"
 				},
+				"source": {
+					"format": "int64",
+					"title": "0点选 1自由输入",
+					"type": "string"
+				},
 				"subject_to": {
 					"items": {
 						"$ref": "#/definitions/qibo_consultationitem",

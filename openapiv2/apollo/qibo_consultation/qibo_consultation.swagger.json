@@ -1353,6 +1353,11 @@
             "type": "object",
             "$ref": "#/definitions/qibo_consultationitem"
           }
+        },
+        "source": {
+          "type": "string",
+          "format": "int64",
+          "title": "0点选 1自由输入"
         }
       }
     },
