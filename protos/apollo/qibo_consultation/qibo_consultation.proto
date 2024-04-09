@@ -106,6 +106,7 @@ message item {
   int64 operation = 5;//操作状态，1代表正在进行，0代表已经完成
   repeated item subject_to = 6;
   repeated item content = 7;
+  int64 source = 8; // 0点选 1自由输入
 }
 
 message TreatmentRecommendResponse {
