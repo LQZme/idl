@@ -1958,16 +1958,16 @@ public final class CheckPatientDataExistClass {
       "id\030\003 \001(\t\022\024\n\014inpatient_id\030\004 \001(\t\"q\n\035CheckP" +
       "atientDataExistResponse\022\022\n\npatient_id\030\001 " +
       "\001(\010\022\017\n\007id_card\030\002 \001(\010\022\025\n\routpatient_id\030\003 " +
-      "\001(\010\022\024\n\014inpatient_id\030\004 \001(\0102\343\001\n\034CheckPatie" +
-      "ntDataExistService\022\302\001\n\025CheckPatientDataE" +
+      "\001(\010\022\024\n\014inpatient_id\030\004 \001(\0102\335\001\n\034CheckPatie" +
+      "ntDataExistService\022\274\001\n\025CheckPatientDataE" +
       "xist\022=.apollo.check_patient_data_exist.C" +
       "heckPatientDataExistRequest\032>.apollo.che" +
       "ck_patient_data_exist.CheckPatientDataEx" +
-      "istResponse\"*\202\323\344\223\002$\022\"/v1/check_patient_d" +
-      "ata_exist.protoB\200\001\n\037apollo.check_patient" +
-      "_data_existB\032CheckPatientDataExistClassZ" +
-      "Agitlab.yzygs.com/physician/idl/go/apoll" +
-      "o/check_patient_data_existb\006proto3"
+      "istResponse\"$\202\323\344\223\002\036\022\034/v1/check_patient_d" +
+      "ata_existB\200\001\n\037apollo.check_patient_data_" +
+      "existB\032CheckPatientDataExistClassZAgitla" +
+      "b.yzygs.com/physician/idl/go/apollo/chec" +
+      "k_patient_data_existb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

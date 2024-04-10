@@ -81,7 +81,7 @@ func RegisterCheckPatientDataExistServiceHandlerServer(ctx context.Context, mux 
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.check_patient_data_exist.CheckPatientDataExistService/CheckPatientDataExist", runtime.WithHTTPPathPattern("/v1/check_patient_data_exist.proto"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.check_patient_data_exist.CheckPatientDataExistService/CheckPatientDataExist", runtime.WithHTTPPathPattern("/v1/check_patient_data_exist"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -145,7 +145,7 @@ func RegisterCheckPatientDataExistServiceHandlerClient(ctx context.Context, mux 
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.check_patient_data_exist.CheckPatientDataExistService/CheckPatientDataExist", runtime.WithHTTPPathPattern("/v1/check_patient_data_exist.proto"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.check_patient_data_exist.CheckPatientDataExistService/CheckPatientDataExist", runtime.WithHTTPPathPattern("/v1/check_patient_data_exist"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -165,7 +165,7 @@ func RegisterCheckPatientDataExistServiceHandlerClient(ctx context.Context, mux 
 }
 
 var (
-	pattern_CheckPatientDataExistService_CheckPatientDataExist_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "check_patient_data_exist.proto"}, ""))
+	pattern_CheckPatientDataExistService_CheckPatientDataExist_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "check_patient_data_exist"}, ""))
 )
 
 var (

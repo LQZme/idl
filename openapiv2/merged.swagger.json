@@ -2412,7 +2412,7 @@
 				]
 			}
 		},
-		"/v1/check_patient_data_exist.proto": {
+		"/v1/check_patient_data_exist": {
 			"get": {
 				"operationId": "CheckPatientDataExistService_CheckPatientDataExist",
 				"parameters": [

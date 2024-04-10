@@ -16,7 +16,7 @@
     "application/json"
   ],
   "paths": {
-    "/v1/check_patient_data_exist.proto": {
+    "/v1/check_patient_data_exist": {
       "get": {
         "summary": "检查患者的ID、身份证号、门诊号、住院ID是否存在",
         "operationId": "CheckPatientDataExistService_CheckPatientDataExist",
