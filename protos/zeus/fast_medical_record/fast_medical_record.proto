@@ -26,12 +26,6 @@ service FastMedicalRecordService {
     };
   };
 
-  rpc CheckPatientDataExist(CheckPatientDataExistRequest) returns (CheckPatientDataExistResponse) {
-    option (google.api.http) = {
-      get: "/v1/check_patient_data_exist"
-    };
-  };
-
 }
 
 message FastCreateCheckMedicalRequest {
@@ -109,18 +103,4 @@ message ProjectMaterial {
   int64 dosage = 5; // 用量
   int64 total = 6; // 总数
   string unit = 7; // 单位
-}
-
-message CheckPatientDataExistRequest {
-  string patient_id = 1; // 患者id
-  string id_card = 2; // 身份证号
-  string outpatient_id = 3; // 门诊号
-  string inpatient_id = 4; // 住院ID
-}
-
-message CheckPatientDataExistResponse {
-  bool patient_id = 1; // 患者id是否存在
-  bool id_card = 2; // 身份证号是否存在
-  bool outpatient_id = 3; // 门诊号是否存在
-  bool inpatient_id = 4; // 住院ID是否存在
 }
