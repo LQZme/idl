@@ -6,7 +6,6 @@ option go_package = "gitlab.yzygs.com/physician/idl/go/data";
 option java_package = "data.medical";
 option java_outer_classname = "MedicalRecordUserInfo";
 import "google/api/annotations.proto";
-import "google/api/field_behavior.proto";
 
 //电子病历-病历概要-患者基本信息数据
 service MedicalRecordUserInfoService {
@@ -120,7 +119,7 @@ message TMedicalRecordUserInfo {
 
 message GetTMedicalRecordUserInfoRequest {
   int64 id = 1;//主键id
-  string patientId = 2 [(google.api.field_behavior) = REQUIRED];;//患者id
+  string patientId = 2;//患者id
 }
 
 message UserInfoSubRequest {
