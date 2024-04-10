@@ -214,7 +214,7 @@
             "name": "mechanism_code",
             "description": "机构code",
             "in": "query",
-            "required": false,
+            "required": true,
             "type": "string"
           }
         ],
@@ -1391,6 +1391,7 @@
         "parameters": [
           {
             "name": "patientId",
+            "description": "患者id",
             "in": "path",
             "required": true,
             "type": "string"

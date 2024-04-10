@@ -1053,7 +1053,7 @@
 						"description": "机构code",
 						"in": "query",
 						"name": "mechanism_code",
-						"required": false,
+						"required": true,
 						"type": "string"
 					}
 				],
@@ -2229,6 +2229,7 @@
 				"operationId": "Openapi_PatientGet",
 				"parameters": [
 					{
+						"description": "患者id",
 						"in": "path",
 						"name": "patientId",
 						"required": true,
@@ -8537,9 +8538,10 @@
 						"type": "string"
 					},
 					{
+						"description": "患者id",
 						"in": "query",
 						"name": "patientId",
-						"required": true,
+						"required": false,
 						"type": "string"
 					}
 				],
