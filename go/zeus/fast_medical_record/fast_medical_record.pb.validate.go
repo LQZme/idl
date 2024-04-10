@@ -288,6 +288,18 @@ func (m *FastCreateExternalTreatmentMedicalRequest) validate(all bool) error {
 
 	// no validation rules for ChineseMedicineDiagnosis
 
+	// no validation rules for InpatientId
+
+	// no validation rules for IdCard
+
+	// no validation rules for Ward
+
+	// no validation rules for HospitalBed
+
+	// no validation rules for ApplyDepartment
+
+	// no validation rules for ApplyDoctor
+
 	if len(errors) > 0 {
 		return FastCreateExternalTreatmentMedicalRequestMultiError(errors)
 	}

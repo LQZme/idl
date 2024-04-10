@@ -613,6 +613,30 @@
         "chinese_medicine_diagnosis": {
           "type": "string",
           "title": "中医诊断"
+        },
+        "inpatient_id": {
+          "type": "string",
+          "title": "住院ID"
+        },
+        "id_card": {
+          "type": "string",
+          "title": "身份证号"
+        },
+        "ward": {
+          "type": "string",
+          "title": "病区"
+        },
+        "hospital_bed": {
+          "type": "string",
+          "title": "病床号"
+        },
+        "apply_department": {
+          "type": "string",
+          "title": "申请科室"
+        },
+        "apply_doctor": {
+          "type": "string",
+          "title": "申请医生"
         }
       }
     },

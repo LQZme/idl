@@ -15322,6 +15322,14 @@
 		},
 		"fast_medical_recordFastCreateExternalTreatmentMedicalRequest": {
 			"properties": {
+				"apply_department": {
+					"title": "申请科室",
+					"type": "string"
+				},
+				"apply_doctor": {
+					"title": "申请医生",
+					"type": "string"
+				},
 				"birthday": {
 					"title": "生日",
 					"type": "string"
@@ -15335,8 +15343,20 @@
 					"title": "性别, 1男 2女",
 					"type": "string"
 				},
+				"hospital_bed": {
+					"title": "病床号",
+					"type": "string"
+				},
 				"id": {
 					"format": "int64",
+					"type": "string"
+				},
+				"id_card": {
+					"title": "身份证号",
+					"type": "string"
+				},
+				"inpatient_id": {
+					"title": "住院ID",
 					"type": "string"
 				},
 				"items": {
@@ -15383,6 +15403,10 @@
 				"price": {
 					"format": "int64",
 					"title": "总价(分)",
+					"type": "string"
+				},
+				"ward": {
+					"title": "病区",
 					"type": "string"
 				},
 				"western_medicine_diagnosis": {
