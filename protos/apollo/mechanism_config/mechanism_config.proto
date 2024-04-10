@@ -8,6 +8,7 @@ option java_outer_classname = "MechanismConfigClass";
 import "google/protobuf/empty.proto";
 import "google/protobuf/struct.proto";
 import "google/api/annotations.proto";
+import "validate/validate.proto";
 
 service MechanismConfigService {
   // 机构配置项启用、停用
@@ -174,7 +175,7 @@ message MechanismAuthorizeCheckDictStatusRequest {
 }
 
 message MechanismConfigListRequest {
-  string mechanism_code = 1; // 机构code
+  string mechanism_code = 1 [(validate.rules).string.min_len = 1 ];; // 机构code
 }
 
 message MechanismConfigListResponse {

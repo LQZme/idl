@@ -8,7 +8,6 @@ option java_outer_classname = "OpenapiV1Class";
 
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
-import "validate/validate.proto";
 import "data/TMedicalRecordUserInfo.proto";
 import "data/TMedicalRecordOutpatient.proto";
 import "data/TInfraredCheck.proto";
@@ -217,8 +216,8 @@ service Openapi{
 }
 //认证请求
 message AuthRequest{
-  string ak = 1 [(validate.rules).string.min_len = 1 ];//ID服务颁发的ak
-  string sk = 2 [(validate.rules).string.min_len = 1];//ID服务颁发的sk
+  string ak = 1;//ID服务颁发的ak
+  string sk = 2;//ID服务颁发的sk
 }
 //认证结果
 message AuthResponse{
