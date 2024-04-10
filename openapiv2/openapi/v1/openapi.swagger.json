@@ -4793,7 +4793,11 @@
           "title": "ID服务颁发的sk"
         }
       },
-      "title": "认证请求"
+      "title": "认证请求",
+      "required": [
+        "ak",
+        "sk"
+      ]
     },
     "v1AuthResponse": {
       "type": "object",

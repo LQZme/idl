@@ -29580,6 +29580,10 @@
 					"type": "string"
 				}
 			},
+			"required": [
+				"ak",
+				"sk"
+			],
 			"title": "认证请求",
 			"type": "object"
 		},
