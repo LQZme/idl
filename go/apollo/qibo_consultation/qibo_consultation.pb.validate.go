@@ -1332,6 +1332,8 @@ func (m *Recommend) validate(all bool) error {
 
 	}
 
+	// no validation rules for SymptomPresentation
+
 	if len(errors) > 0 {
 		return RecommendMultiError(errors)
 	}

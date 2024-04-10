@@ -1277,6 +1277,10 @@
             "$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
           },
           "title": "外治方案列表"
+        },
+        "symptom_presentation": {
+          "type": "string",
+          "title": "教科医案-症状表现"
         }
       }
     },
