@@ -1050,7 +1050,6 @@
 				"operationId": "Openapi_CheckTypeFromMechanism",
 				"parameters": [
 					{
-						"description": "机构code",
 						"in": "query",
 						"name": "mechanism_code",
 						"required": false,
@@ -6934,7 +6933,6 @@
 				"operationId": "MechanismConfigService_MechanismConfigList",
 				"parameters": [
 					{
-						"description": "机构code",
 						"in": "path",
 						"name": "mechanism_code",
 						"required": true,

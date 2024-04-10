@@ -212,7 +212,6 @@
         "parameters": [
           {
             "name": "mechanism_code",
-            "description": "机构code",
             "in": "query",
             "required": false,
             "type": "string"

@@ -57,27 +57,9 @@ func (m *AuthRequest) validate(all bool) error {
 
 	var errors []error
 
-	if utf8.RuneCountInString(m.GetAk()) < 1 {
-		err := AuthRequestValidationError{
-			field:  "Ak",
-			reason: "value length must be at least 1 runes",
-		}
-		if !all {
-			return err
-		}
-		errors = append(errors, err)
-	}
+	// no validation rules for Ak
 
-	if utf8.RuneCountInString(m.GetSk()) < 1 {
-		err := AuthRequestValidationError{
-			field:  "Sk",
-			reason: "value length must be at least 1 runes",
-		}
-		if !all {
-			return err
-		}
-		errors = append(errors, err)
-	}
+	// no validation rules for Sk
 
 	if len(errors) > 0 {
 		return AuthRequestMultiError(errors)
