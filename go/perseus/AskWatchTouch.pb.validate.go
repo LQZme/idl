@@ -1231,7 +1231,13 @@ func (m *QueryTouchAnswerFromAiResponse) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Code
+	// no validation rules for BoneCodes
+
+	// no validation rules for MuscleCodes
+
+	// no validation rules for TendonCodes
+
+	// no validation rules for BursaCodes
 
 	if len(errors) > 0 {
 		return QueryTouchAnswerFromAiResponseMultiError(errors)

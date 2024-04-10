@@ -11470,23 +11470,83 @@ public final class AskWatchTouch {
 
     /**
      * <pre>
-     * 算法返回的推荐结果code,以 , 分隔
+     * 骨标志位 codes逗号分隔
      * </pre>
      *
-     * <code>string code = 1;</code>
-     * @return The code.
+     * <code>string boneCodes = 1;</code>
+     * @return The boneCodes.
      */
-    java.lang.String getCode();
+    java.lang.String getBoneCodes();
     /**
      * <pre>
-     * 算法返回的推荐结果code,以 , 分隔
+     * 骨标志位 codes逗号分隔
      * </pre>
      *
-     * <code>string code = 1;</code>
-     * @return The bytes for code.
+     * <code>string boneCodes = 1;</code>
+     * @return The bytes for boneCodes.
      */
     com.google.protobuf.ByteString
-        getCodeBytes();
+        getBoneCodesBytes();
+
+    /**
+     * <pre>
+     * 肌肉 codes逗号分隔
+     * </pre>
+     *
+     * <code>string muscleCodes = 2;</code>
+     * @return The muscleCodes.
+     */
+    java.lang.String getMuscleCodes();
+    /**
+     * <pre>
+     * 肌肉 codes逗号分隔
+     * </pre>
+     *
+     * <code>string muscleCodes = 2;</code>
+     * @return The bytes for muscleCodes.
+     */
+    com.google.protobuf.ByteString
+        getMuscleCodesBytes();
+
+    /**
+     * <pre>
+     * 肌腱 codes逗号分隔
+     * </pre>
+     *
+     * <code>string tendonCodes = 3;</code>
+     * @return The tendonCodes.
+     */
+    java.lang.String getTendonCodes();
+    /**
+     * <pre>
+     * 肌腱 codes逗号分隔
+     * </pre>
+     *
+     * <code>string tendonCodes = 3;</code>
+     * @return The bytes for tendonCodes.
+     */
+    com.google.protobuf.ByteString
+        getTendonCodesBytes();
+
+    /**
+     * <pre>
+     * 滑囊 codes逗号分隔
+     * </pre>
+     *
+     * <code>string bursaCodes = 4;</code>
+     * @return The bursaCodes.
+     */
+    java.lang.String getBursaCodes();
+    /**
+     * <pre>
+     * 滑囊 codes逗号分隔
+     * </pre>
+     *
+     * <code>string bursaCodes = 4;</code>
+     * @return The bytes for bursaCodes.
+     */
+    com.google.protobuf.ByteString
+        getBursaCodesBytes();
   }
   /**
    * Protobuf type {@code perseus.QueryTouchAnswerFromAiResponse}
@@ -11501,7 +11561,10 @@ public final class AskWatchTouch {
       super(builder);
     }
     private QueryTouchAnswerFromAiResponse() {
-      code_ = "";
+      boneCodes_ = "";
+      muscleCodes_ = "";
+      tendonCodes_ = "";
+      bursaCodes_ = "";
     }
 
     @java.lang.Override
@@ -11524,47 +11587,188 @@ public final class AskWatchTouch {
               perseus.AskWatchTouch.QueryTouchAnswerFromAiResponse.class, perseus.AskWatchTouch.QueryTouchAnswerFromAiResponse.Builder.class);
     }
 
-    public static final int CODE_FIELD_NUMBER = 1;
+    public static final int BONECODES_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object code_ = "";
+    private volatile java.lang.Object boneCodes_ = "";
     /**
      * <pre>
-     * 算法返回的推荐结果code,以 , 分隔
+     * 骨标志位 codes逗号分隔
      * </pre>
      *
-     * <code>string code = 1;</code>
-     * @return The code.
+     * <code>string boneCodes = 1;</code>
+     * @return The boneCodes.
      */
     @java.lang.Override
-    public java.lang.String getCode() {
-      java.lang.Object ref = code_;
+    public java.lang.String getBoneCodes() {
+      java.lang.Object ref = boneCodes_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        code_ = s;
+        boneCodes_ = s;
         return s;
       }
     }
     /**
      * <pre>
-     * 算法返回的推荐结果code,以 , 分隔
+     * 骨标志位 codes逗号分隔
      * </pre>
      *
-     * <code>string code = 1;</code>
-     * @return The bytes for code.
+     * <code>string boneCodes = 1;</code>
+     * @return The bytes for boneCodes.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getCodeBytes() {
-      java.lang.Object ref = code_;
+        getBoneCodesBytes() {
+      java.lang.Object ref = boneCodes_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        code_ = b;
+        boneCodes_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MUSCLECODES_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object muscleCodes_ = "";
+    /**
+     * <pre>
+     * 肌肉 codes逗号分隔
+     * </pre>
+     *
+     * <code>string muscleCodes = 2;</code>
+     * @return The muscleCodes.
+     */
+    @java.lang.Override
+    public java.lang.String getMuscleCodes() {
+      java.lang.Object ref = muscleCodes_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        muscleCodes_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 肌肉 codes逗号分隔
+     * </pre>
+     *
+     * <code>string muscleCodes = 2;</code>
+     * @return The bytes for muscleCodes.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMuscleCodesBytes() {
+      java.lang.Object ref = muscleCodes_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        muscleCodes_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int TENDONCODES_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object tendonCodes_ = "";
+    /**
+     * <pre>
+     * 肌腱 codes逗号分隔
+     * </pre>
+     *
+     * <code>string tendonCodes = 3;</code>
+     * @return The tendonCodes.
+     */
+    @java.lang.Override
+    public java.lang.String getTendonCodes() {
+      java.lang.Object ref = tendonCodes_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        tendonCodes_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 肌腱 codes逗号分隔
+     * </pre>
+     *
+     * <code>string tendonCodes = 3;</code>
+     * @return The bytes for tendonCodes.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getTendonCodesBytes() {
+      java.lang.Object ref = tendonCodes_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        tendonCodes_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int BURSACODES_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object bursaCodes_ = "";
+    /**
+     * <pre>
+     * 滑囊 codes逗号分隔
+     * </pre>
+     *
+     * <code>string bursaCodes = 4;</code>
+     * @return The bursaCodes.
+     */
+    @java.lang.Override
+    public java.lang.String getBursaCodes() {
+      java.lang.Object ref = bursaCodes_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        bursaCodes_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 滑囊 codes逗号分隔
+     * </pre>
+     *
+     * <code>string bursaCodes = 4;</code>
+     * @return The bytes for bursaCodes.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getBursaCodesBytes() {
+      java.lang.Object ref = bursaCodes_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        bursaCodes_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -11585,8 +11789,17 @@ public final class AskWatchTouch {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, code_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(boneCodes_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, boneCodes_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(muscleCodes_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, muscleCodes_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(tendonCodes_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, tendonCodes_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(bursaCodes_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, bursaCodes_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -11597,8 +11810,17 @@ public final class AskWatchTouch {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, code_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(boneCodes_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, boneCodes_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(muscleCodes_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, muscleCodes_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(tendonCodes_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, tendonCodes_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(bursaCodes_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, bursaCodes_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -11615,8 +11837,14 @@ public final class AskWatchTouch {
       }
       perseus.AskWatchTouch.QueryTouchAnswerFromAiResponse other = (perseus.AskWatchTouch.QueryTouchAnswerFromAiResponse) obj;
 
-      if (!getCode()
-          .equals(other.getCode())) return false;
+      if (!getBoneCodes()
+          .equals(other.getBoneCodes())) return false;
+      if (!getMuscleCodes()
+          .equals(other.getMuscleCodes())) return false;
+      if (!getTendonCodes()
+          .equals(other.getTendonCodes())) return false;
+      if (!getBursaCodes()
+          .equals(other.getBursaCodes())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -11628,8 +11856,14 @@ public final class AskWatchTouch {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + CODE_FIELD_NUMBER;
-      hash = (53 * hash) + getCode().hashCode();
+      hash = (37 * hash) + BONECODES_FIELD_NUMBER;
+      hash = (53 * hash) + getBoneCodes().hashCode();
+      hash = (37 * hash) + MUSCLECODES_FIELD_NUMBER;
+      hash = (53 * hash) + getMuscleCodes().hashCode();
+      hash = (37 * hash) + TENDONCODES_FIELD_NUMBER;
+      hash = (53 * hash) + getTendonCodes().hashCode();
+      hash = (37 * hash) + BURSACODES_FIELD_NUMBER;
+      hash = (53 * hash) + getBursaCodes().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -11761,7 +11995,10 @@ public final class AskWatchTouch {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        code_ = "";
+        boneCodes_ = "";
+        muscleCodes_ = "";
+        tendonCodes_ = "";
+        bursaCodes_ = "";
         return this;
       }
 
@@ -11796,7 +12033,16 @@ public final class AskWatchTouch {
       private void buildPartial0(perseus.AskWatchTouch.QueryTouchAnswerFromAiResponse result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.code_ = code_;
+          result.boneCodes_ = boneCodes_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.muscleCodes_ = muscleCodes_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.tendonCodes_ = tendonCodes_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.bursaCodes_ = bursaCodes_;
         }
       }
 
@@ -11844,9 +12090,24 @@ public final class AskWatchTouch {
 
       public Builder mergeFrom(perseus.AskWatchTouch.QueryTouchAnswerFromAiResponse other) {
         if (other == perseus.AskWatchTouch.QueryTouchAnswerFromAiResponse.getDefaultInstance()) return this;
-        if (!other.getCode().isEmpty()) {
-          code_ = other.code_;
+        if (!other.getBoneCodes().isEmpty()) {
+          boneCodes_ = other.boneCodes_;
           bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getMuscleCodes().isEmpty()) {
+          muscleCodes_ = other.muscleCodes_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getTendonCodes().isEmpty()) {
+          tendonCodes_ = other.tendonCodes_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (!other.getBursaCodes().isEmpty()) {
+          bursaCodes_ = other.bursaCodes_;
+          bitField0_ |= 0x00000008;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -11876,10 +12137,25 @@ public final class AskWatchTouch {
                 done = true;
                 break;
               case 10: {
-                code_ = input.readStringRequireUtf8();
+                boneCodes_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
+              case 18: {
+                muscleCodes_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                tendonCodes_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 34: {
+                bursaCodes_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -11897,22 +12173,22 @@ public final class AskWatchTouch {
       }
       private int bitField0_;
 
-      private java.lang.Object code_ = "";
+      private java.lang.Object boneCodes_ = "";
       /**
        * <pre>
-       * 算法返回的推荐结果code,以 , 分隔
+       * 骨标志位 codes逗号分隔
        * </pre>
        *
-       * <code>string code = 1;</code>
-       * @return The code.
+       * <code>string boneCodes = 1;</code>
+       * @return The boneCodes.
        */
-      public java.lang.String getCode() {
-        java.lang.Object ref = code_;
+      public java.lang.String getBoneCodes() {
+        java.lang.Object ref = boneCodes_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          code_ = s;
+          boneCodes_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -11920,20 +12196,20 @@ public final class AskWatchTouch {
       }
       /**
        * <pre>
-       * 算法返回的推荐结果code,以 , 分隔
+       * 骨标志位 codes逗号分隔
        * </pre>
        *
-       * <code>string code = 1;</code>
-       * @return The bytes for code.
+       * <code>string boneCodes = 1;</code>
+       * @return The bytes for boneCodes.
        */
       public com.google.protobuf.ByteString
-          getCodeBytes() {
-        java.lang.Object ref = code_;
+          getBoneCodesBytes() {
+        java.lang.Object ref = boneCodes_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          code_ = b;
+          boneCodes_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -11941,50 +12217,326 @@ public final class AskWatchTouch {
       }
       /**
        * <pre>
-       * 算法返回的推荐结果code,以 , 分隔
+       * 骨标志位 codes逗号分隔
        * </pre>
        *
-       * <code>string code = 1;</code>
-       * @param value The code to set.
+       * <code>string boneCodes = 1;</code>
+       * @param value The boneCodes to set.
        * @return This builder for chaining.
        */
-      public Builder setCode(
+      public Builder setBoneCodes(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        code_ = value;
+        boneCodes_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 算法返回的推荐结果code,以 , 分隔
+       * 骨标志位 codes逗号分隔
        * </pre>
        *
-       * <code>string code = 1;</code>
+       * <code>string boneCodes = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCode() {
-        code_ = getDefaultInstance().getCode();
+      public Builder clearBoneCodes() {
+        boneCodes_ = getDefaultInstance().getBoneCodes();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 算法返回的推荐结果code,以 , 分隔
+       * 骨标志位 codes逗号分隔
        * </pre>
        *
-       * <code>string code = 1;</code>
-       * @param value The bytes for code to set.
+       * <code>string boneCodes = 1;</code>
+       * @param value The bytes for boneCodes to set.
        * @return This builder for chaining.
        */
-      public Builder setCodeBytes(
+      public Builder setBoneCodesBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        code_ = value;
+        boneCodes_ = value;
         bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object muscleCodes_ = "";
+      /**
+       * <pre>
+       * 肌肉 codes逗号分隔
+       * </pre>
+       *
+       * <code>string muscleCodes = 2;</code>
+       * @return The muscleCodes.
+       */
+      public java.lang.String getMuscleCodes() {
+        java.lang.Object ref = muscleCodes_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          muscleCodes_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 肌肉 codes逗号分隔
+       * </pre>
+       *
+       * <code>string muscleCodes = 2;</code>
+       * @return The bytes for muscleCodes.
+       */
+      public com.google.protobuf.ByteString
+          getMuscleCodesBytes() {
+        java.lang.Object ref = muscleCodes_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          muscleCodes_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 肌肉 codes逗号分隔
+       * </pre>
+       *
+       * <code>string muscleCodes = 2;</code>
+       * @param value The muscleCodes to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMuscleCodes(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        muscleCodes_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 肌肉 codes逗号分隔
+       * </pre>
+       *
+       * <code>string muscleCodes = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMuscleCodes() {
+        muscleCodes_ = getDefaultInstance().getMuscleCodes();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 肌肉 codes逗号分隔
+       * </pre>
+       *
+       * <code>string muscleCodes = 2;</code>
+       * @param value The bytes for muscleCodes to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMuscleCodesBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        muscleCodes_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object tendonCodes_ = "";
+      /**
+       * <pre>
+       * 肌腱 codes逗号分隔
+       * </pre>
+       *
+       * <code>string tendonCodes = 3;</code>
+       * @return The tendonCodes.
+       */
+      public java.lang.String getTendonCodes() {
+        java.lang.Object ref = tendonCodes_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          tendonCodes_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 肌腱 codes逗号分隔
+       * </pre>
+       *
+       * <code>string tendonCodes = 3;</code>
+       * @return The bytes for tendonCodes.
+       */
+      public com.google.protobuf.ByteString
+          getTendonCodesBytes() {
+        java.lang.Object ref = tendonCodes_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          tendonCodes_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 肌腱 codes逗号分隔
+       * </pre>
+       *
+       * <code>string tendonCodes = 3;</code>
+       * @param value The tendonCodes to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTendonCodes(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        tendonCodes_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 肌腱 codes逗号分隔
+       * </pre>
+       *
+       * <code>string tendonCodes = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTendonCodes() {
+        tendonCodes_ = getDefaultInstance().getTendonCodes();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 肌腱 codes逗号分隔
+       * </pre>
+       *
+       * <code>string tendonCodes = 3;</code>
+       * @param value The bytes for tendonCodes to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTendonCodesBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        tendonCodes_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object bursaCodes_ = "";
+      /**
+       * <pre>
+       * 滑囊 codes逗号分隔
+       * </pre>
+       *
+       * <code>string bursaCodes = 4;</code>
+       * @return The bursaCodes.
+       */
+      public java.lang.String getBursaCodes() {
+        java.lang.Object ref = bursaCodes_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          bursaCodes_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 滑囊 codes逗号分隔
+       * </pre>
+       *
+       * <code>string bursaCodes = 4;</code>
+       * @return The bytes for bursaCodes.
+       */
+      public com.google.protobuf.ByteString
+          getBursaCodesBytes() {
+        java.lang.Object ref = bursaCodes_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          bursaCodes_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 滑囊 codes逗号分隔
+       * </pre>
+       *
+       * <code>string bursaCodes = 4;</code>
+       * @param value The bursaCodes to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBursaCodes(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        bursaCodes_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 滑囊 codes逗号分隔
+       * </pre>
+       *
+       * <code>string bursaCodes = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBursaCodes() {
+        bursaCodes_ = getDefaultInstance().getBursaCodes();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 滑囊 codes逗号分隔
+       * </pre>
+       *
+       * <code>string bursaCodes = 4;</code>
+       * @param value The bytes for bursaCodes to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBursaCodesBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        bursaCodes_ = value;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -18922,49 +19474,51 @@ public final class AskWatchTouch {
       "ect\030\002 \001(\005H\000\210\001\001\022\023\n\013watchStatus\030\003 \001(\tB\017\n\r_" +
       "checkProject\"#\n\021SaveWatchResponse\022\016\n\006res" +
       "ult\030\001 \001(\010\"8\n\035QueryTouchAnswerFromAiReque" +
-      "st\022\027\n\017medicalRecordId\030\001 \001(\005\".\n\036QueryTouc" +
-      "hAnswerFromAiResponse\022\014\n\004code\030\001 \001(\t\":\n\037Q" +
-      "ueryTouchAnswerFormUserRequest\022\027\n\017medica" +
-      "lRecordId\030\001 \001(\005\"\253\001\n QueryTouchAnswerForm" +
-      "UserResponse\022\037\n\004bone\030\001 \003(\0132\021.perseus.Ite" +
-      "mData\022!\n\006muscle\030\002 \003(\0132\021.perseus.ItemData" +
-      "\022!\n\006tendon\030\003 \003(\0132\021.perseus.ItemData\022 \n\005b" +
-      "ursa\030\004 \003(\0132\021.perseus.ItemData\"\315\001\n\026SaveTo" +
-      "uchAnswerRequest\022\037\n\004bone\030\001 \003(\0132\021.perseus" +
-      ".ItemData\022!\n\006muscle\030\002 \003(\0132\021.perseus.Item" +
-      "Data\022!\n\006tendon\030\003 \003(\0132\021.perseus.ItemData\022" +
-      " \n\005bursa\030\004 \003(\0132\021.perseus.ItemData\022\027\n\017med" +
-      "icalRecordId\030\005 \001(\005\022\021\n\tcheckType\030\006 \001(\t\"%\n" +
-      "\010ItemData\022\n\n\002id\030\001 \001(\t\022\r\n\005yType\030\002 \001(\t\")\n\027" +
-      "SaveTouchAnswerResponse\022\016\n\006result\030\001 \001(\0102" +
-      "\375\007\n\024AskWatchTouchService\022z\n\022QueryInquiry" +
-      "Answer\022\".perseus.QueryInquiryAnswerReque" +
-      "st\032#.perseus.QueryInquiryAnswerResponse\"" +
-      "\033\202\323\344\223\002\025\022\023/queryInquiryAnswer\022y\n\021SaveInqu" +
-      "iryAnswer\022!.perseus.SaveInquiryAnswerReq" +
-      "uest\032\".perseus.SaveInquiryAnswerResponse" +
-      "\"\035\202\323\344\223\002\027\"\022/saveInquiryAnswer:\001*\022~\n\023Query" +
-      "InfraredReport\022#.perseus.QueryInfraredRe" +
-      "portRequest\032$.perseus.QueryInfraredRepor" +
-      "tResponse\"\034\202\323\344\223\002\026\022\024/queryInfraredReport\022" +
-      "r\n\020QueryWatchAnswer\022 .perseus.QueryWatch" +
-      "AnswerRequest\032!.perseus.QueryWatchAnswer" +
-      "Response\"\031\202\323\344\223\002\023\022\021/queryWatchAnswer\022e\n\017S" +
-      "aveWatchResult\022\031.perseus.SaveWatchReques" +
-      "t\032\032.perseus.SaveWatchResponse\"\033\202\323\344\223\002\025\"\020/" +
-      "saveWatchResult:\001*\022\212\001\n\026QueryTouchAnswerF" +
-      "romAi\022&.perseus.QueryTouchAnswerFromAiRe" +
-      "quest\032\'.perseus.QueryTouchAnswerFromAiRe" +
-      "sponse\"\037\202\323\344\223\002\031\022\027/queryTouchAnswerFromAi\022" +
-      "\222\001\n\030QueryTouchAnswerFormUser\022(.perseus.Q" +
-      "ueryTouchAnswerFormUserRequest\032).perseus" +
-      ".QueryTouchAnswerFormUserResponse\"!\202\323\344\223\002" +
-      "\033\022\031/queryTouchAnswerFromUser\022q\n\017SaveTouc" +
-      "hAnswer\022\037.perseus.SaveTouchAnswerRequest" +
-      "\032 .perseus.SaveTouchAnswerResponse\"\033\202\323\344\223" +
-      "\002\025\"\020/saveTouchAnswer:\001*BC\n\007perseusB\rAskW" +
-      "atchTouchZ)gitlab.yzygs.com/physician/id" +
-      "l/go/perseusb\006proto3"
+      "st\022\027\n\017medicalRecordId\030\001 \001(\005\"q\n\036QueryTouc" +
+      "hAnswerFromAiResponse\022\021\n\tboneCodes\030\001 \001(\t" +
+      "\022\023\n\013muscleCodes\030\002 \001(\t\022\023\n\013tendonCodes\030\003 \001" +
+      "(\t\022\022\n\nbursaCodes\030\004 \001(\t\":\n\037QueryTouchAnsw" +
+      "erFormUserRequest\022\027\n\017medicalRecordId\030\001 \001" +
+      "(\005\"\253\001\n QueryTouchAnswerFormUserResponse\022" +
+      "\037\n\004bone\030\001 \003(\0132\021.perseus.ItemData\022!\n\006musc" +
+      "le\030\002 \003(\0132\021.perseus.ItemData\022!\n\006tendon\030\003 " +
+      "\003(\0132\021.perseus.ItemData\022 \n\005bursa\030\004 \003(\0132\021." +
+      "perseus.ItemData\"\315\001\n\026SaveTouchAnswerRequ" +
+      "est\022\037\n\004bone\030\001 \003(\0132\021.perseus.ItemData\022!\n\006" +
+      "muscle\030\002 \003(\0132\021.perseus.ItemData\022!\n\006tendo" +
+      "n\030\003 \003(\0132\021.perseus.ItemData\022 \n\005bursa\030\004 \003(" +
+      "\0132\021.perseus.ItemData\022\027\n\017medicalRecordId\030" +
+      "\005 \001(\005\022\021\n\tcheckType\030\006 \001(\t\"%\n\010ItemData\022\n\n\002" +
+      "id\030\001 \001(\t\022\r\n\005yType\030\002 \001(\t\")\n\027SaveTouchAnsw" +
+      "erResponse\022\016\n\006result\030\001 \001(\0102\375\007\n\024AskWatchT" +
+      "ouchService\022z\n\022QueryInquiryAnswer\022\".pers" +
+      "eus.QueryInquiryAnswerRequest\032#.perseus." +
+      "QueryInquiryAnswerResponse\"\033\202\323\344\223\002\025\022\023/que" +
+      "ryInquiryAnswer\022y\n\021SaveInquiryAnswer\022!.p" +
+      "erseus.SaveInquiryAnswerRequest\032\".perseu" +
+      "s.SaveInquiryAnswerResponse\"\035\202\323\344\223\002\027\"\022/sa" +
+      "veInquiryAnswer:\001*\022~\n\023QueryInfraredRepor" +
+      "t\022#.perseus.QueryInfraredReportRequest\032$" +
+      ".perseus.QueryInfraredReportResponse\"\034\202\323" +
+      "\344\223\002\026\022\024/queryInfraredReport\022r\n\020QueryWatch" +
+      "Answer\022 .perseus.QueryWatchAnswerRequest" +
+      "\032!.perseus.QueryWatchAnswerResponse\"\031\202\323\344" +
+      "\223\002\023\022\021/queryWatchAnswer\022e\n\017SaveWatchResul" +
+      "t\022\031.perseus.SaveWatchRequest\032\032.perseus.S" +
+      "aveWatchResponse\"\033\202\323\344\223\002\025\"\020/saveWatchResu" +
+      "lt:\001*\022\212\001\n\026QueryTouchAnswerFromAi\022&.perse" +
+      "us.QueryTouchAnswerFromAiRequest\032\'.perse" +
+      "us.QueryTouchAnswerFromAiResponse\"\037\202\323\344\223\002" +
+      "\031\022\027/queryTouchAnswerFromAi\022\222\001\n\030QueryTouc" +
+      "hAnswerFormUser\022(.perseus.QueryTouchAnsw" +
+      "erFormUserRequest\032).perseus.QueryTouchAn" +
+      "swerFormUserResponse\"!\202\323\344\223\002\033\022\031/queryTouc" +
+      "hAnswerFromUser\022q\n\017SaveTouchAnswer\022\037.per" +
+      "seus.SaveTouchAnswerRequest\032 .perseus.Sa" +
+      "veTouchAnswerResponse\"\033\202\323\344\223\002\025\"\020/saveTouc" +
+      "hAnswer:\001*BC\n\007perseusB\rAskWatchTouchZ)gi" +
+      "tlab.yzygs.com/physician/idl/go/perseusb" +
+      "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -19043,7 +19597,7 @@ public final class AskWatchTouch {
     internal_static_perseus_QueryTouchAnswerFromAiResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_QueryTouchAnswerFromAiResponse_descriptor,
-        new java.lang.String[] { "Code", });
+        new java.lang.String[] { "BoneCodes", "MuscleCodes", "TendonCodes", "BursaCodes", });
     internal_static_perseus_QueryTouchAnswerFormUserRequest_descriptor =
       getDescriptor().getMessageTypes().get(12);
     internal_static_perseus_QueryTouchAnswerFormUserRequest_fieldAccessorTable = new
