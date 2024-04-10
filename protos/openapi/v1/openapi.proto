@@ -8,7 +8,7 @@ option java_outer_classname = "OpenapiV1Class";
 
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
-import "google/api/field_behavior.proto";
+import "validate/validate.proto";
 import "data/TMedicalRecordUserInfo.proto";
 import "data/TMedicalRecordOutpatient.proto";
 import "data/TInfraredCheck.proto";
@@ -219,8 +219,8 @@ service Openapi{
 }
 //认证请求
 message AuthRequest{
-  string ak = 1 [(google.api.field_behavior) = REQUIRED];//ID服务颁发的ak
-  string sk = 2 [(google.api.field_behavior) = REQUIRED];//ID服务颁发的sk
+  string ak = 1 [(validate.rules).message.required = true];//ID服务颁发的ak
+  string sk = 2 [(validate.rules).message.required = true];//ID服务颁发的sk
 }
 //认证结果
 message AuthResponse{
