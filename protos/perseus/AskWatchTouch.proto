@@ -175,8 +175,14 @@ message QueryTouchAnswerFromAiRequest {
 }
 
 message QueryTouchAnswerFromAiResponse {
-  // 算法返回的推荐结果code,以 , 分隔
-  string code = 1;
+  // 骨标志位 codes逗号分隔
+  string boneCodes = 1;
+  // 肌肉 codes逗号分隔
+  string muscleCodes = 2;
+  // 肌腱 codes逗号分隔
+  string tendonCodes = 3;
+  // 滑囊 codes逗号分隔
+  string bursaCodes = 4;
 }
 
 message QueryTouchAnswerFormUserRequest {

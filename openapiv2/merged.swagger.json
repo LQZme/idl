@@ -28353,8 +28353,20 @@
 		},
 		"perseusQueryTouchAnswerFromAiResponse": {
 			"properties": {
-				"code": {
-					"title": "算法返回的推荐结果code,以 , 分隔",
+				"boneCodes": {
+					"title": "骨标志位 codes逗号分隔",
+					"type": "string"
+				},
+				"bursaCodes": {
+					"title": "滑囊 codes逗号分隔",
+					"type": "string"
+				},
+				"muscleCodes": {
+					"title": "肌肉 codes逗号分隔",
+					"type": "string"
+				},
+				"tendonCodes": {
+					"title": "肌腱 codes逗号分隔",
 					"type": "string"
 				}
 			},

@@ -414,9 +414,21 @@
     "perseusQueryTouchAnswerFromAiResponse": {
       "type": "object",
       "properties": {
-        "code": {
+        "boneCodes": {
           "type": "string",
-          "title": "算法返回的推荐结果code,以 , 分隔"
+          "title": "骨标志位 codes逗号分隔"
+        },
+        "muscleCodes": {
+          "type": "string",
+          "title": "肌肉 codes逗号分隔"
+        },
+        "tendonCodes": {
+          "type": "string",
+          "title": "肌腱 codes逗号分隔"
+        },
+        "bursaCodes": {
+          "type": "string",
+          "title": "滑囊 codes逗号分隔"
         }
       }
     },
