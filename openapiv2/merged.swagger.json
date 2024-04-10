@@ -2229,7 +2229,6 @@
 				"operationId": "Openapi_PatientGet",
 				"parameters": [
 					{
-						"description": "患者id",
 						"in": "path",
 						"name": "patientId",
 						"required": true,
@@ -8538,10 +8537,9 @@
 						"type": "string"
 					},
 					{
-						"description": "患者id",
 						"in": "query",
 						"name": "patientId",
-						"required": false,
+						"required": true,
 						"type": "string"
 					}
 				],

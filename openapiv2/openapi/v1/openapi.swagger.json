@@ -1391,7 +1391,6 @@
         "parameters": [
           {
             "name": "patientId",
-            "description": "患者id",
             "in": "path",
             "required": true,
             "type": "string"

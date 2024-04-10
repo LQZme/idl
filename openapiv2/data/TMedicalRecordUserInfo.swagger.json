@@ -109,9 +109,8 @@
           },
           {
             "name": "patientId",
-            "description": "患者id",
             "in": "query",
-            "required": false,
+            "required": true,
             "type": "string"
           }
         ],
