@@ -19,9 +19,7 @@ import "apollo/external_treatment_plan/external_treatment_plan.proto";
 import "apollo/external_treatment_execution_plan/external_treatment_execution_plan.proto";
 import "apollo/external_treatment_medical_advice/external_treatment_medical_advice.proto";
 import "zeus/medical_record/medical_record.proto";
-import "apollo/check_dict/check_dict.proto";
 import "apollo/report/report.proto";
-import "apollo/examination_medical_advice/examination_medical_advice.proto";
 import "device/check.proto";
 import "apollo/mechanism_config/mechanism_config.proto";
 
@@ -219,8 +217,8 @@ service Openapi{
 }
 //认证请求
 message AuthRequest{
-  string ak = 1 [(validate.rules).message.required = true];//ID服务颁发的ak
-  string sk = 2 [(validate.rules).message.required = true];//ID服务颁发的sk
+  string ak = 1 [(validate.rules).string.min_len = 1 ];//ID服务颁发的ak
+  string sk = 2 [(validate.rules).string.min_len = 1];//ID服务颁发的sk
 }
 //认证结果
 message AuthResponse{
