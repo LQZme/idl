@@ -1053,7 +1053,7 @@
 						"description": "机构code",
 						"in": "query",
 						"name": "mechanism_code",
-						"required": true,
+						"required": false,
 						"type": "string"
 					}
 				],
@@ -29580,10 +29580,6 @@
 					"type": "string"
 				}
 			},
-			"required": [
-				"ak",
-				"sk"
-			],
 			"title": "认证请求",
 			"type": "object"
 		},

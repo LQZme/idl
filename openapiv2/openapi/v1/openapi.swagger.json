@@ -214,7 +214,7 @@
             "name": "mechanism_code",
             "description": "机构code",
             "in": "query",
-            "required": true,
+            "required": false,
             "type": "string"
           }
         ],
@@ -4793,11 +4793,7 @@
           "title": "ID服务颁发的sk"
         }
       },
-      "title": "认证请求",
-      "required": [
-        "ak",
-        "sk"
-      ]
+      "title": "认证请求"
     },
     "v1AuthResponse": {
       "type": "object",
