@@ -28961,6 +28961,10 @@
 					"title": "证型",
 					"type": "array"
 				},
+				"symptom_presentation": {
+					"title": "教科医案-症状表现",
+					"type": "string"
+				},
 				"tongue_quality": {
 					"items": {
 						"type": "string"

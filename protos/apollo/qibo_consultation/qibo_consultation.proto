@@ -137,6 +137,7 @@ message Recommend {
   repeated string pulse_pattern = 18; // 脉象
   repeated int64 coding = 20;
   repeated apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19; // 外治方案列表
+  string symptom_presentation = 21; // 教科医案-症状表现
 }
 
 message DiagnosisItem {
