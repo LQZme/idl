@@ -75,6 +75,12 @@ message FastCreateExternalTreatmentMedicalRequest {
   string mechanism_name = 11; //机构名称
   string western_medicine_diagnosis = 14; // 西医主要诊断
   string chinese_medicine_diagnosis = 15; // 中医诊断
+  string inpatient_id = 16; //住院ID
+  string id_card = 17; //身份证号
+  string ward = 18; //病区
+  string hospital_bed = 19; //病床号
+  string apply_department = 20; //申请科室
+  string apply_doctor = 21; //申请医生
 }
 
 message ExternalTreatmentPlanRequest {
