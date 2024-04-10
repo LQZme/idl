@@ -2412,9 +2412,9 @@
 				]
 			}
 		},
-		"/v1/check_patient_data_exist": {
+		"/v1/check_patient_data_exist.proto": {
 			"get": {
-				"operationId": "FastMedicalRecordService_CheckPatientDataExist",
+				"operationId": "CheckPatientDataExistService_CheckPatientDataExist",
 				"parameters": [
 					{
 						"description": "患者id",
@@ -2449,7 +2449,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/fast_medical_recordCheckPatientDataExistResponse"
+							"$ref": "#/definitions/check_patient_data_existCheckPatientDataExistResponse"
 						}
 					},
 					"default": {
@@ -2459,8 +2459,9 @@
 						}
 					}
 				},
+				"summary": "检查患者的ID、身份证号、门诊号、住院ID是否存在",
 				"tags": [
-					"FastMedicalRecordService"
+					"CheckPatientDataExistService"
 				]
 			}
 		},
@@ -12457,6 +12458,27 @@
 			},
 			"type": "object"
 		},
+		"check_patient_data_existCheckPatientDataExistResponse": {
+			"properties": {
+				"id_card": {
+					"title": "身份证号是否存在",
+					"type": "boolean"
+				},
+				"inpatient_id": {
+					"title": "住院ID是否存在",
+					"type": "boolean"
+				},
+				"outpatient_id": {
+					"title": "门诊号是否存在",
+					"type": "boolean"
+				},
+				"patient_id": {
+					"title": "患者id是否存在",
+					"type": "boolean"
+				}
+			},
+			"type": "object"
+		},
 		"config_switchCreateUpdateRequest": {
 			"properties": {
 				"items": {
@@ -15293,27 +15315,6 @@
 			"properties": {
 				"url": {
 					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"fast_medical_recordCheckPatientDataExistResponse": {
-			"properties": {
-				"id_card": {
-					"title": "身份证号是否存在",
-					"type": "boolean"
-				},
-				"inpatient_id": {
-					"title": "住院ID是否存在",
-					"type": "boolean"
-				},
-				"outpatient_id": {
-					"title": "门诊号是否存在",
-					"type": "boolean"
-				},
-				"patient_id": {
-					"title": "患者id是否存在",
-					"type": "boolean"
 				}
 			},
 			"type": "object"

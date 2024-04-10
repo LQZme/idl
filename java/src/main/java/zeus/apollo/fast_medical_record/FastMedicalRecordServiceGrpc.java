@@ -77,37 +77,6 @@ public final class FastMedicalRecordServiceGrpc {
     return getFastCreateExternalTreatmentMedicalMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<apollo.fast_medical_record.FastMedicalRecordOuterClass.CheckPatientDataExistRequest,
-      apollo.fast_medical_record.FastMedicalRecordOuterClass.CheckPatientDataExistResponse> getCheckPatientDataExistMethod;
-
-  @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "CheckPatientDataExist",
-      requestType = apollo.fast_medical_record.FastMedicalRecordOuterClass.CheckPatientDataExistRequest.class,
-      responseType = apollo.fast_medical_record.FastMedicalRecordOuterClass.CheckPatientDataExistResponse.class,
-      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.fast_medical_record.FastMedicalRecordOuterClass.CheckPatientDataExistRequest,
-      apollo.fast_medical_record.FastMedicalRecordOuterClass.CheckPatientDataExistResponse> getCheckPatientDataExistMethod() {
-    io.grpc.MethodDescriptor<apollo.fast_medical_record.FastMedicalRecordOuterClass.CheckPatientDataExistRequest, apollo.fast_medical_record.FastMedicalRecordOuterClass.CheckPatientDataExistResponse> getCheckPatientDataExistMethod;
-    if ((getCheckPatientDataExistMethod = FastMedicalRecordServiceGrpc.getCheckPatientDataExistMethod) == null) {
-      synchronized (FastMedicalRecordServiceGrpc.class) {
-        if ((getCheckPatientDataExistMethod = FastMedicalRecordServiceGrpc.getCheckPatientDataExistMethod) == null) {
-          FastMedicalRecordServiceGrpc.getCheckPatientDataExistMethod = getCheckPatientDataExistMethod =
-              io.grpc.MethodDescriptor.<apollo.fast_medical_record.FastMedicalRecordOuterClass.CheckPatientDataExistRequest, apollo.fast_medical_record.FastMedicalRecordOuterClass.CheckPatientDataExistResponse>newBuilder()
-              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CheckPatientDataExist"))
-              .setSampledToLocalTracing(true)
-              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.fast_medical_record.FastMedicalRecordOuterClass.CheckPatientDataExistRequest.getDefaultInstance()))
-              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.fast_medical_record.FastMedicalRecordOuterClass.CheckPatientDataExistResponse.getDefaultInstance()))
-              .setSchemaDescriptor(new FastMedicalRecordServiceMethodDescriptorSupplier("CheckPatientDataExist"))
-              .build();
-        }
-      }
-    }
-    return getCheckPatientDataExistMethod;
-  }
-
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -176,13 +145,6 @@ public final class FastMedicalRecordServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getFastCreateExternalTreatmentMedicalMethod(), responseObserver);
     }
 
-    /**
-     */
-    public void checkPatientDataExist(apollo.fast_medical_record.FastMedicalRecordOuterClass.CheckPatientDataExistRequest request,
-        io.grpc.stub.StreamObserver<apollo.fast_medical_record.FastMedicalRecordOuterClass.CheckPatientDataExistResponse> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCheckPatientDataExistMethod(), responseObserver);
-    }
-
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -199,13 +161,6 @@ public final class FastMedicalRecordServiceGrpc {
                 apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateExternalTreatmentMedicalRequest,
                 com.google.protobuf.Empty>(
                   this, METHODID_FAST_CREATE_EXTERNAL_TREATMENT_MEDICAL)))
-          .addMethod(
-            getCheckPatientDataExistMethod(),
-            io.grpc.stub.ServerCalls.asyncUnaryCall(
-              new MethodHandlers<
-                apollo.fast_medical_record.FastMedicalRecordOuterClass.CheckPatientDataExistRequest,
-                apollo.fast_medical_record.FastMedicalRecordOuterClass.CheckPatientDataExistResponse>(
-                  this, METHODID_CHECK_PATIENT_DATA_EXIST)))
           .build();
     }
   }
@@ -245,14 +200,6 @@ public final class FastMedicalRecordServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getFastCreateExternalTreatmentMedicalMethod(), getCallOptions()), request, responseObserver);
     }
-
-    /**
-     */
-    public void checkPatientDataExist(apollo.fast_medical_record.FastMedicalRecordOuterClass.CheckPatientDataExistRequest request,
-        io.grpc.stub.StreamObserver<apollo.fast_medical_record.FastMedicalRecordOuterClass.CheckPatientDataExistResponse> responseObserver) {
-      io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getCheckPatientDataExistMethod(), getCallOptions()), request, responseObserver);
-    }
   }
 
   /**
@@ -287,13 +234,6 @@ public final class FastMedicalRecordServiceGrpc {
     public com.google.protobuf.Empty fastCreateExternalTreatmentMedical(apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateExternalTreatmentMedicalRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getFastCreateExternalTreatmentMedicalMethod(), getCallOptions(), request);
-    }
-
-    /**
-     */
-    public apollo.fast_medical_record.FastMedicalRecordOuterClass.CheckPatientDataExistResponse checkPatientDataExist(apollo.fast_medical_record.FastMedicalRecordOuterClass.CheckPatientDataExistRequest request) {
-      return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getCheckPatientDataExistMethod(), getCallOptions(), request);
     }
   }
 
@@ -332,19 +272,10 @@ public final class FastMedicalRecordServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getFastCreateExternalTreatmentMedicalMethod(), getCallOptions()), request);
     }
-
-    /**
-     */
-    public com.google.common.util.concurrent.ListenableFuture<apollo.fast_medical_record.FastMedicalRecordOuterClass.CheckPatientDataExistResponse> checkPatientDataExist(
-        apollo.fast_medical_record.FastMedicalRecordOuterClass.CheckPatientDataExistRequest request) {
-      return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getCheckPatientDataExistMethod(), getCallOptions()), request);
-    }
   }
 
   private static final int METHODID_FAST_CREATE_CHECK_MEDICAL = 0;
   private static final int METHODID_FAST_CREATE_EXTERNAL_TREATMENT_MEDICAL = 1;
-  private static final int METHODID_CHECK_PATIENT_DATA_EXIST = 2;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -370,10 +301,6 @@ public final class FastMedicalRecordServiceGrpc {
         case METHODID_FAST_CREATE_EXTERNAL_TREATMENT_MEDICAL:
           serviceImpl.fastCreateExternalTreatmentMedical((apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateExternalTreatmentMedicalRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
-          break;
-        case METHODID_CHECK_PATIENT_DATA_EXIST:
-          serviceImpl.checkPatientDataExist((apollo.fast_medical_record.FastMedicalRecordOuterClass.CheckPatientDataExistRequest) request,
-              (io.grpc.stub.StreamObserver<apollo.fast_medical_record.FastMedicalRecordOuterClass.CheckPatientDataExistResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -438,7 +365,6 @@ public final class FastMedicalRecordServiceGrpc {
               .setSchemaDescriptor(new FastMedicalRecordServiceFileDescriptorSupplier())
               .addMethod(getFastCreateCheckMedicalMethod())
               .addMethod(getFastCreateExternalTreatmentMedicalMethod())
-              .addMethod(getCheckPatientDataExistMethod())
               .build();
         }
       }

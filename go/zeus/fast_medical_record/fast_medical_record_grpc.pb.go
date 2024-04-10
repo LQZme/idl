@@ -28,7 +28,6 @@ type FastMedicalRecordServiceClient interface {
 	FastCreateCheckMedical(ctx context.Context, in *FastCreateCheckMedicalRequest, opts ...grpc.CallOption) (*medical_record.GetMedicalRecordResponse, error)
 	// 快速新开外治病历
 	FastCreateExternalTreatmentMedical(ctx context.Context, in *FastCreateExternalTreatmentMedicalRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
-	CheckPatientDataExist(ctx context.Context, in *CheckPatientDataExistRequest, opts ...grpc.CallOption) (*CheckPatientDataExistResponse, error)
 }
 
 type fastMedicalRecordServiceClient struct {
@@ -57,15 +56,6 @@ func (c *fastMedicalRecordServiceClient) FastCreateExternalTreatmentMedical(ctx 
 	return out, nil
 }
 
-func (c *fastMedicalRecordServiceClient) CheckPatientDataExist(ctx context.Context, in *CheckPatientDataExistRequest, opts ...grpc.CallOption) (*CheckPatientDataExistResponse, error) {
-	out := new(CheckPatientDataExistResponse)
-	err := c.cc.Invoke(ctx, "/apollo.fast_medical_record.FastMedicalRecordService/CheckPatientDataExist", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
 // FastMedicalRecordServiceServer is the server API for FastMedicalRecordService service.
 // All implementations must embed UnimplementedFastMedicalRecordServiceServer
 // for forward compatibility
@@ -74,7 +64,6 @@ type FastMedicalRecordServiceServer interface {
 	FastCreateCheckMedical(context.Context, *FastCreateCheckMedicalRequest) (*medical_record.GetMedicalRecordResponse, error)
 	// 快速新开外治病历
 	FastCreateExternalTreatmentMedical(context.Context, *FastCreateExternalTreatmentMedicalRequest) (*emptypb.Empty, error)
-	CheckPatientDataExist(context.Context, *CheckPatientDataExistRequest) (*CheckPatientDataExistResponse, error)
 	mustEmbedUnimplementedFastMedicalRecordServiceServer()
 }
 
@@ -87,9 +76,6 @@ func (UnimplementedFastMedicalRecordServiceServer) FastCreateCheckMedical(contex
 }
 func (UnimplementedFastMedicalRecordServiceServer) FastCreateExternalTreatmentMedical(context.Context, *FastCreateExternalTreatmentMedicalRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method FastCreateExternalTreatmentMedical not implemented")
-}
-func (UnimplementedFastMedicalRecordServiceServer) CheckPatientDataExist(context.Context, *CheckPatientDataExistRequest) (*CheckPatientDataExistResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method CheckPatientDataExist not implemented")
 }
 func (UnimplementedFastMedicalRecordServiceServer) mustEmbedUnimplementedFastMedicalRecordServiceServer() {
 }
@@ -141,24 +127,6 @@ func _FastMedicalRecordService_FastCreateExternalTreatmentMedical_Handler(srv in
 	return interceptor(ctx, in, info, handler)
 }
 
-func _FastMedicalRecordService_CheckPatientDataExist_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(CheckPatientDataExistRequest)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(FastMedicalRecordServiceServer).CheckPatientDataExist(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/apollo.fast_medical_record.FastMedicalRecordService/CheckPatientDataExist",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(FastMedicalRecordServiceServer).CheckPatientDataExist(ctx, req.(*CheckPatientDataExistRequest))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
 // FastMedicalRecordService_ServiceDesc is the grpc.ServiceDesc for FastMedicalRecordService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -173,10 +141,6 @@ var FastMedicalRecordService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "FastCreateExternalTreatmentMedical",
 			Handler:    _FastMedicalRecordService_FastCreateExternalTreatmentMedical_Handler,
-		},
-		{
-			MethodName: "CheckPatientDataExist",
-			Handler:    _FastMedicalRecordService_CheckPatientDataExist_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
