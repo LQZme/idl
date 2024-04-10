@@ -6,6 +6,7 @@ option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/check_patient_data
 option java_package = "apollo.check_patient_data_exist";
 option java_outer_classname = "CheckPatientDataExistClass";
 import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
 
 service CheckPatientDataExistService {
   // 检查患者的ID、身份证号、门诊号、住院ID是否存在
