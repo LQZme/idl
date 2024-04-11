@@ -16,6 +16,36 @@
     "application/json"
   ],
   "paths": {
+    "/v1/medical/record/inspect/check/{checkId}": {
+      "get": {
+        "operationId": "MedicalRecordInspectService_GetInspectByCheck",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalTMedicalRecordInspect"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "checkId",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "MedicalRecordInspectService"
+        ]
+      }
+    },
     "/v1/medical/record/inspect/info": {
       "post": {
         "summary": "添加检查记录数据",
