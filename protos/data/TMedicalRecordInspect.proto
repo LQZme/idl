@@ -6,6 +6,7 @@ option go_package = "gitlab.yzygs.com/physician/idl/go/data";
 option java_package = "data.medical";
 option java_outer_classname = "MedicalRecordInspect";
 import "google/api/annotations.proto";
+import "data/TMedicalRecordUserInfo.proto";
 
 //电子病历-检验检查记录-检查记录数据
 service MedicalRecordInspectService {
@@ -34,6 +35,13 @@ service MedicalRecordInspectService {
     option (google.api.http) = {
       post: "/v1/medical/record/inspect/list"
       body: "*"
+    };
+  };
+
+  //通过检查id获取检查相关联信息
+  rpc GetTMedicalRecordInspectByCheckId(GetTMedicalRecordInspectByCheckId) returns (reportResponse) {
+    option (google.api.http) = {
+      get: "/v1/medical/record/inspect/check/{checkId}"
     };
   };
 
@@ -197,6 +205,10 @@ message TMedicalRecordInspect {
 
 message GetTMedicalRecordInspectRequest {
   int64 id = 1;
+}
+
+message GetTMedicalRecordInspectByCheckId {
+  string checkId = 1;
 }
 
 message CreateTMedicalRecordInspectRequest {
@@ -516,4 +528,12 @@ message ListMedicalRecordInspectResponse {
  repeated TMedicalRecordInspect items = 1 ;
 
  int64 count = 2;
+}
+
+message reportResponse {
+
+  TMedicalRecordInspect inspect = 1 ;
+
+  TMedicalRecordUserInfo userInfo = 2;
+
 }
