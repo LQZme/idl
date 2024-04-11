@@ -532,5 +532,5 @@ message ListMedicalRecordInspectResponse {
 message inspectReportResponse {
   TMedicalRecordInspect inspect = 1 ;
 
-  data.TMedicalRecordUserInfo userInfo = 2;
+  TMedicalRecordUserInfo userInfo = 2;
 }
