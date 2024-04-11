@@ -326,9 +326,6 @@
         },
         "name": {
           "type": "string"
-        },
-        "syndromeName": {
-          "type": "string"
         }
       }
     },

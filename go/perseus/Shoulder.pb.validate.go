@@ -2078,8 +2078,6 @@ func (m *CHNItem) validate(all bool) error {
 
 	// no validation rules for Name
 
-	// no validation rules for SyndromeName
-
 	if len(errors) > 0 {
 		return CHNItemMultiError(errors)
 	}
