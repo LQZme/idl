@@ -6,6 +6,7 @@ option go_package = "gitlab.yzygs.com/physician/idl/go/data";
 option java_package = "data.medical";
 option java_outer_classname = "MedicalRecordInspect";
 import "google/api/annotations.proto";
+import "data/TMedicalRecordUserInfo.proto";
 
 //电子病历-检验检查记录-检查记录数据
 service MedicalRecordInspectService {
@@ -530,4 +531,6 @@ message ListMedicalRecordInspectResponse {
 
 message inspectReportResponse {
   TMedicalRecordInspect inspect = 1 ;
+
+  data.TMedicalRecordUserInfo userInfo = 2;
 }
