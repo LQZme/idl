@@ -7283,6 +7283,36 @@
 				]
 			}
 		},
+		"/v1/medical/record/inspect/check/{checkId}": {
+			"get": {
+				"operationId": "MedicalRecordInspectService_GetInspectByCheck",
+				"parameters": [
+					{
+						"in": "path",
+						"name": "checkId",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalTMedicalRecordInspect"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"tags": [
+					"MedicalRecordInspectService"
+				]
+			}
+		},
 		"/v1/medical/record/inspect/info": {
 			"post": {
 				"operationId": "MedicalRecordInspectService_CreateTMedicalRecordInspect",
