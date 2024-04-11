@@ -23,7 +23,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/medicalTMedicalRecordInspect"
+              "$ref": "#/definitions/medicalinspectReportResponse"
             }
           },
           "default": {
@@ -1120,6 +1120,14 @@
           "type": "integer",
           "format": "int32",
           "title": "更新结果"
+        }
+      }
+    },
+    "medicalinspectReportResponse": {
+      "type": "object",
+      "properties": {
+        "inspect": {
+          "$ref": "#/definitions/medicalTMedicalRecordInspect"
         }
       }
     },

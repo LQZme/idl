@@ -7298,7 +7298,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/medicalTMedicalRecordInspect"
+							"$ref": "#/definitions/medicalinspectReportResponse"
 						}
 					},
 					"default": {
@@ -27295,6 +27295,14 @@
 				},
 				"user_id": {
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"medicalinspectReportResponse": {
+			"properties": {
+				"inspect": {
+					"$ref": "#/definitions/medicalTMedicalRecordInspect"
 				}
 			},
 			"type": "object"

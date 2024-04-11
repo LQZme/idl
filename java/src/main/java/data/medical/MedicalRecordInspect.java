@@ -43555,6 +43555,606 @@ public final class MedicalRecordInspect {
 
   }
 
+  public interface inspectReportResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:data.medical.inspectReportResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>.data.medical.TMedicalRecordInspect inspect = 1;</code>
+     * @return Whether the inspect field is set.
+     */
+    boolean hasInspect();
+    /**
+     * <code>.data.medical.TMedicalRecordInspect inspect = 1;</code>
+     * @return The inspect.
+     */
+    data.medical.MedicalRecordInspect.TMedicalRecordInspect getInspect();
+    /**
+     * <code>.data.medical.TMedicalRecordInspect inspect = 1;</code>
+     */
+    data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder getInspectOrBuilder();
+  }
+  /**
+   * Protobuf type {@code data.medical.inspectReportResponse}
+   */
+  public static final class inspectReportResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:data.medical.inspectReportResponse)
+      inspectReportResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use inspectReportResponse.newBuilder() to construct.
+    private inspectReportResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private inspectReportResponse() {
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new inspectReportResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return data.medical.MedicalRecordInspect.internal_static_data_medical_inspectReportResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return data.medical.MedicalRecordInspect.internal_static_data_medical_inspectReportResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              data.medical.MedicalRecordInspect.inspectReportResponse.class, data.medical.MedicalRecordInspect.inspectReportResponse.Builder.class);
+    }
+
+    public static final int INSPECT_FIELD_NUMBER = 1;
+    private data.medical.MedicalRecordInspect.TMedicalRecordInspect inspect_;
+    /**
+     * <code>.data.medical.TMedicalRecordInspect inspect = 1;</code>
+     * @return Whether the inspect field is set.
+     */
+    @java.lang.Override
+    public boolean hasInspect() {
+      return inspect_ != null;
+    }
+    /**
+     * <code>.data.medical.TMedicalRecordInspect inspect = 1;</code>
+     * @return The inspect.
+     */
+    @java.lang.Override
+    public data.medical.MedicalRecordInspect.TMedicalRecordInspect getInspect() {
+      return inspect_ == null ? data.medical.MedicalRecordInspect.TMedicalRecordInspect.getDefaultInstance() : inspect_;
+    }
+    /**
+     * <code>.data.medical.TMedicalRecordInspect inspect = 1;</code>
+     */
+    @java.lang.Override
+    public data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder getInspectOrBuilder() {
+      return inspect_ == null ? data.medical.MedicalRecordInspect.TMedicalRecordInspect.getDefaultInstance() : inspect_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (inspect_ != null) {
+        output.writeMessage(1, getInspect());
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (inspect_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, getInspect());
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof data.medical.MedicalRecordInspect.inspectReportResponse)) {
+        return super.equals(obj);
+      }
+      data.medical.MedicalRecordInspect.inspectReportResponse other = (data.medical.MedicalRecordInspect.inspectReportResponse) obj;
+
+      if (hasInspect() != other.hasInspect()) return false;
+      if (hasInspect()) {
+        if (!getInspect()
+            .equals(other.getInspect())) return false;
+      }
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (hasInspect()) {
+        hash = (37 * hash) + INSPECT_FIELD_NUMBER;
+        hash = (53 * hash) + getInspect().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static data.medical.MedicalRecordInspect.inspectReportResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.MedicalRecordInspect.inspectReportResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordInspect.inspectReportResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.MedicalRecordInspect.inspectReportResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordInspect.inspectReportResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.MedicalRecordInspect.inspectReportResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordInspect.inspectReportResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.MedicalRecordInspect.inspectReportResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static data.medical.MedicalRecordInspect.inspectReportResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static data.medical.MedicalRecordInspect.inspectReportResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordInspect.inspectReportResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.MedicalRecordInspect.inspectReportResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(data.medical.MedicalRecordInspect.inspectReportResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code data.medical.inspectReportResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:data.medical.inspectReportResponse)
+        data.medical.MedicalRecordInspect.inspectReportResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return data.medical.MedicalRecordInspect.internal_static_data_medical_inspectReportResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return data.medical.MedicalRecordInspect.internal_static_data_medical_inspectReportResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                data.medical.MedicalRecordInspect.inspectReportResponse.class, data.medical.MedicalRecordInspect.inspectReportResponse.Builder.class);
+      }
+
+      // Construct using data.medical.MedicalRecordInspect.inspectReportResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        inspect_ = null;
+        if (inspectBuilder_ != null) {
+          inspectBuilder_.dispose();
+          inspectBuilder_ = null;
+        }
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return data.medical.MedicalRecordInspect.internal_static_data_medical_inspectReportResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public data.medical.MedicalRecordInspect.inspectReportResponse getDefaultInstanceForType() {
+        return data.medical.MedicalRecordInspect.inspectReportResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public data.medical.MedicalRecordInspect.inspectReportResponse build() {
+        data.medical.MedicalRecordInspect.inspectReportResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public data.medical.MedicalRecordInspect.inspectReportResponse buildPartial() {
+        data.medical.MedicalRecordInspect.inspectReportResponse result = new data.medical.MedicalRecordInspect.inspectReportResponse(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(data.medical.MedicalRecordInspect.inspectReportResponse result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.inspect_ = inspectBuilder_ == null
+              ? inspect_
+              : inspectBuilder_.build();
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof data.medical.MedicalRecordInspect.inspectReportResponse) {
+          return mergeFrom((data.medical.MedicalRecordInspect.inspectReportResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(data.medical.MedicalRecordInspect.inspectReportResponse other) {
+        if (other == data.medical.MedicalRecordInspect.inspectReportResponse.getDefaultInstance()) return this;
+        if (other.hasInspect()) {
+          mergeInspect(other.getInspect());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                input.readMessage(
+                    getInspectFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private data.medical.MedicalRecordInspect.TMedicalRecordInspect inspect_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          data.medical.MedicalRecordInspect.TMedicalRecordInspect, data.medical.MedicalRecordInspect.TMedicalRecordInspect.Builder, data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder> inspectBuilder_;
+      /**
+       * <code>.data.medical.TMedicalRecordInspect inspect = 1;</code>
+       * @return Whether the inspect field is set.
+       */
+      public boolean hasInspect() {
+        return ((bitField0_ & 0x00000001) != 0);
+      }
+      /**
+       * <code>.data.medical.TMedicalRecordInspect inspect = 1;</code>
+       * @return The inspect.
+       */
+      public data.medical.MedicalRecordInspect.TMedicalRecordInspect getInspect() {
+        if (inspectBuilder_ == null) {
+          return inspect_ == null ? data.medical.MedicalRecordInspect.TMedicalRecordInspect.getDefaultInstance() : inspect_;
+        } else {
+          return inspectBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.data.medical.TMedicalRecordInspect inspect = 1;</code>
+       */
+      public Builder setInspect(data.medical.MedicalRecordInspect.TMedicalRecordInspect value) {
+        if (inspectBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          inspect_ = value;
+        } else {
+          inspectBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.data.medical.TMedicalRecordInspect inspect = 1;</code>
+       */
+      public Builder setInspect(
+          data.medical.MedicalRecordInspect.TMedicalRecordInspect.Builder builderForValue) {
+        if (inspectBuilder_ == null) {
+          inspect_ = builderForValue.build();
+        } else {
+          inspectBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.data.medical.TMedicalRecordInspect inspect = 1;</code>
+       */
+      public Builder mergeInspect(data.medical.MedicalRecordInspect.TMedicalRecordInspect value) {
+        if (inspectBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0) &&
+            inspect_ != null &&
+            inspect_ != data.medical.MedicalRecordInspect.TMedicalRecordInspect.getDefaultInstance()) {
+            getInspectBuilder().mergeFrom(value);
+          } else {
+            inspect_ = value;
+          }
+        } else {
+          inspectBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.data.medical.TMedicalRecordInspect inspect = 1;</code>
+       */
+      public Builder clearInspect() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        inspect_ = null;
+        if (inspectBuilder_ != null) {
+          inspectBuilder_.dispose();
+          inspectBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.data.medical.TMedicalRecordInspect inspect = 1;</code>
+       */
+      public data.medical.MedicalRecordInspect.TMedicalRecordInspect.Builder getInspectBuilder() {
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return getInspectFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.data.medical.TMedicalRecordInspect inspect = 1;</code>
+       */
+      public data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder getInspectOrBuilder() {
+        if (inspectBuilder_ != null) {
+          return inspectBuilder_.getMessageOrBuilder();
+        } else {
+          return inspect_ == null ?
+              data.medical.MedicalRecordInspect.TMedicalRecordInspect.getDefaultInstance() : inspect_;
+        }
+      }
+      /**
+       * <code>.data.medical.TMedicalRecordInspect inspect = 1;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          data.medical.MedicalRecordInspect.TMedicalRecordInspect, data.medical.MedicalRecordInspect.TMedicalRecordInspect.Builder, data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder> 
+          getInspectFieldBuilder() {
+        if (inspectBuilder_ == null) {
+          inspectBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              data.medical.MedicalRecordInspect.TMedicalRecordInspect, data.medical.MedicalRecordInspect.TMedicalRecordInspect.Builder, data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder>(
+                  getInspect(),
+                  getParentForChildren(),
+                  isClean());
+          inspect_ = null;
+        }
+        return inspectBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:data.medical.inspectReportResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:data.medical.inspectReportResponse)
+    private static final data.medical.MedicalRecordInspect.inspectReportResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new data.medical.MedicalRecordInspect.inspectReportResponse();
+    }
+
+    public static data.medical.MedicalRecordInspect.inspectReportResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<inspectReportResponse>
+        PARSER = new com.google.protobuf.AbstractParser<inspectReportResponse>() {
+      @java.lang.Override
+      public inspectReportResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<inspectReportResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<inspectReportResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public data.medical.MedicalRecordInspect.inspectReportResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_data_medical_inspectSubRequest_descriptor;
   private static final 
@@ -43610,6 +44210,11 @@ public final class MedicalRecordInspect {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_data_medical_ListMedicalRecordInspectResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_data_medical_inspectReportResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_data_medical_inspectReportResponse_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -43770,33 +44375,35 @@ public final class MedicalRecordInspect {
       "ageSize\030\006 \001(\005\022\024\n\014outpatientNo\030\007 \001(\t\"e\n L" +
       "istMedicalRecordInspectResponse\0222\n\005items" +
       "\030\001 \003(\0132#.data.medical.TMedicalRecordInsp" +
-      "ect\022\r\n\005count\030\002 \001(\0032\277\007\n\033MedicalRecordInsp" +
-      "ectService\022\227\001\n\030GetTMedicalRecordInspect\022" +
-      "-.data.medical.GetTMedicalRecordInspectR" +
-      "equest\032#.data.medical.TMedicalRecordInsp" +
-      "ect\"\'\202\323\344\223\002!\022\037/v1/medical/record/inspect/" +
-      "{id}\022\256\001\n\033CreateTMedicalRecordInspect\0220.d" +
-      "ata.medical.CreateTMedicalRecordInspectR" +
-      "equest\0321.data.medical.CreateTMedicalReco" +
-      "rdInspectResponse\"*\202\323\344\223\002$\"\037/v1/medical/r" +
-      "ecord/inspect/info:\001*\022\256\001\n\033UpdateTMedical" +
-      "RecordInspect\0220.data.medical.UpdateTMedi" +
-      "calRecordInspectRequest\0321.data.medical.U" +
-      "pdateTMedicalRecordInspectResponse\"*\202\323\344\223" +
-      "\002$\032\037/v1/medical/record/inspect/info:\001*\022\251" +
-      "\001\n\032QueryTMedicalRecordInspect\022/.data.med" +
-      "ical.QueryTMedicalRecordInspectRequest\032." +
-      ".data.medical.ListMedicalRecordInspectRe" +
-      "sponse\"*\202\323\344\223\002$\"\037/v1/medical/record/inspe" +
-      "ct/list:\001*\022\242\001\n\021GetInspectByCheck\0224.data." +
-      "medical.GetTMedicalRecordInspectByCheckR" +
-      "equest\032#.data.medical.TMedicalRecordInsp" +
-      "ect\"2\202\323\344\223\002,\022*/v1/medical/record/inspect/" +
-      "check/{checkId}\022S\n\nsubInspect\022\037.data.med" +
-      "ical.inspectSubRequest\032 .data.medical.in" +
-      "spectSubResponse\"\0000\001BL\n\014data.medicalB\024Me" +
-      "dicalRecordInspectZ&gitlab.yzygs.com/phy" +
-      "sician/idl/go/datab\006proto3"
+      "ect\022\r\n\005count\030\002 \001(\003\"M\n\025inspectReportRespo" +
+      "nse\0224\n\007inspect\030\001 \001(\0132#.data.medical.TMed" +
+      "icalRecordInspect2\277\007\n\033MedicalRecordInspe" +
+      "ctService\022\227\001\n\030GetTMedicalRecordInspect\022-" +
+      ".data.medical.GetTMedicalRecordInspectRe" +
+      "quest\032#.data.medical.TMedicalRecordInspe" +
+      "ct\"\'\202\323\344\223\002!\022\037/v1/medical/record/inspect/{" +
+      "id}\022\256\001\n\033CreateTMedicalRecordInspect\0220.da" +
+      "ta.medical.CreateTMedicalRecordInspectRe" +
+      "quest\0321.data.medical.CreateTMedicalRecor" +
+      "dInspectResponse\"*\202\323\344\223\002$\"\037/v1/medical/re" +
+      "cord/inspect/info:\001*\022\256\001\n\033UpdateTMedicalR" +
+      "ecordInspect\0220.data.medical.UpdateTMedic" +
+      "alRecordInspectRequest\0321.data.medical.Up" +
+      "dateTMedicalRecordInspectResponse\"*\202\323\344\223\002" +
+      "$\032\037/v1/medical/record/inspect/info:\001*\022\251\001" +
+      "\n\032QueryTMedicalRecordInspect\022/.data.medi" +
+      "cal.QueryTMedicalRecordInspectRequest\032.." +
+      "data.medical.ListMedicalRecordInspectRes" +
+      "ponse\"*\202\323\344\223\002$\"\037/v1/medical/record/inspec" +
+      "t/list:\001*\022\242\001\n\021GetInspectByCheck\0224.data.m" +
+      "edical.GetTMedicalRecordInspectByCheckRe" +
+      "quest\032#.data.medical.inspectReportRespon" +
+      "se\"2\202\323\344\223\002,\022*/v1/medical/record/inspect/c" +
+      "heck/{checkId}\022S\n\nsubInspect\022\037.data.medi" +
+      "cal.inspectSubRequest\032 .data.medical.ins" +
+      "pectSubResponse\"\0000\001BL\n\014data.medicalB\024Med" +
+      "icalRecordInspectZ&gitlab.yzygs.com/phys" +
+      "ician/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -43869,6 +44476,12 @@ public final class MedicalRecordInspect {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_ListMedicalRecordInspectResponse_descriptor,
         new java.lang.String[] { "Items", "Count", });
+    internal_static_data_medical_inspectReportResponse_descriptor =
+      getDescriptor().getMessageTypes().get(11);
+    internal_static_data_medical_inspectReportResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_data_medical_inspectReportResponse_descriptor,
+        new java.lang.String[] { "Inspect", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

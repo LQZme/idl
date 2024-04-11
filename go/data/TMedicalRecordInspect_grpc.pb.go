@@ -30,7 +30,7 @@ type MedicalRecordInspectServiceClient interface {
 	UpdateTMedicalRecordInspect(ctx context.Context, in *UpdateTMedicalRecordInspectRequest, opts ...grpc.CallOption) (*UpdateTMedicalRecordInspectResponse, error)
 	// 分页时间维度查询检查记录数据
 	QueryTMedicalRecordInspect(ctx context.Context, in *QueryTMedicalRecordInspectRequest, opts ...grpc.CallOption) (*ListMedicalRecordInspectResponse, error)
-	GetInspectByCheck(ctx context.Context, in *GetTMedicalRecordInspectByCheckRequest, opts ...grpc.CallOption) (*TMedicalRecordInspect, error)
+	GetInspectByCheck(ctx context.Context, in *GetTMedicalRecordInspectByCheckRequest, opts ...grpc.CallOption) (*InspectReportResponse, error)
 	// 订阅三方数据服务
 	SubInspect(ctx context.Context, in *InspectSubRequest, opts ...grpc.CallOption) (MedicalRecordInspectService_SubInspectClient, error)
 }
@@ -79,8 +79,8 @@ func (c *medicalRecordInspectServiceClient) QueryTMedicalRecordInspect(ctx conte
 	return out, nil
 }
 
-func (c *medicalRecordInspectServiceClient) GetInspectByCheck(ctx context.Context, in *GetTMedicalRecordInspectByCheckRequest, opts ...grpc.CallOption) (*TMedicalRecordInspect, error) {
-	out := new(TMedicalRecordInspect)
+func (c *medicalRecordInspectServiceClient) GetInspectByCheck(ctx context.Context, in *GetTMedicalRecordInspectByCheckRequest, opts ...grpc.CallOption) (*InspectReportResponse, error) {
+	out := new(InspectReportResponse)
 	err := c.cc.Invoke(ctx, "/data.medical.MedicalRecordInspectService/GetInspectByCheck", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -132,7 +132,7 @@ type MedicalRecordInspectServiceServer interface {
 	UpdateTMedicalRecordInspect(context.Context, *UpdateTMedicalRecordInspectRequest) (*UpdateTMedicalRecordInspectResponse, error)
 	// 分页时间维度查询检查记录数据
 	QueryTMedicalRecordInspect(context.Context, *QueryTMedicalRecordInspectRequest) (*ListMedicalRecordInspectResponse, error)
-	GetInspectByCheck(context.Context, *GetTMedicalRecordInspectByCheckRequest) (*TMedicalRecordInspect, error)
+	GetInspectByCheck(context.Context, *GetTMedicalRecordInspectByCheckRequest) (*InspectReportResponse, error)
 	// 订阅三方数据服务
 	SubInspect(*InspectSubRequest, MedicalRecordInspectService_SubInspectServer) error
 	mustEmbedUnimplementedMedicalRecordInspectServiceServer()
@@ -154,7 +154,7 @@ func (UnimplementedMedicalRecordInspectServiceServer) UpdateTMedicalRecordInspec
 func (UnimplementedMedicalRecordInspectServiceServer) QueryTMedicalRecordInspect(context.Context, *QueryTMedicalRecordInspectRequest) (*ListMedicalRecordInspectResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method QueryTMedicalRecordInspect not implemented")
 }
-func (UnimplementedMedicalRecordInspectServiceServer) GetInspectByCheck(context.Context, *GetTMedicalRecordInspectByCheckRequest) (*TMedicalRecordInspect, error) {
+func (UnimplementedMedicalRecordInspectServiceServer) GetInspectByCheck(context.Context, *GetTMedicalRecordInspectByCheckRequest) (*InspectReportResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetInspectByCheck not implemented")
 }
 func (UnimplementedMedicalRecordInspectServiceServer) SubInspect(*InspectSubRequest, MedicalRecordInspectService_SubInspectServer) error {
