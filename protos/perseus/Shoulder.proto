@@ -184,7 +184,6 @@ message CHNItem {
   string item = 1;
   string syndrome = 2;
   string name = 3;
-  string syndromeName = 4;
 }
 
 message WestItem {
