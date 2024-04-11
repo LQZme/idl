@@ -37,7 +37,7 @@ service MedicalRecordInspectService {
     };
   };
 
-  rpc GetInspectByCheck(GetTMedicalRecordInspectByCheckRequest) returns (TMedicalRecordInspect) {
+  rpc GetInspectByCheck(GetTMedicalRecordInspectByCheckRequest) returns (inspectReportResponse) {
     option (google.api.http) = {
       get: "/v1/medical/record/inspect/check/{checkId}"
     };
@@ -526,4 +526,8 @@ message ListMedicalRecordInspectResponse {
  repeated TMedicalRecordInspect items = 1 ;
 
  int64 count = 2;
+}
+
+message inspectReportResponse {
+  TMedicalRecordInspect inspect = 1 ;
 }
