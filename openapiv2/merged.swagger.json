@@ -27303,6 +27303,9 @@
 			"properties": {
 				"inspect": {
 					"$ref": "#/definitions/medicalTMedicalRecordInspect"
+				},
+				"userInfo": {
+					"$ref": "#/definitions/medicalTMedicalRecordUserInfo"
 				}
 			},
 			"type": "object"
