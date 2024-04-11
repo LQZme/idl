@@ -2412,6 +2412,59 @@
 				]
 			}
 		},
+		"/v1/check_patient_data_exist": {
+			"get": {
+				"operationId": "CheckPatientDataExistService_CheckPatientDataExist",
+				"parameters": [
+					{
+						"description": "患者id",
+						"in": "query",
+						"name": "patient_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "身份证号",
+						"in": "query",
+						"name": "id_card",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "门诊号",
+						"in": "query",
+						"name": "outpatient_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "住院ID",
+						"in": "query",
+						"name": "inpatient_id",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/check_patient_data_existCheckPatientDataExistResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "检查患者的ID、身份证号、门诊号、住院ID是否存在",
+				"tags": [
+					"CheckPatientDataExistService"
+				]
+			}
+		},
 		"/v1/compatibility": {
 			"post": {
 				"operationId": "PrescriptionService_GetCompatibility",
@@ -12401,6 +12454,27 @@
 					},
 					"title": "问卷code",
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"check_patient_data_existCheckPatientDataExistResponse": {
+			"properties": {
+				"id_card": {
+					"title": "身份证号是否存在",
+					"type": "boolean"
+				},
+				"inpatient_id": {
+					"title": "住院ID是否存在",
+					"type": "boolean"
+				},
+				"outpatient_id": {
+					"title": "门诊号是否存在",
+					"type": "boolean"
+				},
+				"patient_id": {
+					"title": "患者id是否存在",
+					"type": "boolean"
 				}
 			},
 			"type": "object"
