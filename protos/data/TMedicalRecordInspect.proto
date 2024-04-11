@@ -37,13 +37,6 @@ service MedicalRecordInspectService {
     };
   };
 
-  //通过检查id获取检查相关联信息
-  rpc GetTMedicalRecordInspectByCheckId(GetTMedicalRecordInspectByCheckId) returns (reportResponse) {
-    option (google.api.http) = {
-      get: "/v1/medical/record/inspect/check/{checkId}"
-    };
-  };
-
   //订阅三方数据服务
   rpc subInspect (inspectSubRequest) returns (stream inspectSubResponse) {};
 }
@@ -204,10 +197,6 @@ message TMedicalRecordInspect {
 
 message GetTMedicalRecordInspectRequest {
   int64 id = 1;
-}
-
-message GetTMedicalRecordInspectByCheckId {
-  string checkId = 1;
 }
 
 message CreateTMedicalRecordInspectRequest {
@@ -527,10 +516,4 @@ message ListMedicalRecordInspectResponse {
  repeated TMedicalRecordInspect items = 1 ;
 
  int64 count = 2;
-}
-
-message reportResponse {
-
-  TMedicalRecordInspect inspect = 1 ;
-
 }
