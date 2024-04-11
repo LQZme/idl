@@ -37,6 +37,11 @@ service MedicalRecordInspectService {
     };
   };
 
+  rpc GetInspectByCheck(GetTMedicalRecordInspectByCheckRequest) returns (TMedicalRecordInspect) {
+    option (google.api.http) = {
+      get: "/v1/medical/record/inspect/check/{checkId}"
+    };
+  };
   //订阅三方数据服务
   rpc subInspect (inspectSubRequest) returns (stream inspectSubResponse) {};
 }
@@ -197,6 +202,11 @@ message TMedicalRecordInspect {
 
 message GetTMedicalRecordInspectRequest {
   int64 id = 1;
+}
+
+
+message GetTMedicalRecordInspectByCheckRequest {
+  string checkId = 1;
 }
 
 message CreateTMedicalRecordInspectRequest {
