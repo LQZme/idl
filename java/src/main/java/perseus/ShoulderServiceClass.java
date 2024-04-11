@@ -14478,6 +14478,18 @@ public final class ShoulderServiceClass {
      */
     com.google.protobuf.ByteString
         getNameBytes();
+
+    /**
+     * <code>string syndromeName = 4;</code>
+     * @return The syndromeName.
+     */
+    java.lang.String getSyndromeName();
+    /**
+     * <code>string syndromeName = 4;</code>
+     * @return The bytes for syndromeName.
+     */
+    com.google.protobuf.ByteString
+        getSyndromeNameBytes();
   }
   /**
    * Protobuf type {@code perseus.CHNItem}
@@ -14495,6 +14507,7 @@ public final class ShoulderServiceClass {
       item_ = "";
       syndrome_ = "";
       name_ = "";
+      syndromeName_ = "";
     }
 
     @java.lang.Override
@@ -14634,6 +14647,45 @@ public final class ShoulderServiceClass {
       }
     }
 
+    public static final int SYNDROMENAME_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object syndromeName_ = "";
+    /**
+     * <code>string syndromeName = 4;</code>
+     * @return The syndromeName.
+     */
+    @java.lang.Override
+    public java.lang.String getSyndromeName() {
+      java.lang.Object ref = syndromeName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        syndromeName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string syndromeName = 4;</code>
+     * @return The bytes for syndromeName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getSyndromeNameBytes() {
+      java.lang.Object ref = syndromeName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        syndromeName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -14657,6 +14709,9 @@ public final class ShoulderServiceClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, name_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(syndromeName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, syndromeName_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -14674,6 +14729,9 @@ public final class ShoulderServiceClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, name_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(syndromeName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, syndromeName_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -14696,6 +14754,8 @@ public final class ShoulderServiceClass {
           .equals(other.getSyndrome())) return false;
       if (!getName()
           .equals(other.getName())) return false;
+      if (!getSyndromeName()
+          .equals(other.getSyndromeName())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -14713,6 +14773,8 @@ public final class ShoulderServiceClass {
       hash = (53 * hash) + getSyndrome().hashCode();
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
+      hash = (37 * hash) + SYNDROMENAME_FIELD_NUMBER;
+      hash = (53 * hash) + getSyndromeName().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -14847,6 +14909,7 @@ public final class ShoulderServiceClass {
         item_ = "";
         syndrome_ = "";
         name_ = "";
+        syndromeName_ = "";
         return this;
       }
 
@@ -14888,6 +14951,9 @@ public final class ShoulderServiceClass {
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.name_ = name_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.syndromeName_ = syndromeName_;
         }
       }
 
@@ -14950,6 +15016,11 @@ public final class ShoulderServiceClass {
           bitField0_ |= 0x00000004;
           onChanged();
         }
+        if (!other.getSyndromeName().isEmpty()) {
+          syndromeName_ = other.syndromeName_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -14991,6 +15062,11 @@ public final class ShoulderServiceClass {
                 bitField0_ |= 0x00000004;
                 break;
               } // case 26
+              case 34: {
+                syndromeName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -15220,6 +15296,78 @@ public final class ShoulderServiceClass {
         checkByteStringIsUtf8(value);
         name_ = value;
         bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object syndromeName_ = "";
+      /**
+       * <code>string syndromeName = 4;</code>
+       * @return The syndromeName.
+       */
+      public java.lang.String getSyndromeName() {
+        java.lang.Object ref = syndromeName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          syndromeName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string syndromeName = 4;</code>
+       * @return The bytes for syndromeName.
+       */
+      public com.google.protobuf.ByteString
+          getSyndromeNameBytes() {
+        java.lang.Object ref = syndromeName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          syndromeName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string syndromeName = 4;</code>
+       * @param value The syndromeName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSyndromeName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        syndromeName_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string syndromeName = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSyndromeName() {
+        syndromeName_ = getDefaultInstance().getSyndromeName();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string syndromeName = 4;</code>
+       * @param value The bytes for syndromeName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSyndromeNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        syndromeName_ = value;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -16192,39 +16340,40 @@ public final class ShoulderServiceClass {
       "e\030\005 \001(\005\022\016\n\006remark\030\006 \001(\t\022\031\n\021matching_acup" +
       "oint\030\007 \001(\t\"#\n\004Sign\022\014\n\004item\030\001 \001(\t\022\r\n\005yTyp" +
       "e\030\002 \001(\t\"$\n\004West\022\014\n\004item\030\001 \001(\t\022\016\n\006result\030" +
-      "\002 \001(\t\"7\n\007CHNItem\022\014\n\004item\030\001 \001(\t\022\020\n\010syndro" +
-      "me\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\"5\n\010WestItem\022\014\n\004it" +
-      "em\030\001 \001(\t\022\r\n\005cycle\030\002 \001(\005\022\014\n\004name\030\003 \001(\t2\322\010" +
-      "\n\017ShoulderService\022n\n\rpainLabelList\022\033.per" +
-      "seus.painLabelListQuery\032#.perseus.painLa" +
-      "belListQueryResponse\"\033\202\323\344\223\002\025\022\023/v1/pain/l" +
-      "abel/list\022s\n\016InspectRecords\022\033.perseus.pa" +
-      "inLabelListQuery\032\".perseus.ShoulderInspe" +
-      "ctVOResponse\" \202\323\344\223\002\032\022\030/inquiry/inspect/r" +
-      "ecords\022\200\001\n\017SaveInspectList\022(.perseus.Sho" +
-      "ulderInspectAddReqDTORequest\032\035.perseus.S" +
-      "houlderFlagResponse\"$\202\323\344\223\002\036\"\031/inquiry/in" +
-      "spect/saveList:\001*\022x\n\016SuggestInspect\022\033.pe" +
-      "rseus.painLabelListQuery\032\".perseus.Shoul" +
-      "derInspectVOResponse\"%\202\323\344\223\002\037\022\035/inquiry/i" +
-      "nspect/algo/suggest\022y\n\020DiagnosisRecords\022" +
-      "\033.perseus.painLabelListQuery\032$.perseus.S" +
-      "houlderDiagnosisVOResponse\"\"\202\323\344\223\002\034\022\032/inq" +
-      "uiry/diagnosis/records\022\177\n\021SaveDiagnosisL" +
-      "ist\022#.perseus.ShoulderDiagnosisAddReqDTO" +
-      "\032\035.perseus.ShoulderFlagResponse\"&\202\323\344\223\002 \"" +
-      "\033/inquiry/diagnosis/saveList:\001*\022~\n\020Sugge" +
-      "stDiagnosis\022\033.perseus.painLabelListQuery" +
-      "\032$.perseus.ShoulderDiagnosisVOResponse\"\'" +
-      "\202\323\344\223\002!\022\037/inquiry/diagnosis/algo/suggest\022" +
-      "m\n\014TreatRecords\022\033.perseus.painLabelListQ" +
-      "uery\032 .perseus.ShoulderTreatVOResponse\"\036" +
-      "\202\323\344\223\002\030\022\026/inquiry/treat/records\022r\n\027Delete" +
-      "ByMedicalRecordId\022\033.perseus.painLabelLis" +
-      "tQuery\032\035.perseus.ShoulderFlagResponse\"\033\202" +
-      "\323\344\223\002\025\022\023/inquiry/delete/allBJ\n\007perseusB\024S" +
-      "houlderServiceClassZ)gitlab.yzygs.com/ph" +
-      "ysician/idl/go/perseusb\006proto3"
+      "\002 \001(\t\"M\n\007CHNItem\022\014\n\004item\030\001 \001(\t\022\020\n\010syndro" +
+      "me\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\024\n\014syndromeName\030\004" +
+      " \001(\t\"5\n\010WestItem\022\014\n\004item\030\001 \001(\t\022\r\n\005cycle\030" +
+      "\002 \001(\005\022\014\n\004name\030\003 \001(\t2\322\010\n\017ShoulderService\022" +
+      "n\n\rpainLabelList\022\033.perseus.painLabelList" +
+      "Query\032#.perseus.painLabelListQueryRespon" +
+      "se\"\033\202\323\344\223\002\025\022\023/v1/pain/label/list\022s\n\016Inspe" +
+      "ctRecords\022\033.perseus.painLabelListQuery\032\"" +
+      ".perseus.ShoulderInspectVOResponse\" \202\323\344\223" +
+      "\002\032\022\030/inquiry/inspect/records\022\200\001\n\017SaveIns" +
+      "pectList\022(.perseus.ShoulderInspectAddReq" +
+      "DTORequest\032\035.perseus.ShoulderFlagRespons" +
+      "e\"$\202\323\344\223\002\036\"\031/inquiry/inspect/saveList:\001*\022" +
+      "x\n\016SuggestInspect\022\033.perseus.painLabelLis" +
+      "tQuery\032\".perseus.ShoulderInspectVORespon" +
+      "se\"%\202\323\344\223\002\037\022\035/inquiry/inspect/algo/sugges" +
+      "t\022y\n\020DiagnosisRecords\022\033.perseus.painLabe" +
+      "lListQuery\032$.perseus.ShoulderDiagnosisVO" +
+      "Response\"\"\202\323\344\223\002\034\022\032/inquiry/diagnosis/rec" +
+      "ords\022\177\n\021SaveDiagnosisList\022#.perseus.Shou" +
+      "lderDiagnosisAddReqDTO\032\035.perseus.Shoulde" +
+      "rFlagResponse\"&\202\323\344\223\002 \"\033/inquiry/diagnosi" +
+      "s/saveList:\001*\022~\n\020SuggestDiagnosis\022\033.pers" +
+      "eus.painLabelListQuery\032$.perseus.Shoulde" +
+      "rDiagnosisVOResponse\"\'\202\323\344\223\002!\022\037/inquiry/d" +
+      "iagnosis/algo/suggest\022m\n\014TreatRecords\022\033." +
+      "perseus.painLabelListQuery\032 .perseus.Sho" +
+      "ulderTreatVOResponse\"\036\202\323\344\223\002\030\022\026/inquiry/t" +
+      "reat/records\022r\n\027DeleteByMedicalRecordId\022" +
+      "\033.perseus.painLabelListQuery\032\035.perseus.S" +
+      "houlderFlagResponse\"\033\202\323\344\223\002\025\022\023/inquiry/de" +
+      "lete/allBJ\n\007perseusB\024ShoulderServiceClas" +
+      "sZ)gitlab.yzygs.com/physician/idl/go/per" +
+      "seusb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -16328,7 +16477,7 @@ public final class ShoulderServiceClass {
     internal_static_perseus_CHNItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_CHNItem_descriptor,
-        new java.lang.String[] { "Item", "Syndrome", "Name", });
+        new java.lang.String[] { "Item", "Syndrome", "Name", "SyndromeName", });
     internal_static_perseus_WestItem_descriptor =
       getDescriptor().getMessageTypes().get(16);
     internal_static_perseus_WestItem_fieldAccessorTable = new

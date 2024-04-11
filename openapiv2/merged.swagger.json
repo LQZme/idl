@@ -28094,6 +28094,9 @@
 				},
 				"syndrome": {
 					"type": "string"
+				},
+				"syndromeName": {
+					"type": "string"
 				}
 			},
 			"type": "object"
