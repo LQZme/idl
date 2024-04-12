@@ -16800,6 +16800,10 @@
 					"title": "创建时间",
 					"type": "string"
 				},
+				"deviceName": {
+					"title": "设备名称",
+					"type": "string"
+				},
 				"environParams": {
 					"items": {
 						"$ref": "#/definitions/medicalEnvironParamRequest",
@@ -16894,6 +16898,14 @@
 				},
 				"uniqueId": {
 					"title": "生成唯一id做幂等",
+					"type": "string"
+				},
+				"warmWidth": {
+					"title": "温宽",
+					"type": "string"
+				},
+				"warmWindow": {
+					"title": "温窗",
 					"type": "string"
 				}
 			},
@@ -19773,6 +19785,10 @@
 					"title": "创建时间",
 					"type": "string"
 				},
+				"deviceName": {
+					"title": "设备名称",
+					"type": "string"
+				},
 				"environParams": {
 					"items": {
 						"$ref": "#/definitions/medicalEnvironParamRequest",
@@ -19867,6 +19883,14 @@
 				},
 				"uniqueId": {
 					"title": "生成唯一id做幂等",
+					"type": "string"
+				},
+				"warmWidth": {
+					"title": "温宽",
+					"type": "string"
+				},
+				"warmWindow": {
+					"title": "温窗",
 					"type": "string"
 				}
 			},

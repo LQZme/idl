@@ -250,6 +250,12 @@ func (m *CreateTInfraredCheckRequest) validate(all bool) error {
 		}
 	}
 
+	// no validation rules for DeviceName
+
+	// no validation rules for WarmWindow
+
+	// no validation rules for WarmWidth
+
 	if m.TemMax != nil {
 		// no validation rules for TemMax
 	}
@@ -803,6 +809,12 @@ func (m *InfraredCheckResponse) validate(all bool) error {
 		}
 
 	}
+
+	// no validation rules for DeviceName
+
+	// no validation rules for WarmWindow
+
+	// no validation rules for WarmWidth
 
 	if m.TemMax != nil {
 		// no validation rules for TemMax
