@@ -7,6 +7,7 @@ option java_package = "data.medical";
 option java_outer_classname = "MedicalRecordInspect";
 import "google/api/annotations.proto";
 import "data/TMedicalRecordUserInfo.proto";
+import "data/InfraredCheck.proto";
 
 //电子病历-检验检查记录-检查记录数据
 service MedicalRecordInspectService {
@@ -533,4 +534,6 @@ message inspectReportResponse {
   TMedicalRecordInspect inspect = 1 ;
 
   TMedicalRecordUserInfo userInfo = 2;
+
+  InfraredCheck check = 3;
 }
