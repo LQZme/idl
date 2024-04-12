@@ -43590,19 +43590,19 @@ public final class MedicalRecordInspect {
     data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfoOrBuilder getUserInfoOrBuilder();
 
     /**
-     * <code>.data.medical.InfraredCheckResponse check = 3;</code>
+     * <code>.data.medical.ListInfraredCheckResponse check = 3;</code>
      * @return Whether the check field is set.
      */
     boolean hasCheck();
     /**
-     * <code>.data.medical.InfraredCheckResponse check = 3;</code>
+     * <code>.data.medical.ListInfraredCheckResponse check = 3;</code>
      * @return The check.
      */
-    data.medical.InfraredCheck.InfraredCheckResponse getCheck();
+    data.medical.InfraredCheck.ListInfraredCheckResponse getCheck();
     /**
-     * <code>.data.medical.InfraredCheckResponse check = 3;</code>
+     * <code>.data.medical.ListInfraredCheckResponse check = 3;</code>
      */
-    data.medical.InfraredCheck.InfraredCheckResponseOrBuilder getCheckOrBuilder();
+    data.medical.InfraredCheck.ListInfraredCheckResponseOrBuilder getCheckOrBuilder();
   }
   /**
    * Protobuf type {@code data.medical.inspectReportResponse}
@@ -43692,9 +43692,9 @@ public final class MedicalRecordInspect {
     }
 
     public static final int CHECK_FIELD_NUMBER = 3;
-    private data.medical.InfraredCheck.InfraredCheckResponse check_;
+    private data.medical.InfraredCheck.ListInfraredCheckResponse check_;
     /**
-     * <code>.data.medical.InfraredCheckResponse check = 3;</code>
+     * <code>.data.medical.ListInfraredCheckResponse check = 3;</code>
      * @return Whether the check field is set.
      */
     @java.lang.Override
@@ -43702,19 +43702,19 @@ public final class MedicalRecordInspect {
       return check_ != null;
     }
     /**
-     * <code>.data.medical.InfraredCheckResponse check = 3;</code>
+     * <code>.data.medical.ListInfraredCheckResponse check = 3;</code>
      * @return The check.
      */
     @java.lang.Override
-    public data.medical.InfraredCheck.InfraredCheckResponse getCheck() {
-      return check_ == null ? data.medical.InfraredCheck.InfraredCheckResponse.getDefaultInstance() : check_;
+    public data.medical.InfraredCheck.ListInfraredCheckResponse getCheck() {
+      return check_ == null ? data.medical.InfraredCheck.ListInfraredCheckResponse.getDefaultInstance() : check_;
     }
     /**
-     * <code>.data.medical.InfraredCheckResponse check = 3;</code>
+     * <code>.data.medical.ListInfraredCheckResponse check = 3;</code>
      */
     @java.lang.Override
-    public data.medical.InfraredCheck.InfraredCheckResponseOrBuilder getCheckOrBuilder() {
-      return check_ == null ? data.medical.InfraredCheck.InfraredCheckResponse.getDefaultInstance() : check_;
+    public data.medical.InfraredCheck.ListInfraredCheckResponseOrBuilder getCheckOrBuilder() {
+      return check_ == null ? data.medical.InfraredCheck.ListInfraredCheckResponse.getDefaultInstance() : check_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -44365,31 +44365,31 @@ public final class MedicalRecordInspect {
         return userInfoBuilder_;
       }
 
-      private data.medical.InfraredCheck.InfraredCheckResponse check_;
+      private data.medical.InfraredCheck.ListInfraredCheckResponse check_;
       private com.google.protobuf.SingleFieldBuilderV3<
-          data.medical.InfraredCheck.InfraredCheckResponse, data.medical.InfraredCheck.InfraredCheckResponse.Builder, data.medical.InfraredCheck.InfraredCheckResponseOrBuilder> checkBuilder_;
+          data.medical.InfraredCheck.ListInfraredCheckResponse, data.medical.InfraredCheck.ListInfraredCheckResponse.Builder, data.medical.InfraredCheck.ListInfraredCheckResponseOrBuilder> checkBuilder_;
       /**
-       * <code>.data.medical.InfraredCheckResponse check = 3;</code>
+       * <code>.data.medical.ListInfraredCheckResponse check = 3;</code>
        * @return Whether the check field is set.
        */
       public boolean hasCheck() {
         return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.data.medical.InfraredCheckResponse check = 3;</code>
+       * <code>.data.medical.ListInfraredCheckResponse check = 3;</code>
        * @return The check.
        */
-      public data.medical.InfraredCheck.InfraredCheckResponse getCheck() {
+      public data.medical.InfraredCheck.ListInfraredCheckResponse getCheck() {
         if (checkBuilder_ == null) {
-          return check_ == null ? data.medical.InfraredCheck.InfraredCheckResponse.getDefaultInstance() : check_;
+          return check_ == null ? data.medical.InfraredCheck.ListInfraredCheckResponse.getDefaultInstance() : check_;
         } else {
           return checkBuilder_.getMessage();
         }
       }
       /**
-       * <code>.data.medical.InfraredCheckResponse check = 3;</code>
+       * <code>.data.medical.ListInfraredCheckResponse check = 3;</code>
        */
-      public Builder setCheck(data.medical.InfraredCheck.InfraredCheckResponse value) {
+      public Builder setCheck(data.medical.InfraredCheck.ListInfraredCheckResponse value) {
         if (checkBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -44403,10 +44403,10 @@ public final class MedicalRecordInspect {
         return this;
       }
       /**
-       * <code>.data.medical.InfraredCheckResponse check = 3;</code>
+       * <code>.data.medical.ListInfraredCheckResponse check = 3;</code>
        */
       public Builder setCheck(
-          data.medical.InfraredCheck.InfraredCheckResponse.Builder builderForValue) {
+          data.medical.InfraredCheck.ListInfraredCheckResponse.Builder builderForValue) {
         if (checkBuilder_ == null) {
           check_ = builderForValue.build();
         } else {
@@ -44417,13 +44417,13 @@ public final class MedicalRecordInspect {
         return this;
       }
       /**
-       * <code>.data.medical.InfraredCheckResponse check = 3;</code>
+       * <code>.data.medical.ListInfraredCheckResponse check = 3;</code>
        */
-      public Builder mergeCheck(data.medical.InfraredCheck.InfraredCheckResponse value) {
+      public Builder mergeCheck(data.medical.InfraredCheck.ListInfraredCheckResponse value) {
         if (checkBuilder_ == null) {
           if (((bitField0_ & 0x00000004) != 0) &&
             check_ != null &&
-            check_ != data.medical.InfraredCheck.InfraredCheckResponse.getDefaultInstance()) {
+            check_ != data.medical.InfraredCheck.ListInfraredCheckResponse.getDefaultInstance()) {
             getCheckBuilder().mergeFrom(value);
           } else {
             check_ = value;
@@ -44436,7 +44436,7 @@ public final class MedicalRecordInspect {
         return this;
       }
       /**
-       * <code>.data.medical.InfraredCheckResponse check = 3;</code>
+       * <code>.data.medical.ListInfraredCheckResponse check = 3;</code>
        */
       public Builder clearCheck() {
         bitField0_ = (bitField0_ & ~0x00000004);
@@ -44449,33 +44449,33 @@ public final class MedicalRecordInspect {
         return this;
       }
       /**
-       * <code>.data.medical.InfraredCheckResponse check = 3;</code>
+       * <code>.data.medical.ListInfraredCheckResponse check = 3;</code>
        */
-      public data.medical.InfraredCheck.InfraredCheckResponse.Builder getCheckBuilder() {
+      public data.medical.InfraredCheck.ListInfraredCheckResponse.Builder getCheckBuilder() {
         bitField0_ |= 0x00000004;
         onChanged();
         return getCheckFieldBuilder().getBuilder();
       }
       /**
-       * <code>.data.medical.InfraredCheckResponse check = 3;</code>
+       * <code>.data.medical.ListInfraredCheckResponse check = 3;</code>
        */
-      public data.medical.InfraredCheck.InfraredCheckResponseOrBuilder getCheckOrBuilder() {
+      public data.medical.InfraredCheck.ListInfraredCheckResponseOrBuilder getCheckOrBuilder() {
         if (checkBuilder_ != null) {
           return checkBuilder_.getMessageOrBuilder();
         } else {
           return check_ == null ?
-              data.medical.InfraredCheck.InfraredCheckResponse.getDefaultInstance() : check_;
+              data.medical.InfraredCheck.ListInfraredCheckResponse.getDefaultInstance() : check_;
         }
       }
       /**
-       * <code>.data.medical.InfraredCheckResponse check = 3;</code>
+       * <code>.data.medical.ListInfraredCheckResponse check = 3;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
-          data.medical.InfraredCheck.InfraredCheckResponse, data.medical.InfraredCheck.InfraredCheckResponse.Builder, data.medical.InfraredCheck.InfraredCheckResponseOrBuilder> 
+          data.medical.InfraredCheck.ListInfraredCheckResponse, data.medical.InfraredCheck.ListInfraredCheckResponse.Builder, data.medical.InfraredCheck.ListInfraredCheckResponseOrBuilder> 
           getCheckFieldBuilder() {
         if (checkBuilder_ == null) {
           checkBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-              data.medical.InfraredCheck.InfraredCheckResponse, data.medical.InfraredCheck.InfraredCheckResponse.Builder, data.medical.InfraredCheck.InfraredCheckResponseOrBuilder>(
+              data.medical.InfraredCheck.ListInfraredCheckResponse, data.medical.InfraredCheck.ListInfraredCheckResponse.Builder, data.medical.InfraredCheck.ListInfraredCheckResponseOrBuilder>(
                   getCheck(),
                   getParentForChildren(),
                   isClean());
@@ -44769,37 +44769,37 @@ public final class MedicalRecordInspect {
       "utpatientNo\030\007 \001(\t\"e\n ListMedicalRecordIn" +
       "spectResponse\0222\n\005items\030\001 \003(\0132#.data.medi" +
       "cal.TMedicalRecordInspect\022\r\n\005count\030\002 \001(\003" +
-      "\"\271\001\n\025inspectReportResponse\0224\n\007inspect\030\001 " +
+      "\"\275\001\n\025inspectReportResponse\0224\n\007inspect\030\001 " +
       "\001(\0132#.data.medical.TMedicalRecordInspect" +
       "\0226\n\010userInfo\030\002 \001(\0132$.data.medical.TMedic" +
-      "alRecordUserInfo\0222\n\005check\030\003 \001(\0132#.data.m" +
-      "edical.InfraredCheckResponse2\277\007\n\033Medical" +
-      "RecordInspectService\022\227\001\n\030GetTMedicalReco" +
-      "rdInspect\022-.data.medical.GetTMedicalReco" +
-      "rdInspectRequest\032#.data.medical.TMedical" +
-      "RecordInspect\"\'\202\323\344\223\002!\022\037/v1/medical/recor" +
-      "d/inspect/{id}\022\256\001\n\033CreateTMedicalRecordI" +
-      "nspect\0220.data.medical.CreateTMedicalReco" +
-      "rdInspectRequest\0321.data.medical.CreateTM" +
-      "edicalRecordInspectResponse\"*\202\323\344\223\002$\"\037/v1" +
-      "/medical/record/inspect/info:\001*\022\256\001\n\033Upda" +
-      "teTMedicalRecordInspect\0220.data.medical.U" +
-      "pdateTMedicalRecordInspectRequest\0321.data" +
-      ".medical.UpdateTMedicalRecordInspectResp" +
-      "onse\"*\202\323\344\223\002$\032\037/v1/medical/record/inspect" +
-      "/info:\001*\022\251\001\n\032QueryTMedicalRecordInspect\022" +
-      "/.data.medical.QueryTMedicalRecordInspec" +
-      "tRequest\032..data.medical.ListMedicalRecor" +
-      "dInspectResponse\"*\202\323\344\223\002$\"\037/v1/medical/re" +
-      "cord/inspect/list:\001*\022\242\001\n\021GetInspectByChe" +
-      "ck\0224.data.medical.GetTMedicalRecordInspe" +
-      "ctByCheckRequest\032#.data.medical.inspectR" +
-      "eportResponse\"2\202\323\344\223\002,\022*/v1/medical/recor" +
-      "d/inspect/check/{checkId}\022S\n\nsubInspect\022" +
-      "\037.data.medical.inspectSubRequest\032 .data." +
-      "medical.inspectSubResponse\"\0000\001BL\n\014data.m" +
-      "edicalB\024MedicalRecordInspectZ&gitlab.yzy" +
-      "gs.com/physician/idl/go/datab\006proto3"
+      "alRecordUserInfo\0226\n\005check\030\003 \001(\0132\'.data.m" +
+      "edical.ListInfraredCheckResponse2\277\007\n\033Med" +
+      "icalRecordInspectService\022\227\001\n\030GetTMedical" +
+      "RecordInspect\022-.data.medical.GetTMedical" +
+      "RecordInspectRequest\032#.data.medical.TMed" +
+      "icalRecordInspect\"\'\202\323\344\223\002!\022\037/v1/medical/r" +
+      "ecord/inspect/{id}\022\256\001\n\033CreateTMedicalRec" +
+      "ordInspect\0220.data.medical.CreateTMedical" +
+      "RecordInspectRequest\0321.data.medical.Crea" +
+      "teTMedicalRecordInspectResponse\"*\202\323\344\223\002$\"" +
+      "\037/v1/medical/record/inspect/info:\001*\022\256\001\n\033" +
+      "UpdateTMedicalRecordInspect\0220.data.medic" +
+      "al.UpdateTMedicalRecordInspectRequest\0321." +
+      "data.medical.UpdateTMedicalRecordInspect" +
+      "Response\"*\202\323\344\223\002$\032\037/v1/medical/record/ins" +
+      "pect/info:\001*\022\251\001\n\032QueryTMedicalRecordInsp" +
+      "ect\022/.data.medical.QueryTMedicalRecordIn" +
+      "spectRequest\032..data.medical.ListMedicalR" +
+      "ecordInspectResponse\"*\202\323\344\223\002$\"\037/v1/medica" +
+      "l/record/inspect/list:\001*\022\242\001\n\021GetInspectB" +
+      "yCheck\0224.data.medical.GetTMedicalRecordI" +
+      "nspectByCheckRequest\032#.data.medical.insp" +
+      "ectReportResponse\"2\202\323\344\223\002,\022*/v1/medical/r" +
+      "ecord/inspect/check/{checkId}\022S\n\nsubInsp" +
+      "ect\022\037.data.medical.inspectSubRequest\032 .d" +
+      "ata.medical.inspectSubResponse\"\0000\001BL\n\014da" +
+      "ta.medicalB\024MedicalRecordInspectZ&gitlab" +
+      ".yzygs.com/physician/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

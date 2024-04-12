@@ -621,6 +621,18 @@
         }
       }
     },
+    "medicalListInfraredCheckResponse": {
+      "type": "object",
+      "properties": {
+        "infraredCheckResponses": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalInfraredCheckResponse"
+          }
+        }
+      }
+    },
     "medicalListMedicalRecordInspectResponse": {
       "type": "object",
       "properties": {
@@ -1423,7 +1435,7 @@
           "$ref": "#/definitions/medicalTMedicalRecordUserInfo"
         },
         "check": {
-          "$ref": "#/definitions/medicalInfraredCheckResponse"
+          "$ref": "#/definitions/medicalListInfraredCheckResponse"
         }
       }
     },

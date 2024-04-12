@@ -27326,7 +27326,7 @@
 		"medicalinspectReportResponse": {
 			"properties": {
 				"check": {
-					"$ref": "#/definitions/medicalInfraredCheckResponse"
+					"$ref": "#/definitions/medicalListInfraredCheckResponse"
 				},
 				"inspect": {
 					"$ref": "#/definitions/medicalTMedicalRecordInspect"
