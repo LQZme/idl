@@ -7283,6 +7283,36 @@
 				]
 			}
 		},
+		"/v1/medical/record/inspect/check/{checkId}": {
+			"get": {
+				"operationId": "MedicalRecordInspectService_GetInspectByCheck",
+				"parameters": [
+					{
+						"in": "path",
+						"name": "checkId",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalinspectReportResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"tags": [
+					"MedicalRecordInspectService"
+				]
+			}
+		},
 		"/v1/medical/record/inspect/info": {
 			"post": {
 				"operationId": "MedicalRecordInspectService_CreateTMedicalRecordInspect",
@@ -16770,6 +16800,10 @@
 					"title": "创建时间",
 					"type": "string"
 				},
+				"deviceName": {
+					"title": "设备名称",
+					"type": "string"
+				},
 				"environParams": {
 					"items": {
 						"$ref": "#/definitions/medicalEnvironParamRequest",
@@ -16864,6 +16898,14 @@
 				},
 				"uniqueId": {
 					"title": "生成唯一id做幂等",
+					"type": "string"
+				},
+				"warmWidth": {
+					"title": "温宽",
+					"type": "string"
+				},
+				"warmWindow": {
+					"title": "温窗",
 					"type": "string"
 				}
 			},
@@ -19743,6 +19785,10 @@
 					"title": "创建时间",
 					"type": "string"
 				},
+				"deviceName": {
+					"title": "设备名称",
+					"type": "string"
+				},
 				"environParams": {
 					"items": {
 						"$ref": "#/definitions/medicalEnvironParamRequest",
@@ -19837,6 +19883,14 @@
 				},
 				"uniqueId": {
 					"title": "生成唯一id做幂等",
+					"type": "string"
+				},
+				"warmWidth": {
+					"title": "温宽",
+					"type": "string"
+				},
+				"warmWindow": {
+					"title": "温窗",
 					"type": "string"
 				}
 			},
@@ -27265,6 +27319,20 @@
 				},
 				"user_id": {
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"medicalinspectReportResponse": {
+			"properties": {
+				"check": {
+					"$ref": "#/definitions/medicalListInfraredCheckResponse"
+				},
+				"inspect": {
+					"$ref": "#/definitions/medicalTMedicalRecordInspect"
+				},
+				"userInfo": {
+					"$ref": "#/definitions/medicalTMedicalRecordUserInfo"
 				}
 			},
 			"type": "object"

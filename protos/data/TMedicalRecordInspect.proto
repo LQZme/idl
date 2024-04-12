@@ -6,6 +6,8 @@ option go_package = "gitlab.yzygs.com/physician/idl/go/data";
 option java_package = "data.medical";
 option java_outer_classname = "MedicalRecordInspect";
 import "google/api/annotations.proto";
+import "data/TMedicalRecordUserInfo.proto";
+import "data/TInfraredCheck.proto";
 
 //电子病历-检验检查记录-检查记录数据
 service MedicalRecordInspectService {
@@ -37,6 +39,11 @@ service MedicalRecordInspectService {
     };
   };
 
+  rpc GetInspectByCheck(GetTMedicalRecordInspectByCheckRequest) returns (inspectReportResponse) {
+    option (google.api.http) = {
+      get: "/v1/medical/record/inspect/check/{checkId}"
+    };
+  };
   //订阅三方数据服务
   rpc subInspect (inspectSubRequest) returns (stream inspectSubResponse) {};
 }
@@ -197,6 +204,11 @@ message TMedicalRecordInspect {
 
 message GetTMedicalRecordInspectRequest {
   int64 id = 1;
+}
+
+
+message GetTMedicalRecordInspectByCheckRequest {
+  string checkId = 1;
 }
 
 message CreateTMedicalRecordInspectRequest {
@@ -516,4 +528,12 @@ message ListMedicalRecordInspectResponse {
  repeated TMedicalRecordInspect items = 1 ;
 
  int64 count = 2;
+}
+
+message inspectReportResponse {
+  TMedicalRecordInspect inspect = 1 ;
+
+  TMedicalRecordUserInfo userInfo = 2;
+
+  ListInfraredCheckResponse check = 3;
 }

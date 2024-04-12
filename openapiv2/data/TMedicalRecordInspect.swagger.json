@@ -16,6 +16,36 @@
     "application/json"
   ],
   "paths": {
+    "/v1/medical/record/inspect/check/{checkId}": {
+      "get": {
+        "operationId": "MedicalRecordInspectService_GetInspectByCheck",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalinspectReportResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "checkId",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "MedicalRecordInspectService"
+        ]
+      }
+    },
     "/v1/medical/record/inspect/info": {
       "post": {
         "summary": "添加检查记录数据",
@@ -443,6 +473,166 @@
         }
       }
     },
+    "medicalEnvironParamRequest": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "format": "int64",
+          "title": "参数类型 0：温度，1：湿度"
+        },
+        "typeText": {
+          "type": "string",
+          "title": "参数类型文本 0：温度，1：湿度"
+        },
+        "paramName": {
+          "type": "string",
+          "title": "参数名称"
+        },
+        "paramValue": {
+          "type": "string",
+          "title": "参数值"
+        },
+        "asDefault": {
+          "type": "boolean",
+          "title": "标记是否作为当前环境默认使用的传感器值"
+        }
+      },
+      "title": "环境信息"
+    },
+    "medicalInfraredCheckResponse": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "id  返回为空"
+        },
+        "msgId": {
+          "type": "string",
+          "title": "消息id"
+        },
+        "temperaturesUrl": {
+          "type": "string",
+          "title": "温度数组文件路径"
+        },
+        "grayscaleUrl": {
+          "type": "string",
+          "title": "灰度数组文件路径"
+        },
+        "imageUrl": {
+          "type": "string",
+          "title": "灰度生成图像"
+        },
+        "imageWidth": {
+          "type": "string",
+          "format": "int64",
+          "title": "图像宽度px"
+        },
+        "imageHeight": {
+          "type": "string",
+          "format": "int64",
+          "title": "图像高度px"
+        },
+        "positionType": {
+          "type": "string",
+          "title": "体位类型"
+        },
+        "positionName": {
+          "type": "string",
+          "title": "体位名称"
+        },
+        "createTime": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "temperatureCoefficient": {
+          "type": "string",
+          "format": "int64",
+          "title": "温度系数"
+        },
+        "uniqueId": {
+          "type": "string",
+          "title": "生成唯一id做幂等"
+        },
+        "acquisitionTime": {
+          "type": "string",
+          "title": "采集时间 非必传，如果不传值默认为请求时间"
+        },
+        "environParams": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalEnvironParamRequest"
+          },
+          "title": "环境参数数据"
+        },
+        "temMax": {
+          "type": "number",
+          "format": "double",
+          "title": "温度最大值"
+        },
+        "temMin": {
+          "type": "number",
+          "format": "double",
+          "title": "温度最大值"
+        },
+        "grayMax": {
+          "type": "integer",
+          "format": "int32",
+          "title": "灰度最大值"
+        },
+        "grayMin": {
+          "type": "integer",
+          "format": "int32",
+          "title": "灰度最大值"
+        },
+        "temAvg": {
+          "type": "number",
+          "format": "double",
+          "title": "温度平均值"
+        },
+        "temPosDev": {
+          "type": "number",
+          "format": "double",
+          "title": "温度 最高温度-平均温度"
+        },
+        "temNegDev": {
+          "type": "number",
+          "format": "double",
+          "title": "温度 平均温度-最低温度"
+        },
+        "temRange": {
+          "type": "number",
+          "format": "double",
+          "title": "温度 最高温度-最低温度"
+        },
+        "deviceName": {
+          "type": "string",
+          "title": "设备名称"
+        },
+        "warmWindow": {
+          "type": "string",
+          "title": "温窗"
+        },
+        "warmWidth": {
+          "type": "string",
+          "title": "温宽"
+        }
+      }
+    },
+    "medicalListInfraredCheckResponse": {
+      "type": "object",
+      "properties": {
+        "infraredCheckResponses": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalInfraredCheckResponse"
+          }
+        }
+      }
+    },
     "medicalListMedicalRecordInspectResponse": {
       "type": "object",
       "properties": {
@@ -792,6 +982,148 @@
         }
       }
     },
+    "medicalTMedicalRecordUserInfo": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "主键"
+        },
+        "patientId": {
+          "type": "string",
+          "title": "病人id"
+        },
+        "healthCode": {
+          "type": "string",
+          "title": "健康档案编号"
+        },
+        "idCardCode": {
+          "type": "string",
+          "title": "身份证号"
+        },
+        "idCardType": {
+          "type": "string",
+          "title": "身份证号类型 CV02.01.101"
+        },
+        "healthCardNumber": {
+          "type": "string",
+          "title": "居民健康卡号"
+        },
+        "insureType": {
+          "type": "string",
+          "title": "医疗保险编码 CV02.01.204"
+        },
+        "name": {
+          "type": "string",
+          "title": "患者姓名"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "患者出生年月日 yyyy-MM-dd"
+        },
+        "sex": {
+          "type": "string",
+          "title": "性别 GB/T 2261.1"
+        },
+        "maritalStatus": {
+          "type": "string",
+          "title": "婚姻状况 GB/T2261.2"
+        },
+        "nation": {
+          "type": "string",
+          "title": "民族GB/T3304"
+        },
+        "employment": {
+          "type": "string",
+          "title": "职业GB/T2261.4"
+        },
+        "companyName": {
+          "type": "string",
+          "title": "患者所在公司名称"
+        },
+        "companyPhone": {
+          "type": "string",
+          "title": "患者所在公司电话(包括国际国内区号,和分机号)"
+        },
+        "addressType": {
+          "type": "string",
+          "title": "地址类别代码CV02.01.205"
+        },
+        "province": {
+          "type": "string",
+          "title": "省(自治区,直辖市)"
+        },
+        "city": {
+          "type": "string",
+          "title": "市(地区,州)"
+        },
+        "county": {
+          "type": "string",
+          "title": "县(区)"
+        },
+        "village": {
+          "type": "string",
+          "title": "乡(镇,街道办事处)"
+        },
+        "hamlet": {
+          "type": "string",
+          "title": "村(街,路,弄等)"
+        },
+        "houseNumber": {
+          "type": "string",
+          "title": "门牌号"
+        },
+        "postalCode": {
+          "type": "string",
+          "title": "邮政编码"
+        },
+        "phone": {
+          "type": "string",
+          "title": "患者手机号"
+        },
+        "contactsName": {
+          "type": "string",
+          "title": "联系人姓名"
+        },
+        "contactsPhone": {
+          "type": "string",
+          "title": "联系人手机号"
+        },
+        "archivesDate": {
+          "type": "string",
+          "title": "建档日期"
+        },
+        "medicalOrganizationCode": {
+          "type": "string",
+          "title": "建档医疗组织机构代码 WS218-2002"
+        },
+        "archivesUserName": {
+          "type": "string",
+          "title": "建档者姓名"
+        },
+        "outpatientNumber": {
+          "type": "string",
+          "title": "门诊号"
+        },
+        "inpatientNumber": {
+          "type": "string",
+          "title": "住院号"
+        },
+        "createTime": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "updateTime": {
+          "type": "string",
+          "title": "更新时间"
+        },
+        "address": {
+          "type": "string",
+          "title": "详细地址"
+        }
+      }
+    },
     "medicalUpdateTMedicalRecordInspectRequest": {
       "type": "object",
       "properties": {
@@ -1090,6 +1422,20 @@
           "type": "integer",
           "format": "int32",
           "title": "更新结果"
+        }
+      }
+    },
+    "medicalinspectReportResponse": {
+      "type": "object",
+      "properties": {
+        "inspect": {
+          "$ref": "#/definitions/medicalTMedicalRecordInspect"
+        },
+        "userInfo": {
+          "$ref": "#/definitions/medicalTMedicalRecordUserInfo"
+        },
+        "check": {
+          "$ref": "#/definitions/medicalListInfraredCheckResponse"
         }
       }
     },
