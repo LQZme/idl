@@ -75,15 +75,15 @@
       "type": "object",
       "properties": {
         "id_card": {
-          "type": "boolean",
+          "type": "string",
           "title": "身份证号是否存在"
         },
         "outpatient_id": {
-          "type": "boolean",
+          "type": "string",
           "title": "门诊号是否存在"
         },
         "inpatient_id": {
-          "type": "boolean",
+          "type": "string",
           "title": "住院ID是否存在"
         },
         "patient": {
