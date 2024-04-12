@@ -1160,20 +1160,10 @@ public final class CheckPatientDataExistClass {
 
     /**
      * <pre>
-     * 患者id是否存在
-     * </pre>
-     *
-     * <code>bool patient_id = 1;</code>
-     * @return The patientId.
-     */
-    boolean getPatientId();
-
-    /**
-     * <pre>
      * 身份证号是否存在
      * </pre>
      *
-     * <code>bool id_card = 2;</code>
+     * <code>bool id_card = 1;</code>
      * @return The idCard.
      */
     boolean getIdCard();
@@ -1183,7 +1173,7 @@ public final class CheckPatientDataExistClass {
      * 门诊号是否存在
      * </pre>
      *
-     * <code>bool outpatient_id = 3;</code>
+     * <code>bool outpatient_id = 2;</code>
      * @return The outpatientId.
      */
     boolean getOutpatientId();
@@ -1193,10 +1183,37 @@ public final class CheckPatientDataExistClass {
      * 住院ID是否存在
      * </pre>
      *
-     * <code>bool inpatient_id = 4;</code>
+     * <code>bool inpatient_id = 3;</code>
      * @return The inpatientId.
      */
     boolean getInpatientId();
+
+    /**
+     * <pre>
+     * 信息冲突的患者信息
+     * </pre>
+     *
+     * <code>.apollo.patient.Patient patient = 4;</code>
+     * @return Whether the patient field is set.
+     */
+    boolean hasPatient();
+    /**
+     * <pre>
+     * 信息冲突的患者信息
+     * </pre>
+     *
+     * <code>.apollo.patient.Patient patient = 4;</code>
+     * @return The patient.
+     */
+    apollo.patient.PatientOuterClass.Patient getPatient();
+    /**
+     * <pre>
+     * 信息冲突的患者信息
+     * </pre>
+     *
+     * <code>.apollo.patient.Patient patient = 4;</code>
+     */
+    apollo.patient.PatientOuterClass.PatientOrBuilder getPatientOrBuilder();
   }
   /**
    * Protobuf type {@code apollo.check_patient_data_exist.CheckPatientDataExistResponse}
@@ -1233,29 +1250,14 @@ public final class CheckPatientDataExistClass {
               apollo.check_patient_data_exist.CheckPatientDataExistClass.CheckPatientDataExistResponse.class, apollo.check_patient_data_exist.CheckPatientDataExistClass.CheckPatientDataExistResponse.Builder.class);
     }
 
-    public static final int PATIENT_ID_FIELD_NUMBER = 1;
-    private boolean patientId_ = false;
-    /**
-     * <pre>
-     * 患者id是否存在
-     * </pre>
-     *
-     * <code>bool patient_id = 1;</code>
-     * @return The patientId.
-     */
-    @java.lang.Override
-    public boolean getPatientId() {
-      return patientId_;
-    }
-
-    public static final int ID_CARD_FIELD_NUMBER = 2;
+    public static final int ID_CARD_FIELD_NUMBER = 1;
     private boolean idCard_ = false;
     /**
      * <pre>
      * 身份证号是否存在
      * </pre>
      *
-     * <code>bool id_card = 2;</code>
+     * <code>bool id_card = 1;</code>
      * @return The idCard.
      */
     @java.lang.Override
@@ -1263,14 +1265,14 @@ public final class CheckPatientDataExistClass {
       return idCard_;
     }
 
-    public static final int OUTPATIENT_ID_FIELD_NUMBER = 3;
+    public static final int OUTPATIENT_ID_FIELD_NUMBER = 2;
     private boolean outpatientId_ = false;
     /**
      * <pre>
      * 门诊号是否存在
      * </pre>
      *
-     * <code>bool outpatient_id = 3;</code>
+     * <code>bool outpatient_id = 2;</code>
      * @return The outpatientId.
      */
     @java.lang.Override
@@ -1278,19 +1280,57 @@ public final class CheckPatientDataExistClass {
       return outpatientId_;
     }
 
-    public static final int INPATIENT_ID_FIELD_NUMBER = 4;
+    public static final int INPATIENT_ID_FIELD_NUMBER = 3;
     private boolean inpatientId_ = false;
     /**
      * <pre>
      * 住院ID是否存在
      * </pre>
      *
-     * <code>bool inpatient_id = 4;</code>
+     * <code>bool inpatient_id = 3;</code>
      * @return The inpatientId.
      */
     @java.lang.Override
     public boolean getInpatientId() {
       return inpatientId_;
+    }
+
+    public static final int PATIENT_FIELD_NUMBER = 4;
+    private apollo.patient.PatientOuterClass.Patient patient_;
+    /**
+     * <pre>
+     * 信息冲突的患者信息
+     * </pre>
+     *
+     * <code>.apollo.patient.Patient patient = 4;</code>
+     * @return Whether the patient field is set.
+     */
+    @java.lang.Override
+    public boolean hasPatient() {
+      return patient_ != null;
+    }
+    /**
+     * <pre>
+     * 信息冲突的患者信息
+     * </pre>
+     *
+     * <code>.apollo.patient.Patient patient = 4;</code>
+     * @return The patient.
+     */
+    @java.lang.Override
+    public apollo.patient.PatientOuterClass.Patient getPatient() {
+      return patient_ == null ? apollo.patient.PatientOuterClass.Patient.getDefaultInstance() : patient_;
+    }
+    /**
+     * <pre>
+     * 信息冲突的患者信息
+     * </pre>
+     *
+     * <code>.apollo.patient.Patient patient = 4;</code>
+     */
+    @java.lang.Override
+    public apollo.patient.PatientOuterClass.PatientOrBuilder getPatientOrBuilder() {
+      return patient_ == null ? apollo.patient.PatientOuterClass.Patient.getDefaultInstance() : patient_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -1307,17 +1347,17 @@ public final class CheckPatientDataExistClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (patientId_ != false) {
-        output.writeBool(1, patientId_);
-      }
       if (idCard_ != false) {
-        output.writeBool(2, idCard_);
+        output.writeBool(1, idCard_);
       }
       if (outpatientId_ != false) {
-        output.writeBool(3, outpatientId_);
+        output.writeBool(2, outpatientId_);
       }
       if (inpatientId_ != false) {
-        output.writeBool(4, inpatientId_);
+        output.writeBool(3, inpatientId_);
+      }
+      if (patient_ != null) {
+        output.writeMessage(4, getPatient());
       }
       getUnknownFields().writeTo(output);
     }
@@ -1328,21 +1368,21 @@ public final class CheckPatientDataExistClass {
       if (size != -1) return size;
 
       size = 0;
-      if (patientId_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1, patientId_);
-      }
       if (idCard_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(2, idCard_);
+          .computeBoolSize(1, idCard_);
       }
       if (outpatientId_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(3, outpatientId_);
+          .computeBoolSize(2, outpatientId_);
       }
       if (inpatientId_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(4, inpatientId_);
+          .computeBoolSize(3, inpatientId_);
+      }
+      if (patient_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(4, getPatient());
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -1359,14 +1399,17 @@ public final class CheckPatientDataExistClass {
       }
       apollo.check_patient_data_exist.CheckPatientDataExistClass.CheckPatientDataExistResponse other = (apollo.check_patient_data_exist.CheckPatientDataExistClass.CheckPatientDataExistResponse) obj;
 
-      if (getPatientId()
-          != other.getPatientId()) return false;
       if (getIdCard()
           != other.getIdCard()) return false;
       if (getOutpatientId()
           != other.getOutpatientId()) return false;
       if (getInpatientId()
           != other.getInpatientId()) return false;
+      if (hasPatient() != other.hasPatient()) return false;
+      if (hasPatient()) {
+        if (!getPatient()
+            .equals(other.getPatient())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1378,9 +1421,6 @@ public final class CheckPatientDataExistClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + PATIENT_ID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getPatientId());
       hash = (37 * hash) + ID_CARD_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIdCard());
@@ -1390,6 +1430,10 @@ public final class CheckPatientDataExistClass {
       hash = (37 * hash) + INPATIENT_ID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getInpatientId());
+      if (hasPatient()) {
+        hash = (37 * hash) + PATIENT_FIELD_NUMBER;
+        hash = (53 * hash) + getPatient().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -1521,10 +1565,14 @@ public final class CheckPatientDataExistClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        patientId_ = false;
         idCard_ = false;
         outpatientId_ = false;
         inpatientId_ = false;
+        patient_ = null;
+        if (patientBuilder_ != null) {
+          patientBuilder_.dispose();
+          patientBuilder_ = null;
+        }
         return this;
       }
 
@@ -1559,16 +1607,18 @@ public final class CheckPatientDataExistClass {
       private void buildPartial0(apollo.check_patient_data_exist.CheckPatientDataExistClass.CheckPatientDataExistResponse result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.patientId_ = patientId_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.idCard_ = idCard_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.outpatientId_ = outpatientId_;
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.inpatientId_ = inpatientId_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.patient_ = patientBuilder_ == null
+              ? patient_
+              : patientBuilder_.build();
         }
       }
 
@@ -1616,9 +1666,6 @@ public final class CheckPatientDataExistClass {
 
       public Builder mergeFrom(apollo.check_patient_data_exist.CheckPatientDataExistClass.CheckPatientDataExistResponse other) {
         if (other == apollo.check_patient_data_exist.CheckPatientDataExistClass.CheckPatientDataExistResponse.getDefaultInstance()) return this;
-        if (other.getPatientId() != false) {
-          setPatientId(other.getPatientId());
-        }
         if (other.getIdCard() != false) {
           setIdCard(other.getIdCard());
         }
@@ -1627,6 +1674,9 @@ public final class CheckPatientDataExistClass {
         }
         if (other.getInpatientId() != false) {
           setInpatientId(other.getInpatientId());
+        }
+        if (other.hasPatient()) {
+          mergePatient(other.getPatient());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -1655,25 +1705,27 @@ public final class CheckPatientDataExistClass {
                 done = true;
                 break;
               case 8: {
-                patientId_ = input.readBool();
+                idCard_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
-                idCard_ = input.readBool();
+                outpatientId_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
-                outpatientId_ = input.readBool();
+                inpatientId_ = input.readBool();
                 bitField0_ |= 0x00000004;
                 break;
               } // case 24
-              case 32: {
-                inpatientId_ = input.readBool();
+              case 34: {
+                input.readMessage(
+                    getPatientFieldBuilder().getBuilder(),
+                    extensionRegistry);
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 32
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1691,57 +1743,13 @@ public final class CheckPatientDataExistClass {
       }
       private int bitField0_;
 
-      private boolean patientId_ ;
-      /**
-       * <pre>
-       * 患者id是否存在
-       * </pre>
-       *
-       * <code>bool patient_id = 1;</code>
-       * @return The patientId.
-       */
-      @java.lang.Override
-      public boolean getPatientId() {
-        return patientId_;
-      }
-      /**
-       * <pre>
-       * 患者id是否存在
-       * </pre>
-       *
-       * <code>bool patient_id = 1;</code>
-       * @param value The patientId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPatientId(boolean value) {
-
-        patientId_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 患者id是否存在
-       * </pre>
-       *
-       * <code>bool patient_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPatientId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        patientId_ = false;
-        onChanged();
-        return this;
-      }
-
       private boolean idCard_ ;
       /**
        * <pre>
        * 身份证号是否存在
        * </pre>
        *
-       * <code>bool id_card = 2;</code>
+       * <code>bool id_card = 1;</code>
        * @return The idCard.
        */
       @java.lang.Override
@@ -1753,14 +1761,14 @@ public final class CheckPatientDataExistClass {
        * 身份证号是否存在
        * </pre>
        *
-       * <code>bool id_card = 2;</code>
+       * <code>bool id_card = 1;</code>
        * @param value The idCard to set.
        * @return This builder for chaining.
        */
       public Builder setIdCard(boolean value) {
 
         idCard_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -1769,11 +1777,11 @@ public final class CheckPatientDataExistClass {
        * 身份证号是否存在
        * </pre>
        *
-       * <code>bool id_card = 2;</code>
+       * <code>bool id_card = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearIdCard() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         idCard_ = false;
         onChanged();
         return this;
@@ -1785,7 +1793,7 @@ public final class CheckPatientDataExistClass {
        * 门诊号是否存在
        * </pre>
        *
-       * <code>bool outpatient_id = 3;</code>
+       * <code>bool outpatient_id = 2;</code>
        * @return The outpatientId.
        */
       @java.lang.Override
@@ -1797,14 +1805,14 @@ public final class CheckPatientDataExistClass {
        * 门诊号是否存在
        * </pre>
        *
-       * <code>bool outpatient_id = 3;</code>
+       * <code>bool outpatient_id = 2;</code>
        * @param value The outpatientId to set.
        * @return This builder for chaining.
        */
       public Builder setOutpatientId(boolean value) {
 
         outpatientId_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -1813,11 +1821,11 @@ public final class CheckPatientDataExistClass {
        * 门诊号是否存在
        * </pre>
        *
-       * <code>bool outpatient_id = 3;</code>
+       * <code>bool outpatient_id = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearOutpatientId() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         outpatientId_ = false;
         onChanged();
         return this;
@@ -1829,7 +1837,7 @@ public final class CheckPatientDataExistClass {
        * 住院ID是否存在
        * </pre>
        *
-       * <code>bool inpatient_id = 4;</code>
+       * <code>bool inpatient_id = 3;</code>
        * @return The inpatientId.
        */
       @java.lang.Override
@@ -1841,14 +1849,14 @@ public final class CheckPatientDataExistClass {
        * 住院ID是否存在
        * </pre>
        *
-       * <code>bool inpatient_id = 4;</code>
+       * <code>bool inpatient_id = 3;</code>
        * @param value The inpatientId to set.
        * @return This builder for chaining.
        */
       public Builder setInpatientId(boolean value) {
 
         inpatientId_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -1857,14 +1865,169 @@ public final class CheckPatientDataExistClass {
        * 住院ID是否存在
        * </pre>
        *
-       * <code>bool inpatient_id = 4;</code>
+       * <code>bool inpatient_id = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearInpatientId() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000004);
         inpatientId_ = false;
         onChanged();
         return this;
+      }
+
+      private apollo.patient.PatientOuterClass.Patient patient_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          apollo.patient.PatientOuterClass.Patient, apollo.patient.PatientOuterClass.Patient.Builder, apollo.patient.PatientOuterClass.PatientOrBuilder> patientBuilder_;
+      /**
+       * <pre>
+       * 信息冲突的患者信息
+       * </pre>
+       *
+       * <code>.apollo.patient.Patient patient = 4;</code>
+       * @return Whether the patient field is set.
+       */
+      public boolean hasPatient() {
+        return ((bitField0_ & 0x00000008) != 0);
+      }
+      /**
+       * <pre>
+       * 信息冲突的患者信息
+       * </pre>
+       *
+       * <code>.apollo.patient.Patient patient = 4;</code>
+       * @return The patient.
+       */
+      public apollo.patient.PatientOuterClass.Patient getPatient() {
+        if (patientBuilder_ == null) {
+          return patient_ == null ? apollo.patient.PatientOuterClass.Patient.getDefaultInstance() : patient_;
+        } else {
+          return patientBuilder_.getMessage();
+        }
+      }
+      /**
+       * <pre>
+       * 信息冲突的患者信息
+       * </pre>
+       *
+       * <code>.apollo.patient.Patient patient = 4;</code>
+       */
+      public Builder setPatient(apollo.patient.PatientOuterClass.Patient value) {
+        if (patientBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          patient_ = value;
+        } else {
+          patientBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 信息冲突的患者信息
+       * </pre>
+       *
+       * <code>.apollo.patient.Patient patient = 4;</code>
+       */
+      public Builder setPatient(
+          apollo.patient.PatientOuterClass.Patient.Builder builderForValue) {
+        if (patientBuilder_ == null) {
+          patient_ = builderForValue.build();
+        } else {
+          patientBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 信息冲突的患者信息
+       * </pre>
+       *
+       * <code>.apollo.patient.Patient patient = 4;</code>
+       */
+      public Builder mergePatient(apollo.patient.PatientOuterClass.Patient value) {
+        if (patientBuilder_ == null) {
+          if (((bitField0_ & 0x00000008) != 0) &&
+            patient_ != null &&
+            patient_ != apollo.patient.PatientOuterClass.Patient.getDefaultInstance()) {
+            getPatientBuilder().mergeFrom(value);
+          } else {
+            patient_ = value;
+          }
+        } else {
+          patientBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 信息冲突的患者信息
+       * </pre>
+       *
+       * <code>.apollo.patient.Patient patient = 4;</code>
+       */
+      public Builder clearPatient() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        patient_ = null;
+        if (patientBuilder_ != null) {
+          patientBuilder_.dispose();
+          patientBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 信息冲突的患者信息
+       * </pre>
+       *
+       * <code>.apollo.patient.Patient patient = 4;</code>
+       */
+      public apollo.patient.PatientOuterClass.Patient.Builder getPatientBuilder() {
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return getPatientFieldBuilder().getBuilder();
+      }
+      /**
+       * <pre>
+       * 信息冲突的患者信息
+       * </pre>
+       *
+       * <code>.apollo.patient.Patient patient = 4;</code>
+       */
+      public apollo.patient.PatientOuterClass.PatientOrBuilder getPatientOrBuilder() {
+        if (patientBuilder_ != null) {
+          return patientBuilder_.getMessageOrBuilder();
+        } else {
+          return patient_ == null ?
+              apollo.patient.PatientOuterClass.Patient.getDefaultInstance() : patient_;
+        }
+      }
+      /**
+       * <pre>
+       * 信息冲突的患者信息
+       * </pre>
+       *
+       * <code>.apollo.patient.Patient patient = 4;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          apollo.patient.PatientOuterClass.Patient, apollo.patient.PatientOuterClass.Patient.Builder, apollo.patient.PatientOuterClass.PatientOrBuilder> 
+          getPatientFieldBuilder() {
+        if (patientBuilder_ == null) {
+          patientBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              apollo.patient.PatientOuterClass.Patient, apollo.patient.PatientOuterClass.Patient.Builder, apollo.patient.PatientOuterClass.PatientOrBuilder>(
+                  getPatient(),
+                  getParentForChildren(),
+                  isClean());
+          patient_ = null;
+        }
+        return patientBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -1952,28 +2115,31 @@ public final class CheckPatientDataExistClass {
       "\n>apollo/check_patient_data_exist/check_" +
       "patient_data_exist.proto\022\037apollo.check_p" +
       "atient_data_exist\032\033google/protobuf/empty" +
-      ".proto\032\034google/api/annotations.proto\"p\n\034" +
-      "CheckPatientDataExistRequest\022\022\n\npatient_" +
-      "id\030\001 \001(\t\022\017\n\007id_card\030\002 \001(\t\022\025\n\routpatient_" +
-      "id\030\003 \001(\t\022\024\n\014inpatient_id\030\004 \001(\t\"q\n\035CheckP" +
-      "atientDataExistResponse\022\022\n\npatient_id\030\001 " +
-      "\001(\010\022\017\n\007id_card\030\002 \001(\010\022\025\n\routpatient_id\030\003 " +
-      "\001(\010\022\024\n\014inpatient_id\030\004 \001(\0102\335\001\n\034CheckPatie" +
-      "ntDataExistService\022\274\001\n\025CheckPatientDataE" +
-      "xist\022=.apollo.check_patient_data_exist.C" +
-      "heckPatientDataExistRequest\032>.apollo.che" +
-      "ck_patient_data_exist.CheckPatientDataEx" +
-      "istResponse\"$\202\323\344\223\002\036\022\034/v1/check_patient_d" +
-      "ata_existB\200\001\n\037apollo.check_patient_data_" +
-      "existB\032CheckPatientDataExistClassZAgitla" +
-      "b.yzygs.com/physician/idl/go/apollo/chec" +
-      "k_patient_data_existb\006proto3"
+      ".proto\032\034google/api/annotations.proto\032\034ap" +
+      "ollo/patient/patient.proto\"p\n\034CheckPatie" +
+      "ntDataExistRequest\022\022\n\npatient_id\030\001 \001(\t\022\017" +
+      "\n\007id_card\030\002 \001(\t\022\025\n\routpatient_id\030\003 \001(\t\022\024" +
+      "\n\014inpatient_id\030\004 \001(\t\"\207\001\n\035CheckPatientDat" +
+      "aExistResponse\022\017\n\007id_card\030\001 \001(\010\022\025\n\routpa" +
+      "tient_id\030\002 \001(\010\022\024\n\014inpatient_id\030\003 \001(\010\022(\n\007" +
+      "patient\030\004 \001(\0132\027.apollo.patient.Patient2\335" +
+      "\001\n\034CheckPatientDataExistService\022\274\001\n\025Chec" +
+      "kPatientDataExist\022=.apollo.check_patient" +
+      "_data_exist.CheckPatientDataExistRequest" +
+      "\032>.apollo.check_patient_data_exist.Check" +
+      "PatientDataExistResponse\"$\202\323\344\223\002\036\022\034/v1/ch" +
+      "eck_patient_data_existB\200\001\n\037apollo.check_" +
+      "patient_data_existB\032CheckPatientDataExis" +
+      "tClassZAgitlab.yzygs.com/physician/idl/g" +
+      "o/apollo/check_patient_data_existb\006proto" +
+      "3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           com.google.protobuf.EmptyProto.getDescriptor(),
           com.google.api.AnnotationsProto.getDescriptor(),
+          apollo.patient.PatientOuterClass.getDescriptor(),
         });
     internal_static_apollo_check_patient_data_exist_CheckPatientDataExistRequest_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -1986,7 +2152,7 @@ public final class CheckPatientDataExistClass {
     internal_static_apollo_check_patient_data_exist_CheckPatientDataExistResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_check_patient_data_exist_CheckPatientDataExistResponse_descriptor,
-        new java.lang.String[] { "PatientId", "IdCard", "OutpatientId", "InpatientId", });
+        new java.lang.String[] { "IdCard", "OutpatientId", "InpatientId", "Patient", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);
@@ -1994,6 +2160,7 @@ public final class CheckPatientDataExistClass {
         .internalUpdateFileDescriptor(descriptor, registry);
     com.google.protobuf.EmptyProto.getDescriptor();
     com.google.api.AnnotationsProto.getDescriptor();
+    apollo.patient.PatientOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)
