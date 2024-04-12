@@ -1163,60 +1163,30 @@ public final class CheckPatientDataExistClass {
      * 身份证号是否存在
      * </pre>
      *
-     * <code>string id_card = 1;</code>
+     * <code>bool id_card = 1;</code>
      * @return The idCard.
      */
-    java.lang.String getIdCard();
-    /**
-     * <pre>
-     * 身份证号是否存在
-     * </pre>
-     *
-     * <code>string id_card = 1;</code>
-     * @return The bytes for idCard.
-     */
-    com.google.protobuf.ByteString
-        getIdCardBytes();
+    boolean getIdCard();
 
     /**
      * <pre>
      * 门诊号是否存在
      * </pre>
      *
-     * <code>string outpatient_id = 2;</code>
+     * <code>bool outpatient_id = 2;</code>
      * @return The outpatientId.
      */
-    java.lang.String getOutpatientId();
-    /**
-     * <pre>
-     * 门诊号是否存在
-     * </pre>
-     *
-     * <code>string outpatient_id = 2;</code>
-     * @return The bytes for outpatientId.
-     */
-    com.google.protobuf.ByteString
-        getOutpatientIdBytes();
+    boolean getOutpatientId();
 
     /**
      * <pre>
      * 住院ID是否存在
      * </pre>
      *
-     * <code>string inpatient_id = 3;</code>
+     * <code>bool inpatient_id = 3;</code>
      * @return The inpatientId.
      */
-    java.lang.String getInpatientId();
-    /**
-     * <pre>
-     * 住院ID是否存在
-     * </pre>
-     *
-     * <code>string inpatient_id = 3;</code>
-     * @return The bytes for inpatientId.
-     */
-    com.google.protobuf.ByteString
-        getInpatientIdBytes();
+    boolean getInpatientId();
 
     /**
      * <pre>
@@ -1258,9 +1228,6 @@ public final class CheckPatientDataExistClass {
       super(builder);
     }
     private CheckPatientDataExistResponse() {
-      idCard_ = "";
-      outpatientId_ = "";
-      inpatientId_ = "";
     }
 
     @java.lang.Override
@@ -1284,144 +1251,48 @@ public final class CheckPatientDataExistClass {
     }
 
     public static final int ID_CARD_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object idCard_ = "";
+    private boolean idCard_ = false;
     /**
      * <pre>
      * 身份证号是否存在
      * </pre>
      *
-     * <code>string id_card = 1;</code>
+     * <code>bool id_card = 1;</code>
      * @return The idCard.
      */
     @java.lang.Override
-    public java.lang.String getIdCard() {
-      java.lang.Object ref = idCard_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        idCard_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 身份证号是否存在
-     * </pre>
-     *
-     * <code>string id_card = 1;</code>
-     * @return The bytes for idCard.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getIdCardBytes() {
-      java.lang.Object ref = idCard_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        idCard_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public boolean getIdCard() {
+      return idCard_;
     }
 
     public static final int OUTPATIENT_ID_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object outpatientId_ = "";
+    private boolean outpatientId_ = false;
     /**
      * <pre>
      * 门诊号是否存在
      * </pre>
      *
-     * <code>string outpatient_id = 2;</code>
+     * <code>bool outpatient_id = 2;</code>
      * @return The outpatientId.
      */
     @java.lang.Override
-    public java.lang.String getOutpatientId() {
-      java.lang.Object ref = outpatientId_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        outpatientId_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 门诊号是否存在
-     * </pre>
-     *
-     * <code>string outpatient_id = 2;</code>
-     * @return The bytes for outpatientId.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getOutpatientIdBytes() {
-      java.lang.Object ref = outpatientId_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        outpatientId_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public boolean getOutpatientId() {
+      return outpatientId_;
     }
 
     public static final int INPATIENT_ID_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object inpatientId_ = "";
+    private boolean inpatientId_ = false;
     /**
      * <pre>
      * 住院ID是否存在
      * </pre>
      *
-     * <code>string inpatient_id = 3;</code>
+     * <code>bool inpatient_id = 3;</code>
      * @return The inpatientId.
      */
     @java.lang.Override
-    public java.lang.String getInpatientId() {
-      java.lang.Object ref = inpatientId_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        inpatientId_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 住院ID是否存在
-     * </pre>
-     *
-     * <code>string inpatient_id = 3;</code>
-     * @return The bytes for inpatientId.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getInpatientIdBytes() {
-      java.lang.Object ref = inpatientId_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        inpatientId_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public boolean getInpatientId() {
+      return inpatientId_;
     }
 
     public static final int PATIENT_FIELD_NUMBER = 4;
@@ -1476,14 +1347,14 @@ public final class CheckPatientDataExistClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(idCard_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, idCard_);
+      if (idCard_ != false) {
+        output.writeBool(1, idCard_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientId_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, outpatientId_);
+      if (outpatientId_ != false) {
+        output.writeBool(2, outpatientId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(inpatientId_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, inpatientId_);
+      if (inpatientId_ != false) {
+        output.writeBool(3, inpatientId_);
       }
       if (patient_ != null) {
         output.writeMessage(4, getPatient());
@@ -1497,14 +1368,17 @@ public final class CheckPatientDataExistClass {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(idCard_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, idCard_);
+      if (idCard_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(1, idCard_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientId_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, outpatientId_);
+      if (outpatientId_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(2, outpatientId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(inpatientId_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, inpatientId_);
+      if (inpatientId_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(3, inpatientId_);
       }
       if (patient_ != null) {
         size += com.google.protobuf.CodedOutputStream
@@ -1525,12 +1399,12 @@ public final class CheckPatientDataExistClass {
       }
       apollo.check_patient_data_exist.CheckPatientDataExistClass.CheckPatientDataExistResponse other = (apollo.check_patient_data_exist.CheckPatientDataExistClass.CheckPatientDataExistResponse) obj;
 
-      if (!getIdCard()
-          .equals(other.getIdCard())) return false;
-      if (!getOutpatientId()
-          .equals(other.getOutpatientId())) return false;
-      if (!getInpatientId()
-          .equals(other.getInpatientId())) return false;
+      if (getIdCard()
+          != other.getIdCard()) return false;
+      if (getOutpatientId()
+          != other.getOutpatientId()) return false;
+      if (getInpatientId()
+          != other.getInpatientId()) return false;
       if (hasPatient() != other.hasPatient()) return false;
       if (hasPatient()) {
         if (!getPatient()
@@ -1548,11 +1422,14 @@ public final class CheckPatientDataExistClass {
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + ID_CARD_FIELD_NUMBER;
-      hash = (53 * hash) + getIdCard().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIdCard());
       hash = (37 * hash) + OUTPATIENT_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getOutpatientId().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getOutpatientId());
       hash = (37 * hash) + INPATIENT_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getInpatientId().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getInpatientId());
       if (hasPatient()) {
         hash = (37 * hash) + PATIENT_FIELD_NUMBER;
         hash = (53 * hash) + getPatient().hashCode();
@@ -1688,9 +1565,9 @@ public final class CheckPatientDataExistClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        idCard_ = "";
-        outpatientId_ = "";
-        inpatientId_ = "";
+        idCard_ = false;
+        outpatientId_ = false;
+        inpatientId_ = false;
         patient_ = null;
         if (patientBuilder_ != null) {
           patientBuilder_.dispose();
@@ -1789,20 +1666,14 @@ public final class CheckPatientDataExistClass {
 
       public Builder mergeFrom(apollo.check_patient_data_exist.CheckPatientDataExistClass.CheckPatientDataExistResponse other) {
         if (other == apollo.check_patient_data_exist.CheckPatientDataExistClass.CheckPatientDataExistResponse.getDefaultInstance()) return this;
-        if (!other.getIdCard().isEmpty()) {
-          idCard_ = other.idCard_;
-          bitField0_ |= 0x00000001;
-          onChanged();
+        if (other.getIdCard() != false) {
+          setIdCard(other.getIdCard());
         }
-        if (!other.getOutpatientId().isEmpty()) {
-          outpatientId_ = other.outpatientId_;
-          bitField0_ |= 0x00000002;
-          onChanged();
+        if (other.getOutpatientId() != false) {
+          setOutpatientId(other.getOutpatientId());
         }
-        if (!other.getInpatientId().isEmpty()) {
-          inpatientId_ = other.inpatientId_;
-          bitField0_ |= 0x00000004;
-          onChanged();
+        if (other.getInpatientId() != false) {
+          setInpatientId(other.getInpatientId());
         }
         if (other.hasPatient()) {
           mergePatient(other.getPatient());
@@ -1833,21 +1704,21 @@ public final class CheckPatientDataExistClass {
               case 0:
                 done = true;
                 break;
-              case 10: {
-                idCard_ = input.readStringRequireUtf8();
+              case 8: {
+                idCard_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 10
-              case 18: {
-                outpatientId_ = input.readStringRequireUtf8();
+              } // case 8
+              case 16: {
+                outpatientId_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 18
-              case 26: {
-                inpatientId_ = input.readStringRequireUtf8();
+              } // case 16
+              case 24: {
+                inpatientId_ = input.readBool();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 26
+              } // case 24
               case 34: {
                 input.readMessage(
                     getPatientFieldBuilder().getBuilder(),
@@ -1872,60 +1743,30 @@ public final class CheckPatientDataExistClass {
       }
       private int bitField0_;
 
-      private java.lang.Object idCard_ = "";
+      private boolean idCard_ ;
       /**
        * <pre>
        * 身份证号是否存在
        * </pre>
        *
-       * <code>string id_card = 1;</code>
+       * <code>bool id_card = 1;</code>
        * @return The idCard.
        */
-      public java.lang.String getIdCard() {
-        java.lang.Object ref = idCard_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          idCard_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public boolean getIdCard() {
+        return idCard_;
       }
       /**
        * <pre>
        * 身份证号是否存在
        * </pre>
        *
-       * <code>string id_card = 1;</code>
-       * @return The bytes for idCard.
-       */
-      public com.google.protobuf.ByteString
-          getIdCardBytes() {
-        java.lang.Object ref = idCard_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          idCard_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 身份证号是否存在
-       * </pre>
-       *
-       * <code>string id_card = 1;</code>
+       * <code>bool id_card = 1;</code>
        * @param value The idCard to set.
        * @return This builder for chaining.
        */
-      public Builder setIdCard(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setIdCard(boolean value) {
+
         idCard_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
@@ -1936,88 +1777,40 @@ public final class CheckPatientDataExistClass {
        * 身份证号是否存在
        * </pre>
        *
-       * <code>string id_card = 1;</code>
+       * <code>bool id_card = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearIdCard() {
-        idCard_ = getDefaultInstance().getIdCard();
         bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 身份证号是否存在
-       * </pre>
-       *
-       * <code>string id_card = 1;</code>
-       * @param value The bytes for idCard to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIdCardBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        idCard_ = value;
-        bitField0_ |= 0x00000001;
+        idCard_ = false;
         onChanged();
         return this;
       }
 
-      private java.lang.Object outpatientId_ = "";
+      private boolean outpatientId_ ;
       /**
        * <pre>
        * 门诊号是否存在
        * </pre>
        *
-       * <code>string outpatient_id = 2;</code>
+       * <code>bool outpatient_id = 2;</code>
        * @return The outpatientId.
        */
-      public java.lang.String getOutpatientId() {
-        java.lang.Object ref = outpatientId_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          outpatientId_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public boolean getOutpatientId() {
+        return outpatientId_;
       }
       /**
        * <pre>
        * 门诊号是否存在
        * </pre>
        *
-       * <code>string outpatient_id = 2;</code>
-       * @return The bytes for outpatientId.
-       */
-      public com.google.protobuf.ByteString
-          getOutpatientIdBytes() {
-        java.lang.Object ref = outpatientId_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          outpatientId_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 门诊号是否存在
-       * </pre>
-       *
-       * <code>string outpatient_id = 2;</code>
+       * <code>bool outpatient_id = 2;</code>
        * @param value The outpatientId to set.
        * @return This builder for chaining.
        */
-      public Builder setOutpatientId(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setOutpatientId(boolean value) {
+
         outpatientId_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
@@ -2028,88 +1821,40 @@ public final class CheckPatientDataExistClass {
        * 门诊号是否存在
        * </pre>
        *
-       * <code>string outpatient_id = 2;</code>
+       * <code>bool outpatient_id = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearOutpatientId() {
-        outpatientId_ = getDefaultInstance().getOutpatientId();
         bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 门诊号是否存在
-       * </pre>
-       *
-       * <code>string outpatient_id = 2;</code>
-       * @param value The bytes for outpatientId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setOutpatientIdBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        outpatientId_ = value;
-        bitField0_ |= 0x00000002;
+        outpatientId_ = false;
         onChanged();
         return this;
       }
 
-      private java.lang.Object inpatientId_ = "";
+      private boolean inpatientId_ ;
       /**
        * <pre>
        * 住院ID是否存在
        * </pre>
        *
-       * <code>string inpatient_id = 3;</code>
+       * <code>bool inpatient_id = 3;</code>
        * @return The inpatientId.
        */
-      public java.lang.String getInpatientId() {
-        java.lang.Object ref = inpatientId_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          inpatientId_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public boolean getInpatientId() {
+        return inpatientId_;
       }
       /**
        * <pre>
        * 住院ID是否存在
        * </pre>
        *
-       * <code>string inpatient_id = 3;</code>
-       * @return The bytes for inpatientId.
-       */
-      public com.google.protobuf.ByteString
-          getInpatientIdBytes() {
-        java.lang.Object ref = inpatientId_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          inpatientId_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 住院ID是否存在
-       * </pre>
-       *
-       * <code>string inpatient_id = 3;</code>
+       * <code>bool inpatient_id = 3;</code>
        * @param value The inpatientId to set.
        * @return This builder for chaining.
        */
-      public Builder setInpatientId(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setInpatientId(boolean value) {
+
         inpatientId_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
@@ -2120,30 +1865,12 @@ public final class CheckPatientDataExistClass {
        * 住院ID是否存在
        * </pre>
        *
-       * <code>string inpatient_id = 3;</code>
+       * <code>bool inpatient_id = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearInpatientId() {
-        inpatientId_ = getDefaultInstance().getInpatientId();
         bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 住院ID是否存在
-       * </pre>
-       *
-       * <code>string inpatient_id = 3;</code>
-       * @param value The bytes for inpatientId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setInpatientIdBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        inpatientId_ = value;
-        bitField0_ |= 0x00000004;
+        inpatientId_ = false;
         onChanged();
         return this;
       }
@@ -2393,8 +2120,8 @@ public final class CheckPatientDataExistClass {
       "ntDataExistRequest\022\022\n\npatient_id\030\001 \001(\t\022\017" +
       "\n\007id_card\030\002 \001(\t\022\025\n\routpatient_id\030\003 \001(\t\022\024" +
       "\n\014inpatient_id\030\004 \001(\t\"\207\001\n\035CheckPatientDat" +
-      "aExistResponse\022\017\n\007id_card\030\001 \001(\t\022\025\n\routpa" +
-      "tient_id\030\002 \001(\t\022\024\n\014inpatient_id\030\003 \001(\t\022(\n\007" +
+      "aExistResponse\022\017\n\007id_card\030\001 \001(\010\022\025\n\routpa" +
+      "tient_id\030\002 \001(\010\022\024\n\014inpatient_id\030\003 \001(\010\022(\n\007" +
       "patient\030\004 \001(\0132\027.apollo.patient.Patient2\335" +
       "\001\n\034CheckPatientDataExistService\022\274\001\n\025Chec" +
       "kPatientDataExist\022=.apollo.check_patient" +

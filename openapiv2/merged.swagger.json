@@ -12462,15 +12462,15 @@
 			"properties": {
 				"id_card": {
 					"title": "身份证号是否存在",
-					"type": "string"
+					"type": "boolean"
 				},
 				"inpatient_id": {
 					"title": "住院ID是否存在",
-					"type": "string"
+					"type": "boolean"
 				},
 				"outpatient_id": {
 					"title": "门诊号是否存在",
-					"type": "string"
+					"type": "boolean"
 				},
 				"patient": {
 					"$ref": "#/definitions/patientPatient",
