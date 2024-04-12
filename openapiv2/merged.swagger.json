@@ -5589,6 +5589,10 @@
 									"title": "门诊流水号",
 									"type": "string"
 								},
+								"outpatient_number": {
+									"title": "门急诊号",
+									"type": "string"
+								},
 								"patient_age": {
 									"format": "int64",
 									"title": "患者年龄/岁",
@@ -19814,6 +19818,10 @@
 				},
 				"outpatient_no": {
 					"title": "门诊流水号",
+					"type": "string"
+				},
+				"outpatient_number": {
+					"title": "门急诊号",
 					"type": "string"
 				},
 				"patient_age": {

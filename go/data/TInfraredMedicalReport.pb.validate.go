@@ -2663,6 +2663,8 @@ func (m *InfraredMedicalReport) validate(all bool) error {
 
 	// no validation rules for Phone
 
+	// no validation rules for OutpatientNumber
+
 	if len(errors) > 0 {
 		return InfraredMedicalReportMultiError(errors)
 	}

@@ -343,6 +343,10 @@
                 },
                 "phone": {
                   "type": "string"
+                },
+                "outpatient_number": {
+                  "type": "string",
+                  "title": "门急诊号"
                 }
               },
               "title": "报告主体"
@@ -1083,6 +1087,10 @@
         },
         "phone": {
           "type": "string"
+        },
+        "outpatient_number": {
+          "type": "string",
+          "title": "门急诊号"
         }
       },
       "title": "报告主体"

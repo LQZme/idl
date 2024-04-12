@@ -19464,6 +19464,26 @@ public final class InfraredMedicalReportClass {
      */
     com.google.protobuf.ByteString
         getPhoneBytes();
+
+    /**
+     * <pre>
+     * 门急诊号
+     * </pre>
+     *
+     * <code>string outpatient_number = 41;</code>
+     * @return The outpatientNumber.
+     */
+    java.lang.String getOutpatientNumber();
+    /**
+     * <pre>
+     * 门急诊号
+     * </pre>
+     *
+     * <code>string outpatient_number = 41;</code>
+     * @return The bytes for outpatientNumber.
+     */
+    com.google.protobuf.ByteString
+        getOutpatientNumberBytes();
   }
   /**
    * <pre>
@@ -19518,6 +19538,7 @@ public final class InfraredMedicalReportClass {
       inspectionResult_ = "";
       checkPosition_ = "";
       phone_ = "";
+      outpatientNumber_ = "";
     }
 
     @java.lang.Override
@@ -21420,6 +21441,53 @@ public final class InfraredMedicalReportClass {
       }
     }
 
+    public static final int OUTPATIENT_NUMBER_FIELD_NUMBER = 41;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object outpatientNumber_ = "";
+    /**
+     * <pre>
+     * 门急诊号
+     * </pre>
+     *
+     * <code>string outpatient_number = 41;</code>
+     * @return The outpatientNumber.
+     */
+    @java.lang.Override
+    public java.lang.String getOutpatientNumber() {
+      java.lang.Object ref = outpatientNumber_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        outpatientNumber_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 门急诊号
+     * </pre>
+     *
+     * <code>string outpatient_number = 41;</code>
+     * @return The bytes for outpatientNumber.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getOutpatientNumberBytes() {
+      java.lang.Object ref = outpatientNumber_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        outpatientNumber_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -21553,6 +21621,9 @@ public final class InfraredMedicalReportClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 40, phone_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNumber_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 41, outpatientNumber_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -21697,6 +21768,9 @@ public final class InfraredMedicalReportClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(40, phone_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNumber_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(41, outpatientNumber_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -21792,6 +21866,8 @@ public final class InfraredMedicalReportClass {
           .equals(other.getCheckPosition())) return false;
       if (!getPhone()
           .equals(other.getPhone())) return false;
+      if (!getOutpatientNumber()
+          .equals(other.getOutpatientNumber())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -21907,6 +21983,8 @@ public final class InfraredMedicalReportClass {
       hash = (53 * hash) + getCheckPosition().hashCode();
       hash = (37 * hash) + PHONE_FIELD_NUMBER;
       hash = (53 * hash) + getPhone().hashCode();
+      hash = (37 * hash) + OUTPATIENT_NUMBER_FIELD_NUMBER;
+      hash = (53 * hash) + getOutpatientNumber().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -22143,6 +22221,7 @@ public final class InfraredMedicalReportClass {
         inspectionResult_ = "";
         checkPosition_ = "";
         phone_ = "";
+        outpatientNumber_ = "";
         return this;
       }
 
@@ -22364,6 +22443,9 @@ public final class InfraredMedicalReportClass {
         }
         if (((from_bitField1_ & 0x00000080) != 0)) {
           result.phone_ = phone_;
+        }
+        if (((from_bitField1_ & 0x00000100) != 0)) {
+          result.outpatientNumber_ = outpatientNumber_;
         }
       }
 
@@ -22813,6 +22895,11 @@ public final class InfraredMedicalReportClass {
           bitField1_ |= 0x00000080;
           onChanged();
         }
+        if (!other.getOutpatientNumber().isEmpty()) {
+          outpatientNumber_ = other.outpatientNumber_;
+          bitField1_ |= 0x00000100;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -23119,6 +23206,11 @@ public final class InfraredMedicalReportClass {
                 bitField1_ |= 0x00000080;
                 break;
               } // case 322
+              case 330: {
+                outpatientNumber_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000100;
+                break;
+              } // case 330
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -28792,6 +28884,98 @@ public final class InfraredMedicalReportClass {
         onChanged();
         return this;
       }
+
+      private java.lang.Object outpatientNumber_ = "";
+      /**
+       * <pre>
+       * 门急诊号
+       * </pre>
+       *
+       * <code>string outpatient_number = 41;</code>
+       * @return The outpatientNumber.
+       */
+      public java.lang.String getOutpatientNumber() {
+        java.lang.Object ref = outpatientNumber_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          outpatientNumber_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 门急诊号
+       * </pre>
+       *
+       * <code>string outpatient_number = 41;</code>
+       * @return The bytes for outpatientNumber.
+       */
+      public com.google.protobuf.ByteString
+          getOutpatientNumberBytes() {
+        java.lang.Object ref = outpatientNumber_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          outpatientNumber_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 门急诊号
+       * </pre>
+       *
+       * <code>string outpatient_number = 41;</code>
+       * @param value The outpatientNumber to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOutpatientNumber(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        outpatientNumber_ = value;
+        bitField1_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 门急诊号
+       * </pre>
+       *
+       * <code>string outpatient_number = 41;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOutpatientNumber() {
+        outpatientNumber_ = getDefaultInstance().getOutpatientNumber();
+        bitField1_ = (bitField1_ & ~0x00000100);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 门急诊号
+       * </pre>
+       *
+       * <code>string outpatient_number = 41;</code>
+       * @param value The bytes for outpatientNumber to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOutpatientNumberBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        outpatientNumber_ = value;
+        bitField1_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -30149,7 +30333,7 @@ public final class InfraredMedicalReportClass {
       "2#.data.medical.InfraredMedicalReport\0221\n" +
       "\014check_record\030\002 \001(\0132\033.data.medical.Check" +
       "RecordVo\0227\n\ncheck_info\030\003 \003(\0132#.data.medi" +
-      "cal.InfraredCheckResponse\"\354\t\n\025InfraredMe" +
+      "cal.InfraredCheckResponse\"\207\n\n\025InfraredMe" +
       "dicalReport\022\n\n\002id\030\001 \001(\003\022\021\n\treport_id\030\002 \001" +
       "(\t\022\020\n\010check_id\030\003 \001(\t\022\023\n\013report_time\030\004 \001(" +
       "\t\022\021\n\tdoctor_id\030\005 \001(\t\022\023\n\013doctor_name\030\006 \001(" +
@@ -30181,27 +30365,28 @@ public final class InfraredMedicalReportClass {
       "# \001(\t\022\022\n\nbed_number\030$ \001(\t\022#\n\033inspect_med" +
       "ical_doctor_name\030% \001(\t\022\031\n\021inspection_res" +
       "ult\030& \001(\t\022\026\n\016check_position\030\' \001(\t\022\r\n\005pho" +
-      "ne\030( \001(\t\"K\n\010Syndrome\022\014\n\004name\030\001 \001(\t\022\014\n\004co" +
-      "de\030\002 \001(\t\022\023\n\013performance\030\003 \001(\t\022\016\n\006notice\030" +
-      "\004 \001(\t2\207\005\n\034InfraredMedicalReportService\022j" +
-      "\n\003Get\022\030.data.medical.GetRequest\032\031.data.m" +
-      "edical.GetResponse\".\202\323\344\223\002(\022&/v1/infrared" +
-      "/medical/report/{check_id}\022z\n\006GetOne\022\033.d" +
-      "ata.medical.GetOneRequest\032\034.data.medical" +
-      ".GetOneResponse\"5\202\323\344\223\002/\022-/v1/infrared/me" +
-      "dical/report/{check_id}/{type}\022{\n\007GetLis" +
-      "t\022\034.data.medical.GetListRequest\032\035.data.m" +
-      "edical.GetListResponse\"3\202\323\344\223\002-\022+/v1/infr" +
-      "ared/medical/report/list/{check_id}\022z\n\006C" +
-      "reate\022#.data.medical.InfraredMedicalRepo" +
-      "rt\032#.data.medical.InfraredMedicalReport\"" +
-      "&\202\323\344\223\002 \"\033/v1/infrared/medical/report:\001*\022" +
-      "\205\001\n\006Update\022#.data.medical.InfraredMedica" +
-      "lReport\032#.data.medical.InfraredMedicalRe" +
-      "port\"1\202\323\344\223\002+\"&/v1/infrared/medical/repor" +
-      "t/{check_id}:\001*BR\n\014data.medicalB\032Infrare" +
-      "dMedicalReportClassZ&gitlab.yzygs.com/ph" +
-      "ysician/idl/go/datab\006proto3"
+      "ne\030( \001(\t\022\031\n\021outpatient_number\030) \001(\t\"K\n\010S" +
+      "yndrome\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022\023\n\013p" +
+      "erformance\030\003 \001(\t\022\016\n\006notice\030\004 \001(\t2\207\005\n\034Inf" +
+      "raredMedicalReportService\022j\n\003Get\022\030.data." +
+      "medical.GetRequest\032\031.data.medical.GetRes" +
+      "ponse\".\202\323\344\223\002(\022&/v1/infrared/medical/repo" +
+      "rt/{check_id}\022z\n\006GetOne\022\033.data.medical.G" +
+      "etOneRequest\032\034.data.medical.GetOneRespon" +
+      "se\"5\202\323\344\223\002/\022-/v1/infrared/medical/report/" +
+      "{check_id}/{type}\022{\n\007GetList\022\034.data.medi" +
+      "cal.GetListRequest\032\035.data.medical.GetLis" +
+      "tResponse\"3\202\323\344\223\002-\022+/v1/infrared/medical/" +
+      "report/list/{check_id}\022z\n\006Create\022#.data." +
+      "medical.InfraredMedicalReport\032#.data.med" +
+      "ical.InfraredMedicalReport\"&\202\323\344\223\002 \"\033/v1/" +
+      "infrared/medical/report:\001*\022\205\001\n\006Update\022#." +
+      "data.medical.InfraredMedicalReport\032#.dat" +
+      "a.medical.InfraredMedicalReport\"1\202\323\344\223\002+\"" +
+      "&/v1/infrared/medical/report/{check_id}:" +
+      "\001*BR\n\014data.medicalB\032InfraredMedicalRepor" +
+      "tClassZ&gitlab.yzygs.com/physician/idl/g" +
+      "o/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -30312,7 +30497,7 @@ public final class InfraredMedicalReportClass {
     internal_static_data_medical_InfraredMedicalReport_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_InfraredMedicalReport_descriptor,
-        new java.lang.String[] { "Id", "ReportId", "CheckId", "ReportTime", "DoctorId", "DoctorName", "LastUpdateTime", "ReportRecommendations", "PatientId", "PatientName", "PatientAge", "PatientSex", "CheckList", "PositiveList", "AlgPositiveList", "HbTemps", "RenDuTemperature", "SymptonList", "AlgSymptonList", "Constitution", "AlgConstitution", "Status", "ClinicCode", "ClinicName", "ApplicationTime", "CheckTime", "SubHealthList", "Type", "Version", "DisplayName", "Content", "OutpatientNo", "InpatientNumber", "MedicalDepartmentName", "HospitalAreaName", "BedNumber", "InspectMedicalDoctorName", "InspectionResult", "CheckPosition", "Phone", });
+        new java.lang.String[] { "Id", "ReportId", "CheckId", "ReportTime", "DoctorId", "DoctorName", "LastUpdateTime", "ReportRecommendations", "PatientId", "PatientName", "PatientAge", "PatientSex", "CheckList", "PositiveList", "AlgPositiveList", "HbTemps", "RenDuTemperature", "SymptonList", "AlgSymptonList", "Constitution", "AlgConstitution", "Status", "ClinicCode", "ClinicName", "ApplicationTime", "CheckTime", "SubHealthList", "Type", "Version", "DisplayName", "Content", "OutpatientNo", "InpatientNumber", "MedicalDepartmentName", "HospitalAreaName", "BedNumber", "InspectMedicalDoctorName", "InspectionResult", "CheckPosition", "Phone", "OutpatientNumber", });
     internal_static_data_medical_Syndrome_descriptor =
       getDescriptor().getMessageTypes().get(17);
     internal_static_data_medical_Syndrome_fieldAccessorTable = new
