@@ -237,6 +237,9 @@ message InfraredMedicalReport{
 
   string phone = 40;
 
+  // 门急诊号
+  string outpatient_number = 41;
+
 
 
 
