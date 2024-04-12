@@ -535,5 +535,5 @@ message inspectReportResponse {
 
   TMedicalRecordUserInfo userInfo = 2;
 
-  InfraredCheckResponse check = 3;
+  ListInfraredCheckResponse check = 3;
 }
