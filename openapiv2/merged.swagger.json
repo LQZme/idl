@@ -12472,9 +12472,9 @@
 					"title": "门诊号是否存在",
 					"type": "boolean"
 				},
-				"patient_id": {
-					"title": "患者id是否存在",
-					"type": "boolean"
+				"patient": {
+					"$ref": "#/definitions/patientPatient",
+					"title": "信息冲突的患者信息"
 				}
 			},
 			"type": "object"

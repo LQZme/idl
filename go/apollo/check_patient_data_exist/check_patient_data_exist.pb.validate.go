@@ -168,13 +168,40 @@ func (m *CheckPatientDataExistResponse) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for PatientId
-
 	// no validation rules for IdCard
 
 	// no validation rules for OutpatientId
 
 	// no validation rules for InpatientId
+
+	if all {
+		switch v := interface{}(m.GetPatient()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, CheckPatientDataExistResponseValidationError{
+					field:  "Patient",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, CheckPatientDataExistResponseValidationError{
+					field:  "Patient",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetPatient()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return CheckPatientDataExistResponseValidationError{
+				field:  "Patient",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
 
 	if len(errors) > 0 {
 		return CheckPatientDataExistResponseMultiError(errors)
