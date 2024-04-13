@@ -64,6 +64,10 @@
         "parent_id": {
           "type": "string",
           "format": "int64"
+        },
+        "gender": {
+          "type": "string",
+          "title": "性别范围（F：女性，M：男性，N：通用）"
         }
       }
     },

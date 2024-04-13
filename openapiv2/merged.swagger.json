@@ -27603,6 +27603,10 @@
 				"code": {
 					"type": "string"
 				},
+				"gender": {
+					"title": "性别范围（F：女性，M：男性，N：通用）",
+					"type": "string"
+				},
 				"id": {
 					"format": "int64",
 					"type": "string"

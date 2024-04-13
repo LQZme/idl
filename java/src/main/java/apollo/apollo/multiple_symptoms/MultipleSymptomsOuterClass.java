@@ -1831,6 +1831,26 @@ public final class MultipleSymptomsOuterClass {
      * @return The parentId.
      */
     long getParentId();
+
+    /**
+     * <pre>
+     *性别范围（F：女性，M：男性，N：通用）
+     * </pre>
+     *
+     * <code>string gender = 7;</code>
+     * @return The gender.
+     */
+    java.lang.String getGender();
+    /**
+     * <pre>
+     *性别范围（F：女性，M：男性，N：通用）
+     * </pre>
+     *
+     * <code>string gender = 7;</code>
+     * @return The bytes for gender.
+     */
+    com.google.protobuf.ByteString
+        getGenderBytes();
   }
   /**
    * Protobuf type {@code apollo.multiple_symptoms.DiseaseNode}
@@ -1848,6 +1868,7 @@ public final class MultipleSymptomsOuterClass {
       name_ = "";
       code_ = "";
       position_ = "";
+      gender_ = "";
     }
 
     @java.lang.Override
@@ -2020,6 +2041,53 @@ public final class MultipleSymptomsOuterClass {
       return parentId_;
     }
 
+    public static final int GENDER_FIELD_NUMBER = 7;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object gender_ = "";
+    /**
+     * <pre>
+     *性别范围（F：女性，M：男性，N：通用）
+     * </pre>
+     *
+     * <code>string gender = 7;</code>
+     * @return The gender.
+     */
+    @java.lang.Override
+    public java.lang.String getGender() {
+      java.lang.Object ref = gender_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        gender_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *性别范围（F：女性，M：男性，N：通用）
+     * </pre>
+     *
+     * <code>string gender = 7;</code>
+     * @return The bytes for gender.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getGenderBytes() {
+      java.lang.Object ref = gender_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        gender_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -2052,6 +2120,9 @@ public final class MultipleSymptomsOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(position_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 6, position_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(gender_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, gender_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -2082,6 +2153,9 @@ public final class MultipleSymptomsOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(position_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, position_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(gender_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, gender_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -2109,6 +2183,8 @@ public final class MultipleSymptomsOuterClass {
           != other.getSequence()) return false;
       if (getParentId()
           != other.getParentId()) return false;
+      if (!getGender()
+          .equals(other.getGender())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -2135,6 +2211,8 @@ public final class MultipleSymptomsOuterClass {
       hash = (37 * hash) + PARENT_ID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getParentId());
+      hash = (37 * hash) + GENDER_FIELD_NUMBER;
+      hash = (53 * hash) + getGender().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -2272,6 +2350,7 @@ public final class MultipleSymptomsOuterClass {
         position_ = "";
         sequence_ = 0L;
         parentId_ = 0L;
+        gender_ = "";
         return this;
       }
 
@@ -2322,6 +2401,9 @@ public final class MultipleSymptomsOuterClass {
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
           result.parentId_ = parentId_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.gender_ = gender_;
         }
       }
 
@@ -2393,6 +2475,11 @@ public final class MultipleSymptomsOuterClass {
         if (other.getParentId() != 0L) {
           setParentId(other.getParentId());
         }
+        if (!other.getGender().isEmpty()) {
+          gender_ = other.gender_;
+          bitField0_ |= 0x00000040;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -2449,6 +2536,11 @@ public final class MultipleSymptomsOuterClass {
                 bitField0_ |= 0x00000008;
                 break;
               } // case 50
+              case 58: {
+                gender_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 58
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2774,6 +2866,98 @@ public final class MultipleSymptomsOuterClass {
       public Builder clearParentId() {
         bitField0_ = (bitField0_ & ~0x00000020);
         parentId_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object gender_ = "";
+      /**
+       * <pre>
+       *性别范围（F：女性，M：男性，N：通用）
+       * </pre>
+       *
+       * <code>string gender = 7;</code>
+       * @return The gender.
+       */
+      public java.lang.String getGender() {
+        java.lang.Object ref = gender_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          gender_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *性别范围（F：女性，M：男性，N：通用）
+       * </pre>
+       *
+       * <code>string gender = 7;</code>
+       * @return The bytes for gender.
+       */
+      public com.google.protobuf.ByteString
+          getGenderBytes() {
+        java.lang.Object ref = gender_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          gender_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *性别范围（F：女性，M：男性，N：通用）
+       * </pre>
+       *
+       * <code>string gender = 7;</code>
+       * @param value The gender to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGender(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        gender_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *性别范围（F：女性，M：男性，N：通用）
+       * </pre>
+       *
+       * <code>string gender = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGender() {
+        gender_ = getDefaultInstance().getGender();
+        bitField0_ = (bitField0_ & ~0x00000040);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *性别范围（F：女性，M：男性，N：通用）
+       * </pre>
+       *
+       * <code>string gender = 7;</code>
+       * @param value The bytes for gender to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGenderBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        gender_ = value;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -9885,48 +10069,48 @@ public final class MultipleSymptomsOuterClass {
       "Node\"r\n\010TreeNode\0223\n\004node\030\001 \001(\0132%.apollo." +
       "multiple_symptoms.DiseaseNode\0221\n\005child\030\002" +
       " \003(\0132\".apollo.multiple_symptoms.TreeNode" +
-      "\"l\n\013DiseaseNode\022\n\n\002id\030\001 \001(\003\022\014\n\004name\030\002 \001(" +
+      "\"|\n\013DiseaseNode\022\n\n\002id\030\001 \001(\003\022\014\n\004name\030\002 \001(" +
       "\t\022\014\n\004code\030\003 \001(\t\022\020\n\010position\030\006 \001(\t\022\020\n\010seq" +
-      "uence\030\004 \001(\003\022\021\n\tparent_id\030\005 \001(\003\"|\n\013Diseas" +
-      "eTree\022\n\n\002id\030\001 \001(\003\022\014\n\004name\030\002 \001(\t\022\014\n\004code\030" +
-      "\003 \001(\t\022\020\n\010position\030\006 \001(\t\022\020\n\010sequence\030\004 \001(" +
-      "\003\022\021\n\tparent_id\030\005 \001(\003\022\016\n\006enable\030\007 \001(\003\":\n\034" +
-      "GetSymptomsElementScoreParam\022\032\n\022symptoms" +
-      "_elem_code\030\001 \003(\t\"\234\001\n\033GetSymptomsElementS" +
-      "coreResp\022O\n\005score\030\001 \003(\0132@.apollo.multipl" +
-      "e_symptoms.GetSymptomsElementScoreResp.S" +
-      "coreEntry\032,\n\nScoreEntry\022\013\n\003key\030\001 \001(\t\022\r\n\005" +
-      "value\030\002 \001(\002:\0028\001\"\235\006\n\024SymptomsElementScore" +
-      "\022\n\n\002id\030\001 \001(\003\022\024\n\014disease_name\030\002 \001(\t\022\024\n\014di" +
-      "sease_code\030\003 \001(\t\022\014\n\004mind\030\004 \001(\002\022\r\n\005heart\030" +
-      "\005 \001(\002\022\r\n\005lungs\030\006 \001(\002\022\016\n\006spleen\030\007 \001(\002\022\r\n\005" +
-      "liver\030\010 \001(\002\022\016\n\006kidney\030\t \001(\002\022\026\n\016smallInte" +
-      "stine\030\n \001(\002\022\026\n\016largeIntestine\030\013 \001(\002\022\017\n\007s" +
-      "tomach\030\014 \001(\002\022\023\n\013gallBladder\030\r \001(\002\022\017\n\007bla" +
-      "dder\030\016 \001(\002\022\026\n\016chestDiaphragm\030\017 \001(\002\022\014\n\004sk" +
-      "in\030\020 \001(\002\022\020\n\010meridian\030\021 \001(\002\022\020\n\010physique\030\022" +
-      " \001(\002\022\020\n\010cellular\030\023 \001(\002\022\r\n\005table\030\024 \001(\002\022\014\n" +
-      "\004wind\030\025 \001(\002\022\014\n\004cold\030\026 \001(\002\022\016\n\006summer\030\027 \001(" +
-      "\002\022\013\n\003wet\030\030 \001(\002\022\013\n\003dry\030\031 \001(\002\022\013\n\003hot\030\032 \001(\002" +
-      "\022\027\n\017deficiencyOfGas\030\033 \001(\002\022\025\n\rairStagnati" +
-      "on\030\034 \001(\002\022\025\n\rairDepression\030\035 \001(\002\022\025\n\rgasIs" +
-      "NotSolid\030\036 \001(\002\022\027\n\017bloodDeficiency\030\037 \001(\002\022" +
-      "\023\n\013bloodStasis\030  \001(\002\022\022\n\nbloodChill\030! \001(\002" +
-      "\022\022\n\nbloodFever\030\" \001(\002\022\016\n\006phlegm\030# \001(\002\022\016\n\006" +
-      "losses\030$ \001(\002\022\014\n\004loss\030% \001(\002\022\030\n\020foodAccumu" +
-      "lation\030& \001(\002\022\014\n\004yang\030\' \001(\002\022\021\n\timpotence\030" +
-      "( \001(\002\022\025\n\ryinDeficiency\030) \001(\002\022\031\n\021yangHype" +
-      "ractivity\030* \001(\0022\226\002\n\027MultipleSymptomsServ" +
-      "ice\022n\n\016GetDiseaseTree\022\026.google.protobuf." +
-      "Empty\032).apollo.multiple_symptoms.Disease" +
-      "TreeResp\"\031\202\323\344\223\002\023\022\021/v1/symptoms/tree\022\212\001\n\027" +
-      "GetSymptomsElementScore\0226.apollo.multipl" +
-      "e_symptoms.GetSymptomsElementScoreParam\032" +
-      "5.apollo.multiple_symptoms.GetSymptomsEl" +
-      "ementScoreResp\"\000Br\n\030apollo.multiple_symp" +
-      "tomsB\032MultipleSymptomsOuterClassZ:gitlab" +
-      ".yzygs.com/physician/idl/go/apollo/multi" +
-      "ple_symptomsb\006proto3"
+      "uence\030\004 \001(\003\022\021\n\tparent_id\030\005 \001(\003\022\016\n\006gender" +
+      "\030\007 \001(\t\"|\n\013DiseaseTree\022\n\n\002id\030\001 \001(\003\022\014\n\004nam" +
+      "e\030\002 \001(\t\022\014\n\004code\030\003 \001(\t\022\020\n\010position\030\006 \001(\t\022" +
+      "\020\n\010sequence\030\004 \001(\003\022\021\n\tparent_id\030\005 \001(\003\022\016\n\006" +
+      "enable\030\007 \001(\003\":\n\034GetSymptomsElementScoreP" +
+      "aram\022\032\n\022symptoms_elem_code\030\001 \003(\t\"\234\001\n\033Get" +
+      "SymptomsElementScoreResp\022O\n\005score\030\001 \003(\0132" +
+      "@.apollo.multiple_symptoms.GetSymptomsEl" +
+      "ementScoreResp.ScoreEntry\032,\n\nScoreEntry\022" +
+      "\013\n\003key\030\001 \001(\t\022\r\n\005value\030\002 \001(\002:\0028\001\"\235\006\n\024Symp" +
+      "tomsElementScore\022\n\n\002id\030\001 \001(\003\022\024\n\014disease_" +
+      "name\030\002 \001(\t\022\024\n\014disease_code\030\003 \001(\t\022\014\n\004mind" +
+      "\030\004 \001(\002\022\r\n\005heart\030\005 \001(\002\022\r\n\005lungs\030\006 \001(\002\022\016\n\006" +
+      "spleen\030\007 \001(\002\022\r\n\005liver\030\010 \001(\002\022\016\n\006kidney\030\t " +
+      "\001(\002\022\026\n\016smallIntestine\030\n \001(\002\022\026\n\016largeInte" +
+      "stine\030\013 \001(\002\022\017\n\007stomach\030\014 \001(\002\022\023\n\013gallBlad" +
+      "der\030\r \001(\002\022\017\n\007bladder\030\016 \001(\002\022\026\n\016chestDiaph" +
+      "ragm\030\017 \001(\002\022\014\n\004skin\030\020 \001(\002\022\020\n\010meridian\030\021 \001" +
+      "(\002\022\020\n\010physique\030\022 \001(\002\022\020\n\010cellular\030\023 \001(\002\022\r" +
+      "\n\005table\030\024 \001(\002\022\014\n\004wind\030\025 \001(\002\022\014\n\004cold\030\026 \001(" +
+      "\002\022\016\n\006summer\030\027 \001(\002\022\013\n\003wet\030\030 \001(\002\022\013\n\003dry\030\031 " +
+      "\001(\002\022\013\n\003hot\030\032 \001(\002\022\027\n\017deficiencyOfGas\030\033 \001(" +
+      "\002\022\025\n\rairStagnation\030\034 \001(\002\022\025\n\rairDepressio" +
+      "n\030\035 \001(\002\022\025\n\rgasIsNotSolid\030\036 \001(\002\022\027\n\017bloodD" +
+      "eficiency\030\037 \001(\002\022\023\n\013bloodStasis\030  \001(\002\022\022\n\n" +
+      "bloodChill\030! \001(\002\022\022\n\nbloodFever\030\" \001(\002\022\016\n\006" +
+      "phlegm\030# \001(\002\022\016\n\006losses\030$ \001(\002\022\014\n\004loss\030% \001" +
+      "(\002\022\030\n\020foodAccumulation\030& \001(\002\022\014\n\004yang\030\' \001" +
+      "(\002\022\021\n\timpotence\030( \001(\002\022\025\n\ryinDeficiency\030)" +
+      " \001(\002\022\031\n\021yangHyperactivity\030* \001(\0022\226\002\n\027Mult" +
+      "ipleSymptomsService\022n\n\016GetDiseaseTree\022\026." +
+      "google.protobuf.Empty\032).apollo.multiple_" +
+      "symptoms.DiseaseTreeResp\"\031\202\323\344\223\002\023\022\021/v1/sy" +
+      "mptoms/tree\022\212\001\n\027GetSymptomsElementScore\022" +
+      "6.apollo.multiple_symptoms.GetSymptomsEl" +
+      "ementScoreParam\0325.apollo.multiple_sympto" +
+      "ms.GetSymptomsElementScoreResp\"\000Br\n\030apol" +
+      "lo.multiple_symptomsB\032MultipleSymptomsOu" +
+      "terClassZ:gitlab.yzygs.com/physician/idl" +
+      "/go/apollo/multiple_symptomsb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -9951,7 +10135,7 @@ public final class MultipleSymptomsOuterClass {
     internal_static_apollo_multiple_symptoms_DiseaseNode_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_multiple_symptoms_DiseaseNode_descriptor,
-        new java.lang.String[] { "Id", "Name", "Code", "Position", "Sequence", "ParentId", });
+        new java.lang.String[] { "Id", "Name", "Code", "Position", "Sequence", "ParentId", "Gender", });
     internal_static_apollo_multiple_symptoms_DiseaseTree_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_apollo_multiple_symptoms_DiseaseTree_fieldAccessorTable = new

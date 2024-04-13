@@ -365,6 +365,8 @@ func (m *DiseaseNode) validate(all bool) error {
 
 	// no validation rules for ParentId
 
+	// no validation rules for Gender
+
 	if len(errors) > 0 {
 		return DiseaseNodeMultiError(errors)
 	}
