@@ -14126,6 +14126,33 @@ public final class InfraredMedicalReportClass {
      */
     data.medical.InfraredCheck.InfraredCheckResponseOrBuilder getCheckInfoOrBuilder(
         int index);
+
+    /**
+     * <pre>
+     * 检查
+     * </pre>
+     *
+     * <code>.data.medical.TMedicalRecordInspect medical_record_inspect = 4;</code>
+     * @return Whether the medicalRecordInspect field is set.
+     */
+    boolean hasMedicalRecordInspect();
+    /**
+     * <pre>
+     * 检查
+     * </pre>
+     *
+     * <code>.data.medical.TMedicalRecordInspect medical_record_inspect = 4;</code>
+     * @return The medicalRecordInspect.
+     */
+    data.medical.MedicalRecordInspect.TMedicalRecordInspect getMedicalRecordInspect();
+    /**
+     * <pre>
+     * 检查
+     * </pre>
+     *
+     * <code>.data.medical.TMedicalRecordInspect medical_record_inspect = 4;</code>
+     */
+    data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder getMedicalRecordInspectOrBuilder();
   }
   /**
    * Protobuf type {@code data.medical.GetResponse}
@@ -14300,6 +14327,44 @@ public final class InfraredMedicalReportClass {
       return checkInfo_.get(index);
     }
 
+    public static final int MEDICAL_RECORD_INSPECT_FIELD_NUMBER = 4;
+    private data.medical.MedicalRecordInspect.TMedicalRecordInspect medicalRecordInspect_;
+    /**
+     * <pre>
+     * 检查
+     * </pre>
+     *
+     * <code>.data.medical.TMedicalRecordInspect medical_record_inspect = 4;</code>
+     * @return Whether the medicalRecordInspect field is set.
+     */
+    @java.lang.Override
+    public boolean hasMedicalRecordInspect() {
+      return medicalRecordInspect_ != null;
+    }
+    /**
+     * <pre>
+     * 检查
+     * </pre>
+     *
+     * <code>.data.medical.TMedicalRecordInspect medical_record_inspect = 4;</code>
+     * @return The medicalRecordInspect.
+     */
+    @java.lang.Override
+    public data.medical.MedicalRecordInspect.TMedicalRecordInspect getMedicalRecordInspect() {
+      return medicalRecordInspect_ == null ? data.medical.MedicalRecordInspect.TMedicalRecordInspect.getDefaultInstance() : medicalRecordInspect_;
+    }
+    /**
+     * <pre>
+     * 检查
+     * </pre>
+     *
+     * <code>.data.medical.TMedicalRecordInspect medical_record_inspect = 4;</code>
+     */
+    @java.lang.Override
+    public data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder getMedicalRecordInspectOrBuilder() {
+      return medicalRecordInspect_ == null ? data.medical.MedicalRecordInspect.TMedicalRecordInspect.getDefaultInstance() : medicalRecordInspect_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -14323,6 +14388,9 @@ public final class InfraredMedicalReportClass {
       for (int i = 0; i < checkInfo_.size(); i++) {
         output.writeMessage(3, checkInfo_.get(i));
       }
+      if (medicalRecordInspect_ != null) {
+        output.writeMessage(4, getMedicalRecordInspect());
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -14343,6 +14411,10 @@ public final class InfraredMedicalReportClass {
       for (int i = 0; i < checkInfo_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(3, checkInfo_.get(i));
+      }
+      if (medicalRecordInspect_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(4, getMedicalRecordInspect());
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -14371,6 +14443,11 @@ public final class InfraredMedicalReportClass {
       }
       if (!getCheckInfoList()
           .equals(other.getCheckInfoList())) return false;
+      if (hasMedicalRecordInspect() != other.hasMedicalRecordInspect()) return false;
+      if (hasMedicalRecordInspect()) {
+        if (!getMedicalRecordInspect()
+            .equals(other.getMedicalRecordInspect())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -14393,6 +14470,10 @@ public final class InfraredMedicalReportClass {
       if (getCheckInfoCount() > 0) {
         hash = (37 * hash) + CHECK_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getCheckInfoList().hashCode();
+      }
+      if (hasMedicalRecordInspect()) {
+        hash = (37 * hash) + MEDICAL_RECORD_INSPECT_FIELD_NUMBER;
+        hash = (53 * hash) + getMedicalRecordInspect().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -14542,6 +14623,11 @@ public final class InfraredMedicalReportClass {
           checkInfoBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000004);
+        medicalRecordInspect_ = null;
+        if (medicalRecordInspectBuilder_ != null) {
+          medicalRecordInspectBuilder_.dispose();
+          medicalRecordInspectBuilder_ = null;
+        }
         return this;
       }
 
@@ -14597,6 +14683,11 @@ public final class InfraredMedicalReportClass {
           result.checkRecord_ = checkRecordBuilder_ == null
               ? checkRecord_
               : checkRecordBuilder_.build();
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.medicalRecordInspect_ = medicalRecordInspectBuilder_ == null
+              ? medicalRecordInspect_
+              : medicalRecordInspectBuilder_.build();
         }
       }
 
@@ -14676,6 +14767,9 @@ public final class InfraredMedicalReportClass {
             }
           }
         }
+        if (other.hasMedicalRecordInspect()) {
+          mergeMedicalRecordInspect(other.getMedicalRecordInspect());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -14729,6 +14823,13 @@ public final class InfraredMedicalReportClass {
                 }
                 break;
               } // case 26
+              case 34: {
+                input.readMessage(
+                    getMedicalRecordInspectFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -15366,6 +15467,161 @@ public final class InfraredMedicalReportClass {
           checkInfo_ = null;
         }
         return checkInfoBuilder_;
+      }
+
+      private data.medical.MedicalRecordInspect.TMedicalRecordInspect medicalRecordInspect_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          data.medical.MedicalRecordInspect.TMedicalRecordInspect, data.medical.MedicalRecordInspect.TMedicalRecordInspect.Builder, data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder> medicalRecordInspectBuilder_;
+      /**
+       * <pre>
+       * 检查
+       * </pre>
+       *
+       * <code>.data.medical.TMedicalRecordInspect medical_record_inspect = 4;</code>
+       * @return Whether the medicalRecordInspect field is set.
+       */
+      public boolean hasMedicalRecordInspect() {
+        return ((bitField0_ & 0x00000008) != 0);
+      }
+      /**
+       * <pre>
+       * 检查
+       * </pre>
+       *
+       * <code>.data.medical.TMedicalRecordInspect medical_record_inspect = 4;</code>
+       * @return The medicalRecordInspect.
+       */
+      public data.medical.MedicalRecordInspect.TMedicalRecordInspect getMedicalRecordInspect() {
+        if (medicalRecordInspectBuilder_ == null) {
+          return medicalRecordInspect_ == null ? data.medical.MedicalRecordInspect.TMedicalRecordInspect.getDefaultInstance() : medicalRecordInspect_;
+        } else {
+          return medicalRecordInspectBuilder_.getMessage();
+        }
+      }
+      /**
+       * <pre>
+       * 检查
+       * </pre>
+       *
+       * <code>.data.medical.TMedicalRecordInspect medical_record_inspect = 4;</code>
+       */
+      public Builder setMedicalRecordInspect(data.medical.MedicalRecordInspect.TMedicalRecordInspect value) {
+        if (medicalRecordInspectBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          medicalRecordInspect_ = value;
+        } else {
+          medicalRecordInspectBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 检查
+       * </pre>
+       *
+       * <code>.data.medical.TMedicalRecordInspect medical_record_inspect = 4;</code>
+       */
+      public Builder setMedicalRecordInspect(
+          data.medical.MedicalRecordInspect.TMedicalRecordInspect.Builder builderForValue) {
+        if (medicalRecordInspectBuilder_ == null) {
+          medicalRecordInspect_ = builderForValue.build();
+        } else {
+          medicalRecordInspectBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 检查
+       * </pre>
+       *
+       * <code>.data.medical.TMedicalRecordInspect medical_record_inspect = 4;</code>
+       */
+      public Builder mergeMedicalRecordInspect(data.medical.MedicalRecordInspect.TMedicalRecordInspect value) {
+        if (medicalRecordInspectBuilder_ == null) {
+          if (((bitField0_ & 0x00000008) != 0) &&
+            medicalRecordInspect_ != null &&
+            medicalRecordInspect_ != data.medical.MedicalRecordInspect.TMedicalRecordInspect.getDefaultInstance()) {
+            getMedicalRecordInspectBuilder().mergeFrom(value);
+          } else {
+            medicalRecordInspect_ = value;
+          }
+        } else {
+          medicalRecordInspectBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 检查
+       * </pre>
+       *
+       * <code>.data.medical.TMedicalRecordInspect medical_record_inspect = 4;</code>
+       */
+      public Builder clearMedicalRecordInspect() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        medicalRecordInspect_ = null;
+        if (medicalRecordInspectBuilder_ != null) {
+          medicalRecordInspectBuilder_.dispose();
+          medicalRecordInspectBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 检查
+       * </pre>
+       *
+       * <code>.data.medical.TMedicalRecordInspect medical_record_inspect = 4;</code>
+       */
+      public data.medical.MedicalRecordInspect.TMedicalRecordInspect.Builder getMedicalRecordInspectBuilder() {
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return getMedicalRecordInspectFieldBuilder().getBuilder();
+      }
+      /**
+       * <pre>
+       * 检查
+       * </pre>
+       *
+       * <code>.data.medical.TMedicalRecordInspect medical_record_inspect = 4;</code>
+       */
+      public data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder getMedicalRecordInspectOrBuilder() {
+        if (medicalRecordInspectBuilder_ != null) {
+          return medicalRecordInspectBuilder_.getMessageOrBuilder();
+        } else {
+          return medicalRecordInspect_ == null ?
+              data.medical.MedicalRecordInspect.TMedicalRecordInspect.getDefaultInstance() : medicalRecordInspect_;
+        }
+      }
+      /**
+       * <pre>
+       * 检查
+       * </pre>
+       *
+       * <code>.data.medical.TMedicalRecordInspect medical_record_inspect = 4;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          data.medical.MedicalRecordInspect.TMedicalRecordInspect, data.medical.MedicalRecordInspect.TMedicalRecordInspect.Builder, data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder> 
+          getMedicalRecordInspectFieldBuilder() {
+        if (medicalRecordInspectBuilder_ == null) {
+          medicalRecordInspectBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              data.medical.MedicalRecordInspect.TMedicalRecordInspect, data.medical.MedicalRecordInspect.TMedicalRecordInspect.Builder, data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder>(
+                  getMedicalRecordInspect(),
+                  getParentForChildren(),
+                  isClean());
+          medicalRecordInspect_ = null;
+        }
+        return medicalRecordInspectBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -17211,6 +17467,33 @@ public final class InfraredMedicalReportClass {
      */
     data.medical.InfraredCheck.InfraredCheckResponseOrBuilder getCheckInfoOrBuilder(
         int index);
+
+    /**
+     * <pre>
+     * 检查
+     * </pre>
+     *
+     * <code>.data.medical.TMedicalRecordInspect medical_record_inspect = 4;</code>
+     * @return Whether the medicalRecordInspect field is set.
+     */
+    boolean hasMedicalRecordInspect();
+    /**
+     * <pre>
+     * 检查
+     * </pre>
+     *
+     * <code>.data.medical.TMedicalRecordInspect medical_record_inspect = 4;</code>
+     * @return The medicalRecordInspect.
+     */
+    data.medical.MedicalRecordInspect.TMedicalRecordInspect getMedicalRecordInspect();
+    /**
+     * <pre>
+     * 检查
+     * </pre>
+     *
+     * <code>.data.medical.TMedicalRecordInspect medical_record_inspect = 4;</code>
+     */
+    data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder getMedicalRecordInspectOrBuilder();
   }
   /**
    * Protobuf type {@code data.medical.GetListResponse}
@@ -17409,6 +17692,44 @@ public final class InfraredMedicalReportClass {
       return checkInfo_.get(index);
     }
 
+    public static final int MEDICAL_RECORD_INSPECT_FIELD_NUMBER = 4;
+    private data.medical.MedicalRecordInspect.TMedicalRecordInspect medicalRecordInspect_;
+    /**
+     * <pre>
+     * 检查
+     * </pre>
+     *
+     * <code>.data.medical.TMedicalRecordInspect medical_record_inspect = 4;</code>
+     * @return Whether the medicalRecordInspect field is set.
+     */
+    @java.lang.Override
+    public boolean hasMedicalRecordInspect() {
+      return medicalRecordInspect_ != null;
+    }
+    /**
+     * <pre>
+     * 检查
+     * </pre>
+     *
+     * <code>.data.medical.TMedicalRecordInspect medical_record_inspect = 4;</code>
+     * @return The medicalRecordInspect.
+     */
+    @java.lang.Override
+    public data.medical.MedicalRecordInspect.TMedicalRecordInspect getMedicalRecordInspect() {
+      return medicalRecordInspect_ == null ? data.medical.MedicalRecordInspect.TMedicalRecordInspect.getDefaultInstance() : medicalRecordInspect_;
+    }
+    /**
+     * <pre>
+     * 检查
+     * </pre>
+     *
+     * <code>.data.medical.TMedicalRecordInspect medical_record_inspect = 4;</code>
+     */
+    @java.lang.Override
+    public data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder getMedicalRecordInspectOrBuilder() {
+      return medicalRecordInspect_ == null ? data.medical.MedicalRecordInspect.TMedicalRecordInspect.getDefaultInstance() : medicalRecordInspect_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -17432,6 +17753,9 @@ public final class InfraredMedicalReportClass {
       for (int i = 0; i < checkInfo_.size(); i++) {
         output.writeMessage(3, checkInfo_.get(i));
       }
+      if (medicalRecordInspect_ != null) {
+        output.writeMessage(4, getMedicalRecordInspect());
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -17452,6 +17776,10 @@ public final class InfraredMedicalReportClass {
       for (int i = 0; i < checkInfo_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(3, checkInfo_.get(i));
+      }
+      if (medicalRecordInspect_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(4, getMedicalRecordInspect());
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -17477,6 +17805,11 @@ public final class InfraredMedicalReportClass {
       }
       if (!getCheckInfoList()
           .equals(other.getCheckInfoList())) return false;
+      if (hasMedicalRecordInspect() != other.hasMedicalRecordInspect()) return false;
+      if (hasMedicalRecordInspect()) {
+        if (!getMedicalRecordInspect()
+            .equals(other.getMedicalRecordInspect())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -17499,6 +17832,10 @@ public final class InfraredMedicalReportClass {
       if (getCheckInfoCount() > 0) {
         hash = (37 * hash) + CHECK_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getCheckInfoList().hashCode();
+      }
+      if (hasMedicalRecordInspect()) {
+        hash = (37 * hash) + MEDICAL_RECORD_INSPECT_FIELD_NUMBER;
+        hash = (53 * hash) + getMedicalRecordInspect().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -17650,6 +17987,11 @@ public final class InfraredMedicalReportClass {
           checkInfoBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000004);
+        medicalRecordInspect_ = null;
+        if (medicalRecordInspectBuilder_ != null) {
+          medicalRecordInspectBuilder_.dispose();
+          medicalRecordInspectBuilder_ = null;
+        }
         return this;
       }
 
@@ -17709,6 +18051,11 @@ public final class InfraredMedicalReportClass {
           result.checkRecord_ = checkRecordBuilder_ == null
               ? checkRecord_
               : checkRecordBuilder_.build();
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.medicalRecordInspect_ = medicalRecordInspectBuilder_ == null
+              ? medicalRecordInspect_
+              : medicalRecordInspectBuilder_.build();
         }
       }
 
@@ -17811,6 +18158,9 @@ public final class InfraredMedicalReportClass {
             }
           }
         }
+        if (other.hasMedicalRecordInspect()) {
+          mergeMedicalRecordInspect(other.getMedicalRecordInspect());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -17870,6 +18220,13 @@ public final class InfraredMedicalReportClass {
                 }
                 break;
               } // case 26
+              case 34: {
+                input.readMessage(
+                    getMedicalRecordInspectFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -18664,6 +19021,161 @@ public final class InfraredMedicalReportClass {
           checkInfo_ = null;
         }
         return checkInfoBuilder_;
+      }
+
+      private data.medical.MedicalRecordInspect.TMedicalRecordInspect medicalRecordInspect_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          data.medical.MedicalRecordInspect.TMedicalRecordInspect, data.medical.MedicalRecordInspect.TMedicalRecordInspect.Builder, data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder> medicalRecordInspectBuilder_;
+      /**
+       * <pre>
+       * 检查
+       * </pre>
+       *
+       * <code>.data.medical.TMedicalRecordInspect medical_record_inspect = 4;</code>
+       * @return Whether the medicalRecordInspect field is set.
+       */
+      public boolean hasMedicalRecordInspect() {
+        return ((bitField0_ & 0x00000008) != 0);
+      }
+      /**
+       * <pre>
+       * 检查
+       * </pre>
+       *
+       * <code>.data.medical.TMedicalRecordInspect medical_record_inspect = 4;</code>
+       * @return The medicalRecordInspect.
+       */
+      public data.medical.MedicalRecordInspect.TMedicalRecordInspect getMedicalRecordInspect() {
+        if (medicalRecordInspectBuilder_ == null) {
+          return medicalRecordInspect_ == null ? data.medical.MedicalRecordInspect.TMedicalRecordInspect.getDefaultInstance() : medicalRecordInspect_;
+        } else {
+          return medicalRecordInspectBuilder_.getMessage();
+        }
+      }
+      /**
+       * <pre>
+       * 检查
+       * </pre>
+       *
+       * <code>.data.medical.TMedicalRecordInspect medical_record_inspect = 4;</code>
+       */
+      public Builder setMedicalRecordInspect(data.medical.MedicalRecordInspect.TMedicalRecordInspect value) {
+        if (medicalRecordInspectBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          medicalRecordInspect_ = value;
+        } else {
+          medicalRecordInspectBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 检查
+       * </pre>
+       *
+       * <code>.data.medical.TMedicalRecordInspect medical_record_inspect = 4;</code>
+       */
+      public Builder setMedicalRecordInspect(
+          data.medical.MedicalRecordInspect.TMedicalRecordInspect.Builder builderForValue) {
+        if (medicalRecordInspectBuilder_ == null) {
+          medicalRecordInspect_ = builderForValue.build();
+        } else {
+          medicalRecordInspectBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 检查
+       * </pre>
+       *
+       * <code>.data.medical.TMedicalRecordInspect medical_record_inspect = 4;</code>
+       */
+      public Builder mergeMedicalRecordInspect(data.medical.MedicalRecordInspect.TMedicalRecordInspect value) {
+        if (medicalRecordInspectBuilder_ == null) {
+          if (((bitField0_ & 0x00000008) != 0) &&
+            medicalRecordInspect_ != null &&
+            medicalRecordInspect_ != data.medical.MedicalRecordInspect.TMedicalRecordInspect.getDefaultInstance()) {
+            getMedicalRecordInspectBuilder().mergeFrom(value);
+          } else {
+            medicalRecordInspect_ = value;
+          }
+        } else {
+          medicalRecordInspectBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 检查
+       * </pre>
+       *
+       * <code>.data.medical.TMedicalRecordInspect medical_record_inspect = 4;</code>
+       */
+      public Builder clearMedicalRecordInspect() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        medicalRecordInspect_ = null;
+        if (medicalRecordInspectBuilder_ != null) {
+          medicalRecordInspectBuilder_.dispose();
+          medicalRecordInspectBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 检查
+       * </pre>
+       *
+       * <code>.data.medical.TMedicalRecordInspect medical_record_inspect = 4;</code>
+       */
+      public data.medical.MedicalRecordInspect.TMedicalRecordInspect.Builder getMedicalRecordInspectBuilder() {
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return getMedicalRecordInspectFieldBuilder().getBuilder();
+      }
+      /**
+       * <pre>
+       * 检查
+       * </pre>
+       *
+       * <code>.data.medical.TMedicalRecordInspect medical_record_inspect = 4;</code>
+       */
+      public data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder getMedicalRecordInspectOrBuilder() {
+        if (medicalRecordInspectBuilder_ != null) {
+          return medicalRecordInspectBuilder_.getMessageOrBuilder();
+        } else {
+          return medicalRecordInspect_ == null ?
+              data.medical.MedicalRecordInspect.TMedicalRecordInspect.getDefaultInstance() : medicalRecordInspect_;
+        }
+      }
+      /**
+       * <pre>
+       * 检查
+       * </pre>
+       *
+       * <code>.data.medical.TMedicalRecordInspect medical_record_inspect = 4;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          data.medical.MedicalRecordInspect.TMedicalRecordInspect, data.medical.MedicalRecordInspect.TMedicalRecordInspect.Builder, data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder> 
+          getMedicalRecordInspectFieldBuilder() {
+        if (medicalRecordInspectBuilder_ == null) {
+          medicalRecordInspectBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              data.medical.MedicalRecordInspect.TMedicalRecordInspect, data.medical.MedicalRecordInspect.TMedicalRecordInspect.Builder, data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder>(
+                  getMedicalRecordInspect(),
+                  getParentForChildren(),
+                  isClean());
+          medicalRecordInspect_ = null;
+        }
+        return medicalRecordInspectBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -30577,74 +31089,78 @@ public final class InfraredMedicalReportClass {
       " \001(\t\"\036\n\nGetRequest\022\020\n\010check_id\030\001 \001(\t\"/\n\r" +
       "GetOneRequest\022\020\n\010check_id\030\001 \001(\t\022\014\n\004type\030" +
       "\002 \001(\t\"\"\n\016GetListRequest\022\020\n\010check_id\030\001 \001(" +
-      "\t\"\256\001\n\013GetResponse\0223\n\006report\030\001 \001(\0132#.data" +
+      "\t\"\363\001\n\013GetResponse\0223\n\006report\030\001 \001(\0132#.data" +
       ".medical.InfraredMedicalReport\0221\n\014check_" +
       "record\030\002 \001(\0132\033.data.medical.CheckRecordV" +
       "o\0227\n\ncheck_info\030\003 \003(\0132#.data.medical.Inf" +
-      "raredCheckResponse\"\366\001\n\016GetOneResponse\0223\n" +
-      "\006report\030\001 \001(\0132#.data.medical.InfraredMed" +
-      "icalReport\0221\n\014check_record\030\002 \001(\0132\033.data." +
-      "medical.CheckRecordVo\0227\n\ncheck_info\030\003 \003(" +
-      "\0132#.data.medical.InfraredCheckResponse\022C" +
-      "\n\026medical_record_inspect\030\004 \001(\0132#.data.me" +
-      "dical.TMedicalRecordInspect\"\262\001\n\017GetListR" +
-      "esponse\0223\n\006report\030\001 \003(\0132#.data.medical.I" +
-      "nfraredMedicalReport\0221\n\014check_record\030\002 \001" +
-      "(\0132\033.data.medical.CheckRecordVo\0227\n\ncheck" +
-      "_info\030\003 \003(\0132#.data.medical.InfraredCheck" +
-      "Response\"\207\n\n\025InfraredMedicalReport\022\n\n\002id" +
-      "\030\001 \001(\003\022\021\n\treport_id\030\002 \001(\t\022\020\n\010check_id\030\003 " +
-      "\001(\t\022\023\n\013report_time\030\004 \001(\t\022\021\n\tdoctor_id\030\005 " +
-      "\001(\t\022\023\n\013doctor_name\030\006 \001(\t\022\030\n\020last_update_" +
-      "time\030\007 \001(\t\022\036\n\026report_recommendations\030\010 \001" +
-      "(\t\022\022\n\npatient_id\030\t \001(\t\022\024\n\014patient_name\030\n" +
-      " \001(\t\022\023\n\013patient_age\030\013 \001(\003\022\023\n\013patient_sex" +
-      "\030\014 \001(\003\0224\n\ncheck_list\030\r \003(\0132 .western_alg" +
-      "orithm.CheckListItem\022:\n\rpositive_list\030\016 " +
-      "\003(\0132#.western_algorithm.PositiveListItem" +
-      "\022>\n\021alg_positive_list\030\023 \003(\0132#.western_al" +
-      "gorithm.PositiveListItem\0220\n\010hb_temps\030\017 \003" +
-      "(\0132\036.infrared_v2_algorithm.HbTemps\022:\n\022re" +
-      "n_du_temperature\030\020 \003(\0132\036.infrared_v2_alg" +
-      "orithm.HbTemps\022,\n\014sympton_list\030\021 \003(\0132\026.d" +
-      "ata.medical.Syndrome\0229\n\020alg_sympton_list" +
-      "\030\024 \003(\0132\037.infrared_v2_algorithm.Syndrome\022" +
-      "9\n\014constitution\030\022 \003(\0132#.infrared_v2_algo" +
-      "rithm.Constitution\022=\n\020alg_constitution\030\025" +
-      " \003(\0132#.infrared_v2_algorithm.Constitutio" +
-      "n\022\016\n\006status\030\026 \001(\003\022\023\n\013clinic_code\030\027 \001(\t\022\023" +
-      "\n\013clinic_name\030\030 \001(\t\022\030\n\020application_time\030" +
-      "\031 \001(\t\022\022\n\ncheck_time\030\032 \001(\t\022=\n\017sub_health_" +
-      "list\030\033 \003(\0132$.western_algorithm.SubHealth" +
-      "ListItem\022\014\n\004type\030\034 \001(\t\022\017\n\007version\030\035 \001(\t\022" +
-      "\024\n\014display_name\030\036 \001(\t\022\017\n\007content\030\037 \001(\t\022\025" +
-      "\n\routpatient_no\030  \001(\t\022\030\n\020inpatient_numbe" +
-      "r\030! \001(\t\022\037\n\027medical_department_name\030\" \001(\t" +
-      "\022\032\n\022hospital_area_name\030# \001(\t\022\022\n\nbed_numb" +
-      "er\030$ \001(\t\022#\n\033inspect_medical_doctor_name\030" +
-      "% \001(\t\022\031\n\021inspection_result\030& \001(\t\022\026\n\016chec" +
-      "k_position\030\' \001(\t\022\r\n\005phone\030( \001(\t\022\031\n\021outpa" +
-      "tient_number\030) \001(\t\"K\n\010Syndrome\022\014\n\004name\030\001" +
-      " \001(\t\022\014\n\004code\030\002 \001(\t\022\023\n\013performance\030\003 \001(\t\022" +
-      "\016\n\006notice\030\004 \001(\t2\207\005\n\034InfraredMedicalRepor" +
-      "tService\022j\n\003Get\022\030.data.medical.GetReques" +
-      "t\032\031.data.medical.GetResponse\".\202\323\344\223\002(\022&/v" +
-      "1/infrared/medical/report/{check_id}\022z\n\006" +
-      "GetOne\022\033.data.medical.GetOneRequest\032\034.da" +
-      "ta.medical.GetOneResponse\"5\202\323\344\223\002/\022-/v1/i" +
-      "nfrared/medical/report/{check_id}/{type}" +
-      "\022{\n\007GetList\022\034.data.medical.GetListReques" +
-      "t\032\035.data.medical.GetListResponse\"3\202\323\344\223\002-" +
-      "\022+/v1/infrared/medical/report/list/{chec" +
-      "k_id}\022z\n\006Create\022#.data.medical.InfraredM" +
-      "edicalReport\032#.data.medical.InfraredMedi" +
-      "calReport\"&\202\323\344\223\002 \"\033/v1/infrared/medical/" +
-      "report:\001*\022\205\001\n\006Update\022#.data.medical.Infr" +
-      "aredMedicalReport\032#.data.medical.Infrare" +
-      "dMedicalReport\"1\202\323\344\223\002+\"&/v1/infrared/med" +
-      "ical/report/{check_id}:\001*BR\n\014data.medica" +
-      "lB\032InfraredMedicalReportClassZ&gitlab.yz" +
-      "ygs.com/physician/idl/go/datab\006proto3"
+      "raredCheckResponse\022C\n\026medical_record_ins" +
+      "pect\030\004 \001(\0132#.data.medical.TMedicalRecord" +
+      "Inspect\"\366\001\n\016GetOneResponse\0223\n\006report\030\001 \001" +
+      "(\0132#.data.medical.InfraredMedicalReport\022" +
+      "1\n\014check_record\030\002 \001(\0132\033.data.medical.Che" +
+      "ckRecordVo\0227\n\ncheck_info\030\003 \003(\0132#.data.me" +
+      "dical.InfraredCheckResponse\022C\n\026medical_r" +
+      "ecord_inspect\030\004 \001(\0132#.data.medical.TMedi" +
+      "calRecordInspect\"\367\001\n\017GetListResponse\0223\n\006" +
+      "report\030\001 \003(\0132#.data.medical.InfraredMedi" +
+      "calReport\0221\n\014check_record\030\002 \001(\0132\033.data.m" +
+      "edical.CheckRecordVo\0227\n\ncheck_info\030\003 \003(\013" +
+      "2#.data.medical.InfraredCheckResponse\022C\n" +
+      "\026medical_record_inspect\030\004 \001(\0132#.data.med" +
+      "ical.TMedicalRecordInspect\"\207\n\n\025InfraredM" +
+      "edicalReport\022\n\n\002id\030\001 \001(\003\022\021\n\treport_id\030\002 " +
+      "\001(\t\022\020\n\010check_id\030\003 \001(\t\022\023\n\013report_time\030\004 \001" +
+      "(\t\022\021\n\tdoctor_id\030\005 \001(\t\022\023\n\013doctor_name\030\006 \001" +
+      "(\t\022\030\n\020last_update_time\030\007 \001(\t\022\036\n\026report_r" +
+      "ecommendations\030\010 \001(\t\022\022\n\npatient_id\030\t \001(\t" +
+      "\022\024\n\014patient_name\030\n \001(\t\022\023\n\013patient_age\030\013 " +
+      "\001(\003\022\023\n\013patient_sex\030\014 \001(\003\0224\n\ncheck_list\030\r" +
+      " \003(\0132 .western_algorithm.CheckListItem\022:" +
+      "\n\rpositive_list\030\016 \003(\0132#.western_algorith" +
+      "m.PositiveListItem\022>\n\021alg_positive_list\030" +
+      "\023 \003(\0132#.western_algorithm.PositiveListIt" +
+      "em\0220\n\010hb_temps\030\017 \003(\0132\036.infrared_v2_algor" +
+      "ithm.HbTemps\022:\n\022ren_du_temperature\030\020 \003(\013" +
+      "2\036.infrared_v2_algorithm.HbTemps\022,\n\014symp" +
+      "ton_list\030\021 \003(\0132\026.data.medical.Syndrome\0229" +
+      "\n\020alg_sympton_list\030\024 \003(\0132\037.infrared_v2_a" +
+      "lgorithm.Syndrome\0229\n\014constitution\030\022 \003(\0132" +
+      "#.infrared_v2_algorithm.Constitution\022=\n\020" +
+      "alg_constitution\030\025 \003(\0132#.infrared_v2_alg" +
+      "orithm.Constitution\022\016\n\006status\030\026 \001(\003\022\023\n\013c" +
+      "linic_code\030\027 \001(\t\022\023\n\013clinic_name\030\030 \001(\t\022\030\n" +
+      "\020application_time\030\031 \001(\t\022\022\n\ncheck_time\030\032 " +
+      "\001(\t\022=\n\017sub_health_list\030\033 \003(\0132$.western_a" +
+      "lgorithm.SubHealthListItem\022\014\n\004type\030\034 \001(\t" +
+      "\022\017\n\007version\030\035 \001(\t\022\024\n\014display_name\030\036 \001(\t\022" +
+      "\017\n\007content\030\037 \001(\t\022\025\n\routpatient_no\030  \001(\t\022" +
+      "\030\n\020inpatient_number\030! \001(\t\022\037\n\027medical_dep" +
+      "artment_name\030\" \001(\t\022\032\n\022hospital_area_name" +
+      "\030# \001(\t\022\022\n\nbed_number\030$ \001(\t\022#\n\033inspect_me" +
+      "dical_doctor_name\030% \001(\t\022\031\n\021inspection_re" +
+      "sult\030& \001(\t\022\026\n\016check_position\030\' \001(\t\022\r\n\005ph" +
+      "one\030( \001(\t\022\031\n\021outpatient_number\030) \001(\t\"K\n\010" +
+      "Syndrome\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022\023\n\013" +
+      "performance\030\003 \001(\t\022\016\n\006notice\030\004 \001(\t2\207\005\n\034In" +
+      "fraredMedicalReportService\022j\n\003Get\022\030.data" +
+      ".medical.GetRequest\032\031.data.medical.GetRe" +
+      "sponse\".\202\323\344\223\002(\022&/v1/infrared/medical/rep" +
+      "ort/{check_id}\022z\n\006GetOne\022\033.data.medical." +
+      "GetOneRequest\032\034.data.medical.GetOneRespo" +
+      "nse\"5\202\323\344\223\002/\022-/v1/infrared/medical/report" +
+      "/{check_id}/{type}\022{\n\007GetList\022\034.data.med" +
+      "ical.GetListRequest\032\035.data.medical.GetLi" +
+      "stResponse\"3\202\323\344\223\002-\022+/v1/infrared/medical" +
+      "/report/list/{check_id}\022z\n\006Create\022#.data" +
+      ".medical.InfraredMedicalReport\032#.data.me" +
+      "dical.InfraredMedicalReport\"&\202\323\344\223\002 \"\033/v1" +
+      "/infrared/medical/report:\001*\022\205\001\n\006Update\022#" +
+      ".data.medical.InfraredMedicalReport\032#.da" +
+      "ta.medical.InfraredMedicalReport\"1\202\323\344\223\002+" +
+      "\"&/v1/infrared/medical/report/{check_id}" +
+      ":\001*BR\n\014data.medicalB\032InfraredMedicalRepo" +
+      "rtClassZ&gitlab.yzygs.com/physician/idl/" +
+      "go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -30738,7 +31254,7 @@ public final class InfraredMedicalReportClass {
     internal_static_data_medical_GetResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_GetResponse_descriptor,
-        new java.lang.String[] { "Report", "CheckRecord", "CheckInfo", });
+        new java.lang.String[] { "Report", "CheckRecord", "CheckInfo", "MedicalRecordInspect", });
     internal_static_data_medical_GetOneResponse_descriptor =
       getDescriptor().getMessageTypes().get(14);
     internal_static_data_medical_GetOneResponse_fieldAccessorTable = new
@@ -30750,7 +31266,7 @@ public final class InfraredMedicalReportClass {
     internal_static_data_medical_GetListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_GetListResponse_descriptor,
-        new java.lang.String[] { "Report", "CheckRecord", "CheckInfo", });
+        new java.lang.String[] { "Report", "CheckRecord", "CheckInfo", "MedicalRecordInspect", });
     internal_static_data_medical_InfraredMedicalReport_descriptor =
       getDescriptor().getMessageTypes().get(16);
     internal_static_data_medical_InfraredMedicalReport_fieldAccessorTable = new
