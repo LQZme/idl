@@ -19546,6 +19546,10 @@
 					"$ref": "#/definitions/medicalCheckRecordVo",
 					"title": "检查记录"
 				},
+				"medical_record_inspect": {
+					"$ref": "#/definitions/medicalTMedicalRecordInspect",
+					"title": "检查"
+				},
 				"report": {
 					"$ref": "#/definitions/medicalInfraredMedicalReport",
 					"title": "报告主体"
