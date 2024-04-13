@@ -146,19 +146,21 @@ message GetResponse{
   InfraredMedicalReport report = 1;//报告主体
   CheckRecordVo check_record = 2;//检查记录
   repeated InfraredCheckResponse check_info = 3;//检查信息
+  TMedicalRecordInspect medical_record_inspect = 4; // 检查
 }
 
 message GetOneResponse{
   InfraredMedicalReport report = 1;//报告主体
   CheckRecordVo check_record = 2;//检查记录
   repeated InfraredCheckResponse check_info = 3;//检查信息
-  TMedicalRecordInspect  medical_record_inspect = 4; // 检查
+  TMedicalRecordInspect medical_record_inspect = 4; // 检查
 }
 
 message GetListResponse{
   repeated InfraredMedicalReport report = 1;//报告主体
   CheckRecordVo check_record = 2;//检查记录
   repeated InfraredCheckResponse check_info = 3;//检查信息
+  TMedicalRecordInspect medical_record_inspect = 4; // 检查
 }
 //报告主体
 message InfraredMedicalReport{
