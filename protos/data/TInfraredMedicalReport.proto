@@ -9,6 +9,7 @@ import "google/api/annotations.proto";
 import "data/TInfraredCheck.proto";
 import "algo/western_algorithm/western_algorithm.proto";
 import "algo/infrared_v2_algorithm/infrared_v2_algorithm.proto";
+import "data/TMedicalRecordInspect.proto";
 
 service InfraredMedicalReportService {
   // 根据check id获取红外医疗报告
@@ -151,6 +152,7 @@ message GetOneResponse{
   InfraredMedicalReport report = 1;//报告主体
   CheckRecordVo check_record = 2;//检查记录
   repeated InfraredCheckResponse check_info = 3;//检查信息
+  TMedicalRecordInspect  medical_record_inspect = 4; // 检查
 }
 
 message GetListResponse{
