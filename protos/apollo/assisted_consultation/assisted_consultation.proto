@@ -51,6 +51,7 @@ message Disease {
   string disease_name = 1[(validate.rules).string.ignore_empty = true]; // 病/症名称
   string disease_code = 2[(validate.rules).string.ignore_empty = true]; // 病/症编码
   string disease_type = 3[(validate.rules).string.ignore_empty = true]; // 病/症类型 B-病 Z-症
+  string gender = 4[(validate.rules).string.ignore_empty = true]; //性别范围（F-男性，M-女性，N-通用）
 }
 
 message ConsultationListResponse {
