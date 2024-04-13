@@ -2859,6 +2859,13 @@
 						"name": "disease_type",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "性别范围（F-男性，M-女性，N-通用）",
+						"in": "query",
+						"name": "gender",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -12050,6 +12057,10 @@
 				},
 				"disease_type": {
 					"title": "病/症类型 B-病 Z-症",
+					"type": "string"
+				},
+				"gender": {
+					"title": "性别范围（F-男性，M-女性，N-通用）",
 					"type": "string"
 				}
 			},
