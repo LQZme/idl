@@ -197,6 +197,14 @@
         "apply_department": {
           "type": "string",
           "title": "申请科室"
+        },
+        "western_medicine_diagnosis": {
+          "type": "string",
+          "title": "西医诊断"
+        },
+        "chinese_medicine_diagnosis": {
+          "type": "string",
+          "title": "中医诊断"
         }
       },
       "title": "检查项目医嘱表"
