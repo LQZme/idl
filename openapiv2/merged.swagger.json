@@ -12301,6 +12301,10 @@
 		},
 		"assisted_consultationOptionName": {
 			"properties": {
+				"gender": {
+					"title": "性别范围（F-男性，M-女性，N-通用）",
+					"type": "string"
+				},
 				"option_code": {
 					"title": "选项编码",
 					"type": "string"
