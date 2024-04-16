@@ -332,6 +332,22 @@ func (m *CreateRequest) validate(all bool) error {
 
 	// no validation rules for MechanismCode
 
+	// no validation rules for PatientName
+
+	// no validation rules for Phone
+
+	// no validation rules for Diagnosis
+
+	// no validation rules for Doctor
+
+	// no validation rules for DiagnosisTime
+
+	// no validation rules for Remark
+
+	// no validation rules for Gender
+
+	// no validation rules for Age
+
 	if len(errors) > 0 {
 		return CreateRequestMultiError(errors)
 	}

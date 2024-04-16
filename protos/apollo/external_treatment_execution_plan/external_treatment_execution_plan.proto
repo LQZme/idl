@@ -116,6 +116,14 @@ message CreateRequest {
   repeated int64 implement_ids = 3; // 该订单下的项目列表
   string order_no = 4; // 订单编号（his）
   string mechanism_code = 5; // 机构code
+  string patient_name = 6; // 患者名称
+  string phone = 7; // 手机号
+  string diagnosis = 8; // 中医诊断
+  string doctor = 9; // 开方医生
+  string diagnosis_time = 10; // 诊断时间
+  string remark = 11; // 医嘱事项
+  int64 gender = 12; // 性别 1男 2女
+  int64 age = 13; // 年龄
 }
 
 message GetRequest {

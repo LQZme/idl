@@ -529,6 +529,40 @@
         "mechanism_code": {
           "type": "string",
           "title": "机构code"
+        },
+        "patient_name": {
+          "type": "string",
+          "title": "患者名称"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        },
+        "diagnosis": {
+          "type": "string",
+          "title": "中医诊断"
+        },
+        "doctor": {
+          "type": "string",
+          "title": "开方医生"
+        },
+        "diagnosis_time": {
+          "type": "string",
+          "title": "诊断时间"
+        },
+        "remark": {
+          "type": "string",
+          "title": "医嘱事项"
+        },
+        "gender": {
+          "type": "string",
+          "format": "int64",
+          "title": "性别 1男 2女"
+        },
+        "age": {
+          "type": "string",
+          "format": "int64",
+          "title": "年龄"
         }
       }
     },

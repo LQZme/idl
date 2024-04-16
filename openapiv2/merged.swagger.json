@@ -14100,6 +14100,28 @@
 		},
 		"external_treatment_execution_planCreateRequest": {
 			"properties": {
+				"age": {
+					"format": "int64",
+					"title": "年龄",
+					"type": "string"
+				},
+				"diagnosis": {
+					"title": "中医诊断",
+					"type": "string"
+				},
+				"diagnosis_time": {
+					"title": "诊断时间",
+					"type": "string"
+				},
+				"doctor": {
+					"title": "开方医生",
+					"type": "string"
+				},
+				"gender": {
+					"format": "int64",
+					"title": "性别 1男 2女",
+					"type": "string"
+				},
 				"implement_ids": {
 					"items": {
 						"format": "int64",
@@ -14122,6 +14144,18 @@
 				},
 				"patient_id": {
 					"title": "患者id 患者表中的patient_id字段",
+					"type": "string"
+				},
+				"patient_name": {
+					"title": "患者名称",
+					"type": "string"
+				},
+				"phone": {
+					"title": "手机号",
+					"type": "string"
+				},
+				"remark": {
+					"title": "医嘱事项",
 					"type": "string"
 				}
 			},

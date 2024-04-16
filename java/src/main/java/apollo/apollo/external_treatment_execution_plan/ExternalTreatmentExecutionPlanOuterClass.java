@@ -5611,6 +5611,146 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
      */
     com.google.protobuf.ByteString
         getMechanismCodeBytes();
+
+    /**
+     * <pre>
+     * 患者名称
+     * </pre>
+     *
+     * <code>string patient_name = 6;</code>
+     * @return The patientName.
+     */
+    java.lang.String getPatientName();
+    /**
+     * <pre>
+     * 患者名称
+     * </pre>
+     *
+     * <code>string patient_name = 6;</code>
+     * @return The bytes for patientName.
+     */
+    com.google.protobuf.ByteString
+        getPatientNameBytes();
+
+    /**
+     * <pre>
+     * 手机号
+     * </pre>
+     *
+     * <code>string phone = 7;</code>
+     * @return The phone.
+     */
+    java.lang.String getPhone();
+    /**
+     * <pre>
+     * 手机号
+     * </pre>
+     *
+     * <code>string phone = 7;</code>
+     * @return The bytes for phone.
+     */
+    com.google.protobuf.ByteString
+        getPhoneBytes();
+
+    /**
+     * <pre>
+     * 中医诊断
+     * </pre>
+     *
+     * <code>string diagnosis = 8;</code>
+     * @return The diagnosis.
+     */
+    java.lang.String getDiagnosis();
+    /**
+     * <pre>
+     * 中医诊断
+     * </pre>
+     *
+     * <code>string diagnosis = 8;</code>
+     * @return The bytes for diagnosis.
+     */
+    com.google.protobuf.ByteString
+        getDiagnosisBytes();
+
+    /**
+     * <pre>
+     * 开方医生
+     * </pre>
+     *
+     * <code>string doctor = 9;</code>
+     * @return The doctor.
+     */
+    java.lang.String getDoctor();
+    /**
+     * <pre>
+     * 开方医生
+     * </pre>
+     *
+     * <code>string doctor = 9;</code>
+     * @return The bytes for doctor.
+     */
+    com.google.protobuf.ByteString
+        getDoctorBytes();
+
+    /**
+     * <pre>
+     * 诊断时间
+     * </pre>
+     *
+     * <code>string diagnosis_time = 10;</code>
+     * @return The diagnosisTime.
+     */
+    java.lang.String getDiagnosisTime();
+    /**
+     * <pre>
+     * 诊断时间
+     * </pre>
+     *
+     * <code>string diagnosis_time = 10;</code>
+     * @return The bytes for diagnosisTime.
+     */
+    com.google.protobuf.ByteString
+        getDiagnosisTimeBytes();
+
+    /**
+     * <pre>
+     * 医嘱事项
+     * </pre>
+     *
+     * <code>string remark = 11;</code>
+     * @return The remark.
+     */
+    java.lang.String getRemark();
+    /**
+     * <pre>
+     * 医嘱事项
+     * </pre>
+     *
+     * <code>string remark = 11;</code>
+     * @return The bytes for remark.
+     */
+    com.google.protobuf.ByteString
+        getRemarkBytes();
+
+    /**
+     * <pre>
+     * 性别 1男 2女
+     * </pre>
+     *
+     * <code>int64 gender = 12;</code>
+     * @return The gender.
+     */
+    long getGender();
+
+    /**
+     * <pre>
+     * 年龄
+     * </pre>
+     *
+     * <code>int64 age = 13;</code>
+     * @return The age.
+     */
+    long getAge();
   }
   /**
    * Protobuf type {@code apollo.external_treatment_execution_plan.CreateRequest}
@@ -5630,6 +5770,12 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       implementIds_ = emptyLongList();
       orderNo_ = "";
       mechanismCode_ = "";
+      patientName_ = "";
+      phone_ = "";
+      diagnosis_ = "";
+      doctor_ = "";
+      diagnosisTime_ = "";
+      remark_ = "";
     }
 
     @java.lang.Override
@@ -5881,6 +6027,318 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
     }
 
+    public static final int PATIENT_NAME_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object patientName_ = "";
+    /**
+     * <pre>
+     * 患者名称
+     * </pre>
+     *
+     * <code>string patient_name = 6;</code>
+     * @return The patientName.
+     */
+    @java.lang.Override
+    public java.lang.String getPatientName() {
+      java.lang.Object ref = patientName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        patientName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 患者名称
+     * </pre>
+     *
+     * <code>string patient_name = 6;</code>
+     * @return The bytes for patientName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPatientNameBytes() {
+      java.lang.Object ref = patientName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        patientName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PHONE_FIELD_NUMBER = 7;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object phone_ = "";
+    /**
+     * <pre>
+     * 手机号
+     * </pre>
+     *
+     * <code>string phone = 7;</code>
+     * @return The phone.
+     */
+    @java.lang.Override
+    public java.lang.String getPhone() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        phone_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 手机号
+     * </pre>
+     *
+     * <code>string phone = 7;</code>
+     * @return The bytes for phone.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPhoneBytes() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        phone_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DIAGNOSIS_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object diagnosis_ = "";
+    /**
+     * <pre>
+     * 中医诊断
+     * </pre>
+     *
+     * <code>string diagnosis = 8;</code>
+     * @return The diagnosis.
+     */
+    @java.lang.Override
+    public java.lang.String getDiagnosis() {
+      java.lang.Object ref = diagnosis_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        diagnosis_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 中医诊断
+     * </pre>
+     *
+     * <code>string diagnosis = 8;</code>
+     * @return The bytes for diagnosis.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDiagnosisBytes() {
+      java.lang.Object ref = diagnosis_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        diagnosis_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DOCTOR_FIELD_NUMBER = 9;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object doctor_ = "";
+    /**
+     * <pre>
+     * 开方医生
+     * </pre>
+     *
+     * <code>string doctor = 9;</code>
+     * @return The doctor.
+     */
+    @java.lang.Override
+    public java.lang.String getDoctor() {
+      java.lang.Object ref = doctor_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        doctor_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 开方医生
+     * </pre>
+     *
+     * <code>string doctor = 9;</code>
+     * @return The bytes for doctor.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDoctorBytes() {
+      java.lang.Object ref = doctor_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        doctor_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DIAGNOSIS_TIME_FIELD_NUMBER = 10;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object diagnosisTime_ = "";
+    /**
+     * <pre>
+     * 诊断时间
+     * </pre>
+     *
+     * <code>string diagnosis_time = 10;</code>
+     * @return The diagnosisTime.
+     */
+    @java.lang.Override
+    public java.lang.String getDiagnosisTime() {
+      java.lang.Object ref = diagnosisTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        diagnosisTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 诊断时间
+     * </pre>
+     *
+     * <code>string diagnosis_time = 10;</code>
+     * @return The bytes for diagnosisTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDiagnosisTimeBytes() {
+      java.lang.Object ref = diagnosisTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        diagnosisTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int REMARK_FIELD_NUMBER = 11;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object remark_ = "";
+    /**
+     * <pre>
+     * 医嘱事项
+     * </pre>
+     *
+     * <code>string remark = 11;</code>
+     * @return The remark.
+     */
+    @java.lang.Override
+    public java.lang.String getRemark() {
+      java.lang.Object ref = remark_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        remark_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 医嘱事项
+     * </pre>
+     *
+     * <code>string remark = 11;</code>
+     * @return The bytes for remark.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRemarkBytes() {
+      java.lang.Object ref = remark_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        remark_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int GENDER_FIELD_NUMBER = 12;
+    private long gender_ = 0L;
+    /**
+     * <pre>
+     * 性别 1男 2女
+     * </pre>
+     *
+     * <code>int64 gender = 12;</code>
+     * @return The gender.
+     */
+    @java.lang.Override
+    public long getGender() {
+      return gender_;
+    }
+
+    public static final int AGE_FIELD_NUMBER = 13;
+    private long age_ = 0L;
+    /**
+     * <pre>
+     * 年龄
+     * </pre>
+     *
+     * <code>int64 age = 13;</code>
+     * @return The age.
+     */
+    @java.lang.Override
+    public long getAge() {
+      return age_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -5914,6 +6372,30 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 5, mechanismCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, patientName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, phone_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diagnosis_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, diagnosis_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctor_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, doctor_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diagnosisTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, diagnosisTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(remark_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, remark_);
+      }
+      if (gender_ != 0L) {
+        output.writeInt64(12, gender_);
+      }
+      if (age_ != 0L) {
+        output.writeInt64(13, age_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -5950,6 +6432,32 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, mechanismCode_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, patientName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, phone_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diagnosis_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, diagnosis_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctor_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, doctor_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diagnosisTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, diagnosisTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(remark_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, remark_);
+      }
+      if (gender_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(12, gender_);
+      }
+      if (age_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(13, age_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -5975,6 +6483,22 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
           .equals(other.getOrderNo())) return false;
       if (!getMechanismCode()
           .equals(other.getMechanismCode())) return false;
+      if (!getPatientName()
+          .equals(other.getPatientName())) return false;
+      if (!getPhone()
+          .equals(other.getPhone())) return false;
+      if (!getDiagnosis()
+          .equals(other.getDiagnosis())) return false;
+      if (!getDoctor()
+          .equals(other.getDoctor())) return false;
+      if (!getDiagnosisTime()
+          .equals(other.getDiagnosisTime())) return false;
+      if (!getRemark()
+          .equals(other.getRemark())) return false;
+      if (getGender()
+          != other.getGender()) return false;
+      if (getAge()
+          != other.getAge()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -5998,6 +6522,24 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       hash = (53 * hash) + getOrderNo().hashCode();
       hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getMechanismCode().hashCode();
+      hash = (37 * hash) + PATIENT_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getPatientName().hashCode();
+      hash = (37 * hash) + PHONE_FIELD_NUMBER;
+      hash = (53 * hash) + getPhone().hashCode();
+      hash = (37 * hash) + DIAGNOSIS_FIELD_NUMBER;
+      hash = (53 * hash) + getDiagnosis().hashCode();
+      hash = (37 * hash) + DOCTOR_FIELD_NUMBER;
+      hash = (53 * hash) + getDoctor().hashCode();
+      hash = (37 * hash) + DIAGNOSIS_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getDiagnosisTime().hashCode();
+      hash = (37 * hash) + REMARK_FIELD_NUMBER;
+      hash = (53 * hash) + getRemark().hashCode();
+      hash = (37 * hash) + GENDER_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getGender());
+      hash = (37 * hash) + AGE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getAge());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -6134,6 +6676,14 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
         implementIds_ = emptyLongList();
         orderNo_ = "";
         mechanismCode_ = "";
+        patientName_ = "";
+        phone_ = "";
+        diagnosis_ = "";
+        doctor_ = "";
+        diagnosisTime_ = "";
+        remark_ = "";
+        gender_ = 0L;
+        age_ = 0L;
         return this;
       }
 
@@ -6187,6 +6737,30 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.mechanismCode_ = mechanismCode_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.patientName_ = patientName_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.phone_ = phone_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.diagnosis_ = diagnosis_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.doctor_ = doctor_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.diagnosisTime_ = diagnosisTime_;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
+          result.remark_ = remark_;
+        }
+        if (((from_bitField0_ & 0x00000800) != 0)) {
+          result.gender_ = gender_;
+        }
+        if (((from_bitField0_ & 0x00001000) != 0)) {
+          result.age_ = age_;
         }
       }
 
@@ -6264,6 +6838,42 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
           bitField0_ |= 0x00000010;
           onChanged();
         }
+        if (!other.getPatientName().isEmpty()) {
+          patientName_ = other.patientName_;
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
+        if (!other.getPhone().isEmpty()) {
+          phone_ = other.phone_;
+          bitField0_ |= 0x00000040;
+          onChanged();
+        }
+        if (!other.getDiagnosis().isEmpty()) {
+          diagnosis_ = other.diagnosis_;
+          bitField0_ |= 0x00000080;
+          onChanged();
+        }
+        if (!other.getDoctor().isEmpty()) {
+          doctor_ = other.doctor_;
+          bitField0_ |= 0x00000100;
+          onChanged();
+        }
+        if (!other.getDiagnosisTime().isEmpty()) {
+          diagnosisTime_ = other.diagnosisTime_;
+          bitField0_ |= 0x00000200;
+          onChanged();
+        }
+        if (!other.getRemark().isEmpty()) {
+          remark_ = other.remark_;
+          bitField0_ |= 0x00000400;
+          onChanged();
+        }
+        if (other.getGender() != 0L) {
+          setGender(other.getGender());
+        }
+        if (other.getAge() != 0L) {
+          setAge(other.getAge());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -6326,6 +6936,46 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
                 bitField0_ |= 0x00000010;
                 break;
               } // case 42
+              case 50: {
+                patientName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 50
+              case 58: {
+                phone_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 58
+              case 66: {
+                diagnosis_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 66
+              case 74: {
+                doctor_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 74
+              case 82: {
+                diagnosisTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 82
+              case 90: {
+                remark_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 90
+              case 96: {
+                gender_ = input.readInt64();
+                bitField0_ |= 0x00000800;
+                break;
+              } // case 96
+              case 104: {
+                age_ = input.readInt64();
+                bitField0_ |= 0x00001000;
+                break;
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -6816,6 +7466,646 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
         checkByteStringIsUtf8(value);
         mechanismCode_ = value;
         bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object patientName_ = "";
+      /**
+       * <pre>
+       * 患者名称
+       * </pre>
+       *
+       * <code>string patient_name = 6;</code>
+       * @return The patientName.
+       */
+      public java.lang.String getPatientName() {
+        java.lang.Object ref = patientName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          patientName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 患者名称
+       * </pre>
+       *
+       * <code>string patient_name = 6;</code>
+       * @return The bytes for patientName.
+       */
+      public com.google.protobuf.ByteString
+          getPatientNameBytes() {
+        java.lang.Object ref = patientName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          patientName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 患者名称
+       * </pre>
+       *
+       * <code>string patient_name = 6;</code>
+       * @param value The patientName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        patientName_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 患者名称
+       * </pre>
+       *
+       * <code>string patient_name = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPatientName() {
+        patientName_ = getDefaultInstance().getPatientName();
+        bitField0_ = (bitField0_ & ~0x00000020);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 患者名称
+       * </pre>
+       *
+       * <code>string patient_name = 6;</code>
+       * @param value The bytes for patientName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        patientName_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object phone_ = "";
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 7;</code>
+       * @return The phone.
+       */
+      public java.lang.String getPhone() {
+        java.lang.Object ref = phone_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          phone_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 7;</code>
+       * @return The bytes for phone.
+       */
+      public com.google.protobuf.ByteString
+          getPhoneBytes() {
+        java.lang.Object ref = phone_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          phone_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 7;</code>
+       * @param value The phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhone(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        phone_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPhone() {
+        phone_ = getDefaultInstance().getPhone();
+        bitField0_ = (bitField0_ & ~0x00000040);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 7;</code>
+       * @param value The bytes for phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhoneBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        phone_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object diagnosis_ = "";
+      /**
+       * <pre>
+       * 中医诊断
+       * </pre>
+       *
+       * <code>string diagnosis = 8;</code>
+       * @return The diagnosis.
+       */
+      public java.lang.String getDiagnosis() {
+        java.lang.Object ref = diagnosis_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          diagnosis_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 中医诊断
+       * </pre>
+       *
+       * <code>string diagnosis = 8;</code>
+       * @return The bytes for diagnosis.
+       */
+      public com.google.protobuf.ByteString
+          getDiagnosisBytes() {
+        java.lang.Object ref = diagnosis_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          diagnosis_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 中医诊断
+       * </pre>
+       *
+       * <code>string diagnosis = 8;</code>
+       * @param value The diagnosis to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDiagnosis(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        diagnosis_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 中医诊断
+       * </pre>
+       *
+       * <code>string diagnosis = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDiagnosis() {
+        diagnosis_ = getDefaultInstance().getDiagnosis();
+        bitField0_ = (bitField0_ & ~0x00000080);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 中医诊断
+       * </pre>
+       *
+       * <code>string diagnosis = 8;</code>
+       * @param value The bytes for diagnosis to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDiagnosisBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        diagnosis_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object doctor_ = "";
+      /**
+       * <pre>
+       * 开方医生
+       * </pre>
+       *
+       * <code>string doctor = 9;</code>
+       * @return The doctor.
+       */
+      public java.lang.String getDoctor() {
+        java.lang.Object ref = doctor_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          doctor_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 开方医生
+       * </pre>
+       *
+       * <code>string doctor = 9;</code>
+       * @return The bytes for doctor.
+       */
+      public com.google.protobuf.ByteString
+          getDoctorBytes() {
+        java.lang.Object ref = doctor_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          doctor_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 开方医生
+       * </pre>
+       *
+       * <code>string doctor = 9;</code>
+       * @param value The doctor to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDoctor(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        doctor_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 开方医生
+       * </pre>
+       *
+       * <code>string doctor = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDoctor() {
+        doctor_ = getDefaultInstance().getDoctor();
+        bitField0_ = (bitField0_ & ~0x00000100);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 开方医生
+       * </pre>
+       *
+       * <code>string doctor = 9;</code>
+       * @param value The bytes for doctor to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDoctorBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        doctor_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object diagnosisTime_ = "";
+      /**
+       * <pre>
+       * 诊断时间
+       * </pre>
+       *
+       * <code>string diagnosis_time = 10;</code>
+       * @return The diagnosisTime.
+       */
+      public java.lang.String getDiagnosisTime() {
+        java.lang.Object ref = diagnosisTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          diagnosisTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 诊断时间
+       * </pre>
+       *
+       * <code>string diagnosis_time = 10;</code>
+       * @return The bytes for diagnosisTime.
+       */
+      public com.google.protobuf.ByteString
+          getDiagnosisTimeBytes() {
+        java.lang.Object ref = diagnosisTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          diagnosisTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 诊断时间
+       * </pre>
+       *
+       * <code>string diagnosis_time = 10;</code>
+       * @param value The diagnosisTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDiagnosisTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        diagnosisTime_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 诊断时间
+       * </pre>
+       *
+       * <code>string diagnosis_time = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDiagnosisTime() {
+        diagnosisTime_ = getDefaultInstance().getDiagnosisTime();
+        bitField0_ = (bitField0_ & ~0x00000200);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 诊断时间
+       * </pre>
+       *
+       * <code>string diagnosis_time = 10;</code>
+       * @param value The bytes for diagnosisTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDiagnosisTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        diagnosisTime_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object remark_ = "";
+      /**
+       * <pre>
+       * 医嘱事项
+       * </pre>
+       *
+       * <code>string remark = 11;</code>
+       * @return The remark.
+       */
+      public java.lang.String getRemark() {
+        java.lang.Object ref = remark_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          remark_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 医嘱事项
+       * </pre>
+       *
+       * <code>string remark = 11;</code>
+       * @return The bytes for remark.
+       */
+      public com.google.protobuf.ByteString
+          getRemarkBytes() {
+        java.lang.Object ref = remark_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          remark_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 医嘱事项
+       * </pre>
+       *
+       * <code>string remark = 11;</code>
+       * @param value The remark to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRemark(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        remark_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 医嘱事项
+       * </pre>
+       *
+       * <code>string remark = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRemark() {
+        remark_ = getDefaultInstance().getRemark();
+        bitField0_ = (bitField0_ & ~0x00000400);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 医嘱事项
+       * </pre>
+       *
+       * <code>string remark = 11;</code>
+       * @param value The bytes for remark to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRemarkBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        remark_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+
+      private long gender_ ;
+      /**
+       * <pre>
+       * 性别 1男 2女
+       * </pre>
+       *
+       * <code>int64 gender = 12;</code>
+       * @return The gender.
+       */
+      @java.lang.Override
+      public long getGender() {
+        return gender_;
+      }
+      /**
+       * <pre>
+       * 性别 1男 2女
+       * </pre>
+       *
+       * <code>int64 gender = 12;</code>
+       * @param value The gender to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGender(long value) {
+
+        gender_ = value;
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 性别 1男 2女
+       * </pre>
+       *
+       * <code>int64 gender = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGender() {
+        bitField0_ = (bitField0_ & ~0x00000800);
+        gender_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long age_ ;
+      /**
+       * <pre>
+       * 年龄
+       * </pre>
+       *
+       * <code>int64 age = 13;</code>
+       * @return The age.
+       */
+      @java.lang.Override
+      public long getAge() {
+        return age_;
+      }
+      /**
+       * <pre>
+       * 年龄
+       * </pre>
+       *
+       * <code>int64 age = 13;</code>
+       * @param value The age to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAge(long value) {
+
+        age_ = value;
+        bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 年龄
+       * </pre>
+       *
+       * <code>int64 age = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAge() {
+        bitField0_ = (bitField0_ & ~0x00001000);
+        age_ = 0L;
         onChanged();
         return this;
       }
@@ -26123,115 +27413,119 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       "\030\t \001(\t\022\021\n\texec_time\030\017 \001(\t\022\022\n\nstart_time\030" +
       "\014 \001(\t\022\020\n\010end_time\030\r \001(\t\022\014\n\004step\030\016 \001(\t\022\026\n" +
       "\016mechanism_code\030\020 \001(\t\022\024\n\014patient_name\030\021 " +
-      "\001(\t\022\026\n\016invalid_status\030\022 \001(\003\"{\n\rCreateReq" +
-      "uest\022\022\n\npatient_id\030\001 \001(\t\022\025\n\routpatient_n" +
-      "o\030\002 \001(\t\022\025\n\rimplement_ids\030\003 \003(\003\022\020\n\010order_" +
-      "no\030\004 \001(\t\022\026\n\016mechanism_code\030\005 \001(\t\"\030\n\nGetR" +
-      "equest\022\n\n\002id\030\001 \001(\003\"\277\001\n\013OrderDetail\022O\n\005ba" +
-      "sic\030\001 \001(\0132@.apollo.external_treatment_ex" +
-      "ecution_plan.ExternalTreatmentOrder\022_\n\010p" +
-      "rojects\030\002 \003(\0132M.apollo.external_treatmen" +
-      "t_execution_plan.ExternalTreatmentOrderP" +
-      "rojectDetail\"w\n#ExternalTreatmentOrderPr" +
-      "ojectDetail\022\021\n\tplan_code\030\001 \001(\t\022\021\n\tplan_n" +
-      "ame\030\002 \001(\t\022\023\n\013total_times\030\003 \001(\003\022\025\n\rsurplu" +
-      "s_times\030\004 \001(\003\"\233\001\n\013ListRequest\022\014\n\004page\030\001 " +
-      "\001(\003\022\021\n\tpage_size\030\002 \001(\003\022\020\n\010order_no\030\003 \001(\t" +
-      "\022\014\n\004name\030\005 \001(\t\022\r\n\005phone\030\006 \001(\t\022\022\n\nstart_t" +
-      "ime\030\007 \001(\t\022\020\n\010end_time\030\010 \001(\t\022\026\n\016mechanism" +
-      "_code\030\t \001(\t\"c\n\014ListResponse\022\r\n\005total\030\001 \001" +
-      "(\003\022D\n\005items\030\002 \003(\01325.apollo.external_trea" +
-      "tment_execution_plan.OrderDetail\"\320\001\n\025Lis" +
-      "tExecRecordRequest\022\n\n\002id\030\001 \001(\003\022\016\n\006status" +
-      "\030\002 \001(\003\022\026\n\016mechanism_code\030\003 \001(\t\022\024\n\014patien" +
-      "t_name\030\004 \001(\t\022\021\n\tplan_name\030\005 \001(\t\022\027\n\017physi" +
-      "otherapist\030\006 \001(\t\022\016\n\006source\030\007 \001(\003\022\014\n\004page" +
-      "\030\010 \001(\003\022\021\n\tpage_size\030\t \001(\003\022\020\n\010position\030\n " +
-      "\001(\003\"\226\001\n\024ListAllRecordRequest\022\016\n\006status\030\001" +
-      " \001(\003\022\026\n\016mechanism_code\030\002 \001(\t\022\024\n\014patient_" +
-      "name\030\003 \001(\t\022\021\n\tplan_name\030\004 \001(\t\022\014\n\004mine\030\005 " +
-      "\001(\003\022\014\n\004page\030\006 \001(\003\022\021\n\tpage_size\030\007 \001(\003\"\204\001\n" +
-      "\026ListExecRecordResponse\022[\n\007records\030\001 \003(\013" +
-      "2J.apollo.external_treatment_execution_p" +
-      "lan.ExternalTreatmentOrderExecRecord\022\r\n\005" +
-      "total\030\002 \001(\003\"]\n\013ExecRequest\022\n\n\002id\030\001 \001(\003\022\021" +
-      "\n\toperation\030\002 \001(\003\022\027\n\017physiotherapist\030\003 \001" +
-      "(\t\022\026\n\016treatment_room\030\004 \001(\t\"#\n\025PrintSitua" +
-      "tionRequest\022\n\n\002id\030\001 \001(\003\"y\n\026PrintSituatio" +
-      "nResponse\022_\n\010projects\030\001 \003(\0132M.apollo.ext" +
-      "ernal_treatment_execution_plan.ExternalT" +
-      "reatmentOrderProjectDetail\"\"\n\024GetExecRec" +
-      "ordRequest\022\n\n\002id\030\001 \001(\003\"\367\003\n\025GetExecRecord" +
-      "Response\022\n\n\002id\030\001 \001(\003\022\020\n\010order_id\030\n \001(\003\022\021" +
-      "\n\tplan_code\030\013 \001(\t\022\021\n\tplan_name\030\002 \001(\t\022\026\n\016" +
-      "treatment_room\030\003 \001(\t\022\016\n\006doctor\030\004 \001(\t\022\027\n\017" +
-      "physiotherapist\030\005 \001(\t\022\020\n\010duration\030\006 \001(\003\022" +
-      "\016\n\006status\030\010 \001(\003\022\023\n\013create_time\030\t \001(\t\022\021\n\t" +
-      "exec_time\030\017 \001(\t\022\022\n\nstart_time\030\014 \001(\t\022\020\n\010e" +
-      "nd_time\030\r \001(\t\022\026\n\016mechanism_code\030\020 \001(\t\022\024\n" +
-      "\014patient_name\030\021 \001(\t\022E\n\tacupoints\030\' \003(\01322" +
-      ".apollo.external_treatment_execution_pla" +
-      "n.Acupoint\022\016\n\006gender\030( \001(\003\022\013\n\003age\030) \001(\003\022" +
-      "\r\n\005phone\030* \001(\t\022H\n\tplan_info\030\022 \001(\01325.apol" +
-      "lo.external_treatment_plan.ExternalTreat" +
-      "mentPlan\"8\n\010Acupoint\022\025\n\racupoint_code\030\001 " +
-      "\001(\t\022\025\n\racupoint_name\030\002 \001(\t\"\275\001\n\021OrderComp" +
-      "ensation\022\n\n\002id\030\001 \001(\003\022\022\n\npatient_id\030\002 \001(\t" +
-      "\022\025\n\routpatient_no\030\003 \001(\t\022\025\n\rimplement_ids" +
-      "\030\004 \001(\t\022\020\n\010order_no\030\005 \001(\t\022\016\n\006status\030\006 \001(\003" +
-      "\022\016\n\006result\030\007 \001(\t\022\023\n\013create_time\030\010 \001(\t\022\023\n" +
-      "\013update_time\030\t \001(\t\"\035\n\016InvalidRequest\022\013\n\003" +
-      "ids\030\001 \003(\0032\276\016\n%ExternalTreatmentExecution" +
-      "PlanService\022\265\001\n\006Create\0227.apollo.external" +
-      "_treatment_execution_plan.CreateRequest\032" +
-      "@.apollo.external_treatment_execution_pl" +
-      "an.ExternalTreatmentOrder\"0\202\323\344\223\002*\"%/v1/e" +
-      "xternal_treatment_execution_plan:\001*\022\246\001\n\003" +
-      "Get\0224.apollo.external_treatment_executio" +
-      "n_plan.GetRequest\0325.apollo.external_trea" +
-      "tment_execution_plan.OrderDetail\"2\202\323\344\223\002," +
-      "\022*/v1/external_treatment_execution_plan/" +
-      "{id}\022\244\001\n\004List\0225.apollo.external_treatmen" +
-      "t_execution_plan.ListRequest\0326.apollo.ex" +
-      "ternal_treatment_execution_plan.ListResp" +
-      "onse\"-\202\323\344\223\002\'\022%/v1/external_treatment_exe" +
-      "cution_plan\022\311\001\n\016ListExecRecord\022?.apollo." +
-      "external_treatment_execution_plan.ListEx" +
-      "ecRecordRequest\032@.apollo.external_treatm" +
-      "ent_execution_plan.ListExecRecordRespons" +
-      "e\"4\202\323\344\223\002.\022,/v1/external_treatment_execut" +
-      "ion_plan/record\022\317\001\n\021ListAllExecRecord\022>." +
+      "\001(\t\022\026\n\016invalid_status\030\022 \001(\003\"\210\002\n\rCreateRe" +
+      "quest\022\022\n\npatient_id\030\001 \001(\t\022\025\n\routpatient_" +
+      "no\030\002 \001(\t\022\025\n\rimplement_ids\030\003 \003(\003\022\020\n\010order" +
+      "_no\030\004 \001(\t\022\026\n\016mechanism_code\030\005 \001(\t\022\024\n\014pat" +
+      "ient_name\030\006 \001(\t\022\r\n\005phone\030\007 \001(\t\022\021\n\tdiagno" +
+      "sis\030\010 \001(\t\022\016\n\006doctor\030\t \001(\t\022\026\n\016diagnosis_t" +
+      "ime\030\n \001(\t\022\016\n\006remark\030\013 \001(\t\022\016\n\006gender\030\014 \001(" +
+      "\003\022\013\n\003age\030\r \001(\003\"\030\n\nGetRequest\022\n\n\002id\030\001 \001(\003" +
+      "\"\277\001\n\013OrderDetail\022O\n\005basic\030\001 \001(\0132@.apollo" +
+      ".external_treatment_execution_plan.Exter" +
+      "nalTreatmentOrder\022_\n\010projects\030\002 \003(\0132M.ap" +
+      "ollo.external_treatment_execution_plan.E" +
+      "xternalTreatmentOrderProjectDetail\"w\n#Ex" +
+      "ternalTreatmentOrderProjectDetail\022\021\n\tpla" +
+      "n_code\030\001 \001(\t\022\021\n\tplan_name\030\002 \001(\t\022\023\n\013total" +
+      "_times\030\003 \001(\003\022\025\n\rsurplus_times\030\004 \001(\003\"\233\001\n\013" +
+      "ListRequest\022\014\n\004page\030\001 \001(\003\022\021\n\tpage_size\030\002" +
+      " \001(\003\022\020\n\010order_no\030\003 \001(\t\022\014\n\004name\030\005 \001(\t\022\r\n\005" +
+      "phone\030\006 \001(\t\022\022\n\nstart_time\030\007 \001(\t\022\020\n\010end_t" +
+      "ime\030\010 \001(\t\022\026\n\016mechanism_code\030\t \001(\t\"c\n\014Lis" +
+      "tResponse\022\r\n\005total\030\001 \001(\003\022D\n\005items\030\002 \003(\0132" +
+      "5.apollo.external_treatment_execution_pl" +
+      "an.OrderDetail\"\320\001\n\025ListExecRecordRequest" +
+      "\022\n\n\002id\030\001 \001(\003\022\016\n\006status\030\002 \001(\003\022\026\n\016mechanis" +
+      "m_code\030\003 \001(\t\022\024\n\014patient_name\030\004 \001(\t\022\021\n\tpl" +
+      "an_name\030\005 \001(\t\022\027\n\017physiotherapist\030\006 \001(\t\022\016" +
+      "\n\006source\030\007 \001(\003\022\014\n\004page\030\010 \001(\003\022\021\n\tpage_siz" +
+      "e\030\t \001(\003\022\020\n\010position\030\n \001(\003\"\226\001\n\024ListAllRec" +
+      "ordRequest\022\016\n\006status\030\001 \001(\003\022\026\n\016mechanism_" +
+      "code\030\002 \001(\t\022\024\n\014patient_name\030\003 \001(\t\022\021\n\tplan" +
+      "_name\030\004 \001(\t\022\014\n\004mine\030\005 \001(\003\022\014\n\004page\030\006 \001(\003\022" +
+      "\021\n\tpage_size\030\007 \001(\003\"\204\001\n\026ListExecRecordRes" +
+      "ponse\022[\n\007records\030\001 \003(\0132J.apollo.external" +
+      "_treatment_execution_plan.ExternalTreatm" +
+      "entOrderExecRecord\022\r\n\005total\030\002 \001(\003\"]\n\013Exe" +
+      "cRequest\022\n\n\002id\030\001 \001(\003\022\021\n\toperation\030\002 \001(\003\022" +
+      "\027\n\017physiotherapist\030\003 \001(\t\022\026\n\016treatment_ro" +
+      "om\030\004 \001(\t\"#\n\025PrintSituationRequest\022\n\n\002id\030" +
+      "\001 \001(\003\"y\n\026PrintSituationResponse\022_\n\010proje" +
+      "cts\030\001 \003(\0132M.apollo.external_treatment_ex" +
+      "ecution_plan.ExternalTreatmentOrderProje" +
+      "ctDetail\"\"\n\024GetExecRecordRequest\022\n\n\002id\030\001" +
+      " \001(\003\"\367\003\n\025GetExecRecordResponse\022\n\n\002id\030\001 \001" +
+      "(\003\022\020\n\010order_id\030\n \001(\003\022\021\n\tplan_code\030\013 \001(\t\022" +
+      "\021\n\tplan_name\030\002 \001(\t\022\026\n\016treatment_room\030\003 \001" +
+      "(\t\022\016\n\006doctor\030\004 \001(\t\022\027\n\017physiotherapist\030\005 " +
+      "\001(\t\022\020\n\010duration\030\006 \001(\003\022\016\n\006status\030\010 \001(\003\022\023\n" +
+      "\013create_time\030\t \001(\t\022\021\n\texec_time\030\017 \001(\t\022\022\n" +
+      "\nstart_time\030\014 \001(\t\022\020\n\010end_time\030\r \001(\t\022\026\n\016m" +
+      "echanism_code\030\020 \001(\t\022\024\n\014patient_name\030\021 \001(" +
+      "\t\022E\n\tacupoints\030\' \003(\01322.apollo.external_t" +
+      "reatment_execution_plan.Acupoint\022\016\n\006gend" +
+      "er\030( \001(\003\022\013\n\003age\030) \001(\003\022\r\n\005phone\030* \001(\t\022H\n\t" +
+      "plan_info\030\022 \001(\01325.apollo.external_treatm" +
+      "ent_plan.ExternalTreatmentPlan\"8\n\010Acupoi" +
+      "nt\022\025\n\racupoint_code\030\001 \001(\t\022\025\n\racupoint_na" +
+      "me\030\002 \001(\t\"\275\001\n\021OrderCompensation\022\n\n\002id\030\001 \001" +
+      "(\003\022\022\n\npatient_id\030\002 \001(\t\022\025\n\routpatient_no\030" +
+      "\003 \001(\t\022\025\n\rimplement_ids\030\004 \001(\t\022\020\n\010order_no" +
+      "\030\005 \001(\t\022\016\n\006status\030\006 \001(\003\022\016\n\006result\030\007 \001(\t\022\023" +
+      "\n\013create_time\030\010 \001(\t\022\023\n\013update_time\030\t \001(\t" +
+      "\"\035\n\016InvalidRequest\022\013\n\003ids\030\001 \003(\0032\276\016\n%Exte" +
+      "rnalTreatmentExecutionPlanService\022\265\001\n\006Cr" +
+      "eate\0227.apollo.external_treatment_executi" +
+      "on_plan.CreateRequest\032@.apollo.external_" +
+      "treatment_execution_plan.ExternalTreatme" +
+      "ntOrder\"0\202\323\344\223\002*\"%/v1/external_treatment_" +
+      "execution_plan:\001*\022\246\001\n\003Get\0224.apollo.exter" +
+      "nal_treatment_execution_plan.GetRequest\032" +
+      "5.apollo.external_treatment_execution_pl" +
+      "an.OrderDetail\"2\202\323\344\223\002,\022*/v1/external_tre" +
+      "atment_execution_plan/{id}\022\244\001\n\004List\0225.ap" +
+      "ollo.external_treatment_execution_plan.L" +
+      "istRequest\0326.apollo.external_treatment_e" +
+      "xecution_plan.ListResponse\"-\202\323\344\223\002\'\022%/v1/" +
+      "external_treatment_execution_plan\022\311\001\n\016Li" +
+      "stExecRecord\022?.apollo.external_treatment" +
+      "_execution_plan.ListExecRecordRequest\032@." +
       "apollo.external_treatment_execution_plan" +
-      ".ListAllRecordRequest\032@.apollo.external_" +
-      "treatment_execution_plan.ListExecRecordR" +
-      "esponse\"8\202\323\344\223\0022\0220/v1/external_treatment_" +
-      "execution_plan/all_record\022\223\001\n\004Exec\0225.apo" +
-      "llo.external_treatment_execution_plan.Ex" +
-      "ecRequest\032\026.google.protobuf.Empty\"<\202\323\344\223\002" +
-      "6\0321/v1/external_treatment_execution_plan" +
-      "/record/{id}:\001*\022\316\001\n\016PrintSituation\022?.apo" +
-      "llo.external_treatment_execution_plan.Pr" +
-      "intSituationRequest\032@.apollo.external_tr" +
-      "eatment_execution_plan.PrintSituationRes" +
-      "ponse\"9\202\323\344\223\0023\0221/v1/external_treatment_ex" +
-      "ecution_plan/record/{id}\022\322\001\n\rGetExecReco" +
-      "rd\022>.apollo.external_treatment_execution" +
-      "_plan.GetExecRecordRequest\032?.apollo.exte" +
-      "rnal_treatment_execution_plan.GetExecRec" +
-      "ordResponse\"@\202\323\344\223\002:\0228/v1/external_treatm" +
-      "ent_execution_plan/record/detail/{id}\022\223\001" +
-      "\n\025SaveOrderCompensation\022;.apollo.externa" +
-      "l_treatment_execution_plan.OrderCompensa" +
-      "tion\032;.apollo.external_treatment_executi" +
-      "on_plan.OrderCompensation\"\000\022\234\001\n\007Invalid\022" +
-      "8.apollo.external_treatment_execution_pl" +
-      "an.InvalidRequest\032\026.google.protobuf.Empt" +
-      "y\"?\202\323\344\223\0029\0324/v1/external_treatment_execut" +
-      "ion_plan/record/invalid:\001*B\240\001\n(apollo.ex" +
-      "ternal_treatment_execution_planB(Externa" +
-      "lTreatmentExecutionPlanOuterClassZJgitla" +
-      "b.yzygs.com/physician/idl/go/apollo/exte" +
-      "rnal_treatment_execution_planb\006proto3"
+      ".ListExecRecordResponse\"4\202\323\344\223\002.\022,/v1/ext" +
+      "ernal_treatment_execution_plan/record\022\317\001" +
+      "\n\021ListAllExecRecord\022>.apollo.external_tr" +
+      "eatment_execution_plan.ListAllRecordRequ" +
+      "est\032@.apollo.external_treatment_executio" +
+      "n_plan.ListExecRecordResponse\"8\202\323\344\223\0022\0220/" +
+      "v1/external_treatment_execution_plan/all" +
+      "_record\022\223\001\n\004Exec\0225.apollo.external_treat" +
+      "ment_execution_plan.ExecRequest\032\026.google" +
+      ".protobuf.Empty\"<\202\323\344\223\0026\0321/v1/external_tr" +
+      "eatment_execution_plan/record/{id}:\001*\022\316\001" +
+      "\n\016PrintSituation\022?.apollo.external_treat" +
+      "ment_execution_plan.PrintSituationReques" +
+      "t\032@.apollo.external_treatment_execution_" +
+      "plan.PrintSituationResponse\"9\202\323\344\223\0023\0221/v1" +
+      "/external_treatment_execution_plan/recor" +
+      "d/{id}\022\322\001\n\rGetExecRecord\022>.apollo.extern" +
+      "al_treatment_execution_plan.GetExecRecor" +
+      "dRequest\032?.apollo.external_treatment_exe" +
+      "cution_plan.GetExecRecordResponse\"@\202\323\344\223\002" +
+      ":\0228/v1/external_treatment_execution_plan" +
+      "/record/detail/{id}\022\223\001\n\025SaveOrderCompens" +
+      "ation\022;.apollo.external_treatment_execut" +
+      "ion_plan.OrderCompensation\032;.apollo.exte" +
+      "rnal_treatment_execution_plan.OrderCompe" +
+      "nsation\"\000\022\234\001\n\007Invalid\0228.apollo.external_" +
+      "treatment_execution_plan.InvalidRequest\032" +
+      "\026.google.protobuf.Empty\"?\202\323\344\223\0029\0324/v1/ext" +
+      "ernal_treatment_execution_plan/record/in" +
+      "valid:\001*B\240\001\n(apollo.external_treatment_e" +
+      "xecution_planB(ExternalTreatmentExecutio" +
+      "nPlanOuterClassZJgitlab.yzygs.com/physic" +
+      "ian/idl/go/apollo/external_treatment_exe" +
+      "cution_planb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -26257,7 +27551,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
     internal_static_apollo_external_treatment_execution_plan_CreateRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_execution_plan_CreateRequest_descriptor,
-        new java.lang.String[] { "PatientId", "OutpatientNo", "ImplementIds", "OrderNo", "MechanismCode", });
+        new java.lang.String[] { "PatientId", "OutpatientNo", "ImplementIds", "OrderNo", "MechanismCode", "PatientName", "Phone", "Diagnosis", "Doctor", "DiagnosisTime", "Remark", "Gender", "Age", });
     internal_static_apollo_external_treatment_execution_plan_GetRequest_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_apollo_external_treatment_execution_plan_GetRequest_fieldAccessorTable = new
