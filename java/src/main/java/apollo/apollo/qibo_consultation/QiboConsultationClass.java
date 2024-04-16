@@ -10946,6 +10946,30 @@ public final class QiboConsultationClass {
         int index);
 
     /**
+     * <code>repeated .apollo.qibo_consultation.DiagnosisItem diaplay_prescription_info = 22;</code>
+     */
+    java.util.List<apollo.qibo_consultation.QiboConsultationClass.DiagnosisItem> 
+        getDiaplayPrescriptionInfoList();
+    /**
+     * <code>repeated .apollo.qibo_consultation.DiagnosisItem diaplay_prescription_info = 22;</code>
+     */
+    apollo.qibo_consultation.QiboConsultationClass.DiagnosisItem getDiaplayPrescriptionInfo(int index);
+    /**
+     * <code>repeated .apollo.qibo_consultation.DiagnosisItem diaplay_prescription_info = 22;</code>
+     */
+    int getDiaplayPrescriptionInfoCount();
+    /**
+     * <code>repeated .apollo.qibo_consultation.DiagnosisItem diaplay_prescription_info = 22;</code>
+     */
+    java.util.List<? extends apollo.qibo_consultation.QiboConsultationClass.DiagnosisItemOrBuilder> 
+        getDiaplayPrescriptionInfoOrBuilderList();
+    /**
+     * <code>repeated .apollo.qibo_consultation.DiagnosisItem diaplay_prescription_info = 22;</code>
+     */
+    apollo.qibo_consultation.QiboConsultationClass.DiagnosisItemOrBuilder getDiaplayPrescriptionInfoOrBuilder(
+        int index);
+
+    /**
      * <pre>
      * 分数
      * </pre>
@@ -11273,6 +11297,7 @@ public final class QiboConsultationClass {
       dietTherapy_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
       prescriptionInfo_ = java.util.Collections.emptyList();
+      diaplayPrescriptionInfo_ = java.util.Collections.emptyList();
       mainSuit_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
       diseaseSymptom_ =
@@ -11970,6 +11995,47 @@ public final class QiboConsultationClass {
       return prescriptionInfo_.get(index);
     }
 
+    public static final int DIAPLAY_PRESCRIPTION_INFO_FIELD_NUMBER = 22;
+    @SuppressWarnings("serial")
+    private java.util.List<apollo.qibo_consultation.QiboConsultationClass.DiagnosisItem> diaplayPrescriptionInfo_;
+    /**
+     * <code>repeated .apollo.qibo_consultation.DiagnosisItem diaplay_prescription_info = 22;</code>
+     */
+    @java.lang.Override
+    public java.util.List<apollo.qibo_consultation.QiboConsultationClass.DiagnosisItem> getDiaplayPrescriptionInfoList() {
+      return diaplayPrescriptionInfo_;
+    }
+    /**
+     * <code>repeated .apollo.qibo_consultation.DiagnosisItem diaplay_prescription_info = 22;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends apollo.qibo_consultation.QiboConsultationClass.DiagnosisItemOrBuilder> 
+        getDiaplayPrescriptionInfoOrBuilderList() {
+      return diaplayPrescriptionInfo_;
+    }
+    /**
+     * <code>repeated .apollo.qibo_consultation.DiagnosisItem diaplay_prescription_info = 22;</code>
+     */
+    @java.lang.Override
+    public int getDiaplayPrescriptionInfoCount() {
+      return diaplayPrescriptionInfo_.size();
+    }
+    /**
+     * <code>repeated .apollo.qibo_consultation.DiagnosisItem diaplay_prescription_info = 22;</code>
+     */
+    @java.lang.Override
+    public apollo.qibo_consultation.QiboConsultationClass.DiagnosisItem getDiaplayPrescriptionInfo(int index) {
+      return diaplayPrescriptionInfo_.get(index);
+    }
+    /**
+     * <code>repeated .apollo.qibo_consultation.DiagnosisItem diaplay_prescription_info = 22;</code>
+     */
+    @java.lang.Override
+    public apollo.qibo_consultation.QiboConsultationClass.DiagnosisItemOrBuilder getDiaplayPrescriptionInfoOrBuilder(
+        int index) {
+      return diaplayPrescriptionInfo_.get(index);
+    }
+
     public static final int SCORE_FIELD_NUMBER = 13;
     private float score_ = 0F;
     /**
@@ -12469,6 +12535,9 @@ public final class QiboConsultationClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(symptomPresentation_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 21, symptomPresentation_);
       }
+      for (int i = 0; i < diaplayPrescriptionInfo_.size(); i++) {
+        output.writeMessage(22, diaplayPrescriptionInfo_.get(i));
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -12618,6 +12687,10 @@ public final class QiboConsultationClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(symptomPresentation_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(21, symptomPresentation_);
       }
+      for (int i = 0; i < diaplayPrescriptionInfo_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(22, diaplayPrescriptionInfo_.get(i));
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -12657,6 +12730,8 @@ public final class QiboConsultationClass {
           .equals(other.getDietTherapyList())) return false;
       if (!getPrescriptionInfoList()
           .equals(other.getPrescriptionInfoList())) return false;
+      if (!getDiaplayPrescriptionInfoList()
+          .equals(other.getDiaplayPrescriptionInfoList())) return false;
       if (java.lang.Float.floatToIntBits(getScore())
           != java.lang.Float.floatToIntBits(
               other.getScore())) return false;
@@ -12732,6 +12807,10 @@ public final class QiboConsultationClass {
       if (getPrescriptionInfoCount() > 0) {
         hash = (37 * hash) + PRESCRIPTION_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getPrescriptionInfoList().hashCode();
+      }
+      if (getDiaplayPrescriptionInfoCount() > 0) {
+        hash = (37 * hash) + DIAPLAY_PRESCRIPTION_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getDiaplayPrescriptionInfoList().hashCode();
       }
       hash = (37 * hash) + SCORE_FIELD_NUMBER;
       hash = (53 * hash) + java.lang.Float.floatToIntBits(
@@ -12940,6 +13019,13 @@ public final class QiboConsultationClass {
           prescriptionInfoBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000800);
+        if (diaplayPrescriptionInfoBuilder_ == null) {
+          diaplayPrescriptionInfo_ = java.util.Collections.emptyList();
+        } else {
+          diaplayPrescriptionInfo_ = null;
+          diaplayPrescriptionInfoBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00001000);
         score_ = 0F;
         mainSuit_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
@@ -12958,7 +13044,7 @@ public final class QiboConsultationClass {
           externalTreats_ = null;
           externalTreatsBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00080000);
+        bitField0_ = (bitField0_ & ~0x00100000);
         symptomPresentation_ = "";
         return this;
       }
@@ -13029,15 +13115,24 @@ public final class QiboConsultationClass {
         } else {
           result.prescriptionInfo_ = prescriptionInfoBuilder_.build();
         }
-        if (((bitField0_ & 0x00040000) != 0)) {
+        if (diaplayPrescriptionInfoBuilder_ == null) {
+          if (((bitField0_ & 0x00001000) != 0)) {
+            diaplayPrescriptionInfo_ = java.util.Collections.unmodifiableList(diaplayPrescriptionInfo_);
+            bitField0_ = (bitField0_ & ~0x00001000);
+          }
+          result.diaplayPrescriptionInfo_ = diaplayPrescriptionInfo_;
+        } else {
+          result.diaplayPrescriptionInfo_ = diaplayPrescriptionInfoBuilder_.build();
+        }
+        if (((bitField0_ & 0x00080000) != 0)) {
           coding_.makeImmutable();
-          bitField0_ = (bitField0_ & ~0x00040000);
+          bitField0_ = (bitField0_ & ~0x00080000);
         }
         result.coding_ = coding_;
         if (externalTreatsBuilder_ == null) {
-          if (((bitField0_ & 0x00080000) != 0)) {
+          if (((bitField0_ & 0x00100000) != 0)) {
             externalTreats_ = java.util.Collections.unmodifiableList(externalTreats_);
-            bitField0_ = (bitField0_ & ~0x00080000);
+            bitField0_ = (bitField0_ & ~0x00100000);
           }
           result.externalTreats_ = externalTreats_;
         } else {
@@ -13078,30 +13173,30 @@ public final class QiboConsultationClass {
           dietTherapy_.makeImmutable();
           result.dietTherapy_ = dietTherapy_;
         }
-        if (((from_bitField0_ & 0x00001000) != 0)) {
+        if (((from_bitField0_ & 0x00002000) != 0)) {
           result.score_ = score_;
         }
-        if (((from_bitField0_ & 0x00002000) != 0)) {
+        if (((from_bitField0_ & 0x00004000) != 0)) {
           mainSuit_.makeImmutable();
           result.mainSuit_ = mainSuit_;
         }
-        if (((from_bitField0_ & 0x00004000) != 0)) {
+        if (((from_bitField0_ & 0x00008000) != 0)) {
           diseaseSymptom_.makeImmutable();
           result.diseaseSymptom_ = diseaseSymptom_;
         }
-        if (((from_bitField0_ & 0x00008000) != 0)) {
+        if (((from_bitField0_ & 0x00010000) != 0)) {
           coatedTongue_.makeImmutable();
           result.coatedTongue_ = coatedTongue_;
         }
-        if (((from_bitField0_ & 0x00010000) != 0)) {
+        if (((from_bitField0_ & 0x00020000) != 0)) {
           tongueQuality_.makeImmutable();
           result.tongueQuality_ = tongueQuality_;
         }
-        if (((from_bitField0_ & 0x00020000) != 0)) {
+        if (((from_bitField0_ & 0x00040000) != 0)) {
           pulsePattern_.makeImmutable();
           result.pulsePattern_ = pulsePattern_;
         }
-        if (((from_bitField0_ & 0x00100000) != 0)) {
+        if (((from_bitField0_ & 0x00200000) != 0)) {
           result.symptomPresentation_ = symptomPresentation_;
         }
       }
@@ -13329,13 +13424,39 @@ public final class QiboConsultationClass {
             }
           }
         }
+        if (diaplayPrescriptionInfoBuilder_ == null) {
+          if (!other.diaplayPrescriptionInfo_.isEmpty()) {
+            if (diaplayPrescriptionInfo_.isEmpty()) {
+              diaplayPrescriptionInfo_ = other.diaplayPrescriptionInfo_;
+              bitField0_ = (bitField0_ & ~0x00001000);
+            } else {
+              ensureDiaplayPrescriptionInfoIsMutable();
+              diaplayPrescriptionInfo_.addAll(other.diaplayPrescriptionInfo_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.diaplayPrescriptionInfo_.isEmpty()) {
+            if (diaplayPrescriptionInfoBuilder_.isEmpty()) {
+              diaplayPrescriptionInfoBuilder_.dispose();
+              diaplayPrescriptionInfoBuilder_ = null;
+              diaplayPrescriptionInfo_ = other.diaplayPrescriptionInfo_;
+              bitField0_ = (bitField0_ & ~0x00001000);
+              diaplayPrescriptionInfoBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getDiaplayPrescriptionInfoFieldBuilder() : null;
+            } else {
+              diaplayPrescriptionInfoBuilder_.addAllMessages(other.diaplayPrescriptionInfo_);
+            }
+          }
+        }
         if (other.getScore() != 0F) {
           setScore(other.getScore());
         }
         if (!other.mainSuit_.isEmpty()) {
           if (mainSuit_.isEmpty()) {
             mainSuit_ = other.mainSuit_;
-            bitField0_ |= 0x00002000;
+            bitField0_ |= 0x00004000;
           } else {
             ensureMainSuitIsMutable();
             mainSuit_.addAll(other.mainSuit_);
@@ -13345,7 +13466,7 @@ public final class QiboConsultationClass {
         if (!other.diseaseSymptom_.isEmpty()) {
           if (diseaseSymptom_.isEmpty()) {
             diseaseSymptom_ = other.diseaseSymptom_;
-            bitField0_ |= 0x00004000;
+            bitField0_ |= 0x00008000;
           } else {
             ensureDiseaseSymptomIsMutable();
             diseaseSymptom_.addAll(other.diseaseSymptom_);
@@ -13355,7 +13476,7 @@ public final class QiboConsultationClass {
         if (!other.coatedTongue_.isEmpty()) {
           if (coatedTongue_.isEmpty()) {
             coatedTongue_ = other.coatedTongue_;
-            bitField0_ |= 0x00008000;
+            bitField0_ |= 0x00010000;
           } else {
             ensureCoatedTongueIsMutable();
             coatedTongue_.addAll(other.coatedTongue_);
@@ -13365,7 +13486,7 @@ public final class QiboConsultationClass {
         if (!other.tongueQuality_.isEmpty()) {
           if (tongueQuality_.isEmpty()) {
             tongueQuality_ = other.tongueQuality_;
-            bitField0_ |= 0x00010000;
+            bitField0_ |= 0x00020000;
           } else {
             ensureTongueQualityIsMutable();
             tongueQuality_.addAll(other.tongueQuality_);
@@ -13375,7 +13496,7 @@ public final class QiboConsultationClass {
         if (!other.pulsePattern_.isEmpty()) {
           if (pulsePattern_.isEmpty()) {
             pulsePattern_ = other.pulsePattern_;
-            bitField0_ |= 0x00020000;
+            bitField0_ |= 0x00040000;
           } else {
             ensurePulsePatternIsMutable();
             pulsePattern_.addAll(other.pulsePattern_);
@@ -13385,7 +13506,7 @@ public final class QiboConsultationClass {
         if (!other.coding_.isEmpty()) {
           if (coding_.isEmpty()) {
             coding_ = other.coding_;
-            bitField0_ = (bitField0_ & ~0x00040000);
+            bitField0_ = (bitField0_ & ~0x00080000);
           } else {
             ensureCodingIsMutable();
             coding_.addAll(other.coding_);
@@ -13396,7 +13517,7 @@ public final class QiboConsultationClass {
           if (!other.externalTreats_.isEmpty()) {
             if (externalTreats_.isEmpty()) {
               externalTreats_ = other.externalTreats_;
-              bitField0_ = (bitField0_ & ~0x00080000);
+              bitField0_ = (bitField0_ & ~0x00100000);
             } else {
               ensureExternalTreatsIsMutable();
               externalTreats_.addAll(other.externalTreats_);
@@ -13409,7 +13530,7 @@ public final class QiboConsultationClass {
               externalTreatsBuilder_.dispose();
               externalTreatsBuilder_ = null;
               externalTreats_ = other.externalTreats_;
-              bitField0_ = (bitField0_ & ~0x00080000);
+              bitField0_ = (bitField0_ & ~0x00100000);
               externalTreatsBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getExternalTreatsFieldBuilder() : null;
@@ -13420,7 +13541,7 @@ public final class QiboConsultationClass {
         }
         if (!other.getSymptomPresentation().isEmpty()) {
           symptomPresentation_ = other.symptomPresentation_;
-          bitField0_ |= 0x00100000;
+          bitField0_ |= 0x00200000;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -13550,7 +13671,7 @@ public final class QiboConsultationClass {
               } // case 98
               case 109: {
                 score_ = input.readFloat();
-                bitField0_ |= 0x00001000;
+                bitField0_ |= 0x00002000;
                 break;
               } // case 109
               case 114: {
@@ -13614,9 +13735,22 @@ public final class QiboConsultationClass {
               } // case 162
               case 170: {
                 symptomPresentation_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00100000;
+                bitField0_ |= 0x00200000;
                 break;
               } // case 170
+              case 178: {
+                apollo.qibo_consultation.QiboConsultationClass.DiagnosisItem m =
+                    input.readMessage(
+                        apollo.qibo_consultation.QiboConsultationClass.DiagnosisItem.parser(),
+                        extensionRegistry);
+                if (diaplayPrescriptionInfoBuilder_ == null) {
+                  ensureDiaplayPrescriptionInfoIsMutable();
+                  diaplayPrescriptionInfo_.add(m);
+                } else {
+                  diaplayPrescriptionInfoBuilder_.addMessage(m);
+                }
+                break;
+              } // case 178
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -16003,6 +16137,246 @@ public final class QiboConsultationClass {
         return prescriptionInfoBuilder_;
       }
 
+      private java.util.List<apollo.qibo_consultation.QiboConsultationClass.DiagnosisItem> diaplayPrescriptionInfo_ =
+        java.util.Collections.emptyList();
+      private void ensureDiaplayPrescriptionInfoIsMutable() {
+        if (!((bitField0_ & 0x00001000) != 0)) {
+          diaplayPrescriptionInfo_ = new java.util.ArrayList<apollo.qibo_consultation.QiboConsultationClass.DiagnosisItem>(diaplayPrescriptionInfo_);
+          bitField0_ |= 0x00001000;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.qibo_consultation.QiboConsultationClass.DiagnosisItem, apollo.qibo_consultation.QiboConsultationClass.DiagnosisItem.Builder, apollo.qibo_consultation.QiboConsultationClass.DiagnosisItemOrBuilder> diaplayPrescriptionInfoBuilder_;
+
+      /**
+       * <code>repeated .apollo.qibo_consultation.DiagnosisItem diaplay_prescription_info = 22;</code>
+       */
+      public java.util.List<apollo.qibo_consultation.QiboConsultationClass.DiagnosisItem> getDiaplayPrescriptionInfoList() {
+        if (diaplayPrescriptionInfoBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(diaplayPrescriptionInfo_);
+        } else {
+          return diaplayPrescriptionInfoBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.DiagnosisItem diaplay_prescription_info = 22;</code>
+       */
+      public int getDiaplayPrescriptionInfoCount() {
+        if (diaplayPrescriptionInfoBuilder_ == null) {
+          return diaplayPrescriptionInfo_.size();
+        } else {
+          return diaplayPrescriptionInfoBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.DiagnosisItem diaplay_prescription_info = 22;</code>
+       */
+      public apollo.qibo_consultation.QiboConsultationClass.DiagnosisItem getDiaplayPrescriptionInfo(int index) {
+        if (diaplayPrescriptionInfoBuilder_ == null) {
+          return diaplayPrescriptionInfo_.get(index);
+        } else {
+          return diaplayPrescriptionInfoBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.DiagnosisItem diaplay_prescription_info = 22;</code>
+       */
+      public Builder setDiaplayPrescriptionInfo(
+          int index, apollo.qibo_consultation.QiboConsultationClass.DiagnosisItem value) {
+        if (diaplayPrescriptionInfoBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureDiaplayPrescriptionInfoIsMutable();
+          diaplayPrescriptionInfo_.set(index, value);
+          onChanged();
+        } else {
+          diaplayPrescriptionInfoBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.DiagnosisItem diaplay_prescription_info = 22;</code>
+       */
+      public Builder setDiaplayPrescriptionInfo(
+          int index, apollo.qibo_consultation.QiboConsultationClass.DiagnosisItem.Builder builderForValue) {
+        if (diaplayPrescriptionInfoBuilder_ == null) {
+          ensureDiaplayPrescriptionInfoIsMutable();
+          diaplayPrescriptionInfo_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          diaplayPrescriptionInfoBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.DiagnosisItem diaplay_prescription_info = 22;</code>
+       */
+      public Builder addDiaplayPrescriptionInfo(apollo.qibo_consultation.QiboConsultationClass.DiagnosisItem value) {
+        if (diaplayPrescriptionInfoBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureDiaplayPrescriptionInfoIsMutable();
+          diaplayPrescriptionInfo_.add(value);
+          onChanged();
+        } else {
+          diaplayPrescriptionInfoBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.DiagnosisItem diaplay_prescription_info = 22;</code>
+       */
+      public Builder addDiaplayPrescriptionInfo(
+          int index, apollo.qibo_consultation.QiboConsultationClass.DiagnosisItem value) {
+        if (diaplayPrescriptionInfoBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureDiaplayPrescriptionInfoIsMutable();
+          diaplayPrescriptionInfo_.add(index, value);
+          onChanged();
+        } else {
+          diaplayPrescriptionInfoBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.DiagnosisItem diaplay_prescription_info = 22;</code>
+       */
+      public Builder addDiaplayPrescriptionInfo(
+          apollo.qibo_consultation.QiboConsultationClass.DiagnosisItem.Builder builderForValue) {
+        if (diaplayPrescriptionInfoBuilder_ == null) {
+          ensureDiaplayPrescriptionInfoIsMutable();
+          diaplayPrescriptionInfo_.add(builderForValue.build());
+          onChanged();
+        } else {
+          diaplayPrescriptionInfoBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.DiagnosisItem diaplay_prescription_info = 22;</code>
+       */
+      public Builder addDiaplayPrescriptionInfo(
+          int index, apollo.qibo_consultation.QiboConsultationClass.DiagnosisItem.Builder builderForValue) {
+        if (diaplayPrescriptionInfoBuilder_ == null) {
+          ensureDiaplayPrescriptionInfoIsMutable();
+          diaplayPrescriptionInfo_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          diaplayPrescriptionInfoBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.DiagnosisItem diaplay_prescription_info = 22;</code>
+       */
+      public Builder addAllDiaplayPrescriptionInfo(
+          java.lang.Iterable<? extends apollo.qibo_consultation.QiboConsultationClass.DiagnosisItem> values) {
+        if (diaplayPrescriptionInfoBuilder_ == null) {
+          ensureDiaplayPrescriptionInfoIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, diaplayPrescriptionInfo_);
+          onChanged();
+        } else {
+          diaplayPrescriptionInfoBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.DiagnosisItem diaplay_prescription_info = 22;</code>
+       */
+      public Builder clearDiaplayPrescriptionInfo() {
+        if (diaplayPrescriptionInfoBuilder_ == null) {
+          diaplayPrescriptionInfo_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00001000);
+          onChanged();
+        } else {
+          diaplayPrescriptionInfoBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.DiagnosisItem diaplay_prescription_info = 22;</code>
+       */
+      public Builder removeDiaplayPrescriptionInfo(int index) {
+        if (diaplayPrescriptionInfoBuilder_ == null) {
+          ensureDiaplayPrescriptionInfoIsMutable();
+          diaplayPrescriptionInfo_.remove(index);
+          onChanged();
+        } else {
+          diaplayPrescriptionInfoBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.DiagnosisItem diaplay_prescription_info = 22;</code>
+       */
+      public apollo.qibo_consultation.QiboConsultationClass.DiagnosisItem.Builder getDiaplayPrescriptionInfoBuilder(
+          int index) {
+        return getDiaplayPrescriptionInfoFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.DiagnosisItem diaplay_prescription_info = 22;</code>
+       */
+      public apollo.qibo_consultation.QiboConsultationClass.DiagnosisItemOrBuilder getDiaplayPrescriptionInfoOrBuilder(
+          int index) {
+        if (diaplayPrescriptionInfoBuilder_ == null) {
+          return diaplayPrescriptionInfo_.get(index);  } else {
+          return diaplayPrescriptionInfoBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.DiagnosisItem diaplay_prescription_info = 22;</code>
+       */
+      public java.util.List<? extends apollo.qibo_consultation.QiboConsultationClass.DiagnosisItemOrBuilder> 
+           getDiaplayPrescriptionInfoOrBuilderList() {
+        if (diaplayPrescriptionInfoBuilder_ != null) {
+          return diaplayPrescriptionInfoBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(diaplayPrescriptionInfo_);
+        }
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.DiagnosisItem diaplay_prescription_info = 22;</code>
+       */
+      public apollo.qibo_consultation.QiboConsultationClass.DiagnosisItem.Builder addDiaplayPrescriptionInfoBuilder() {
+        return getDiaplayPrescriptionInfoFieldBuilder().addBuilder(
+            apollo.qibo_consultation.QiboConsultationClass.DiagnosisItem.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.DiagnosisItem diaplay_prescription_info = 22;</code>
+       */
+      public apollo.qibo_consultation.QiboConsultationClass.DiagnosisItem.Builder addDiaplayPrescriptionInfoBuilder(
+          int index) {
+        return getDiaplayPrescriptionInfoFieldBuilder().addBuilder(
+            index, apollo.qibo_consultation.QiboConsultationClass.DiagnosisItem.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.DiagnosisItem diaplay_prescription_info = 22;</code>
+       */
+      public java.util.List<apollo.qibo_consultation.QiboConsultationClass.DiagnosisItem.Builder> 
+           getDiaplayPrescriptionInfoBuilderList() {
+        return getDiaplayPrescriptionInfoFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.qibo_consultation.QiboConsultationClass.DiagnosisItem, apollo.qibo_consultation.QiboConsultationClass.DiagnosisItem.Builder, apollo.qibo_consultation.QiboConsultationClass.DiagnosisItemOrBuilder> 
+          getDiaplayPrescriptionInfoFieldBuilder() {
+        if (diaplayPrescriptionInfoBuilder_ == null) {
+          diaplayPrescriptionInfoBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.qibo_consultation.QiboConsultationClass.DiagnosisItem, apollo.qibo_consultation.QiboConsultationClass.DiagnosisItem.Builder, apollo.qibo_consultation.QiboConsultationClass.DiagnosisItemOrBuilder>(
+                  diaplayPrescriptionInfo_,
+                  ((bitField0_ & 0x00001000) != 0),
+                  getParentForChildren(),
+                  isClean());
+          diaplayPrescriptionInfo_ = null;
+        }
+        return diaplayPrescriptionInfoBuilder_;
+      }
+
       private float score_ ;
       /**
        * <pre>
@@ -16028,7 +16402,7 @@ public final class QiboConsultationClass {
       public Builder setScore(float value) {
 
         score_ = value;
-        bitField0_ |= 0x00001000;
+        bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
@@ -16041,7 +16415,7 @@ public final class QiboConsultationClass {
        * @return This builder for chaining.
        */
       public Builder clearScore() {
-        bitField0_ = (bitField0_ & ~0x00001000);
+        bitField0_ = (bitField0_ & ~0x00002000);
         score_ = 0F;
         onChanged();
         return this;
@@ -16053,7 +16427,7 @@ public final class QiboConsultationClass {
         if (!mainSuit_.isModifiable()) {
           mainSuit_ = new com.google.protobuf.LazyStringArrayList(mainSuit_);
         }
-        bitField0_ |= 0x00002000;
+        bitField0_ |= 0x00004000;
       }
       /**
        * <pre>
@@ -16119,7 +16493,7 @@ public final class QiboConsultationClass {
         if (value == null) { throw new NullPointerException(); }
         ensureMainSuitIsMutable();
         mainSuit_.set(index, value);
-        bitField0_ |= 0x00002000;
+        bitField0_ |= 0x00004000;
         onChanged();
         return this;
       }
@@ -16137,7 +16511,7 @@ public final class QiboConsultationClass {
         if (value == null) { throw new NullPointerException(); }
         ensureMainSuitIsMutable();
         mainSuit_.add(value);
-        bitField0_ |= 0x00002000;
+        bitField0_ |= 0x00004000;
         onChanged();
         return this;
       }
@@ -16155,7 +16529,7 @@ public final class QiboConsultationClass {
         ensureMainSuitIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, mainSuit_);
-        bitField0_ |= 0x00002000;
+        bitField0_ |= 0x00004000;
         onChanged();
         return this;
       }
@@ -16170,7 +16544,7 @@ public final class QiboConsultationClass {
       public Builder clearMainSuit() {
         mainSuit_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-        bitField0_ = (bitField0_ & ~0x00002000);;
+        bitField0_ = (bitField0_ & ~0x00004000);;
         onChanged();
         return this;
       }
@@ -16189,7 +16563,7 @@ public final class QiboConsultationClass {
         checkByteStringIsUtf8(value);
         ensureMainSuitIsMutable();
         mainSuit_.add(value);
-        bitField0_ |= 0x00002000;
+        bitField0_ |= 0x00004000;
         onChanged();
         return this;
       }
@@ -16200,7 +16574,7 @@ public final class QiboConsultationClass {
         if (!diseaseSymptom_.isModifiable()) {
           diseaseSymptom_ = new com.google.protobuf.LazyStringArrayList(diseaseSymptom_);
         }
-        bitField0_ |= 0x00004000;
+        bitField0_ |= 0x00008000;
       }
       /**
        * <pre>
@@ -16266,7 +16640,7 @@ public final class QiboConsultationClass {
         if (value == null) { throw new NullPointerException(); }
         ensureDiseaseSymptomIsMutable();
         diseaseSymptom_.set(index, value);
-        bitField0_ |= 0x00004000;
+        bitField0_ |= 0x00008000;
         onChanged();
         return this;
       }
@@ -16284,7 +16658,7 @@ public final class QiboConsultationClass {
         if (value == null) { throw new NullPointerException(); }
         ensureDiseaseSymptomIsMutable();
         diseaseSymptom_.add(value);
-        bitField0_ |= 0x00004000;
+        bitField0_ |= 0x00008000;
         onChanged();
         return this;
       }
@@ -16302,7 +16676,7 @@ public final class QiboConsultationClass {
         ensureDiseaseSymptomIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, diseaseSymptom_);
-        bitField0_ |= 0x00004000;
+        bitField0_ |= 0x00008000;
         onChanged();
         return this;
       }
@@ -16317,7 +16691,7 @@ public final class QiboConsultationClass {
       public Builder clearDiseaseSymptom() {
         diseaseSymptom_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-        bitField0_ = (bitField0_ & ~0x00004000);;
+        bitField0_ = (bitField0_ & ~0x00008000);;
         onChanged();
         return this;
       }
@@ -16336,7 +16710,7 @@ public final class QiboConsultationClass {
         checkByteStringIsUtf8(value);
         ensureDiseaseSymptomIsMutable();
         diseaseSymptom_.add(value);
-        bitField0_ |= 0x00004000;
+        bitField0_ |= 0x00008000;
         onChanged();
         return this;
       }
@@ -16347,7 +16721,7 @@ public final class QiboConsultationClass {
         if (!coatedTongue_.isModifiable()) {
           coatedTongue_ = new com.google.protobuf.LazyStringArrayList(coatedTongue_);
         }
-        bitField0_ |= 0x00008000;
+        bitField0_ |= 0x00010000;
       }
       /**
        * <pre>
@@ -16413,7 +16787,7 @@ public final class QiboConsultationClass {
         if (value == null) { throw new NullPointerException(); }
         ensureCoatedTongueIsMutable();
         coatedTongue_.set(index, value);
-        bitField0_ |= 0x00008000;
+        bitField0_ |= 0x00010000;
         onChanged();
         return this;
       }
@@ -16431,7 +16805,7 @@ public final class QiboConsultationClass {
         if (value == null) { throw new NullPointerException(); }
         ensureCoatedTongueIsMutable();
         coatedTongue_.add(value);
-        bitField0_ |= 0x00008000;
+        bitField0_ |= 0x00010000;
         onChanged();
         return this;
       }
@@ -16449,7 +16823,7 @@ public final class QiboConsultationClass {
         ensureCoatedTongueIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, coatedTongue_);
-        bitField0_ |= 0x00008000;
+        bitField0_ |= 0x00010000;
         onChanged();
         return this;
       }
@@ -16464,7 +16838,7 @@ public final class QiboConsultationClass {
       public Builder clearCoatedTongue() {
         coatedTongue_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-        bitField0_ = (bitField0_ & ~0x00008000);;
+        bitField0_ = (bitField0_ & ~0x00010000);;
         onChanged();
         return this;
       }
@@ -16483,7 +16857,7 @@ public final class QiboConsultationClass {
         checkByteStringIsUtf8(value);
         ensureCoatedTongueIsMutable();
         coatedTongue_.add(value);
-        bitField0_ |= 0x00008000;
+        bitField0_ |= 0x00010000;
         onChanged();
         return this;
       }
@@ -16494,7 +16868,7 @@ public final class QiboConsultationClass {
         if (!tongueQuality_.isModifiable()) {
           tongueQuality_ = new com.google.protobuf.LazyStringArrayList(tongueQuality_);
         }
-        bitField0_ |= 0x00010000;
+        bitField0_ |= 0x00020000;
       }
       /**
        * <pre>
@@ -16560,7 +16934,7 @@ public final class QiboConsultationClass {
         if (value == null) { throw new NullPointerException(); }
         ensureTongueQualityIsMutable();
         tongueQuality_.set(index, value);
-        bitField0_ |= 0x00010000;
+        bitField0_ |= 0x00020000;
         onChanged();
         return this;
       }
@@ -16578,7 +16952,7 @@ public final class QiboConsultationClass {
         if (value == null) { throw new NullPointerException(); }
         ensureTongueQualityIsMutable();
         tongueQuality_.add(value);
-        bitField0_ |= 0x00010000;
+        bitField0_ |= 0x00020000;
         onChanged();
         return this;
       }
@@ -16596,7 +16970,7 @@ public final class QiboConsultationClass {
         ensureTongueQualityIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, tongueQuality_);
-        bitField0_ |= 0x00010000;
+        bitField0_ |= 0x00020000;
         onChanged();
         return this;
       }
@@ -16611,7 +16985,7 @@ public final class QiboConsultationClass {
       public Builder clearTongueQuality() {
         tongueQuality_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-        bitField0_ = (bitField0_ & ~0x00010000);;
+        bitField0_ = (bitField0_ & ~0x00020000);;
         onChanged();
         return this;
       }
@@ -16630,7 +17004,7 @@ public final class QiboConsultationClass {
         checkByteStringIsUtf8(value);
         ensureTongueQualityIsMutable();
         tongueQuality_.add(value);
-        bitField0_ |= 0x00010000;
+        bitField0_ |= 0x00020000;
         onChanged();
         return this;
       }
@@ -16641,7 +17015,7 @@ public final class QiboConsultationClass {
         if (!pulsePattern_.isModifiable()) {
           pulsePattern_ = new com.google.protobuf.LazyStringArrayList(pulsePattern_);
         }
-        bitField0_ |= 0x00020000;
+        bitField0_ |= 0x00040000;
       }
       /**
        * <pre>
@@ -16707,7 +17081,7 @@ public final class QiboConsultationClass {
         if (value == null) { throw new NullPointerException(); }
         ensurePulsePatternIsMutable();
         pulsePattern_.set(index, value);
-        bitField0_ |= 0x00020000;
+        bitField0_ |= 0x00040000;
         onChanged();
         return this;
       }
@@ -16725,7 +17099,7 @@ public final class QiboConsultationClass {
         if (value == null) { throw new NullPointerException(); }
         ensurePulsePatternIsMutable();
         pulsePattern_.add(value);
-        bitField0_ |= 0x00020000;
+        bitField0_ |= 0x00040000;
         onChanged();
         return this;
       }
@@ -16743,7 +17117,7 @@ public final class QiboConsultationClass {
         ensurePulsePatternIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, pulsePattern_);
-        bitField0_ |= 0x00020000;
+        bitField0_ |= 0x00040000;
         onChanged();
         return this;
       }
@@ -16758,7 +17132,7 @@ public final class QiboConsultationClass {
       public Builder clearPulsePattern() {
         pulsePattern_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-        bitField0_ = (bitField0_ & ~0x00020000);;
+        bitField0_ = (bitField0_ & ~0x00040000);;
         onChanged();
         return this;
       }
@@ -16777,16 +17151,16 @@ public final class QiboConsultationClass {
         checkByteStringIsUtf8(value);
         ensurePulsePatternIsMutable();
         pulsePattern_.add(value);
-        bitField0_ |= 0x00020000;
+        bitField0_ |= 0x00040000;
         onChanged();
         return this;
       }
 
       private com.google.protobuf.Internal.LongList coding_ = emptyLongList();
       private void ensureCodingIsMutable() {
-        if (!((bitField0_ & 0x00040000) != 0)) {
+        if (!((bitField0_ & 0x00080000) != 0)) {
           coding_ = mutableCopy(coding_);
-          bitField0_ |= 0x00040000;
+          bitField0_ |= 0x00080000;
         }
       }
       /**
@@ -16795,7 +17169,7 @@ public final class QiboConsultationClass {
        */
       public java.util.List<java.lang.Long>
           getCodingList() {
-        return ((bitField0_ & 0x00040000) != 0) ?
+        return ((bitField0_ & 0x00080000) != 0) ?
                  java.util.Collections.unmodifiableList(coding_) : coding_;
       }
       /**
@@ -16858,7 +17232,7 @@ public final class QiboConsultationClass {
        */
       public Builder clearCoding() {
         coding_ = emptyLongList();
-        bitField0_ = (bitField0_ & ~0x00040000);
+        bitField0_ = (bitField0_ & ~0x00080000);
         onChanged();
         return this;
       }
@@ -16866,9 +17240,9 @@ public final class QiboConsultationClass {
       private java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan> externalTreats_ =
         java.util.Collections.emptyList();
       private void ensureExternalTreatsIsMutable() {
-        if (!((bitField0_ & 0x00080000) != 0)) {
+        if (!((bitField0_ & 0x00100000) != 0)) {
           externalTreats_ = new java.util.ArrayList<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan>(externalTreats_);
-          bitField0_ |= 0x00080000;
+          bitField0_ |= 0x00100000;
          }
       }
 
@@ -17062,7 +17436,7 @@ public final class QiboConsultationClass {
       public Builder clearExternalTreats() {
         if (externalTreatsBuilder_ == null) {
           externalTreats_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00080000);
+          bitField0_ = (bitField0_ & ~0x00100000);
           onChanged();
         } else {
           externalTreatsBuilder_.clear();
@@ -17167,7 +17541,7 @@ public final class QiboConsultationClass {
           externalTreatsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.Builder, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanOrBuilder>(
                   externalTreats_,
-                  ((bitField0_ & 0x00080000) != 0),
+                  ((bitField0_ & 0x00100000) != 0),
                   getParentForChildren(),
                   isClean());
           externalTreats_ = null;
@@ -17230,7 +17604,7 @@ public final class QiboConsultationClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         symptomPresentation_ = value;
-        bitField0_ |= 0x00100000;
+        bitField0_ |= 0x00200000;
         onChanged();
         return this;
       }
@@ -17244,7 +17618,7 @@ public final class QiboConsultationClass {
        */
       public Builder clearSymptomPresentation() {
         symptomPresentation_ = getDefaultInstance().getSymptomPresentation();
-        bitField0_ = (bitField0_ & ~0x00100000);
+        bitField0_ = (bitField0_ & ~0x00200000);
         onChanged();
         return this;
       }
@@ -17262,7 +17636,7 @@ public final class QiboConsultationClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         symptomPresentation_ = value;
-        bitField0_ |= 0x00100000;
+        bitField0_ |= 0x00200000;
         onChanged();
         return this;
       }
@@ -25435,7 +25809,7 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
       "end\0229\n\014ai_recommend\030\002 \003(\0132#.apollo.qibo_" +
       "consultation.Recommend\022\017\n\007summary\030\003 \003(\t\022" +
       ">\n\021teaching_material\030\004 \003(\0132#.apollo.qibo" +
-      "_consultation.Recommend\"\320\005\n\tRecommend\022\027\n" +
+      "_consultation.Recommend\"\234\006\n\tRecommend\022\027\n" +
       "\017medical_records\030\001 \001(\t\0228\n\007symptom\030\002 \003(\0132" +
       "\'.apollo.qibo_consultation.DiagnosisItem" +
       "\022E\n\024chinese_disease_name\030\003 \003(\0132\'.apollo." +
@@ -25447,66 +25821,68 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
       "edicine\030\t \003(\t\022\032\n\022external_treatment\030\n \003(" +
       "\t\022\024\n\014diet_therapy\030\013 \003(\t\022B\n\021prescription_" +
       "info\030\014 \003(\0132\'.apollo.qibo_consultation.Di" +
-      "agnosisItem\022\r\n\005score\030\r \001(\002\022\021\n\tmain_suit\030" +
-      "\016 \003(\t\022\027\n\017disease_symptom\030\017 \003(\t\022\025\n\rcoated" +
-      "_tongue\030\020 \003(\t\022\026\n\016tongue_quality\030\021 \003(\t\022\025\n" +
-      "\rpulse_pattern\030\022 \003(\t\022\016\n\006coding\030\024 \003(\003\022N\n\017" +
-      "external_treats\030\023 \003(\01325.apollo.external_" +
-      "treatment_plan.ExternalTreatmentPlan\022\034\n\024" +
-      "symptom_presentation\030\025 \001(\t\"\320\001\n\rDiagnosis" +
-      "Item\022\n\n\002id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\r\n\005value\030" +
-      "\003 \001(\002\022\r\n\005units\030\004 \001(\t\022\r\n\005usage\030\005 \003(\t\0225\n\004d" +
-      "ata\030\006 \003(\0132\'.apollo.qibo_consultation.Dia" +
-      "gnosisItem\022A\n\020decocting_method\030\007 \003(\0132\'.a" +
-      "pollo.qibo_consultation.DiagnosisItem\"\211\002" +
-      "\n\022QiboFeedbackRecord\022\n\n\002id\030\001 \001(\003\022\017\n\007cont" +
-      "ent\030\002 \001(\t\022\033\n\023medical_record_info\030\003 \001(\t\022\016" +
-      "\n\006status\030\010 \001(\003\022\020\n\010username\030\004 \001(\t\022\026\n\016mech" +
-      "anism_code\030\005 \001(\t\022\026\n\016mechanism_name\030\006 \001(\t" +
-      "\022\023\n\013create_time\030\007 \001(\t\022\023\n\013update_time\030\t \001" +
-      "(\t\022\022\n\npatient_id\030\n \001(\t\022\024\n\014patient_name\030\013" +
-      " \001(\t\022\023\n\013patient_age\030\014 \001(\003\"0\n\032GetLastChec" +
-      "ksStatusRequest\022\022\n\npatient_id\030\001 \001(\t\"Q\n\033G" +
-      "etLastChecksStatusResponse\0222\n\005items\030\001 \003(" +
-      "\0132#.apollo.qibo_consultation.CheckInfo\"A" +
-      "\n\tCheckInfo\022\020\n\010check_id\030\001 \001(\t\022\016\n\006status\030" +
-      "\002 \001(\003\022\022\n\ncheck_type\030\003 \001(\003\"5\n\021ParticipleR" +
-      "equest\022\020\n\010contents\030\001 \003(\t\022\016\n\006source\030\002 \001(\003" +
-      "\"\271\001\n\022ParticipleResponse\022H\n\006result\030\001 \003(\0132" +
-      "8.apollo.qibo_consultation.ParticipleRes" +
-      "ponse.ResultEntry\032Y\n\013ResultEntry\022\013\n\003key\030" +
-      "\001 \001(\t\0229\n\005value\030\002 \001(\0132*.apollo.qibo_consu" +
-      "ltation.MainSuitResponse:\0028\0012\252\010\n\027QiboCon" +
-      "sultationService\022\217\001\n\014Consultation\022-.apol" +
+      "agnosisItem\022J\n\031diaplay_prescription_info" +
+      "\030\026 \003(\0132\'.apollo.qibo_consultation.Diagno" +
+      "sisItem\022\r\n\005score\030\r \001(\002\022\021\n\tmain_suit\030\016 \003(" +
+      "\t\022\027\n\017disease_symptom\030\017 \003(\t\022\025\n\rcoated_ton" +
+      "gue\030\020 \003(\t\022\026\n\016tongue_quality\030\021 \003(\t\022\025\n\rpul" +
+      "se_pattern\030\022 \003(\t\022\016\n\006coding\030\024 \003(\003\022N\n\017exte" +
+      "rnal_treats\030\023 \003(\01325.apollo.external_trea" +
+      "tment_plan.ExternalTreatmentPlan\022\034\n\024symp" +
+      "tom_presentation\030\025 \001(\t\"\320\001\n\rDiagnosisItem" +
+      "\022\n\n\002id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\r\n\005value\030\003 \001(" +
+      "\002\022\r\n\005units\030\004 \001(\t\022\r\n\005usage\030\005 \003(\t\0225\n\004data\030" +
+      "\006 \003(\0132\'.apollo.qibo_consultation.Diagnos" +
+      "isItem\022A\n\020decocting_method\030\007 \003(\0132\'.apoll" +
+      "o.qibo_consultation.DiagnosisItem\"\211\002\n\022Qi" +
+      "boFeedbackRecord\022\n\n\002id\030\001 \001(\003\022\017\n\007content\030" +
+      "\002 \001(\t\022\033\n\023medical_record_info\030\003 \001(\t\022\016\n\006st" +
+      "atus\030\010 \001(\003\022\020\n\010username\030\004 \001(\t\022\026\n\016mechanis" +
+      "m_code\030\005 \001(\t\022\026\n\016mechanism_name\030\006 \001(\t\022\023\n\013" +
+      "create_time\030\007 \001(\t\022\023\n\013update_time\030\t \001(\t\022\022" +
+      "\n\npatient_id\030\n \001(\t\022\024\n\014patient_name\030\013 \001(\t" +
+      "\022\023\n\013patient_age\030\014 \001(\003\"0\n\032GetLastChecksSt" +
+      "atusRequest\022\022\n\npatient_id\030\001 \001(\t\"Q\n\033GetLa" +
+      "stChecksStatusResponse\0222\n\005items\030\001 \003(\0132#." +
+      "apollo.qibo_consultation.CheckInfo\"A\n\tCh" +
+      "eckInfo\022\020\n\010check_id\030\001 \001(\t\022\016\n\006status\030\002 \001(" +
+      "\003\022\022\n\ncheck_type\030\003 \001(\003\"5\n\021ParticipleReque" +
+      "st\022\020\n\010contents\030\001 \003(\t\022\016\n\006source\030\002 \001(\003\"\271\001\n" +
+      "\022ParticipleResponse\022H\n\006result\030\001 \003(\01328.ap" +
+      "ollo.qibo_consultation.ParticipleRespons" +
+      "e.ResultEntry\032Y\n\013ResultEntry\022\013\n\003key\030\001 \001(" +
+      "\t\0229\n\005value\030\002 \001(\0132*.apollo.qibo_consultat" +
+      "ion.MainSuitResponse:\0028\0012\252\010\n\027QiboConsult" +
+      "ationService\022\217\001\n\014Consultation\022-.apollo.q" +
+      "ibo_consultation.ConsultationRequest\032..a" +
+      "pollo.qibo_consultation.ConsultationResp" +
+      "onse\" \202\323\344\223\002\032\"\025/v1/qibo/consultation:\001*\022\212" +
+      "\001\n\010MainSuit\022).apollo.qibo_consultation.M" +
+      "ainSuitRequest\032*.apollo.qibo_consultatio" +
+      "n.MainSuitResponse\"\'\202\323\344\223\002!\022\037/v1/qibo/con" +
+      "sultation/main_suit\022\237\001\n\tDiagnosis\022-.apol" +
       "lo.qibo_consultation.ConsultationRequest" +
-      "\032..apollo.qibo_consultation.Consultation" +
-      "Response\" \202\323\344\223\002\032\"\025/v1/qibo/consultation:" +
-      "\001*\022\212\001\n\010MainSuit\022).apollo.qibo_consultati" +
-      "on.MainSuitRequest\032*.apollo.qibo_consult" +
-      "ation.MainSuitResponse\"\'\202\323\344\223\002!\022\037/v1/qibo" +
-      "/consultation/main_suit\022\237\001\n\tDiagnosis\022-." +
-      "apollo.qibo_consultation.ConsultationReq" +
-      "uest\032D.apollo.assisted_consultation.GetD" +
-      "iseaseInfoAndTreatmentPlanResponse\"\035\202\323\344\223" +
-      "\002\027\"\022/v1/qibo/diagnosis:\001*\022\242\001\n\022TreatmentR" +
-      "ecommend\022-.apollo.qibo_consultation.Cons" +
-      "ultationRequest\0324.apollo.qibo_consultati" +
-      "on.TreatmentRecommendResponse\"\'\202\323\344\223\002!\"\034/" +
-      "v1/qibo/treatment_recommend:\001*\022\204\001\n\010Feedb" +
-      "ack\022,.apollo.qibo_consultation.QiboFeedb" +
-      "ackRecord\032,.apollo.qibo_consultation.Qib" +
-      "oFeedbackRecord\"\034\202\323\344\223\002\026\"\021/v1/qibo/feedba" +
-      "ck:\001*\022\232\001\n\rGetLastChecks\0224.apollo.qibo_co" +
-      "nsultation.GetLastChecksStatusRequest\0325." +
-      "apollo.qibo_consultation.GetLastChecksSt" +
-      "atusResponse\"\034\202\323\344\223\002\026\022\024/v1/qibo/last_chec" +
-      "ks\022\204\001\n\nParticiple\022+.apollo.qibo_consulta" +
-      "tion.ParticipleRequest\032,.apollo.qibo_con" +
-      "sultation.ParticipleResponse\"\033\202\323\344\223\002\025\022\023/v" +
-      "1/qibo/participleBm\n\030apollo.qibo_consult" +
-      "ationB\025QiboConsultationClassZ:gitlab.yzy" +
-      "gs.com/physician/idl/go/apollo/qibo_cons" +
-      "ultationb\006proto3"
+      "\032D.apollo.assisted_consultation.GetDisea" +
+      "seInfoAndTreatmentPlanResponse\"\035\202\323\344\223\002\027\"\022" +
+      "/v1/qibo/diagnosis:\001*\022\242\001\n\022TreatmentRecom" +
+      "mend\022-.apollo.qibo_consultation.Consulta" +
+      "tionRequest\0324.apollo.qibo_consultation.T" +
+      "reatmentRecommendResponse\"\'\202\323\344\223\002!\"\034/v1/q" +
+      "ibo/treatment_recommend:\001*\022\204\001\n\010Feedback\022" +
+      ",.apollo.qibo_consultation.QiboFeedbackR" +
+      "ecord\032,.apollo.qibo_consultation.QiboFee" +
+      "dbackRecord\"\034\202\323\344\223\002\026\"\021/v1/qibo/feedback:\001" +
+      "*\022\232\001\n\rGetLastChecks\0224.apollo.qibo_consul" +
+      "tation.GetLastChecksStatusRequest\0325.apol" +
+      "lo.qibo_consultation.GetLastChecksStatus" +
+      "Response\"\034\202\323\344\223\002\026\022\024/v1/qibo/last_checks\022\204" +
+      "\001\n\nParticiple\022+.apollo.qibo_consultation" +
+      ".ParticipleRequest\032,.apollo.qibo_consult" +
+      "ation.ParticipleResponse\"\033\202\323\344\223\002\025\022\023/v1/qi" +
+      "bo/participleBm\n\030apollo.qibo_consultatio" +
+      "nB\025QiboConsultationClassZ:gitlab.yzygs.c" +
+      "om/physician/idl/go/apollo/qibo_consulta" +
+      "tionb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -25562,7 +25938,7 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
     internal_static_apollo_qibo_consultation_Recommend_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_qibo_consultation_Recommend_descriptor,
-        new java.lang.String[] { "MedicalRecords", "Symptom", "ChineseDiseaseName", "WesternDiseaseName", "Treatment", "Report", "Provenance", "DoctorAdvice", "ChinesePatentMedicine", "ExternalTreatment", "DietTherapy", "PrescriptionInfo", "Score", "MainSuit", "DiseaseSymptom", "CoatedTongue", "TongueQuality", "PulsePattern", "Coding", "ExternalTreats", "SymptomPresentation", });
+        new java.lang.String[] { "MedicalRecords", "Symptom", "ChineseDiseaseName", "WesternDiseaseName", "Treatment", "Report", "Provenance", "DoctorAdvice", "ChinesePatentMedicine", "ExternalTreatment", "DietTherapy", "PrescriptionInfo", "DiaplayPrescriptionInfo", "Score", "MainSuit", "DiseaseSymptom", "CoatedTongue", "TongueQuality", "PulsePattern", "Coding", "ExternalTreats", "SymptomPresentation", });
     internal_static_apollo_qibo_consultation_DiagnosisItem_descriptor =
       getDescriptor().getMessageTypes().get(8);
     internal_static_apollo_qibo_consultation_DiagnosisItem_fieldAccessorTable = new

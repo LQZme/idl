@@ -28959,6 +28959,13 @@
 					},
 					"type": "array"
 				},
+				"diaplay_prescription_info": {
+					"items": {
+						"$ref": "#/definitions/qibo_consultationDiagnosisItem",
+						"type": "object"
+					},
+					"type": "array"
+				},
 				"diet_therapy": {
 					"items": {
 						"type": "string"
