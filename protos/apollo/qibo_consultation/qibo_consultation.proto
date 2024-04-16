@@ -129,6 +129,7 @@ message Recommend {
   repeated string external_treatment = 10; // 外治方案
   repeated string diet_therapy = 11; // 食疗方案
   repeated DiagnosisItem prescription_info = 12; // 处方信息
+  repeated DiagnosisItem diaplay_prescription_info = 22;
   float score = 13; // 分数
   repeated string main_suit = 14; // 主诉
   repeated string disease_symptom = 15; // 症状
