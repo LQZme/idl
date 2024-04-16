@@ -13889,10 +13889,6 @@
 					"title": "申请医生",
 					"type": "string"
 				},
-				"chinese_medicine_diagnosis": {
-					"title": "中医诊断",
-					"type": "string"
-				},
 				"create_time": {
 					"title": "创建时间",
 					"type": "string"
@@ -13958,10 +13954,6 @@
 				},
 				"update_time": {
 					"title": "更新时间",
-					"type": "string"
-				},
-				"western_medicine_diagnosis": {
-					"title": "西医诊断",
 					"type": "string"
 				}
 			},
