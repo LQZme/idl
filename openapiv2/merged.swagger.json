@@ -23800,6 +23800,14 @@
 					"title": "过敏史标志",
 					"type": "string"
 				},
+				"medicalAdviceIssuingPhysicianId": {
+					"title": "医嘱开具医师id",
+					"type": "string"
+				},
+				"medicalAdviceIssuingPhysicianName": {
+					"title": "医嘱开具医师名称",
+					"type": "string"
+				},
 				"medicalDepartmentId": {
 					"title": "科室id",
 					"type": "string"
@@ -23854,6 +23862,10 @@
 					"title": "患者姓名",
 					"type": "string"
 				},
+				"patientPhone": {
+					"title": "患者手机号",
+					"type": "string"
+				},
 				"projectAdviceRemark": {
 					"title": "医嘱备注信息",
 					"type": "string"
@@ -23868,6 +23880,10 @@
 				},
 				"tmcUseTypeCode": {
 					"title": "中药使用类别代码",
+					"type": "string"
+				},
+				"traditionalChineseMedicineDiagnosis": {
+					"title": "中医诊断",
 					"type": "string"
 				},
 				"updateTime": {
