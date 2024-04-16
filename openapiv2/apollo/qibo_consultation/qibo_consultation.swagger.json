@@ -1223,6 +1223,13 @@
           },
           "title": "处方信息"
         },
+        "diaplay_prescription_info": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationDiagnosisItem"
+          }
+        },
         "score": {
           "type": "number",
           "format": "float",
