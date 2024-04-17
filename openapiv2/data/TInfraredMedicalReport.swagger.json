@@ -49,6 +49,37 @@
         ]
       }
     },
+    "/v1/infrared/medical/report/detail/{report_id}": {
+      "get": {
+        "summary": "根据check_id获取报告摘要",
+        "operationId": "InfraredMedicalReportService_GetDetail",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalGetDetailRequest"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "report_id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "InfraredMedicalReportService"
+        ]
+      }
+    },
     "/v1/infrared/medical/report/list/{check_id}": {
       "get": {
         "summary": "根据报告id获取报告",
@@ -58,6 +89,37 @@
             "description": "A successful response.",
             "schema": {
               "$ref": "#/definitions/medicalGetListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "check_id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "InfraredMedicalReportService"
+        ]
+      }
+    },
+    "/v1/infrared/medical/report/simplelist/{check_id}": {
+      "get": {
+        "summary": "根据check_id获取报告摘要",
+        "operationId": "InfraredMedicalReportService_GetSimpleList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalGetSimpleListResponse"
             }
           },
           "default": {
@@ -615,6 +677,14 @@
       },
       "title": "环境信息"
     },
+    "medicalGetDetailRequest": {
+      "type": "object",
+      "properties": {
+        "report_id": {
+          "type": "string"
+        }
+      }
+    },
     "medicalGetListResponse": {
       "type": "object",
       "properties": {
@@ -679,6 +749,18 @@
             "$ref": "#/definitions/medicalInfraredCheckResponse"
           },
           "title": "检查信息"
+        }
+      }
+    },
+    "medicalGetSimpleListResponse": {
+      "type": "object",
+      "properties": {
+        "list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalReportSimpleInfo"
+          }
         }
       }
     },
@@ -982,6 +1064,35 @@
         }
       },
       "title": "报告主体"
+    },
+    "medicalReportSimpleInfo": {
+      "type": "object",
+      "properties": {
+        "report_id": {
+          "type": "string"
+        },
+        "check_id": {
+          "type": "string"
+        },
+        "pdf_url": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string"
+        },
+        "message": {
+          "type": "string"
+        },
+        "report_time": {
+          "type": "string"
+        },
+        "create_time": {
+          "type": "string"
+        }
+      }
     },
     "protobufAny": {
       "type": "object",
