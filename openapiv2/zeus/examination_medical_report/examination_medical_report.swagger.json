@@ -4,14 +4,61 @@
     "title": "zeus/examination_medical_report/examination_medical_report.proto",
     "version": "version not set"
   },
+  "tags": [
+    {
+      "name": "ExaminationMedicalReportService"
+    }
+  ],
   "consumes": [
     "application/json"
   ],
   "produces": [
     "application/json"
   ],
-  "paths": {},
+  "paths": {
+    "/infrared-check/clinicCheck/getPlatformReportAddress": {
+      "get": {
+        "summary": "获取带签名的报告平台报告编辑地址",
+        "operationId": "ExaminationMedicalReportService_GetPlatformReportAddress",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/examination_medical_reportGetPlatformReportAddressResp"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "tags": [
+          "ExaminationMedicalReportService"
+        ]
+      }
+    }
+  },
   "definitions": {
+    "examination_medical_reportGetPlatformReportAddressResp": {
+      "type": "object",
+      "properties": {
+        "appToken": {
+          "type": "string",
+          "title": "请求token"
+        },
+        "requestUrl": {
+          "type": "string",
+          "title": "请求路径"
+        },
+        "expireTime": {
+          "type": "string",
+          "format": "int64",
+          "title": "token的过期剩余时间"
+        }
+      }
+    },
     "protobufAny": {
       "type": "object",
       "properties": {

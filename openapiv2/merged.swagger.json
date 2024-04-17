@@ -641,6 +641,29 @@
 				]
 			}
 		},
+		"/infrared-check/clinicCheck/getPlatformReportAddress": {
+			"get": {
+				"operationId": "ExaminationMedicalReportService_GetPlatformReportAddress",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/examination_medical_reportGetPlatformReportAddressResp"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取带签名的报告平台报告编辑地址",
+				"tags": [
+					"ExaminationMedicalReportService"
+				]
+			}
+		},
 		"/infrared-check/clinicCheck/getRecordById": {
 			"get": {
 				"operationId": "CheckService_GetRecordById",
@@ -14445,6 +14468,24 @@
 				},
 				"update_time": {
 					"title": "更新时间",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"examination_medical_reportGetPlatformReportAddressResp": {
+			"properties": {
+				"appToken": {
+					"title": "请求token",
+					"type": "string"
+				},
+				"expireTime": {
+					"format": "int64",
+					"title": "token的过期剩余时间",
+					"type": "string"
+				},
+				"requestUrl": {
+					"title": "请求路径",
 					"type": "string"
 				}
 			},

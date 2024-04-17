@@ -34,3 +34,112 @@ var (
 	_ = anypb.Any{}
 	_ = sort.Sort
 )
+
+// Validate checks the field values on GetPlatformReportAddressResp with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GetPlatformReportAddressResp) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetPlatformReportAddressResp with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetPlatformReportAddressRespMultiError, or nil if none found.
+func (m *GetPlatformReportAddressResp) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetPlatformReportAddressResp) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for AppToken
+
+	// no validation rules for RequestUrl
+
+	// no validation rules for ExpireTime
+
+	if len(errors) > 0 {
+		return GetPlatformReportAddressRespMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetPlatformReportAddressRespMultiError is an error wrapping multiple
+// validation errors returned by GetPlatformReportAddressResp.ValidateAll() if
+// the designated constraints aren't met.
+type GetPlatformReportAddressRespMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetPlatformReportAddressRespMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetPlatformReportAddressRespMultiError) AllErrors() []error { return m }
+
+// GetPlatformReportAddressRespValidationError is the validation error returned
+// by GetPlatformReportAddressResp.Validate if the designated constraints
+// aren't met.
+type GetPlatformReportAddressRespValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetPlatformReportAddressRespValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetPlatformReportAddressRespValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetPlatformReportAddressRespValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetPlatformReportAddressRespValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetPlatformReportAddressRespValidationError) ErrorName() string {
+	return "GetPlatformReportAddressRespValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetPlatformReportAddressRespValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetPlatformReportAddressResp.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetPlatformReportAddressRespValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetPlatformReportAddressRespValidationError{}

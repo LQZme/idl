@@ -14,6 +14,876 @@ public final class ExaminationMedicalReportOuterClass {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
+  public interface GetPlatformReportAddressRespOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:zeus.examination_medical_report.GetPlatformReportAddressResp)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 请求token
+     * </pre>
+     *
+     * <code>string appToken = 1;</code>
+     * @return The appToken.
+     */
+    java.lang.String getAppToken();
+    /**
+     * <pre>
+     * 请求token
+     * </pre>
+     *
+     * <code>string appToken = 1;</code>
+     * @return The bytes for appToken.
+     */
+    com.google.protobuf.ByteString
+        getAppTokenBytes();
+
+    /**
+     * <pre>
+     * 请求路径
+     * </pre>
+     *
+     * <code>string requestUrl = 2;</code>
+     * @return The requestUrl.
+     */
+    java.lang.String getRequestUrl();
+    /**
+     * <pre>
+     * 请求路径
+     * </pre>
+     *
+     * <code>string requestUrl = 2;</code>
+     * @return The bytes for requestUrl.
+     */
+    com.google.protobuf.ByteString
+        getRequestUrlBytes();
+
+    /**
+     * <pre>
+     * token的过期剩余时间
+     * </pre>
+     *
+     * <code>int64 expireTime = 3;</code>
+     * @return The expireTime.
+     */
+    long getExpireTime();
+  }
+  /**
+   * Protobuf type {@code zeus.examination_medical_report.GetPlatformReportAddressResp}
+   */
+  public static final class GetPlatformReportAddressResp extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:zeus.examination_medical_report.GetPlatformReportAddressResp)
+      GetPlatformReportAddressRespOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetPlatformReportAddressResp.newBuilder() to construct.
+    private GetPlatformReportAddressResp(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetPlatformReportAddressResp() {
+      appToken_ = "";
+      requestUrl_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetPlatformReportAddressResp();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return zeus.examination_medical_report.ExaminationMedicalReportOuterClass.internal_static_zeus_examination_medical_report_GetPlatformReportAddressResp_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return zeus.examination_medical_report.ExaminationMedicalReportOuterClass.internal_static_zeus_examination_medical_report_GetPlatformReportAddressResp_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              zeus.examination_medical_report.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp.class, zeus.examination_medical_report.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp.Builder.class);
+    }
+
+    public static final int APPTOKEN_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object appToken_ = "";
+    /**
+     * <pre>
+     * 请求token
+     * </pre>
+     *
+     * <code>string appToken = 1;</code>
+     * @return The appToken.
+     */
+    @java.lang.Override
+    public java.lang.String getAppToken() {
+      java.lang.Object ref = appToken_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        appToken_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 请求token
+     * </pre>
+     *
+     * <code>string appToken = 1;</code>
+     * @return The bytes for appToken.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getAppTokenBytes() {
+      java.lang.Object ref = appToken_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        appToken_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int REQUESTURL_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object requestUrl_ = "";
+    /**
+     * <pre>
+     * 请求路径
+     * </pre>
+     *
+     * <code>string requestUrl = 2;</code>
+     * @return The requestUrl.
+     */
+    @java.lang.Override
+    public java.lang.String getRequestUrl() {
+      java.lang.Object ref = requestUrl_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        requestUrl_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 请求路径
+     * </pre>
+     *
+     * <code>string requestUrl = 2;</code>
+     * @return The bytes for requestUrl.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRequestUrlBytes() {
+      java.lang.Object ref = requestUrl_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        requestUrl_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int EXPIRETIME_FIELD_NUMBER = 3;
+    private long expireTime_ = 0L;
+    /**
+     * <pre>
+     * token的过期剩余时间
+     * </pre>
+     *
+     * <code>int64 expireTime = 3;</code>
+     * @return The expireTime.
+     */
+    @java.lang.Override
+    public long getExpireTime() {
+      return expireTime_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(appToken_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, appToken_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(requestUrl_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, requestUrl_);
+      }
+      if (expireTime_ != 0L) {
+        output.writeInt64(3, expireTime_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(appToken_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, appToken_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(requestUrl_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, requestUrl_);
+      }
+      if (expireTime_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(3, expireTime_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof zeus.examination_medical_report.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp)) {
+        return super.equals(obj);
+      }
+      zeus.examination_medical_report.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp other = (zeus.examination_medical_report.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp) obj;
+
+      if (!getAppToken()
+          .equals(other.getAppToken())) return false;
+      if (!getRequestUrl()
+          .equals(other.getRequestUrl())) return false;
+      if (getExpireTime()
+          != other.getExpireTime()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + APPTOKEN_FIELD_NUMBER;
+      hash = (53 * hash) + getAppToken().hashCode();
+      hash = (37 * hash) + REQUESTURL_FIELD_NUMBER;
+      hash = (53 * hash) + getRequestUrl().hashCode();
+      hash = (37 * hash) + EXPIRETIME_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getExpireTime());
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static zeus.examination_medical_report.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.examination_medical_report.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.examination_medical_report.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.examination_medical_report.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.examination_medical_report.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.examination_medical_report.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.examination_medical_report.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.examination_medical_report.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static zeus.examination_medical_report.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static zeus.examination_medical_report.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static zeus.examination_medical_report.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.examination_medical_report.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(zeus.examination_medical_report.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code zeus.examination_medical_report.GetPlatformReportAddressResp}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:zeus.examination_medical_report.GetPlatformReportAddressResp)
+        zeus.examination_medical_report.ExaminationMedicalReportOuterClass.GetPlatformReportAddressRespOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return zeus.examination_medical_report.ExaminationMedicalReportOuterClass.internal_static_zeus_examination_medical_report_GetPlatformReportAddressResp_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return zeus.examination_medical_report.ExaminationMedicalReportOuterClass.internal_static_zeus_examination_medical_report_GetPlatformReportAddressResp_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                zeus.examination_medical_report.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp.class, zeus.examination_medical_report.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp.Builder.class);
+      }
+
+      // Construct using zeus.examination_medical_report.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        appToken_ = "";
+        requestUrl_ = "";
+        expireTime_ = 0L;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return zeus.examination_medical_report.ExaminationMedicalReportOuterClass.internal_static_zeus_examination_medical_report_GetPlatformReportAddressResp_descriptor;
+      }
+
+      @java.lang.Override
+      public zeus.examination_medical_report.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp getDefaultInstanceForType() {
+        return zeus.examination_medical_report.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public zeus.examination_medical_report.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp build() {
+        zeus.examination_medical_report.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public zeus.examination_medical_report.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp buildPartial() {
+        zeus.examination_medical_report.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp result = new zeus.examination_medical_report.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(zeus.examination_medical_report.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.appToken_ = appToken_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.requestUrl_ = requestUrl_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.expireTime_ = expireTime_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof zeus.examination_medical_report.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp) {
+          return mergeFrom((zeus.examination_medical_report.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(zeus.examination_medical_report.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp other) {
+        if (other == zeus.examination_medical_report.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp.getDefaultInstance()) return this;
+        if (!other.getAppToken().isEmpty()) {
+          appToken_ = other.appToken_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getRequestUrl().isEmpty()) {
+          requestUrl_ = other.requestUrl_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (other.getExpireTime() != 0L) {
+          setExpireTime(other.getExpireTime());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                appToken_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                requestUrl_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 24: {
+                expireTime_ = input.readInt64();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 24
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object appToken_ = "";
+      /**
+       * <pre>
+       * 请求token
+       * </pre>
+       *
+       * <code>string appToken = 1;</code>
+       * @return The appToken.
+       */
+      public java.lang.String getAppToken() {
+        java.lang.Object ref = appToken_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          appToken_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 请求token
+       * </pre>
+       *
+       * <code>string appToken = 1;</code>
+       * @return The bytes for appToken.
+       */
+      public com.google.protobuf.ByteString
+          getAppTokenBytes() {
+        java.lang.Object ref = appToken_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          appToken_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 请求token
+       * </pre>
+       *
+       * <code>string appToken = 1;</code>
+       * @param value The appToken to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAppToken(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        appToken_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 请求token
+       * </pre>
+       *
+       * <code>string appToken = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAppToken() {
+        appToken_ = getDefaultInstance().getAppToken();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 请求token
+       * </pre>
+       *
+       * <code>string appToken = 1;</code>
+       * @param value The bytes for appToken to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAppTokenBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        appToken_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object requestUrl_ = "";
+      /**
+       * <pre>
+       * 请求路径
+       * </pre>
+       *
+       * <code>string requestUrl = 2;</code>
+       * @return The requestUrl.
+       */
+      public java.lang.String getRequestUrl() {
+        java.lang.Object ref = requestUrl_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          requestUrl_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 请求路径
+       * </pre>
+       *
+       * <code>string requestUrl = 2;</code>
+       * @return The bytes for requestUrl.
+       */
+      public com.google.protobuf.ByteString
+          getRequestUrlBytes() {
+        java.lang.Object ref = requestUrl_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          requestUrl_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 请求路径
+       * </pre>
+       *
+       * <code>string requestUrl = 2;</code>
+       * @param value The requestUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRequestUrl(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        requestUrl_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 请求路径
+       * </pre>
+       *
+       * <code>string requestUrl = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRequestUrl() {
+        requestUrl_ = getDefaultInstance().getRequestUrl();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 请求路径
+       * </pre>
+       *
+       * <code>string requestUrl = 2;</code>
+       * @param value The bytes for requestUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRequestUrlBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        requestUrl_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private long expireTime_ ;
+      /**
+       * <pre>
+       * token的过期剩余时间
+       * </pre>
+       *
+       * <code>int64 expireTime = 3;</code>
+       * @return The expireTime.
+       */
+      @java.lang.Override
+      public long getExpireTime() {
+        return expireTime_;
+      }
+      /**
+       * <pre>
+       * token的过期剩余时间
+       * </pre>
+       *
+       * <code>int64 expireTime = 3;</code>
+       * @param value The expireTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setExpireTime(long value) {
+
+        expireTime_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * token的过期剩余时间
+       * </pre>
+       *
+       * <code>int64 expireTime = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearExpireTime() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        expireTime_ = 0L;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:zeus.examination_medical_report.GetPlatformReportAddressResp)
+    }
+
+    // @@protoc_insertion_point(class_scope:zeus.examination_medical_report.GetPlatformReportAddressResp)
+    private static final zeus.examination_medical_report.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new zeus.examination_medical_report.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp();
+    }
+
+    public static zeus.examination_medical_report.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetPlatformReportAddressResp>
+        PARSER = new com.google.protobuf.AbstractParser<GetPlatformReportAddressResp>() {
+      @java.lang.Override
+      public GetPlatformReportAddressResp parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetPlatformReportAddressResp> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetPlatformReportAddressResp> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public zeus.examination_medical_report.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_zeus_examination_medical_report_GetPlatformReportAddressResp_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_zeus_examination_medical_report_GetPlatformReportAddressResp_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -26,18 +896,39 @@ public final class ExaminationMedicalReportOuterClass {
       "\n@zeus/examination_medical_report/examin" +
       "ation_medical_report.proto\022\037zeus.examina" +
       "tion_medical_report\032\034google/api/annotati" +
-      "ons.proto2!\n\037ExaminationMedicalReportSer" +
-      "viceB\210\001\n\037zeus.examination_medical_report" +
-      "B\"ExaminationMedicalReportOuterClassZAgi" +
-      "tlab.yzygs.com/physician/idl/go/zeus/exa" +
-      "mination_medical_reportb\006proto3"
+      "ons.proto\032\033google/protobuf/empty.proto\"X" +
+      "\n\034GetPlatformReportAddressResp\022\020\n\010appTok" +
+      "en\030\001 \001(\t\022\022\n\nrequestUrl\030\002 \001(\t\022\022\n\nexpireTi" +
+      "me\030\003 \001(\0032\323\001\n\037ExaminationMedicalReportSer" +
+      "vice\022\257\001\n\030GetPlatformReportAddress\022\026.goog" +
+      "le.protobuf.Empty\032=.zeus.examination_med" +
+      "ical_report.GetPlatformReportAddressResp" +
+      "\"<\202\323\344\223\0026\0224/infrared-check/clinicCheck/ge" +
+      "tPlatformReportAddressB\210\001\n\037zeus.examinat" +
+      "ion_medical_reportB\"ExaminationMedicalRe" +
+      "portOuterClassZAgitlab.yzygs.com/physici" +
+      "an/idl/go/zeus/examination_medical_repor" +
+      "tb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           com.google.api.AnnotationsProto.getDescriptor(),
+          com.google.protobuf.EmptyProto.getDescriptor(),
         });
+    internal_static_zeus_examination_medical_report_GetPlatformReportAddressResp_descriptor =
+      getDescriptor().getMessageTypes().get(0);
+    internal_static_zeus_examination_medical_report_GetPlatformReportAddressResp_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_zeus_examination_medical_report_GetPlatformReportAddressResp_descriptor,
+        new java.lang.String[] { "AppToken", "RequestUrl", "ExpireTime", });
+    com.google.protobuf.ExtensionRegistry registry =
+        com.google.protobuf.ExtensionRegistry.newInstance();
+    registry.add(com.google.api.AnnotationsProto.http);
+    com.google.protobuf.Descriptors.FileDescriptor
+        .internalUpdateFileDescriptor(descriptor, registry);
     com.google.api.AnnotationsProto.getDescriptor();
+    com.google.protobuf.EmptyProto.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)
