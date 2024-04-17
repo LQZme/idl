@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package zeus.examination_medical_report;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/zeus/examination_medical_report";
+option java_package = "zeus.examination_medical_report";
+option java_outer_classname = "ExaminationMedicalReportOuterClass";
+import "google/api/annotations.proto";
+
+service ExaminationMedicalReportService {
+
+}
