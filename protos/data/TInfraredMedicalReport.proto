@@ -249,7 +249,19 @@ message InfraredMedicalReport{
 
   // 报告内容（json）
   string content = 31;
-  string phone = 32;//患者手机号
+
+  //患者手机号
+  string phone = 32;
+
+  // 请求id
+  string requestId = 33;
+
+  // 报告pdf地址
+  string pdfUrl = 34;
+
+  // 消息内容
+  string message = 35;
+
 }
 
 message Syndrome {
