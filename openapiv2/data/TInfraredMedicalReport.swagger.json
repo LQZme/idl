@@ -57,7 +57,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/medicalGetDetailRequest"
+              "$ref": "#/definitions/medicalGetDetailResponse"
             }
           },
           "default": {
@@ -677,11 +677,11 @@
       },
       "title": "环境信息"
     },
-    "medicalGetDetailRequest": {
+    "medicalGetDetailResponse": {
       "type": "object",
       "properties": {
-        "report_id": {
-          "type": "string"
+        "report": {
+          "$ref": "#/definitions/medicalInfraredMedicalReport"
         }
       }
     },

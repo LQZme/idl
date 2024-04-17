@@ -31,7 +31,7 @@ type InfraredMedicalReportServiceClient interface {
 	// 根据check_id获取报告摘要
 	GetSimpleList(ctx context.Context, in *GetSimpleListRequest, opts ...grpc.CallOption) (*GetSimpleListResponse, error)
 	// 根据check_id获取报告摘要
-	GetDetail(ctx context.Context, in *GetDetailRequest, opts ...grpc.CallOption) (*GetDetailRequest, error)
+	GetDetail(ctx context.Context, in *GetDetailRequest, opts ...grpc.CallOption) (*GetDetailResponse, error)
 	// 创建红外医疗报告
 	Create(ctx context.Context, in *InfraredMedicalReport, opts ...grpc.CallOption) (*InfraredMedicalReport, error)
 	// 更新红外医疗报告
@@ -82,8 +82,8 @@ func (c *infraredMedicalReportServiceClient) GetSimpleList(ctx context.Context, 
 	return out, nil
 }
 
-func (c *infraredMedicalReportServiceClient) GetDetail(ctx context.Context, in *GetDetailRequest, opts ...grpc.CallOption) (*GetDetailRequest, error) {
-	out := new(GetDetailRequest)
+func (c *infraredMedicalReportServiceClient) GetDetail(ctx context.Context, in *GetDetailRequest, opts ...grpc.CallOption) (*GetDetailResponse, error) {
+	out := new(GetDetailResponse)
 	err := c.cc.Invoke(ctx, "/data.medical.InfraredMedicalReportService/GetDetail", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -122,7 +122,7 @@ type InfraredMedicalReportServiceServer interface {
 	// 根据check_id获取报告摘要
 	GetSimpleList(context.Context, *GetSimpleListRequest) (*GetSimpleListResponse, error)
 	// 根据check_id获取报告摘要
-	GetDetail(context.Context, *GetDetailRequest) (*GetDetailRequest, error)
+	GetDetail(context.Context, *GetDetailRequest) (*GetDetailResponse, error)
 	// 创建红外医疗报告
 	Create(context.Context, *InfraredMedicalReport) (*InfraredMedicalReport, error)
 	// 更新红外医疗报告
@@ -146,7 +146,7 @@ func (UnimplementedInfraredMedicalReportServiceServer) GetList(context.Context, 
 func (UnimplementedInfraredMedicalReportServiceServer) GetSimpleList(context.Context, *GetSimpleListRequest) (*GetSimpleListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetSimpleList not implemented")
 }
-func (UnimplementedInfraredMedicalReportServiceServer) GetDetail(context.Context, *GetDetailRequest) (*GetDetailRequest, error) {
+func (UnimplementedInfraredMedicalReportServiceServer) GetDetail(context.Context, *GetDetailRequest) (*GetDetailResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetDetail not implemented")
 }
 func (UnimplementedInfraredMedicalReportServiceServer) Create(context.Context, *InfraredMedicalReport) (*InfraredMedicalReport, error) {

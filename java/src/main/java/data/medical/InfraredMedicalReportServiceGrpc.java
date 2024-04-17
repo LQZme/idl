@@ -140,28 +140,28 @@ public final class InfraredMedicalReportServiceGrpc {
   }
 
   private static volatile io.grpc.MethodDescriptor<data.medical.InfraredMedicalReportClass.GetDetailRequest,
-      data.medical.InfraredMedicalReportClass.GetDetailRequest> getGetDetailMethod;
+      data.medical.InfraredMedicalReportClass.GetDetailResponse> getGetDetailMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "GetDetail",
       requestType = data.medical.InfraredMedicalReportClass.GetDetailRequest.class,
-      responseType = data.medical.InfraredMedicalReportClass.GetDetailRequest.class,
+      responseType = data.medical.InfraredMedicalReportClass.GetDetailResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<data.medical.InfraredMedicalReportClass.GetDetailRequest,
-      data.medical.InfraredMedicalReportClass.GetDetailRequest> getGetDetailMethod() {
-    io.grpc.MethodDescriptor<data.medical.InfraredMedicalReportClass.GetDetailRequest, data.medical.InfraredMedicalReportClass.GetDetailRequest> getGetDetailMethod;
+      data.medical.InfraredMedicalReportClass.GetDetailResponse> getGetDetailMethod() {
+    io.grpc.MethodDescriptor<data.medical.InfraredMedicalReportClass.GetDetailRequest, data.medical.InfraredMedicalReportClass.GetDetailResponse> getGetDetailMethod;
     if ((getGetDetailMethod = InfraredMedicalReportServiceGrpc.getGetDetailMethod) == null) {
       synchronized (InfraredMedicalReportServiceGrpc.class) {
         if ((getGetDetailMethod = InfraredMedicalReportServiceGrpc.getGetDetailMethod) == null) {
           InfraredMedicalReportServiceGrpc.getGetDetailMethod = getGetDetailMethod =
-              io.grpc.MethodDescriptor.<data.medical.InfraredMedicalReportClass.GetDetailRequest, data.medical.InfraredMedicalReportClass.GetDetailRequest>newBuilder()
+              io.grpc.MethodDescriptor.<data.medical.InfraredMedicalReportClass.GetDetailRequest, data.medical.InfraredMedicalReportClass.GetDetailResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetDetail"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   data.medical.InfraredMedicalReportClass.GetDetailRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  data.medical.InfraredMedicalReportClass.GetDetailRequest.getDefaultInstance()))
+                  data.medical.InfraredMedicalReportClass.GetDetailResponse.getDefaultInstance()))
               .setSchemaDescriptor(new InfraredMedicalReportServiceMethodDescriptorSupplier("GetDetail"))
               .build();
         }
@@ -326,7 +326,7 @@ public final class InfraredMedicalReportServiceGrpc {
      * </pre>
      */
     public void getDetail(data.medical.InfraredMedicalReportClass.GetDetailRequest request,
-        io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.GetDetailRequest> responseObserver) {
+        io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.GetDetailResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetDetailMethod(), responseObserver);
     }
 
@@ -385,7 +385,7 @@ public final class InfraredMedicalReportServiceGrpc {
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 data.medical.InfraredMedicalReportClass.GetDetailRequest,
-                data.medical.InfraredMedicalReportClass.GetDetailRequest>(
+                data.medical.InfraredMedicalReportClass.GetDetailResponse>(
                   this, METHODID_GET_DETAIL)))
           .addMethod(
             getCreateMethod(),
@@ -469,7 +469,7 @@ public final class InfraredMedicalReportServiceGrpc {
      * </pre>
      */
     public void getDetail(data.medical.InfraredMedicalReportClass.GetDetailRequest request,
-        io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.GetDetailRequest> responseObserver) {
+        io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.GetDetailResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetDetailMethod(), getCallOptions()), request, responseObserver);
     }
@@ -556,7 +556,7 @@ public final class InfraredMedicalReportServiceGrpc {
      * 根据check_id获取报告摘要
      * </pre>
      */
-    public data.medical.InfraredMedicalReportClass.GetDetailRequest getDetail(data.medical.InfraredMedicalReportClass.GetDetailRequest request) {
+    public data.medical.InfraredMedicalReportClass.GetDetailResponse getDetail(data.medical.InfraredMedicalReportClass.GetDetailRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetDetailMethod(), getCallOptions(), request);
     }
@@ -645,7 +645,7 @@ public final class InfraredMedicalReportServiceGrpc {
      * 根据check_id获取报告摘要
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<data.medical.InfraredMedicalReportClass.GetDetailRequest> getDetail(
+    public com.google.common.util.concurrent.ListenableFuture<data.medical.InfraredMedicalReportClass.GetDetailResponse> getDetail(
         data.medical.InfraredMedicalReportClass.GetDetailRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetDetailMethod(), getCallOptions()), request);
@@ -717,7 +717,7 @@ public final class InfraredMedicalReportServiceGrpc {
           break;
         case METHODID_GET_DETAIL:
           serviceImpl.getDetail((data.medical.InfraredMedicalReportClass.GetDetailRequest) request,
-              (io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.GetDetailRequest>) responseObserver);
+              (io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.GetDetailResponse>) responseObserver);
           break;
         case METHODID_CREATE:
           serviceImpl.create((data.medical.InfraredMedicalReportClass.InfraredMedicalReport) request,

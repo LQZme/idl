@@ -32843,7 +32843,7 @@ public final class InfraredMedicalReportClass {
       "\030\035 \001(\t\022\024\n\014display_name\030\036 \001(\t\022\017\n\007content\030" +
       "\037 \001(\t\022\r\n\005phone\030  \001(\t\"K\n\010Syndrome\022\014\n\004name" +
       "\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022\023\n\013performance\030\003 \001(" +
-      "\t\022\016\n\006notice\030\004 \001(\t2\243\007\n\034InfraredMedicalRep" +
+      "\t\022\016\n\006notice\030\004 \001(\t2\244\007\n\034InfraredMedicalRep" +
       "ortService\022j\n\003Get\022\030.data.medical.GetRequ" +
       "est\032\031.data.medical.GetResponse\".\202\323\344\223\002(\022&" +
       "/v1/infrared/medical/report/{check_id}\022z" +
@@ -32856,20 +32856,20 @@ public final class InfraredMedicalReportClass {
       "eck_id}\022\223\001\n\rGetSimpleList\022\".data.medical" +
       ".GetSimpleListRequest\032#.data.medical.Get" +
       "SimpleListResponse\"9\202\323\344\223\0023\0221/v1/infrared" +
-      "/medical/report/simplelist/{check_id}\022\203\001" +
+      "/medical/report/simplelist/{check_id}\022\204\001" +
       "\n\tGetDetail\022\036.data.medical.GetDetailRequ" +
-      "est\032\036.data.medical.GetDetailRequest\"6\202\323\344" +
-      "\223\0020\022./v1/infrared/medical/report/detail/" +
-      "{report_id}\022z\n\006Create\022#.data.medical.Inf" +
-      "raredMedicalReport\032#.data.medical.Infrar" +
-      "edMedicalReport\"&\202\323\344\223\002 \"\033/v1/infrared/me" +
-      "dical/report:\001*\022\205\001\n\006Update\022#.data.medica" +
-      "l.InfraredMedicalReport\032#.data.medical.I" +
-      "nfraredMedicalReport\"1\202\323\344\223\002+\"&/v1/infrar" +
-      "ed/medical/report/{check_id}:\001*BR\n\014data." +
-      "medicalB\032InfraredMedicalReportClassZ&git" +
-      "lab.yzygs.com/physician/idl/go/datab\006pro" +
-      "to3"
+      "est\032\037.data.medical.GetDetailResponse\"6\202\323" +
+      "\344\223\0020\022./v1/infrared/medical/report/detail" +
+      "/{report_id}\022z\n\006Create\022#.data.medical.In" +
+      "fraredMedicalReport\032#.data.medical.Infra" +
+      "redMedicalReport\"&\202\323\344\223\002 \"\033/v1/infrared/m" +
+      "edical/report:\001*\022\205\001\n\006Update\022#.data.medic" +
+      "al.InfraredMedicalReport\032#.data.medical." +
+      "InfraredMedicalReport\"1\202\323\344\223\002+\"&/v1/infra" +
+      "red/medical/report/{check_id}:\001*BR\n\014data" +
+      ".medicalB\032InfraredMedicalReportClassZ&gi" +
+      "tlab.yzygs.com/physician/idl/go/datab\006pr" +
+      "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

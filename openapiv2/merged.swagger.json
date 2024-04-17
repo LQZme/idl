@@ -6349,7 +6349,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/medicalGetDetailRequest"
+							"$ref": "#/definitions/medicalGetDetailResponse"
 						}
 					},
 					"default": {
@@ -19769,10 +19769,10 @@
 			"title": "环境信息",
 			"type": "object"
 		},
-		"medicalGetDetailRequest": {
+		"medicalGetDetailResponse": {
 			"properties": {
-				"report_id": {
-					"type": "string"
+				"report": {
+					"$ref": "#/definitions/medicalInfraredMedicalReport"
 				}
 			},
 			"type": "object"
