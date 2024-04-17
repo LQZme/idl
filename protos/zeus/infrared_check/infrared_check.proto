@@ -1,6 +1,6 @@
 syntax = "proto3";
 
-package zeus.examination_medical_report;
+package zeus.infrared_check;
 
 option go_package = "gitlab.yzygs.com/physician/idl/go/zeus/infrared_check";
 option java_package = "zeus.infrared_check";
