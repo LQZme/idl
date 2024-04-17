@@ -2,8 +2,8 @@ syntax = "proto3";
 
 package zeus.examination_medical_report;
 
-option go_package = "gitlab.yzygs.com/physician/idl/go/zeus/examination_medical_report";
-option java_package = "zeus.examination_medical_report";
+option go_package = "gitlab.yzygs.com/physician/idl/go/zeus/infrared_check";
+option java_package = "zeus.infrared_check";
 option java_outer_classname = "ExaminationMedicalReportOuterClass";
 import "google/api/annotations.proto";
 import "google/protobuf/empty.proto";
@@ -12,7 +12,7 @@ service ExaminationMedicalReportService {
   // 获取带签名的报告平台报告编辑地址
   rpc GetPlatformReportAddress(google.protobuf.Empty) returns (GetPlatformReportAddressResp) {
     option (google.api.http) = {
-      get: "/infrared-check/clinicCheck/getPlatformReportAddress"
+      get: "/v1/infrared_check/report_address"
     };
   };
 

@@ -2,7 +2,7 @@
 // versions:
 // 	protoc-gen-go v1.28.1
 // 	protoc        v4.23.4
-// source: zeus/examination_medical_report/examination_medical_report.proto
+// source: zeus/infrared_check/infrared_check.proto
 
 package examination_medical_report
 
@@ -148,12 +148,12 @@ func file_zeus_examination_medical_report_examination_medical_report_proto_rawDe
 
 var file_zeus_examination_medical_report_examination_medical_report_proto_msgTypes = make([]protoimpl.MessageInfo, 1)
 var file_zeus_examination_medical_report_examination_medical_report_proto_goTypes = []interface{}{
-	(*GetPlatformReportAddressResp)(nil), // 0: zeus.examination_medical_report.GetPlatformReportAddressResp
+	(*GetPlatformReportAddressResp)(nil), // 0: zeus.infrared_check.GetPlatformReportAddressResp
 	(*emptypb.Empty)(nil),                // 1: google.protobuf.Empty
 }
 var file_zeus_examination_medical_report_examination_medical_report_proto_depIdxs = []int32{
-	1, // 0: zeus.examination_medical_report.ExaminationMedicalReportService.GetPlatformReportAddress:input_type -> google.protobuf.Empty
-	0, // 1: zeus.examination_medical_report.ExaminationMedicalReportService.GetPlatformReportAddress:output_type -> zeus.examination_medical_report.GetPlatformReportAddressResp
+	1, // 0: zeus.infrared_check.ExaminationMedicalReportService.GetPlatformReportAddress:input_type -> google.protobuf.Empty
+	0, // 1: zeus.infrared_check.ExaminationMedicalReportService.GetPlatformReportAddress:output_type -> zeus.infrared_check.GetPlatformReportAddressResp
 	1, // [1:2] is the sub-list for method output_type
 	0, // [0:1] is the sub-list for method input_type
 	0, // [0:0] is the sub-list for extension type_name
