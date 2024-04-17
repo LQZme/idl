@@ -41,7 +41,7 @@ service InfraredMedicalReportService {
   }
 
   // 根据check_id获取报告摘要
-  rpc GetDetail(GetDetailRequest) returns (GetDetailRequest) {
+  rpc GetDetail(GetDetailRequest) returns (GetDetailResponse) {
     option (google.api.http) = {
       get: "/v1/infrared/medical/report/detail/{report_id}"
     };
