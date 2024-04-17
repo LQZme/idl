@@ -6,13 +6,13 @@ import static io.grpc.MethodDescriptor.generateFullMethodName;
  */
 @javax.annotation.Generated(
     value = "by gRPC proto compiler (version 1.50.1)",
-    comments = "Source: zeus/infrared_check/examination_medical_report.proto")
+    comments = "Source: zeus/infrared_check/infrared_check.proto")
 @io.grpc.stub.annotations.GrpcGenerated
 public final class ExaminationMedicalReportServiceGrpc {
 
   private ExaminationMedicalReportServiceGrpc() {}
 
-  public static final String SERVICE_NAME = "zeus.examination_medical_report.ExaminationMedicalReportService";
+  public static final String SERVICE_NAME = "zeus.infrared_check.ExaminationMedicalReportService";
 
   // Static method descriptors that strictly reflect the proto.
   private static volatile io.grpc.MethodDescriptor<com.google.protobuf.Empty,

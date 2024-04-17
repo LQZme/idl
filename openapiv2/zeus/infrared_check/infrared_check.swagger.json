@@ -1,7 +1,7 @@
 {
   "swagger": "2.0",
   "info": {
-    "title": "zeus/infrared_check/examination_medical_report.proto",
+    "title": "zeus/infrared_check/infrared_check.proto",
     "version": "version not set"
   },
   "tags": [
@@ -24,7 +24,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/examination_medical_reportGetPlatformReportAddressResp"
+              "$ref": "#/definitions/infrared_checkGetPlatformReportAddressResp"
             }
           },
           "default": {
@@ -41,7 +41,7 @@
     }
   },
   "definitions": {
-    "examination_medical_reportGetPlatformReportAddressResp": {
+    "infrared_checkGetPlatformReportAddressResp": {
       "type": "object",
       "properties": {
         "appToken": {

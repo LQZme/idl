@@ -6651,7 +6651,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/examination_medical_reportGetPlatformReportAddressResp"
+							"$ref": "#/definitions/infrared_checkGetPlatformReportAddressResp"
 						}
 					},
 					"default": {
@@ -14473,24 +14473,6 @@
 			},
 			"type": "object"
 		},
-		"examination_medical_reportGetPlatformReportAddressResp": {
-			"properties": {
-				"appToken": {
-					"title": "请求token",
-					"type": "string"
-				},
-				"expireTime": {
-					"format": "int64",
-					"title": "token的过期剩余时间",
-					"type": "string"
-				},
-				"requestUrl": {
-					"title": "请求路径",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
 		"external_consumableExternalConsumable": {
 			"properties": {
 				"code": {
@@ -15968,6 +15950,24 @@
 		"image_checkRetryResponse": {
 			"properties": {
 				"result": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"infrared_checkGetPlatformReportAddressResp": {
+			"properties": {
+				"appToken": {
+					"title": "请求token",
+					"type": "string"
+				},
+				"expireTime": {
+					"format": "int64",
+					"title": "token的过期剩余时间",
+					"type": "string"
+				},
+				"requestUrl": {
+					"title": "请求路径",
 					"type": "string"
 				}
 			},
