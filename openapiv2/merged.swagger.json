@@ -641,29 +641,6 @@
 				]
 			}
 		},
-		"/infrared-check/clinicCheck/getPlatformReportAddress": {
-			"get": {
-				"operationId": "ExaminationMedicalReportService_GetPlatformReportAddress",
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/examination_medical_reportGetPlatformReportAddressResp"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "获取带签名的报告平台报告编辑地址",
-				"tags": [
-					"ExaminationMedicalReportService"
-				]
-			}
-		},
 		"/infrared-check/clinicCheck/getRecordById": {
 			"get": {
 				"operationId": "CheckService_GetRecordById",
@@ -6664,6 +6641,29 @@
 				"summary": "根据报告id及类型获取报告",
 				"tags": [
 					"InfraredMedicalReportService"
+				]
+			}
+		},
+		"/v1/infrared_check/report_address": {
+			"get": {
+				"operationId": "ExaminationMedicalReportService_GetPlatformReportAddress",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/examination_medical_reportGetPlatformReportAddressResp"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取带签名的报告平台报告编辑地址",
+				"tags": [
+					"ExaminationMedicalReportService"
 				]
 			}
 		},

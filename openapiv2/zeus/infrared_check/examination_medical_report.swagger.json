@@ -1,7 +1,7 @@
 {
   "swagger": "2.0",
   "info": {
-    "title": "zeus/examination_medical_report/examination_medical_report.proto",
+    "title": "zeus/infrared_check/examination_medical_report.proto",
     "version": "version not set"
   },
   "tags": [
@@ -16,7 +16,7 @@
     "application/json"
   ],
   "paths": {
-    "/infrared-check/clinicCheck/getPlatformReportAddress": {
+    "/v1/infrared_check/report_address": {
       "get": {
         "summary": "获取带签名的报告平台报告编辑地址",
         "operationId": "ExaminationMedicalReportService_GetPlatformReportAddress",

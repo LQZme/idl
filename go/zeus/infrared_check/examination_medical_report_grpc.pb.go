@@ -2,9 +2,9 @@
 // versions:
 // - protoc-gen-go-grpc v1.2.0
 // - protoc             v4.23.4
-// source: zeus/infrared_check/infrared_check.proto
+// source: zeus/infrared_check/examination_medical_report.proto
 
-package examination_medical_report
+package infrared_check
 
 import (
 	context "context"
@@ -37,7 +37,7 @@ func NewExaminationMedicalReportServiceClient(cc grpc.ClientConnInterface) Exami
 
 func (c *examinationMedicalReportServiceClient) GetPlatformReportAddress(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*GetPlatformReportAddressResp, error) {
 	out := new(GetPlatformReportAddressResp)
-	err := c.cc.Invoke(ctx, "/zeus.infrared_check.ExaminationMedicalReportService/GetPlatformReportAddress", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/zeus.examination_medical_report.ExaminationMedicalReportService/GetPlatformReportAddress", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -84,7 +84,7 @@ func _ExaminationMedicalReportService_GetPlatformReportAddress_Handler(srv inter
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/zeus.infrared_check.ExaminationMedicalReportService/GetPlatformReportAddress",
+		FullMethod: "/zeus.examination_medical_report.ExaminationMedicalReportService/GetPlatformReportAddress",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(ExaminationMedicalReportServiceServer).GetPlatformReportAddress(ctx, req.(*emptypb.Empty))
@@ -96,7 +96,7 @@ func _ExaminationMedicalReportService_GetPlatformReportAddress_Handler(srv inter
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
 var ExaminationMedicalReportService_ServiceDesc = grpc.ServiceDesc{
-	ServiceName: "zeus.infrared_check.ExaminationMedicalReportService",
+	ServiceName: "zeus.examination_medical_report.ExaminationMedicalReportService",
 	HandlerType: (*ExaminationMedicalReportServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
@@ -105,5 +105,5 @@ var ExaminationMedicalReportService_ServiceDesc = grpc.ServiceDesc{
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
-	Metadata: "zeus/infrared_check/infrared_check.proto",
+	Metadata: "zeus/infrared_check/examination_medical_report.proto",
 }
