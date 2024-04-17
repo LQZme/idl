@@ -6,7 +6,23 @@ option go_package = "gitlab.yzygs.com/physician/idl/go/zeus/examination_medical_
 option java_package = "zeus.examination_medical_report";
 option java_outer_classname = "ExaminationMedicalReportOuterClass";
 import "google/api/annotations.proto";
+import "google/protobuf/empty.proto";
 
 service ExaminationMedicalReportService {
+  // 获取带签名的报告平台报告编辑地址
+  rpc GetPlatformReportAddress(google.protobuf.Empty) returns (GetPlatformReportAddressResp) {
+    option (google.api.http) = {
+      get: "/infrared-check/clinicCheck/getPlatformReportAddress"
+    };
+  };
 
+}
+
+message GetPlatformReportAddressResp{
+  // 请求token
+  string appToken = 1;
+  // 请求路径
+  string requestUrl = 2;
+  // token的过期剩余时间
+  int64 expireTime = 3;
 }
