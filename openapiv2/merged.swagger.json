@@ -6563,6 +6563,10 @@
 									"title": "最后更新时间",
 									"type": "string"
 								},
+								"message": {
+									"title": "消息内容",
+									"type": "string"
+								},
 								"patient_age": {
 									"format": "int64",
 									"title": "患者年龄/岁",
@@ -6579,6 +6583,10 @@
 								"patient_sex": {
 									"format": "int64",
 									"title": "患者性别",
+									"type": "string"
+								},
+								"pdfUrl": {
+									"title": "报告pdf地址",
 									"type": "string"
 								},
 								"phone": {
@@ -6611,6 +6619,10 @@
 								},
 								"report_time": {
 									"title": "首次报告时间",
+									"type": "string"
+								},
+								"requestId": {
+									"title": "请求id",
 									"type": "string"
 								},
 								"status": {
@@ -20089,6 +20101,10 @@
 					"title": "最后更新时间",
 					"type": "string"
 				},
+				"message": {
+					"title": "消息内容",
+					"type": "string"
+				},
 				"patient_age": {
 					"format": "int64",
 					"title": "患者年龄/岁",
@@ -20105,6 +20121,10 @@
 				"patient_sex": {
 					"format": "int64",
 					"title": "患者性别",
+					"type": "string"
+				},
+				"pdfUrl": {
+					"title": "报告pdf地址",
 					"type": "string"
 				},
 				"phone": {
@@ -20137,6 +20157,10 @@
 				},
 				"report_time": {
 					"title": "首次报告时间",
+					"type": "string"
+				},
+				"requestId": {
+					"title": "请求id",
 					"type": "string"
 				},
 				"status": {

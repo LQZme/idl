@@ -23386,6 +23386,66 @@ public final class InfraredMedicalReportClass {
      */
     com.google.protobuf.ByteString
         getPhoneBytes();
+
+    /**
+     * <pre>
+     * 请求id
+     * </pre>
+     *
+     * <code>string requestId = 33;</code>
+     * @return The requestId.
+     */
+    java.lang.String getRequestId();
+    /**
+     * <pre>
+     * 请求id
+     * </pre>
+     *
+     * <code>string requestId = 33;</code>
+     * @return The bytes for requestId.
+     */
+    com.google.protobuf.ByteString
+        getRequestIdBytes();
+
+    /**
+     * <pre>
+     * 报告pdf地址
+     * </pre>
+     *
+     * <code>string pdfUrl = 34;</code>
+     * @return The pdfUrl.
+     */
+    java.lang.String getPdfUrl();
+    /**
+     * <pre>
+     * 报告pdf地址
+     * </pre>
+     *
+     * <code>string pdfUrl = 34;</code>
+     * @return The bytes for pdfUrl.
+     */
+    com.google.protobuf.ByteString
+        getPdfUrlBytes();
+
+    /**
+     * <pre>
+     * 消息内容
+     * </pre>
+     *
+     * <code>string message = 35;</code>
+     * @return The message.
+     */
+    java.lang.String getMessage();
+    /**
+     * <pre>
+     * 消息内容
+     * </pre>
+     *
+     * <code>string message = 35;</code>
+     * @return The bytes for message.
+     */
+    com.google.protobuf.ByteString
+        getMessageBytes();
   }
   /**
    * <pre>
@@ -23432,6 +23492,9 @@ public final class InfraredMedicalReportClass {
       displayName_ = "";
       content_ = "";
       phone_ = "";
+      requestId_ = "";
+      pdfUrl_ = "";
+      message_ = "";
     }
 
     @java.lang.Override
@@ -24966,6 +25029,147 @@ public final class InfraredMedicalReportClass {
       }
     }
 
+    public static final int REQUESTID_FIELD_NUMBER = 33;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object requestId_ = "";
+    /**
+     * <pre>
+     * 请求id
+     * </pre>
+     *
+     * <code>string requestId = 33;</code>
+     * @return The requestId.
+     */
+    @java.lang.Override
+    public java.lang.String getRequestId() {
+      java.lang.Object ref = requestId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        requestId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 请求id
+     * </pre>
+     *
+     * <code>string requestId = 33;</code>
+     * @return The bytes for requestId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRequestIdBytes() {
+      java.lang.Object ref = requestId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        requestId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PDFURL_FIELD_NUMBER = 34;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object pdfUrl_ = "";
+    /**
+     * <pre>
+     * 报告pdf地址
+     * </pre>
+     *
+     * <code>string pdfUrl = 34;</code>
+     * @return The pdfUrl.
+     */
+    @java.lang.Override
+    public java.lang.String getPdfUrl() {
+      java.lang.Object ref = pdfUrl_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        pdfUrl_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 报告pdf地址
+     * </pre>
+     *
+     * <code>string pdfUrl = 34;</code>
+     * @return The bytes for pdfUrl.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPdfUrlBytes() {
+      java.lang.Object ref = pdfUrl_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        pdfUrl_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MESSAGE_FIELD_NUMBER = 35;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object message_ = "";
+    /**
+     * <pre>
+     * 消息内容
+     * </pre>
+     *
+     * <code>string message = 35;</code>
+     * @return The message.
+     */
+    @java.lang.Override
+    public java.lang.String getMessage() {
+      java.lang.Object ref = message_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        message_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 消息内容
+     * </pre>
+     *
+     * <code>string message = 35;</code>
+     * @return The bytes for message.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMessageBytes() {
+      java.lang.Object ref = message_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        message_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -25075,6 +25279,15 @@ public final class InfraredMedicalReportClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 32, phone_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(requestId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 33, requestId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(pdfUrl_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 34, pdfUrl_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(message_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 35, message_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -25195,6 +25408,15 @@ public final class InfraredMedicalReportClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(32, phone_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(requestId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(33, requestId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(pdfUrl_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(34, pdfUrl_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(message_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(35, message_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -25274,6 +25496,12 @@ public final class InfraredMedicalReportClass {
           .equals(other.getContent())) return false;
       if (!getPhone()
           .equals(other.getPhone())) return false;
+      if (!getRequestId()
+          .equals(other.getRequestId())) return false;
+      if (!getPdfUrl()
+          .equals(other.getPdfUrl())) return false;
+      if (!getMessage()
+          .equals(other.getMessage())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -25373,6 +25601,12 @@ public final class InfraredMedicalReportClass {
       hash = (53 * hash) + getContent().hashCode();
       hash = (37 * hash) + PHONE_FIELD_NUMBER;
       hash = (53 * hash) + getPhone().hashCode();
+      hash = (37 * hash) + REQUESTID_FIELD_NUMBER;
+      hash = (53 * hash) + getRequestId().hashCode();
+      hash = (37 * hash) + PDFURL_FIELD_NUMBER;
+      hash = (53 * hash) + getPdfUrl().hashCode();
+      hash = (37 * hash) + MESSAGE_FIELD_NUMBER;
+      hash = (53 * hash) + getMessage().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -25508,6 +25742,7 @@ public final class InfraredMedicalReportClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        bitField1_ = 0;
         id_ = 0L;
         reportId_ = "";
         checkId_ = "";
@@ -25600,6 +25835,9 @@ public final class InfraredMedicalReportClass {
         displayName_ = "";
         content_ = "";
         phone_ = "";
+        requestId_ = "";
+        pdfUrl_ = "";
+        message_ = "";
         return this;
       }
 
@@ -25628,6 +25866,7 @@ public final class InfraredMedicalReportClass {
         data.medical.InfraredMedicalReportClass.InfraredMedicalReport result = new data.medical.InfraredMedicalReportClass.InfraredMedicalReport(this);
         buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
+        if (bitField1_ != 0) { buildPartial1(result); }
         onBuilt();
         return result;
       }
@@ -25792,6 +26031,19 @@ public final class InfraredMedicalReportClass {
         }
         if (((from_bitField0_ & 0x80000000) != 0)) {
           result.phone_ = phone_;
+        }
+      }
+
+      private void buildPartial1(data.medical.InfraredMedicalReportClass.InfraredMedicalReport result) {
+        int from_bitField1_ = bitField1_;
+        if (((from_bitField1_ & 0x00000001) != 0)) {
+          result.requestId_ = requestId_;
+        }
+        if (((from_bitField1_ & 0x00000002) != 0)) {
+          result.pdfUrl_ = pdfUrl_;
+        }
+        if (((from_bitField1_ & 0x00000004) != 0)) {
+          result.message_ = message_;
         }
       }
 
@@ -26201,6 +26453,21 @@ public final class InfraredMedicalReportClass {
           bitField0_ |= 0x80000000;
           onChanged();
         }
+        if (!other.getRequestId().isEmpty()) {
+          requestId_ = other.requestId_;
+          bitField1_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getPdfUrl().isEmpty()) {
+          pdfUrl_ = other.pdfUrl_;
+          bitField1_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getMessage().isEmpty()) {
+          message_ = other.message_;
+          bitField1_ |= 0x00000004;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -26467,6 +26734,21 @@ public final class InfraredMedicalReportClass {
                 bitField0_ |= 0x80000000;
                 break;
               } // case 258
+              case 266: {
+                requestId_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000001;
+                break;
+              } // case 266
+              case 274: {
+                pdfUrl_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000002;
+                break;
+              } // case 274
+              case 282: {
+                message_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000004;
+                break;
+              } // case 282
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -26483,6 +26765,7 @@ public final class InfraredMedicalReportClass {
         return this;
       }
       private int bitField0_;
+      private int bitField1_;
 
       private long id_ ;
       /**
@@ -31423,6 +31706,282 @@ public final class InfraredMedicalReportClass {
         onChanged();
         return this;
       }
+
+      private java.lang.Object requestId_ = "";
+      /**
+       * <pre>
+       * 请求id
+       * </pre>
+       *
+       * <code>string requestId = 33;</code>
+       * @return The requestId.
+       */
+      public java.lang.String getRequestId() {
+        java.lang.Object ref = requestId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          requestId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 请求id
+       * </pre>
+       *
+       * <code>string requestId = 33;</code>
+       * @return The bytes for requestId.
+       */
+      public com.google.protobuf.ByteString
+          getRequestIdBytes() {
+        java.lang.Object ref = requestId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          requestId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 请求id
+       * </pre>
+       *
+       * <code>string requestId = 33;</code>
+       * @param value The requestId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRequestId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        requestId_ = value;
+        bitField1_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 请求id
+       * </pre>
+       *
+       * <code>string requestId = 33;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRequestId() {
+        requestId_ = getDefaultInstance().getRequestId();
+        bitField1_ = (bitField1_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 请求id
+       * </pre>
+       *
+       * <code>string requestId = 33;</code>
+       * @param value The bytes for requestId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRequestIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        requestId_ = value;
+        bitField1_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object pdfUrl_ = "";
+      /**
+       * <pre>
+       * 报告pdf地址
+       * </pre>
+       *
+       * <code>string pdfUrl = 34;</code>
+       * @return The pdfUrl.
+       */
+      public java.lang.String getPdfUrl() {
+        java.lang.Object ref = pdfUrl_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          pdfUrl_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 报告pdf地址
+       * </pre>
+       *
+       * <code>string pdfUrl = 34;</code>
+       * @return The bytes for pdfUrl.
+       */
+      public com.google.protobuf.ByteString
+          getPdfUrlBytes() {
+        java.lang.Object ref = pdfUrl_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          pdfUrl_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 报告pdf地址
+       * </pre>
+       *
+       * <code>string pdfUrl = 34;</code>
+       * @param value The pdfUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPdfUrl(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        pdfUrl_ = value;
+        bitField1_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 报告pdf地址
+       * </pre>
+       *
+       * <code>string pdfUrl = 34;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPdfUrl() {
+        pdfUrl_ = getDefaultInstance().getPdfUrl();
+        bitField1_ = (bitField1_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 报告pdf地址
+       * </pre>
+       *
+       * <code>string pdfUrl = 34;</code>
+       * @param value The bytes for pdfUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPdfUrlBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        pdfUrl_ = value;
+        bitField1_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object message_ = "";
+      /**
+       * <pre>
+       * 消息内容
+       * </pre>
+       *
+       * <code>string message = 35;</code>
+       * @return The message.
+       */
+      public java.lang.String getMessage() {
+        java.lang.Object ref = message_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          message_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 消息内容
+       * </pre>
+       *
+       * <code>string message = 35;</code>
+       * @return The bytes for message.
+       */
+      public com.google.protobuf.ByteString
+          getMessageBytes() {
+        java.lang.Object ref = message_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          message_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 消息内容
+       * </pre>
+       *
+       * <code>string message = 35;</code>
+       * @param value The message to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMessage(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        message_ = value;
+        bitField1_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 消息内容
+       * </pre>
+       *
+       * <code>string message = 35;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMessage() {
+        message_ = getDefaultInstance().getMessage();
+        bitField1_ = (bitField1_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 消息内容
+       * </pre>
+       *
+       * <code>string message = 35;</code>
+       * @param value The bytes for message to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMessageBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        message_ = value;
+        bitField1_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -32815,7 +33374,7 @@ public final class InfraredMedicalReportClass {
       "pleListResponse\022,\n\004list\030\001 \003(\0132\036.data.med" +
       "ical.ReportSimpleInfo\"H\n\021GetDetailRespon" +
       "se\0223\n\006report\030\001 \001(\0132#.data.medical.Infrar" +
-      "edMedicalReport\"\222\010\n\025InfraredMedicalRepor" +
+      "edMedicalReport\"\306\010\n\025InfraredMedicalRepor" +
       "t\022\n\n\002id\030\001 \001(\003\022\021\n\treport_id\030\002 \001(\t\022\020\n\010chec" +
       "k_id\030\003 \001(\t\022\023\n\013report_time\030\004 \001(\t\022\021\n\tdocto" +
       "r_id\030\005 \001(\t\022\023\n\013doctor_name\030\006 \001(\t\022\030\n\020last_" +
@@ -32841,35 +33400,36 @@ public final class InfraredMedicalReportClass {
       "health_list\030\033 \003(\0132$.western_algorithm.Su" +
       "bHealthListItem\022\014\n\004type\030\034 \001(\t\022\017\n\007version" +
       "\030\035 \001(\t\022\024\n\014display_name\030\036 \001(\t\022\017\n\007content\030" +
-      "\037 \001(\t\022\r\n\005phone\030  \001(\t\"K\n\010Syndrome\022\014\n\004name" +
-      "\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022\023\n\013performance\030\003 \001(" +
-      "\t\022\016\n\006notice\030\004 \001(\t2\244\007\n\034InfraredMedicalRep" +
-      "ortService\022j\n\003Get\022\030.data.medical.GetRequ" +
-      "est\032\031.data.medical.GetResponse\".\202\323\344\223\002(\022&" +
-      "/v1/infrared/medical/report/{check_id}\022z" +
-      "\n\006GetOne\022\033.data.medical.GetOneRequest\032\034." +
-      "data.medical.GetOneResponse\"5\202\323\344\223\002/\022-/v1" +
-      "/infrared/medical/report/{check_id}/{typ" +
-      "e}\022{\n\007GetList\022\034.data.medical.GetListRequ" +
-      "est\032\035.data.medical.GetListResponse\"3\202\323\344\223" +
-      "\002-\022+/v1/infrared/medical/report/list/{ch" +
-      "eck_id}\022\223\001\n\rGetSimpleList\022\".data.medical" +
-      ".GetSimpleListRequest\032#.data.medical.Get" +
-      "SimpleListResponse\"9\202\323\344\223\0023\0221/v1/infrared" +
-      "/medical/report/simplelist/{check_id}\022\204\001" +
-      "\n\tGetDetail\022\036.data.medical.GetDetailRequ" +
-      "est\032\037.data.medical.GetDetailResponse\"6\202\323" +
-      "\344\223\0020\022./v1/infrared/medical/report/detail" +
-      "/{report_id}\022z\n\006Create\022#.data.medical.In" +
-      "fraredMedicalReport\032#.data.medical.Infra" +
-      "redMedicalReport\"&\202\323\344\223\002 \"\033/v1/infrared/m" +
-      "edical/report:\001*\022\205\001\n\006Update\022#.data.medic" +
-      "al.InfraredMedicalReport\032#.data.medical." +
-      "InfraredMedicalReport\"1\202\323\344\223\002+\"&/v1/infra" +
-      "red/medical/report/{check_id}:\001*BR\n\014data" +
-      ".medicalB\032InfraredMedicalReportClassZ&gi" +
-      "tlab.yzygs.com/physician/idl/go/datab\006pr" +
-      "oto3"
+      "\037 \001(\t\022\r\n\005phone\030  \001(\t\022\021\n\trequestId\030! \001(\t\022" +
+      "\016\n\006pdfUrl\030\" \001(\t\022\017\n\007message\030# \001(\t\"K\n\010Synd" +
+      "rome\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022\023\n\013perf" +
+      "ormance\030\003 \001(\t\022\016\n\006notice\030\004 \001(\t2\244\007\n\034Infrar" +
+      "edMedicalReportService\022j\n\003Get\022\030.data.med" +
+      "ical.GetRequest\032\031.data.medical.GetRespon" +
+      "se\".\202\323\344\223\002(\022&/v1/infrared/medical/report/" +
+      "{check_id}\022z\n\006GetOne\022\033.data.medical.GetO" +
+      "neRequest\032\034.data.medical.GetOneResponse\"" +
+      "5\202\323\344\223\002/\022-/v1/infrared/medical/report/{ch" +
+      "eck_id}/{type}\022{\n\007GetList\022\034.data.medical" +
+      ".GetListRequest\032\035.data.medical.GetListRe" +
+      "sponse\"3\202\323\344\223\002-\022+/v1/infrared/medical/rep" +
+      "ort/list/{check_id}\022\223\001\n\rGetSimpleList\022\"." +
+      "data.medical.GetSimpleListRequest\032#.data" +
+      ".medical.GetSimpleListResponse\"9\202\323\344\223\0023\0221" +
+      "/v1/infrared/medical/report/simplelist/{" +
+      "check_id}\022\204\001\n\tGetDetail\022\036.data.medical.G" +
+      "etDetailRequest\032\037.data.medical.GetDetail" +
+      "Response\"6\202\323\344\223\0020\022./v1/infrared/medical/r" +
+      "eport/detail/{report_id}\022z\n\006Create\022#.dat" +
+      "a.medical.InfraredMedicalReport\032#.data.m" +
+      "edical.InfraredMedicalReport\"&\202\323\344\223\002 \"\033/v" +
+      "1/infrared/medical/report:\001*\022\205\001\n\006Update\022" +
+      "#.data.medical.InfraredMedicalReport\032#.d" +
+      "ata.medical.InfraredMedicalReport\"1\202\323\344\223\002" +
+      "+\"&/v1/infrared/medical/report/{check_id" +
+      "}:\001*BR\n\014data.medicalB\032InfraredMedicalRep" +
+      "ortClassZ&gitlab.yzygs.com/physician/idl" +
+      "/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -33010,7 +33570,7 @@ public final class InfraredMedicalReportClass {
     internal_static_data_medical_InfraredMedicalReport_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_InfraredMedicalReport_descriptor,
-        new java.lang.String[] { "Id", "ReportId", "CheckId", "ReportTime", "DoctorId", "DoctorName", "LastUpdateTime", "ReportRecommendations", "PatientId", "PatientName", "PatientAge", "PatientSex", "CheckList", "PositiveList", "AlgPositiveList", "HbTemps", "RenDuTemperature", "SymptonList", "AlgSymptonList", "Constitution", "AlgConstitution", "Status", "ClinicCode", "ClinicName", "ApplicationTime", "CheckTime", "SubHealthList", "Type", "Version", "DisplayName", "Content", "Phone", });
+        new java.lang.String[] { "Id", "ReportId", "CheckId", "ReportTime", "DoctorId", "DoctorName", "LastUpdateTime", "ReportRecommendations", "PatientId", "PatientName", "PatientAge", "PatientSex", "CheckList", "PositiveList", "AlgPositiveList", "HbTemps", "RenDuTemperature", "SymptonList", "AlgSymptonList", "Constitution", "AlgConstitution", "Status", "ClinicCode", "ClinicName", "ApplicationTime", "CheckTime", "SubHealthList", "Type", "Version", "DisplayName", "Content", "Phone", "RequestId", "PdfUrl", "Message", });
     internal_static_data_medical_Syndrome_descriptor =
       getDescriptor().getMessageTypes().get(22);
     internal_static_data_medical_Syndrome_fieldAccessorTable = new

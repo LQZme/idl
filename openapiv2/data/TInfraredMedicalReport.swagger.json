@@ -373,6 +373,18 @@
                 "phone": {
                   "type": "string",
                   "title": "患者手机号"
+                },
+                "requestId": {
+                  "type": "string",
+                  "title": "请求id"
+                },
+                "pdfUrl": {
+                  "type": "string",
+                  "title": "报告pdf地址"
+                },
+                "message": {
+                  "type": "string",
+                  "title": "消息内容"
                 }
               },
               "title": "报告主体"
@@ -1061,6 +1073,18 @@
         "phone": {
           "type": "string",
           "title": "患者手机号"
+        },
+        "requestId": {
+          "type": "string",
+          "title": "请求id"
+        },
+        "pdfUrl": {
+          "type": "string",
+          "title": "报告pdf地址"
+        },
+        "message": {
+          "type": "string",
+          "title": "消息内容"
         }
       },
       "title": "报告主体"
