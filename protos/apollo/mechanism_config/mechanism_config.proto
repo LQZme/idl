@@ -176,6 +176,7 @@ message MechanismAuthorizeCheckDictStatusRequest {
 
 message MechanismConfigListRequest {
   string mechanism_code = 1 [(validate.rules).string.min_len = 1 ];; // 机构code
+  string config_code    = 2; // 配置唯一标识
 }
 
 message MechanismConfigListResponse {
