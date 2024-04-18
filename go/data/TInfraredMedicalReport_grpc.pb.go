@@ -28,6 +28,10 @@ type InfraredMedicalReportServiceClient interface {
 	GetOne(ctx context.Context, in *GetOneRequest, opts ...grpc.CallOption) (*GetOneResponse, error)
 	// 根据报告id获取报告
 	GetList(ctx context.Context, in *GetListRequest, opts ...grpc.CallOption) (*GetListResponse, error)
+	// 根据check_id获取报告摘要
+	GetSimpleList(ctx context.Context, in *GetSimpleListRequest, opts ...grpc.CallOption) (*GetSimpleListResponse, error)
+	// 根据check_id获取报告摘要
+	GetDetail(ctx context.Context, in *GetDetailRequest, opts ...grpc.CallOption) (*GetDetailResponse, error)
 	// 创建红外医疗报告
 	Create(ctx context.Context, in *InfraredMedicalReport, opts ...grpc.CallOption) (*InfraredMedicalReport, error)
 	// 更新红外医疗报告
@@ -69,6 +73,24 @@ func (c *infraredMedicalReportServiceClient) GetList(ctx context.Context, in *Ge
 	return out, nil
 }
 
+func (c *infraredMedicalReportServiceClient) GetSimpleList(ctx context.Context, in *GetSimpleListRequest, opts ...grpc.CallOption) (*GetSimpleListResponse, error) {
+	out := new(GetSimpleListResponse)
+	err := c.cc.Invoke(ctx, "/data.medical.InfraredMedicalReportService/GetSimpleList", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *infraredMedicalReportServiceClient) GetDetail(ctx context.Context, in *GetDetailRequest, opts ...grpc.CallOption) (*GetDetailResponse, error) {
+	out := new(GetDetailResponse)
+	err := c.cc.Invoke(ctx, "/data.medical.InfraredMedicalReportService/GetDetail", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *infraredMedicalReportServiceClient) Create(ctx context.Context, in *InfraredMedicalReport, opts ...grpc.CallOption) (*InfraredMedicalReport, error) {
 	out := new(InfraredMedicalReport)
 	err := c.cc.Invoke(ctx, "/data.medical.InfraredMedicalReportService/Create", in, out, opts...)
@@ -97,6 +119,10 @@ type InfraredMedicalReportServiceServer interface {
 	GetOne(context.Context, *GetOneRequest) (*GetOneResponse, error)
 	// 根据报告id获取报告
 	GetList(context.Context, *GetListRequest) (*GetListResponse, error)
+	// 根据check_id获取报告摘要
+	GetSimpleList(context.Context, *GetSimpleListRequest) (*GetSimpleListResponse, error)
+	// 根据check_id获取报告摘要
+	GetDetail(context.Context, *GetDetailRequest) (*GetDetailResponse, error)
 	// 创建红外医疗报告
 	Create(context.Context, *InfraredMedicalReport) (*InfraredMedicalReport, error)
 	// 更新红外医疗报告
@@ -116,6 +142,12 @@ func (UnimplementedInfraredMedicalReportServiceServer) GetOne(context.Context, *
 }
 func (UnimplementedInfraredMedicalReportServiceServer) GetList(context.Context, *GetListRequest) (*GetListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetList not implemented")
+}
+func (UnimplementedInfraredMedicalReportServiceServer) GetSimpleList(context.Context, *GetSimpleListRequest) (*GetSimpleListResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetSimpleList not implemented")
+}
+func (UnimplementedInfraredMedicalReportServiceServer) GetDetail(context.Context, *GetDetailRequest) (*GetDetailResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetDetail not implemented")
 }
 func (UnimplementedInfraredMedicalReportServiceServer) Create(context.Context, *InfraredMedicalReport) (*InfraredMedicalReport, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Create not implemented")
@@ -191,6 +223,42 @@ func _InfraredMedicalReportService_GetList_Handler(srv interface{}, ctx context.
 	return interceptor(ctx, in, info, handler)
 }
 
+func _InfraredMedicalReportService_GetSimpleList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetSimpleListRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(InfraredMedicalReportServiceServer).GetSimpleList(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/data.medical.InfraredMedicalReportService/GetSimpleList",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(InfraredMedicalReportServiceServer).GetSimpleList(ctx, req.(*GetSimpleListRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _InfraredMedicalReportService_GetDetail_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetDetailRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(InfraredMedicalReportServiceServer).GetDetail(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/data.medical.InfraredMedicalReportService/GetDetail",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(InfraredMedicalReportServiceServer).GetDetail(ctx, req.(*GetDetailRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _InfraredMedicalReportService_Create_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(InfraredMedicalReport)
 	if err := dec(in); err != nil {
@@ -245,6 +313,14 @@ var InfraredMedicalReportService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetList",
 			Handler:    _InfraredMedicalReportService_GetList_Handler,
+		},
+		{
+			MethodName: "GetSimpleList",
+			Handler:    _InfraredMedicalReportService_GetSimpleList_Handler,
+		},
+		{
+			MethodName: "GetDetail",
+			Handler:    _InfraredMedicalReportService_GetDetail_Handler,
 		},
 		{
 			MethodName: "Create",
