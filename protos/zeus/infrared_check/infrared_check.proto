@@ -7,7 +7,7 @@ option java_package = "zeus.infrared_check";
 option java_outer_classname = "ExaminationMedicalReportOuterClass";
 import "google/api/annotations.proto";
 import "google/protobuf/empty.proto";
-import "data/TInfraredMedicalReport.proto.proto";
+import "data/TInfraredMedicalReport.proto";
 
 
 
