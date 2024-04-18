@@ -8,6 +8,7 @@ package infrared_check
 
 import (
 	context "context"
+	data "gitlab.yzygs.com/physician/idl/go/data"
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
@@ -25,6 +26,8 @@ const _ = grpc.SupportPackageIsVersion7
 type ExaminationMedicalReportServiceClient interface {
 	// 获取带签名的报告平台报告编辑地址
 	GetPlatformReportAddress(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*GetPlatformReportAddressResp, error)
+	// 获取报告平台报告列表
+	GetReportList(ctx context.Context, in *GetReportListRequest, opts ...grpc.CallOption) (*data.GetSimpleListResponse, error)
 }
 
 type examinationMedicalReportServiceClient struct {
@@ -44,12 +47,23 @@ func (c *examinationMedicalReportServiceClient) GetPlatformReportAddress(ctx con
 	return out, nil
 }
 
+func (c *examinationMedicalReportServiceClient) GetReportList(ctx context.Context, in *GetReportListRequest, opts ...grpc.CallOption) (*data.GetSimpleListResponse, error) {
+	out := new(data.GetSimpleListResponse)
+	err := c.cc.Invoke(ctx, "/zeus.infrared_check.ExaminationMedicalReportService/GetReportList", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // ExaminationMedicalReportServiceServer is the server API for ExaminationMedicalReportService service.
 // All implementations must embed UnimplementedExaminationMedicalReportServiceServer
 // for forward compatibility
 type ExaminationMedicalReportServiceServer interface {
 	// 获取带签名的报告平台报告编辑地址
 	GetPlatformReportAddress(context.Context, *emptypb.Empty) (*GetPlatformReportAddressResp, error)
+	// 获取报告平台报告列表
+	GetReportList(context.Context, *GetReportListRequest) (*data.GetSimpleListResponse, error)
 	mustEmbedUnimplementedExaminationMedicalReportServiceServer()
 }
 
@@ -59,6 +73,9 @@ type UnimplementedExaminationMedicalReportServiceServer struct {
 
 func (UnimplementedExaminationMedicalReportServiceServer) GetPlatformReportAddress(context.Context, *emptypb.Empty) (*GetPlatformReportAddressResp, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetPlatformReportAddress not implemented")
+}
+func (UnimplementedExaminationMedicalReportServiceServer) GetReportList(context.Context, *GetReportListRequest) (*data.GetSimpleListResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetReportList not implemented")
 }
 func (UnimplementedExaminationMedicalReportServiceServer) mustEmbedUnimplementedExaminationMedicalReportServiceServer() {
 }
@@ -92,6 +109,24 @@ func _ExaminationMedicalReportService_GetPlatformReportAddress_Handler(srv inter
 	return interceptor(ctx, in, info, handler)
 }
 
+func _ExaminationMedicalReportService_GetReportList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetReportListRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ExaminationMedicalReportServiceServer).GetReportList(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/zeus.infrared_check.ExaminationMedicalReportService/GetReportList",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ExaminationMedicalReportServiceServer).GetReportList(ctx, req.(*GetReportListRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // ExaminationMedicalReportService_ServiceDesc is the grpc.ServiceDesc for ExaminationMedicalReportService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -102,6 +137,10 @@ var ExaminationMedicalReportService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetPlatformReportAddress",
 			Handler:    _ExaminationMedicalReportService_GetPlatformReportAddress_Handler,
+		},
+		{
+			MethodName: "GetReportList",
+			Handler:    _ExaminationMedicalReportService_GetReportList_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

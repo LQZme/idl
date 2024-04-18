@@ -16,6 +16,52 @@
     "application/json"
   ],
   "paths": {
+    "/v1/infrared_check/report/list": {
+      "get": {
+        "summary": "获取报告平台报告列表",
+        "operationId": "ExaminationMedicalReportService_GetReportList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalGetSimpleListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "check_id",
+            "description": "检查id",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "mechanism_code",
+            "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "config_code",
+            "description": "配置唯一标识code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "ExaminationMedicalReportService"
+        ]
+      }
+    },
     "/v1/infrared_check/report_address": {
       "get": {
         "summary": "获取带签名的报告平台报告编辑地址",
@@ -56,6 +102,47 @@
           "type": "string",
           "format": "int64",
           "title": "token的过期剩余时间"
+        }
+      }
+    },
+    "medicalGetSimpleListResponse": {
+      "type": "object",
+      "properties": {
+        "list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalReportSimpleInfo"
+          }
+        }
+      }
+    },
+    "medicalReportSimpleInfo": {
+      "type": "object",
+      "properties": {
+        "report_id": {
+          "type": "string"
+        },
+        "check_id": {
+          "type": "string"
+        },
+        "pdf_url": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string"
+        },
+        "message": {
+          "type": "string"
+        },
+        "report_time": {
+          "type": "string"
+        },
+        "create_time": {
+          "type": "string"
         }
       }
     },
