@@ -6850,6 +6850,35 @@ public final class InfraredCheck {
      */
     com.google.protobuf.ByteString
         getClinicNameBytes();
+
+    /**
+     * <pre>
+     *素问项目code
+     * </pre>
+     *
+     * <code>optional string complexCode = 20;</code>
+     * @return Whether the complexCode field is set.
+     */
+    boolean hasComplexCode();
+    /**
+     * <pre>
+     *素问项目code
+     * </pre>
+     *
+     * <code>optional string complexCode = 20;</code>
+     * @return The complexCode.
+     */
+    java.lang.String getComplexCode();
+    /**
+     * <pre>
+     *素问项目code
+     * </pre>
+     *
+     * <code>optional string complexCode = 20;</code>
+     * @return The bytes for complexCode.
+     */
+    com.google.protobuf.ByteString
+        getComplexCodeBytes();
   }
   /**
    * <pre>
@@ -6881,6 +6910,7 @@ public final class InfraredCheck {
       aliasName_ = "";
       errorMessage_ = "";
       clinicName_ = "";
+      complexCode_ = "";
     }
 
     @java.lang.Override
@@ -7629,6 +7659,65 @@ public final class InfraredCheck {
       }
     }
 
+    public static final int COMPLEXCODE_FIELD_NUMBER = 20;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object complexCode_ = "";
+    /**
+     * <pre>
+     *素问项目code
+     * </pre>
+     *
+     * <code>optional string complexCode = 20;</code>
+     * @return Whether the complexCode field is set.
+     */
+    @java.lang.Override
+    public boolean hasComplexCode() {
+      return ((bitField0_ & 0x00000004) != 0);
+    }
+    /**
+     * <pre>
+     *素问项目code
+     * </pre>
+     *
+     * <code>optional string complexCode = 20;</code>
+     * @return The complexCode.
+     */
+    @java.lang.Override
+    public java.lang.String getComplexCode() {
+      java.lang.Object ref = complexCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        complexCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *素问项目code
+     * </pre>
+     *
+     * <code>optional string complexCode = 20;</code>
+     * @return The bytes for complexCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getComplexCodeBytes() {
+      java.lang.Object ref = complexCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        complexCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -7699,6 +7788,9 @@ public final class InfraredCheck {
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 19, clinicName_);
+      }
+      if (((bitField0_ & 0x00000004) != 0)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 20, complexCode_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -7772,6 +7864,9 @@ public final class InfraredCheck {
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(19, clinicName_);
       }
+      if (((bitField0_ & 0x00000004) != 0)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(20, complexCode_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -7831,6 +7926,11 @@ public final class InfraredCheck {
         if (!getClinicName()
             .equals(other.getClinicName())) return false;
       }
+      if (hasComplexCode() != other.hasComplexCode()) return false;
+      if (hasComplexCode()) {
+        if (!getComplexCode()
+            .equals(other.getComplexCode())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -7889,6 +7989,10 @@ public final class InfraredCheck {
       if (hasClinicName()) {
         hash = (37 * hash) + CLINICNAME_FIELD_NUMBER;
         hash = (53 * hash) + getClinicName().hashCode();
+      }
+      if (hasComplexCode()) {
+        hash = (37 * hash) + COMPLEXCODE_FIELD_NUMBER;
+        hash = (53 * hash) + getComplexCode().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -8044,6 +8148,7 @@ public final class InfraredCheck {
         aliasName_ = "";
         errorMessage_ = "";
         clinicName_ = "";
+        complexCode_ = "";
         return this;
       }
 
@@ -8136,6 +8241,10 @@ public final class InfraredCheck {
         if (((from_bitField0_ & 0x00040000) != 0)) {
           result.clinicName_ = clinicName_;
           to_bitField0_ |= 0x00000002;
+        }
+        if (((from_bitField0_ & 0x00080000) != 0)) {
+          result.complexCode_ = complexCode_;
+          to_bitField0_ |= 0x00000004;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -8267,6 +8376,11 @@ public final class InfraredCheck {
           bitField0_ |= 0x00040000;
           onChanged();
         }
+        if (other.hasComplexCode()) {
+          complexCode_ = other.complexCode_;
+          bitField0_ |= 0x00080000;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -8388,6 +8502,11 @@ public final class InfraredCheck {
                 bitField0_ |= 0x00040000;
                 break;
               } // case 154
+              case 162: {
+                complexCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00080000;
+                break;
+              } // case 162
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -9883,6 +10002,109 @@ public final class InfraredCheck {
         checkByteStringIsUtf8(value);
         clinicName_ = value;
         bitField0_ |= 0x00040000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object complexCode_ = "";
+      /**
+       * <pre>
+       *素问项目code
+       * </pre>
+       *
+       * <code>optional string complexCode = 20;</code>
+       * @return Whether the complexCode field is set.
+       */
+      public boolean hasComplexCode() {
+        return ((bitField0_ & 0x00080000) != 0);
+      }
+      /**
+       * <pre>
+       *素问项目code
+       * </pre>
+       *
+       * <code>optional string complexCode = 20;</code>
+       * @return The complexCode.
+       */
+      public java.lang.String getComplexCode() {
+        java.lang.Object ref = complexCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          complexCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *素问项目code
+       * </pre>
+       *
+       * <code>optional string complexCode = 20;</code>
+       * @return The bytes for complexCode.
+       */
+      public com.google.protobuf.ByteString
+          getComplexCodeBytes() {
+        java.lang.Object ref = complexCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          complexCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *素问项目code
+       * </pre>
+       *
+       * <code>optional string complexCode = 20;</code>
+       * @param value The complexCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setComplexCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        complexCode_ = value;
+        bitField0_ |= 0x00080000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *素问项目code
+       * </pre>
+       *
+       * <code>optional string complexCode = 20;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearComplexCode() {
+        complexCode_ = getDefaultInstance().getComplexCode();
+        bitField0_ = (bitField0_ & ~0x00080000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *素问项目code
+       * </pre>
+       *
+       * <code>optional string complexCode = 20;</code>
+       * @param value The bytes for complexCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setComplexCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        complexCode_ = value;
+        bitField0_ |= 0x00080000;
         onChanged();
         return this;
       }
@@ -17039,7 +17261,7 @@ public final class InfraredCheck {
       "\n\n_temNegDevB\013\n\t_temRange\"o\n\023EnvironPara" +
       "mRequest\022\014\n\004type\030\001 \001(\003\022\020\n\010typeText\030\002 \001(\t" +
       "\022\021\n\tparamName\030\003 \001(\t\022\022\n\nparamValue\030\004 \001(\t\022" +
-      "\021\n\tasDefault\030\005 \001(\010\"\226\003\n\rCheckRecordVo\022\n\n\002" +
+      "\021\n\tasDefault\030\005 \001(\010\"\300\003\n\rCheckRecordVo\022\n\n\002" +
       "id\030\001 \001(\003\022\022\n\nclinicCode\030\002 \001(\t\022\021\n\tpatientI" +
       "d\030\003 \001(\t\022\017\n\007checkId\030\004 \001(\t\022\017\n\007visitNo\030\005 \001(" +
       "\t\022\020\n\010username\030\006 \001(\t\022\r\n\005phone\030\007 \001(\t\022\016\n\006ge" +
@@ -17048,45 +17270,46 @@ public final class InfraredCheck {
       "\022\023\n\013checkStatus\030\r \001(\003\022\027\n\017applicationTime" +
       "\030\016 \001(\t\022\021\n\tcheckTime\030\017 \001(\t\022\021\n\taliasCode\030\020" +
       " \001(\t\022\021\n\taliasName\030\021 \001(\t\022\031\n\014errorMessage\030" +
-      "\022 \001(\tH\000\210\001\001\022\027\n\nclinicName\030\023 \001(\tH\001\210\001\001B\017\n\r_" +
-      "errorMessageB\r\n\013_clinicName\".\n\034CreateTIn" +
-      "fraredCheckResponse\022\016\n\006result\030\001 \001(\t\"\260\005\n\025" +
-      "InfraredCheckResponse\022\n\n\002id\030\001 \001(\003\022\r\n\005msg" +
-      "Id\030\002 \001(\t\022\027\n\017temperaturesUrl\030\003 \001(\t\022\024\n\014gra" +
-      "yscaleUrl\030\004 \001(\t\022\020\n\010imageUrl\030\005 \001(\t\022\022\n\nima" +
-      "geWidth\030\006 \001(\003\022\023\n\013imageHeight\030\007 \001(\003\022\024\n\014po" +
-      "sitionType\030\010 \001(\t\022\024\n\014positionName\030\t \001(\t\022\022" +
-      "\n\ncreateTime\030\n \001(\t\022\036\n\026temperatureCoeffic" +
-      "ient\030\013 \001(\003\022\020\n\010uniqueId\030\014 \001(\t\022\027\n\017acquisit" +
-      "ionTime\030\r \001(\t\0228\n\renvironParams\030\016 \003(\0132!.d" +
-      "ata.medical.EnvironParamRequest\022\023\n\006temMa" +
-      "x\030\017 \001(\001H\000\210\001\001\022\023\n\006temMin\030\020 \001(\001H\001\210\001\001\022\024\n\007gra" +
-      "yMax\030\021 \001(\005H\002\210\001\001\022\024\n\007grayMin\030\022 \001(\005H\003\210\001\001\022\023\n" +
-      "\006temAvg\030\023 \001(\001H\004\210\001\001\022\026\n\ttemPosDev\030\024 \001(\001H\005\210" +
-      "\001\001\022\026\n\ttemNegDev\030\025 \001(\001H\006\210\001\001\022\025\n\010temRange\030\026" +
-      " \001(\001H\007\210\001\001\022\022\n\ndeviceName\030\027 \001(\t\022\022\n\nwarmWin" +
-      "dow\030\030 \001(\t\022\021\n\twarmWidth\030\031 \001(\tB\t\n\007_temMaxB" +
-      "\t\n\007_temMinB\n\n\010_grayMaxB\n\n\010_grayMinB\t\n\007_t" +
-      "emAvgB\014\n\n_temPosDevB\014\n\n_temNegDevB\013\n\t_te" +
-      "mRange\"`\n\031ListInfraredCheckResponse\022C\n\026i" +
-      "nfraredCheckResponses\030\001 \003(\0132#.data.medic" +
-      "al.InfraredCheckResponse\"-\n\032InfraredChec" +
-      "kFinishRequest\022\017\n\007checkId\030\001 \001(\t\"-\n\033Infra" +
-      "redCheckFinishResponse\022\016\n\006result\030\001 \001(\t2\322" +
-      "\003\n\024InfraredCheckService\022\212\001\n\021GetTInfrared" +
-      "Check\022&.data.medical.GetTInfraredCheckRe" +
-      "quest\032\'.data.medical.ListInfraredCheckRe" +
-      "sponse\"$\202\323\344\223\002\036\022\034/v1/infrared/check/{chec" +
-      "kId}\022\214\001\n\024CreateTInfraredCheck\022).data.med" +
-      "ical.CreateTInfraredCheckRequest\032*.data." +
-      "medical.CreateTInfraredCheckResponse\"\035\202\323" +
-      "\344\223\002\027\"\022/v1/infrared/check:\001*\022\235\001\n\031NotifyIn" +
-      "fraredCheckFinish\022(.data.medical.Infrare" +
-      "dCheckFinishRequest\032).data.medical.Infra" +
-      "redCheckFinishResponse\"+\202\323\344\223\002%\" /v1/infr" +
-      "ared/check/notify/finish:\001*BE\n\014data.medi" +
-      "calB\rInfraredCheckZ&gitlab.yzygs.com/phy" +
-      "sician/idl/go/datab\006proto3"
+      "\022 \001(\tH\000\210\001\001\022\027\n\nclinicName\030\023 \001(\tH\001\210\001\001\022\030\n\013c" +
+      "omplexCode\030\024 \001(\tH\002\210\001\001B\017\n\r_errorMessageB\r" +
+      "\n\013_clinicNameB\016\n\014_complexCode\".\n\034CreateT" +
+      "InfraredCheckResponse\022\016\n\006result\030\001 \001(\t\"\260\005" +
+      "\n\025InfraredCheckResponse\022\n\n\002id\030\001 \001(\003\022\r\n\005m" +
+      "sgId\030\002 \001(\t\022\027\n\017temperaturesUrl\030\003 \001(\t\022\024\n\014g" +
+      "rayscaleUrl\030\004 \001(\t\022\020\n\010imageUrl\030\005 \001(\t\022\022\n\ni" +
+      "mageWidth\030\006 \001(\003\022\023\n\013imageHeight\030\007 \001(\003\022\024\n\014" +
+      "positionType\030\010 \001(\t\022\024\n\014positionName\030\t \001(\t" +
+      "\022\022\n\ncreateTime\030\n \001(\t\022\036\n\026temperatureCoeff" +
+      "icient\030\013 \001(\003\022\020\n\010uniqueId\030\014 \001(\t\022\027\n\017acquis" +
+      "itionTime\030\r \001(\t\0228\n\renvironParams\030\016 \003(\0132!" +
+      ".data.medical.EnvironParamRequest\022\023\n\006tem" +
+      "Max\030\017 \001(\001H\000\210\001\001\022\023\n\006temMin\030\020 \001(\001H\001\210\001\001\022\024\n\007g" +
+      "rayMax\030\021 \001(\005H\002\210\001\001\022\024\n\007grayMin\030\022 \001(\005H\003\210\001\001\022" +
+      "\023\n\006temAvg\030\023 \001(\001H\004\210\001\001\022\026\n\ttemPosDev\030\024 \001(\001H" +
+      "\005\210\001\001\022\026\n\ttemNegDev\030\025 \001(\001H\006\210\001\001\022\025\n\010temRange" +
+      "\030\026 \001(\001H\007\210\001\001\022\022\n\ndeviceName\030\027 \001(\t\022\022\n\nwarmW" +
+      "indow\030\030 \001(\t\022\021\n\twarmWidth\030\031 \001(\tB\t\n\007_temMa" +
+      "xB\t\n\007_temMinB\n\n\010_grayMaxB\n\n\010_grayMinB\t\n\007" +
+      "_temAvgB\014\n\n_temPosDevB\014\n\n_temNegDevB\013\n\t_" +
+      "temRange\"`\n\031ListInfraredCheckResponse\022C\n" +
+      "\026infraredCheckResponses\030\001 \003(\0132#.data.med" +
+      "ical.InfraredCheckResponse\"-\n\032InfraredCh" +
+      "eckFinishRequest\022\017\n\007checkId\030\001 \001(\t\"-\n\033Inf" +
+      "raredCheckFinishResponse\022\016\n\006result\030\001 \001(\t" +
+      "2\322\003\n\024InfraredCheckService\022\212\001\n\021GetTInfrar" +
+      "edCheck\022&.data.medical.GetTInfraredCheck" +
+      "Request\032\'.data.medical.ListInfraredCheck" +
+      "Response\"$\202\323\344\223\002\036\022\034/v1/infrared/check/{ch" +
+      "eckId}\022\214\001\n\024CreateTInfraredCheck\022).data.m" +
+      "edical.CreateTInfraredCheckRequest\032*.dat" +
+      "a.medical.CreateTInfraredCheckResponse\"\035" +
+      "\202\323\344\223\002\027\"\022/v1/infrared/check:\001*\022\235\001\n\031Notify" +
+      "InfraredCheckFinish\022(.data.medical.Infra" +
+      "redCheckFinishRequest\032).data.medical.Inf" +
+      "raredCheckFinishResponse\"+\202\323\344\223\002%\" /v1/in" +
+      "frared/check/notify/finish:\001*BE\n\014data.me" +
+      "dicalB\rInfraredCheckZ&gitlab.yzygs.com/p" +
+      "hysician/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -17116,7 +17339,7 @@ public final class InfraredCheck {
     internal_static_data_medical_CheckRecordVo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_CheckRecordVo_descriptor,
-        new java.lang.String[] { "Id", "ClinicCode", "PatientId", "CheckId", "VisitNo", "Username", "Phone", "Gender", "Age", "CheckType", "Project", "ProjectName", "CheckStatus", "ApplicationTime", "CheckTime", "AliasCode", "AliasName", "ErrorMessage", "ClinicName", "ErrorMessage", "ClinicName", });
+        new java.lang.String[] { "Id", "ClinicCode", "PatientId", "CheckId", "VisitNo", "Username", "Phone", "Gender", "Age", "CheckType", "Project", "ProjectName", "CheckStatus", "ApplicationTime", "CheckTime", "AliasCode", "AliasName", "ErrorMessage", "ClinicName", "ComplexCode", "ErrorMessage", "ClinicName", "ComplexCode", });
     internal_static_data_medical_CreateTInfraredCheckResponse_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_data_medical_CreateTInfraredCheckResponse_fieldAccessorTable = new
