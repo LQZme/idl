@@ -215,6 +215,13 @@
             "in": "query",
             "required": false,
             "type": "string"
+          },
+          {
+            "name": "config_code",
+            "description": "配置唯一标识",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [

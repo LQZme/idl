@@ -1054,6 +1054,13 @@
 						"name": "mechanism_code",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "配置唯一标识",
+						"in": "query",
+						"name": "config_code",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -6966,6 +6973,13 @@
 						"in": "path",
 						"name": "mechanism_code",
 						"required": true,
+						"type": "string"
+					},
+					{
+						"description": "配置唯一标识",
+						"in": "query",
+						"name": "config_code",
+						"required": false,
 						"type": "string"
 					}
 				],
