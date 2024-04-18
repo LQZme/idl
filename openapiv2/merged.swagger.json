@@ -21081,10 +21081,16 @@
 				"report_time": {
 					"type": "string"
 				},
+				"report_version": {
+					"type": "string"
+				},
 				"status": {
 					"type": "string"
 				},
 				"type": {
+					"type": "string"
+				},
+				"update_time": {
 					"type": "string"
 				}
 			},
