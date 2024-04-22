@@ -6334,6 +6334,37 @@
 				]
 			}
 		},
+		"/v1/infrared/medical/report/detail/{report_id}": {
+			"get": {
+				"operationId": "InfraredMedicalReportService_GetDetail",
+				"parameters": [
+					{
+						"in": "path",
+						"name": "report_id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalGetDetailResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据check_id获取报告摘要",
+				"tags": [
+					"InfraredMedicalReportService"
+				]
+			}
+		},
 		"/v1/infrared/medical/report/list/{check_id}": {
 			"get": {
 				"operationId": "InfraredMedicalReportService_GetList",
@@ -6360,6 +6391,37 @@
 					}
 				},
 				"summary": "根据报告id获取报告",
+				"tags": [
+					"InfraredMedicalReportService"
+				]
+			}
+		},
+		"/v1/infrared/medical/report/simplelist/{check_id}": {
+			"get": {
+				"operationId": "InfraredMedicalReportService_GetSimpleList",
+				"parameters": [
+					{
+						"in": "path",
+						"name": "check_id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalGetSimpleListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据check_id获取报告摘要",
 				"tags": [
 					"InfraredMedicalReportService"
 				]
@@ -6501,6 +6563,10 @@
 									"title": "最后更新时间",
 									"type": "string"
 								},
+								"message": {
+									"title": "消息内容",
+									"type": "string"
+								},
 								"patient_age": {
 									"format": "int64",
 									"title": "患者年龄/岁",
@@ -6517,6 +6583,10 @@
 								"patient_sex": {
 									"format": "int64",
 									"title": "患者性别",
+									"type": "string"
+								},
+								"pdfUrl": {
+									"title": "报告pdf地址",
 									"type": "string"
 								},
 								"phone": {
@@ -6549,6 +6619,10 @@
 								},
 								"report_time": {
 									"title": "首次报告时间",
+									"type": "string"
+								},
+								"requestId": {
+									"title": "请求id",
 									"type": "string"
 								},
 								"status": {
@@ -12301,6 +12375,10 @@
 		},
 		"assisted_consultationOptionName": {
 			"properties": {
+				"gender": {
+					"title": "性别范围（F-男性，M-女性，N-通用）",
+					"type": "string"
+				},
 				"option_code": {
 					"title": "选项编码",
 					"type": "string"
@@ -13076,6 +13154,10 @@
 					"title": "机构名称",
 					"type": "string"
 				},
+				"complexCode": {
+					"title": "素问项目code",
+					"type": "string"
+				},
 				"errorMessage": {
 					"title": "当检查状态为40报告生成失败时  显示失败原因",
 					"type": "string"
@@ -13416,6 +13498,10 @@
 				},
 				"clinicName": {
 					"title": "机构名称",
+					"type": "string"
+				},
+				"complexCode": {
+					"title": "素问项目code",
 					"type": "string"
 				},
 				"errorMessage": {
@@ -16718,6 +16804,10 @@
 					"title": "机构名称",
 					"type": "string"
 				},
+				"complexCode": {
+					"title": "素问项目code",
+					"type": "string"
+				},
 				"errorMessage": {
 					"title": "当检查状态为40报告生成失败时  显示失败原因",
 					"type": "string"
@@ -19703,6 +19793,14 @@
 			"title": "环境信息",
 			"type": "object"
 		},
+		"medicalGetDetailResponse": {
+			"properties": {
+				"report": {
+					"$ref": "#/definitions/medicalInfraredMedicalReport"
+				}
+			},
+			"type": "object"
+		},
 		"medicalGetListResponse": {
 			"properties": {
 				"check_info": {
@@ -19766,6 +19864,18 @@
 				"report": {
 					"$ref": "#/definitions/medicalInfraredMedicalReport",
 					"title": "报告主体"
+				}
+			},
+			"type": "object"
+		},
+		"medicalGetSimpleListResponse": {
+			"properties": {
+				"list": {
+					"items": {
+						"$ref": "#/definitions/medicalReportSimpleInfo",
+						"type": "object"
+					},
+					"type": "array"
 				}
 			},
 			"type": "object"
@@ -20003,6 +20113,10 @@
 					"title": "最后更新时间",
 					"type": "string"
 				},
+				"message": {
+					"title": "消息内容",
+					"type": "string"
+				},
 				"patient_age": {
 					"format": "int64",
 					"title": "患者年龄/岁",
@@ -20019,6 +20133,10 @@
 				"patient_sex": {
 					"format": "int64",
 					"title": "患者性别",
+					"type": "string"
+				},
+				"pdfUrl": {
+					"title": "报告pdf地址",
 					"type": "string"
 				},
 				"phone": {
@@ -20051,6 +20169,10 @@
 				},
 				"report_time": {
 					"title": "首次报告时间",
+					"type": "string"
+				},
+				"requestId": {
+					"title": "请求id",
 					"type": "string"
 				},
 				"status": {
@@ -20946,6 +21068,41 @@
 				},
 				"startTime": {
 					"title": "创建日期-开始时间 yyyy-MM-dd HH:mm:ss",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"medicalReportSimpleInfo": {
+			"properties": {
+				"check_id": {
+					"type": "string"
+				},
+				"create_time": {
+					"type": "string"
+				},
+				"message": {
+					"type": "string"
+				},
+				"pdf_url": {
+					"type": "string"
+				},
+				"report_id": {
+					"type": "string"
+				},
+				"report_time": {
+					"type": "string"
+				},
+				"report_version": {
+					"type": "string"
+				},
+				"status": {
+					"type": "string"
+				},
+				"type": {
+					"type": "string"
+				},
+				"update_time": {
 					"type": "string"
 				}
 			},
@@ -28952,6 +29109,13 @@
 					"items": {
 						"format": "int64",
 						"type": "string"
+					},
+					"type": "array"
+				},
+				"diaplay_prescription_info": {
+					"items": {
+						"$ref": "#/definitions/qibo_consultationDiagnosisItem",
+						"type": "object"
 					},
 					"type": "array"
 				},
