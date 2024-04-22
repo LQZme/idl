@@ -143,6 +143,12 @@
         },
         "create_time": {
           "type": "string"
+        },
+        "update_time": {
+          "type": "string"
+        },
+        "report_version": {
+          "type": "string"
         }
       }
     },

@@ -35,9 +35,9 @@ type MechanismConfigServiceClient interface {
 	MechanismAuthorizeChangeStatus(ctx context.Context, in *MechanismAuthorizeChangeStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 获取机构配置项
 	GetMechanismConfig(ctx context.Context, in *GetMechanismConfigRequest, opts ...grpc.CallOption) (*GetMechanismConfigResponse, error)
-	// 机构配置管理报告
+	//机构配置管理报告
 	RelevanceReport(ctx context.Context, in *RelevanceReportRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
-	// 前端使用机构配置
+	//前端使用机构配置
 	MechanismConfigList(ctx context.Context, in *MechanismConfigListRequest, opts ...grpc.CallOption) (*MechanismConfigListResponse, error)
 }
 
@@ -137,9 +137,9 @@ type MechanismConfigServiceServer interface {
 	MechanismAuthorizeChangeStatus(context.Context, *MechanismAuthorizeChangeStatusRequest) (*emptypb.Empty, error)
 	// 获取机构配置项
 	GetMechanismConfig(context.Context, *GetMechanismConfigRequest) (*GetMechanismConfigResponse, error)
-	// 机构配置管理报告
+	//机构配置管理报告
 	RelevanceReport(context.Context, *RelevanceReportRequest) (*emptypb.Empty, error)
-	// 前端使用机构配置
+	//前端使用机构配置
 	MechanismConfigList(context.Context, *MechanismConfigListRequest) (*MechanismConfigListResponse, error)
 	mustEmbedUnimplementedMechanismConfigServiceServer()
 }
