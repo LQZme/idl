@@ -1,12 +1,12 @@
 {
   "swagger": "2.0",
   "info": {
-    "title": "zeus/infrared_check/infrared_check.proto",
+    "title": "zeus/infrared_check_report/infrared_check_report.proto",
     "version": "version not set"
   },
   "tags": [
     {
-      "name": "ExaminationMedicalReportService"
+      "name": "InfraredCheckReportService"
     }
   ],
   "consumes": [
@@ -16,10 +16,10 @@
     "application/json"
   ],
   "paths": {
-    "/v1/infrared_check/report/list": {
+    "/v1/infrared_check_report/report/list": {
       "get": {
         "summary": "获取报告平台报告列表",
-        "operationId": "ExaminationMedicalReportService_GetReportList",
+        "operationId": "InfraredCheckReportService_GetReportList",
         "responses": {
           "200": {
             "description": "A successful response.",
@@ -58,19 +58,19 @@
           }
         ],
         "tags": [
-          "ExaminationMedicalReportService"
+          "InfraredCheckReportService"
         ]
       }
     },
-    "/v1/infrared_check/report_address": {
+    "/v1/infrared_check_report/report_address": {
       "get": {
         "summary": "获取带签名的报告平台报告编辑地址",
-        "operationId": "ExaminationMedicalReportService_GetPlatformReportAddress",
+        "operationId": "InfraredCheckReportService_GetPlatformReportAddress",
         "responses": {
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/infrared_checkGetPlatformReportAddressResp"
+              "$ref": "#/definitions/infrared_check_reportGetPlatformReportAddressResp"
             }
           },
           "default": {
@@ -81,13 +81,13 @@
           }
         },
         "tags": [
-          "ExaminationMedicalReportService"
+          "InfraredCheckReportService"
         ]
       }
     }
   },
   "definitions": {
-    "infrared_checkGetPlatformReportAddressResp": {
+    "infrared_check_reportGetPlatformReportAddressResp": {
       "type": "object",
       "properties": {
         "appToken": {

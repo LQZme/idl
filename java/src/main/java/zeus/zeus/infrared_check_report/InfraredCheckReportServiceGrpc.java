@@ -1,4 +1,4 @@
-package zeus.infrared_check;
+package zeus.infrared_check_report;
 
 import static io.grpc.MethodDescriptor.generateFullMethodName;
 
@@ -6,39 +6,39 @@ import static io.grpc.MethodDescriptor.generateFullMethodName;
  */
 @javax.annotation.Generated(
     value = "by gRPC proto compiler (version 1.50.1)",
-    comments = "Source: zeus/infrared_check/infrared_check.proto")
+    comments = "Source: zeus/infrared_check_report/infrared_check_report.proto")
 @io.grpc.stub.annotations.GrpcGenerated
-public final class ExaminationMedicalReportServiceGrpc {
+public final class InfraredCheckReportServiceGrpc {
 
-  private ExaminationMedicalReportServiceGrpc() {}
+  private InfraredCheckReportServiceGrpc() {}
 
-  public static final String SERVICE_NAME = "zeus.infrared_check.ExaminationMedicalReportService";
+  public static final String SERVICE_NAME = "zeus.infrared_check_report.InfraredCheckReportService";
 
   // Static method descriptors that strictly reflect the proto.
   private static volatile io.grpc.MethodDescriptor<com.google.protobuf.Empty,
-      zeus.infrared_check.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp> getGetPlatformReportAddressMethod;
+      zeus.infrared_check_report.InfraredCheckReportOuterClass.GetPlatformReportAddressResp> getGetPlatformReportAddressMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "GetPlatformReportAddress",
       requestType = com.google.protobuf.Empty.class,
-      responseType = zeus.infrared_check.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp.class,
+      responseType = zeus.infrared_check_report.InfraredCheckReportOuterClass.GetPlatformReportAddressResp.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<com.google.protobuf.Empty,
-      zeus.infrared_check.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp> getGetPlatformReportAddressMethod() {
-    io.grpc.MethodDescriptor<com.google.protobuf.Empty, zeus.infrared_check.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp> getGetPlatformReportAddressMethod;
-    if ((getGetPlatformReportAddressMethod = ExaminationMedicalReportServiceGrpc.getGetPlatformReportAddressMethod) == null) {
-      synchronized (ExaminationMedicalReportServiceGrpc.class) {
-        if ((getGetPlatformReportAddressMethod = ExaminationMedicalReportServiceGrpc.getGetPlatformReportAddressMethod) == null) {
-          ExaminationMedicalReportServiceGrpc.getGetPlatformReportAddressMethod = getGetPlatformReportAddressMethod =
-              io.grpc.MethodDescriptor.<com.google.protobuf.Empty, zeus.infrared_check.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp>newBuilder()
+      zeus.infrared_check_report.InfraredCheckReportOuterClass.GetPlatformReportAddressResp> getGetPlatformReportAddressMethod() {
+    io.grpc.MethodDescriptor<com.google.protobuf.Empty, zeus.infrared_check_report.InfraredCheckReportOuterClass.GetPlatformReportAddressResp> getGetPlatformReportAddressMethod;
+    if ((getGetPlatformReportAddressMethod = InfraredCheckReportServiceGrpc.getGetPlatformReportAddressMethod) == null) {
+      synchronized (InfraredCheckReportServiceGrpc.class) {
+        if ((getGetPlatformReportAddressMethod = InfraredCheckReportServiceGrpc.getGetPlatformReportAddressMethod) == null) {
+          InfraredCheckReportServiceGrpc.getGetPlatformReportAddressMethod = getGetPlatformReportAddressMethod =
+              io.grpc.MethodDescriptor.<com.google.protobuf.Empty, zeus.infrared_check_report.InfraredCheckReportOuterClass.GetPlatformReportAddressResp>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetPlatformReportAddress"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   com.google.protobuf.Empty.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.infrared_check.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp.getDefaultInstance()))
-              .setSchemaDescriptor(new ExaminationMedicalReportServiceMethodDescriptorSupplier("GetPlatformReportAddress"))
+                  zeus.infrared_check_report.InfraredCheckReportOuterClass.GetPlatformReportAddressResp.getDefaultInstance()))
+              .setSchemaDescriptor(new InfraredCheckReportServiceMethodDescriptorSupplier("GetPlatformReportAddress"))
               .build();
         }
       }
@@ -46,30 +46,30 @@ public final class ExaminationMedicalReportServiceGrpc {
     return getGetPlatformReportAddressMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<zeus.infrared_check.ExaminationMedicalReportOuterClass.GetReportListRequest,
+  private static volatile io.grpc.MethodDescriptor<zeus.infrared_check_report.InfraredCheckReportOuterClass.GetReportListRequest,
       data.medical.InfraredMedicalReportClass.GetSimpleListResponse> getGetReportListMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "GetReportList",
-      requestType = zeus.infrared_check.ExaminationMedicalReportOuterClass.GetReportListRequest.class,
+      requestType = zeus.infrared_check_report.InfraredCheckReportOuterClass.GetReportListRequest.class,
       responseType = data.medical.InfraredMedicalReportClass.GetSimpleListResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<zeus.infrared_check.ExaminationMedicalReportOuterClass.GetReportListRequest,
+  public static io.grpc.MethodDescriptor<zeus.infrared_check_report.InfraredCheckReportOuterClass.GetReportListRequest,
       data.medical.InfraredMedicalReportClass.GetSimpleListResponse> getGetReportListMethod() {
-    io.grpc.MethodDescriptor<zeus.infrared_check.ExaminationMedicalReportOuterClass.GetReportListRequest, data.medical.InfraredMedicalReportClass.GetSimpleListResponse> getGetReportListMethod;
-    if ((getGetReportListMethod = ExaminationMedicalReportServiceGrpc.getGetReportListMethod) == null) {
-      synchronized (ExaminationMedicalReportServiceGrpc.class) {
-        if ((getGetReportListMethod = ExaminationMedicalReportServiceGrpc.getGetReportListMethod) == null) {
-          ExaminationMedicalReportServiceGrpc.getGetReportListMethod = getGetReportListMethod =
-              io.grpc.MethodDescriptor.<zeus.infrared_check.ExaminationMedicalReportOuterClass.GetReportListRequest, data.medical.InfraredMedicalReportClass.GetSimpleListResponse>newBuilder()
+    io.grpc.MethodDescriptor<zeus.infrared_check_report.InfraredCheckReportOuterClass.GetReportListRequest, data.medical.InfraredMedicalReportClass.GetSimpleListResponse> getGetReportListMethod;
+    if ((getGetReportListMethod = InfraredCheckReportServiceGrpc.getGetReportListMethod) == null) {
+      synchronized (InfraredCheckReportServiceGrpc.class) {
+        if ((getGetReportListMethod = InfraredCheckReportServiceGrpc.getGetReportListMethod) == null) {
+          InfraredCheckReportServiceGrpc.getGetReportListMethod = getGetReportListMethod =
+              io.grpc.MethodDescriptor.<zeus.infrared_check_report.InfraredCheckReportOuterClass.GetReportListRequest, data.medical.InfraredMedicalReportClass.GetSimpleListResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetReportList"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.infrared_check.ExaminationMedicalReportOuterClass.GetReportListRequest.getDefaultInstance()))
+                  zeus.infrared_check_report.InfraredCheckReportOuterClass.GetReportListRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   data.medical.InfraredMedicalReportClass.GetSimpleListResponse.getDefaultInstance()))
-              .setSchemaDescriptor(new ExaminationMedicalReportServiceMethodDescriptorSupplier("GetReportList"))
+              .setSchemaDescriptor(new InfraredCheckReportServiceMethodDescriptorSupplier("GetReportList"))
               .build();
         }
       }
@@ -80,50 +80,50 @@ public final class ExaminationMedicalReportServiceGrpc {
   /**
    * Creates a new async stub that supports all call types for the service
    */
-  public static ExaminationMedicalReportServiceStub newStub(io.grpc.Channel channel) {
-    io.grpc.stub.AbstractStub.StubFactory<ExaminationMedicalReportServiceStub> factory =
-      new io.grpc.stub.AbstractStub.StubFactory<ExaminationMedicalReportServiceStub>() {
+  public static InfraredCheckReportServiceStub newStub(io.grpc.Channel channel) {
+    io.grpc.stub.AbstractStub.StubFactory<InfraredCheckReportServiceStub> factory =
+      new io.grpc.stub.AbstractStub.StubFactory<InfraredCheckReportServiceStub>() {
         @java.lang.Override
-        public ExaminationMedicalReportServiceStub newStub(io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
-          return new ExaminationMedicalReportServiceStub(channel, callOptions);
+        public InfraredCheckReportServiceStub newStub(io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+          return new InfraredCheckReportServiceStub(channel, callOptions);
         }
       };
-    return ExaminationMedicalReportServiceStub.newStub(factory, channel);
+    return InfraredCheckReportServiceStub.newStub(factory, channel);
   }
 
   /**
    * Creates a new blocking-style stub that supports unary and streaming output calls on the service
    */
-  public static ExaminationMedicalReportServiceBlockingStub newBlockingStub(
+  public static InfraredCheckReportServiceBlockingStub newBlockingStub(
       io.grpc.Channel channel) {
-    io.grpc.stub.AbstractStub.StubFactory<ExaminationMedicalReportServiceBlockingStub> factory =
-      new io.grpc.stub.AbstractStub.StubFactory<ExaminationMedicalReportServiceBlockingStub>() {
+    io.grpc.stub.AbstractStub.StubFactory<InfraredCheckReportServiceBlockingStub> factory =
+      new io.grpc.stub.AbstractStub.StubFactory<InfraredCheckReportServiceBlockingStub>() {
         @java.lang.Override
-        public ExaminationMedicalReportServiceBlockingStub newStub(io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
-          return new ExaminationMedicalReportServiceBlockingStub(channel, callOptions);
+        public InfraredCheckReportServiceBlockingStub newStub(io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+          return new InfraredCheckReportServiceBlockingStub(channel, callOptions);
         }
       };
-    return ExaminationMedicalReportServiceBlockingStub.newStub(factory, channel);
+    return InfraredCheckReportServiceBlockingStub.newStub(factory, channel);
   }
 
   /**
    * Creates a new ListenableFuture-style stub that supports unary calls on the service
    */
-  public static ExaminationMedicalReportServiceFutureStub newFutureStub(
+  public static InfraredCheckReportServiceFutureStub newFutureStub(
       io.grpc.Channel channel) {
-    io.grpc.stub.AbstractStub.StubFactory<ExaminationMedicalReportServiceFutureStub> factory =
-      new io.grpc.stub.AbstractStub.StubFactory<ExaminationMedicalReportServiceFutureStub>() {
+    io.grpc.stub.AbstractStub.StubFactory<InfraredCheckReportServiceFutureStub> factory =
+      new io.grpc.stub.AbstractStub.StubFactory<InfraredCheckReportServiceFutureStub>() {
         @java.lang.Override
-        public ExaminationMedicalReportServiceFutureStub newStub(io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
-          return new ExaminationMedicalReportServiceFutureStub(channel, callOptions);
+        public InfraredCheckReportServiceFutureStub newStub(io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+          return new InfraredCheckReportServiceFutureStub(channel, callOptions);
         }
       };
-    return ExaminationMedicalReportServiceFutureStub.newStub(factory, channel);
+    return InfraredCheckReportServiceFutureStub.newStub(factory, channel);
   }
 
   /**
    */
-  public static abstract class ExaminationMedicalReportServiceImplBase implements io.grpc.BindableService {
+  public static abstract class InfraredCheckReportServiceImplBase implements io.grpc.BindableService {
 
     /**
      * <pre>
@@ -131,7 +131,7 @@ public final class ExaminationMedicalReportServiceGrpc {
      * </pre>
      */
     public void getPlatformReportAddress(com.google.protobuf.Empty request,
-        io.grpc.stub.StreamObserver<zeus.infrared_check.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp> responseObserver) {
+        io.grpc.stub.StreamObserver<zeus.infrared_check_report.InfraredCheckReportOuterClass.GetPlatformReportAddressResp> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetPlatformReportAddressMethod(), responseObserver);
     }
 
@@ -140,7 +140,7 @@ public final class ExaminationMedicalReportServiceGrpc {
      * 获取报告平台报告列表
      * </pre>
      */
-    public void getReportList(zeus.infrared_check.ExaminationMedicalReportOuterClass.GetReportListRequest request,
+    public void getReportList(zeus.infrared_check_report.InfraredCheckReportOuterClass.GetReportListRequest request,
         io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.GetSimpleListResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetReportListMethod(), responseObserver);
     }
@@ -152,13 +152,13 @@ public final class ExaminationMedicalReportServiceGrpc {
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 com.google.protobuf.Empty,
-                zeus.infrared_check.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp>(
+                zeus.infrared_check_report.InfraredCheckReportOuterClass.GetPlatformReportAddressResp>(
                   this, METHODID_GET_PLATFORM_REPORT_ADDRESS)))
           .addMethod(
             getGetReportListMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                zeus.infrared_check.ExaminationMedicalReportOuterClass.GetReportListRequest,
+                zeus.infrared_check_report.InfraredCheckReportOuterClass.GetReportListRequest,
                 data.medical.InfraredMedicalReportClass.GetSimpleListResponse>(
                   this, METHODID_GET_REPORT_LIST)))
           .build();
@@ -167,16 +167,16 @@ public final class ExaminationMedicalReportServiceGrpc {
 
   /**
    */
-  public static final class ExaminationMedicalReportServiceStub extends io.grpc.stub.AbstractAsyncStub<ExaminationMedicalReportServiceStub> {
-    private ExaminationMedicalReportServiceStub(
+  public static final class InfraredCheckReportServiceStub extends io.grpc.stub.AbstractAsyncStub<InfraredCheckReportServiceStub> {
+    private InfraredCheckReportServiceStub(
         io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
       super(channel, callOptions);
     }
 
     @java.lang.Override
-    protected ExaminationMedicalReportServiceStub build(
+    protected InfraredCheckReportServiceStub build(
         io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
-      return new ExaminationMedicalReportServiceStub(channel, callOptions);
+      return new InfraredCheckReportServiceStub(channel, callOptions);
     }
 
     /**
@@ -185,7 +185,7 @@ public final class ExaminationMedicalReportServiceGrpc {
      * </pre>
      */
     public void getPlatformReportAddress(com.google.protobuf.Empty request,
-        io.grpc.stub.StreamObserver<zeus.infrared_check.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp> responseObserver) {
+        io.grpc.stub.StreamObserver<zeus.infrared_check_report.InfraredCheckReportOuterClass.GetPlatformReportAddressResp> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetPlatformReportAddressMethod(), getCallOptions()), request, responseObserver);
     }
@@ -195,7 +195,7 @@ public final class ExaminationMedicalReportServiceGrpc {
      * 获取报告平台报告列表
      * </pre>
      */
-    public void getReportList(zeus.infrared_check.ExaminationMedicalReportOuterClass.GetReportListRequest request,
+    public void getReportList(zeus.infrared_check_report.InfraredCheckReportOuterClass.GetReportListRequest request,
         io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.GetSimpleListResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetReportListMethod(), getCallOptions()), request, responseObserver);
@@ -204,16 +204,16 @@ public final class ExaminationMedicalReportServiceGrpc {
 
   /**
    */
-  public static final class ExaminationMedicalReportServiceBlockingStub extends io.grpc.stub.AbstractBlockingStub<ExaminationMedicalReportServiceBlockingStub> {
-    private ExaminationMedicalReportServiceBlockingStub(
+  public static final class InfraredCheckReportServiceBlockingStub extends io.grpc.stub.AbstractBlockingStub<InfraredCheckReportServiceBlockingStub> {
+    private InfraredCheckReportServiceBlockingStub(
         io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
       super(channel, callOptions);
     }
 
     @java.lang.Override
-    protected ExaminationMedicalReportServiceBlockingStub build(
+    protected InfraredCheckReportServiceBlockingStub build(
         io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
-      return new ExaminationMedicalReportServiceBlockingStub(channel, callOptions);
+      return new InfraredCheckReportServiceBlockingStub(channel, callOptions);
     }
 
     /**
@@ -221,7 +221,7 @@ public final class ExaminationMedicalReportServiceGrpc {
      * 获取带签名的报告平台报告编辑地址
      * </pre>
      */
-    public zeus.infrared_check.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp getPlatformReportAddress(com.google.protobuf.Empty request) {
+    public zeus.infrared_check_report.InfraredCheckReportOuterClass.GetPlatformReportAddressResp getPlatformReportAddress(com.google.protobuf.Empty request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetPlatformReportAddressMethod(), getCallOptions(), request);
     }
@@ -231,7 +231,7 @@ public final class ExaminationMedicalReportServiceGrpc {
      * 获取报告平台报告列表
      * </pre>
      */
-    public data.medical.InfraredMedicalReportClass.GetSimpleListResponse getReportList(zeus.infrared_check.ExaminationMedicalReportOuterClass.GetReportListRequest request) {
+    public data.medical.InfraredMedicalReportClass.GetSimpleListResponse getReportList(zeus.infrared_check_report.InfraredCheckReportOuterClass.GetReportListRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetReportListMethod(), getCallOptions(), request);
     }
@@ -239,16 +239,16 @@ public final class ExaminationMedicalReportServiceGrpc {
 
   /**
    */
-  public static final class ExaminationMedicalReportServiceFutureStub extends io.grpc.stub.AbstractFutureStub<ExaminationMedicalReportServiceFutureStub> {
-    private ExaminationMedicalReportServiceFutureStub(
+  public static final class InfraredCheckReportServiceFutureStub extends io.grpc.stub.AbstractFutureStub<InfraredCheckReportServiceFutureStub> {
+    private InfraredCheckReportServiceFutureStub(
         io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
       super(channel, callOptions);
     }
 
     @java.lang.Override
-    protected ExaminationMedicalReportServiceFutureStub build(
+    protected InfraredCheckReportServiceFutureStub build(
         io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
-      return new ExaminationMedicalReportServiceFutureStub(channel, callOptions);
+      return new InfraredCheckReportServiceFutureStub(channel, callOptions);
     }
 
     /**
@@ -256,7 +256,7 @@ public final class ExaminationMedicalReportServiceGrpc {
      * 获取带签名的报告平台报告编辑地址
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<zeus.infrared_check.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp> getPlatformReportAddress(
+    public com.google.common.util.concurrent.ListenableFuture<zeus.infrared_check_report.InfraredCheckReportOuterClass.GetPlatformReportAddressResp> getPlatformReportAddress(
         com.google.protobuf.Empty request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetPlatformReportAddressMethod(), getCallOptions()), request);
@@ -268,7 +268,7 @@ public final class ExaminationMedicalReportServiceGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<data.medical.InfraredMedicalReportClass.GetSimpleListResponse> getReportList(
-        zeus.infrared_check.ExaminationMedicalReportOuterClass.GetReportListRequest request) {
+        zeus.infrared_check_report.InfraredCheckReportOuterClass.GetReportListRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetReportListMethod(), getCallOptions()), request);
     }
@@ -282,10 +282,10 @@ public final class ExaminationMedicalReportServiceGrpc {
       io.grpc.stub.ServerCalls.ServerStreamingMethod<Req, Resp>,
       io.grpc.stub.ServerCalls.ClientStreamingMethod<Req, Resp>,
       io.grpc.stub.ServerCalls.BidiStreamingMethod<Req, Resp> {
-    private final ExaminationMedicalReportServiceImplBase serviceImpl;
+    private final InfraredCheckReportServiceImplBase serviceImpl;
     private final int methodId;
 
-    MethodHandlers(ExaminationMedicalReportServiceImplBase serviceImpl, int methodId) {
+    MethodHandlers(InfraredCheckReportServiceImplBase serviceImpl, int methodId) {
       this.serviceImpl = serviceImpl;
       this.methodId = methodId;
     }
@@ -296,10 +296,10 @@ public final class ExaminationMedicalReportServiceGrpc {
       switch (methodId) {
         case METHODID_GET_PLATFORM_REPORT_ADDRESS:
           serviceImpl.getPlatformReportAddress((com.google.protobuf.Empty) request,
-              (io.grpc.stub.StreamObserver<zeus.infrared_check.ExaminationMedicalReportOuterClass.GetPlatformReportAddressResp>) responseObserver);
+              (io.grpc.stub.StreamObserver<zeus.infrared_check_report.InfraredCheckReportOuterClass.GetPlatformReportAddressResp>) responseObserver);
           break;
         case METHODID_GET_REPORT_LIST:
-          serviceImpl.getReportList((zeus.infrared_check.ExaminationMedicalReportOuterClass.GetReportListRequest) request,
+          serviceImpl.getReportList((zeus.infrared_check_report.InfraredCheckReportOuterClass.GetReportListRequest) request,
               (io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.GetSimpleListResponse>) responseObserver);
           break;
         default:
@@ -318,32 +318,32 @@ public final class ExaminationMedicalReportServiceGrpc {
     }
   }
 
-  private static abstract class ExaminationMedicalReportServiceBaseDescriptorSupplier
+  private static abstract class InfraredCheckReportServiceBaseDescriptorSupplier
       implements io.grpc.protobuf.ProtoFileDescriptorSupplier, io.grpc.protobuf.ProtoServiceDescriptorSupplier {
-    ExaminationMedicalReportServiceBaseDescriptorSupplier() {}
+    InfraredCheckReportServiceBaseDescriptorSupplier() {}
 
     @java.lang.Override
     public com.google.protobuf.Descriptors.FileDescriptor getFileDescriptor() {
-      return zeus.infrared_check.ExaminationMedicalReportOuterClass.getDescriptor();
+      return zeus.infrared_check_report.InfraredCheckReportOuterClass.getDescriptor();
     }
 
     @java.lang.Override
     public com.google.protobuf.Descriptors.ServiceDescriptor getServiceDescriptor() {
-      return getFileDescriptor().findServiceByName("ExaminationMedicalReportService");
+      return getFileDescriptor().findServiceByName("InfraredCheckReportService");
     }
   }
 
-  private static final class ExaminationMedicalReportServiceFileDescriptorSupplier
-      extends ExaminationMedicalReportServiceBaseDescriptorSupplier {
-    ExaminationMedicalReportServiceFileDescriptorSupplier() {}
+  private static final class InfraredCheckReportServiceFileDescriptorSupplier
+      extends InfraredCheckReportServiceBaseDescriptorSupplier {
+    InfraredCheckReportServiceFileDescriptorSupplier() {}
   }
 
-  private static final class ExaminationMedicalReportServiceMethodDescriptorSupplier
-      extends ExaminationMedicalReportServiceBaseDescriptorSupplier
+  private static final class InfraredCheckReportServiceMethodDescriptorSupplier
+      extends InfraredCheckReportServiceBaseDescriptorSupplier
       implements io.grpc.protobuf.ProtoMethodDescriptorSupplier {
     private final String methodName;
 
-    ExaminationMedicalReportServiceMethodDescriptorSupplier(String methodName) {
+    InfraredCheckReportServiceMethodDescriptorSupplier(String methodName) {
       this.methodName = methodName;
     }
 
@@ -358,11 +358,11 @@ public final class ExaminationMedicalReportServiceGrpc {
   public static io.grpc.ServiceDescriptor getServiceDescriptor() {
     io.grpc.ServiceDescriptor result = serviceDescriptor;
     if (result == null) {
-      synchronized (ExaminationMedicalReportServiceGrpc.class) {
+      synchronized (InfraredCheckReportServiceGrpc.class) {
         result = serviceDescriptor;
         if (result == null) {
           serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
-              .setSchemaDescriptor(new ExaminationMedicalReportServiceFileDescriptorSupplier())
+              .setSchemaDescriptor(new InfraredCheckReportServiceFileDescriptorSupplier())
               .addMethod(getGetPlatformReportAddressMethod())
               .addMethod(getGetReportListMethod())
               .build();
