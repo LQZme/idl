@@ -1069,6 +1069,10 @@ func (m *CheckRecordVo) validate(all bool) error {
 		// no validation rules for ClinicName
 	}
 
+	if m.ComplexCode != nil {
+		// no validation rules for ComplexCode
+	}
+
 	if len(errors) > 0 {
 		return CheckRecordVoMultiError(errors)
 	}

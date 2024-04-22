@@ -13237,6 +13237,10 @@
 					"title": "机构名称",
 					"type": "string"
 				},
+				"complexCode": {
+					"title": "素问项目code",
+					"type": "string"
+				},
 				"errorMessage": {
 					"title": "当检查状态为40报告生成失败时  显示失败原因",
 					"type": "string"
@@ -13577,6 +13581,10 @@
 				},
 				"clinicName": {
 					"title": "机构名称",
+					"type": "string"
+				},
+				"complexCode": {
+					"title": "素问项目code",
 					"type": "string"
 				},
 				"errorMessage": {
@@ -16895,6 +16903,10 @@
 				},
 				"clinicName": {
 					"title": "机构名称",
+					"type": "string"
+				},
+				"complexCode": {
+					"title": "素问项目code",
 					"type": "string"
 				},
 				"errorMessage": {
@@ -21182,10 +21194,16 @@
 				"report_time": {
 					"type": "string"
 				},
+				"report_version": {
+					"type": "string"
+				},
 				"status": {
 					"type": "string"
 				},
 				"type": {
+					"type": "string"
+				},
+				"update_time": {
 					"type": "string"
 				}
 			},
@@ -29384,6 +29402,10 @@
 					"description": "位置编号[-1:跟着所属主诉的位置|1:主诉|2:现病史|3:体格检查]",
 					"format": "int64",
 					"title": "enum enum_position{\n   default = 0;\n   follow_main_suit = -1;//跟着所属主诉的位置\n   MainSuit = 1;//主诉\n   current_medical_history = 2;//现病史\n   physical_examination = 3;//体格检查\n }",
+					"type": "string"
+				},
+				"sex": {
+					"title": "性别",
 					"type": "string"
 				},
 				"source": {

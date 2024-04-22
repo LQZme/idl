@@ -288,6 +288,8 @@ message CheckRecordVo {
     optional string errorMessage = 18;
     //机构名称
     optional string clinicName = 19;
+    //素问项目code
+    optional string complexCode = 20;
 }
 // 设备检查创建实体
 message CreateCheckRecordInsertDtoRequest {
