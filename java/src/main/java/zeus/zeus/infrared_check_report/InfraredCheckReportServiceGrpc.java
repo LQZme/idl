@@ -77,6 +77,37 @@ public final class InfraredCheckReportServiceGrpc {
     return getGetReportListMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<zeus.infrared_check_report.InfraredCheckReportOuterClass.GeneReleaseReportRequest,
+      com.google.protobuf.Empty> getGeneReleaseReportMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GeneReleaseReport",
+      requestType = zeus.infrared_check_report.InfraredCheckReportOuterClass.GeneReleaseReportRequest.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<zeus.infrared_check_report.InfraredCheckReportOuterClass.GeneReleaseReportRequest,
+      com.google.protobuf.Empty> getGeneReleaseReportMethod() {
+    io.grpc.MethodDescriptor<zeus.infrared_check_report.InfraredCheckReportOuterClass.GeneReleaseReportRequest, com.google.protobuf.Empty> getGeneReleaseReportMethod;
+    if ((getGeneReleaseReportMethod = InfraredCheckReportServiceGrpc.getGeneReleaseReportMethod) == null) {
+      synchronized (InfraredCheckReportServiceGrpc.class) {
+        if ((getGeneReleaseReportMethod = InfraredCheckReportServiceGrpc.getGeneReleaseReportMethod) == null) {
+          InfraredCheckReportServiceGrpc.getGeneReleaseReportMethod = getGeneReleaseReportMethod =
+              io.grpc.MethodDescriptor.<zeus.infrared_check_report.InfraredCheckReportOuterClass.GeneReleaseReportRequest, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GeneReleaseReport"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  zeus.infrared_check_report.InfraredCheckReportOuterClass.GeneReleaseReportRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new InfraredCheckReportServiceMethodDescriptorSupplier("GeneReleaseReport"))
+              .build();
+        }
+      }
+    }
+    return getGeneReleaseReportMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -145,6 +176,16 @@ public final class InfraredCheckReportServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetReportListMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 编辑报告数据后更新pdf
+     * </pre>
+     */
+    public void geneReleaseReport(zeus.infrared_check_report.InfraredCheckReportOuterClass.GeneReleaseReportRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGeneReleaseReportMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -161,6 +202,13 @@ public final class InfraredCheckReportServiceGrpc {
                 zeus.infrared_check_report.InfraredCheckReportOuterClass.GetReportListRequest,
                 data.medical.InfraredMedicalReportClass.GetSimpleListResponse>(
                   this, METHODID_GET_REPORT_LIST)))
+          .addMethod(
+            getGeneReleaseReportMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                zeus.infrared_check_report.InfraredCheckReportOuterClass.GeneReleaseReportRequest,
+                com.google.protobuf.Empty>(
+                  this, METHODID_GENE_RELEASE_REPORT)))
           .build();
     }
   }
@@ -200,6 +248,17 @@ public final class InfraredCheckReportServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetReportListMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 编辑报告数据后更新pdf
+     * </pre>
+     */
+    public void geneReleaseReport(zeus.infrared_check_report.InfraredCheckReportOuterClass.GeneReleaseReportRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGeneReleaseReportMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -234,6 +293,16 @@ public final class InfraredCheckReportServiceGrpc {
     public data.medical.InfraredMedicalReportClass.GetSimpleListResponse getReportList(zeus.infrared_check_report.InfraredCheckReportOuterClass.GetReportListRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetReportListMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 编辑报告数据后更新pdf
+     * </pre>
+     */
+    public com.google.protobuf.Empty geneReleaseReport(zeus.infrared_check_report.InfraredCheckReportOuterClass.GeneReleaseReportRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGeneReleaseReportMethod(), getCallOptions(), request);
     }
   }
 
@@ -272,10 +341,22 @@ public final class InfraredCheckReportServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetReportListMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 编辑报告数据后更新pdf
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> geneReleaseReport(
+        zeus.infrared_check_report.InfraredCheckReportOuterClass.GeneReleaseReportRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGeneReleaseReportMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_GET_PLATFORM_REPORT_ADDRESS = 0;
   private static final int METHODID_GET_REPORT_LIST = 1;
+  private static final int METHODID_GENE_RELEASE_REPORT = 2;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -301,6 +382,10 @@ public final class InfraredCheckReportServiceGrpc {
         case METHODID_GET_REPORT_LIST:
           serviceImpl.getReportList((zeus.infrared_check_report.InfraredCheckReportOuterClass.GetReportListRequest) request,
               (io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.GetSimpleListResponse>) responseObserver);
+          break;
+        case METHODID_GENE_RELEASE_REPORT:
+          serviceImpl.geneReleaseReport((zeus.infrared_check_report.InfraredCheckReportOuterClass.GeneReleaseReportRequest) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -365,6 +450,7 @@ public final class InfraredCheckReportServiceGrpc {
               .setSchemaDescriptor(new InfraredCheckReportServiceFileDescriptorSupplier())
               .addMethod(getGetPlatformReportAddressMethod())
               .addMethod(getGetReportListMethod())
+              .addMethod(getGeneReleaseReportMethod())
               .build();
         }
       }

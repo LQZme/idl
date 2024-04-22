@@ -28,6 +28,8 @@ type InfraredCheckReportServiceClient interface {
 	GetPlatformReportAddress(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*GetPlatformReportAddressResp, error)
 	// 获取报告平台报告列表
 	GetReportList(ctx context.Context, in *GetReportListRequest, opts ...grpc.CallOption) (*data.GetSimpleListResponse, error)
+	// 编辑报告数据后更新pdf
+	GeneReleaseReport(ctx context.Context, in *GeneReleaseReportRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
 type infraredCheckReportServiceClient struct {
@@ -56,6 +58,15 @@ func (c *infraredCheckReportServiceClient) GetReportList(ctx context.Context, in
 	return out, nil
 }
 
+func (c *infraredCheckReportServiceClient) GeneReleaseReport(ctx context.Context, in *GeneReleaseReportRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/zeus.infrared_check_report.InfraredCheckReportService/GeneReleaseReport", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // InfraredCheckReportServiceServer is the server API for InfraredCheckReportService service.
 // All implementations must embed UnimplementedInfraredCheckReportServiceServer
 // for forward compatibility
@@ -64,6 +75,8 @@ type InfraredCheckReportServiceServer interface {
 	GetPlatformReportAddress(context.Context, *emptypb.Empty) (*GetPlatformReportAddressResp, error)
 	// 获取报告平台报告列表
 	GetReportList(context.Context, *GetReportListRequest) (*data.GetSimpleListResponse, error)
+	// 编辑报告数据后更新pdf
+	GeneReleaseReport(context.Context, *GeneReleaseReportRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedInfraredCheckReportServiceServer()
 }
 
@@ -76,6 +89,9 @@ func (UnimplementedInfraredCheckReportServiceServer) GetPlatformReportAddress(co
 }
 func (UnimplementedInfraredCheckReportServiceServer) GetReportList(context.Context, *GetReportListRequest) (*data.GetSimpleListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetReportList not implemented")
+}
+func (UnimplementedInfraredCheckReportServiceServer) GeneReleaseReport(context.Context, *GeneReleaseReportRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GeneReleaseReport not implemented")
 }
 func (UnimplementedInfraredCheckReportServiceServer) mustEmbedUnimplementedInfraredCheckReportServiceServer() {
 }
@@ -127,6 +143,24 @@ func _InfraredCheckReportService_GetReportList_Handler(srv interface{}, ctx cont
 	return interceptor(ctx, in, info, handler)
 }
 
+func _InfraredCheckReportService_GeneReleaseReport_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GeneReleaseReportRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(InfraredCheckReportServiceServer).GeneReleaseReport(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/zeus.infrared_check_report.InfraredCheckReportService/GeneReleaseReport",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(InfraredCheckReportServiceServer).GeneReleaseReport(ctx, req.(*GeneReleaseReportRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // InfraredCheckReportService_ServiceDesc is the grpc.ServiceDesc for InfraredCheckReportService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -141,6 +175,10 @@ var InfraredCheckReportService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetReportList",
 			Handler:    _InfraredCheckReportService_GetReportList_Handler,
+		},
+		{
+			MethodName: "GeneReleaseReport",
+			Handler:    _InfraredCheckReportService_GeneReleaseReport_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

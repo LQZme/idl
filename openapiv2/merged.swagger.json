@@ -6725,6 +6725,39 @@
 				]
 			}
 		},
+		"/v1/infrared_check_report/release/report": {
+			"get": {
+				"operationId": "InfraredCheckReportService_GeneReleaseReport",
+				"parameters": [
+					{
+						"description": "报告ID",
+						"in": "query",
+						"name": "reportId",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "编辑报告数据后更新pdf",
+				"tags": [
+					"InfraredCheckReportService"
+				]
+			}
+		},
 		"/v1/infrared_check_report/report/list": {
 			"get": {
 				"operationId": "InfraredCheckReportService_GetReportList",
