@@ -2,7 +2,7 @@
 // versions:
 // 	protoc-gen-go v1.28.1
 // 	protoc        v4.23.4
-// source: zeus/infrared_check/infrared_check.proto
+// source: zeus/infrared_check_report/infrared_check_report.proto
 
 package infrared_check
 
@@ -224,16 +224,16 @@ func file_zeus_infrared_check_infrared_check_proto_rawDescGZIP() []byte {
 
 var file_zeus_infrared_check_infrared_check_proto_msgTypes = make([]protoimpl.MessageInfo, 2)
 var file_zeus_infrared_check_infrared_check_proto_goTypes = []interface{}{
-	(*GetPlatformReportAddressResp)(nil), // 0: zeus.infrared_check.GetPlatformReportAddressResp
-	(*GetReportListRequest)(nil),         // 1: zeus.infrared_check.GetReportListRequest
+	(*GetPlatformReportAddressResp)(nil), // 0: zeus.infrared_check_report.GetPlatformReportAddressResp
+	(*GetReportListRequest)(nil),         // 1: zeus.infrared_check_report.GetReportListRequest
 	(*emptypb.Empty)(nil),                // 2: google.protobuf.Empty
 	(*data.GetSimpleListResponse)(nil),   // 3: data.medical.GetSimpleListResponse
 }
 var file_zeus_infrared_check_infrared_check_proto_depIdxs = []int32{
-	2, // 0: zeus.infrared_check.ExaminationMedicalReportService.GetPlatformReportAddress:input_type -> google.protobuf.Empty
-	1, // 1: zeus.infrared_check.ExaminationMedicalReportService.GetReportList:input_type -> zeus.infrared_check.GetReportListRequest
-	0, // 2: zeus.infrared_check.ExaminationMedicalReportService.GetPlatformReportAddress:output_type -> zeus.infrared_check.GetPlatformReportAddressResp
-	3, // 3: zeus.infrared_check.ExaminationMedicalReportService.GetReportList:output_type -> data.medical.GetSimpleListResponse
+	2, // 0: zeus.infrared_check_report.ExaminationMedicalReportService.GetPlatformReportAddress:input_type -> google.protobuf.Empty
+	1, // 1: zeus.infrared_check_report.ExaminationMedicalReportService.GetReportList:input_type -> zeus.infrared_check_report.GetReportListRequest
+	0, // 2: zeus.infrared_check_report.ExaminationMedicalReportService.GetPlatformReportAddress:output_type -> zeus.infrared_check_report.GetPlatformReportAddressResp
+	3, // 3: zeus.infrared_check_report.ExaminationMedicalReportService.GetReportList:output_type -> data.medical.GetSimpleListResponse
 	2, // [2:4] is the sub-list for method output_type
 	0, // [0:2] is the sub-list for method input_type
 	0, // [0:0] is the sub-list for extension type_name
