@@ -1708,10 +1708,6 @@
         "clinicName": {
           "type": "string",
           "title": "机构名称"
-        },
-        "complexCode": {
-          "type": "string",
-          "title": "素问项目code"
         }
       },
       "title": "检查记录信息"
@@ -1886,10 +1882,6 @@
         "clinicName": {
           "type": "string",
           "title": "机构名称"
-        },
-        "complexCode": {
-          "type": "string",
-          "title": "素问项目code"
         }
       },
       "title": "检查记录信息"
