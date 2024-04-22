@@ -24,6 +24,12 @@ service InfraredCheckReportService {
       get: "/v1/infrared_check_report/report/list"
     };
   };
+  // 编辑报告数据后更新pdf
+  rpc GeneReleaseReport(GeneReleaseReportRequest) returns (google.protobuf.Empty) {
+    option (google.api.http) = {
+      get: "/v1/infrared_check_report/release/report"
+    };
+  };
 
 }
 
@@ -40,4 +46,8 @@ message GetReportListRequest{
   string check_id = 1;  //检查id
   string mechanism_code = 2; //机构code
   string config_code = 3; //配置唯一标识code
+}
+
+message GeneReleaseReportRequest {
+  string reportId = 1; // 报告ID
 }
