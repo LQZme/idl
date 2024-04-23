@@ -79,7 +79,7 @@ message MechanismOptInfoInit{
 
 message MechanismMenuInfoPageQuery{
 
-  string mechanismId = 1; //机构id
+  int32 mechanismId = 1; //机构id
 
   int32 pageNo = 2; //页码
 
