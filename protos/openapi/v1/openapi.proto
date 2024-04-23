@@ -22,7 +22,6 @@ import "zeus/medical_record/medical_record.proto";
 import "apollo/report/report.proto";
 import "device/check.proto";
 import "apollo/mechanism_config/mechanism_config.proto";
-import "apollo/mechanism_config/mechanism_config.proto";
 
 service Openapi{
   //认证
