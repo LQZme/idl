@@ -737,6 +737,37 @@
         ]
       }
     },
+    "/openapi/v1/infrared_medical_report/detail/{report_id}": {
+      "get": {
+        "summary": "根据报告id获取报告",
+        "operationId": "Openapi_InfraredMedicalReportGet",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalGetDetailResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "report_id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "Openapi"
+        ]
+      }
+    },
     "/openapi/v1/patient": {
       "get": {
         "summary": "获取患者列表",

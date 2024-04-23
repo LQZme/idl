@@ -1522,7 +1522,7 @@ public final class OpenapiV1Class {
       "eck.proto\032.apollo/mechanism_config/mecha" +
       "nism_config.proto\"%\n\013AuthRequest\022\n\n\002ak\030\001" +
       " \001(\t\022\n\n\002sk\030\002 \001(\t\"2\n\014AuthResponse\022\r\n\005toke" +
-      "n\030\001 \001(\t\022\023\n\013expiredTime\030\002 \001(\0022\313!\n\007Openapi" +
+      "n\030\001 \001(\t\022\023\n\013expiredTime\030\002 \001(\0022\351\"\n\007Openapi" +
       "\022V\n\004Auth\022\027.openapi.v1.AuthRequest\032\030.open" +
       "api.v1.AuthResponse\"\033\202\323\344\223\002\025\"\020/openapi/v1" +
       "/auth:\001*\022\226\001\n\rPatientCreate\0221.data.medica" +
@@ -1630,9 +1630,13 @@ public final class OpenapiV1Class {
       "equest\032@.apollo.external_treatment_execu" +
       "tion_plan.ExternalTreatmentOrder\"8\202\323\344\223\0022" +
       "\"-/openapi/v1/external_treatment_executi" +
-      "on_plan:\001*BI\n\topenapiV1B\016OpenapiV1ClassZ" +
-      ",gitlab.yzygs.com/physician/idl/go/opena" +
-      "pi/v1b\006proto3"
+      "on_plan:\001*\022\233\001\n\030InfraredMedicalReportGet\022" +
+      "\036.data.medical.GetDetailRequest\032\037.data.m" +
+      "edical.GetDetailResponse\">\202\323\344\223\0028\0226/opena" +
+      "pi/v1/infrared_medical_report/detail/{re" +
+      "port_id}BI\n\topenapiV1B\016OpenapiV1ClassZ,g" +
+      "itlab.yzygs.com/physician/idl/go/openapi" +
+      "/v1b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

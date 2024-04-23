@@ -88,6 +88,8 @@ type OpenapiClient interface {
 	ExternalTreatmentPlanCancel(ctx context.Context, in *external_treatment_plan.ExternalTreatmentPlanCancelReq, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 创建外治订单
 	ExternalTreatmentExecPlanCreate(ctx context.Context, in *external_treatment_execution_plan.CreateRequest, opts ...grpc.CallOption) (*external_treatment_execution_plan.ExternalTreatmentOrder, error)
+	// 根据报告id获取报告
+	InfraredMedicalReportGet(ctx context.Context, in *data.GetDetailRequest, opts ...grpc.CallOption) (*data.GetDetailResponse, error)
 }
 
 type openapiClient struct {
@@ -341,6 +343,15 @@ func (c *openapiClient) ExternalTreatmentExecPlanCreate(ctx context.Context, in 
 	return out, nil
 }
 
+func (c *openapiClient) InfraredMedicalReportGet(ctx context.Context, in *data.GetDetailRequest, opts ...grpc.CallOption) (*data.GetDetailResponse, error) {
+	out := new(data.GetDetailResponse)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/InfraredMedicalReportGet", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // OpenapiServer is the server API for Openapi service.
 // All implementations must embed UnimplementedOpenapiServer
 // for forward compatibility
@@ -401,6 +412,8 @@ type OpenapiServer interface {
 	ExternalTreatmentPlanCancel(context.Context, *external_treatment_plan.ExternalTreatmentPlanCancelReq) (*emptypb.Empty, error)
 	// 创建外治订单
 	ExternalTreatmentExecPlanCreate(context.Context, *external_treatment_execution_plan.CreateRequest) (*external_treatment_execution_plan.ExternalTreatmentOrder, error)
+	// 根据报告id获取报告
+	InfraredMedicalReportGet(context.Context, *data.GetDetailRequest) (*data.GetDetailResponse, error)
 	mustEmbedUnimplementedOpenapiServer()
 }
 
@@ -488,6 +501,9 @@ func (UnimplementedOpenapiServer) ExternalTreatmentPlanCancel(context.Context, *
 }
 func (UnimplementedOpenapiServer) ExternalTreatmentExecPlanCreate(context.Context, *external_treatment_execution_plan.CreateRequest) (*external_treatment_execution_plan.ExternalTreatmentOrder, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ExternalTreatmentExecPlanCreate not implemented")
+}
+func (UnimplementedOpenapiServer) InfraredMedicalReportGet(context.Context, *data.GetDetailRequest) (*data.GetDetailResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method InfraredMedicalReportGet not implemented")
 }
 func (UnimplementedOpenapiServer) mustEmbedUnimplementedOpenapiServer() {}
 
@@ -988,6 +1004,24 @@ func _Openapi_ExternalTreatmentExecPlanCreate_Handler(srv interface{}, ctx conte
 	return interceptor(ctx, in, info, handler)
 }
 
+func _Openapi_InfraredMedicalReportGet_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(data.GetDetailRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).InfraredMedicalReportGet(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/InfraredMedicalReportGet",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).InfraredMedicalReportGet(ctx, req.(*data.GetDetailRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // Openapi_ServiceDesc is the grpc.ServiceDesc for Openapi service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -1102,6 +1136,10 @@ var Openapi_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "ExternalTreatmentExecPlanCreate",
 			Handler:    _Openapi_ExternalTreatmentExecPlanCreate_Handler,
+		},
+		{
+			MethodName: "InfraredMedicalReportGet",
+			Handler:    _Openapi_InfraredMedicalReportGet_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

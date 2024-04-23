@@ -197,7 +197,7 @@ var file_openapi_v1_openapi_proto_rawDesc = []byte{
 	0x6e, 0x18, 0x01, 0x20, 0x01, 0x28, 0x09, 0x52, 0x05, 0x74, 0x6f, 0x6b, 0x65, 0x6e, 0x12, 0x20,
 	0x0a, 0x0b, 0x65, 0x78, 0x70, 0x69, 0x72, 0x65, 0x64, 0x54, 0x69, 0x6d, 0x65, 0x18, 0x02, 0x20,
 	0x01, 0x28, 0x02, 0x52, 0x0b, 0x65, 0x78, 0x70, 0x69, 0x72, 0x65, 0x64, 0x54, 0x69, 0x6d, 0x65,
-	0x32, 0xcb, 0x21, 0x0a, 0x07, 0x4f, 0x70, 0x65, 0x6e, 0x61, 0x70, 0x69, 0x12, 0x56, 0x0a, 0x04,
+	0x32, 0xe9, 0x22, 0x0a, 0x07, 0x4f, 0x70, 0x65, 0x6e, 0x61, 0x70, 0x69, 0x12, 0x56, 0x0a, 0x04,
 	0x41, 0x75, 0x74, 0x68, 0x12, 0x17, 0x2e, 0x6f, 0x70, 0x65, 0x6e, 0x61, 0x70, 0x69, 0x2e, 0x76,
 	0x31, 0x2e, 0x41, 0x75, 0x74, 0x68, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74, 0x1a, 0x18, 0x2e,
 	0x6f, 0x70, 0x65, 0x6e, 0x61, 0x70, 0x69, 0x2e, 0x76, 0x31, 0x2e, 0x41, 0x75, 0x74, 0x68, 0x52,
@@ -465,13 +465,22 @@ var file_openapi_v1_openapi_proto_rawDesc = []byte{
 	0x72, 0x64, 0x65, 0x72, 0x22, 0x38, 0x82, 0xd3, 0xe4, 0x93, 0x02, 0x32, 0x22, 0x2d, 0x2f, 0x6f,
 	0x70, 0x65, 0x6e, 0x61, 0x70, 0x69, 0x2f, 0x76, 0x31, 0x2f, 0x65, 0x78, 0x74, 0x65, 0x72, 0x6e,
 	0x61, 0x6c, 0x5f, 0x74, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x5f, 0x65, 0x78, 0x65,
-	0x63, 0x75, 0x74, 0x69, 0x6f, 0x6e, 0x5f, 0x70, 0x6c, 0x61, 0x6e, 0x3a, 0x01, 0x2a, 0x42, 0x49,
-	0x0a, 0x09, 0x6f, 0x70, 0x65, 0x6e, 0x61, 0x70, 0x69, 0x56, 0x31, 0x42, 0x0e, 0x4f, 0x70, 0x65,
-	0x6e, 0x61, 0x70, 0x69, 0x56, 0x31, 0x43, 0x6c, 0x61, 0x73, 0x73, 0x5a, 0x2c, 0x67, 0x69, 0x74,
-	0x6c, 0x61, 0x62, 0x2e, 0x79, 0x7a, 0x79, 0x67, 0x73, 0x2e, 0x63, 0x6f, 0x6d, 0x2f, 0x70, 0x68,
-	0x79, 0x73, 0x69, 0x63, 0x69, 0x61, 0x6e, 0x2f, 0x69, 0x64, 0x6c, 0x2f, 0x67, 0x6f, 0x2f, 0x6f,
-	0x70, 0x65, 0x6e, 0x61, 0x70, 0x69, 0x2f, 0x76, 0x31, 0x62, 0x06, 0x70, 0x72, 0x6f, 0x74, 0x6f,
-	0x33,
+	0x63, 0x75, 0x74, 0x69, 0x6f, 0x6e, 0x5f, 0x70, 0x6c, 0x61, 0x6e, 0x3a, 0x01, 0x2a, 0x12, 0x9b,
+	0x01, 0x0a, 0x18, 0x49, 0x6e, 0x66, 0x72, 0x61, 0x72, 0x65, 0x64, 0x4d, 0x65, 0x64, 0x69, 0x63,
+	0x61, 0x6c, 0x52, 0x65, 0x70, 0x6f, 0x72, 0x74, 0x47, 0x65, 0x74, 0x12, 0x1e, 0x2e, 0x64, 0x61,
+	0x74, 0x61, 0x2e, 0x6d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x2e, 0x47, 0x65, 0x74, 0x44, 0x65,
+	0x74, 0x61, 0x69, 0x6c, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74, 0x1a, 0x1f, 0x2e, 0x64, 0x61,
+	0x74, 0x61, 0x2e, 0x6d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x2e, 0x47, 0x65, 0x74, 0x44, 0x65,
+	0x74, 0x61, 0x69, 0x6c, 0x52, 0x65, 0x73, 0x70, 0x6f, 0x6e, 0x73, 0x65, 0x22, 0x3e, 0x82, 0xd3,
+	0xe4, 0x93, 0x02, 0x38, 0x12, 0x36, 0x2f, 0x6f, 0x70, 0x65, 0x6e, 0x61, 0x70, 0x69, 0x2f, 0x76,
+	0x31, 0x2f, 0x69, 0x6e, 0x66, 0x72, 0x61, 0x72, 0x65, 0x64, 0x5f, 0x6d, 0x65, 0x64, 0x69, 0x63,
+	0x61, 0x6c, 0x5f, 0x72, 0x65, 0x70, 0x6f, 0x72, 0x74, 0x2f, 0x64, 0x65, 0x74, 0x61, 0x69, 0x6c,
+	0x2f, 0x7b, 0x72, 0x65, 0x70, 0x6f, 0x72, 0x74, 0x5f, 0x69, 0x64, 0x7d, 0x42, 0x49, 0x0a, 0x09,
+	0x6f, 0x70, 0x65, 0x6e, 0x61, 0x70, 0x69, 0x56, 0x31, 0x42, 0x0e, 0x4f, 0x70, 0x65, 0x6e, 0x61,
+	0x70, 0x69, 0x56, 0x31, 0x43, 0x6c, 0x61, 0x73, 0x73, 0x5a, 0x2c, 0x67, 0x69, 0x74, 0x6c, 0x61,
+	0x62, 0x2e, 0x79, 0x7a, 0x79, 0x67, 0x73, 0x2e, 0x63, 0x6f, 0x6d, 0x2f, 0x70, 0x68, 0x79, 0x73,
+	0x69, 0x63, 0x69, 0x61, 0x6e, 0x2f, 0x69, 0x64, 0x6c, 0x2f, 0x67, 0x6f, 0x2f, 0x6f, 0x70, 0x65,
+	0x6e, 0x61, 0x70, 0x69, 0x2f, 0x76, 0x31, 0x62, 0x06, 0x70, 0x72, 0x6f, 0x74, 0x6f, 0x33,
 }
 
 var (
@@ -516,28 +525,29 @@ var file_openapi_v1_openapi_proto_goTypes = []interface{}{
 	(*external_treatment_plan.ExternalTreatmentPlan)(nil),            // 25: apollo.external_treatment_plan.ExternalTreatmentPlan
 	(*external_treatment_plan.ExternalTreatmentPlanCancelReq)(nil),   // 26: apollo.external_treatment_plan.ExternalTreatmentPlanCancelReq
 	(*external_treatment_execution_plan.CreateRequest)(nil),          // 27: apollo.external_treatment_execution_plan.CreateRequest
-	(*data.CreateTMedicalRecordUserInfoResponse)(nil),                // 28: data.medical.CreateTMedicalRecordUserInfoResponse
-	(*data.UpdateTMedicalRecordUserInfoResponse)(nil),                // 29: data.medical.UpdateTMedicalRecordUserInfoResponse
-	(*data.TMedicalRecordUserInfo)(nil),                              // 30: data.medical.TMedicalRecordUserInfo
-	(*data.ListMedicalRecordUserInfoResponse)(nil),                   // 31: data.medical.ListMedicalRecordUserInfoResponse
-	(*data.CreateTMedicalRecordOutpatientResponse)(nil),              // 32: data.medical.CreateTMedicalRecordOutpatientResponse
-	(*data.UpdateTMedicalRecordOutpatientResponse)(nil),              // 33: data.medical.UpdateTMedicalRecordOutpatientResponse
-	(*data.TMedicalRecordOutpatient)(nil),                            // 34: data.medical.TMedicalRecordOutpatient
-	(*data.ListMedicalRecordOutpatientResponse)(nil),                 // 35: data.medical.ListMedicalRecordOutpatientResponse
-	(*mechanism_config.MechanismConfigListResponse)(nil),             // 36: apollo.mechanism_config.MechanismConfigListResponse
-	(*report.ListResponse)(nil),                                      // 37: apollo.report.ListResponse
-	(*data.CreateTMedicalRecordInspectResponse)(nil),                 // 38: data.medical.CreateTMedicalRecordInspectResponse
-	(*device.CheckIdStatusResponse)(nil),                             // 39: device.CheckIdStatusResponse
-	(*device.CheckRecordVo)(nil),                                     // 40: device.CheckRecordVo
-	(*device.CheckInfoListVoPageResponse)(nil),                       // 41: device.CheckInfoListVoPageResponse
-	(*data.GetListResponse)(nil),                                     // 42: data.medical.GetListResponse
-	(*data.ListInfraredCheckResponse)(nil),                           // 43: data.medical.ListInfraredCheckResponse
-	(*data.TAlgoRecord)(nil),                                         // 44: data.medical.TAlgoRecord
-	(*data.GetDetailResponse)(nil),                                   // 45: data.medical.GetDetailResponse
-	(*external_treatment_plan.ExternalTreatmentPlanTypeResp)(nil),    // 46: apollo.external_treatment_plan.ExternalTreatmentPlanTypeResp
-	(*external_treatment_medical_advice.SearchPlanResponse)(nil),     // 47: apollo.external_treatment_medical_advice.SearchPlanResponse
-	(*external_treatment_plan.ListPlanResponse)(nil),                 // 48: apollo.external_treatment_plan.ListPlanResponse
-	(*external_treatment_execution_plan.ExternalTreatmentOrder)(nil), // 49: apollo.external_treatment_execution_plan.ExternalTreatmentOrder
+	(*data.GetDetailRequest)(nil),                                    // 28: data.medical.GetDetailRequest
+	(*data.CreateTMedicalRecordUserInfoResponse)(nil),                // 29: data.medical.CreateTMedicalRecordUserInfoResponse
+	(*data.UpdateTMedicalRecordUserInfoResponse)(nil),                // 30: data.medical.UpdateTMedicalRecordUserInfoResponse
+	(*data.TMedicalRecordUserInfo)(nil),                              // 31: data.medical.TMedicalRecordUserInfo
+	(*data.ListMedicalRecordUserInfoResponse)(nil),                   // 32: data.medical.ListMedicalRecordUserInfoResponse
+	(*data.CreateTMedicalRecordOutpatientResponse)(nil),              // 33: data.medical.CreateTMedicalRecordOutpatientResponse
+	(*data.UpdateTMedicalRecordOutpatientResponse)(nil),              // 34: data.medical.UpdateTMedicalRecordOutpatientResponse
+	(*data.TMedicalRecordOutpatient)(nil),                            // 35: data.medical.TMedicalRecordOutpatient
+	(*data.ListMedicalRecordOutpatientResponse)(nil),                 // 36: data.medical.ListMedicalRecordOutpatientResponse
+	(*mechanism_config.MechanismConfigListResponse)(nil),             // 37: apollo.mechanism_config.MechanismConfigListResponse
+	(*report.ListResponse)(nil),                                      // 38: apollo.report.ListResponse
+	(*data.CreateTMedicalRecordInspectResponse)(nil),                 // 39: data.medical.CreateTMedicalRecordInspectResponse
+	(*device.CheckIdStatusResponse)(nil),                             // 40: device.CheckIdStatusResponse
+	(*device.CheckRecordVo)(nil),                                     // 41: device.CheckRecordVo
+	(*device.CheckInfoListVoPageResponse)(nil),                       // 42: device.CheckInfoListVoPageResponse
+	(*data.GetListResponse)(nil),                                     // 43: data.medical.GetListResponse
+	(*data.ListInfraredCheckResponse)(nil),                           // 44: data.medical.ListInfraredCheckResponse
+	(*data.TAlgoRecord)(nil),                                         // 45: data.medical.TAlgoRecord
+	(*data.GetDetailResponse)(nil),                                   // 46: data.medical.GetDetailResponse
+	(*external_treatment_plan.ExternalTreatmentPlanTypeResp)(nil),    // 47: apollo.external_treatment_plan.ExternalTreatmentPlanTypeResp
+	(*external_treatment_medical_advice.SearchPlanResponse)(nil),     // 48: apollo.external_treatment_medical_advice.SearchPlanResponse
+	(*external_treatment_plan.ListPlanResponse)(nil),                 // 49: apollo.external_treatment_plan.ListPlanResponse
+	(*external_treatment_execution_plan.ExternalTreatmentOrder)(nil), // 50: apollo.external_treatment_execution_plan.ExternalTreatmentOrder
 }
 var file_openapi_v1_openapi_proto_depIdxs = []int32{
 	0,  // 0: openapi.v1.Openapi.Auth:input_type -> openapi.v1.AuthRequest
@@ -567,35 +577,37 @@ var file_openapi_v1_openapi_proto_depIdxs = []int32{
 	25, // 24: openapi.v1.Openapi.ExternalTreatmentPlanCreate:input_type -> apollo.external_treatment_plan.ExternalTreatmentPlan
 	26, // 25: openapi.v1.Openapi.ExternalTreatmentPlanCancel:input_type -> apollo.external_treatment_plan.ExternalTreatmentPlanCancelReq
 	27, // 26: openapi.v1.Openapi.ExternalTreatmentExecPlanCreate:input_type -> apollo.external_treatment_execution_plan.CreateRequest
-	1,  // 27: openapi.v1.Openapi.Auth:output_type -> openapi.v1.AuthResponse
-	28, // 28: openapi.v1.Openapi.PatientCreate:output_type -> data.medical.CreateTMedicalRecordUserInfoResponse
-	29, // 29: openapi.v1.Openapi.PatientUpdate:output_type -> data.medical.UpdateTMedicalRecordUserInfoResponse
-	30, // 30: openapi.v1.Openapi.PatientGet:output_type -> data.medical.TMedicalRecordUserInfo
-	31, // 31: openapi.v1.Openapi.PatientList:output_type -> data.medical.ListMedicalRecordUserInfoResponse
-	32, // 32: openapi.v1.Openapi.PatientMedicalRecordCreate:output_type -> data.medical.CreateTMedicalRecordOutpatientResponse
-	33, // 33: openapi.v1.Openapi.PatientMedicalRecordUpdate:output_type -> data.medical.UpdateTMedicalRecordOutpatientResponse
-	34, // 34: openapi.v1.Openapi.PatientMedicalRecordGet:output_type -> data.medical.TMedicalRecordOutpatient
-	35, // 35: openapi.v1.Openapi.PatientMedicalRecordList:output_type -> data.medical.ListMedicalRecordOutpatientResponse
-	21, // 36: openapi.v1.Openapi.MedicalRecordFile:output_type -> google.protobuf.Empty
-	36, // 37: openapi.v1.Openapi.CheckTypeFromMechanism:output_type -> apollo.mechanism_config.MechanismConfigListResponse
-	37, // 38: openapi.v1.Openapi.CheckReportFromMechanism:output_type -> apollo.report.ListResponse
-	38, // 39: openapi.v1.Openapi.CreatePatientCheck:output_type -> data.medical.CreateTMedicalRecordInspectResponse
-	39, // 40: openapi.v1.Openapi.CancelPatientCheck:output_type -> device.CheckIdStatusResponse
-	40, // 41: openapi.v1.Openapi.CheckInfo:output_type -> device.CheckRecordVo
-	41, // 42: openapi.v1.Openapi.CheckList:output_type -> device.CheckInfoListVoPageResponse
-	42, // 43: openapi.v1.Openapi.GetList:output_type -> data.medical.GetListResponse
-	43, // 44: openapi.v1.Openapi.InfraredImage:output_type -> data.medical.ListInfraredCheckResponse
-	44, // 45: openapi.v1.Openapi.GetTAlgoRecord:output_type -> data.medical.TAlgoRecord
-	45, // 46: openapi.v1.Openapi.GetInfraredDetectionReportByOutpatientNo:output_type -> data.medical.GetDetailResponse
-	46, // 47: openapi.v1.Openapi.ExternalTreatmentPlanTypeGet:output_type -> apollo.external_treatment_plan.ExternalTreatmentPlanTypeResp
-	47, // 48: openapi.v1.Openapi.ExternalTreatmentPlanMechanism:output_type -> apollo.external_treatment_medical_advice.SearchPlanResponse
-	48, // 49: openapi.v1.Openapi.ExternalTreatmentPlanList:output_type -> apollo.external_treatment_plan.ListPlanResponse
-	48, // 50: openapi.v1.Openapi.ExternalTreatmentPlanInfo:output_type -> apollo.external_treatment_plan.ListPlanResponse
-	25, // 51: openapi.v1.Openapi.ExternalTreatmentPlanCreate:output_type -> apollo.external_treatment_plan.ExternalTreatmentPlan
-	21, // 52: openapi.v1.Openapi.ExternalTreatmentPlanCancel:output_type -> google.protobuf.Empty
-	49, // 53: openapi.v1.Openapi.ExternalTreatmentExecPlanCreate:output_type -> apollo.external_treatment_execution_plan.ExternalTreatmentOrder
-	27, // [27:54] is the sub-list for method output_type
-	0,  // [0:27] is the sub-list for method input_type
+	28, // 27: openapi.v1.Openapi.InfraredMedicalReportGet:input_type -> data.medical.GetDetailRequest
+	1,  // 28: openapi.v1.Openapi.Auth:output_type -> openapi.v1.AuthResponse
+	29, // 29: openapi.v1.Openapi.PatientCreate:output_type -> data.medical.CreateTMedicalRecordUserInfoResponse
+	30, // 30: openapi.v1.Openapi.PatientUpdate:output_type -> data.medical.UpdateTMedicalRecordUserInfoResponse
+	31, // 31: openapi.v1.Openapi.PatientGet:output_type -> data.medical.TMedicalRecordUserInfo
+	32, // 32: openapi.v1.Openapi.PatientList:output_type -> data.medical.ListMedicalRecordUserInfoResponse
+	33, // 33: openapi.v1.Openapi.PatientMedicalRecordCreate:output_type -> data.medical.CreateTMedicalRecordOutpatientResponse
+	34, // 34: openapi.v1.Openapi.PatientMedicalRecordUpdate:output_type -> data.medical.UpdateTMedicalRecordOutpatientResponse
+	35, // 35: openapi.v1.Openapi.PatientMedicalRecordGet:output_type -> data.medical.TMedicalRecordOutpatient
+	36, // 36: openapi.v1.Openapi.PatientMedicalRecordList:output_type -> data.medical.ListMedicalRecordOutpatientResponse
+	21, // 37: openapi.v1.Openapi.MedicalRecordFile:output_type -> google.protobuf.Empty
+	37, // 38: openapi.v1.Openapi.CheckTypeFromMechanism:output_type -> apollo.mechanism_config.MechanismConfigListResponse
+	38, // 39: openapi.v1.Openapi.CheckReportFromMechanism:output_type -> apollo.report.ListResponse
+	39, // 40: openapi.v1.Openapi.CreatePatientCheck:output_type -> data.medical.CreateTMedicalRecordInspectResponse
+	40, // 41: openapi.v1.Openapi.CancelPatientCheck:output_type -> device.CheckIdStatusResponse
+	41, // 42: openapi.v1.Openapi.CheckInfo:output_type -> device.CheckRecordVo
+	42, // 43: openapi.v1.Openapi.CheckList:output_type -> device.CheckInfoListVoPageResponse
+	43, // 44: openapi.v1.Openapi.GetList:output_type -> data.medical.GetListResponse
+	44, // 45: openapi.v1.Openapi.InfraredImage:output_type -> data.medical.ListInfraredCheckResponse
+	45, // 46: openapi.v1.Openapi.GetTAlgoRecord:output_type -> data.medical.TAlgoRecord
+	46, // 47: openapi.v1.Openapi.GetInfraredDetectionReportByOutpatientNo:output_type -> data.medical.GetDetailResponse
+	47, // 48: openapi.v1.Openapi.ExternalTreatmentPlanTypeGet:output_type -> apollo.external_treatment_plan.ExternalTreatmentPlanTypeResp
+	48, // 49: openapi.v1.Openapi.ExternalTreatmentPlanMechanism:output_type -> apollo.external_treatment_medical_advice.SearchPlanResponse
+	49, // 50: openapi.v1.Openapi.ExternalTreatmentPlanList:output_type -> apollo.external_treatment_plan.ListPlanResponse
+	49, // 51: openapi.v1.Openapi.ExternalTreatmentPlanInfo:output_type -> apollo.external_treatment_plan.ListPlanResponse
+	25, // 52: openapi.v1.Openapi.ExternalTreatmentPlanCreate:output_type -> apollo.external_treatment_plan.ExternalTreatmentPlan
+	21, // 53: openapi.v1.Openapi.ExternalTreatmentPlanCancel:output_type -> google.protobuf.Empty
+	50, // 54: openapi.v1.Openapi.ExternalTreatmentExecPlanCreate:output_type -> apollo.external_treatment_execution_plan.ExternalTreatmentOrder
+	46, // 55: openapi.v1.Openapi.InfraredMedicalReportGet:output_type -> data.medical.GetDetailResponse
+	28, // [28:56] is the sub-list for method output_type
+	0,  // [0:28] is the sub-list for method input_type
 	0,  // [0:0] is the sub-list for extension type_name
 	0,  // [0:0] is the sub-list for extension extendee
 	0,  // [0:0] is the sub-list for field type_name

@@ -852,6 +852,37 @@ public final class OpenapiGrpc {
     return getExternalTreatmentExecPlanCreateMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<data.medical.InfraredMedicalReportClass.GetDetailRequest,
+      data.medical.InfraredMedicalReportClass.GetDetailResponse> getInfraredMedicalReportGetMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "InfraredMedicalReportGet",
+      requestType = data.medical.InfraredMedicalReportClass.GetDetailRequest.class,
+      responseType = data.medical.InfraredMedicalReportClass.GetDetailResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<data.medical.InfraredMedicalReportClass.GetDetailRequest,
+      data.medical.InfraredMedicalReportClass.GetDetailResponse> getInfraredMedicalReportGetMethod() {
+    io.grpc.MethodDescriptor<data.medical.InfraredMedicalReportClass.GetDetailRequest, data.medical.InfraredMedicalReportClass.GetDetailResponse> getInfraredMedicalReportGetMethod;
+    if ((getInfraredMedicalReportGetMethod = OpenapiGrpc.getInfraredMedicalReportGetMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getInfraredMedicalReportGetMethod = OpenapiGrpc.getInfraredMedicalReportGetMethod) == null) {
+          OpenapiGrpc.getInfraredMedicalReportGetMethod = getInfraredMedicalReportGetMethod =
+              io.grpc.MethodDescriptor.<data.medical.InfraredMedicalReportClass.GetDetailRequest, data.medical.InfraredMedicalReportClass.GetDetailResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "InfraredMedicalReportGet"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.InfraredMedicalReportClass.GetDetailRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.InfraredMedicalReportClass.GetDetailResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("InfraredMedicalReportGet"))
+              .build();
+        }
+      }
+    }
+    return getInfraredMedicalReportGetMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -1172,6 +1203,16 @@ public final class OpenapiGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getExternalTreatmentExecPlanCreateMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 根据报告id获取报告
+     * </pre>
+     */
+    public void infraredMedicalReportGet(data.medical.InfraredMedicalReportClass.GetDetailRequest request,
+        io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.GetDetailResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getInfraredMedicalReportGetMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -1363,6 +1404,13 @@ public final class OpenapiGrpc {
                 apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.CreateRequest,
                 apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ExternalTreatmentOrder>(
                   this, METHODID_EXTERNAL_TREATMENT_EXEC_PLAN_CREATE)))
+          .addMethod(
+            getInfraredMedicalReportGetMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                data.medical.InfraredMedicalReportClass.GetDetailRequest,
+                data.medical.InfraredMedicalReportClass.GetDetailResponse>(
+                  this, METHODID_INFRARED_MEDICAL_REPORT_GET)))
           .build();
     }
   }
@@ -1679,6 +1727,17 @@ public final class OpenapiGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getExternalTreatmentExecPlanCreateMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 根据报告id获取报告
+     * </pre>
+     */
+    public void infraredMedicalReportGet(data.medical.InfraredMedicalReportClass.GetDetailRequest request,
+        io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.GetDetailResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getInfraredMedicalReportGetMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -1965,6 +2024,16 @@ public final class OpenapiGrpc {
     public apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ExternalTreatmentOrder externalTreatmentExecPlanCreate(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.CreateRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getExternalTreatmentExecPlanCreateMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 根据报告id获取报告
+     * </pre>
+     */
+    public data.medical.InfraredMedicalReportClass.GetDetailResponse infraredMedicalReportGet(data.medical.InfraredMedicalReportClass.GetDetailRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getInfraredMedicalReportGetMethod(), getCallOptions(), request);
     }
   }
 
@@ -2280,6 +2349,17 @@ public final class OpenapiGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getExternalTreatmentExecPlanCreateMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 根据报告id获取报告
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<data.medical.InfraredMedicalReportClass.GetDetailResponse> infraredMedicalReportGet(
+        data.medical.InfraredMedicalReportClass.GetDetailRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getInfraredMedicalReportGetMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_AUTH = 0;
@@ -2309,6 +2389,7 @@ public final class OpenapiGrpc {
   private static final int METHODID_EXTERNAL_TREATMENT_PLAN_CREATE = 24;
   private static final int METHODID_EXTERNAL_TREATMENT_PLAN_CANCEL = 25;
   private static final int METHODID_EXTERNAL_TREATMENT_EXEC_PLAN_CREATE = 26;
+  private static final int METHODID_INFRARED_MEDICAL_REPORT_GET = 27;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -2435,6 +2516,10 @@ public final class OpenapiGrpc {
           serviceImpl.externalTreatmentExecPlanCreate((apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.CreateRequest) request,
               (io.grpc.stub.StreamObserver<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ExternalTreatmentOrder>) responseObserver);
           break;
+        case METHODID_INFRARED_MEDICAL_REPORT_GET:
+          serviceImpl.infraredMedicalReportGet((data.medical.InfraredMedicalReportClass.GetDetailRequest) request,
+              (io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.GetDetailResponse>) responseObserver);
+          break;
         default:
           throw new AssertionError();
       }
@@ -2523,6 +2608,7 @@ public final class OpenapiGrpc {
               .addMethod(getExternalTreatmentPlanCreateMethod())
               .addMethod(getExternalTreatmentPlanCancelMethod())
               .addMethod(getExternalTreatmentExecPlanCreateMethod())
+              .addMethod(getInfraredMedicalReportGetMethod())
               .build();
         }
       }
