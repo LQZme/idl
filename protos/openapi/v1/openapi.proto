@@ -22,6 +22,7 @@ import "zeus/medical_record/medical_record.proto";
 import "apollo/report/report.proto";
 import "device/check.proto";
 import "apollo/mechanism_config/mechanism_config.proto";
+import "apollo/mechanism_config/mechanism_config.proto";
 
 service Openapi{
   //认证
@@ -220,6 +221,18 @@ service Openapi{
   //      body: "*"
   //    };
   //  };
+
+
+
+  // 根据报告id获取报告
+  rpc InfraredMedicalReportGet(data.medical.GetDetailRequest) returns (data.medical.GetDetailResponse) {
+    option (google.api.http) = {
+      get: "/openapi/v1/infrared_medical_report/detail/{report_id}"
+    };
+  }
+
+
+
 
 }
 //认证请求
