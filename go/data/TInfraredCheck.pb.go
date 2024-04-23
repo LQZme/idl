@@ -500,7 +500,6 @@ type CheckRecordVo struct {
 	DiseaseAbstract *string `protobuf:"bytes,31,opt,name=diseaseAbstract,proto3,oneof" json:"diseaseAbstract,omitempty"`
 	// 检查部位备注
 	Remark *string `protobuf:"bytes,32,opt,name=remark,proto3,oneof" json:"remark,omitempty"`
->>>>>>> 1938d0a502725c7f09ef2021d45af3d31a5f185e
 }
 
 func (x *CheckRecordVo) Reset() {
