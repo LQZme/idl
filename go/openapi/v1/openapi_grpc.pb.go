@@ -72,7 +72,7 @@ type OpenapiClient interface {
 	// 根据检查号和算法标志获取算法结果
 	GetTAlgoRecord(ctx context.Context, in *data.GetTAlgoRecordRequest, opts ...grpc.CallOption) (*data.TAlgoRecord, error)
 	// 根据就诊流水号获取本次就诊的所有红外检测报告列表:返回检查和报告信息
-	GetInfraredDetectionReportByOutpatientNo(ctx context.Context, in *medical_record1.GetByOutpatientNoRequest, opts ...grpc.CallOption) (*data.GetListResponse, error)
+	GetInfraredDetectionReportByOutpatientNo(ctx context.Context, in *medical_record1.GetByOutpatientNoRequest, opts ...grpc.CallOption) (*InfraredDetectionReportList, error)
 	// 外治
 	// 获取全部外治类型
 	ExternalTreatmentPlanTypeGet(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*external_treatment_plan.ExternalTreatmentPlanTypeResp, error)
@@ -273,8 +273,8 @@ func (c *openapiClient) GetTAlgoRecord(ctx context.Context, in *data.GetTAlgoRec
 	return out, nil
 }
 
-func (c *openapiClient) GetInfraredDetectionReportByOutpatientNo(ctx context.Context, in *medical_record1.GetByOutpatientNoRequest, opts ...grpc.CallOption) (*data.GetListResponse, error) {
-	out := new(data.GetListResponse)
+func (c *openapiClient) GetInfraredDetectionReportByOutpatientNo(ctx context.Context, in *medical_record1.GetByOutpatientNoRequest, opts ...grpc.CallOption) (*InfraredDetectionReportList, error) {
+	out := new(InfraredDetectionReportList)
 	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/GetInfraredDetectionReportByOutpatientNo", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -407,7 +407,7 @@ type OpenapiServer interface {
 	// 根据检查号和算法标志获取算法结果
 	GetTAlgoRecord(context.Context, *data.GetTAlgoRecordRequest) (*data.TAlgoRecord, error)
 	// 根据就诊流水号获取本次就诊的所有红外检测报告列表:返回检查和报告信息
-	GetInfraredDetectionReportByOutpatientNo(context.Context, *medical_record1.GetByOutpatientNoRequest) (*data.GetListResponse, error)
+	GetInfraredDetectionReportByOutpatientNo(context.Context, *medical_record1.GetByOutpatientNoRequest) (*InfraredDetectionReportList, error)
 	// 外治
 	// 获取全部外治类型
 	ExternalTreatmentPlanTypeGet(context.Context, *emptypb.Empty) (*external_treatment_plan.ExternalTreatmentPlanTypeResp, error)
@@ -491,7 +491,7 @@ func (UnimplementedOpenapiServer) InfraredImage(context.Context, *data.GetTInfra
 func (UnimplementedOpenapiServer) GetTAlgoRecord(context.Context, *data.GetTAlgoRecordRequest) (*data.TAlgoRecord, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetTAlgoRecord not implemented")
 }
-func (UnimplementedOpenapiServer) GetInfraredDetectionReportByOutpatientNo(context.Context, *medical_record1.GetByOutpatientNoRequest) (*data.GetListResponse, error) {
+func (UnimplementedOpenapiServer) GetInfraredDetectionReportByOutpatientNo(context.Context, *medical_record1.GetByOutpatientNoRequest) (*InfraredDetectionReportList, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetInfraredDetectionReportByOutpatientNo not implemented")
 }
 func (UnimplementedOpenapiServer) ExternalTreatmentPlanTypeGet(context.Context, *emptypb.Empty) (*external_treatment_plan.ExternalTreatmentPlanTypeResp, error) {

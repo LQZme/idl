@@ -241,6 +241,177 @@ var _ interface {
 	ErrorName() string
 } = AuthResponseValidationError{}
 
+// Validate checks the field values on InfraredDetectionReportList with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *InfraredDetectionReportList) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on InfraredDetectionReportList with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// InfraredDetectionReportListMultiError, or nil if none found.
+func (m *InfraredDetectionReportList) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *InfraredDetectionReportList) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetReportList() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, InfraredDetectionReportListValidationError{
+						field:  fmt.Sprintf("ReportList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, InfraredDetectionReportListValidationError{
+						field:  fmt.Sprintf("ReportList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return InfraredDetectionReportListValidationError{
+					field:  fmt.Sprintf("ReportList[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	for idx, item := range m.GetCheckList() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, InfraredDetectionReportListValidationError{
+						field:  fmt.Sprintf("CheckList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, InfraredDetectionReportListValidationError{
+						field:  fmt.Sprintf("CheckList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return InfraredDetectionReportListValidationError{
+					field:  fmt.Sprintf("CheckList[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return InfraredDetectionReportListMultiError(errors)
+	}
+
+	return nil
+}
+
+// InfraredDetectionReportListMultiError is an error wrapping multiple
+// validation errors returned by InfraredDetectionReportList.ValidateAll() if
+// the designated constraints aren't met.
+type InfraredDetectionReportListMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m InfraredDetectionReportListMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m InfraredDetectionReportListMultiError) AllErrors() []error { return m }
+
+// InfraredDetectionReportListValidationError is the validation error returned
+// by InfraredDetectionReportList.Validate if the designated constraints
+// aren't met.
+type InfraredDetectionReportListValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e InfraredDetectionReportListValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e InfraredDetectionReportListValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e InfraredDetectionReportListValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e InfraredDetectionReportListValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e InfraredDetectionReportListValidationError) ErrorName() string {
+	return "InfraredDetectionReportListValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e InfraredDetectionReportListValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sInfraredDetectionReportList.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = InfraredDetectionReportListValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = InfraredDetectionReportListValidationError{}
+
 // Validate checks the field values on InfraredMedicalReportPdfResponse with
 // the rules defined in the proto definition for this message. If any rules
 // are violated, the first error encountered is returned, or nil if there are

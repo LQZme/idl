@@ -1544,7 +1544,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/medicalGetListResponse"
+							"$ref": "#/definitions/v1InfraredDetectionReportList"
 						}
 					},
 					"default": {
@@ -29943,6 +29943,27 @@
 				}
 			},
 			"title": "认证结果",
+			"type": "object"
+		},
+		"v1InfraredDetectionReportList": {
+			"properties": {
+				"checkList": {
+					"items": {
+						"$ref": "#/definitions/medicalTMedicalRecordInspect",
+						"type": "object"
+					},
+					"title": "检查列表",
+					"type": "array"
+				},
+				"reportList": {
+					"items": {
+						"$ref": "#/definitions/medicalInfraredMedicalReport",
+						"type": "object"
+					},
+					"title": "报告列表",
+					"type": "array"
+				}
+			},
 			"type": "object"
 		},
 		"v1InfraredMedicalReportPdfResponse": {
