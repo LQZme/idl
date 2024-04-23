@@ -107,6 +107,7 @@ message item {
   repeated item subject_to = 6;
   repeated item content = 7;
   int64 source = 8; // 0点选 1自由输入
+  string sex = 9; // 性别
 }
 
 message TreatmentRecommendResponse {

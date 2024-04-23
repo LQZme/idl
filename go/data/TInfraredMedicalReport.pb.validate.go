@@ -2485,6 +2485,10 @@ func (m *ReportSimpleInfo) validate(all bool) error {
 
 	// no validation rules for CreateTime
 
+	// no validation rules for UpdateTime
+
+	// no validation rules for ReportVersion
+
 	if len(errors) > 0 {
 		return ReportSimpleInfoMultiError(errors)
 	}
