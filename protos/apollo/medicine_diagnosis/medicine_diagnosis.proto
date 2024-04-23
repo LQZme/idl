@@ -45,6 +45,7 @@ service MedicineDiagnosisService {
 
 message SearchRequest {
   string search_body = 1;
+  int64 type = 2; // 诊断类型
 }
 
 // 诊断字典表

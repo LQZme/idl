@@ -1,0 +1,194 @@
+syntax = "proto3";
+package perseus;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/perseus";
+option java_package = "perseus";
+option java_outer_classname = "ShoulderServiceClass";
+import "google/api/annotations.proto";
+import "google/protobuf/empty.proto";
+import "google/protobuf/wrappers.proto";
+
+service ShoulderService{
+
+  // 疼痛6标签使用情况
+  rpc painLabelList(painLabelListQuery) returns(painLabelListQueryResponse) {
+    option (google.api.http) = {
+      get: "/v1/pain/label/list"
+    };
+  };
+
+  //根据单号查询检列表数据
+  rpc InspectRecords(painLabelListQuery) returns (ShoulderInspectVOResponse){
+    option (google.api.http) = {
+      get: "/inquiry/inspect/records"
+    };
+  };
+
+  //批量新增肩膀区域检标签记录
+  rpc SaveInspectList(ShoulderInspectAddReqDTORequest) returns (ShoulderFlagResponse){
+    option (google.api.http) = {
+      post: "/inquiry/inspect/saveList"
+      body: "*"
+    };
+  };
+
+
+  //根据单号查询检的算法推荐
+  rpc SuggestInspect(painLabelListQuery) returns (ShoulderInspectVOResponse){
+    option (google.api.http) = {
+      get: "/inquiry/inspect/algo/suggest"
+    };
+  };
+
+  //根据单号查询检的算法推荐
+  rpc DiagnosisRecords(painLabelListQuery) returns (ShoulderDiagnosisVOResponse){
+    option (google.api.http) = {
+      get: "/inquiry/diagnosis/records"
+    };
+  };
+
+  //批量新增肩膀区域诊标签记录
+  rpc SaveDiagnosisList(ShoulderDiagnosisAddReqDTO) returns (ShoulderFlagResponse){
+    option (google.api.http) = {
+      post: "/inquiry/diagnosis/saveList"
+      body: "*"
+    };
+  };
+
+  //根据单号查询诊的算法推荐
+  rpc SuggestDiagnosis(painLabelListQuery) returns (ShoulderDiagnosisVOResponse){
+    option (google.api.http) = {
+      get: "/inquiry/diagnosis/algo/suggest"
+    };
+  };
+
+  //根据问诊单号获取疗的相关信息
+  rpc TreatRecords(painLabelListQuery) returns (ShoulderTreatVOResponse){
+    option (google.api.http) = {
+      get: "/inquiry/treat/records"
+    };
+  };
+
+  //根据问诊单号清空所有保存数据
+  rpc DeleteByMedicalRecordId(painLabelListQuery) returns (ShoulderFlagResponse){
+    option (google.api.http) = {
+      get: "/inquiry/delete/all"
+    };
+  };
+}
+
+message painLabelListQuery{
+
+  int32 medicalRecordId = 1; //问诊单id
+
+}
+
+message painLabelListQueryResponse{
+
+  bool ask = 1;
+
+  int32 observe = 2;
+
+  bool touch = 3;
+
+  bool inspect = 4;
+
+  bool diagnosis = 5;
+
+}
+
+message ShoulderInspectVOResponse{
+  int32 medicalRecordId = 1;
+  repeated Sign signList = 2;
+  repeated West westList = 3;
+}
+
+message ShoulderInspectAddReqDTORequest{
+  int32 medicalRecordId = 1;
+  repeated Sign signList = 2;
+  repeated West westList = 3;
+}
+
+message ShoulderDiagnosisVOResponse {
+  int32 medicalRecordId = 1;
+  string checkType = 2;
+  repeated CHNItem CHNList = 3;
+  repeated WestItem westList = 4;
+}
+
+message ShoulderDiagnosisAddReqDTO {
+  int32 medicalRecordId = 1;
+  string checkType = 2;
+  repeated CHNItem CHNList = 3;
+  repeated WestItem westList = 4;
+}
+
+message ShoulderFlagResponse {
+  // 创建成功与否
+  bool flag = 1;
+}
+
+
+//疗的返回体结构
+message ShoulderTreatVOResponse {
+  repeated DiseaseInfo disease_info = 1;
+  repeated ExternalTreatment external_treatment = 2;
+}
+
+
+message DiseaseInfo {
+  string symptom_code = 1;
+  string symptom_name = 2;
+  repeated TreatmentPlan treatment_plan = 3;
+}
+
+message GranularPrescriptionInfo {
+  string name = 1;
+  repeated PrescriptionData data = 2;
+}
+
+message PrescriptionData {
+  string code = 1;
+  string name = 2;
+  string unit = 3;
+  int32 quantity = 4;
+}
+
+message TreatmentPlan {
+  GranularPrescriptionInfo granular_prescription_info = 1;
+}
+
+message ExternalTreatment {
+  string code = 1;
+  string name = 2;
+  string desc = 3;
+  string main_acupoint = 4;
+  int32 type = 5;
+  string remark = 6;
+  string matching_acupoint = 7;
+}
+
+
+message Sign {
+  string item = 1;
+  string yType = 2;
+}
+
+message West {
+  string item = 1;
+  string result = 2;
+}
+
+
+message CHNItem {
+  string item = 1;
+  string syndrome = 2;
+  string name = 3;
+}
+
+message WestItem {
+  string item = 1;
+  int32 cycle = 2;
+  string name = 3;
+}
+

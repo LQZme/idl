@@ -194,7 +194,10 @@
         "parameters": [
           {
             "name": "checkId",
+<<<<<<< HEAD
             "description": "检查id",
+=======
+>>>>>>> 1938d0a502725c7f09ef2021d45af3d31a5f185e
             "in": "query",
             "required": false,
             "type": "string"
@@ -645,9 +648,63 @@
           "type": "string",
           "title": "机构名称"
         },
+<<<<<<< HEAD
         "complexCode": {
           "type": "string",
           "title": "素问项目code"
+=======
+        "outpatientNumber": {
+          "type": "string",
+          "title": "门诊号"
+        },
+        "inpatientNumber": {
+          "type": "string",
+          "title": "住院号"
+        },
+        "hospitalAreaName": {
+          "type": "string",
+          "title": "病区名称"
+        },
+        "bedNumber": {
+          "type": "string",
+          "title": "病床号"
+        },
+        "inspectMedicalDepartmentName": {
+          "type": "string",
+          "title": "申请科室"
+        },
+        "inspectMedicalDoctorName": {
+          "type": "string",
+          "title": "申请医生"
+        },
+        "medicalDepartmentName": {
+          "type": "string",
+          "title": "执行科室"
+        },
+        "medicalDoctorName": {
+          "type": "string",
+          "title": "执行医生"
+        },
+        "objective": {
+          "type": "string",
+          "title": "检查目的"
+        },
+        "tmcDiseaseName": {
+          "type": "string",
+          "title": "中医诊断"
+        },
+        "westernMedicineName": {
+          "type": "string",
+          "title": "西医诊断"
+        },
+        "diseaseAbstract": {
+          "type": "string",
+          "title": "病情摘要"
+        },
+        "remark": {
+          "type": "string",
+          "title": "检查部位备注"
+>>>>>>> 1938d0a502725c7f09ef2021d45af3d31a5f185e
         }
       },
       "title": "检查记录信息"

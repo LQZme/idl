@@ -86,6 +86,7 @@ service CheckService {
             get: "/infrared-check/clinicCheck/getLastCheckAllStatus"
         };
     };
+
 }
 
 
@@ -288,8 +289,48 @@ message CheckRecordVo {
     optional string errorMessage = 18;
     //机构名称
     optional string clinicName = 19;
+
     //素问项目code
     optional string complexCode = 20;
+
+    //门诊号
+    optional string outpatientNumber = 33;
+
+    //住院号
+    optional string inpatientNumber = 21;
+
+    //病区名称
+    optional string hospitalAreaName = 22;
+
+    //病床号
+    optional string bedNumber = 23;
+
+    //申请科室
+    optional string inspectMedicalDepartmentName = 24;
+
+    //申请医生
+    optional string inspectMedicalDoctorName = 25;
+
+    //执行科室
+    optional string medicalDepartmentName = 26;
+
+    //执行医生
+    optional string medicalDoctorName = 27;
+
+    //检查目的
+    optional string objective = 28;
+
+    //中医诊断
+    optional string tmcDiseaseName = 29;
+
+    //西医诊断
+    optional string westernMedicineName = 30;
+
+    //病情摘要
+    optional string diseaseAbstract = 31;
+
+    //检查部位备注
+    optional string remark = 32;
 }
 // 设备检查创建实体
 message CreateCheckRecordInsertDtoRequest {
@@ -394,3 +435,19 @@ message CheckIdRequest{
     string checkId = 1;
 }
 
+enum Check_Status{
+    //待检查
+    WAITING = 0;
+    //已检查
+    DONE = 10;
+    //已取消
+    CANCELLED = 20;
+    //报告生成中
+    REPORT_GENERATING =30;
+    //报告生成失败
+    REPORT_GENERATE_FAILED = 40;
+    //报告待编制
+    REPORT_WAITING_EDITE = 50;
+    //报告已发布
+    REPORT_PUBLISHED = 60;
+}

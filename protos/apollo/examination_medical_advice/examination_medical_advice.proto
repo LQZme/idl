@@ -6,13 +6,24 @@ option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/examination_medica
 option java_package = "apollo.examination_medical_advice";
 option java_outer_classname = "ExaminationMedicalAdviceOuterClass";
 import "google/protobuf/empty.proto";
-
+import "google/api/annotations.proto";
 
 service ExaminationMedicalAdviceService {
   // 创建检查项目
-  rpc Create(CreateRequest) returns(CreateResponse) {};
+  rpc Create(CreateRequest) returns(CreateResponse) {
+    option (google.api.http) = {
+      post: "/v1/examination_medical_advice"
+      body: "*"
+    };
+  };
   // 获取
   rpc Get(GetRequest) returns(GetResponse) {};
+  // 获取检查部位列表
+  rpc GetSiteList(GetSiteListRequest) returns(GetSiteListResponse) {
+    option (google.api.http) = {
+      get: "/v1/inspection_site"
+    };
+  };
 }
 
 message CreateRequest {
@@ -34,17 +45,22 @@ message ExaminationMedicalAdvice {
   string examination_name = 3; // 检查项目名称
   int64 total = 4; // 次数
   string unit = 5; // 单位
-//  int64 price = 6; // 单价（分）
-//  int64 total_price = 7; // 总价（分）
+  //  int64 price = 6; // 单价（分）
+  //  int64 total_price = 7; // 总价（分）
   string part = 8; // 检查部位
-  string department_code = 9; // 科室编码
-  string department = 10; // 科室名称
+  string department_code = 9; // 执行科室编码
+  string department = 10; // 执行科室名称
   string disease_condition_summary = 11; // 病情摘要
   string purpose = 12; // 目的
   string create_time = 13; // 创建时间
   string update_time = 14; // 更新时间
   string creator = 16; // 创建人
   string examination_no = 17; // 检查单号
+  string outpatient_no = 20; //病历流水号
+  string apply_doctor = 21; //申请医生
+  string apply_department = 22; //申请科室
+//  string western_medicine_diagnosis = 23; // 西医诊断
+//  string chinese_medicine_diagnosis = 24; // 中医诊断
 }
 
 message GetResponse {
@@ -58,4 +74,20 @@ message GetRequest {
 
 message CheckID {
   string check_id =1;
+}
+
+message InspectionSite {
+  int64 id = 1;
+  string site = 2; // 部位
+  string creator = 3; // 创建人
+  string create_time = 4; // 创建时间
+  string update_time = 5; // 更新时间
+}
+
+message GetSiteListResponse {
+  repeated InspectionSite items = 1;
+}
+
+message GetSiteListRequest {
+  string site = 1; // 部位
 }
