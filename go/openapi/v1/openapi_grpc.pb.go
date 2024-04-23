@@ -89,7 +89,9 @@ type OpenapiClient interface {
 	// 创建外治订单
 	ExternalTreatmentExecPlanCreate(ctx context.Context, in *external_treatment_execution_plan.CreateRequest, opts ...grpc.CallOption) (*external_treatment_execution_plan.ExternalTreatmentOrder, error)
 	// 根据报告id获取报告
-	InfraredMedicalReportGet(ctx context.Context, in *data.GetDetailRequest, opts ...grpc.CallOption) (*data.GetDetailResponse, error)
+	InfraredMedicalReportDetail(ctx context.Context, in *data.GetDetailRequest, opts ...grpc.CallOption) (*data.GetDetailResponse, error)
+	// 根据报告id获取报告pdf 二进制数组
+	InfraredMedicalReportPdf(ctx context.Context, in *data.GetDetailRequest, opts ...grpc.CallOption) (*InfraredMedicalReportPdfResponse, error)
 }
 
 type openapiClient struct {
@@ -343,9 +345,18 @@ func (c *openapiClient) ExternalTreatmentExecPlanCreate(ctx context.Context, in 
 	return out, nil
 }
 
-func (c *openapiClient) InfraredMedicalReportGet(ctx context.Context, in *data.GetDetailRequest, opts ...grpc.CallOption) (*data.GetDetailResponse, error) {
+func (c *openapiClient) InfraredMedicalReportDetail(ctx context.Context, in *data.GetDetailRequest, opts ...grpc.CallOption) (*data.GetDetailResponse, error) {
 	out := new(data.GetDetailResponse)
-	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/InfraredMedicalReportGet", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/InfraredMedicalReportDetail", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *openapiClient) InfraredMedicalReportPdf(ctx context.Context, in *data.GetDetailRequest, opts ...grpc.CallOption) (*InfraredMedicalReportPdfResponse, error) {
+	out := new(InfraredMedicalReportPdfResponse)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/InfraredMedicalReportPdf", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -413,7 +424,9 @@ type OpenapiServer interface {
 	// 创建外治订单
 	ExternalTreatmentExecPlanCreate(context.Context, *external_treatment_execution_plan.CreateRequest) (*external_treatment_execution_plan.ExternalTreatmentOrder, error)
 	// 根据报告id获取报告
-	InfraredMedicalReportGet(context.Context, *data.GetDetailRequest) (*data.GetDetailResponse, error)
+	InfraredMedicalReportDetail(context.Context, *data.GetDetailRequest) (*data.GetDetailResponse, error)
+	// 根据报告id获取报告pdf 二进制数组
+	InfraredMedicalReportPdf(context.Context, *data.GetDetailRequest) (*InfraredMedicalReportPdfResponse, error)
 	mustEmbedUnimplementedOpenapiServer()
 }
 
@@ -502,8 +515,11 @@ func (UnimplementedOpenapiServer) ExternalTreatmentPlanCancel(context.Context, *
 func (UnimplementedOpenapiServer) ExternalTreatmentExecPlanCreate(context.Context, *external_treatment_execution_plan.CreateRequest) (*external_treatment_execution_plan.ExternalTreatmentOrder, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ExternalTreatmentExecPlanCreate not implemented")
 }
-func (UnimplementedOpenapiServer) InfraredMedicalReportGet(context.Context, *data.GetDetailRequest) (*data.GetDetailResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method InfraredMedicalReportGet not implemented")
+func (UnimplementedOpenapiServer) InfraredMedicalReportDetail(context.Context, *data.GetDetailRequest) (*data.GetDetailResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method InfraredMedicalReportDetail not implemented")
+}
+func (UnimplementedOpenapiServer) InfraredMedicalReportPdf(context.Context, *data.GetDetailRequest) (*InfraredMedicalReportPdfResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method InfraredMedicalReportPdf not implemented")
 }
 func (UnimplementedOpenapiServer) mustEmbedUnimplementedOpenapiServer() {}
 
@@ -1004,20 +1020,38 @@ func _Openapi_ExternalTreatmentExecPlanCreate_Handler(srv interface{}, ctx conte
 	return interceptor(ctx, in, info, handler)
 }
 
-func _Openapi_InfraredMedicalReportGet_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _Openapi_InfraredMedicalReportDetail_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(data.GetDetailRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(OpenapiServer).InfraredMedicalReportGet(ctx, in)
+		return srv.(OpenapiServer).InfraredMedicalReportDetail(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/openapi.v1.Openapi/InfraredMedicalReportGet",
+		FullMethod: "/openapi.v1.Openapi/InfraredMedicalReportDetail",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(OpenapiServer).InfraredMedicalReportGet(ctx, req.(*data.GetDetailRequest))
+		return srv.(OpenapiServer).InfraredMedicalReportDetail(ctx, req.(*data.GetDetailRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _Openapi_InfraredMedicalReportPdf_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(data.GetDetailRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).InfraredMedicalReportPdf(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/InfraredMedicalReportPdf",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).InfraredMedicalReportPdf(ctx, req.(*data.GetDetailRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -1138,8 +1172,12 @@ var Openapi_ServiceDesc = grpc.ServiceDesc{
 			Handler:    _Openapi_ExternalTreatmentExecPlanCreate_Handler,
 		},
 		{
-			MethodName: "InfraredMedicalReportGet",
-			Handler:    _Openapi_InfraredMedicalReportGet_Handler,
+			MethodName: "InfraredMedicalReportDetail",
+			Handler:    _Openapi_InfraredMedicalReportDetail_Handler,
+		},
+		{
+			MethodName: "InfraredMedicalReportPdf",
+			Handler:    _Openapi_InfraredMedicalReportPdf_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

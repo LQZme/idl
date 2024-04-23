@@ -1484,6 +1484,633 @@ public final class OpenapiV1Class {
 
   }
 
+  public interface InfraredMedicalReportPdfResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:openapi.v1.InfraredMedicalReportPdfResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     *pdf 二进制数据
+     * </pre>
+     *
+     * <code>repeated bytes pdf_data = 1;</code>
+     * @return A list containing the pdfData.
+     */
+    java.util.List<com.google.protobuf.ByteString> getPdfDataList();
+    /**
+     * <pre>
+     *pdf 二进制数据
+     * </pre>
+     *
+     * <code>repeated bytes pdf_data = 1;</code>
+     * @return The count of pdfData.
+     */
+    int getPdfDataCount();
+    /**
+     * <pre>
+     *pdf 二进制数据
+     * </pre>
+     *
+     * <code>repeated bytes pdf_data = 1;</code>
+     * @param index The index of the element to return.
+     * @return The pdfData at the given index.
+     */
+    com.google.protobuf.ByteString getPdfData(int index);
+  }
+  /**
+   * Protobuf type {@code openapi.v1.InfraredMedicalReportPdfResponse}
+   */
+  public static final class InfraredMedicalReportPdfResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:openapi.v1.InfraredMedicalReportPdfResponse)
+      InfraredMedicalReportPdfResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use InfraredMedicalReportPdfResponse.newBuilder() to construct.
+    private InfraredMedicalReportPdfResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private InfraredMedicalReportPdfResponse() {
+      pdfData_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new InfraredMedicalReportPdfResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_InfraredMedicalReportPdfResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_InfraredMedicalReportPdfResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse.class, openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse.Builder.class);
+    }
+
+    public static final int PDF_DATA_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private java.util.List<com.google.protobuf.ByteString> pdfData_;
+    /**
+     * <pre>
+     *pdf 二进制数据
+     * </pre>
+     *
+     * <code>repeated bytes pdf_data = 1;</code>
+     * @return A list containing the pdfData.
+     */
+    @java.lang.Override
+    public java.util.List<com.google.protobuf.ByteString>
+        getPdfDataList() {
+      return pdfData_;
+    }
+    /**
+     * <pre>
+     *pdf 二进制数据
+     * </pre>
+     *
+     * <code>repeated bytes pdf_data = 1;</code>
+     * @return The count of pdfData.
+     */
+    public int getPdfDataCount() {
+      return pdfData_.size();
+    }
+    /**
+     * <pre>
+     *pdf 二进制数据
+     * </pre>
+     *
+     * <code>repeated bytes pdf_data = 1;</code>
+     * @param index The index of the element to return.
+     * @return The pdfData at the given index.
+     */
+    public com.google.protobuf.ByteString getPdfData(int index) {
+      return pdfData_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      for (int i = 0; i < pdfData_.size(); i++) {
+        output.writeBytes(1, pdfData_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      {
+        int dataSize = 0;
+        for (int i = 0; i < pdfData_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeBytesSizeNoTag(pdfData_.get(i));
+        }
+        size += dataSize;
+        size += 1 * getPdfDataList().size();
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse)) {
+        return super.equals(obj);
+      }
+      openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse other = (openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse) obj;
+
+      if (!getPdfDataList()
+          .equals(other.getPdfDataList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (getPdfDataCount() > 0) {
+        hash = (37 * hash) + PDF_DATA_FIELD_NUMBER;
+        hash = (53 * hash) + getPdfDataList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code openapi.v1.InfraredMedicalReportPdfResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:openapi.v1.InfraredMedicalReportPdfResponse)
+        openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_InfraredMedicalReportPdfResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_InfraredMedicalReportPdfResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse.class, openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse.Builder.class);
+      }
+
+      // Construct using openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        pdfData_ = java.util.Collections.emptyList();
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_InfraredMedicalReportPdfResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse getDefaultInstanceForType() {
+        return openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse build() {
+        openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse buildPartial() {
+        openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse result = new openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse result) {
+        if (((bitField0_ & 0x00000001) != 0)) {
+          pdfData_ = java.util.Collections.unmodifiableList(pdfData_);
+          bitField0_ = (bitField0_ & ~0x00000001);
+        }
+        result.pdfData_ = pdfData_;
+      }
+
+      private void buildPartial0(openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse result) {
+        int from_bitField0_ = bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse) {
+          return mergeFrom((openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse other) {
+        if (other == openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse.getDefaultInstance()) return this;
+        if (!other.pdfData_.isEmpty()) {
+          if (pdfData_.isEmpty()) {
+            pdfData_ = other.pdfData_;
+            bitField0_ = (bitField0_ & ~0x00000001);
+          } else {
+            ensurePdfDataIsMutable();
+            pdfData_.addAll(other.pdfData_);
+          }
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                com.google.protobuf.ByteString v = input.readBytes();
+                ensurePdfDataIsMutable();
+                pdfData_.add(v);
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.util.List<com.google.protobuf.ByteString> pdfData_ = java.util.Collections.emptyList();
+      private void ensurePdfDataIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          pdfData_ = new java.util.ArrayList<com.google.protobuf.ByteString>(pdfData_);
+          bitField0_ |= 0x00000001;
+        }
+      }
+      /**
+       * <pre>
+       *pdf 二进制数据
+       * </pre>
+       *
+       * <code>repeated bytes pdf_data = 1;</code>
+       * @return A list containing the pdfData.
+       */
+      public java.util.List<com.google.protobuf.ByteString>
+          getPdfDataList() {
+        return ((bitField0_ & 0x00000001) != 0) ?
+                 java.util.Collections.unmodifiableList(pdfData_) : pdfData_;
+      }
+      /**
+       * <pre>
+       *pdf 二进制数据
+       * </pre>
+       *
+       * <code>repeated bytes pdf_data = 1;</code>
+       * @return The count of pdfData.
+       */
+      public int getPdfDataCount() {
+        return pdfData_.size();
+      }
+      /**
+       * <pre>
+       *pdf 二进制数据
+       * </pre>
+       *
+       * <code>repeated bytes pdf_data = 1;</code>
+       * @param index The index of the element to return.
+       * @return The pdfData at the given index.
+       */
+      public com.google.protobuf.ByteString getPdfData(int index) {
+        return pdfData_.get(index);
+      }
+      /**
+       * <pre>
+       *pdf 二进制数据
+       * </pre>
+       *
+       * <code>repeated bytes pdf_data = 1;</code>
+       * @param index The index to set the value at.
+       * @param value The pdfData to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPdfData(
+          int index, com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensurePdfDataIsMutable();
+        pdfData_.set(index, value);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *pdf 二进制数据
+       * </pre>
+       *
+       * <code>repeated bytes pdf_data = 1;</code>
+       * @param value The pdfData to add.
+       * @return This builder for chaining.
+       */
+      public Builder addPdfData(com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensurePdfDataIsMutable();
+        pdfData_.add(value);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *pdf 二进制数据
+       * </pre>
+       *
+       * <code>repeated bytes pdf_data = 1;</code>
+       * @param values The pdfData to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllPdfData(
+          java.lang.Iterable<? extends com.google.protobuf.ByteString> values) {
+        ensurePdfDataIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, pdfData_);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *pdf 二进制数据
+       * </pre>
+       *
+       * <code>repeated bytes pdf_data = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPdfData() {
+        pdfData_ = java.util.Collections.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:openapi.v1.InfraredMedicalReportPdfResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:openapi.v1.InfraredMedicalReportPdfResponse)
+    private static final openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse();
+    }
+
+    public static openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<InfraredMedicalReportPdfResponse>
+        PARSER = new com.google.protobuf.AbstractParser<InfraredMedicalReportPdfResponse>() {
+      @java.lang.Override
+      public InfraredMedicalReportPdfResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<InfraredMedicalReportPdfResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<InfraredMedicalReportPdfResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_openapi_v1_AuthRequest_descriptor;
   private static final 
@@ -1494,6 +2121,11 @@ public final class OpenapiV1Class {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_openapi_v1_AuthResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_openapi_v1_InfraredMedicalReportPdfResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_openapi_v1_InfraredMedicalReportPdfResponse_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -1522,121 +2154,126 @@ public final class OpenapiV1Class {
       "eck.proto\032.apollo/mechanism_config/mecha" +
       "nism_config.proto\"%\n\013AuthRequest\022\n\n\002ak\030\001" +
       " \001(\t\022\n\n\002sk\030\002 \001(\t\"2\n\014AuthResponse\022\r\n\005toke" +
-      "n\030\001 \001(\t\022\023\n\013expiredTime\030\002 \001(\0022\347\"\n\007Openapi" +
-      "\022V\n\004Auth\022\027.openapi.v1.AuthRequest\032\030.open" +
-      "api.v1.AuthResponse\"\033\202\323\344\223\002\025\"\020/openapi/v1" +
-      "/auth:\001*\022\226\001\n\rPatientCreate\0221.data.medica" +
-      "l.CreateTMedicalRecordUserInfoRequest\0322." +
-      "data.medical.CreateTMedicalRecordUserInf" +
-      "oResponse\"\036\202\323\344\223\002\030\"\023/openapi/v1/patient:\001" +
-      "*\022\242\001\n\rPatientUpdate\0221.data.medical.Updat" +
-      "eTMedicalRecordUserInfoRequest\0322.data.me" +
-      "dical.UpdateTMedicalRecordUserInfoRespon" +
-      "se\"*\202\323\344\223\002$\032\037/openapi/v1/patient/{patient" +
-      "Id}:\001*\022\213\001\n\nPatientGet\022..data.medical.Get" +
-      "TMedicalRecordUserInfoRequest\032$.data.med" +
-      "ical.TMedicalRecordUserInfo\"\'\202\323\344\223\002!\022\037/op" +
-      "enapi/v1/patient/{patientId}\022\215\001\n\013Patient" +
-      "List\0220.data.medical.QueryTMedicalRecordU" +
-      "serInfoRequest\032/.data.medical.ListMedica" +
-      "lRecordUserInfoResponse\"\033\202\323\344\223\002\025\022\023/openap" +
-      "i/v1/patient\022\266\001\n\032PatientMedicalRecordCre" +
-      "ate\0223.data.medical.CreateTMedicalRecordO" +
-      "utpatientRequest\0324.data.medical.CreateTM" +
-      "edicalRecordOutpatientResponse\"-\202\323\344\223\002\'\"\"" +
-      "/openapi/v1/patient/medical/record:\001*\022\305\001" +
-      "\n\032PatientMedicalRecordUpdate\0223.data.medi" +
-      "cal.UpdateTMedicalRecordOutpatientReques" +
-      "t\0324.data.medical.UpdateTMedicalRecordOut" +
-      "patientResponse\"<\202\323\344\223\0026\0321/openapi/v1/pat" +
-      "ient/medical/record/{outpatientId}:\001*\022\256\001" +
-      "\n\027PatientMedicalRecordGet\0220.data.medical" +
-      ".GetTMedicalRecordOutpatientRequest\032&.da" +
-      "ta.medical.TMedicalRecordOutpatient\"9\202\323\344" +
-      "\223\0023\0221/openapi/v1/patient/medical/record/" +
-      "{outpatientId}\022\255\001\n\030PatientMedicalRecordL" +
-      "ist\0222.data.medical.QueryTMedicalRecordOu" +
-      "tpatientRequest\0321.data.medical.ListMedic" +
-      "alRecordOutpatientResponse\"*\202\323\344\223\002$\022\"/ope" +
-      "napi/v1/patient/medical/record\022\220\001\n\021Medic" +
-      "alRecordFile\022/.zeus.medical_record.Updat" +
-      "eMedicalRecordRequest\032\026.google.protobuf." +
-      "Empty\"2\202\323\344\223\002,\"\'/openapi/v1/patient/medic" +
-      "al/record/file:\001*\022\250\001\n\026CheckTypeFromMecha" +
-      "nism\0223.apollo.mechanism_config.Mechanism" +
-      "ConfigListRequest\0324.apollo.mechanism_con" +
-      "fig.MechanismConfigListResponse\"#\202\323\344\223\002\035\022" +
-      "\033/openapi/v1/check/mechanism\022\205\001\n\030CheckRe" +
-      "portFromMechanism\022 .apollo.report.Mechan" +
-      "ismCheckReq\032\033.apollo.report.ListResponse" +
-      "\"*\202\323\344\223\002$\022\"/openapi/v1/check/mechanism/re" +
-      "port\022\227\001\n\022CreatePatientCheck\0220.data.medic" +
-      "al.CreateTMedicalRecordInspectRequest\0321." +
-      "data.medical.CreateTMedicalRecordInspect" +
-      "Response\"\034\202\323\344\223\002\026\"\021/openapi/v1/check:\001*\022s" +
-      "\n\022CancelPatientCheck\022\034.device.CheckIdSta" +
-      "tusRequest\032\035.device.CheckIdStatusRespons" +
-      "e\" \202\323\344\223\002\032\022\030/openapi/v1/check/cancel\022Z\n\tC" +
-      "heckInfo\022\026.device.CheckIdRequest\032\025.devic" +
-      "e.CheckRecordVo\"\036\202\323\344\223\002\030\022\026/openapi/v1/che" +
-      "ck/info\022u\n\tCheckList\022\".device.ClinicChec" +
-      "kQueryDtoRequest\032#.device.CheckInfoListV" +
-      "oPageResponse\"\037\202\323\344\223\002\031\022\027/openapi/v1/check" +
-      "/query\022\203\001\n\007GetList\022\034.data.medical.GetLis" +
-      "tRequest\032\035.data.medical.GetListResponse\"" +
-      ";\202\323\344\223\0025\0223/openapi/v1/infrared/medical/re" +
-      "port/list/{check_id}\022\216\001\n\rInfraredImage\022&" +
-      ".data.medical.GetTInfraredCheckRequest\032\'" +
-      ".data.medical.ListInfraredCheckResponse\"" +
-      ",\202\323\344\223\002&\022$/openapi/v1/infrared/check/{che" +
-      "ckId}\022q\n\016GetTAlgoRecord\022#.data.medical.G" +
-      "etTAlgoRecordRequest\032\031.data.medical.TAlg" +
-      "oRecord\"\037\202\323\344\223\002\031\022\027/openapi/v1/algo/record" +
-      "\022\271\001\n(GetInfraredDetectionReportByOutpati" +
-      "entNo\022/.apollo.medical_record.GetByOutpa" +
-      "tientNoRequest\032\035.data.medical.GetListRes" +
-      "ponse\"=\202\323\344\223\0027\0225/openapi/v1/infrared/dete" +
-      "ction/report/{outpatient_no}\022\247\001\n\034Externa" +
-      "lTreatmentPlanTypeGet\022\026.google.protobuf." +
-      "Empty\032=.apollo.external_treatment_plan.E" +
-      "xternalTreatmentPlanTypeResp\"0\202\323\344\223\002*\022(/o" +
-      "penapi/v1/external_treatment_plan/type\022\322" +
-      "\001\n\036ExternalTreatmentPlanMechanism\022;.apol" +
-      "lo.external_treatment_medical_advice.Sea" +
-      "rchPlanRequest\032<.apollo.external_treatme" +
-      "nt_medical_advice.SearchPlanResponse\"5\202\323" +
-      "\344\223\002/\022-/openapi/v1/external_treatment_pla" +
-      "n/mechanism\022\260\001\n\031ExternalTreatmentPlanLis" +
-      "t\022/.apollo.external_treatment_plan.ListP" +
-      "lanRequest\0320.apollo.external_treatment_p" +
-      "lan.ListPlanResponse\"0\202\323\344\223\002*\022(/openapi/v" +
-      "1/external_treatment_plan/list\022\275\001\n\031Exter" +
-      "nalTreatmentPlanInfo\022<.apollo.external_t" +
-      "reatment_plan.ExternalTreatmentPlanInfoR" +
-      "eq\0320.apollo.external_treatment_plan.List" +
-      "PlanResponse\"0\202\323\344\223\002*\022(/openapi/v1/extern" +
-      "al_treatment_plan/info\022\273\001\n\033ExternalTreat" +
-      "mentPlanCreate\0225.apollo.external_treatme" +
-      "nt_plan.ExternalTreatmentPlan\0325.apollo.e" +
-      "xternal_treatment_plan.ExternalTreatment" +
-      "Plan\".\202\323\344\223\002(\"#/openapi/v1/external_treat" +
-      "ment_plan:\001*\022\260\001\n\033ExternalTreatmentPlanCa" +
-      "ncel\022>.apollo.external_treatment_plan.Ex" +
-      "ternalTreatmentPlanCancelReq\032\026.google.pr" +
-      "otobuf.Empty\"9\202\323\344\223\0023\0321/openapi/v1/extern" +
-      "al_treatment_plan/cancel/{code}\022\326\001\n\037Exte" +
-      "rnalTreatmentExecPlanCreate\0227.apollo.ext" +
-      "ernal_treatment_execution_plan.CreateReq" +
-      "uest\032@.apollo.external_treatment_executi" +
-      "on_plan.ExternalTreatmentOrder\"8\202\323\344\223\0022\"-" +
-      "/openapi/v1/external_treatment_execution" +
-      "_plan:\001*\022\233\001\n\030InfraredMedicalReportGet\022\036." +
-      "data.medical.GetDetailRequest\032\037.data.med" +
-      "ical.GetDetailResponse\">\202\323\344\223\0028\0226/openapi" +
-      "/v1/infrared_medical_report/detail/{repo" +
-      "rt_id}BI\n\topenapiV1B\016OpenapiV1ClassZ,git" +
-      "lab.yzygs.com/physician/idl/go/openapi/v" +
-      "1b\006proto3"
+      "n\030\001 \001(\t\022\023\n\013expiredTime\030\002 \001(\002\"4\n Infrared" +
+      "MedicalReportPdfResponse\022\020\n\010pdf_data\030\001 \003" +
+      "(\0142\222$\n\007Openapi\022V\n\004Auth\022\027.openapi.v1.Auth" +
+      "Request\032\030.openapi.v1.AuthResponse\"\033\202\323\344\223\002" +
+      "\025\"\020/openapi/v1/auth:\001*\022\226\001\n\rPatientCreate" +
+      "\0221.data.medical.CreateTMedicalRecordUser" +
+      "InfoRequest\0322.data.medical.CreateTMedica" +
+      "lRecordUserInfoResponse\"\036\202\323\344\223\002\030\"\023/openap" +
+      "i/v1/patient:\001*\022\242\001\n\rPatientUpdate\0221.data" +
+      ".medical.UpdateTMedicalRecordUserInfoReq" +
+      "uest\0322.data.medical.UpdateTMedicalRecord" +
+      "UserInfoResponse\"*\202\323\344\223\002$\032\037/openapi/v1/pa" +
+      "tient/{patientId}:\001*\022\213\001\n\nPatientGet\022..da" +
+      "ta.medical.GetTMedicalRecordUserInfoRequ" +
+      "est\032$.data.medical.TMedicalRecordUserInf" +
+      "o\"\'\202\323\344\223\002!\022\037/openapi/v1/patient/{patientI" +
+      "d}\022\215\001\n\013PatientList\0220.data.medical.QueryT" +
+      "MedicalRecordUserInfoRequest\032/.data.medi" +
+      "cal.ListMedicalRecordUserInfoResponse\"\033\202" +
+      "\323\344\223\002\025\022\023/openapi/v1/patient\022\266\001\n\032PatientMe" +
+      "dicalRecordCreate\0223.data.medical.CreateT" +
+      "MedicalRecordOutpatientRequest\0324.data.me" +
+      "dical.CreateTMedicalRecordOutpatientResp" +
+      "onse\"-\202\323\344\223\002\'\"\"/openapi/v1/patient/medica" +
+      "l/record:\001*\022\305\001\n\032PatientMedicalRecordUpda" +
+      "te\0223.data.medical.UpdateTMedicalRecordOu" +
+      "tpatientRequest\0324.data.medical.UpdateTMe" +
+      "dicalRecordOutpatientResponse\"<\202\323\344\223\0026\0321/" +
+      "openapi/v1/patient/medical/record/{outpa" +
+      "tientId}:\001*\022\256\001\n\027PatientMedicalRecordGet\022" +
+      "0.data.medical.GetTMedicalRecordOutpatie" +
+      "ntRequest\032&.data.medical.TMedicalRecordO" +
+      "utpatient\"9\202\323\344\223\0023\0221/openapi/v1/patient/m" +
+      "edical/record/{outpatientId}\022\255\001\n\030Patient" +
+      "MedicalRecordList\0222.data.medical.QueryTM" +
+      "edicalRecordOutpatientRequest\0321.data.med" +
+      "ical.ListMedicalRecordOutpatientResponse" +
+      "\"*\202\323\344\223\002$\022\"/openapi/v1/patient/medical/re" +
+      "cord\022\220\001\n\021MedicalRecordFile\022/.zeus.medica" +
+      "l_record.UpdateMedicalRecordRequest\032\026.go" +
+      "ogle.protobuf.Empty\"2\202\323\344\223\002,\"\'/openapi/v1" +
+      "/patient/medical/record/file:\001*\022\250\001\n\026Chec" +
+      "kTypeFromMechanism\0223.apollo.mechanism_co" +
+      "nfig.MechanismConfigListRequest\0324.apollo" +
+      ".mechanism_config.MechanismConfigListRes" +
+      "ponse\"#\202\323\344\223\002\035\022\033/openapi/v1/check/mechani" +
+      "sm\022\205\001\n\030CheckReportFromMechanism\022 .apollo" +
+      ".report.MechanismCheckReq\032\033.apollo.repor" +
+      "t.ListResponse\"*\202\323\344\223\002$\022\"/openapi/v1/chec" +
+      "k/mechanism/report\022\227\001\n\022CreatePatientChec" +
+      "k\0220.data.medical.CreateTMedicalRecordIns" +
+      "pectRequest\0321.data.medical.CreateTMedica" +
+      "lRecordInspectResponse\"\034\202\323\344\223\002\026\"\021/openapi" +
+      "/v1/check:\001*\022s\n\022CancelPatientCheck\022\034.dev" +
+      "ice.CheckIdStatusRequest\032\035.device.CheckI" +
+      "dStatusResponse\" \202\323\344\223\002\032\022\030/openapi/v1/che" +
+      "ck/cancel\022Z\n\tCheckInfo\022\026.device.CheckIdR" +
+      "equest\032\025.device.CheckRecordVo\"\036\202\323\344\223\002\030\022\026/" +
+      "openapi/v1/check/info\022u\n\tCheckList\022\".dev" +
+      "ice.ClinicCheckQueryDtoRequest\032#.device." +
+      "CheckInfoListVoPageResponse\"\037\202\323\344\223\002\031\022\027/op" +
+      "enapi/v1/check/query\022\203\001\n\007GetList\022\034.data." +
+      "medical.GetListRequest\032\035.data.medical.Ge" +
+      "tListResponse\";\202\323\344\223\0025\0223/openapi/v1/infra" +
+      "red/medical/report/list/{check_id}\022\216\001\n\rI" +
+      "nfraredImage\022&.data.medical.GetTInfrared" +
+      "CheckRequest\032\'.data.medical.ListInfrared" +
+      "CheckResponse\",\202\323\344\223\002&\022$/openapi/v1/infra" +
+      "red/check/{checkId}\022q\n\016GetTAlgoRecord\022#." +
+      "data.medical.GetTAlgoRecordRequest\032\031.dat" +
+      "a.medical.TAlgoRecord\"\037\202\323\344\223\002\031\022\027/openapi/" +
+      "v1/algo/record\022\271\001\n(GetInfraredDetectionR" +
+      "eportByOutpatientNo\022/.apollo.medical_rec" +
+      "ord.GetByOutpatientNoRequest\032\035.data.medi" +
+      "cal.GetListResponse\"=\202\323\344\223\0027\0225/openapi/v1" +
+      "/infrared/detection/report/{outpatient_n" +
+      "o}\022\247\001\n\034ExternalTreatmentPlanTypeGet\022\026.go" +
+      "ogle.protobuf.Empty\032=.apollo.external_tr" +
+      "eatment_plan.ExternalTreatmentPlanTypeRe" +
+      "sp\"0\202\323\344\223\002*\022(/openapi/v1/external_treatme" +
+      "nt_plan/type\022\322\001\n\036ExternalTreatmentPlanMe" +
+      "chanism\022;.apollo.external_treatment_medi" +
+      "cal_advice.SearchPlanRequest\032<.apollo.ex" +
+      "ternal_treatment_medical_advice.SearchPl" +
+      "anResponse\"5\202\323\344\223\002/\022-/openapi/v1/external" +
+      "_treatment_plan/mechanism\022\260\001\n\031ExternalTr" +
+      "eatmentPlanList\022/.apollo.external_treatm" +
+      "ent_plan.ListPlanRequest\0320.apollo.extern" +
+      "al_treatment_plan.ListPlanResponse\"0\202\323\344\223" +
+      "\002*\022(/openapi/v1/external_treatment_plan/" +
+      "list\022\275\001\n\031ExternalTreatmentPlanInfo\022<.apo" +
+      "llo.external_treatment_plan.ExternalTrea" +
+      "tmentPlanInfoReq\0320.apollo.external_treat" +
+      "ment_plan.ListPlanResponse\"0\202\323\344\223\002*\022(/ope" +
+      "napi/v1/external_treatment_plan/info\022\273\001\n" +
+      "\033ExternalTreatmentPlanCreate\0225.apollo.ex" +
+      "ternal_treatment_plan.ExternalTreatmentP" +
+      "lan\0325.apollo.external_treatment_plan.Ext" +
+      "ernalTreatmentPlan\".\202\323\344\223\002(\"#/openapi/v1/" +
+      "external_treatment_plan:\001*\022\260\001\n\033ExternalT" +
+      "reatmentPlanCancel\022>.apollo.external_tre" +
+      "atment_plan.ExternalTreatmentPlanCancelR" +
+      "eq\032\026.google.protobuf.Empty\"9\202\323\344\223\0023\0321/ope" +
+      "napi/v1/external_treatment_plan/cancel/{" +
+      "code}\022\326\001\n\037ExternalTreatmentExecPlanCreat" +
+      "e\0227.apollo.external_treatment_execution_" +
+      "plan.CreateRequest\032@.apollo.external_tre" +
+      "atment_execution_plan.ExternalTreatmentO" +
+      "rder\"8\202\323\344\223\0022\"-/openapi/v1/external_treat" +
+      "ment_execution_plan:\001*\022\236\001\n\033InfraredMedic" +
+      "alReportDetail\022\036.data.medical.GetDetailR" +
+      "equest\032\037.data.medical.GetDetailResponse\"" +
+      ">\202\323\344\223\0028\0226/openapi/v1/infrared_medical_re" +
+      "port/detail/{report_id}\022\245\001\n\030InfraredMedi" +
+      "calReportPdf\022\036.data.medical.GetDetailReq" +
+      "uest\032,.openapi.v1.InfraredMedicalReportP" +
+      "dfResponse\";\202\323\344\223\0025\0223/openapi/v1/infrared" +
+      "_medical_report/pdf/{report_id}BI\n\topena" +
+      "piV1B\016OpenapiV1ClassZ,gitlab.yzygs.com/p" +
+      "hysician/idl/go/openapi/v1b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1670,6 +2307,12 @@ public final class OpenapiV1Class {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_openapi_v1_AuthResponse_descriptor,
         new java.lang.String[] { "Token", "ExpiredTime", });
+    internal_static_openapi_v1_InfraredMedicalReportPdfResponse_descriptor =
+      getDescriptor().getMessageTypes().get(2);
+    internal_static_openapi_v1_InfraredMedicalReportPdfResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_openapi_v1_InfraredMedicalReportPdfResponse_descriptor,
+        new java.lang.String[] { "PdfData", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);
