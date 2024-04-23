@@ -270,15 +270,15 @@ message InfraredMedicalReport{
   string outpatient_no = 32;
 
   // 住院号（
-  string inpatient_number = 33;
+  string inpatient_number = 42;
 
 
   // 科室
-  string medical_department_name = 34;
+  string medical_department_name = 43;
 
 
   // 病区
-  string hospital_area_name = 35;
+  string hospital_area_name = 44;
 
   // 病床号
   string bed_number = 36;
