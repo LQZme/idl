@@ -159,6 +159,13 @@ service Openapi{
     };
   };
 
+  // 根据就诊流水号获取本次就诊的所有红外检测报告列表:返回检查和报告信息
+  rpc GetInfraredDetectionReportByOutpatientNo(apollo.medical_record.GetByOutpatientNoRequest) returns (data.medical.GetDetailResponse) {
+    option (google.api.http) = {
+      get: "/openapi/v1/infrared/detection/report/{outpatient_no}"
+    };
+  };
+
   //外治
   //获取全部外治类型
   rpc ExternalTreatmentPlanTypeGet(google.protobuf.Empty) returns(apollo.external_treatment_plan.ExternalTreatmentPlanTypeResp){
@@ -206,12 +213,12 @@ service Openapi{
   };
 
   //todo 作废外治订单
-//  rpc ExternalTreatmentExecPlanCancel(apollo.external_treatment_execution_plan.CreateRequest) returns(apollo.external_treatment_execution_plan.ExternalTreatmentOrder) {
-//    option (google.api.http) = {
-//      post: "/openapi/v1/external_treatment_execution_plan/cancel/{code}"
-//      body: "*"
-//    };
-//  };
+  //  rpc ExternalTreatmentExecPlanCancel(apollo.external_treatment_execution_plan.CreateRequest) returns(apollo.external_treatment_execution_plan.ExternalTreatmentOrder) {
+  //    option (google.api.http) = {
+  //      post: "/openapi/v1/external_treatment_execution_plan/cancel/{code}"
+  //      body: "*"
+  //    };
+  //  };
 
 }
 //认证请求
