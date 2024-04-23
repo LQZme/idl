@@ -139,6 +139,37 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
     return getListExecRecordMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListAllRecordRequest,
+      apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordResponse> getListAllExecRecordMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "ListAllExecRecord",
+      requestType = apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListAllRecordRequest.class,
+      responseType = apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListAllRecordRequest,
+      apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordResponse> getListAllExecRecordMethod() {
+    io.grpc.MethodDescriptor<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListAllRecordRequest, apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordResponse> getListAllExecRecordMethod;
+    if ((getListAllExecRecordMethod = ExternalTreatmentExecutionPlanServiceGrpc.getListAllExecRecordMethod) == null) {
+      synchronized (ExternalTreatmentExecutionPlanServiceGrpc.class) {
+        if ((getListAllExecRecordMethod = ExternalTreatmentExecutionPlanServiceGrpc.getListAllExecRecordMethod) == null) {
+          ExternalTreatmentExecutionPlanServiceGrpc.getListAllExecRecordMethod = getListAllExecRecordMethod =
+              io.grpc.MethodDescriptor.<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListAllRecordRequest, apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ListAllExecRecord"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListAllRecordRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new ExternalTreatmentExecutionPlanServiceMethodDescriptorSupplier("ListAllExecRecord"))
+              .build();
+        }
+      }
+    }
+    return getListAllExecRecordMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ExecRequest,
       com.google.protobuf.Empty> getExecMethod;
 
@@ -263,6 +294,37 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
     return getSaveOrderCompensationMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.InvalidRequest,
+      com.google.protobuf.Empty> getInvalidMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "Invalid",
+      requestType = apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.InvalidRequest.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.InvalidRequest,
+      com.google.protobuf.Empty> getInvalidMethod() {
+    io.grpc.MethodDescriptor<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.InvalidRequest, com.google.protobuf.Empty> getInvalidMethod;
+    if ((getInvalidMethod = ExternalTreatmentExecutionPlanServiceGrpc.getInvalidMethod) == null) {
+      synchronized (ExternalTreatmentExecutionPlanServiceGrpc.class) {
+        if ((getInvalidMethod = ExternalTreatmentExecutionPlanServiceGrpc.getInvalidMethod) == null) {
+          ExternalTreatmentExecutionPlanServiceGrpc.getInvalidMethod = getInvalidMethod =
+              io.grpc.MethodDescriptor.<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.InvalidRequest, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Invalid"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.InvalidRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new ExternalTreatmentExecutionPlanServiceMethodDescriptorSupplier("Invalid"))
+              .build();
+        }
+      }
+    }
+    return getInvalidMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -353,6 +415,16 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
 
     /**
      * <pre>
+     * 获取该机构所有已开始的执行列表
+     * </pre>
+     */
+    public void listAllExecRecord(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListAllRecordRequest request,
+        io.grpc.stub.StreamObserver<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getListAllExecRecordMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      * 执行某项目
      * </pre>
      */
@@ -391,6 +463,16 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getSaveOrderCompensationMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 作废
+     * </pre>
+     */
+    public void invalid(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.InvalidRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getInvalidMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -422,6 +504,13 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
                 apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordResponse>(
                   this, METHODID_LIST_EXEC_RECORD)))
           .addMethod(
+            getListAllExecRecordMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListAllRecordRequest,
+                apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordResponse>(
+                  this, METHODID_LIST_ALL_EXEC_RECORD)))
+          .addMethod(
             getExecMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
@@ -449,6 +538,13 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
                 apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.OrderCompensation,
                 apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.OrderCompensation>(
                   this, METHODID_SAVE_ORDER_COMPENSATION)))
+          .addMethod(
+            getInvalidMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.InvalidRequest,
+                com.google.protobuf.Empty>(
+                  this, METHODID_INVALID)))
           .build();
     }
   }
@@ -513,6 +609,17 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
 
     /**
      * <pre>
+     * 获取该机构所有已开始的执行列表
+     * </pre>
+     */
+    public void listAllExecRecord(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListAllRecordRequest request,
+        io.grpc.stub.StreamObserver<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getListAllExecRecordMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
      * 执行某项目
      * </pre>
      */
@@ -553,6 +660,17 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
         io.grpc.stub.StreamObserver<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.OrderCompensation> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getSaveOrderCompensationMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 作废
+     * </pre>
+     */
+    public void invalid(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.InvalidRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getInvalidMethod(), getCallOptions()), request, responseObserver);
     }
   }
 
@@ -612,6 +730,16 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
 
     /**
      * <pre>
+     * 获取该机构所有已开始的执行列表
+     * </pre>
+     */
+    public apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordResponse listAllExecRecord(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListAllRecordRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getListAllExecRecordMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
      * 执行某项目
      * </pre>
      */
@@ -648,6 +776,16 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
     public apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.OrderCompensation saveOrderCompensation(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.OrderCompensation request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getSaveOrderCompensationMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 作废
+     * </pre>
+     */
+    public com.google.protobuf.Empty invalid(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.InvalidRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getInvalidMethod(), getCallOptions(), request);
     }
   }
 
@@ -711,6 +849,17 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
 
     /**
      * <pre>
+     * 获取该机构所有已开始的执行列表
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordResponse> listAllExecRecord(
+        apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListAllRecordRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getListAllExecRecordMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      * 执行某项目
      * </pre>
      */
@@ -752,16 +901,29 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getSaveOrderCompensationMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 作废
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> invalid(
+        apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.InvalidRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getInvalidMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_CREATE = 0;
   private static final int METHODID_GET = 1;
   private static final int METHODID_LIST = 2;
   private static final int METHODID_LIST_EXEC_RECORD = 3;
-  private static final int METHODID_EXEC = 4;
-  private static final int METHODID_PRINT_SITUATION = 5;
-  private static final int METHODID_GET_EXEC_RECORD = 6;
-  private static final int METHODID_SAVE_ORDER_COMPENSATION = 7;
+  private static final int METHODID_LIST_ALL_EXEC_RECORD = 4;
+  private static final int METHODID_EXEC = 5;
+  private static final int METHODID_PRINT_SITUATION = 6;
+  private static final int METHODID_GET_EXEC_RECORD = 7;
+  private static final int METHODID_SAVE_ORDER_COMPENSATION = 8;
+  private static final int METHODID_INVALID = 9;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -796,6 +958,10 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
           serviceImpl.listExecRecord((apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordRequest) request,
               (io.grpc.stub.StreamObserver<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordResponse>) responseObserver);
           break;
+        case METHODID_LIST_ALL_EXEC_RECORD:
+          serviceImpl.listAllExecRecord((apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListAllRecordRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordResponse>) responseObserver);
+          break;
         case METHODID_EXEC:
           serviceImpl.exec((apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ExecRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
@@ -811,6 +977,10 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
         case METHODID_SAVE_ORDER_COMPENSATION:
           serviceImpl.saveOrderCompensation((apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.OrderCompensation) request,
               (io.grpc.stub.StreamObserver<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.OrderCompensation>) responseObserver);
+          break;
+        case METHODID_INVALID:
+          serviceImpl.invalid((apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.InvalidRequest) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -877,10 +1047,12 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
               .addMethod(getGetMethod())
               .addMethod(getListMethod())
               .addMethod(getListExecRecordMethod())
+              .addMethod(getListAllExecRecordMethod())
               .addMethod(getExecMethod())
               .addMethod(getPrintSituationMethod())
               .addMethod(getGetExecRecordMethod())
               .addMethod(getSaveOrderCompensationMethod())
+              .addMethod(getInvalidMethod())
               .build();
         }
       }

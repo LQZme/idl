@@ -77,6 +77,37 @@ public final class ExaminationMedicalAdviceServiceGrpc {
     return getGetMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetSiteListRequest,
+      apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetSiteListResponse> getGetSiteListMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetSiteList",
+      requestType = apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetSiteListRequest.class,
+      responseType = apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetSiteListResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetSiteListRequest,
+      apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetSiteListResponse> getGetSiteListMethod() {
+    io.grpc.MethodDescriptor<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetSiteListRequest, apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetSiteListResponse> getGetSiteListMethod;
+    if ((getGetSiteListMethod = ExaminationMedicalAdviceServiceGrpc.getGetSiteListMethod) == null) {
+      synchronized (ExaminationMedicalAdviceServiceGrpc.class) {
+        if ((getGetSiteListMethod = ExaminationMedicalAdviceServiceGrpc.getGetSiteListMethod) == null) {
+          ExaminationMedicalAdviceServiceGrpc.getGetSiteListMethod = getGetSiteListMethod =
+              io.grpc.MethodDescriptor.<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetSiteListRequest, apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetSiteListResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetSiteList"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetSiteListRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetSiteListResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new ExaminationMedicalAdviceServiceMethodDescriptorSupplier("GetSiteList"))
+              .build();
+        }
+      }
+    }
+    return getGetSiteListMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -145,6 +176,16 @@ public final class ExaminationMedicalAdviceServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 获取检查部位列表
+     * </pre>
+     */
+    public void getSiteList(apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetSiteListRequest request,
+        io.grpc.stub.StreamObserver<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetSiteListResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetSiteListMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -161,6 +202,13 @@ public final class ExaminationMedicalAdviceServiceGrpc {
                 apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetRequest,
                 apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponse>(
                   this, METHODID_GET)))
+          .addMethod(
+            getGetSiteListMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetSiteListRequest,
+                apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetSiteListResponse>(
+                  this, METHODID_GET_SITE_LIST)))
           .build();
     }
   }
@@ -200,6 +248,17 @@ public final class ExaminationMedicalAdviceServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 获取检查部位列表
+     * </pre>
+     */
+    public void getSiteList(apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetSiteListRequest request,
+        io.grpc.stub.StreamObserver<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetSiteListResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetSiteListMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -234,6 +293,16 @@ public final class ExaminationMedicalAdviceServiceGrpc {
     public apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponse get(apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 获取检查部位列表
+     * </pre>
+     */
+    public apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetSiteListResponse getSiteList(apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetSiteListRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetSiteListMethod(), getCallOptions(), request);
     }
   }
 
@@ -272,10 +341,22 @@ public final class ExaminationMedicalAdviceServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 获取检查部位列表
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetSiteListResponse> getSiteList(
+        apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetSiteListRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetSiteListMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_CREATE = 0;
   private static final int METHODID_GET = 1;
+  private static final int METHODID_GET_SITE_LIST = 2;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -301,6 +382,10 @@ public final class ExaminationMedicalAdviceServiceGrpc {
         case METHODID_GET:
           serviceImpl.get((apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetRequest) request,
               (io.grpc.stub.StreamObserver<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponse>) responseObserver);
+          break;
+        case METHODID_GET_SITE_LIST:
+          serviceImpl.getSiteList((apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetSiteListRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetSiteListResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -365,6 +450,7 @@ public final class ExaminationMedicalAdviceServiceGrpc {
               .setSchemaDescriptor(new ExaminationMedicalAdviceServiceFileDescriptorSupplier())
               .addMethod(getCreateMethod())
               .addMethod(getGetMethod())
+              .addMethod(getGetSiteListMethod())
               .build();
         }
       }

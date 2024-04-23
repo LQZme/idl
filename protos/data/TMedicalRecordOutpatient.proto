@@ -183,6 +183,10 @@ message TMedicalRecordOutpatient {
   double weight = 65;
   //BMI
   double bmi = 66;
+  //病区名称
+  string hospitalAreaName = 67;
+  // 床号
+  string bedRoom = 68;
 
 }
 
@@ -319,6 +323,11 @@ message CreateTMedicalRecordOutpatientRequest {
   double weight = 62;
   //BMI
   double bmi = 63;
+  //病区名称
+  string hospitalAreaName = 64;
+  // 床号
+  string bedRoom = 65;
+
 }
 
 message CreateTMedicalRecordOutpatientResponse {
@@ -458,6 +467,10 @@ message UpdateTMedicalRecordOutpatientRequest {
   double weight = 63;
   //BMI
   double bmi = 64;
+  //病区名称
+  string hospitalAreaName = 65;
+  // 床号
+  string bedRoom = 66;
 }
 
 message UpdateTMedicalRecordOutpatientResponse {
@@ -497,7 +510,6 @@ message QueryTMedicalRecordOutpatientRequest {
   string outpatientNo = 14;
   //病历号
   string OutpatientId = 15;
-
 }
 
 message ListMedicalRecordOutpatientResponse {

@@ -152,6 +152,18 @@ message TTreatmentRecord {
   string medicalOrganizationName = 50 ;
   //外治科室id
   string clinItemId = 51;
+
+  //患者手机号
+  string patientPhone = 52;
+
+  //医嘱开具医师id
+  string medicalAdviceIssuingPhysicianId = 53 ;
+
+  //医嘱开具医师名称
+  string medicalAdviceIssuingPhysicianName = 54 ;
+
+  //中医诊断
+  string traditionalChineseMedicineDiagnosis = 55;
 }
 
 

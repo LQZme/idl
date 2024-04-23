@@ -218,6 +218,8 @@ func (m *ExternalTreatmentOrderExecRecord) validate(all bool) error {
 
 	// no validation rules for PatientName
 
+	// no validation rules for InvalidStatus
+
 	if len(errors) > 0 {
 		return ExternalTreatmentOrderExecRecordMultiError(errors)
 	}
@@ -329,6 +331,22 @@ func (m *CreateRequest) validate(all bool) error {
 	// no validation rules for OrderNo
 
 	// no validation rules for MechanismCode
+
+	// no validation rules for PatientName
+
+	// no validation rules for Phone
+
+	// no validation rules for Diagnosis
+
+	// no validation rules for Doctor
+
+	// no validation rules for DiagnosisTime
+
+	// no validation rules for Remark
+
+	// no validation rules for Gender
+
+	// no validation rules for Age
 
 	if len(errors) > 0 {
 		return CreateRequestMultiError(errors)
@@ -1155,6 +1173,122 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = ListExecRecordRequestValidationError{}
+
+// Validate checks the field values on ListAllRecordRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ListAllRecordRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ListAllRecordRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// ListAllRecordRequestMultiError, or nil if none found.
+func (m *ListAllRecordRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ListAllRecordRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Status
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for PatientName
+
+	// no validation rules for PlanName
+
+	// no validation rules for Mine
+
+	// no validation rules for Page
+
+	// no validation rules for PageSize
+
+	if len(errors) > 0 {
+		return ListAllRecordRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// ListAllRecordRequestMultiError is an error wrapping multiple validation
+// errors returned by ListAllRecordRequest.ValidateAll() if the designated
+// constraints aren't met.
+type ListAllRecordRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ListAllRecordRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ListAllRecordRequestMultiError) AllErrors() []error { return m }
+
+// ListAllRecordRequestValidationError is the validation error returned by
+// ListAllRecordRequest.Validate if the designated constraints aren't met.
+type ListAllRecordRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ListAllRecordRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ListAllRecordRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ListAllRecordRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ListAllRecordRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ListAllRecordRequestValidationError) ErrorName() string {
+	return "ListAllRecordRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ListAllRecordRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sListAllRecordRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ListAllRecordRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ListAllRecordRequestValidationError{}
 
 // Validate checks the field values on ListExecRecordResponse with the rules
 // defined in the proto definition for this message. If any rules are
@@ -2168,3 +2302,103 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = OrderCompensationValidationError{}
+
+// Validate checks the field values on InvalidRequest with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *InvalidRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on InvalidRequest with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in InvalidRequestMultiError,
+// or nil if none found.
+func (m *InvalidRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *InvalidRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	if len(errors) > 0 {
+		return InvalidRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// InvalidRequestMultiError is an error wrapping multiple validation errors
+// returned by InvalidRequest.ValidateAll() if the designated constraints
+// aren't met.
+type InvalidRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m InvalidRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m InvalidRequestMultiError) AllErrors() []error { return m }
+
+// InvalidRequestValidationError is the validation error returned by
+// InvalidRequest.Validate if the designated constraints aren't met.
+type InvalidRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e InvalidRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e InvalidRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e InvalidRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e InvalidRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e InvalidRequestValidationError) ErrorName() string { return "InvalidRequestValidationError" }
+
+// Error satisfies the builtin error interface
+func (e InvalidRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sInvalidRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = InvalidRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = InvalidRequestValidationError{}

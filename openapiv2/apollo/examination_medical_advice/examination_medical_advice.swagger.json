@@ -15,8 +15,95 @@
   "produces": [
     "application/json"
   ],
-  "paths": {},
+  "paths": {
+    "/v1/examination_medical_advice": {
+      "post": {
+        "summary": "创建检查项目",
+        "operationId": "ExaminationMedicalAdviceService_Create",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/examination_medical_adviceCreateResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/examination_medical_adviceCreateRequest"
+            }
+          }
+        ],
+        "tags": [
+          "ExaminationMedicalAdviceService"
+        ]
+      }
+    },
+    "/v1/inspection_site": {
+      "get": {
+        "summary": "获取检查部位列表",
+        "operationId": "ExaminationMedicalAdviceService_GetSiteList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/examination_medical_adviceGetSiteListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "site",
+            "description": "部位",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "ExaminationMedicalAdviceService"
+        ]
+      }
+    }
+  },
   "definitions": {
+    "examination_medical_adviceCreateRequest": {
+      "type": "object",
+      "properties": {
+        "medical_record_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "病历id"
+        },
+        "phone": {
+          "type": "string",
+          "title": "病历手机号"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/examination_medical_adviceExaminationMedicalAdvice"
+          }
+        }
+      }
+    },
     "examination_medical_adviceCreateResponse": {
       "type": "object",
       "properties": {
@@ -69,11 +156,11 @@
         },
         "department_code": {
           "type": "string",
-          "title": "科室编码"
+          "title": "执行科室编码"
         },
         "department": {
           "type": "string",
-          "title": "科室名称"
+          "title": "执行科室名称"
         },
         "disease_condition_summary": {
           "type": "string",
@@ -98,6 +185,18 @@
         "examination_no": {
           "type": "string",
           "title": "检查单号"
+        },
+        "outpatient_no": {
+          "type": "string",
+          "title": "病历流水号"
+        },
+        "apply_doctor": {
+          "type": "string",
+          "title": "申请医生"
+        },
+        "apply_department": {
+          "type": "string",
+          "title": "申请科室"
         }
       },
       "title": "检查项目医嘱表"
@@ -111,6 +210,43 @@
             "type": "object",
             "$ref": "#/definitions/examination_medical_adviceExaminationMedicalAdvice"
           }
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
+        }
+      }
+    },
+    "examination_medical_adviceGetSiteListResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/examination_medical_adviceInspectionSite"
+          }
+        }
+      }
+    },
+    "examination_medical_adviceInspectionSite": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "site": {
+          "type": "string",
+          "title": "部位"
+        },
+        "creator": {
+          "type": "string",
+          "title": "创建人"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
         },
         "update_time": {
           "type": "string",
