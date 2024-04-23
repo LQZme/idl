@@ -264,6 +264,8 @@ func (m *InfraredMedicalReportPdfResponse) validate(all bool) error {
 
 	var errors []error
 
+	// no validation rules for PdfData
+
 	if len(errors) > 0 {
 		return InfraredMedicalReportPdfResponseMultiError(errors)
 	}

@@ -4947,11 +4947,8 @@
       "type": "object",
       "properties": {
         "pdf_data": {
-          "type": "array",
-          "items": {
-            "type": "string",
-            "format": "byte"
-          },
+          "type": "string",
+          "format": "byte",
           "title": "pdf 二进制数据"
         }
       }

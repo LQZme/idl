@@ -1493,29 +1493,10 @@ public final class OpenapiV1Class {
      *pdf 二进制数据
      * </pre>
      *
-     * <code>repeated bytes pdf_data = 1;</code>
-     * @return A list containing the pdfData.
+     * <code>bytes pdf_data = 1;</code>
+     * @return The pdfData.
      */
-    java.util.List<com.google.protobuf.ByteString> getPdfDataList();
-    /**
-     * <pre>
-     *pdf 二进制数据
-     * </pre>
-     *
-     * <code>repeated bytes pdf_data = 1;</code>
-     * @return The count of pdfData.
-     */
-    int getPdfDataCount();
-    /**
-     * <pre>
-     *pdf 二进制数据
-     * </pre>
-     *
-     * <code>repeated bytes pdf_data = 1;</code>
-     * @param index The index of the element to return.
-     * @return The pdfData at the given index.
-     */
-    com.google.protobuf.ByteString getPdfData(int index);
+    com.google.protobuf.ByteString getPdfData();
   }
   /**
    * Protobuf type {@code openapi.v1.InfraredMedicalReportPdfResponse}
@@ -1530,7 +1511,7 @@ public final class OpenapiV1Class {
       super(builder);
     }
     private InfraredMedicalReportPdfResponse() {
-      pdfData_ = java.util.Collections.emptyList();
+      pdfData_ = com.google.protobuf.ByteString.EMPTY;
     }
 
     @java.lang.Override
@@ -1554,43 +1535,18 @@ public final class OpenapiV1Class {
     }
 
     public static final int PDF_DATA_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private java.util.List<com.google.protobuf.ByteString> pdfData_;
+    private com.google.protobuf.ByteString pdfData_ = com.google.protobuf.ByteString.EMPTY;
     /**
      * <pre>
      *pdf 二进制数据
      * </pre>
      *
-     * <code>repeated bytes pdf_data = 1;</code>
-     * @return A list containing the pdfData.
+     * <code>bytes pdf_data = 1;</code>
+     * @return The pdfData.
      */
     @java.lang.Override
-    public java.util.List<com.google.protobuf.ByteString>
-        getPdfDataList() {
+    public com.google.protobuf.ByteString getPdfData() {
       return pdfData_;
-    }
-    /**
-     * <pre>
-     *pdf 二进制数据
-     * </pre>
-     *
-     * <code>repeated bytes pdf_data = 1;</code>
-     * @return The count of pdfData.
-     */
-    public int getPdfDataCount() {
-      return pdfData_.size();
-    }
-    /**
-     * <pre>
-     *pdf 二进制数据
-     * </pre>
-     *
-     * <code>repeated bytes pdf_data = 1;</code>
-     * @param index The index of the element to return.
-     * @return The pdfData at the given index.
-     */
-    public com.google.protobuf.ByteString getPdfData(int index) {
-      return pdfData_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -1607,8 +1563,8 @@ public final class OpenapiV1Class {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < pdfData_.size(); i++) {
-        output.writeBytes(1, pdfData_.get(i));
+      if (!pdfData_.isEmpty()) {
+        output.writeBytes(1, pdfData_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -1619,14 +1575,9 @@ public final class OpenapiV1Class {
       if (size != -1) return size;
 
       size = 0;
-      {
-        int dataSize = 0;
-        for (int i = 0; i < pdfData_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeBytesSizeNoTag(pdfData_.get(i));
-        }
-        size += dataSize;
-        size += 1 * getPdfDataList().size();
+      if (!pdfData_.isEmpty()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBytesSize(1, pdfData_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -1643,8 +1594,8 @@ public final class OpenapiV1Class {
       }
       openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse other = (openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse) obj;
 
-      if (!getPdfDataList()
-          .equals(other.getPdfDataList())) return false;
+      if (!getPdfData()
+          .equals(other.getPdfData())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1656,10 +1607,8 @@ public final class OpenapiV1Class {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getPdfDataCount() > 0) {
-        hash = (37 * hash) + PDF_DATA_FIELD_NUMBER;
-        hash = (53 * hash) + getPdfDataList().hashCode();
-      }
+      hash = (37 * hash) + PDF_DATA_FIELD_NUMBER;
+      hash = (53 * hash) + getPdfData().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -1791,7 +1740,7 @@ public final class OpenapiV1Class {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        pdfData_ = java.util.Collections.emptyList();
+        pdfData_ = com.google.protobuf.ByteString.EMPTY;
         return this;
       }
 
@@ -1818,22 +1767,16 @@ public final class OpenapiV1Class {
       @java.lang.Override
       public openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse buildPartial() {
         openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse result = new openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse(this);
-        buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartialRepeatedFields(openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse result) {
-        if (((bitField0_ & 0x00000001) != 0)) {
-          pdfData_ = java.util.Collections.unmodifiableList(pdfData_);
-          bitField0_ = (bitField0_ & ~0x00000001);
-        }
-        result.pdfData_ = pdfData_;
-      }
-
       private void buildPartial0(openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse result) {
         int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.pdfData_ = pdfData_;
+        }
       }
 
       @java.lang.Override
@@ -1880,15 +1823,8 @@ public final class OpenapiV1Class {
 
       public Builder mergeFrom(openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse other) {
         if (other == openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse.getDefaultInstance()) return this;
-        if (!other.pdfData_.isEmpty()) {
-          if (pdfData_.isEmpty()) {
-            pdfData_ = other.pdfData_;
-            bitField0_ = (bitField0_ & ~0x00000001);
-          } else {
-            ensurePdfDataIsMutable();
-            pdfData_.addAll(other.pdfData_);
-          }
-          onChanged();
+        if (other.getPdfData() != com.google.protobuf.ByteString.EMPTY) {
+          setPdfData(other.getPdfData());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -1917,9 +1853,8 @@ public final class OpenapiV1Class {
                 done = true;
                 break;
               case 10: {
-                com.google.protobuf.ByteString v = input.readBytes();
-                ensurePdfDataIsMutable();
-                pdfData_.add(v);
+                pdfData_ = input.readBytes();
+                bitField0_ |= 0x00000001;
                 break;
               } // case 10
               default: {
@@ -1939,64 +1874,32 @@ public final class OpenapiV1Class {
       }
       private int bitField0_;
 
-      private java.util.List<com.google.protobuf.ByteString> pdfData_ = java.util.Collections.emptyList();
-      private void ensurePdfDataIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
-          pdfData_ = new java.util.ArrayList<com.google.protobuf.ByteString>(pdfData_);
-          bitField0_ |= 0x00000001;
-        }
-      }
+      private com.google.protobuf.ByteString pdfData_ = com.google.protobuf.ByteString.EMPTY;
       /**
        * <pre>
        *pdf 二进制数据
        * </pre>
        *
-       * <code>repeated bytes pdf_data = 1;</code>
-       * @return A list containing the pdfData.
+       * <code>bytes pdf_data = 1;</code>
+       * @return The pdfData.
        */
-      public java.util.List<com.google.protobuf.ByteString>
-          getPdfDataList() {
-        return ((bitField0_ & 0x00000001) != 0) ?
-                 java.util.Collections.unmodifiableList(pdfData_) : pdfData_;
+      @java.lang.Override
+      public com.google.protobuf.ByteString getPdfData() {
+        return pdfData_;
       }
       /**
        * <pre>
        *pdf 二进制数据
        * </pre>
        *
-       * <code>repeated bytes pdf_data = 1;</code>
-       * @return The count of pdfData.
-       */
-      public int getPdfDataCount() {
-        return pdfData_.size();
-      }
-      /**
-       * <pre>
-       *pdf 二进制数据
-       * </pre>
-       *
-       * <code>repeated bytes pdf_data = 1;</code>
-       * @param index The index of the element to return.
-       * @return The pdfData at the given index.
-       */
-      public com.google.protobuf.ByteString getPdfData(int index) {
-        return pdfData_.get(index);
-      }
-      /**
-       * <pre>
-       *pdf 二进制数据
-       * </pre>
-       *
-       * <code>repeated bytes pdf_data = 1;</code>
-       * @param index The index to set the value at.
+       * <code>bytes pdf_data = 1;</code>
        * @param value The pdfData to set.
        * @return This builder for chaining.
        */
-      public Builder setPdfData(
-          int index, com.google.protobuf.ByteString value) {
+      public Builder setPdfData(com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
-        ensurePdfDataIsMutable();
-        pdfData_.set(index, value);
+        pdfData_ = value;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -2005,45 +1908,12 @@ public final class OpenapiV1Class {
        *pdf 二进制数据
        * </pre>
        *
-       * <code>repeated bytes pdf_data = 1;</code>
-       * @param value The pdfData to add.
-       * @return This builder for chaining.
-       */
-      public Builder addPdfData(com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        ensurePdfDataIsMutable();
-        pdfData_.add(value);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *pdf 二进制数据
-       * </pre>
-       *
-       * <code>repeated bytes pdf_data = 1;</code>
-       * @param values The pdfData to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllPdfData(
-          java.lang.Iterable<? extends com.google.protobuf.ByteString> values) {
-        ensurePdfDataIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, pdfData_);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *pdf 二进制数据
-       * </pre>
-       *
-       * <code>repeated bytes pdf_data = 1;</code>
+       * <code>bytes pdf_data = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearPdfData() {
-        pdfData_ = java.util.Collections.emptyList();
         bitField0_ = (bitField0_ & ~0x00000001);
+        pdfData_ = getDefaultInstance().getPdfData();
         onChanged();
         return this;
       }
@@ -2155,7 +2025,7 @@ public final class OpenapiV1Class {
       "nism_config.proto\"%\n\013AuthRequest\022\n\n\002ak\030\001" +
       " \001(\t\022\n\n\002sk\030\002 \001(\t\"2\n\014AuthResponse\022\r\n\005toke" +
       "n\030\001 \001(\t\022\023\n\013expiredTime\030\002 \001(\002\"4\n Infrared" +
-      "MedicalReportPdfResponse\022\020\n\010pdf_data\030\001 \003" +
+      "MedicalReportPdfResponse\022\020\n\010pdf_data\030\001 \001" +
       "(\0142\222$\n\007Openapi\022V\n\004Auth\022\027.openapi.v1.Auth" +
       "Request\032\030.openapi.v1.AuthResponse\"\033\202\323\344\223\002" +
       "\025\"\020/openapi/v1/auth:\001*\022\226\001\n\rPatientCreate" +
