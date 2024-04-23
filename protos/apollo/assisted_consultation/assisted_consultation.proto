@@ -65,11 +65,7 @@ message ConsultationListResponse {
 message OptionName {
   string option_name = 1; // 选项名称
   string option_code = 2; // 选项编码
-<<<<<<< HEAD
-  string gender =3; //性别
-=======
   string gender = 3; //性别范围（F-男性，M-女性，N-通用）
->>>>>>> 63d448ba908d85d3e37c565e3a968a879926a856
 }
 
 message DiseaseOptionInfo {
