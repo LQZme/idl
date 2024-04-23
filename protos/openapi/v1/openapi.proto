@@ -15,6 +15,7 @@ import "data/TAlgoRecord.proto";
 import "data/TInfraredMedicalReport.proto";
 import "data/TMedicalRecordInspect.proto";
 import "apollo/external_treatment_plan/external_treatment_plan.proto";
+import "apollo/medical_record/medical_record.proto";
 import "apollo/external_treatment_execution_plan/external_treatment_execution_plan.proto";
 import "apollo/external_treatment_medical_advice/external_treatment_medical_advice.proto";
 import "zeus/medical_record/medical_record.proto";
