@@ -29969,8 +29969,7 @@
 		"v1InfraredMedicalReportPdfResponse": {
 			"properties": {
 				"pdf_data": {
-					"format": "byte",
-					"title": "pdf 二进制数据",
+					"title": "pdf 二进制数据base64",
 					"type": "string"
 				}
 			},

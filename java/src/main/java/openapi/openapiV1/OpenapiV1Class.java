@@ -2870,13 +2870,23 @@ public final class OpenapiV1Class {
 
     /**
      * <pre>
-     *pdf 二进制数据
+     *pdf 二进制数据base64
      * </pre>
      *
-     * <code>bytes pdf_data = 1;</code>
+     * <code>string pdf_data = 1;</code>
      * @return The pdfData.
      */
-    com.google.protobuf.ByteString getPdfData();
+    java.lang.String getPdfData();
+    /**
+     * <pre>
+     *pdf 二进制数据base64
+     * </pre>
+     *
+     * <code>string pdf_data = 1;</code>
+     * @return The bytes for pdfData.
+     */
+    com.google.protobuf.ByteString
+        getPdfDataBytes();
   }
   /**
    * Protobuf type {@code openapi.v1.InfraredMedicalReportPdfResponse}
@@ -2891,7 +2901,7 @@ public final class OpenapiV1Class {
       super(builder);
     }
     private InfraredMedicalReportPdfResponse() {
-      pdfData_ = com.google.protobuf.ByteString.EMPTY;
+      pdfData_ = "";
     }
 
     @java.lang.Override
@@ -2915,18 +2925,50 @@ public final class OpenapiV1Class {
     }
 
     public static final int PDF_DATA_FIELD_NUMBER = 1;
-    private com.google.protobuf.ByteString pdfData_ = com.google.protobuf.ByteString.EMPTY;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object pdfData_ = "";
     /**
      * <pre>
-     *pdf 二进制数据
+     *pdf 二进制数据base64
      * </pre>
      *
-     * <code>bytes pdf_data = 1;</code>
+     * <code>string pdf_data = 1;</code>
      * @return The pdfData.
      */
     @java.lang.Override
-    public com.google.protobuf.ByteString getPdfData() {
-      return pdfData_;
+    public java.lang.String getPdfData() {
+      java.lang.Object ref = pdfData_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        pdfData_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *pdf 二进制数据base64
+     * </pre>
+     *
+     * <code>string pdf_data = 1;</code>
+     * @return The bytes for pdfData.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPdfDataBytes() {
+      java.lang.Object ref = pdfData_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        pdfData_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     private byte memoizedIsInitialized = -1;
@@ -2943,8 +2985,8 @@ public final class OpenapiV1Class {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!pdfData_.isEmpty()) {
-        output.writeBytes(1, pdfData_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(pdfData_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, pdfData_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -2955,9 +2997,8 @@ public final class OpenapiV1Class {
       if (size != -1) return size;
 
       size = 0;
-      if (!pdfData_.isEmpty()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBytesSize(1, pdfData_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(pdfData_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, pdfData_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -3120,7 +3161,7 @@ public final class OpenapiV1Class {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        pdfData_ = com.google.protobuf.ByteString.EMPTY;
+        pdfData_ = "";
         return this;
       }
 
@@ -3203,8 +3244,10 @@ public final class OpenapiV1Class {
 
       public Builder mergeFrom(openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse other) {
         if (other == openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse.getDefaultInstance()) return this;
-        if (other.getPdfData() != com.google.protobuf.ByteString.EMPTY) {
-          setPdfData(other.getPdfData());
+        if (!other.getPdfData().isEmpty()) {
+          pdfData_ = other.pdfData_;
+          bitField0_ |= 0x00000001;
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -3233,7 +3276,7 @@ public final class OpenapiV1Class {
                 done = true;
                 break;
               case 10: {
-                pdfData_ = input.readBytes();
+                pdfData_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
@@ -3254,29 +3297,59 @@ public final class OpenapiV1Class {
       }
       private int bitField0_;
 
-      private com.google.protobuf.ByteString pdfData_ = com.google.protobuf.ByteString.EMPTY;
+      private java.lang.Object pdfData_ = "";
       /**
        * <pre>
-       *pdf 二进制数据
+       *pdf 二进制数据base64
        * </pre>
        *
-       * <code>bytes pdf_data = 1;</code>
+       * <code>string pdf_data = 1;</code>
        * @return The pdfData.
        */
-      @java.lang.Override
-      public com.google.protobuf.ByteString getPdfData() {
-        return pdfData_;
+      public java.lang.String getPdfData() {
+        java.lang.Object ref = pdfData_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          pdfData_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
-       *pdf 二进制数据
+       *pdf 二进制数据base64
        * </pre>
        *
-       * <code>bytes pdf_data = 1;</code>
+       * <code>string pdf_data = 1;</code>
+       * @return The bytes for pdfData.
+       */
+      public com.google.protobuf.ByteString
+          getPdfDataBytes() {
+        java.lang.Object ref = pdfData_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          pdfData_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *pdf 二进制数据base64
+       * </pre>
+       *
+       * <code>string pdf_data = 1;</code>
        * @param value The pdfData to set.
        * @return This builder for chaining.
        */
-      public Builder setPdfData(com.google.protobuf.ByteString value) {
+      public Builder setPdfData(
+          java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         pdfData_ = value;
         bitField0_ |= 0x00000001;
@@ -3285,15 +3358,33 @@ public final class OpenapiV1Class {
       }
       /**
        * <pre>
-       *pdf 二进制数据
+       *pdf 二进制数据base64
        * </pre>
        *
-       * <code>bytes pdf_data = 1;</code>
+       * <code>string pdf_data = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearPdfData() {
-        bitField0_ = (bitField0_ & ~0x00000001);
         pdfData_ = getDefaultInstance().getPdfData();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *pdf 二进制数据base64
+       * </pre>
+       *
+       * <code>string pdf_data = 1;</code>
+       * @param value The bytes for pdfData to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPdfDataBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        pdfData_ = value;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -3414,7 +3505,7 @@ public final class OpenapiV1Class {
       "2#.data.medical.InfraredMedicalReport\0226\n" +
       "\tcheckList\030\002 \003(\0132#.data.medical.TMedical" +
       "RecordInspect\"4\n InfraredMedicalReportPd" +
-      "fResponse\022\020\n\010pdf_data\030\001 \001(\0142\234$\n\007Openapi\022" +
+      "fResponse\022\020\n\010pdf_data\030\001 \001(\t2\234$\n\007Openapi\022" +
       "V\n\004Auth\022\027.openapi.v1.AuthRequest\032\030.opena" +
       "pi.v1.AuthResponse\"\033\202\323\344\223\002\025\"\020/openapi/v1/" +
       "auth:\001*\022\226\001\n\rPatientCreate\0221.data.medical" +

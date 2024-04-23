@@ -5265,8 +5265,7 @@
       "properties": {
         "pdf_data": {
           "type": "string",
-          "format": "byte",
-          "title": "pdf 二进制数据"
+          "title": "pdf 二进制数据base64"
         }
       }
     },
