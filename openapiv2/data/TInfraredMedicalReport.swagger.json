@@ -368,8 +368,20 @@
                 },
                 "content": {
                   "type": "string",
-                  "description": "string phone = 32;//患者手机号",
                   "title": "报告内容（json）"
+                },
+                "requestId": {
+                  "type": "string",
+                  "title": "请求id"
+                },
+                "pdfUrl": {
+                  "type": "string",
+                  "title": "报告pdf地址"
+                },
+                "message": {
+                  "type": "string",
+                  "description": "string phone = 32;//患者手机号",
+                  "title": "消息内容"
                 },
                 "outpatient_no": {
                   "type": "string",
@@ -408,23 +420,7 @@
                 },
                 "outpatient_number": {
                   "type": "string",
-<<<<<<< HEAD
-                  "title": "患者手机号"
-                },
-                "requestId": {
-                  "type": "string",
-                  "title": "请求id"
-                },
-                "pdfUrl": {
-                  "type": "string",
-                  "title": "报告pdf地址"
-                },
-                "message": {
-                  "type": "string",
-                  "title": "消息内容"
-=======
                   "title": "门急诊号"
->>>>>>> 1938d0a502725c7f09ef2021d45af3d31a5f185e
                 }
               },
               "title": "报告主体"
@@ -699,11 +695,10 @@
           "type": "string",
           "title": "机构名称"
         },
-<<<<<<< HEAD
         "complexCode": {
           "type": "string",
           "title": "素问项目code"
-=======
+        },
         "outpatientNumber": {
           "type": "string",
           "title": "门诊号"
@@ -755,7 +750,6 @@
         "remark": {
           "type": "string",
           "title": "检查部位备注"
->>>>>>> 1938d0a502725c7f09ef2021d45af3d31a5f185e
         }
       },
       "title": "检查记录信息"
@@ -1178,8 +1172,20 @@
         },
         "content": {
           "type": "string",
-          "description": "string phone = 32;//患者手机号",
           "title": "报告内容（json）"
+        },
+        "requestId": {
+          "type": "string",
+          "title": "请求id"
+        },
+        "pdfUrl": {
+          "type": "string",
+          "title": "报告pdf地址"
+        },
+        "message": {
+          "type": "string",
+          "description": "string phone = 32;//患者手机号",
+          "title": "消息内容"
         },
         "outpatient_no": {
           "type": "string",
@@ -1218,28 +1224,11 @@
         },
         "outpatient_number": {
           "type": "string",
-<<<<<<< HEAD
-          "title": "患者手机号"
-        },
-        "requestId": {
-          "type": "string",
-          "title": "请求id"
-        },
-        "pdfUrl": {
-          "type": "string",
-          "title": "报告pdf地址"
-        },
-        "message": {
-          "type": "string",
-          "title": "消息内容"
-=======
           "title": "门急诊号"
->>>>>>> 1938d0a502725c7f09ef2021d45af3d31a5f185e
         }
       },
       "title": "报告主体"
     },
-<<<<<<< HEAD
     "medicalReportSimpleInfo": {
       "type": "object",
       "properties": {
@@ -1272,7 +1261,9 @@
         },
         "report_version": {
           "type": "string"
-=======
+        }
+      }
+    },
     "medicalTMedicalRecordInspect": {
       "type": "object",
       "properties": {
@@ -1581,7 +1572,6 @@
         "westernMedicineName": {
           "type": "string",
           "title": "中医诊断"
->>>>>>> 1938d0a502725c7f09ef2021d45af3d31a5f185e
         }
       }
     },

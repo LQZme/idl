@@ -16,6 +16,38 @@
     "application/json"
   ],
   "paths": {
+    "/v1/mechanism/menu/list": {
+      "get": {
+        "summary": "机构下菜单-功能模块展示",
+        "operationId": "MenuOptInfoService_mechanismMenuList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/perseusmenuOptListQueryResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "mechanismCode",
+            "description": "机构编码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "MenuOptInfoService"
+        ]
+      }
+    },
     "/v1/menu/opt/list": {
       "get": {
         "summary": "菜单下模块展示控制",
@@ -57,16 +89,58 @@
     }
   },
   "definitions": {
-    "perseusmenuOptListQueryResponse": {
+    "perseusModuleMenuVO": {
       "type": "object",
       "properties": {
-        "items": {
+        "menuCode": {
+          "type": "string",
+          "title": "二级菜单编码"
+        },
+        "menuName": {
+          "type": "string",
+          "title": "二级级菜单名称"
+        },
+        "optList": {
           "type": "array",
           "items": {
             "type": "object",
             "$ref": "#/definitions/perseusmenuOptListQueryResponseResult"
           },
-          "title": "分页数据"
+          "title": "功能操作项目 集合"
+        }
+      }
+    },
+    "perseusModuleVO": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "title": "一级菜单编码"
+        },
+        "name": {
+          "type": "string",
+          "title": "一级菜单名称"
+        },
+        "menuList": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/perseusModuleMenuVO"
+          },
+          "title": "二级菜单集合"
+        }
+      }
+    },
+    "perseusmenuOptListQueryResponse": {
+      "type": "object",
+      "properties": {
+        "moduleList": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/perseusModuleVO"
+          },
+          "title": "数据"
         }
       }
     },

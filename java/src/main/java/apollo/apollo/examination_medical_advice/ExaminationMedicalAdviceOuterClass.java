@@ -6942,7 +6942,6 @@ public final class ExaminationMedicalAdviceOuterClass {
 
   }
 
-<<<<<<< HEAD
   public interface CheckIDOrBuilder extends
       // @@protoc_insertion_point(interface_extends:apollo.examination_medical_advice.CheckID)
       com.google.protobuf.MessageOrBuilder {
@@ -7495,38 +7494,6 @@ public final class ExaminationMedicalAdviceOuterClass {
 
   }
 
-  private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_apollo_examination_medical_advice_CreateRequest_descriptor;
-  private static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_apollo_examination_medical_advice_CreateRequest_fieldAccessorTable;
-  private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_apollo_examination_medical_advice_CreateResponse_descriptor;
-  private static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_apollo_examination_medical_advice_CreateResponse_fieldAccessorTable;
-  private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_apollo_examination_medical_advice_ExaminationMedicalAdvice_descriptor;
-  private static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_apollo_examination_medical_advice_ExaminationMedicalAdvice_fieldAccessorTable;
-  private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_apollo_examination_medical_advice_GetResponse_descriptor;
-  private static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_apollo_examination_medical_advice_GetResponse_fieldAccessorTable;
-  private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_apollo_examination_medical_advice_GetRequest_descriptor;
-  private static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_apollo_examination_medical_advice_GetRequest_fieldAccessorTable;
-  private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_apollo_examination_medical_advice_CheckID_descriptor;
-  private static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_apollo_examination_medical_advice_CheckID_fieldAccessorTable;
-
-=======
   public interface InspectionSiteOrBuilder extends
       // @@protoc_insertion_point(interface_extends:apollo.examination_medical_advice.InspectionSite)
       com.google.protobuf.MessageOrBuilder {
@@ -10136,6 +10103,11 @@ public final class ExaminationMedicalAdviceOuterClass {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_examination_medical_advice_GetRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_examination_medical_advice_CheckID_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_examination_medical_advice_CheckID_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_examination_medical_advice_InspectionSite_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -10151,7 +10123,6 @@ public final class ExaminationMedicalAdviceOuterClass {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_examination_medical_advice_GetSiteListRequest_fieldAccessorTable;
 
->>>>>>> 1938d0a502725c7f09ef2021d45af3d31a5f185e
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
     return descriptor;
@@ -10163,38 +10134,6 @@ public final class ExaminationMedicalAdviceOuterClass {
       "\nBapollo/examination_medical_advice/exam" +
       "ination_medical_advice.proto\022!apollo.exa" +
       "mination_medical_advice\032\033google/protobuf" +
-<<<<<<< HEAD
-      "/empty.proto\"\205\001\n\rCreateRequest\022\031\n\021medica" +
-      "l_record_id\030\001 \001(\003\022\r\n\005phone\030\002 \001(\t\022J\n\005item" +
-      "s\030\003 \003(\0132;.apollo.examination_medical_adv" +
-      "ice.ExaminationMedicalAdvice\"q\n\016CreateRe" +
-      "sponse\022J\n\005items\030\001 \003(\0132;.apollo.examinati" +
-      "on_medical_advice.ExaminationMedicalAdvi" +
-      "ce\022\023\n\013update_time\030\002 \001(\t\"\324\002\n\030ExaminationM" +
-      "edicalAdvice\022\n\n\002id\030\001 \001(\003\022\031\n\021medical_reco" +
-      "rd_id\030\017 \001(\003\022\030\n\020examination_code\030\002 \001(\t\022\030\n" +
-      "\020examination_name\030\003 \001(\t\022\r\n\005total\030\004 \001(\003\022\014" +
-      "\n\004unit\030\005 \001(\t\022\014\n\004part\030\010 \001(\t\022\027\n\017department" +
-      "_code\030\t \001(\t\022\022\n\ndepartment\030\n \001(\t\022!\n\031disea" +
-      "se_condition_summary\030\013 \001(\t\022\017\n\007purpose\030\014 " +
-      "\001(\t\022\023\n\013create_time\030\r \001(\t\022\023\n\013update_time\030" +
-      "\016 \001(\t\022\017\n\007creator\030\020 \001(\t\022\026\n\016examination_no" +
-      "\030\021 \001(\t\"n\n\013GetResponse\022J\n\005items\030\001 \003(\0132;.a" +
-      "pollo.examination_medical_advice.Examina" +
-      "tionMedicalAdvice\022\023\n\013update_time\030\002 \001(\t\"\'" +
-      "\n\nGetRequest\022\031\n\021medical_record_id\030\001 \001(\003\"" +
-      "\033\n\007CheckID\022\020\n\010check_id\030\001 \001(\t2\372\001\n\037Examina" +
-      "tionMedicalAdviceService\022o\n\006Create\0220.apo" +
-      "llo.examination_medical_advice.CreateReq" +
-      "uest\0321.apollo.examination_medical_advice" +
-      ".CreateResponse\"\000\022f\n\003Get\022-.apollo.examin" +
-      "ation_medical_advice.GetRequest\032..apollo" +
-      ".examination_medical_advice.GetResponse\"" +
-      "\000B\214\001\n!apollo.examination_medical_adviceB" +
-      "\"ExaminationMedicalAdviceOuterClassZCgit" +
-      "lab.yzygs.com/physician/idl/go/apollo/ex" +
-      "amination_medical_adviceb\006proto3"
-=======
       "/empty.proto\032\034google/api/annotations.pro" +
       "to\"\205\001\n\rCreateRequest\022\031\n\021medical_record_i" +
       "d\030\001 \001(\003\022\r\n\005phone\030\002 \001(\t\022J\n\005items\030\003 \003(\0132;." +
@@ -10216,38 +10155,34 @@ public final class ExaminationMedicalAdviceOuterClass {
       "se\022J\n\005items\030\001 \003(\0132;.apollo.examination_m" +
       "edical_advice.ExaminationMedicalAdvice\022\023" +
       "\n\013update_time\030\002 \001(\t\"\'\n\nGetRequest\022\031\n\021med" +
-      "ical_record_id\030\001 \001(\003\"e\n\016InspectionSite\022\n" +
-      "\n\002id\030\001 \001(\003\022\014\n\004site\030\002 \001(\t\022\017\n\007creator\030\003 \001(" +
-      "\t\022\023\n\013create_time\030\004 \001(\t\022\023\n\013update_time\030\005 " +
-      "\001(\t\"W\n\023GetSiteListResponse\022@\n\005items\030\001 \003(" +
-      "\01321.apollo.examination_medical_advice.In" +
-      "spectionSite\"\"\n\022GetSiteListRequest\022\014\n\004si" +
-      "te\030\001 \001(\t2\300\003\n\037ExaminationMedicalAdviceSer" +
-      "vice\022\230\001\n\006Create\0220.apollo.examination_med" +
-      "ical_advice.CreateRequest\0321.apollo.exami" +
-      "nation_medical_advice.CreateResponse\")\202\323" +
-      "\344\223\002#\"\036/v1/examination_medical_advice:\001*\022" +
-      "f\n\003Get\022-.apollo.examination_medical_advi" +
-      "ce.GetRequest\032..apollo.examination_medic" +
-      "al_advice.GetResponse\"\000\022\231\001\n\013GetSiteList\022" +
-      "5.apollo.examination_medical_advice.GetS" +
-      "iteListRequest\0326.apollo.examination_medi" +
-      "cal_advice.GetSiteListResponse\"\033\202\323\344\223\002\025\022\023" +
-      "/v1/inspection_siteB\214\001\n!apollo.examinati" +
-      "on_medical_adviceB\"ExaminationMedicalAdv" +
-      "iceOuterClassZCgitlab.yzygs.com/physicia" +
-      "n/idl/go/apollo/examination_medical_advi" +
-      "ceb\006proto3"
->>>>>>> 1938d0a502725c7f09ef2021d45af3d31a5f185e
+      "ical_record_id\030\001 \001(\003\"\033\n\007CheckID\022\020\n\010check" +
+      "_id\030\001 \001(\t\"e\n\016InspectionSite\022\n\n\002id\030\001 \001(\003\022" +
+      "\014\n\004site\030\002 \001(\t\022\017\n\007creator\030\003 \001(\t\022\023\n\013create" +
+      "_time\030\004 \001(\t\022\023\n\013update_time\030\005 \001(\t\"W\n\023GetS" +
+      "iteListResponse\022@\n\005items\030\001 \003(\01321.apollo." +
+      "examination_medical_advice.InspectionSit" +
+      "e\"\"\n\022GetSiteListRequest\022\014\n\004site\030\001 \001(\t2\300\003" +
+      "\n\037ExaminationMedicalAdviceService\022\230\001\n\006Cr" +
+      "eate\0220.apollo.examination_medical_advice" +
+      ".CreateRequest\0321.apollo.examination_medi" +
+      "cal_advice.CreateResponse\")\202\323\344\223\002#\"\036/v1/e" +
+      "xamination_medical_advice:\001*\022f\n\003Get\022-.ap" +
+      "ollo.examination_medical_advice.GetReque" +
+      "st\032..apollo.examination_medical_advice.G" +
+      "etResponse\"\000\022\231\001\n\013GetSiteList\0225.apollo.ex" +
+      "amination_medical_advice.GetSiteListRequ" +
+      "est\0326.apollo.examination_medical_advice." +
+      "GetSiteListResponse\"\033\202\323\344\223\002\025\022\023/v1/inspect" +
+      "ion_siteB\214\001\n!apollo.examination_medical_" +
+      "adviceB\"ExaminationMedicalAdviceOuterCla" +
+      "ssZCgitlab.yzygs.com/physician/idl/go/ap" +
+      "ollo/examination_medical_adviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           com.google.protobuf.EmptyProto.getDescriptor(),
-<<<<<<< HEAD
-=======
           com.google.api.AnnotationsProto.getDescriptor(),
->>>>>>> 1938d0a502725c7f09ef2021d45af3d31a5f185e
         });
     internal_static_apollo_examination_medical_advice_CreateRequest_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -10266,11 +10201,7 @@ public final class ExaminationMedicalAdviceOuterClass {
     internal_static_apollo_examination_medical_advice_ExaminationMedicalAdvice_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_examination_medical_advice_ExaminationMedicalAdvice_descriptor,
-<<<<<<< HEAD
-        new java.lang.String[] { "Id", "MedicalRecordId", "ExaminationCode", "ExaminationName", "Total", "Unit", "Part", "DepartmentCode", "Department", "DiseaseConditionSummary", "Purpose", "CreateTime", "UpdateTime", "Creator", "ExaminationNo", });
-=======
         new java.lang.String[] { "Id", "MedicalRecordId", "ExaminationCode", "ExaminationName", "Total", "Unit", "Part", "DepartmentCode", "Department", "DiseaseConditionSummary", "Purpose", "CreateTime", "UpdateTime", "Creator", "ExaminationNo", "OutpatientNo", "ApplyDoctor", "ApplyDepartment", });
->>>>>>> 1938d0a502725c7f09ef2021d45af3d31a5f185e
     internal_static_apollo_examination_medical_advice_GetResponse_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_apollo_examination_medical_advice_GetResponse_fieldAccessorTable = new
@@ -10283,28 +10214,26 @@ public final class ExaminationMedicalAdviceOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_examination_medical_advice_GetRequest_descriptor,
         new java.lang.String[] { "MedicalRecordId", });
-<<<<<<< HEAD
     internal_static_apollo_examination_medical_advice_CheckID_descriptor =
       getDescriptor().getMessageTypes().get(5);
     internal_static_apollo_examination_medical_advice_CheckID_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_examination_medical_advice_CheckID_descriptor,
         new java.lang.String[] { "CheckId", });
-=======
     internal_static_apollo_examination_medical_advice_InspectionSite_descriptor =
-      getDescriptor().getMessageTypes().get(5);
+      getDescriptor().getMessageTypes().get(6);
     internal_static_apollo_examination_medical_advice_InspectionSite_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_examination_medical_advice_InspectionSite_descriptor,
         new java.lang.String[] { "Id", "Site", "Creator", "CreateTime", "UpdateTime", });
     internal_static_apollo_examination_medical_advice_GetSiteListResponse_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(7);
     internal_static_apollo_examination_medical_advice_GetSiteListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_examination_medical_advice_GetSiteListResponse_descriptor,
         new java.lang.String[] { "Items", });
     internal_static_apollo_examination_medical_advice_GetSiteListRequest_descriptor =
-      getDescriptor().getMessageTypes().get(7);
+      getDescriptor().getMessageTypes().get(8);
     internal_static_apollo_examination_medical_advice_GetSiteListRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_examination_medical_advice_GetSiteListRequest_descriptor,
@@ -10314,7 +10243,6 @@ public final class ExaminationMedicalAdviceOuterClass {
     registry.add(com.google.api.AnnotationsProto.http);
     com.google.protobuf.Descriptors.FileDescriptor
         .internalUpdateFileDescriptor(descriptor, registry);
->>>>>>> 1938d0a502725c7f09ef2021d45af3d31a5f185e
     com.google.protobuf.EmptyProto.getDescriptor();
     com.google.api.AnnotationsProto.getDescriptor();
   }

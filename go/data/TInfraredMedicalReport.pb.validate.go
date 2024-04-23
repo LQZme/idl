@@ -3325,6 +3325,12 @@ func (m *InfraredMedicalReport) validate(all bool) error {
 
 	// no validation rules for Content
 
+	// no validation rules for RequestId
+
+	// no validation rules for PdfUrl
+
+	// no validation rules for Message
+
 	// no validation rules for OutpatientNo
 
 	// no validation rules for InpatientNumber
@@ -3343,15 +3349,7 @@ func (m *InfraredMedicalReport) validate(all bool) error {
 
 	// no validation rules for Phone
 
-<<<<<<< HEAD
-	// no validation rules for RequestId
-
-	// no validation rules for PdfUrl
-
-	// no validation rules for Message
-=======
 	// no validation rules for OutpatientNumber
->>>>>>> 1938d0a502725c7f09ef2021d45af3d31a5f185e
 
 	if len(errors) > 0 {
 		return InfraredMedicalReportMultiError(errors)

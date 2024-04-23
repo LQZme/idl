@@ -14,6 +14,1182 @@ public final class MenuOptInfoServiceClass {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
+  public interface mechanismQueryOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:perseus.mechanismQuery)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     *机构编码
+     * </pre>
+     *
+     * <code>string mechanismCode = 3;</code>
+     * @return The mechanismCode.
+     */
+    java.lang.String getMechanismCode();
+    /**
+     * <pre>
+     *机构编码
+     * </pre>
+     *
+     * <code>string mechanismCode = 3;</code>
+     * @return The bytes for mechanismCode.
+     */
+    com.google.protobuf.ByteString
+        getMechanismCodeBytes();
+  }
+  /**
+   * Protobuf type {@code perseus.mechanismQuery}
+   */
+  public static final class mechanismQuery extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:perseus.mechanismQuery)
+      mechanismQueryOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use mechanismQuery.newBuilder() to construct.
+    private mechanismQuery(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private mechanismQuery() {
+      mechanismCode_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new mechanismQuery();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return perseus.MenuOptInfoServiceClass.internal_static_perseus_mechanismQuery_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return perseus.MenuOptInfoServiceClass.internal_static_perseus_mechanismQuery_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              perseus.MenuOptInfoServiceClass.mechanismQuery.class, perseus.MenuOptInfoServiceClass.mechanismQuery.Builder.class);
+    }
+
+    public static final int MECHANISMCODE_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismCode_ = "";
+    /**
+     * <pre>
+     *机构编码
+     * </pre>
+     *
+     * <code>string mechanismCode = 3;</code>
+     * @return The mechanismCode.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismCode() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *机构编码
+     * </pre>
+     *
+     * <code>string mechanismCode = 3;</code>
+     * @return The bytes for mechanismCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismCodeBytes() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, mechanismCode_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, mechanismCode_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof perseus.MenuOptInfoServiceClass.mechanismQuery)) {
+        return super.equals(obj);
+      }
+      perseus.MenuOptInfoServiceClass.mechanismQuery other = (perseus.MenuOptInfoServiceClass.mechanismQuery) obj;
+
+      if (!getMechanismCode()
+          .equals(other.getMechanismCode())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + MECHANISMCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismCode().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static perseus.MenuOptInfoServiceClass.mechanismQuery parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.MenuOptInfoServiceClass.mechanismQuery parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.MenuOptInfoServiceClass.mechanismQuery parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.MenuOptInfoServiceClass.mechanismQuery parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.MenuOptInfoServiceClass.mechanismQuery parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.MenuOptInfoServiceClass.mechanismQuery parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.MenuOptInfoServiceClass.mechanismQuery parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static perseus.MenuOptInfoServiceClass.mechanismQuery parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static perseus.MenuOptInfoServiceClass.mechanismQuery parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static perseus.MenuOptInfoServiceClass.mechanismQuery parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static perseus.MenuOptInfoServiceClass.mechanismQuery parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static perseus.MenuOptInfoServiceClass.mechanismQuery parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(perseus.MenuOptInfoServiceClass.mechanismQuery prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code perseus.mechanismQuery}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:perseus.mechanismQuery)
+        perseus.MenuOptInfoServiceClass.mechanismQueryOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return perseus.MenuOptInfoServiceClass.internal_static_perseus_mechanismQuery_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return perseus.MenuOptInfoServiceClass.internal_static_perseus_mechanismQuery_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                perseus.MenuOptInfoServiceClass.mechanismQuery.class, perseus.MenuOptInfoServiceClass.mechanismQuery.Builder.class);
+      }
+
+      // Construct using perseus.MenuOptInfoServiceClass.mechanismQuery.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        mechanismCode_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return perseus.MenuOptInfoServiceClass.internal_static_perseus_mechanismQuery_descriptor;
+      }
+
+      @java.lang.Override
+      public perseus.MenuOptInfoServiceClass.mechanismQuery getDefaultInstanceForType() {
+        return perseus.MenuOptInfoServiceClass.mechanismQuery.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public perseus.MenuOptInfoServiceClass.mechanismQuery build() {
+        perseus.MenuOptInfoServiceClass.mechanismQuery result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public perseus.MenuOptInfoServiceClass.mechanismQuery buildPartial() {
+        perseus.MenuOptInfoServiceClass.mechanismQuery result = new perseus.MenuOptInfoServiceClass.mechanismQuery(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(perseus.MenuOptInfoServiceClass.mechanismQuery result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.mechanismCode_ = mechanismCode_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof perseus.MenuOptInfoServiceClass.mechanismQuery) {
+          return mergeFrom((perseus.MenuOptInfoServiceClass.mechanismQuery)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(perseus.MenuOptInfoServiceClass.mechanismQuery other) {
+        if (other == perseus.MenuOptInfoServiceClass.mechanismQuery.getDefaultInstance()) return this;
+        if (!other.getMechanismCode().isEmpty()) {
+          mechanismCode_ = other.mechanismCode_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 26: {
+                mechanismCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 26
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object mechanismCode_ = "";
+      /**
+       * <pre>
+       *机构编码
+       * </pre>
+       *
+       * <code>string mechanismCode = 3;</code>
+       * @return The mechanismCode.
+       */
+      public java.lang.String getMechanismCode() {
+        java.lang.Object ref = mechanismCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *机构编码
+       * </pre>
+       *
+       * <code>string mechanismCode = 3;</code>
+       * @return The bytes for mechanismCode.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismCodeBytes() {
+        java.lang.Object ref = mechanismCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *机构编码
+       * </pre>
+       *
+       * <code>string mechanismCode = 3;</code>
+       * @param value The mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构编码
+       * </pre>
+       *
+       * <code>string mechanismCode = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismCode() {
+        mechanismCode_ = getDefaultInstance().getMechanismCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构编码
+       * </pre>
+       *
+       * <code>string mechanismCode = 3;</code>
+       * @param value The bytes for mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:perseus.mechanismQuery)
+    }
+
+    // @@protoc_insertion_point(class_scope:perseus.mechanismQuery)
+    private static final perseus.MenuOptInfoServiceClass.mechanismQuery DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new perseus.MenuOptInfoServiceClass.mechanismQuery();
+    }
+
+    public static perseus.MenuOptInfoServiceClass.mechanismQuery getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<mechanismQuery>
+        PARSER = new com.google.protobuf.AbstractParser<mechanismQuery>() {
+      @java.lang.Override
+      public mechanismQuery parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<mechanismQuery> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<mechanismQuery> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public perseus.MenuOptInfoServiceClass.mechanismQuery getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface mechanismQueryResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:perseus.mechanismQueryResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     *机构编码
+     * </pre>
+     *
+     * <code>string mechanismCode = 3;</code>
+     * @return The mechanismCode.
+     */
+    java.lang.String getMechanismCode();
+    /**
+     * <pre>
+     *机构编码
+     * </pre>
+     *
+     * <code>string mechanismCode = 3;</code>
+     * @return The bytes for mechanismCode.
+     */
+    com.google.protobuf.ByteString
+        getMechanismCodeBytes();
+  }
+  /**
+   * Protobuf type {@code perseus.mechanismQueryResponse}
+   */
+  public static final class mechanismQueryResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:perseus.mechanismQueryResponse)
+      mechanismQueryResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use mechanismQueryResponse.newBuilder() to construct.
+    private mechanismQueryResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private mechanismQueryResponse() {
+      mechanismCode_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new mechanismQueryResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return perseus.MenuOptInfoServiceClass.internal_static_perseus_mechanismQueryResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return perseus.MenuOptInfoServiceClass.internal_static_perseus_mechanismQueryResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              perseus.MenuOptInfoServiceClass.mechanismQueryResponse.class, perseus.MenuOptInfoServiceClass.mechanismQueryResponse.Builder.class);
+    }
+
+    public static final int MECHANISMCODE_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismCode_ = "";
+    /**
+     * <pre>
+     *机构编码
+     * </pre>
+     *
+     * <code>string mechanismCode = 3;</code>
+     * @return The mechanismCode.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismCode() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *机构编码
+     * </pre>
+     *
+     * <code>string mechanismCode = 3;</code>
+     * @return The bytes for mechanismCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismCodeBytes() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, mechanismCode_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, mechanismCode_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof perseus.MenuOptInfoServiceClass.mechanismQueryResponse)) {
+        return super.equals(obj);
+      }
+      perseus.MenuOptInfoServiceClass.mechanismQueryResponse other = (perseus.MenuOptInfoServiceClass.mechanismQueryResponse) obj;
+
+      if (!getMechanismCode()
+          .equals(other.getMechanismCode())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + MECHANISMCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismCode().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static perseus.MenuOptInfoServiceClass.mechanismQueryResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.MenuOptInfoServiceClass.mechanismQueryResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.MenuOptInfoServiceClass.mechanismQueryResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.MenuOptInfoServiceClass.mechanismQueryResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.MenuOptInfoServiceClass.mechanismQueryResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.MenuOptInfoServiceClass.mechanismQueryResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.MenuOptInfoServiceClass.mechanismQueryResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static perseus.MenuOptInfoServiceClass.mechanismQueryResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static perseus.MenuOptInfoServiceClass.mechanismQueryResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static perseus.MenuOptInfoServiceClass.mechanismQueryResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static perseus.MenuOptInfoServiceClass.mechanismQueryResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static perseus.MenuOptInfoServiceClass.mechanismQueryResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(perseus.MenuOptInfoServiceClass.mechanismQueryResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code perseus.mechanismQueryResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:perseus.mechanismQueryResponse)
+        perseus.MenuOptInfoServiceClass.mechanismQueryResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return perseus.MenuOptInfoServiceClass.internal_static_perseus_mechanismQueryResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return perseus.MenuOptInfoServiceClass.internal_static_perseus_mechanismQueryResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                perseus.MenuOptInfoServiceClass.mechanismQueryResponse.class, perseus.MenuOptInfoServiceClass.mechanismQueryResponse.Builder.class);
+      }
+
+      // Construct using perseus.MenuOptInfoServiceClass.mechanismQueryResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        mechanismCode_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return perseus.MenuOptInfoServiceClass.internal_static_perseus_mechanismQueryResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public perseus.MenuOptInfoServiceClass.mechanismQueryResponse getDefaultInstanceForType() {
+        return perseus.MenuOptInfoServiceClass.mechanismQueryResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public perseus.MenuOptInfoServiceClass.mechanismQueryResponse build() {
+        perseus.MenuOptInfoServiceClass.mechanismQueryResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public perseus.MenuOptInfoServiceClass.mechanismQueryResponse buildPartial() {
+        perseus.MenuOptInfoServiceClass.mechanismQueryResponse result = new perseus.MenuOptInfoServiceClass.mechanismQueryResponse(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(perseus.MenuOptInfoServiceClass.mechanismQueryResponse result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.mechanismCode_ = mechanismCode_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof perseus.MenuOptInfoServiceClass.mechanismQueryResponse) {
+          return mergeFrom((perseus.MenuOptInfoServiceClass.mechanismQueryResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(perseus.MenuOptInfoServiceClass.mechanismQueryResponse other) {
+        if (other == perseus.MenuOptInfoServiceClass.mechanismQueryResponse.getDefaultInstance()) return this;
+        if (!other.getMechanismCode().isEmpty()) {
+          mechanismCode_ = other.mechanismCode_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 26: {
+                mechanismCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 26
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object mechanismCode_ = "";
+      /**
+       * <pre>
+       *机构编码
+       * </pre>
+       *
+       * <code>string mechanismCode = 3;</code>
+       * @return The mechanismCode.
+       */
+      public java.lang.String getMechanismCode() {
+        java.lang.Object ref = mechanismCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *机构编码
+       * </pre>
+       *
+       * <code>string mechanismCode = 3;</code>
+       * @return The bytes for mechanismCode.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismCodeBytes() {
+        java.lang.Object ref = mechanismCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *机构编码
+       * </pre>
+       *
+       * <code>string mechanismCode = 3;</code>
+       * @param value The mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构编码
+       * </pre>
+       *
+       * <code>string mechanismCode = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismCode() {
+        mechanismCode_ = getDefaultInstance().getMechanismCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构编码
+       * </pre>
+       *
+       * <code>string mechanismCode = 3;</code>
+       * @param value The bytes for mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:perseus.mechanismQueryResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:perseus.mechanismQueryResponse)
+    private static final perseus.MenuOptInfoServiceClass.mechanismQueryResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new perseus.MenuOptInfoServiceClass.mechanismQueryResponse();
+    }
+
+    public static perseus.MenuOptInfoServiceClass.mechanismQueryResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<mechanismQueryResponse>
+        PARSER = new com.google.protobuf.AbstractParser<mechanismQueryResponse>() {
+      @java.lang.Override
+      public mechanismQueryResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<mechanismQueryResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<mechanismQueryResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public perseus.MenuOptInfoServiceClass.mechanismQueryResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface menuOptListQueryOrBuilder extends
       // @@protoc_insertion_point(interface_extends:perseus.menuOptListQuery)
       com.google.protobuf.MessageOrBuilder {
@@ -792,46 +1968,46 @@ public final class MenuOptInfoServiceClass {
 
     /**
      * <pre>
-     * 分页数据
+     * 数据
      * </pre>
      *
-     * <code>repeated .perseus.menuOptListQueryResponseResult items = 1;</code>
+     * <code>repeated .perseus.ModuleVO moduleList = 1;</code>
      */
-    java.util.List<perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult> 
-        getItemsList();
+    java.util.List<perseus.MenuOptInfoServiceClass.ModuleVO> 
+        getModuleListList();
     /**
      * <pre>
-     * 分页数据
+     * 数据
      * </pre>
      *
-     * <code>repeated .perseus.menuOptListQueryResponseResult items = 1;</code>
+     * <code>repeated .perseus.ModuleVO moduleList = 1;</code>
      */
-    perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult getItems(int index);
+    perseus.MenuOptInfoServiceClass.ModuleVO getModuleList(int index);
     /**
      * <pre>
-     * 分页数据
+     * 数据
      * </pre>
      *
-     * <code>repeated .perseus.menuOptListQueryResponseResult items = 1;</code>
+     * <code>repeated .perseus.ModuleVO moduleList = 1;</code>
      */
-    int getItemsCount();
+    int getModuleListCount();
     /**
      * <pre>
-     * 分页数据
+     * 数据
      * </pre>
      *
-     * <code>repeated .perseus.menuOptListQueryResponseResult items = 1;</code>
+     * <code>repeated .perseus.ModuleVO moduleList = 1;</code>
      */
-    java.util.List<? extends perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResultOrBuilder> 
-        getItemsOrBuilderList();
+    java.util.List<? extends perseus.MenuOptInfoServiceClass.ModuleVOOrBuilder> 
+        getModuleListOrBuilderList();
     /**
      * <pre>
-     * 分页数据
+     * 数据
      * </pre>
      *
-     * <code>repeated .perseus.menuOptListQueryResponseResult items = 1;</code>
+     * <code>repeated .perseus.ModuleVO moduleList = 1;</code>
      */
-    perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResultOrBuilder getItemsOrBuilder(
+    perseus.MenuOptInfoServiceClass.ModuleVOOrBuilder getModuleListOrBuilder(
         int index);
   }
   /**
@@ -847,7 +2023,7 @@ public final class MenuOptInfoServiceClass {
       super(builder);
     }
     private menuOptListQueryResponse() {
-      items_ = java.util.Collections.emptyList();
+      moduleList_ = java.util.Collections.emptyList();
     }
 
     @java.lang.Override
@@ -870,65 +2046,65 @@ public final class MenuOptInfoServiceClass {
               perseus.MenuOptInfoServiceClass.menuOptListQueryResponse.class, perseus.MenuOptInfoServiceClass.menuOptListQueryResponse.Builder.class);
     }
 
-    public static final int ITEMS_FIELD_NUMBER = 1;
+    public static final int MODULELIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private java.util.List<perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult> items_;
+    private java.util.List<perseus.MenuOptInfoServiceClass.ModuleVO> moduleList_;
     /**
      * <pre>
-     * 分页数据
+     * 数据
      * </pre>
      *
-     * <code>repeated .perseus.menuOptListQueryResponseResult items = 1;</code>
+     * <code>repeated .perseus.ModuleVO moduleList = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult> getItemsList() {
-      return items_;
+    public java.util.List<perseus.MenuOptInfoServiceClass.ModuleVO> getModuleListList() {
+      return moduleList_;
     }
     /**
      * <pre>
-     * 分页数据
+     * 数据
      * </pre>
      *
-     * <code>repeated .perseus.menuOptListQueryResponseResult items = 1;</code>
+     * <code>repeated .perseus.ModuleVO moduleList = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResultOrBuilder> 
-        getItemsOrBuilderList() {
-      return items_;
+    public java.util.List<? extends perseus.MenuOptInfoServiceClass.ModuleVOOrBuilder> 
+        getModuleListOrBuilderList() {
+      return moduleList_;
     }
     /**
      * <pre>
-     * 分页数据
+     * 数据
      * </pre>
      *
-     * <code>repeated .perseus.menuOptListQueryResponseResult items = 1;</code>
+     * <code>repeated .perseus.ModuleVO moduleList = 1;</code>
      */
     @java.lang.Override
-    public int getItemsCount() {
-      return items_.size();
+    public int getModuleListCount() {
+      return moduleList_.size();
     }
     /**
      * <pre>
-     * 分页数据
+     * 数据
      * </pre>
      *
-     * <code>repeated .perseus.menuOptListQueryResponseResult items = 1;</code>
+     * <code>repeated .perseus.ModuleVO moduleList = 1;</code>
      */
     @java.lang.Override
-    public perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult getItems(int index) {
-      return items_.get(index);
+    public perseus.MenuOptInfoServiceClass.ModuleVO getModuleList(int index) {
+      return moduleList_.get(index);
     }
     /**
      * <pre>
-     * 分页数据
+     * 数据
      * </pre>
      *
-     * <code>repeated .perseus.menuOptListQueryResponseResult items = 1;</code>
+     * <code>repeated .perseus.ModuleVO moduleList = 1;</code>
      */
     @java.lang.Override
-    public perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResultOrBuilder getItemsOrBuilder(
+    public perseus.MenuOptInfoServiceClass.ModuleVOOrBuilder getModuleListOrBuilder(
         int index) {
-      return items_.get(index);
+      return moduleList_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -945,8 +2121,8 @@ public final class MenuOptInfoServiceClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < items_.size(); i++) {
-        output.writeMessage(1, items_.get(i));
+      for (int i = 0; i < moduleList_.size(); i++) {
+        output.writeMessage(1, moduleList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -957,9 +2133,9 @@ public final class MenuOptInfoServiceClass {
       if (size != -1) return size;
 
       size = 0;
-      for (int i = 0; i < items_.size(); i++) {
+      for (int i = 0; i < moduleList_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, items_.get(i));
+          .computeMessageSize(1, moduleList_.get(i));
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -976,8 +2152,8 @@ public final class MenuOptInfoServiceClass {
       }
       perseus.MenuOptInfoServiceClass.menuOptListQueryResponse other = (perseus.MenuOptInfoServiceClass.menuOptListQueryResponse) obj;
 
-      if (!getItemsList()
-          .equals(other.getItemsList())) return false;
+      if (!getModuleListList()
+          .equals(other.getModuleListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -989,9 +2165,9 @@ public final class MenuOptInfoServiceClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getItemsCount() > 0) {
-        hash = (37 * hash) + ITEMS_FIELD_NUMBER;
-        hash = (53 * hash) + getItemsList().hashCode();
+      if (getModuleListCount() > 0) {
+        hash = (37 * hash) + MODULELIST_FIELD_NUMBER;
+        hash = (53 * hash) + getModuleListList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -1124,11 +2300,11 @@ public final class MenuOptInfoServiceClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        if (itemsBuilder_ == null) {
-          items_ = java.util.Collections.emptyList();
+        if (moduleListBuilder_ == null) {
+          moduleList_ = java.util.Collections.emptyList();
         } else {
-          items_ = null;
-          itemsBuilder_.clear();
+          moduleList_ = null;
+          moduleListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);
         return this;
@@ -1164,14 +2340,14 @@ public final class MenuOptInfoServiceClass {
       }
 
       private void buildPartialRepeatedFields(perseus.MenuOptInfoServiceClass.menuOptListQueryResponse result) {
-        if (itemsBuilder_ == null) {
+        if (moduleListBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0)) {
-            items_ = java.util.Collections.unmodifiableList(items_);
+            moduleList_ = java.util.Collections.unmodifiableList(moduleList_);
             bitField0_ = (bitField0_ & ~0x00000001);
           }
-          result.items_ = items_;
+          result.moduleList_ = moduleList_;
         } else {
-          result.items_ = itemsBuilder_.build();
+          result.moduleList_ = moduleListBuilder_.build();
         }
       }
 
@@ -1223,29 +2399,29 @@ public final class MenuOptInfoServiceClass {
 
       public Builder mergeFrom(perseus.MenuOptInfoServiceClass.menuOptListQueryResponse other) {
         if (other == perseus.MenuOptInfoServiceClass.menuOptListQueryResponse.getDefaultInstance()) return this;
-        if (itemsBuilder_ == null) {
-          if (!other.items_.isEmpty()) {
-            if (items_.isEmpty()) {
-              items_ = other.items_;
+        if (moduleListBuilder_ == null) {
+          if (!other.moduleList_.isEmpty()) {
+            if (moduleList_.isEmpty()) {
+              moduleList_ = other.moduleList_;
               bitField0_ = (bitField0_ & ~0x00000001);
             } else {
-              ensureItemsIsMutable();
-              items_.addAll(other.items_);
+              ensureModuleListIsMutable();
+              moduleList_.addAll(other.moduleList_);
             }
             onChanged();
           }
         } else {
-          if (!other.items_.isEmpty()) {
-            if (itemsBuilder_.isEmpty()) {
-              itemsBuilder_.dispose();
-              itemsBuilder_ = null;
-              items_ = other.items_;
+          if (!other.moduleList_.isEmpty()) {
+            if (moduleListBuilder_.isEmpty()) {
+              moduleListBuilder_.dispose();
+              moduleListBuilder_ = null;
+              moduleList_ = other.moduleList_;
               bitField0_ = (bitField0_ & ~0x00000001);
-              itemsBuilder_ = 
+              moduleListBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
-                   getItemsFieldBuilder() : null;
+                   getModuleListFieldBuilder() : null;
             } else {
-              itemsBuilder_.addAllMessages(other.items_);
+              moduleListBuilder_.addAllMessages(other.moduleList_);
             }
           }
         }
@@ -1276,15 +2452,15 @@ public final class MenuOptInfoServiceClass {
                 done = true;
                 break;
               case 10: {
-                perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult m =
+                perseus.MenuOptInfoServiceClass.ModuleVO m =
                     input.readMessage(
-                        perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult.parser(),
+                        perseus.MenuOptInfoServiceClass.ModuleVO.parser(),
                         extensionRegistry);
-                if (itemsBuilder_ == null) {
-                  ensureItemsIsMutable();
-                  items_.add(m);
+                if (moduleListBuilder_ == null) {
+                  ensureModuleListIsMutable();
+                  moduleList_.add(m);
                 } else {
-                  itemsBuilder_.addMessage(m);
+                  moduleListBuilder_.addMessage(m);
                 }
                 break;
               } // case 10
@@ -1305,316 +2481,316 @@ public final class MenuOptInfoServiceClass {
       }
       private int bitField0_;
 
-      private java.util.List<perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult> items_ =
+      private java.util.List<perseus.MenuOptInfoServiceClass.ModuleVO> moduleList_ =
         java.util.Collections.emptyList();
-      private void ensureItemsIsMutable() {
+      private void ensureModuleListIsMutable() {
         if (!((bitField0_ & 0x00000001) != 0)) {
-          items_ = new java.util.ArrayList<perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult>(items_);
+          moduleList_ = new java.util.ArrayList<perseus.MenuOptInfoServiceClass.ModuleVO>(moduleList_);
           bitField0_ |= 0x00000001;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult, perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult.Builder, perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResultOrBuilder> itemsBuilder_;
+          perseus.MenuOptInfoServiceClass.ModuleVO, perseus.MenuOptInfoServiceClass.ModuleVO.Builder, perseus.MenuOptInfoServiceClass.ModuleVOOrBuilder> moduleListBuilder_;
 
       /**
        * <pre>
-       * 分页数据
+       * 数据
        * </pre>
        *
-       * <code>repeated .perseus.menuOptListQueryResponseResult items = 1;</code>
+       * <code>repeated .perseus.ModuleVO moduleList = 1;</code>
        */
-      public java.util.List<perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult> getItemsList() {
-        if (itemsBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(items_);
+      public java.util.List<perseus.MenuOptInfoServiceClass.ModuleVO> getModuleListList() {
+        if (moduleListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(moduleList_);
         } else {
-          return itemsBuilder_.getMessageList();
+          return moduleListBuilder_.getMessageList();
         }
       }
       /**
        * <pre>
-       * 分页数据
+       * 数据
        * </pre>
        *
-       * <code>repeated .perseus.menuOptListQueryResponseResult items = 1;</code>
+       * <code>repeated .perseus.ModuleVO moduleList = 1;</code>
        */
-      public int getItemsCount() {
-        if (itemsBuilder_ == null) {
-          return items_.size();
+      public int getModuleListCount() {
+        if (moduleListBuilder_ == null) {
+          return moduleList_.size();
         } else {
-          return itemsBuilder_.getCount();
+          return moduleListBuilder_.getCount();
         }
       }
       /**
        * <pre>
-       * 分页数据
+       * 数据
        * </pre>
        *
-       * <code>repeated .perseus.menuOptListQueryResponseResult items = 1;</code>
+       * <code>repeated .perseus.ModuleVO moduleList = 1;</code>
        */
-      public perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult getItems(int index) {
-        if (itemsBuilder_ == null) {
-          return items_.get(index);
+      public perseus.MenuOptInfoServiceClass.ModuleVO getModuleList(int index) {
+        if (moduleListBuilder_ == null) {
+          return moduleList_.get(index);
         } else {
-          return itemsBuilder_.getMessage(index);
+          return moduleListBuilder_.getMessage(index);
         }
       }
       /**
        * <pre>
-       * 分页数据
+       * 数据
        * </pre>
        *
-       * <code>repeated .perseus.menuOptListQueryResponseResult items = 1;</code>
+       * <code>repeated .perseus.ModuleVO moduleList = 1;</code>
        */
-      public Builder setItems(
-          int index, perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult value) {
-        if (itemsBuilder_ == null) {
+      public Builder setModuleList(
+          int index, perseus.MenuOptInfoServiceClass.ModuleVO value) {
+        if (moduleListBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensureItemsIsMutable();
-          items_.set(index, value);
+          ensureModuleListIsMutable();
+          moduleList_.set(index, value);
           onChanged();
         } else {
-          itemsBuilder_.setMessage(index, value);
+          moduleListBuilder_.setMessage(index, value);
         }
         return this;
       }
       /**
        * <pre>
-       * 分页数据
+       * 数据
        * </pre>
        *
-       * <code>repeated .perseus.menuOptListQueryResponseResult items = 1;</code>
+       * <code>repeated .perseus.ModuleVO moduleList = 1;</code>
        */
-      public Builder setItems(
-          int index, perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult.Builder builderForValue) {
-        if (itemsBuilder_ == null) {
-          ensureItemsIsMutable();
-          items_.set(index, builderForValue.build());
+      public Builder setModuleList(
+          int index, perseus.MenuOptInfoServiceClass.ModuleVO.Builder builderForValue) {
+        if (moduleListBuilder_ == null) {
+          ensureModuleListIsMutable();
+          moduleList_.set(index, builderForValue.build());
           onChanged();
         } else {
-          itemsBuilder_.setMessage(index, builderForValue.build());
+          moduleListBuilder_.setMessage(index, builderForValue.build());
         }
         return this;
       }
       /**
        * <pre>
-       * 分页数据
+       * 数据
        * </pre>
        *
-       * <code>repeated .perseus.menuOptListQueryResponseResult items = 1;</code>
+       * <code>repeated .perseus.ModuleVO moduleList = 1;</code>
        */
-      public Builder addItems(perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult value) {
-        if (itemsBuilder_ == null) {
+      public Builder addModuleList(perseus.MenuOptInfoServiceClass.ModuleVO value) {
+        if (moduleListBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensureItemsIsMutable();
-          items_.add(value);
+          ensureModuleListIsMutable();
+          moduleList_.add(value);
           onChanged();
         } else {
-          itemsBuilder_.addMessage(value);
+          moduleListBuilder_.addMessage(value);
         }
         return this;
       }
       /**
        * <pre>
-       * 分页数据
+       * 数据
        * </pre>
        *
-       * <code>repeated .perseus.menuOptListQueryResponseResult items = 1;</code>
+       * <code>repeated .perseus.ModuleVO moduleList = 1;</code>
        */
-      public Builder addItems(
-          int index, perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult value) {
-        if (itemsBuilder_ == null) {
+      public Builder addModuleList(
+          int index, perseus.MenuOptInfoServiceClass.ModuleVO value) {
+        if (moduleListBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensureItemsIsMutable();
-          items_.add(index, value);
+          ensureModuleListIsMutable();
+          moduleList_.add(index, value);
           onChanged();
         } else {
-          itemsBuilder_.addMessage(index, value);
+          moduleListBuilder_.addMessage(index, value);
         }
         return this;
       }
       /**
        * <pre>
-       * 分页数据
+       * 数据
        * </pre>
        *
-       * <code>repeated .perseus.menuOptListQueryResponseResult items = 1;</code>
+       * <code>repeated .perseus.ModuleVO moduleList = 1;</code>
        */
-      public Builder addItems(
-          perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult.Builder builderForValue) {
-        if (itemsBuilder_ == null) {
-          ensureItemsIsMutable();
-          items_.add(builderForValue.build());
+      public Builder addModuleList(
+          perseus.MenuOptInfoServiceClass.ModuleVO.Builder builderForValue) {
+        if (moduleListBuilder_ == null) {
+          ensureModuleListIsMutable();
+          moduleList_.add(builderForValue.build());
           onChanged();
         } else {
-          itemsBuilder_.addMessage(builderForValue.build());
+          moduleListBuilder_.addMessage(builderForValue.build());
         }
         return this;
       }
       /**
        * <pre>
-       * 分页数据
+       * 数据
        * </pre>
        *
-       * <code>repeated .perseus.menuOptListQueryResponseResult items = 1;</code>
+       * <code>repeated .perseus.ModuleVO moduleList = 1;</code>
        */
-      public Builder addItems(
-          int index, perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult.Builder builderForValue) {
-        if (itemsBuilder_ == null) {
-          ensureItemsIsMutable();
-          items_.add(index, builderForValue.build());
+      public Builder addModuleList(
+          int index, perseus.MenuOptInfoServiceClass.ModuleVO.Builder builderForValue) {
+        if (moduleListBuilder_ == null) {
+          ensureModuleListIsMutable();
+          moduleList_.add(index, builderForValue.build());
           onChanged();
         } else {
-          itemsBuilder_.addMessage(index, builderForValue.build());
+          moduleListBuilder_.addMessage(index, builderForValue.build());
         }
         return this;
       }
       /**
        * <pre>
-       * 分页数据
+       * 数据
        * </pre>
        *
-       * <code>repeated .perseus.menuOptListQueryResponseResult items = 1;</code>
+       * <code>repeated .perseus.ModuleVO moduleList = 1;</code>
        */
-      public Builder addAllItems(
-          java.lang.Iterable<? extends perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult> values) {
-        if (itemsBuilder_ == null) {
-          ensureItemsIsMutable();
+      public Builder addAllModuleList(
+          java.lang.Iterable<? extends perseus.MenuOptInfoServiceClass.ModuleVO> values) {
+        if (moduleListBuilder_ == null) {
+          ensureModuleListIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, items_);
+              values, moduleList_);
           onChanged();
         } else {
-          itemsBuilder_.addAllMessages(values);
+          moduleListBuilder_.addAllMessages(values);
         }
         return this;
       }
       /**
        * <pre>
-       * 分页数据
+       * 数据
        * </pre>
        *
-       * <code>repeated .perseus.menuOptListQueryResponseResult items = 1;</code>
+       * <code>repeated .perseus.ModuleVO moduleList = 1;</code>
        */
-      public Builder clearItems() {
-        if (itemsBuilder_ == null) {
-          items_ = java.util.Collections.emptyList();
+      public Builder clearModuleList() {
+        if (moduleListBuilder_ == null) {
+          moduleList_ = java.util.Collections.emptyList();
           bitField0_ = (bitField0_ & ~0x00000001);
           onChanged();
         } else {
-          itemsBuilder_.clear();
+          moduleListBuilder_.clear();
         }
         return this;
       }
       /**
        * <pre>
-       * 分页数据
+       * 数据
        * </pre>
        *
-       * <code>repeated .perseus.menuOptListQueryResponseResult items = 1;</code>
+       * <code>repeated .perseus.ModuleVO moduleList = 1;</code>
        */
-      public Builder removeItems(int index) {
-        if (itemsBuilder_ == null) {
-          ensureItemsIsMutable();
-          items_.remove(index);
+      public Builder removeModuleList(int index) {
+        if (moduleListBuilder_ == null) {
+          ensureModuleListIsMutable();
+          moduleList_.remove(index);
           onChanged();
         } else {
-          itemsBuilder_.remove(index);
+          moduleListBuilder_.remove(index);
         }
         return this;
       }
       /**
        * <pre>
-       * 分页数据
+       * 数据
        * </pre>
        *
-       * <code>repeated .perseus.menuOptListQueryResponseResult items = 1;</code>
+       * <code>repeated .perseus.ModuleVO moduleList = 1;</code>
        */
-      public perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult.Builder getItemsBuilder(
+      public perseus.MenuOptInfoServiceClass.ModuleVO.Builder getModuleListBuilder(
           int index) {
-        return getItemsFieldBuilder().getBuilder(index);
+        return getModuleListFieldBuilder().getBuilder(index);
       }
       /**
        * <pre>
-       * 分页数据
+       * 数据
        * </pre>
        *
-       * <code>repeated .perseus.menuOptListQueryResponseResult items = 1;</code>
+       * <code>repeated .perseus.ModuleVO moduleList = 1;</code>
        */
-      public perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResultOrBuilder getItemsOrBuilder(
+      public perseus.MenuOptInfoServiceClass.ModuleVOOrBuilder getModuleListOrBuilder(
           int index) {
-        if (itemsBuilder_ == null) {
-          return items_.get(index);  } else {
-          return itemsBuilder_.getMessageOrBuilder(index);
+        if (moduleListBuilder_ == null) {
+          return moduleList_.get(index);  } else {
+          return moduleListBuilder_.getMessageOrBuilder(index);
         }
       }
       /**
        * <pre>
-       * 分页数据
+       * 数据
        * </pre>
        *
-       * <code>repeated .perseus.menuOptListQueryResponseResult items = 1;</code>
+       * <code>repeated .perseus.ModuleVO moduleList = 1;</code>
        */
-      public java.util.List<? extends perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResultOrBuilder> 
-           getItemsOrBuilderList() {
-        if (itemsBuilder_ != null) {
-          return itemsBuilder_.getMessageOrBuilderList();
+      public java.util.List<? extends perseus.MenuOptInfoServiceClass.ModuleVOOrBuilder> 
+           getModuleListOrBuilderList() {
+        if (moduleListBuilder_ != null) {
+          return moduleListBuilder_.getMessageOrBuilderList();
         } else {
-          return java.util.Collections.unmodifiableList(items_);
+          return java.util.Collections.unmodifiableList(moduleList_);
         }
       }
       /**
        * <pre>
-       * 分页数据
+       * 数据
        * </pre>
        *
-       * <code>repeated .perseus.menuOptListQueryResponseResult items = 1;</code>
+       * <code>repeated .perseus.ModuleVO moduleList = 1;</code>
        */
-      public perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult.Builder addItemsBuilder() {
-        return getItemsFieldBuilder().addBuilder(
-            perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult.getDefaultInstance());
+      public perseus.MenuOptInfoServiceClass.ModuleVO.Builder addModuleListBuilder() {
+        return getModuleListFieldBuilder().addBuilder(
+            perseus.MenuOptInfoServiceClass.ModuleVO.getDefaultInstance());
       }
       /**
        * <pre>
-       * 分页数据
+       * 数据
        * </pre>
        *
-       * <code>repeated .perseus.menuOptListQueryResponseResult items = 1;</code>
+       * <code>repeated .perseus.ModuleVO moduleList = 1;</code>
        */
-      public perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult.Builder addItemsBuilder(
+      public perseus.MenuOptInfoServiceClass.ModuleVO.Builder addModuleListBuilder(
           int index) {
-        return getItemsFieldBuilder().addBuilder(
-            index, perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult.getDefaultInstance());
+        return getModuleListFieldBuilder().addBuilder(
+            index, perseus.MenuOptInfoServiceClass.ModuleVO.getDefaultInstance());
       }
       /**
        * <pre>
-       * 分页数据
+       * 数据
        * </pre>
        *
-       * <code>repeated .perseus.menuOptListQueryResponseResult items = 1;</code>
+       * <code>repeated .perseus.ModuleVO moduleList = 1;</code>
        */
-      public java.util.List<perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult.Builder> 
-           getItemsBuilderList() {
-        return getItemsFieldBuilder().getBuilderList();
+      public java.util.List<perseus.MenuOptInfoServiceClass.ModuleVO.Builder> 
+           getModuleListBuilderList() {
+        return getModuleListFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult, perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult.Builder, perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResultOrBuilder> 
-          getItemsFieldBuilder() {
-        if (itemsBuilder_ == null) {
-          itemsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult, perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult.Builder, perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResultOrBuilder>(
-                  items_,
+          perseus.MenuOptInfoServiceClass.ModuleVO, perseus.MenuOptInfoServiceClass.ModuleVO.Builder, perseus.MenuOptInfoServiceClass.ModuleVOOrBuilder> 
+          getModuleListFieldBuilder() {
+        if (moduleListBuilder_ == null) {
+          moduleListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              perseus.MenuOptInfoServiceClass.ModuleVO, perseus.MenuOptInfoServiceClass.ModuleVO.Builder, perseus.MenuOptInfoServiceClass.ModuleVOOrBuilder>(
+                  moduleList_,
                   ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
                   isClean());
-          items_ = null;
+          moduleList_ = null;
         }
-        return itemsBuilder_;
+        return moduleListBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -1675,6 +2851,2530 @@ public final class MenuOptInfoServiceClass {
 
     @java.lang.Override
     public perseus.MenuOptInfoServiceClass.menuOptListQueryResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface ModuleVOOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:perseus.ModuleVO)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     *一级菜单编码
+     * </pre>
+     *
+     * <code>string code = 1;</code>
+     * @return The code.
+     */
+    java.lang.String getCode();
+    /**
+     * <pre>
+     *一级菜单编码
+     * </pre>
+     *
+     * <code>string code = 1;</code>
+     * @return The bytes for code.
+     */
+    com.google.protobuf.ByteString
+        getCodeBytes();
+
+    /**
+     * <pre>
+     *一级菜单名称
+     * </pre>
+     *
+     * <code>string name = 2;</code>
+     * @return The name.
+     */
+    java.lang.String getName();
+    /**
+     * <pre>
+     *一级菜单名称
+     * </pre>
+     *
+     * <code>string name = 2;</code>
+     * @return The bytes for name.
+     */
+    com.google.protobuf.ByteString
+        getNameBytes();
+
+    /**
+     * <pre>
+     * 二级菜单集合
+     * </pre>
+     *
+     * <code>repeated .perseus.ModuleMenuVO menuList = 3;</code>
+     */
+    java.util.List<perseus.MenuOptInfoServiceClass.ModuleMenuVO> 
+        getMenuListList();
+    /**
+     * <pre>
+     * 二级菜单集合
+     * </pre>
+     *
+     * <code>repeated .perseus.ModuleMenuVO menuList = 3;</code>
+     */
+    perseus.MenuOptInfoServiceClass.ModuleMenuVO getMenuList(int index);
+    /**
+     * <pre>
+     * 二级菜单集合
+     * </pre>
+     *
+     * <code>repeated .perseus.ModuleMenuVO menuList = 3;</code>
+     */
+    int getMenuListCount();
+    /**
+     * <pre>
+     * 二级菜单集合
+     * </pre>
+     *
+     * <code>repeated .perseus.ModuleMenuVO menuList = 3;</code>
+     */
+    java.util.List<? extends perseus.MenuOptInfoServiceClass.ModuleMenuVOOrBuilder> 
+        getMenuListOrBuilderList();
+    /**
+     * <pre>
+     * 二级菜单集合
+     * </pre>
+     *
+     * <code>repeated .perseus.ModuleMenuVO menuList = 3;</code>
+     */
+    perseus.MenuOptInfoServiceClass.ModuleMenuVOOrBuilder getMenuListOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code perseus.ModuleVO}
+   */
+  public static final class ModuleVO extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:perseus.ModuleVO)
+      ModuleVOOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use ModuleVO.newBuilder() to construct.
+    private ModuleVO(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private ModuleVO() {
+      code_ = "";
+      name_ = "";
+      menuList_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new ModuleVO();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return perseus.MenuOptInfoServiceClass.internal_static_perseus_ModuleVO_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return perseus.MenuOptInfoServiceClass.internal_static_perseus_ModuleVO_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              perseus.MenuOptInfoServiceClass.ModuleVO.class, perseus.MenuOptInfoServiceClass.ModuleVO.Builder.class);
+    }
+
+    public static final int CODE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object code_ = "";
+    /**
+     * <pre>
+     *一级菜单编码
+     * </pre>
+     *
+     * <code>string code = 1;</code>
+     * @return The code.
+     */
+    @java.lang.Override
+    public java.lang.String getCode() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        code_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *一级菜单编码
+     * </pre>
+     *
+     * <code>string code = 1;</code>
+     * @return The bytes for code.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCodeBytes() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        code_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int NAME_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object name_ = "";
+    /**
+     * <pre>
+     *一级菜单名称
+     * </pre>
+     *
+     * <code>string name = 2;</code>
+     * @return The name.
+     */
+    @java.lang.Override
+    public java.lang.String getName() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        name_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *一级菜单名称
+     * </pre>
+     *
+     * <code>string name = 2;</code>
+     * @return The bytes for name.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getNameBytes() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        name_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MENULIST_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private java.util.List<perseus.MenuOptInfoServiceClass.ModuleMenuVO> menuList_;
+    /**
+     * <pre>
+     * 二级菜单集合
+     * </pre>
+     *
+     * <code>repeated .perseus.ModuleMenuVO menuList = 3;</code>
+     */
+    @java.lang.Override
+    public java.util.List<perseus.MenuOptInfoServiceClass.ModuleMenuVO> getMenuListList() {
+      return menuList_;
+    }
+    /**
+     * <pre>
+     * 二级菜单集合
+     * </pre>
+     *
+     * <code>repeated .perseus.ModuleMenuVO menuList = 3;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends perseus.MenuOptInfoServiceClass.ModuleMenuVOOrBuilder> 
+        getMenuListOrBuilderList() {
+      return menuList_;
+    }
+    /**
+     * <pre>
+     * 二级菜单集合
+     * </pre>
+     *
+     * <code>repeated .perseus.ModuleMenuVO menuList = 3;</code>
+     */
+    @java.lang.Override
+    public int getMenuListCount() {
+      return menuList_.size();
+    }
+    /**
+     * <pre>
+     * 二级菜单集合
+     * </pre>
+     *
+     * <code>repeated .perseus.ModuleMenuVO menuList = 3;</code>
+     */
+    @java.lang.Override
+    public perseus.MenuOptInfoServiceClass.ModuleMenuVO getMenuList(int index) {
+      return menuList_.get(index);
+    }
+    /**
+     * <pre>
+     * 二级菜单集合
+     * </pre>
+     *
+     * <code>repeated .perseus.ModuleMenuVO menuList = 3;</code>
+     */
+    @java.lang.Override
+    public perseus.MenuOptInfoServiceClass.ModuleMenuVOOrBuilder getMenuListOrBuilder(
+        int index) {
+      return menuList_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, code_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, name_);
+      }
+      for (int i = 0; i < menuList_.size(); i++) {
+        output.writeMessage(3, menuList_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, code_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, name_);
+      }
+      for (int i = 0; i < menuList_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(3, menuList_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof perseus.MenuOptInfoServiceClass.ModuleVO)) {
+        return super.equals(obj);
+      }
+      perseus.MenuOptInfoServiceClass.ModuleVO other = (perseus.MenuOptInfoServiceClass.ModuleVO) obj;
+
+      if (!getCode()
+          .equals(other.getCode())) return false;
+      if (!getName()
+          .equals(other.getName())) return false;
+      if (!getMenuListList()
+          .equals(other.getMenuListList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getCode().hashCode();
+      hash = (37 * hash) + NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getName().hashCode();
+      if (getMenuListCount() > 0) {
+        hash = (37 * hash) + MENULIST_FIELD_NUMBER;
+        hash = (53 * hash) + getMenuListList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static perseus.MenuOptInfoServiceClass.ModuleVO parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.MenuOptInfoServiceClass.ModuleVO parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.MenuOptInfoServiceClass.ModuleVO parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.MenuOptInfoServiceClass.ModuleVO parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.MenuOptInfoServiceClass.ModuleVO parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.MenuOptInfoServiceClass.ModuleVO parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.MenuOptInfoServiceClass.ModuleVO parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static perseus.MenuOptInfoServiceClass.ModuleVO parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static perseus.MenuOptInfoServiceClass.ModuleVO parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static perseus.MenuOptInfoServiceClass.ModuleVO parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static perseus.MenuOptInfoServiceClass.ModuleVO parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static perseus.MenuOptInfoServiceClass.ModuleVO parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(perseus.MenuOptInfoServiceClass.ModuleVO prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code perseus.ModuleVO}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:perseus.ModuleVO)
+        perseus.MenuOptInfoServiceClass.ModuleVOOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return perseus.MenuOptInfoServiceClass.internal_static_perseus_ModuleVO_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return perseus.MenuOptInfoServiceClass.internal_static_perseus_ModuleVO_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                perseus.MenuOptInfoServiceClass.ModuleVO.class, perseus.MenuOptInfoServiceClass.ModuleVO.Builder.class);
+      }
+
+      // Construct using perseus.MenuOptInfoServiceClass.ModuleVO.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        code_ = "";
+        name_ = "";
+        if (menuListBuilder_ == null) {
+          menuList_ = java.util.Collections.emptyList();
+        } else {
+          menuList_ = null;
+          menuListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000004);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return perseus.MenuOptInfoServiceClass.internal_static_perseus_ModuleVO_descriptor;
+      }
+
+      @java.lang.Override
+      public perseus.MenuOptInfoServiceClass.ModuleVO getDefaultInstanceForType() {
+        return perseus.MenuOptInfoServiceClass.ModuleVO.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public perseus.MenuOptInfoServiceClass.ModuleVO build() {
+        perseus.MenuOptInfoServiceClass.ModuleVO result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public perseus.MenuOptInfoServiceClass.ModuleVO buildPartial() {
+        perseus.MenuOptInfoServiceClass.ModuleVO result = new perseus.MenuOptInfoServiceClass.ModuleVO(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(perseus.MenuOptInfoServiceClass.ModuleVO result) {
+        if (menuListBuilder_ == null) {
+          if (((bitField0_ & 0x00000004) != 0)) {
+            menuList_ = java.util.Collections.unmodifiableList(menuList_);
+            bitField0_ = (bitField0_ & ~0x00000004);
+          }
+          result.menuList_ = menuList_;
+        } else {
+          result.menuList_ = menuListBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(perseus.MenuOptInfoServiceClass.ModuleVO result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.code_ = code_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.name_ = name_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof perseus.MenuOptInfoServiceClass.ModuleVO) {
+          return mergeFrom((perseus.MenuOptInfoServiceClass.ModuleVO)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(perseus.MenuOptInfoServiceClass.ModuleVO other) {
+        if (other == perseus.MenuOptInfoServiceClass.ModuleVO.getDefaultInstance()) return this;
+        if (!other.getCode().isEmpty()) {
+          code_ = other.code_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getName().isEmpty()) {
+          name_ = other.name_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (menuListBuilder_ == null) {
+          if (!other.menuList_.isEmpty()) {
+            if (menuList_.isEmpty()) {
+              menuList_ = other.menuList_;
+              bitField0_ = (bitField0_ & ~0x00000004);
+            } else {
+              ensureMenuListIsMutable();
+              menuList_.addAll(other.menuList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.menuList_.isEmpty()) {
+            if (menuListBuilder_.isEmpty()) {
+              menuListBuilder_.dispose();
+              menuListBuilder_ = null;
+              menuList_ = other.menuList_;
+              bitField0_ = (bitField0_ & ~0x00000004);
+              menuListBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getMenuListFieldBuilder() : null;
+            } else {
+              menuListBuilder_.addAllMessages(other.menuList_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                code_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                name_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                perseus.MenuOptInfoServiceClass.ModuleMenuVO m =
+                    input.readMessage(
+                        perseus.MenuOptInfoServiceClass.ModuleMenuVO.parser(),
+                        extensionRegistry);
+                if (menuListBuilder_ == null) {
+                  ensureMenuListIsMutable();
+                  menuList_.add(m);
+                } else {
+                  menuListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 26
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object code_ = "";
+      /**
+       * <pre>
+       *一级菜单编码
+       * </pre>
+       *
+       * <code>string code = 1;</code>
+       * @return The code.
+       */
+      public java.lang.String getCode() {
+        java.lang.Object ref = code_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          code_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *一级菜单编码
+       * </pre>
+       *
+       * <code>string code = 1;</code>
+       * @return The bytes for code.
+       */
+      public com.google.protobuf.ByteString
+          getCodeBytes() {
+        java.lang.Object ref = code_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          code_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *一级菜单编码
+       * </pre>
+       *
+       * <code>string code = 1;</code>
+       * @param value The code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        code_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *一级菜单编码
+       * </pre>
+       *
+       * <code>string code = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCode() {
+        code_ = getDefaultInstance().getCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *一级菜单编码
+       * </pre>
+       *
+       * <code>string code = 1;</code>
+       * @param value The bytes for code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        code_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object name_ = "";
+      /**
+       * <pre>
+       *一级菜单名称
+       * </pre>
+       *
+       * <code>string name = 2;</code>
+       * @return The name.
+       */
+      public java.lang.String getName() {
+        java.lang.Object ref = name_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          name_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *一级菜单名称
+       * </pre>
+       *
+       * <code>string name = 2;</code>
+       * @return The bytes for name.
+       */
+      public com.google.protobuf.ByteString
+          getNameBytes() {
+        java.lang.Object ref = name_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          name_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *一级菜单名称
+       * </pre>
+       *
+       * <code>string name = 2;</code>
+       * @param value The name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        name_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *一级菜单名称
+       * </pre>
+       *
+       * <code>string name = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearName() {
+        name_ = getDefaultInstance().getName();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *一级菜单名称
+       * </pre>
+       *
+       * <code>string name = 2;</code>
+       * @param value The bytes for name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        name_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.util.List<perseus.MenuOptInfoServiceClass.ModuleMenuVO> menuList_ =
+        java.util.Collections.emptyList();
+      private void ensureMenuListIsMutable() {
+        if (!((bitField0_ & 0x00000004) != 0)) {
+          menuList_ = new java.util.ArrayList<perseus.MenuOptInfoServiceClass.ModuleMenuVO>(menuList_);
+          bitField0_ |= 0x00000004;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          perseus.MenuOptInfoServiceClass.ModuleMenuVO, perseus.MenuOptInfoServiceClass.ModuleMenuVO.Builder, perseus.MenuOptInfoServiceClass.ModuleMenuVOOrBuilder> menuListBuilder_;
+
+      /**
+       * <pre>
+       * 二级菜单集合
+       * </pre>
+       *
+       * <code>repeated .perseus.ModuleMenuVO menuList = 3;</code>
+       */
+      public java.util.List<perseus.MenuOptInfoServiceClass.ModuleMenuVO> getMenuListList() {
+        if (menuListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(menuList_);
+        } else {
+          return menuListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       * 二级菜单集合
+       * </pre>
+       *
+       * <code>repeated .perseus.ModuleMenuVO menuList = 3;</code>
+       */
+      public int getMenuListCount() {
+        if (menuListBuilder_ == null) {
+          return menuList_.size();
+        } else {
+          return menuListBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       * 二级菜单集合
+       * </pre>
+       *
+       * <code>repeated .perseus.ModuleMenuVO menuList = 3;</code>
+       */
+      public perseus.MenuOptInfoServiceClass.ModuleMenuVO getMenuList(int index) {
+        if (menuListBuilder_ == null) {
+          return menuList_.get(index);
+        } else {
+          return menuListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 二级菜单集合
+       * </pre>
+       *
+       * <code>repeated .perseus.ModuleMenuVO menuList = 3;</code>
+       */
+      public Builder setMenuList(
+          int index, perseus.MenuOptInfoServiceClass.ModuleMenuVO value) {
+        if (menuListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureMenuListIsMutable();
+          menuList_.set(index, value);
+          onChanged();
+        } else {
+          menuListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 二级菜单集合
+       * </pre>
+       *
+       * <code>repeated .perseus.ModuleMenuVO menuList = 3;</code>
+       */
+      public Builder setMenuList(
+          int index, perseus.MenuOptInfoServiceClass.ModuleMenuVO.Builder builderForValue) {
+        if (menuListBuilder_ == null) {
+          ensureMenuListIsMutable();
+          menuList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          menuListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 二级菜单集合
+       * </pre>
+       *
+       * <code>repeated .perseus.ModuleMenuVO menuList = 3;</code>
+       */
+      public Builder addMenuList(perseus.MenuOptInfoServiceClass.ModuleMenuVO value) {
+        if (menuListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureMenuListIsMutable();
+          menuList_.add(value);
+          onChanged();
+        } else {
+          menuListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 二级菜单集合
+       * </pre>
+       *
+       * <code>repeated .perseus.ModuleMenuVO menuList = 3;</code>
+       */
+      public Builder addMenuList(
+          int index, perseus.MenuOptInfoServiceClass.ModuleMenuVO value) {
+        if (menuListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureMenuListIsMutable();
+          menuList_.add(index, value);
+          onChanged();
+        } else {
+          menuListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 二级菜单集合
+       * </pre>
+       *
+       * <code>repeated .perseus.ModuleMenuVO menuList = 3;</code>
+       */
+      public Builder addMenuList(
+          perseus.MenuOptInfoServiceClass.ModuleMenuVO.Builder builderForValue) {
+        if (menuListBuilder_ == null) {
+          ensureMenuListIsMutable();
+          menuList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          menuListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 二级菜单集合
+       * </pre>
+       *
+       * <code>repeated .perseus.ModuleMenuVO menuList = 3;</code>
+       */
+      public Builder addMenuList(
+          int index, perseus.MenuOptInfoServiceClass.ModuleMenuVO.Builder builderForValue) {
+        if (menuListBuilder_ == null) {
+          ensureMenuListIsMutable();
+          menuList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          menuListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 二级菜单集合
+       * </pre>
+       *
+       * <code>repeated .perseus.ModuleMenuVO menuList = 3;</code>
+       */
+      public Builder addAllMenuList(
+          java.lang.Iterable<? extends perseus.MenuOptInfoServiceClass.ModuleMenuVO> values) {
+        if (menuListBuilder_ == null) {
+          ensureMenuListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, menuList_);
+          onChanged();
+        } else {
+          menuListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 二级菜单集合
+       * </pre>
+       *
+       * <code>repeated .perseus.ModuleMenuVO menuList = 3;</code>
+       */
+      public Builder clearMenuList() {
+        if (menuListBuilder_ == null) {
+          menuList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000004);
+          onChanged();
+        } else {
+          menuListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 二级菜单集合
+       * </pre>
+       *
+       * <code>repeated .perseus.ModuleMenuVO menuList = 3;</code>
+       */
+      public Builder removeMenuList(int index) {
+        if (menuListBuilder_ == null) {
+          ensureMenuListIsMutable();
+          menuList_.remove(index);
+          onChanged();
+        } else {
+          menuListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 二级菜单集合
+       * </pre>
+       *
+       * <code>repeated .perseus.ModuleMenuVO menuList = 3;</code>
+       */
+      public perseus.MenuOptInfoServiceClass.ModuleMenuVO.Builder getMenuListBuilder(
+          int index) {
+        return getMenuListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 二级菜单集合
+       * </pre>
+       *
+       * <code>repeated .perseus.ModuleMenuVO menuList = 3;</code>
+       */
+      public perseus.MenuOptInfoServiceClass.ModuleMenuVOOrBuilder getMenuListOrBuilder(
+          int index) {
+        if (menuListBuilder_ == null) {
+          return menuList_.get(index);  } else {
+          return menuListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 二级菜单集合
+       * </pre>
+       *
+       * <code>repeated .perseus.ModuleMenuVO menuList = 3;</code>
+       */
+      public java.util.List<? extends perseus.MenuOptInfoServiceClass.ModuleMenuVOOrBuilder> 
+           getMenuListOrBuilderList() {
+        if (menuListBuilder_ != null) {
+          return menuListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(menuList_);
+        }
+      }
+      /**
+       * <pre>
+       * 二级菜单集合
+       * </pre>
+       *
+       * <code>repeated .perseus.ModuleMenuVO menuList = 3;</code>
+       */
+      public perseus.MenuOptInfoServiceClass.ModuleMenuVO.Builder addMenuListBuilder() {
+        return getMenuListFieldBuilder().addBuilder(
+            perseus.MenuOptInfoServiceClass.ModuleMenuVO.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 二级菜单集合
+       * </pre>
+       *
+       * <code>repeated .perseus.ModuleMenuVO menuList = 3;</code>
+       */
+      public perseus.MenuOptInfoServiceClass.ModuleMenuVO.Builder addMenuListBuilder(
+          int index) {
+        return getMenuListFieldBuilder().addBuilder(
+            index, perseus.MenuOptInfoServiceClass.ModuleMenuVO.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 二级菜单集合
+       * </pre>
+       *
+       * <code>repeated .perseus.ModuleMenuVO menuList = 3;</code>
+       */
+      public java.util.List<perseus.MenuOptInfoServiceClass.ModuleMenuVO.Builder> 
+           getMenuListBuilderList() {
+        return getMenuListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          perseus.MenuOptInfoServiceClass.ModuleMenuVO, perseus.MenuOptInfoServiceClass.ModuleMenuVO.Builder, perseus.MenuOptInfoServiceClass.ModuleMenuVOOrBuilder> 
+          getMenuListFieldBuilder() {
+        if (menuListBuilder_ == null) {
+          menuListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              perseus.MenuOptInfoServiceClass.ModuleMenuVO, perseus.MenuOptInfoServiceClass.ModuleMenuVO.Builder, perseus.MenuOptInfoServiceClass.ModuleMenuVOOrBuilder>(
+                  menuList_,
+                  ((bitField0_ & 0x00000004) != 0),
+                  getParentForChildren(),
+                  isClean());
+          menuList_ = null;
+        }
+        return menuListBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:perseus.ModuleVO)
+    }
+
+    // @@protoc_insertion_point(class_scope:perseus.ModuleVO)
+    private static final perseus.MenuOptInfoServiceClass.ModuleVO DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new perseus.MenuOptInfoServiceClass.ModuleVO();
+    }
+
+    public static perseus.MenuOptInfoServiceClass.ModuleVO getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<ModuleVO>
+        PARSER = new com.google.protobuf.AbstractParser<ModuleVO>() {
+      @java.lang.Override
+      public ModuleVO parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<ModuleVO> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<ModuleVO> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public perseus.MenuOptInfoServiceClass.ModuleVO getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface ModuleMenuVOOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:perseus.ModuleMenuVO)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     *二级菜单编码
+     * </pre>
+     *
+     * <code>string menuCode = 1;</code>
+     * @return The menuCode.
+     */
+    java.lang.String getMenuCode();
+    /**
+     * <pre>
+     *二级菜单编码
+     * </pre>
+     *
+     * <code>string menuCode = 1;</code>
+     * @return The bytes for menuCode.
+     */
+    com.google.protobuf.ByteString
+        getMenuCodeBytes();
+
+    /**
+     * <pre>
+     *二级级菜单名称
+     * </pre>
+     *
+     * <code>string menuName = 2;</code>
+     * @return The menuName.
+     */
+    java.lang.String getMenuName();
+    /**
+     * <pre>
+     *二级级菜单名称
+     * </pre>
+     *
+     * <code>string menuName = 2;</code>
+     * @return The bytes for menuName.
+     */
+    com.google.protobuf.ByteString
+        getMenuNameBytes();
+
+    /**
+     * <pre>
+     *功能操作项目 集合
+     * </pre>
+     *
+     * <code>repeated .perseus.menuOptListQueryResponseResult optList = 3;</code>
+     */
+    java.util.List<perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult> 
+        getOptListList();
+    /**
+     * <pre>
+     *功能操作项目 集合
+     * </pre>
+     *
+     * <code>repeated .perseus.menuOptListQueryResponseResult optList = 3;</code>
+     */
+    perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult getOptList(int index);
+    /**
+     * <pre>
+     *功能操作项目 集合
+     * </pre>
+     *
+     * <code>repeated .perseus.menuOptListQueryResponseResult optList = 3;</code>
+     */
+    int getOptListCount();
+    /**
+     * <pre>
+     *功能操作项目 集合
+     * </pre>
+     *
+     * <code>repeated .perseus.menuOptListQueryResponseResult optList = 3;</code>
+     */
+    java.util.List<? extends perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResultOrBuilder> 
+        getOptListOrBuilderList();
+    /**
+     * <pre>
+     *功能操作项目 集合
+     * </pre>
+     *
+     * <code>repeated .perseus.menuOptListQueryResponseResult optList = 3;</code>
+     */
+    perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResultOrBuilder getOptListOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code perseus.ModuleMenuVO}
+   */
+  public static final class ModuleMenuVO extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:perseus.ModuleMenuVO)
+      ModuleMenuVOOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use ModuleMenuVO.newBuilder() to construct.
+    private ModuleMenuVO(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private ModuleMenuVO() {
+      menuCode_ = "";
+      menuName_ = "";
+      optList_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new ModuleMenuVO();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return perseus.MenuOptInfoServiceClass.internal_static_perseus_ModuleMenuVO_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return perseus.MenuOptInfoServiceClass.internal_static_perseus_ModuleMenuVO_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              perseus.MenuOptInfoServiceClass.ModuleMenuVO.class, perseus.MenuOptInfoServiceClass.ModuleMenuVO.Builder.class);
+    }
+
+    public static final int MENUCODE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object menuCode_ = "";
+    /**
+     * <pre>
+     *二级菜单编码
+     * </pre>
+     *
+     * <code>string menuCode = 1;</code>
+     * @return The menuCode.
+     */
+    @java.lang.Override
+    public java.lang.String getMenuCode() {
+      java.lang.Object ref = menuCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        menuCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *二级菜单编码
+     * </pre>
+     *
+     * <code>string menuCode = 1;</code>
+     * @return The bytes for menuCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMenuCodeBytes() {
+      java.lang.Object ref = menuCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        menuCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MENUNAME_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object menuName_ = "";
+    /**
+     * <pre>
+     *二级级菜单名称
+     * </pre>
+     *
+     * <code>string menuName = 2;</code>
+     * @return The menuName.
+     */
+    @java.lang.Override
+    public java.lang.String getMenuName() {
+      java.lang.Object ref = menuName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        menuName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *二级级菜单名称
+     * </pre>
+     *
+     * <code>string menuName = 2;</code>
+     * @return The bytes for menuName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMenuNameBytes() {
+      java.lang.Object ref = menuName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        menuName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int OPTLIST_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private java.util.List<perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult> optList_;
+    /**
+     * <pre>
+     *功能操作项目 集合
+     * </pre>
+     *
+     * <code>repeated .perseus.menuOptListQueryResponseResult optList = 3;</code>
+     */
+    @java.lang.Override
+    public java.util.List<perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult> getOptListList() {
+      return optList_;
+    }
+    /**
+     * <pre>
+     *功能操作项目 集合
+     * </pre>
+     *
+     * <code>repeated .perseus.menuOptListQueryResponseResult optList = 3;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResultOrBuilder> 
+        getOptListOrBuilderList() {
+      return optList_;
+    }
+    /**
+     * <pre>
+     *功能操作项目 集合
+     * </pre>
+     *
+     * <code>repeated .perseus.menuOptListQueryResponseResult optList = 3;</code>
+     */
+    @java.lang.Override
+    public int getOptListCount() {
+      return optList_.size();
+    }
+    /**
+     * <pre>
+     *功能操作项目 集合
+     * </pre>
+     *
+     * <code>repeated .perseus.menuOptListQueryResponseResult optList = 3;</code>
+     */
+    @java.lang.Override
+    public perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult getOptList(int index) {
+      return optList_.get(index);
+    }
+    /**
+     * <pre>
+     *功能操作项目 集合
+     * </pre>
+     *
+     * <code>repeated .perseus.menuOptListQueryResponseResult optList = 3;</code>
+     */
+    @java.lang.Override
+    public perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResultOrBuilder getOptListOrBuilder(
+        int index) {
+      return optList_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(menuCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, menuCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(menuName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, menuName_);
+      }
+      for (int i = 0; i < optList_.size(); i++) {
+        output.writeMessage(3, optList_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(menuCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, menuCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(menuName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, menuName_);
+      }
+      for (int i = 0; i < optList_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(3, optList_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof perseus.MenuOptInfoServiceClass.ModuleMenuVO)) {
+        return super.equals(obj);
+      }
+      perseus.MenuOptInfoServiceClass.ModuleMenuVO other = (perseus.MenuOptInfoServiceClass.ModuleMenuVO) obj;
+
+      if (!getMenuCode()
+          .equals(other.getMenuCode())) return false;
+      if (!getMenuName()
+          .equals(other.getMenuName())) return false;
+      if (!getOptListList()
+          .equals(other.getOptListList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + MENUCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getMenuCode().hashCode();
+      hash = (37 * hash) + MENUNAME_FIELD_NUMBER;
+      hash = (53 * hash) + getMenuName().hashCode();
+      if (getOptListCount() > 0) {
+        hash = (37 * hash) + OPTLIST_FIELD_NUMBER;
+        hash = (53 * hash) + getOptListList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static perseus.MenuOptInfoServiceClass.ModuleMenuVO parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.MenuOptInfoServiceClass.ModuleMenuVO parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.MenuOptInfoServiceClass.ModuleMenuVO parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.MenuOptInfoServiceClass.ModuleMenuVO parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.MenuOptInfoServiceClass.ModuleMenuVO parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.MenuOptInfoServiceClass.ModuleMenuVO parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.MenuOptInfoServiceClass.ModuleMenuVO parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static perseus.MenuOptInfoServiceClass.ModuleMenuVO parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static perseus.MenuOptInfoServiceClass.ModuleMenuVO parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static perseus.MenuOptInfoServiceClass.ModuleMenuVO parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static perseus.MenuOptInfoServiceClass.ModuleMenuVO parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static perseus.MenuOptInfoServiceClass.ModuleMenuVO parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(perseus.MenuOptInfoServiceClass.ModuleMenuVO prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code perseus.ModuleMenuVO}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:perseus.ModuleMenuVO)
+        perseus.MenuOptInfoServiceClass.ModuleMenuVOOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return perseus.MenuOptInfoServiceClass.internal_static_perseus_ModuleMenuVO_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return perseus.MenuOptInfoServiceClass.internal_static_perseus_ModuleMenuVO_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                perseus.MenuOptInfoServiceClass.ModuleMenuVO.class, perseus.MenuOptInfoServiceClass.ModuleMenuVO.Builder.class);
+      }
+
+      // Construct using perseus.MenuOptInfoServiceClass.ModuleMenuVO.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        menuCode_ = "";
+        menuName_ = "";
+        if (optListBuilder_ == null) {
+          optList_ = java.util.Collections.emptyList();
+        } else {
+          optList_ = null;
+          optListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000004);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return perseus.MenuOptInfoServiceClass.internal_static_perseus_ModuleMenuVO_descriptor;
+      }
+
+      @java.lang.Override
+      public perseus.MenuOptInfoServiceClass.ModuleMenuVO getDefaultInstanceForType() {
+        return perseus.MenuOptInfoServiceClass.ModuleMenuVO.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public perseus.MenuOptInfoServiceClass.ModuleMenuVO build() {
+        perseus.MenuOptInfoServiceClass.ModuleMenuVO result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public perseus.MenuOptInfoServiceClass.ModuleMenuVO buildPartial() {
+        perseus.MenuOptInfoServiceClass.ModuleMenuVO result = new perseus.MenuOptInfoServiceClass.ModuleMenuVO(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(perseus.MenuOptInfoServiceClass.ModuleMenuVO result) {
+        if (optListBuilder_ == null) {
+          if (((bitField0_ & 0x00000004) != 0)) {
+            optList_ = java.util.Collections.unmodifiableList(optList_);
+            bitField0_ = (bitField0_ & ~0x00000004);
+          }
+          result.optList_ = optList_;
+        } else {
+          result.optList_ = optListBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(perseus.MenuOptInfoServiceClass.ModuleMenuVO result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.menuCode_ = menuCode_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.menuName_ = menuName_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof perseus.MenuOptInfoServiceClass.ModuleMenuVO) {
+          return mergeFrom((perseus.MenuOptInfoServiceClass.ModuleMenuVO)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(perseus.MenuOptInfoServiceClass.ModuleMenuVO other) {
+        if (other == perseus.MenuOptInfoServiceClass.ModuleMenuVO.getDefaultInstance()) return this;
+        if (!other.getMenuCode().isEmpty()) {
+          menuCode_ = other.menuCode_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getMenuName().isEmpty()) {
+          menuName_ = other.menuName_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (optListBuilder_ == null) {
+          if (!other.optList_.isEmpty()) {
+            if (optList_.isEmpty()) {
+              optList_ = other.optList_;
+              bitField0_ = (bitField0_ & ~0x00000004);
+            } else {
+              ensureOptListIsMutable();
+              optList_.addAll(other.optList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.optList_.isEmpty()) {
+            if (optListBuilder_.isEmpty()) {
+              optListBuilder_.dispose();
+              optListBuilder_ = null;
+              optList_ = other.optList_;
+              bitField0_ = (bitField0_ & ~0x00000004);
+              optListBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getOptListFieldBuilder() : null;
+            } else {
+              optListBuilder_.addAllMessages(other.optList_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                menuCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                menuName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult m =
+                    input.readMessage(
+                        perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult.parser(),
+                        extensionRegistry);
+                if (optListBuilder_ == null) {
+                  ensureOptListIsMutable();
+                  optList_.add(m);
+                } else {
+                  optListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 26
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object menuCode_ = "";
+      /**
+       * <pre>
+       *二级菜单编码
+       * </pre>
+       *
+       * <code>string menuCode = 1;</code>
+       * @return The menuCode.
+       */
+      public java.lang.String getMenuCode() {
+        java.lang.Object ref = menuCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          menuCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *二级菜单编码
+       * </pre>
+       *
+       * <code>string menuCode = 1;</code>
+       * @return The bytes for menuCode.
+       */
+      public com.google.protobuf.ByteString
+          getMenuCodeBytes() {
+        java.lang.Object ref = menuCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          menuCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *二级菜单编码
+       * </pre>
+       *
+       * <code>string menuCode = 1;</code>
+       * @param value The menuCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMenuCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        menuCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *二级菜单编码
+       * </pre>
+       *
+       * <code>string menuCode = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMenuCode() {
+        menuCode_ = getDefaultInstance().getMenuCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *二级菜单编码
+       * </pre>
+       *
+       * <code>string menuCode = 1;</code>
+       * @param value The bytes for menuCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMenuCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        menuCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object menuName_ = "";
+      /**
+       * <pre>
+       *二级级菜单名称
+       * </pre>
+       *
+       * <code>string menuName = 2;</code>
+       * @return The menuName.
+       */
+      public java.lang.String getMenuName() {
+        java.lang.Object ref = menuName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          menuName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *二级级菜单名称
+       * </pre>
+       *
+       * <code>string menuName = 2;</code>
+       * @return The bytes for menuName.
+       */
+      public com.google.protobuf.ByteString
+          getMenuNameBytes() {
+        java.lang.Object ref = menuName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          menuName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *二级级菜单名称
+       * </pre>
+       *
+       * <code>string menuName = 2;</code>
+       * @param value The menuName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMenuName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        menuName_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *二级级菜单名称
+       * </pre>
+       *
+       * <code>string menuName = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMenuName() {
+        menuName_ = getDefaultInstance().getMenuName();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *二级级菜单名称
+       * </pre>
+       *
+       * <code>string menuName = 2;</code>
+       * @param value The bytes for menuName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMenuNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        menuName_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.util.List<perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult> optList_ =
+        java.util.Collections.emptyList();
+      private void ensureOptListIsMutable() {
+        if (!((bitField0_ & 0x00000004) != 0)) {
+          optList_ = new java.util.ArrayList<perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult>(optList_);
+          bitField0_ |= 0x00000004;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult, perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult.Builder, perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResultOrBuilder> optListBuilder_;
+
+      /**
+       * <pre>
+       *功能操作项目 集合
+       * </pre>
+       *
+       * <code>repeated .perseus.menuOptListQueryResponseResult optList = 3;</code>
+       */
+      public java.util.List<perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult> getOptListList() {
+        if (optListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(optList_);
+        } else {
+          return optListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       *功能操作项目 集合
+       * </pre>
+       *
+       * <code>repeated .perseus.menuOptListQueryResponseResult optList = 3;</code>
+       */
+      public int getOptListCount() {
+        if (optListBuilder_ == null) {
+          return optList_.size();
+        } else {
+          return optListBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       *功能操作项目 集合
+       * </pre>
+       *
+       * <code>repeated .perseus.menuOptListQueryResponseResult optList = 3;</code>
+       */
+      public perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult getOptList(int index) {
+        if (optListBuilder_ == null) {
+          return optList_.get(index);
+        } else {
+          return optListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       *功能操作项目 集合
+       * </pre>
+       *
+       * <code>repeated .perseus.menuOptListQueryResponseResult optList = 3;</code>
+       */
+      public Builder setOptList(
+          int index, perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult value) {
+        if (optListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureOptListIsMutable();
+          optList_.set(index, value);
+          onChanged();
+        } else {
+          optListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *功能操作项目 集合
+       * </pre>
+       *
+       * <code>repeated .perseus.menuOptListQueryResponseResult optList = 3;</code>
+       */
+      public Builder setOptList(
+          int index, perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult.Builder builderForValue) {
+        if (optListBuilder_ == null) {
+          ensureOptListIsMutable();
+          optList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          optListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *功能操作项目 集合
+       * </pre>
+       *
+       * <code>repeated .perseus.menuOptListQueryResponseResult optList = 3;</code>
+       */
+      public Builder addOptList(perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult value) {
+        if (optListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureOptListIsMutable();
+          optList_.add(value);
+          onChanged();
+        } else {
+          optListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *功能操作项目 集合
+       * </pre>
+       *
+       * <code>repeated .perseus.menuOptListQueryResponseResult optList = 3;</code>
+       */
+      public Builder addOptList(
+          int index, perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult value) {
+        if (optListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureOptListIsMutable();
+          optList_.add(index, value);
+          onChanged();
+        } else {
+          optListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *功能操作项目 集合
+       * </pre>
+       *
+       * <code>repeated .perseus.menuOptListQueryResponseResult optList = 3;</code>
+       */
+      public Builder addOptList(
+          perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult.Builder builderForValue) {
+        if (optListBuilder_ == null) {
+          ensureOptListIsMutable();
+          optList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          optListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *功能操作项目 集合
+       * </pre>
+       *
+       * <code>repeated .perseus.menuOptListQueryResponseResult optList = 3;</code>
+       */
+      public Builder addOptList(
+          int index, perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult.Builder builderForValue) {
+        if (optListBuilder_ == null) {
+          ensureOptListIsMutable();
+          optList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          optListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *功能操作项目 集合
+       * </pre>
+       *
+       * <code>repeated .perseus.menuOptListQueryResponseResult optList = 3;</code>
+       */
+      public Builder addAllOptList(
+          java.lang.Iterable<? extends perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult> values) {
+        if (optListBuilder_ == null) {
+          ensureOptListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, optList_);
+          onChanged();
+        } else {
+          optListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *功能操作项目 集合
+       * </pre>
+       *
+       * <code>repeated .perseus.menuOptListQueryResponseResult optList = 3;</code>
+       */
+      public Builder clearOptList() {
+        if (optListBuilder_ == null) {
+          optList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000004);
+          onChanged();
+        } else {
+          optListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *功能操作项目 集合
+       * </pre>
+       *
+       * <code>repeated .perseus.menuOptListQueryResponseResult optList = 3;</code>
+       */
+      public Builder removeOptList(int index) {
+        if (optListBuilder_ == null) {
+          ensureOptListIsMutable();
+          optList_.remove(index);
+          onChanged();
+        } else {
+          optListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *功能操作项目 集合
+       * </pre>
+       *
+       * <code>repeated .perseus.menuOptListQueryResponseResult optList = 3;</code>
+       */
+      public perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult.Builder getOptListBuilder(
+          int index) {
+        return getOptListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       *功能操作项目 集合
+       * </pre>
+       *
+       * <code>repeated .perseus.menuOptListQueryResponseResult optList = 3;</code>
+       */
+      public perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResultOrBuilder getOptListOrBuilder(
+          int index) {
+        if (optListBuilder_ == null) {
+          return optList_.get(index);  } else {
+          return optListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       *功能操作项目 集合
+       * </pre>
+       *
+       * <code>repeated .perseus.menuOptListQueryResponseResult optList = 3;</code>
+       */
+      public java.util.List<? extends perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResultOrBuilder> 
+           getOptListOrBuilderList() {
+        if (optListBuilder_ != null) {
+          return optListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(optList_);
+        }
+      }
+      /**
+       * <pre>
+       *功能操作项目 集合
+       * </pre>
+       *
+       * <code>repeated .perseus.menuOptListQueryResponseResult optList = 3;</code>
+       */
+      public perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult.Builder addOptListBuilder() {
+        return getOptListFieldBuilder().addBuilder(
+            perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *功能操作项目 集合
+       * </pre>
+       *
+       * <code>repeated .perseus.menuOptListQueryResponseResult optList = 3;</code>
+       */
+      public perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult.Builder addOptListBuilder(
+          int index) {
+        return getOptListFieldBuilder().addBuilder(
+            index, perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *功能操作项目 集合
+       * </pre>
+       *
+       * <code>repeated .perseus.menuOptListQueryResponseResult optList = 3;</code>
+       */
+      public java.util.List<perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult.Builder> 
+           getOptListBuilderList() {
+        return getOptListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult, perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult.Builder, perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResultOrBuilder> 
+          getOptListFieldBuilder() {
+        if (optListBuilder_ == null) {
+          optListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult, perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResult.Builder, perseus.MenuOptInfoServiceClass.menuOptListQueryResponseResultOrBuilder>(
+                  optList_,
+                  ((bitField0_ & 0x00000004) != 0),
+                  getParentForChildren(),
+                  isClean());
+          optList_ = null;
+        }
+        return optListBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:perseus.ModuleMenuVO)
+    }
+
+    // @@protoc_insertion_point(class_scope:perseus.ModuleMenuVO)
+    private static final perseus.MenuOptInfoServiceClass.ModuleMenuVO DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new perseus.MenuOptInfoServiceClass.ModuleMenuVO();
+    }
+
+    public static perseus.MenuOptInfoServiceClass.ModuleMenuVO getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<ModuleMenuVO>
+        PARSER = new com.google.protobuf.AbstractParser<ModuleMenuVO>() {
+      @java.lang.Override
+      public ModuleMenuVO parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<ModuleMenuVO> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<ModuleMenuVO> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public perseus.MenuOptInfoServiceClass.ModuleMenuVO getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -2453,6 +6153,16 @@ public final class MenuOptInfoServiceClass {
   }
 
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_perseus_mechanismQuery_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_perseus_mechanismQuery_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_perseus_mechanismQueryResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_perseus_mechanismQueryResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_perseus_menuOptListQuery_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -2462,6 +6172,16 @@ public final class MenuOptInfoServiceClass {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_perseus_menuOptListQueryResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_perseus_ModuleVO_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_perseus_ModuleVO_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_perseus_ModuleMenuVO_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_perseus_ModuleMenuVO_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_perseus_menuOptListQueryResponseResult_descriptor;
   private static final 
@@ -2479,18 +6199,27 @@ public final class MenuOptInfoServiceClass {
       "\n perseus/MenuOptInfoService.proto\022\007pers" +
       "eus\032\034google/api/annotations.proto\032\033googl" +
       "e/protobuf/empty.proto\032\036google/protobuf/" +
-      "wrappers.proto\"D\n\020menuOptListQuery\022\025\n\rme" +
-      "chanismCode\030\003 \001(\t\022\031\n\021mechanismMenuCode\030\004" +
-      " \001(\t\"R\n\030menuOptListQueryResponse\0226\n\005item" +
-      "s\030\001 \003(\0132\'.perseus.menuOptListQueryRespon" +
-      "seResult\"H\n\036menuOptListQueryResponseResu" +
-      "lt\022\022\n\nbuttonCode\030\001 \001(\t\022\022\n\nbuttonName\030\002 \001" +
-      "(\t2|\n\022MenuOptInfoService\022f\n\013menuOptList\022" +
-      "\031.perseus.menuOptListQuery\032!.perseus.men" +
-      "uOptListQueryResponse\"\031\202\323\344\223\002\023\022\021/v1/menu/" +
-      "opt/listBM\n\007perseusB\027MenuOptInfoServiceC" +
-      "lassZ)gitlab.yzygs.com/physician/idl/go/" +
-      "perseusb\006proto3"
+      "wrappers.proto\"\'\n\016mechanismQuery\022\025\n\rmech" +
+      "anismCode\030\003 \001(\t\"/\n\026mechanismQueryRespons" +
+      "e\022\025\n\rmechanismCode\030\003 \001(\t\"D\n\020menuOptListQ" +
+      "uery\022\025\n\rmechanismCode\030\003 \001(\t\022\031\n\021mechanism" +
+      "MenuCode\030\004 \001(\t\"A\n\030menuOptListQueryRespon" +
+      "se\022%\n\nmoduleList\030\001 \003(\0132\021.perseus.ModuleV" +
+      "O\"O\n\010ModuleVO\022\014\n\004code\030\001 \001(\t\022\014\n\004name\030\002 \001(" +
+      "\t\022\'\n\010menuList\030\003 \003(\0132\025.perseus.ModuleMenu" +
+      "VO\"l\n\014ModuleMenuVO\022\020\n\010menuCode\030\001 \001(\t\022\020\n\010" +
+      "menuName\030\002 \001(\t\0228\n\007optList\030\003 \003(\0132\'.perseu" +
+      "s.menuOptListQueryResponseResult\"H\n\036menu" +
+      "OptListQueryResponseResult\022\022\n\nbuttonCode" +
+      "\030\001 \001(\t\022\022\n\nbuttonName\030\002 \001(\t2\356\001\n\022MenuOptIn" +
+      "foService\022p\n\021mechanismMenuList\022\027.perseus" +
+      ".mechanismQuery\032!.perseus.menuOptListQue" +
+      "ryResponse\"\037\202\323\344\223\002\031\022\027/v1/mechanism/menu/l" +
+      "ist\022f\n\013menuOptList\022\031.perseus.menuOptList" +
+      "Query\032!.perseus.menuOptListQueryResponse" +
+      "\"\031\202\323\344\223\002\023\022\021/v1/menu/opt/listBM\n\007perseusB\027" +
+      "MenuOptInfoServiceClassZ)gitlab.yzygs.co" +
+      "m/physician/idl/go/perseusb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -2499,20 +6228,44 @@ public final class MenuOptInfoServiceClass {
           com.google.protobuf.EmptyProto.getDescriptor(),
           com.google.protobuf.WrappersProto.getDescriptor(),
         });
-    internal_static_perseus_menuOptListQuery_descriptor =
+    internal_static_perseus_mechanismQuery_descriptor =
       getDescriptor().getMessageTypes().get(0);
+    internal_static_perseus_mechanismQuery_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_perseus_mechanismQuery_descriptor,
+        new java.lang.String[] { "MechanismCode", });
+    internal_static_perseus_mechanismQueryResponse_descriptor =
+      getDescriptor().getMessageTypes().get(1);
+    internal_static_perseus_mechanismQueryResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_perseus_mechanismQueryResponse_descriptor,
+        new java.lang.String[] { "MechanismCode", });
+    internal_static_perseus_menuOptListQuery_descriptor =
+      getDescriptor().getMessageTypes().get(2);
     internal_static_perseus_menuOptListQuery_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_menuOptListQuery_descriptor,
         new java.lang.String[] { "MechanismCode", "MechanismMenuCode", });
     internal_static_perseus_menuOptListQueryResponse_descriptor =
-      getDescriptor().getMessageTypes().get(1);
+      getDescriptor().getMessageTypes().get(3);
     internal_static_perseus_menuOptListQueryResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_menuOptListQueryResponse_descriptor,
-        new java.lang.String[] { "Items", });
+        new java.lang.String[] { "ModuleList", });
+    internal_static_perseus_ModuleVO_descriptor =
+      getDescriptor().getMessageTypes().get(4);
+    internal_static_perseus_ModuleVO_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_perseus_ModuleVO_descriptor,
+        new java.lang.String[] { "Code", "Name", "MenuList", });
+    internal_static_perseus_ModuleMenuVO_descriptor =
+      getDescriptor().getMessageTypes().get(5);
+    internal_static_perseus_ModuleMenuVO_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_perseus_ModuleMenuVO_descriptor,
+        new java.lang.String[] { "MenuCode", "MenuName", "OptList", });
     internal_static_perseus_menuOptListQueryResponseResult_descriptor =
-      getDescriptor().getMessageTypes().get(2);
+      getDescriptor().getMessageTypes().get(6);
     internal_static_perseus_menuOptListQueryResponseResult_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_menuOptListQueryResponseResult_descriptor,

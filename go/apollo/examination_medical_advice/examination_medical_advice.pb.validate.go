@@ -683,7 +683,6 @@ var _ interface {
 	ErrorName() string
 } = GetRequestValidationError{}
 
-<<<<<<< HEAD
 // Validate checks the field values on CheckID with the rules defined in the
 // proto definition for this message. If any rules are violated, the first
 // error encountered is returned, or nil if there are no violations.
@@ -699,70 +698,27 @@ func (m *CheckID) ValidateAll() error {
 }
 
 func (m *CheckID) validate(all bool) error {
-=======
-// Validate checks the field values on InspectionSite with the rules defined in
-// the proto definition for this message. If any rules are violated, the first
-// error encountered is returned, or nil if there are no violations.
-func (m *InspectionSite) Validate() error {
-	return m.validate(false)
-}
-
-// ValidateAll checks the field values on InspectionSite with the rules defined
-// in the proto definition for this message. If any rules are violated, the
-// result is a list of violation errors wrapped in InspectionSiteMultiError,
-// or nil if none found.
-func (m *InspectionSite) ValidateAll() error {
-	return m.validate(true)
-}
-
-func (m *InspectionSite) validate(all bool) error {
->>>>>>> 1938d0a502725c7f09ef2021d45af3d31a5f185e
 	if m == nil {
 		return nil
 	}
 
 	var errors []error
 
-<<<<<<< HEAD
 	// no validation rules for CheckId
 
 	if len(errors) > 0 {
 		return CheckIDMultiError(errors)
-=======
-	// no validation rules for Id
-
-	// no validation rules for Site
-
-	// no validation rules for Creator
-
-	// no validation rules for CreateTime
-
-	// no validation rules for UpdateTime
-
-	if len(errors) > 0 {
-		return InspectionSiteMultiError(errors)
->>>>>>> 1938d0a502725c7f09ef2021d45af3d31a5f185e
 	}
 
 	return nil
 }
 
-<<<<<<< HEAD
 // CheckIDMultiError is an error wrapping multiple validation errors returned
 // by CheckID.ValidateAll() if the designated constraints aren't met.
 type CheckIDMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
 func (m CheckIDMultiError) Error() string {
-=======
-// InspectionSiteMultiError is an error wrapping multiple validation errors
-// returned by InspectionSite.ValidateAll() if the designated constraints
-// aren't met.
-type InspectionSiteMultiError []error
-
-// Error returns a concatenation of all the error messages it wraps.
-func (m InspectionSiteMultiError) Error() string {
->>>>>>> 1938d0a502725c7f09ef2021d45af3d31a5f185e
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -771,19 +727,11 @@ func (m InspectionSiteMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-<<<<<<< HEAD
 func (m CheckIDMultiError) AllErrors() []error { return m }
 
 // CheckIDValidationError is the validation error returned by CheckID.Validate
 // if the designated constraints aren't met.
 type CheckIDValidationError struct {
-=======
-func (m InspectionSiteMultiError) AllErrors() []error { return m }
-
-// InspectionSiteValidationError is the validation error returned by
-// InspectionSite.Validate if the designated constraints aren't met.
-type InspectionSiteValidationError struct {
->>>>>>> 1938d0a502725c7f09ef2021d45af3d31a5f185e
 	field  string
 	reason string
 	cause  error
@@ -791,7 +739,6 @@ type InspectionSiteValidationError struct {
 }
 
 // Field function returns field value.
-<<<<<<< HEAD
 func (e CheckIDValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
@@ -808,7 +755,100 @@ func (e CheckIDValidationError) ErrorName() string { return "CheckIDValidationEr
 
 // Error satisfies the builtin error interface
 func (e CheckIDValidationError) Error() string {
-=======
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCheckID.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CheckIDValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CheckIDValidationError{}
+
+// Validate checks the field values on InspectionSite with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *InspectionSite) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on InspectionSite with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in InspectionSiteMultiError,
+// or nil if none found.
+func (m *InspectionSite) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *InspectionSite) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for Site
+
+	// no validation rules for Creator
+
+	// no validation rules for CreateTime
+
+	// no validation rules for UpdateTime
+
+	if len(errors) > 0 {
+		return InspectionSiteMultiError(errors)
+	}
+
+	return nil
+}
+
+// InspectionSiteMultiError is an error wrapping multiple validation errors
+// returned by InspectionSite.ValidateAll() if the designated constraints
+// aren't met.
+type InspectionSiteMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m InspectionSiteMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m InspectionSiteMultiError) AllErrors() []error { return m }
+
+// InspectionSiteValidationError is the validation error returned by
+// InspectionSite.Validate if the designated constraints aren't met.
+type InspectionSiteValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
 func (e InspectionSiteValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
@@ -1065,7 +1105,6 @@ func (e GetSiteListRequestValidationError) ErrorName() string {
 
 // Error satisfies the builtin error interface
 func (e GetSiteListRequestValidationError) Error() string {
->>>>>>> 1938d0a502725c7f09ef2021d45af3d31a5f185e
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -1077,22 +1116,14 @@ func (e GetSiteListRequestValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-<<<<<<< HEAD
-		"invalid %sCheckID.%s: %s%s",
-=======
 		"invalid %sGetSiteListRequest.%s: %s%s",
->>>>>>> 1938d0a502725c7f09ef2021d45af3d31a5f185e
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-<<<<<<< HEAD
-var _ error = CheckIDValidationError{}
-=======
 var _ error = GetSiteListRequestValidationError{}
->>>>>>> 1938d0a502725c7f09ef2021d45af3d31a5f185e
 
 var _ interface {
 	Field() string
@@ -1100,8 +1131,4 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-<<<<<<< HEAD
-} = CheckIDValidationError{}
-=======
 } = GetSiteListRequestValidationError{}
->>>>>>> 1938d0a502725c7f09ef2021d45af3d31a5f185e

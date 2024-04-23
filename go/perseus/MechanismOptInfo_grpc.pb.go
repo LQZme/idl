@@ -25,6 +25,10 @@ const _ = grpc.SupportPackageIsVersion7
 type MechanismOptInfoServiceClient interface {
 	// 机构模块初始化
 	Init(ctx context.Context, in *MechanismOptInfoInit, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 机构菜单分页
+	MechanismMenuPage(ctx context.Context, in *MechanismMenuInfoPageQuery, opts ...grpc.CallOption) (*MechanismMenuInfoPageResponse, error)
+	// 机构菜单批量保存
+	MechanismMenuModify(ctx context.Context, in *MechanismMenuModifyBody, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 机构模块分页
 	MechanismOptPage(ctx context.Context, in *MechanismOptInfoPageQuery, opts ...grpc.CallOption) (*MechanismOptInfoPageResponse, error)
 	// 二级菜单下拉列表
@@ -46,6 +50,24 @@ func NewMechanismOptInfoServiceClient(cc grpc.ClientConnInterface) MechanismOptI
 func (c *mechanismOptInfoServiceClient) Init(ctx context.Context, in *MechanismOptInfoInit, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/perseus.MechanismOptInfoService/init", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *mechanismOptInfoServiceClient) MechanismMenuPage(ctx context.Context, in *MechanismMenuInfoPageQuery, opts ...grpc.CallOption) (*MechanismMenuInfoPageResponse, error) {
+	out := new(MechanismMenuInfoPageResponse)
+	err := c.cc.Invoke(ctx, "/perseus.MechanismOptInfoService/mechanismMenuPage", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *mechanismOptInfoServiceClient) MechanismMenuModify(ctx context.Context, in *MechanismMenuModifyBody, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/perseus.MechanismOptInfoService/mechanismMenuModify", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -94,6 +116,10 @@ func (c *mechanismOptInfoServiceClient) MechanismMenuOptModify(ctx context.Conte
 type MechanismOptInfoServiceServer interface {
 	// 机构模块初始化
 	Init(context.Context, *MechanismOptInfoInit) (*emptypb.Empty, error)
+	// 机构菜单分页
+	MechanismMenuPage(context.Context, *MechanismMenuInfoPageQuery) (*MechanismMenuInfoPageResponse, error)
+	// 机构菜单批量保存
+	MechanismMenuModify(context.Context, *MechanismMenuModifyBody) (*emptypb.Empty, error)
 	// 机构模块分页
 	MechanismOptPage(context.Context, *MechanismOptInfoPageQuery) (*MechanismOptInfoPageResponse, error)
 	// 二级菜单下拉列表
@@ -111,6 +137,12 @@ type UnimplementedMechanismOptInfoServiceServer struct {
 
 func (UnimplementedMechanismOptInfoServiceServer) Init(context.Context, *MechanismOptInfoInit) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Init not implemented")
+}
+func (UnimplementedMechanismOptInfoServiceServer) MechanismMenuPage(context.Context, *MechanismMenuInfoPageQuery) (*MechanismMenuInfoPageResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method MechanismMenuPage not implemented")
+}
+func (UnimplementedMechanismOptInfoServiceServer) MechanismMenuModify(context.Context, *MechanismMenuModifyBody) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method MechanismMenuModify not implemented")
 }
 func (UnimplementedMechanismOptInfoServiceServer) MechanismOptPage(context.Context, *MechanismOptInfoPageQuery) (*MechanismOptInfoPageResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method MechanismOptPage not implemented")
@@ -152,6 +184,42 @@ func _MechanismOptInfoService_Init_Handler(srv interface{}, ctx context.Context,
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(MechanismOptInfoServiceServer).Init(ctx, req.(*MechanismOptInfoInit))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _MechanismOptInfoService_MechanismMenuPage_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(MechanismMenuInfoPageQuery)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MechanismOptInfoServiceServer).MechanismMenuPage(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/perseus.MechanismOptInfoService/mechanismMenuPage",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MechanismOptInfoServiceServer).MechanismMenuPage(ctx, req.(*MechanismMenuInfoPageQuery))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _MechanismOptInfoService_MechanismMenuModify_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(MechanismMenuModifyBody)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MechanismOptInfoServiceServer).MechanismMenuModify(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/perseus.MechanismOptInfoService/mechanismMenuModify",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MechanismOptInfoServiceServer).MechanismMenuModify(ctx, req.(*MechanismMenuModifyBody))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -238,6 +306,14 @@ var MechanismOptInfoService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "init",
 			Handler:    _MechanismOptInfoService_Init_Handler,
+		},
+		{
+			MethodName: "mechanismMenuPage",
+			Handler:    _MechanismOptInfoService_MechanismMenuPage_Handler,
+		},
+		{
+			MethodName: "mechanismMenuModify",
+			Handler:    _MechanismOptInfoService_MechanismMenuModify_Handler,
 		},
 		{
 			MethodName: "mechanismOptPage",

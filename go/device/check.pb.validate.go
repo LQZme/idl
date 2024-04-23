@@ -1069,10 +1069,10 @@ func (m *CheckRecordVo) validate(all bool) error {
 		// no validation rules for ClinicName
 	}
 
-<<<<<<< HEAD
 	if m.ComplexCode != nil {
 		// no validation rules for ComplexCode
-=======
+	}
+
 	if m.OutpatientNumber != nil {
 		// no validation rules for OutpatientNumber
 	}
@@ -1123,7 +1123,6 @@ func (m *CheckRecordVo) validate(all bool) error {
 
 	if m.Remark != nil {
 		// no validation rules for Remark
->>>>>>> 1938d0a502725c7f09ef2021d45af3d31a5f185e
 	}
 
 	if len(errors) > 0 {

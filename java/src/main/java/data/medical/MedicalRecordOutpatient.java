@@ -41269,256 +41269,131 @@ public final class MedicalRecordOutpatient {
       "\030: \001(\001\022\023\n\013respiration\030; \001(\005\022\021\n\theartRate" +
       "\030< \001(\005\022\013\n\003dbp\030= \001(\005\022\013\n\003sbp\030> \001(\005\022\013\n\003fbg\030" +
       "? \001(\001\022\016\n\006height\030@ \001(\001\022\016\n\006weight\030A \001(\001\022\013\n" +
-<<<<<<< HEAD
-      "\003bmi\030B \001(\001\"Y\n\"GetTMedicalRecordOutpatien" +
-      "tRequest\022\n\n\002id\030\001 \001(\003\022\021\n\tpatientId\030\002 \001(\t\022" +
-      "\024\n\014outpatientId\030\003 \001(\t\"\304\014\n%CreateTMedical" +
-      "RecordOutpatientRequest\022\030\n\020outpatientNum" +
-      "ber\030\001 \001(\t\022\035\n\025medicalDepartmentName\030\002 \001(\t" +
-      "\022\033\n\023medicalDepartmentId\030\003 \001(\t\022\023\n\013patient" +
-      "Name\030\004 \001(\t\022\021\n\tpatientId\030\005 \001(\t\022\013\n\003sex\030\006 \001" +
-      "(\t\022\020\n\010birthday\030\007 \001(\t\022\017\n\007ageYear\030\010 \001(\t\022\020\n" +
-      "\010ageMonth\030\t \001(\t\022\022\n\nisAllergic\030\n \001(\005\022\025\n\rd" +
-      "iagnosisDate\030\013 \001(\t\022\017\n\007isFirst\030\014 \001(\005\022\033\n\023r" +
-      "eceptionDoctorName\030\r \001(\t\022\031\n\021receptionDoc" +
-      "torId\030\016 \001(\t\022\027\n\017receptionStatus\030\017 \001(\005\022\016\n\006" +
-      "appeal\030\020 \001(\t\022\037\n\027medicalOrganizationCode\030" +
-      "\021 \001(\t\022 \n\030auxiliaryInspectionItems\030\022 \001(\t\022" +
-      " \n\030firstWesternMedicineCode\030\023 \001(\t\022 \n\030fir" +
-      "stWesternMedicineName\030\024 \001(\t\022\033\n\023firstTmcD" +
-      "iseaseCode\030\025 \001(\t\022\033\n\023firstTmcDiseaseName\030" +
-      "\026 \001(\t\022\034\n\024firstTmcSymptomsCode\030\027 \001(\t\022\034\n\024f" +
-      "irstTmcSymptomsName\030\030 \001(\t\022\020\n\010evidence\030\031 " +
-      "\001(\t\022\016\n\006method\030\032 \001(\t\022\031\n\021projectAdviceCode" +
-      "\030\033 \001(\t\022\034\n\024projectAdviceContent\030\034 \001(\t\022\033\n\023" +
-      "projectAdviceRemark\030\035 \001(\t\022\034\n\024adviceDepar" +
-      "tmentName\030\036 \001(\t\022 \n\030adviceDepartmentUserN" +
-      "ame\030\037 \001(\t\022\034\n\024adviceDepartmentDate\030  \001(\t\022" +
-      "\'\n\037adviceDepartmentExamineUserName\030! \001(\t" +
-      "\022#\n\033adviceDepartmentExamineDate\030\" \001(\t\022\035\n" +
-      "\025executeDepartmentName\030# \001(\t\022(\n executeD" +
-      "epartmentExamineUserName\030$ \001(\t\022$\n\034execut" +
-      "eDepartmentExamineDate\030% \001(\t\022\024\n\014adviceSt" +
-      "atus\030& \001(\t\022\035\n\025cancelAdviceSignature\030\' \001(" +
-      "\t\022\030\n\020cancelAdviceDate\030( \001(\t\022\030\n\020electroni" +
-      "cNumber\030) \001(\t\022\027\n\017responsibleName\030* \001(\t\022\027" +
-      "\n\017allergicContent\030+ \001(\t\022\026\n\016medicalHistor" +
-      "y\030, \001(\t\022\023\n\013pastHistory\030- \001(\t\022\033\n\023physical" +
-      "Examination\030. \001(\t\022\024\n\014observations\030/ \001(\t\022" +
-      "!\n\031auxiliaryInspectionResult\0300 \001(\t\022\r\n\005ph" +
-      "one\0301 \001(\t\022\024\n\014outpatientId\0302 \001(\t\022\037\n\027medic" +
-      "alOrganizationName\0303 \001(\t\022\024\n\014outpatientNo" +
-      "\0304 \001(\t\022\017\n\007homeEmr\0305 \001(\t\022\022\n\nmaritalEmr\0306 " +
-      "\001(\t\022\023\n\013temperature\0307 \001(\001\022\023\n\013respiration\030" +
-      "8 \001(\005\022\021\n\theartRate\0309 \001(\005\022\013\n\003dbp\030: \001(\005\022\013\n" +
-      "\003sbp\030; \001(\005\022\013\n\003fbg\030< \001(\001\022\016\n\006height\030= \001(\001\022" +
-      "\016\n\006weight\030> \001(\001\022\013\n\003bmi\030? \001(\001\"8\n&CreateTM" +
-      "edicalRecordOutpatientResponse\022\016\n\006result" +
-      "\030\001 \001(\005\"\320\014\n%UpdateTMedicalRecordOutpatien" +
-      "tRequest\022\n\n\002id\030\001 \001(\003\022\030\n\020outpatientNumber" +
-      "\030\002 \001(\t\022\035\n\025medicalDepartmentName\030\003 \001(\t\022\033\n" +
-      "\023medicalDepartmentId\030\004 \001(\t\022\023\n\013patientNam" +
-      "e\030\005 \001(\t\022\021\n\tpatientId\030\006 \001(\t\022\013\n\003sex\030\007 \001(\t\022" +
-      "\020\n\010birthday\030\010 \001(\t\022\017\n\007ageYear\030\t \001(\t\022\020\n\010ag" +
-      "eMonth\030\n \001(\t\022\022\n\nisAllergic\030\013 \001(\005\022\025\n\rdiag" +
-      "nosisDate\030\014 \001(\t\022\017\n\007isFirst\030\r \001(\005\022\033\n\023rece" +
-      "ptionDoctorName\030\016 \001(\t\022\031\n\021receptionDoctor" +
-      "Id\030\017 \001(\t\022\027\n\017receptionStatus\030\020 \001(\005\022\016\n\006app" +
-      "eal\030\021 \001(\t\022\037\n\027medicalOrganizationCode\030\022 \001" +
-      "(\t\022 \n\030auxiliaryInspectionItems\030\023 \001(\t\022 \n\030" +
-      "firstWesternMedicineCode\030\024 \001(\t\022 \n\030firstW" +
-      "esternMedicineName\030\025 \001(\t\022\033\n\023firstTmcDise" +
-      "aseCode\030\026 \001(\t\022\033\n\023firstTmcDiseaseName\030\027 \001" +
-      "(\t\022\034\n\024firstTmcSymptomsCode\030\030 \001(\t\022\034\n\024firs" +
-      "tTmcSymptomsName\030\031 \001(\t\022\020\n\010evidence\030\032 \001(\t" +
-      "\022\016\n\006method\030\033 \001(\t\022\031\n\021projectAdviceCode\030\034 " +
-      "\001(\t\022\034\n\024projectAdviceContent\030\035 \001(\t\022\033\n\023pro" +
-      "jectAdviceRemark\030\036 \001(\t\022\034\n\024adviceDepartme" +
-      "ntName\030\037 \001(\t\022 \n\030adviceDepartmentUserName" +
-      "\030  \001(\t\022\034\n\024adviceDepartmentDate\030! \001(\t\022\'\n\037" +
-      "adviceDepartmentExamineUserName\030\" \001(\t\022#\n" +
-      "\033adviceDepartmentExamineDate\030# \001(\t\022\035\n\025ex" +
-      "ecuteDepartmentName\030$ \001(\t\022(\n executeDepa" +
-      "rtmentExamineUserName\030% \001(\t\022$\n\034executeDe" +
-      "partmentExamineDate\030& \001(\t\022\024\n\014adviceStatu" +
-      "s\030\' \001(\t\022\035\n\025cancelAdviceSignature\030( \001(\t\022\030" +
-      "\n\020cancelAdviceDate\030) \001(\t\022\030\n\020electronicNu" +
-      "mber\030* \001(\t\022\027\n\017responsibleName\030+ \001(\t\022\027\n\017a" +
-      "llergicContent\030, \001(\t\022\026\n\016medicalHistory\030-" +
-      " \001(\t\022\023\n\013pastHistory\030. \001(\t\022\033\n\023physicalExa" +
-      "mination\030/ \001(\t\022\024\n\014observations\0300 \001(\t\022!\n\031" +
-      "auxiliaryInspectionResult\0301 \001(\t\022\r\n\005phone" +
-      "\0302 \001(\t\022\024\n\014outpatientId\0303 \001(\t\022\037\n\027medicalO" +
-      "rganizationName\0304 \001(\t\022\024\n\014outpatientNo\0305 " +
-      "\001(\t\022\017\n\007homeEmr\0306 \001(\t\022\022\n\nmaritalEmr\0307 \001(\t" +
-      "\022\023\n\013temperature\0308 \001(\001\022\023\n\013respiration\0309 \001" +
-      "(\005\022\021\n\theartRate\030: \001(\005\022\013\n\003dbp\030; \001(\005\022\013\n\003sb" +
-      "p\030< \001(\005\022\013\n\003fbg\030= \001(\001\022\016\n\006height\030> \001(\001\022\016\n\006" +
-      "weight\030? \001(\001\022\013\n\003bmi\030@ \001(\001\"8\n&UpdateTMedi" +
-      "calRecordOutpatientResponse\022\016\n\006result\030\001 " +
-      "\001(\005\"\351\002\n$QueryTMedicalRecordOutpatientReq" +
-      "uest\022\n\n\002id\030\001 \001(\003\022\021\n\tpatientId\030\002 \001(\t\022\021\n\ts" +
-      "tartTime\030\003 \001(\t\022\017\n\007endTime\030\004 \001(\t\022\017\n\007pageN" +
-      "um\030\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005\022\037\n\027medicalOrg" +
-      "anizationCode\030\007 \001(\t\022\033\n\023medicalDepartment" +
-      "Id\030\010 \001(\t\022\027\n\017receptionStatus\030\t \001(\005\022\023\n\013pat" +
-      "ientName\030\n \001(\t\022\r\n\005phone\030\013 \001(\t\022\032\n\022diagnos" +
-      "isStartTime\030\014 \001(\t\022\030\n\020diagnosisEndTime\030\r " +
-      "\001(\t\022\024\n\014outpatientNo\030\016 \001(\t\022\024\n\014OutpatientI" +
-      "d\030\017 \001(\t\"k\n#ListMedicalRecordOutpatientRe" +
-      "sponse\0225\n\005items\030\001 \003(\0132&.data.medical.TMe" +
-      "dicalRecordOutpatient\022\r\n\005count\030\002 \001(\0032\332\006\n" +
-      "\036MedicalRecordOutpatientService\022\244\001\n\033GetT" +
-      "MedicalRecordOutpatient\0220.data.medical.G" +
-      "etTMedicalRecordOutpatientRequest\032&.data" +
-      ".medical.TMedicalRecordOutpatient\"+\202\323\344\223\002" +
-      "%\022#/v1/medical/record/out_patient/{id}\022\273" +
-      "\001\n\036CreateTMedicalRecordOutpatient\0223.data" +
-      ".medical.CreateTMedicalRecordOutpatientR" +
-      "equest\0324.data.medical.CreateTMedicalReco" +
-      "rdOutpatientResponse\".\202\323\344\223\002(\"#/v1/medica" +
-      "l/record/out_patient/info:\001*\022\273\001\n\036UpdateT" +
-      "MedicalRecordOutpatient\0223.data.medical.U" +
-      "pdateTMedicalRecordOutpatientRequest\0324.d" +
-      "ata.medical.UpdateTMedicalRecordOutpatie" +
-      "ntResponse\".\202\323\344\223\002(\032#/v1/medical/record/o" +
-      "ut_patient/info:\001*\022\266\001\n\035QueryTMedicalReco" +
-      "rdOutpatient\0222.data.medical.QueryTMedica" +
-      "lRecordOutpatientRequest\0321.data.medical." +
-      "ListMedicalRecordOutpatientResponse\".\202\323\344" +
-      "\223\002(\"#/v1/medical/record/out_patient/list" +
-      ":\001*\022\\\n\rsubOutpatient\022\".data.medical.OutP" +
-      "atientSubRequest\032#.data.medical.OutPatie" +
-      "ntSubResponse\"\0000\001BO\n\014data.medicalB\027Medic" +
-      "alRecordOutpatientZ&gitlab.yzygs.com/phy" +
-      "sician/idl/go/datab\006proto3"
-=======
       "\003bmi\030B \001(\001\022\030\n\020hospitalAreaName\030C \001(\t\022\017\n\007" +
-      "bedRoom\030D \001(\t\"C\n\"GetTMedicalRecordOutpat" +
+      "bedRoom\030D \001(\t\"Y\n\"GetTMedicalRecordOutpat" +
       "ientRequest\022\n\n\002id\030\001 \001(\003\022\021\n\tpatientId\030\002 \001" +
-      "(\t\"\357\014\n%CreateTMedicalRecordOutpatientReq" +
-      "uest\022\030\n\020outpatientNumber\030\001 \001(\t\022\035\n\025medica" +
-      "lDepartmentName\030\002 \001(\t\022\033\n\023medicalDepartme" +
-      "ntId\030\003 \001(\t\022\023\n\013patientName\030\004 \001(\t\022\021\n\tpatie" +
-      "ntId\030\005 \001(\t\022\013\n\003sex\030\006 \001(\t\022\020\n\010birthday\030\007 \001(" +
-      "\t\022\017\n\007ageYear\030\010 \001(\t\022\020\n\010ageMonth\030\t \001(\t\022\022\n\n" +
-      "isAllergic\030\n \001(\005\022\025\n\rdiagnosisDate\030\013 \001(\t\022" +
-      "\017\n\007isFirst\030\014 \001(\005\022\033\n\023receptionDoctorName\030" +
-      "\r \001(\t\022\031\n\021receptionDoctorId\030\016 \001(\t\022\027\n\017rece" +
-      "ptionStatus\030\017 \001(\005\022\016\n\006appeal\030\020 \001(\t\022\037\n\027med" +
-      "icalOrganizationCode\030\021 \001(\t\022 \n\030auxiliaryI" +
-      "nspectionItems\030\022 \001(\t\022 \n\030firstWesternMedi" +
-      "cineCode\030\023 \001(\t\022 \n\030firstWesternMedicineNa" +
-      "me\030\024 \001(\t\022\033\n\023firstTmcDiseaseCode\030\025 \001(\t\022\033\n" +
-      "\023firstTmcDiseaseName\030\026 \001(\t\022\034\n\024firstTmcSy" +
-      "mptomsCode\030\027 \001(\t\022\034\n\024firstTmcSymptomsName" +
-      "\030\030 \001(\t\022\020\n\010evidence\030\031 \001(\t\022\016\n\006method\030\032 \001(\t" +
-      "\022\031\n\021projectAdviceCode\030\033 \001(\t\022\034\n\024projectAd" +
-      "viceContent\030\034 \001(\t\022\033\n\023projectAdviceRemark" +
-      "\030\035 \001(\t\022\034\n\024adviceDepartmentName\030\036 \001(\t\022 \n\030" +
-      "adviceDepartmentUserName\030\037 \001(\t\022\034\n\024advice" +
-      "DepartmentDate\030  \001(\t\022\'\n\037adviceDepartment" +
-      "ExamineUserName\030! \001(\t\022#\n\033adviceDepartmen" +
-      "tExamineDate\030\" \001(\t\022\035\n\025executeDepartmentN" +
-      "ame\030# \001(\t\022(\n executeDepartmentExamineUse" +
-      "rName\030$ \001(\t\022$\n\034executeDepartmentExamineD" +
-      "ate\030% \001(\t\022\024\n\014adviceStatus\030& \001(\t\022\035\n\025cance" +
-      "lAdviceSignature\030\' \001(\t\022\030\n\020cancelAdviceDa" +
-      "te\030( \001(\t\022\030\n\020electronicNumber\030) \001(\t\022\027\n\017re" +
-      "sponsibleName\030* \001(\t\022\027\n\017allergicContent\030+" +
-      " \001(\t\022\026\n\016medicalHistory\030, \001(\t\022\023\n\013pastHist" +
-      "ory\030- \001(\t\022\033\n\023physicalExamination\030. \001(\t\022\024" +
-      "\n\014observations\030/ \001(\t\022!\n\031auxiliaryInspect" +
-      "ionResult\0300 \001(\t\022\r\n\005phone\0301 \001(\t\022\024\n\014outpat" +
-      "ientId\0302 \001(\t\022\037\n\027medicalOrganizationName\030" +
-      "3 \001(\t\022\024\n\014outpatientNo\0304 \001(\t\022\017\n\007homeEmr\0305" +
-      " \001(\t\022\022\n\nmaritalEmr\0306 \001(\t\022\023\n\013temperature\030" +
-      "7 \001(\001\022\023\n\013respiration\0308 \001(\005\022\021\n\theartRate\030" +
-      "9 \001(\005\022\013\n\003dbp\030: \001(\005\022\013\n\003sbp\030; \001(\005\022\013\n\003fbg\030<" +
-      " \001(\001\022\016\n\006height\030= \001(\001\022\016\n\006weight\030> \001(\001\022\013\n\003" +
-      "bmi\030? \001(\001\022\030\n\020hospitalAreaName\030@ \001(\t\022\017\n\007b" +
-      "edRoom\030A \001(\t\"8\n&CreateTMedicalRecordOutp" +
-      "atientResponse\022\016\n\006result\030\001 \001(\005\"\373\014\n%Updat" +
-      "eTMedicalRecordOutpatientRequest\022\n\n\002id\030\001" +
-      " \001(\003\022\030\n\020outpatientNumber\030\002 \001(\t\022\035\n\025medica" +
-      "lDepartmentName\030\003 \001(\t\022\033\n\023medicalDepartme" +
-      "ntId\030\004 \001(\t\022\023\n\013patientName\030\005 \001(\t\022\021\n\tpatie" +
-      "ntId\030\006 \001(\t\022\013\n\003sex\030\007 \001(\t\022\020\n\010birthday\030\010 \001(" +
-      "\t\022\017\n\007ageYear\030\t \001(\t\022\020\n\010ageMonth\030\n \001(\t\022\022\n\n" +
-      "isAllergic\030\013 \001(\005\022\025\n\rdiagnosisDate\030\014 \001(\t\022" +
-      "\017\n\007isFirst\030\r \001(\005\022\033\n\023receptionDoctorName\030" +
-      "\016 \001(\t\022\031\n\021receptionDoctorId\030\017 \001(\t\022\027\n\017rece" +
-      "ptionStatus\030\020 \001(\005\022\016\n\006appeal\030\021 \001(\t\022\037\n\027med" +
-      "icalOrganizationCode\030\022 \001(\t\022 \n\030auxiliaryI" +
-      "nspectionItems\030\023 \001(\t\022 \n\030firstWesternMedi" +
-      "cineCode\030\024 \001(\t\022 \n\030firstWesternMedicineNa" +
-      "me\030\025 \001(\t\022\033\n\023firstTmcDiseaseCode\030\026 \001(\t\022\033\n" +
-      "\023firstTmcDiseaseName\030\027 \001(\t\022\034\n\024firstTmcSy" +
-      "mptomsCode\030\030 \001(\t\022\034\n\024firstTmcSymptomsName" +
-      "\030\031 \001(\t\022\020\n\010evidence\030\032 \001(\t\022\016\n\006method\030\033 \001(\t" +
-      "\022\031\n\021projectAdviceCode\030\034 \001(\t\022\034\n\024projectAd" +
-      "viceContent\030\035 \001(\t\022\033\n\023projectAdviceRemark" +
-      "\030\036 \001(\t\022\034\n\024adviceDepartmentName\030\037 \001(\t\022 \n\030" +
-      "adviceDepartmentUserName\030  \001(\t\022\034\n\024advice" +
-      "DepartmentDate\030! \001(\t\022\'\n\037adviceDepartment" +
-      "ExamineUserName\030\" \001(\t\022#\n\033adviceDepartmen" +
-      "tExamineDate\030# \001(\t\022\035\n\025executeDepartmentN" +
-      "ame\030$ \001(\t\022(\n executeDepartmentExamineUse" +
-      "rName\030% \001(\t\022$\n\034executeDepartmentExamineD" +
-      "ate\030& \001(\t\022\024\n\014adviceStatus\030\' \001(\t\022\035\n\025cance" +
-      "lAdviceSignature\030( \001(\t\022\030\n\020cancelAdviceDa" +
-      "te\030) \001(\t\022\030\n\020electronicNumber\030* \001(\t\022\027\n\017re" +
-      "sponsibleName\030+ \001(\t\022\027\n\017allergicContent\030," +
-      " \001(\t\022\026\n\016medicalHistory\030- \001(\t\022\023\n\013pastHist" +
-      "ory\030. \001(\t\022\033\n\023physicalExamination\030/ \001(\t\022\024" +
-      "\n\014observations\0300 \001(\t\022!\n\031auxiliaryInspect" +
-      "ionResult\0301 \001(\t\022\r\n\005phone\0302 \001(\t\022\024\n\014outpat" +
-      "ientId\0303 \001(\t\022\037\n\027medicalOrganizationName\030" +
-      "4 \001(\t\022\024\n\014outpatientNo\0305 \001(\t\022\017\n\007homeEmr\0306" +
-      " \001(\t\022\022\n\nmaritalEmr\0307 \001(\t\022\023\n\013temperature\030" +
-      "8 \001(\001\022\023\n\013respiration\0309 \001(\005\022\021\n\theartRate\030" +
-      ": \001(\005\022\013\n\003dbp\030; \001(\005\022\013\n\003sbp\030< \001(\005\022\013\n\003fbg\030=" +
-      " \001(\001\022\016\n\006height\030> \001(\001\022\016\n\006weight\030? \001(\001\022\013\n\003" +
-      "bmi\030@ \001(\001\022\030\n\020hospitalAreaName\030A \001(\t\022\017\n\007b" +
-      "edRoom\030B \001(\t\"8\n&UpdateTMedicalRecordOutp" +
-      "atientResponse\022\016\n\006result\030\001 \001(\005\"\351\002\n$Query" +
-      "TMedicalRecordOutpatientRequest\022\n\n\002id\030\001 " +
-      "\001(\003\022\021\n\tpatientId\030\002 \001(\t\022\021\n\tstartTime\030\003 \001(" +
-      "\t\022\017\n\007endTime\030\004 \001(\t\022\017\n\007pageNum\030\005 \001(\005\022\020\n\010p" +
-      "ageSize\030\006 \001(\005\022\037\n\027medicalOrganizationCode" +
-      "\030\007 \001(\t\022\033\n\023medicalDepartmentId\030\010 \001(\t\022\027\n\017r" +
-      "eceptionStatus\030\t \001(\005\022\023\n\013patientName\030\n \001(" +
-      "\t\022\r\n\005phone\030\013 \001(\t\022\032\n\022diagnosisStartTime\030\014" +
-      " \001(\t\022\030\n\020diagnosisEndTime\030\r \001(\t\022\024\n\014outpat" +
-      "ientNo\030\016 \001(\t\022\024\n\014OutpatientId\030\017 \001(\t\"k\n#Li" +
-      "stMedicalRecordOutpatientResponse\0225\n\005ite" +
-      "ms\030\001 \003(\0132&.data.medical.TMedicalRecordOu" +
-      "tpatient\022\r\n\005count\030\002 \001(\0032\332\006\n\036MedicalRecor" +
-      "dOutpatientService\022\244\001\n\033GetTMedicalRecord" +
-      "Outpatient\0220.data.medical.GetTMedicalRec" +
-      "ordOutpatientRequest\032&.data.medical.TMed" +
-      "icalRecordOutpatient\"+\202\323\344\223\002%\022#/v1/medica" +
-      "l/record/out_patient/{id}\022\273\001\n\036CreateTMed" +
-      "icalRecordOutpatient\0223.data.medical.Crea" +
-      "teTMedicalRecordOutpatientRequest\0324.data" +
-      ".medical.CreateTMedicalRecordOutpatientR" +
-      "esponse\".\202\323\344\223\002(\"#/v1/medical/record/out_" +
-      "patient/info:\001*\022\273\001\n\036UpdateTMedicalRecord" +
-      "Outpatient\0223.data.medical.UpdateTMedical" +
-      "RecordOutpatientRequest\0324.data.medical.U" +
-      "pdateTMedicalRecordOutpatientResponse\".\202" +
-      "\323\344\223\002(\032#/v1/medical/record/out_patient/in" +
-      "fo:\001*\022\266\001\n\035QueryTMedicalRecordOutpatient\022" +
-      "2.data.medical.QueryTMedicalRecordOutpat" +
-      "ientRequest\0321.data.medical.ListMedicalRe" +
-      "cordOutpatientResponse\".\202\323\344\223\002(\"#/v1/medi" +
-      "cal/record/out_patient/list:\001*\022\\\n\rsubOut" +
-      "patient\022\".data.medical.OutPatientSubRequ" +
-      "est\032#.data.medical.OutPatientSubResponse" +
-      "\"\0000\001BO\n\014data.medicalB\027MedicalRecordOutpa" +
-      "tientZ&gitlab.yzygs.com/physician/idl/go" +
-      "/datab\006proto3"
->>>>>>> 1938d0a502725c7f09ef2021d45af3d31a5f185e
+      "(\t\022\024\n\014outpatientId\030\003 \001(\t\"\357\014\n%CreateTMedi" +
+      "calRecordOutpatientRequest\022\030\n\020outpatient" +
+      "Number\030\001 \001(\t\022\035\n\025medicalDepartmentName\030\002 " +
+      "\001(\t\022\033\n\023medicalDepartmentId\030\003 \001(\t\022\023\n\013pati" +
+      "entName\030\004 \001(\t\022\021\n\tpatientId\030\005 \001(\t\022\013\n\003sex\030" +
+      "\006 \001(\t\022\020\n\010birthday\030\007 \001(\t\022\017\n\007ageYear\030\010 \001(\t" +
+      "\022\020\n\010ageMonth\030\t \001(\t\022\022\n\nisAllergic\030\n \001(\005\022\025" +
+      "\n\rdiagnosisDate\030\013 \001(\t\022\017\n\007isFirst\030\014 \001(\005\022\033" +
+      "\n\023receptionDoctorName\030\r \001(\t\022\031\n\021reception" +
+      "DoctorId\030\016 \001(\t\022\027\n\017receptionStatus\030\017 \001(\005\022" +
+      "\016\n\006appeal\030\020 \001(\t\022\037\n\027medicalOrganizationCo" +
+      "de\030\021 \001(\t\022 \n\030auxiliaryInspectionItems\030\022 \001" +
+      "(\t\022 \n\030firstWesternMedicineCode\030\023 \001(\t\022 \n\030" +
+      "firstWesternMedicineName\030\024 \001(\t\022\033\n\023firstT" +
+      "mcDiseaseCode\030\025 \001(\t\022\033\n\023firstTmcDiseaseNa" +
+      "me\030\026 \001(\t\022\034\n\024firstTmcSymptomsCode\030\027 \001(\t\022\034" +
+      "\n\024firstTmcSymptomsName\030\030 \001(\t\022\020\n\010evidence" +
+      "\030\031 \001(\t\022\016\n\006method\030\032 \001(\t\022\031\n\021projectAdviceC" +
+      "ode\030\033 \001(\t\022\034\n\024projectAdviceContent\030\034 \001(\t\022" +
+      "\033\n\023projectAdviceRemark\030\035 \001(\t\022\034\n\024adviceDe" +
+      "partmentName\030\036 \001(\t\022 \n\030adviceDepartmentUs" +
+      "erName\030\037 \001(\t\022\034\n\024adviceDepartmentDate\030  \001" +
+      "(\t\022\'\n\037adviceDepartmentExamineUserName\030! " +
+      "\001(\t\022#\n\033adviceDepartmentExamineDate\030\" \001(\t" +
+      "\022\035\n\025executeDepartmentName\030# \001(\t\022(\n execu" +
+      "teDepartmentExamineUserName\030$ \001(\t\022$\n\034exe" +
+      "cuteDepartmentExamineDate\030% \001(\t\022\024\n\014advic" +
+      "eStatus\030& \001(\t\022\035\n\025cancelAdviceSignature\030\'" +
+      " \001(\t\022\030\n\020cancelAdviceDate\030( \001(\t\022\030\n\020electr" +
+      "onicNumber\030) \001(\t\022\027\n\017responsibleName\030* \001(" +
+      "\t\022\027\n\017allergicContent\030+ \001(\t\022\026\n\016medicalHis" +
+      "tory\030, \001(\t\022\023\n\013pastHistory\030- \001(\t\022\033\n\023physi" +
+      "calExamination\030. \001(\t\022\024\n\014observations\030/ \001" +
+      "(\t\022!\n\031auxiliaryInspectionResult\0300 \001(\t\022\r\n" +
+      "\005phone\0301 \001(\t\022\024\n\014outpatientId\0302 \001(\t\022\037\n\027me" +
+      "dicalOrganizationName\0303 \001(\t\022\024\n\014outpatien" +
+      "tNo\0304 \001(\t\022\017\n\007homeEmr\0305 \001(\t\022\022\n\nmaritalEmr" +
+      "\0306 \001(\t\022\023\n\013temperature\0307 \001(\001\022\023\n\013respirati" +
+      "on\0308 \001(\005\022\021\n\theartRate\0309 \001(\005\022\013\n\003dbp\030: \001(\005" +
+      "\022\013\n\003sbp\030; \001(\005\022\013\n\003fbg\030< \001(\001\022\016\n\006height\030= \001" +
+      "(\001\022\016\n\006weight\030> \001(\001\022\013\n\003bmi\030? \001(\001\022\030\n\020hospi" +
+      "talAreaName\030@ \001(\t\022\017\n\007bedRoom\030A \001(\t\"8\n&Cr" +
+      "eateTMedicalRecordOutpatientResponse\022\016\n\006" +
+      "result\030\001 \001(\005\"\373\014\n%UpdateTMedicalRecordOut" +
+      "patientRequest\022\n\n\002id\030\001 \001(\003\022\030\n\020outpatient" +
+      "Number\030\002 \001(\t\022\035\n\025medicalDepartmentName\030\003 " +
+      "\001(\t\022\033\n\023medicalDepartmentId\030\004 \001(\t\022\023\n\013pati" +
+      "entName\030\005 \001(\t\022\021\n\tpatientId\030\006 \001(\t\022\013\n\003sex\030" +
+      "\007 \001(\t\022\020\n\010birthday\030\010 \001(\t\022\017\n\007ageYear\030\t \001(\t" +
+      "\022\020\n\010ageMonth\030\n \001(\t\022\022\n\nisAllergic\030\013 \001(\005\022\025" +
+      "\n\rdiagnosisDate\030\014 \001(\t\022\017\n\007isFirst\030\r \001(\005\022\033" +
+      "\n\023receptionDoctorName\030\016 \001(\t\022\031\n\021reception" +
+      "DoctorId\030\017 \001(\t\022\027\n\017receptionStatus\030\020 \001(\005\022" +
+      "\016\n\006appeal\030\021 \001(\t\022\037\n\027medicalOrganizationCo" +
+      "de\030\022 \001(\t\022 \n\030auxiliaryInspectionItems\030\023 \001" +
+      "(\t\022 \n\030firstWesternMedicineCode\030\024 \001(\t\022 \n\030" +
+      "firstWesternMedicineName\030\025 \001(\t\022\033\n\023firstT" +
+      "mcDiseaseCode\030\026 \001(\t\022\033\n\023firstTmcDiseaseNa" +
+      "me\030\027 \001(\t\022\034\n\024firstTmcSymptomsCode\030\030 \001(\t\022\034" +
+      "\n\024firstTmcSymptomsName\030\031 \001(\t\022\020\n\010evidence" +
+      "\030\032 \001(\t\022\016\n\006method\030\033 \001(\t\022\031\n\021projectAdviceC" +
+      "ode\030\034 \001(\t\022\034\n\024projectAdviceContent\030\035 \001(\t\022" +
+      "\033\n\023projectAdviceRemark\030\036 \001(\t\022\034\n\024adviceDe" +
+      "partmentName\030\037 \001(\t\022 \n\030adviceDepartmentUs" +
+      "erName\030  \001(\t\022\034\n\024adviceDepartmentDate\030! \001" +
+      "(\t\022\'\n\037adviceDepartmentExamineUserName\030\" " +
+      "\001(\t\022#\n\033adviceDepartmentExamineDate\030# \001(\t" +
+      "\022\035\n\025executeDepartmentName\030$ \001(\t\022(\n execu" +
+      "teDepartmentExamineUserName\030% \001(\t\022$\n\034exe" +
+      "cuteDepartmentExamineDate\030& \001(\t\022\024\n\014advic" +
+      "eStatus\030\' \001(\t\022\035\n\025cancelAdviceSignature\030(" +
+      " \001(\t\022\030\n\020cancelAdviceDate\030) \001(\t\022\030\n\020electr" +
+      "onicNumber\030* \001(\t\022\027\n\017responsibleName\030+ \001(" +
+      "\t\022\027\n\017allergicContent\030, \001(\t\022\026\n\016medicalHis" +
+      "tory\030- \001(\t\022\023\n\013pastHistory\030. \001(\t\022\033\n\023physi" +
+      "calExamination\030/ \001(\t\022\024\n\014observations\0300 \001" +
+      "(\t\022!\n\031auxiliaryInspectionResult\0301 \001(\t\022\r\n" +
+      "\005phone\0302 \001(\t\022\024\n\014outpatientId\0303 \001(\t\022\037\n\027me" +
+      "dicalOrganizationName\0304 \001(\t\022\024\n\014outpatien" +
+      "tNo\0305 \001(\t\022\017\n\007homeEmr\0306 \001(\t\022\022\n\nmaritalEmr" +
+      "\0307 \001(\t\022\023\n\013temperature\0308 \001(\001\022\023\n\013respirati" +
+      "on\0309 \001(\005\022\021\n\theartRate\030: \001(\005\022\013\n\003dbp\030; \001(\005" +
+      "\022\013\n\003sbp\030< \001(\005\022\013\n\003fbg\030= \001(\001\022\016\n\006height\030> \001" +
+      "(\001\022\016\n\006weight\030? \001(\001\022\013\n\003bmi\030@ \001(\001\022\030\n\020hospi" +
+      "talAreaName\030A \001(\t\022\017\n\007bedRoom\030B \001(\t\"8\n&Up" +
+      "dateTMedicalRecordOutpatientResponse\022\016\n\006" +
+      "result\030\001 \001(\005\"\351\002\n$QueryTMedicalRecordOutp" +
+      "atientRequest\022\n\n\002id\030\001 \001(\003\022\021\n\tpatientId\030\002" +
+      " \001(\t\022\021\n\tstartTime\030\003 \001(\t\022\017\n\007endTime\030\004 \001(\t" +
+      "\022\017\n\007pageNum\030\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005\022\037\n\027m" +
+      "edicalOrganizationCode\030\007 \001(\t\022\033\n\023medicalD" +
+      "epartmentId\030\010 \001(\t\022\027\n\017receptionStatus\030\t \001" +
+      "(\005\022\023\n\013patientName\030\n \001(\t\022\r\n\005phone\030\013 \001(\t\022\032" +
+      "\n\022diagnosisStartTime\030\014 \001(\t\022\030\n\020diagnosisE" +
+      "ndTime\030\r \001(\t\022\024\n\014outpatientNo\030\016 \001(\t\022\024\n\014Ou" +
+      "tpatientId\030\017 \001(\t\"k\n#ListMedicalRecordOut" +
+      "patientResponse\0225\n\005items\030\001 \003(\0132&.data.me" +
+      "dical.TMedicalRecordOutpatient\022\r\n\005count\030" +
+      "\002 \001(\0032\332\006\n\036MedicalRecordOutpatientService" +
+      "\022\244\001\n\033GetTMedicalRecordOutpatient\0220.data." +
+      "medical.GetTMedicalRecordOutpatientReque" +
+      "st\032&.data.medical.TMedicalRecordOutpatie" +
+      "nt\"+\202\323\344\223\002%\022#/v1/medical/record/out_patie" +
+      "nt/{id}\022\273\001\n\036CreateTMedicalRecordOutpatie" +
+      "nt\0223.data.medical.CreateTMedicalRecordOu" +
+      "tpatientRequest\0324.data.medical.CreateTMe" +
+      "dicalRecordOutpatientResponse\".\202\323\344\223\002(\"#/" +
+      "v1/medical/record/out_patient/info:\001*\022\273\001" +
+      "\n\036UpdateTMedicalRecordOutpatient\0223.data." +
+      "medical.UpdateTMedicalRecordOutpatientRe" +
+      "quest\0324.data.medical.UpdateTMedicalRecor" +
+      "dOutpatientResponse\".\202\323\344\223\002(\032#/v1/medical" +
+      "/record/out_patient/info:\001*\022\266\001\n\035QueryTMe" +
+      "dicalRecordOutpatient\0222.data.medical.Que" +
+      "ryTMedicalRecordOutpatientRequest\0321.data" +
+      ".medical.ListMedicalRecordOutpatientResp" +
+      "onse\".\202\323\344\223\002(\"#/v1/medical/record/out_pat" +
+      "ient/list:\001*\022\\\n\rsubOutpatient\022\".data.med" +
+      "ical.OutPatientSubRequest\032#.data.medical" +
+      ".OutPatientSubResponse\"\0000\001BO\n\014data.medic" +
+      "alB\027MedicalRecordOutpatientZ&gitlab.yzyg" +
+      "s.com/physician/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
