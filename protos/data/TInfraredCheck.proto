@@ -146,13 +146,11 @@ message CheckRecordVo {
   optional string errorMessage = 18;
   //机构名称
   optional string clinicName = 19;
-<<<<<<< HEAD
   //素问项目code
   optional string complexCode = 20;
-=======
 
   //门诊号
-  optional string outpatientNumber = 20;
+  optional string outpatientNumber = 33;
 
   //住院号
   optional string inpatientNumber = 21;
