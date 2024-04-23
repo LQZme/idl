@@ -1163,20 +1163,10 @@ public final class MechanismOptInfoServiceClass {
      *机构id
      * </pre>
      *
-     * <code>string mechanismId = 1;</code>
+     * <code>int32 mechanismId = 1;</code>
      * @return The mechanismId.
      */
-    java.lang.String getMechanismId();
-    /**
-     * <pre>
-     *机构id
-     * </pre>
-     *
-     * <code>string mechanismId = 1;</code>
-     * @return The bytes for mechanismId.
-     */
-    com.google.protobuf.ByteString
-        getMechanismIdBytes();
+    int getMechanismId();
 
     /**
      * <pre>
@@ -1211,7 +1201,6 @@ public final class MechanismOptInfoServiceClass {
       super(builder);
     }
     private MechanismMenuInfoPageQuery() {
-      mechanismId_ = "";
     }
 
     @java.lang.Override
@@ -1235,50 +1224,18 @@ public final class MechanismOptInfoServiceClass {
     }
 
     public static final int MECHANISMID_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object mechanismId_ = "";
+    private int mechanismId_ = 0;
     /**
      * <pre>
      *机构id
      * </pre>
      *
-     * <code>string mechanismId = 1;</code>
+     * <code>int32 mechanismId = 1;</code>
      * @return The mechanismId.
      */
     @java.lang.Override
-    public java.lang.String getMechanismId() {
-      java.lang.Object ref = mechanismId_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        mechanismId_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *机构id
-     * </pre>
-     *
-     * <code>string mechanismId = 1;</code>
-     * @return The bytes for mechanismId.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getMechanismIdBytes() {
-      java.lang.Object ref = mechanismId_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        mechanismId_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public int getMechanismId() {
+      return mechanismId_;
     }
 
     public static final int PAGENO_FIELD_NUMBER = 2;
@@ -1325,8 +1282,8 @@ public final class MechanismOptInfoServiceClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismId_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, mechanismId_);
+      if (mechanismId_ != 0) {
+        output.writeInt32(1, mechanismId_);
       }
       if (pageNo_ != 0) {
         output.writeInt32(2, pageNo_);
@@ -1343,8 +1300,9 @@ public final class MechanismOptInfoServiceClass {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismId_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, mechanismId_);
+      if (mechanismId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(1, mechanismId_);
       }
       if (pageNo_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -1369,8 +1327,8 @@ public final class MechanismOptInfoServiceClass {
       }
       perseus.MechanismOptInfoServiceClass.MechanismMenuInfoPageQuery other = (perseus.MechanismOptInfoServiceClass.MechanismMenuInfoPageQuery) obj;
 
-      if (!getMechanismId()
-          .equals(other.getMechanismId())) return false;
+      if (getMechanismId()
+          != other.getMechanismId()) return false;
       if (getPageNo()
           != other.getPageNo()) return false;
       if (getPageSize()
@@ -1387,7 +1345,7 @@ public final class MechanismOptInfoServiceClass {
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + MECHANISMID_FIELD_NUMBER;
-      hash = (53 * hash) + getMechanismId().hashCode();
+      hash = (53 * hash) + getMechanismId();
       hash = (37 * hash) + PAGENO_FIELD_NUMBER;
       hash = (53 * hash) + getPageNo();
       hash = (37 * hash) + PAGESIZE_FIELD_NUMBER;
@@ -1523,7 +1481,7 @@ public final class MechanismOptInfoServiceClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        mechanismId_ = "";
+        mechanismId_ = 0;
         pageNo_ = 0;
         pageSize_ = 0;
         return this;
@@ -1614,10 +1572,8 @@ public final class MechanismOptInfoServiceClass {
 
       public Builder mergeFrom(perseus.MechanismOptInfoServiceClass.MechanismMenuInfoPageQuery other) {
         if (other == perseus.MechanismOptInfoServiceClass.MechanismMenuInfoPageQuery.getDefaultInstance()) return this;
-        if (!other.getMechanismId().isEmpty()) {
-          mechanismId_ = other.mechanismId_;
-          bitField0_ |= 0x00000001;
-          onChanged();
+        if (other.getMechanismId() != 0) {
+          setMechanismId(other.getMechanismId());
         }
         if (other.getPageNo() != 0) {
           setPageNo(other.getPageNo());
@@ -1651,11 +1607,11 @@ public final class MechanismOptInfoServiceClass {
               case 0:
                 done = true;
                 break;
-              case 10: {
-                mechanismId_ = input.readStringRequireUtf8();
+              case 8: {
+                mechanismId_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 10
+              } // case 8
               case 16: {
                 pageNo_ = input.readInt32();
                 bitField0_ |= 0x00000002;
@@ -1683,60 +1639,30 @@ public final class MechanismOptInfoServiceClass {
       }
       private int bitField0_;
 
-      private java.lang.Object mechanismId_ = "";
+      private int mechanismId_ ;
       /**
        * <pre>
        *机构id
        * </pre>
        *
-       * <code>string mechanismId = 1;</code>
+       * <code>int32 mechanismId = 1;</code>
        * @return The mechanismId.
        */
-      public java.lang.String getMechanismId() {
-        java.lang.Object ref = mechanismId_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          mechanismId_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public int getMechanismId() {
+        return mechanismId_;
       }
       /**
        * <pre>
        *机构id
        * </pre>
        *
-       * <code>string mechanismId = 1;</code>
-       * @return The bytes for mechanismId.
-       */
-      public com.google.protobuf.ByteString
-          getMechanismIdBytes() {
-        java.lang.Object ref = mechanismId_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          mechanismId_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *机构id
-       * </pre>
-       *
-       * <code>string mechanismId = 1;</code>
+       * <code>int32 mechanismId = 1;</code>
        * @param value The mechanismId to set.
        * @return This builder for chaining.
        */
-      public Builder setMechanismId(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setMechanismId(int value) {
+
         mechanismId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
@@ -1747,30 +1673,12 @@ public final class MechanismOptInfoServiceClass {
        *机构id
        * </pre>
        *
-       * <code>string mechanismId = 1;</code>
+       * <code>int32 mechanismId = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearMechanismId() {
-        mechanismId_ = getDefaultInstance().getMechanismId();
         bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *机构id
-       * </pre>
-       *
-       * <code>string mechanismId = 1;</code>
-       * @param value The bytes for mechanismId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMechanismIdBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        mechanismId_ = value;
-        bitField0_ |= 0x00000001;
+        mechanismId_ = 0;
         onChanged();
         return this;
       }
@@ -17375,7 +17283,7 @@ public final class MechanismOptInfoServiceClass {
       "mechanismCode\030\001 \001(\t\022\025\n\rmechanismName\030\002 \001" +
       "(\t\022\016\n\006userId\030\003 \001(\t\022\020\n\010userName\030\004 \001(\t\"S\n\032" +
       "MechanismMenuInfoPageQuery\022\023\n\013mechanismI" +
-      "d\030\001 \001(\t\022\016\n\006pageNo\030\002 \001(\005\022\020\n\010pageSize\030\003 \001(" +
+      "d\030\001 \001(\005\022\016\n\006pageNo\030\002 \001(\005\022\020\n\010pageSize\030\003 \001(" +
       "\005\"k\n\035MechanismMenuInfoPageResponse\022\r\n\005to" +
       "tal\030\001 \001(\005\022;\n\005items\030\002 \003(\0132,.perseus.Mecha" +
       "nismMenuInfoPageResponseResult\"w\n#Mechan" +

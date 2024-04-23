@@ -7853,10 +7853,11 @@
 				"parameters": [
 					{
 						"description": "机构id",
+						"format": "int32",
 						"in": "query",
 						"name": "mechanismId",
 						"required": false,
-						"type": "string"
+						"type": "integer"
 					},
 					{
 						"description": "页码",

@@ -205,7 +205,8 @@
             "description": "机构id",
             "in": "query",
             "required": false,
-            "type": "string"
+            "type": "integer",
+            "format": "int32"
           },
           {
             "name": "pageNo",
