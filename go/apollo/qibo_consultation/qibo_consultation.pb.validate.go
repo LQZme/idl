@@ -1296,6 +1296,40 @@ func (m *Recommend) validate(all bool) error {
 
 	}
 
+	for idx, item := range m.GetDiaplayPrescriptionInfo() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, RecommendValidationError{
+						field:  fmt.Sprintf("DiaplayPrescriptionInfo[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, RecommendValidationError{
+						field:  fmt.Sprintf("DiaplayPrescriptionInfo[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return RecommendValidationError{
+					field:  fmt.Sprintf("DiaplayPrescriptionInfo[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
 	// no validation rules for Score
 
 	for idx, item := range m.GetExternalTreats() {

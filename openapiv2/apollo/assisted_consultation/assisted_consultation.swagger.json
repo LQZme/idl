@@ -385,6 +385,10 @@
         "option_code": {
           "type": "string",
           "title": "选项编码"
+        },
+        "gender": {
+          "type": "string",
+          "title": "性别范围（F-男性，M-女性，N-通用）"
         }
       }
     },

@@ -660,6 +660,8 @@ func (m *OptionName) validate(all bool) error {
 
 	// no validation rules for OptionCode
 
+	// no validation rules for Gender
+
 	if len(errors) > 0 {
 		return OptionNameMultiError(errors)
 	}
