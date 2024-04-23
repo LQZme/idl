@@ -682,7 +682,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/medicalGetDetailResponse"
+              "$ref": "#/definitions/medicalGetListResponse"
             }
           },
           "default": {

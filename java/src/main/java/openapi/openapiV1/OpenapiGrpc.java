@@ -605,28 +605,28 @@ public final class OpenapiGrpc {
   }
 
   private static volatile io.grpc.MethodDescriptor<apollo.medical_record.MedicalRecordOuterClass.GetByOutpatientNoRequest,
-      data.medical.InfraredMedicalReportClass.GetDetailResponse> getGetInfraredDetectionReportByOutpatientNoMethod;
+      data.medical.InfraredMedicalReportClass.GetListResponse> getGetInfraredDetectionReportByOutpatientNoMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "GetInfraredDetectionReportByOutpatientNo",
       requestType = apollo.medical_record.MedicalRecordOuterClass.GetByOutpatientNoRequest.class,
-      responseType = data.medical.InfraredMedicalReportClass.GetDetailResponse.class,
+      responseType = data.medical.InfraredMedicalReportClass.GetListResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<apollo.medical_record.MedicalRecordOuterClass.GetByOutpatientNoRequest,
-      data.medical.InfraredMedicalReportClass.GetDetailResponse> getGetInfraredDetectionReportByOutpatientNoMethod() {
-    io.grpc.MethodDescriptor<apollo.medical_record.MedicalRecordOuterClass.GetByOutpatientNoRequest, data.medical.InfraredMedicalReportClass.GetDetailResponse> getGetInfraredDetectionReportByOutpatientNoMethod;
+      data.medical.InfraredMedicalReportClass.GetListResponse> getGetInfraredDetectionReportByOutpatientNoMethod() {
+    io.grpc.MethodDescriptor<apollo.medical_record.MedicalRecordOuterClass.GetByOutpatientNoRequest, data.medical.InfraredMedicalReportClass.GetListResponse> getGetInfraredDetectionReportByOutpatientNoMethod;
     if ((getGetInfraredDetectionReportByOutpatientNoMethod = OpenapiGrpc.getGetInfraredDetectionReportByOutpatientNoMethod) == null) {
       synchronized (OpenapiGrpc.class) {
         if ((getGetInfraredDetectionReportByOutpatientNoMethod = OpenapiGrpc.getGetInfraredDetectionReportByOutpatientNoMethod) == null) {
           OpenapiGrpc.getGetInfraredDetectionReportByOutpatientNoMethod = getGetInfraredDetectionReportByOutpatientNoMethod =
-              io.grpc.MethodDescriptor.<apollo.medical_record.MedicalRecordOuterClass.GetByOutpatientNoRequest, data.medical.InfraredMedicalReportClass.GetDetailResponse>newBuilder()
+              io.grpc.MethodDescriptor.<apollo.medical_record.MedicalRecordOuterClass.GetByOutpatientNoRequest, data.medical.InfraredMedicalReportClass.GetListResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetInfraredDetectionReportByOutpatientNo"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   apollo.medical_record.MedicalRecordOuterClass.GetByOutpatientNoRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  data.medical.InfraredMedicalReportClass.GetDetailResponse.getDefaultInstance()))
+                  data.medical.InfraredMedicalReportClass.GetListResponse.getDefaultInstance()))
               .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("GetInfraredDetectionReportByOutpatientNo"))
               .build();
         }
@@ -1128,7 +1128,7 @@ public final class OpenapiGrpc {
      * </pre>
      */
     public void getInfraredDetectionReportByOutpatientNo(apollo.medical_record.MedicalRecordOuterClass.GetByOutpatientNoRequest request,
-        io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.GetDetailResponse> responseObserver) {
+        io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.GetListResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetInfraredDetectionReportByOutpatientNoMethod(), responseObserver);
     }
 
@@ -1353,7 +1353,7 @@ public final class OpenapiGrpc {
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 apollo.medical_record.MedicalRecordOuterClass.GetByOutpatientNoRequest,
-                data.medical.InfraredMedicalReportClass.GetDetailResponse>(
+                data.medical.InfraredMedicalReportClass.GetListResponse>(
                   this, METHODID_GET_INFRARED_DETECTION_REPORT_BY_OUTPATIENT_NO)))
           .addMethod(
             getExternalTreatmentPlanTypeGetMethod(),
@@ -1645,7 +1645,7 @@ public final class OpenapiGrpc {
      * </pre>
      */
     public void getInfraredDetectionReportByOutpatientNo(apollo.medical_record.MedicalRecordOuterClass.GetByOutpatientNoRequest request,
-        io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.GetDetailResponse> responseObserver) {
+        io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.GetListResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetInfraredDetectionReportByOutpatientNoMethod(), getCallOptions()), request, responseObserver);
     }
@@ -1950,7 +1950,7 @@ public final class OpenapiGrpc {
      * 根据就诊流水号获取本次就诊的所有红外检测报告列表:返回检查和报告信息
      * </pre>
      */
-    public data.medical.InfraredMedicalReportClass.GetDetailResponse getInfraredDetectionReportByOutpatientNo(apollo.medical_record.MedicalRecordOuterClass.GetByOutpatientNoRequest request) {
+    public data.medical.InfraredMedicalReportClass.GetListResponse getInfraredDetectionReportByOutpatientNo(apollo.medical_record.MedicalRecordOuterClass.GetByOutpatientNoRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetInfraredDetectionReportByOutpatientNoMethod(), getCallOptions(), request);
     }
@@ -2266,7 +2266,7 @@ public final class OpenapiGrpc {
      * 根据就诊流水号获取本次就诊的所有红外检测报告列表:返回检查和报告信息
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<data.medical.InfraredMedicalReportClass.GetDetailResponse> getInfraredDetectionReportByOutpatientNo(
+    public com.google.common.util.concurrent.ListenableFuture<data.medical.InfraredMedicalReportClass.GetListResponse> getInfraredDetectionReportByOutpatientNo(
         apollo.medical_record.MedicalRecordOuterClass.GetByOutpatientNoRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetInfraredDetectionReportByOutpatientNoMethod(), getCallOptions()), request);
@@ -2486,7 +2486,7 @@ public final class OpenapiGrpc {
           break;
         case METHODID_GET_INFRARED_DETECTION_REPORT_BY_OUTPATIENT_NO:
           serviceImpl.getInfraredDetectionReportByOutpatientNo((apollo.medical_record.MedicalRecordOuterClass.GetByOutpatientNoRequest) request,
-              (io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.GetDetailResponse>) responseObserver);
+              (io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.GetListResponse>) responseObserver);
           break;
         case METHODID_EXTERNAL_TREATMENT_PLAN_TYPE_GET:
           serviceImpl.externalTreatmentPlanTypeGet((com.google.protobuf.Empty) request,
