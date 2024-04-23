@@ -240,3 +240,108 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = AuthResponseValidationError{}
+
+// Validate checks the field values on InfraredMedicalReportPdfResponse with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the first error encountered is returned, or nil if there are
+// no violations.
+func (m *InfraredMedicalReportPdfResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on InfraredMedicalReportPdfResponse with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// InfraredMedicalReportPdfResponseMultiError, or nil if none found.
+func (m *InfraredMedicalReportPdfResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *InfraredMedicalReportPdfResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	if len(errors) > 0 {
+		return InfraredMedicalReportPdfResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// InfraredMedicalReportPdfResponseMultiError is an error wrapping multiple
+// validation errors returned by
+// InfraredMedicalReportPdfResponse.ValidateAll() if the designated
+// constraints aren't met.
+type InfraredMedicalReportPdfResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m InfraredMedicalReportPdfResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m InfraredMedicalReportPdfResponseMultiError) AllErrors() []error { return m }
+
+// InfraredMedicalReportPdfResponseValidationError is the validation error
+// returned by InfraredMedicalReportPdfResponse.Validate if the designated
+// constraints aren't met.
+type InfraredMedicalReportPdfResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e InfraredMedicalReportPdfResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e InfraredMedicalReportPdfResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e InfraredMedicalReportPdfResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e InfraredMedicalReportPdfResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e InfraredMedicalReportPdfResponseValidationError) ErrorName() string {
+	return "InfraredMedicalReportPdfResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e InfraredMedicalReportPdfResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sInfraredMedicalReportPdfResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = InfraredMedicalReportPdfResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = InfraredMedicalReportPdfResponseValidationError{}

@@ -1593,7 +1593,7 @@
 		},
 		"/openapi/v1/infrared_medical_report/detail/{report_id}": {
 			"get": {
-				"operationId": "Openapi_InfraredMedicalReportGet",
+				"operationId": "Openapi_InfraredMedicalReportDetail",
 				"parameters": [
 					{
 						"in": "path",
@@ -1617,6 +1617,37 @@
 					}
 				},
 				"summary": "根据报告id获取报告",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
+		"/openapi/v1/infrared_medical_report/pdf/{report_id}": {
+			"get": {
+				"operationId": "Openapi_InfraredMedicalReportPdf",
+				"parameters": [
+					{
+						"in": "path",
+						"name": "report_id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/v1InfraredMedicalReportPdfResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据报告id获取报告pdf 二进制数组",
 				"tags": [
 					"Openapi"
 				]
@@ -29912,6 +29943,19 @@
 				}
 			},
 			"title": "认证结果",
+			"type": "object"
+		},
+		"v1InfraredMedicalReportPdfResponse": {
+			"properties": {
+				"pdf_data": {
+					"items": {
+						"format": "byte",
+						"type": "string"
+					},
+					"title": "pdf 二进制数据",
+					"type": "array"
+				}
+			},
 			"type": "object"
 		},
 		"western_algorithmCheckListItem": {
