@@ -224,9 +224,15 @@ service Openapi{
 
 
   // 根据报告id获取报告
-  rpc InfraredMedicalReportGet(data.medical.GetDetailRequest) returns (data.medical.GetDetailResponse) {
+  rpc InfraredMedicalReportDetail(data.medical.GetDetailRequest) returns (data.medical.GetDetailResponse) {
     option (google.api.http) = {
       get: "/openapi/v1/infrared_medical_report/detail/{report_id}"
+    };
+  }
+  // 根据报告id获取报告pdf 二进制数组
+  rpc InfraredMedicalReportPdf(data.medical.GetDetailRequest) returns (InfraredMedicalReportPdfResponse) {
+    option (google.api.http) = {
+      get: "/openapi/v1/infrared_medical_report/pdf/{report_id}"
     };
   }
 
@@ -241,4 +247,8 @@ message AuthRequest{
 message AuthResponse{
   string token = 1;//认证token，加入http请求的Authorization中，Authorization: Bearer ${token}
   float expiredTime = 2;//token有效时长
+}
+
+message InfraredMedicalReportPdfResponse{
+  repeated bytes pdf_data = 1;//pdf 二进制数据
 }
