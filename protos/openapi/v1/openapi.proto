@@ -250,5 +250,5 @@ message AuthResponse{
 }
 
 message InfraredMedicalReportPdfResponse{
-  repeated bytes pdf_data = 1;//pdf 二进制数据
+  bytes pdf_data = 1;//pdf 二进制数据
 }
