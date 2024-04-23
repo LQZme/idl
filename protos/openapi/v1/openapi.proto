@@ -255,5 +255,5 @@ message InfraredDetectionReportList {
 }
 
 message InfraredMedicalReportPdfResponse{
-  bytes pdf_data = 1;//pdf 二进制数据
+  string pdf_data = 1;//pdf 二进制数据base64
 }
