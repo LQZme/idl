@@ -124,11 +124,11 @@
         },
         "department_code": {
           "type": "string",
-          "title": "科室编码"
+          "title": "执行科室编码"
         },
         "department": {
           "type": "string",
-          "title": "科室名称"
+          "title": "执行科室名称"
         },
         "disease_condition_summary": {
           "type": "string",
@@ -153,6 +153,18 @@
         "examination_no": {
           "type": "string",
           "title": "检查单号"
+        },
+        "outpatient_no": {
+          "type": "string",
+          "title": "病历流水号"
+        },
+        "apply_doctor": {
+          "type": "string",
+          "title": "申请医生"
+        },
+        "apply_department": {
+          "type": "string",
+          "title": "申请科室"
         }
       },
       "title": "检查项目医嘱表"

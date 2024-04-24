@@ -29,7 +29,7 @@ type MedicalRecordServiceClient interface {
 	UpdateMedicalRecord(ctx context.Context, in *UpdateMedicalRecordRequest, opts ...grpc.CallOption) (*UpdateMedicalRecordResponse, error)
 	// 获取病历详情
 	GetMedicalRecord(ctx context.Context, in *medical_record.GetMedicalRecordRequest, opts ...grpc.CallOption) (*GetMedicalRecordResponse, error)
-	// 根据门诊流水号获取病历详情
+	// 根据获取病历详情
 	GetByOutpatientNo(ctx context.Context, in *medical_record.GetByOutpatientNoRequest, opts ...grpc.CallOption) (*GetMedicalRecordResponse, error)
 	// 病历列表
 	GetMedicalRecordList(ctx context.Context, in *medical_record.GetMedicalRecordListRequest, opts ...grpc.CallOption) (*medical_record.GetMedicalRecordListResponse, error)
@@ -98,7 +98,7 @@ type MedicalRecordServiceServer interface {
 	UpdateMedicalRecord(context.Context, *UpdateMedicalRecordRequest) (*UpdateMedicalRecordResponse, error)
 	// 获取病历详情
 	GetMedicalRecord(context.Context, *medical_record.GetMedicalRecordRequest) (*GetMedicalRecordResponse, error)
-	// 根据门诊流水号获取病历详情
+	// 根据获取病历详情
 	GetByOutpatientNo(context.Context, *medical_record.GetByOutpatientNoRequest) (*GetMedicalRecordResponse, error)
 	// 病历列表
 	GetMedicalRecordList(context.Context, *medical_record.GetMedicalRecordListRequest) (*medical_record.GetMedicalRecordListResponse, error)

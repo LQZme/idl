@@ -309,6 +309,10 @@ func local_request_MechanismConfigService_RelevanceReport_0(ctx context.Context,
 
 }
 
+var (
+	filter_MechanismConfigService_MechanismConfigList_0 = &utilities.DoubleArray{Encoding: map[string]int{"mechanism_code": 0, "mechanismCode": 1}, Base: []int{1, 1, 2, 0, 0}, Check: []int{0, 1, 1, 2, 3}}
+)
+
 func request_MechanismConfigService_MechanismConfigList_0(ctx context.Context, marshaler runtime.Marshaler, client MechanismConfigServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq MechanismConfigListRequest
 	var metadata runtime.ServerMetadata
@@ -328,6 +332,13 @@ func request_MechanismConfigService_MechanismConfigList_0(ctx context.Context, m
 	protoReq.MechanismCode, err = runtime.String(val)
 	if err != nil {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "mechanism_code", err)
+	}
+
+	if err := req.ParseForm(); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	}
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_MechanismConfigService_MechanismConfigList_0); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
 	msg, err := client.MechanismConfigList(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
@@ -354,6 +365,13 @@ func local_request_MechanismConfigService_MechanismConfigList_0(ctx context.Cont
 	protoReq.MechanismCode, err = runtime.String(val)
 	if err != nil {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "mechanism_code", err)
+	}
+
+	if err := req.ParseForm(); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	}
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_MechanismConfigService_MechanismConfigList_0); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
 	msg, err := server.MechanismConfigList(ctx, &protoReq)

@@ -416,6 +416,22 @@
         "clinItemId": {
           "type": "string",
           "title": "外治科室id"
+        },
+        "patientPhone": {
+          "type": "string",
+          "title": "患者手机号"
+        },
+        "medicalAdviceIssuingPhysicianId": {
+          "type": "string",
+          "title": "医嘱开具医师id"
+        },
+        "medicalAdviceIssuingPhysicianName": {
+          "type": "string",
+          "title": "医嘱开具医师名称"
+        },
+        "traditionalChineseMedicineDiagnosis": {
+          "type": "string",
+          "title": "中医诊断"
         }
       }
     },

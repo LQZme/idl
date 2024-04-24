@@ -562,6 +562,8 @@ func (m *PatientResponse) validate(all bool) error {
 
 	// no validation rules for Age
 
+	// no validation rules for OutpatientNo
+
 	if len(errors) > 0 {
 		return PatientResponseMultiError(errors)
 	}

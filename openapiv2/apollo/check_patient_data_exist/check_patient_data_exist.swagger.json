@@ -1,0 +1,206 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "apollo/check_patient_data_exist/check_patient_data_exist.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "CheckPatientDataExistService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/check_patient_data_exist": {
+      "get": {
+        "summary": "检查患者的ID、身份证号、门诊号、住院ID是否存在",
+        "operationId": "CheckPatientDataExistService_CheckPatientDataExist",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/check_patient_data_existCheckPatientDataExistResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "patient_id",
+            "description": "患者id",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "id_card",
+            "description": "身份证号",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "outpatient_id",
+            "description": "门诊号",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "inpatient_id",
+            "description": "住院ID",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "CheckPatientDataExistService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "check_patient_data_existCheckPatientDataExistResponse": {
+      "type": "object",
+      "properties": {
+        "id_card": {
+          "type": "boolean",
+          "title": "身份证号是否存在"
+        },
+        "outpatient_id": {
+          "type": "boolean",
+          "title": "门诊号是否存在"
+        },
+        "inpatient_id": {
+          "type": "boolean",
+          "title": "住院ID是否存在"
+        },
+        "patient": {
+          "$ref": "#/definitions/patientPatient",
+          "title": "信息冲突的患者信息"
+        }
+      }
+    },
+    "patientPatient": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "name": {
+          "type": "string",
+          "title": "姓名"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        },
+        "gender": {
+          "type": "string",
+          "format": "int64",
+          "title": "性别, 1男 2女"
+        },
+        "id_card": {
+          "type": "string",
+          "title": "身份证号"
+        },
+        "occupation": {
+          "type": "string",
+          "title": "职业"
+        },
+        "province": {
+          "type": "string",
+          "title": "省"
+        },
+        "city": {
+          "type": "string",
+          "title": "市"
+        },
+        "county": {
+          "type": "string",
+          "title": "县"
+        },
+        "province_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "省id"
+        },
+        "city_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "市id"
+        },
+        "county_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "县id"
+        },
+        "address": {
+          "type": "string",
+          "title": "详细住址"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "生日（出生日期）"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "outpatient_id": {
+          "type": "string",
+          "title": "门诊ID"
+        },
+        "inpatient_id": {
+          "type": "string",
+          "title": "住院ID"
+        },
+        "patient_id": {
+          "type": "string",
+          "title": "患者ID"
+        }
+      },
+      "title": "患者表"
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}

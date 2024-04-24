@@ -1,0 +1,243 @@
+syntax = "proto3";
+package perseus;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/perseus";
+option java_package = "perseus";
+option java_outer_classname = "MechanismOptInfoServiceClass";
+import "google/api/annotations.proto";
+import "google/protobuf/empty.proto";
+import "google/protobuf/wrappers.proto";
+
+service MechanismOptInfoService{
+
+  //机构模块初始化
+  rpc init(MechanismOptInfoInit) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      get: "/v1/mechanism/opt/init"
+    };
+  };
+
+  //机构菜单分页
+  rpc mechanismMenuPage(MechanismMenuInfoPageQuery) returns(MechanismMenuInfoPageResponse) {
+    option (google.api.http) = {
+      get: "/v1/mechanism/menu/page"
+    };
+  };
+
+  //机构菜单批量保存
+  rpc mechanismMenuModify(mechanismMenuModifyBody) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/mechanism/menu/modify"
+      body: "*"
+    };
+  };
+
+
+  //机构模块分页
+  rpc mechanismOptPage(MechanismOptInfoPageQuery) returns(MechanismOptInfoPageResponse) {
+    option (google.api.http) = {
+      get: "/v1/mechanism/opt/page"
+    };
+  };
+
+  //二级菜单下拉列表
+  rpc mechanismMenuList(MechanismMenuList) returns(MechanismMenuListResponse) {
+    option (google.api.http) = {
+      get: "/v1/mechanism/menu/list"
+    };
+  };
+
+  //模块配置-编辑详情-分页
+  rpc mechanismMenuOptPage(MechanismMenuOptInfoPageQuery) returns(MechanismMenuOptInfoPageResponse) {
+    option (google.api.http) = {
+      get: "/v1/mechanism/menu/opt/page"
+    };
+  };
+
+  // 模块配置-编辑
+  rpc mechanismMenuOptModify(mechanismMenuOptModifyBody) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/mechanism/menu/opt/modify"
+      body: "*"
+    };
+  };
+
+
+}
+
+message MechanismOptInfoInit{
+
+  string mechanismCode = 1; //机构编码
+
+  string mechanismName = 2; //机构名称
+
+  string userId = 3; //操作人
+
+  string userName = 4; //操作人名称
+
+}
+
+message MechanismMenuInfoPageQuery{
+
+  int32 mechanismId = 1; //机构id
+
+  int32 pageNo = 2; //页码
+
+  int32 pageSize = 3; //页量
+
+}
+
+message MechanismMenuInfoPageResponse{
+
+  int32 total = 1; //总数量
+
+  repeated MechanismMenuInfoPageResponseResult items = 2 ; // 分页数据
+
+}
+
+message MechanismMenuInfoPageResponseResult{
+
+  int32 id = 1; //id
+
+  string code = 2; //编码
+
+  string name = 3; //名称
+
+  string parentName = 4; //父节点名称
+
+  int32 enableStatus = 5; //显示状态 1：显示 0:不显示
+
+}
+
+message MechanismOptInfoPageQuery{
+
+  string mechanismCode = 1; //机构编码
+
+  int32 pageNo = 2; //页码
+
+  int32 pageSize = 3; //页量
+
+}
+
+message MechanismOptInfoPageResponse{
+
+  int32 total = 1; //总数量
+
+  repeated MechanismOptInfoPageResponseResult items = 2 ; // 分页数据
+
+}
+
+message MechanismOptInfoPageResponseResult{
+
+  int32 mechanismId = 1; //机构id
+
+  string mechanismCode = 2; //机构编码
+
+  string mechanismName = 3; //机构名称
+
+  string mechanismMenuOptName = 4; //机构模块操作项名称
+
+  string updaterName = 5; //更新人
+
+  string updateTime = 6; //更新时间
+
+}
+
+message MechanismMenuList{
+
+  int32 mechanismId = 1; //机构id
+
+}
+
+message MechanismMenuListResponse{
+
+  repeated MechanismMenuListResponseResult menuList = 1;//菜单集合
+
+}
+
+message MechanismMenuListResponseResult{
+
+  int32 id = 1 ; //菜单id
+
+  string name = 2; //菜单名称
+
+}
+
+message MechanismMenuOptInfoPageQuery{
+
+  int32 mechanismId = 1; //机构编码
+
+  int32 mechanismMenuId = 2; //二级菜单编码(非必填)
+
+  string param = 3; //模块操作项检索内容
+
+  int32 pageNo = 4; //页码
+
+  int32 pageSize = 5; //页量
+
+}
+
+message MechanismMenuOptInfoPageResponse{
+
+  int32 total = 1; //总数量
+
+  repeated MechanismMenuOptInfoPageResponseResult items = 2 ; // 分页数据
+
+}
+
+message MechanismMenuOptInfoPageResponseResult{
+
+  int32 id = 1; //操作模块数据id
+
+  string mechanismMenuCode = 2; //二级菜单编码
+
+  string mechanismMenuName = 3; //二级菜单名称
+
+  string code = 4; //操作模块编码
+
+  string name = 5; //操作模块名称
+
+  int32 parentId = 6; //父级节点编码
+
+  string parentCode = 7; //父级节点编码
+
+  string parentName = 8; //父级节点米名称
+
+  string authCode = 9; //授权码
+
+  string configType = 10; //配置类型
+
+  string configValue = 11; //配置内容(0:显示 1：不显示)
+}
+
+message mechanismMenuModifyBody{
+
+  repeated mechanismMenuModifyList modifyList = 1; //批量保存集合
+}
+
+message mechanismMenuModifyList{
+
+  int32 id = 1; //操作模块数据id
+
+  int32 enableStatus = 2; //配置内容 1：显示 0:不显示
+
+  string userId = 3; //操作人
+
+  string userName = 4; //操作人名称
+}
+
+message mechanismMenuOptModifyBody{
+
+  repeated mechanismMenuOptModifyList modifyList = 1; //批量保存集合
+}
+
+message mechanismMenuOptModifyList{
+
+  int32 id = 1; //操作模块数据id
+
+  string configValue = 2; //配置内容
+
+  string userId = 3; //操作人
+
+  string userName = 4; //操作人名称
+}

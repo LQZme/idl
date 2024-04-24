@@ -30,6 +30,7 @@ service PatientService {
       get: "/v1/outpatient/medical_record/{patient_id}/{medical_record_id}"
     };
   };
+
 }
 
 message PatientListRequest {

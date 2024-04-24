@@ -224,7 +224,7 @@
     },
     "/v1/medical_record/{outpatient_no}": {
       "get": {
-        "summary": "根据门诊流水号获取病历详情",
+        "summary": "根据获取病历详情",
         "operationId": "MedicalRecordService_GetByOutpatientNo",
         "responses": {
           "200": {
@@ -326,11 +326,11 @@
         },
         "department_code": {
           "type": "string",
-          "title": "科室编码"
+          "title": "执行科室编码"
         },
         "department": {
           "type": "string",
-          "title": "科室名称"
+          "title": "执行科室名称"
         },
         "disease_condition_summary": {
           "type": "string",
@@ -355,6 +355,18 @@
         "examination_no": {
           "type": "string",
           "title": "检查单号"
+        },
+        "outpatient_no": {
+          "type": "string",
+          "title": "病历流水号"
+        },
+        "apply_doctor": {
+          "type": "string",
+          "title": "申请医生"
+        },
+        "apply_department": {
+          "type": "string",
+          "title": "申请科室"
         }
       },
       "title": "检查项目医嘱表"
@@ -777,6 +789,18 @@
         },
         "qibo_status": {
           "type": "string"
+        },
+        "ward": {
+          "type": "string",
+          "title": "病区"
+        },
+        "hospital_bed": {
+          "type": "string",
+          "title": "病床号"
+        },
+        "department": {
+          "type": "string",
+          "title": "科室"
         }
       },
       "title": "病历"
@@ -1053,6 +1077,30 @@
         },
         "patient_id": {
           "type": "string"
+        },
+        "outpatient_id": {
+          "type": "string",
+          "title": "门诊ID"
+        },
+        "inpatient_id": {
+          "type": "string",
+          "title": "住院ID"
+        },
+        "id_card": {
+          "type": "string",
+          "title": "身份证号"
+        },
+        "ward": {
+          "type": "string",
+          "title": "病区"
+        },
+        "hospital_bed": {
+          "type": "string",
+          "title": "病床号"
+        },
+        "department": {
+          "type": "string",
+          "title": "科室"
         }
       }
     }
