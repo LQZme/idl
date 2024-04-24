@@ -167,6 +167,14 @@ service Openapi{
     };
   };
 
+  // 根据检查号和算法标志获取算法结果（处方推荐）
+  rpc GetTAlgoRecord2(GetTAlgoRecordReq) returns (GetTAlgoRecordResp) {
+    option (google.api.http) = {
+      post: "/openapi/v1/algorithm/record"
+      body: "*"
+    };
+  };
+
   //外治
   //获取全部外治类型
   rpc ExternalTreatmentPlanTypeGet(google.protobuf.Empty) returns(apollo.external_treatment_plan.ExternalTreatmentPlanTypeResp){
@@ -260,4 +268,255 @@ message InfraredDetection {
 
 message InfraredMedicalReportPdfResponse{
   string pdf_data = 1;//pdf 二进制数据base64
+}
+
+message GetTAlgoRecordReq {
+  string requestID = 1; // 请求ID
+  string callbackURL = 2; // 回调地址
+  string checkID = 3; // 检查记录ID
+  string CheckType = 4; // 1、全身检查 2、头面检查 3、心肌缺血
+  int64 requestType = 5; // 本次请求权重 0-9 越大权重越高
+  string acqTime = 6; // 采集时间（毫秒级时间戳）
+  string orgID = 7; // 机构ID
+  string userID = 8; // 用户ID
+  string userName = 9; // 用户姓名
+  string compressType = 10; // 压缩类型 1.gz 2.zip 3.不压缩
+  string deviceCode = 11; // 设备编号
+  string gender = 12; // 性别 1男 2女
+  int64 age = 13; // 	年龄
+  int64 imageHeight = 14; // 图片高度
+  int64 imageWidth = 15; // 图片宽度
+  string algoType = 16; // 算法类型：all全身 face头面
+  string algoVersion = 17; // 算法版本
+  bool dqcFlag = 18; // 数据质控开关，false-不开启，ture-开启。默认false
+  repeated Temperature body = 19; // 温度数组列表（需两张图）
+}
+
+message Temperature {
+  string type = 1; // 体位类型(两张图，优先xiongbuQian xiongbuHou，其次zhengtiQian zhengtiHou )
+  string Value = 2; // 压缩加密后的密文
+}
+
+message GetTAlgoRecordResp {
+  int64 code = 1; // 成功:200 失败:500
+  string msg = 2; // 错误消息
+  string msgID = 3;
+  Data data = 4;
+}
+
+message Data {
+  string requestID = 1; // 请求ID
+  string checkID = 2; // 	检查ID
+  string algoVersion = 3; // 算法版本
+  repeated AlgoResult result = 4; // 2.0算法处理结果
+  repeated MaskArray maskArray = 5; // 标注信息集合
+  repeated PointArray pointArray = 6; // 穴位信息集合
+  repeated JingluoArray jingluoArray = 7; // 经络数组
+  PrescriptionInfo prescriptionInfo = 8; // 处方信息
+}
+
+message AlgoResult {
+  repeated Constitution constitution = 1; // 体质信息集合
+  repeated Syndrome syndrome = 2; // 证候对象集合
+  DecisionRules decisionRules = 3; // 任督二脉规则
+  repeated string syndromeStatus = 4; // 证候状态
+  repeated string yinYangStatus = 5; // 阴阳状态
+  float statusScore = 6; // 全身状态得分
+  repeated HbTemps hbTemps = 7; // 脏腑区域温度数组
+}
+
+message Constitution {
+  string name = 1; // 体质名称
+  string gbCode = 2; // 国标编码
+  int64 score = 3; // 体质得分
+}
+
+message Syndrome {
+  string name = 1; // 证候名称
+  string gbCode = 2; // 国标编码
+  int64 severityMidScore = 3; // 区域中间值
+  int64 severityScore = 4; // 证候严重得分
+  repeated SyndromeContent content = 5; // 证候信息
+}
+
+message SyndromeContent {
+  string imgType = 1; // 图片类型（体位）
+  string maskCode = 2; // 图片所在mask编码
+  Location location = 3; // 坐标信息
+  string res = 4; // 描述
+}
+
+message Location {
+  int64 regionLabel = 1; // 区域字典编码
+  string regionName = 2; // 区域名称
+  repeated float regionLocation = 3; // index0为x轴 1为y轴
+}
+
+message DecisionRules {
+  RenmaiRule renmaiRule = 1; // 任脉规则
+  repeated RenduDisease renduDisease = 2; // 任督疾病
+  RenduyinyangRule renduyinyangRule = 3; // 任督阴阳规则
+  DumaiRule dumaiRule = 4; // 督脉规则
+  MingMenHuoShuaiRule mingMenHuoShuaiRule = 5; // 命门火衰规则
+  MingMenShenQueWithRenDuRule mingMenShenQueWithRenDuRule = 6; // 命门,神阙与任督二脉同相性规则
+  PangGuanJingHealth pangGuanJingHealth = 7; //	膀胱经规则
+  MingMenHuo mingMenHuo = 8; // 命门火
+}
+
+message RenmaiRule {
+  string name = 1; // 任脉规则名称
+  repeated RenmaiRuleValue renmaiRuleValue = 2; // 任脉规则值
+}
+
+message RenmaiRuleValue {
+  string ruleName = 1; // 任脉规则
+  bool value = 2; // 任脉规则值是否正常（正常-true，false-不正常）—-
+  repeated RenmaiRuleValuePoints points = 3; // 任脉规则异常学位点
+}
+
+message RenmaiRuleValuePoints {
+  string res = 1; // 能量状态
+  string name = 2; // 异常穴位名称
+  repeated float  location = 3; // XY坐标值
+}
+
+message RenduDisease {
+  string res = 1; // 疾病程度（轻，中，重）
+  string name = 2; // 疾病名称
+  bool value = 3 ; // 是否有此疾病（有-true，无-false）
+}
+
+message RenduyinyangRule {
+  string name = 1; // 规则名称
+  string value = 2; // 规则值
+}
+
+message DumaiRule {
+  string name = 1; // 督脉规则名称
+  repeated DumaiRuleValue dumaiRuleValue = 2; // 督脉规则值则值是否正常（正常-true，false-不正常）
+}
+
+message DumaiRuleValue {
+  string ruleName = 1; // 督脉阻滞点
+  bool value = 2; // 能量状态
+  repeated DumaiRulePoints points = 3; // 督脉阻滞点位置
+}
+
+message DumaiRulePoints {
+  string res = 1; // 能量状态
+  string name = 2; // 穴位名称
+  repeated float location = 3; // XY坐标
+}
+
+message MingMenHuoShuaiRule {
+  string res = 1; // 能量状态
+  string name = 2; // 规则名称
+  repeated float location = 3; // XY坐标
+  bool value = 4; // 是否有命门火衰
+}
+
+message MingMenShenQueWithRenDuRule {
+  string name = 1; // 规则名称
+  repeated MingMenShenQueWithRenDuRuleValue mingMenShenQueWithRenDuRuleValue = 2; // 子规则值集合
+}
+
+message MingMenShenQueWithRenDuRuleValue {
+  string ruleName = 1; // 子规则名称
+  bool value = 2; // 子规则值
+}
+
+message PangGuanJingHealth {
+  int64 lrDispersion = 1; // 离散度分值
+  string name = 2; // 经络名称
+  repeated LrInterpolation lrInterpolation = 3; // 左右差值集合
+  repeated PangguanjingHealthValue pangguanjingHealthValue = 4; // 膀胱经子规则
+}
+
+message LrInterpolation {
+  string interpolation = 1; // 左右差值
+  string name = 2; // 穴位名称
+}
+
+message PangguanjingHealthValue {
+  string ruleName = 1; // 规则名称
+  repeated PangguanjingHealthValuePoints pangguanjingHealthValuePoints = 2; // 穴位点集合
+}
+
+message PangguanjingHealthValuePoints {
+  string name = 1; // 穴位点名称
+  repeated float location = 2; // XY坐标
+}
+
+message MingMenHuo {
+  string res = 1; // 命门火严重程度
+  string name = 2; // 名称
+  bool value = 3; // 是否有命门火
+}
+
+message HbTemps {
+  string name = 1; // 脏腑区域名称
+  Temp temp = 2; // 脏腑区域温度
+}
+
+message Temp {
+  float max = 1; // 脏腑区域温度最大值
+  float min = 2; // 脏腑区域温度最小值
+  float avg = 3; // 脏腑区域温度平均值
+  int64 delta = 4; // 脏腑区域温度△T
+}
+
+message MaskArray {
+  string imgType = 1; // 图片类型（体位）
+  string maskCode = 2; // mask编码
+  string maskImg = 3; // 标注的图片地址
+  repeated Regions regions = 4; // 标注区域信息集合
+}
+
+message Regions {
+  int64 labelNumber = 1; // 区域编码
+  string labelName = 2; // 区域名称
+  float max = 3; // 最大温度
+  float min = 4; // 最小温度
+  int64 avg = 5; // 平均温度
+  float delta = 6; // △T
+  float ratio = 7; // ratio
+}
+
+message PointArray {
+  string imgType = 1; // 图片类型（体位）
+  repeated Points points = 2; // 穴位信息
+}
+
+message Points {
+  string name = 1; // 穴位名称
+  string jlLocation = 2; // 经络名称
+  string jlCode = 3; // 经络编码
+  repeated float location = 4; // index0为x轴 1为y轴
+  float temp = 5; // 穴位温度
+  string code = 6; // 穴位编码
+  int64 status = 7; // 穴位状态
+  int64 deviation = 8; // 偏离值
+  int64 difference = 9; // 差值
+  float currentTemperature = 10; // 当前穴位温度
+}
+
+message JingluoArray {
+  string name = 1; // 经络名称
+  string code = 2; // 经络编码
+  int64 jingluoStatus = 3; // 经络状态
+  int64 jingluoDeviation = 4; // 经络偏离值
+  int64 circleStatus = 5; // 经络循环状态
+  int64 circleDeviation = 6; // 经络循环偏离值
+}
+
+message PrescriptionInfo {
+  string name = 1; // 方剂名称
+  repeated PrescriptionData prescriptionData = 2; // 药材信息列表
+}
+
+message PrescriptionData {
+  string code = 1; // 药材编码
+  string name = 2; // 药材名称
+  string unit = 3; // 单位
+  int64 quantity = 4; // 数量
 }
