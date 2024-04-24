@@ -1318,6 +1318,13 @@
 						"name": "mechanism_code",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "配置唯一标识",
+						"in": "query",
+						"name": "config_code",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -7444,6 +7451,108 @@
 				]
 			}
 		},
+		"/v1/infrared_check_report/release/report": {
+			"get": {
+				"operationId": "InfraredCheckReportService_GeneReleaseReport",
+				"parameters": [
+					{
+						"description": "报告ID",
+						"in": "query",
+						"name": "reportId",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "编辑报告数据后更新pdf",
+				"tags": [
+					"InfraredCheckReportService"
+				]
+			}
+		},
+		"/v1/infrared_check_report/report/list": {
+			"get": {
+				"operationId": "InfraredCheckReportService_GetReportList",
+				"parameters": [
+					{
+						"description": "检查id",
+						"in": "query",
+						"name": "check_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "配置唯一标识code",
+						"in": "query",
+						"name": "config_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalGetSimpleListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取报告平台报告列表",
+				"tags": [
+					"InfraredCheckReportService"
+				]
+			}
+		},
+		"/v1/infrared_check_report/report_address": {
+			"get": {
+				"operationId": "InfraredCheckReportService_GetPlatformReportAddress",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/infrared_check_reportGetPlatformReportAddressResp"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取带签名的报告平台报告编辑地址",
+				"tags": [
+					"InfraredCheckReportService"
+				]
+			}
+		},
 		"/v1/infrared_image_trans/temp_info": {
 			"post": {
 				"operationId": "InfraredImageTransService_GetTempInfo",
@@ -8090,6 +8199,13 @@
 						"in": "path",
 						"name": "mechanism_code",
 						"required": true,
+						"type": "string"
+					},
+					{
+						"description": "配置唯一标识",
+						"in": "query",
+						"name": "config_code",
+						"required": false,
 						"type": "string"
 					}
 				],
@@ -17873,6 +17989,24 @@
 		"image_checkRetryResponse": {
 			"properties": {
 				"result": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"infrared_check_reportGetPlatformReportAddressResp": {
+			"properties": {
+				"appToken": {
+					"title": "请求token",
+					"type": "string"
+				},
+				"expireTime": {
+					"format": "int64",
+					"title": "token的过期剩余时间",
+					"type": "string"
+				},
+				"requestUrl": {
+					"title": "请求路径",
 					"type": "string"
 				}
 			},

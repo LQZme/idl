@@ -1,0 +1,217 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "zeus/infrared_check_report/infrared_check_report.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "InfraredCheckReportService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/infrared_check_report/release/report": {
+      "get": {
+        "summary": "编辑报告数据后更新pdf",
+        "operationId": "InfraredCheckReportService_GeneReleaseReport",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "reportId",
+            "description": "报告ID",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "InfraredCheckReportService"
+        ]
+      }
+    },
+    "/v1/infrared_check_report/report/list": {
+      "get": {
+        "summary": "获取报告平台报告列表",
+        "operationId": "InfraredCheckReportService_GetReportList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalGetSimpleListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "check_id",
+            "description": "检查id",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "mechanism_code",
+            "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "config_code",
+            "description": "配置唯一标识code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "InfraredCheckReportService"
+        ]
+      }
+    },
+    "/v1/infrared_check_report/report_address": {
+      "get": {
+        "summary": "获取带签名的报告平台报告编辑地址",
+        "operationId": "InfraredCheckReportService_GetPlatformReportAddress",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/infrared_check_reportGetPlatformReportAddressResp"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "tags": [
+          "InfraredCheckReportService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "infrared_check_reportGetPlatformReportAddressResp": {
+      "type": "object",
+      "properties": {
+        "appToken": {
+          "type": "string",
+          "title": "请求token"
+        },
+        "requestUrl": {
+          "type": "string",
+          "title": "请求路径"
+        },
+        "expireTime": {
+          "type": "string",
+          "format": "int64",
+          "title": "token的过期剩余时间"
+        }
+      }
+    },
+    "medicalGetSimpleListResponse": {
+      "type": "object",
+      "properties": {
+        "list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalReportSimpleInfo"
+          }
+        }
+      }
+    },
+    "medicalReportSimpleInfo": {
+      "type": "object",
+      "properties": {
+        "report_id": {
+          "type": "string"
+        },
+        "check_id": {
+          "type": "string"
+        },
+        "pdf_url": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string"
+        },
+        "message": {
+          "type": "string"
+        },
+        "report_time": {
+          "type": "string"
+        },
+        "create_time": {
+          "type": "string"
+        },
+        "update_time": {
+          "type": "string"
+        },
+        "report_version": {
+          "type": "string"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}
