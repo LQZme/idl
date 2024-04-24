@@ -168,7 +168,7 @@ service Openapi{
   };
 
   // 根据检查号和算法标志获取算法结果（处方推荐）
-  rpc GetTAlgoRecord2(GetTAlgoRecordReq) returns (GetTAlgoRecordResp) {
+  rpc GetTAlgoRecord2(data.medical.GetTAlgoRecordRequest) returns (GetTAlgoRecordResp) {
     option (google.api.http) = {
       post: "/openapi/v1/algorithm/record"
       body: "*"
@@ -268,28 +268,6 @@ message InfraredDetection {
 
 message InfraredMedicalReportPdfResponse{
   string pdf_data = 1;//pdf 二进制数据base64
-}
-
-message GetTAlgoRecordReq {
-  string requestID = 1; // 请求ID
-  string callbackURL = 2; // 回调地址
-  string checkID = 3; // 检查记录ID
-  string CheckType = 4; // 1、全身检查 2、头面检查 3、心肌缺血
-  int64 requestType = 5; // 本次请求权重 0-9 越大权重越高
-  string acqTime = 6; // 采集时间（毫秒级时间戳）
-  string orgID = 7; // 机构ID
-  string userID = 8; // 用户ID
-  string userName = 9; // 用户姓名
-  string compressType = 10; // 压缩类型 1.gz 2.zip 3.不压缩
-  string deviceCode = 11; // 设备编号
-  string gender = 12; // 性别 1男 2女
-  int64 age = 13; // 	年龄
-  int64 imageHeight = 14; // 图片高度
-  int64 imageWidth = 15; // 图片宽度
-  string algoType = 16; // 算法类型：all全身 face头面
-  string algoVersion = 17; // 算法版本
-  bool dqcFlag = 18; // 数据质控开关，false-不开启，ture-开启。默认false
-  repeated Temperature body = 19; // 温度数组列表（需两张图）
 }
 
 message Temperature {
