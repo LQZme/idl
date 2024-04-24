@@ -26,7 +26,6 @@ const _ = grpc.SupportPackageIsVersion7
 type GlobalExternalTreatmentPlanServiceClient interface {
 	// 根据方案编码获取方案详情
 	GetByCode(ctx context.Context, in *external_treatment_plan.GetPlanByCodeRequest, opts ...grpc.CallOption) (*external_treatment_plan.ExternalTreatmentPlan, error)
-	// 获取方案列表
 	List(ctx context.Context, in *external_treatment_plan.ListPlanRequest, opts ...grpc.CallOption) (*external_treatment_plan.ListPlanResponse, error)
 	// 启用、停用
 	ChangeStatus(ctx context.Context, in *external_treatment_plan.ChangePlanStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
@@ -95,7 +94,6 @@ func (c *globalExternalTreatmentPlanServiceClient) Update(ctx context.Context, i
 type GlobalExternalTreatmentPlanServiceServer interface {
 	// 根据方案编码获取方案详情
 	GetByCode(context.Context, *external_treatment_plan.GetPlanByCodeRequest) (*external_treatment_plan.ExternalTreatmentPlan, error)
-	// 获取方案列表
 	List(context.Context, *external_treatment_plan.ListPlanRequest) (*external_treatment_plan.ListPlanResponse, error)
 	// 启用、停用
 	ChangeStatus(context.Context, *external_treatment_plan.ChangePlanStatusRequest) (*emptypb.Empty, error)

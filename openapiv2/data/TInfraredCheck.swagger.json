@@ -200,6 +200,10 @@
           "type": "string",
           "title": "机构名称"
         },
+        "complexCode": {
+          "type": "string",
+          "title": "素问项目code"
+        },
         "outpatientNumber": {
           "type": "string",
           "title": "门诊号"
@@ -365,6 +369,18 @@
           "type": "number",
           "format": "double",
           "title": "温度 最高温度-最低温度"
+        },
+        "deviceName": {
+          "type": "string",
+          "title": "设备名称"
+        },
+        "warmWindow": {
+          "type": "string",
+          "title": "温窗"
+        },
+        "warmWidth": {
+          "type": "string",
+          "title": "温宽"
         }
       }
     },
@@ -526,6 +542,18 @@
           "type": "number",
           "format": "double",
           "title": "温度 最高温度-最低温度"
+        },
+        "deviceName": {
+          "type": "string",
+          "title": "设备名称"
+        },
+        "warmWindow": {
+          "type": "string",
+          "title": "温窗"
+        },
+        "warmWidth": {
+          "type": "string",
+          "title": "温宽"
         }
       }
     },

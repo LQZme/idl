@@ -2839,6 +2839,26 @@ public final class AssistedConsultationOuterClass {
      */
     com.google.protobuf.ByteString
         getDiseaseTypeBytes();
+
+    /**
+     * <pre>
+     *性别范围（F-男性，M-女性，N-通用）
+     * </pre>
+     *
+     * <code>string gender = 4 [(.validate.rules) = { ... }</code>
+     * @return The gender.
+     */
+    java.lang.String getGender();
+    /**
+     * <pre>
+     *性别范围（F-男性，M-女性，N-通用）
+     * </pre>
+     *
+     * <code>string gender = 4 [(.validate.rules) = { ... }</code>
+     * @return The bytes for gender.
+     */
+    com.google.protobuf.ByteString
+        getGenderBytes();
   }
   /**
    * Protobuf type {@code apollo.assisted_consultation.Disease}
@@ -2856,6 +2876,7 @@ public final class AssistedConsultationOuterClass {
       diseaseName_ = "";
       diseaseCode_ = "";
       diseaseType_ = "";
+      gender_ = "";
     }
 
     @java.lang.Override
@@ -3019,6 +3040,53 @@ public final class AssistedConsultationOuterClass {
       }
     }
 
+    public static final int GENDER_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object gender_ = "";
+    /**
+     * <pre>
+     *性别范围（F-男性，M-女性，N-通用）
+     * </pre>
+     *
+     * <code>string gender = 4 [(.validate.rules) = { ... }</code>
+     * @return The gender.
+     */
+    @java.lang.Override
+    public java.lang.String getGender() {
+      java.lang.Object ref = gender_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        gender_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *性别范围（F-男性，M-女性，N-通用）
+     * </pre>
+     *
+     * <code>string gender = 4 [(.validate.rules) = { ... }</code>
+     * @return The bytes for gender.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getGenderBytes() {
+      java.lang.Object ref = gender_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        gender_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -3042,6 +3110,9 @@ public final class AssistedConsultationOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diseaseType_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, diseaseType_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(gender_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, gender_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -3059,6 +3130,9 @@ public final class AssistedConsultationOuterClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diseaseType_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, diseaseType_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(gender_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, gender_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -3081,6 +3155,8 @@ public final class AssistedConsultationOuterClass {
           .equals(other.getDiseaseCode())) return false;
       if (!getDiseaseType()
           .equals(other.getDiseaseType())) return false;
+      if (!getGender()
+          .equals(other.getGender())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -3098,6 +3174,8 @@ public final class AssistedConsultationOuterClass {
       hash = (53 * hash) + getDiseaseCode().hashCode();
       hash = (37 * hash) + DISEASE_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + getDiseaseType().hashCode();
+      hash = (37 * hash) + GENDER_FIELD_NUMBER;
+      hash = (53 * hash) + getGender().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -3232,6 +3310,7 @@ public final class AssistedConsultationOuterClass {
         diseaseName_ = "";
         diseaseCode_ = "";
         diseaseType_ = "";
+        gender_ = "";
         return this;
       }
 
@@ -3273,6 +3352,9 @@ public final class AssistedConsultationOuterClass {
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.diseaseType_ = diseaseType_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.gender_ = gender_;
         }
       }
 
@@ -3335,6 +3417,11 @@ public final class AssistedConsultationOuterClass {
           bitField0_ |= 0x00000004;
           onChanged();
         }
+        if (!other.getGender().isEmpty()) {
+          gender_ = other.gender_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -3376,6 +3463,11 @@ public final class AssistedConsultationOuterClass {
                 bitField0_ |= 0x00000004;
                 break;
               } // case 26
+              case 34: {
+                gender_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -3665,6 +3757,98 @@ public final class AssistedConsultationOuterClass {
         checkByteStringIsUtf8(value);
         diseaseType_ = value;
         bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object gender_ = "";
+      /**
+       * <pre>
+       *性别范围（F-男性，M-女性，N-通用）
+       * </pre>
+       *
+       * <code>string gender = 4 [(.validate.rules) = { ... }</code>
+       * @return The gender.
+       */
+      public java.lang.String getGender() {
+        java.lang.Object ref = gender_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          gender_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *性别范围（F-男性，M-女性，N-通用）
+       * </pre>
+       *
+       * <code>string gender = 4 [(.validate.rules) = { ... }</code>
+       * @return The bytes for gender.
+       */
+      public com.google.protobuf.ByteString
+          getGenderBytes() {
+        java.lang.Object ref = gender_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          gender_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *性别范围（F-男性，M-女性，N-通用）
+       * </pre>
+       *
+       * <code>string gender = 4 [(.validate.rules) = { ... }</code>
+       * @param value The gender to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGender(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        gender_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *性别范围（F-男性，M-女性，N-通用）
+       * </pre>
+       *
+       * <code>string gender = 4 [(.validate.rules) = { ... }</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGender() {
+        gender_ = getDefaultInstance().getGender();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *性别范围（F-男性，M-女性，N-通用）
+       * </pre>
+       *
+       * <code>string gender = 4 [(.validate.rules) = { ... }</code>
+       * @param value The bytes for gender to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGenderBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        gender_ = value;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -5221,6 +5405,26 @@ public final class AssistedConsultationOuterClass {
      */
     com.google.protobuf.ByteString
         getOptionCodeBytes();
+
+    /**
+     * <pre>
+     *性别范围（F-男性，M-女性，N-通用）
+     * </pre>
+     *
+     * <code>string gender = 3;</code>
+     * @return The gender.
+     */
+    java.lang.String getGender();
+    /**
+     * <pre>
+     *性别范围（F-男性，M-女性，N-通用）
+     * </pre>
+     *
+     * <code>string gender = 3;</code>
+     * @return The bytes for gender.
+     */
+    com.google.protobuf.ByteString
+        getGenderBytes();
   }
   /**
    * Protobuf type {@code apollo.assisted_consultation.OptionName}
@@ -5237,6 +5441,7 @@ public final class AssistedConsultationOuterClass {
     private OptionName() {
       optionName_ = "";
       optionCode_ = "";
+      gender_ = "";
     }
 
     @java.lang.Override
@@ -5353,6 +5558,53 @@ public final class AssistedConsultationOuterClass {
       }
     }
 
+    public static final int GENDER_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object gender_ = "";
+    /**
+     * <pre>
+     *性别范围（F-男性，M-女性，N-通用）
+     * </pre>
+     *
+     * <code>string gender = 3;</code>
+     * @return The gender.
+     */
+    @java.lang.Override
+    public java.lang.String getGender() {
+      java.lang.Object ref = gender_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        gender_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *性别范围（F-男性，M-女性，N-通用）
+     * </pre>
+     *
+     * <code>string gender = 3;</code>
+     * @return The bytes for gender.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getGenderBytes() {
+      java.lang.Object ref = gender_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        gender_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -5373,6 +5625,9 @@ public final class AssistedConsultationOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(optionCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, optionCode_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(gender_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, gender_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -5387,6 +5642,9 @@ public final class AssistedConsultationOuterClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(optionCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, optionCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(gender_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, gender_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -5407,6 +5665,8 @@ public final class AssistedConsultationOuterClass {
           .equals(other.getOptionName())) return false;
       if (!getOptionCode()
           .equals(other.getOptionCode())) return false;
+      if (!getGender()
+          .equals(other.getGender())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -5422,6 +5682,8 @@ public final class AssistedConsultationOuterClass {
       hash = (53 * hash) + getOptionName().hashCode();
       hash = (37 * hash) + OPTION_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getOptionCode().hashCode();
+      hash = (37 * hash) + GENDER_FIELD_NUMBER;
+      hash = (53 * hash) + getGender().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -5555,6 +5817,7 @@ public final class AssistedConsultationOuterClass {
         bitField0_ = 0;
         optionName_ = "";
         optionCode_ = "";
+        gender_ = "";
         return this;
       }
 
@@ -5593,6 +5856,9 @@ public final class AssistedConsultationOuterClass {
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.optionCode_ = optionCode_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.gender_ = gender_;
         }
       }
 
@@ -5650,6 +5916,11 @@ public final class AssistedConsultationOuterClass {
           bitField0_ |= 0x00000002;
           onChanged();
         }
+        if (!other.getGender().isEmpty()) {
+          gender_ = other.gender_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -5686,6 +5957,11 @@ public final class AssistedConsultationOuterClass {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
+              case 26: {
+                gender_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -5883,6 +6159,98 @@ public final class AssistedConsultationOuterClass {
         checkByteStringIsUtf8(value);
         optionCode_ = value;
         bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object gender_ = "";
+      /**
+       * <pre>
+       *性别范围（F-男性，M-女性，N-通用）
+       * </pre>
+       *
+       * <code>string gender = 3;</code>
+       * @return The gender.
+       */
+      public java.lang.String getGender() {
+        java.lang.Object ref = gender_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          gender_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *性别范围（F-男性，M-女性，N-通用）
+       * </pre>
+       *
+       * <code>string gender = 3;</code>
+       * @return The bytes for gender.
+       */
+      public com.google.protobuf.ByteString
+          getGenderBytes() {
+        java.lang.Object ref = gender_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          gender_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *性别范围（F-男性，M-女性，N-通用）
+       * </pre>
+       *
+       * <code>string gender = 3;</code>
+       * @param value The gender to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGender(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        gender_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *性别范围（F-男性，M-女性，N-通用）
+       * </pre>
+       *
+       * <code>string gender = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGender() {
+        gender_ = getDefaultInstance().getGender();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *性别范围（F-男性，M-女性，N-通用）
+       * </pre>
+       *
+       * <code>string gender = 3;</code>
+       * @param value The bytes for gender to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGenderBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        gender_ = value;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -25218,102 +25586,103 @@ public final class AssistedConsultationOuterClass {
       "nosis_gb_codes\030\002 \003(\t\022\025\n\rinquiry_codes\030\003 " +
       "\003(\t\"K\n\023DiseaseListResponse\0224\n\005items\030\001 \003(" +
       "\0132%.apollo.assisted_consultation.Disease" +
-      "\"i\n\007Disease\022\036\n\014disease_name\030\001 \001(\tB\010\372B\005r\003" +
-      "\320\001\001\022\036\n\014disease_code\030\002 \001(\tB\010\372B\005r\003\320\001\001\022\036\n\014d" +
-      "isease_type\030\003 \001(\tB\010\372B\005r\003\320\001\001\"\252\001\n\030Consulta" +
-      "tionListResponse\022\024\n\014disease_name\030\001 \001(\t\022\024" +
-      "\n\014disease_code\030\002 \001(\t\022\024\n\014disease_type\030\003 \001" +
-      "(\t\022L\n\023disease_option_info\030\004 \003(\0132/.apollo" +
-      ".assisted_consultation.DiseaseOptionInfo" +
-      "\"6\n\nOptionName\022\023\n\013option_name\030\001 \001(\t\022\023\n\013o" +
-      "ption_code\030\002 \001(\t\"\267\001\n\021DiseaseOptionInfo\022\036" +
-      "\n\026symptom_classification\030\001 \001(\003\022\020\n\010questi" +
-      "on\030\002 \001(\t\022\025\n\rquestion_code\030\003 \001(\t\022\025\n\rquest" +
-      "ion_type\030\004 \001(\003\022B\n\020option_name_list\030\005 \003(\013" +
-      "2(.apollo.assisted_consultation.OptionNa" +
-      "me\"{\n\025GetDiseaseInfoRequest\022\036\n\014disease_n" +
-      "ame\030\001 \001(\tB\010\372B\005r\003\320\001\001\022\036\n\014disease_code\030\002 \001(" +
-      "\tB\010\372B\005r\003\320\001\001\022\"\n\020option_code_list\030\003 \003(\tB\010\372" +
-      "B\005\222\001\002(\001\"U\n\026GetDiseaseInfoResponse\022;\n\010dis" +
-      "eases\030\001 \003(\0132).apollo.assisted_consultati" +
-      "on.DiseaseInfo\"\331\001\n&GetDiseaseInfoAndTrea" +
-      "tmentPlanResponse\022G\n\004data\030\001 \003(\01329.apollo" +
-      ".assisted_consultation.DiseaseInfoAndTre" +
-      "atmentPlan\022\016\n\006single\030\002 \001(\003\022V\n\030single_con" +
-      "sultation_data\030\003 \001(\01324.apollo.assisted_c" +
-      "onsultation.SingleConsultationResp\"\221\002\n\013D" +
-      "iseaseInfo\022\024\n\014disease_name\030\001 \001(\t\022\020\n\010synd" +
-      "rome\030\002 \001(\t\022\024\n\014result_score\030\003 \001(\002\022\024\n\014dise" +
-      "ase_code\030\004 \001(\t\022\025\n\rsyndrome_code\030\005 \001(\t\022\034\n" +
-      "\024symptoms_explanation\030\006 \001(\t\022!\n\031etiology_" +
-      "and_pathogenesis\030\007 \001(\t\022\036\n\026clinical_manif" +
-      "estation\030\010 \001(\t\022\035\n\025therapeutic_principle\030" +
-      "\t \001(\t\022\027\n\017reference_files\030\n \001(\t\"\267\003\n\033Disea" +
-      "seInfoAndTreatmentPlan\022\024\n\014disease_name\030\001" +
-      " \001(\t\022\020\n\010syndrome\030\002 \001(\t\022\024\n\014result_score\030\003" +
-      " \001(\002\022\024\n\014disease_code\030\004 \001(\t\022\025\n\rsyndrome_c" +
-      "ode\030\005 \001(\t\022\034\n\024symptoms_explanation\030\006 \001(\t\022" +
-      "!\n\031etiology_and_pathogenesis\030\007 \001(\t\022\036\n\026cl" +
-      "inical_manifestation\030\010 \001(\t\022\035\n\025therapeuti" +
-      "c_principle\030\t \001(\t\022\027\n\017reference_files\030\n \001" +
-      "(\t\022D\n\017treatment_plans\030\013 \003(\0132+.apollo.ass" +
-      "isted_consultation.TreatmentPlan\022N\n\017exte" +
-      "rnal_treats\030\014 \003(\01325.apollo.external_trea" +
-      "tment_plan.ExternalTreatmentPlan\"\340\002\n\rTre" +
-      "atmentPlan\022Z\n\032granular_prescription_info" +
-      "\030\001 \001(\01326.apollo.assisted_consultation.Gr" +
-      "anularPrescriptionInfo\022\026\n\016tea_substitute" +
-      "\030\002 \001(\t\022\026\n\016medicated_food\030\003 \001(\t\022\020\n\010ointme" +
-      "nt\030\004 \001(\t\022\032\n\022electroacupuncture\030\005 \001(\t\022\034\n\024" +
-      "cupping_and_scraping\030\006 \001(\t\022\023\n\013moxibustio" +
-      "n\030\007 \001(\t\022\031\n\021acupoint_sticking\030\010 \001(\t\022\026\n\016en" +
-      "ergy_chamber\030\t \001(\t\022\026\n\016manual_massage\030\n \001" +
-      "(\t\022\027\n\017reference_files\030\013 \001(\t\"S\n\004Data\022\017\n\007d" +
-      "rug_id\030\001 \001(\t\022\014\n\004code\030\005 \001(\t\022\014\n\004name\030\002 \001(\t" +
-      "\022\014\n\004unit\030\003 \001(\t\022\020\n\010quantity\030\004 \001(\002\"\177\n\030Gran" +
-      "ularPrescriptionInfo\022\n\n\002id\030\001 \001(\t\022\014\n\004name" +
-      "\030\002 \001(\t\022\027\n\017add_or_subtract\030\003 \001(\t\0220\n\004data\030" +
-      "\004 \003(\0132\".apollo.assisted_consultation.Dat" +
-      "a\"}\n\036ClassicalPrescriptionRecommend\022\n\n\002i" +
-      "d\030\001 \001(\003\022\017\n\007gb_code\030\002 \001(\t\022\017\n\007gb_name\030\003 \001(" +
-      "\t\022\023\n\013recipe_name\030\004 \001(\t\022\030\n\020recipe_compone" +
-      "nt\030\005 \001(\t\":\n\017RecipeComponent\022\014\n\004name\030\001 \001(" +
-      "\t\022\013\n\003num\030\002 \001(\002\022\014\n\004unit\030\003 \001(\t\"\276\001\n\026SingleC" +
-      "onsultationResp\022Q\n\014disease_info\030\001 \003(\0132;." +
-      "apollo.assisted_consultation.SingleConsu" +
-      "ltationDiseaseInfo\022Q\n\022external_treatment" +
-      "\030\002 \003(\01325.apollo.external_treatment_plan." +
-      "ExternalTreatmentPlan\"\220\001\n\035SingleConsulta" +
-      "tionDiseaseInfo\022\024\n\014symptom_code\030\001 \001(\t\022\024\n" +
-      "\014symptom_name\030\002 \001(\t\022C\n\016treatment_plan\030\003 " +
-      "\003(\0132+.apollo.assisted_consultation.Treat" +
-      "mentPlan2\234\007\n\033AssistedConsultationService" +
-      "\022\206\001\n\016GetDiseaseList\022\026.google.protobuf.Em" +
-      "pty\0321.apollo.assisted_consultation.Disea" +
-      "seListResponse\")\202\323\344\223\002#\022!/v1/assisted_con" +
-      "sultation/disease\022\244\001\n\023GetConsultationLis" +
-      "t\022%.apollo.assisted_consultation.Disease" +
-      "\0326.apollo.assisted_consultation.Consulta" +
-      "tionListResponse\".\202\323\344\223\002(\022&/v1/assisted_c" +
-      "onsultation/consultation\022}\n\016GetDiseaseIn" +
-      "fo\0223.apollo.assisted_consultation.GetDis" +
-      "easeInfoRequest\0324.apollo.assisted_consul" +
-      "tation.GetDiseaseInfoResponse\"\000\022\220\001\n\020GetT" +
-      "reatmentPlan\0224.apollo.assisted_consultat" +
-      "ion.GetDiseaseInfoResponse\032D.apollo.assi" +
-      "sted_consultation.GetDiseaseInfoAndTreat" +
-      "mentPlanResponse\"\000\022\243\001\n\031MultipleDiagnosti" +
-      "cMerging\022>.apollo.assisted_consultation." +
-      "MultipleDiagnosticMergingRequest\032D.apoll" +
-      "o.assisted_consultation.GetDiseaseInfoAn" +
-      "dTreatmentPlanResponse\"\000\022\224\001\n$GetSingleCo" +
-      "nsultationTreatmentAdvice\0224.apollo.assis" +
-      "ted_consultation.SingleConsultationCode\032" +
-      "4.apollo.assisted_consultation.SingleCon" +
-      "sultationResp\"\000B~\n\034apollo.assisted_consu" +
-      "ltationB\036AssistedConsultationOuterClassZ" +
-      ">gitlab.yzygs.com/physician/idl/go/apoll" +
-      "o/assisted_consultationb\006proto3"
+      "\"\203\001\n\007Disease\022\036\n\014disease_name\030\001 \001(\tB\010\372B\005r" +
+      "\003\320\001\001\022\036\n\014disease_code\030\002 \001(\tB\010\372B\005r\003\320\001\001\022\036\n\014" +
+      "disease_type\030\003 \001(\tB\010\372B\005r\003\320\001\001\022\030\n\006gender\030\004" +
+      " \001(\tB\010\372B\005r\003\320\001\001\"\252\001\n\030ConsultationListRespo" +
+      "nse\022\024\n\014disease_name\030\001 \001(\t\022\024\n\014disease_cod" +
+      "e\030\002 \001(\t\022\024\n\014disease_type\030\003 \001(\t\022L\n\023disease" +
+      "_option_info\030\004 \003(\0132/.apollo.assisted_con" +
+      "sultation.DiseaseOptionInfo\"F\n\nOptionNam" +
+      "e\022\023\n\013option_name\030\001 \001(\t\022\023\n\013option_code\030\002 " +
+      "\001(\t\022\016\n\006gender\030\003 \001(\t\"\267\001\n\021DiseaseOptionInf" +
+      "o\022\036\n\026symptom_classification\030\001 \001(\003\022\020\n\010que" +
+      "stion\030\002 \001(\t\022\025\n\rquestion_code\030\003 \001(\t\022\025\n\rqu" +
+      "estion_type\030\004 \001(\003\022B\n\020option_name_list\030\005 " +
+      "\003(\0132(.apollo.assisted_consultation.Optio" +
+      "nName\"{\n\025GetDiseaseInfoRequest\022\036\n\014diseas" +
+      "e_name\030\001 \001(\tB\010\372B\005r\003\320\001\001\022\036\n\014disease_code\030\002" +
+      " \001(\tB\010\372B\005r\003\320\001\001\022\"\n\020option_code_list\030\003 \003(\t" +
+      "B\010\372B\005\222\001\002(\001\"U\n\026GetDiseaseInfoResponse\022;\n\010" +
+      "diseases\030\001 \003(\0132).apollo.assisted_consult" +
+      "ation.DiseaseInfo\"\331\001\n&GetDiseaseInfoAndT" +
+      "reatmentPlanResponse\022G\n\004data\030\001 \003(\01329.apo" +
+      "llo.assisted_consultation.DiseaseInfoAnd" +
+      "TreatmentPlan\022\016\n\006single\030\002 \001(\003\022V\n\030single_" +
+      "consultation_data\030\003 \001(\01324.apollo.assiste" +
+      "d_consultation.SingleConsultationResp\"\221\002" +
+      "\n\013DiseaseInfo\022\024\n\014disease_name\030\001 \001(\t\022\020\n\010s" +
+      "yndrome\030\002 \001(\t\022\024\n\014result_score\030\003 \001(\002\022\024\n\014d" +
+      "isease_code\030\004 \001(\t\022\025\n\rsyndrome_code\030\005 \001(\t" +
+      "\022\034\n\024symptoms_explanation\030\006 \001(\t\022!\n\031etiolo" +
+      "gy_and_pathogenesis\030\007 \001(\t\022\036\n\026clinical_ma" +
+      "nifestation\030\010 \001(\t\022\035\n\025therapeutic_princip" +
+      "le\030\t \001(\t\022\027\n\017reference_files\030\n \001(\t\"\267\003\n\033Di" +
+      "seaseInfoAndTreatmentPlan\022\024\n\014disease_nam" +
+      "e\030\001 \001(\t\022\020\n\010syndrome\030\002 \001(\t\022\024\n\014result_scor" +
+      "e\030\003 \001(\002\022\024\n\014disease_code\030\004 \001(\t\022\025\n\rsyndrom" +
+      "e_code\030\005 \001(\t\022\034\n\024symptoms_explanation\030\006 \001" +
+      "(\t\022!\n\031etiology_and_pathogenesis\030\007 \001(\t\022\036\n" +
+      "\026clinical_manifestation\030\010 \001(\t\022\035\n\025therape" +
+      "utic_principle\030\t \001(\t\022\027\n\017reference_files\030" +
+      "\n \001(\t\022D\n\017treatment_plans\030\013 \003(\0132+.apollo." +
+      "assisted_consultation.TreatmentPlan\022N\n\017e" +
+      "xternal_treats\030\014 \003(\01325.apollo.external_t" +
+      "reatment_plan.ExternalTreatmentPlan\"\340\002\n\r" +
+      "TreatmentPlan\022Z\n\032granular_prescription_i" +
+      "nfo\030\001 \001(\01326.apollo.assisted_consultation" +
+      ".GranularPrescriptionInfo\022\026\n\016tea_substit" +
+      "ute\030\002 \001(\t\022\026\n\016medicated_food\030\003 \001(\t\022\020\n\010oin" +
+      "tment\030\004 \001(\t\022\032\n\022electroacupuncture\030\005 \001(\t\022" +
+      "\034\n\024cupping_and_scraping\030\006 \001(\t\022\023\n\013moxibus" +
+      "tion\030\007 \001(\t\022\031\n\021acupoint_sticking\030\010 \001(\t\022\026\n" +
+      "\016energy_chamber\030\t \001(\t\022\026\n\016manual_massage\030" +
+      "\n \001(\t\022\027\n\017reference_files\030\013 \001(\t\"S\n\004Data\022\017" +
+      "\n\007drug_id\030\001 \001(\t\022\014\n\004code\030\005 \001(\t\022\014\n\004name\030\002 " +
+      "\001(\t\022\014\n\004unit\030\003 \001(\t\022\020\n\010quantity\030\004 \001(\002\"\177\n\030G" +
+      "ranularPrescriptionInfo\022\n\n\002id\030\001 \001(\t\022\014\n\004n" +
+      "ame\030\002 \001(\t\022\027\n\017add_or_subtract\030\003 \001(\t\0220\n\004da" +
+      "ta\030\004 \003(\0132\".apollo.assisted_consultation." +
+      "Data\"}\n\036ClassicalPrescriptionRecommend\022\n" +
+      "\n\002id\030\001 \001(\003\022\017\n\007gb_code\030\002 \001(\t\022\017\n\007gb_name\030\003" +
+      " \001(\t\022\023\n\013recipe_name\030\004 \001(\t\022\030\n\020recipe_comp" +
+      "onent\030\005 \001(\t\":\n\017RecipeComponent\022\014\n\004name\030\001" +
+      " \001(\t\022\013\n\003num\030\002 \001(\002\022\014\n\004unit\030\003 \001(\t\"\276\001\n\026Sing" +
+      "leConsultationResp\022Q\n\014disease_info\030\001 \003(\013" +
+      "2;.apollo.assisted_consultation.SingleCo" +
+      "nsultationDiseaseInfo\022Q\n\022external_treatm" +
+      "ent\030\002 \003(\01325.apollo.external_treatment_pl" +
+      "an.ExternalTreatmentPlan\"\220\001\n\035SingleConsu" +
+      "ltationDiseaseInfo\022\024\n\014symptom_code\030\001 \001(\t" +
+      "\022\024\n\014symptom_name\030\002 \001(\t\022C\n\016treatment_plan" +
+      "\030\003 \003(\0132+.apollo.assisted_consultation.Tr" +
+      "eatmentPlan2\234\007\n\033AssistedConsultationServ" +
+      "ice\022\206\001\n\016GetDiseaseList\022\026.google.protobuf" +
+      ".Empty\0321.apollo.assisted_consultation.Di" +
+      "seaseListResponse\")\202\323\344\223\002#\022!/v1/assisted_" +
+      "consultation/disease\022\244\001\n\023GetConsultation" +
+      "List\022%.apollo.assisted_consultation.Dise" +
+      "ase\0326.apollo.assisted_consultation.Consu" +
+      "ltationListResponse\".\202\323\344\223\002(\022&/v1/assiste" +
+      "d_consultation/consultation\022}\n\016GetDiseas" +
+      "eInfo\0223.apollo.assisted_consultation.Get" +
+      "DiseaseInfoRequest\0324.apollo.assisted_con" +
+      "sultation.GetDiseaseInfoResponse\"\000\022\220\001\n\020G" +
+      "etTreatmentPlan\0224.apollo.assisted_consul" +
+      "tation.GetDiseaseInfoResponse\032D.apollo.a" +
+      "ssisted_consultation.GetDiseaseInfoAndTr" +
+      "eatmentPlanResponse\"\000\022\243\001\n\031MultipleDiagno" +
+      "sticMerging\022>.apollo.assisted_consultati" +
+      "on.MultipleDiagnosticMergingRequest\032D.ap" +
+      "ollo.assisted_consultation.GetDiseaseInf" +
+      "oAndTreatmentPlanResponse\"\000\022\224\001\n$GetSingl" +
+      "eConsultationTreatmentAdvice\0224.apollo.as" +
+      "sisted_consultation.SingleConsultationCo" +
+      "de\0324.apollo.assisted_consultation.Single" +
+      "ConsultationResp\"\000B~\n\034apollo.assisted_co" +
+      "nsultationB\036AssistedConsultationOuterCla" +
+      "ssZ>gitlab.yzygs.com/physician/idl/go/ap" +
+      "ollo/assisted_consultationb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -25346,7 +25715,7 @@ public final class AssistedConsultationOuterClass {
     internal_static_apollo_assisted_consultation_Disease_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_Disease_descriptor,
-        new java.lang.String[] { "DiseaseName", "DiseaseCode", "DiseaseType", });
+        new java.lang.String[] { "DiseaseName", "DiseaseCode", "DiseaseType", "Gender", });
     internal_static_apollo_assisted_consultation_ConsultationListResponse_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_apollo_assisted_consultation_ConsultationListResponse_fieldAccessorTable = new
@@ -25358,7 +25727,7 @@ public final class AssistedConsultationOuterClass {
     internal_static_apollo_assisted_consultation_OptionName_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_OptionName_descriptor,
-        new java.lang.String[] { "OptionName", "OptionCode", });
+        new java.lang.String[] { "OptionName", "OptionCode", "Gender", });
     internal_static_apollo_assisted_consultation_DiseaseOptionInfo_descriptor =
       getDescriptor().getMessageTypes().get(6);
     internal_static_apollo_assisted_consultation_DiseaseOptionInfo_fieldAccessorTable = new

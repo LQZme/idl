@@ -11998,6 +11998,704 @@ public final class CheckDictClass {
 
   }
 
+  public interface MechanismCheckDictRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.check_dict.MechanismCheckDictRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>int64 page = 1;</code>
+     * @return The page.
+     */
+    long getPage();
+
+    /**
+     * <code>int64 page_size = 2;</code>
+     * @return The pageSize.
+     */
+    long getPageSize();
+
+    /**
+     * <code>string mechanism_code = 3;</code>
+     * @return The mechanismCode.
+     */
+    java.lang.String getMechanismCode();
+    /**
+     * <code>string mechanism_code = 3;</code>
+     * @return The bytes for mechanismCode.
+     */
+    com.google.protobuf.ByteString
+        getMechanismCodeBytes();
+  }
+  /**
+   * Protobuf type {@code apollo.check_dict.MechanismCheckDictRequest}
+   */
+  public static final class MechanismCheckDictRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.check_dict.MechanismCheckDictRequest)
+      MechanismCheckDictRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use MechanismCheckDictRequest.newBuilder() to construct.
+    private MechanismCheckDictRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private MechanismCheckDictRequest() {
+      mechanismCode_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new MechanismCheckDictRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.check_dict.CheckDictClass.internal_static_apollo_check_dict_MechanismCheckDictRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.check_dict.CheckDictClass.internal_static_apollo_check_dict_MechanismCheckDictRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.check_dict.CheckDictClass.MechanismCheckDictRequest.class, apollo.check_dict.CheckDictClass.MechanismCheckDictRequest.Builder.class);
+    }
+
+    public static final int PAGE_FIELD_NUMBER = 1;
+    private long page_ = 0L;
+    /**
+     * <code>int64 page = 1;</code>
+     * @return The page.
+     */
+    @java.lang.Override
+    public long getPage() {
+      return page_;
+    }
+
+    public static final int PAGE_SIZE_FIELD_NUMBER = 2;
+    private long pageSize_ = 0L;
+    /**
+     * <code>int64 page_size = 2;</code>
+     * @return The pageSize.
+     */
+    @java.lang.Override
+    public long getPageSize() {
+      return pageSize_;
+    }
+
+    public static final int MECHANISM_CODE_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismCode_ = "";
+    /**
+     * <code>string mechanism_code = 3;</code>
+     * @return The mechanismCode.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismCode() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string mechanism_code = 3;</code>
+     * @return The bytes for mechanismCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismCodeBytes() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (page_ != 0L) {
+        output.writeInt64(1, page_);
+      }
+      if (pageSize_ != 0L) {
+        output.writeInt64(2, pageSize_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, mechanismCode_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (page_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(1, page_);
+      }
+      if (pageSize_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(2, pageSize_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, mechanismCode_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.check_dict.CheckDictClass.MechanismCheckDictRequest)) {
+        return super.equals(obj);
+      }
+      apollo.check_dict.CheckDictClass.MechanismCheckDictRequest other = (apollo.check_dict.CheckDictClass.MechanismCheckDictRequest) obj;
+
+      if (getPage()
+          != other.getPage()) return false;
+      if (getPageSize()
+          != other.getPageSize()) return false;
+      if (!getMechanismCode()
+          .equals(other.getMechanismCode())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + PAGE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getPage());
+      hash = (37 * hash) + PAGE_SIZE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getPageSize());
+      hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismCode().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.check_dict.CheckDictClass.MechanismCheckDictRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.check_dict.CheckDictClass.MechanismCheckDictRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.check_dict.CheckDictClass.MechanismCheckDictRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.check_dict.CheckDictClass.MechanismCheckDictRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.check_dict.CheckDictClass.MechanismCheckDictRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.check_dict.CheckDictClass.MechanismCheckDictRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.check_dict.CheckDictClass.MechanismCheckDictRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.check_dict.CheckDictClass.MechanismCheckDictRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.check_dict.CheckDictClass.MechanismCheckDictRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.check_dict.CheckDictClass.MechanismCheckDictRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.check_dict.CheckDictClass.MechanismCheckDictRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.check_dict.CheckDictClass.MechanismCheckDictRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.check_dict.CheckDictClass.MechanismCheckDictRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.check_dict.MechanismCheckDictRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.check_dict.MechanismCheckDictRequest)
+        apollo.check_dict.CheckDictClass.MechanismCheckDictRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.check_dict.CheckDictClass.internal_static_apollo_check_dict_MechanismCheckDictRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.check_dict.CheckDictClass.internal_static_apollo_check_dict_MechanismCheckDictRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.check_dict.CheckDictClass.MechanismCheckDictRequest.class, apollo.check_dict.CheckDictClass.MechanismCheckDictRequest.Builder.class);
+      }
+
+      // Construct using apollo.check_dict.CheckDictClass.MechanismCheckDictRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        page_ = 0L;
+        pageSize_ = 0L;
+        mechanismCode_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.check_dict.CheckDictClass.internal_static_apollo_check_dict_MechanismCheckDictRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.check_dict.CheckDictClass.MechanismCheckDictRequest getDefaultInstanceForType() {
+        return apollo.check_dict.CheckDictClass.MechanismCheckDictRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.check_dict.CheckDictClass.MechanismCheckDictRequest build() {
+        apollo.check_dict.CheckDictClass.MechanismCheckDictRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.check_dict.CheckDictClass.MechanismCheckDictRequest buildPartial() {
+        apollo.check_dict.CheckDictClass.MechanismCheckDictRequest result = new apollo.check_dict.CheckDictClass.MechanismCheckDictRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.check_dict.CheckDictClass.MechanismCheckDictRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.page_ = page_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.pageSize_ = pageSize_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.mechanismCode_ = mechanismCode_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.check_dict.CheckDictClass.MechanismCheckDictRequest) {
+          return mergeFrom((apollo.check_dict.CheckDictClass.MechanismCheckDictRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.check_dict.CheckDictClass.MechanismCheckDictRequest other) {
+        if (other == apollo.check_dict.CheckDictClass.MechanismCheckDictRequest.getDefaultInstance()) return this;
+        if (other.getPage() != 0L) {
+          setPage(other.getPage());
+        }
+        if (other.getPageSize() != 0L) {
+          setPageSize(other.getPageSize());
+        }
+        if (!other.getMechanismCode().isEmpty()) {
+          mechanismCode_ = other.mechanismCode_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                page_ = input.readInt64();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 16: {
+                pageSize_ = input.readInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              case 26: {
+                mechanismCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private long page_ ;
+      /**
+       * <code>int64 page = 1;</code>
+       * @return The page.
+       */
+      @java.lang.Override
+      public long getPage() {
+        return page_;
+      }
+      /**
+       * <code>int64 page = 1;</code>
+       * @param value The page to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPage(long value) {
+
+        page_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 page = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPage() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        page_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long pageSize_ ;
+      /**
+       * <code>int64 page_size = 2;</code>
+       * @return The pageSize.
+       */
+      @java.lang.Override
+      public long getPageSize() {
+        return pageSize_;
+      }
+      /**
+       * <code>int64 page_size = 2;</code>
+       * @param value The pageSize to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPageSize(long value) {
+
+        pageSize_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 page_size = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPageSize() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        pageSize_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object mechanismCode_ = "";
+      /**
+       * <code>string mechanism_code = 3;</code>
+       * @return The mechanismCode.
+       */
+      public java.lang.String getMechanismCode() {
+        java.lang.Object ref = mechanismCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string mechanism_code = 3;</code>
+       * @return The bytes for mechanismCode.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismCodeBytes() {
+        java.lang.Object ref = mechanismCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string mechanism_code = 3;</code>
+       * @param value The mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string mechanism_code = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismCode() {
+        mechanismCode_ = getDefaultInstance().getMechanismCode();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string mechanism_code = 3;</code>
+       * @param value The bytes for mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.check_dict.MechanismCheckDictRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.check_dict.MechanismCheckDictRequest)
+    private static final apollo.check_dict.CheckDictClass.MechanismCheckDictRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.check_dict.CheckDictClass.MechanismCheckDictRequest();
+    }
+
+    public static apollo.check_dict.CheckDictClass.MechanismCheckDictRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<MechanismCheckDictRequest>
+        PARSER = new com.google.protobuf.AbstractParser<MechanismCheckDictRequest>() {
+      @java.lang.Override
+      public MechanismCheckDictRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<MechanismCheckDictRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<MechanismCheckDictRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.check_dict.CheckDictClass.MechanismCheckDictRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_check_dict_CheckDict_descriptor;
   private static final 
@@ -12048,6 +12746,11 @@ public final class CheckDictClass {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_check_dict_CheckDictInfoRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_check_dict_MechanismCheckDictRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_check_dict_MechanismCheckDictRequest_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -12088,27 +12791,29 @@ public final class CheckDictClass {
       "\005total\030\001 \001(\003\022/\n\005items\030\002 \003(\0132 .apollo.che" +
       "ck_dict.CheckDictList\"#\n\rDeleteRequest\022\022" +
       "\n\ncheck_code\030\001 \001(\t\"*\n\024CheckDictInfoReque" +
-      "st\022\022\n\ncheck_code\030\001 \001(\t2\256\005\n\020CheckDictServ" +
-      "ice\022m\n\004List\022#.apollo.check_dict.CheckDic" +
-      "tRequest\032(.apollo.check_dict.CheckDictLi" +
-      "stResponse\"\026\202\323\344\223\002\020\022\016/v1/check_dict\022q\n\004In" +
-      "fo\022\'.apollo.check_dict.CheckDictInfoRequ" +
-      "est\032(.apollo.check_dict.CheckDictInfoRes" +
-      "ponse\"\026\202\323\344\223\002\020\022\016/v1/check_info\022y\n\014ChangeS" +
-      "tatus\022).apollo.check_dict.CheckDictStatu" +
-      "sRequest\032\026.google.protobuf.Empty\"&\202\323\344\223\002 " +
-      "\032\033/v1/check_dict/{check_code}:\001*\022l\n\006Crea" +
-      "te\022).apollo.check_dict.CheckDictCreateRe" +
-      "quest\032\034.apollo.check_dict.CheckDict\"\031\202\323\344" +
-      "\223\002\023\"\016/v1/check_dict:\001*\022f\n\006Update\022).apoll" +
-      "o.check_dict.CheckDictUpdateRequest\032\026.go" +
-      "ogle.protobuf.Empty\"\031\202\323\344\223\002\023\032\016/v1/check_d" +
-      "ict:\001*\022g\n\006Delete\022 .apollo.check_dict.Del" +
-      "eteRequest\032\026.google.protobuf.Empty\"#\202\323\344\223" +
-      "\002\035*\033/v1/check_dict/{check_code}BX\n\021apoll" +
-      "o.check_dictB\016CheckDictClassZ3gitlab.yzy" +
-      "gs.com/physician/idl/go/apollo/check_dic" +
-      "tb\006proto3"
+      "st\022\022\n\ncheck_code\030\001 \001(\t\"T\n\031MechanismCheck" +
+      "DictRequest\022\014\n\004page\030\001 \001(\003\022\021\n\tpage_size\030\002" +
+      " \001(\003\022\026\n\016mechanism_code\030\003 \001(\t2\256\005\n\020CheckDi" +
+      "ctService\022m\n\004List\022#.apollo.check_dict.Ch" +
+      "eckDictRequest\032(.apollo.check_dict.Check" +
+      "DictListResponse\"\026\202\323\344\223\002\020\022\016/v1/check_dict" +
+      "\022q\n\004Info\022\'.apollo.check_dict.CheckDictIn" +
+      "foRequest\032(.apollo.check_dict.CheckDictI" +
+      "nfoResponse\"\026\202\323\344\223\002\020\022\016/v1/check_info\022y\n\014C" +
+      "hangeStatus\022).apollo.check_dict.CheckDic" +
+      "tStatusRequest\032\026.google.protobuf.Empty\"&" +
+      "\202\323\344\223\002 \032\033/v1/check_dict/{check_code}:\001*\022l" +
+      "\n\006Create\022).apollo.check_dict.CheckDictCr" +
+      "eateRequest\032\034.apollo.check_dict.CheckDic" +
+      "t\"\031\202\323\344\223\002\023\"\016/v1/check_dict:\001*\022f\n\006Update\022)" +
+      ".apollo.check_dict.CheckDictUpdateReques" +
+      "t\032\026.google.protobuf.Empty\"\031\202\323\344\223\002\023\032\016/v1/c" +
+      "heck_dict:\001*\022g\n\006Delete\022 .apollo.check_di" +
+      "ct.DeleteRequest\032\026.google.protobuf.Empty" +
+      "\"#\202\323\344\223\002\035*\033/v1/check_dict/{check_code}BX\n" +
+      "\021apollo.check_dictB\016CheckDictClassZ3gitl" +
+      "ab.yzygs.com/physician/idl/go/apollo/che" +
+      "ck_dictb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -12176,6 +12881,12 @@ public final class CheckDictClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_check_dict_CheckDictInfoRequest_descriptor,
         new java.lang.String[] { "CheckCode", });
+    internal_static_apollo_check_dict_MechanismCheckDictRequest_descriptor =
+      getDescriptor().getMessageTypes().get(10);
+    internal_static_apollo_check_dict_MechanismCheckDictRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_check_dict_MechanismCheckDictRequest_descriptor,
+        new java.lang.String[] { "Page", "PageSize", "MechanismCode", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

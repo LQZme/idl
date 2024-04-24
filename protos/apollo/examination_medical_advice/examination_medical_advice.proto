@@ -72,6 +72,10 @@ message GetRequest {
   int64 medical_record_id = 1; // 病历id
 }
 
+message CheckID {
+  string check_id =1;
+}
+
 message InspectionSite {
   int64 id = 1;
   string site = 2; // 部位

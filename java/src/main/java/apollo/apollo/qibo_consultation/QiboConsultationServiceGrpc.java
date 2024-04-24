@@ -204,6 +204,37 @@ public final class QiboConsultationServiceGrpc {
     return getGetLastChecksMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.qibo_consultation.QiboConsultationClass.ParticipleRequest,
+      apollo.qibo_consultation.QiboConsultationClass.ParticipleResponse> getParticipleMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "Participle",
+      requestType = apollo.qibo_consultation.QiboConsultationClass.ParticipleRequest.class,
+      responseType = apollo.qibo_consultation.QiboConsultationClass.ParticipleResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.qibo_consultation.QiboConsultationClass.ParticipleRequest,
+      apollo.qibo_consultation.QiboConsultationClass.ParticipleResponse> getParticipleMethod() {
+    io.grpc.MethodDescriptor<apollo.qibo_consultation.QiboConsultationClass.ParticipleRequest, apollo.qibo_consultation.QiboConsultationClass.ParticipleResponse> getParticipleMethod;
+    if ((getParticipleMethod = QiboConsultationServiceGrpc.getParticipleMethod) == null) {
+      synchronized (QiboConsultationServiceGrpc.class) {
+        if ((getParticipleMethod = QiboConsultationServiceGrpc.getParticipleMethod) == null) {
+          QiboConsultationServiceGrpc.getParticipleMethod = getParticipleMethod =
+              io.grpc.MethodDescriptor.<apollo.qibo_consultation.QiboConsultationClass.ParticipleRequest, apollo.qibo_consultation.QiboConsultationClass.ParticipleResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Participle"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.qibo_consultation.QiboConsultationClass.ParticipleRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.qibo_consultation.QiboConsultationClass.ParticipleResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new QiboConsultationServiceMethodDescriptorSupplier("Participle"))
+              .build();
+        }
+      }
+    }
+    return getParticipleMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -312,6 +343,16 @@ public final class QiboConsultationServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetLastChecksMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 主诉、现病史分词
+     * </pre>
+     */
+    public void participle(apollo.qibo_consultation.QiboConsultationClass.ParticipleRequest request,
+        io.grpc.stub.StreamObserver<apollo.qibo_consultation.QiboConsultationClass.ParticipleResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getParticipleMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -356,6 +397,13 @@ public final class QiboConsultationServiceGrpc {
                 apollo.qibo_consultation.QiboConsultationClass.GetLastChecksStatusRequest,
                 apollo.qibo_consultation.QiboConsultationClass.GetLastChecksStatusResponse>(
                   this, METHODID_GET_LAST_CHECKS)))
+          .addMethod(
+            getParticipleMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.qibo_consultation.QiboConsultationClass.ParticipleRequest,
+                apollo.qibo_consultation.QiboConsultationClass.ParticipleResponse>(
+                  this, METHODID_PARTICIPLE)))
           .build();
     }
   }
@@ -439,6 +487,17 @@ public final class QiboConsultationServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetLastChecksMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 主诉、现病史分词
+     * </pre>
+     */
+    public void participle(apollo.qibo_consultation.QiboConsultationClass.ParticipleRequest request,
+        io.grpc.stub.StreamObserver<apollo.qibo_consultation.QiboConsultationClass.ParticipleResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getParticipleMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -513,6 +572,16 @@ public final class QiboConsultationServiceGrpc {
     public apollo.qibo_consultation.QiboConsultationClass.GetLastChecksStatusResponse getLastChecks(apollo.qibo_consultation.QiboConsultationClass.GetLastChecksStatusRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetLastChecksMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 主诉、现病史分词
+     * </pre>
+     */
+    public apollo.qibo_consultation.QiboConsultationClass.ParticipleResponse participle(apollo.qibo_consultation.QiboConsultationClass.ParticipleRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getParticipleMethod(), getCallOptions(), request);
     }
   }
 
@@ -595,6 +664,17 @@ public final class QiboConsultationServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetLastChecksMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 主诉、现病史分词
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.qibo_consultation.QiboConsultationClass.ParticipleResponse> participle(
+        apollo.qibo_consultation.QiboConsultationClass.ParticipleRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getParticipleMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_CONSULTATION = 0;
@@ -603,6 +683,7 @@ public final class QiboConsultationServiceGrpc {
   private static final int METHODID_TREATMENT_RECOMMEND = 3;
   private static final int METHODID_FEEDBACK = 4;
   private static final int METHODID_GET_LAST_CHECKS = 5;
+  private static final int METHODID_PARTICIPLE = 6;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -644,6 +725,10 @@ public final class QiboConsultationServiceGrpc {
         case METHODID_GET_LAST_CHECKS:
           serviceImpl.getLastChecks((apollo.qibo_consultation.QiboConsultationClass.GetLastChecksStatusRequest) request,
               (io.grpc.stub.StreamObserver<apollo.qibo_consultation.QiboConsultationClass.GetLastChecksStatusResponse>) responseObserver);
+          break;
+        case METHODID_PARTICIPLE:
+          serviceImpl.participle((apollo.qibo_consultation.QiboConsultationClass.ParticipleRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.qibo_consultation.QiboConsultationClass.ParticipleResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -712,6 +797,7 @@ public final class QiboConsultationServiceGrpc {
               .addMethod(getTreatmentRecommendMethod())
               .addMethod(getFeedbackMethod())
               .addMethod(getGetLastChecksMethod())
+              .addMethod(getParticipleMethod())
               .build();
         }
       }

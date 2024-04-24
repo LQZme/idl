@@ -1786,7 +1786,18 @@ func (m *MechanismConfigListRequest) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for MechanismCode
+	if utf8.RuneCountInString(m.GetMechanismCode()) < 1 {
+		err := MechanismConfigListRequestValidationError{
+			field:  "MechanismCode",
+			reason: "value length must be at least 1 runes",
+		}
+		if !all {
+			return err
+		}
+		errors = append(errors, err)
+	}
+
+	// no validation rules for ConfigCode
 
 	if len(errors) > 0 {
 		return MechanismConfigListRequestMultiError(errors)

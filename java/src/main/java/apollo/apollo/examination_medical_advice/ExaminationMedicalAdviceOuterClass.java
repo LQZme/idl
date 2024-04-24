@@ -6942,6 +6942,558 @@ public final class ExaminationMedicalAdviceOuterClass {
 
   }
 
+  public interface CheckIDOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.examination_medical_advice.CheckID)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string check_id = 1;</code>
+     * @return The checkId.
+     */
+    java.lang.String getCheckId();
+    /**
+     * <code>string check_id = 1;</code>
+     * @return The bytes for checkId.
+     */
+    com.google.protobuf.ByteString
+        getCheckIdBytes();
+  }
+  /**
+   * Protobuf type {@code apollo.examination_medical_advice.CheckID}
+   */
+  public static final class CheckID extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.examination_medical_advice.CheckID)
+      CheckIDOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use CheckID.newBuilder() to construct.
+    private CheckID(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private CheckID() {
+      checkId_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new CheckID();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.internal_static_apollo_examination_medical_advice_CheckID_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.internal_static_apollo_examination_medical_advice_CheckID_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID.class, apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID.Builder.class);
+    }
+
+    public static final int CHECK_ID_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object checkId_ = "";
+    /**
+     * <code>string check_id = 1;</code>
+     * @return The checkId.
+     */
+    @java.lang.Override
+    public java.lang.String getCheckId() {
+      java.lang.Object ref = checkId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        checkId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string check_id = 1;</code>
+     * @return The bytes for checkId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCheckIdBytes() {
+      java.lang.Object ref = checkId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        checkId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, checkId_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, checkId_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID)) {
+        return super.equals(obj);
+      }
+      apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID other = (apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID) obj;
+
+      if (!getCheckId()
+          .equals(other.getCheckId())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + CHECK_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getCheckId().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.examination_medical_advice.CheckID}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.examination_medical_advice.CheckID)
+        apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckIDOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.internal_static_apollo_examination_medical_advice_CheckID_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.internal_static_apollo_examination_medical_advice_CheckID_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID.class, apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID.Builder.class);
+      }
+
+      // Construct using apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        checkId_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.internal_static_apollo_examination_medical_advice_CheckID_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID getDefaultInstanceForType() {
+        return apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID build() {
+        apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID buildPartial() {
+        apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID result = new apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.checkId_ = checkId_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID) {
+          return mergeFrom((apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID other) {
+        if (other == apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID.getDefaultInstance()) return this;
+        if (!other.getCheckId().isEmpty()) {
+          checkId_ = other.checkId_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                checkId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object checkId_ = "";
+      /**
+       * <code>string check_id = 1;</code>
+       * @return The checkId.
+       */
+      public java.lang.String getCheckId() {
+        java.lang.Object ref = checkId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          checkId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string check_id = 1;</code>
+       * @return The bytes for checkId.
+       */
+      public com.google.protobuf.ByteString
+          getCheckIdBytes() {
+        java.lang.Object ref = checkId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          checkId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string check_id = 1;</code>
+       * @param value The checkId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string check_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCheckId() {
+        checkId_ = getDefaultInstance().getCheckId();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string check_id = 1;</code>
+       * @param value The bytes for checkId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        checkId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.examination_medical_advice.CheckID)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.examination_medical_advice.CheckID)
+    private static final apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID();
+    }
+
+    public static apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<CheckID>
+        PARSER = new com.google.protobuf.AbstractParser<CheckID>() {
+      @java.lang.Override
+      public CheckID parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<CheckID> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<CheckID> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface InspectionSiteOrBuilder extends
       // @@protoc_insertion_point(interface_extends:apollo.examination_medical_advice.InspectionSite)
       com.google.protobuf.MessageOrBuilder {
@@ -9551,6 +10103,11 @@ public final class ExaminationMedicalAdviceOuterClass {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_examination_medical_advice_GetRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_examination_medical_advice_CheckID_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_examination_medical_advice_CheckID_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_examination_medical_advice_InspectionSite_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -9598,28 +10155,28 @@ public final class ExaminationMedicalAdviceOuterClass {
       "se\022J\n\005items\030\001 \003(\0132;.apollo.examination_m" +
       "edical_advice.ExaminationMedicalAdvice\022\023" +
       "\n\013update_time\030\002 \001(\t\"\'\n\nGetRequest\022\031\n\021med" +
-      "ical_record_id\030\001 \001(\003\"e\n\016InspectionSite\022\n" +
-      "\n\002id\030\001 \001(\003\022\014\n\004site\030\002 \001(\t\022\017\n\007creator\030\003 \001(" +
-      "\t\022\023\n\013create_time\030\004 \001(\t\022\023\n\013update_time\030\005 " +
-      "\001(\t\"W\n\023GetSiteListResponse\022@\n\005items\030\001 \003(" +
-      "\01321.apollo.examination_medical_advice.In" +
-      "spectionSite\"\"\n\022GetSiteListRequest\022\014\n\004si" +
-      "te\030\001 \001(\t2\300\003\n\037ExaminationMedicalAdviceSer" +
-      "vice\022\230\001\n\006Create\0220.apollo.examination_med" +
-      "ical_advice.CreateRequest\0321.apollo.exami" +
-      "nation_medical_advice.CreateResponse\")\202\323" +
-      "\344\223\002#\"\036/v1/examination_medical_advice:\001*\022" +
-      "f\n\003Get\022-.apollo.examination_medical_advi" +
-      "ce.GetRequest\032..apollo.examination_medic" +
-      "al_advice.GetResponse\"\000\022\231\001\n\013GetSiteList\022" +
-      "5.apollo.examination_medical_advice.GetS" +
-      "iteListRequest\0326.apollo.examination_medi" +
-      "cal_advice.GetSiteListResponse\"\033\202\323\344\223\002\025\022\023" +
-      "/v1/inspection_siteB\214\001\n!apollo.examinati" +
-      "on_medical_adviceB\"ExaminationMedicalAdv" +
-      "iceOuterClassZCgitlab.yzygs.com/physicia" +
-      "n/idl/go/apollo/examination_medical_advi" +
-      "ceb\006proto3"
+      "ical_record_id\030\001 \001(\003\"\033\n\007CheckID\022\020\n\010check" +
+      "_id\030\001 \001(\t\"e\n\016InspectionSite\022\n\n\002id\030\001 \001(\003\022" +
+      "\014\n\004site\030\002 \001(\t\022\017\n\007creator\030\003 \001(\t\022\023\n\013create" +
+      "_time\030\004 \001(\t\022\023\n\013update_time\030\005 \001(\t\"W\n\023GetS" +
+      "iteListResponse\022@\n\005items\030\001 \003(\01321.apollo." +
+      "examination_medical_advice.InspectionSit" +
+      "e\"\"\n\022GetSiteListRequest\022\014\n\004site\030\001 \001(\t2\300\003" +
+      "\n\037ExaminationMedicalAdviceService\022\230\001\n\006Cr" +
+      "eate\0220.apollo.examination_medical_advice" +
+      ".CreateRequest\0321.apollo.examination_medi" +
+      "cal_advice.CreateResponse\")\202\323\344\223\002#\"\036/v1/e" +
+      "xamination_medical_advice:\001*\022f\n\003Get\022-.ap" +
+      "ollo.examination_medical_advice.GetReque" +
+      "st\032..apollo.examination_medical_advice.G" +
+      "etResponse\"\000\022\231\001\n\013GetSiteList\0225.apollo.ex" +
+      "amination_medical_advice.GetSiteListRequ" +
+      "est\0326.apollo.examination_medical_advice." +
+      "GetSiteListResponse\"\033\202\323\344\223\002\025\022\023/v1/inspect" +
+      "ion_siteB\214\001\n!apollo.examination_medical_" +
+      "adviceB\"ExaminationMedicalAdviceOuterCla" +
+      "ssZCgitlab.yzygs.com/physician/idl/go/ap" +
+      "ollo/examination_medical_adviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -9657,20 +10214,26 @@ public final class ExaminationMedicalAdviceOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_examination_medical_advice_GetRequest_descriptor,
         new java.lang.String[] { "MedicalRecordId", });
-    internal_static_apollo_examination_medical_advice_InspectionSite_descriptor =
+    internal_static_apollo_examination_medical_advice_CheckID_descriptor =
       getDescriptor().getMessageTypes().get(5);
+    internal_static_apollo_examination_medical_advice_CheckID_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_examination_medical_advice_CheckID_descriptor,
+        new java.lang.String[] { "CheckId", });
+    internal_static_apollo_examination_medical_advice_InspectionSite_descriptor =
+      getDescriptor().getMessageTypes().get(6);
     internal_static_apollo_examination_medical_advice_InspectionSite_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_examination_medical_advice_InspectionSite_descriptor,
         new java.lang.String[] { "Id", "Site", "Creator", "CreateTime", "UpdateTime", });
     internal_static_apollo_examination_medical_advice_GetSiteListResponse_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(7);
     internal_static_apollo_examination_medical_advice_GetSiteListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_examination_medical_advice_GetSiteListResponse_descriptor,
         new java.lang.String[] { "Items", });
     internal_static_apollo_examination_medical_advice_GetSiteListRequest_descriptor =
-      getDescriptor().getMessageTypes().get(7);
+      getDescriptor().getMessageTypes().get(8);
     internal_static_apollo_examination_medical_advice_GetSiteListRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_examination_medical_advice_GetSiteListRequest_descriptor,

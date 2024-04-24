@@ -50,6 +50,12 @@ service QiboConsultationService {
       get: "/v1/qibo/last_checks"
     };
   }
+  // 主诉、现病史分词
+  rpc Participle(ParticipleRequest) returns(ParticipleResponse) {
+    option (google.api.http) = {
+      get: "/v1/qibo/participle"
+    };
+  }
 }
 
 message MainSuitRequest{
@@ -71,14 +77,18 @@ message ConsultationRequest{
    repeated item operation_status = 3;//首次发送时为空数组
    int64 sex = 4;//0男1女
    int64 age = 5;
-   string content = 6;
+   repeated string content = 6;
    repeated string tongue = 7;
    repeated string pulse = 8;
    bool ai_recommend = 9;
+   repeated string main_suit_free_input_content = 10; // 用户自定义输入的主诉
+   repeated string main_suit_input_keyword = 11;
+   repeated string present_history_input_keyword = 12;
 }
 
 message ConsultationResponse{
   repeated item items = 1;
+  string mark = 2; // 问诊结束标记
 }
 
 message item {
@@ -96,6 +106,8 @@ message item {
   int64 operation = 5;//操作状态，1代表正在进行，0代表已经完成
   repeated item subject_to = 6;
   repeated item content = 7;
+  int64 source = 8; // 0点选 1自由输入
+  string sex = 9; // 性别
 }
 
 message TreatmentRecommendResponse {
@@ -118,13 +130,16 @@ message Recommend {
   repeated string external_treatment = 10; // 外治方案
   repeated string diet_therapy = 11; // 食疗方案
   repeated DiagnosisItem prescription_info = 12; // 处方信息
+  repeated DiagnosisItem diaplay_prescription_info = 22;
   float score = 13; // 分数
   repeated string main_suit = 14; // 主诉
   repeated string disease_symptom = 15; // 症状
   repeated string coated_tongue = 16; // 舌苔
   repeated string tongue_quality = 17; // 舌质
   repeated string pulse_pattern = 18; // 脉象
+  repeated int64 coding = 20;
   repeated apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19; // 外治方案列表
+  string symptom_presentation = 21; // 教科医案-症状表现
 }
 
 message DiagnosisItem {
@@ -148,6 +163,9 @@ message QiboFeedbackRecord {
   string mechanism_name = 6; //机构名称
   string create_time = 7; // 创建时间
   string update_time = 9; // 更新时间
+  string patient_id = 10; // 患者id
+  string patient_name = 11; // 患者姓名
+  int64 patient_age = 12; // 患者年龄
 }
 
 message GetLastChecksStatusRequest {
@@ -162,4 +180,13 @@ message CheckInfo {
   string check_id = 1; // 检查号
   int64 status = 2; // 状态 -1未做检查，1报告生成中，2报告已发布
   int64 check_type = 3; // 检查项目  2 舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
+}
+
+message ParticipleRequest {
+  repeated string contents = 1; // 分词内容
+  int64 source = 2; // 分词来源，1主诉 2现病史
+}
+
+message ParticipleResponse {
+  map<string, MainSuitResponse> result = 1;
 }

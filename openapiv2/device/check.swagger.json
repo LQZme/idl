@@ -194,6 +194,7 @@
         "parameters": [
           {
             "name": "checkId",
+            "description": "检查id",
             "in": "query",
             "required": false,
             "type": "string"
@@ -643,6 +644,10 @@
         "clinicName": {
           "type": "string",
           "title": "机构名称"
+        },
+        "complexCode": {
+          "type": "string",
+          "title": "素问项目code"
         },
         "outpatientNumber": {
           "type": "string",

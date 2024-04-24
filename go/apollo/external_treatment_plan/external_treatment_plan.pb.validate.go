@@ -1347,6 +1347,113 @@ var _ interface {
 	ErrorName() string
 } = ListPlanResponseValidationError{}
 
+// Validate checks the field values on ExternalTreatmentPlanInfoReq with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ExternalTreatmentPlanInfoReq) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ExternalTreatmentPlanInfoReq with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// ExternalTreatmentPlanInfoReqMultiError, or nil if none found.
+func (m *ExternalTreatmentPlanInfoReq) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ExternalTreatmentPlanInfoReq) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for PlanCode
+
+	if len(errors) > 0 {
+		return ExternalTreatmentPlanInfoReqMultiError(errors)
+	}
+
+	return nil
+}
+
+// ExternalTreatmentPlanInfoReqMultiError is an error wrapping multiple
+// validation errors returned by ExternalTreatmentPlanInfoReq.ValidateAll() if
+// the designated constraints aren't met.
+type ExternalTreatmentPlanInfoReqMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ExternalTreatmentPlanInfoReqMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ExternalTreatmentPlanInfoReqMultiError) AllErrors() []error { return m }
+
+// ExternalTreatmentPlanInfoReqValidationError is the validation error returned
+// by ExternalTreatmentPlanInfoReq.Validate if the designated constraints
+// aren't met.
+type ExternalTreatmentPlanInfoReqValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ExternalTreatmentPlanInfoReqValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ExternalTreatmentPlanInfoReqValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ExternalTreatmentPlanInfoReqValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ExternalTreatmentPlanInfoReqValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ExternalTreatmentPlanInfoReqValidationError) ErrorName() string {
+	return "ExternalTreatmentPlanInfoReqValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ExternalTreatmentPlanInfoReqValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sExternalTreatmentPlanInfoReq.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ExternalTreatmentPlanInfoReqValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ExternalTreatmentPlanInfoReqValidationError{}
+
 // Validate checks the field values on ExternalTreatmentPlan with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
@@ -2571,107 +2678,6 @@ var _ interface {
 	ErrorName() string
 } = FiveSStepValidationError{}
 
-// Validate checks the field values on CustomStep with the rules defined in the
-// proto definition for this message. If any rules are violated, the first
-// error encountered is returned, or nil if there are no violations.
-func (m *CustomStep) Validate() error {
-	return m.validate(false)
-}
-
-// ValidateAll checks the field values on CustomStep with the rules defined in
-// the proto definition for this message. If any rules are violated, the
-// result is a list of violation errors wrapped in CustomStepMultiError, or
-// nil if none found.
-func (m *CustomStep) ValidateAll() error {
-	return m.validate(true)
-}
-
-func (m *CustomStep) validate(all bool) error {
-	if m == nil {
-		return nil
-	}
-
-	var errors []error
-
-	// no validation rules for Content
-
-	if len(errors) > 0 {
-		return CustomStepMultiError(errors)
-	}
-
-	return nil
-}
-
-// CustomStepMultiError is an error wrapping multiple validation errors
-// returned by CustomStep.ValidateAll() if the designated constraints aren't met.
-type CustomStepMultiError []error
-
-// Error returns a concatenation of all the error messages it wraps.
-func (m CustomStepMultiError) Error() string {
-	var msgs []string
-	for _, err := range m {
-		msgs = append(msgs, err.Error())
-	}
-	return strings.Join(msgs, "; ")
-}
-
-// AllErrors returns a list of validation violation errors.
-func (m CustomStepMultiError) AllErrors() []error { return m }
-
-// CustomStepValidationError is the validation error returned by
-// CustomStep.Validate if the designated constraints aren't met.
-type CustomStepValidationError struct {
-	field  string
-	reason string
-	cause  error
-	key    bool
-}
-
-// Field function returns field value.
-func (e CustomStepValidationError) Field() string { return e.field }
-
-// Reason function returns reason value.
-func (e CustomStepValidationError) Reason() string { return e.reason }
-
-// Cause function returns cause value.
-func (e CustomStepValidationError) Cause() error { return e.cause }
-
-// Key function returns key value.
-func (e CustomStepValidationError) Key() bool { return e.key }
-
-// ErrorName returns error name.
-func (e CustomStepValidationError) ErrorName() string { return "CustomStepValidationError" }
-
-// Error satisfies the builtin error interface
-func (e CustomStepValidationError) Error() string {
-	cause := ""
-	if e.cause != nil {
-		cause = fmt.Sprintf(" | caused by: %v", e.cause)
-	}
-
-	key := ""
-	if e.key {
-		key = "key for "
-	}
-
-	return fmt.Sprintf(
-		"invalid %sCustomStep.%s: %s%s",
-		key,
-		e.field,
-		e.reason,
-		cause)
-}
-
-var _ error = CustomStepValidationError{}
-
-var _ interface {
-	Field() string
-	Reason() string
-	Key() bool
-	Cause() error
-	ErrorName() string
-} = CustomStepValidationError{}
-
 // Validate checks the field values on DeletePlanRequest with the rules defined
 // in the proto definition for this message. If any rules are violated, the
 // first error encountered is returned, or nil if there are no violations.
@@ -3107,3 +3113,462 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = MechanismInfoValidationError{}
+
+// Validate checks the field values on ExternalTreatmentPlanTypeResp with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ExternalTreatmentPlanTypeResp) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ExternalTreatmentPlanTypeResp with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// ExternalTreatmentPlanTypeRespMultiError, or nil if none found.
+func (m *ExternalTreatmentPlanTypeResp) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ExternalTreatmentPlanTypeResp) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetType() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, ExternalTreatmentPlanTypeRespValidationError{
+						field:  fmt.Sprintf("Type[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, ExternalTreatmentPlanTypeRespValidationError{
+						field:  fmt.Sprintf("Type[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return ExternalTreatmentPlanTypeRespValidationError{
+					field:  fmt.Sprintf("Type[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return ExternalTreatmentPlanTypeRespMultiError(errors)
+	}
+
+	return nil
+}
+
+// ExternalTreatmentPlanTypeRespMultiError is an error wrapping multiple
+// validation errors returned by ExternalTreatmentPlanTypeResp.ValidateAll()
+// if the designated constraints aren't met.
+type ExternalTreatmentPlanTypeRespMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ExternalTreatmentPlanTypeRespMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ExternalTreatmentPlanTypeRespMultiError) AllErrors() []error { return m }
+
+// ExternalTreatmentPlanTypeRespValidationError is the validation error
+// returned by ExternalTreatmentPlanTypeResp.Validate if the designated
+// constraints aren't met.
+type ExternalTreatmentPlanTypeRespValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ExternalTreatmentPlanTypeRespValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ExternalTreatmentPlanTypeRespValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ExternalTreatmentPlanTypeRespValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ExternalTreatmentPlanTypeRespValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ExternalTreatmentPlanTypeRespValidationError) ErrorName() string {
+	return "ExternalTreatmentPlanTypeRespValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ExternalTreatmentPlanTypeRespValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sExternalTreatmentPlanTypeResp.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ExternalTreatmentPlanTypeRespValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ExternalTreatmentPlanTypeRespValidationError{}
+
+// Validate checks the field values on ExternalTreatmentPlanType with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ExternalTreatmentPlanType) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ExternalTreatmentPlanType with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// ExternalTreatmentPlanTypeMultiError, or nil if none found.
+func (m *ExternalTreatmentPlanType) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ExternalTreatmentPlanType) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for Code
+
+	// no validation rules for Name
+
+	// no validation rules for Status
+
+	// no validation rules for Creator
+
+	// no validation rules for CreateTime
+
+	// no validation rules for UpdateTime
+
+	if len(errors) > 0 {
+		return ExternalTreatmentPlanTypeMultiError(errors)
+	}
+
+	return nil
+}
+
+// ExternalTreatmentPlanTypeMultiError is an error wrapping multiple validation
+// errors returned by ExternalTreatmentPlanType.ValidateAll() if the
+// designated constraints aren't met.
+type ExternalTreatmentPlanTypeMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ExternalTreatmentPlanTypeMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ExternalTreatmentPlanTypeMultiError) AllErrors() []error { return m }
+
+// ExternalTreatmentPlanTypeValidationError is the validation error returned by
+// ExternalTreatmentPlanType.Validate if the designated constraints aren't met.
+type ExternalTreatmentPlanTypeValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ExternalTreatmentPlanTypeValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ExternalTreatmentPlanTypeValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ExternalTreatmentPlanTypeValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ExternalTreatmentPlanTypeValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ExternalTreatmentPlanTypeValidationError) ErrorName() string {
+	return "ExternalTreatmentPlanTypeValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ExternalTreatmentPlanTypeValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sExternalTreatmentPlanType.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ExternalTreatmentPlanTypeValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ExternalTreatmentPlanTypeValidationError{}
+
+// Validate checks the field values on ExternalTreatmentPlanCancelReq with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ExternalTreatmentPlanCancelReq) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ExternalTreatmentPlanCancelReq with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// ExternalTreatmentPlanCancelReqMultiError, or nil if none found.
+func (m *ExternalTreatmentPlanCancelReq) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ExternalTreatmentPlanCancelReq) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Code
+
+	if len(errors) > 0 {
+		return ExternalTreatmentPlanCancelReqMultiError(errors)
+	}
+
+	return nil
+}
+
+// ExternalTreatmentPlanCancelReqMultiError is an error wrapping multiple
+// validation errors returned by ExternalTreatmentPlanCancelReq.ValidateAll()
+// if the designated constraints aren't met.
+type ExternalTreatmentPlanCancelReqMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ExternalTreatmentPlanCancelReqMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ExternalTreatmentPlanCancelReqMultiError) AllErrors() []error { return m }
+
+// ExternalTreatmentPlanCancelReqValidationError is the validation error
+// returned by ExternalTreatmentPlanCancelReq.Validate if the designated
+// constraints aren't met.
+type ExternalTreatmentPlanCancelReqValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ExternalTreatmentPlanCancelReqValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ExternalTreatmentPlanCancelReqValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ExternalTreatmentPlanCancelReqValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ExternalTreatmentPlanCancelReqValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ExternalTreatmentPlanCancelReqValidationError) ErrorName() string {
+	return "ExternalTreatmentPlanCancelReqValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ExternalTreatmentPlanCancelReqValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sExternalTreatmentPlanCancelReq.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ExternalTreatmentPlanCancelReqValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ExternalTreatmentPlanCancelReqValidationError{}
+
+// Validate checks the field values on CustomStep with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *CustomStep) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CustomStep with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in CustomStepMultiError, or
+// nil if none found.
+func (m *CustomStep) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CustomStep) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Content
+
+	if len(errors) > 0 {
+		return CustomStepMultiError(errors)
+	}
+
+	return nil
+}
+
+// CustomStepMultiError is an error wrapping multiple validation errors
+// returned by CustomStep.ValidateAll() if the designated constraints aren't met.
+type CustomStepMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CustomStepMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CustomStepMultiError) AllErrors() []error { return m }
+
+// CustomStepValidationError is the validation error returned by
+// CustomStep.Validate if the designated constraints aren't met.
+type CustomStepValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CustomStepValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CustomStepValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CustomStepValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CustomStepValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CustomStepValidationError) ErrorName() string { return "CustomStepValidationError" }
+
+// Error satisfies the builtin error interface
+func (e CustomStepValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCustomStep.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CustomStepValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CustomStepValidationError{}

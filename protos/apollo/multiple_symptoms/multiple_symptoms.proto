@@ -35,6 +35,7 @@ message DiseaseNode {
   string position = 6;
   int64 sequence =4;
   int64  parent_id =5;
+  string gender = 7;//性别范围（F：女性，M：男性，N：通用）
 }
 
 message DiseaseTree {

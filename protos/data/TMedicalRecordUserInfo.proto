@@ -118,9 +118,8 @@ message TMedicalRecordUserInfo {
 
 
 message GetTMedicalRecordUserInfoRequest {
-  //主键id
-  int64 id = 1;
-
+  int64 id = 1;//主键id
+  string patientId = 2;//患者id
 }
 
 message UserInfoSubRequest {

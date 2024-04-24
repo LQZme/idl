@@ -30,6 +30,7 @@ type MedicalRecordInspectServiceClient interface {
 	UpdateTMedicalRecordInspect(ctx context.Context, in *UpdateTMedicalRecordInspectRequest, opts ...grpc.CallOption) (*UpdateTMedicalRecordInspectResponse, error)
 	// 分页时间维度查询检查记录数据
 	QueryTMedicalRecordInspect(ctx context.Context, in *QueryTMedicalRecordInspectRequest, opts ...grpc.CallOption) (*ListMedicalRecordInspectResponse, error)
+	GetInspectByCheck(ctx context.Context, in *GetTMedicalRecordInspectByCheckRequest, opts ...grpc.CallOption) (*InspectReportResponse, error)
 	// 订阅三方数据服务
 	SubInspect(ctx context.Context, in *InspectSubRequest, opts ...grpc.CallOption) (MedicalRecordInspectService_SubInspectClient, error)
 }
@@ -72,6 +73,15 @@ func (c *medicalRecordInspectServiceClient) UpdateTMedicalRecordInspect(ctx cont
 func (c *medicalRecordInspectServiceClient) QueryTMedicalRecordInspect(ctx context.Context, in *QueryTMedicalRecordInspectRequest, opts ...grpc.CallOption) (*ListMedicalRecordInspectResponse, error) {
 	out := new(ListMedicalRecordInspectResponse)
 	err := c.cc.Invoke(ctx, "/data.medical.MedicalRecordInspectService/QueryTMedicalRecordInspect", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *medicalRecordInspectServiceClient) GetInspectByCheck(ctx context.Context, in *GetTMedicalRecordInspectByCheckRequest, opts ...grpc.CallOption) (*InspectReportResponse, error) {
+	out := new(InspectReportResponse)
+	err := c.cc.Invoke(ctx, "/data.medical.MedicalRecordInspectService/GetInspectByCheck", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -122,6 +132,7 @@ type MedicalRecordInspectServiceServer interface {
 	UpdateTMedicalRecordInspect(context.Context, *UpdateTMedicalRecordInspectRequest) (*UpdateTMedicalRecordInspectResponse, error)
 	// 分页时间维度查询检查记录数据
 	QueryTMedicalRecordInspect(context.Context, *QueryTMedicalRecordInspectRequest) (*ListMedicalRecordInspectResponse, error)
+	GetInspectByCheck(context.Context, *GetTMedicalRecordInspectByCheckRequest) (*InspectReportResponse, error)
 	// 订阅三方数据服务
 	SubInspect(*InspectSubRequest, MedicalRecordInspectService_SubInspectServer) error
 	mustEmbedUnimplementedMedicalRecordInspectServiceServer()
@@ -142,6 +153,9 @@ func (UnimplementedMedicalRecordInspectServiceServer) UpdateTMedicalRecordInspec
 }
 func (UnimplementedMedicalRecordInspectServiceServer) QueryTMedicalRecordInspect(context.Context, *QueryTMedicalRecordInspectRequest) (*ListMedicalRecordInspectResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method QueryTMedicalRecordInspect not implemented")
+}
+func (UnimplementedMedicalRecordInspectServiceServer) GetInspectByCheck(context.Context, *GetTMedicalRecordInspectByCheckRequest) (*InspectReportResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetInspectByCheck not implemented")
 }
 func (UnimplementedMedicalRecordInspectServiceServer) SubInspect(*InspectSubRequest, MedicalRecordInspectService_SubInspectServer) error {
 	return status.Errorf(codes.Unimplemented, "method SubInspect not implemented")
@@ -232,6 +246,24 @@ func _MedicalRecordInspectService_QueryTMedicalRecordInspect_Handler(srv interfa
 	return interceptor(ctx, in, info, handler)
 }
 
+func _MedicalRecordInspectService_GetInspectByCheck_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetTMedicalRecordInspectByCheckRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MedicalRecordInspectServiceServer).GetInspectByCheck(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/data.medical.MedicalRecordInspectService/GetInspectByCheck",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MedicalRecordInspectServiceServer).GetInspectByCheck(ctx, req.(*GetTMedicalRecordInspectByCheckRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _MedicalRecordInspectService_SubInspect_Handler(srv interface{}, stream grpc.ServerStream) error {
 	m := new(InspectSubRequest)
 	if err := stream.RecvMsg(m); err != nil {
@@ -275,6 +307,10 @@ var MedicalRecordInspectService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "QueryTMedicalRecordInspect",
 			Handler:    _MedicalRecordInspectService_QueryTMedicalRecordInspect_Handler,
+		},
+		{
+			MethodName: "GetInspectByCheck",
+			Handler:    _MedicalRecordInspectService_GetInspectByCheck_Handler,
 		},
 	},
 	Streams: []grpc.StreamDesc{

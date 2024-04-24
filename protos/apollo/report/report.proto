@@ -26,3 +26,8 @@ message ReportItem {
   string report_version = 2; // 报告版本
   string report_name = 3; // 报告名称
 }
+
+message MechanismCheckReq {
+  string mechanism_code = 1; //机构code
+  string check_type = 2; //检查类型
+}

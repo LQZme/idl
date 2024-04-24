@@ -502,8 +502,6 @@ func (m *ConsultationRequest) validate(all bool) error {
 
 	// no validation rules for Age
 
-	// no validation rules for Content
-
 	// no validation rules for AiRecommend
 
 	if len(errors) > 0 {
@@ -641,6 +639,8 @@ func (m *ConsultationResponse) validate(all bool) error {
 		}
 
 	}
+
+	// no validation rules for Mark
 
 	if len(errors) > 0 {
 		return ConsultationResponseMultiError(errors)
@@ -852,6 +852,10 @@ func (m *Item) validate(all bool) error {
 		}
 
 	}
+
+	// no validation rules for Source
+
+	// no validation rules for Sex
 
 	if len(errors) > 0 {
 		return ItemMultiError(errors)
@@ -1294,6 +1298,40 @@ func (m *Recommend) validate(all bool) error {
 
 	}
 
+	for idx, item := range m.GetDiaplayPrescriptionInfo() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, RecommendValidationError{
+						field:  fmt.Sprintf("DiaplayPrescriptionInfo[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, RecommendValidationError{
+						field:  fmt.Sprintf("DiaplayPrescriptionInfo[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return RecommendValidationError{
+					field:  fmt.Sprintf("DiaplayPrescriptionInfo[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
 	// no validation rules for Score
 
 	for idx, item := range m.GetExternalTreats() {
@@ -1329,6 +1367,8 @@ func (m *Recommend) validate(all bool) error {
 		}
 
 	}
+
+	// no validation rules for SymptomPresentation
 
 	if len(errors) > 0 {
 		return RecommendMultiError(errors)
@@ -1622,6 +1662,12 @@ func (m *QiboFeedbackRecord) validate(all bool) error {
 	// no validation rules for CreateTime
 
 	// no validation rules for UpdateTime
+
+	// no validation rules for PatientId
+
+	// no validation rules for PatientName
+
+	// no validation rules for PatientAge
 
 	if len(errors) > 0 {
 		return QiboFeedbackRecordMultiError(errors)
@@ -2048,3 +2094,255 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = CheckInfoValidationError{}
+
+// Validate checks the field values on ParticipleRequest with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *ParticipleRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ParticipleRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// ParticipleRequestMultiError, or nil if none found.
+func (m *ParticipleRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ParticipleRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Source
+
+	if len(errors) > 0 {
+		return ParticipleRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// ParticipleRequestMultiError is an error wrapping multiple validation errors
+// returned by ParticipleRequest.ValidateAll() if the designated constraints
+// aren't met.
+type ParticipleRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ParticipleRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ParticipleRequestMultiError) AllErrors() []error { return m }
+
+// ParticipleRequestValidationError is the validation error returned by
+// ParticipleRequest.Validate if the designated constraints aren't met.
+type ParticipleRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ParticipleRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ParticipleRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ParticipleRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ParticipleRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ParticipleRequestValidationError) ErrorName() string {
+	return "ParticipleRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ParticipleRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sParticipleRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ParticipleRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ParticipleRequestValidationError{}
+
+// Validate checks the field values on ParticipleResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ParticipleResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ParticipleResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// ParticipleResponseMultiError, or nil if none found.
+func (m *ParticipleResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ParticipleResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	{
+		sorted_keys := make([]string, len(m.GetResult()))
+		i := 0
+		for key := range m.GetResult() {
+			sorted_keys[i] = key
+			i++
+		}
+		sort.Slice(sorted_keys, func(i, j int) bool { return sorted_keys[i] < sorted_keys[j] })
+		for _, key := range sorted_keys {
+			val := m.GetResult()[key]
+			_ = val
+
+			// no validation rules for Result[key]
+
+			if all {
+				switch v := interface{}(val).(type) {
+				case interface{ ValidateAll() error }:
+					if err := v.ValidateAll(); err != nil {
+						errors = append(errors, ParticipleResponseValidationError{
+							field:  fmt.Sprintf("Result[%v]", key),
+							reason: "embedded message failed validation",
+							cause:  err,
+						})
+					}
+				case interface{ Validate() error }:
+					if err := v.Validate(); err != nil {
+						errors = append(errors, ParticipleResponseValidationError{
+							field:  fmt.Sprintf("Result[%v]", key),
+							reason: "embedded message failed validation",
+							cause:  err,
+						})
+					}
+				}
+			} else if v, ok := interface{}(val).(interface{ Validate() error }); ok {
+				if err := v.Validate(); err != nil {
+					return ParticipleResponseValidationError{
+						field:  fmt.Sprintf("Result[%v]", key),
+						reason: "embedded message failed validation",
+						cause:  err,
+					}
+				}
+			}
+
+		}
+	}
+
+	if len(errors) > 0 {
+		return ParticipleResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// ParticipleResponseMultiError is an error wrapping multiple validation errors
+// returned by ParticipleResponse.ValidateAll() if the designated constraints
+// aren't met.
+type ParticipleResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ParticipleResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ParticipleResponseMultiError) AllErrors() []error { return m }
+
+// ParticipleResponseValidationError is the validation error returned by
+// ParticipleResponse.Validate if the designated constraints aren't met.
+type ParticipleResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ParticipleResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ParticipleResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ParticipleResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ParticipleResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ParticipleResponseValidationError) ErrorName() string {
+	return "ParticipleResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ParticipleResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sParticipleResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ParticipleResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ParticipleResponseValidationError{}

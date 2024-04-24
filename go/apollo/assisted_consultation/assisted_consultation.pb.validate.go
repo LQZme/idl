@@ -411,6 +411,10 @@ func (m *Disease) validate(all bool) error {
 
 	}
 
+	if m.GetGender() != "" {
+
+	}
+
 	if len(errors) > 0 {
 		return DiseaseMultiError(errors)
 	}
@@ -655,6 +659,8 @@ func (m *OptionName) validate(all bool) error {
 	// no validation rules for OptionName
 
 	// no validation rules for OptionCode
+
+	// no validation rules for Gender
 
 	if len(errors) > 0 {
 		return OptionNameMultiError(errors)

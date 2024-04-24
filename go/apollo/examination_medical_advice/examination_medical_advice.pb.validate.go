@@ -683,6 +683,106 @@ var _ interface {
 	ErrorName() string
 } = GetRequestValidationError{}
 
+// Validate checks the field values on CheckID with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *CheckID) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CheckID with the rules defined in the
+// proto definition for this message. If any rules are violated, the result is
+// a list of violation errors wrapped in CheckIDMultiError, or nil if none found.
+func (m *CheckID) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CheckID) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for CheckId
+
+	if len(errors) > 0 {
+		return CheckIDMultiError(errors)
+	}
+
+	return nil
+}
+
+// CheckIDMultiError is an error wrapping multiple validation errors returned
+// by CheckID.ValidateAll() if the designated constraints aren't met.
+type CheckIDMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CheckIDMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CheckIDMultiError) AllErrors() []error { return m }
+
+// CheckIDValidationError is the validation error returned by CheckID.Validate
+// if the designated constraints aren't met.
+type CheckIDValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CheckIDValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CheckIDValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CheckIDValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CheckIDValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CheckIDValidationError) ErrorName() string { return "CheckIDValidationError" }
+
+// Error satisfies the builtin error interface
+func (e CheckIDValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCheckID.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CheckIDValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CheckIDValidationError{}
+
 // Validate checks the field values on InspectionSite with the rules defined in
 // the proto definition for this message. If any rules are violated, the first
 // error encountered is returned, or nil if there are no violations.

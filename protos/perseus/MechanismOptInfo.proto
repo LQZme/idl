@@ -17,6 +17,22 @@ service MechanismOptInfoService{
     };
   };
 
+  //机构菜单分页
+  rpc mechanismMenuPage(MechanismMenuInfoPageQuery) returns(MechanismMenuInfoPageResponse) {
+    option (google.api.http) = {
+      get: "/v1/mechanism/menu/page"
+    };
+  };
+
+  //机构菜单批量保存
+  rpc mechanismMenuModify(mechanismMenuModifyBody) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/mechanism/menu/modify"
+      body: "*"
+    };
+  };
+
+
   //机构模块分页
   rpc mechanismOptPage(MechanismOptInfoPageQuery) returns(MechanismOptInfoPageResponse) {
     option (google.api.http) = {
@@ -58,6 +74,38 @@ message MechanismOptInfoInit{
   string userId = 3; //操作人
 
   string userName = 4; //操作人名称
+
+}
+
+message MechanismMenuInfoPageQuery{
+
+  int32 mechanismId = 1; //机构id
+
+  int32 pageNo = 2; //页码
+
+  int32 pageSize = 3; //页量
+
+}
+
+message MechanismMenuInfoPageResponse{
+
+  int32 total = 1; //总数量
+
+  repeated MechanismMenuInfoPageResponseResult items = 2 ; // 分页数据
+
+}
+
+message MechanismMenuInfoPageResponseResult{
+
+  int32 id = 1; //id
+
+  string code = 2; //编码
+
+  string name = 3; //名称
+
+  string parentName = 4; //父节点名称
+
+  int32 enableStatus = 5; //显示状态 1：显示 0:不显示
 
 }
 
@@ -160,6 +208,22 @@ message MechanismMenuOptInfoPageResponseResult{
   string configType = 10; //配置类型
 
   string configValue = 11; //配置内容(0:显示 1：不显示)
+}
+
+message mechanismMenuModifyBody{
+
+  repeated mechanismMenuModifyList modifyList = 1; //批量保存集合
+}
+
+message mechanismMenuModifyList{
+
+  int32 id = 1; //操作模块数据id
+
+  int32 enableStatus = 2; //配置内容 1：显示 0:不显示
+
+  string userId = 3; //操作人
+
+  string userName = 4; //操作人名称
 }
 
 message mechanismMenuOptModifyBody{

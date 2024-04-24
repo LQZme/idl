@@ -49,6 +49,37 @@
         ]
       }
     },
+    "/v1/infrared/medical/report/detail/{report_id}": {
+      "get": {
+        "summary": "根据check_id获取报告摘要",
+        "operationId": "InfraredMedicalReportService_GetDetail",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalGetDetailResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "report_id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "InfraredMedicalReportService"
+        ]
+      }
+    },
     "/v1/infrared/medical/report/list/{check_id}": {
       "get": {
         "summary": "根据报告id获取报告",
@@ -58,6 +89,37 @@
             "description": "A successful response.",
             "schema": {
               "$ref": "#/definitions/medicalGetListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "check_id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "InfraredMedicalReportService"
+        ]
+      }
+    },
+    "/v1/infrared/medical/report/simplelist/{check_id}": {
+      "get": {
+        "summary": "根据check_id获取报告摘要",
+        "operationId": "InfraredMedicalReportService_GetSimpleList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalGetSimpleListResponse"
             }
           },
           "default": {
@@ -306,8 +368,20 @@
                 },
                 "content": {
                   "type": "string",
-                  "description": "string phone = 32;//患者手机号",
                   "title": "报告内容（json）"
+                },
+                "requestId": {
+                  "type": "string",
+                  "title": "请求id"
+                },
+                "pdfUrl": {
+                  "type": "string",
+                  "title": "报告pdf地址"
+                },
+                "message": {
+                  "type": "string",
+                  "description": "string phone = 32;//患者手机号",
+                  "title": "消息内容"
                 },
                 "outpatient_no": {
                   "type": "string",
@@ -621,6 +695,10 @@
           "type": "string",
           "title": "机构名称"
         },
+        "complexCode": {
+          "type": "string",
+          "title": "素问项目code"
+        },
         "outpatientNumber": {
           "type": "string",
           "title": "门诊号"
@@ -703,6 +781,14 @@
       },
       "title": "环境信息"
     },
+    "medicalGetDetailResponse": {
+      "type": "object",
+      "properties": {
+        "report": {
+          "$ref": "#/definitions/medicalInfraredMedicalReport"
+        }
+      }
+    },
     "medicalGetListResponse": {
       "type": "object",
       "properties": {
@@ -779,6 +865,18 @@
         "medical_record_inspect": {
           "$ref": "#/definitions/medicalTMedicalRecordInspect",
           "title": "检查"
+        }
+      }
+    },
+    "medicalGetSimpleListResponse": {
+      "type": "object",
+      "properties": {
+        "list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalReportSimpleInfo"
+          }
         }
       }
     },
@@ -888,6 +986,18 @@
           "type": "number",
           "format": "double",
           "title": "温度 最高温度-最低温度"
+        },
+        "deviceName": {
+          "type": "string",
+          "title": "设备名称"
+        },
+        "warmWindow": {
+          "type": "string",
+          "title": "温窗"
+        },
+        "warmWidth": {
+          "type": "string",
+          "title": "温宽"
         }
       }
     },
@@ -1062,8 +1172,20 @@
         },
         "content": {
           "type": "string",
-          "description": "string phone = 32;//患者手机号",
           "title": "报告内容（json）"
+        },
+        "requestId": {
+          "type": "string",
+          "title": "请求id"
+        },
+        "pdfUrl": {
+          "type": "string",
+          "title": "报告pdf地址"
+        },
+        "message": {
+          "type": "string",
+          "description": "string phone = 32;//患者手机号",
+          "title": "消息内容"
         },
         "outpatient_no": {
           "type": "string",
@@ -1106,6 +1228,41 @@
         }
       },
       "title": "报告主体"
+    },
+    "medicalReportSimpleInfo": {
+      "type": "object",
+      "properties": {
+        "report_id": {
+          "type": "string"
+        },
+        "check_id": {
+          "type": "string"
+        },
+        "pdf_url": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string"
+        },
+        "message": {
+          "type": "string"
+        },
+        "report_time": {
+          "type": "string"
+        },
+        "create_time": {
+          "type": "string"
+        },
+        "update_time": {
+          "type": "string"
+        },
+        "report_version": {
+          "type": "string"
+        }
+      }
     },
     "medicalTMedicalRecordInspect": {
       "type": "object",

@@ -46,6 +46,68 @@ public final class MechanismOptInfoServiceGrpc {
     return getInitMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<perseus.MechanismOptInfoServiceClass.MechanismMenuInfoPageQuery,
+      perseus.MechanismOptInfoServiceClass.MechanismMenuInfoPageResponse> getMechanismMenuPageMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "mechanismMenuPage",
+      requestType = perseus.MechanismOptInfoServiceClass.MechanismMenuInfoPageQuery.class,
+      responseType = perseus.MechanismOptInfoServiceClass.MechanismMenuInfoPageResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<perseus.MechanismOptInfoServiceClass.MechanismMenuInfoPageQuery,
+      perseus.MechanismOptInfoServiceClass.MechanismMenuInfoPageResponse> getMechanismMenuPageMethod() {
+    io.grpc.MethodDescriptor<perseus.MechanismOptInfoServiceClass.MechanismMenuInfoPageQuery, perseus.MechanismOptInfoServiceClass.MechanismMenuInfoPageResponse> getMechanismMenuPageMethod;
+    if ((getMechanismMenuPageMethod = MechanismOptInfoServiceGrpc.getMechanismMenuPageMethod) == null) {
+      synchronized (MechanismOptInfoServiceGrpc.class) {
+        if ((getMechanismMenuPageMethod = MechanismOptInfoServiceGrpc.getMechanismMenuPageMethod) == null) {
+          MechanismOptInfoServiceGrpc.getMechanismMenuPageMethod = getMechanismMenuPageMethod =
+              io.grpc.MethodDescriptor.<perseus.MechanismOptInfoServiceClass.MechanismMenuInfoPageQuery, perseus.MechanismOptInfoServiceClass.MechanismMenuInfoPageResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "mechanismMenuPage"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  perseus.MechanismOptInfoServiceClass.MechanismMenuInfoPageQuery.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  perseus.MechanismOptInfoServiceClass.MechanismMenuInfoPageResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new MechanismOptInfoServiceMethodDescriptorSupplier("mechanismMenuPage"))
+              .build();
+        }
+      }
+    }
+    return getMechanismMenuPageMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<perseus.MechanismOptInfoServiceClass.mechanismMenuModifyBody,
+      com.google.protobuf.Empty> getMechanismMenuModifyMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "mechanismMenuModify",
+      requestType = perseus.MechanismOptInfoServiceClass.mechanismMenuModifyBody.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<perseus.MechanismOptInfoServiceClass.mechanismMenuModifyBody,
+      com.google.protobuf.Empty> getMechanismMenuModifyMethod() {
+    io.grpc.MethodDescriptor<perseus.MechanismOptInfoServiceClass.mechanismMenuModifyBody, com.google.protobuf.Empty> getMechanismMenuModifyMethod;
+    if ((getMechanismMenuModifyMethod = MechanismOptInfoServiceGrpc.getMechanismMenuModifyMethod) == null) {
+      synchronized (MechanismOptInfoServiceGrpc.class) {
+        if ((getMechanismMenuModifyMethod = MechanismOptInfoServiceGrpc.getMechanismMenuModifyMethod) == null) {
+          MechanismOptInfoServiceGrpc.getMechanismMenuModifyMethod = getMechanismMenuModifyMethod =
+              io.grpc.MethodDescriptor.<perseus.MechanismOptInfoServiceClass.mechanismMenuModifyBody, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "mechanismMenuModify"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  perseus.MechanismOptInfoServiceClass.mechanismMenuModifyBody.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new MechanismOptInfoServiceMethodDescriptorSupplier("mechanismMenuModify"))
+              .build();
+        }
+      }
+    }
+    return getMechanismMenuModifyMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<perseus.MechanismOptInfoServiceClass.MechanismOptInfoPageQuery,
       perseus.MechanismOptInfoServiceClass.MechanismOptInfoPageResponse> getMechanismOptPageMethod;
 
@@ -230,6 +292,26 @@ public final class MechanismOptInfoServiceGrpc {
 
     /**
      * <pre>
+     *机构菜单分页
+     * </pre>
+     */
+    public void mechanismMenuPage(perseus.MechanismOptInfoServiceClass.MechanismMenuInfoPageQuery request,
+        io.grpc.stub.StreamObserver<perseus.MechanismOptInfoServiceClass.MechanismMenuInfoPageResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getMechanismMenuPageMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     *机构菜单批量保存
+     * </pre>
+     */
+    public void mechanismMenuModify(perseus.MechanismOptInfoServiceClass.mechanismMenuModifyBody request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getMechanismMenuModifyMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      *机构模块分页
      * </pre>
      */
@@ -277,6 +359,20 @@ public final class MechanismOptInfoServiceGrpc {
                 perseus.MechanismOptInfoServiceClass.MechanismOptInfoInit,
                 com.google.protobuf.Empty>(
                   this, METHODID_INIT)))
+          .addMethod(
+            getMechanismMenuPageMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                perseus.MechanismOptInfoServiceClass.MechanismMenuInfoPageQuery,
+                perseus.MechanismOptInfoServiceClass.MechanismMenuInfoPageResponse>(
+                  this, METHODID_MECHANISM_MENU_PAGE)))
+          .addMethod(
+            getMechanismMenuModifyMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                perseus.MechanismOptInfoServiceClass.mechanismMenuModifyBody,
+                com.google.protobuf.Empty>(
+                  this, METHODID_MECHANISM_MENU_MODIFY)))
           .addMethod(
             getMechanismOptPageMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -332,6 +428,28 @@ public final class MechanismOptInfoServiceGrpc {
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getInitMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *机构菜单分页
+     * </pre>
+     */
+    public void mechanismMenuPage(perseus.MechanismOptInfoServiceClass.MechanismMenuInfoPageQuery request,
+        io.grpc.stub.StreamObserver<perseus.MechanismOptInfoServiceClass.MechanismMenuInfoPageResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getMechanismMenuPageMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *机构菜单批量保存
+     * </pre>
+     */
+    public void mechanismMenuModify(perseus.MechanismOptInfoServiceClass.mechanismMenuModifyBody request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getMechanismMenuModifyMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -405,6 +523,26 @@ public final class MechanismOptInfoServiceGrpc {
 
     /**
      * <pre>
+     *机构菜单分页
+     * </pre>
+     */
+    public perseus.MechanismOptInfoServiceClass.MechanismMenuInfoPageResponse mechanismMenuPage(perseus.MechanismOptInfoServiceClass.MechanismMenuInfoPageQuery request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getMechanismMenuPageMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *机构菜单批量保存
+     * </pre>
+     */
+    public com.google.protobuf.Empty mechanismMenuModify(perseus.MechanismOptInfoServiceClass.mechanismMenuModifyBody request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getMechanismMenuModifyMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
      *机构模块分页
      * </pre>
      */
@@ -471,6 +609,28 @@ public final class MechanismOptInfoServiceGrpc {
 
     /**
      * <pre>
+     *机构菜单分页
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<perseus.MechanismOptInfoServiceClass.MechanismMenuInfoPageResponse> mechanismMenuPage(
+        perseus.MechanismOptInfoServiceClass.MechanismMenuInfoPageQuery request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getMechanismMenuPageMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     *机构菜单批量保存
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> mechanismMenuModify(
+        perseus.MechanismOptInfoServiceClass.mechanismMenuModifyBody request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getMechanismMenuModifyMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      *机构模块分页
      * </pre>
      */
@@ -515,10 +675,12 @@ public final class MechanismOptInfoServiceGrpc {
   }
 
   private static final int METHODID_INIT = 0;
-  private static final int METHODID_MECHANISM_OPT_PAGE = 1;
-  private static final int METHODID_MECHANISM_MENU_LIST = 2;
-  private static final int METHODID_MECHANISM_MENU_OPT_PAGE = 3;
-  private static final int METHODID_MECHANISM_MENU_OPT_MODIFY = 4;
+  private static final int METHODID_MECHANISM_MENU_PAGE = 1;
+  private static final int METHODID_MECHANISM_MENU_MODIFY = 2;
+  private static final int METHODID_MECHANISM_OPT_PAGE = 3;
+  private static final int METHODID_MECHANISM_MENU_LIST = 4;
+  private static final int METHODID_MECHANISM_MENU_OPT_PAGE = 5;
+  private static final int METHODID_MECHANISM_MENU_OPT_MODIFY = 6;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -539,6 +701,14 @@ public final class MechanismOptInfoServiceGrpc {
       switch (methodId) {
         case METHODID_INIT:
           serviceImpl.init((perseus.MechanismOptInfoServiceClass.MechanismOptInfoInit) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
+        case METHODID_MECHANISM_MENU_PAGE:
+          serviceImpl.mechanismMenuPage((perseus.MechanismOptInfoServiceClass.MechanismMenuInfoPageQuery) request,
+              (io.grpc.stub.StreamObserver<perseus.MechanismOptInfoServiceClass.MechanismMenuInfoPageResponse>) responseObserver);
+          break;
+        case METHODID_MECHANISM_MENU_MODIFY:
+          serviceImpl.mechanismMenuModify((perseus.MechanismOptInfoServiceClass.mechanismMenuModifyBody) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_MECHANISM_OPT_PAGE:
@@ -619,6 +789,8 @@ public final class MechanismOptInfoServiceGrpc {
           serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
               .setSchemaDescriptor(new MechanismOptInfoServiceFileDescriptorSupplier())
               .addMethod(getInitMethod())
+              .addMethod(getMechanismMenuPageMethod())
+              .addMethod(getMechanismMenuModifyMethod())
               .addMethod(getMechanismOptPageMethod())
               .addMethod(getMechanismMenuListMethod())
               .addMethod(getMechanismMenuOptPageMethod())

@@ -178,6 +178,50 @@
         ]
       }
     },
+    "/v1/qibo/participle": {
+      "get": {
+        "summary": "主诉、现病史分词",
+        "operationId": "QiboConsultationService_Participle",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/qibo_consultationParticipleResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "contents",
+            "description": "分词内容",
+            "in": "query",
+            "required": false,
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "collectionFormat": "multi"
+          },
+          {
+            "name": "source",
+            "description": "分词来源，1主诉 2现病史",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "QiboConsultationService"
+        ]
+      }
+    },
     "/v1/qibo/treatment_recommend": {
       "post": {
         "summary": "治疗推荐",
@@ -912,7 +956,10 @@
           "format": "int64"
         },
         "content": {
-          "type": "string"
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
         },
         "tongue": {
           "type": "array",
@@ -928,6 +975,25 @@
         },
         "ai_recommend": {
           "type": "boolean"
+        },
+        "main_suit_free_input_content": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "用户自定义输入的主诉"
+        },
+        "main_suit_input_keyword": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "present_history_input_keyword": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
         }
       }
     },
@@ -940,6 +1006,10 @@
             "type": "object",
             "$ref": "#/definitions/qibo_consultationitem"
           }
+        },
+        "mark": {
+          "type": "string",
+          "title": "问诊结束标记"
         }
       }
     },
@@ -1022,6 +1092,17 @@
         }
       }
     },
+    "qibo_consultationParticipleResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/definitions/qibo_consultationMainSuitResponse"
+          }
+        }
+      }
+    },
     "qibo_consultationQiboFeedbackRecord": {
       "type": "object",
       "properties": {
@@ -1061,6 +1142,19 @@
         "update_time": {
           "type": "string",
           "title": "更新时间"
+        },
+        "patient_id": {
+          "type": "string",
+          "title": "患者id"
+        },
+        "patient_name": {
+          "type": "string",
+          "title": "患者姓名"
+        },
+        "patient_age": {
+          "type": "string",
+          "format": "int64",
+          "title": "患者年龄"
         }
       },
       "title": "岐伯推荐内容点赞/点踩记录表"
@@ -1153,6 +1247,13 @@
           },
           "title": "处方信息"
         },
+        "diaplay_prescription_info": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationDiagnosisItem"
+          }
+        },
         "score": {
           "type": "number",
           "format": "float",
@@ -1193,6 +1294,13 @@
           },
           "title": "脉象"
         },
+        "coding": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "int64"
+          }
+        },
         "external_treats": {
           "type": "array",
           "items": {
@@ -1200,6 +1308,10 @@
             "$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
           },
           "title": "外治方案列表"
+        },
+        "symptom_presentation": {
+          "type": "string",
+          "title": "教科医案-症状表现"
         }
       }
     },
@@ -1276,6 +1388,15 @@
             "type": "object",
             "$ref": "#/definitions/qibo_consultationitem"
           }
+        },
+        "source": {
+          "type": "string",
+          "format": "int64",
+          "title": "0点选 1自由输入"
+        },
+        "sex": {
+          "type": "string",
+          "title": "性别"
         }
       }
     },

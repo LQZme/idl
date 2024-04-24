@@ -21,7 +21,6 @@
   "paths": {
     "/v1/global/external_treatment_plan": {
       "get": {
-        "summary": "获取方案列表",
         "operationId": "GlobalExternalTreatmentPlanService_List",
         "responses": {
           "200": {

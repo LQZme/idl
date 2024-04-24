@@ -82,6 +82,14 @@ message CreateTInfraredCheckRequest {
   optional double temNegDev = 22;
   //温度 最高温度-最低温度
   optional double temRange = 23;
+
+  //设备名称
+  string deviceName = 24;
+  //温窗
+  string warmWindow = 25;
+  //温宽
+  string warmWidth = 26;
+
 }
 
 // 环境信息
@@ -138,9 +146,11 @@ message CheckRecordVo {
   optional string errorMessage = 18;
   //机构名称
   optional string clinicName = 19;
+  //素问项目code
+  optional string complexCode = 20;
 
   //门诊号
-  optional string outpatientNumber = 20;
+  optional string outpatientNumber = 33;
 
   //住院号
   optional string inpatientNumber = 21;
@@ -230,6 +240,12 @@ message InfraredCheckResponse {
   optional double temNegDev = 21;
   //温度 最高温度-最低温度
   optional double temRange = 22;
+  //设备名称
+  string deviceName = 23;
+  //温窗
+  string warmWindow = 24;
+  //温宽
+  string warmWidth = 25;
 }
 
 message ListInfraredCheckResponse {

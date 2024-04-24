@@ -55,6 +55,13 @@
             "in": "query",
             "required": false,
             "type": "string"
+          },
+          {
+            "name": "gender",
+            "description": "性别范围（F-男性，M-女性，N-通用）",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [
@@ -152,6 +159,10 @@
         "disease_type": {
           "type": "string",
           "title": "病/症类型 B-病 Z-症"
+        },
+        "gender": {
+          "type": "string",
+          "title": "性别范围（F-男性，M-女性，N-通用）"
         }
       }
     },
@@ -374,6 +385,10 @@
         "option_code": {
           "type": "string",
           "title": "选项编码"
+        },
+        "gender": {
+          "type": "string",
+          "title": "性别范围（F-男性，M-女性，N-通用）"
         }
       }
     },
