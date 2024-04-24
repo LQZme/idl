@@ -24,7 +24,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/perseusmechanismMenuListResponse"
+              "$ref": "#/definitions/perseuszeusMechanismMenuListResponse"
             }
           },
           "default": {
@@ -131,19 +131,6 @@
         }
       }
     },
-    "perseusmechanismMenuListResponse": {
-      "type": "object",
-      "properties": {
-        "moduleList": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/perseusModuleVO"
-          },
-          "title": "数据"
-        }
-      }
-    },
     "perseusmenuOptListQueryResponse": {
       "type": "object",
       "properties": {
@@ -167,6 +154,19 @@
         "buttonName": {
           "type": "string",
           "title": "操作项名称"
+        }
+      }
+    },
+    "perseuszeusMechanismMenuListResponse": {
+      "type": "object",
+      "properties": {
+        "moduleList": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/perseusModuleVO"
+          },
+          "title": "数据"
         }
       }
     },

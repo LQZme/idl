@@ -7902,7 +7902,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/perseusmechanismMenuListResponse"
+							"$ref": "#/definitions/perseuszeusMechanismMenuListResponse"
 						}
 					},
 					"default": {
@@ -31533,19 +31533,6 @@
 			},
 			"type": "object"
 		},
-		"perseusmechanismMenuListResponse": {
-			"properties": {
-				"moduleList": {
-					"items": {
-						"$ref": "#/definitions/perseusModuleVO",
-						"type": "object"
-					},
-					"title": "数据",
-					"type": "array"
-				}
-			},
-			"type": "object"
-		},
 		"perseusmechanismMenuModifyBody": {
 			"properties": {
 				"modifyList": {
@@ -31660,6 +31647,19 @@
 				},
 				"touch": {
 					"type": "boolean"
+				}
+			},
+			"type": "object"
+		},
+		"perseuszeusMechanismMenuListResponse": {
+			"properties": {
+				"moduleList": {
+					"items": {
+						"$ref": "#/definitions/perseusModuleVO",
+						"type": "object"
+					},
+					"title": "数据",
+					"type": "array"
 				}
 			},
 			"type": "object"

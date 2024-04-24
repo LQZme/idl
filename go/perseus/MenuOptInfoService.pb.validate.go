@@ -345,22 +345,22 @@ var _ interface {
 	ErrorName() string
 } = MenuOptListQueryValidationError{}
 
-// Validate checks the field values on MechanismMenuListResponse with the rules
-// defined in the proto definition for this message. If any rules are
+// Validate checks the field values on ZeusMechanismMenuListResponse with the
+// rules defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
-func (m *MechanismMenuListResponse) Validate() error {
+func (m *ZeusMechanismMenuListResponse) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on MechanismMenuListResponse with the
-// rules defined in the proto definition for this message. If any rules are
-// violated, the result is a list of violation errors wrapped in
-// MechanismMenuListResponseMultiError, or nil if none found.
-func (m *MechanismMenuListResponse) ValidateAll() error {
+// ValidateAll checks the field values on ZeusMechanismMenuListResponse with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// ZeusMechanismMenuListResponseMultiError, or nil if none found.
+func (m *ZeusMechanismMenuListResponse) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *MechanismMenuListResponse) validate(all bool) error {
+func (m *ZeusMechanismMenuListResponse) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -374,7 +374,7 @@ func (m *MechanismMenuListResponse) validate(all bool) error {
 			switch v := interface{}(item).(type) {
 			case interface{ ValidateAll() error }:
 				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, MechanismMenuListResponseValidationError{
+					errors = append(errors, ZeusMechanismMenuListResponseValidationError{
 						field:  fmt.Sprintf("ModuleList[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
@@ -382,7 +382,7 @@ func (m *MechanismMenuListResponse) validate(all bool) error {
 				}
 			case interface{ Validate() error }:
 				if err := v.Validate(); err != nil {
-					errors = append(errors, MechanismMenuListResponseValidationError{
+					errors = append(errors, ZeusMechanismMenuListResponseValidationError{
 						field:  fmt.Sprintf("ModuleList[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
@@ -391,7 +391,7 @@ func (m *MechanismMenuListResponse) validate(all bool) error {
 			}
 		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
-				return MechanismMenuListResponseValidationError{
+				return ZeusMechanismMenuListResponseValidationError{
 					field:  fmt.Sprintf("ModuleList[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
@@ -402,19 +402,19 @@ func (m *MechanismMenuListResponse) validate(all bool) error {
 	}
 
 	if len(errors) > 0 {
-		return MechanismMenuListResponseMultiError(errors)
+		return ZeusMechanismMenuListResponseMultiError(errors)
 	}
 
 	return nil
 }
 
-// MechanismMenuListResponseMultiError is an error wrapping multiple validation
-// errors returned by MechanismMenuListResponse.ValidateAll() if the
-// designated constraints aren't met.
-type MechanismMenuListResponseMultiError []error
+// ZeusMechanismMenuListResponseMultiError is an error wrapping multiple
+// validation errors returned by ZeusMechanismMenuListResponse.ValidateAll()
+// if the designated constraints aren't met.
+type ZeusMechanismMenuListResponseMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m MechanismMenuListResponseMultiError) Error() string {
+func (m ZeusMechanismMenuListResponseMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -423,11 +423,12 @@ func (m MechanismMenuListResponseMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m MechanismMenuListResponseMultiError) AllErrors() []error { return m }
+func (m ZeusMechanismMenuListResponseMultiError) AllErrors() []error { return m }
 
-// MechanismMenuListResponseValidationError is the validation error returned by
-// MechanismMenuListResponse.Validate if the designated constraints aren't met.
-type MechanismMenuListResponseValidationError struct {
+// ZeusMechanismMenuListResponseValidationError is the validation error
+// returned by ZeusMechanismMenuListResponse.Validate if the designated
+// constraints aren't met.
+type ZeusMechanismMenuListResponseValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -435,24 +436,24 @@ type MechanismMenuListResponseValidationError struct {
 }
 
 // Field function returns field value.
-func (e MechanismMenuListResponseValidationError) Field() string { return e.field }
+func (e ZeusMechanismMenuListResponseValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e MechanismMenuListResponseValidationError) Reason() string { return e.reason }
+func (e ZeusMechanismMenuListResponseValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e MechanismMenuListResponseValidationError) Cause() error { return e.cause }
+func (e ZeusMechanismMenuListResponseValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e MechanismMenuListResponseValidationError) Key() bool { return e.key }
+func (e ZeusMechanismMenuListResponseValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e MechanismMenuListResponseValidationError) ErrorName() string {
-	return "MechanismMenuListResponseValidationError"
+func (e ZeusMechanismMenuListResponseValidationError) ErrorName() string {
+	return "ZeusMechanismMenuListResponseValidationError"
 }
 
 // Error satisfies the builtin error interface
-func (e MechanismMenuListResponseValidationError) Error() string {
+func (e ZeusMechanismMenuListResponseValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -464,14 +465,14 @@ func (e MechanismMenuListResponseValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sMechanismMenuListResponse.%s: %s%s",
+		"invalid %sZeusMechanismMenuListResponse.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = MechanismMenuListResponseValidationError{}
+var _ error = ZeusMechanismMenuListResponseValidationError{}
 
 var _ interface {
 	Field() string
@@ -479,7 +480,7 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = MechanismMenuListResponseValidationError{}
+} = ZeusMechanismMenuListResponseValidationError{}
 
 // Validate checks the field values on ModuleVO with the rules defined in the
 // proto definition for this message. If any rules are violated, the first
