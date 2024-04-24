@@ -1799,6 +1799,38 @@
 				]
 			}
 		},
+		"/openapi/v1/infrared/detection/report/{outpatient_no}": {
+			"get": {
+				"operationId": "Openapi_GetInfraredDetectionReportByOutpatientNo",
+				"parameters": [
+					{
+						"description": "门诊流水号",
+						"in": "path",
+						"name": "outpatient_no",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/v1InfraredDetectionReportList"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据就诊流水号获取本次就诊的所有红外检测报告列表:返回检查和报告信息",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
 		"/openapi/v1/infrared/medical/report/list/{check_id}": {
 			"get": {
 				"operationId": "Openapi_GetList",
@@ -1825,6 +1857,68 @@
 					}
 				},
 				"summary": "根据检查号获取检查生成的报告列表",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
+		"/openapi/v1/infrared_medical_report/detail/{report_id}": {
+			"get": {
+				"operationId": "Openapi_InfraredMedicalReportDetail",
+				"parameters": [
+					{
+						"in": "path",
+						"name": "report_id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalGetDetailResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据报告id获取报告",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
+		"/openapi/v1/infrared_medical_report/pdf/{report_id}": {
+			"get": {
+				"operationId": "Openapi_InfraredMedicalReportPdf",
+				"parameters": [
+					{
+						"in": "path",
+						"name": "report_id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/v1InfraredMedicalReportPdfResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据报告id获取报告pdf 二进制数组",
 				"tags": [
 					"Openapi"
 				]
@@ -33004,6 +33098,45 @@
 				}
 			},
 			"title": "认证结果",
+			"type": "object"
+		},
+		"v1InfraredDetection": {
+			"properties": {
+				"checkInfo": {
+					"$ref": "#/definitions/medicalTMedicalRecordInspect",
+					"title": "检查信息"
+				},
+				"reportList": {
+					"items": {
+						"$ref": "#/definitions/medicalInfraredMedicalReport",
+						"type": "object"
+					},
+					"title": "报告列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"v1InfraredDetectionReportList": {
+			"properties": {
+				"report": {
+					"items": {
+						"$ref": "#/definitions/v1InfraredDetection",
+						"type": "object"
+					},
+					"title": "红外检查信息",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"v1InfraredMedicalReportPdfResponse": {
+			"properties": {
+				"pdf_data": {
+					"title": "pdf 二进制数据base64",
+					"type": "string"
+				}
+			},
 			"type": "object"
 		},
 		"western_algorithmCheckListItem": {

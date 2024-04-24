@@ -15,6 +15,7 @@ import "data/TAlgoRecord.proto";
 import "data/TInfraredMedicalReport.proto";
 import "data/TMedicalRecordInspect.proto";
 import "apollo/external_treatment_plan/external_treatment_plan.proto";
+import "apollo/medical_record/medical_record.proto";
 import "apollo/external_treatment_execution_plan/external_treatment_execution_plan.proto";
 import "apollo/external_treatment_medical_advice/external_treatment_medical_advice.proto";
 import "zeus/medical_record/medical_record.proto";
@@ -159,6 +160,13 @@ service Openapi{
     };
   };
 
+  // 根据就诊流水号获取本次就诊的所有红外检测报告列表:返回检查和报告信息
+  rpc GetInfraredDetectionReportByOutpatientNo(apollo.medical_record.GetByOutpatientNoRequest) returns (InfraredDetectionReportList) {
+    option (google.api.http) = {
+      get: "/openapi/v1/infrared/detection/report/{outpatient_no}"
+    };
+  };
+
   //外治
   //获取全部外治类型
   rpc ExternalTreatmentPlanTypeGet(google.protobuf.Empty) returns(apollo.external_treatment_plan.ExternalTreatmentPlanTypeResp){
@@ -206,12 +214,28 @@ service Openapi{
   };
 
   //todo 作废外治订单
-//  rpc ExternalTreatmentExecPlanCancel(apollo.external_treatment_execution_plan.CreateRequest) returns(apollo.external_treatment_execution_plan.ExternalTreatmentOrder) {
-//    option (google.api.http) = {
-//      post: "/openapi/v1/external_treatment_execution_plan/cancel/{code}"
-//      body: "*"
-//    };
-//  };
+  //  rpc ExternalTreatmentExecPlanCancel(apollo.external_treatment_execution_plan.CreateRequest) returns(apollo.external_treatment_execution_plan.ExternalTreatmentOrder) {
+  //    option (google.api.http) = {
+  //      post: "/openapi/v1/external_treatment_execution_plan/cancel/{code}"
+  //      body: "*"
+  //    };
+  //  };
+
+
+
+  // 根据报告id获取报告
+  rpc InfraredMedicalReportDetail(data.medical.GetDetailRequest) returns (data.medical.GetDetailResponse) {
+    option (google.api.http) = {
+      get: "/openapi/v1/infrared_medical_report/detail/{report_id}"
+    };
+  }
+  // 根据报告id获取报告pdf 二进制数组
+  rpc InfraredMedicalReportPdf(data.medical.GetDetailRequest) returns (InfraredMedicalReportPdfResponse) {
+    option (google.api.http) = {
+      get: "/openapi/v1/infrared_medical_report/pdf/{report_id}"
+    };
+  }
+
 
 }
 //认证请求
@@ -223,4 +247,17 @@ message AuthRequest{
 message AuthResponse{
   string token = 1;//认证token，加入http请求的Authorization中，Authorization: Bearer ${token}
   float expiredTime = 2;//token有效时长
+}
+
+message InfraredDetectionReportList {
+  repeated InfraredDetection report = 1; // 红外检查信息
+}
+
+message InfraredDetection {
+  data.medical.TMedicalRecordInspect checkInfo = 1; // 检查信息
+  repeated data.medical.InfraredMedicalReport reportList = 2; // 报告列表
+}
+
+message InfraredMedicalReportPdfResponse{
+  string pdf_data = 1;//pdf 二进制数据base64
 }
