@@ -250,8 +250,12 @@ message AuthResponse{
 }
 
 message InfraredDetectionReportList {
-  repeated data.medical.InfraredMedicalReport reportList = 1; // 报告列表
-  repeated data.medical.TMedicalRecordInspect checkList = 2; // 检查列表
+  repeated InfraredDetection report = 1; // 红外检查信息
+}
+
+message InfraredDetection {
+  data.medical.TMedicalRecordInspect checkList = 1; // 检查信息
+  repeated data.medical.InfraredMedicalReport reportList = 2; // 报告列表
 }
 
 message InfraredMedicalReportPdfResponse{
