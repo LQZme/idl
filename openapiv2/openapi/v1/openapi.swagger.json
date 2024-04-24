@@ -5239,9 +5239,13 @@
       },
       "title": "认证结果"
     },
-    "v1InfraredDetectionReportList": {
+    "v1InfraredDetection": {
       "type": "object",
       "properties": {
+        "checkList": {
+          "$ref": "#/definitions/medicalTMedicalRecordInspect",
+          "title": "检查信息"
+        },
         "reportList": {
           "type": "array",
           "items": {
@@ -5249,14 +5253,19 @@
             "$ref": "#/definitions/medicalInfraredMedicalReport"
           },
           "title": "报告列表"
-        },
-        "checkList": {
+        }
+      }
+    },
+    "v1InfraredDetectionReportList": {
+      "type": "object",
+      "properties": {
+        "report": {
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/medicalTMedicalRecordInspect"
+            "$ref": "#/definitions/v1InfraredDetection"
           },
-          "title": "检查列表"
+          "title": "红外检查信息"
         }
       }
     },

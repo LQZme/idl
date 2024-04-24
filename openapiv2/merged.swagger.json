@@ -29945,15 +29945,11 @@
 			"title": "认证结果",
 			"type": "object"
 		},
-		"v1InfraredDetectionReportList": {
+		"v1InfraredDetection": {
 			"properties": {
 				"checkList": {
-					"items": {
-						"$ref": "#/definitions/medicalTMedicalRecordInspect",
-						"type": "object"
-					},
-					"title": "检查列表",
-					"type": "array"
+					"$ref": "#/definitions/medicalTMedicalRecordInspect",
+					"title": "检查信息"
 				},
 				"reportList": {
 					"items": {
@@ -29961,6 +29957,19 @@
 						"type": "object"
 					},
 					"title": "报告列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"v1InfraredDetectionReportList": {
+			"properties": {
+				"report": {
+					"items": {
+						"$ref": "#/definitions/v1InfraredDetection",
+						"type": "object"
+					},
+					"title": "红外检查信息",
 					"type": "array"
 				}
 			},
