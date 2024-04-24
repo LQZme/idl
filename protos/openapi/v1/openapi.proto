@@ -254,7 +254,7 @@ message InfraredDetectionReportList {
 }
 
 message InfraredDetection {
-  data.medical.TMedicalRecordInspect checkList = 1; // 检查信息
+  data.medical.TMedicalRecordInspect checkInfo = 1; // 检查信息
   repeated data.medical.InfraredMedicalReport reportList = 2; // 报告列表
 }
 
