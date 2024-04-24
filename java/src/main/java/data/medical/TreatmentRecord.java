@@ -2153,6 +2153,86 @@ public final class TreatmentRecord {
      */
     com.google.protobuf.ByteString
         getClinItemIdBytes();
+
+    /**
+     * <pre>
+     *患者手机号
+     * </pre>
+     *
+     * <code>string patientPhone = 52;</code>
+     * @return The patientPhone.
+     */
+    java.lang.String getPatientPhone();
+    /**
+     * <pre>
+     *患者手机号
+     * </pre>
+     *
+     * <code>string patientPhone = 52;</code>
+     * @return The bytes for patientPhone.
+     */
+    com.google.protobuf.ByteString
+        getPatientPhoneBytes();
+
+    /**
+     * <pre>
+     *医嘱开具医师id
+     * </pre>
+     *
+     * <code>string medicalAdviceIssuingPhysicianId = 53;</code>
+     * @return The medicalAdviceIssuingPhysicianId.
+     */
+    java.lang.String getMedicalAdviceIssuingPhysicianId();
+    /**
+     * <pre>
+     *医嘱开具医师id
+     * </pre>
+     *
+     * <code>string medicalAdviceIssuingPhysicianId = 53;</code>
+     * @return The bytes for medicalAdviceIssuingPhysicianId.
+     */
+    com.google.protobuf.ByteString
+        getMedicalAdviceIssuingPhysicianIdBytes();
+
+    /**
+     * <pre>
+     *医嘱开具医师名称
+     * </pre>
+     *
+     * <code>string medicalAdviceIssuingPhysicianName = 54;</code>
+     * @return The medicalAdviceIssuingPhysicianName.
+     */
+    java.lang.String getMedicalAdviceIssuingPhysicianName();
+    /**
+     * <pre>
+     *医嘱开具医师名称
+     * </pre>
+     *
+     * <code>string medicalAdviceIssuingPhysicianName = 54;</code>
+     * @return The bytes for medicalAdviceIssuingPhysicianName.
+     */
+    com.google.protobuf.ByteString
+        getMedicalAdviceIssuingPhysicianNameBytes();
+
+    /**
+     * <pre>
+     *中医诊断
+     * </pre>
+     *
+     * <code>string traditionalChineseMedicineDiagnosis = 55;</code>
+     * @return The traditionalChineseMedicineDiagnosis.
+     */
+    java.lang.String getTraditionalChineseMedicineDiagnosis();
+    /**
+     * <pre>
+     *中医诊断
+     * </pre>
+     *
+     * <code>string traditionalChineseMedicineDiagnosis = 55;</code>
+     * @return The bytes for traditionalChineseMedicineDiagnosis.
+     */
+    com.google.protobuf.ByteString
+        getTraditionalChineseMedicineDiagnosisBytes();
   }
   /**
    * Protobuf type {@code data.medical.TTreatmentRecord}
@@ -2216,6 +2296,10 @@ public final class TreatmentRecord {
       medicalOrganizationCode_ = "";
       medicalOrganizationName_ = "";
       clinItemId_ = "";
+      patientPhone_ = "";
+      medicalAdviceIssuingPhysicianId_ = "";
+      medicalAdviceIssuingPhysicianName_ = "";
+      traditionalChineseMedicineDiagnosis_ = "";
     }
 
     @java.lang.Override
@@ -4555,6 +4639,194 @@ public final class TreatmentRecord {
       }
     }
 
+    public static final int PATIENTPHONE_FIELD_NUMBER = 52;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object patientPhone_ = "";
+    /**
+     * <pre>
+     *患者手机号
+     * </pre>
+     *
+     * <code>string patientPhone = 52;</code>
+     * @return The patientPhone.
+     */
+    @java.lang.Override
+    public java.lang.String getPatientPhone() {
+      java.lang.Object ref = patientPhone_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        patientPhone_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *患者手机号
+     * </pre>
+     *
+     * <code>string patientPhone = 52;</code>
+     * @return The bytes for patientPhone.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPatientPhoneBytes() {
+      java.lang.Object ref = patientPhone_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        patientPhone_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MEDICALADVICEISSUINGPHYSICIANID_FIELD_NUMBER = 53;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object medicalAdviceIssuingPhysicianId_ = "";
+    /**
+     * <pre>
+     *医嘱开具医师id
+     * </pre>
+     *
+     * <code>string medicalAdviceIssuingPhysicianId = 53;</code>
+     * @return The medicalAdviceIssuingPhysicianId.
+     */
+    @java.lang.Override
+    public java.lang.String getMedicalAdviceIssuingPhysicianId() {
+      java.lang.Object ref = medicalAdviceIssuingPhysicianId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        medicalAdviceIssuingPhysicianId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *医嘱开具医师id
+     * </pre>
+     *
+     * <code>string medicalAdviceIssuingPhysicianId = 53;</code>
+     * @return The bytes for medicalAdviceIssuingPhysicianId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMedicalAdviceIssuingPhysicianIdBytes() {
+      java.lang.Object ref = medicalAdviceIssuingPhysicianId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        medicalAdviceIssuingPhysicianId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MEDICALADVICEISSUINGPHYSICIANNAME_FIELD_NUMBER = 54;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object medicalAdviceIssuingPhysicianName_ = "";
+    /**
+     * <pre>
+     *医嘱开具医师名称
+     * </pre>
+     *
+     * <code>string medicalAdviceIssuingPhysicianName = 54;</code>
+     * @return The medicalAdviceIssuingPhysicianName.
+     */
+    @java.lang.Override
+    public java.lang.String getMedicalAdviceIssuingPhysicianName() {
+      java.lang.Object ref = medicalAdviceIssuingPhysicianName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        medicalAdviceIssuingPhysicianName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *医嘱开具医师名称
+     * </pre>
+     *
+     * <code>string medicalAdviceIssuingPhysicianName = 54;</code>
+     * @return The bytes for medicalAdviceIssuingPhysicianName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMedicalAdviceIssuingPhysicianNameBytes() {
+      java.lang.Object ref = medicalAdviceIssuingPhysicianName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        medicalAdviceIssuingPhysicianName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int TRADITIONALCHINESEMEDICINEDIAGNOSIS_FIELD_NUMBER = 55;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object traditionalChineseMedicineDiagnosis_ = "";
+    /**
+     * <pre>
+     *中医诊断
+     * </pre>
+     *
+     * <code>string traditionalChineseMedicineDiagnosis = 55;</code>
+     * @return The traditionalChineseMedicineDiagnosis.
+     */
+    @java.lang.Override
+    public java.lang.String getTraditionalChineseMedicineDiagnosis() {
+      java.lang.Object ref = traditionalChineseMedicineDiagnosis_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        traditionalChineseMedicineDiagnosis_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *中医诊断
+     * </pre>
+     *
+     * <code>string traditionalChineseMedicineDiagnosis = 55;</code>
+     * @return The bytes for traditionalChineseMedicineDiagnosis.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getTraditionalChineseMedicineDiagnosisBytes() {
+      java.lang.Object ref = traditionalChineseMedicineDiagnosis_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        traditionalChineseMedicineDiagnosis_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -4722,6 +4994,18 @@ public final class TreatmentRecord {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clinItemId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 51, clinItemId_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientPhone_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 52, patientPhone_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicalAdviceIssuingPhysicianId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 53, medicalAdviceIssuingPhysicianId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicalAdviceIssuingPhysicianName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 54, medicalAdviceIssuingPhysicianName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(traditionalChineseMedicineDiagnosis_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 55, traditionalChineseMedicineDiagnosis_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -4886,6 +5170,18 @@ public final class TreatmentRecord {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clinItemId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(51, clinItemId_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientPhone_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(52, patientPhone_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicalAdviceIssuingPhysicianId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(53, medicalAdviceIssuingPhysicianId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicalAdviceIssuingPhysicianName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(54, medicalAdviceIssuingPhysicianName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(traditionalChineseMedicineDiagnosis_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(55, traditionalChineseMedicineDiagnosis_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -5003,6 +5299,14 @@ public final class TreatmentRecord {
           .equals(other.getMedicalOrganizationName())) return false;
       if (!getClinItemId()
           .equals(other.getClinItemId())) return false;
+      if (!getPatientPhone()
+          .equals(other.getPatientPhone())) return false;
+      if (!getMedicalAdviceIssuingPhysicianId()
+          .equals(other.getMedicalAdviceIssuingPhysicianId())) return false;
+      if (!getMedicalAdviceIssuingPhysicianName()
+          .equals(other.getMedicalAdviceIssuingPhysicianName())) return false;
+      if (!getTraditionalChineseMedicineDiagnosis()
+          .equals(other.getTraditionalChineseMedicineDiagnosis())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -5117,6 +5421,14 @@ public final class TreatmentRecord {
       hash = (53 * hash) + getMedicalOrganizationName().hashCode();
       hash = (37 * hash) + CLINITEMID_FIELD_NUMBER;
       hash = (53 * hash) + getClinItemId().hashCode();
+      hash = (37 * hash) + PATIENTPHONE_FIELD_NUMBER;
+      hash = (53 * hash) + getPatientPhone().hashCode();
+      hash = (37 * hash) + MEDICALADVICEISSUINGPHYSICIANID_FIELD_NUMBER;
+      hash = (53 * hash) + getMedicalAdviceIssuingPhysicianId().hashCode();
+      hash = (37 * hash) + MEDICALADVICEISSUINGPHYSICIANNAME_FIELD_NUMBER;
+      hash = (53 * hash) + getMedicalAdviceIssuingPhysicianName().hashCode();
+      hash = (37 * hash) + TRADITIONALCHINESEMEDICINEDIAGNOSIS_FIELD_NUMBER;
+      hash = (53 * hash) + getTraditionalChineseMedicineDiagnosis().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -5300,6 +5612,10 @@ public final class TreatmentRecord {
         medicalOrganizationCode_ = "";
         medicalOrganizationName_ = "";
         clinItemId_ = "";
+        patientPhone_ = "";
+        medicalAdviceIssuingPhysicianId_ = "";
+        medicalAdviceIssuingPhysicianName_ = "";
+        traditionalChineseMedicineDiagnosis_ = "";
         return this;
       }
 
@@ -5490,6 +5806,18 @@ public final class TreatmentRecord {
         }
         if (((from_bitField1_ & 0x00040000) != 0)) {
           result.clinItemId_ = clinItemId_;
+        }
+        if (((from_bitField1_ & 0x00080000) != 0)) {
+          result.patientPhone_ = patientPhone_;
+        }
+        if (((from_bitField1_ & 0x00100000) != 0)) {
+          result.medicalAdviceIssuingPhysicianId_ = medicalAdviceIssuingPhysicianId_;
+        }
+        if (((from_bitField1_ & 0x00200000) != 0)) {
+          result.medicalAdviceIssuingPhysicianName_ = medicalAdviceIssuingPhysicianName_;
+        }
+        if (((from_bitField1_ & 0x00400000) != 0)) {
+          result.traditionalChineseMedicineDiagnosis_ = traditionalChineseMedicineDiagnosis_;
         }
       }
 
@@ -5788,6 +6116,26 @@ public final class TreatmentRecord {
           bitField1_ |= 0x00040000;
           onChanged();
         }
+        if (!other.getPatientPhone().isEmpty()) {
+          patientPhone_ = other.patientPhone_;
+          bitField1_ |= 0x00080000;
+          onChanged();
+        }
+        if (!other.getMedicalAdviceIssuingPhysicianId().isEmpty()) {
+          medicalAdviceIssuingPhysicianId_ = other.medicalAdviceIssuingPhysicianId_;
+          bitField1_ |= 0x00100000;
+          onChanged();
+        }
+        if (!other.getMedicalAdviceIssuingPhysicianName().isEmpty()) {
+          medicalAdviceIssuingPhysicianName_ = other.medicalAdviceIssuingPhysicianName_;
+          bitField1_ |= 0x00200000;
+          onChanged();
+        }
+        if (!other.getTraditionalChineseMedicineDiagnosis().isEmpty()) {
+          traditionalChineseMedicineDiagnosis_ = other.traditionalChineseMedicineDiagnosis_;
+          bitField1_ |= 0x00400000;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -6069,6 +6417,26 @@ public final class TreatmentRecord {
                 bitField1_ |= 0x00040000;
                 break;
               } // case 410
+              case 418: {
+                patientPhone_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00080000;
+                break;
+              } // case 418
+              case 426: {
+                medicalAdviceIssuingPhysicianId_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00100000;
+                break;
+              } // case 426
+              case 434: {
+                medicalAdviceIssuingPhysicianName_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00200000;
+                break;
+              } // case 434
+              case 442: {
+                traditionalChineseMedicineDiagnosis_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00400000;
+                break;
+              } // case 442
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -10642,6 +11010,374 @@ public final class TreatmentRecord {
         onChanged();
         return this;
       }
+
+      private java.lang.Object patientPhone_ = "";
+      /**
+       * <pre>
+       *患者手机号
+       * </pre>
+       *
+       * <code>string patientPhone = 52;</code>
+       * @return The patientPhone.
+       */
+      public java.lang.String getPatientPhone() {
+        java.lang.Object ref = patientPhone_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          patientPhone_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *患者手机号
+       * </pre>
+       *
+       * <code>string patientPhone = 52;</code>
+       * @return The bytes for patientPhone.
+       */
+      public com.google.protobuf.ByteString
+          getPatientPhoneBytes() {
+        java.lang.Object ref = patientPhone_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          patientPhone_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *患者手机号
+       * </pre>
+       *
+       * <code>string patientPhone = 52;</code>
+       * @param value The patientPhone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientPhone(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        patientPhone_ = value;
+        bitField1_ |= 0x00080000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *患者手机号
+       * </pre>
+       *
+       * <code>string patientPhone = 52;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPatientPhone() {
+        patientPhone_ = getDefaultInstance().getPatientPhone();
+        bitField1_ = (bitField1_ & ~0x00080000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *患者手机号
+       * </pre>
+       *
+       * <code>string patientPhone = 52;</code>
+       * @param value The bytes for patientPhone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientPhoneBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        patientPhone_ = value;
+        bitField1_ |= 0x00080000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object medicalAdviceIssuingPhysicianId_ = "";
+      /**
+       * <pre>
+       *医嘱开具医师id
+       * </pre>
+       *
+       * <code>string medicalAdviceIssuingPhysicianId = 53;</code>
+       * @return The medicalAdviceIssuingPhysicianId.
+       */
+      public java.lang.String getMedicalAdviceIssuingPhysicianId() {
+        java.lang.Object ref = medicalAdviceIssuingPhysicianId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          medicalAdviceIssuingPhysicianId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *医嘱开具医师id
+       * </pre>
+       *
+       * <code>string medicalAdviceIssuingPhysicianId = 53;</code>
+       * @return The bytes for medicalAdviceIssuingPhysicianId.
+       */
+      public com.google.protobuf.ByteString
+          getMedicalAdviceIssuingPhysicianIdBytes() {
+        java.lang.Object ref = medicalAdviceIssuingPhysicianId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          medicalAdviceIssuingPhysicianId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *医嘱开具医师id
+       * </pre>
+       *
+       * <code>string medicalAdviceIssuingPhysicianId = 53;</code>
+       * @param value The medicalAdviceIssuingPhysicianId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMedicalAdviceIssuingPhysicianId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        medicalAdviceIssuingPhysicianId_ = value;
+        bitField1_ |= 0x00100000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *医嘱开具医师id
+       * </pre>
+       *
+       * <code>string medicalAdviceIssuingPhysicianId = 53;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMedicalAdviceIssuingPhysicianId() {
+        medicalAdviceIssuingPhysicianId_ = getDefaultInstance().getMedicalAdviceIssuingPhysicianId();
+        bitField1_ = (bitField1_ & ~0x00100000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *医嘱开具医师id
+       * </pre>
+       *
+       * <code>string medicalAdviceIssuingPhysicianId = 53;</code>
+       * @param value The bytes for medicalAdviceIssuingPhysicianId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMedicalAdviceIssuingPhysicianIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        medicalAdviceIssuingPhysicianId_ = value;
+        bitField1_ |= 0x00100000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object medicalAdviceIssuingPhysicianName_ = "";
+      /**
+       * <pre>
+       *医嘱开具医师名称
+       * </pre>
+       *
+       * <code>string medicalAdviceIssuingPhysicianName = 54;</code>
+       * @return The medicalAdviceIssuingPhysicianName.
+       */
+      public java.lang.String getMedicalAdviceIssuingPhysicianName() {
+        java.lang.Object ref = medicalAdviceIssuingPhysicianName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          medicalAdviceIssuingPhysicianName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *医嘱开具医师名称
+       * </pre>
+       *
+       * <code>string medicalAdviceIssuingPhysicianName = 54;</code>
+       * @return The bytes for medicalAdviceIssuingPhysicianName.
+       */
+      public com.google.protobuf.ByteString
+          getMedicalAdviceIssuingPhysicianNameBytes() {
+        java.lang.Object ref = medicalAdviceIssuingPhysicianName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          medicalAdviceIssuingPhysicianName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *医嘱开具医师名称
+       * </pre>
+       *
+       * <code>string medicalAdviceIssuingPhysicianName = 54;</code>
+       * @param value The medicalAdviceIssuingPhysicianName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMedicalAdviceIssuingPhysicianName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        medicalAdviceIssuingPhysicianName_ = value;
+        bitField1_ |= 0x00200000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *医嘱开具医师名称
+       * </pre>
+       *
+       * <code>string medicalAdviceIssuingPhysicianName = 54;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMedicalAdviceIssuingPhysicianName() {
+        medicalAdviceIssuingPhysicianName_ = getDefaultInstance().getMedicalAdviceIssuingPhysicianName();
+        bitField1_ = (bitField1_ & ~0x00200000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *医嘱开具医师名称
+       * </pre>
+       *
+       * <code>string medicalAdviceIssuingPhysicianName = 54;</code>
+       * @param value The bytes for medicalAdviceIssuingPhysicianName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMedicalAdviceIssuingPhysicianNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        medicalAdviceIssuingPhysicianName_ = value;
+        bitField1_ |= 0x00200000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object traditionalChineseMedicineDiagnosis_ = "";
+      /**
+       * <pre>
+       *中医诊断
+       * </pre>
+       *
+       * <code>string traditionalChineseMedicineDiagnosis = 55;</code>
+       * @return The traditionalChineseMedicineDiagnosis.
+       */
+      public java.lang.String getTraditionalChineseMedicineDiagnosis() {
+        java.lang.Object ref = traditionalChineseMedicineDiagnosis_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          traditionalChineseMedicineDiagnosis_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *中医诊断
+       * </pre>
+       *
+       * <code>string traditionalChineseMedicineDiagnosis = 55;</code>
+       * @return The bytes for traditionalChineseMedicineDiagnosis.
+       */
+      public com.google.protobuf.ByteString
+          getTraditionalChineseMedicineDiagnosisBytes() {
+        java.lang.Object ref = traditionalChineseMedicineDiagnosis_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          traditionalChineseMedicineDiagnosis_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *中医诊断
+       * </pre>
+       *
+       * <code>string traditionalChineseMedicineDiagnosis = 55;</code>
+       * @param value The traditionalChineseMedicineDiagnosis to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTraditionalChineseMedicineDiagnosis(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        traditionalChineseMedicineDiagnosis_ = value;
+        bitField1_ |= 0x00400000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *中医诊断
+       * </pre>
+       *
+       * <code>string traditionalChineseMedicineDiagnosis = 55;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTraditionalChineseMedicineDiagnosis() {
+        traditionalChineseMedicineDiagnosis_ = getDefaultInstance().getTraditionalChineseMedicineDiagnosis();
+        bitField1_ = (bitField1_ & ~0x00400000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *中医诊断
+       * </pre>
+       *
+       * <code>string traditionalChineseMedicineDiagnosis = 55;</code>
+       * @param value The bytes for traditionalChineseMedicineDiagnosis to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTraditionalChineseMedicineDiagnosisBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        traditionalChineseMedicineDiagnosis_ = value;
+        bitField1_ |= 0x00400000;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -14612,7 +15348,7 @@ public final class TreatmentRecord {
       "cal\032\034google/api/annotations.proto\"#\n\020tre" +
       "atmentRequest\022\017\n\007thirdId\030\001 \001(\t\"F\n\021treatm" +
       "entResponse\0221\n\ttreatment\030\001 \001(\0132\036.data.me" +
-      "dical.TTreatmentRecord\"\370\t\n\020TTreatmentRec" +
+      "dical.TTreatmentRecord\"\217\013\n\020TTreatmentRec" +
       "ord\022\n\n\002id\030\001 \001(\003\022\030\n\020outpatientNumber\030\002 \001(" +
       "\t\022\027\n\017inpatientNumber\030\003 \001(\t\022\030\n\020electronic" +
       "Number\030\004 \001(\t\022\035\n\025medicalDepartmentName\030\005 " +
@@ -14644,37 +15380,40 @@ public final class TreatmentRecord {
       "TreatmentOptions\030/ \001(\t\022\033\n\023medicalDepartm" +
       "entId\0300 \001(\t\022\037\n\027medicalOrganizationCode\0301" +
       " \001(\t\022\037\n\027medicalOrganizationName\0302 \001(\t\022\022\n" +
-      "\nclinItemId\0303 \001(\t\"(\n\032GetTTreatmentRecord" +
-      "Request\022\n\n\002id\030\001 \001(\003\"0\n\036CreateTTreatmentR" +
-      "ecordResponse\022\016\n\006result\030\001 \001(\005\"0\n\036UpdateT" +
-      "TreatmentRecordResponse\022\016\n\006result\030\001 \001(\005\"" +
-      "\232\001\n\034QueryTTreatmentRecordRequest\022\n\n\002id\030\001" +
-      " \001(\003\022\021\n\tpatientId\030\002 \001(\t\022\021\n\tstartTime\030\003 \001" +
-      "(\t\022\017\n\007endTime\030\004 \001(\t\022\017\n\007pageNum\030\005 \001(\005\022\020\n\010" +
-      "pageSize\030\006 \001(\005\022\024\n\014outpatientNo\030\007 \001(\t\"[\n\033" +
-      "ListTreatmentRecordResponse\022-\n\005items\030\001 \003" +
-      "(\0132\036.data.medical.TTreatmentRecord\022\r\n\005co" +
-      "unt\030\002 \001(\0032\307\005\n\026TreatmentRecordService\022\212\001\n" +
-      "\023GetTTreatmentRecord\022(.data.medical.GetT" +
-      "TreatmentRecordRequest\032\036.data.medical.TT" +
-      "reatmentRecord\")\202\323\344\223\002#\022!/v1/medical/reco" +
-      "rd/treatment/{id}\022\224\001\n\026CreateTTreatmentRe" +
-      "cord\022\036.data.medical.TTreatmentRecord\032,.d" +
-      "ata.medical.CreateTTreatmentRecordRespon" +
-      "se\",\202\323\344\223\002&\"!/v1/medical/record/treatment" +
-      "/info:\001*\022\224\001\n\026UpdateTTreatmentRecord\022\036.da" +
+      "\nclinItemId\0303 \001(\t\022\024\n\014patientPhone\0304 \001(\t\022" +
+      "\'\n\037medicalAdviceIssuingPhysicianId\0305 \001(\t" +
+      "\022)\n!medicalAdviceIssuingPhysicianName\0306 " +
+      "\001(\t\022+\n#traditionalChineseMedicineDiagnos" +
+      "is\0307 \001(\t\"(\n\032GetTTreatmentRecordRequest\022\n" +
+      "\n\002id\030\001 \001(\003\"0\n\036CreateTTreatmentRecordResp" +
+      "onse\022\016\n\006result\030\001 \001(\005\"0\n\036UpdateTTreatment" +
+      "RecordResponse\022\016\n\006result\030\001 \001(\005\"\232\001\n\034Query" +
+      "TTreatmentRecordRequest\022\n\n\002id\030\001 \001(\003\022\021\n\tp" +
+      "atientId\030\002 \001(\t\022\021\n\tstartTime\030\003 \001(\t\022\017\n\007end" +
+      "Time\030\004 \001(\t\022\017\n\007pageNum\030\005 \001(\005\022\020\n\010pageSize\030" +
+      "\006 \001(\005\022\024\n\014outpatientNo\030\007 \001(\t\"[\n\033ListTreat" +
+      "mentRecordResponse\022-\n\005items\030\001 \003(\0132\036.data" +
+      ".medical.TTreatmentRecord\022\r\n\005count\030\002 \001(\003" +
+      "2\307\005\n\026TreatmentRecordService\022\212\001\n\023GetTTrea" +
+      "tmentRecord\022(.data.medical.GetTTreatment" +
+      "RecordRequest\032\036.data.medical.TTreatmentR" +
+      "ecord\")\202\323\344\223\002#\022!/v1/medical/record/treatm" +
+      "ent/{id}\022\224\001\n\026CreateTTreatmentRecord\022\036.da" +
       "ta.medical.TTreatmentRecord\032,.data.medic" +
-      "al.UpdateTTreatmentRecordResponse\",\202\323\344\223\002" +
-      "&\032!/v1/medical/record/treatment/info:\001*\022" +
-      "\234\001\n\025QueryTTreatmentRecord\022*.data.medical" +
-      ".QueryTTreatmentRecordRequest\032).data.med" +
-      "ical.ListTreatmentRecordResponse\",\202\323\344\223\002&" +
-      "\"!/v1/medical/record/treatment/list:\001*\022S" +
-      "\n\014subTreatment\022\036.data.medical.treatmentR" +
-      "equest\032\037.data.medical.treatmentResponse\"" +
-      "\0000\001BG\n\014data.medicalB\017TreatmentRecordZ&gi" +
-      "tlab.yzygs.com/physician/idl/go/datab\006pr" +
-      "oto3"
+      "al.CreateTTreatmentRecordResponse\",\202\323\344\223\002" +
+      "&\"!/v1/medical/record/treatment/info:\001*\022" +
+      "\224\001\n\026UpdateTTreatmentRecord\022\036.data.medica" +
+      "l.TTreatmentRecord\032,.data.medical.Update" +
+      "TTreatmentRecordResponse\",\202\323\344\223\002&\032!/v1/me" +
+      "dical/record/treatment/info:\001*\022\234\001\n\025Query" +
+      "TTreatmentRecord\022*.data.medical.QueryTTr" +
+      "eatmentRecordRequest\032).data.medical.List" +
+      "TreatmentRecordResponse\",\202\323\344\223\002&\"!/v1/med" +
+      "ical/record/treatment/list:\001*\022S\n\014subTrea" +
+      "tment\022\036.data.medical.treatmentRequest\032\037." +
+      "data.medical.treatmentResponse\"\0000\001BG\n\014da" +
+      "ta.medicalB\017TreatmentRecordZ&gitlab.yzyg" +
+      "s.com/physician/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -14698,7 +15437,7 @@ public final class TreatmentRecord {
     internal_static_data_medical_TTreatmentRecord_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_TTreatmentRecord_descriptor,
-        new java.lang.String[] { "Id", "OutpatientNumber", "InpatientNumber", "ElectronicNumber", "MedicalDepartmentName", "HospitalAreaName", "WardNumber", "BedNumber", "PatientId", "PatientName", "Sex", "AgeYear", "AgeMonth", "Weight", "ClinicalDiagnosis", "DiseaseCoding", "DiagnosisDate", "HandlingGuidance", "IsAcceptInvasive", "OperationCode", "OperationName", "OperationPositionName", "InterventionalMaterialsName", "OperationCount", "OperationDate", "DrugName", "DrugUseMethod", "TmcUseTypeCode", "DrugDosageFrequencyCode", "DrugDosageCode", "DrugDosageCount", "DrugDosageUnit", "DrugDosageTotal", "DrugChannelCode", "IsAllergic", "ProjectAdviceRemark", "FollowupMethodCode", "FollowupDate", "FollowupCycleSuggestionCode", "ExecuteDepartmentExamineUserName", "SigningTime", "OutpatientNo", "CreateTime", "UpdateTime", "OperationMethod", "AllergicContent", "FutureTreatmentOptions", "MedicalDepartmentId", "MedicalOrganizationCode", "MedicalOrganizationName", "ClinItemId", });
+        new java.lang.String[] { "Id", "OutpatientNumber", "InpatientNumber", "ElectronicNumber", "MedicalDepartmentName", "HospitalAreaName", "WardNumber", "BedNumber", "PatientId", "PatientName", "Sex", "AgeYear", "AgeMonth", "Weight", "ClinicalDiagnosis", "DiseaseCoding", "DiagnosisDate", "HandlingGuidance", "IsAcceptInvasive", "OperationCode", "OperationName", "OperationPositionName", "InterventionalMaterialsName", "OperationCount", "OperationDate", "DrugName", "DrugUseMethod", "TmcUseTypeCode", "DrugDosageFrequencyCode", "DrugDosageCode", "DrugDosageCount", "DrugDosageUnit", "DrugDosageTotal", "DrugChannelCode", "IsAllergic", "ProjectAdviceRemark", "FollowupMethodCode", "FollowupDate", "FollowupCycleSuggestionCode", "ExecuteDepartmentExamineUserName", "SigningTime", "OutpatientNo", "CreateTime", "UpdateTime", "OperationMethod", "AllergicContent", "FutureTreatmentOptions", "MedicalDepartmentId", "MedicalOrganizationCode", "MedicalOrganizationName", "ClinItemId", "PatientPhone", "MedicalAdviceIssuingPhysicianId", "MedicalAdviceIssuingPhysicianName", "TraditionalChineseMedicineDiagnosis", });
     internal_static_data_medical_GetTTreatmentRecordRequest_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_data_medical_GetTTreatmentRecordRequest_fieldAccessorTable = new

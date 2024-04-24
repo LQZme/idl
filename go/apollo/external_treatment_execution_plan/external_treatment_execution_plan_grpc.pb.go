@@ -31,6 +31,8 @@ type ExternalTreatmentExecutionPlanServiceClient interface {
 	List(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*ListResponse, error)
 	// 获取各项目执行情况列表
 	ListExecRecord(ctx context.Context, in *ListExecRecordRequest, opts ...grpc.CallOption) (*ListExecRecordResponse, error)
+	// 获取该机构所有已开始的执行列表
+	ListAllExecRecord(ctx context.Context, in *ListAllRecordRequest, opts ...grpc.CallOption) (*ListExecRecordResponse, error)
 	// 执行某项目
 	Exec(ctx context.Context, in *ExecRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 获取打印时项目执行情况
@@ -39,6 +41,8 @@ type ExternalTreatmentExecutionPlanServiceClient interface {
 	GetExecRecord(ctx context.Context, in *GetExecRecordRequest, opts ...grpc.CallOption) (*GetExecRecordResponse, error)
 	// 生成补偿记录
 	SaveOrderCompensation(ctx context.Context, in *OrderCompensation, opts ...grpc.CallOption) (*OrderCompensation, error)
+	// 作废
+	Invalid(ctx context.Context, in *InvalidRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
 type externalTreatmentExecutionPlanServiceClient struct {
@@ -85,6 +89,15 @@ func (c *externalTreatmentExecutionPlanServiceClient) ListExecRecord(ctx context
 	return out, nil
 }
 
+func (c *externalTreatmentExecutionPlanServiceClient) ListAllExecRecord(ctx context.Context, in *ListAllRecordRequest, opts ...grpc.CallOption) (*ListExecRecordResponse, error) {
+	out := new(ListExecRecordResponse)
+	err := c.cc.Invoke(ctx, "/apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanService/ListAllExecRecord", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *externalTreatmentExecutionPlanServiceClient) Exec(ctx context.Context, in *ExecRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanService/Exec", in, out, opts...)
@@ -121,6 +134,15 @@ func (c *externalTreatmentExecutionPlanServiceClient) SaveOrderCompensation(ctx 
 	return out, nil
 }
 
+func (c *externalTreatmentExecutionPlanServiceClient) Invalid(ctx context.Context, in *InvalidRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanService/Invalid", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // ExternalTreatmentExecutionPlanServiceServer is the server API for ExternalTreatmentExecutionPlanService service.
 // All implementations must embed UnimplementedExternalTreatmentExecutionPlanServiceServer
 // for forward compatibility
@@ -133,6 +155,8 @@ type ExternalTreatmentExecutionPlanServiceServer interface {
 	List(context.Context, *ListRequest) (*ListResponse, error)
 	// 获取各项目执行情况列表
 	ListExecRecord(context.Context, *ListExecRecordRequest) (*ListExecRecordResponse, error)
+	// 获取该机构所有已开始的执行列表
+	ListAllExecRecord(context.Context, *ListAllRecordRequest) (*ListExecRecordResponse, error)
 	// 执行某项目
 	Exec(context.Context, *ExecRequest) (*emptypb.Empty, error)
 	// 获取打印时项目执行情况
@@ -141,6 +165,8 @@ type ExternalTreatmentExecutionPlanServiceServer interface {
 	GetExecRecord(context.Context, *GetExecRecordRequest) (*GetExecRecordResponse, error)
 	// 生成补偿记录
 	SaveOrderCompensation(context.Context, *OrderCompensation) (*OrderCompensation, error)
+	// 作废
+	Invalid(context.Context, *InvalidRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedExternalTreatmentExecutionPlanServiceServer()
 }
 
@@ -160,6 +186,9 @@ func (UnimplementedExternalTreatmentExecutionPlanServiceServer) List(context.Con
 func (UnimplementedExternalTreatmentExecutionPlanServiceServer) ListExecRecord(context.Context, *ListExecRecordRequest) (*ListExecRecordResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ListExecRecord not implemented")
 }
+func (UnimplementedExternalTreatmentExecutionPlanServiceServer) ListAllExecRecord(context.Context, *ListAllRecordRequest) (*ListExecRecordResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method ListAllExecRecord not implemented")
+}
 func (UnimplementedExternalTreatmentExecutionPlanServiceServer) Exec(context.Context, *ExecRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Exec not implemented")
 }
@@ -171,6 +200,9 @@ func (UnimplementedExternalTreatmentExecutionPlanServiceServer) GetExecRecord(co
 }
 func (UnimplementedExternalTreatmentExecutionPlanServiceServer) SaveOrderCompensation(context.Context, *OrderCompensation) (*OrderCompensation, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method SaveOrderCompensation not implemented")
+}
+func (UnimplementedExternalTreatmentExecutionPlanServiceServer) Invalid(context.Context, *InvalidRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method Invalid not implemented")
 }
 func (UnimplementedExternalTreatmentExecutionPlanServiceServer) mustEmbedUnimplementedExternalTreatmentExecutionPlanServiceServer() {
 }
@@ -258,6 +290,24 @@ func _ExternalTreatmentExecutionPlanService_ListExecRecord_Handler(srv interface
 	return interceptor(ctx, in, info, handler)
 }
 
+func _ExternalTreatmentExecutionPlanService_ListAllExecRecord_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ListAllRecordRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ExternalTreatmentExecutionPlanServiceServer).ListAllExecRecord(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanService/ListAllExecRecord",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ExternalTreatmentExecutionPlanServiceServer).ListAllExecRecord(ctx, req.(*ListAllRecordRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _ExternalTreatmentExecutionPlanService_Exec_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(ExecRequest)
 	if err := dec(in); err != nil {
@@ -330,6 +380,24 @@ func _ExternalTreatmentExecutionPlanService_SaveOrderCompensation_Handler(srv in
 	return interceptor(ctx, in, info, handler)
 }
 
+func _ExternalTreatmentExecutionPlanService_Invalid_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(InvalidRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ExternalTreatmentExecutionPlanServiceServer).Invalid(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanService/Invalid",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ExternalTreatmentExecutionPlanServiceServer).Invalid(ctx, req.(*InvalidRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // ExternalTreatmentExecutionPlanService_ServiceDesc is the grpc.ServiceDesc for ExternalTreatmentExecutionPlanService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -354,6 +422,10 @@ var ExternalTreatmentExecutionPlanService_ServiceDesc = grpc.ServiceDesc{
 			Handler:    _ExternalTreatmentExecutionPlanService_ListExecRecord_Handler,
 		},
 		{
+			MethodName: "ListAllExecRecord",
+			Handler:    _ExternalTreatmentExecutionPlanService_ListAllExecRecord_Handler,
+		},
+		{
 			MethodName: "Exec",
 			Handler:    _ExternalTreatmentExecutionPlanService_Exec_Handler,
 		},
@@ -368,6 +440,10 @@ var ExternalTreatmentExecutionPlanService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "SaveOrderCompensation",
 			Handler:    _ExternalTreatmentExecutionPlanService_SaveOrderCompensation_Handler,
+		},
+		{
+			MethodName: "Invalid",
+			Handler:    _ExternalTreatmentExecutionPlanService_Invalid_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

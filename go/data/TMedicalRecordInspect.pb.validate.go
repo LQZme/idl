@@ -434,6 +434,14 @@ func (m *TMedicalRecordInspect) validate(all bool) error {
 
 	// no validation rules for OutpatientNo
 
+	// no validation rules for InspectMedicalDoctorName
+
+	// no validation rules for MedicalDoctorName
+
+	// no validation rules for TmcDiseaseName
+
+	// no validation rules for WesternMedicineName
+
 	if len(errors) > 0 {
 		return TMedicalRecordInspectMultiError(errors)
 	}
@@ -888,6 +896,14 @@ func (m *CreateTMedicalRecordInspectRequest) validate(all bool) error {
 
 	// no validation rules for MedicalOrganizationName
 
+	// no validation rules for InspectMedicalDoctorName
+
+	// no validation rules for MedicalDoctorName
+
+	// no validation rules for TmcDiseaseName
+
+	// no validation rules for WesternMedicineName
+
 	if len(errors) > 0 {
 		return CreateTMedicalRecordInspectRequestMultiError(errors)
 	}
@@ -1239,6 +1255,14 @@ func (m *UpdateTMedicalRecordInspectRequest) validate(all bool) error {
 	// no validation rules for OutpatientNo
 
 	// no validation rules for MedicalOrganizationName
+
+	// no validation rules for InspectMedicalDoctorName
+
+	// no validation rules for MedicalDoctorName
+
+	// no validation rules for TmcDiseaseName
+
+	// no validation rules for WesternMedicineName
 
 	if len(errors) > 0 {
 		return UpdateTMedicalRecordInspectRequestMultiError(errors)

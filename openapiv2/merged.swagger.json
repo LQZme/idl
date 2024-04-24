@@ -870,6 +870,270 @@
 				]
 			}
 		},
+		"/inquiry/delete/all": {
+			"get": {
+				"operationId": "ShoulderService_DeleteByMedicalRecordId",
+				"parameters": [
+					{
+						"description": "问诊单id",
+						"format": "int32",
+						"in": "query",
+						"name": "medicalRecordId",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusShoulderFlagResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据问诊单号清空所有保存数据",
+				"tags": [
+					"ShoulderService"
+				]
+			}
+		},
+		"/inquiry/diagnosis/algo/suggest": {
+			"get": {
+				"operationId": "ShoulderService_SuggestDiagnosis",
+				"parameters": [
+					{
+						"description": "问诊单id",
+						"format": "int32",
+						"in": "query",
+						"name": "medicalRecordId",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusShoulderDiagnosisVOResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据单号查询诊的算法推荐",
+				"tags": [
+					"ShoulderService"
+				]
+			}
+		},
+		"/inquiry/diagnosis/records": {
+			"get": {
+				"operationId": "ShoulderService_DiagnosisRecords",
+				"parameters": [
+					{
+						"description": "问诊单id",
+						"format": "int32",
+						"in": "query",
+						"name": "medicalRecordId",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusShoulderDiagnosisVOResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据单号查询检的算法推荐",
+				"tags": [
+					"ShoulderService"
+				]
+			}
+		},
+		"/inquiry/diagnosis/saveList": {
+			"post": {
+				"operationId": "ShoulderService_SaveDiagnosisList",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/perseusShoulderDiagnosisAddReqDTO"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusShoulderFlagResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "批量新增肩膀区域诊标签记录",
+				"tags": [
+					"ShoulderService"
+				]
+			}
+		},
+		"/inquiry/inspect/algo/suggest": {
+			"get": {
+				"operationId": "ShoulderService_SuggestInspect",
+				"parameters": [
+					{
+						"description": "问诊单id",
+						"format": "int32",
+						"in": "query",
+						"name": "medicalRecordId",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusShoulderInspectVOResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据单号查询检的算法推荐",
+				"tags": [
+					"ShoulderService"
+				]
+			}
+		},
+		"/inquiry/inspect/records": {
+			"get": {
+				"operationId": "ShoulderService_InspectRecords",
+				"parameters": [
+					{
+						"description": "问诊单id",
+						"format": "int32",
+						"in": "query",
+						"name": "medicalRecordId",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusShoulderInspectVOResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据单号查询检列表数据",
+				"tags": [
+					"ShoulderService"
+				]
+			}
+		},
+		"/inquiry/inspect/saveList": {
+			"post": {
+				"operationId": "ShoulderService_SaveInspectList",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/perseusShoulderInspectAddReqDTORequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusShoulderFlagResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "批量新增肩膀区域检标签记录",
+				"tags": [
+					"ShoulderService"
+				]
+			}
+		},
+		"/inquiry/treat/records": {
+			"get": {
+				"operationId": "ShoulderService_TreatRecords",
+				"parameters": [
+					{
+						"description": "问诊单id",
+						"format": "int32",
+						"in": "query",
+						"name": "medicalRecordId",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusShoulderTreatVOResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据问诊单号获取疗的相关信息",
+				"tags": [
+					"ShoulderService"
+				]
+			}
+		},
 		"/openapi/v1/algo/record": {
 			"get": {
 				"operationId": "Openapi_GetTAlgoRecord",
@@ -1988,6 +2252,10 @@
 									"title": "辅助检查结果",
 									"type": "string"
 								},
+								"bedRoom": {
+									"title": "床号",
+									"type": "string"
+								},
 								"birthday": {
 									"title": "出生日期 yyyy-mm-dd",
 									"type": "string"
@@ -2075,6 +2343,10 @@
 								},
 								"homeEmr": {
 									"title": "********素问业务字段**********\n家族史",
+									"type": "string"
+								},
+								"hospitalAreaName": {
+									"title": "病区名称",
 									"type": "string"
 								},
 								"id": {
@@ -2432,6 +2704,270 @@
 				"summary": "修改患者信息",
 				"tags": [
 					"Openapi"
+				]
+			}
+		},
+		"/queryInfraredReport": {
+			"get": {
+				"operationId": "AskWatchTouchService_QueryInfraredReport",
+				"parameters": [
+					{
+						"description": "病历ID",
+						"format": "int32",
+						"in": "query",
+						"name": "medicalRecordId",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusQueryInfraredReportResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取红外报告检查情况",
+				"tags": [
+					"AskWatchTouchService"
+				]
+			}
+		},
+		"/queryInquiryAnswer": {
+			"get": {
+				"operationId": "AskWatchTouchService_QueryInquiryAnswer",
+				"parameters": [
+					{
+						"description": "就诊单号",
+						"format": "int32",
+						"in": "query",
+						"name": "medicalRecordId",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusQueryInquiryAnswerResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取问诊问卷答案内容",
+				"tags": [
+					"AskWatchTouchService"
+				]
+			}
+		},
+		"/queryTouchAnswerFromAi": {
+			"get": {
+				"operationId": "AskWatchTouchService_QueryTouchAnswerFromAi",
+				"parameters": [
+					{
+						"description": "就诊单号",
+						"format": "int32",
+						"in": "query",
+						"name": "medicalRecordId",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusQueryTouchAnswerFromAiResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取算法推荐的触诊问卷结果",
+				"tags": [
+					"AskWatchTouchService"
+				]
+			}
+		},
+		"/queryTouchAnswerFromUser": {
+			"get": {
+				"operationId": "AskWatchTouchService_QueryTouchAnswerFormUser",
+				"parameters": [
+					{
+						"description": "就诊单号",
+						"format": "int32",
+						"in": "query",
+						"name": "medicalRecordId",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusQueryTouchAnswerFormUserResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取触诊问卷结果",
+				"tags": [
+					"AskWatchTouchService"
+				]
+			}
+		},
+		"/queryWatchAnswer": {
+			"get": {
+				"operationId": "AskWatchTouchService_QueryWatchAnswer",
+				"parameters": [
+					{
+						"description": "就诊单号",
+						"format": "int32",
+						"in": "query",
+						"name": "medicalRecordId",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusQueryWatchAnswerResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取望诊结果",
+				"tags": [
+					"AskWatchTouchService"
+				]
+			}
+		},
+		"/saveInquiryAnswer": {
+			"post": {
+				"operationId": "AskWatchTouchService_SaveInquiryAnswer",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/perseusSaveInquiryAnswerRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusSaveInquiryAnswerResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "保存问诊问卷结果",
+				"tags": [
+					"AskWatchTouchService"
+				]
+			}
+		},
+		"/saveTouchAnswer": {
+			"post": {
+				"operationId": "AskWatchTouchService_SaveTouchAnswer",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/perseusSaveTouchAnswerRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusSaveTouchAnswerResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "保存触诊问卷结果",
+				"tags": [
+					"AskWatchTouchService"
+				]
+			}
+		},
+		"/saveWatchResult": {
+			"post": {
+				"operationId": "AskWatchTouchService_SaveWatchResult",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/perseusSaveWatchRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusSaveWatchResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "保存望诊结果",
+				"tags": [
+					"AskWatchTouchService"
 				]
 			}
 		},
@@ -3457,6 +3993,59 @@
 				]
 			}
 		},
+		"/v1/check_patient_data_exist": {
+			"get": {
+				"operationId": "CheckPatientDataExistService_CheckPatientDataExist",
+				"parameters": [
+					{
+						"description": "患者id",
+						"in": "query",
+						"name": "patient_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "身份证号",
+						"in": "query",
+						"name": "id_card",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "门诊号",
+						"in": "query",
+						"name": "outpatient_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "住院ID",
+						"in": "query",
+						"name": "inpatient_id",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/check_patient_data_existCheckPatientDataExistResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "检查患者的ID、身份证号、门诊号、住院ID是否存在",
+				"tags": [
+					"CheckPatientDataExistService"
+				]
+			}
+		},
 		"/v1/compatibility": {
 			"post": {
 				"operationId": "PrescriptionService_GetCompatibility",
@@ -4431,6 +5020,40 @@
 				]
 			}
 		},
+		"/v1/external_treatment_execution_plan/record/invalid": {
+			"put": {
+				"operationId": "ExternalTreatmentExecutionPlanService_Invalid",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/external_treatment_execution_planInvalidRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "作废",
+				"tags": [
+					"ExternalTreatmentExecutionPlanService"
+				]
+			}
+		},
 		"/v1/external_treatment_execution_plan/record/{id}": {
 			"put": {
 				"operationId": "ExternalTreatmentExecutionPlanService_Exec",
@@ -5217,6 +5840,73 @@
 				"summary": "启用、停用",
 				"tags": [
 					"ExternalTreatmentPlanAllocationService"
+				]
+			}
+		},
+		"/v1/fast_check_medical": {
+			"post": {
+				"operationId": "FastMedicalRecordService_FastCreateCheckMedical",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/fast_medical_recordFastCreateCheckMedicalRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medical_recordGetMedicalRecordResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "快速新开检查病历",
+				"tags": [
+					"FastMedicalRecordService"
+				]
+			}
+		},
+		"/v1/fast_external_treatment_medical": {
+			"post": {
+				"operationId": "FastMedicalRecordService_FastCreateExternalTreatmentMedical",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/fast_medical_recordFastCreateExternalTreatmentMedicalRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "快速新开外治病历",
+				"tags": [
+					"FastMedicalRecordService"
 				]
 			}
 		},
@@ -6508,6 +7198,10 @@
 									"title": "申请时间",
 									"type": "string"
 								},
+								"bed_number": {
+									"title": "病床号",
+									"type": "string"
+								},
 								"check_list": {
 									"description": "检查所见(不支持修改)",
 									"items": {
@@ -6516,6 +7210,10 @@
 									},
 									"title": "病理生理状态检查与提示",
 									"type": "array"
+								},
+								"check_position": {
+									"title": "检查部位",
+									"type": "string"
 								},
 								"check_time": {
 									"title": "检查时间",
@@ -6562,16 +7260,45 @@
 									"title": "中医脏腑经络分区温度",
 									"type": "array"
 								},
+								"hospital_area_name": {
+									"title": "病区",
+									"type": "string"
+								},
 								"id": {
 									"format": "int64",
+									"type": "string"
+								},
+								"inpatient_number": {
+									"title": "住院号（",
+									"type": "string"
+								},
+								"inspect_medical_doctor_name": {
+									"title": "检查申请医生",
+									"type": "string"
+								},
+								"inspection_result": {
+									"title": "临床诊断：中医诊断 + 西医诊断 逗号分割",
 									"type": "string"
 								},
 								"last_update_time": {
 									"title": "最后更新时间",
 									"type": "string"
 								},
+								"medical_department_name": {
+									"title": "科室",
+									"type": "string"
+								},
 								"message": {
+									"description": "string phone = 32;//患者手机号",
 									"title": "消息内容",
+									"type": "string"
+								},
+								"outpatient_no": {
+									"title": "门诊流水号",
+									"type": "string"
+								},
+								"outpatient_number": {
+									"title": "门急诊号",
 									"type": "string"
 								},
 								"patient_age": {
@@ -6597,7 +7324,6 @@
 									"type": "string"
 								},
 								"phone": {
-									"title": "患者手机号",
 									"type": "string"
 								},
 								"positive_list": {
@@ -7011,6 +7737,38 @@
 				]
 			}
 		},
+		"/v1/inspection_site": {
+			"get": {
+				"operationId": "ExaminationMedicalAdviceService_GetSiteList",
+				"parameters": [
+					{
+						"description": "部位",
+						"in": "query",
+						"name": "site",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/examination_medical_adviceGetSiteListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取检查部位列表",
+				"tags": [
+					"ExaminationMedicalAdviceService"
+				]
+			}
+		},
 		"/v1/mammary_risk": {
 			"get": {
 				"operationId": "MammaryDictService_MammaryRisk",
@@ -7031,6 +7789,321 @@
 				"summary": "分险等级列表",
 				"tags": [
 					"MammaryDictService"
+				]
+			}
+		},
+		"/v1/mechanism/menu/list": {
+			"get": {
+				"operationId": "MenuOptInfoService_mechanismMenuList",
+				"parameters": [
+					{
+						"description": "机构编码",
+						"in": "query",
+						"name": "mechanismCode",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusmenuOptListQueryResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "机构下菜单-功能模块展示",
+				"tags": [
+					"MenuOptInfoService"
+				]
+			}
+		},
+		"/v1/mechanism/menu/modify": {
+			"post": {
+				"operationId": "MechanismOptInfoService_mechanismMenuModify",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/perseusmechanismMenuModifyBody"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "机构菜单批量保存",
+				"tags": [
+					"MechanismOptInfoService"
+				]
+			}
+		},
+		"/v1/mechanism/menu/opt/modify": {
+			"post": {
+				"operationId": "MechanismOptInfoService_mechanismMenuOptModify",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/perseusmechanismMenuOptModifyBody"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "模块配置-编辑",
+				"tags": [
+					"MechanismOptInfoService"
+				]
+			}
+		},
+		"/v1/mechanism/menu/opt/page": {
+			"get": {
+				"operationId": "MechanismOptInfoService_mechanismMenuOptPage",
+				"parameters": [
+					{
+						"description": "机构编码",
+						"format": "int32",
+						"in": "query",
+						"name": "mechanismId",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "二级菜单编码(非必填)",
+						"format": "int32",
+						"in": "query",
+						"name": "mechanismMenuId",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "模块操作项检索内容",
+						"in": "query",
+						"name": "param",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "页码",
+						"format": "int32",
+						"in": "query",
+						"name": "pageNo",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "页量",
+						"format": "int32",
+						"in": "query",
+						"name": "pageSize",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusMechanismMenuOptInfoPageResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "模块配置-编辑详情-分页",
+				"tags": [
+					"MechanismOptInfoService"
+				]
+			}
+		},
+		"/v1/mechanism/menu/page": {
+			"get": {
+				"operationId": "MechanismOptInfoService_mechanismMenuPage",
+				"parameters": [
+					{
+						"description": "机构id",
+						"format": "int32",
+						"in": "query",
+						"name": "mechanismId",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "页码",
+						"format": "int32",
+						"in": "query",
+						"name": "pageNo",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "页量",
+						"format": "int32",
+						"in": "query",
+						"name": "pageSize",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusMechanismMenuInfoPageResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "机构菜单分页",
+				"tags": [
+					"MechanismOptInfoService"
+				]
+			}
+		},
+		"/v1/mechanism/opt/init": {
+			"get": {
+				"operationId": "MechanismOptInfoService_init",
+				"parameters": [
+					{
+						"description": "机构编码",
+						"in": "query",
+						"name": "mechanismCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构名称",
+						"in": "query",
+						"name": "mechanismName",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "操作人",
+						"in": "query",
+						"name": "userId",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "操作人名称",
+						"in": "query",
+						"name": "userName",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "机构模块初始化",
+				"tags": [
+					"MechanismOptInfoService"
+				]
+			}
+		},
+		"/v1/mechanism/opt/page": {
+			"get": {
+				"operationId": "MechanismOptInfoService_mechanismOptPage",
+				"parameters": [
+					{
+						"description": "机构编码",
+						"in": "query",
+						"name": "mechanismCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "页码",
+						"format": "int32",
+						"in": "query",
+						"name": "pageNo",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "页量",
+						"format": "int32",
+						"in": "query",
+						"name": "pageSize",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusMechanismOptInfoPageResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "机构模块分页",
+				"tags": [
+					"MechanismOptInfoService"
 				]
 			}
 		},
@@ -9055,7 +10128,7 @@
 						}
 					}
 				},
-				"summary": "根据门诊流水号获取病历详情",
+				"summary": "根据获取病历详情",
 				"tags": [
 					"MedicalRecordService"
 				]
@@ -9333,6 +10406,14 @@
 					{
 						"in": "query",
 						"name": "search_body",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "诊断类型",
+						"format": "int64",
+						"in": "query",
+						"name": "type",
 						"required": false,
 						"type": "string"
 					}
@@ -9623,6 +10704,45 @@
 				"summary": "删除",
 				"tags": [
 					"MedicineOralService"
+				]
+			}
+		},
+		"/v1/menu/opt/list": {
+			"get": {
+				"operationId": "MenuOptInfoService_menuOptList",
+				"parameters": [
+					{
+						"description": "机构编码",
+						"in": "query",
+						"name": "mechanismCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构二级菜单编码",
+						"in": "query",
+						"name": "mechanismMenuCode",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusmenuOptListQueryResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "菜单下模块展示控制",
+				"tags": [
+					"MenuOptInfoService"
 				]
 			}
 		},
@@ -10058,6 +11178,39 @@
 				"summary": "获取详情",
 				"tags": [
 					"OverExternalTreatmentExecutionPlanService"
+				]
+			}
+		},
+		"/v1/pain/label/list": {
+			"get": {
+				"operationId": "ShoulderService_painLabelList",
+				"parameters": [
+					{
+						"description": "问诊单id",
+						"format": "int32",
+						"in": "query",
+						"name": "medicalRecordId",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseuspainLabelListQueryResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "疼痛6标签使用情况",
+				"tags": [
+					"ShoulderService"
 				]
 			}
 		},
@@ -11996,6 +13149,52 @@
 		}
 	},
 	"definitions": {
+		"FastCreateCheckMedicalRequestItems": {
+			"properties": {
+				"department": {
+					"title": "机构名称",
+					"type": "string"
+				},
+				"department_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"disease_condition_summary": {
+					"title": "病情摘要",
+					"type": "string"
+				},
+				"examination_code": {
+					"title": "检查code",
+					"type": "string"
+				},
+				"examination_name": {
+					"title": "检查名称",
+					"type": "string"
+				},
+				"exec_department": {
+					"title": "执行科室",
+					"type": "string"
+				},
+				"part": {
+					"title": "部位",
+					"type": "string"
+				},
+				"purpose": {
+					"title": "检查目的",
+					"type": "string"
+				},
+				"total": {
+					"format": "int64",
+					"title": "数量",
+					"type": "string"
+				},
+				"unit": {
+					"title": "单位",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"SurveyQuestionCreateRequestAnswerData": {
 			"properties": {
 				"answer_content": {
@@ -12099,6 +13298,28 @@
 		},
 		"apolloexternal_treatment_execution_planCreateRequest": {
 			"properties": {
+				"age": {
+					"format": "int64",
+					"title": "年龄",
+					"type": "string"
+				},
+				"diagnosis": {
+					"title": "中医诊断",
+					"type": "string"
+				},
+				"diagnosis_time": {
+					"title": "诊断时间",
+					"type": "string"
+				},
+				"doctor": {
+					"title": "开方医生",
+					"type": "string"
+				},
+				"gender": {
+					"format": "int64",
+					"title": "性别 1男 2女",
+					"type": "string"
+				},
 				"implement_ids": {
 					"items": {
 						"format": "int64",
@@ -12122,6 +13343,18 @@
 				"patient_id": {
 					"title": "患者id 患者表中的patient_id字段",
 					"type": "string"
+				},
+				"patient_name": {
+					"title": "患者名称",
+					"type": "string"
+				},
+				"phone": {
+					"title": "手机号",
+					"type": "string"
+				},
+				"remark": {
+					"title": "医嘱事项",
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -12143,6 +13376,114 @@
 			},
 			"type": "object"
 		},
+		"apolloexternal_treatment_medical_adviceExternalTreatmentPlanRequest": {
+			"properties": {
+				"external_treatment_project": {
+					"$ref": "#/definitions/apolloexternal_treatment_medical_adviceExternalTreatmentProject",
+					"title": "外治项目"
+				},
+				"materials": {
+					"items": {
+						"$ref": "#/definitions/apolloexternal_treatment_medical_adviceProjectMaterial",
+						"type": "object"
+					},
+					"title": "材料列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"apolloexternal_treatment_medical_adviceExternalTreatmentProject": {
+			"properties": {
+				"days": {
+					"format": "int64",
+					"title": "天数",
+					"type": "string"
+				},
+				"external_treat_exec_plan_id": {
+					"format": "int64",
+					"title": "外治执行记录id",
+					"type": "string"
+				},
+				"external_treatment_medical_advice_id": {
+					"format": "int64",
+					"title": "外治医嘱id",
+					"type": "string"
+				},
+				"frequency": {
+					"title": "频率",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"name": {
+					"title": "项目名称",
+					"type": "string"
+				},
+				"plan_info": {
+					"title": "方案详情",
+					"type": "string"
+				},
+				"project_id": {
+					"title": "项目id",
+					"type": "string"
+				},
+				"total": {
+					"format": "int64",
+					"title": "总数（次）",
+					"type": "string"
+				},
+				"type": {
+					"title": "项目类型",
+					"type": "string"
+				}
+			},
+			"title": "外治项目表",
+			"type": "object"
+		},
+		"apolloexternal_treatment_medical_adviceProjectMaterial": {
+			"properties": {
+				"code": {
+					"title": "材料编码",
+					"type": "string"
+				},
+				"dosage": {
+					"format": "int64",
+					"title": "用量",
+					"type": "string"
+				},
+				"external_treatment_project_id": {
+					"format": "int64",
+					"title": "外治项目id",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"name": {
+					"title": "材料名称",
+					"type": "string"
+				},
+				"total": {
+					"format": "int64",
+					"title": "总数",
+					"type": "string"
+				},
+				"type": {
+					"title": "类型",
+					"type": "string"
+				},
+				"unit": {
+					"title": "单位",
+					"type": "string"
+				}
+			},
+			"title": "项目材料表",
+			"type": "object"
+		},
 		"apolloexternal_treatment_planCreatePlanAllocationRequest": {
 			"properties": {
 				"items": {
@@ -12151,6 +13492,108 @@
 						"type": "object"
 					},
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"apollofast_medical_recordExternalTreatmentPlanRequest": {
+			"properties": {
+				"external_treatment_project": {
+					"$ref": "#/definitions/apollofast_medical_recordExternalTreatmentProject",
+					"title": "外治项目"
+				},
+				"materials": {
+					"items": {
+						"$ref": "#/definitions/apollofast_medical_recordProjectMaterial",
+						"type": "object"
+					},
+					"title": "材料列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"apollofast_medical_recordExternalTreatmentProject": {
+			"properties": {
+				"days": {
+					"format": "int64",
+					"title": "天数",
+					"type": "string"
+				},
+				"external_treat_exec_plan_id": {
+					"format": "int64",
+					"title": "外治执行记录id",
+					"type": "string"
+				},
+				"external_treatment_medical_advice_id": {
+					"format": "int64",
+					"title": "外治医嘱id",
+					"type": "string"
+				},
+				"frequency": {
+					"title": "频率",
+					"type": "string"
+				},
+				"name": {
+					"title": "项目名称",
+					"type": "string"
+				},
+				"plan_info": {
+					"title": "方案详情",
+					"type": "string"
+				},
+				"project_id": {
+					"title": "项目id",
+					"type": "string"
+				},
+				"total": {
+					"format": "int64",
+					"title": "总数（次）",
+					"type": "string"
+				},
+				"type": {
+					"title": "项目类型",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"apollofast_medical_recordProjectMaterial": {
+			"properties": {
+				"code": {
+					"title": "材料编码",
+					"type": "string"
+				},
+				"dosage": {
+					"format": "int64",
+					"title": "用量",
+					"type": "string"
+				},
+				"external_treatment_project_id": {
+					"format": "int64",
+					"title": "外治项目id",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"name": {
+					"title": "材料名称",
+					"type": "string"
+				},
+				"total": {
+					"format": "int64",
+					"title": "总数",
+					"type": "string"
+				},
+				"type": {
+					"title": "类型",
+					"type": "string"
+				},
+				"unit": {
+					"title": "单位",
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -13096,6 +14539,27 @@
 			},
 			"type": "object"
 		},
+		"check_patient_data_existCheckPatientDataExistResponse": {
+			"properties": {
+				"id_card": {
+					"title": "身份证号是否存在",
+					"type": "boolean"
+				},
+				"inpatient_id": {
+					"title": "住院ID是否存在",
+					"type": "boolean"
+				},
+				"outpatient_id": {
+					"title": "门诊号是否存在",
+					"type": "boolean"
+				},
+				"patient": {
+					"$ref": "#/definitions/patientPatient",
+					"title": "信息冲突的患者信息"
+				}
+			},
+			"type": "object"
+		},
 		"config_switchCreateUpdateRequest": {
 			"properties": {
 				"items": {
@@ -13244,6 +14708,10 @@
 					"title": "申请时间",
 					"type": "string"
 				},
+				"bedNumber": {
+					"title": "病床号",
+					"type": "string"
+				},
 				"checkId": {
 					"title": "检查id",
 					"type": "string"
@@ -13274,6 +14742,10 @@
 					"title": "素问项目code",
 					"type": "string"
 				},
+				"diseaseAbstract": {
+					"title": "病情摘要",
+					"type": "string"
+				},
 				"errorMessage": {
 					"title": "当检查状态为40报告生成失败时  显示失败原因",
 					"type": "string"
@@ -13283,9 +14755,41 @@
 					"title": "性别 1.男 2.女",
 					"type": "string"
 				},
+				"hospitalAreaName": {
+					"title": "病区名称",
+					"type": "string"
+				},
 				"id": {
 					"format": "int64",
 					"title": "id",
+					"type": "string"
+				},
+				"inpatientNumber": {
+					"title": "住院号",
+					"type": "string"
+				},
+				"inspectMedicalDepartmentName": {
+					"title": "申请科室",
+					"type": "string"
+				},
+				"inspectMedicalDoctorName": {
+					"title": "申请医生",
+					"type": "string"
+				},
+				"medicalDepartmentName": {
+					"title": "执行科室",
+					"type": "string"
+				},
+				"medicalDoctorName": {
+					"title": "执行医生",
+					"type": "string"
+				},
+				"objective": {
+					"title": "检查目的",
+					"type": "string"
+				},
+				"outpatientNumber": {
+					"title": "门诊号",
 					"type": "string"
 				},
 				"patientId": {
@@ -13305,12 +14809,24 @@
 					"title": "检查项目名称 1.全身红外检查 2.头面红外检查",
 					"type": "string"
 				},
+				"remark": {
+					"title": "检查部位备注",
+					"type": "string"
+				},
+				"tmcDiseaseName": {
+					"title": "中医诊断",
+					"type": "string"
+				},
 				"username": {
 					"title": "用户名",
 					"type": "string"
 				},
 				"visitNo": {
 					"title": "就诊单号",
+					"type": "string"
+				},
+				"westernMedicineName": {
+					"title": "西医诊断",
 					"type": "string"
 				}
 			},
@@ -13590,6 +15106,10 @@
 					"title": "申请时间",
 					"type": "string"
 				},
+				"bedNumber": {
+					"title": "病床号",
+					"type": "string"
+				},
 				"checkId": {
 					"title": "检查id",
 					"type": "string"
@@ -13620,6 +15140,10 @@
 					"title": "素问项目code",
 					"type": "string"
 				},
+				"diseaseAbstract": {
+					"title": "病情摘要",
+					"type": "string"
+				},
 				"errorMessage": {
 					"title": "当检查状态为40报告生成失败时  显示失败原因",
 					"type": "string"
@@ -13629,9 +15153,41 @@
 					"title": "性别 0.未知性别 1.男性 2.女性 9.未说明的性别",
 					"type": "string"
 				},
+				"hospitalAreaName": {
+					"title": "病区名称",
+					"type": "string"
+				},
 				"id": {
 					"format": "int64",
 					"title": "id",
+					"type": "string"
+				},
+				"inpatientNumber": {
+					"title": "住院号",
+					"type": "string"
+				},
+				"inspectMedicalDepartmentName": {
+					"title": "申请科室",
+					"type": "string"
+				},
+				"inspectMedicalDoctorName": {
+					"title": "申请医生",
+					"type": "string"
+				},
+				"medicalDepartmentName": {
+					"title": "执行科室",
+					"type": "string"
+				},
+				"medicalDoctorName": {
+					"title": "执行医生",
+					"type": "string"
+				},
+				"objective": {
+					"title": "检查目的",
+					"type": "string"
+				},
+				"outpatientNumber": {
+					"title": "门诊号",
 					"type": "string"
 				},
 				"patientId": {
@@ -13651,12 +15207,24 @@
 					"title": "检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别)",
 					"type": "string"
 				},
+				"remark": {
+					"title": "检查部位备注",
+					"type": "string"
+				},
+				"tmcDiseaseName": {
+					"title": "中医诊断",
+					"type": "string"
+				},
 				"username": {
 					"title": "用户名",
 					"type": "string"
 				},
 				"visitNo": {
 					"title": "就诊单号",
+					"type": "string"
+				},
+				"westernMedicineName": {
+					"title": "西医诊断",
 					"type": "string"
 				}
 			},
@@ -14565,6 +16133,14 @@
 		},
 		"examination_medical_adviceExaminationMedicalAdvice": {
 			"properties": {
+				"apply_department": {
+					"title": "申请科室",
+					"type": "string"
+				},
+				"apply_doctor": {
+					"title": "申请医生",
+					"type": "string"
+				},
 				"create_time": {
 					"title": "创建时间",
 					"type": "string"
@@ -14574,11 +16150,11 @@
 					"type": "string"
 				},
 				"department": {
-					"title": "科室名称",
+					"title": "执行科室名称",
 					"type": "string"
 				},
 				"department_code": {
-					"title": "科室编码",
+					"title": "执行科室编码",
 					"type": "string"
 				},
 				"disease_condition_summary": {
@@ -14604,6 +16180,10 @@
 				"medical_record_id": {
 					"format": "int64",
 					"title": "病历id",
+					"type": "string"
+				},
+				"outpatient_no": {
+					"title": "病历流水号",
 					"type": "string"
 				},
 				"part": {
@@ -14640,6 +16220,43 @@
 						"type": "object"
 					},
 					"type": "array"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"examination_medical_adviceGetSiteListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/examination_medical_adviceInspectionSite",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"examination_medical_adviceInspectionSite": {
+			"properties": {
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"creator": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"site": {
+					"title": "部位",
+					"type": "string"
 				},
 				"update_time": {
 					"title": "更新时间",
@@ -14727,6 +16344,28 @@
 		},
 		"external_treatment_execution_planCreateRequest": {
 			"properties": {
+				"age": {
+					"format": "int64",
+					"title": "年龄",
+					"type": "string"
+				},
+				"diagnosis": {
+					"title": "中医诊断",
+					"type": "string"
+				},
+				"diagnosis_time": {
+					"title": "诊断时间",
+					"type": "string"
+				},
+				"doctor": {
+					"title": "开方医生",
+					"type": "string"
+				},
+				"gender": {
+					"format": "int64",
+					"title": "性别 1男 2女",
+					"type": "string"
+				},
 				"implement_ids": {
 					"items": {
 						"format": "int64",
@@ -14749,6 +16388,18 @@
 				},
 				"patient_id": {
 					"title": "患者id 患者表中的patient_id字段",
+					"type": "string"
+				},
+				"patient_name": {
+					"title": "患者名称",
+					"type": "string"
+				},
+				"phone": {
+					"title": "手机号",
+					"type": "string"
+				},
+				"remark": {
+					"title": "医嘱事项",
 					"type": "string"
 				}
 			},
@@ -14808,7 +16459,7 @@
 				},
 				"status": {
 					"format": "int64",
-					"title": "状态 1正常 2已退费",
+					"title": "状态 1正常 2已完成 3全作废",
 					"type": "string"
 				}
 			},
@@ -14840,6 +16491,11 @@
 				},
 				"id": {
 					"format": "int64",
+					"type": "string"
+				},
+				"invalid_status": {
+					"format": "int64",
+					"title": "作废状态 1未作废 2已作废 3不可作废",
 					"type": "string"
 				},
 				"mechanism_code": {
@@ -15001,6 +16657,19 @@
 				"treatment_room": {
 					"title": "治疗室",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"external_treatment_execution_planInvalidRequest": {
+			"properties": {
+				"ids": {
+					"items": {
+						"format": "int64",
+						"type": "string"
+					},
+					"title": "待作废的执行记录id列表",
+					"type": "array"
 				}
 			},
 			"type": "object"
@@ -15334,6 +17003,22 @@
 			},
 			"type": "object"
 		},
+		"external_treatment_planCustomStep": {
+			"properties": {
+				"content": {
+					"title": "项目介绍内容",
+					"type": "string"
+				},
+				"picture_or_video": {
+					"items": {
+						"type": "string"
+					},
+					"title": "图片或视频",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"external_treatment_planExternalTreatExecPlan": {
 			"properties": {
 				"code": {
@@ -15408,6 +17093,14 @@
 				"creator": {
 					"title": "创建人",
 					"type": "string"
+				},
+				"custom_steps": {
+					"items": {
+						"$ref": "#/definitions/external_treatment_planCustomStep",
+						"type": "object"
+					},
+					"title": "自定义操作列表",
+					"type": "array"
 				},
 				"desc": {
 					"title": "项目介绍(方法、服务介绍)",
@@ -15958,6 +17651,177 @@
 		"external_treatment_planUploadImageResp": {
 			"properties": {
 				"url": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"fast_medical_recordFastCreateCheckMedicalRequest": {
+			"properties": {
+				"apply_department": {
+					"title": "申请科室",
+					"type": "string"
+				},
+				"apply_doctor": {
+					"title": "申请医生",
+					"type": "string"
+				},
+				"birthday": {
+					"title": "生日",
+					"type": "string"
+				},
+				"chinese_medicine_diagnosis": {
+					"title": "中医诊断",
+					"type": "string"
+				},
+				"gender": {
+					"format": "int64",
+					"title": "性别, 1男 2女",
+					"type": "string"
+				},
+				"hospital_bed": {
+					"title": "病床号",
+					"type": "string"
+				},
+				"id_card": {
+					"title": "身份证号",
+					"type": "string"
+				},
+				"inpatient_id": {
+					"title": "住院ID",
+					"type": "string"
+				},
+				"items": {
+					"items": {
+						"$ref": "#/definitions/FastCreateCheckMedicalRequestItems",
+						"type": "object"
+					},
+					"title": "检查项目",
+					"type": "array"
+				},
+				"medical_record_id": {
+					"format": "int64",
+					"title": "病历id",
+					"type": "string"
+				},
+				"name": {
+					"title": "姓名",
+					"type": "string"
+				},
+				"outpatient_id": {
+					"title": "门诊号",
+					"type": "string"
+				},
+				"patient_id": {
+					"title": "患者id",
+					"type": "string"
+				},
+				"phone": {
+					"title": "手机号",
+					"type": "string"
+				},
+				"ward": {
+					"title": "病区",
+					"type": "string"
+				},
+				"western_medicine_diagnosis": {
+					"title": "西医诊断",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"fast_medical_recordFastCreateExternalTreatmentMedicalRequest": {
+			"properties": {
+				"apply_department": {
+					"title": "申请科室",
+					"type": "string"
+				},
+				"apply_doctor": {
+					"title": "申请医生",
+					"type": "string"
+				},
+				"birthday": {
+					"title": "生日",
+					"type": "string"
+				},
+				"chinese_medicine_diagnosis": {
+					"title": "中医诊断",
+					"type": "string"
+				},
+				"gender": {
+					"format": "int64",
+					"title": "性别, 1男 2女",
+					"type": "string"
+				},
+				"hospital_bed": {
+					"title": "病床号",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"id_card": {
+					"title": "身份证号",
+					"type": "string"
+				},
+				"inpatient_id": {
+					"title": "住院ID",
+					"type": "string"
+				},
+				"items": {
+					"items": {
+						"$ref": "#/definitions/apollofast_medical_recordExternalTreatmentPlanRequest",
+						"type": "object"
+					},
+					"title": "外治项目",
+					"type": "array"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"mechanism_name": {
+					"title": "机构名称",
+					"type": "string"
+				},
+				"medical_advice": {
+					"title": "医嘱事项",
+					"type": "string"
+				},
+				"medical_record_id": {
+					"format": "int64",
+					"title": "病历ids",
+					"type": "string"
+				},
+				"name": {
+					"title": "姓名",
+					"type": "string"
+				},
+				"outpatient_id": {
+					"title": "门诊号",
+					"type": "string"
+				},
+				"patient_id": {
+					"title": "患者id",
+					"type": "string"
+				},
+				"phone": {
+					"title": "手机号",
+					"type": "string"
+				},
+				"price": {
+					"format": "int64",
+					"title": "总价(分)",
+					"type": "string"
+				},
+				"ward": {
+					"title": "病区",
+					"type": "string"
+				},
+				"western_medicine_diagnosis": {
+					"title": "西医主要诊断",
 					"type": "string"
 				}
 			},
@@ -16912,6 +18776,10 @@
 					"title": "申请时间",
 					"type": "string"
 				},
+				"bedNumber": {
+					"title": "病床号",
+					"type": "string"
+				},
 				"checkId": {
 					"title": "检查id",
 					"type": "string"
@@ -16942,6 +18810,10 @@
 					"title": "素问项目code",
 					"type": "string"
 				},
+				"diseaseAbstract": {
+					"title": "病情摘要",
+					"type": "string"
+				},
 				"errorMessage": {
 					"title": "当检查状态为40报告生成失败时  显示失败原因",
 					"type": "string"
@@ -16951,9 +18823,41 @@
 					"title": "性别 1.男 2.女",
 					"type": "string"
 				},
+				"hospitalAreaName": {
+					"title": "病区名称",
+					"type": "string"
+				},
 				"id": {
 					"format": "int64",
 					"title": "id",
+					"type": "string"
+				},
+				"inpatientNumber": {
+					"title": "住院号",
+					"type": "string"
+				},
+				"inspectMedicalDepartmentName": {
+					"title": "申请科室",
+					"type": "string"
+				},
+				"inspectMedicalDoctorName": {
+					"title": "申请医生",
+					"type": "string"
+				},
+				"medicalDepartmentName": {
+					"title": "执行科室",
+					"type": "string"
+				},
+				"medicalDoctorName": {
+					"title": "执行医生",
+					"type": "string"
+				},
+				"objective": {
+					"title": "检查目的",
+					"type": "string"
+				},
+				"outpatientNumber": {
+					"title": "门诊号",
 					"type": "string"
 				},
 				"patientId": {
@@ -16973,12 +18877,24 @@
 					"title": "检查项目名称 1.全身红外检查 2.头面红外检查",
 					"type": "string"
 				},
+				"remark": {
+					"title": "检查部位备注",
+					"type": "string"
+				},
+				"tmcDiseaseName": {
+					"title": "中医诊断",
+					"type": "string"
+				},
 				"username": {
 					"title": "用户名",
 					"type": "string"
 				},
 				"visitNo": {
 					"title": "就诊单号",
+					"type": "string"
+				},
+				"westernMedicineName": {
+					"title": "西医诊断",
 					"type": "string"
 				}
 			},
@@ -17429,9 +19345,8 @@
 					"type": "string"
 				},
 				"bedNumber": {
-					"format": "int32",
 					"title": "病床号",
-					"type": "integer"
+					"type": "string"
 				},
 				"checkMark": {
 					"format": "int32",
@@ -17450,12 +19365,12 @@
 					"title": "诊断机构名称",
 					"type": "string"
 				},
-				"diseaseCoding": {
-					"title": "疾病诊断编码 ICD-10",
+				"diseaseAbstract": {
+					"title": "病情摘要",
 					"type": "string"
 				},
-				"disease_abstract": {
-					"title": "病情摘要",
+				"diseaseCoding": {
+					"title": "疾病诊断编码 ICD-10",
 					"type": "string"
 				},
 				"electronicNumber": {
@@ -17493,6 +19408,10 @@
 				},
 				"inspectMedicalDepartmentName": {
 					"title": "检查申请科室",
+					"type": "string"
+				},
+				"inspectMedicalDoctorName": {
+					"title": "检查申请医生",
 					"type": "string"
 				},
 				"inspectMethodName": {
@@ -17563,6 +19482,10 @@
 				},
 				"medicalDepartmentName": {
 					"title": "科室名称",
+					"type": "string"
+				},
+				"medicalDoctorName": {
+					"title": "执行医生",
 					"type": "string"
 				},
 				"medicalOrganizationCode": {
@@ -17689,8 +19612,16 @@
 					"title": "症状开始时间",
 					"type": "string"
 				},
+				"tmcDiseaseName": {
+					"title": "中医诊断",
+					"type": "string"
+				},
 				"wardNumber": {
 					"title": "病房号",
+					"type": "string"
+				},
+				"westernMedicineName": {
+					"title": "中医诊断",
 					"type": "string"
 				}
 			},
@@ -18230,6 +20161,10 @@
 					"title": "辅助检查结果",
 					"type": "string"
 				},
+				"bedRoom": {
+					"title": "床号",
+					"type": "string"
+				},
 				"birthday": {
 					"title": "出生日期",
 					"type": "string"
@@ -18317,6 +20252,10 @@
 				},
 				"homeEmr": {
 					"title": "********素问业务字段**********\n家族史",
+					"type": "string"
+				},
+				"hospitalAreaName": {
+					"title": "病区名称",
 					"type": "string"
 				},
 				"isAllergic": {
@@ -19949,6 +21888,10 @@
 					"$ref": "#/definitions/datamedicalCheckRecordVo",
 					"title": "检查记录"
 				},
+				"medical_record_inspect": {
+					"$ref": "#/definitions/medicalTMedicalRecordInspect",
+					"title": "检查"
+				},
 				"report": {
 					"items": {
 						"$ref": "#/definitions/medicalInfraredMedicalReport",
@@ -19974,6 +21917,10 @@
 					"$ref": "#/definitions/medicalCheckRecordVo",
 					"title": "检查记录"
 				},
+				"medical_record_inspect": {
+					"$ref": "#/definitions/medicalTMedicalRecordInspect",
+					"title": "检查"
+				},
 				"report": {
 					"$ref": "#/definitions/medicalInfraredMedicalReport",
 					"title": "报告主体"
@@ -19994,6 +21941,10 @@
 				"check_record": {
 					"$ref": "#/definitions/medicalCheckRecordVo",
 					"title": "检查记录"
+				},
+				"medical_record_inspect": {
+					"$ref": "#/definitions/medicalTMedicalRecordInspect",
+					"title": "检查"
 				},
 				"report": {
 					"$ref": "#/definitions/medicalInfraredMedicalReport",
@@ -20181,6 +22132,10 @@
 					"title": "申请时间",
 					"type": "string"
 				},
+				"bed_number": {
+					"title": "病床号",
+					"type": "string"
+				},
 				"check_id": {
 					"title": "检查id",
 					"type": "string"
@@ -20193,6 +22148,10 @@
 					},
 					"title": "病理生理状态检查与提示",
 					"type": "array"
+				},
+				"check_position": {
+					"title": "检查部位",
+					"type": "string"
 				},
 				"check_time": {
 					"title": "检查时间",
@@ -20239,16 +22198,45 @@
 					"title": "中医脏腑经络分区温度",
 					"type": "array"
 				},
+				"hospital_area_name": {
+					"title": "病区",
+					"type": "string"
+				},
 				"id": {
 					"format": "int64",
+					"type": "string"
+				},
+				"inpatient_number": {
+					"title": "住院号（",
+					"type": "string"
+				},
+				"inspect_medical_doctor_name": {
+					"title": "检查申请医生",
+					"type": "string"
+				},
+				"inspection_result": {
+					"title": "临床诊断：中医诊断 + 西医诊断 逗号分割",
 					"type": "string"
 				},
 				"last_update_time": {
 					"title": "最后更新时间",
 					"type": "string"
 				},
+				"medical_department_name": {
+					"title": "科室",
+					"type": "string"
+				},
 				"message": {
+					"description": "string phone = 32;//患者手机号",
 					"title": "消息内容",
+					"type": "string"
+				},
+				"outpatient_no": {
+					"title": "门诊流水号",
+					"type": "string"
+				},
+				"outpatient_number": {
+					"title": "门急诊号",
 					"type": "string"
 				},
 				"patient_age": {
@@ -20274,7 +22262,6 @@
 					"type": "string"
 				},
 				"phone": {
-					"title": "患者手机号",
 					"type": "string"
 				},
 				"positive_list": {
@@ -21602,9 +23589,8 @@
 					"type": "string"
 				},
 				"bedNumber": {
-					"format": "int32",
 					"title": "病床号",
-					"type": "integer"
+					"type": "string"
 				},
 				"checkMark": {
 					"format": "int32",
@@ -21627,12 +23613,12 @@
 					"title": "诊断机构名称",
 					"type": "string"
 				},
-				"diseaseCoding": {
-					"title": "疾病诊断编码 ICD-10",
+				"diseaseAbstract": {
+					"title": "病情摘要",
 					"type": "string"
 				},
-				"disease_abstract": {
-					"title": "病情摘要",
+				"diseaseCoding": {
+					"title": "疾病诊断编码 ICD-10",
 					"type": "string"
 				},
 				"electronicNumber": {
@@ -21675,6 +23661,10 @@
 				},
 				"inspectMedicalDepartmentName": {
 					"title": "检查申请科室",
+					"type": "string"
+				},
+				"inspectMedicalDoctorName": {
+					"title": "检查申请医生",
 					"type": "string"
 				},
 				"inspectMethodName": {
@@ -21744,7 +23734,11 @@
 					"type": "string"
 				},
 				"medicalDepartmentName": {
-					"title": "科室名称",
+					"title": "执行科室名称",
+					"type": "string"
+				},
+				"medicalDoctorName": {
+					"title": "执行医生",
 					"type": "string"
 				},
 				"medicalOrganizationCode": {
@@ -21868,12 +23862,20 @@
 					"title": "症状开始时间",
 					"type": "string"
 				},
+				"tmcDiseaseName": {
+					"title": "中医诊断",
+					"type": "string"
+				},
 				"updateTime": {
 					"title": "更新时间",
 					"type": "string"
 				},
 				"wardNumber": {
 					"title": "病房号",
+					"type": "string"
+				},
+				"westernMedicineName": {
+					"title": "中医诊断",
 					"type": "string"
 				}
 			},
@@ -21927,6 +23929,10 @@
 				},
 				"auxiliaryInspectionResult": {
 					"title": "辅助检查结果",
+					"type": "string"
+				},
+				"bedRoom": {
+					"title": "床号",
 					"type": "string"
 				},
 				"birthday": {
@@ -22020,6 +24026,10 @@
 				},
 				"homeEmr": {
 					"title": "********素问业务字段**********\n家族史",
+					"type": "string"
+				},
+				"hospitalAreaName": {
+					"title": "病区名称",
 					"type": "string"
 				},
 				"id": {
@@ -24228,6 +26238,14 @@
 					"title": "过敏史标志",
 					"type": "string"
 				},
+				"medicalAdviceIssuingPhysicianId": {
+					"title": "医嘱开具医师id",
+					"type": "string"
+				},
+				"medicalAdviceIssuingPhysicianName": {
+					"title": "医嘱开具医师名称",
+					"type": "string"
+				},
 				"medicalDepartmentId": {
 					"title": "科室id",
 					"type": "string"
@@ -24282,6 +26300,10 @@
 					"title": "患者姓名",
 					"type": "string"
 				},
+				"patientPhone": {
+					"title": "患者手机号",
+					"type": "string"
+				},
 				"projectAdviceRemark": {
 					"title": "医嘱备注信息",
 					"type": "string"
@@ -24296,6 +26318,10 @@
 				},
 				"tmcUseTypeCode": {
 					"title": "中药使用类别代码",
+					"type": "string"
+				},
+				"traditionalChineseMedicineDiagnosis": {
+					"title": "中医诊断",
 					"type": "string"
 				},
 				"updateTime": {
@@ -24748,9 +26774,8 @@
 					"type": "string"
 				},
 				"bedNumber": {
-					"format": "int32",
 					"title": "病床号",
-					"type": "integer"
+					"type": "string"
 				},
 				"checkMark": {
 					"format": "int32",
@@ -24769,12 +26794,12 @@
 					"title": "诊断机构名称",
 					"type": "string"
 				},
-				"diseaseCoding": {
-					"title": "疾病诊断编码 ICD-10",
+				"diseaseAbstract": {
+					"title": "病情摘要",
 					"type": "string"
 				},
-				"disease_abstract": {
-					"title": "病情摘要",
+				"diseaseCoding": {
+					"title": "疾病诊断编码 ICD-10",
 					"type": "string"
 				},
 				"electronicNumber": {
@@ -24817,6 +26842,10 @@
 				},
 				"inspectMedicalDepartmentName": {
 					"title": "检查申请科室",
+					"type": "string"
+				},
+				"inspectMedicalDoctorName": {
+					"title": "检查申请医生",
 					"type": "string"
 				},
 				"inspectMethodName": {
@@ -24887,6 +26916,10 @@
 				},
 				"medicalDepartmentName": {
 					"title": "科室名称",
+					"type": "string"
+				},
+				"medicalDoctorName": {
+					"title": "执行医生",
 					"type": "string"
 				},
 				"medicalOrganizationCode": {
@@ -25013,8 +27046,16 @@
 					"title": "症状开始时间",
 					"type": "string"
 				},
+				"tmcDiseaseName": {
+					"title": "中医诊断",
+					"type": "string"
+				},
 				"wardNumber": {
 					"title": "病房号",
+					"type": "string"
+				},
+				"westernMedicineName": {
+					"title": "中医诊断",
 					"type": "string"
 				}
 			},
@@ -25559,6 +27600,10 @@
 					"title": "辅助检查结果",
 					"type": "string"
 				},
+				"bedRoom": {
+					"title": "床号",
+					"type": "string"
+				},
 				"birthday": {
 					"title": "出生日期 yyyy-mm-dd",
 					"type": "string"
@@ -25646,6 +27691,10 @@
 				},
 				"homeEmr": {
 					"title": "********素问业务字段**********\n家族史",
+					"type": "string"
+				},
+				"hospitalAreaName": {
+					"title": "病区名称",
 					"type": "string"
 				},
 				"id": {
@@ -27363,6 +29412,10 @@
 					"title": "现病史",
 					"type": "string"
 				},
+				"department": {
+					"title": "科室",
+					"type": "string"
+				},
 				"dept_id": {
 					"title": "科室id",
 					"type": "string"
@@ -27407,6 +29460,10 @@
 					"format": "float",
 					"title": "身高(cm)",
 					"type": "number"
+				},
+				"hospital_bed": {
+					"title": "病床号",
+					"type": "string"
 				},
 				"id": {
 					"format": "int64",
@@ -27515,6 +29572,10 @@
 				},
 				"visit_time": {
 					"title": "就诊时间",
+					"type": "string"
+				},
+				"ward": {
+					"title": "病区",
 					"type": "string"
 				},
 				"weight": {
@@ -28483,6 +30544,10 @@
 					"title": "门诊ID",
 					"type": "string"
 				},
+				"outpatient_no": {
+					"title": "门诊号",
+					"type": "string"
+				},
 				"patient_id": {
 					"title": "患者ID",
 					"type": "string"
@@ -28545,6 +30610,949 @@
 				"sex": {
 					"title": "患者性别",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusCHNItem": {
+			"properties": {
+				"item": {
+					"type": "string"
+				},
+				"name": {
+					"type": "string"
+				},
+				"syndrome": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusDiseaseInfo": {
+			"properties": {
+				"symptom_code": {
+					"type": "string"
+				},
+				"symptom_name": {
+					"type": "string"
+				},
+				"treatment_plan": {
+					"items": {
+						"$ref": "#/definitions/perseusTreatmentPlan",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"perseusExternalTreatment": {
+			"properties": {
+				"code": {
+					"type": "string"
+				},
+				"desc": {
+					"type": "string"
+				},
+				"main_acupoint": {
+					"type": "string"
+				},
+				"matching_acupoint": {
+					"type": "string"
+				},
+				"name": {
+					"type": "string"
+				},
+				"remark": {
+					"type": "string"
+				},
+				"type": {
+					"format": "int32",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"perseusGranularPrescriptionInfo": {
+			"properties": {
+				"data": {
+					"items": {
+						"$ref": "#/definitions/perseusPrescriptionData",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"name": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusItemData": {
+			"properties": {
+				"id": {
+					"title": "部位",
+					"type": "string"
+				},
+				"yType": {
+					"title": "阴阳属性",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusMechanismMenuInfoPageResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/perseusMechanismMenuInfoPageResponseResult",
+						"type": "object"
+					},
+					"title": "分页数据",
+					"type": "array"
+				},
+				"total": {
+					"format": "int32",
+					"title": "总数量",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"perseusMechanismMenuInfoPageResponseResult": {
+			"properties": {
+				"code": {
+					"title": "编码",
+					"type": "string"
+				},
+				"enableStatus": {
+					"format": "int32",
+					"title": "显示状态 1：显示 0:不显示",
+					"type": "integer"
+				},
+				"id": {
+					"format": "int32",
+					"title": "id",
+					"type": "integer"
+				},
+				"name": {
+					"title": "名称",
+					"type": "string"
+				},
+				"parentName": {
+					"title": "父节点名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusMechanismMenuListResponse": {
+			"properties": {
+				"menuList": {
+					"items": {
+						"$ref": "#/definitions/perseusMechanismMenuListResponseResult",
+						"type": "object"
+					},
+					"title": "菜单集合",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"perseusMechanismMenuListResponseResult": {
+			"properties": {
+				"id": {
+					"format": "int32",
+					"title": "菜单id",
+					"type": "integer"
+				},
+				"name": {
+					"title": "菜单名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusMechanismMenuOptInfoPageResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/perseusMechanismMenuOptInfoPageResponseResult",
+						"type": "object"
+					},
+					"title": "分页数据",
+					"type": "array"
+				},
+				"total": {
+					"format": "int32",
+					"title": "总数量",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"perseusMechanismMenuOptInfoPageResponseResult": {
+			"properties": {
+				"authCode": {
+					"title": "授权码",
+					"type": "string"
+				},
+				"code": {
+					"title": "操作模块编码",
+					"type": "string"
+				},
+				"configType": {
+					"title": "配置类型",
+					"type": "string"
+				},
+				"configValue": {
+					"title": "配置内容(0:显示 1：不显示)",
+					"type": "string"
+				},
+				"id": {
+					"format": "int32",
+					"title": "操作模块数据id",
+					"type": "integer"
+				},
+				"mechanismMenuCode": {
+					"title": "二级菜单编码",
+					"type": "string"
+				},
+				"mechanismMenuName": {
+					"title": "二级菜单名称",
+					"type": "string"
+				},
+				"name": {
+					"title": "操作模块名称",
+					"type": "string"
+				},
+				"parentCode": {
+					"title": "父级节点编码",
+					"type": "string"
+				},
+				"parentId": {
+					"format": "int32",
+					"title": "父级节点编码",
+					"type": "integer"
+				},
+				"parentName": {
+					"title": "父级节点米名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusMechanismOptInfoPageResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/perseusMechanismOptInfoPageResponseResult",
+						"type": "object"
+					},
+					"title": "分页数据",
+					"type": "array"
+				},
+				"total": {
+					"format": "int32",
+					"title": "总数量",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"perseusMechanismOptInfoPageResponseResult": {
+			"properties": {
+				"mechanismCode": {
+					"title": "机构编码",
+					"type": "string"
+				},
+				"mechanismId": {
+					"format": "int32",
+					"title": "机构id",
+					"type": "integer"
+				},
+				"mechanismMenuOptName": {
+					"title": "机构模块操作项名称",
+					"type": "string"
+				},
+				"mechanismName": {
+					"title": "机构名称",
+					"type": "string"
+				},
+				"updateTime": {
+					"title": "更新时间",
+					"type": "string"
+				},
+				"updaterName": {
+					"title": "更新人",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusModuleMenuVO": {
+			"properties": {
+				"menuCode": {
+					"title": "二级菜单编码",
+					"type": "string"
+				},
+				"menuName": {
+					"title": "二级级菜单名称",
+					"type": "string"
+				},
+				"optList": {
+					"items": {
+						"$ref": "#/definitions/perseusmenuOptListQueryResponseResult",
+						"type": "object"
+					},
+					"title": "功能操作项目 集合",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"perseusModuleVO": {
+			"properties": {
+				"code": {
+					"title": "一级菜单编码",
+					"type": "string"
+				},
+				"menuList": {
+					"items": {
+						"$ref": "#/definitions/perseusModuleMenuVO",
+						"type": "object"
+					},
+					"title": "二级菜单集合",
+					"type": "array"
+				},
+				"name": {
+					"title": "一级菜单名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusPrescriptionData": {
+			"properties": {
+				"code": {
+					"type": "string"
+				},
+				"name": {
+					"type": "string"
+				},
+				"quantity": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"unit": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusQueryInfraredReportResponse": {
+			"properties": {
+				"watchStatus": {
+					"title": "a: 未开检查 b:已开检查未出报告 c:已开检查已出报告",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusQueryInquiryAnswerResponse": {
+			"properties": {
+				"limited": {
+					"items": {
+						"type": "string"
+					},
+					"title": "肩部活动是否有受限",
+					"type": "array"
+				},
+				"medicalHistory": {
+					"items": {
+						"type": "string"
+					},
+					"title": "存在其余症状",
+					"type": "array"
+				},
+				"painDuration": {
+					"title": "疼痛持续时长",
+					"type": "string"
+				},
+				"painLevel": {
+					"title": "疼痛程度",
+					"type": "string"
+				},
+				"painNature": {
+					"items": {
+						"type": "string"
+					},
+					"title": "疼痛性质",
+					"type": "array"
+				},
+				"painfulArea": {
+					"items": {
+						"type": "string"
+					},
+					"title": "疼痛部位",
+					"type": "array"
+				},
+				"pulseCondition": {
+					"items": {
+						"type": "string"
+					},
+					"title": "脉诊",
+					"type": "array"
+				},
+				"shoulderSymptoms": {
+					"items": {
+						"type": "string"
+					},
+					"title": "肩部存在症状",
+					"type": "array"
+				},
+				"tongueImage": {
+					"items": {
+						"type": "string"
+					},
+					"title": "舌诊",
+					"type": "array"
+				},
+				"trauma": {
+					"title": "是否有外伤史 1:有  2:没有",
+					"type": "boolean"
+				},
+				"traumaDescribe": {
+					"title": "外伤史的详细内容",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusQueryTouchAnswerFormUserResponse": {
+			"properties": {
+				"bone": {
+					"items": {
+						"$ref": "#/definitions/perseusItemData",
+						"type": "object"
+					},
+					"title": "骨标志位",
+					"type": "array"
+				},
+				"bursa": {
+					"items": {
+						"$ref": "#/definitions/perseusItemData",
+						"type": "object"
+					},
+					"title": "滑囊",
+					"type": "array"
+				},
+				"muscle": {
+					"items": {
+						"$ref": "#/definitions/perseusItemData",
+						"type": "object"
+					},
+					"title": "肌肉",
+					"type": "array"
+				},
+				"tendon": {
+					"items": {
+						"$ref": "#/definitions/perseusItemData",
+						"type": "object"
+					},
+					"title": "肌腱",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"perseusQueryTouchAnswerFromAiResponse": {
+			"properties": {
+				"boneCodes": {
+					"title": "骨标志位 codes逗号分隔",
+					"type": "string"
+				},
+				"bursaCodes": {
+					"title": "滑囊 codes逗号分隔",
+					"type": "string"
+				},
+				"muscleCodes": {
+					"title": "肌肉 codes逗号分隔",
+					"type": "string"
+				},
+				"tendonCodes": {
+					"title": "肌腱 codes逗号分隔",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusQueryWatchAnswerResponse": {
+			"properties": {
+				"checkProject": {
+					"title": "勾选检查项目 0:未勾选 1:勾选全身检查",
+					"type": "string"
+				},
+				"watchStatus": {
+					"title": "a: 未开检查 b:已开检查未出报告 c:已开检查已出报告",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusSaveInquiryAnswerRequest": {
+			"properties": {
+				"limited": {
+					"items": {
+						"type": "string"
+					},
+					"title": "肩部活动是否有受限",
+					"type": "array"
+				},
+				"medicalHistory": {
+					"items": {
+						"type": "string"
+					},
+					"title": "存在其余症状",
+					"type": "array"
+				},
+				"medicalRecordId": {
+					"format": "int32",
+					"title": "就诊单号",
+					"type": "integer"
+				},
+				"painDuration": {
+					"title": "疼痛持续时长",
+					"type": "string"
+				},
+				"painLevel": {
+					"title": "疼痛程度",
+					"type": "string"
+				},
+				"painNature": {
+					"items": {
+						"type": "string"
+					},
+					"title": "疼痛性质",
+					"type": "array"
+				},
+				"painfulArea": {
+					"items": {
+						"type": "string"
+					},
+					"title": "疼痛部位",
+					"type": "array"
+				},
+				"pulseCondition": {
+					"items": {
+						"type": "string"
+					},
+					"title": "脉诊",
+					"type": "array"
+				},
+				"shoulderSymptoms": {
+					"items": {
+						"type": "string"
+					},
+					"title": "肩部存在症状",
+					"type": "array"
+				},
+				"tongueImage": {
+					"items": {
+						"type": "string"
+					},
+					"title": "舌诊",
+					"type": "array"
+				},
+				"trauma": {
+					"title": "是否有外伤史 1:有  2:没有",
+					"type": "boolean"
+				},
+				"traumaDescribe": {
+					"title": "外伤史的详细内容",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusSaveInquiryAnswerResponse": {
+			"properties": {
+				"result": {
+					"title": "true 保存成功 false 保存失败",
+					"type": "boolean"
+				}
+			},
+			"type": "object"
+		},
+		"perseusSaveTouchAnswerRequest": {
+			"properties": {
+				"bone": {
+					"items": {
+						"$ref": "#/definitions/perseusItemData",
+						"type": "object"
+					},
+					"title": "骨标志位",
+					"type": "array"
+				},
+				"bursa": {
+					"items": {
+						"$ref": "#/definitions/perseusItemData",
+						"type": "object"
+					},
+					"title": "滑囊",
+					"type": "array"
+				},
+				"checkType": {
+					"title": "检查类型",
+					"type": "string"
+				},
+				"medicalRecordId": {
+					"format": "int32",
+					"title": "就诊单号",
+					"type": "integer"
+				},
+				"muscle": {
+					"items": {
+						"$ref": "#/definitions/perseusItemData",
+						"type": "object"
+					},
+					"title": "肌肉",
+					"type": "array"
+				},
+				"tendon": {
+					"items": {
+						"$ref": "#/definitions/perseusItemData",
+						"type": "object"
+					},
+					"title": "肌腱",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"perseusSaveTouchAnswerResponse": {
+			"properties": {
+				"result": {
+					"title": "true 保存成功 false 保存失败",
+					"type": "boolean"
+				}
+			},
+			"type": "object"
+		},
+		"perseusSaveWatchRequest": {
+			"properties": {
+				"checkProject": {
+					"format": "int32",
+					"title": "勾选检查项目 0:未勾选 1:勾选全身检查",
+					"type": "integer"
+				},
+				"medicalRecordId": {
+					"format": "int32",
+					"title": "就诊单号",
+					"type": "integer"
+				},
+				"watchStatus": {
+					"title": "红外检查结果 a: 未开检查 b:已开检查未出报告 c:已开检查已出报告",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusSaveWatchResponse": {
+			"properties": {
+				"result": {
+					"title": "true 保存成功 false 保存失败",
+					"type": "boolean"
+				}
+			},
+			"type": "object"
+		},
+		"perseusShoulderDiagnosisAddReqDTO": {
+			"properties": {
+				"CHNList": {
+					"items": {
+						"$ref": "#/definitions/perseusCHNItem",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"checkType": {
+					"type": "string"
+				},
+				"medicalRecordId": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"westList": {
+					"items": {
+						"$ref": "#/definitions/perseusWestItem",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"perseusShoulderDiagnosisVOResponse": {
+			"properties": {
+				"CHNList": {
+					"items": {
+						"$ref": "#/definitions/perseusCHNItem",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"checkType": {
+					"type": "string"
+				},
+				"medicalRecordId": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"westList": {
+					"items": {
+						"$ref": "#/definitions/perseusWestItem",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"perseusShoulderFlagResponse": {
+			"properties": {
+				"flag": {
+					"title": "创建成功与否",
+					"type": "boolean"
+				}
+			},
+			"type": "object"
+		},
+		"perseusShoulderInspectAddReqDTORequest": {
+			"properties": {
+				"medicalRecordId": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"signList": {
+					"items": {
+						"$ref": "#/definitions/perseusSign",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"westList": {
+					"items": {
+						"$ref": "#/definitions/perseusWest",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"perseusShoulderInspectVOResponse": {
+			"properties": {
+				"medicalRecordId": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"signList": {
+					"items": {
+						"$ref": "#/definitions/perseusSign",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"westList": {
+					"items": {
+						"$ref": "#/definitions/perseusWest",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"perseusShoulderTreatVOResponse": {
+			"properties": {
+				"disease_info": {
+					"items": {
+						"$ref": "#/definitions/perseusDiseaseInfo",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"external_treatment": {
+					"items": {
+						"$ref": "#/definitions/perseusExternalTreatment",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"title": "疗的返回体结构",
+			"type": "object"
+		},
+		"perseusSign": {
+			"properties": {
+				"item": {
+					"type": "string"
+				},
+				"yType": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusTreatmentPlan": {
+			"properties": {
+				"granular_prescription_info": {
+					"$ref": "#/definitions/perseusGranularPrescriptionInfo"
+				}
+			},
+			"type": "object"
+		},
+		"perseusWest": {
+			"properties": {
+				"item": {
+					"type": "string"
+				},
+				"result": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusWestItem": {
+			"properties": {
+				"cycle": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"item": {
+					"type": "string"
+				},
+				"name": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusmechanismMenuModifyBody": {
+			"properties": {
+				"modifyList": {
+					"items": {
+						"$ref": "#/definitions/perseusmechanismMenuModifyList",
+						"type": "object"
+					},
+					"title": "批量保存集合",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"perseusmechanismMenuModifyList": {
+			"properties": {
+				"enableStatus": {
+					"format": "int32",
+					"title": "配置内容 1：显示 0:不显示",
+					"type": "integer"
+				},
+				"id": {
+					"format": "int32",
+					"title": "操作模块数据id",
+					"type": "integer"
+				},
+				"userId": {
+					"title": "操作人",
+					"type": "string"
+				},
+				"userName": {
+					"title": "操作人名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusmechanismMenuOptModifyBody": {
+			"properties": {
+				"modifyList": {
+					"items": {
+						"$ref": "#/definitions/perseusmechanismMenuOptModifyList",
+						"type": "object"
+					},
+					"title": "批量保存集合",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"perseusmechanismMenuOptModifyList": {
+			"properties": {
+				"configValue": {
+					"title": "配置内容",
+					"type": "string"
+				},
+				"id": {
+					"format": "int32",
+					"title": "操作模块数据id",
+					"type": "integer"
+				},
+				"userId": {
+					"title": "操作人",
+					"type": "string"
+				},
+				"userName": {
+					"title": "操作人名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusmenuOptListQueryResponse": {
+			"properties": {
+				"moduleList": {
+					"items": {
+						"$ref": "#/definitions/perseusModuleVO",
+						"type": "object"
+					},
+					"title": "数据",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"perseusmenuOptListQueryResponseResult": {
+			"properties": {
+				"buttonCode": {
+					"title": "操作项编码",
+					"type": "string"
+				},
+				"buttonName": {
+					"title": "操作项名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseuspainLabelListQueryResponse": {
+			"properties": {
+				"ask": {
+					"type": "boolean"
+				},
+				"diagnosis": {
+					"type": "boolean"
+				},
+				"inspect": {
+					"type": "boolean"
+				},
+				"observe": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"touch": {
+					"type": "boolean"
 				}
 			},
 			"type": "object"
@@ -30177,6 +33185,10 @@
 					"title": "生日",
 					"type": "string"
 				},
+				"department": {
+					"title": "科室",
+					"type": "string"
+				},
 				"doctor": {
 					"title": "医生",
 					"type": "string"
@@ -30186,8 +33198,24 @@
 					"title": "性别, 1男 2女",
 					"type": "string"
 				},
+				"hospital_bed": {
+					"title": "病床号",
+					"type": "string"
+				},
+				"id_card": {
+					"title": "身份证号",
+					"type": "string"
+				},
+				"inpatient_id": {
+					"title": "住院ID",
+					"type": "string"
+				},
 				"name": {
 					"title": "名字",
+					"type": "string"
+				},
+				"outpatient_id": {
+					"title": "门诊ID",
 					"type": "string"
 				},
 				"patient_id": {
@@ -30195,6 +33223,10 @@
 				},
 				"phone": {
 					"title": "手机号",
+					"type": "string"
+				},
+				"ward": {
+					"title": "病区",
 					"type": "string"
 				}
 			},

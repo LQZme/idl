@@ -242,8 +242,7 @@
           "title": "病房号"
         },
         "bedNumber": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "病床号"
         },
         "electronicNumber": {
@@ -446,7 +445,7 @@
           "type": "string",
           "title": "检查部位备注"
         },
-        "disease_abstract": {
+        "diseaseAbstract": {
           "type": "string",
           "title": "病情摘要"
         },
@@ -460,6 +459,22 @@
         },
         "medicalOrganizationName": {
           "type": "string"
+        },
+        "inspectMedicalDoctorName": {
+          "type": "string",
+          "title": "检查申请医生"
+        },
+        "medicalDoctorName": {
+          "type": "string",
+          "title": "执行医生"
+        },
+        "tmcDiseaseName": {
+          "type": "string",
+          "title": "中医诊断"
+        },
+        "westernMedicineName": {
+          "type": "string",
+          "title": "中医诊断"
         }
       }
     },
@@ -741,7 +756,7 @@
         },
         "medicalDepartmentName": {
           "type": "string",
-          "title": "科室名称"
+          "title": "执行科室名称"
         },
         "medicalDepartmentId": {
           "type": "string",
@@ -756,8 +771,7 @@
           "title": "病房号"
         },
         "bedNumber": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "病床号"
         },
         "electronicNumber": {
@@ -968,7 +982,7 @@
           "type": "string",
           "title": "检查部位备注"
         },
-        "disease_abstract": {
+        "diseaseAbstract": {
           "type": "string",
           "title": "病情摘要"
         },
@@ -979,6 +993,22 @@
         "outpatientNo": {
           "type": "string",
           "title": "门诊流水号"
+        },
+        "inspectMedicalDoctorName": {
+          "type": "string",
+          "title": "检查申请医生"
+        },
+        "medicalDoctorName": {
+          "type": "string",
+          "title": "执行医生"
+        },
+        "tmcDiseaseName": {
+          "type": "string",
+          "title": "中医诊断"
+        },
+        "westernMedicineName": {
+          "type": "string",
+          "title": "中医诊断"
         }
       }
     },
@@ -1194,8 +1224,7 @@
           "title": "病房号"
         },
         "bedNumber": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "病床号"
         },
         "electronicNumber": {
@@ -1398,7 +1427,7 @@
           "type": "string",
           "title": "检查部位备注"
         },
-        "disease_abstract": {
+        "diseaseAbstract": {
           "type": "string",
           "title": "病情摘要"
         },
@@ -1412,6 +1441,22 @@
         },
         "medicalOrganizationName": {
           "type": "string"
+        },
+        "inspectMedicalDoctorName": {
+          "type": "string",
+          "title": "检查申请医生"
+        },
+        "medicalDoctorName": {
+          "type": "string",
+          "title": "执行医生"
+        },
+        "tmcDiseaseName": {
+          "type": "string",
+          "title": "中医诊断"
+        },
+        "westernMedicineName": {
+          "type": "string",
+          "title": "中医诊断"
         }
       }
     },

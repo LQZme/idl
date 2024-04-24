@@ -1073,6 +1073,58 @@ func (m *CheckRecordVo) validate(all bool) error {
 		// no validation rules for ComplexCode
 	}
 
+	if m.OutpatientNumber != nil {
+		// no validation rules for OutpatientNumber
+	}
+
+	if m.InpatientNumber != nil {
+		// no validation rules for InpatientNumber
+	}
+
+	if m.HospitalAreaName != nil {
+		// no validation rules for HospitalAreaName
+	}
+
+	if m.BedNumber != nil {
+		// no validation rules for BedNumber
+	}
+
+	if m.InspectMedicalDepartmentName != nil {
+		// no validation rules for InspectMedicalDepartmentName
+	}
+
+	if m.InspectMedicalDoctorName != nil {
+		// no validation rules for InspectMedicalDoctorName
+	}
+
+	if m.MedicalDepartmentName != nil {
+		// no validation rules for MedicalDepartmentName
+	}
+
+	if m.MedicalDoctorName != nil {
+		// no validation rules for MedicalDoctorName
+	}
+
+	if m.Objective != nil {
+		// no validation rules for Objective
+	}
+
+	if m.TmcDiseaseName != nil {
+		// no validation rules for TmcDiseaseName
+	}
+
+	if m.WesternMedicineName != nil {
+		// no validation rules for WesternMedicineName
+	}
+
+	if m.DiseaseAbstract != nil {
+		// no validation rules for DiseaseAbstract
+	}
+
+	if m.Remark != nil {
+		// no validation rules for Remark
+	}
+
 	if len(errors) > 0 {
 		return CheckRecordVoMultiError(errors)
 	}
