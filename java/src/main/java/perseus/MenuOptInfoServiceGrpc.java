@@ -16,28 +16,28 @@ public final class MenuOptInfoServiceGrpc {
 
   // Static method descriptors that strictly reflect the proto.
   private static volatile io.grpc.MethodDescriptor<perseus.MenuOptInfoServiceClass.mechanismQuery,
-      perseus.MenuOptInfoServiceClass.menuOptListQueryResponse> getMechanismMenuListMethod;
+      perseus.MenuOptInfoServiceClass.mechanismMenuListResponse> getMechanismMenuListMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "mechanismMenuList",
       requestType = perseus.MenuOptInfoServiceClass.mechanismQuery.class,
-      responseType = perseus.MenuOptInfoServiceClass.menuOptListQueryResponse.class,
+      responseType = perseus.MenuOptInfoServiceClass.mechanismMenuListResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<perseus.MenuOptInfoServiceClass.mechanismQuery,
-      perseus.MenuOptInfoServiceClass.menuOptListQueryResponse> getMechanismMenuListMethod() {
-    io.grpc.MethodDescriptor<perseus.MenuOptInfoServiceClass.mechanismQuery, perseus.MenuOptInfoServiceClass.menuOptListQueryResponse> getMechanismMenuListMethod;
+      perseus.MenuOptInfoServiceClass.mechanismMenuListResponse> getMechanismMenuListMethod() {
+    io.grpc.MethodDescriptor<perseus.MenuOptInfoServiceClass.mechanismQuery, perseus.MenuOptInfoServiceClass.mechanismMenuListResponse> getMechanismMenuListMethod;
     if ((getMechanismMenuListMethod = MenuOptInfoServiceGrpc.getMechanismMenuListMethod) == null) {
       synchronized (MenuOptInfoServiceGrpc.class) {
         if ((getMechanismMenuListMethod = MenuOptInfoServiceGrpc.getMechanismMenuListMethod) == null) {
           MenuOptInfoServiceGrpc.getMechanismMenuListMethod = getMechanismMenuListMethod =
-              io.grpc.MethodDescriptor.<perseus.MenuOptInfoServiceClass.mechanismQuery, perseus.MenuOptInfoServiceClass.menuOptListQueryResponse>newBuilder()
+              io.grpc.MethodDescriptor.<perseus.MenuOptInfoServiceClass.mechanismQuery, perseus.MenuOptInfoServiceClass.mechanismMenuListResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "mechanismMenuList"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   perseus.MenuOptInfoServiceClass.mechanismQuery.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  perseus.MenuOptInfoServiceClass.menuOptListQueryResponse.getDefaultInstance()))
+                  perseus.MenuOptInfoServiceClass.mechanismMenuListResponse.getDefaultInstance()))
               .setSchemaDescriptor(new MenuOptInfoServiceMethodDescriptorSupplier("mechanismMenuList"))
               .build();
         }
@@ -131,7 +131,7 @@ public final class MenuOptInfoServiceGrpc {
      * </pre>
      */
     public void mechanismMenuList(perseus.MenuOptInfoServiceClass.mechanismQuery request,
-        io.grpc.stub.StreamObserver<perseus.MenuOptInfoServiceClass.menuOptListQueryResponse> responseObserver) {
+        io.grpc.stub.StreamObserver<perseus.MenuOptInfoServiceClass.mechanismMenuListResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getMechanismMenuListMethod(), responseObserver);
     }
 
@@ -152,7 +152,7 @@ public final class MenuOptInfoServiceGrpc {
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 perseus.MenuOptInfoServiceClass.mechanismQuery,
-                perseus.MenuOptInfoServiceClass.menuOptListQueryResponse>(
+                perseus.MenuOptInfoServiceClass.mechanismMenuListResponse>(
                   this, METHODID_MECHANISM_MENU_LIST)))
           .addMethod(
             getMenuOptListMethod(),
@@ -185,7 +185,7 @@ public final class MenuOptInfoServiceGrpc {
      * </pre>
      */
     public void mechanismMenuList(perseus.MenuOptInfoServiceClass.mechanismQuery request,
-        io.grpc.stub.StreamObserver<perseus.MenuOptInfoServiceClass.menuOptListQueryResponse> responseObserver) {
+        io.grpc.stub.StreamObserver<perseus.MenuOptInfoServiceClass.mechanismMenuListResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getMechanismMenuListMethod(), getCallOptions()), request, responseObserver);
     }
@@ -221,7 +221,7 @@ public final class MenuOptInfoServiceGrpc {
      *机构下菜单-功能模块展示
      * </pre>
      */
-    public perseus.MenuOptInfoServiceClass.menuOptListQueryResponse mechanismMenuList(perseus.MenuOptInfoServiceClass.mechanismQuery request) {
+    public perseus.MenuOptInfoServiceClass.mechanismMenuListResponse mechanismMenuList(perseus.MenuOptInfoServiceClass.mechanismQuery request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getMechanismMenuListMethod(), getCallOptions(), request);
     }
@@ -256,7 +256,7 @@ public final class MenuOptInfoServiceGrpc {
      *机构下菜单-功能模块展示
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<perseus.MenuOptInfoServiceClass.menuOptListQueryResponse> mechanismMenuList(
+    public com.google.common.util.concurrent.ListenableFuture<perseus.MenuOptInfoServiceClass.mechanismMenuListResponse> mechanismMenuList(
         perseus.MenuOptInfoServiceClass.mechanismQuery request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getMechanismMenuListMethod(), getCallOptions()), request);
@@ -296,7 +296,7 @@ public final class MenuOptInfoServiceGrpc {
       switch (methodId) {
         case METHODID_MECHANISM_MENU_LIST:
           serviceImpl.mechanismMenuList((perseus.MenuOptInfoServiceClass.mechanismQuery) request,
-              (io.grpc.stub.StreamObserver<perseus.MenuOptInfoServiceClass.menuOptListQueryResponse>) responseObserver);
+              (io.grpc.stub.StreamObserver<perseus.MenuOptInfoServiceClass.mechanismMenuListResponse>) responseObserver);
           break;
         case METHODID_MENU_OPT_LIST:
           serviceImpl.menuOptList((perseus.MenuOptInfoServiceClass.menuOptListQuery) request,
