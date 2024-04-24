@@ -5242,7 +5242,7 @@
     "v1InfraredDetection": {
       "type": "object",
       "properties": {
-        "checkList": {
+        "checkInfo": {
           "$ref": "#/definitions/medicalTMedicalRecordInspect",
           "title": "检查信息"
         },

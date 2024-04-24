@@ -2387,27 +2387,27 @@ public final class OpenapiV1Class {
      * 检查信息
      * </pre>
      *
-     * <code>.data.medical.TMedicalRecordInspect checkList = 1;</code>
-     * @return Whether the checkList field is set.
+     * <code>.data.medical.TMedicalRecordInspect checkInfo = 1;</code>
+     * @return Whether the checkInfo field is set.
      */
-    boolean hasCheckList();
+    boolean hasCheckInfo();
     /**
      * <pre>
      * 检查信息
      * </pre>
      *
-     * <code>.data.medical.TMedicalRecordInspect checkList = 1;</code>
-     * @return The checkList.
+     * <code>.data.medical.TMedicalRecordInspect checkInfo = 1;</code>
+     * @return The checkInfo.
      */
-    data.medical.MedicalRecordInspect.TMedicalRecordInspect getCheckList();
+    data.medical.MedicalRecordInspect.TMedicalRecordInspect getCheckInfo();
     /**
      * <pre>
      * 检查信息
      * </pre>
      *
-     * <code>.data.medical.TMedicalRecordInspect checkList = 1;</code>
+     * <code>.data.medical.TMedicalRecordInspect checkInfo = 1;</code>
      */
-    data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder getCheckListOrBuilder();
+    data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder getCheckInfoOrBuilder();
 
     /**
      * <pre>
@@ -2489,42 +2489,42 @@ public final class OpenapiV1Class {
               openapiV1.OpenapiV1Class.InfraredDetection.class, openapiV1.OpenapiV1Class.InfraredDetection.Builder.class);
     }
 
-    public static final int CHECKLIST_FIELD_NUMBER = 1;
-    private data.medical.MedicalRecordInspect.TMedicalRecordInspect checkList_;
+    public static final int CHECKINFO_FIELD_NUMBER = 1;
+    private data.medical.MedicalRecordInspect.TMedicalRecordInspect checkInfo_;
     /**
      * <pre>
      * 检查信息
      * </pre>
      *
-     * <code>.data.medical.TMedicalRecordInspect checkList = 1;</code>
-     * @return Whether the checkList field is set.
+     * <code>.data.medical.TMedicalRecordInspect checkInfo = 1;</code>
+     * @return Whether the checkInfo field is set.
      */
     @java.lang.Override
-    public boolean hasCheckList() {
-      return checkList_ != null;
+    public boolean hasCheckInfo() {
+      return checkInfo_ != null;
     }
     /**
      * <pre>
      * 检查信息
      * </pre>
      *
-     * <code>.data.medical.TMedicalRecordInspect checkList = 1;</code>
-     * @return The checkList.
+     * <code>.data.medical.TMedicalRecordInspect checkInfo = 1;</code>
+     * @return The checkInfo.
      */
     @java.lang.Override
-    public data.medical.MedicalRecordInspect.TMedicalRecordInspect getCheckList() {
-      return checkList_ == null ? data.medical.MedicalRecordInspect.TMedicalRecordInspect.getDefaultInstance() : checkList_;
+    public data.medical.MedicalRecordInspect.TMedicalRecordInspect getCheckInfo() {
+      return checkInfo_ == null ? data.medical.MedicalRecordInspect.TMedicalRecordInspect.getDefaultInstance() : checkInfo_;
     }
     /**
      * <pre>
      * 检查信息
      * </pre>
      *
-     * <code>.data.medical.TMedicalRecordInspect checkList = 1;</code>
+     * <code>.data.medical.TMedicalRecordInspect checkInfo = 1;</code>
      */
     @java.lang.Override
-    public data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder getCheckListOrBuilder() {
-      return checkList_ == null ? data.medical.MedicalRecordInspect.TMedicalRecordInspect.getDefaultInstance() : checkList_;
+    public data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder getCheckInfoOrBuilder() {
+      return checkInfo_ == null ? data.medical.MedicalRecordInspect.TMedicalRecordInspect.getDefaultInstance() : checkInfo_;
     }
 
     public static final int REPORTLIST_FIELD_NUMBER = 2;
@@ -2602,8 +2602,8 @@ public final class OpenapiV1Class {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (checkList_ != null) {
-        output.writeMessage(1, getCheckList());
+      if (checkInfo_ != null) {
+        output.writeMessage(1, getCheckInfo());
       }
       for (int i = 0; i < reportList_.size(); i++) {
         output.writeMessage(2, reportList_.get(i));
@@ -2617,9 +2617,9 @@ public final class OpenapiV1Class {
       if (size != -1) return size;
 
       size = 0;
-      if (checkList_ != null) {
+      if (checkInfo_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, getCheckList());
+          .computeMessageSize(1, getCheckInfo());
       }
       for (int i = 0; i < reportList_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
@@ -2640,10 +2640,10 @@ public final class OpenapiV1Class {
       }
       openapiV1.OpenapiV1Class.InfraredDetection other = (openapiV1.OpenapiV1Class.InfraredDetection) obj;
 
-      if (hasCheckList() != other.hasCheckList()) return false;
-      if (hasCheckList()) {
-        if (!getCheckList()
-            .equals(other.getCheckList())) return false;
+      if (hasCheckInfo() != other.hasCheckInfo()) return false;
+      if (hasCheckInfo()) {
+        if (!getCheckInfo()
+            .equals(other.getCheckInfo())) return false;
       }
       if (!getReportListList()
           .equals(other.getReportListList())) return false;
@@ -2658,9 +2658,9 @@ public final class OpenapiV1Class {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasCheckList()) {
-        hash = (37 * hash) + CHECKLIST_FIELD_NUMBER;
-        hash = (53 * hash) + getCheckList().hashCode();
+      if (hasCheckInfo()) {
+        hash = (37 * hash) + CHECKINFO_FIELD_NUMBER;
+        hash = (53 * hash) + getCheckInfo().hashCode();
       }
       if (getReportListCount() > 0) {
         hash = (37 * hash) + REPORTLIST_FIELD_NUMBER;
@@ -2797,10 +2797,10 @@ public final class OpenapiV1Class {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        checkList_ = null;
-        if (checkListBuilder_ != null) {
-          checkListBuilder_.dispose();
-          checkListBuilder_ = null;
+        checkInfo_ = null;
+        if (checkInfoBuilder_ != null) {
+          checkInfoBuilder_.dispose();
+          checkInfoBuilder_ = null;
         }
         if (reportListBuilder_ == null) {
           reportList_ = java.util.Collections.emptyList();
@@ -2856,9 +2856,9 @@ public final class OpenapiV1Class {
       private void buildPartial0(openapiV1.OpenapiV1Class.InfraredDetection result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.checkList_ = checkListBuilder_ == null
-              ? checkList_
-              : checkListBuilder_.build();
+          result.checkInfo_ = checkInfoBuilder_ == null
+              ? checkInfo_
+              : checkInfoBuilder_.build();
         }
       }
 
@@ -2906,8 +2906,8 @@ public final class OpenapiV1Class {
 
       public Builder mergeFrom(openapiV1.OpenapiV1Class.InfraredDetection other) {
         if (other == openapiV1.OpenapiV1Class.InfraredDetection.getDefaultInstance()) return this;
-        if (other.hasCheckList()) {
-          mergeCheckList(other.getCheckList());
+        if (other.hasCheckInfo()) {
+          mergeCheckInfo(other.getCheckInfo());
         }
         if (reportListBuilder_ == null) {
           if (!other.reportList_.isEmpty()) {
@@ -2963,7 +2963,7 @@ public final class OpenapiV1Class {
                 break;
               case 10: {
                 input.readMessage(
-                    getCheckListFieldBuilder().getBuilder(),
+                    getCheckInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
@@ -2998,18 +2998,18 @@ public final class OpenapiV1Class {
       }
       private int bitField0_;
 
-      private data.medical.MedicalRecordInspect.TMedicalRecordInspect checkList_;
+      private data.medical.MedicalRecordInspect.TMedicalRecordInspect checkInfo_;
       private com.google.protobuf.SingleFieldBuilderV3<
-          data.medical.MedicalRecordInspect.TMedicalRecordInspect, data.medical.MedicalRecordInspect.TMedicalRecordInspect.Builder, data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder> checkListBuilder_;
+          data.medical.MedicalRecordInspect.TMedicalRecordInspect, data.medical.MedicalRecordInspect.TMedicalRecordInspect.Builder, data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder> checkInfoBuilder_;
       /**
        * <pre>
        * 检查信息
        * </pre>
        *
-       * <code>.data.medical.TMedicalRecordInspect checkList = 1;</code>
-       * @return Whether the checkList field is set.
+       * <code>.data.medical.TMedicalRecordInspect checkInfo = 1;</code>
+       * @return Whether the checkInfo field is set.
        */
-      public boolean hasCheckList() {
+      public boolean hasCheckInfo() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
@@ -3017,14 +3017,14 @@ public final class OpenapiV1Class {
        * 检查信息
        * </pre>
        *
-       * <code>.data.medical.TMedicalRecordInspect checkList = 1;</code>
-       * @return The checkList.
+       * <code>.data.medical.TMedicalRecordInspect checkInfo = 1;</code>
+       * @return The checkInfo.
        */
-      public data.medical.MedicalRecordInspect.TMedicalRecordInspect getCheckList() {
-        if (checkListBuilder_ == null) {
-          return checkList_ == null ? data.medical.MedicalRecordInspect.TMedicalRecordInspect.getDefaultInstance() : checkList_;
+      public data.medical.MedicalRecordInspect.TMedicalRecordInspect getCheckInfo() {
+        if (checkInfoBuilder_ == null) {
+          return checkInfo_ == null ? data.medical.MedicalRecordInspect.TMedicalRecordInspect.getDefaultInstance() : checkInfo_;
         } else {
-          return checkListBuilder_.getMessage();
+          return checkInfoBuilder_.getMessage();
         }
       }
       /**
@@ -3032,16 +3032,16 @@ public final class OpenapiV1Class {
        * 检查信息
        * </pre>
        *
-       * <code>.data.medical.TMedicalRecordInspect checkList = 1;</code>
+       * <code>.data.medical.TMedicalRecordInspect checkInfo = 1;</code>
        */
-      public Builder setCheckList(data.medical.MedicalRecordInspect.TMedicalRecordInspect value) {
-        if (checkListBuilder_ == null) {
+      public Builder setCheckInfo(data.medical.MedicalRecordInspect.TMedicalRecordInspect value) {
+        if (checkInfoBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          checkList_ = value;
+          checkInfo_ = value;
         } else {
-          checkListBuilder_.setMessage(value);
+          checkInfoBuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000001;
         onChanged();
@@ -3052,14 +3052,14 @@ public final class OpenapiV1Class {
        * 检查信息
        * </pre>
        *
-       * <code>.data.medical.TMedicalRecordInspect checkList = 1;</code>
+       * <code>.data.medical.TMedicalRecordInspect checkInfo = 1;</code>
        */
-      public Builder setCheckList(
+      public Builder setCheckInfo(
           data.medical.MedicalRecordInspect.TMedicalRecordInspect.Builder builderForValue) {
-        if (checkListBuilder_ == null) {
-          checkList_ = builderForValue.build();
+        if (checkInfoBuilder_ == null) {
+          checkInfo_ = builderForValue.build();
         } else {
-          checkListBuilder_.setMessage(builderForValue.build());
+          checkInfoBuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000001;
         onChanged();
@@ -3070,19 +3070,19 @@ public final class OpenapiV1Class {
        * 检查信息
        * </pre>
        *
-       * <code>.data.medical.TMedicalRecordInspect checkList = 1;</code>
+       * <code>.data.medical.TMedicalRecordInspect checkInfo = 1;</code>
        */
-      public Builder mergeCheckList(data.medical.MedicalRecordInspect.TMedicalRecordInspect value) {
-        if (checkListBuilder_ == null) {
+      public Builder mergeCheckInfo(data.medical.MedicalRecordInspect.TMedicalRecordInspect value) {
+        if (checkInfoBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0) &&
-            checkList_ != null &&
-            checkList_ != data.medical.MedicalRecordInspect.TMedicalRecordInspect.getDefaultInstance()) {
-            getCheckListBuilder().mergeFrom(value);
+            checkInfo_ != null &&
+            checkInfo_ != data.medical.MedicalRecordInspect.TMedicalRecordInspect.getDefaultInstance()) {
+            getCheckInfoBuilder().mergeFrom(value);
           } else {
-            checkList_ = value;
+            checkInfo_ = value;
           }
         } else {
-          checkListBuilder_.mergeFrom(value);
+          checkInfoBuilder_.mergeFrom(value);
         }
         bitField0_ |= 0x00000001;
         onChanged();
@@ -3093,14 +3093,14 @@ public final class OpenapiV1Class {
        * 检查信息
        * </pre>
        *
-       * <code>.data.medical.TMedicalRecordInspect checkList = 1;</code>
+       * <code>.data.medical.TMedicalRecordInspect checkInfo = 1;</code>
        */
-      public Builder clearCheckList() {
+      public Builder clearCheckInfo() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        checkList_ = null;
-        if (checkListBuilder_ != null) {
-          checkListBuilder_.dispose();
-          checkListBuilder_ = null;
+        checkInfo_ = null;
+        if (checkInfoBuilder_ != null) {
+          checkInfoBuilder_.dispose();
+          checkInfoBuilder_ = null;
         }
         onChanged();
         return this;
@@ -3110,26 +3110,26 @@ public final class OpenapiV1Class {
        * 检查信息
        * </pre>
        *
-       * <code>.data.medical.TMedicalRecordInspect checkList = 1;</code>
+       * <code>.data.medical.TMedicalRecordInspect checkInfo = 1;</code>
        */
-      public data.medical.MedicalRecordInspect.TMedicalRecordInspect.Builder getCheckListBuilder() {
+      public data.medical.MedicalRecordInspect.TMedicalRecordInspect.Builder getCheckInfoBuilder() {
         bitField0_ |= 0x00000001;
         onChanged();
-        return getCheckListFieldBuilder().getBuilder();
+        return getCheckInfoFieldBuilder().getBuilder();
       }
       /**
        * <pre>
        * 检查信息
        * </pre>
        *
-       * <code>.data.medical.TMedicalRecordInspect checkList = 1;</code>
+       * <code>.data.medical.TMedicalRecordInspect checkInfo = 1;</code>
        */
-      public data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder getCheckListOrBuilder() {
-        if (checkListBuilder_ != null) {
-          return checkListBuilder_.getMessageOrBuilder();
+      public data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder getCheckInfoOrBuilder() {
+        if (checkInfoBuilder_ != null) {
+          return checkInfoBuilder_.getMessageOrBuilder();
         } else {
-          return checkList_ == null ?
-              data.medical.MedicalRecordInspect.TMedicalRecordInspect.getDefaultInstance() : checkList_;
+          return checkInfo_ == null ?
+              data.medical.MedicalRecordInspect.TMedicalRecordInspect.getDefaultInstance() : checkInfo_;
         }
       }
       /**
@@ -3137,20 +3137,20 @@ public final class OpenapiV1Class {
        * 检查信息
        * </pre>
        *
-       * <code>.data.medical.TMedicalRecordInspect checkList = 1;</code>
+       * <code>.data.medical.TMedicalRecordInspect checkInfo = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           data.medical.MedicalRecordInspect.TMedicalRecordInspect, data.medical.MedicalRecordInspect.TMedicalRecordInspect.Builder, data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder> 
-          getCheckListFieldBuilder() {
-        if (checkListBuilder_ == null) {
-          checkListBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+          getCheckInfoFieldBuilder() {
+        if (checkInfoBuilder_ == null) {
+          checkInfoBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
               data.medical.MedicalRecordInspect.TMedicalRecordInspect, data.medical.MedicalRecordInspect.TMedicalRecordInspect.Builder, data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder>(
-                  getCheckList(),
+                  getCheckInfo(),
                   getParentForChildren(),
                   isClean());
-          checkList_ = null;
+          checkInfo_ = null;
         }
-        return checkListBuilder_;
+        return checkInfoBuilder_;
       }
 
       private java.util.List<data.medical.InfraredMedicalReportClass.InfraredMedicalReport> reportList_ =
@@ -4172,7 +4172,7 @@ public final class OpenapiV1Class {
       "n\030\001 \001(\t\022\023\n\013expiredTime\030\002 \001(\002\"L\n\033Infrared" +
       "DetectionReportList\022-\n\006report\030\001 \003(\0132\035.op" +
       "enapi.v1.InfraredDetection\"\204\001\n\021InfraredD" +
-      "etection\0226\n\tcheckList\030\001 \001(\0132#.data.medic" +
+      "etection\0226\n\tcheckInfo\030\001 \001(\0132#.data.medic" +
       "al.TMedicalRecordInspect\0227\n\nreportList\030\002" +
       " \003(\0132#.data.medical.InfraredMedicalRepor" +
       "t\"4\n InfraredMedicalReportPdfResponse\022\020\n" +
@@ -4339,7 +4339,7 @@ public final class OpenapiV1Class {
     internal_static_openapi_v1_InfraredDetection_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_openapi_v1_InfraredDetection_descriptor,
-        new java.lang.String[] { "CheckList", "ReportList", });
+        new java.lang.String[] { "CheckInfo", "ReportList", });
     internal_static_openapi_v1_InfraredMedicalReportPdfResponse_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_openapi_v1_InfraredMedicalReportPdfResponse_fieldAccessorTable = new

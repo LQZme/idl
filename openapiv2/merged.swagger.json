@@ -29947,7 +29947,7 @@
 		},
 		"v1InfraredDetection": {
 			"properties": {
-				"checkList": {
+				"checkInfo": {
 					"$ref": "#/definitions/medicalTMedicalRecordInspect",
 					"title": "检查信息"
 				},
