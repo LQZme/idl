@@ -53,6 +53,39 @@
         ]
       }
     },
+    "/openapi/v1/algorithm/record": {
+      "post": {
+        "summary": "根据检查号和算法标志获取算法结果（处方推荐）",
+        "operationId": "Openapi_GetTAlgoRecord2",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/v1GetTAlgoRecordResp"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/v1GetTAlgoRecordReq"
+            }
+          }
+        ],
+        "tags": [
+          "Openapi"
+        ]
+      }
+    },
     "/openapi/v1/auth": {
       "post": {
         "summary": "认证",
@@ -4972,6 +5005,239 @@
         }
       }
     },
+    "openapiv1Constitution": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "体质名称"
+        },
+        "gbCode": {
+          "type": "string",
+          "title": "国标编码"
+        },
+        "score": {
+          "type": "string",
+          "format": "int64",
+          "title": "体质得分"
+        }
+      }
+    },
+    "openapiv1Data": {
+      "type": "object",
+      "properties": {
+        "requestID": {
+          "type": "string",
+          "title": "请求ID"
+        },
+        "checkID": {
+          "type": "string",
+          "title": "检查ID"
+        },
+        "algoVersion": {
+          "type": "string",
+          "title": "算法版本"
+        },
+        "result": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/v1AlgoResult"
+          },
+          "title": "2.0算法处理结果"
+        },
+        "maskArray": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/openapiv1MaskArray"
+          },
+          "title": "标注信息集合"
+        },
+        "pointArray": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/openapiv1PointArray"
+          },
+          "title": "穴位信息集合"
+        },
+        "jingluoArray": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/openapiv1JingluoArray"
+          },
+          "title": "经络数组"
+        },
+        "prescriptionInfo": {
+          "$ref": "#/definitions/v1PrescriptionInfo",
+          "title": "处方信息"
+        }
+      }
+    },
+    "openapiv1HbTemps": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "脏腑区域名称"
+        },
+        "temp": {
+          "$ref": "#/definitions/v1Temp",
+          "title": "脏腑区域温度"
+        }
+      }
+    },
+    "openapiv1JingluoArray": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "经络名称"
+        },
+        "code": {
+          "type": "string",
+          "title": "经络编码"
+        },
+        "jingluoStatus": {
+          "type": "string",
+          "format": "int64",
+          "title": "经络状态"
+        },
+        "jingluoDeviation": {
+          "type": "string",
+          "format": "int64",
+          "title": "经络偏离值"
+        },
+        "circleStatus": {
+          "type": "string",
+          "format": "int64",
+          "title": "经络循环状态"
+        },
+        "circleDeviation": {
+          "type": "string",
+          "format": "int64",
+          "title": "经络循环偏离值"
+        }
+      }
+    },
+    "openapiv1Location": {
+      "type": "object",
+      "properties": {
+        "regionLabel": {
+          "type": "string",
+          "format": "int64",
+          "title": "区域字典编码"
+        },
+        "regionName": {
+          "type": "string",
+          "title": "区域名称"
+        },
+        "regionLocation": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "format": "float"
+          },
+          "title": "index0为x轴 1为y轴"
+        }
+      }
+    },
+    "openapiv1MaskArray": {
+      "type": "object",
+      "properties": {
+        "imgType": {
+          "type": "string",
+          "title": "图片类型（体位）"
+        },
+        "maskCode": {
+          "type": "string",
+          "title": "mask编码"
+        },
+        "maskImg": {
+          "type": "string",
+          "title": "标注的图片地址"
+        },
+        "regions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/v1Regions"
+          },
+          "title": "标注区域信息集合"
+        }
+      }
+    },
+    "openapiv1PointArray": {
+      "type": "object",
+      "properties": {
+        "imgType": {
+          "type": "string",
+          "title": "图片类型（体位）"
+        },
+        "points": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/v1Points"
+          },
+          "title": "穴位信息"
+        }
+      }
+    },
+    "openapiv1Syndrome": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "证候名称"
+        },
+        "gbCode": {
+          "type": "string",
+          "title": "国标编码"
+        },
+        "severityMidScore": {
+          "type": "string",
+          "format": "int64",
+          "title": "区域中间值"
+        },
+        "severityScore": {
+          "type": "string",
+          "format": "int64",
+          "title": "证候严重得分"
+        },
+        "content": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/openapiv1SyndromeContent"
+          },
+          "title": "证候信息"
+        }
+      }
+    },
+    "openapiv1SyndromeContent": {
+      "type": "object",
+      "properties": {
+        "imgType": {
+          "type": "string",
+          "title": "图片类型（体位）"
+        },
+        "maskCode": {
+          "type": "string",
+          "title": "图片所在mask编码"
+        },
+        "location": {
+          "$ref": "#/definitions/openapiv1Location",
+          "title": "坐标信息"
+        },
+        "res": {
+          "type": "string",
+          "title": "描述"
+        }
+      }
+    },
     "patientPatient": {
       "type": "object",
       "properties": {
@@ -5210,6 +5476,58 @@
         }
       }
     },
+    "v1AlgoResult": {
+      "type": "object",
+      "properties": {
+        "constitution": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/openapiv1Constitution"
+          },
+          "title": "体质信息集合"
+        },
+        "syndrome": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/openapiv1Syndrome"
+          },
+          "title": "证候对象集合"
+        },
+        "decisionRules": {
+          "$ref": "#/definitions/v1DecisionRules",
+          "title": "任督二脉规则"
+        },
+        "syndromeStatus": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "证候状态"
+        },
+        "yinYangStatus": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "阴阳状态"
+        },
+        "statusScore": {
+          "type": "number",
+          "format": "float",
+          "title": "全身状态得分"
+        },
+        "hbTemps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/openapiv1HbTemps"
+          },
+          "title": "脏腑区域温度数组"
+        }
+      }
+    },
     "v1AuthRequest": {
       "type": "object",
       "properties": {
@@ -5238,6 +5556,215 @@
         }
       },
       "title": "认证结果"
+    },
+    "v1DecisionRules": {
+      "type": "object",
+      "properties": {
+        "renmaiRule": {
+          "$ref": "#/definitions/v1RenmaiRule",
+          "title": "任脉规则"
+        },
+        "renduDisease": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/v1RenduDisease"
+          },
+          "title": "任督疾病"
+        },
+        "renduyinyangRule": {
+          "$ref": "#/definitions/v1RenduyinyangRule",
+          "title": "任督阴阳规则"
+        },
+        "dumaiRule": {
+          "$ref": "#/definitions/v1DumaiRule",
+          "title": "督脉规则"
+        },
+        "mingMenHuoShuaiRule": {
+          "$ref": "#/definitions/v1MingMenHuoShuaiRule",
+          "title": "命门火衰规则"
+        },
+        "mingMenShenQueWithRenDuRule": {
+          "$ref": "#/definitions/v1MingMenShenQueWithRenDuRule",
+          "title": "命门,神阙与任督二脉同相性规则"
+        },
+        "pangGuanJingHealth": {
+          "$ref": "#/definitions/v1PangGuanJingHealth",
+          "title": "膀胱经规则"
+        },
+        "mingMenHuo": {
+          "$ref": "#/definitions/v1MingMenHuo",
+          "title": "命门火"
+        }
+      }
+    },
+    "v1DumaiRule": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "督脉规则名称"
+        },
+        "dumaiRuleValue": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/v1DumaiRuleValue"
+          },
+          "title": "督脉规则值则值是否正常（正常-true，false-不正常）"
+        }
+      }
+    },
+    "v1DumaiRulePoints": {
+      "type": "object",
+      "properties": {
+        "res": {
+          "type": "string",
+          "title": "能量状态"
+        },
+        "name": {
+          "type": "string",
+          "title": "穴位名称"
+        },
+        "location": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "format": "float"
+          },
+          "title": "XY坐标"
+        }
+      }
+    },
+    "v1DumaiRuleValue": {
+      "type": "object",
+      "properties": {
+        "ruleName": {
+          "type": "string",
+          "title": "督脉阻滞点"
+        },
+        "value": {
+          "type": "boolean",
+          "title": "能量状态"
+        },
+        "points": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/v1DumaiRulePoints"
+          },
+          "title": "督脉阻滞点位置"
+        }
+      }
+    },
+    "v1GetTAlgoRecordReq": {
+      "type": "object",
+      "properties": {
+        "requestID": {
+          "type": "string",
+          "title": "请求ID"
+        },
+        "callbackURL": {
+          "type": "string",
+          "title": "回调地址"
+        },
+        "checkID": {
+          "type": "string",
+          "title": "检查记录ID"
+        },
+        "CheckType": {
+          "type": "string",
+          "title": "1、全身检查 2、头面检查 3、心肌缺血"
+        },
+        "requestType": {
+          "type": "string",
+          "format": "int64",
+          "title": "本次请求权重 0-9 越大权重越高"
+        },
+        "acqTime": {
+          "type": "string",
+          "title": "采集时间（毫秒级时间戳）"
+        },
+        "orgID": {
+          "type": "string",
+          "title": "机构ID"
+        },
+        "userID": {
+          "type": "string",
+          "title": "用户ID"
+        },
+        "userName": {
+          "type": "string",
+          "title": "用户姓名"
+        },
+        "compressType": {
+          "type": "string",
+          "title": "压缩类型 1.gz 2.zip 3.不压缩"
+        },
+        "deviceCode": {
+          "type": "string",
+          "title": "设备编号"
+        },
+        "gender": {
+          "type": "string",
+          "title": "性别 1男 2女"
+        },
+        "age": {
+          "type": "string",
+          "format": "int64",
+          "title": "年龄"
+        },
+        "imageHeight": {
+          "type": "string",
+          "format": "int64",
+          "title": "图片高度"
+        },
+        "imageWidth": {
+          "type": "string",
+          "format": "int64",
+          "title": "图片宽度"
+        },
+        "algoType": {
+          "type": "string",
+          "title": "算法类型：all全身 face头面"
+        },
+        "algoVersion": {
+          "type": "string",
+          "title": "算法版本"
+        },
+        "dqcFlag": {
+          "type": "boolean",
+          "title": "数据质控开关，false-不开启，ture-开启。默认false"
+        },
+        "body": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/v1Temperature"
+          },
+          "title": "温度数组列表（需两张图）"
+        }
+      }
+    },
+    "v1GetTAlgoRecordResp": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "format": "int64",
+          "title": "成功:200 失败:500"
+        },
+        "msg": {
+          "type": "string",
+          "title": "错误消息"
+        },
+        "msgID": {
+          "type": "string"
+        },
+        "data": {
+          "$ref": "#/definitions/openapiv1Data"
+        }
+      }
     },
     "v1InfraredDetection": {
       "type": "object",
@@ -5275,6 +5802,414 @@
         "pdf_data": {
           "type": "string",
           "title": "pdf 二进制数据base64"
+        }
+      }
+    },
+    "v1LrInterpolation": {
+      "type": "object",
+      "properties": {
+        "interpolation": {
+          "type": "string",
+          "title": "左右差值"
+        },
+        "name": {
+          "type": "string",
+          "title": "穴位名称"
+        }
+      }
+    },
+    "v1MingMenHuo": {
+      "type": "object",
+      "properties": {
+        "res": {
+          "type": "string",
+          "title": "命门火严重程度"
+        },
+        "name": {
+          "type": "string",
+          "title": "名称"
+        },
+        "value": {
+          "type": "boolean",
+          "title": "是否有命门火"
+        }
+      }
+    },
+    "v1MingMenHuoShuaiRule": {
+      "type": "object",
+      "properties": {
+        "res": {
+          "type": "string",
+          "title": "能量状态"
+        },
+        "name": {
+          "type": "string",
+          "title": "规则名称"
+        },
+        "location": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "format": "float"
+          },
+          "title": "XY坐标"
+        },
+        "value": {
+          "type": "boolean",
+          "title": "是否有命门火衰"
+        }
+      }
+    },
+    "v1MingMenShenQueWithRenDuRule": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "规则名称"
+        },
+        "mingMenShenQueWithRenDuRuleValue": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/v1MingMenShenQueWithRenDuRuleValue"
+          },
+          "title": "子规则值集合"
+        }
+      }
+    },
+    "v1MingMenShenQueWithRenDuRuleValue": {
+      "type": "object",
+      "properties": {
+        "ruleName": {
+          "type": "string",
+          "title": "子规则名称"
+        },
+        "value": {
+          "type": "boolean",
+          "title": "子规则值"
+        }
+      }
+    },
+    "v1PangGuanJingHealth": {
+      "type": "object",
+      "properties": {
+        "lrDispersion": {
+          "type": "string",
+          "format": "int64",
+          "title": "离散度分值"
+        },
+        "name": {
+          "type": "string",
+          "title": "经络名称"
+        },
+        "lrInterpolation": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/v1LrInterpolation"
+          },
+          "title": "左右差值集合"
+        },
+        "pangguanjingHealthValue": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/v1PangguanjingHealthValue"
+          },
+          "title": "膀胱经子规则"
+        }
+      }
+    },
+    "v1PangguanjingHealthValue": {
+      "type": "object",
+      "properties": {
+        "ruleName": {
+          "type": "string",
+          "title": "规则名称"
+        },
+        "pangguanjingHealthValuePoints": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/v1PangguanjingHealthValuePoints"
+          },
+          "title": "穴位点集合"
+        }
+      }
+    },
+    "v1PangguanjingHealthValuePoints": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "穴位点名称"
+        },
+        "location": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "format": "float"
+          },
+          "title": "XY坐标"
+        }
+      }
+    },
+    "v1Points": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "穴位名称"
+        },
+        "jlLocation": {
+          "type": "string",
+          "title": "经络名称"
+        },
+        "jlCode": {
+          "type": "string",
+          "title": "经络编码"
+        },
+        "location": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "format": "float"
+          },
+          "title": "index0为x轴 1为y轴"
+        },
+        "temp": {
+          "type": "number",
+          "format": "float",
+          "title": "穴位温度"
+        },
+        "code": {
+          "type": "string",
+          "title": "穴位编码"
+        },
+        "status": {
+          "type": "string",
+          "format": "int64",
+          "title": "穴位状态"
+        },
+        "deviation": {
+          "type": "string",
+          "format": "int64",
+          "title": "偏离值"
+        },
+        "difference": {
+          "type": "string",
+          "format": "int64",
+          "title": "差值"
+        },
+        "currentTemperature": {
+          "type": "number",
+          "format": "float",
+          "title": "当前穴位温度"
+        }
+      }
+    },
+    "v1PrescriptionData": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "title": "药材编码"
+        },
+        "name": {
+          "type": "string",
+          "title": "药材名称"
+        },
+        "unit": {
+          "type": "string",
+          "title": "单位"
+        },
+        "quantity": {
+          "type": "string",
+          "format": "int64",
+          "title": "数量"
+        }
+      }
+    },
+    "v1PrescriptionInfo": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "方剂名称"
+        },
+        "prescriptionData": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/v1PrescriptionData"
+          },
+          "title": "药材信息列表"
+        }
+      }
+    },
+    "v1Regions": {
+      "type": "object",
+      "properties": {
+        "labelNumber": {
+          "type": "string",
+          "format": "int64",
+          "title": "区域编码"
+        },
+        "labelName": {
+          "type": "string",
+          "title": "区域名称"
+        },
+        "max": {
+          "type": "number",
+          "format": "float",
+          "title": "最大温度"
+        },
+        "min": {
+          "type": "number",
+          "format": "float",
+          "title": "最小温度"
+        },
+        "avg": {
+          "type": "string",
+          "format": "int64",
+          "title": "平均温度"
+        },
+        "delta": {
+          "type": "number",
+          "format": "float",
+          "title": "△T"
+        },
+        "ratio": {
+          "type": "number",
+          "format": "float",
+          "title": "ratio"
+        }
+      }
+    },
+    "v1RenduDisease": {
+      "type": "object",
+      "properties": {
+        "res": {
+          "type": "string",
+          "title": "疾病程度（轻，中，重）"
+        },
+        "name": {
+          "type": "string",
+          "title": "疾病名称"
+        },
+        "value": {
+          "type": "boolean",
+          "title": "是否有此疾病（有-true，无-false）"
+        }
+      }
+    },
+    "v1RenduyinyangRule": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "规则名称"
+        },
+        "value": {
+          "type": "string",
+          "title": "规则值"
+        }
+      }
+    },
+    "v1RenmaiRule": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "任脉规则名称"
+        },
+        "renmaiRuleValue": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/v1RenmaiRuleValue"
+          },
+          "title": "任脉规则值"
+        }
+      }
+    },
+    "v1RenmaiRuleValue": {
+      "type": "object",
+      "properties": {
+        "ruleName": {
+          "type": "string",
+          "title": "任脉规则"
+        },
+        "value": {
+          "type": "boolean",
+          "title": "任脉规则值是否正常（正常-true，false-不正常）—-"
+        },
+        "points": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/v1RenmaiRuleValuePoints"
+          },
+          "title": "任脉规则异常学位点"
+        }
+      }
+    },
+    "v1RenmaiRuleValuePoints": {
+      "type": "object",
+      "properties": {
+        "res": {
+          "type": "string",
+          "title": "能量状态"
+        },
+        "name": {
+          "type": "string",
+          "title": "异常穴位名称"
+        },
+        "location": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "format": "float"
+          },
+          "title": "XY坐标值"
+        }
+      }
+    },
+    "v1Temp": {
+      "type": "object",
+      "properties": {
+        "max": {
+          "type": "number",
+          "format": "float",
+          "title": "脏腑区域温度最大值"
+        },
+        "min": {
+          "type": "number",
+          "format": "float",
+          "title": "脏腑区域温度最小值"
+        },
+        "avg": {
+          "type": "number",
+          "format": "float",
+          "title": "脏腑区域温度平均值"
+        },
+        "delta": {
+          "type": "string",
+          "format": "int64",
+          "title": "脏腑区域温度△T"
+        }
+      }
+    },
+    "v1Temperature": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "title": "体位类型(两张图，优先xiongbuQian xiongbuHou，其次zhengtiQian zhengtiHou )"
+        },
+        "Value": {
+          "type": "string",
+          "title": "压缩加密后的密文"
         }
       }
     },

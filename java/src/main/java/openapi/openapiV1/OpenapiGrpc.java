@@ -635,6 +635,37 @@ public final class OpenapiGrpc {
     return getGetInfraredDetectionReportByOutpatientNoMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.GetTAlgoRecordReq,
+      openapiV1.OpenapiV1Class.GetTAlgoRecordResp> getGetTAlgoRecord2Method;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetTAlgoRecord2",
+      requestType = openapiV1.OpenapiV1Class.GetTAlgoRecordReq.class,
+      responseType = openapiV1.OpenapiV1Class.GetTAlgoRecordResp.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.GetTAlgoRecordReq,
+      openapiV1.OpenapiV1Class.GetTAlgoRecordResp> getGetTAlgoRecord2Method() {
+    io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.GetTAlgoRecordReq, openapiV1.OpenapiV1Class.GetTAlgoRecordResp> getGetTAlgoRecord2Method;
+    if ((getGetTAlgoRecord2Method = OpenapiGrpc.getGetTAlgoRecord2Method) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getGetTAlgoRecord2Method = OpenapiGrpc.getGetTAlgoRecord2Method) == null) {
+          OpenapiGrpc.getGetTAlgoRecord2Method = getGetTAlgoRecord2Method =
+              io.grpc.MethodDescriptor.<openapiV1.OpenapiV1Class.GetTAlgoRecordReq, openapiV1.OpenapiV1Class.GetTAlgoRecordResp>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetTAlgoRecord2"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  openapiV1.OpenapiV1Class.GetTAlgoRecordReq.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  openapiV1.OpenapiV1Class.GetTAlgoRecordResp.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("GetTAlgoRecord2"))
+              .build();
+        }
+      }
+    }
+    return getGetTAlgoRecord2Method;
+  }
+
   private static volatile io.grpc.MethodDescriptor<com.google.protobuf.Empty,
       apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanTypeResp> getExternalTreatmentPlanTypeGetMethod;
 
@@ -1165,6 +1196,16 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
+     * 根据检查号和算法标志获取算法结果（处方推荐）
+     * </pre>
+     */
+    public void getTAlgoRecord2(openapiV1.OpenapiV1Class.GetTAlgoRecordReq request,
+        io.grpc.stub.StreamObserver<openapiV1.OpenapiV1Class.GetTAlgoRecordResp> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetTAlgoRecord2Method(), responseObserver);
+    }
+
+    /**
+     * <pre>
      *外治
      *获取全部外治类型
      * </pre>
@@ -1396,6 +1437,13 @@ public final class OpenapiGrpc {
                 apollo.medical_record.MedicalRecordOuterClass.GetByOutpatientNoRequest,
                 openapiV1.OpenapiV1Class.InfraredDetectionReportList>(
                   this, METHODID_GET_INFRARED_DETECTION_REPORT_BY_OUTPATIENT_NO)))
+          .addMethod(
+            getGetTAlgoRecord2Method(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                openapiV1.OpenapiV1Class.GetTAlgoRecordReq,
+                openapiV1.OpenapiV1Class.GetTAlgoRecordResp>(
+                  this, METHODID_GET_TALGO_RECORD2)))
           .addMethod(
             getExternalTreatmentPlanTypeGetMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -1696,6 +1744,17 @@ public final class OpenapiGrpc {
         io.grpc.stub.StreamObserver<openapiV1.OpenapiV1Class.InfraredDetectionReportList> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetInfraredDetectionReportByOutpatientNoMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 根据检查号和算法标志获取算法结果（处方推荐）
+     * </pre>
+     */
+    public void getTAlgoRecord2(openapiV1.OpenapiV1Class.GetTAlgoRecordReq request,
+        io.grpc.stub.StreamObserver<openapiV1.OpenapiV1Class.GetTAlgoRecordResp> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetTAlgoRecord2Method(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -2012,6 +2071,16 @@ public final class OpenapiGrpc {
     public openapiV1.OpenapiV1Class.InfraredDetectionReportList getInfraredDetectionReportByOutpatientNo(apollo.medical_record.MedicalRecordOuterClass.GetByOutpatientNoRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetInfraredDetectionReportByOutpatientNoMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 根据检查号和算法标志获取算法结果（处方推荐）
+     * </pre>
+     */
+    public openapiV1.OpenapiV1Class.GetTAlgoRecordResp getTAlgoRecord2(openapiV1.OpenapiV1Class.GetTAlgoRecordReq request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetTAlgoRecord2Method(), getCallOptions(), request);
     }
 
     /**
@@ -2343,6 +2412,17 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
+     * 根据检查号和算法标志获取算法结果（处方推荐）
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<openapiV1.OpenapiV1Class.GetTAlgoRecordResp> getTAlgoRecord2(
+        openapiV1.OpenapiV1Class.GetTAlgoRecordReq request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetTAlgoRecord2Method(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      *外治
      *获取全部外治类型
      * </pre>
@@ -2462,15 +2542,16 @@ public final class OpenapiGrpc {
   private static final int METHODID_INFRARED_IMAGE = 17;
   private static final int METHODID_GET_TALGO_RECORD = 18;
   private static final int METHODID_GET_INFRARED_DETECTION_REPORT_BY_OUTPATIENT_NO = 19;
-  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_TYPE_GET = 20;
-  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_MECHANISM = 21;
-  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_LIST = 22;
-  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_INFO = 23;
-  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_CREATE = 24;
-  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_CANCEL = 25;
-  private static final int METHODID_EXTERNAL_TREATMENT_EXEC_PLAN_CREATE = 26;
-  private static final int METHODID_INFRARED_MEDICAL_REPORT_DETAIL = 27;
-  private static final int METHODID_INFRARED_MEDICAL_REPORT_PDF = 28;
+  private static final int METHODID_GET_TALGO_RECORD2 = 20;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_TYPE_GET = 21;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_MECHANISM = 22;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_LIST = 23;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_INFO = 24;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_CREATE = 25;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_CANCEL = 26;
+  private static final int METHODID_EXTERNAL_TREATMENT_EXEC_PLAN_CREATE = 27;
+  private static final int METHODID_INFRARED_MEDICAL_REPORT_DETAIL = 28;
+  private static final int METHODID_INFRARED_MEDICAL_REPORT_PDF = 29;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -2568,6 +2649,10 @@ public final class OpenapiGrpc {
         case METHODID_GET_INFRARED_DETECTION_REPORT_BY_OUTPATIENT_NO:
           serviceImpl.getInfraredDetectionReportByOutpatientNo((apollo.medical_record.MedicalRecordOuterClass.GetByOutpatientNoRequest) request,
               (io.grpc.stub.StreamObserver<openapiV1.OpenapiV1Class.InfraredDetectionReportList>) responseObserver);
+          break;
+        case METHODID_GET_TALGO_RECORD2:
+          serviceImpl.getTAlgoRecord2((openapiV1.OpenapiV1Class.GetTAlgoRecordReq) request,
+              (io.grpc.stub.StreamObserver<openapiV1.OpenapiV1Class.GetTAlgoRecordResp>) responseObserver);
           break;
         case METHODID_EXTERNAL_TREATMENT_PLAN_TYPE_GET:
           serviceImpl.externalTreatmentPlanTypeGet((com.google.protobuf.Empty) request,
@@ -2686,6 +2771,7 @@ public final class OpenapiGrpc {
               .addMethod(getInfraredImageMethod())
               .addMethod(getGetTAlgoRecordMethod())
               .addMethod(getGetInfraredDetectionReportByOutpatientNoMethod())
+              .addMethod(getGetTAlgoRecord2Method())
               .addMethod(getExternalTreatmentPlanTypeGetMethod())
               .addMethod(getExternalTreatmentPlanMechanismMethod())
               .addMethod(getExternalTreatmentPlanListMethod())
