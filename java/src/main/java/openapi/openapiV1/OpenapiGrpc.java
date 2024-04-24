@@ -635,27 +635,27 @@ public final class OpenapiGrpc {
     return getGetInfraredDetectionReportByOutpatientNoMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.GetTAlgoRecordReq,
+  private static volatile io.grpc.MethodDescriptor<data.medical.AlgoRecord.GetTAlgoRecordRequest,
       openapiV1.OpenapiV1Class.GetTAlgoRecordResp> getGetTAlgoRecord2Method;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "GetTAlgoRecord2",
-      requestType = openapiV1.OpenapiV1Class.GetTAlgoRecordReq.class,
+      requestType = data.medical.AlgoRecord.GetTAlgoRecordRequest.class,
       responseType = openapiV1.OpenapiV1Class.GetTAlgoRecordResp.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.GetTAlgoRecordReq,
+  public static io.grpc.MethodDescriptor<data.medical.AlgoRecord.GetTAlgoRecordRequest,
       openapiV1.OpenapiV1Class.GetTAlgoRecordResp> getGetTAlgoRecord2Method() {
-    io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.GetTAlgoRecordReq, openapiV1.OpenapiV1Class.GetTAlgoRecordResp> getGetTAlgoRecord2Method;
+    io.grpc.MethodDescriptor<data.medical.AlgoRecord.GetTAlgoRecordRequest, openapiV1.OpenapiV1Class.GetTAlgoRecordResp> getGetTAlgoRecord2Method;
     if ((getGetTAlgoRecord2Method = OpenapiGrpc.getGetTAlgoRecord2Method) == null) {
       synchronized (OpenapiGrpc.class) {
         if ((getGetTAlgoRecord2Method = OpenapiGrpc.getGetTAlgoRecord2Method) == null) {
           OpenapiGrpc.getGetTAlgoRecord2Method = getGetTAlgoRecord2Method =
-              io.grpc.MethodDescriptor.<openapiV1.OpenapiV1Class.GetTAlgoRecordReq, openapiV1.OpenapiV1Class.GetTAlgoRecordResp>newBuilder()
+              io.grpc.MethodDescriptor.<data.medical.AlgoRecord.GetTAlgoRecordRequest, openapiV1.OpenapiV1Class.GetTAlgoRecordResp>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetTAlgoRecord2"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  openapiV1.OpenapiV1Class.GetTAlgoRecordReq.getDefaultInstance()))
+                  data.medical.AlgoRecord.GetTAlgoRecordRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   openapiV1.OpenapiV1Class.GetTAlgoRecordResp.getDefaultInstance()))
               .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("GetTAlgoRecord2"))
@@ -1199,7 +1199,7 @@ public final class OpenapiGrpc {
      * 根据检查号和算法标志获取算法结果（处方推荐）
      * </pre>
      */
-    public void getTAlgoRecord2(openapiV1.OpenapiV1Class.GetTAlgoRecordReq request,
+    public void getTAlgoRecord2(data.medical.AlgoRecord.GetTAlgoRecordRequest request,
         io.grpc.stub.StreamObserver<openapiV1.OpenapiV1Class.GetTAlgoRecordResp> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetTAlgoRecord2Method(), responseObserver);
     }
@@ -1441,7 +1441,7 @@ public final class OpenapiGrpc {
             getGetTAlgoRecord2Method(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                openapiV1.OpenapiV1Class.GetTAlgoRecordReq,
+                data.medical.AlgoRecord.GetTAlgoRecordRequest,
                 openapiV1.OpenapiV1Class.GetTAlgoRecordResp>(
                   this, METHODID_GET_TALGO_RECORD2)))
           .addMethod(
@@ -1751,7 +1751,7 @@ public final class OpenapiGrpc {
      * 根据检查号和算法标志获取算法结果（处方推荐）
      * </pre>
      */
-    public void getTAlgoRecord2(openapiV1.OpenapiV1Class.GetTAlgoRecordReq request,
+    public void getTAlgoRecord2(data.medical.AlgoRecord.GetTAlgoRecordRequest request,
         io.grpc.stub.StreamObserver<openapiV1.OpenapiV1Class.GetTAlgoRecordResp> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetTAlgoRecord2Method(), getCallOptions()), request, responseObserver);
@@ -2078,7 +2078,7 @@ public final class OpenapiGrpc {
      * 根据检查号和算法标志获取算法结果（处方推荐）
      * </pre>
      */
-    public openapiV1.OpenapiV1Class.GetTAlgoRecordResp getTAlgoRecord2(openapiV1.OpenapiV1Class.GetTAlgoRecordReq request) {
+    public openapiV1.OpenapiV1Class.GetTAlgoRecordResp getTAlgoRecord2(data.medical.AlgoRecord.GetTAlgoRecordRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetTAlgoRecord2Method(), getCallOptions(), request);
     }
@@ -2416,7 +2416,7 @@ public final class OpenapiGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<openapiV1.OpenapiV1Class.GetTAlgoRecordResp> getTAlgoRecord2(
-        openapiV1.OpenapiV1Class.GetTAlgoRecordReq request) {
+        data.medical.AlgoRecord.GetTAlgoRecordRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetTAlgoRecord2Method(), getCallOptions()), request);
     }
@@ -2651,7 +2651,7 @@ public final class OpenapiGrpc {
               (io.grpc.stub.StreamObserver<openapiV1.OpenapiV1Class.InfraredDetectionReportList>) responseObserver);
           break;
         case METHODID_GET_TALGO_RECORD2:
-          serviceImpl.getTAlgoRecord2((openapiV1.OpenapiV1Class.GetTAlgoRecordReq) request,
+          serviceImpl.getTAlgoRecord2((data.medical.AlgoRecord.GetTAlgoRecordRequest) request,
               (io.grpc.stub.StreamObserver<openapiV1.OpenapiV1Class.GetTAlgoRecordResp>) responseObserver);
           break;
         case METHODID_EXTERNAL_TREATMENT_PLAN_TYPE_GET:

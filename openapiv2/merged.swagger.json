@@ -1180,7 +1180,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/v1GetTAlgoRecordReq"
+							"$ref": "#/definitions/medicalGetTAlgoRecordRequest"
 						}
 					}
 				],
@@ -22092,6 +22092,17 @@
 			},
 			"type": "object"
 		},
+		"medicalGetTAlgoRecordRequest": {
+			"properties": {
+				"algoVersion": {
+					"type": "string"
+				},
+				"checkId": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"medicalInfraredCheckFinishRequest": {
 			"properties": {
 				"checkId": {
@@ -33518,95 +33529,6 @@
 			},
 			"type": "object"
 		},
-		"v1GetTAlgoRecordReq": {
-			"properties": {
-				"CheckType": {
-					"title": "1、全身检查 2、头面检查 3、心肌缺血",
-					"type": "string"
-				},
-				"acqTime": {
-					"title": "采集时间（毫秒级时间戳）",
-					"type": "string"
-				},
-				"age": {
-					"format": "int64",
-					"title": "年龄",
-					"type": "string"
-				},
-				"algoType": {
-					"title": "算法类型：all全身 face头面",
-					"type": "string"
-				},
-				"algoVersion": {
-					"title": "算法版本",
-					"type": "string"
-				},
-				"body": {
-					"items": {
-						"$ref": "#/definitions/v1Temperature",
-						"type": "object"
-					},
-					"title": "温度数组列表（需两张图）",
-					"type": "array"
-				},
-				"callbackURL": {
-					"title": "回调地址",
-					"type": "string"
-				},
-				"checkID": {
-					"title": "检查记录ID",
-					"type": "string"
-				},
-				"compressType": {
-					"title": "压缩类型 1.gz 2.zip 3.不压缩",
-					"type": "string"
-				},
-				"deviceCode": {
-					"title": "设备编号",
-					"type": "string"
-				},
-				"dqcFlag": {
-					"title": "数据质控开关，false-不开启，ture-开启。默认false",
-					"type": "boolean"
-				},
-				"gender": {
-					"title": "性别 1男 2女",
-					"type": "string"
-				},
-				"imageHeight": {
-					"format": "int64",
-					"title": "图片高度",
-					"type": "string"
-				},
-				"imageWidth": {
-					"format": "int64",
-					"title": "图片宽度",
-					"type": "string"
-				},
-				"orgID": {
-					"title": "机构ID",
-					"type": "string"
-				},
-				"requestID": {
-					"title": "请求ID",
-					"type": "string"
-				},
-				"requestType": {
-					"format": "int64",
-					"title": "本次请求权重 0-9 越大权重越高",
-					"type": "string"
-				},
-				"userID": {
-					"title": "用户ID",
-					"type": "string"
-				},
-				"userName": {
-					"title": "用户姓名",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
 		"v1GetTAlgoRecordResp": {
 			"properties": {
 				"code": {
@@ -34057,19 +33979,6 @@
 					"format": "float",
 					"title": "脏腑区域温度最小值",
 					"type": "number"
-				}
-			},
-			"type": "object"
-		},
-		"v1Temperature": {
-			"properties": {
-				"Value": {
-					"title": "压缩加密后的密文",
-					"type": "string"
-				},
-				"type": {
-					"title": "体位类型(两张图，优先xiongbuQian xiongbuHou，其次zhengtiQian zhengtiHou )",
-					"type": "string"
 				}
 			},
 			"type": "object"

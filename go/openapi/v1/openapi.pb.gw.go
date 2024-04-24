@@ -932,7 +932,7 @@ func local_request_Openapi_GetInfraredDetectionReportByOutpatientNo_0(ctx contex
 }
 
 func request_Openapi_GetTAlgoRecord2_0(ctx context.Context, marshaler runtime.Marshaler, client OpenapiClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq GetTAlgoRecordReq
+	var protoReq data.GetTAlgoRecordRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -949,7 +949,7 @@ func request_Openapi_GetTAlgoRecord2_0(ctx context.Context, marshaler runtime.Ma
 }
 
 func local_request_Openapi_GetTAlgoRecord2_0(ctx context.Context, marshaler runtime.Marshaler, server OpenapiServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq GetTAlgoRecordReq
+	var protoReq data.GetTAlgoRecordRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
