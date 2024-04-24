@@ -222,6 +222,7 @@ message ExternalTreatmentPlan {
   repeated PatStep pat_steps = 31; // 自然拍打法操作列表
   repeated FiveSStep life_energy_steps = 33; // 生命能量5S疗法操作列表
   repeated FiveSStep regulate_steps = 34; // 九象5S特色调理操作列表
+  repeated CustomStep custom_steps = 36; // 自定义操作列表
 }
 
 message ServiceInfo {
@@ -332,4 +333,9 @@ message ExternalTreatmentPlanType {
 
 message ExternalTreatmentPlanCancelReq{
   string code = 1; //方案编码
+}
+
+message CustomStep {
+  string content = 1; // 项目介绍内容
+  repeated string picture_or_video = 2; // 图片或视频
 }

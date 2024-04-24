@@ -29,6 +29,16 @@ public final class MedicineDiagnosisOuterClass {
      */
     com.google.protobuf.ByteString
         getSearchBodyBytes();
+
+    /**
+     * <pre>
+     * 诊断类型
+     * </pre>
+     *
+     * <code>int64 type = 2;</code>
+     * @return The type.
+     */
+    long getType();
   }
   /**
    * Protobuf type {@code apollo.medicine_diagnosis.SearchRequest}
@@ -105,6 +115,21 @@ public final class MedicineDiagnosisOuterClass {
       }
     }
 
+    public static final int TYPE_FIELD_NUMBER = 2;
+    private long type_ = 0L;
+    /**
+     * <pre>
+     * 诊断类型
+     * </pre>
+     *
+     * <code>int64 type = 2;</code>
+     * @return The type.
+     */
+    @java.lang.Override
+    public long getType() {
+      return type_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -122,6 +147,9 @@ public final class MedicineDiagnosisOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(searchBody_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, searchBody_);
       }
+      if (type_ != 0L) {
+        output.writeInt64(2, type_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -133,6 +161,10 @@ public final class MedicineDiagnosisOuterClass {
       size = 0;
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(searchBody_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, searchBody_);
+      }
+      if (type_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(2, type_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -151,6 +183,8 @@ public final class MedicineDiagnosisOuterClass {
 
       if (!getSearchBody()
           .equals(other.getSearchBody())) return false;
+      if (getType()
+          != other.getType()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -164,6 +198,9 @@ public final class MedicineDiagnosisOuterClass {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + SEARCH_BODY_FIELD_NUMBER;
       hash = (53 * hash) + getSearchBody().hashCode();
+      hash = (37 * hash) + TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getType());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -296,6 +333,7 @@ public final class MedicineDiagnosisOuterClass {
         super.clear();
         bitField0_ = 0;
         searchBody_ = "";
+        type_ = 0L;
         return this;
       }
 
@@ -331,6 +369,9 @@ public final class MedicineDiagnosisOuterClass {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.searchBody_ = searchBody_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.type_ = type_;
         }
       }
 
@@ -383,6 +424,9 @@ public final class MedicineDiagnosisOuterClass {
           bitField0_ |= 0x00000001;
           onChanged();
         }
+        if (other.getType() != 0L) {
+          setType(other.getType());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -414,6 +458,11 @@ public final class MedicineDiagnosisOuterClass {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
+              case 16: {
+                type_ = input.readInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -499,6 +548,50 @@ public final class MedicineDiagnosisOuterClass {
         checkByteStringIsUtf8(value);
         searchBody_ = value;
         bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private long type_ ;
+      /**
+       * <pre>
+       * 诊断类型
+       * </pre>
+       *
+       * <code>int64 type = 2;</code>
+       * @return The type.
+       */
+      @java.lang.Override
+      public long getType() {
+        return type_;
+      }
+      /**
+       * <pre>
+       * 诊断类型
+       * </pre>
+       *
+       * <code>int64 type = 2;</code>
+       * @param value The type to set.
+       * @return This builder for chaining.
+       */
+      public Builder setType(long value) {
+
+        type_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 诊断类型
+       * </pre>
+       *
+       * <code>int64 type = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearType() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        type_ = 0L;
         onChanged();
         return this;
       }
@@ -4998,39 +5091,40 @@ public final class MedicineDiagnosisOuterClass {
       "\n2apollo/medicine_diagnosis/medicine_dia" +
       "gnosis.proto\022\031apollo.medicine_diagnosis\032" +
       "\033google/protobuf/empty.proto\032\034google/api" +
-      "/annotations.proto\"$\n\rSearchRequest\022\023\n\013s" +
-      "earch_body\030\001 \001(\t\"\203\002\n\021MedicineDiagnosis\022\n" +
-      "\n\002id\030\001 \001(\003\022\014\n\004code\030\002 \001(\t\022\026\n\016shorthand_co" +
-      "de\030\003 \001(\t\022\014\n\004name\030\004 \001(\t\022\026\n\016classification" +
-      "\030\005 \001(\003\022\014\n\004type\030\006 \001(\003\022\036\n\026medical_insuranc" +
-      "e_code\030\007 \001(\t\022\036\n\026medical_insurance_name\030\010" +
-      " \001(\t\022\016\n\006status\030\t \001(\003\022\016\n\006remark\030\n \001(\t\022\023\n\013" +
-      "create_time\030\013 \001(\t\022\023\n\013update_time\030\014 \001(\t\"J" +
-      "\n\013ListRequest\022\014\n\004type\030\001 \001(\003\022\014\n\004name\030\002 \001(" +
-      "\t\022\014\n\004page\030\003 \001(\003\022\021\n\tpage_size\030\004 \001(\003\"Z\n\014Li" +
-      "stResponse\022;\n\005items\030\001 \003(\0132,.apollo.medic" +
-      "ine_diagnosis.MedicineDiagnosis\022\r\n\005total" +
-      "\030\002 \001(\003\"\033\n\rDeleteRequest\022\n\n\002id\030\001 \001(\0032\235\005\n\030" +
-      "MedicineDiagnosisService\022w\n\004List\022&.apoll" +
-      "o.medicine_diagnosis.ListRequest\032\'.apoll" +
-      "o.medicine_diagnosis.ListResponse\"\036\202\323\344\223\002" +
-      "\030\022\026/v1/medicine_diagnosis\022\202\001\n\006Search\022(.a" +
-      "pollo.medicine_diagnosis.SearchRequest\032\'" +
-      ".apollo.medicine_diagnosis.ListResponse\"" +
-      "%\202\323\344\223\002\037\022\035/v1/medicine_diagnosis/search\022\207" +
-      "\001\n\006Create\022,.apollo.medicine_diagnosis.Me" +
-      "dicineDiagnosis\032,.apollo.medicine_diagno" +
-      "sis.MedicineDiagnosis\"!\202\323\344\223\002\033\"\026/v1/medic" +
-      "ine_diagnosis:\001*\022\207\001\n\006Update\022,.apollo.med" +
-      "icine_diagnosis.MedicineDiagnosis\032,.apol" +
-      "lo.medicine_diagnosis.MedicineDiagnosis\"" +
-      "!\202\323\344\223\002\033\032\026/v1/medicine_diagnosis:\001*\022o\n\006De" +
-      "lete\022(.apollo.medicine_diagnosis.DeleteR" +
-      "equest\032\026.google.protobuf.Empty\"#\202\323\344\223\002\035*\033" +
-      "/v1/medicine_diagnosis/{id}Bu\n\031apollo.me" +
-      "dicine_diagnosisB\033MedicineDiagnosisOuter" +
-      "ClassZ;gitlab.yzygs.com/physician/idl/go" +
-      "/apollo/medicine_diagnosisb\006proto3"
+      "/annotations.proto\"2\n\rSearchRequest\022\023\n\013s" +
+      "earch_body\030\001 \001(\t\022\014\n\004type\030\002 \001(\003\"\203\002\n\021Medic" +
+      "ineDiagnosis\022\n\n\002id\030\001 \001(\003\022\014\n\004code\030\002 \001(\t\022\026" +
+      "\n\016shorthand_code\030\003 \001(\t\022\014\n\004name\030\004 \001(\t\022\026\n\016" +
+      "classification\030\005 \001(\003\022\014\n\004type\030\006 \001(\003\022\036\n\026me" +
+      "dical_insurance_code\030\007 \001(\t\022\036\n\026medical_in" +
+      "surance_name\030\010 \001(\t\022\016\n\006status\030\t \001(\003\022\016\n\006re" +
+      "mark\030\n \001(\t\022\023\n\013create_time\030\013 \001(\t\022\023\n\013updat" +
+      "e_time\030\014 \001(\t\"J\n\013ListRequest\022\014\n\004type\030\001 \001(" +
+      "\003\022\014\n\004name\030\002 \001(\t\022\014\n\004page\030\003 \001(\003\022\021\n\tpage_si" +
+      "ze\030\004 \001(\003\"Z\n\014ListResponse\022;\n\005items\030\001 \003(\0132" +
+      ",.apollo.medicine_diagnosis.MedicineDiag" +
+      "nosis\022\r\n\005total\030\002 \001(\003\"\033\n\rDeleteRequest\022\n\n" +
+      "\002id\030\001 \001(\0032\235\005\n\030MedicineDiagnosisService\022w" +
+      "\n\004List\022&.apollo.medicine_diagnosis.ListR" +
+      "equest\032\'.apollo.medicine_diagnosis.ListR" +
+      "esponse\"\036\202\323\344\223\002\030\022\026/v1/medicine_diagnosis\022" +
+      "\202\001\n\006Search\022(.apollo.medicine_diagnosis.S" +
+      "earchRequest\032\'.apollo.medicine_diagnosis" +
+      ".ListResponse\"%\202\323\344\223\002\037\022\035/v1/medicine_diag" +
+      "nosis/search\022\207\001\n\006Create\022,.apollo.medicin" +
+      "e_diagnosis.MedicineDiagnosis\032,.apollo.m" +
+      "edicine_diagnosis.MedicineDiagnosis\"!\202\323\344" +
+      "\223\002\033\"\026/v1/medicine_diagnosis:\001*\022\207\001\n\006Updat" +
+      "e\022,.apollo.medicine_diagnosis.MedicineDi" +
+      "agnosis\032,.apollo.medicine_diagnosis.Medi" +
+      "cineDiagnosis\"!\202\323\344\223\002\033\032\026/v1/medicine_diag" +
+      "nosis:\001*\022o\n\006Delete\022(.apollo.medicine_dia" +
+      "gnosis.DeleteRequest\032\026.google.protobuf.E" +
+      "mpty\"#\202\323\344\223\002\035*\033/v1/medicine_diagnosis/{id" +
+      "}Bu\n\031apollo.medicine_diagnosisB\033Medicine" +
+      "DiagnosisOuterClassZ;gitlab.yzygs.com/ph" +
+      "ysician/idl/go/apollo/medicine_diagnosis" +
+      "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -5043,7 +5137,7 @@ public final class MedicineDiagnosisOuterClass {
     internal_static_apollo_medicine_diagnosis_SearchRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_medicine_diagnosis_SearchRequest_descriptor,
-        new java.lang.String[] { "SearchBody", });
+        new java.lang.String[] { "SearchBody", "Type", });
     internal_static_apollo_medicine_diagnosis_MedicineDiagnosis_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_apollo_medicine_diagnosis_MedicineDiagnosis_fieldAccessorTable = new

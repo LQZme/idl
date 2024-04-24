@@ -361,6 +361,12 @@ func (m *ExaminationMedicalAdvice) validate(all bool) error {
 
 	// no validation rules for ExaminationNo
 
+	// no validation rules for OutpatientNo
+
+	// no validation rules for ApplyDoctor
+
+	// no validation rules for ApplyDepartment
+
 	if len(errors) > 0 {
 		return ExaminationMedicalAdviceMultiError(errors)
 	}
@@ -776,3 +782,353 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = CheckIDValidationError{}
+
+// Validate checks the field values on InspectionSite with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *InspectionSite) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on InspectionSite with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in InspectionSiteMultiError,
+// or nil if none found.
+func (m *InspectionSite) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *InspectionSite) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for Site
+
+	// no validation rules for Creator
+
+	// no validation rules for CreateTime
+
+	// no validation rules for UpdateTime
+
+	if len(errors) > 0 {
+		return InspectionSiteMultiError(errors)
+	}
+
+	return nil
+}
+
+// InspectionSiteMultiError is an error wrapping multiple validation errors
+// returned by InspectionSite.ValidateAll() if the designated constraints
+// aren't met.
+type InspectionSiteMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m InspectionSiteMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m InspectionSiteMultiError) AllErrors() []error { return m }
+
+// InspectionSiteValidationError is the validation error returned by
+// InspectionSite.Validate if the designated constraints aren't met.
+type InspectionSiteValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e InspectionSiteValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e InspectionSiteValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e InspectionSiteValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e InspectionSiteValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e InspectionSiteValidationError) ErrorName() string { return "InspectionSiteValidationError" }
+
+// Error satisfies the builtin error interface
+func (e InspectionSiteValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sInspectionSite.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = InspectionSiteValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = InspectionSiteValidationError{}
+
+// Validate checks the field values on GetSiteListResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GetSiteListResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetSiteListResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetSiteListResponseMultiError, or nil if none found.
+func (m *GetSiteListResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetSiteListResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, GetSiteListResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, GetSiteListResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return GetSiteListResponseValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return GetSiteListResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetSiteListResponseMultiError is an error wrapping multiple validation
+// errors returned by GetSiteListResponse.ValidateAll() if the designated
+// constraints aren't met.
+type GetSiteListResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetSiteListResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetSiteListResponseMultiError) AllErrors() []error { return m }
+
+// GetSiteListResponseValidationError is the validation error returned by
+// GetSiteListResponse.Validate if the designated constraints aren't met.
+type GetSiteListResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetSiteListResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetSiteListResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetSiteListResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetSiteListResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetSiteListResponseValidationError) ErrorName() string {
+	return "GetSiteListResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetSiteListResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetSiteListResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetSiteListResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetSiteListResponseValidationError{}
+
+// Validate checks the field values on GetSiteListRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GetSiteListRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetSiteListRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetSiteListRequestMultiError, or nil if none found.
+func (m *GetSiteListRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetSiteListRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Site
+
+	if len(errors) > 0 {
+		return GetSiteListRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetSiteListRequestMultiError is an error wrapping multiple validation errors
+// returned by GetSiteListRequest.ValidateAll() if the designated constraints
+// aren't met.
+type GetSiteListRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetSiteListRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetSiteListRequestMultiError) AllErrors() []error { return m }
+
+// GetSiteListRequestValidationError is the validation error returned by
+// GetSiteListRequest.Validate if the designated constraints aren't met.
+type GetSiteListRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetSiteListRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetSiteListRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetSiteListRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetSiteListRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetSiteListRequestValidationError) ErrorName() string {
+	return "GetSiteListRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetSiteListRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetSiteListRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetSiteListRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetSiteListRequestValidationError{}

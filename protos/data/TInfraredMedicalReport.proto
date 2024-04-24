@@ -9,6 +9,7 @@ import "google/api/annotations.proto";
 import "data/TInfraredCheck.proto";
 import "algo/western_algorithm/western_algorithm.proto";
 import "algo/infrared_v2_algorithm/infrared_v2_algorithm.proto";
+import "data/TMedicalRecordInspect.proto";
 
 service InfraredMedicalReportService {
   // 根据check id获取红外医疗报告
@@ -168,18 +169,21 @@ message GetResponse{
   InfraredMedicalReport report = 1;//报告主体
   CheckRecordVo check_record = 2;//检查记录
   repeated InfraredCheckResponse check_info = 3;//检查信息
+  TMedicalRecordInspect medical_record_inspect = 4; // 检查
 }
 
 message GetOneResponse{
   InfraredMedicalReport report = 1;//报告主体
   CheckRecordVo check_record = 2;//检查记录
   repeated InfraredCheckResponse check_info = 3;//检查信息
+  TMedicalRecordInspect medical_record_inspect = 4; // 检查
 }
 
 message GetListResponse{
   repeated InfraredMedicalReport report = 1;//报告主体
   CheckRecordVo check_record = 2;//检查记录
   repeated InfraredCheckResponse check_info = 3;//检查信息
+  TMedicalRecordInspect medical_record_inspect = 4; // 检查
 }
 
 message ReportSimpleInfo {
@@ -252,9 +256,6 @@ message InfraredMedicalReport{
   // 报告内容（json）
   string content = 31;
 
-  //患者手机号
-  string phone = 32;
-
   // 请求id
   string requestId = 33;
 
@@ -263,6 +264,41 @@ message InfraredMedicalReport{
 
   // 消息内容
   string message = 35;
+  //string phone = 32;//患者手机号
+
+  // 门诊流水号
+  string outpatient_no = 32;
+
+  // 住院号（
+  string inpatient_number = 42;
+
+
+  // 科室
+  string medical_department_name = 43;
+
+
+  // 病区
+  string hospital_area_name = 44;
+
+  // 病床号
+  string bed_number = 36;
+
+  //检查申请医生
+  string inspect_medical_doctor_name = 37;
+
+  // 临床诊断：中医诊断 + 西医诊断 逗号分割
+  string inspection_result = 38;
+
+  // 检查部位
+  string check_position = 39;
+
+  string phone = 40;
+
+  // 门急诊号
+  string outpatient_number = 41;
+
+
+
 
 }
 

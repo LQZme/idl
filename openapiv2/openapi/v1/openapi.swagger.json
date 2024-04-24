@@ -215,6 +215,13 @@
             "in": "query",
             "required": false,
             "type": "string"
+          },
+          {
+            "name": "config_code",
+            "description": "配置唯一标识",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [
@@ -1453,6 +1460,14 @@
                   "type": "number",
                   "format": "double",
                   "title": "BMI"
+                },
+                "hospitalAreaName": {
+                  "type": "string",
+                  "title": "病区名称"
+                },
+                "bedRoom": {
+                  "type": "string",
+                  "title": "床号"
                 }
               }
             }
@@ -1696,6 +1711,40 @@
         "mechanism_code": {
           "type": "string",
           "title": "机构code"
+        },
+        "patient_name": {
+          "type": "string",
+          "title": "患者名称"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        },
+        "diagnosis": {
+          "type": "string",
+          "title": "中医诊断"
+        },
+        "doctor": {
+          "type": "string",
+          "title": "开方医生"
+        },
+        "diagnosis_time": {
+          "type": "string",
+          "title": "诊断时间"
+        },
+        "remark": {
+          "type": "string",
+          "title": "医嘱事项"
+        },
+        "gender": {
+          "type": "string",
+          "format": "int64",
+          "title": "性别 1男 2女"
+        },
+        "age": {
+          "type": "string",
+          "format": "int64",
+          "title": "年龄"
         }
       }
     },
@@ -1799,6 +1848,58 @@
         "complexCode": {
           "type": "string",
           "title": "素问项目code"
+        },
+        "outpatientNumber": {
+          "type": "string",
+          "title": "门诊号"
+        },
+        "inpatientNumber": {
+          "type": "string",
+          "title": "住院号"
+        },
+        "hospitalAreaName": {
+          "type": "string",
+          "title": "病区名称"
+        },
+        "bedNumber": {
+          "type": "string",
+          "title": "病床号"
+        },
+        "inspectMedicalDepartmentName": {
+          "type": "string",
+          "title": "申请科室"
+        },
+        "inspectMedicalDoctorName": {
+          "type": "string",
+          "title": "申请医生"
+        },
+        "medicalDepartmentName": {
+          "type": "string",
+          "title": "执行科室"
+        },
+        "medicalDoctorName": {
+          "type": "string",
+          "title": "执行医生"
+        },
+        "objective": {
+          "type": "string",
+          "title": "检查目的"
+        },
+        "tmcDiseaseName": {
+          "type": "string",
+          "title": "中医诊断"
+        },
+        "westernMedicineName": {
+          "type": "string",
+          "title": "西医诊断"
+        },
+        "diseaseAbstract": {
+          "type": "string",
+          "title": "病情摘要"
+        },
+        "remark": {
+          "type": "string",
+          "title": "检查部位备注"
         }
       },
       "title": "检查记录信息"
@@ -1977,6 +2078,58 @@
         "complexCode": {
           "type": "string",
           "title": "素问项目code"
+        },
+        "outpatientNumber": {
+          "type": "string",
+          "title": "门诊号"
+        },
+        "inpatientNumber": {
+          "type": "string",
+          "title": "住院号"
+        },
+        "hospitalAreaName": {
+          "type": "string",
+          "title": "病区名称"
+        },
+        "bedNumber": {
+          "type": "string",
+          "title": "病床号"
+        },
+        "inspectMedicalDepartmentName": {
+          "type": "string",
+          "title": "申请科室"
+        },
+        "inspectMedicalDoctorName": {
+          "type": "string",
+          "title": "申请医生"
+        },
+        "medicalDepartmentName": {
+          "type": "string",
+          "title": "执行科室"
+        },
+        "medicalDoctorName": {
+          "type": "string",
+          "title": "执行医生"
+        },
+        "objective": {
+          "type": "string",
+          "title": "检查目的"
+        },
+        "tmcDiseaseName": {
+          "type": "string",
+          "title": "中医诊断"
+        },
+        "westernMedicineName": {
+          "type": "string",
+          "title": "西医诊断"
+        },
+        "diseaseAbstract": {
+          "type": "string",
+          "title": "病情摘要"
+        },
+        "remark": {
+          "type": "string",
+          "title": "检查部位备注"
         }
       },
       "title": "检查记录信息"
@@ -2021,7 +2174,7 @@
         "status": {
           "type": "string",
           "format": "int64",
-          "title": "状态 1正常 2已退费"
+          "title": "状态 1正常 2已完成 3全作废"
         },
         "doctor": {
           "type": "string",
@@ -2190,6 +2343,22 @@
             "type": "object",
             "$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
           }
+        }
+      }
+    },
+    "external_treatment_planCustomStep": {
+      "type": "object",
+      "properties": {
+        "content": {
+          "type": "string",
+          "title": "项目介绍内容"
+        },
+        "picture_or_video": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "图片或视频"
         }
       }
     },
@@ -2363,6 +2532,14 @@
             "$ref": "#/definitions/external_treatment_planFiveSStep"
           },
           "title": "九象5S特色调理操作列表"
+        },
+        "custom_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planCustomStep"
+          },
+          "title": "自定义操作列表"
         }
       }
     },
@@ -2915,8 +3092,7 @@
           "title": "病房号"
         },
         "bedNumber": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "病床号"
         },
         "electronicNumber": {
@@ -3119,7 +3295,7 @@
           "type": "string",
           "title": "检查部位备注"
         },
-        "disease_abstract": {
+        "diseaseAbstract": {
           "type": "string",
           "title": "病情摘要"
         },
@@ -3133,6 +3309,22 @@
         },
         "medicalOrganizationName": {
           "type": "string"
+        },
+        "inspectMedicalDoctorName": {
+          "type": "string",
+          "title": "检查申请医生"
+        },
+        "medicalDoctorName": {
+          "type": "string",
+          "title": "执行医生"
+        },
+        "tmcDiseaseName": {
+          "type": "string",
+          "title": "中医诊断"
+        },
+        "westernMedicineName": {
+          "type": "string",
+          "title": "中医诊断"
         }
       }
     },
@@ -3412,6 +3604,14 @@
           "type": "number",
           "format": "double",
           "title": "BMI"
+        },
+        "hospitalAreaName": {
+          "type": "string",
+          "title": "病区名称"
+        },
+        "bedRoom": {
+          "type": "string",
+          "title": "床号"
         }
       }
     },
@@ -3594,6 +3794,10 @@
             "$ref": "#/definitions/medicalInfraredCheckResponse"
           },
           "title": "检查信息"
+        },
+        "medical_record_inspect": {
+          "$ref": "#/definitions/medicalTMedicalRecordInspect",
+          "title": "检查"
         }
       }
     },
@@ -3891,10 +4095,6 @@
           "type": "string",
           "title": "报告内容（json）"
         },
-        "phone": {
-          "type": "string",
-          "title": "患者手机号"
-        },
         "requestId": {
           "type": "string",
           "title": "请求id"
@@ -3905,7 +4105,47 @@
         },
         "message": {
           "type": "string",
+          "description": "string phone = 32;//患者手机号",
           "title": "消息内容"
+        },
+        "outpatient_no": {
+          "type": "string",
+          "title": "门诊流水号"
+        },
+        "inpatient_number": {
+          "type": "string",
+          "title": "住院号（"
+        },
+        "medical_department_name": {
+          "type": "string",
+          "title": "科室"
+        },
+        "hospital_area_name": {
+          "type": "string",
+          "title": "病区"
+        },
+        "bed_number": {
+          "type": "string",
+          "title": "病床号"
+        },
+        "inspect_medical_doctor_name": {
+          "type": "string",
+          "title": "检查申请医生"
+        },
+        "inspection_result": {
+          "type": "string",
+          "title": "临床诊断：中医诊断 + 西医诊断 逗号分割"
+        },
+        "check_position": {
+          "type": "string",
+          "title": "检查部位"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "outpatient_number": {
+          "type": "string",
+          "title": "门急诊号"
         }
       },
       "title": "报告主体"
@@ -4557,6 +4797,14 @@
           "type": "number",
           "format": "double",
           "title": "BMI"
+        },
+        "hospitalAreaName": {
+          "type": "string",
+          "title": "病区名称"
+        },
+        "bedRoom": {
+          "type": "string",
+          "title": "床号"
         }
       }
     },
@@ -4938,6 +5186,18 @@
         },
         "qibo_status": {
           "type": "string"
+        },
+        "ward": {
+          "type": "string",
+          "title": "病区"
+        },
+        "hospital_bed": {
+          "type": "string",
+          "title": "病床号"
+        },
+        "department": {
+          "type": "string",
+          "title": "科室"
         }
       },
       "title": "病历"

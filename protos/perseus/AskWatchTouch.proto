@@ -1,0 +1,228 @@
+syntax = "proto3";
+
+package perseus;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/perseus";
+option java_package = "perseus";
+option java_outer_classname = "AskWatchTouch";
+
+import "google/api/annotations.proto";
+import "google/protobuf/wrappers.proto";
+
+// 问、望、触 问卷相关service
+service AskWatchTouchService {
+
+  // 获取问诊问卷答案内容
+  rpc QueryInquiryAnswer(QueryInquiryAnswerRequest) returns (QueryInquiryAnswerResponse) {
+    option (google.api.http) = {
+      get: "/queryInquiryAnswer"
+    };
+  }
+
+  // 保存问诊问卷结果
+  rpc SaveInquiryAnswer(SaveInquiryAnswerRequest) returns (SaveInquiryAnswerResponse) {
+    option (google.api.http) = {
+      post: "/saveInquiryAnswer"
+      body: "*"
+    };
+  }
+
+  // 获取红外报告检查情况
+  rpc QueryInfraredReport(QueryInfraredReportRequest) returns(QueryInfraredReportResponse){
+    option (google.api.http) = {
+      get: "/queryInfraredReport"
+    };
+  }
+
+  // 获取望诊结果
+  rpc QueryWatchAnswer(QueryWatchAnswerRequest) returns (QueryWatchAnswerResponse) {
+    option (google.api.http) = {
+      get: "/queryWatchAnswer"
+    };
+  }
+  // 保存望诊结果
+  rpc SaveWatchResult(SaveWatchRequest) returns (SaveWatchResponse) {
+    option (google.api.http) = {
+      post: "/saveWatchResult"
+      body: "*"
+    };
+  }
+
+  // 获取算法推荐的触诊问卷结果
+  rpc QueryTouchAnswerFromAi(QueryTouchAnswerFromAiRequest) returns (QueryTouchAnswerFromAiResponse) {
+    option (google.api.http) = {
+      get: "/queryTouchAnswerFromAi"
+    };
+  }
+
+  // 获取触诊问卷结果
+  rpc QueryTouchAnswerFormUser(QueryTouchAnswerFormUserRequest) returns (QueryTouchAnswerFormUserResponse) {
+    option (google.api.http) = {
+      get: "/queryTouchAnswerFromUser"
+    };
+  }
+
+  // 保存触诊问卷结果
+  rpc SaveTouchAnswer(SaveTouchAnswerRequest) returns (SaveTouchAnswerResponse) {
+    option (google.api.http) = {
+      post: "/saveTouchAnswer"
+      body: "*"
+    };
+  }
+}
+
+message QueryInquiryAnswerRequest {
+  // 就诊单号
+  int32 medicalRecordId = 1;
+}
+
+message QueryInquiryAnswerResponse {
+    // 存在其余症状
+    repeated string medicalHistory = 1;
+    // 疼痛程度
+    string painLevel = 2;
+    // 疼痛持续时长
+    string painDuration = 3;
+    // 肩部活动是否有受限
+    repeated string limited = 4;
+    // 疼痛性质
+    repeated string painNature = 5;
+    // 疼痛部位
+    repeated string painfulArea = 6;
+    // 脉诊
+    repeated string pulseCondition = 7;
+    // 肩部存在症状
+    repeated string shoulderSymptoms = 8;
+    // 舌诊
+    repeated string tongueImage = 9;
+    // 是否有外伤史 1:有  2:没有
+    optional bool trauma = 10;
+    // 外伤史的详细内容
+    optional string traumaDescribe = 11;
+}
+
+message SaveInquiryAnswerRequest {
+  // 就诊单号
+  int32 medicalRecordId = 1;
+  // 疼痛程度
+  string painLevel = 2;
+  // 疼痛持续时长
+  string painDuration = 3;
+  // 肩部活动是否有受限
+  repeated string limited = 4;
+  // 疼痛性质
+  repeated string painNature = 5;
+  // 疼痛部位
+  repeated string painfulArea = 6;
+  // 脉诊
+  repeated string pulseCondition = 7;
+  // 肩部存在症状
+  repeated string shoulderSymptoms = 8;
+  // 舌诊
+  repeated string tongueImage = 9;
+  // 是否有外伤史 1:有  2:没有
+  optional bool trauma = 10;
+  // 外伤史的详细内容
+  optional string traumaDescribe = 11;
+  // 存在其余症状
+  repeated string medicalHistory = 12;
+}
+
+message SaveInquiryAnswerResponse {
+  // true 保存成功 false 保存失败
+  bool result = 1;
+}
+
+message QueryInfraredReportRequest{
+  // 病历ID
+  int32 medicalRecordId = 1;
+}
+
+message QueryInfraredReportResponse {
+  // a: 未开检查 b:已开检查未出报告 c:已开检查已出报告
+  string watchStatus = 1;
+}
+
+message QueryWatchAnswerRequest {
+  // 就诊单号
+  int32 medicalRecordId = 1;
+}
+
+message QueryWatchAnswerResponse {
+  // a: 未开检查 b:已开检查未出报告 c:已开检查已出报告
+  string watchStatus = 1;
+  // 勾选检查项目 0:未勾选 1:勾选全身检查
+  string checkProject = 2;
+}
+
+message SaveWatchRequest {
+  // 就诊单号
+  int32 medicalRecordId = 1;
+  // 勾选检查项目 0:未勾选 1:勾选全身检查
+  optional int32 checkProject = 2;
+  // 红外检查结果 a: 未开检查 b:已开检查未出报告 c:已开检查已出报告
+  string watchStatus = 3;
+}
+
+message SaveWatchResponse {
+  // true 保存成功 false 保存失败
+  bool result = 1;
+}
+
+message QueryTouchAnswerFromAiRequest {
+  // 就诊单号
+  int32 medicalRecordId = 1;
+}
+
+message QueryTouchAnswerFromAiResponse {
+  // 骨标志位 codes逗号分隔
+  string boneCodes = 1;
+  // 肌肉 codes逗号分隔
+  string muscleCodes = 2;
+  // 肌腱 codes逗号分隔
+  string tendonCodes = 3;
+  // 滑囊 codes逗号分隔
+  string bursaCodes = 4;
+}
+
+message QueryTouchAnswerFormUserRequest {
+  // 就诊单号
+  int32 medicalRecordId = 1;
+}
+
+message QueryTouchAnswerFormUserResponse {
+  // 骨标志位
+  repeated ItemData bone = 1;
+  // 肌肉
+  repeated ItemData muscle = 2;
+  // 肌腱
+  repeated ItemData tendon = 3;
+  // 滑囊
+  repeated ItemData bursa = 4;
+}
+
+message SaveTouchAnswerRequest {
+  // 骨标志位
+  repeated ItemData bone = 1;
+  // 肌肉
+  repeated ItemData muscle = 2;
+  // 肌腱
+  repeated ItemData tendon = 3;
+  // 滑囊
+  repeated ItemData bursa = 4;
+  // 就诊单号
+  int32 medicalRecordId = 5;
+  // 检查类型
+  string checkType = 6;
+}
+message ItemData {
+  // 部位
+  string id = 1;
+  // 阴阳属性
+  string yType = 2;
+}
+
+message SaveTouchAnswerResponse {
+  // true 保存成功 false 保存失败
+  bool result = 1;
+}
