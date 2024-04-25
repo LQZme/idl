@@ -30820,9 +30820,8 @@
 					"type": "string"
 				},
 				"enableStatus": {
-					"format": "int32",
 					"title": "显示状态 1：显示 0:不显示",
-					"type": "integer"
+					"type": "string"
 				},
 				"id": {
 					"format": "int32",
