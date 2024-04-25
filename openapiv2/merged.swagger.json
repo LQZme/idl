@@ -19566,6 +19566,14 @@
 					"title": "检查类别",
 					"type": "string"
 				},
+				"inspectTypeCode": {
+					"title": "检查类型code",
+					"type": "string"
+				},
+				"inspectTypeName": {
+					"title": "检查类型name",
+					"type": "string"
+				},
 				"interventionalMaterialsName": {
 					"title": "介入物名称",
 					"type": "string"
@@ -19668,6 +19676,10 @@
 				},
 				"reportDoctorName": {
 					"title": "报告医师签名",
+					"type": "string"
+				},
+				"reportVersion": {
+					"title": "报告版本，逗号分割的id字段：1,2,3",
 					"type": "string"
 				},
 				"sex": {
@@ -23819,6 +23831,14 @@
 					"title": "检查类别",
 					"type": "string"
 				},
+				"inspectTypeCode": {
+					"title": "检查类型code",
+					"type": "string"
+				},
+				"inspectTypeName": {
+					"title": "检查类型name",
+					"type": "string"
+				},
 				"interventionalMaterialsName": {
 					"title": "介入物名称",
 					"type": "string"
@@ -23918,6 +23938,10 @@
 				},
 				"reportDoctorName": {
 					"title": "报告医师签名",
+					"type": "string"
+				},
+				"reportVersion": {
+					"title": "报告版本，逗号分割的id字段：1,2,3",
 					"type": "string"
 				},
 				"sex": {
@@ -27000,6 +27024,14 @@
 					"title": "检查类别",
 					"type": "string"
 				},
+				"inspectTypeCode": {
+					"title": "检查类型code",
+					"type": "string"
+				},
+				"inspectTypeName": {
+					"title": "检查类型name",
+					"type": "string"
+				},
 				"interventionalMaterialsName": {
 					"title": "介入物名称",
 					"type": "string"
@@ -27102,6 +27134,10 @@
 				},
 				"reportDoctorName": {
 					"title": "报告医师签名",
+					"type": "string"
+				},
+				"reportVersion": {
+					"title": "报告版本，逗号分割的id字段：1,2,3",
 					"type": "string"
 				},
 				"sex": {
