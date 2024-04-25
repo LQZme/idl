@@ -19599,6 +19599,14 @@
 					"title": "检查类别",
 					"type": "string"
 				},
+				"inspectTypeCode": {
+					"title": "检查类型code",
+					"type": "string"
+				},
+				"inspectTypeName": {
+					"title": "检查类型name",
+					"type": "string"
+				},
 				"interventionalMaterialsName": {
 					"title": "介入物名称",
 					"type": "string"
@@ -23863,6 +23871,14 @@
 					"title": "检查类别",
 					"type": "string"
 				},
+				"inspectTypeCode": {
+					"title": "检查类型code",
+					"type": "string"
+				},
+				"inspectTypeName": {
+					"title": "检查类型name",
+					"type": "string"
+				},
 				"interventionalMaterialsName": {
 					"title": "介入物名称",
 					"type": "string"
@@ -27042,6 +27058,14 @@
 				},
 				"inspectType": {
 					"title": "检查类别",
+					"type": "string"
+				},
+				"inspectTypeCode": {
+					"title": "检查类型code",
+					"type": "string"
+				},
+				"inspectTypeName": {
+					"title": "检查类型name",
 					"type": "string"
 				},
 				"interventionalMaterialsName": {
@@ -31097,9 +31121,8 @@
 					"type": "string"
 				},
 				"enableStatus": {
-					"format": "int32",
 					"title": "显示状态 1：显示 0:不显示",
-					"type": "integer"
+					"type": "string"
 				},
 				"id": {
 					"format": "int32",

@@ -3358,6 +3358,14 @@
         "westernMedicineName": {
           "type": "string",
           "title": "中医诊断"
+        },
+        "inspectTypeCode": {
+          "type": "string",
+          "title": "检查类型code"
+        },
+        "inspectTypeName": {
+          "type": "string",
+          "title": "检查类型name"
         }
       }
     },
@@ -4574,6 +4582,14 @@
         "westernMedicineName": {
           "type": "string",
           "title": "中医诊断"
+        },
+        "inspectTypeCode": {
+          "type": "string",
+          "title": "检查类型code"
+        },
+        "inspectTypeName": {
+          "type": "string",
+          "title": "检查类型name"
         }
       }
     },

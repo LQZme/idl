@@ -211,6 +211,10 @@ message TMedicalRecordInspect {
 
   // 中医诊断
   string westernMedicineName = 75;
+  //检查类型code
+  string inspectTypeCode = 76;
+  //检查类型name
+  string inspectTypeName = 77;
 }
 
 
@@ -374,6 +378,11 @@ message CreateTMedicalRecordInspectRequest {
 
   // 中医诊断
   string westernMedicineName = 73;
+
+  //检查类型code
+  string inspectTypeCode = 74;
+  //检查类型name
+  string inspectTypeName = 75;
 }
 
 message CreateTMedicalRecordInspectResponse {
@@ -535,6 +544,12 @@ message UpdateTMedicalRecordInspectRequest {
 
   // 中医诊断
   string westernMedicineName = 74;
+
+  //检查类型code
+  string inspectTypeCode = 75;
+
+  //检查类型name
+  string inspectTypeName = 76;
 
 }
 
