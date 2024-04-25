@@ -1,0 +1,56 @@
+syntax = "proto3";
+
+package apollo.inspection_type;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/inspection_type";
+option java_package = "apollo.inspection_type";
+option java_outer_classname = "InspectionTypeOuterClass";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+service InspectionTypeService {
+  // 获取列表
+  rpc List(google.protobuf.Empty) returns(ListResponse) {
+    option (google.api.http) = {
+      get: "/v1/inspection_type"
+    };
+  };
+  // 创建
+  rpc Create(InspectionType) returns(InspectionType) {
+    option (google.api.http) = {
+      post: "/v1/inspection_type"
+      body: "*"
+    };
+  };
+  // 更新
+  rpc Update(InspectionType) returns(InspectionType) {
+    option (google.api.http) = {
+      put: "/v1/inspection_type"
+      body: "*"
+    };
+  };
+  // 删除
+  rpc Delete(DeleteRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/inspection_type/{id}"
+    };
+  };
+}
+
+// 检查类型表
+message InspectionType {
+  int64 id = 1;
+  string code = 2; // 编码
+  string name = 3; // 名称
+  string creator = 4; // 创建人
+  string create_time = 5; // 创建时间
+}
+
+message ListResponse {
+  repeated InspectionType items = 1;
+}
+
+
+message DeleteRequest {
+  int64 id = 1;
+}

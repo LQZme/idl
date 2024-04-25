@@ -59,6 +59,8 @@ message CheckDict {
   string  operator = 5;         //创建人
   string  survey_codes = 7;     //问卷code
   string  operation_time = 6;   //创建时间
+  string  inspection_type_code = 9; // 检查类型编码
+  string  inspection_type_name = 10; // 检查类型名称
 }
 
 message CheckDictList {
