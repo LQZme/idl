@@ -19678,6 +19678,10 @@
 					"title": "报告医师签名",
 					"type": "string"
 				},
+				"reportVersion": {
+					"title": "报告版本，逗号分割的id字段：1,2,3",
+					"type": "string"
+				},
 				"sex": {
 					"title": "性别编码GB/T2261.1",
 					"type": "string"
@@ -23936,6 +23940,10 @@
 					"title": "报告医师签名",
 					"type": "string"
 				},
+				"reportVersion": {
+					"title": "报告版本，逗号分割的id字段：1,2,3",
+					"type": "string"
+				},
 				"sex": {
 					"title": "性别编码GB/T2261.1",
 					"type": "string"
@@ -27126,6 +27134,10 @@
 				},
 				"reportDoctorName": {
 					"title": "报告医师签名",
+					"type": "string"
+				},
+				"reportVersion": {
+					"title": "报告版本，逗号分割的id字段：1,2,3",
 					"type": "string"
 				},
 				"sex": {
