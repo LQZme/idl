@@ -73,6 +73,8 @@ message CheckDictList {
   string  survey_codes = 7;     //问卷code
   string  operation_time = 6;   //创建时间
   string  relation_body_position = 9; //关联体位
+  string  inspection_type_code = 10; // 检查类型编码
+  string  inspection_type_name = 11; // 检查类型名称
 }
 
 message CheckDictInfoResponse{
@@ -84,6 +86,8 @@ message CheckDictInfoResponse{
   string  operator = 5;         //创建人
   repeated string  survey_codes = 7;     //问卷code
   string  operation_time = 6;   //创建时间
+  string  inspection_type_code = 9; // 检查类型编码
+  string  inspection_type_name = 10; // 检查类型名称
 }
 
 message CheckDictCreateRequest {
@@ -92,6 +96,8 @@ message CheckDictCreateRequest {
   string  remark = 3;           //备注
   string  operator = 4;         //创建人
   repeated string  survey_codes = 5;         //问卷code
+  string  inspection_type_code = 6; // 检查类型编码
+  string  inspection_type_name = 7; // 检查类型名称
 }
 
 message CheckDictUpdateRequest {
@@ -101,6 +107,8 @@ message CheckDictUpdateRequest {
   string  operator = 4;         //创建人
   repeated string  survey_codes = 5;         //问卷code
   int64   id = 6;
+  string  inspection_type_code = 7; // 检查类型编码
+  string  inspection_type_name = 8; // 检查类型名称
 }
 
 message CheckDictStatusRequest {
