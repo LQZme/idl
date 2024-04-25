@@ -33223,24 +33223,24 @@
 		},
 		"v1PrescriptionInfo": {
 			"properties": {
-				"name": {
-					"title": "方剂名称",
-					"type": "string"
-				},
-				"prescriptionData": {
+				"data": {
 					"items": {
 						"$ref": "#/definitions/v1PrescriptionData",
 						"type": "object"
 					},
 					"title": "药材信息列表",
 					"type": "array"
+				},
+				"name": {
+					"title": "方剂名称",
+					"type": "string"
 				}
 			},
 			"type": "object"
 		},
 		"v1PrescriptionList": {
 			"properties": {
-				"prescriptionInfo": {
+				"prescription_info_s": {
 					"items": {
 						"$ref": "#/definitions/v1PrescriptionInfo",
 						"type": "object"

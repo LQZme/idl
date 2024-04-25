@@ -4897,43 +4897,43 @@ public final class OpenapiV1Class {
      * 处方列表
      * </pre>
      *
-     * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
+     * <code>repeated .openapi.v1.PrescriptionInfo prescription_info_s = 1;</code>
      */
     java.util.List<openapiV1.OpenapiV1Class.PrescriptionInfo> 
-        getPrescriptionInfoList();
+        getPrescriptionInfoSList();
     /**
      * <pre>
      * 处方列表
      * </pre>
      *
-     * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
+     * <code>repeated .openapi.v1.PrescriptionInfo prescription_info_s = 1;</code>
      */
-    openapiV1.OpenapiV1Class.PrescriptionInfo getPrescriptionInfo(int index);
+    openapiV1.OpenapiV1Class.PrescriptionInfo getPrescriptionInfoS(int index);
     /**
      * <pre>
      * 处方列表
      * </pre>
      *
-     * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
+     * <code>repeated .openapi.v1.PrescriptionInfo prescription_info_s = 1;</code>
      */
-    int getPrescriptionInfoCount();
+    int getPrescriptionInfoSCount();
     /**
      * <pre>
      * 处方列表
      * </pre>
      *
-     * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
+     * <code>repeated .openapi.v1.PrescriptionInfo prescription_info_s = 1;</code>
      */
     java.util.List<? extends openapiV1.OpenapiV1Class.PrescriptionInfoOrBuilder> 
-        getPrescriptionInfoOrBuilderList();
+        getPrescriptionInfoSOrBuilderList();
     /**
      * <pre>
      * 处方列表
      * </pre>
      *
-     * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
+     * <code>repeated .openapi.v1.PrescriptionInfo prescription_info_s = 1;</code>
      */
-    openapiV1.OpenapiV1Class.PrescriptionInfoOrBuilder getPrescriptionInfoOrBuilder(
+    openapiV1.OpenapiV1Class.PrescriptionInfoOrBuilder getPrescriptionInfoSOrBuilder(
         int index);
   }
   /**
@@ -4949,7 +4949,7 @@ public final class OpenapiV1Class {
       super(builder);
     }
     private PrescriptionList() {
-      prescriptionInfo_ = java.util.Collections.emptyList();
+      prescriptionInfoS_ = java.util.Collections.emptyList();
     }
 
     @java.lang.Override
@@ -4972,65 +4972,65 @@ public final class OpenapiV1Class {
               openapiV1.OpenapiV1Class.PrescriptionList.class, openapiV1.OpenapiV1Class.PrescriptionList.Builder.class);
     }
 
-    public static final int PRESCRIPTIONINFO_FIELD_NUMBER = 1;
+    public static final int PRESCRIPTION_INFO_S_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private java.util.List<openapiV1.OpenapiV1Class.PrescriptionInfo> prescriptionInfo_;
+    private java.util.List<openapiV1.OpenapiV1Class.PrescriptionInfo> prescriptionInfoS_;
     /**
      * <pre>
      * 处方列表
      * </pre>
      *
-     * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
+     * <code>repeated .openapi.v1.PrescriptionInfo prescription_info_s = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<openapiV1.OpenapiV1Class.PrescriptionInfo> getPrescriptionInfoList() {
-      return prescriptionInfo_;
+    public java.util.List<openapiV1.OpenapiV1Class.PrescriptionInfo> getPrescriptionInfoSList() {
+      return prescriptionInfoS_;
     }
     /**
      * <pre>
      * 处方列表
      * </pre>
      *
-     * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
+     * <code>repeated .openapi.v1.PrescriptionInfo prescription_info_s = 1;</code>
      */
     @java.lang.Override
     public java.util.List<? extends openapiV1.OpenapiV1Class.PrescriptionInfoOrBuilder> 
-        getPrescriptionInfoOrBuilderList() {
-      return prescriptionInfo_;
+        getPrescriptionInfoSOrBuilderList() {
+      return prescriptionInfoS_;
     }
     /**
      * <pre>
      * 处方列表
      * </pre>
      *
-     * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
+     * <code>repeated .openapi.v1.PrescriptionInfo prescription_info_s = 1;</code>
      */
     @java.lang.Override
-    public int getPrescriptionInfoCount() {
-      return prescriptionInfo_.size();
+    public int getPrescriptionInfoSCount() {
+      return prescriptionInfoS_.size();
     }
     /**
      * <pre>
      * 处方列表
      * </pre>
      *
-     * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
+     * <code>repeated .openapi.v1.PrescriptionInfo prescription_info_s = 1;</code>
      */
     @java.lang.Override
-    public openapiV1.OpenapiV1Class.PrescriptionInfo getPrescriptionInfo(int index) {
-      return prescriptionInfo_.get(index);
+    public openapiV1.OpenapiV1Class.PrescriptionInfo getPrescriptionInfoS(int index) {
+      return prescriptionInfoS_.get(index);
     }
     /**
      * <pre>
      * 处方列表
      * </pre>
      *
-     * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
+     * <code>repeated .openapi.v1.PrescriptionInfo prescription_info_s = 1;</code>
      */
     @java.lang.Override
-    public openapiV1.OpenapiV1Class.PrescriptionInfoOrBuilder getPrescriptionInfoOrBuilder(
+    public openapiV1.OpenapiV1Class.PrescriptionInfoOrBuilder getPrescriptionInfoSOrBuilder(
         int index) {
-      return prescriptionInfo_.get(index);
+      return prescriptionInfoS_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -5047,8 +5047,8 @@ public final class OpenapiV1Class {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < prescriptionInfo_.size(); i++) {
-        output.writeMessage(1, prescriptionInfo_.get(i));
+      for (int i = 0; i < prescriptionInfoS_.size(); i++) {
+        output.writeMessage(1, prescriptionInfoS_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -5059,9 +5059,9 @@ public final class OpenapiV1Class {
       if (size != -1) return size;
 
       size = 0;
-      for (int i = 0; i < prescriptionInfo_.size(); i++) {
+      for (int i = 0; i < prescriptionInfoS_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, prescriptionInfo_.get(i));
+          .computeMessageSize(1, prescriptionInfoS_.get(i));
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -5078,8 +5078,8 @@ public final class OpenapiV1Class {
       }
       openapiV1.OpenapiV1Class.PrescriptionList other = (openapiV1.OpenapiV1Class.PrescriptionList) obj;
 
-      if (!getPrescriptionInfoList()
-          .equals(other.getPrescriptionInfoList())) return false;
+      if (!getPrescriptionInfoSList()
+          .equals(other.getPrescriptionInfoSList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -5091,9 +5091,9 @@ public final class OpenapiV1Class {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getPrescriptionInfoCount() > 0) {
-        hash = (37 * hash) + PRESCRIPTIONINFO_FIELD_NUMBER;
-        hash = (53 * hash) + getPrescriptionInfoList().hashCode();
+      if (getPrescriptionInfoSCount() > 0) {
+        hash = (37 * hash) + PRESCRIPTION_INFO_S_FIELD_NUMBER;
+        hash = (53 * hash) + getPrescriptionInfoSList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -5226,11 +5226,11 @@ public final class OpenapiV1Class {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        if (prescriptionInfoBuilder_ == null) {
-          prescriptionInfo_ = java.util.Collections.emptyList();
+        if (prescriptionInfoSBuilder_ == null) {
+          prescriptionInfoS_ = java.util.Collections.emptyList();
         } else {
-          prescriptionInfo_ = null;
-          prescriptionInfoBuilder_.clear();
+          prescriptionInfoS_ = null;
+          prescriptionInfoSBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);
         return this;
@@ -5266,14 +5266,14 @@ public final class OpenapiV1Class {
       }
 
       private void buildPartialRepeatedFields(openapiV1.OpenapiV1Class.PrescriptionList result) {
-        if (prescriptionInfoBuilder_ == null) {
+        if (prescriptionInfoSBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0)) {
-            prescriptionInfo_ = java.util.Collections.unmodifiableList(prescriptionInfo_);
+            prescriptionInfoS_ = java.util.Collections.unmodifiableList(prescriptionInfoS_);
             bitField0_ = (bitField0_ & ~0x00000001);
           }
-          result.prescriptionInfo_ = prescriptionInfo_;
+          result.prescriptionInfoS_ = prescriptionInfoS_;
         } else {
-          result.prescriptionInfo_ = prescriptionInfoBuilder_.build();
+          result.prescriptionInfoS_ = prescriptionInfoSBuilder_.build();
         }
       }
 
@@ -5325,29 +5325,29 @@ public final class OpenapiV1Class {
 
       public Builder mergeFrom(openapiV1.OpenapiV1Class.PrescriptionList other) {
         if (other == openapiV1.OpenapiV1Class.PrescriptionList.getDefaultInstance()) return this;
-        if (prescriptionInfoBuilder_ == null) {
-          if (!other.prescriptionInfo_.isEmpty()) {
-            if (prescriptionInfo_.isEmpty()) {
-              prescriptionInfo_ = other.prescriptionInfo_;
+        if (prescriptionInfoSBuilder_ == null) {
+          if (!other.prescriptionInfoS_.isEmpty()) {
+            if (prescriptionInfoS_.isEmpty()) {
+              prescriptionInfoS_ = other.prescriptionInfoS_;
               bitField0_ = (bitField0_ & ~0x00000001);
             } else {
-              ensurePrescriptionInfoIsMutable();
-              prescriptionInfo_.addAll(other.prescriptionInfo_);
+              ensurePrescriptionInfoSIsMutable();
+              prescriptionInfoS_.addAll(other.prescriptionInfoS_);
             }
             onChanged();
           }
         } else {
-          if (!other.prescriptionInfo_.isEmpty()) {
-            if (prescriptionInfoBuilder_.isEmpty()) {
-              prescriptionInfoBuilder_.dispose();
-              prescriptionInfoBuilder_ = null;
-              prescriptionInfo_ = other.prescriptionInfo_;
+          if (!other.prescriptionInfoS_.isEmpty()) {
+            if (prescriptionInfoSBuilder_.isEmpty()) {
+              prescriptionInfoSBuilder_.dispose();
+              prescriptionInfoSBuilder_ = null;
+              prescriptionInfoS_ = other.prescriptionInfoS_;
               bitField0_ = (bitField0_ & ~0x00000001);
-              prescriptionInfoBuilder_ = 
+              prescriptionInfoSBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
-                   getPrescriptionInfoFieldBuilder() : null;
+                   getPrescriptionInfoSFieldBuilder() : null;
             } else {
-              prescriptionInfoBuilder_.addAllMessages(other.prescriptionInfo_);
+              prescriptionInfoSBuilder_.addAllMessages(other.prescriptionInfoS_);
             }
           }
         }
@@ -5382,11 +5382,11 @@ public final class OpenapiV1Class {
                     input.readMessage(
                         openapiV1.OpenapiV1Class.PrescriptionInfo.parser(),
                         extensionRegistry);
-                if (prescriptionInfoBuilder_ == null) {
-                  ensurePrescriptionInfoIsMutable();
-                  prescriptionInfo_.add(m);
+                if (prescriptionInfoSBuilder_ == null) {
+                  ensurePrescriptionInfoSIsMutable();
+                  prescriptionInfoS_.add(m);
                 } else {
-                  prescriptionInfoBuilder_.addMessage(m);
+                  prescriptionInfoSBuilder_.addMessage(m);
                 }
                 break;
               } // case 10
@@ -5407,30 +5407,30 @@ public final class OpenapiV1Class {
       }
       private int bitField0_;
 
-      private java.util.List<openapiV1.OpenapiV1Class.PrescriptionInfo> prescriptionInfo_ =
+      private java.util.List<openapiV1.OpenapiV1Class.PrescriptionInfo> prescriptionInfoS_ =
         java.util.Collections.emptyList();
-      private void ensurePrescriptionInfoIsMutable() {
+      private void ensurePrescriptionInfoSIsMutable() {
         if (!((bitField0_ & 0x00000001) != 0)) {
-          prescriptionInfo_ = new java.util.ArrayList<openapiV1.OpenapiV1Class.PrescriptionInfo>(prescriptionInfo_);
+          prescriptionInfoS_ = new java.util.ArrayList<openapiV1.OpenapiV1Class.PrescriptionInfo>(prescriptionInfoS_);
           bitField0_ |= 0x00000001;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          openapiV1.OpenapiV1Class.PrescriptionInfo, openapiV1.OpenapiV1Class.PrescriptionInfo.Builder, openapiV1.OpenapiV1Class.PrescriptionInfoOrBuilder> prescriptionInfoBuilder_;
+          openapiV1.OpenapiV1Class.PrescriptionInfo, openapiV1.OpenapiV1Class.PrescriptionInfo.Builder, openapiV1.OpenapiV1Class.PrescriptionInfoOrBuilder> prescriptionInfoSBuilder_;
 
       /**
        * <pre>
        * 处方列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
+       * <code>repeated .openapi.v1.PrescriptionInfo prescription_info_s = 1;</code>
        */
-      public java.util.List<openapiV1.OpenapiV1Class.PrescriptionInfo> getPrescriptionInfoList() {
-        if (prescriptionInfoBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(prescriptionInfo_);
+      public java.util.List<openapiV1.OpenapiV1Class.PrescriptionInfo> getPrescriptionInfoSList() {
+        if (prescriptionInfoSBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(prescriptionInfoS_);
         } else {
-          return prescriptionInfoBuilder_.getMessageList();
+          return prescriptionInfoSBuilder_.getMessageList();
         }
       }
       /**
@@ -5438,13 +5438,13 @@ public final class OpenapiV1Class {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
+       * <code>repeated .openapi.v1.PrescriptionInfo prescription_info_s = 1;</code>
        */
-      public int getPrescriptionInfoCount() {
-        if (prescriptionInfoBuilder_ == null) {
-          return prescriptionInfo_.size();
+      public int getPrescriptionInfoSCount() {
+        if (prescriptionInfoSBuilder_ == null) {
+          return prescriptionInfoS_.size();
         } else {
-          return prescriptionInfoBuilder_.getCount();
+          return prescriptionInfoSBuilder_.getCount();
         }
       }
       /**
@@ -5452,13 +5452,13 @@ public final class OpenapiV1Class {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
+       * <code>repeated .openapi.v1.PrescriptionInfo prescription_info_s = 1;</code>
        */
-      public openapiV1.OpenapiV1Class.PrescriptionInfo getPrescriptionInfo(int index) {
-        if (prescriptionInfoBuilder_ == null) {
-          return prescriptionInfo_.get(index);
+      public openapiV1.OpenapiV1Class.PrescriptionInfo getPrescriptionInfoS(int index) {
+        if (prescriptionInfoSBuilder_ == null) {
+          return prescriptionInfoS_.get(index);
         } else {
-          return prescriptionInfoBuilder_.getMessage(index);
+          return prescriptionInfoSBuilder_.getMessage(index);
         }
       }
       /**
@@ -5466,19 +5466,19 @@ public final class OpenapiV1Class {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
+       * <code>repeated .openapi.v1.PrescriptionInfo prescription_info_s = 1;</code>
        */
-      public Builder setPrescriptionInfo(
+      public Builder setPrescriptionInfoS(
           int index, openapiV1.OpenapiV1Class.PrescriptionInfo value) {
-        if (prescriptionInfoBuilder_ == null) {
+        if (prescriptionInfoSBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensurePrescriptionInfoIsMutable();
-          prescriptionInfo_.set(index, value);
+          ensurePrescriptionInfoSIsMutable();
+          prescriptionInfoS_.set(index, value);
           onChanged();
         } else {
-          prescriptionInfoBuilder_.setMessage(index, value);
+          prescriptionInfoSBuilder_.setMessage(index, value);
         }
         return this;
       }
@@ -5487,16 +5487,16 @@ public final class OpenapiV1Class {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
+       * <code>repeated .openapi.v1.PrescriptionInfo prescription_info_s = 1;</code>
        */
-      public Builder setPrescriptionInfo(
+      public Builder setPrescriptionInfoS(
           int index, openapiV1.OpenapiV1Class.PrescriptionInfo.Builder builderForValue) {
-        if (prescriptionInfoBuilder_ == null) {
-          ensurePrescriptionInfoIsMutable();
-          prescriptionInfo_.set(index, builderForValue.build());
+        if (prescriptionInfoSBuilder_ == null) {
+          ensurePrescriptionInfoSIsMutable();
+          prescriptionInfoS_.set(index, builderForValue.build());
           onChanged();
         } else {
-          prescriptionInfoBuilder_.setMessage(index, builderForValue.build());
+          prescriptionInfoSBuilder_.setMessage(index, builderForValue.build());
         }
         return this;
       }
@@ -5505,18 +5505,18 @@ public final class OpenapiV1Class {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
+       * <code>repeated .openapi.v1.PrescriptionInfo prescription_info_s = 1;</code>
        */
-      public Builder addPrescriptionInfo(openapiV1.OpenapiV1Class.PrescriptionInfo value) {
-        if (prescriptionInfoBuilder_ == null) {
+      public Builder addPrescriptionInfoS(openapiV1.OpenapiV1Class.PrescriptionInfo value) {
+        if (prescriptionInfoSBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensurePrescriptionInfoIsMutable();
-          prescriptionInfo_.add(value);
+          ensurePrescriptionInfoSIsMutable();
+          prescriptionInfoS_.add(value);
           onChanged();
         } else {
-          prescriptionInfoBuilder_.addMessage(value);
+          prescriptionInfoSBuilder_.addMessage(value);
         }
         return this;
       }
@@ -5525,19 +5525,19 @@ public final class OpenapiV1Class {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
+       * <code>repeated .openapi.v1.PrescriptionInfo prescription_info_s = 1;</code>
        */
-      public Builder addPrescriptionInfo(
+      public Builder addPrescriptionInfoS(
           int index, openapiV1.OpenapiV1Class.PrescriptionInfo value) {
-        if (prescriptionInfoBuilder_ == null) {
+        if (prescriptionInfoSBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensurePrescriptionInfoIsMutable();
-          prescriptionInfo_.add(index, value);
+          ensurePrescriptionInfoSIsMutable();
+          prescriptionInfoS_.add(index, value);
           onChanged();
         } else {
-          prescriptionInfoBuilder_.addMessage(index, value);
+          prescriptionInfoSBuilder_.addMessage(index, value);
         }
         return this;
       }
@@ -5546,16 +5546,16 @@ public final class OpenapiV1Class {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
+       * <code>repeated .openapi.v1.PrescriptionInfo prescription_info_s = 1;</code>
        */
-      public Builder addPrescriptionInfo(
+      public Builder addPrescriptionInfoS(
           openapiV1.OpenapiV1Class.PrescriptionInfo.Builder builderForValue) {
-        if (prescriptionInfoBuilder_ == null) {
-          ensurePrescriptionInfoIsMutable();
-          prescriptionInfo_.add(builderForValue.build());
+        if (prescriptionInfoSBuilder_ == null) {
+          ensurePrescriptionInfoSIsMutable();
+          prescriptionInfoS_.add(builderForValue.build());
           onChanged();
         } else {
-          prescriptionInfoBuilder_.addMessage(builderForValue.build());
+          prescriptionInfoSBuilder_.addMessage(builderForValue.build());
         }
         return this;
       }
@@ -5564,16 +5564,16 @@ public final class OpenapiV1Class {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
+       * <code>repeated .openapi.v1.PrescriptionInfo prescription_info_s = 1;</code>
        */
-      public Builder addPrescriptionInfo(
+      public Builder addPrescriptionInfoS(
           int index, openapiV1.OpenapiV1Class.PrescriptionInfo.Builder builderForValue) {
-        if (prescriptionInfoBuilder_ == null) {
-          ensurePrescriptionInfoIsMutable();
-          prescriptionInfo_.add(index, builderForValue.build());
+        if (prescriptionInfoSBuilder_ == null) {
+          ensurePrescriptionInfoSIsMutable();
+          prescriptionInfoS_.add(index, builderForValue.build());
           onChanged();
         } else {
-          prescriptionInfoBuilder_.addMessage(index, builderForValue.build());
+          prescriptionInfoSBuilder_.addMessage(index, builderForValue.build());
         }
         return this;
       }
@@ -5582,17 +5582,17 @@ public final class OpenapiV1Class {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
+       * <code>repeated .openapi.v1.PrescriptionInfo prescription_info_s = 1;</code>
        */
-      public Builder addAllPrescriptionInfo(
+      public Builder addAllPrescriptionInfoS(
           java.lang.Iterable<? extends openapiV1.OpenapiV1Class.PrescriptionInfo> values) {
-        if (prescriptionInfoBuilder_ == null) {
-          ensurePrescriptionInfoIsMutable();
+        if (prescriptionInfoSBuilder_ == null) {
+          ensurePrescriptionInfoSIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, prescriptionInfo_);
+              values, prescriptionInfoS_);
           onChanged();
         } else {
-          prescriptionInfoBuilder_.addAllMessages(values);
+          prescriptionInfoSBuilder_.addAllMessages(values);
         }
         return this;
       }
@@ -5601,15 +5601,15 @@ public final class OpenapiV1Class {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
+       * <code>repeated .openapi.v1.PrescriptionInfo prescription_info_s = 1;</code>
        */
-      public Builder clearPrescriptionInfo() {
-        if (prescriptionInfoBuilder_ == null) {
-          prescriptionInfo_ = java.util.Collections.emptyList();
+      public Builder clearPrescriptionInfoS() {
+        if (prescriptionInfoSBuilder_ == null) {
+          prescriptionInfoS_ = java.util.Collections.emptyList();
           bitField0_ = (bitField0_ & ~0x00000001);
           onChanged();
         } else {
-          prescriptionInfoBuilder_.clear();
+          prescriptionInfoSBuilder_.clear();
         }
         return this;
       }
@@ -5618,15 +5618,15 @@ public final class OpenapiV1Class {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
+       * <code>repeated .openapi.v1.PrescriptionInfo prescription_info_s = 1;</code>
        */
-      public Builder removePrescriptionInfo(int index) {
-        if (prescriptionInfoBuilder_ == null) {
-          ensurePrescriptionInfoIsMutable();
-          prescriptionInfo_.remove(index);
+      public Builder removePrescriptionInfoS(int index) {
+        if (prescriptionInfoSBuilder_ == null) {
+          ensurePrescriptionInfoSIsMutable();
+          prescriptionInfoS_.remove(index);
           onChanged();
         } else {
-          prescriptionInfoBuilder_.remove(index);
+          prescriptionInfoSBuilder_.remove(index);
         }
         return this;
       }
@@ -5635,24 +5635,24 @@ public final class OpenapiV1Class {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
+       * <code>repeated .openapi.v1.PrescriptionInfo prescription_info_s = 1;</code>
        */
-      public openapiV1.OpenapiV1Class.PrescriptionInfo.Builder getPrescriptionInfoBuilder(
+      public openapiV1.OpenapiV1Class.PrescriptionInfo.Builder getPrescriptionInfoSBuilder(
           int index) {
-        return getPrescriptionInfoFieldBuilder().getBuilder(index);
+        return getPrescriptionInfoSFieldBuilder().getBuilder(index);
       }
       /**
        * <pre>
        * 处方列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
+       * <code>repeated .openapi.v1.PrescriptionInfo prescription_info_s = 1;</code>
        */
-      public openapiV1.OpenapiV1Class.PrescriptionInfoOrBuilder getPrescriptionInfoOrBuilder(
+      public openapiV1.OpenapiV1Class.PrescriptionInfoOrBuilder getPrescriptionInfoSOrBuilder(
           int index) {
-        if (prescriptionInfoBuilder_ == null) {
-          return prescriptionInfo_.get(index);  } else {
-          return prescriptionInfoBuilder_.getMessageOrBuilder(index);
+        if (prescriptionInfoSBuilder_ == null) {
+          return prescriptionInfoS_.get(index);  } else {
+          return prescriptionInfoSBuilder_.getMessageOrBuilder(index);
         }
       }
       /**
@@ -5660,14 +5660,14 @@ public final class OpenapiV1Class {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
+       * <code>repeated .openapi.v1.PrescriptionInfo prescription_info_s = 1;</code>
        */
       public java.util.List<? extends openapiV1.OpenapiV1Class.PrescriptionInfoOrBuilder> 
-           getPrescriptionInfoOrBuilderList() {
-        if (prescriptionInfoBuilder_ != null) {
-          return prescriptionInfoBuilder_.getMessageOrBuilderList();
+           getPrescriptionInfoSOrBuilderList() {
+        if (prescriptionInfoSBuilder_ != null) {
+          return prescriptionInfoSBuilder_.getMessageOrBuilderList();
         } else {
-          return java.util.Collections.unmodifiableList(prescriptionInfo_);
+          return java.util.Collections.unmodifiableList(prescriptionInfoS_);
         }
       }
       /**
@@ -5675,10 +5675,10 @@ public final class OpenapiV1Class {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
+       * <code>repeated .openapi.v1.PrescriptionInfo prescription_info_s = 1;</code>
        */
-      public openapiV1.OpenapiV1Class.PrescriptionInfo.Builder addPrescriptionInfoBuilder() {
-        return getPrescriptionInfoFieldBuilder().addBuilder(
+      public openapiV1.OpenapiV1Class.PrescriptionInfo.Builder addPrescriptionInfoSBuilder() {
+        return getPrescriptionInfoSFieldBuilder().addBuilder(
             openapiV1.OpenapiV1Class.PrescriptionInfo.getDefaultInstance());
       }
       /**
@@ -5686,11 +5686,11 @@ public final class OpenapiV1Class {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
+       * <code>repeated .openapi.v1.PrescriptionInfo prescription_info_s = 1;</code>
        */
-      public openapiV1.OpenapiV1Class.PrescriptionInfo.Builder addPrescriptionInfoBuilder(
+      public openapiV1.OpenapiV1Class.PrescriptionInfo.Builder addPrescriptionInfoSBuilder(
           int index) {
-        return getPrescriptionInfoFieldBuilder().addBuilder(
+        return getPrescriptionInfoSFieldBuilder().addBuilder(
             index, openapiV1.OpenapiV1Class.PrescriptionInfo.getDefaultInstance());
       }
       /**
@@ -5698,25 +5698,25 @@ public final class OpenapiV1Class {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
+       * <code>repeated .openapi.v1.PrescriptionInfo prescription_info_s = 1;</code>
        */
       public java.util.List<openapiV1.OpenapiV1Class.PrescriptionInfo.Builder> 
-           getPrescriptionInfoBuilderList() {
-        return getPrescriptionInfoFieldBuilder().getBuilderList();
+           getPrescriptionInfoSBuilderList() {
+        return getPrescriptionInfoSFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
           openapiV1.OpenapiV1Class.PrescriptionInfo, openapiV1.OpenapiV1Class.PrescriptionInfo.Builder, openapiV1.OpenapiV1Class.PrescriptionInfoOrBuilder> 
-          getPrescriptionInfoFieldBuilder() {
-        if (prescriptionInfoBuilder_ == null) {
-          prescriptionInfoBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+          getPrescriptionInfoSFieldBuilder() {
+        if (prescriptionInfoSBuilder_ == null) {
+          prescriptionInfoSBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               openapiV1.OpenapiV1Class.PrescriptionInfo, openapiV1.OpenapiV1Class.PrescriptionInfo.Builder, openapiV1.OpenapiV1Class.PrescriptionInfoOrBuilder>(
-                  prescriptionInfo_,
+                  prescriptionInfoS_,
                   ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
                   isClean());
-          prescriptionInfo_ = null;
+          prescriptionInfoS_ = null;
         }
-        return prescriptionInfoBuilder_;
+        return prescriptionInfoSBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -5811,43 +5811,43 @@ public final class OpenapiV1Class {
      * 药材信息列表
      * </pre>
      *
-     * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
+     * <code>repeated .openapi.v1.PrescriptionData data = 2;</code>
      */
     java.util.List<openapiV1.OpenapiV1Class.PrescriptionData> 
-        getPrescriptionDataList();
+        getDataList();
     /**
      * <pre>
      * 药材信息列表
      * </pre>
      *
-     * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
+     * <code>repeated .openapi.v1.PrescriptionData data = 2;</code>
      */
-    openapiV1.OpenapiV1Class.PrescriptionData getPrescriptionData(int index);
+    openapiV1.OpenapiV1Class.PrescriptionData getData(int index);
     /**
      * <pre>
      * 药材信息列表
      * </pre>
      *
-     * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
+     * <code>repeated .openapi.v1.PrescriptionData data = 2;</code>
      */
-    int getPrescriptionDataCount();
+    int getDataCount();
     /**
      * <pre>
      * 药材信息列表
      * </pre>
      *
-     * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
+     * <code>repeated .openapi.v1.PrescriptionData data = 2;</code>
      */
     java.util.List<? extends openapiV1.OpenapiV1Class.PrescriptionDataOrBuilder> 
-        getPrescriptionDataOrBuilderList();
+        getDataOrBuilderList();
     /**
      * <pre>
      * 药材信息列表
      * </pre>
      *
-     * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
+     * <code>repeated .openapi.v1.PrescriptionData data = 2;</code>
      */
-    openapiV1.OpenapiV1Class.PrescriptionDataOrBuilder getPrescriptionDataOrBuilder(
+    openapiV1.OpenapiV1Class.PrescriptionDataOrBuilder getDataOrBuilder(
         int index);
   }
   /**
@@ -5864,7 +5864,7 @@ public final class OpenapiV1Class {
     }
     private PrescriptionInfo() {
       name_ = "";
-      prescriptionData_ = java.util.Collections.emptyList();
+      data_ = java.util.Collections.emptyList();
     }
 
     @java.lang.Override
@@ -5934,65 +5934,65 @@ public final class OpenapiV1Class {
       }
     }
 
-    public static final int PRESCRIPTIONDATA_FIELD_NUMBER = 2;
+    public static final int DATA_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private java.util.List<openapiV1.OpenapiV1Class.PrescriptionData> prescriptionData_;
+    private java.util.List<openapiV1.OpenapiV1Class.PrescriptionData> data_;
     /**
      * <pre>
      * 药材信息列表
      * </pre>
      *
-     * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
+     * <code>repeated .openapi.v1.PrescriptionData data = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<openapiV1.OpenapiV1Class.PrescriptionData> getPrescriptionDataList() {
-      return prescriptionData_;
+    public java.util.List<openapiV1.OpenapiV1Class.PrescriptionData> getDataList() {
+      return data_;
     }
     /**
      * <pre>
      * 药材信息列表
      * </pre>
      *
-     * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
+     * <code>repeated .openapi.v1.PrescriptionData data = 2;</code>
      */
     @java.lang.Override
     public java.util.List<? extends openapiV1.OpenapiV1Class.PrescriptionDataOrBuilder> 
-        getPrescriptionDataOrBuilderList() {
-      return prescriptionData_;
+        getDataOrBuilderList() {
+      return data_;
     }
     /**
      * <pre>
      * 药材信息列表
      * </pre>
      *
-     * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
+     * <code>repeated .openapi.v1.PrescriptionData data = 2;</code>
      */
     @java.lang.Override
-    public int getPrescriptionDataCount() {
-      return prescriptionData_.size();
+    public int getDataCount() {
+      return data_.size();
     }
     /**
      * <pre>
      * 药材信息列表
      * </pre>
      *
-     * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
+     * <code>repeated .openapi.v1.PrescriptionData data = 2;</code>
      */
     @java.lang.Override
-    public openapiV1.OpenapiV1Class.PrescriptionData getPrescriptionData(int index) {
-      return prescriptionData_.get(index);
+    public openapiV1.OpenapiV1Class.PrescriptionData getData(int index) {
+      return data_.get(index);
     }
     /**
      * <pre>
      * 药材信息列表
      * </pre>
      *
-     * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
+     * <code>repeated .openapi.v1.PrescriptionData data = 2;</code>
      */
     @java.lang.Override
-    public openapiV1.OpenapiV1Class.PrescriptionDataOrBuilder getPrescriptionDataOrBuilder(
+    public openapiV1.OpenapiV1Class.PrescriptionDataOrBuilder getDataOrBuilder(
         int index) {
-      return prescriptionData_.get(index);
+      return data_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -6012,8 +6012,8 @@ public final class OpenapiV1Class {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, name_);
       }
-      for (int i = 0; i < prescriptionData_.size(); i++) {
-        output.writeMessage(2, prescriptionData_.get(i));
+      for (int i = 0; i < data_.size(); i++) {
+        output.writeMessage(2, data_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -6027,9 +6027,9 @@ public final class OpenapiV1Class {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, name_);
       }
-      for (int i = 0; i < prescriptionData_.size(); i++) {
+      for (int i = 0; i < data_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, prescriptionData_.get(i));
+          .computeMessageSize(2, data_.get(i));
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -6048,8 +6048,8 @@ public final class OpenapiV1Class {
 
       if (!getName()
           .equals(other.getName())) return false;
-      if (!getPrescriptionDataList()
-          .equals(other.getPrescriptionDataList())) return false;
+      if (!getDataList()
+          .equals(other.getDataList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -6063,9 +6063,9 @@ public final class OpenapiV1Class {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
-      if (getPrescriptionDataCount() > 0) {
-        hash = (37 * hash) + PRESCRIPTIONDATA_FIELD_NUMBER;
-        hash = (53 * hash) + getPrescriptionDataList().hashCode();
+      if (getDataCount() > 0) {
+        hash = (37 * hash) + DATA_FIELD_NUMBER;
+        hash = (53 * hash) + getDataList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -6199,11 +6199,11 @@ public final class OpenapiV1Class {
         super.clear();
         bitField0_ = 0;
         name_ = "";
-        if (prescriptionDataBuilder_ == null) {
-          prescriptionData_ = java.util.Collections.emptyList();
+        if (dataBuilder_ == null) {
+          data_ = java.util.Collections.emptyList();
         } else {
-          prescriptionData_ = null;
-          prescriptionDataBuilder_.clear();
+          data_ = null;
+          dataBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);
         return this;
@@ -6239,14 +6239,14 @@ public final class OpenapiV1Class {
       }
 
       private void buildPartialRepeatedFields(openapiV1.OpenapiV1Class.PrescriptionInfo result) {
-        if (prescriptionDataBuilder_ == null) {
+        if (dataBuilder_ == null) {
           if (((bitField0_ & 0x00000002) != 0)) {
-            prescriptionData_ = java.util.Collections.unmodifiableList(prescriptionData_);
+            data_ = java.util.Collections.unmodifiableList(data_);
             bitField0_ = (bitField0_ & ~0x00000002);
           }
-          result.prescriptionData_ = prescriptionData_;
+          result.data_ = data_;
         } else {
-          result.prescriptionData_ = prescriptionDataBuilder_.build();
+          result.data_ = dataBuilder_.build();
         }
       }
 
@@ -6306,29 +6306,29 @@ public final class OpenapiV1Class {
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (prescriptionDataBuilder_ == null) {
-          if (!other.prescriptionData_.isEmpty()) {
-            if (prescriptionData_.isEmpty()) {
-              prescriptionData_ = other.prescriptionData_;
+        if (dataBuilder_ == null) {
+          if (!other.data_.isEmpty()) {
+            if (data_.isEmpty()) {
+              data_ = other.data_;
               bitField0_ = (bitField0_ & ~0x00000002);
             } else {
-              ensurePrescriptionDataIsMutable();
-              prescriptionData_.addAll(other.prescriptionData_);
+              ensureDataIsMutable();
+              data_.addAll(other.data_);
             }
             onChanged();
           }
         } else {
-          if (!other.prescriptionData_.isEmpty()) {
-            if (prescriptionDataBuilder_.isEmpty()) {
-              prescriptionDataBuilder_.dispose();
-              prescriptionDataBuilder_ = null;
-              prescriptionData_ = other.prescriptionData_;
+          if (!other.data_.isEmpty()) {
+            if (dataBuilder_.isEmpty()) {
+              dataBuilder_.dispose();
+              dataBuilder_ = null;
+              data_ = other.data_;
               bitField0_ = (bitField0_ & ~0x00000002);
-              prescriptionDataBuilder_ = 
+              dataBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
-                   getPrescriptionDataFieldBuilder() : null;
+                   getDataFieldBuilder() : null;
             } else {
-              prescriptionDataBuilder_.addAllMessages(other.prescriptionData_);
+              dataBuilder_.addAllMessages(other.data_);
             }
           }
         }
@@ -6368,11 +6368,11 @@ public final class OpenapiV1Class {
                     input.readMessage(
                         openapiV1.OpenapiV1Class.PrescriptionData.parser(),
                         extensionRegistry);
-                if (prescriptionDataBuilder_ == null) {
-                  ensurePrescriptionDataIsMutable();
-                  prescriptionData_.add(m);
+                if (dataBuilder_ == null) {
+                  ensureDataIsMutable();
+                  data_.add(m);
                 } else {
-                  prescriptionDataBuilder_.addMessage(m);
+                  dataBuilder_.addMessage(m);
                 }
                 break;
               } // case 18
@@ -6485,30 +6485,30 @@ public final class OpenapiV1Class {
         return this;
       }
 
-      private java.util.List<openapiV1.OpenapiV1Class.PrescriptionData> prescriptionData_ =
+      private java.util.List<openapiV1.OpenapiV1Class.PrescriptionData> data_ =
         java.util.Collections.emptyList();
-      private void ensurePrescriptionDataIsMutable() {
+      private void ensureDataIsMutable() {
         if (!((bitField0_ & 0x00000002) != 0)) {
-          prescriptionData_ = new java.util.ArrayList<openapiV1.OpenapiV1Class.PrescriptionData>(prescriptionData_);
+          data_ = new java.util.ArrayList<openapiV1.OpenapiV1Class.PrescriptionData>(data_);
           bitField0_ |= 0x00000002;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          openapiV1.OpenapiV1Class.PrescriptionData, openapiV1.OpenapiV1Class.PrescriptionData.Builder, openapiV1.OpenapiV1Class.PrescriptionDataOrBuilder> prescriptionDataBuilder_;
+          openapiV1.OpenapiV1Class.PrescriptionData, openapiV1.OpenapiV1Class.PrescriptionData.Builder, openapiV1.OpenapiV1Class.PrescriptionDataOrBuilder> dataBuilder_;
 
       /**
        * <pre>
        * 药材信息列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
+       * <code>repeated .openapi.v1.PrescriptionData data = 2;</code>
        */
-      public java.util.List<openapiV1.OpenapiV1Class.PrescriptionData> getPrescriptionDataList() {
-        if (prescriptionDataBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(prescriptionData_);
+      public java.util.List<openapiV1.OpenapiV1Class.PrescriptionData> getDataList() {
+        if (dataBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(data_);
         } else {
-          return prescriptionDataBuilder_.getMessageList();
+          return dataBuilder_.getMessageList();
         }
       }
       /**
@@ -6516,13 +6516,13 @@ public final class OpenapiV1Class {
        * 药材信息列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
+       * <code>repeated .openapi.v1.PrescriptionData data = 2;</code>
        */
-      public int getPrescriptionDataCount() {
-        if (prescriptionDataBuilder_ == null) {
-          return prescriptionData_.size();
+      public int getDataCount() {
+        if (dataBuilder_ == null) {
+          return data_.size();
         } else {
-          return prescriptionDataBuilder_.getCount();
+          return dataBuilder_.getCount();
         }
       }
       /**
@@ -6530,13 +6530,13 @@ public final class OpenapiV1Class {
        * 药材信息列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
+       * <code>repeated .openapi.v1.PrescriptionData data = 2;</code>
        */
-      public openapiV1.OpenapiV1Class.PrescriptionData getPrescriptionData(int index) {
-        if (prescriptionDataBuilder_ == null) {
-          return prescriptionData_.get(index);
+      public openapiV1.OpenapiV1Class.PrescriptionData getData(int index) {
+        if (dataBuilder_ == null) {
+          return data_.get(index);
         } else {
-          return prescriptionDataBuilder_.getMessage(index);
+          return dataBuilder_.getMessage(index);
         }
       }
       /**
@@ -6544,19 +6544,19 @@ public final class OpenapiV1Class {
        * 药材信息列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
+       * <code>repeated .openapi.v1.PrescriptionData data = 2;</code>
        */
-      public Builder setPrescriptionData(
+      public Builder setData(
           int index, openapiV1.OpenapiV1Class.PrescriptionData value) {
-        if (prescriptionDataBuilder_ == null) {
+        if (dataBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensurePrescriptionDataIsMutable();
-          prescriptionData_.set(index, value);
+          ensureDataIsMutable();
+          data_.set(index, value);
           onChanged();
         } else {
-          prescriptionDataBuilder_.setMessage(index, value);
+          dataBuilder_.setMessage(index, value);
         }
         return this;
       }
@@ -6565,16 +6565,16 @@ public final class OpenapiV1Class {
        * 药材信息列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
+       * <code>repeated .openapi.v1.PrescriptionData data = 2;</code>
        */
-      public Builder setPrescriptionData(
+      public Builder setData(
           int index, openapiV1.OpenapiV1Class.PrescriptionData.Builder builderForValue) {
-        if (prescriptionDataBuilder_ == null) {
-          ensurePrescriptionDataIsMutable();
-          prescriptionData_.set(index, builderForValue.build());
+        if (dataBuilder_ == null) {
+          ensureDataIsMutable();
+          data_.set(index, builderForValue.build());
           onChanged();
         } else {
-          prescriptionDataBuilder_.setMessage(index, builderForValue.build());
+          dataBuilder_.setMessage(index, builderForValue.build());
         }
         return this;
       }
@@ -6583,18 +6583,18 @@ public final class OpenapiV1Class {
        * 药材信息列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
+       * <code>repeated .openapi.v1.PrescriptionData data = 2;</code>
        */
-      public Builder addPrescriptionData(openapiV1.OpenapiV1Class.PrescriptionData value) {
-        if (prescriptionDataBuilder_ == null) {
+      public Builder addData(openapiV1.OpenapiV1Class.PrescriptionData value) {
+        if (dataBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensurePrescriptionDataIsMutable();
-          prescriptionData_.add(value);
+          ensureDataIsMutable();
+          data_.add(value);
           onChanged();
         } else {
-          prescriptionDataBuilder_.addMessage(value);
+          dataBuilder_.addMessage(value);
         }
         return this;
       }
@@ -6603,19 +6603,19 @@ public final class OpenapiV1Class {
        * 药材信息列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
+       * <code>repeated .openapi.v1.PrescriptionData data = 2;</code>
        */
-      public Builder addPrescriptionData(
+      public Builder addData(
           int index, openapiV1.OpenapiV1Class.PrescriptionData value) {
-        if (prescriptionDataBuilder_ == null) {
+        if (dataBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensurePrescriptionDataIsMutable();
-          prescriptionData_.add(index, value);
+          ensureDataIsMutable();
+          data_.add(index, value);
           onChanged();
         } else {
-          prescriptionDataBuilder_.addMessage(index, value);
+          dataBuilder_.addMessage(index, value);
         }
         return this;
       }
@@ -6624,16 +6624,16 @@ public final class OpenapiV1Class {
        * 药材信息列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
+       * <code>repeated .openapi.v1.PrescriptionData data = 2;</code>
        */
-      public Builder addPrescriptionData(
+      public Builder addData(
           openapiV1.OpenapiV1Class.PrescriptionData.Builder builderForValue) {
-        if (prescriptionDataBuilder_ == null) {
-          ensurePrescriptionDataIsMutable();
-          prescriptionData_.add(builderForValue.build());
+        if (dataBuilder_ == null) {
+          ensureDataIsMutable();
+          data_.add(builderForValue.build());
           onChanged();
         } else {
-          prescriptionDataBuilder_.addMessage(builderForValue.build());
+          dataBuilder_.addMessage(builderForValue.build());
         }
         return this;
       }
@@ -6642,16 +6642,16 @@ public final class OpenapiV1Class {
        * 药材信息列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
+       * <code>repeated .openapi.v1.PrescriptionData data = 2;</code>
        */
-      public Builder addPrescriptionData(
+      public Builder addData(
           int index, openapiV1.OpenapiV1Class.PrescriptionData.Builder builderForValue) {
-        if (prescriptionDataBuilder_ == null) {
-          ensurePrescriptionDataIsMutable();
-          prescriptionData_.add(index, builderForValue.build());
+        if (dataBuilder_ == null) {
+          ensureDataIsMutable();
+          data_.add(index, builderForValue.build());
           onChanged();
         } else {
-          prescriptionDataBuilder_.addMessage(index, builderForValue.build());
+          dataBuilder_.addMessage(index, builderForValue.build());
         }
         return this;
       }
@@ -6660,17 +6660,17 @@ public final class OpenapiV1Class {
        * 药材信息列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
+       * <code>repeated .openapi.v1.PrescriptionData data = 2;</code>
        */
-      public Builder addAllPrescriptionData(
+      public Builder addAllData(
           java.lang.Iterable<? extends openapiV1.OpenapiV1Class.PrescriptionData> values) {
-        if (prescriptionDataBuilder_ == null) {
-          ensurePrescriptionDataIsMutable();
+        if (dataBuilder_ == null) {
+          ensureDataIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, prescriptionData_);
+              values, data_);
           onChanged();
         } else {
-          prescriptionDataBuilder_.addAllMessages(values);
+          dataBuilder_.addAllMessages(values);
         }
         return this;
       }
@@ -6679,15 +6679,15 @@ public final class OpenapiV1Class {
        * 药材信息列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
+       * <code>repeated .openapi.v1.PrescriptionData data = 2;</code>
        */
-      public Builder clearPrescriptionData() {
-        if (prescriptionDataBuilder_ == null) {
-          prescriptionData_ = java.util.Collections.emptyList();
+      public Builder clearData() {
+        if (dataBuilder_ == null) {
+          data_ = java.util.Collections.emptyList();
           bitField0_ = (bitField0_ & ~0x00000002);
           onChanged();
         } else {
-          prescriptionDataBuilder_.clear();
+          dataBuilder_.clear();
         }
         return this;
       }
@@ -6696,15 +6696,15 @@ public final class OpenapiV1Class {
        * 药材信息列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
+       * <code>repeated .openapi.v1.PrescriptionData data = 2;</code>
        */
-      public Builder removePrescriptionData(int index) {
-        if (prescriptionDataBuilder_ == null) {
-          ensurePrescriptionDataIsMutable();
-          prescriptionData_.remove(index);
+      public Builder removeData(int index) {
+        if (dataBuilder_ == null) {
+          ensureDataIsMutable();
+          data_.remove(index);
           onChanged();
         } else {
-          prescriptionDataBuilder_.remove(index);
+          dataBuilder_.remove(index);
         }
         return this;
       }
@@ -6713,24 +6713,24 @@ public final class OpenapiV1Class {
        * 药材信息列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
+       * <code>repeated .openapi.v1.PrescriptionData data = 2;</code>
        */
-      public openapiV1.OpenapiV1Class.PrescriptionData.Builder getPrescriptionDataBuilder(
+      public openapiV1.OpenapiV1Class.PrescriptionData.Builder getDataBuilder(
           int index) {
-        return getPrescriptionDataFieldBuilder().getBuilder(index);
+        return getDataFieldBuilder().getBuilder(index);
       }
       /**
        * <pre>
        * 药材信息列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
+       * <code>repeated .openapi.v1.PrescriptionData data = 2;</code>
        */
-      public openapiV1.OpenapiV1Class.PrescriptionDataOrBuilder getPrescriptionDataOrBuilder(
+      public openapiV1.OpenapiV1Class.PrescriptionDataOrBuilder getDataOrBuilder(
           int index) {
-        if (prescriptionDataBuilder_ == null) {
-          return prescriptionData_.get(index);  } else {
-          return prescriptionDataBuilder_.getMessageOrBuilder(index);
+        if (dataBuilder_ == null) {
+          return data_.get(index);  } else {
+          return dataBuilder_.getMessageOrBuilder(index);
         }
       }
       /**
@@ -6738,14 +6738,14 @@ public final class OpenapiV1Class {
        * 药材信息列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
+       * <code>repeated .openapi.v1.PrescriptionData data = 2;</code>
        */
       public java.util.List<? extends openapiV1.OpenapiV1Class.PrescriptionDataOrBuilder> 
-           getPrescriptionDataOrBuilderList() {
-        if (prescriptionDataBuilder_ != null) {
-          return prescriptionDataBuilder_.getMessageOrBuilderList();
+           getDataOrBuilderList() {
+        if (dataBuilder_ != null) {
+          return dataBuilder_.getMessageOrBuilderList();
         } else {
-          return java.util.Collections.unmodifiableList(prescriptionData_);
+          return java.util.Collections.unmodifiableList(data_);
         }
       }
       /**
@@ -6753,10 +6753,10 @@ public final class OpenapiV1Class {
        * 药材信息列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
+       * <code>repeated .openapi.v1.PrescriptionData data = 2;</code>
        */
-      public openapiV1.OpenapiV1Class.PrescriptionData.Builder addPrescriptionDataBuilder() {
-        return getPrescriptionDataFieldBuilder().addBuilder(
+      public openapiV1.OpenapiV1Class.PrescriptionData.Builder addDataBuilder() {
+        return getDataFieldBuilder().addBuilder(
             openapiV1.OpenapiV1Class.PrescriptionData.getDefaultInstance());
       }
       /**
@@ -6764,11 +6764,11 @@ public final class OpenapiV1Class {
        * 药材信息列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
+       * <code>repeated .openapi.v1.PrescriptionData data = 2;</code>
        */
-      public openapiV1.OpenapiV1Class.PrescriptionData.Builder addPrescriptionDataBuilder(
+      public openapiV1.OpenapiV1Class.PrescriptionData.Builder addDataBuilder(
           int index) {
-        return getPrescriptionDataFieldBuilder().addBuilder(
+        return getDataFieldBuilder().addBuilder(
             index, openapiV1.OpenapiV1Class.PrescriptionData.getDefaultInstance());
       }
       /**
@@ -6776,25 +6776,25 @@ public final class OpenapiV1Class {
        * 药材信息列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
+       * <code>repeated .openapi.v1.PrescriptionData data = 2;</code>
        */
       public java.util.List<openapiV1.OpenapiV1Class.PrescriptionData.Builder> 
-           getPrescriptionDataBuilderList() {
-        return getPrescriptionDataFieldBuilder().getBuilderList();
+           getDataBuilderList() {
+        return getDataFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
           openapiV1.OpenapiV1Class.PrescriptionData, openapiV1.OpenapiV1Class.PrescriptionData.Builder, openapiV1.OpenapiV1Class.PrescriptionDataOrBuilder> 
-          getPrescriptionDataFieldBuilder() {
-        if (prescriptionDataBuilder_ == null) {
-          prescriptionDataBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+          getDataFieldBuilder() {
+        if (dataBuilder_ == null) {
+          dataBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               openapiV1.OpenapiV1Class.PrescriptionData, openapiV1.OpenapiV1Class.PrescriptionData.Builder, openapiV1.OpenapiV1Class.PrescriptionDataOrBuilder>(
-                  prescriptionData_,
+                  data_,
                   ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
                   isClean());
-          prescriptionData_ = null;
+          data_ = null;
         }
-        return prescriptionDataBuilder_;
+        return dataBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -7990,135 +7990,134 @@ public final class OpenapiV1Class {
       " \003(\0132#.data.medical.InfraredMedicalRepor" +
       "t\"4\n InfraredMedicalReportPdfResponse\022\020\n" +
       "\010pdf_data\030\001 \001(\t\"*\n\013Temperature\022\014\n\004type\030\001" +
-      " \001(\t\022\r\n\005Value\030\002 \001(\t\"_\n\020PrescriptionList\022" +
-      "K\n\020prescriptionInfo\030\001 \003(\0132\034.openapi.v1.P" +
-      "rescriptionInfoR\023prescription_info_s\"^\n\020" +
-      "PrescriptionInfo\022\014\n\004name\030\001 \001(\t\022<\n\020prescr" +
-      "iptionData\030\002 \003(\0132\034.openapi.v1.Prescripti" +
-      "onDataR\004data\"N\n\020PrescriptionData\022\014\n\004code" +
-      "\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\014\n\004unit\030\003 \001(\t\022\020\n\010qu" +
-      "antity\030\004 \001(\0032\244%\n\007Openapi\022V\n\004Auth\022\027.opena" +
-      "pi.v1.AuthRequest\032\030.openapi.v1.AuthRespo" +
-      "nse\"\033\202\323\344\223\002\025\"\020/openapi/v1/auth:\001*\022\226\001\n\rPat" +
-      "ientCreate\0221.data.medical.CreateTMedical" +
-      "RecordUserInfoRequest\0322.data.medical.Cre" +
-      "ateTMedicalRecordUserInfoResponse\"\036\202\323\344\223\002" +
-      "\030\"\023/openapi/v1/patient:\001*\022\242\001\n\rPatientUpd" +
-      "ate\0221.data.medical.UpdateTMedicalRecordU" +
-      "serInfoRequest\0322.data.medical.UpdateTMed" +
-      "icalRecordUserInfoResponse\"*\202\323\344\223\002$\032\037/ope" +
-      "napi/v1/patient/{patientId}:\001*\022\213\001\n\nPatie" +
-      "ntGet\022..data.medical.GetTMedicalRecordUs" +
-      "erInfoRequest\032$.data.medical.TMedicalRec" +
-      "ordUserInfo\"\'\202\323\344\223\002!\022\037/openapi/v1/patient" +
-      "/{patientId}\022\215\001\n\013PatientList\0220.data.medi" +
-      "cal.QueryTMedicalRecordUserInfoRequest\032/" +
-      ".data.medical.ListMedicalRecordUserInfoR" +
-      "esponse\"\033\202\323\344\223\002\025\022\023/openapi/v1/patient\022\266\001\n" +
-      "\032PatientMedicalRecordCreate\0223.data.medic" +
-      "al.CreateTMedicalRecordOutpatientRequest" +
-      "\0324.data.medical.CreateTMedicalRecordOutp" +
-      "atientResponse\"-\202\323\344\223\002\'\"\"/openapi/v1/pati" +
-      "ent/medical/record:\001*\022\305\001\n\032PatientMedical" +
-      "RecordUpdate\0223.data.medical.UpdateTMedic" +
-      "alRecordOutpatientRequest\0324.data.medical" +
-      ".UpdateTMedicalRecordOutpatientResponse\"" +
-      "<\202\323\344\223\0026\0321/openapi/v1/patient/medical/rec" +
-      "ord/{outpatientId}:\001*\022\256\001\n\027PatientMedical" +
-      "RecordGet\0220.data.medical.GetTMedicalReco" +
-      "rdOutpatientRequest\032&.data.medical.TMedi" +
-      "calRecordOutpatient\"9\202\323\344\223\0023\0221/openapi/v1" +
-      "/patient/medical/record/{outpatientId}\022\255" +
-      "\001\n\030PatientMedicalRecordList\0222.data.medic" +
-      "al.QueryTMedicalRecordOutpatientRequest\032" +
-      "1.data.medical.ListMedicalRecordOutpatie" +
-      "ntResponse\"*\202\323\344\223\002$\022\"/openapi/v1/patient/" +
-      "medical/record\022\220\001\n\021MedicalRecordFile\022/.z" +
-      "eus.medical_record.UpdateMedicalRecordRe" +
-      "quest\032\026.google.protobuf.Empty\"2\202\323\344\223\002,\"\'/" +
-      "openapi/v1/patient/medical/record/file:\001" +
-      "*\022\250\001\n\026CheckTypeFromMechanism\0223.apollo.me" +
-      "chanism_config.MechanismConfigListReques" +
-      "t\0324.apollo.mechanism_config.MechanismCon" +
-      "figListResponse\"#\202\323\344\223\002\035\022\033/openapi/v1/che" +
-      "ck/mechanism\022\205\001\n\030CheckReportFromMechanis" +
-      "m\022 .apollo.report.MechanismCheckReq\032\033.ap" +
-      "ollo.report.ListResponse\"*\202\323\344\223\002$\022\"/opena" +
-      "pi/v1/check/mechanism/report\022\227\001\n\022CreateP" +
-      "atientCheck\0220.data.medical.CreateTMedica" +
-      "lRecordInspectRequest\0321.data.medical.Cre" +
-      "ateTMedicalRecordInspectResponse\"\034\202\323\344\223\002\026" +
-      "\"\021/openapi/v1/check:\001*\022s\n\022CancelPatientC" +
-      "heck\022\034.device.CheckIdStatusRequest\032\035.dev" +
-      "ice.CheckIdStatusResponse\" \202\323\344\223\002\032\022\030/open" +
-      "api/v1/check/cancel\022Z\n\tCheckInfo\022\026.devic" +
-      "e.CheckIdRequest\032\025.device.CheckRecordVo\"" +
-      "\036\202\323\344\223\002\030\022\026/openapi/v1/check/info\022u\n\tCheck" +
-      "List\022\".device.ClinicCheckQueryDtoRequest" +
-      "\032#.device.CheckInfoListVoPageResponse\"\037\202" +
-      "\323\344\223\002\031\022\027/openapi/v1/check/query\022\203\001\n\007GetLi" +
-      "st\022\034.data.medical.GetListRequest\032\035.data." +
-      "medical.GetListResponse\";\202\323\344\223\0025\0223/openap" +
-      "i/v1/infrared/medical/report/list/{check" +
-      "_id}\022\216\001\n\rInfraredImage\022&.data.medical.Ge" +
-      "tTInfraredCheckRequest\032\'.data.medical.Li" +
-      "stInfraredCheckResponse\",\202\323\344\223\002&\022$/openap" +
-      "i/v1/infrared/check/{checkId}\022q\n\016GetTAlg" +
-      "oRecord\022#.data.medical.GetTAlgoRecordReq" +
-      "uest\032\031.data.medical.TAlgoRecord\"\037\202\323\344\223\002\031\022" +
-      "\027/openapi/v1/algo/record\022\303\001\n(GetInfrared" +
-      "DetectionReportByOutpatientNo\022/.apollo.m" +
-      "edical_record.GetByOutpatientNoRequest\032\'" +
-      ".openapi.v1.InfraredDetectionReportList\"" +
-      "=\202\323\344\223\0027\0225/openapi/v1/infrared/detection/" +
-      "report/{outpatient_no}\022\205\001\n\032GetTAlgoRecor" +
-      "dPrescription\022#.data.medical.GetTAlgoRec" +
-      "ordRequest\032\034.openapi.v1.PrescriptionList" +
-      "\"$\202\323\344\223\002\036\022\034/openapi/v1/algorithm/record\022\247" +
-      "\001\n\034ExternalTreatmentPlanTypeGet\022\026.google" +
-      ".protobuf.Empty\032=.apollo.external_treatm" +
-      "ent_plan.ExternalTreatmentPlanTypeResp\"0" +
-      "\202\323\344\223\002*\022(/openapi/v1/external_treatment_p" +
-      "lan/type\022\322\001\n\036ExternalTreatmentPlanMechan" +
-      "ism\022;.apollo.external_treatment_medical_" +
-      "advice.SearchPlanRequest\032<.apollo.extern" +
-      "al_treatment_medical_advice.SearchPlanRe" +
-      "sponse\"5\202\323\344\223\002/\022-/openapi/v1/external_tre" +
-      "atment_plan/mechanism\022\260\001\n\031ExternalTreatm" +
-      "entPlanList\022/.apollo.external_treatment_" +
-      "plan.ListPlanRequest\0320.apollo.external_t" +
-      "reatment_plan.ListPlanResponse\"0\202\323\344\223\002*\022(" +
-      "/openapi/v1/external_treatment_plan/list" +
-      "\022\275\001\n\031ExternalTreatmentPlanInfo\022<.apollo." +
-      "external_treatment_plan.ExternalTreatmen" +
-      "tPlanInfoReq\0320.apollo.external_treatment" +
-      "_plan.ListPlanResponse\"0\202\323\344\223\002*\022(/openapi" +
-      "/v1/external_treatment_plan/info\022\273\001\n\033Ext" +
-      "ernalTreatmentPlanCreate\0225.apollo.extern" +
-      "al_treatment_plan.ExternalTreatmentPlan\032" +
-      "5.apollo.external_treatment_plan.Externa" +
-      "lTreatmentPlan\".\202\323\344\223\002(\"#/openapi/v1/exte" +
-      "rnal_treatment_plan:\001*\022\260\001\n\033ExternalTreat" +
-      "mentPlanCancel\022>.apollo.external_treatme" +
-      "nt_plan.ExternalTreatmentPlanCancelReq\032\026" +
-      ".google.protobuf.Empty\"9\202\323\344\223\0023\0321/openapi" +
-      "/v1/external_treatment_plan/cancel/{code" +
-      "}\022\326\001\n\037ExternalTreatmentExecPlanCreate\0227." +
-      "apollo.external_treatment_execution_plan" +
-      ".CreateRequest\032@.apollo.external_treatme" +
-      "nt_execution_plan.ExternalTreatmentOrder" +
-      "\"8\202\323\344\223\0022\"-/openapi/v1/external_treatment" +
-      "_execution_plan:\001*\022\236\001\n\033InfraredMedicalRe" +
-      "portDetail\022\036.data.medical.GetDetailReque" +
-      "st\032\037.data.medical.GetDetailResponse\">\202\323\344" +
-      "\223\0028\0226/openapi/v1/infrared_medical_report" +
-      "/detail/{report_id}\022\245\001\n\030InfraredMedicalR" +
-      "eportPdf\022\036.data.medical.GetDetailRequest" +
-      "\032,.openapi.v1.InfraredMedicalReportPdfRe" +
-      "sponse\";\202\323\344\223\0025\0223/openapi/v1/infrared_med" +
-      "ical_report/pdf/{report_id}BI\n\topenapiV1" +
-      "B\016OpenapiV1ClassZ,gitlab.yzygs.com/physi" +
-      "cian/idl/go/openapi/v1b\006proto3"
+      " \001(\t\022\r\n\005Value\030\002 \001(\t\"M\n\020PrescriptionList\022" +
+      "9\n\023prescription_info_s\030\001 \003(\0132\034.openapi.v" +
+      "1.PrescriptionInfo\"L\n\020PrescriptionInfo\022\014" +
+      "\n\004name\030\001 \001(\t\022*\n\004data\030\002 \003(\0132\034.openapi.v1." +
+      "PrescriptionData\"N\n\020PrescriptionData\022\014\n\004" +
+      "code\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\014\n\004unit\030\003 \001(\t\022\020" +
+      "\n\010quantity\030\004 \001(\0032\244%\n\007Openapi\022V\n\004Auth\022\027.o" +
+      "penapi.v1.AuthRequest\032\030.openapi.v1.AuthR" +
+      "esponse\"\033\202\323\344\223\002\025\"\020/openapi/v1/auth:\001*\022\226\001\n" +
+      "\rPatientCreate\0221.data.medical.CreateTMed" +
+      "icalRecordUserInfoRequest\0322.data.medical" +
+      ".CreateTMedicalRecordUserInfoResponse\"\036\202" +
+      "\323\344\223\002\030\"\023/openapi/v1/patient:\001*\022\242\001\n\rPatien" +
+      "tUpdate\0221.data.medical.UpdateTMedicalRec" +
+      "ordUserInfoRequest\0322.data.medical.Update" +
+      "TMedicalRecordUserInfoResponse\"*\202\323\344\223\002$\032\037" +
+      "/openapi/v1/patient/{patientId}:\001*\022\213\001\n\nP" +
+      "atientGet\022..data.medical.GetTMedicalReco" +
+      "rdUserInfoRequest\032$.data.medical.TMedica" +
+      "lRecordUserInfo\"\'\202\323\344\223\002!\022\037/openapi/v1/pat" +
+      "ient/{patientId}\022\215\001\n\013PatientList\0220.data." +
+      "medical.QueryTMedicalRecordUserInfoReque" +
+      "st\032/.data.medical.ListMedicalRecordUserI" +
+      "nfoResponse\"\033\202\323\344\223\002\025\022\023/openapi/v1/patient" +
+      "\022\266\001\n\032PatientMedicalRecordCreate\0223.data.m" +
+      "edical.CreateTMedicalRecordOutpatientReq" +
+      "uest\0324.data.medical.CreateTMedicalRecord" +
+      "OutpatientResponse\"-\202\323\344\223\002\'\"\"/openapi/v1/" +
+      "patient/medical/record:\001*\022\305\001\n\032PatientMed" +
+      "icalRecordUpdate\0223.data.medical.UpdateTM" +
+      "edicalRecordOutpatientRequest\0324.data.med" +
+      "ical.UpdateTMedicalRecordOutpatientRespo" +
+      "nse\"<\202\323\344\223\0026\0321/openapi/v1/patient/medical" +
+      "/record/{outpatientId}:\001*\022\256\001\n\027PatientMed" +
+      "icalRecordGet\0220.data.medical.GetTMedical" +
+      "RecordOutpatientRequest\032&.data.medical.T" +
+      "MedicalRecordOutpatient\"9\202\323\344\223\0023\0221/openap" +
+      "i/v1/patient/medical/record/{outpatientI" +
+      "d}\022\255\001\n\030PatientMedicalRecordList\0222.data.m" +
+      "edical.QueryTMedicalRecordOutpatientRequ" +
+      "est\0321.data.medical.ListMedicalRecordOutp" +
+      "atientResponse\"*\202\323\344\223\002$\022\"/openapi/v1/pati" +
+      "ent/medical/record\022\220\001\n\021MedicalRecordFile" +
+      "\022/.zeus.medical_record.UpdateMedicalReco" +
+      "rdRequest\032\026.google.protobuf.Empty\"2\202\323\344\223\002" +
+      ",\"\'/openapi/v1/patient/medical/record/fi" +
+      "le:\001*\022\250\001\n\026CheckTypeFromMechanism\0223.apoll" +
+      "o.mechanism_config.MechanismConfigListRe" +
+      "quest\0324.apollo.mechanism_config.Mechanis" +
+      "mConfigListResponse\"#\202\323\344\223\002\035\022\033/openapi/v1" +
+      "/check/mechanism\022\205\001\n\030CheckReportFromMech" +
+      "anism\022 .apollo.report.MechanismCheckReq\032" +
+      "\033.apollo.report.ListResponse\"*\202\323\344\223\002$\022\"/o" +
+      "penapi/v1/check/mechanism/report\022\227\001\n\022Cre" +
+      "atePatientCheck\0220.data.medical.CreateTMe" +
+      "dicalRecordInspectRequest\0321.data.medical" +
+      ".CreateTMedicalRecordInspectResponse\"\034\202\323" +
+      "\344\223\002\026\"\021/openapi/v1/check:\001*\022s\n\022CancelPati" +
+      "entCheck\022\034.device.CheckIdStatusRequest\032\035" +
+      ".device.CheckIdStatusResponse\" \202\323\344\223\002\032\022\030/" +
+      "openapi/v1/check/cancel\022Z\n\tCheckInfo\022\026.d" +
+      "evice.CheckIdRequest\032\025.device.CheckRecor" +
+      "dVo\"\036\202\323\344\223\002\030\022\026/openapi/v1/check/info\022u\n\tC" +
+      "heckList\022\".device.ClinicCheckQueryDtoReq" +
+      "uest\032#.device.CheckInfoListVoPageRespons" +
+      "e\"\037\202\323\344\223\002\031\022\027/openapi/v1/check/query\022\203\001\n\007G" +
+      "etList\022\034.data.medical.GetListRequest\032\035.d" +
+      "ata.medical.GetListResponse\";\202\323\344\223\0025\0223/op" +
+      "enapi/v1/infrared/medical/report/list/{c" +
+      "heck_id}\022\216\001\n\rInfraredImage\022&.data.medica" +
+      "l.GetTInfraredCheckRequest\032\'.data.medica" +
+      "l.ListInfraredCheckResponse\",\202\323\344\223\002&\022$/op" +
+      "enapi/v1/infrared/check/{checkId}\022q\n\016Get" +
+      "TAlgoRecord\022#.data.medical.GetTAlgoRecor" +
+      "dRequest\032\031.data.medical.TAlgoRecord\"\037\202\323\344" +
+      "\223\002\031\022\027/openapi/v1/algo/record\022\303\001\n(GetInfr" +
+      "aredDetectionReportByOutpatientNo\022/.apol" +
+      "lo.medical_record.GetByOutpatientNoReque" +
+      "st\032\'.openapi.v1.InfraredDetectionReportL" +
+      "ist\"=\202\323\344\223\0027\0225/openapi/v1/infrared/detect" +
+      "ion/report/{outpatient_no}\022\205\001\n\032GetTAlgoR" +
+      "ecordPrescription\022#.data.medical.GetTAlg" +
+      "oRecordRequest\032\034.openapi.v1.Prescription" +
+      "List\"$\202\323\344\223\002\036\022\034/openapi/v1/algorithm/reco" +
+      "rd\022\247\001\n\034ExternalTreatmentPlanTypeGet\022\026.go" +
+      "ogle.protobuf.Empty\032=.apollo.external_tr" +
+      "eatment_plan.ExternalTreatmentPlanTypeRe" +
+      "sp\"0\202\323\344\223\002*\022(/openapi/v1/external_treatme" +
+      "nt_plan/type\022\322\001\n\036ExternalTreatmentPlanMe" +
+      "chanism\022;.apollo.external_treatment_medi" +
+      "cal_advice.SearchPlanRequest\032<.apollo.ex" +
+      "ternal_treatment_medical_advice.SearchPl" +
+      "anResponse\"5\202\323\344\223\002/\022-/openapi/v1/external" +
+      "_treatment_plan/mechanism\022\260\001\n\031ExternalTr" +
+      "eatmentPlanList\022/.apollo.external_treatm" +
+      "ent_plan.ListPlanRequest\0320.apollo.extern" +
+      "al_treatment_plan.ListPlanResponse\"0\202\323\344\223" +
+      "\002*\022(/openapi/v1/external_treatment_plan/" +
+      "list\022\275\001\n\031ExternalTreatmentPlanInfo\022<.apo" +
+      "llo.external_treatment_plan.ExternalTrea" +
+      "tmentPlanInfoReq\0320.apollo.external_treat" +
+      "ment_plan.ListPlanResponse\"0\202\323\344\223\002*\022(/ope" +
+      "napi/v1/external_treatment_plan/info\022\273\001\n" +
+      "\033ExternalTreatmentPlanCreate\0225.apollo.ex" +
+      "ternal_treatment_plan.ExternalTreatmentP" +
+      "lan\0325.apollo.external_treatment_plan.Ext" +
+      "ernalTreatmentPlan\".\202\323\344\223\002(\"#/openapi/v1/" +
+      "external_treatment_plan:\001*\022\260\001\n\033ExternalT" +
+      "reatmentPlanCancel\022>.apollo.external_tre" +
+      "atment_plan.ExternalTreatmentPlanCancelR" +
+      "eq\032\026.google.protobuf.Empty\"9\202\323\344\223\0023\0321/ope" +
+      "napi/v1/external_treatment_plan/cancel/{" +
+      "code}\022\326\001\n\037ExternalTreatmentExecPlanCreat" +
+      "e\0227.apollo.external_treatment_execution_" +
+      "plan.CreateRequest\032@.apollo.external_tre" +
+      "atment_execution_plan.ExternalTreatmentO" +
+      "rder\"8\202\323\344\223\0022\"-/openapi/v1/external_treat" +
+      "ment_execution_plan:\001*\022\236\001\n\033InfraredMedic" +
+      "alReportDetail\022\036.data.medical.GetDetailR" +
+      "equest\032\037.data.medical.GetDetailResponse\"" +
+      ">\202\323\344\223\0028\0226/openapi/v1/infrared_medical_re" +
+      "port/detail/{report_id}\022\245\001\n\030InfraredMedi" +
+      "calReportPdf\022\036.data.medical.GetDetailReq" +
+      "uest\032,.openapi.v1.InfraredMedicalReportP" +
+      "dfResponse\";\202\323\344\223\0025\0223/openapi/v1/infrared" +
+      "_medical_report/pdf/{report_id}BI\n\topena" +
+      "piV1B\016OpenapiV1ClassZ,gitlab.yzygs.com/p" +
+      "hysician/idl/go/openapi/v1b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -8181,13 +8180,13 @@ public final class OpenapiV1Class {
     internal_static_openapi_v1_PrescriptionList_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_openapi_v1_PrescriptionList_descriptor,
-        new java.lang.String[] { "PrescriptionInfo", });
+        new java.lang.String[] { "PrescriptionInfoS", });
     internal_static_openapi_v1_PrescriptionInfo_descriptor =
       getDescriptor().getMessageTypes().get(7);
     internal_static_openapi_v1_PrescriptionInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_openapi_v1_PrescriptionInfo_descriptor,
-        new java.lang.String[] { "Name", "PrescriptionData", });
+        new java.lang.String[] { "Name", "Data", });
     internal_static_openapi_v1_PrescriptionData_descriptor =
       getDescriptor().getMessageTypes().get(8);
     internal_static_openapi_v1_PrescriptionData_fieldAccessorTable = new

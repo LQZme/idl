@@ -5635,7 +5635,7 @@
           "type": "string",
           "title": "方剂名称"
         },
-        "prescriptionData": {
+        "data": {
           "type": "array",
           "items": {
             "type": "object",
@@ -5648,7 +5648,7 @@
     "v1PrescriptionList": {
       "type": "object",
       "properties": {
-        "prescriptionInfo": {
+        "prescription_info_s": {
           "type": "array",
           "items": {
             "type": "object",
