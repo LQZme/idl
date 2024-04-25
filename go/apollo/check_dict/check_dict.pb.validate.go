@@ -73,6 +73,10 @@ func (m *CheckDict) validate(all bool) error {
 
 	// no validation rules for OperationTime
 
+	// no validation rules for InspectionTypeCode
+
+	// no validation rules for InspectionTypeName
+
 	if len(errors) > 0 {
 		return CheckDictMultiError(errors)
 	}

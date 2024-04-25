@@ -153,6 +153,46 @@ public final class CheckDictClass {
      */
     com.google.protobuf.ByteString
         getOperationTimeBytes();
+
+    /**
+     * <pre>
+     * 检查类型编码
+     * </pre>
+     *
+     * <code>string inspection_type_code = 9;</code>
+     * @return The inspectionTypeCode.
+     */
+    java.lang.String getInspectionTypeCode();
+    /**
+     * <pre>
+     * 检查类型编码
+     * </pre>
+     *
+     * <code>string inspection_type_code = 9;</code>
+     * @return The bytes for inspectionTypeCode.
+     */
+    com.google.protobuf.ByteString
+        getInspectionTypeCodeBytes();
+
+    /**
+     * <pre>
+     * 检查类型名称
+     * </pre>
+     *
+     * <code>string inspection_type_name = 10;</code>
+     * @return The inspectionTypeName.
+     */
+    java.lang.String getInspectionTypeName();
+    /**
+     * <pre>
+     * 检查类型名称
+     * </pre>
+     *
+     * <code>string inspection_type_name = 10;</code>
+     * @return The bytes for inspectionTypeName.
+     */
+    com.google.protobuf.ByteString
+        getInspectionTypeNameBytes();
   }
   /**
    * Protobuf type {@code apollo.check_dict.CheckDict}
@@ -173,6 +213,8 @@ public final class CheckDictClass {
       operator_ = "";
       surveyCodes_ = "";
       operationTime_ = "";
+      inspectionTypeCode_ = "";
+      inspectionTypeName_ = "";
     }
 
     @java.lang.Override
@@ -503,6 +545,100 @@ public final class CheckDictClass {
       }
     }
 
+    public static final int INSPECTION_TYPE_CODE_FIELD_NUMBER = 9;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object inspectionTypeCode_ = "";
+    /**
+     * <pre>
+     * 检查类型编码
+     * </pre>
+     *
+     * <code>string inspection_type_code = 9;</code>
+     * @return The inspectionTypeCode.
+     */
+    @java.lang.Override
+    public java.lang.String getInspectionTypeCode() {
+      java.lang.Object ref = inspectionTypeCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        inspectionTypeCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 检查类型编码
+     * </pre>
+     *
+     * <code>string inspection_type_code = 9;</code>
+     * @return The bytes for inspectionTypeCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getInspectionTypeCodeBytes() {
+      java.lang.Object ref = inspectionTypeCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        inspectionTypeCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int INSPECTION_TYPE_NAME_FIELD_NUMBER = 10;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object inspectionTypeName_ = "";
+    /**
+     * <pre>
+     * 检查类型名称
+     * </pre>
+     *
+     * <code>string inspection_type_name = 10;</code>
+     * @return The inspectionTypeName.
+     */
+    @java.lang.Override
+    public java.lang.String getInspectionTypeName() {
+      java.lang.Object ref = inspectionTypeName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        inspectionTypeName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 检查类型名称
+     * </pre>
+     *
+     * <code>string inspection_type_name = 10;</code>
+     * @return The bytes for inspectionTypeName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getInspectionTypeNameBytes() {
+      java.lang.Object ref = inspectionTypeName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        inspectionTypeName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -541,6 +677,12 @@ public final class CheckDictClass {
       if (id_ != 0L) {
         output.writeInt64(8, id_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(inspectionTypeCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, inspectionTypeCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(inspectionTypeName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, inspectionTypeName_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -576,6 +718,12 @@ public final class CheckDictClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(8, id_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(inspectionTypeCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, inspectionTypeCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(inspectionTypeName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, inspectionTypeName_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -607,6 +755,10 @@ public final class CheckDictClass {
           .equals(other.getSurveyCodes())) return false;
       if (!getOperationTime()
           .equals(other.getOperationTime())) return false;
+      if (!getInspectionTypeCode()
+          .equals(other.getInspectionTypeCode())) return false;
+      if (!getInspectionTypeName()
+          .equals(other.getInspectionTypeName())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -636,6 +788,10 @@ public final class CheckDictClass {
       hash = (53 * hash) + getSurveyCodes().hashCode();
       hash = (37 * hash) + OPERATION_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getOperationTime().hashCode();
+      hash = (37 * hash) + INSPECTION_TYPE_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getInspectionTypeCode().hashCode();
+      hash = (37 * hash) + INSPECTION_TYPE_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getInspectionTypeName().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -775,6 +931,8 @@ public final class CheckDictClass {
         operator_ = "";
         surveyCodes_ = "";
         operationTime_ = "";
+        inspectionTypeCode_ = "";
+        inspectionTypeName_ = "";
         return this;
       }
 
@@ -831,6 +989,12 @@ public final class CheckDictClass {
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
           result.operationTime_ = operationTime_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.inspectionTypeCode_ = inspectionTypeCode_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.inspectionTypeName_ = inspectionTypeName_;
         }
       }
 
@@ -914,6 +1078,16 @@ public final class CheckDictClass {
           bitField0_ |= 0x00000080;
           onChanged();
         }
+        if (!other.getInspectionTypeCode().isEmpty()) {
+          inspectionTypeCode_ = other.inspectionTypeCode_;
+          bitField0_ |= 0x00000100;
+          onChanged();
+        }
+        if (!other.getInspectionTypeName().isEmpty()) {
+          inspectionTypeName_ = other.inspectionTypeName_;
+          bitField0_ |= 0x00000200;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -980,6 +1154,16 @@ public final class CheckDictClass {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 64
+              case 74: {
+                inspectionTypeCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 74
+              case 82: {
+                inspectionTypeName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1621,6 +1805,190 @@ public final class CheckDictClass {
         checkByteStringIsUtf8(value);
         operationTime_ = value;
         bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object inspectionTypeCode_ = "";
+      /**
+       * <pre>
+       * 检查类型编码
+       * </pre>
+       *
+       * <code>string inspection_type_code = 9;</code>
+       * @return The inspectionTypeCode.
+       */
+      public java.lang.String getInspectionTypeCode() {
+        java.lang.Object ref = inspectionTypeCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          inspectionTypeCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 检查类型编码
+       * </pre>
+       *
+       * <code>string inspection_type_code = 9;</code>
+       * @return The bytes for inspectionTypeCode.
+       */
+      public com.google.protobuf.ByteString
+          getInspectionTypeCodeBytes() {
+        java.lang.Object ref = inspectionTypeCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          inspectionTypeCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 检查类型编码
+       * </pre>
+       *
+       * <code>string inspection_type_code = 9;</code>
+       * @param value The inspectionTypeCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setInspectionTypeCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        inspectionTypeCode_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 检查类型编码
+       * </pre>
+       *
+       * <code>string inspection_type_code = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearInspectionTypeCode() {
+        inspectionTypeCode_ = getDefaultInstance().getInspectionTypeCode();
+        bitField0_ = (bitField0_ & ~0x00000100);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 检查类型编码
+       * </pre>
+       *
+       * <code>string inspection_type_code = 9;</code>
+       * @param value The bytes for inspectionTypeCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setInspectionTypeCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        inspectionTypeCode_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object inspectionTypeName_ = "";
+      /**
+       * <pre>
+       * 检查类型名称
+       * </pre>
+       *
+       * <code>string inspection_type_name = 10;</code>
+       * @return The inspectionTypeName.
+       */
+      public java.lang.String getInspectionTypeName() {
+        java.lang.Object ref = inspectionTypeName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          inspectionTypeName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 检查类型名称
+       * </pre>
+       *
+       * <code>string inspection_type_name = 10;</code>
+       * @return The bytes for inspectionTypeName.
+       */
+      public com.google.protobuf.ByteString
+          getInspectionTypeNameBytes() {
+        java.lang.Object ref = inspectionTypeName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          inspectionTypeName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 检查类型名称
+       * </pre>
+       *
+       * <code>string inspection_type_name = 10;</code>
+       * @param value The inspectionTypeName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setInspectionTypeName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        inspectionTypeName_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 检查类型名称
+       * </pre>
+       *
+       * <code>string inspection_type_name = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearInspectionTypeName() {
+        inspectionTypeName_ = getDefaultInstance().getInspectionTypeName();
+        bitField0_ = (bitField0_ & ~0x00000200);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 检查类型名称
+       * </pre>
+       *
+       * <code>string inspection_type_name = 10;</code>
+       * @param value The bytes for inspectionTypeName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setInspectionTypeNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        inspectionTypeName_ = value;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -12762,58 +13130,59 @@ public final class CheckDictClass {
     java.lang.String[] descriptorData = {
       "\n\"apollo/check_dict/check_dict.proto\022\021ap" +
       "ollo.check_dict\032\034google/api/annotations." +
-      "proto\032\033google/protobuf/empty.proto\"\237\001\n\tC" +
+      "proto\032\033google/protobuf/empty.proto\"\333\001\n\tC" +
       "heckDict\022\n\n\002id\030\010 \001(\003\022\022\n\ncheck_code\030\001 \001(\t" +
       "\022\016\n\006enable\030\002 \001(\003\022\022\n\ncheck_name\030\003 \001(\t\022\016\n\006" +
       "remark\030\004 \001(\t\022\020\n\010operator\030\005 \001(\t\022\024\n\014survey" +
-      "_codes\030\007 \001(\t\022\026\n\016operation_time\030\006 \001(\t\"\303\001\n" +
-      "\rCheckDictList\022\n\n\002id\030\010 \001(\003\022\022\n\ncheck_code" +
-      "\030\001 \001(\t\022\016\n\006enable\030\002 \001(\003\022\022\n\ncheck_name\030\003 \001" +
-      "(\t\022\016\n\006remark\030\004 \001(\t\022\020\n\010operator\030\005 \001(\t\022\024\n\014" +
-      "survey_codes\030\007 \001(\t\022\026\n\016operation_time\030\006 \001" +
-      "(\t\022\036\n\026relation_body_position\030\t \001(\t\"\253\001\n\025C" +
-      "heckDictInfoResponse\022\n\n\002id\030\010 \001(\003\022\022\n\nchec" +
-      "k_code\030\001 \001(\t\022\016\n\006enable\030\002 \001(\003\022\022\n\ncheck_na" +
-      "me\030\003 \001(\t\022\016\n\006remark\030\004 \001(\t\022\020\n\010operator\030\005 \001" +
-      "(\t\022\024\n\014survey_codes\030\007 \003(\t\022\026\n\016operation_ti" +
-      "me\030\006 \001(\t\"x\n\026CheckDictCreateRequest\022\022\n\nch" +
-      "eck_name\030\001 \001(\t\022\022\n\ncheck_code\030\002 \001(\t\022\016\n\006re" +
-      "mark\030\003 \001(\t\022\020\n\010operator\030\004 \001(\t\022\024\n\014survey_c" +
-      "odes\030\005 \003(\t\"\204\001\n\026CheckDictUpdateRequest\022\022\n" +
-      "\ncheck_name\030\001 \001(\t\022\022\n\ncheck_code\030\002 \001(\t\022\016\n" +
-      "\006remark\030\003 \001(\t\022\020\n\010operator\030\004 \001(\t\022\024\n\014surve" +
-      "y_codes\030\005 \003(\t\022\n\n\002id\030\006 \001(\003\"N\n\026CheckDictSt" +
-      "atusRequest\022\022\n\ncheck_code\030\001 \001(\t\022\016\n\006statu" +
-      "s\030\002 \001(\003\022\020\n\010operator\030\003 \001(\t\"i\n\020CheckDictRe" +
-      "quest\022\014\n\004page\030\001 \001(\003\022\021\n\tpage_size\030\002 \001(\003\022\022" +
-      "\n\ncheck_name\030\003 \001(\t\022\020\n\010operator\030\004 \001(\t\022\016\n\006" +
-      "enable\030\005 \001(\003\"W\n\025CheckDictListResponse\022\r\n" +
-      "\005total\030\001 \001(\003\022/\n\005items\030\002 \003(\0132 .apollo.che" +
-      "ck_dict.CheckDictList\"#\n\rDeleteRequest\022\022" +
-      "\n\ncheck_code\030\001 \001(\t\"*\n\024CheckDictInfoReque" +
-      "st\022\022\n\ncheck_code\030\001 \001(\t\"T\n\031MechanismCheck" +
-      "DictRequest\022\014\n\004page\030\001 \001(\003\022\021\n\tpage_size\030\002" +
-      " \001(\003\022\026\n\016mechanism_code\030\003 \001(\t2\256\005\n\020CheckDi" +
-      "ctService\022m\n\004List\022#.apollo.check_dict.Ch" +
-      "eckDictRequest\032(.apollo.check_dict.Check" +
-      "DictListResponse\"\026\202\323\344\223\002\020\022\016/v1/check_dict" +
-      "\022q\n\004Info\022\'.apollo.check_dict.CheckDictIn" +
-      "foRequest\032(.apollo.check_dict.CheckDictI" +
-      "nfoResponse\"\026\202\323\344\223\002\020\022\016/v1/check_info\022y\n\014C" +
-      "hangeStatus\022).apollo.check_dict.CheckDic" +
-      "tStatusRequest\032\026.google.protobuf.Empty\"&" +
-      "\202\323\344\223\002 \032\033/v1/check_dict/{check_code}:\001*\022l" +
-      "\n\006Create\022).apollo.check_dict.CheckDictCr" +
-      "eateRequest\032\034.apollo.check_dict.CheckDic" +
-      "t\"\031\202\323\344\223\002\023\"\016/v1/check_dict:\001*\022f\n\006Update\022)" +
-      ".apollo.check_dict.CheckDictUpdateReques" +
-      "t\032\026.google.protobuf.Empty\"\031\202\323\344\223\002\023\032\016/v1/c" +
-      "heck_dict:\001*\022g\n\006Delete\022 .apollo.check_di" +
-      "ct.DeleteRequest\032\026.google.protobuf.Empty" +
-      "\"#\202\323\344\223\002\035*\033/v1/check_dict/{check_code}BX\n" +
-      "\021apollo.check_dictB\016CheckDictClassZ3gitl" +
-      "ab.yzygs.com/physician/idl/go/apollo/che" +
-      "ck_dictb\006proto3"
+      "_codes\030\007 \001(\t\022\026\n\016operation_time\030\006 \001(\t\022\034\n\024" +
+      "inspection_type_code\030\t \001(\t\022\034\n\024inspection" +
+      "_type_name\030\n \001(\t\"\303\001\n\rCheckDictList\022\n\n\002id" +
+      "\030\010 \001(\003\022\022\n\ncheck_code\030\001 \001(\t\022\016\n\006enable\030\002 \001" +
+      "(\003\022\022\n\ncheck_name\030\003 \001(\t\022\016\n\006remark\030\004 \001(\t\022\020" +
+      "\n\010operator\030\005 \001(\t\022\024\n\014survey_codes\030\007 \001(\t\022\026" +
+      "\n\016operation_time\030\006 \001(\t\022\036\n\026relation_body_" +
+      "position\030\t \001(\t\"\253\001\n\025CheckDictInfoResponse" +
+      "\022\n\n\002id\030\010 \001(\003\022\022\n\ncheck_code\030\001 \001(\t\022\016\n\006enab" +
+      "le\030\002 \001(\003\022\022\n\ncheck_name\030\003 \001(\t\022\016\n\006remark\030\004" +
+      " \001(\t\022\020\n\010operator\030\005 \001(\t\022\024\n\014survey_codes\030\007" +
+      " \003(\t\022\026\n\016operation_time\030\006 \001(\t\"x\n\026CheckDic" +
+      "tCreateRequest\022\022\n\ncheck_name\030\001 \001(\t\022\022\n\nch" +
+      "eck_code\030\002 \001(\t\022\016\n\006remark\030\003 \001(\t\022\020\n\010operat" +
+      "or\030\004 \001(\t\022\024\n\014survey_codes\030\005 \003(\t\"\204\001\n\026Check" +
+      "DictUpdateRequest\022\022\n\ncheck_name\030\001 \001(\t\022\022\n" +
+      "\ncheck_code\030\002 \001(\t\022\016\n\006remark\030\003 \001(\t\022\020\n\010ope" +
+      "rator\030\004 \001(\t\022\024\n\014survey_codes\030\005 \003(\t\022\n\n\002id\030" +
+      "\006 \001(\003\"N\n\026CheckDictStatusRequest\022\022\n\ncheck" +
+      "_code\030\001 \001(\t\022\016\n\006status\030\002 \001(\003\022\020\n\010operator\030" +
+      "\003 \001(\t\"i\n\020CheckDictRequest\022\014\n\004page\030\001 \001(\003\022" +
+      "\021\n\tpage_size\030\002 \001(\003\022\022\n\ncheck_name\030\003 \001(\t\022\020" +
+      "\n\010operator\030\004 \001(\t\022\016\n\006enable\030\005 \001(\003\"W\n\025Chec" +
+      "kDictListResponse\022\r\n\005total\030\001 \001(\003\022/\n\005item" +
+      "s\030\002 \003(\0132 .apollo.check_dict.CheckDictLis" +
+      "t\"#\n\rDeleteRequest\022\022\n\ncheck_code\030\001 \001(\t\"*" +
+      "\n\024CheckDictInfoRequest\022\022\n\ncheck_code\030\001 \001" +
+      "(\t\"T\n\031MechanismCheckDictRequest\022\014\n\004page\030" +
+      "\001 \001(\003\022\021\n\tpage_size\030\002 \001(\003\022\026\n\016mechanism_co" +
+      "de\030\003 \001(\t2\256\005\n\020CheckDictService\022m\n\004List\022#." +
+      "apollo.check_dict.CheckDictRequest\032(.apo" +
+      "llo.check_dict.CheckDictListResponse\"\026\202\323" +
+      "\344\223\002\020\022\016/v1/check_dict\022q\n\004Info\022\'.apollo.ch" +
+      "eck_dict.CheckDictInfoRequest\032(.apollo.c" +
+      "heck_dict.CheckDictInfoResponse\"\026\202\323\344\223\002\020\022" +
+      "\016/v1/check_info\022y\n\014ChangeStatus\022).apollo" +
+      ".check_dict.CheckDictStatusRequest\032\026.goo" +
+      "gle.protobuf.Empty\"&\202\323\344\223\002 \032\033/v1/check_di" +
+      "ct/{check_code}:\001*\022l\n\006Create\022).apollo.ch" +
+      "eck_dict.CheckDictCreateRequest\032\034.apollo" +
+      ".check_dict.CheckDict\"\031\202\323\344\223\002\023\"\016/v1/check" +
+      "_dict:\001*\022f\n\006Update\022).apollo.check_dict.C" +
+      "heckDictUpdateRequest\032\026.google.protobuf." +
+      "Empty\"\031\202\323\344\223\002\023\032\016/v1/check_dict:\001*\022g\n\006Dele" +
+      "te\022 .apollo.check_dict.DeleteRequest\032\026.g" +
+      "oogle.protobuf.Empty\"#\202\323\344\223\002\035*\033/v1/check_" +
+      "dict/{check_code}BX\n\021apollo.check_dictB\016" +
+      "CheckDictClassZ3gitlab.yzygs.com/physici" +
+      "an/idl/go/apollo/check_dictb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -12826,7 +13195,7 @@ public final class CheckDictClass {
     internal_static_apollo_check_dict_CheckDict_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_check_dict_CheckDict_descriptor,
-        new java.lang.String[] { "Id", "CheckCode", "Enable", "CheckName", "Remark", "Operator", "SurveyCodes", "OperationTime", });
+        new java.lang.String[] { "Id", "CheckCode", "Enable", "CheckName", "Remark", "Operator", "SurveyCodes", "OperationTime", "InspectionTypeCode", "InspectionTypeName", });
     internal_static_apollo_check_dict_CheckDictList_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_apollo_check_dict_CheckDictList_fieldAccessorTable = new
