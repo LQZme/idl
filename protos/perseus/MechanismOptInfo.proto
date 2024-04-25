@@ -105,7 +105,7 @@ message MechanismMenuInfoPageResponseResult{
 
   string parentName = 4; //父节点名称
 
-  int32 enableStatus = 5; //显示状态 1：显示 0:不显示
+  string enableStatus = 5; //显示状态 1：显示 0:不显示
 
 }
 
