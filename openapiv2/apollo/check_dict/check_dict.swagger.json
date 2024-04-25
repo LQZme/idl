@@ -287,6 +287,14 @@
         "operation_time": {
           "type": "string",
           "title": "创建时间"
+        },
+        "inspection_type_code": {
+          "type": "string",
+          "title": "检查类型编码"
+        },
+        "inspection_type_name": {
+          "type": "string",
+          "title": "检查类型名称"
         }
       }
     },
