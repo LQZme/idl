@@ -4897,7 +4897,7 @@ public final class OpenapiV1Class {
      * 处方列表
      * </pre>
      *
-     * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1;</code>
+     * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
      */
     java.util.List<openapiV1.OpenapiV1Class.PrescriptionInfo> 
         getPrescriptionInfoList();
@@ -4906,7 +4906,7 @@ public final class OpenapiV1Class {
      * 处方列表
      * </pre>
      *
-     * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1;</code>
+     * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
      */
     openapiV1.OpenapiV1Class.PrescriptionInfo getPrescriptionInfo(int index);
     /**
@@ -4914,7 +4914,7 @@ public final class OpenapiV1Class {
      * 处方列表
      * </pre>
      *
-     * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1;</code>
+     * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
      */
     int getPrescriptionInfoCount();
     /**
@@ -4922,7 +4922,7 @@ public final class OpenapiV1Class {
      * 处方列表
      * </pre>
      *
-     * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1;</code>
+     * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
      */
     java.util.List<? extends openapiV1.OpenapiV1Class.PrescriptionInfoOrBuilder> 
         getPrescriptionInfoOrBuilderList();
@@ -4931,7 +4931,7 @@ public final class OpenapiV1Class {
      * 处方列表
      * </pre>
      *
-     * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1;</code>
+     * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
      */
     openapiV1.OpenapiV1Class.PrescriptionInfoOrBuilder getPrescriptionInfoOrBuilder(
         int index);
@@ -4980,7 +4980,7 @@ public final class OpenapiV1Class {
      * 处方列表
      * </pre>
      *
-     * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1;</code>
+     * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
      */
     @java.lang.Override
     public java.util.List<openapiV1.OpenapiV1Class.PrescriptionInfo> getPrescriptionInfoList() {
@@ -4991,7 +4991,7 @@ public final class OpenapiV1Class {
      * 处方列表
      * </pre>
      *
-     * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1;</code>
+     * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
      */
     @java.lang.Override
     public java.util.List<? extends openapiV1.OpenapiV1Class.PrescriptionInfoOrBuilder> 
@@ -5003,7 +5003,7 @@ public final class OpenapiV1Class {
      * 处方列表
      * </pre>
      *
-     * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1;</code>
+     * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
      */
     @java.lang.Override
     public int getPrescriptionInfoCount() {
@@ -5014,7 +5014,7 @@ public final class OpenapiV1Class {
      * 处方列表
      * </pre>
      *
-     * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1;</code>
+     * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
      */
     @java.lang.Override
     public openapiV1.OpenapiV1Class.PrescriptionInfo getPrescriptionInfo(int index) {
@@ -5025,7 +5025,7 @@ public final class OpenapiV1Class {
      * 处方列表
      * </pre>
      *
-     * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1;</code>
+     * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
      */
     @java.lang.Override
     public openapiV1.OpenapiV1Class.PrescriptionInfoOrBuilder getPrescriptionInfoOrBuilder(
@@ -5424,7 +5424,7 @@ public final class OpenapiV1Class {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1;</code>
+       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
        */
       public java.util.List<openapiV1.OpenapiV1Class.PrescriptionInfo> getPrescriptionInfoList() {
         if (prescriptionInfoBuilder_ == null) {
@@ -5438,7 +5438,7 @@ public final class OpenapiV1Class {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1;</code>
+       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
        */
       public int getPrescriptionInfoCount() {
         if (prescriptionInfoBuilder_ == null) {
@@ -5452,7 +5452,7 @@ public final class OpenapiV1Class {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1;</code>
+       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
        */
       public openapiV1.OpenapiV1Class.PrescriptionInfo getPrescriptionInfo(int index) {
         if (prescriptionInfoBuilder_ == null) {
@@ -5466,7 +5466,7 @@ public final class OpenapiV1Class {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1;</code>
+       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
        */
       public Builder setPrescriptionInfo(
           int index, openapiV1.OpenapiV1Class.PrescriptionInfo value) {
@@ -5487,7 +5487,7 @@ public final class OpenapiV1Class {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1;</code>
+       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
        */
       public Builder setPrescriptionInfo(
           int index, openapiV1.OpenapiV1Class.PrescriptionInfo.Builder builderForValue) {
@@ -5505,7 +5505,7 @@ public final class OpenapiV1Class {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1;</code>
+       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
        */
       public Builder addPrescriptionInfo(openapiV1.OpenapiV1Class.PrescriptionInfo value) {
         if (prescriptionInfoBuilder_ == null) {
@@ -5525,7 +5525,7 @@ public final class OpenapiV1Class {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1;</code>
+       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
        */
       public Builder addPrescriptionInfo(
           int index, openapiV1.OpenapiV1Class.PrescriptionInfo value) {
@@ -5546,7 +5546,7 @@ public final class OpenapiV1Class {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1;</code>
+       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
        */
       public Builder addPrescriptionInfo(
           openapiV1.OpenapiV1Class.PrescriptionInfo.Builder builderForValue) {
@@ -5564,7 +5564,7 @@ public final class OpenapiV1Class {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1;</code>
+       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
        */
       public Builder addPrescriptionInfo(
           int index, openapiV1.OpenapiV1Class.PrescriptionInfo.Builder builderForValue) {
@@ -5582,7 +5582,7 @@ public final class OpenapiV1Class {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1;</code>
+       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
        */
       public Builder addAllPrescriptionInfo(
           java.lang.Iterable<? extends openapiV1.OpenapiV1Class.PrescriptionInfo> values) {
@@ -5601,7 +5601,7 @@ public final class OpenapiV1Class {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1;</code>
+       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
        */
       public Builder clearPrescriptionInfo() {
         if (prescriptionInfoBuilder_ == null) {
@@ -5618,7 +5618,7 @@ public final class OpenapiV1Class {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1;</code>
+       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
        */
       public Builder removePrescriptionInfo(int index) {
         if (prescriptionInfoBuilder_ == null) {
@@ -5635,7 +5635,7 @@ public final class OpenapiV1Class {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1;</code>
+       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
        */
       public openapiV1.OpenapiV1Class.PrescriptionInfo.Builder getPrescriptionInfoBuilder(
           int index) {
@@ -5646,7 +5646,7 @@ public final class OpenapiV1Class {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1;</code>
+       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
        */
       public openapiV1.OpenapiV1Class.PrescriptionInfoOrBuilder getPrescriptionInfoOrBuilder(
           int index) {
@@ -5660,7 +5660,7 @@ public final class OpenapiV1Class {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1;</code>
+       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
        */
       public java.util.List<? extends openapiV1.OpenapiV1Class.PrescriptionInfoOrBuilder> 
            getPrescriptionInfoOrBuilderList() {
@@ -5675,7 +5675,7 @@ public final class OpenapiV1Class {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1;</code>
+       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
        */
       public openapiV1.OpenapiV1Class.PrescriptionInfo.Builder addPrescriptionInfoBuilder() {
         return getPrescriptionInfoFieldBuilder().addBuilder(
@@ -5686,7 +5686,7 @@ public final class OpenapiV1Class {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1;</code>
+       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
        */
       public openapiV1.OpenapiV1Class.PrescriptionInfo.Builder addPrescriptionInfoBuilder(
           int index) {
@@ -5698,7 +5698,7 @@ public final class OpenapiV1Class {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1;</code>
+       * <code>repeated .openapi.v1.PrescriptionInfo prescriptionInfo = 1 [json_name = "prescription_info_s"];</code>
        */
       public java.util.List<openapiV1.OpenapiV1Class.PrescriptionInfo.Builder> 
            getPrescriptionInfoBuilderList() {
@@ -5811,7 +5811,7 @@ public final class OpenapiV1Class {
      * 药材信息列表
      * </pre>
      *
-     * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2;</code>
+     * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
      */
     java.util.List<openapiV1.OpenapiV1Class.PrescriptionData> 
         getPrescriptionDataList();
@@ -5820,7 +5820,7 @@ public final class OpenapiV1Class {
      * 药材信息列表
      * </pre>
      *
-     * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2;</code>
+     * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
      */
     openapiV1.OpenapiV1Class.PrescriptionData getPrescriptionData(int index);
     /**
@@ -5828,7 +5828,7 @@ public final class OpenapiV1Class {
      * 药材信息列表
      * </pre>
      *
-     * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2;</code>
+     * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
      */
     int getPrescriptionDataCount();
     /**
@@ -5836,7 +5836,7 @@ public final class OpenapiV1Class {
      * 药材信息列表
      * </pre>
      *
-     * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2;</code>
+     * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
      */
     java.util.List<? extends openapiV1.OpenapiV1Class.PrescriptionDataOrBuilder> 
         getPrescriptionDataOrBuilderList();
@@ -5845,7 +5845,7 @@ public final class OpenapiV1Class {
      * 药材信息列表
      * </pre>
      *
-     * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2;</code>
+     * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
      */
     openapiV1.OpenapiV1Class.PrescriptionDataOrBuilder getPrescriptionDataOrBuilder(
         int index);
@@ -5942,7 +5942,7 @@ public final class OpenapiV1Class {
      * 药材信息列表
      * </pre>
      *
-     * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2;</code>
+     * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
      */
     @java.lang.Override
     public java.util.List<openapiV1.OpenapiV1Class.PrescriptionData> getPrescriptionDataList() {
@@ -5953,7 +5953,7 @@ public final class OpenapiV1Class {
      * 药材信息列表
      * </pre>
      *
-     * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2;</code>
+     * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
      */
     @java.lang.Override
     public java.util.List<? extends openapiV1.OpenapiV1Class.PrescriptionDataOrBuilder> 
@@ -5965,7 +5965,7 @@ public final class OpenapiV1Class {
      * 药材信息列表
      * </pre>
      *
-     * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2;</code>
+     * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
      */
     @java.lang.Override
     public int getPrescriptionDataCount() {
@@ -5976,7 +5976,7 @@ public final class OpenapiV1Class {
      * 药材信息列表
      * </pre>
      *
-     * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2;</code>
+     * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
      */
     @java.lang.Override
     public openapiV1.OpenapiV1Class.PrescriptionData getPrescriptionData(int index) {
@@ -5987,7 +5987,7 @@ public final class OpenapiV1Class {
      * 药材信息列表
      * </pre>
      *
-     * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2;</code>
+     * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
      */
     @java.lang.Override
     public openapiV1.OpenapiV1Class.PrescriptionDataOrBuilder getPrescriptionDataOrBuilder(
@@ -6502,7 +6502,7 @@ public final class OpenapiV1Class {
        * 药材信息列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2;</code>
+       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
        */
       public java.util.List<openapiV1.OpenapiV1Class.PrescriptionData> getPrescriptionDataList() {
         if (prescriptionDataBuilder_ == null) {
@@ -6516,7 +6516,7 @@ public final class OpenapiV1Class {
        * 药材信息列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2;</code>
+       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
        */
       public int getPrescriptionDataCount() {
         if (prescriptionDataBuilder_ == null) {
@@ -6530,7 +6530,7 @@ public final class OpenapiV1Class {
        * 药材信息列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2;</code>
+       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
        */
       public openapiV1.OpenapiV1Class.PrescriptionData getPrescriptionData(int index) {
         if (prescriptionDataBuilder_ == null) {
@@ -6544,7 +6544,7 @@ public final class OpenapiV1Class {
        * 药材信息列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2;</code>
+       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
        */
       public Builder setPrescriptionData(
           int index, openapiV1.OpenapiV1Class.PrescriptionData value) {
@@ -6565,7 +6565,7 @@ public final class OpenapiV1Class {
        * 药材信息列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2;</code>
+       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
        */
       public Builder setPrescriptionData(
           int index, openapiV1.OpenapiV1Class.PrescriptionData.Builder builderForValue) {
@@ -6583,7 +6583,7 @@ public final class OpenapiV1Class {
        * 药材信息列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2;</code>
+       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
        */
       public Builder addPrescriptionData(openapiV1.OpenapiV1Class.PrescriptionData value) {
         if (prescriptionDataBuilder_ == null) {
@@ -6603,7 +6603,7 @@ public final class OpenapiV1Class {
        * 药材信息列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2;</code>
+       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
        */
       public Builder addPrescriptionData(
           int index, openapiV1.OpenapiV1Class.PrescriptionData value) {
@@ -6624,7 +6624,7 @@ public final class OpenapiV1Class {
        * 药材信息列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2;</code>
+       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
        */
       public Builder addPrescriptionData(
           openapiV1.OpenapiV1Class.PrescriptionData.Builder builderForValue) {
@@ -6642,7 +6642,7 @@ public final class OpenapiV1Class {
        * 药材信息列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2;</code>
+       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
        */
       public Builder addPrescriptionData(
           int index, openapiV1.OpenapiV1Class.PrescriptionData.Builder builderForValue) {
@@ -6660,7 +6660,7 @@ public final class OpenapiV1Class {
        * 药材信息列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2;</code>
+       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
        */
       public Builder addAllPrescriptionData(
           java.lang.Iterable<? extends openapiV1.OpenapiV1Class.PrescriptionData> values) {
@@ -6679,7 +6679,7 @@ public final class OpenapiV1Class {
        * 药材信息列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2;</code>
+       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
        */
       public Builder clearPrescriptionData() {
         if (prescriptionDataBuilder_ == null) {
@@ -6696,7 +6696,7 @@ public final class OpenapiV1Class {
        * 药材信息列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2;</code>
+       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
        */
       public Builder removePrescriptionData(int index) {
         if (prescriptionDataBuilder_ == null) {
@@ -6713,7 +6713,7 @@ public final class OpenapiV1Class {
        * 药材信息列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2;</code>
+       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
        */
       public openapiV1.OpenapiV1Class.PrescriptionData.Builder getPrescriptionDataBuilder(
           int index) {
@@ -6724,7 +6724,7 @@ public final class OpenapiV1Class {
        * 药材信息列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2;</code>
+       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
        */
       public openapiV1.OpenapiV1Class.PrescriptionDataOrBuilder getPrescriptionDataOrBuilder(
           int index) {
@@ -6738,7 +6738,7 @@ public final class OpenapiV1Class {
        * 药材信息列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2;</code>
+       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
        */
       public java.util.List<? extends openapiV1.OpenapiV1Class.PrescriptionDataOrBuilder> 
            getPrescriptionDataOrBuilderList() {
@@ -6753,7 +6753,7 @@ public final class OpenapiV1Class {
        * 药材信息列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2;</code>
+       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
        */
       public openapiV1.OpenapiV1Class.PrescriptionData.Builder addPrescriptionDataBuilder() {
         return getPrescriptionDataFieldBuilder().addBuilder(
@@ -6764,7 +6764,7 @@ public final class OpenapiV1Class {
        * 药材信息列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2;</code>
+       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
        */
       public openapiV1.OpenapiV1Class.PrescriptionData.Builder addPrescriptionDataBuilder(
           int index) {
@@ -6776,7 +6776,7 @@ public final class OpenapiV1Class {
        * 药材信息列表
        * </pre>
        *
-       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2;</code>
+       * <code>repeated .openapi.v1.PrescriptionData prescriptionData = 2 [json_name = "data"];</code>
        */
       public java.util.List<openapiV1.OpenapiV1Class.PrescriptionData.Builder> 
            getPrescriptionDataBuilderList() {
@@ -7990,135 +7990,135 @@ public final class OpenapiV1Class {
       " \003(\0132#.data.medical.InfraredMedicalRepor" +
       "t\"4\n InfraredMedicalReportPdfResponse\022\020\n" +
       "\010pdf_data\030\001 \001(\t\"*\n\013Temperature\022\014\n\004type\030\001" +
-      " \001(\t\022\r\n\005Value\030\002 \001(\t\"J\n\020PrescriptionList\022" +
-      "6\n\020prescriptionInfo\030\001 \003(\0132\034.openapi.v1.P" +
-      "rescriptionInfo\"X\n\020PrescriptionInfo\022\014\n\004n" +
-      "ame\030\001 \001(\t\0226\n\020prescriptionData\030\002 \003(\0132\034.op" +
-      "enapi.v1.PrescriptionData\"N\n\020Prescriptio" +
-      "nData\022\014\n\004code\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\014\n\004uni" +
-      "t\030\003 \001(\t\022\020\n\010quantity\030\004 \001(\0032\244%\n\007Openapi\022V\n" +
-      "\004Auth\022\027.openapi.v1.AuthRequest\032\030.openapi" +
-      ".v1.AuthResponse\"\033\202\323\344\223\002\025\"\020/openapi/v1/au" +
-      "th:\001*\022\226\001\n\rPatientCreate\0221.data.medical.C" +
-      "reateTMedicalRecordUserInfoRequest\0322.dat" +
-      "a.medical.CreateTMedicalRecordUserInfoRe" +
-      "sponse\"\036\202\323\344\223\002\030\"\023/openapi/v1/patient:\001*\022\242" +
-      "\001\n\rPatientUpdate\0221.data.medical.UpdateTM" +
-      "edicalRecordUserInfoRequest\0322.data.medic" +
-      "al.UpdateTMedicalRecordUserInfoResponse\"" +
-      "*\202\323\344\223\002$\032\037/openapi/v1/patient/{patientId}" +
-      ":\001*\022\213\001\n\nPatientGet\022..data.medical.GetTMe" +
-      "dicalRecordUserInfoRequest\032$.data.medica" +
-      "l.TMedicalRecordUserInfo\"\'\202\323\344\223\002!\022\037/opena" +
-      "pi/v1/patient/{patientId}\022\215\001\n\013PatientLis" +
-      "t\0220.data.medical.QueryTMedicalRecordUser" +
-      "InfoRequest\032/.data.medical.ListMedicalRe" +
-      "cordUserInfoResponse\"\033\202\323\344\223\002\025\022\023/openapi/v" +
-      "1/patient\022\266\001\n\032PatientMedicalRecordCreate" +
-      "\0223.data.medical.CreateTMedicalRecordOutp" +
-      "atientRequest\0324.data.medical.CreateTMedi" +
-      "calRecordOutpatientResponse\"-\202\323\344\223\002\'\"\"/op" +
-      "enapi/v1/patient/medical/record:\001*\022\305\001\n\032P" +
-      "atientMedicalRecordUpdate\0223.data.medical" +
-      ".UpdateTMedicalRecordOutpatientRequest\0324" +
-      ".data.medical.UpdateTMedicalRecordOutpat" +
-      "ientResponse\"<\202\323\344\223\0026\0321/openapi/v1/patien" +
-      "t/medical/record/{outpatientId}:\001*\022\256\001\n\027P" +
-      "atientMedicalRecordGet\0220.data.medical.Ge" +
-      "tTMedicalRecordOutpatientRequest\032&.data." +
-      "medical.TMedicalRecordOutpatient\"9\202\323\344\223\0023" +
-      "\0221/openapi/v1/patient/medical/record/{ou" +
-      "tpatientId}\022\255\001\n\030PatientMedicalRecordList" +
-      "\0222.data.medical.QueryTMedicalRecordOutpa" +
-      "tientRequest\0321.data.medical.ListMedicalR" +
-      "ecordOutpatientResponse\"*\202\323\344\223\002$\022\"/openap" +
-      "i/v1/patient/medical/record\022\220\001\n\021MedicalR" +
-      "ecordFile\022/.zeus.medical_record.UpdateMe" +
-      "dicalRecordRequest\032\026.google.protobuf.Emp" +
-      "ty\"2\202\323\344\223\002,\"\'/openapi/v1/patient/medical/" +
-      "record/file:\001*\022\250\001\n\026CheckTypeFromMechanis" +
-      "m\0223.apollo.mechanism_config.MechanismCon" +
-      "figListRequest\0324.apollo.mechanism_config" +
-      ".MechanismConfigListResponse\"#\202\323\344\223\002\035\022\033/o" +
-      "penapi/v1/check/mechanism\022\205\001\n\030CheckRepor" +
-      "tFromMechanism\022 .apollo.report.Mechanism" +
-      "CheckReq\032\033.apollo.report.ListResponse\"*\202" +
-      "\323\344\223\002$\022\"/openapi/v1/check/mechanism/repor" +
-      "t\022\227\001\n\022CreatePatientCheck\0220.data.medical." +
-      "CreateTMedicalRecordInspectRequest\0321.dat" +
-      "a.medical.CreateTMedicalRecordInspectRes" +
-      "ponse\"\034\202\323\344\223\002\026\"\021/openapi/v1/check:\001*\022s\n\022C" +
-      "ancelPatientCheck\022\034.device.CheckIdStatus" +
-      "Request\032\035.device.CheckIdStatusResponse\" " +
-      "\202\323\344\223\002\032\022\030/openapi/v1/check/cancel\022Z\n\tChec" +
-      "kInfo\022\026.device.CheckIdRequest\032\025.device.C" +
-      "heckRecordVo\"\036\202\323\344\223\002\030\022\026/openapi/v1/check/" +
-      "info\022u\n\tCheckList\022\".device.ClinicCheckQu" +
-      "eryDtoRequest\032#.device.CheckInfoListVoPa" +
-      "geResponse\"\037\202\323\344\223\002\031\022\027/openapi/v1/check/qu" +
-      "ery\022\203\001\n\007GetList\022\034.data.medical.GetListRe" +
-      "quest\032\035.data.medical.GetListResponse\";\202\323" +
-      "\344\223\0025\0223/openapi/v1/infrared/medical/repor" +
-      "t/list/{check_id}\022\216\001\n\rInfraredImage\022&.da" +
-      "ta.medical.GetTInfraredCheckRequest\032\'.da" +
-      "ta.medical.ListInfraredCheckResponse\",\202\323" +
-      "\344\223\002&\022$/openapi/v1/infrared/check/{checkI" +
-      "d}\022q\n\016GetTAlgoRecord\022#.data.medical.GetT" +
-      "AlgoRecordRequest\032\031.data.medical.TAlgoRe" +
-      "cord\"\037\202\323\344\223\002\031\022\027/openapi/v1/algo/record\022\303\001" +
-      "\n(GetInfraredDetectionReportByOutpatient" +
-      "No\022/.apollo.medical_record.GetByOutpatie" +
-      "ntNoRequest\032\'.openapi.v1.InfraredDetecti" +
-      "onReportList\"=\202\323\344\223\0027\0225/openapi/v1/infrar" +
-      "ed/detection/report/{outpatient_no}\022\205\001\n\032" +
-      "GetTAlgoRecordPrescription\022#.data.medica" +
-      "l.GetTAlgoRecordRequest\032\034.openapi.v1.Pre" +
-      "scriptionList\"$\202\323\344\223\002\036\022\034/openapi/v1/algor" +
-      "ithm/record\022\247\001\n\034ExternalTreatmentPlanTyp" +
-      "eGet\022\026.google.protobuf.Empty\032=.apollo.ex" +
-      "ternal_treatment_plan.ExternalTreatmentP" +
-      "lanTypeResp\"0\202\323\344\223\002*\022(/openapi/v1/externa" +
-      "l_treatment_plan/type\022\322\001\n\036ExternalTreatm" +
-      "entPlanMechanism\022;.apollo.external_treat" +
-      "ment_medical_advice.SearchPlanRequest\032<." +
-      "apollo.external_treatment_medical_advice" +
-      ".SearchPlanResponse\"5\202\323\344\223\002/\022-/openapi/v1" +
-      "/external_treatment_plan/mechanism\022\260\001\n\031E" +
-      "xternalTreatmentPlanList\022/.apollo.extern" +
-      "al_treatment_plan.ListPlanRequest\0320.apol" +
-      "lo.external_treatment_plan.ListPlanRespo" +
-      "nse\"0\202\323\344\223\002*\022(/openapi/v1/external_treatm" +
-      "ent_plan/list\022\275\001\n\031ExternalTreatmentPlanI" +
-      "nfo\022<.apollo.external_treatment_plan.Ext" +
-      "ernalTreatmentPlanInfoReq\0320.apollo.exter" +
-      "nal_treatment_plan.ListPlanResponse\"0\202\323\344" +
-      "\223\002*\022(/openapi/v1/external_treatment_plan" +
-      "/info\022\273\001\n\033ExternalTreatmentPlanCreate\0225." +
-      "apollo.external_treatment_plan.ExternalT" +
-      "reatmentPlan\0325.apollo.external_treatment" +
-      "_plan.ExternalTreatmentPlan\".\202\323\344\223\002(\"#/op" +
-      "enapi/v1/external_treatment_plan:\001*\022\260\001\n\033" +
-      "ExternalTreatmentPlanCancel\022>.apollo.ext" +
-      "ernal_treatment_plan.ExternalTreatmentPl" +
-      "anCancelReq\032\026.google.protobuf.Empty\"9\202\323\344" +
-      "\223\0023\0321/openapi/v1/external_treatment_plan" +
-      "/cancel/{code}\022\326\001\n\037ExternalTreatmentExec" +
-      "PlanCreate\0227.apollo.external_treatment_e" +
-      "xecution_plan.CreateRequest\032@.apollo.ext" +
-      "ernal_treatment_execution_plan.ExternalT" +
-      "reatmentOrder\"8\202\323\344\223\0022\"-/openapi/v1/exter" +
-      "nal_treatment_execution_plan:\001*\022\236\001\n\033Infr" +
-      "aredMedicalReportDetail\022\036.data.medical.G" +
-      "etDetailRequest\032\037.data.medical.GetDetail" +
-      "Response\">\202\323\344\223\0028\0226/openapi/v1/infrared_m" +
-      "edical_report/detail/{report_id}\022\245\001\n\030Inf" +
-      "raredMedicalReportPdf\022\036.data.medical.Get" +
-      "DetailRequest\032,.openapi.v1.InfraredMedic" +
-      "alReportPdfResponse\";\202\323\344\223\0025\0223/openapi/v1" +
-      "/infrared_medical_report/pdf/{report_id}" +
-      "BI\n\topenapiV1B\016OpenapiV1ClassZ,gitlab.yz" +
-      "ygs.com/physician/idl/go/openapi/v1b\006pro" +
-      "to3"
+      " \001(\t\022\r\n\005Value\030\002 \001(\t\"_\n\020PrescriptionList\022" +
+      "K\n\020prescriptionInfo\030\001 \003(\0132\034.openapi.v1.P" +
+      "rescriptionInfoR\023prescription_info_s\"^\n\020" +
+      "PrescriptionInfo\022\014\n\004name\030\001 \001(\t\022<\n\020prescr" +
+      "iptionData\030\002 \003(\0132\034.openapi.v1.Prescripti" +
+      "onDataR\004data\"N\n\020PrescriptionData\022\014\n\004code" +
+      "\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\014\n\004unit\030\003 \001(\t\022\020\n\010qu" +
+      "antity\030\004 \001(\0032\244%\n\007Openapi\022V\n\004Auth\022\027.opena" +
+      "pi.v1.AuthRequest\032\030.openapi.v1.AuthRespo" +
+      "nse\"\033\202\323\344\223\002\025\"\020/openapi/v1/auth:\001*\022\226\001\n\rPat" +
+      "ientCreate\0221.data.medical.CreateTMedical" +
+      "RecordUserInfoRequest\0322.data.medical.Cre" +
+      "ateTMedicalRecordUserInfoResponse\"\036\202\323\344\223\002" +
+      "\030\"\023/openapi/v1/patient:\001*\022\242\001\n\rPatientUpd" +
+      "ate\0221.data.medical.UpdateTMedicalRecordU" +
+      "serInfoRequest\0322.data.medical.UpdateTMed" +
+      "icalRecordUserInfoResponse\"*\202\323\344\223\002$\032\037/ope" +
+      "napi/v1/patient/{patientId}:\001*\022\213\001\n\nPatie" +
+      "ntGet\022..data.medical.GetTMedicalRecordUs" +
+      "erInfoRequest\032$.data.medical.TMedicalRec" +
+      "ordUserInfo\"\'\202\323\344\223\002!\022\037/openapi/v1/patient" +
+      "/{patientId}\022\215\001\n\013PatientList\0220.data.medi" +
+      "cal.QueryTMedicalRecordUserInfoRequest\032/" +
+      ".data.medical.ListMedicalRecordUserInfoR" +
+      "esponse\"\033\202\323\344\223\002\025\022\023/openapi/v1/patient\022\266\001\n" +
+      "\032PatientMedicalRecordCreate\0223.data.medic" +
+      "al.CreateTMedicalRecordOutpatientRequest" +
+      "\0324.data.medical.CreateTMedicalRecordOutp" +
+      "atientResponse\"-\202\323\344\223\002\'\"\"/openapi/v1/pati" +
+      "ent/medical/record:\001*\022\305\001\n\032PatientMedical" +
+      "RecordUpdate\0223.data.medical.UpdateTMedic" +
+      "alRecordOutpatientRequest\0324.data.medical" +
+      ".UpdateTMedicalRecordOutpatientResponse\"" +
+      "<\202\323\344\223\0026\0321/openapi/v1/patient/medical/rec" +
+      "ord/{outpatientId}:\001*\022\256\001\n\027PatientMedical" +
+      "RecordGet\0220.data.medical.GetTMedicalReco" +
+      "rdOutpatientRequest\032&.data.medical.TMedi" +
+      "calRecordOutpatient\"9\202\323\344\223\0023\0221/openapi/v1" +
+      "/patient/medical/record/{outpatientId}\022\255" +
+      "\001\n\030PatientMedicalRecordList\0222.data.medic" +
+      "al.QueryTMedicalRecordOutpatientRequest\032" +
+      "1.data.medical.ListMedicalRecordOutpatie" +
+      "ntResponse\"*\202\323\344\223\002$\022\"/openapi/v1/patient/" +
+      "medical/record\022\220\001\n\021MedicalRecordFile\022/.z" +
+      "eus.medical_record.UpdateMedicalRecordRe" +
+      "quest\032\026.google.protobuf.Empty\"2\202\323\344\223\002,\"\'/" +
+      "openapi/v1/patient/medical/record/file:\001" +
+      "*\022\250\001\n\026CheckTypeFromMechanism\0223.apollo.me" +
+      "chanism_config.MechanismConfigListReques" +
+      "t\0324.apollo.mechanism_config.MechanismCon" +
+      "figListResponse\"#\202\323\344\223\002\035\022\033/openapi/v1/che" +
+      "ck/mechanism\022\205\001\n\030CheckReportFromMechanis" +
+      "m\022 .apollo.report.MechanismCheckReq\032\033.ap" +
+      "ollo.report.ListResponse\"*\202\323\344\223\002$\022\"/opena" +
+      "pi/v1/check/mechanism/report\022\227\001\n\022CreateP" +
+      "atientCheck\0220.data.medical.CreateTMedica" +
+      "lRecordInspectRequest\0321.data.medical.Cre" +
+      "ateTMedicalRecordInspectResponse\"\034\202\323\344\223\002\026" +
+      "\"\021/openapi/v1/check:\001*\022s\n\022CancelPatientC" +
+      "heck\022\034.device.CheckIdStatusRequest\032\035.dev" +
+      "ice.CheckIdStatusResponse\" \202\323\344\223\002\032\022\030/open" +
+      "api/v1/check/cancel\022Z\n\tCheckInfo\022\026.devic" +
+      "e.CheckIdRequest\032\025.device.CheckRecordVo\"" +
+      "\036\202\323\344\223\002\030\022\026/openapi/v1/check/info\022u\n\tCheck" +
+      "List\022\".device.ClinicCheckQueryDtoRequest" +
+      "\032#.device.CheckInfoListVoPageResponse\"\037\202" +
+      "\323\344\223\002\031\022\027/openapi/v1/check/query\022\203\001\n\007GetLi" +
+      "st\022\034.data.medical.GetListRequest\032\035.data." +
+      "medical.GetListResponse\";\202\323\344\223\0025\0223/openap" +
+      "i/v1/infrared/medical/report/list/{check" +
+      "_id}\022\216\001\n\rInfraredImage\022&.data.medical.Ge" +
+      "tTInfraredCheckRequest\032\'.data.medical.Li" +
+      "stInfraredCheckResponse\",\202\323\344\223\002&\022$/openap" +
+      "i/v1/infrared/check/{checkId}\022q\n\016GetTAlg" +
+      "oRecord\022#.data.medical.GetTAlgoRecordReq" +
+      "uest\032\031.data.medical.TAlgoRecord\"\037\202\323\344\223\002\031\022" +
+      "\027/openapi/v1/algo/record\022\303\001\n(GetInfrared" +
+      "DetectionReportByOutpatientNo\022/.apollo.m" +
+      "edical_record.GetByOutpatientNoRequest\032\'" +
+      ".openapi.v1.InfraredDetectionReportList\"" +
+      "=\202\323\344\223\0027\0225/openapi/v1/infrared/detection/" +
+      "report/{outpatient_no}\022\205\001\n\032GetTAlgoRecor" +
+      "dPrescription\022#.data.medical.GetTAlgoRec" +
+      "ordRequest\032\034.openapi.v1.PrescriptionList" +
+      "\"$\202\323\344\223\002\036\022\034/openapi/v1/algorithm/record\022\247" +
+      "\001\n\034ExternalTreatmentPlanTypeGet\022\026.google" +
+      ".protobuf.Empty\032=.apollo.external_treatm" +
+      "ent_plan.ExternalTreatmentPlanTypeResp\"0" +
+      "\202\323\344\223\002*\022(/openapi/v1/external_treatment_p" +
+      "lan/type\022\322\001\n\036ExternalTreatmentPlanMechan" +
+      "ism\022;.apollo.external_treatment_medical_" +
+      "advice.SearchPlanRequest\032<.apollo.extern" +
+      "al_treatment_medical_advice.SearchPlanRe" +
+      "sponse\"5\202\323\344\223\002/\022-/openapi/v1/external_tre" +
+      "atment_plan/mechanism\022\260\001\n\031ExternalTreatm" +
+      "entPlanList\022/.apollo.external_treatment_" +
+      "plan.ListPlanRequest\0320.apollo.external_t" +
+      "reatment_plan.ListPlanResponse\"0\202\323\344\223\002*\022(" +
+      "/openapi/v1/external_treatment_plan/list" +
+      "\022\275\001\n\031ExternalTreatmentPlanInfo\022<.apollo." +
+      "external_treatment_plan.ExternalTreatmen" +
+      "tPlanInfoReq\0320.apollo.external_treatment" +
+      "_plan.ListPlanResponse\"0\202\323\344\223\002*\022(/openapi" +
+      "/v1/external_treatment_plan/info\022\273\001\n\033Ext" +
+      "ernalTreatmentPlanCreate\0225.apollo.extern" +
+      "al_treatment_plan.ExternalTreatmentPlan\032" +
+      "5.apollo.external_treatment_plan.Externa" +
+      "lTreatmentPlan\".\202\323\344\223\002(\"#/openapi/v1/exte" +
+      "rnal_treatment_plan:\001*\022\260\001\n\033ExternalTreat" +
+      "mentPlanCancel\022>.apollo.external_treatme" +
+      "nt_plan.ExternalTreatmentPlanCancelReq\032\026" +
+      ".google.protobuf.Empty\"9\202\323\344\223\0023\0321/openapi" +
+      "/v1/external_treatment_plan/cancel/{code" +
+      "}\022\326\001\n\037ExternalTreatmentExecPlanCreate\0227." +
+      "apollo.external_treatment_execution_plan" +
+      ".CreateRequest\032@.apollo.external_treatme" +
+      "nt_execution_plan.ExternalTreatmentOrder" +
+      "\"8\202\323\344\223\0022\"-/openapi/v1/external_treatment" +
+      "_execution_plan:\001*\022\236\001\n\033InfraredMedicalRe" +
+      "portDetail\022\036.data.medical.GetDetailReque" +
+      "st\032\037.data.medical.GetDetailResponse\">\202\323\344" +
+      "\223\0028\0226/openapi/v1/infrared_medical_report" +
+      "/detail/{report_id}\022\245\001\n\030InfraredMedicalR" +
+      "eportPdf\022\036.data.medical.GetDetailRequest" +
+      "\032,.openapi.v1.InfraredMedicalReportPdfRe" +
+      "sponse\";\202\323\344\223\0025\0223/openapi/v1/infrared_med" +
+      "ical_report/pdf/{report_id}BI\n\topenapiV1" +
+      "B\016OpenapiV1ClassZ,gitlab.yzygs.com/physi" +
+      "cian/idl/go/openapi/v1b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
