@@ -218,6 +218,10 @@ message TMedicalRecordInspect {
 
   // 报告版本，逗号分割的id字段：1,2,3
   string reportVersion = 78;
+
+  //检查状态0待检查 10已检查
+  int32 inspectStatus = 79;
+
 }
 
 
@@ -389,6 +393,9 @@ message CreateTMedicalRecordInspectRequest {
 
   // 报告版本，逗号分割的id字段：1,2,3
   string reportVersion = 76;
+
+  //检查状态0待检查 10已检查
+  int32 inspectStatus = 77;
 }
 
 message CreateTMedicalRecordInspectResponse {
@@ -559,6 +566,9 @@ message UpdateTMedicalRecordInspectRequest {
 
   // 报告版本，逗号分割的id字段：1,2,3
   string reportVersion = 77;
+
+  //检查状态0待检查 10已检查
+  int32 inspectStatus = 78;
 
 }
 
