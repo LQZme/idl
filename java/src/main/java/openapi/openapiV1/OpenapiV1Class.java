@@ -4888,107 +4888,107 @@ public final class OpenapiV1Class {
 
   }
 
-  public interface GetTAlgoRecordPrescriptionRespOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:openapi.v1.GetTAlgoRecordPrescriptionResp)
+  public interface GetTAlgoRecordDataRespOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:openapi.v1.GetTAlgoRecordDataResp)
       com.google.protobuf.MessageOrBuilder {
 
     /**
      * <pre>
-     * 处方推荐数据
+     * 全部算法数据
      * </pre>
      *
-     * <code>string prescription_data = 1;</code>
-     * @return The prescriptionData.
+     * <code>string data = 1;</code>
+     * @return The data.
      */
-    java.lang.String getPrescriptionData();
+    java.lang.String getData();
     /**
      * <pre>
-     * 处方推荐数据
+     * 全部算法数据
      * </pre>
      *
-     * <code>string prescription_data = 1;</code>
-     * @return The bytes for prescriptionData.
+     * <code>string data = 1;</code>
+     * @return The bytes for data.
      */
     com.google.protobuf.ByteString
-        getPrescriptionDataBytes();
+        getDataBytes();
   }
   /**
-   * Protobuf type {@code openapi.v1.GetTAlgoRecordPrescriptionResp}
+   * Protobuf type {@code openapi.v1.GetTAlgoRecordDataResp}
    */
-  public static final class GetTAlgoRecordPrescriptionResp extends
+  public static final class GetTAlgoRecordDataResp extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:openapi.v1.GetTAlgoRecordPrescriptionResp)
-      GetTAlgoRecordPrescriptionRespOrBuilder {
+      // @@protoc_insertion_point(message_implements:openapi.v1.GetTAlgoRecordDataResp)
+      GetTAlgoRecordDataRespOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use GetTAlgoRecordPrescriptionResp.newBuilder() to construct.
-    private GetTAlgoRecordPrescriptionResp(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use GetTAlgoRecordDataResp.newBuilder() to construct.
+    private GetTAlgoRecordDataResp(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private GetTAlgoRecordPrescriptionResp() {
-      prescriptionData_ = "";
+    private GetTAlgoRecordDataResp() {
+      data_ = "";
     }
 
     @java.lang.Override
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new GetTAlgoRecordPrescriptionResp();
+      return new GetTAlgoRecordDataResp();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GetTAlgoRecordPrescriptionResp_descriptor;
+      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GetTAlgoRecordDataResp_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GetTAlgoRecordPrescriptionResp_fieldAccessorTable
+      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GetTAlgoRecordDataResp_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              openapiV1.OpenapiV1Class.GetTAlgoRecordPrescriptionResp.class, openapiV1.OpenapiV1Class.GetTAlgoRecordPrescriptionResp.Builder.class);
+              openapiV1.OpenapiV1Class.GetTAlgoRecordDataResp.class, openapiV1.OpenapiV1Class.GetTAlgoRecordDataResp.Builder.class);
     }
 
-    public static final int PRESCRIPTION_DATA_FIELD_NUMBER = 1;
+    public static final int DATA_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object prescriptionData_ = "";
+    private volatile java.lang.Object data_ = "";
     /**
      * <pre>
-     * 处方推荐数据
+     * 全部算法数据
      * </pre>
      *
-     * <code>string prescription_data = 1;</code>
-     * @return The prescriptionData.
+     * <code>string data = 1;</code>
+     * @return The data.
      */
     @java.lang.Override
-    public java.lang.String getPrescriptionData() {
-      java.lang.Object ref = prescriptionData_;
+    public java.lang.String getData() {
+      java.lang.Object ref = data_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        prescriptionData_ = s;
+        data_ = s;
         return s;
       }
     }
     /**
      * <pre>
-     * 处方推荐数据
+     * 全部算法数据
      * </pre>
      *
-     * <code>string prescription_data = 1;</code>
-     * @return The bytes for prescriptionData.
+     * <code>string data = 1;</code>
+     * @return The bytes for data.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getPrescriptionDataBytes() {
-      java.lang.Object ref = prescriptionData_;
+        getDataBytes() {
+      java.lang.Object ref = data_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        prescriptionData_ = b;
+        data_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -5009,8 +5009,8 @@ public final class OpenapiV1Class {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(prescriptionData_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, prescriptionData_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(data_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, data_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -5021,8 +5021,8 @@ public final class OpenapiV1Class {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(prescriptionData_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, prescriptionData_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(data_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, data_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -5034,13 +5034,13 @@ public final class OpenapiV1Class {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof openapiV1.OpenapiV1Class.GetTAlgoRecordPrescriptionResp)) {
+      if (!(obj instanceof openapiV1.OpenapiV1Class.GetTAlgoRecordDataResp)) {
         return super.equals(obj);
       }
-      openapiV1.OpenapiV1Class.GetTAlgoRecordPrescriptionResp other = (openapiV1.OpenapiV1Class.GetTAlgoRecordPrescriptionResp) obj;
+      openapiV1.OpenapiV1Class.GetTAlgoRecordDataResp other = (openapiV1.OpenapiV1Class.GetTAlgoRecordDataResp) obj;
 
-      if (!getPrescriptionData()
-          .equals(other.getPrescriptionData())) return false;
+      if (!getData()
+          .equals(other.getData())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -5052,51 +5052,51 @@ public final class OpenapiV1Class {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + PRESCRIPTION_DATA_FIELD_NUMBER;
-      hash = (53 * hash) + getPrescriptionData().hashCode();
+      hash = (37 * hash) + DATA_FIELD_NUMBER;
+      hash = (53 * hash) + getData().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
     }
 
-    public static openapiV1.OpenapiV1Class.GetTAlgoRecordPrescriptionResp parseFrom(
+    public static openapiV1.OpenapiV1Class.GetTAlgoRecordDataResp parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static openapiV1.OpenapiV1Class.GetTAlgoRecordPrescriptionResp parseFrom(
+    public static openapiV1.OpenapiV1Class.GetTAlgoRecordDataResp parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static openapiV1.OpenapiV1Class.GetTAlgoRecordPrescriptionResp parseFrom(
+    public static openapiV1.OpenapiV1Class.GetTAlgoRecordDataResp parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static openapiV1.OpenapiV1Class.GetTAlgoRecordPrescriptionResp parseFrom(
+    public static openapiV1.OpenapiV1Class.GetTAlgoRecordDataResp parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static openapiV1.OpenapiV1Class.GetTAlgoRecordPrescriptionResp parseFrom(byte[] data)
+    public static openapiV1.OpenapiV1Class.GetTAlgoRecordDataResp parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static openapiV1.OpenapiV1Class.GetTAlgoRecordPrescriptionResp parseFrom(
+    public static openapiV1.OpenapiV1Class.GetTAlgoRecordDataResp parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static openapiV1.OpenapiV1Class.GetTAlgoRecordPrescriptionResp parseFrom(java.io.InputStream input)
+    public static openapiV1.OpenapiV1Class.GetTAlgoRecordDataResp parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static openapiV1.OpenapiV1Class.GetTAlgoRecordPrescriptionResp parseFrom(
+    public static openapiV1.OpenapiV1Class.GetTAlgoRecordDataResp parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -5104,26 +5104,26 @@ public final class OpenapiV1Class {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static openapiV1.OpenapiV1Class.GetTAlgoRecordPrescriptionResp parseDelimitedFrom(java.io.InputStream input)
+    public static openapiV1.OpenapiV1Class.GetTAlgoRecordDataResp parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static openapiV1.OpenapiV1Class.GetTAlgoRecordPrescriptionResp parseDelimitedFrom(
+    public static openapiV1.OpenapiV1Class.GetTAlgoRecordDataResp parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static openapiV1.OpenapiV1Class.GetTAlgoRecordPrescriptionResp parseFrom(
+    public static openapiV1.OpenapiV1Class.GetTAlgoRecordDataResp parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static openapiV1.OpenapiV1Class.GetTAlgoRecordPrescriptionResp parseFrom(
+    public static openapiV1.OpenapiV1Class.GetTAlgoRecordDataResp parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -5136,7 +5136,7 @@ public final class OpenapiV1Class {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(openapiV1.OpenapiV1Class.GetTAlgoRecordPrescriptionResp prototype) {
+    public static Builder newBuilder(openapiV1.OpenapiV1Class.GetTAlgoRecordDataResp prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -5152,26 +5152,26 @@ public final class OpenapiV1Class {
       return builder;
     }
     /**
-     * Protobuf type {@code openapi.v1.GetTAlgoRecordPrescriptionResp}
+     * Protobuf type {@code openapi.v1.GetTAlgoRecordDataResp}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:openapi.v1.GetTAlgoRecordPrescriptionResp)
-        openapiV1.OpenapiV1Class.GetTAlgoRecordPrescriptionRespOrBuilder {
+        // @@protoc_insertion_point(builder_implements:openapi.v1.GetTAlgoRecordDataResp)
+        openapiV1.OpenapiV1Class.GetTAlgoRecordDataRespOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GetTAlgoRecordPrescriptionResp_descriptor;
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GetTAlgoRecordDataResp_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GetTAlgoRecordPrescriptionResp_fieldAccessorTable
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GetTAlgoRecordDataResp_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                openapiV1.OpenapiV1Class.GetTAlgoRecordPrescriptionResp.class, openapiV1.OpenapiV1Class.GetTAlgoRecordPrescriptionResp.Builder.class);
+                openapiV1.OpenapiV1Class.GetTAlgoRecordDataResp.class, openapiV1.OpenapiV1Class.GetTAlgoRecordDataResp.Builder.class);
       }
 
-      // Construct using openapiV1.OpenapiV1Class.GetTAlgoRecordPrescriptionResp.newBuilder()
+      // Construct using openapiV1.OpenapiV1Class.GetTAlgoRecordDataResp.newBuilder()
       private Builder() {
 
       }
@@ -5185,24 +5185,24 @@ public final class OpenapiV1Class {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        prescriptionData_ = "";
+        data_ = "";
         return this;
       }
 
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GetTAlgoRecordPrescriptionResp_descriptor;
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GetTAlgoRecordDataResp_descriptor;
       }
 
       @java.lang.Override
-      public openapiV1.OpenapiV1Class.GetTAlgoRecordPrescriptionResp getDefaultInstanceForType() {
-        return openapiV1.OpenapiV1Class.GetTAlgoRecordPrescriptionResp.getDefaultInstance();
+      public openapiV1.OpenapiV1Class.GetTAlgoRecordDataResp getDefaultInstanceForType() {
+        return openapiV1.OpenapiV1Class.GetTAlgoRecordDataResp.getDefaultInstance();
       }
 
       @java.lang.Override
-      public openapiV1.OpenapiV1Class.GetTAlgoRecordPrescriptionResp build() {
-        openapiV1.OpenapiV1Class.GetTAlgoRecordPrescriptionResp result = buildPartial();
+      public openapiV1.OpenapiV1Class.GetTAlgoRecordDataResp build() {
+        openapiV1.OpenapiV1Class.GetTAlgoRecordDataResp result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -5210,17 +5210,17 @@ public final class OpenapiV1Class {
       }
 
       @java.lang.Override
-      public openapiV1.OpenapiV1Class.GetTAlgoRecordPrescriptionResp buildPartial() {
-        openapiV1.OpenapiV1Class.GetTAlgoRecordPrescriptionResp result = new openapiV1.OpenapiV1Class.GetTAlgoRecordPrescriptionResp(this);
+      public openapiV1.OpenapiV1Class.GetTAlgoRecordDataResp buildPartial() {
+        openapiV1.OpenapiV1Class.GetTAlgoRecordDataResp result = new openapiV1.OpenapiV1Class.GetTAlgoRecordDataResp(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(openapiV1.OpenapiV1Class.GetTAlgoRecordPrescriptionResp result) {
+      private void buildPartial0(openapiV1.OpenapiV1Class.GetTAlgoRecordDataResp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.prescriptionData_ = prescriptionData_;
+          result.data_ = data_;
         }
       }
 
@@ -5258,18 +5258,18 @@ public final class OpenapiV1Class {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof openapiV1.OpenapiV1Class.GetTAlgoRecordPrescriptionResp) {
-          return mergeFrom((openapiV1.OpenapiV1Class.GetTAlgoRecordPrescriptionResp)other);
+        if (other instanceof openapiV1.OpenapiV1Class.GetTAlgoRecordDataResp) {
+          return mergeFrom((openapiV1.OpenapiV1Class.GetTAlgoRecordDataResp)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(openapiV1.OpenapiV1Class.GetTAlgoRecordPrescriptionResp other) {
-        if (other == openapiV1.OpenapiV1Class.GetTAlgoRecordPrescriptionResp.getDefaultInstance()) return this;
-        if (!other.getPrescriptionData().isEmpty()) {
-          prescriptionData_ = other.prescriptionData_;
+      public Builder mergeFrom(openapiV1.OpenapiV1Class.GetTAlgoRecordDataResp other) {
+        if (other == openapiV1.OpenapiV1Class.GetTAlgoRecordDataResp.getDefaultInstance()) return this;
+        if (!other.getData().isEmpty()) {
+          data_ = other.data_;
           bitField0_ |= 0x00000001;
           onChanged();
         }
@@ -5300,7 +5300,7 @@ public final class OpenapiV1Class {
                 done = true;
                 break;
               case 10: {
-                prescriptionData_ = input.readStringRequireUtf8();
+                data_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
@@ -5321,22 +5321,22 @@ public final class OpenapiV1Class {
       }
       private int bitField0_;
 
-      private java.lang.Object prescriptionData_ = "";
+      private java.lang.Object data_ = "";
       /**
        * <pre>
-       * 处方推荐数据
+       * 全部算法数据
        * </pre>
        *
-       * <code>string prescription_data = 1;</code>
-       * @return The prescriptionData.
+       * <code>string data = 1;</code>
+       * @return The data.
        */
-      public java.lang.String getPrescriptionData() {
-        java.lang.Object ref = prescriptionData_;
+      public java.lang.String getData() {
+        java.lang.Object ref = data_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          prescriptionData_ = s;
+          data_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -5344,20 +5344,20 @@ public final class OpenapiV1Class {
       }
       /**
        * <pre>
-       * 处方推荐数据
+       * 全部算法数据
        * </pre>
        *
-       * <code>string prescription_data = 1;</code>
-       * @return The bytes for prescriptionData.
+       * <code>string data = 1;</code>
+       * @return The bytes for data.
        */
       public com.google.protobuf.ByteString
-          getPrescriptionDataBytes() {
-        java.lang.Object ref = prescriptionData_;
+          getDataBytes() {
+        java.lang.Object ref = data_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          prescriptionData_ = b;
+          data_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -5365,49 +5365,49 @@ public final class OpenapiV1Class {
       }
       /**
        * <pre>
-       * 处方推荐数据
+       * 全部算法数据
        * </pre>
        *
-       * <code>string prescription_data = 1;</code>
-       * @param value The prescriptionData to set.
+       * <code>string data = 1;</code>
+       * @param value The data to set.
        * @return This builder for chaining.
        */
-      public Builder setPrescriptionData(
+      public Builder setData(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        prescriptionData_ = value;
+        data_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 处方推荐数据
+       * 全部算法数据
        * </pre>
        *
-       * <code>string prescription_data = 1;</code>
+       * <code>string data = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearPrescriptionData() {
-        prescriptionData_ = getDefaultInstance().getPrescriptionData();
+      public Builder clearData() {
+        data_ = getDefaultInstance().getData();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 处方推荐数据
+       * 全部算法数据
        * </pre>
        *
-       * <code>string prescription_data = 1;</code>
-       * @param value The bytes for prescriptionData to set.
+       * <code>string data = 1;</code>
+       * @param value The bytes for data to set.
        * @return This builder for chaining.
        */
-      public Builder setPrescriptionDataBytes(
+      public Builder setDataBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        prescriptionData_ = value;
+        data_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
@@ -5425,23 +5425,23 @@ public final class OpenapiV1Class {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:openapi.v1.GetTAlgoRecordPrescriptionResp)
+      // @@protoc_insertion_point(builder_scope:openapi.v1.GetTAlgoRecordDataResp)
     }
 
-    // @@protoc_insertion_point(class_scope:openapi.v1.GetTAlgoRecordPrescriptionResp)
-    private static final openapiV1.OpenapiV1Class.GetTAlgoRecordPrescriptionResp DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:openapi.v1.GetTAlgoRecordDataResp)
+    private static final openapiV1.OpenapiV1Class.GetTAlgoRecordDataResp DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new openapiV1.OpenapiV1Class.GetTAlgoRecordPrescriptionResp();
+      DEFAULT_INSTANCE = new openapiV1.OpenapiV1Class.GetTAlgoRecordDataResp();
     }
 
-    public static openapiV1.OpenapiV1Class.GetTAlgoRecordPrescriptionResp getDefaultInstance() {
+    public static openapiV1.OpenapiV1Class.GetTAlgoRecordDataResp getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<GetTAlgoRecordPrescriptionResp>
-        PARSER = new com.google.protobuf.AbstractParser<GetTAlgoRecordPrescriptionResp>() {
+    private static final com.google.protobuf.Parser<GetTAlgoRecordDataResp>
+        PARSER = new com.google.protobuf.AbstractParser<GetTAlgoRecordDataResp>() {
       @java.lang.Override
-      public GetTAlgoRecordPrescriptionResp parsePartialFrom(
+      public GetTAlgoRecordDataResp parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -5460,17 +5460,17 @@ public final class OpenapiV1Class {
       }
     };
 
-    public static com.google.protobuf.Parser<GetTAlgoRecordPrescriptionResp> parser() {
+    public static com.google.protobuf.Parser<GetTAlgoRecordDataResp> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<GetTAlgoRecordPrescriptionResp> getParserForType() {
+    public com.google.protobuf.Parser<GetTAlgoRecordDataResp> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public openapiV1.OpenapiV1Class.GetTAlgoRecordPrescriptionResp getDefaultInstanceForType() {
+    public openapiV1.OpenapiV1Class.GetTAlgoRecordDataResp getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -6095,10 +6095,10 @@ public final class OpenapiV1Class {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_openapi_v1_Temperature_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_openapi_v1_GetTAlgoRecordPrescriptionResp_descriptor;
+    internal_static_openapi_v1_GetTAlgoRecordDataResp_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_openapi_v1_GetTAlgoRecordPrescriptionResp_fieldAccessorTable;
+      internal_static_openapi_v1_GetTAlgoRecordDataResp_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_openapi_v1_MedicalReportDetailResp_descriptor;
   private static final 
@@ -6140,131 +6140,130 @@ public final class OpenapiV1Class {
       "t\030\002 \003(\0132\036.data.medical.ReportSimpleInfo\"" +
       "4\n InfraredMedicalReportPdfResponse\022\020\n\010p" +
       "df_data\030\001 \001(\t\"*\n\013Temperature\022\014\n\004type\030\001 \001" +
-      "(\t\022\r\n\005Value\030\002 \001(\t\";\n\036GetTAlgoRecordPresc" +
-      "riptionResp\022\031\n\021prescription_data\030\001 \001(\t\"5" +
-      "\n\027MedicalReportDetailResp\022\032\n\022report_deta" +
-      "il_data\030\001 \001(\t2\235%\n\007Openapi\022V\n\004Auth\022\027.open" +
-      "api.v1.AuthRequest\032\030.openapi.v1.AuthResp" +
-      "onse\"\033\202\323\344\223\002\025\"\020/openapi/v1/auth:\001*\022\226\001\n\rPa" +
-      "tientCreate\0221.data.medical.CreateTMedica" +
-      "lRecordUserInfoRequest\0322.data.medical.Cr" +
-      "eateTMedicalRecordUserInfoResponse\"\036\202\323\344\223" +
-      "\002\030\"\023/openapi/v1/patient:\001*\022\242\001\n\rPatientUp" +
-      "date\0221.data.medical.UpdateTMedicalRecord" +
-      "UserInfoRequest\0322.data.medical.UpdateTMe" +
-      "dicalRecordUserInfoResponse\"*\202\323\344\223\002$\032\037/op" +
-      "enapi/v1/patient/{patientId}:\001*\022\213\001\n\nPati" +
-      "entGet\022..data.medical.GetTMedicalRecordU" +
-      "serInfoRequest\032$.data.medical.TMedicalRe" +
-      "cordUserInfo\"\'\202\323\344\223\002!\022\037/openapi/v1/patien" +
-      "t/{patientId}\022\215\001\n\013PatientList\0220.data.med" +
-      "ical.QueryTMedicalRecordUserInfoRequest\032" +
-      "/.data.medical.ListMedicalRecordUserInfo" +
-      "Response\"\033\202\323\344\223\002\025\022\023/openapi/v1/patient\022\266\001" +
-      "\n\032PatientMedicalRecordCreate\0223.data.medi" +
-      "cal.CreateTMedicalRecordOutpatientReques" +
-      "t\0324.data.medical.CreateTMedicalRecordOut" +
-      "patientResponse\"-\202\323\344\223\002\'\"\"/openapi/v1/pat" +
-      "ient/medical/record:\001*\022\305\001\n\032PatientMedica" +
-      "lRecordUpdate\0223.data.medical.UpdateTMedi" +
-      "calRecordOutpatientRequest\0324.data.medica" +
-      "l.UpdateTMedicalRecordOutpatientResponse" +
-      "\"<\202\323\344\223\0026\0321/openapi/v1/patient/medical/re" +
-      "cord/{outpatientId}:\001*\022\256\001\n\027PatientMedica" +
-      "lRecordGet\0220.data.medical.GetTMedicalRec" +
-      "ordOutpatientRequest\032&.data.medical.TMed" +
-      "icalRecordOutpatient\"9\202\323\344\223\0023\0221/openapi/v" +
-      "1/patient/medical/record/{outpatientId}\022" +
-      "\255\001\n\030PatientMedicalRecordList\0222.data.medi" +
-      "cal.QueryTMedicalRecordOutpatientRequest" +
-      "\0321.data.medical.ListMedicalRecordOutpati" +
-      "entResponse\"*\202\323\344\223\002$\022\"/openapi/v1/patient" +
-      "/medical/record\022\220\001\n\021MedicalRecordFile\022/." +
-      "zeus.medical_record.UpdateMedicalRecordR" +
-      "equest\032\026.google.protobuf.Empty\"2\202\323\344\223\002,\"\'" +
-      "/openapi/v1/patient/medical/record/file:" +
-      "\001*\022\250\001\n\026CheckTypeFromMechanism\0223.apollo.m" +
-      "echanism_config.MechanismConfigListReque" +
-      "st\0324.apollo.mechanism_config.MechanismCo" +
-      "nfigListResponse\"#\202\323\344\223\002\035\022\033/openapi/v1/ch" +
-      "eck/mechanism\022\205\001\n\030CheckReportFromMechani" +
-      "sm\022 .apollo.report.MechanismCheckReq\032\033.a" +
-      "pollo.report.ListResponse\"*\202\323\344\223\002$\022\"/open" +
-      "api/v1/check/mechanism/report\022\227\001\n\022Create" +
-      "PatientCheck\0220.data.medical.CreateTMedic" +
-      "alRecordInspectRequest\0321.data.medical.Cr" +
-      "eateTMedicalRecordInspectResponse\"\034\202\323\344\223\002" +
-      "\026\"\021/openapi/v1/check:\001*\022s\n\022CancelPatient" +
-      "Check\022\034.device.CheckIdStatusRequest\032\035.de" +
-      "vice.CheckIdStatusResponse\" \202\323\344\223\002\032\022\030/ope" +
-      "napi/v1/check/cancel\022Z\n\tCheckInfo\022\026.devi" +
-      "ce.CheckIdRequest\032\025.device.CheckRecordVo" +
-      "\"\036\202\323\344\223\002\030\022\026/openapi/v1/check/info\022u\n\tChec" +
-      "kList\022\".device.ClinicCheckQueryDtoReques" +
-      "t\032#.device.CheckInfoListVoPageResponse\"\037" +
-      "\202\323\344\223\002\031\022\027/openapi/v1/check/query\022\203\001\n\007GetL" +
-      "ist\022\034.data.medical.GetListRequest\032\035.data" +
-      ".medical.GetListResponse\";\202\323\344\223\0025\0223/opena" +
-      "pi/v1/infrared/medical/report/list/{chec" +
-      "k_id}\022\216\001\n\rInfraredImage\022&.data.medical.G" +
-      "etTInfraredCheckRequest\032\'.data.medical.L" +
-      "istInfraredCheckResponse\",\202\323\344\223\002&\022$/opena" +
-      "pi/v1/infrared/check/{checkId}\022q\n\016GetTAl" +
-      "goRecord\022#.data.medical.GetTAlgoRecordRe" +
-      "quest\032\031.data.medical.TAlgoRecord\"\037\202\323\344\223\002\031" +
-      "\022\027/openapi/v1/algo/record\022\307\001\n(GetInfrare" +
-      "dDetectionReportByOutpatientNo\022/.apollo." +
-      "medical_record.GetByOutpatientNoRequest\032" +
-      "+.openapi.v1.InfraredDetectionReportList" +
-      "Resp\"=\202\323\344\223\0027\0225/openapi/v1/infrared/detec" +
-      "tion/report/{outpatient_no}\022\240\001\n\032GetTAlgo" +
-      "RecordPrescription\022#.data.medical.GetTAl" +
-      "goRecordRequest\032*.openapi.v1.GetTAlgoRec" +
-      "ordPrescriptionResp\"1\202\323\344\223\002+\022)/openapi/v1" +
-      "/algorithm/prescription/record\022\247\001\n\034Exter" +
-      "nalTreatmentPlanTypeGet\022\026.google.protobu" +
-      "f.Empty\032=.apollo.external_treatment_plan" +
-      ".ExternalTreatmentPlanTypeResp\"0\202\323\344\223\002*\022(" +
-      "/openapi/v1/external_treatment_plan/type" +
-      "\022\322\001\n\036ExternalTreatmentPlanMechanism\022;.ap" +
-      "ollo.external_treatment_medical_advice.S" +
-      "earchPlanRequest\032<.apollo.external_treat" +
-      "ment_medical_advice.SearchPlanResponse\"5" +
-      "\202\323\344\223\002/\022-/openapi/v1/external_treatment_p" +
-      "lan/mechanism\022\260\001\n\031ExternalTreatmentPlanL" +
-      "ist\022/.apollo.external_treatment_plan.Lis" +
-      "tPlanRequest\0320.apollo.external_treatment" +
-      "_plan.ListPlanResponse\"0\202\323\344\223\002*\022(/openapi" +
-      "/v1/external_treatment_plan/list\022\275\001\n\031Ext" +
-      "ernalTreatmentPlanInfo\022<.apollo.external" +
-      "_treatment_plan.ExternalTreatmentPlanInf" +
-      "oReq\0320.apollo.external_treatment_plan.Li" +
-      "stPlanResponse\"0\202\323\344\223\002*\022(/openapi/v1/exte" +
-      "rnal_treatment_plan/info\022\273\001\n\033ExternalTre" +
-      "atmentPlanCreate\0225.apollo.external_treat" +
-      "ment_plan.ExternalTreatmentPlan\0325.apollo" +
-      ".external_treatment_plan.ExternalTreatme" +
-      "ntPlan\".\202\323\344\223\002(\"#/openapi/v1/external_tre" +
-      "atment_plan:\001*\022\260\001\n\033ExternalTreatmentPlan" +
-      "Cancel\022>.apollo.external_treatment_plan." +
-      "ExternalTreatmentPlanCancelReq\032\026.google." +
-      "protobuf.Empty\"9\202\323\344\223\0023\0321/openapi/v1/exte" +
-      "rnal_treatment_plan/cancel/{code}\022\326\001\n\037Ex" +
-      "ternalTreatmentExecPlanCreate\0227.apollo.e" +
-      "xternal_treatment_execution_plan.CreateR" +
-      "equest\032@.apollo.external_treatment_execu" +
-      "tion_plan.ExternalTreatmentOrder\"8\202\323\344\223\0022" +
-      "\"-/openapi/v1/external_treatment_executi" +
-      "on_plan:\001*\022\211\001\n\023MedicalReportDetail\022\036.dat" +
-      "a.medical.GetDetailRequest\032#.openapi.v1." +
-      "MedicalReportDetailResp\"-\202\323\344\223\002\'\022%/openap" +
-      "i/v1/report/detail/{report_id}\022\224\001\n\030Infra" +
-      "redMedicalReportPdf\022\036.data.medical.GetDe" +
-      "tailRequest\032,.openapi.v1.InfraredMedical" +
-      "ReportPdfResponse\"*\202\323\344\223\002$\022\"/openapi/v1/r" +
-      "eport/pdf/{report_id}BI\n\topenapiV1B\016Open" +
-      "apiV1ClassZ,gitlab.yzygs.com/physician/i" +
-      "dl/go/openapi/v1b\006proto3"
+      "(\t\022\r\n\005Value\030\002 \001(\t\"&\n\026GetTAlgoRecordDataR" +
+      "esp\022\014\n\004data\030\001 \001(\t\"5\n\027MedicalReportDetail" +
+      "Resp\022\032\n\022report_detail_data\030\001 \001(\t2\215%\n\007Ope" +
+      "napi\022V\n\004Auth\022\027.openapi.v1.AuthRequest\032\030." +
+      "openapi.v1.AuthResponse\"\033\202\323\344\223\002\025\"\020/openap" +
+      "i/v1/auth:\001*\022\226\001\n\rPatientCreate\0221.data.me" +
+      "dical.CreateTMedicalRecordUserInfoReques" +
+      "t\0322.data.medical.CreateTMedicalRecordUse" +
+      "rInfoResponse\"\036\202\323\344\223\002\030\"\023/openapi/v1/patie" +
+      "nt:\001*\022\242\001\n\rPatientUpdate\0221.data.medical.U" +
+      "pdateTMedicalRecordUserInfoRequest\0322.dat" +
+      "a.medical.UpdateTMedicalRecordUserInfoRe" +
+      "sponse\"*\202\323\344\223\002$\032\037/openapi/v1/patient/{pat" +
+      "ientId}:\001*\022\213\001\n\nPatientGet\022..data.medical" +
+      ".GetTMedicalRecordUserInfoRequest\032$.data" +
+      ".medical.TMedicalRecordUserInfo\"\'\202\323\344\223\002!\022" +
+      "\037/openapi/v1/patient/{patientId}\022\215\001\n\013Pat" +
+      "ientList\0220.data.medical.QueryTMedicalRec" +
+      "ordUserInfoRequest\032/.data.medical.ListMe" +
+      "dicalRecordUserInfoResponse\"\033\202\323\344\223\002\025\022\023/op" +
+      "enapi/v1/patient\022\266\001\n\032PatientMedicalRecor" +
+      "dCreate\0223.data.medical.CreateTMedicalRec" +
+      "ordOutpatientRequest\0324.data.medical.Crea" +
+      "teTMedicalRecordOutpatientResponse\"-\202\323\344\223" +
+      "\002\'\"\"/openapi/v1/patient/medical/record:\001" +
+      "*\022\305\001\n\032PatientMedicalRecordUpdate\0223.data." +
+      "medical.UpdateTMedicalRecordOutpatientRe" +
+      "quest\0324.data.medical.UpdateTMedicalRecor" +
+      "dOutpatientResponse\"<\202\323\344\223\0026\0321/openapi/v1" +
+      "/patient/medical/record/{outpatientId}:\001" +
+      "*\022\256\001\n\027PatientMedicalRecordGet\0220.data.med" +
+      "ical.GetTMedicalRecordOutpatientRequest\032" +
+      "&.data.medical.TMedicalRecordOutpatient\"" +
+      "9\202\323\344\223\0023\0221/openapi/v1/patient/medical/rec" +
+      "ord/{outpatientId}\022\255\001\n\030PatientMedicalRec" +
+      "ordList\0222.data.medical.QueryTMedicalReco" +
+      "rdOutpatientRequest\0321.data.medical.ListM" +
+      "edicalRecordOutpatientResponse\"*\202\323\344\223\002$\022\"" +
+      "/openapi/v1/patient/medical/record\022\220\001\n\021M" +
+      "edicalRecordFile\022/.zeus.medical_record.U" +
+      "pdateMedicalRecordRequest\032\026.google.proto" +
+      "buf.Empty\"2\202\323\344\223\002,\"\'/openapi/v1/patient/m" +
+      "edical/record/file:\001*\022\250\001\n\026CheckTypeFromM" +
+      "echanism\0223.apollo.mechanism_config.Mecha" +
+      "nismConfigListRequest\0324.apollo.mechanism" +
+      "_config.MechanismConfigListResponse\"#\202\323\344" +
+      "\223\002\035\022\033/openapi/v1/check/mechanism\022\205\001\n\030Che" +
+      "ckReportFromMechanism\022 .apollo.report.Me" +
+      "chanismCheckReq\032\033.apollo.report.ListResp" +
+      "onse\"*\202\323\344\223\002$\022\"/openapi/v1/check/mechanis" +
+      "m/report\022\227\001\n\022CreatePatientCheck\0220.data.m" +
+      "edical.CreateTMedicalRecordInspectReques" +
+      "t\0321.data.medical.CreateTMedicalRecordIns" +
+      "pectResponse\"\034\202\323\344\223\002\026\"\021/openapi/v1/check:" +
+      "\001*\022s\n\022CancelPatientCheck\022\034.device.CheckI" +
+      "dStatusRequest\032\035.device.CheckIdStatusRes" +
+      "ponse\" \202\323\344\223\002\032\022\030/openapi/v1/check/cancel\022" +
+      "Z\n\tCheckInfo\022\026.device.CheckIdRequest\032\025.d" +
+      "evice.CheckRecordVo\"\036\202\323\344\223\002\030\022\026/openapi/v1" +
+      "/check/info\022u\n\tCheckList\022\".device.Clinic" +
+      "CheckQueryDtoRequest\032#.device.CheckInfoL" +
+      "istVoPageResponse\"\037\202\323\344\223\002\031\022\027/openapi/v1/c" +
+      "heck/query\022\203\001\n\007GetList\022\034.data.medical.Ge" +
+      "tListRequest\032\035.data.medical.GetListRespo" +
+      "nse\";\202\323\344\223\0025\0223/openapi/v1/infrared/medica" +
+      "l/report/list/{check_id}\022\216\001\n\rInfraredIma" +
+      "ge\022&.data.medical.GetTInfraredCheckReque" +
+      "st\032\'.data.medical.ListInfraredCheckRespo" +
+      "nse\",\202\323\344\223\002&\022$/openapi/v1/infrared/check/" +
+      "{checkId}\022q\n\016GetTAlgoRecord\022#.data.medic" +
+      "al.GetTAlgoRecordRequest\032\031.data.medical." +
+      "TAlgoRecord\"\037\202\323\344\223\002\031\022\027/openapi/v1/algo/re" +
+      "cord\022\307\001\n(GetInfraredDetectionReportByOut" +
+      "patientNo\022/.apollo.medical_record.GetByO" +
+      "utpatientNoRequest\032+.openapi.v1.Infrared" +
+      "DetectionReportListResp\"=\202\323\344\223\0027\0225/openap" +
+      "i/v1/infrared/detection/report/{outpatie" +
+      "nt_no}\022\220\001\n\022GetTAlgoRecordData\022#.data.med" +
+      "ical.GetTAlgoRecordRequest\032\".openapi.v1." +
+      "GetTAlgoRecordDataResp\"1\202\323\344\223\002+\022)/openapi" +
+      "/v1/algorithm/prescription/record\022\247\001\n\034Ex" +
+      "ternalTreatmentPlanTypeGet\022\026.google.prot" +
+      "obuf.Empty\032=.apollo.external_treatment_p" +
+      "lan.ExternalTreatmentPlanTypeResp\"0\202\323\344\223\002" +
+      "*\022(/openapi/v1/external_treatment_plan/t" +
+      "ype\022\322\001\n\036ExternalTreatmentPlanMechanism\022;" +
+      ".apollo.external_treatment_medical_advic" +
+      "e.SearchPlanRequest\032<.apollo.external_tr" +
+      "eatment_medical_advice.SearchPlanRespons" +
+      "e\"5\202\323\344\223\002/\022-/openapi/v1/external_treatmen" +
+      "t_plan/mechanism\022\260\001\n\031ExternalTreatmentPl" +
+      "anList\022/.apollo.external_treatment_plan." +
+      "ListPlanRequest\0320.apollo.external_treatm" +
+      "ent_plan.ListPlanResponse\"0\202\323\344\223\002*\022(/open" +
+      "api/v1/external_treatment_plan/list\022\275\001\n\031" +
+      "ExternalTreatmentPlanInfo\022<.apollo.exter" +
+      "nal_treatment_plan.ExternalTreatmentPlan" +
+      "InfoReq\0320.apollo.external_treatment_plan" +
+      ".ListPlanResponse\"0\202\323\344\223\002*\022(/openapi/v1/e" +
+      "xternal_treatment_plan/info\022\273\001\n\033External" +
+      "TreatmentPlanCreate\0225.apollo.external_tr" +
+      "eatment_plan.ExternalTreatmentPlan\0325.apo" +
+      "llo.external_treatment_plan.ExternalTrea" +
+      "tmentPlan\".\202\323\344\223\002(\"#/openapi/v1/external_" +
+      "treatment_plan:\001*\022\260\001\n\033ExternalTreatmentP" +
+      "lanCancel\022>.apollo.external_treatment_pl" +
+      "an.ExternalTreatmentPlanCancelReq\032\026.goog" +
+      "le.protobuf.Empty\"9\202\323\344\223\0023\0321/openapi/v1/e" +
+      "xternal_treatment_plan/cancel/{code}\022\326\001\n" +
+      "\037ExternalTreatmentExecPlanCreate\0227.apoll" +
+      "o.external_treatment_execution_plan.Crea" +
+      "teRequest\032@.apollo.external_treatment_ex" +
+      "ecution_plan.ExternalTreatmentOrder\"8\202\323\344" +
+      "\223\0022\"-/openapi/v1/external_treatment_exec" +
+      "ution_plan:\001*\022\211\001\n\023MedicalReportDetail\022\036." +
+      "data.medical.GetDetailRequest\032#.openapi." +
+      "v1.MedicalReportDetailResp\"-\202\323\344\223\002\'\022%/ope" +
+      "napi/v1/report/detail/{report_id}\022\224\001\n\030In" +
+      "fraredMedicalReportPdf\022\036.data.medical.Ge" +
+      "tDetailRequest\032,.openapi.v1.InfraredMedi" +
+      "calReportPdfResponse\"*\202\323\344\223\002$\022\"/openapi/v" +
+      "1/report/pdf/{report_id}BI\n\topenapiV1B\016O" +
+      "penapiV1ClassZ,gitlab.yzygs.com/physicia" +
+      "n/idl/go/openapi/v1b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -6322,12 +6321,12 @@ public final class OpenapiV1Class {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_openapi_v1_Temperature_descriptor,
         new java.lang.String[] { "Type", "Value", });
-    internal_static_openapi_v1_GetTAlgoRecordPrescriptionResp_descriptor =
+    internal_static_openapi_v1_GetTAlgoRecordDataResp_descriptor =
       getDescriptor().getMessageTypes().get(6);
-    internal_static_openapi_v1_GetTAlgoRecordPrescriptionResp_fieldAccessorTable = new
+    internal_static_openapi_v1_GetTAlgoRecordDataResp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_openapi_v1_GetTAlgoRecordPrescriptionResp_descriptor,
-        new java.lang.String[] { "PrescriptionData", });
+        internal_static_openapi_v1_GetTAlgoRecordDataResp_descriptor,
+        new java.lang.String[] { "Data", });
     internal_static_openapi_v1_MedicalReportDetailResp_descriptor =
       getDescriptor().getMessageTypes().get(7);
     internal_static_openapi_v1_MedicalReportDetailResp_fieldAccessorTable = new

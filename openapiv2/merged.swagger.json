@@ -1173,7 +1173,7 @@
 		},
 		"/openapi/v1/algorithm/prescription/record": {
 			"get": {
-				"operationId": "Openapi_GetTAlgoRecordPrescription",
+				"operationId": "Openapi_GetTAlgoRecordData",
 				"parameters": [
 					{
 						"in": "query",
@@ -1192,7 +1192,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/v1GetTAlgoRecordPrescriptionResp"
+							"$ref": "#/definitions/v1GetTAlgoRecordDataResp"
 						}
 					},
 					"default": {
@@ -1202,7 +1202,7 @@
 						}
 					}
 				},
-				"summary": "根据检查号和算法标志获取算法结果（处方推荐）",
+				"summary": "根据检查号和算法标志获取算法结果（全部算法数据）",
 				"tags": [
 					"Openapi"
 				]
@@ -33160,10 +33160,10 @@
 			"title": "认证结果",
 			"type": "object"
 		},
-		"v1GetTAlgoRecordPrescriptionResp": {
+		"v1GetTAlgoRecordDataResp": {
 			"properties": {
-				"prescription_data": {
-					"title": "处方推荐数据",
+				"data": {
+					"title": "全部算法数据",
 					"type": "string"
 				}
 			},

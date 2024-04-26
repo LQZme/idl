@@ -73,8 +73,8 @@ type OpenapiClient interface {
 	GetTAlgoRecord(ctx context.Context, in *data.GetTAlgoRecordRequest, opts ...grpc.CallOption) (*data.TAlgoRecord, error)
 	// 根据就诊流水号获取本次就诊的所有红外检测报告列表:返回检查和报告信息
 	GetInfraredDetectionReportByOutpatientNo(ctx context.Context, in *medical_record1.GetByOutpatientNoRequest, opts ...grpc.CallOption) (*InfraredDetectionReportListResp, error)
-	// 根据检查号和算法标志获取算法结果（处方推荐）
-	GetTAlgoRecordPrescription(ctx context.Context, in *data.GetTAlgoRecordRequest, opts ...grpc.CallOption) (*GetTAlgoRecordPrescriptionResp, error)
+	// 根据检查号和算法标志获取算法结果（全部算法数据）
+	GetTAlgoRecordData(ctx context.Context, in *data.GetTAlgoRecordRequest, opts ...grpc.CallOption) (*GetTAlgoRecordDataResp, error)
 	// 外治
 	// 获取全部外治类型
 	ExternalTreatmentPlanTypeGet(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*external_treatment_plan.ExternalTreatmentPlanTypeResp, error)
@@ -284,9 +284,9 @@ func (c *openapiClient) GetInfraredDetectionReportByOutpatientNo(ctx context.Con
 	return out, nil
 }
 
-func (c *openapiClient) GetTAlgoRecordPrescription(ctx context.Context, in *data.GetTAlgoRecordRequest, opts ...grpc.CallOption) (*GetTAlgoRecordPrescriptionResp, error) {
-	out := new(GetTAlgoRecordPrescriptionResp)
-	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/GetTAlgoRecordPrescription", in, out, opts...)
+func (c *openapiClient) GetTAlgoRecordData(ctx context.Context, in *data.GetTAlgoRecordRequest, opts ...grpc.CallOption) (*GetTAlgoRecordDataResp, error) {
+	out := new(GetTAlgoRecordDataResp)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/GetTAlgoRecordData", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -419,8 +419,8 @@ type OpenapiServer interface {
 	GetTAlgoRecord(context.Context, *data.GetTAlgoRecordRequest) (*data.TAlgoRecord, error)
 	// 根据就诊流水号获取本次就诊的所有红外检测报告列表:返回检查和报告信息
 	GetInfraredDetectionReportByOutpatientNo(context.Context, *medical_record1.GetByOutpatientNoRequest) (*InfraredDetectionReportListResp, error)
-	// 根据检查号和算法标志获取算法结果（处方推荐）
-	GetTAlgoRecordPrescription(context.Context, *data.GetTAlgoRecordRequest) (*GetTAlgoRecordPrescriptionResp, error)
+	// 根据检查号和算法标志获取算法结果（全部算法数据）
+	GetTAlgoRecordData(context.Context, *data.GetTAlgoRecordRequest) (*GetTAlgoRecordDataResp, error)
 	// 外治
 	// 获取全部外治类型
 	ExternalTreatmentPlanTypeGet(context.Context, *emptypb.Empty) (*external_treatment_plan.ExternalTreatmentPlanTypeResp, error)
@@ -507,8 +507,8 @@ func (UnimplementedOpenapiServer) GetTAlgoRecord(context.Context, *data.GetTAlgo
 func (UnimplementedOpenapiServer) GetInfraredDetectionReportByOutpatientNo(context.Context, *medical_record1.GetByOutpatientNoRequest) (*InfraredDetectionReportListResp, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetInfraredDetectionReportByOutpatientNo not implemented")
 }
-func (UnimplementedOpenapiServer) GetTAlgoRecordPrescription(context.Context, *data.GetTAlgoRecordRequest) (*GetTAlgoRecordPrescriptionResp, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method GetTAlgoRecordPrescription not implemented")
+func (UnimplementedOpenapiServer) GetTAlgoRecordData(context.Context, *data.GetTAlgoRecordRequest) (*GetTAlgoRecordDataResp, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetTAlgoRecordData not implemented")
 }
 func (UnimplementedOpenapiServer) ExternalTreatmentPlanTypeGet(context.Context, *emptypb.Empty) (*external_treatment_plan.ExternalTreatmentPlanTypeResp, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ExternalTreatmentPlanTypeGet not implemented")
@@ -910,20 +910,20 @@ func _Openapi_GetInfraredDetectionReportByOutpatientNo_Handler(srv interface{}, 
 	return interceptor(ctx, in, info, handler)
 }
 
-func _Openapi_GetTAlgoRecordPrescription_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _Openapi_GetTAlgoRecordData_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(data.GetTAlgoRecordRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(OpenapiServer).GetTAlgoRecordPrescription(ctx, in)
+		return srv.(OpenapiServer).GetTAlgoRecordData(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/openapi.v1.Openapi/GetTAlgoRecordPrescription",
+		FullMethod: "/openapi.v1.Openapi/GetTAlgoRecordData",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(OpenapiServer).GetTAlgoRecordPrescription(ctx, req.(*data.GetTAlgoRecordRequest))
+		return srv.(OpenapiServer).GetTAlgoRecordData(ctx, req.(*data.GetTAlgoRecordRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -1178,8 +1178,8 @@ var Openapi_ServiceDesc = grpc.ServiceDesc{
 			Handler:    _Openapi_GetInfraredDetectionReportByOutpatientNo_Handler,
 		},
 		{
-			MethodName: "GetTAlgoRecordPrescription",
-			Handler:    _Openapi_GetTAlgoRecordPrescription_Handler,
+			MethodName: "GetTAlgoRecordData",
+			Handler:    _Openapi_GetTAlgoRecordData_Handler,
 		},
 		{
 			MethodName: "ExternalTreatmentPlanTypeGet",
