@@ -167,8 +167,8 @@ service Openapi{
     };
   };
 
-  // 根据检查号和算法标志获取算法结果（处方推荐）
-  rpc GetTAlgoRecordPrescription(data.medical.GetTAlgoRecordRequest) returns (GetTAlgoRecordPrescriptionResp) {
+  // 根据检查号和算法标志获取算法结果（全部算法数据）
+  rpc GetTAlgoRecordData(data.medical.GetTAlgoRecordRequest) returns (GetTAlgoRecordDataResp) {
     option (google.api.http) = {
       get: "/openapi/v1/algorithm/prescription/record"
     };
@@ -271,8 +271,8 @@ message Temperature {
   string type = 1; // 体位类型(两张图，优先xiongbuQian xiongbuHou，其次zhengtiQian zhengtiHou )
   string Value = 2; // 压缩加密后的密文
 }
-message GetTAlgoRecordPrescriptionResp {
-  string prescription_data  = 1; // 处方推荐数据
+message GetTAlgoRecordDataResp {
+  string data  = 1; // 处方推荐数据
 }
 
 message MedicalReportDetailResp {
