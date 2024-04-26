@@ -73,6 +73,10 @@ func (m *CheckDict) validate(all bool) error {
 
 	// no validation rules for OperationTime
 
+	// no validation rules for InspectionTypeCode
+
+	// no validation rules for InspectionTypeName
+
 	if len(errors) > 0 {
 		return CheckDictMultiError(errors)
 	}
@@ -190,6 +194,10 @@ func (m *CheckDictList) validate(all bool) error {
 
 	// no validation rules for RelationBodyPosition
 
+	// no validation rules for InspectionTypeCode
+
+	// no validation rules for InspectionTypeName
+
 	if len(errors) > 0 {
 		return CheckDictListMultiError(errors)
 	}
@@ -304,6 +312,10 @@ func (m *CheckDictInfoResponse) validate(all bool) error {
 
 	// no validation rules for OperationTime
 
+	// no validation rules for InspectionTypeCode
+
+	// no validation rules for InspectionTypeName
+
 	if len(errors) > 0 {
 		return CheckDictInfoResponseMultiError(errors)
 	}
@@ -413,6 +425,10 @@ func (m *CheckDictCreateRequest) validate(all bool) error {
 	// no validation rules for Remark
 
 	// no validation rules for Operator
+
+	// no validation rules for InspectionTypeCode
+
+	// no validation rules for InspectionTypeName
 
 	if len(errors) > 0 {
 		return CheckDictCreateRequestMultiError(errors)
@@ -525,6 +541,10 @@ func (m *CheckDictUpdateRequest) validate(all bool) error {
 	// no validation rules for Operator
 
 	// no validation rules for Id
+
+	// no validation rules for InspectionTypeCode
+
+	// no validation rules for InspectionTypeName
 
 	if len(errors) > 0 {
 		return CheckDictUpdateRequestMultiError(errors)

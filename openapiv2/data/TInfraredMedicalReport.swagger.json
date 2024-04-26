@@ -1261,6 +1261,9 @@
         },
         "report_version": {
           "type": "string"
+        },
+        "report_name": {
+          "type": "string"
         }
       }
     },
@@ -1580,6 +1583,15 @@
         "inspectTypeName": {
           "type": "string",
           "title": "检查类型name"
+        },
+        "reportVersion": {
+          "type": "string",
+          "title": "报告版本，逗号分割的id字段：1,2,3"
+        },
+        "inspectStatus": {
+          "type": "integer",
+          "format": "int32",
+          "title": "检查状态0待检查 10已检查"
         }
       }
     },

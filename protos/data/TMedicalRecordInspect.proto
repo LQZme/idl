@@ -215,6 +215,13 @@ message TMedicalRecordInspect {
   string inspectTypeCode = 76;
   //检查类型name
   string inspectTypeName = 77;
+
+  // 报告版本，逗号分割的id字段：1,2,3
+  string reportVersion = 78;
+
+  //检查状态0待检查 10已检查
+  int32 inspectStatus = 79;
+
 }
 
 
@@ -383,6 +390,12 @@ message CreateTMedicalRecordInspectRequest {
   string inspectTypeCode = 74;
   //检查类型name
   string inspectTypeName = 75;
+
+  // 报告版本，逗号分割的id字段：1,2,3
+  string reportVersion = 76;
+
+  //检查状态0待检查 10已检查
+  int32 inspectStatus = 77;
 }
 
 message CreateTMedicalRecordInspectResponse {
@@ -550,6 +563,12 @@ message UpdateTMedicalRecordInspectRequest {
 
   //检查类型name
   string inspectTypeName = 76;
+
+  // 报告版本，逗号分割的id字段：1,2,3
+  string reportVersion = 77;
+
+  //检查状态0待检查 10已检查
+  int32 inspectStatus = 78;
 
 }
 
