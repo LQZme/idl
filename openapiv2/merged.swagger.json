@@ -19043,6 +19043,7 @@
 					"type": "string"
 				},
 				"report_version_id": {
+					"format": "int64",
 					"title": "报告id",
 					"type": "string"
 				}

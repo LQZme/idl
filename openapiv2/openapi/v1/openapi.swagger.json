@@ -3015,6 +3015,7 @@
       "properties": {
         "report_version_id": {
           "type": "string",
+          "format": "int64",
           "title": "报告id"
         },
         "report_version": {
