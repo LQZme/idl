@@ -242,8 +242,6 @@ service Openapi{
       get: "/openapi/v1/report/pdf/{report_id}"
     };
   }
-
-
 }
 //认证请求
 message AuthRequest{
@@ -273,21 +271,8 @@ message Temperature {
   string type = 1; // 体位类型(两张图，优先xiongbuQian xiongbuHou，其次zhengtiQian zhengtiHou )
   string Value = 2; // 压缩加密后的密文
 }
-// todo 返回全部算法数据 string返回即可
 message GetTAlgoRecordPrescriptionResp {
   string prescription_data  = 1; // 处方推荐数据
-}
-
-message PrescriptionInfo {
-  string name = 1; // 方剂名称
-  repeated PrescriptionData data = 2; // 药材信息列表
-}
-
-message PrescriptionData {
-  string code = 1; // 药材编码
-  string name = 2; // 药材名称
-  string unit = 3; // 单位
-  int64 quantity = 4; // 数量
 }
 
 message MedicalReportDetailResp {
