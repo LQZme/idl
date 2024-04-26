@@ -28,6 +28,13 @@ service InfraredCheckService {
       body: "*"
     };
   };
+
+  // 查询红外检查影像数据
+  rpc GetTInfraredCheckRecord(GetTInfraredCheckRequest) returns (ListInfraredCheckRecordResponse) {
+    option (google.api.http) = {
+      get: "/v1/infrared/check/record/{checkId}"
+    };
+  };
 }
 
 message GetTInfraredCheckRequest {
@@ -251,6 +258,11 @@ message InfraredCheckResponse {
 message ListInfraredCheckResponse {
   repeated InfraredCheckResponse infraredCheckResponses = 1;
 }
+
+message ListInfraredCheckRecordResponse {
+  repeated CheckRecordVo checkRecordList = 1;
+}
+
 
 message InfraredCheckFinishRequest {
   string checkId = 1;
