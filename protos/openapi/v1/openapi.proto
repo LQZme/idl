@@ -251,7 +251,7 @@ message AuthRequest{
 //认证结果
 message AuthResponse{
   string token = 1;//认证token，加入http请求的Authorization中，Authorization: Bearer ${token}
-  float expiredTime = 2;//token有效时长
+  float expired_time = 2;//token有效时长
 }
 
 message InfraredDetectionReportListResp {
@@ -259,8 +259,8 @@ message InfraredDetectionReportListResp {
 }
 
 message InfraredDetection {
-  data.medical.TMedicalRecordInspect checkInfo = 1; // 检查信息
-  repeated data.medical.ReportSimpleInfo reportList = 2; // 报告列表
+  data.medical.TMedicalRecordInspect check_info = 1; // 检查信息
+  repeated data.medical.ReportSimpleInfo report_list = 2; // 报告列表
 }
 
 message InfraredMedicalReportPdfResponse{
