@@ -5586,7 +5586,7 @@
           "type": "string",
           "title": "认证token，加入http请求的Authorization中，Authorization: Bearer ${token}"
         },
-        "expiredTime": {
+        "expired_time": {
           "type": "number",
           "format": "float",
           "title": "token有效时长"
@@ -5606,11 +5606,11 @@
     "v1InfraredDetection": {
       "type": "object",
       "properties": {
-        "checkInfo": {
+        "check_info": {
           "$ref": "#/definitions/medicalTMedicalRecordInspect",
           "title": "检查信息"
         },
-        "reportList": {
+        "report_list": {
           "type": "array",
           "items": {
             "type": "object",

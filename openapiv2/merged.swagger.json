@@ -33147,7 +33147,7 @@
 		},
 		"v1AuthResponse": {
 			"properties": {
-				"expiredTime": {
+				"expired_time": {
 					"format": "float",
 					"title": "token有效时长",
 					"type": "number"
@@ -33171,11 +33171,11 @@
 		},
 		"v1InfraredDetection": {
 			"properties": {
-				"checkInfo": {
+				"check_info": {
 					"$ref": "#/definitions/medicalTMedicalRecordInspect",
 					"title": "检查信息"
 				},
-				"reportList": {
+				"report_list": {
 					"items": {
 						"$ref": "#/definitions/medicalReportSimpleInfo",
 						"type": "object"
