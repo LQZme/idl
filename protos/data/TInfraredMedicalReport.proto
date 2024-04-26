@@ -197,6 +197,7 @@ message ReportSimpleInfo {
   string create_time = 8;
   string update_time = 9;
   string report_version = 10;
+  string report_name = 11;
 }
 message GetSimpleListResponse {
   repeated ReportSimpleInfo list = 1;
