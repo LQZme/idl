@@ -5601,8 +5601,7 @@
           "type": "string",
           "title": "处方推荐数据"
         }
-      },
-      "title": "todo 返回全部算法数据 string返回即可"
+      }
     },
     "v1InfraredDetection": {
       "type": "object",

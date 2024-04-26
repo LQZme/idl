@@ -33167,7 +33167,6 @@
 					"type": "string"
 				}
 			},
-			"title": "todo 返回全部算法数据 string返回即可",
 			"type": "object"
 		},
 		"v1InfraredDetection": {
