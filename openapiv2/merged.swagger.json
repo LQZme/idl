@@ -19540,6 +19540,11 @@
 					"title": "检查定量结果计量单位",
 					"type": "string"
 				},
+				"inspectStatus": {
+					"format": "int32",
+					"title": "检查状态0待检查 10已检查",
+					"type": "integer"
+				},
 				"inspectTechnicianName": {
 					"title": "检查技师签名",
 					"type": "string"
@@ -23805,6 +23810,11 @@
 					"title": "检查定量结果计量单位",
 					"type": "string"
 				},
+				"inspectStatus": {
+					"format": "int32",
+					"title": "检查状态0待检查 10已检查",
+					"type": "integer"
+				},
 				"inspectTechnicianName": {
 					"title": "检查技师签名",
 					"type": "string"
@@ -26997,6 +27007,11 @@
 				"inspectResultUnit": {
 					"title": "检查定量结果计量单位",
 					"type": "string"
+				},
+				"inspectStatus": {
+					"format": "int32",
+					"title": "检查状态0待检查 10已检查",
+					"type": "integer"
 				},
 				"inspectTechnicianName": {
 					"title": "检查技师签名",
