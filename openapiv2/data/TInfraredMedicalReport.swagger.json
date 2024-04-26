@@ -1261,6 +1261,9 @@
         },
         "report_version": {
           "type": "string"
+        },
+        "report_name": {
+          "type": "string"
         }
       }
     },

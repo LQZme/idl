@@ -23299,6 +23299,9 @@
 				"report_id": {
 					"type": "string"
 				},
+				"report_name": {
+					"type": "string"
+				},
 				"report_time": {
 					"type": "string"
 				},
