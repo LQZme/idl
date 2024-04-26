@@ -1,12 +1,12 @@
 {
   "swagger": "2.0",
   "info": {
-    "title": "zeus/infrared_check_report/infrared_check_report.proto",
+    "title": "zeus/report/report.proto",
     "version": "version not set"
   },
   "tags": [
     {
-      "name": "InfraredCheckReportService"
+      "name": "ReportService"
     }
   ],
   "consumes": [
@@ -16,10 +16,10 @@
     "application/json"
   ],
   "paths": {
-    "/v1/infrared_check_report/release/report": {
+    "/v1/report/release/report": {
       "get": {
         "summary": "编辑报告数据后更新pdf",
-        "operationId": "InfraredCheckReportService_GeneReleaseReport",
+        "operationId": "ReportService_GeneReleaseReport",
         "responses": {
           "200": {
             "description": "A successful response.",
@@ -45,14 +45,14 @@
           }
         ],
         "tags": [
-          "InfraredCheckReportService"
+          "ReportService"
         ]
       }
     },
-    "/v1/infrared_check_report/report/list": {
+    "/v1/report/report/list": {
       "get": {
         "summary": "获取报告平台报告列表",
-        "operationId": "InfraredCheckReportService_GetReportList",
+        "operationId": "ReportService_GetReportList",
         "responses": {
           "200": {
             "description": "A successful response.",
@@ -91,19 +91,19 @@
           }
         ],
         "tags": [
-          "InfraredCheckReportService"
+          "ReportService"
         ]
       }
     },
-    "/v1/infrared_check_report/report_address": {
+    "/v1/report/report_address": {
       "get": {
         "summary": "获取带签名的报告平台报告编辑地址",
-        "operationId": "InfraredCheckReportService_GetPlatformReportAddress",
+        "operationId": "ReportService_GetPlatformReportAddress",
         "responses": {
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/infrared_check_reportGetPlatformReportAddressResp"
+              "$ref": "#/definitions/reportGetPlatformReportAddressResp"
             }
           },
           "default": {
@@ -114,30 +114,12 @@
           }
         },
         "tags": [
-          "InfraredCheckReportService"
+          "ReportService"
         ]
       }
     }
   },
   "definitions": {
-    "infrared_check_reportGetPlatformReportAddressResp": {
-      "type": "object",
-      "properties": {
-        "appToken": {
-          "type": "string",
-          "title": "请求token"
-        },
-        "requestUrl": {
-          "type": "string",
-          "title": "请求路径"
-        },
-        "expireTime": {
-          "type": "string",
-          "format": "int64",
-          "title": "token的过期剩余时间"
-        }
-      }
-    },
     "medicalGetSimpleListResponse": {
       "type": "object",
       "properties": {
@@ -193,6 +175,24 @@
         }
       },
       "additionalProperties": {}
+    },
+    "reportGetPlatformReportAddressResp": {
+      "type": "object",
+      "properties": {
+        "appToken": {
+          "type": "string",
+          "title": "请求token"
+        },
+        "requestUrl": {
+          "type": "string",
+          "title": "请求路径"
+        },
+        "expireTime": {
+          "type": "string",
+          "format": "int64",
+          "title": "token的过期剩余时间"
+        }
+      }
     },
     "rpcStatus": {
       "type": "object",
