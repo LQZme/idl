@@ -1213,7 +1213,7 @@ func local_request_Openapi_ExternalTreatmentExecPlanCreate_0(ctx context.Context
 
 }
 
-func request_Openapi_InfraredMedicalReportDetail_0(ctx context.Context, marshaler runtime.Marshaler, client OpenapiClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func request_Openapi_MedicalReportDetail_0(ctx context.Context, marshaler runtime.Marshaler, client OpenapiClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq data.GetDetailRequest
 	var metadata runtime.ServerMetadata
 
@@ -1234,12 +1234,12 @@ func request_Openapi_InfraredMedicalReportDetail_0(ctx context.Context, marshale
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "report_id", err)
 	}
 
-	msg, err := client.InfraredMedicalReportDetail(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
+	msg, err := client.MedicalReportDetail(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
 	return msg, metadata, err
 
 }
 
-func local_request_Openapi_InfraredMedicalReportDetail_0(ctx context.Context, marshaler runtime.Marshaler, server OpenapiServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func local_request_Openapi_MedicalReportDetail_0(ctx context.Context, marshaler runtime.Marshaler, server OpenapiServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq data.GetDetailRequest
 	var metadata runtime.ServerMetadata
 
@@ -1260,7 +1260,7 @@ func local_request_Openapi_InfraredMedicalReportDetail_0(ctx context.Context, ma
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "report_id", err)
 	}
 
-	msg, err := server.InfraredMedicalReportDetail(ctx, &protoReq)
+	msg, err := server.MedicalReportDetail(ctx, &protoReq)
 	return msg, metadata, err
 
 }
@@ -1831,7 +1831,7 @@ func RegisterOpenapiHandlerServer(ctx context.Context, mux *runtime.ServeMux, se
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/openapi.v1.Openapi/GetTAlgoRecordPrescription", runtime.WithHTTPPathPattern("/openapi/v1/algorithm/record"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/openapi.v1.Openapi/GetTAlgoRecordPrescription", runtime.WithHTTPPathPattern("/openapi/v1/algorithm/prescription/record"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -2023,7 +2023,7 @@ func RegisterOpenapiHandlerServer(ctx context.Context, mux *runtime.ServeMux, se
 
 	})
 
-	mux.Handle("GET", pattern_Openapi_InfraredMedicalReportDetail_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_Openapi_MedicalReportDetail_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -2031,12 +2031,12 @@ func RegisterOpenapiHandlerServer(ctx context.Context, mux *runtime.ServeMux, se
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/openapi.v1.Openapi/InfraredMedicalReportDetail", runtime.WithHTTPPathPattern("/openapi/v1/infrared_medical_report/detail/{report_id}"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/openapi.v1.Openapi/MedicalReportDetail", runtime.WithHTTPPathPattern("/openapi/v1/report/detail/{report_id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := local_request_Openapi_InfraredMedicalReportDetail_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		resp, md, err := local_request_Openapi_MedicalReportDetail_0(annotatedContext, inboundMarshaler, server, req, pathParams)
 		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
@@ -2044,7 +2044,7 @@ func RegisterOpenapiHandlerServer(ctx context.Context, mux *runtime.ServeMux, se
 			return
 		}
 
-		forward_Openapi_InfraredMedicalReportDetail_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_Openapi_MedicalReportDetail_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
@@ -2056,7 +2056,7 @@ func RegisterOpenapiHandlerServer(ctx context.Context, mux *runtime.ServeMux, se
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/openapi.v1.Openapi/InfraredMedicalReportPdf", runtime.WithHTTPPathPattern("/openapi/v1/infrared_medical_report/pdf/{report_id}"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/openapi.v1.Openapi/InfraredMedicalReportPdf", runtime.WithHTTPPathPattern("/openapi/v1/report/pdf/{report_id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -2560,7 +2560,7 @@ func RegisterOpenapiHandlerClient(ctx context.Context, mux *runtime.ServeMux, cl
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/openapi.v1.Openapi/GetTAlgoRecordPrescription", runtime.WithHTTPPathPattern("/openapi/v1/algorithm/record"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/openapi.v1.Openapi/GetTAlgoRecordPrescription", runtime.WithHTTPPathPattern("/openapi/v1/algorithm/prescription/record"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -2730,25 +2730,25 @@ func RegisterOpenapiHandlerClient(ctx context.Context, mux *runtime.ServeMux, cl
 
 	})
 
-	mux.Handle("GET", pattern_Openapi_InfraredMedicalReportDetail_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_Openapi_MedicalReportDetail_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/openapi.v1.Openapi/InfraredMedicalReportDetail", runtime.WithHTTPPathPattern("/openapi/v1/infrared_medical_report/detail/{report_id}"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/openapi.v1.Openapi/MedicalReportDetail", runtime.WithHTTPPathPattern("/openapi/v1/report/detail/{report_id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := request_Openapi_InfraredMedicalReportDetail_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		resp, md, err := request_Openapi_MedicalReportDetail_0(annotatedContext, inboundMarshaler, client, req, pathParams)
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
 			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
 			return
 		}
 
-		forward_Openapi_InfraredMedicalReportDetail_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_Openapi_MedicalReportDetail_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
@@ -2758,7 +2758,7 @@ func RegisterOpenapiHandlerClient(ctx context.Context, mux *runtime.ServeMux, cl
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/openapi.v1.Openapi/InfraredMedicalReportPdf", runtime.WithHTTPPathPattern("/openapi/v1/infrared_medical_report/pdf/{report_id}"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/openapi.v1.Openapi/InfraredMedicalReportPdf", runtime.WithHTTPPathPattern("/openapi/v1/report/pdf/{report_id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -2818,7 +2818,7 @@ var (
 
 	pattern_Openapi_GetInfraredDetectionReportByOutpatientNo_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3, 2, 4, 1, 0, 4, 1, 5, 5}, []string{"openapi", "v1", "infrared", "detection", "report", "outpatient_no"}, ""))
 
-	pattern_Openapi_GetTAlgoRecordPrescription_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"openapi", "v1", "algorithm", "record"}, ""))
+	pattern_Openapi_GetTAlgoRecordPrescription_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3, 2, 4}, []string{"openapi", "v1", "algorithm", "prescription", "record"}, ""))
 
 	pattern_Openapi_ExternalTreatmentPlanTypeGet_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"openapi", "v1", "external_treatment_plan", "type"}, ""))
 
@@ -2834,9 +2834,9 @@ var (
 
 	pattern_Openapi_ExternalTreatmentExecPlanCreate_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"openapi", "v1", "external_treatment_execution_plan"}, ""))
 
-	pattern_Openapi_InfraredMedicalReportDetail_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3, 1, 0, 4, 1, 5, 4}, []string{"openapi", "v1", "infrared_medical_report", "detail", "report_id"}, ""))
+	pattern_Openapi_MedicalReportDetail_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3, 1, 0, 4, 1, 5, 4}, []string{"openapi", "v1", "report", "detail", "report_id"}, ""))
 
-	pattern_Openapi_InfraredMedicalReportPdf_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3, 1, 0, 4, 1, 5, 4}, []string{"openapi", "v1", "infrared_medical_report", "pdf", "report_id"}, ""))
+	pattern_Openapi_InfraredMedicalReportPdf_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3, 1, 0, 4, 1, 5, 4}, []string{"openapi", "v1", "report", "pdf", "report_id"}, ""))
 )
 
 var (
@@ -2896,7 +2896,7 @@ var (
 
 	forward_Openapi_ExternalTreatmentExecPlanCreate_0 = runtime.ForwardResponseMessage
 
-	forward_Openapi_InfraredMedicalReportDetail_0 = runtime.ForwardResponseMessage
+	forward_Openapi_MedicalReportDetail_0 = runtime.ForwardResponseMessage
 
 	forward_Openapi_InfraredMedicalReportPdf_0 = runtime.ForwardResponseMessage
 )

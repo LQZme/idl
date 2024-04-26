@@ -53,7 +53,7 @@
         ]
       }
     },
-    "/openapi/v1/algorithm/record": {
+    "/openapi/v1/algorithm/prescription/record": {
       "get": {
         "summary": "根据检查号和算法标志获取算法结果（处方推荐）",
         "operationId": "Openapi_GetTAlgoRecordPrescription",
@@ -61,7 +61,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/v1PrescriptionList"
+              "$ref": "#/definitions/v1GetTAlgoRecordPrescriptionResp"
             }
           },
           "default": {
@@ -726,7 +726,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/v1InfraredDetectionReportList"
+              "$ref": "#/definitions/v1InfraredDetectionReportListResp"
             }
           },
           "default": {
@@ -771,68 +771,6 @@
         "parameters": [
           {
             "name": "check_id",
-            "in": "path",
-            "required": true,
-            "type": "string"
-          }
-        ],
-        "tags": [
-          "Openapi"
-        ]
-      }
-    },
-    "/openapi/v1/infrared_medical_report/detail/{report_id}": {
-      "get": {
-        "summary": "根据报告id获取报告",
-        "operationId": "Openapi_InfraredMedicalReportDetail",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/medicalGetDetailResponse"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "report_id",
-            "in": "path",
-            "required": true,
-            "type": "string"
-          }
-        ],
-        "tags": [
-          "Openapi"
-        ]
-      }
-    },
-    "/openapi/v1/infrared_medical_report/pdf/{report_id}": {
-      "get": {
-        "summary": "根据报告id获取报告pdf 二进制数组",
-        "operationId": "Openapi_InfraredMedicalReportPdf",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/v1InfraredMedicalReportPdfResponse"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "report_id",
             "in": "path",
             "required": true,
             "type": "string"
@@ -1713,6 +1651,68 @@
                 }
               }
             }
+          }
+        ],
+        "tags": [
+          "Openapi"
+        ]
+      }
+    },
+    "/openapi/v1/report/detail/{report_id}": {
+      "get": {
+        "summary": "根据报告id获取报告结构化数据 //todo 包装报告平台的接口，返回string",
+        "operationId": "Openapi_MedicalReportDetail",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/v1MedicalReportDetailResp"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "report_id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "Openapi"
+        ]
+      }
+    },
+    "/openapi/v1/report/pdf/{report_id}": {
+      "get": {
+        "summary": "根据报告id获取报告pdf string",
+        "operationId": "Openapi_InfraredMedicalReportPdf",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/v1InfraredMedicalReportPdfResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "report_id",
+            "in": "path",
+            "required": true,
+            "type": "string"
           }
         ],
         "tags": [
@@ -3809,14 +3809,6 @@
         }
       }
     },
-    "medicalGetDetailResponse": {
-      "type": "object",
-      "properties": {
-        "report": {
-          "$ref": "#/definitions/medicalInfraredMedicalReport"
-        }
-      }
-    },
     "medicalGetListResponse": {
       "type": "object",
       "properties": {
@@ -4238,6 +4230,41 @@
         "count": {
           "type": "string",
           "format": "int64"
+        }
+      }
+    },
+    "medicalReportSimpleInfo": {
+      "type": "object",
+      "properties": {
+        "report_id": {
+          "type": "string"
+        },
+        "check_id": {
+          "type": "string"
+        },
+        "pdf_url": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string"
+        },
+        "message": {
+          "type": "string"
+        },
+        "report_time": {
+          "type": "string"
+        },
+        "create_time": {
+          "type": "string"
+        },
+        "update_time": {
+          "type": "string"
+        },
+        "report_version": {
+          "type": "string"
         }
       }
     },
@@ -5567,6 +5594,16 @@
       },
       "title": "认证结果"
     },
+    "v1GetTAlgoRecordPrescriptionResp": {
+      "type": "object",
+      "properties": {
+        "prescription_data": {
+          "type": "string",
+          "title": "处方推荐数据"
+        }
+      },
+      "title": "todo 返回全部算法数据 string返回即可"
+    },
     "v1InfraredDetection": {
       "type": "object",
       "properties": {
@@ -5578,13 +5615,13 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/medicalInfraredMedicalReport"
+            "$ref": "#/definitions/medicalReportSimpleInfo"
           },
           "title": "报告列表"
         }
       }
     },
-    "v1InfraredDetectionReportList": {
+    "v1InfraredDetectionReportListResp": {
       "type": "object",
       "properties": {
         "report": {
@@ -5606,55 +5643,12 @@
         }
       }
     },
-    "v1PrescriptionData": {
+    "v1MedicalReportDetailResp": {
       "type": "object",
       "properties": {
-        "code": {
+        "report_detail_data": {
           "type": "string",
-          "title": "药材编码"
-        },
-        "name": {
-          "type": "string",
-          "title": "药材名称"
-        },
-        "unit": {
-          "type": "string",
-          "title": "单位"
-        },
-        "quantity": {
-          "type": "string",
-          "format": "int64",
-          "title": "数量"
-        }
-      }
-    },
-    "v1PrescriptionInfo": {
-      "type": "object",
-      "properties": {
-        "name": {
-          "type": "string",
-          "title": "方剂名称"
-        },
-        "data": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/v1PrescriptionData"
-          },
-          "title": "药材信息列表"
-        }
-      }
-    },
-    "v1PrescriptionList": {
-      "type": "object",
-      "properties": {
-        "prescription_info_s": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/v1PrescriptionInfo"
-          },
-          "title": "处方列表"
+          "title": "报告数据"
         }
       }
     },
