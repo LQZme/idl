@@ -2,7 +2,7 @@
 // versions:
 // - protoc-gen-go-grpc v1.2.0
 // - protoc             v4.23.4
-// source: zeus/infrared_check_report/infrared_check_report.proto
+// source: zeus/report/report.proto
 
 package infrared_check_report
 
@@ -42,7 +42,7 @@ func NewInfraredCheckReportServiceClient(cc grpc.ClientConnInterface) InfraredCh
 
 func (c *infraredCheckReportServiceClient) GetPlatformReportAddress(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*GetPlatformReportAddressResp, error) {
 	out := new(GetPlatformReportAddressResp)
-	err := c.cc.Invoke(ctx, "/zeus.infrared_check_report.InfraredCheckReportService/GetPlatformReportAddress", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/zeus.report.InfraredCheckReportService/GetPlatformReportAddress", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -51,7 +51,7 @@ func (c *infraredCheckReportServiceClient) GetPlatformReportAddress(ctx context.
 
 func (c *infraredCheckReportServiceClient) GetReportList(ctx context.Context, in *GetReportListRequest, opts ...grpc.CallOption) (*data.GetSimpleListResponse, error) {
 	out := new(data.GetSimpleListResponse)
-	err := c.cc.Invoke(ctx, "/zeus.infrared_check_report.InfraredCheckReportService/GetReportList", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/zeus.report.InfraredCheckReportService/GetReportList", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -60,7 +60,7 @@ func (c *infraredCheckReportServiceClient) GetReportList(ctx context.Context, in
 
 func (c *infraredCheckReportServiceClient) GeneReleaseReport(ctx context.Context, in *GeneReleaseReportRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
-	err := c.cc.Invoke(ctx, "/zeus.infrared_check_report.InfraredCheckReportService/GeneReleaseReport", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/zeus.report.InfraredCheckReportService/GeneReleaseReport", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -117,7 +117,7 @@ func _InfraredCheckReportService_GetPlatformReportAddress_Handler(srv interface{
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/zeus.infrared_check_report.InfraredCheckReportService/GetPlatformReportAddress",
+		FullMethod: "/zeus.report.InfraredCheckReportService/GetPlatformReportAddress",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(InfraredCheckReportServiceServer).GetPlatformReportAddress(ctx, req.(*emptypb.Empty))
@@ -135,7 +135,7 @@ func _InfraredCheckReportService_GetReportList_Handler(srv interface{}, ctx cont
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/zeus.infrared_check_report.InfraredCheckReportService/GetReportList",
+		FullMethod: "/zeus.report.InfraredCheckReportService/GetReportList",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(InfraredCheckReportServiceServer).GetReportList(ctx, req.(*GetReportListRequest))
@@ -153,7 +153,7 @@ func _InfraredCheckReportService_GeneReleaseReport_Handler(srv interface{}, ctx 
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/zeus.infrared_check_report.InfraredCheckReportService/GeneReleaseReport",
+		FullMethod: "/zeus.report.InfraredCheckReportService/GeneReleaseReport",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(InfraredCheckReportServiceServer).GeneReleaseReport(ctx, req.(*GeneReleaseReportRequest))
@@ -165,7 +165,7 @@ func _InfraredCheckReportService_GeneReleaseReport_Handler(srv interface{}, ctx 
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
 var InfraredCheckReportService_ServiceDesc = grpc.ServiceDesc{
-	ServiceName: "zeus.infrared_check_report.InfraredCheckReportService",
+	ServiceName: "zeus.report.InfraredCheckReportService",
 	HandlerType: (*InfraredCheckReportServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
@@ -182,5 +182,5 @@ var InfraredCheckReportService_ServiceDesc = grpc.ServiceDesc{
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
-	Metadata: "zeus/infrared_check_report/infrared_check_report.proto",
+	Metadata: "zeus/report/report.proto",
 }

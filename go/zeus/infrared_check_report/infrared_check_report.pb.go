@@ -2,7 +2,7 @@
 // versions:
 // 	protoc-gen-go v1.28.1
 // 	protoc        v4.23.4
-// source: zeus/infrared_check_report/infrared_check_report.proto
+// source: zeus/report/report.proto
 
 package infrared_check_report
 
@@ -288,19 +288,19 @@ func file_zeus_infrared_check_report_infrared_check_report_proto_rawDescGZIP() [
 
 var file_zeus_infrared_check_report_infrared_check_report_proto_msgTypes = make([]protoimpl.MessageInfo, 3)
 var file_zeus_infrared_check_report_infrared_check_report_proto_goTypes = []interface{}{
-	(*GetPlatformReportAddressResp)(nil), // 0: zeus.infrared_check_report.GetPlatformReportAddressResp
-	(*GetReportListRequest)(nil),         // 1: zeus.infrared_check_report.GetReportListRequest
-	(*GeneReleaseReportRequest)(nil),     // 2: zeus.infrared_check_report.GeneReleaseReportRequest
+	(*GetPlatformReportAddressResp)(nil), // 0: zeus.report.GetPlatformReportAddressResp
+	(*GetReportListRequest)(nil),         // 1: zeus.report.GetReportListRequest
+	(*GeneReleaseReportRequest)(nil),     // 2: zeus.report.GeneReleaseReportRequest
 	(*emptypb.Empty)(nil),                // 3: google.protobuf.Empty
 	(*data.GetSimpleListResponse)(nil),   // 4: data.medical.GetSimpleListResponse
 }
 var file_zeus_infrared_check_report_infrared_check_report_proto_depIdxs = []int32{
-	3, // 0: zeus.infrared_check_report.InfraredCheckReportService.GetPlatformReportAddress:input_type -> google.protobuf.Empty
-	1, // 1: zeus.infrared_check_report.InfraredCheckReportService.GetReportList:input_type -> zeus.infrared_check_report.GetReportListRequest
-	2, // 2: zeus.infrared_check_report.InfraredCheckReportService.GeneReleaseReport:input_type -> zeus.infrared_check_report.GeneReleaseReportRequest
-	0, // 3: zeus.infrared_check_report.InfraredCheckReportService.GetPlatformReportAddress:output_type -> zeus.infrared_check_report.GetPlatformReportAddressResp
-	4, // 4: zeus.infrared_check_report.InfraredCheckReportService.GetReportList:output_type -> data.medical.GetSimpleListResponse
-	3, // 5: zeus.infrared_check_report.InfraredCheckReportService.GeneReleaseReport:output_type -> google.protobuf.Empty
+	3, // 0: zeus.report.InfraredCheckReportService.GetPlatformReportAddress:input_type -> google.protobuf.Empty
+	1, // 1: zeus.report.InfraredCheckReportService.GetReportList:input_type -> zeus.report.GetReportListRequest
+	2, // 2: zeus.report.InfraredCheckReportService.GeneReleaseReport:input_type -> zeus.report.GeneReleaseReportRequest
+	0, // 3: zeus.report.InfraredCheckReportService.GetPlatformReportAddress:output_type -> zeus.report.GetPlatformReportAddressResp
+	4, // 4: zeus.report.InfraredCheckReportService.GetReportList:output_type -> data.medical.GetSimpleListResponse
+	3, // 5: zeus.report.InfraredCheckReportService.GeneReleaseReport:output_type -> google.protobuf.Empty
 	3, // [3:6] is the sub-list for method output_type
 	0, // [0:3] is the sub-list for method input_type
 	0, // [0:0] is the sub-list for extension type_name
