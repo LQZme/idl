@@ -161,16 +161,16 @@ service Openapi{
   };
 
   // 根据就诊流水号获取本次就诊的所有红外检测报告列表:返回检查和报告信息
-  rpc GetInfraredDetectionReportByOutpatientNo(apollo.medical_record.GetByOutpatientNoRequest) returns (InfraredDetectionReportList) {
+  rpc GetInfraredDetectionReportByOutpatientNo(apollo.medical_record.GetByOutpatientNoRequest) returns (InfraredDetectionReportListResp) {
     option (google.api.http) = {
       get: "/openapi/v1/infrared/detection/report/{outpatient_no}"
     };
   };
 
   // 根据检查号和算法标志获取算法结果（处方推荐）
-  rpc GetTAlgoRecordPrescription(data.medical.GetTAlgoRecordRequest) returns (PrescriptionList) {
+  rpc GetTAlgoRecordPrescription(data.medical.GetTAlgoRecordRequest) returns (GetTAlgoRecordPrescriptionResp) {
     option (google.api.http) = {
-      get: "/openapi/v1/algorithm/record"
+      get: "/openapi/v1/algorithm/prescription/record"
     };
   };
 
@@ -230,16 +230,16 @@ service Openapi{
 
 
 
-  // 根据报告id获取报告
-  rpc InfraredMedicalReportDetail(data.medical.GetDetailRequest) returns (data.medical.GetDetailResponse) {
+  // 根据报告id获取报告结构化数据 //todo 包装报告平台的接口，返回string
+  rpc MedicalReportDetail(data.medical.GetDetailRequest) returns (MedicalReportDetailResp) {
     option (google.api.http) = {
-      get: "/openapi/v1/infrared_medical_report/detail/{report_id}"
+      get: "/openapi/v1/report/detail/{report_id}"
     };
   }
-  // 根据报告id获取报告pdf 二进制数组
+  // 根据报告id获取报告pdf string
   rpc InfraredMedicalReportPdf(data.medical.GetDetailRequest) returns (InfraredMedicalReportPdfResponse) {
     option (google.api.http) = {
-      get: "/openapi/v1/infrared_medical_report/pdf/{report_id}"
+      get: "/openapi/v1/report/pdf/{report_id}"
     };
   }
 
@@ -256,13 +256,13 @@ message AuthResponse{
   float expiredTime = 2;//token有效时长
 }
 
-message InfraredDetectionReportList {
+message InfraredDetectionReportListResp {
   repeated InfraredDetection report = 1; // 红外检查信息
 }
 
 message InfraredDetection {
   data.medical.TMedicalRecordInspect checkInfo = 1; // 检查信息
-  repeated data.medical.InfraredMedicalReport reportList = 2; // 报告列表
+  repeated data.medical.ReportSimpleInfo reportList = 2; // 报告列表
 }
 
 message InfraredMedicalReportPdfResponse{
@@ -273,9 +273,9 @@ message Temperature {
   string type = 1; // 体位类型(两张图，优先xiongbuQian xiongbuHou，其次zhengtiQian zhengtiHou )
   string Value = 2; // 压缩加密后的密文
 }
-
-message PrescriptionList {
-  repeated PrescriptionInfo prescription_info_s = 1; // 处方列表
+// todo 返回全部算法数据 string返回即可
+message GetTAlgoRecordPrescriptionResp {
+  string prescription_data  = 1; // 处方推荐数据
 }
 
 message PrescriptionInfo {
@@ -288,4 +288,8 @@ message PrescriptionData {
   string name = 2; // 药材名称
   string unit = 3; // 单位
   int64 quantity = 4; // 数量
+}
+
+message MedicalReportDetailResp {
+  string report_detail_data = 1; //报告数据
 }
