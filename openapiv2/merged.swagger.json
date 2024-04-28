@@ -7005,53 +7005,9 @@
 				"operationId": "HospitalDockService_GetRapidQrCode",
 				"parameters": [
 					{
-						"description": "必填 基层医生标识",
+						"description": "本次就诊流水号",
 						"in": "query",
-						"name": "doctor_code",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "必填 基层医生名称",
-						"in": "query",
-						"name": "doctor_name",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "必填 来源",
-						"in": "query",
-						"name": "source",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "必填 患者 code",
-						"in": "query",
-						"name": "patient_id",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "必填 本次就诊流水号",
-						"in": "query",
-						"name": "visit_code",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "宽 默认400",
-						"format": "int64",
-						"in": "query",
-						"name": "width",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "高 默认400",
-						"format": "int64",
-						"in": "query",
-						"name": "height",
+						"name": "outpatient_no",
 						"required": false,
 						"type": "string"
 					}

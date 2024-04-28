@@ -707,19 +707,7 @@ func (m *GetRapidQrCodeRequest) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for DoctorCode
-
-	// no validation rules for DoctorName
-
-	// no validation rules for Source
-
-	// no validation rules for PatientId
-
-	// no validation rules for VisitCode
-
-	// no validation rules for Width
-
-	// no validation rules for Height
+	// no validation rules for OutpatientNo
 
 	if len(errors) > 0 {
 		return GetRapidQrCodeRequestMultiError(errors)
