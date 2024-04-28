@@ -67,13 +67,7 @@ message Herbinfolist {
 }
 
 message GetRapidQrCodeRequest{
-  string  doctor_code = 1;//必填 基层医生标识
-  string  doctor_name = 2;//必填 基层医生名称
-  string  source      = 3;//必填 来源
-  string  patient_id  = 4;//必填 患者 code
-  string  visit_code  = 5;//必填 本次就诊流水号
-  int64   width       = 6;// 宽 默认400
-  int64   height      = 7;// 高 默认400
+  string  outpatient_no  = 1;// 本次就诊流水号
 }
 
 message GetRapidQrCodeResponse{
