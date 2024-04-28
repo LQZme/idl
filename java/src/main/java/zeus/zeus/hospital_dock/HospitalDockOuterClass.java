@@ -7226,6 +7226,2104 @@ public final class HospitalDockOuterClass {
 
   }
 
+  public interface GetRapidQrCodeRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:zeus.hospital_dock.GetRapidQrCodeRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     *必填 基层医生标识
+     * </pre>
+     *
+     * <code>string doctor_code = 1;</code>
+     * @return The doctorCode.
+     */
+    java.lang.String getDoctorCode();
+    /**
+     * <pre>
+     *必填 基层医生标识
+     * </pre>
+     *
+     * <code>string doctor_code = 1;</code>
+     * @return The bytes for doctorCode.
+     */
+    com.google.protobuf.ByteString
+        getDoctorCodeBytes();
+
+    /**
+     * <pre>
+     *必填 基层医生名称
+     * </pre>
+     *
+     * <code>string doctor_name = 2;</code>
+     * @return The doctorName.
+     */
+    java.lang.String getDoctorName();
+    /**
+     * <pre>
+     *必填 基层医生名称
+     * </pre>
+     *
+     * <code>string doctor_name = 2;</code>
+     * @return The bytes for doctorName.
+     */
+    com.google.protobuf.ByteString
+        getDoctorNameBytes();
+
+    /**
+     * <pre>
+     *必填 来源
+     * </pre>
+     *
+     * <code>string source = 3;</code>
+     * @return The source.
+     */
+    java.lang.String getSource();
+    /**
+     * <pre>
+     *必填 来源
+     * </pre>
+     *
+     * <code>string source = 3;</code>
+     * @return The bytes for source.
+     */
+    com.google.protobuf.ByteString
+        getSourceBytes();
+
+    /**
+     * <pre>
+     *必填 患者 code
+     * </pre>
+     *
+     * <code>string patient_id = 4;</code>
+     * @return The patientId.
+     */
+    java.lang.String getPatientId();
+    /**
+     * <pre>
+     *必填 患者 code
+     * </pre>
+     *
+     * <code>string patient_id = 4;</code>
+     * @return The bytes for patientId.
+     */
+    com.google.protobuf.ByteString
+        getPatientIdBytes();
+
+    /**
+     * <pre>
+     *必填 本次就诊流水号
+     * </pre>
+     *
+     * <code>string visit_code = 5;</code>
+     * @return The visitCode.
+     */
+    java.lang.String getVisitCode();
+    /**
+     * <pre>
+     *必填 本次就诊流水号
+     * </pre>
+     *
+     * <code>string visit_code = 5;</code>
+     * @return The bytes for visitCode.
+     */
+    com.google.protobuf.ByteString
+        getVisitCodeBytes();
+
+    /**
+     * <pre>
+     * 宽 默认400
+     * </pre>
+     *
+     * <code>int64 width = 6;</code>
+     * @return The width.
+     */
+    long getWidth();
+
+    /**
+     * <pre>
+     * 高 默认400
+     * </pre>
+     *
+     * <code>int64 height = 7;</code>
+     * @return The height.
+     */
+    long getHeight();
+  }
+  /**
+   * Protobuf type {@code zeus.hospital_dock.GetRapidQrCodeRequest}
+   */
+  public static final class GetRapidQrCodeRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:zeus.hospital_dock.GetRapidQrCodeRequest)
+      GetRapidQrCodeRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetRapidQrCodeRequest.newBuilder() to construct.
+    private GetRapidQrCodeRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetRapidQrCodeRequest() {
+      doctorCode_ = "";
+      doctorName_ = "";
+      source_ = "";
+      patientId_ = "";
+      visitCode_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetRapidQrCodeRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return zeus.hospital_dock.HospitalDockOuterClass.internal_static_zeus_hospital_dock_GetRapidQrCodeRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return zeus.hospital_dock.HospitalDockOuterClass.internal_static_zeus_hospital_dock_GetRapidQrCodeRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest.class, zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest.Builder.class);
+    }
+
+    public static final int DOCTOR_CODE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object doctorCode_ = "";
+    /**
+     * <pre>
+     *必填 基层医生标识
+     * </pre>
+     *
+     * <code>string doctor_code = 1;</code>
+     * @return The doctorCode.
+     */
+    @java.lang.Override
+    public java.lang.String getDoctorCode() {
+      java.lang.Object ref = doctorCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        doctorCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *必填 基层医生标识
+     * </pre>
+     *
+     * <code>string doctor_code = 1;</code>
+     * @return The bytes for doctorCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDoctorCodeBytes() {
+      java.lang.Object ref = doctorCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        doctorCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DOCTOR_NAME_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object doctorName_ = "";
+    /**
+     * <pre>
+     *必填 基层医生名称
+     * </pre>
+     *
+     * <code>string doctor_name = 2;</code>
+     * @return The doctorName.
+     */
+    @java.lang.Override
+    public java.lang.String getDoctorName() {
+      java.lang.Object ref = doctorName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        doctorName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *必填 基层医生名称
+     * </pre>
+     *
+     * <code>string doctor_name = 2;</code>
+     * @return The bytes for doctorName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDoctorNameBytes() {
+      java.lang.Object ref = doctorName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        doctorName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int SOURCE_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object source_ = "";
+    /**
+     * <pre>
+     *必填 来源
+     * </pre>
+     *
+     * <code>string source = 3;</code>
+     * @return The source.
+     */
+    @java.lang.Override
+    public java.lang.String getSource() {
+      java.lang.Object ref = source_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        source_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *必填 来源
+     * </pre>
+     *
+     * <code>string source = 3;</code>
+     * @return The bytes for source.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getSourceBytes() {
+      java.lang.Object ref = source_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        source_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PATIENT_ID_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object patientId_ = "";
+    /**
+     * <pre>
+     *必填 患者 code
+     * </pre>
+     *
+     * <code>string patient_id = 4;</code>
+     * @return The patientId.
+     */
+    @java.lang.Override
+    public java.lang.String getPatientId() {
+      java.lang.Object ref = patientId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        patientId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *必填 患者 code
+     * </pre>
+     *
+     * <code>string patient_id = 4;</code>
+     * @return The bytes for patientId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPatientIdBytes() {
+      java.lang.Object ref = patientId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        patientId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int VISIT_CODE_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object visitCode_ = "";
+    /**
+     * <pre>
+     *必填 本次就诊流水号
+     * </pre>
+     *
+     * <code>string visit_code = 5;</code>
+     * @return The visitCode.
+     */
+    @java.lang.Override
+    public java.lang.String getVisitCode() {
+      java.lang.Object ref = visitCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        visitCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *必填 本次就诊流水号
+     * </pre>
+     *
+     * <code>string visit_code = 5;</code>
+     * @return The bytes for visitCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getVisitCodeBytes() {
+      java.lang.Object ref = visitCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        visitCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int WIDTH_FIELD_NUMBER = 6;
+    private long width_ = 0L;
+    /**
+     * <pre>
+     * 宽 默认400
+     * </pre>
+     *
+     * <code>int64 width = 6;</code>
+     * @return The width.
+     */
+    @java.lang.Override
+    public long getWidth() {
+      return width_;
+    }
+
+    public static final int HEIGHT_FIELD_NUMBER = 7;
+    private long height_ = 0L;
+    /**
+     * <pre>
+     * 高 默认400
+     * </pre>
+     *
+     * <code>int64 height = 7;</code>
+     * @return The height.
+     */
+    @java.lang.Override
+    public long getHeight() {
+      return height_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctorCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, doctorCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctorName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, doctorName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(source_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, source_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, patientId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(visitCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, visitCode_);
+      }
+      if (width_ != 0L) {
+        output.writeInt64(6, width_);
+      }
+      if (height_ != 0L) {
+        output.writeInt64(7, height_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctorCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, doctorCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctorName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, doctorName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(source_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, source_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, patientId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(visitCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, visitCode_);
+      }
+      if (width_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(6, width_);
+      }
+      if (height_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(7, height_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest)) {
+        return super.equals(obj);
+      }
+      zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest other = (zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest) obj;
+
+      if (!getDoctorCode()
+          .equals(other.getDoctorCode())) return false;
+      if (!getDoctorName()
+          .equals(other.getDoctorName())) return false;
+      if (!getSource()
+          .equals(other.getSource())) return false;
+      if (!getPatientId()
+          .equals(other.getPatientId())) return false;
+      if (!getVisitCode()
+          .equals(other.getVisitCode())) return false;
+      if (getWidth()
+          != other.getWidth()) return false;
+      if (getHeight()
+          != other.getHeight()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + DOCTOR_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getDoctorCode().hashCode();
+      hash = (37 * hash) + DOCTOR_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getDoctorName().hashCode();
+      hash = (37 * hash) + SOURCE_FIELD_NUMBER;
+      hash = (53 * hash) + getSource().hashCode();
+      hash = (37 * hash) + PATIENT_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getPatientId().hashCode();
+      hash = (37 * hash) + VISIT_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getVisitCode().hashCode();
+      hash = (37 * hash) + WIDTH_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getWidth());
+      hash = (37 * hash) + HEIGHT_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getHeight());
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code zeus.hospital_dock.GetRapidQrCodeRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:zeus.hospital_dock.GetRapidQrCodeRequest)
+        zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return zeus.hospital_dock.HospitalDockOuterClass.internal_static_zeus_hospital_dock_GetRapidQrCodeRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return zeus.hospital_dock.HospitalDockOuterClass.internal_static_zeus_hospital_dock_GetRapidQrCodeRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest.class, zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest.Builder.class);
+      }
+
+      // Construct using zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        doctorCode_ = "";
+        doctorName_ = "";
+        source_ = "";
+        patientId_ = "";
+        visitCode_ = "";
+        width_ = 0L;
+        height_ = 0L;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return zeus.hospital_dock.HospitalDockOuterClass.internal_static_zeus_hospital_dock_GetRapidQrCodeRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest getDefaultInstanceForType() {
+        return zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest build() {
+        zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest buildPartial() {
+        zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest result = new zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.doctorCode_ = doctorCode_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.doctorName_ = doctorName_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.source_ = source_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.patientId_ = patientId_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.visitCode_ = visitCode_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.width_ = width_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.height_ = height_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest) {
+          return mergeFrom((zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest other) {
+        if (other == zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest.getDefaultInstance()) return this;
+        if (!other.getDoctorCode().isEmpty()) {
+          doctorCode_ = other.doctorCode_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getDoctorName().isEmpty()) {
+          doctorName_ = other.doctorName_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getSource().isEmpty()) {
+          source_ = other.source_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (!other.getPatientId().isEmpty()) {
+          patientId_ = other.patientId_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
+        if (!other.getVisitCode().isEmpty()) {
+          visitCode_ = other.visitCode_;
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
+        if (other.getWidth() != 0L) {
+          setWidth(other.getWidth());
+        }
+        if (other.getHeight() != 0L) {
+          setHeight(other.getHeight());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                doctorCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                doctorName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                source_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 34: {
+                patientId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
+              case 42: {
+                visitCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 42
+              case 48: {
+                width_ = input.readInt64();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 48
+              case 56: {
+                height_ = input.readInt64();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 56
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object doctorCode_ = "";
+      /**
+       * <pre>
+       *必填 基层医生标识
+       * </pre>
+       *
+       * <code>string doctor_code = 1;</code>
+       * @return The doctorCode.
+       */
+      public java.lang.String getDoctorCode() {
+        java.lang.Object ref = doctorCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          doctorCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *必填 基层医生标识
+       * </pre>
+       *
+       * <code>string doctor_code = 1;</code>
+       * @return The bytes for doctorCode.
+       */
+      public com.google.protobuf.ByteString
+          getDoctorCodeBytes() {
+        java.lang.Object ref = doctorCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          doctorCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *必填 基层医生标识
+       * </pre>
+       *
+       * <code>string doctor_code = 1;</code>
+       * @param value The doctorCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDoctorCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        doctorCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *必填 基层医生标识
+       * </pre>
+       *
+       * <code>string doctor_code = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDoctorCode() {
+        doctorCode_ = getDefaultInstance().getDoctorCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *必填 基层医生标识
+       * </pre>
+       *
+       * <code>string doctor_code = 1;</code>
+       * @param value The bytes for doctorCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDoctorCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        doctorCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object doctorName_ = "";
+      /**
+       * <pre>
+       *必填 基层医生名称
+       * </pre>
+       *
+       * <code>string doctor_name = 2;</code>
+       * @return The doctorName.
+       */
+      public java.lang.String getDoctorName() {
+        java.lang.Object ref = doctorName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          doctorName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *必填 基层医生名称
+       * </pre>
+       *
+       * <code>string doctor_name = 2;</code>
+       * @return The bytes for doctorName.
+       */
+      public com.google.protobuf.ByteString
+          getDoctorNameBytes() {
+        java.lang.Object ref = doctorName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          doctorName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *必填 基层医生名称
+       * </pre>
+       *
+       * <code>string doctor_name = 2;</code>
+       * @param value The doctorName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDoctorName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        doctorName_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *必填 基层医生名称
+       * </pre>
+       *
+       * <code>string doctor_name = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDoctorName() {
+        doctorName_ = getDefaultInstance().getDoctorName();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *必填 基层医生名称
+       * </pre>
+       *
+       * <code>string doctor_name = 2;</code>
+       * @param value The bytes for doctorName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDoctorNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        doctorName_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object source_ = "";
+      /**
+       * <pre>
+       *必填 来源
+       * </pre>
+       *
+       * <code>string source = 3;</code>
+       * @return The source.
+       */
+      public java.lang.String getSource() {
+        java.lang.Object ref = source_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          source_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *必填 来源
+       * </pre>
+       *
+       * <code>string source = 3;</code>
+       * @return The bytes for source.
+       */
+      public com.google.protobuf.ByteString
+          getSourceBytes() {
+        java.lang.Object ref = source_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          source_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *必填 来源
+       * </pre>
+       *
+       * <code>string source = 3;</code>
+       * @param value The source to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSource(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        source_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *必填 来源
+       * </pre>
+       *
+       * <code>string source = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSource() {
+        source_ = getDefaultInstance().getSource();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *必填 来源
+       * </pre>
+       *
+       * <code>string source = 3;</code>
+       * @param value The bytes for source to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSourceBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        source_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object patientId_ = "";
+      /**
+       * <pre>
+       *必填 患者 code
+       * </pre>
+       *
+       * <code>string patient_id = 4;</code>
+       * @return The patientId.
+       */
+      public java.lang.String getPatientId() {
+        java.lang.Object ref = patientId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          patientId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *必填 患者 code
+       * </pre>
+       *
+       * <code>string patient_id = 4;</code>
+       * @return The bytes for patientId.
+       */
+      public com.google.protobuf.ByteString
+          getPatientIdBytes() {
+        java.lang.Object ref = patientId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          patientId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *必填 患者 code
+       * </pre>
+       *
+       * <code>string patient_id = 4;</code>
+       * @param value The patientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        patientId_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *必填 患者 code
+       * </pre>
+       *
+       * <code>string patient_id = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPatientId() {
+        patientId_ = getDefaultInstance().getPatientId();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *必填 患者 code
+       * </pre>
+       *
+       * <code>string patient_id = 4;</code>
+       * @param value The bytes for patientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        patientId_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object visitCode_ = "";
+      /**
+       * <pre>
+       *必填 本次就诊流水号
+       * </pre>
+       *
+       * <code>string visit_code = 5;</code>
+       * @return The visitCode.
+       */
+      public java.lang.String getVisitCode() {
+        java.lang.Object ref = visitCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          visitCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *必填 本次就诊流水号
+       * </pre>
+       *
+       * <code>string visit_code = 5;</code>
+       * @return The bytes for visitCode.
+       */
+      public com.google.protobuf.ByteString
+          getVisitCodeBytes() {
+        java.lang.Object ref = visitCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          visitCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *必填 本次就诊流水号
+       * </pre>
+       *
+       * <code>string visit_code = 5;</code>
+       * @param value The visitCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setVisitCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        visitCode_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *必填 本次就诊流水号
+       * </pre>
+       *
+       * <code>string visit_code = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearVisitCode() {
+        visitCode_ = getDefaultInstance().getVisitCode();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *必填 本次就诊流水号
+       * </pre>
+       *
+       * <code>string visit_code = 5;</code>
+       * @param value The bytes for visitCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setVisitCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        visitCode_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+
+      private long width_ ;
+      /**
+       * <pre>
+       * 宽 默认400
+       * </pre>
+       *
+       * <code>int64 width = 6;</code>
+       * @return The width.
+       */
+      @java.lang.Override
+      public long getWidth() {
+        return width_;
+      }
+      /**
+       * <pre>
+       * 宽 默认400
+       * </pre>
+       *
+       * <code>int64 width = 6;</code>
+       * @param value The width to set.
+       * @return This builder for chaining.
+       */
+      public Builder setWidth(long value) {
+
+        width_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 宽 默认400
+       * </pre>
+       *
+       * <code>int64 width = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearWidth() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        width_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long height_ ;
+      /**
+       * <pre>
+       * 高 默认400
+       * </pre>
+       *
+       * <code>int64 height = 7;</code>
+       * @return The height.
+       */
+      @java.lang.Override
+      public long getHeight() {
+        return height_;
+      }
+      /**
+       * <pre>
+       * 高 默认400
+       * </pre>
+       *
+       * <code>int64 height = 7;</code>
+       * @param value The height to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHeight(long value) {
+
+        height_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 高 默认400
+       * </pre>
+       *
+       * <code>int64 height = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHeight() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        height_ = 0L;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:zeus.hospital_dock.GetRapidQrCodeRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:zeus.hospital_dock.GetRapidQrCodeRequest)
+    private static final zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest();
+    }
+
+    public static zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetRapidQrCodeRequest>
+        PARSER = new com.google.protobuf.AbstractParser<GetRapidQrCodeRequest>() {
+      @java.lang.Override
+      public GetRapidQrCodeRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetRapidQrCodeRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetRapidQrCodeRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GetRapidQrCodeResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:zeus.hospital_dock.GetRapidQrCodeResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     *二维码base64数据
+     * </pre>
+     *
+     * <code>string or_code = 1;</code>
+     * @return The orCode.
+     */
+    java.lang.String getOrCode();
+    /**
+     * <pre>
+     *二维码base64数据
+     * </pre>
+     *
+     * <code>string or_code = 1;</code>
+     * @return The bytes for orCode.
+     */
+    com.google.protobuf.ByteString
+        getOrCodeBytes();
+  }
+  /**
+   * Protobuf type {@code zeus.hospital_dock.GetRapidQrCodeResponse}
+   */
+  public static final class GetRapidQrCodeResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:zeus.hospital_dock.GetRapidQrCodeResponse)
+      GetRapidQrCodeResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetRapidQrCodeResponse.newBuilder() to construct.
+    private GetRapidQrCodeResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetRapidQrCodeResponse() {
+      orCode_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetRapidQrCodeResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return zeus.hospital_dock.HospitalDockOuterClass.internal_static_zeus_hospital_dock_GetRapidQrCodeResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return zeus.hospital_dock.HospitalDockOuterClass.internal_static_zeus_hospital_dock_GetRapidQrCodeResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse.class, zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse.Builder.class);
+    }
+
+    public static final int OR_CODE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object orCode_ = "";
+    /**
+     * <pre>
+     *二维码base64数据
+     * </pre>
+     *
+     * <code>string or_code = 1;</code>
+     * @return The orCode.
+     */
+    @java.lang.Override
+    public java.lang.String getOrCode() {
+      java.lang.Object ref = orCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        orCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *二维码base64数据
+     * </pre>
+     *
+     * <code>string or_code = 1;</code>
+     * @return The bytes for orCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getOrCodeBytes() {
+      java.lang.Object ref = orCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        orCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(orCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, orCode_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(orCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, orCode_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse)) {
+        return super.equals(obj);
+      }
+      zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse other = (zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse) obj;
+
+      if (!getOrCode()
+          .equals(other.getOrCode())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + OR_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getOrCode().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code zeus.hospital_dock.GetRapidQrCodeResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:zeus.hospital_dock.GetRapidQrCodeResponse)
+        zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return zeus.hospital_dock.HospitalDockOuterClass.internal_static_zeus_hospital_dock_GetRapidQrCodeResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return zeus.hospital_dock.HospitalDockOuterClass.internal_static_zeus_hospital_dock_GetRapidQrCodeResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse.class, zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse.Builder.class);
+      }
+
+      // Construct using zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        orCode_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return zeus.hospital_dock.HospitalDockOuterClass.internal_static_zeus_hospital_dock_GetRapidQrCodeResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse getDefaultInstanceForType() {
+        return zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse build() {
+        zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse buildPartial() {
+        zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse result = new zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.orCode_ = orCode_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse) {
+          return mergeFrom((zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse other) {
+        if (other == zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse.getDefaultInstance()) return this;
+        if (!other.getOrCode().isEmpty()) {
+          orCode_ = other.orCode_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                orCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object orCode_ = "";
+      /**
+       * <pre>
+       *二维码base64数据
+       * </pre>
+       *
+       * <code>string or_code = 1;</code>
+       * @return The orCode.
+       */
+      public java.lang.String getOrCode() {
+        java.lang.Object ref = orCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          orCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *二维码base64数据
+       * </pre>
+       *
+       * <code>string or_code = 1;</code>
+       * @return The bytes for orCode.
+       */
+      public com.google.protobuf.ByteString
+          getOrCodeBytes() {
+        java.lang.Object ref = orCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          orCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *二维码base64数据
+       * </pre>
+       *
+       * <code>string or_code = 1;</code>
+       * @param value The orCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOrCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        orCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *二维码base64数据
+       * </pre>
+       *
+       * <code>string or_code = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOrCode() {
+        orCode_ = getDefaultInstance().getOrCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *二维码base64数据
+       * </pre>
+       *
+       * <code>string or_code = 1;</code>
+       * @param value The bytes for orCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOrCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        orCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:zeus.hospital_dock.GetRapidQrCodeResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:zeus.hospital_dock.GetRapidQrCodeResponse)
+    private static final zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse();
+    }
+
+    public static zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetRapidQrCodeResponse>
+        PARSER = new com.google.protobuf.AbstractParser<GetRapidQrCodeResponse>() {
+      @java.lang.Override
+      public GetRapidQrCodeResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetRapidQrCodeResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetRapidQrCodeResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_zeus_hospital_dock_GetPrescriptionAndPdfRequest_descriptor;
   private static final 
@@ -7251,6 +9349,16 @@ public final class HospitalDockOuterClass {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_zeus_hospital_dock_Herbinfolist_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_zeus_hospital_dock_GetRapidQrCodeRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_zeus_hospital_dock_GetRapidQrCodeRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_zeus_hospital_dock_GetRapidQrCodeResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_zeus_hospital_dock_GetRapidQrCodeResponse_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -7281,15 +9389,23 @@ public final class HospitalDockOuterClass {
       "\017 \001(\t\022\022\n\naudit_time\030\020 \001(\t\022\024\n\014pdf_file_ur" +
       "l\030\021 \001(\t\"^\n\014Herbinfolist\022\014\n\004code\030\001 \001(\t\022\014\n" +
       "\004name\030\002 \001(\t\022\016\n\006weight\030\003 \001(\t\022\014\n\004unit\030\004 \001(" +
-      "\t\022\024\n\014chinese_unit\030\005 \001(\t2\302\001\n\023HospitalDock" +
-      "Service\022\252\001\n\025GetPrescriptionAndPdf\0220.zeus" +
-      ".hospital_dock.GetPrescriptionAndPdfRequ" +
-      "est\0321.zeus.hospital_dock.GetPrescription" +
-      "AndPdfResponse\",\202\323\344\223\002&\022$/v1/hospital_doc" +
-      "k/prescriptionAndPdfBb\n\022zeus.hospital_do" +
-      "ckB\026HospitalDockOuterClassZ4gitlab.yzygs" +
-      ".com/physician/idl/go/zeus/hospital_dock" +
-      "b\006proto3"
+      "\t\022\024\n\014chinese_unit\030\005 \001(\t\"\230\001\n\025GetRapidQrCo" +
+      "deRequest\022\023\n\013doctor_code\030\001 \001(\t\022\023\n\013doctor" +
+      "_name\030\002 \001(\t\022\016\n\006source\030\003 \001(\t\022\022\n\npatient_i" +
+      "d\030\004 \001(\t\022\022\n\nvisit_code\030\005 \001(\t\022\r\n\005width\030\006 \001" +
+      "(\003\022\016\n\006height\030\007 \001(\003\")\n\026GetRapidQrCodeResp" +
+      "onse\022\017\n\007or_code\030\001 \001(\t2\326\002\n\023HospitalDockSe" +
+      "rvice\022\252\001\n\025GetPrescriptionAndPdf\0220.zeus.h" +
+      "ospital_dock.GetPrescriptionAndPdfReques" +
+      "t\0321.zeus.hospital_dock.GetPrescriptionAn" +
+      "dPdfResponse\",\202\323\344\223\002&\022$/v1/hospital_dock/" +
+      "prescriptionAndPdf\022\221\001\n\016GetRapidQrCode\022)." +
+      "zeus.hospital_dock.GetRapidQrCodeRequest" +
+      "\032*.zeus.hospital_dock.GetRapidQrCodeResp" +
+      "onse\"(\202\323\344\223\002\"\022 /v1/hospital-dock/GetRapid" +
+      "QrCodeBb\n\022zeus.hospital_dockB\026HospitalDo" +
+      "ckOuterClassZ4gitlab.yzygs.com/physician" +
+      "/idl/go/zeus/hospital_dockb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -7326,6 +9442,18 @@ public final class HospitalDockOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_hospital_dock_Herbinfolist_descriptor,
         new java.lang.String[] { "Code", "Name", "Weight", "Unit", "ChineseUnit", });
+    internal_static_zeus_hospital_dock_GetRapidQrCodeRequest_descriptor =
+      getDescriptor().getMessageTypes().get(5);
+    internal_static_zeus_hospital_dock_GetRapidQrCodeRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_zeus_hospital_dock_GetRapidQrCodeRequest_descriptor,
+        new java.lang.String[] { "DoctorCode", "DoctorName", "Source", "PatientId", "VisitCode", "Width", "Height", });
+    internal_static_zeus_hospital_dock_GetRapidQrCodeResponse_descriptor =
+      getDescriptor().getMessageTypes().get(6);
+    internal_static_zeus_hospital_dock_GetRapidQrCodeResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_zeus_hospital_dock_GetRapidQrCodeResponse_descriptor,
+        new java.lang.String[] { "OrCode", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

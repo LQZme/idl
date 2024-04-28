@@ -23,6 +23,8 @@ const _ = grpc.SupportPackageIsVersion7
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type HospitalDockServiceClient interface {
 	GetPrescriptionAndPdf(ctx context.Context, in *GetPrescriptionAndPdfRequest, opts ...grpc.CallOption) (*GetPrescriptionAndPdfResponse, error)
+	// 获取互联网医院二维码
+	GetRapidQrCode(ctx context.Context, in *GetRapidQrCodeRequest, opts ...grpc.CallOption) (*GetRapidQrCodeResponse, error)
 }
 
 type hospitalDockServiceClient struct {
@@ -42,11 +44,22 @@ func (c *hospitalDockServiceClient) GetPrescriptionAndPdf(ctx context.Context, i
 	return out, nil
 }
 
+func (c *hospitalDockServiceClient) GetRapidQrCode(ctx context.Context, in *GetRapidQrCodeRequest, opts ...grpc.CallOption) (*GetRapidQrCodeResponse, error) {
+	out := new(GetRapidQrCodeResponse)
+	err := c.cc.Invoke(ctx, "/zeus.hospital_dock.HospitalDockService/GetRapidQrCode", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // HospitalDockServiceServer is the server API for HospitalDockService service.
 // All implementations must embed UnimplementedHospitalDockServiceServer
 // for forward compatibility
 type HospitalDockServiceServer interface {
 	GetPrescriptionAndPdf(context.Context, *GetPrescriptionAndPdfRequest) (*GetPrescriptionAndPdfResponse, error)
+	// 获取互联网医院二维码
+	GetRapidQrCode(context.Context, *GetRapidQrCodeRequest) (*GetRapidQrCodeResponse, error)
 	mustEmbedUnimplementedHospitalDockServiceServer()
 }
 
@@ -56,6 +69,9 @@ type UnimplementedHospitalDockServiceServer struct {
 
 func (UnimplementedHospitalDockServiceServer) GetPrescriptionAndPdf(context.Context, *GetPrescriptionAndPdfRequest) (*GetPrescriptionAndPdfResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetPrescriptionAndPdf not implemented")
+}
+func (UnimplementedHospitalDockServiceServer) GetRapidQrCode(context.Context, *GetRapidQrCodeRequest) (*GetRapidQrCodeResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetRapidQrCode not implemented")
 }
 func (UnimplementedHospitalDockServiceServer) mustEmbedUnimplementedHospitalDockServiceServer() {}
 
@@ -88,6 +104,24 @@ func _HospitalDockService_GetPrescriptionAndPdf_Handler(srv interface{}, ctx con
 	return interceptor(ctx, in, info, handler)
 }
 
+func _HospitalDockService_GetRapidQrCode_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetRapidQrCodeRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(HospitalDockServiceServer).GetRapidQrCode(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/zeus.hospital_dock.HospitalDockService/GetRapidQrCode",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(HospitalDockServiceServer).GetRapidQrCode(ctx, req.(*GetRapidQrCodeRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // HospitalDockService_ServiceDesc is the grpc.ServiceDesc for HospitalDockService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -98,6 +132,10 @@ var HospitalDockService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetPrescriptionAndPdf",
 			Handler:    _HospitalDockService_GetPrescriptionAndPdf_Handler,
+		},
+		{
+			MethodName: "GetRapidQrCode",
+			Handler:    _HospitalDockService_GetRapidQrCode_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

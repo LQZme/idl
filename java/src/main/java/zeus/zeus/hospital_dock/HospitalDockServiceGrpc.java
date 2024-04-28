@@ -46,6 +46,37 @@ public final class HospitalDockServiceGrpc {
     return getGetPrescriptionAndPdfMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest,
+      zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse> getGetRapidQrCodeMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetRapidQrCode",
+      requestType = zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest.class,
+      responseType = zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest,
+      zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse> getGetRapidQrCodeMethod() {
+    io.grpc.MethodDescriptor<zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest, zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse> getGetRapidQrCodeMethod;
+    if ((getGetRapidQrCodeMethod = HospitalDockServiceGrpc.getGetRapidQrCodeMethod) == null) {
+      synchronized (HospitalDockServiceGrpc.class) {
+        if ((getGetRapidQrCodeMethod = HospitalDockServiceGrpc.getGetRapidQrCodeMethod) == null) {
+          HospitalDockServiceGrpc.getGetRapidQrCodeMethod = getGetRapidQrCodeMethod =
+              io.grpc.MethodDescriptor.<zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest, zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetRapidQrCode"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new HospitalDockServiceMethodDescriptorSupplier("GetRapidQrCode"))
+              .build();
+        }
+      }
+    }
+    return getGetRapidQrCodeMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -101,6 +132,16 @@ public final class HospitalDockServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetPrescriptionAndPdfMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 获取互联网医院二维码
+     * </pre>
+     */
+    public void getRapidQrCode(zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest request,
+        io.grpc.stub.StreamObserver<zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetRapidQrCodeMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -110,6 +151,13 @@ public final class HospitalDockServiceGrpc {
                 zeus.hospital_dock.HospitalDockOuterClass.GetPrescriptionAndPdfRequest,
                 zeus.hospital_dock.HospitalDockOuterClass.GetPrescriptionAndPdfResponse>(
                   this, METHODID_GET_PRESCRIPTION_AND_PDF)))
+          .addMethod(
+            getGetRapidQrCodeMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest,
+                zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse>(
+                  this, METHODID_GET_RAPID_QR_CODE)))
           .build();
     }
   }
@@ -135,6 +183,17 @@ public final class HospitalDockServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetPrescriptionAndPdfMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 获取互联网医院二维码
+     * </pre>
+     */
+    public void getRapidQrCode(zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest request,
+        io.grpc.stub.StreamObserver<zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetRapidQrCodeMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -156,6 +215,16 @@ public final class HospitalDockServiceGrpc {
     public zeus.hospital_dock.HospitalDockOuterClass.GetPrescriptionAndPdfResponse getPrescriptionAndPdf(zeus.hospital_dock.HospitalDockOuterClass.GetPrescriptionAndPdfRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetPrescriptionAndPdfMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 获取互联网医院二维码
+     * </pre>
+     */
+    public zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse getRapidQrCode(zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetRapidQrCodeMethod(), getCallOptions(), request);
     }
   }
 
@@ -180,9 +249,21 @@ public final class HospitalDockServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetPrescriptionAndPdfMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 获取互联网医院二维码
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse> getRapidQrCode(
+        zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetRapidQrCodeMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_GET_PRESCRIPTION_AND_PDF = 0;
+  private static final int METHODID_GET_RAPID_QR_CODE = 1;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -204,6 +285,10 @@ public final class HospitalDockServiceGrpc {
         case METHODID_GET_PRESCRIPTION_AND_PDF:
           serviceImpl.getPrescriptionAndPdf((zeus.hospital_dock.HospitalDockOuterClass.GetPrescriptionAndPdfRequest) request,
               (io.grpc.stub.StreamObserver<zeus.hospital_dock.HospitalDockOuterClass.GetPrescriptionAndPdfResponse>) responseObserver);
+          break;
+        case METHODID_GET_RAPID_QR_CODE:
+          serviceImpl.getRapidQrCode((zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeRequest) request,
+              (io.grpc.stub.StreamObserver<zeus.hospital_dock.HospitalDockOuterClass.GetRapidQrCodeResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -267,6 +352,7 @@ public final class HospitalDockServiceGrpc {
           serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
               .setSchemaDescriptor(new HospitalDockServiceFileDescriptorSupplier())
               .addMethod(getGetPrescriptionAndPdfMethod())
+              .addMethod(getGetRapidQrCodeMethod())
               .build();
         }
       }

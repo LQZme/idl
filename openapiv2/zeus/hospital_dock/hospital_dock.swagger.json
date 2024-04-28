@@ -16,6 +16,82 @@
     "application/json"
   ],
   "paths": {
+    "/v1/hospital-dock/GetRapidQrCode": {
+      "get": {
+        "summary": "获取互联网医院二维码",
+        "operationId": "HospitalDockService_GetRapidQrCode",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/hospital_dockGetRapidQrCodeResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "doctor_code",
+            "description": "必填 基层医生标识",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "doctor_name",
+            "description": "必填 基层医生名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "source",
+            "description": "必填 来源",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "patient_id",
+            "description": "必填 患者 code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "visit_code",
+            "description": "必填 本次就诊流水号",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "width",
+            "description": "宽 默认400",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "height",
+            "description": "高 默认400",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "HospitalDockService"
+        ]
+      }
+    },
     "/v1/hospital_dock/prescriptionAndPdf": {
       "get": {
         "operationId": "HospitalDockService_GetPrescriptionAndPdf",
@@ -85,6 +161,15 @@
         "trace_id": {
           "type": "string",
           "title": "追踪 id"
+        }
+      }
+    },
+    "hospital_dockGetRapidQrCodeResponse": {
+      "type": "object",
+      "properties": {
+        "or_code": {
+          "type": "string",
+          "title": "二维码base64数据"
         }
       }
     },
