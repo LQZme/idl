@@ -5627,8 +5627,9 @@
     "v1InfraredDetection": {
       "type": "object",
       "properties": {
-        "items": {
-          "$ref": "#/definitions/deviceCheckRecordVo"
+        "check_info": {
+          "$ref": "#/definitions/deviceCheckRecordVo",
+          "title": "检查信息"
         },
         "report_list": {
           "type": "array",
