@@ -13,6 +13,12 @@ service HospitalDockService {
       get: "/v1/hospital_dock/prescriptionAndPdf"
     };
   };
+  // 获取互联网医院二维码
+  rpc GetRapidQrCode(GetRapidQrCodeRequest) returns(GetRapidQrCodeResponse) {
+    option (google.api.http) = {
+      get: "/v1/hospital-dock/GetRapidQrCode"
+    };
+  };
 }
 
 message GetPrescriptionAndPdfRequest {
@@ -57,4 +63,18 @@ message Herbinfolist {
   string weight = 3; // 药材重量
   string unit = 4; // 英文单位
   string chinese_unit = 5; // 中文单位
+}
+
+message GetRapidQrCodeRequest{
+  string  doctor_code = 1;//必填 基层医生标识
+  string  doctor_name = 2;//必填 基层医生名称
+  string  source      = 3;//必填 来源
+  string  patient_id  = 4;//必填 患者 code
+  string  visit_code  = 5;//必填 本次就诊流水号
+  int64   width       = 6;// 宽 默认400
+  int64   height      = 7;// 高 默认400
+}
+
+message GetRapidQrCodeResponse{
+    string or_code = 1;//二维码base64数据
 }
