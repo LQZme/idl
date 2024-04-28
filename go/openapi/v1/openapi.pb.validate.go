@@ -777,7 +777,7 @@ func (m *GetTAlgoRecordDataResp) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Data
+	// no validation rules for AlgoData
 
 	if len(errors) > 0 {
 		return GetTAlgoRecordDataRespMultiError(errors)

@@ -33610,7 +33610,7 @@
 		},
 		"v1GetTAlgoRecordDataResp": {
 			"properties": {
-				"data": {
+				"algoData": {
 					"title": "全部算法数据",
 					"type": "string"
 				}
