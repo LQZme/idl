@@ -2383,31 +2383,19 @@ public final class OpenapiV1Class {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <pre>
-     * 检查信息
-     * </pre>
-     *
-     * <code>.data.medical.TMedicalRecordInspect check_info = 1;</code>
-     * @return Whether the checkInfo field is set.
+     * <code>.device.CheckRecordVo items = 4;</code>
+     * @return Whether the items field is set.
      */
-    boolean hasCheckInfo();
+    boolean hasItems();
     /**
-     * <pre>
-     * 检查信息
-     * </pre>
-     *
-     * <code>.data.medical.TMedicalRecordInspect check_info = 1;</code>
-     * @return The checkInfo.
+     * <code>.device.CheckRecordVo items = 4;</code>
+     * @return The items.
      */
-    data.medical.MedicalRecordInspect.TMedicalRecordInspect getCheckInfo();
+    device.Check.CheckRecordVo getItems();
     /**
-     * <pre>
-     * 检查信息
-     * </pre>
-     *
-     * <code>.data.medical.TMedicalRecordInspect check_info = 1;</code>
+     * <code>.device.CheckRecordVo items = 4;</code>
      */
-    data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder getCheckInfoOrBuilder();
+    device.Check.CheckRecordVoOrBuilder getItemsOrBuilder();
 
     /**
      * <pre>
@@ -2489,42 +2477,30 @@ public final class OpenapiV1Class {
               openapiV1.OpenapiV1Class.InfraredDetection.class, openapiV1.OpenapiV1Class.InfraredDetection.Builder.class);
     }
 
-    public static final int CHECK_INFO_FIELD_NUMBER = 1;
-    private data.medical.MedicalRecordInspect.TMedicalRecordInspect checkInfo_;
+    public static final int ITEMS_FIELD_NUMBER = 4;
+    private device.Check.CheckRecordVo items_;
     /**
-     * <pre>
-     * 检查信息
-     * </pre>
-     *
-     * <code>.data.medical.TMedicalRecordInspect check_info = 1;</code>
-     * @return Whether the checkInfo field is set.
+     * <code>.device.CheckRecordVo items = 4;</code>
+     * @return Whether the items field is set.
      */
     @java.lang.Override
-    public boolean hasCheckInfo() {
-      return checkInfo_ != null;
+    public boolean hasItems() {
+      return items_ != null;
     }
     /**
-     * <pre>
-     * 检查信息
-     * </pre>
-     *
-     * <code>.data.medical.TMedicalRecordInspect check_info = 1;</code>
-     * @return The checkInfo.
+     * <code>.device.CheckRecordVo items = 4;</code>
+     * @return The items.
      */
     @java.lang.Override
-    public data.medical.MedicalRecordInspect.TMedicalRecordInspect getCheckInfo() {
-      return checkInfo_ == null ? data.medical.MedicalRecordInspect.TMedicalRecordInspect.getDefaultInstance() : checkInfo_;
+    public device.Check.CheckRecordVo getItems() {
+      return items_ == null ? device.Check.CheckRecordVo.getDefaultInstance() : items_;
     }
     /**
-     * <pre>
-     * 检查信息
-     * </pre>
-     *
-     * <code>.data.medical.TMedicalRecordInspect check_info = 1;</code>
+     * <code>.device.CheckRecordVo items = 4;</code>
      */
     @java.lang.Override
-    public data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder getCheckInfoOrBuilder() {
-      return checkInfo_ == null ? data.medical.MedicalRecordInspect.TMedicalRecordInspect.getDefaultInstance() : checkInfo_;
+    public device.Check.CheckRecordVoOrBuilder getItemsOrBuilder() {
+      return items_ == null ? device.Check.CheckRecordVo.getDefaultInstance() : items_;
     }
 
     public static final int REPORT_LIST_FIELD_NUMBER = 2;
@@ -2602,11 +2578,11 @@ public final class OpenapiV1Class {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (checkInfo_ != null) {
-        output.writeMessage(1, getCheckInfo());
-      }
       for (int i = 0; i < reportList_.size(); i++) {
         output.writeMessage(2, reportList_.get(i));
+      }
+      if (items_ != null) {
+        output.writeMessage(4, getItems());
       }
       getUnknownFields().writeTo(output);
     }
@@ -2617,13 +2593,13 @@ public final class OpenapiV1Class {
       if (size != -1) return size;
 
       size = 0;
-      if (checkInfo_ != null) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, getCheckInfo());
-      }
       for (int i = 0; i < reportList_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(2, reportList_.get(i));
+      }
+      if (items_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(4, getItems());
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -2640,10 +2616,10 @@ public final class OpenapiV1Class {
       }
       openapiV1.OpenapiV1Class.InfraredDetection other = (openapiV1.OpenapiV1Class.InfraredDetection) obj;
 
-      if (hasCheckInfo() != other.hasCheckInfo()) return false;
-      if (hasCheckInfo()) {
-        if (!getCheckInfo()
-            .equals(other.getCheckInfo())) return false;
+      if (hasItems() != other.hasItems()) return false;
+      if (hasItems()) {
+        if (!getItems()
+            .equals(other.getItems())) return false;
       }
       if (!getReportListList()
           .equals(other.getReportListList())) return false;
@@ -2658,9 +2634,9 @@ public final class OpenapiV1Class {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasCheckInfo()) {
-        hash = (37 * hash) + CHECK_INFO_FIELD_NUMBER;
-        hash = (53 * hash) + getCheckInfo().hashCode();
+      if (hasItems()) {
+        hash = (37 * hash) + ITEMS_FIELD_NUMBER;
+        hash = (53 * hash) + getItems().hashCode();
       }
       if (getReportListCount() > 0) {
         hash = (37 * hash) + REPORT_LIST_FIELD_NUMBER;
@@ -2797,10 +2773,10 @@ public final class OpenapiV1Class {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        checkInfo_ = null;
-        if (checkInfoBuilder_ != null) {
-          checkInfoBuilder_.dispose();
-          checkInfoBuilder_ = null;
+        items_ = null;
+        if (itemsBuilder_ != null) {
+          itemsBuilder_.dispose();
+          itemsBuilder_ = null;
         }
         if (reportListBuilder_ == null) {
           reportList_ = java.util.Collections.emptyList();
@@ -2856,9 +2832,9 @@ public final class OpenapiV1Class {
       private void buildPartial0(openapiV1.OpenapiV1Class.InfraredDetection result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.checkInfo_ = checkInfoBuilder_ == null
-              ? checkInfo_
-              : checkInfoBuilder_.build();
+          result.items_ = itemsBuilder_ == null
+              ? items_
+              : itemsBuilder_.build();
         }
       }
 
@@ -2906,8 +2882,8 @@ public final class OpenapiV1Class {
 
       public Builder mergeFrom(openapiV1.OpenapiV1Class.InfraredDetection other) {
         if (other == openapiV1.OpenapiV1Class.InfraredDetection.getDefaultInstance()) return this;
-        if (other.hasCheckInfo()) {
-          mergeCheckInfo(other.getCheckInfo());
+        if (other.hasItems()) {
+          mergeItems(other.getItems());
         }
         if (reportListBuilder_ == null) {
           if (!other.reportList_.isEmpty()) {
@@ -2961,13 +2937,6 @@ public final class OpenapiV1Class {
               case 0:
                 done = true;
                 break;
-              case 10: {
-                input.readMessage(
-                    getCheckInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 10
               case 18: {
                 data.medical.InfraredMedicalReportClass.ReportSimpleInfo m =
                     input.readMessage(
@@ -2981,6 +2950,13 @@ public final class OpenapiV1Class {
                 }
                 break;
               } // case 18
+              case 34: {
+                input.readMessage(
+                    getItemsFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2998,159 +2974,123 @@ public final class OpenapiV1Class {
       }
       private int bitField0_;
 
-      private data.medical.MedicalRecordInspect.TMedicalRecordInspect checkInfo_;
+      private device.Check.CheckRecordVo items_;
       private com.google.protobuf.SingleFieldBuilderV3<
-          data.medical.MedicalRecordInspect.TMedicalRecordInspect, data.medical.MedicalRecordInspect.TMedicalRecordInspect.Builder, data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder> checkInfoBuilder_;
+          device.Check.CheckRecordVo, device.Check.CheckRecordVo.Builder, device.Check.CheckRecordVoOrBuilder> itemsBuilder_;
       /**
-       * <pre>
-       * 检查信息
-       * </pre>
-       *
-       * <code>.data.medical.TMedicalRecordInspect check_info = 1;</code>
-       * @return Whether the checkInfo field is set.
+       * <code>.device.CheckRecordVo items = 4;</code>
+       * @return Whether the items field is set.
        */
-      public boolean hasCheckInfo() {
+      public boolean hasItems() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <pre>
-       * 检查信息
-       * </pre>
-       *
-       * <code>.data.medical.TMedicalRecordInspect check_info = 1;</code>
-       * @return The checkInfo.
+       * <code>.device.CheckRecordVo items = 4;</code>
+       * @return The items.
        */
-      public data.medical.MedicalRecordInspect.TMedicalRecordInspect getCheckInfo() {
-        if (checkInfoBuilder_ == null) {
-          return checkInfo_ == null ? data.medical.MedicalRecordInspect.TMedicalRecordInspect.getDefaultInstance() : checkInfo_;
+      public device.Check.CheckRecordVo getItems() {
+        if (itemsBuilder_ == null) {
+          return items_ == null ? device.Check.CheckRecordVo.getDefaultInstance() : items_;
         } else {
-          return checkInfoBuilder_.getMessage();
+          return itemsBuilder_.getMessage();
         }
       }
       /**
-       * <pre>
-       * 检查信息
-       * </pre>
-       *
-       * <code>.data.medical.TMedicalRecordInspect check_info = 1;</code>
+       * <code>.device.CheckRecordVo items = 4;</code>
        */
-      public Builder setCheckInfo(data.medical.MedicalRecordInspect.TMedicalRecordInspect value) {
-        if (checkInfoBuilder_ == null) {
+      public Builder setItems(device.Check.CheckRecordVo value) {
+        if (itemsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          checkInfo_ = value;
+          items_ = value;
         } else {
-          checkInfoBuilder_.setMessage(value);
+          itemsBuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <pre>
-       * 检查信息
-       * </pre>
-       *
-       * <code>.data.medical.TMedicalRecordInspect check_info = 1;</code>
+       * <code>.device.CheckRecordVo items = 4;</code>
        */
-      public Builder setCheckInfo(
-          data.medical.MedicalRecordInspect.TMedicalRecordInspect.Builder builderForValue) {
-        if (checkInfoBuilder_ == null) {
-          checkInfo_ = builderForValue.build();
+      public Builder setItems(
+          device.Check.CheckRecordVo.Builder builderForValue) {
+        if (itemsBuilder_ == null) {
+          items_ = builderForValue.build();
         } else {
-          checkInfoBuilder_.setMessage(builderForValue.build());
+          itemsBuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <pre>
-       * 检查信息
-       * </pre>
-       *
-       * <code>.data.medical.TMedicalRecordInspect check_info = 1;</code>
+       * <code>.device.CheckRecordVo items = 4;</code>
        */
-      public Builder mergeCheckInfo(data.medical.MedicalRecordInspect.TMedicalRecordInspect value) {
-        if (checkInfoBuilder_ == null) {
+      public Builder mergeItems(device.Check.CheckRecordVo value) {
+        if (itemsBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0) &&
-            checkInfo_ != null &&
-            checkInfo_ != data.medical.MedicalRecordInspect.TMedicalRecordInspect.getDefaultInstance()) {
-            getCheckInfoBuilder().mergeFrom(value);
+            items_ != null &&
+            items_ != device.Check.CheckRecordVo.getDefaultInstance()) {
+            getItemsBuilder().mergeFrom(value);
           } else {
-            checkInfo_ = value;
+            items_ = value;
           }
         } else {
-          checkInfoBuilder_.mergeFrom(value);
+          itemsBuilder_.mergeFrom(value);
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <pre>
-       * 检查信息
-       * </pre>
-       *
-       * <code>.data.medical.TMedicalRecordInspect check_info = 1;</code>
+       * <code>.device.CheckRecordVo items = 4;</code>
        */
-      public Builder clearCheckInfo() {
+      public Builder clearItems() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        checkInfo_ = null;
-        if (checkInfoBuilder_ != null) {
-          checkInfoBuilder_.dispose();
-          checkInfoBuilder_ = null;
+        items_ = null;
+        if (itemsBuilder_ != null) {
+          itemsBuilder_.dispose();
+          itemsBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <pre>
-       * 检查信息
-       * </pre>
-       *
-       * <code>.data.medical.TMedicalRecordInspect check_info = 1;</code>
+       * <code>.device.CheckRecordVo items = 4;</code>
        */
-      public data.medical.MedicalRecordInspect.TMedicalRecordInspect.Builder getCheckInfoBuilder() {
+      public device.Check.CheckRecordVo.Builder getItemsBuilder() {
         bitField0_ |= 0x00000001;
         onChanged();
-        return getCheckInfoFieldBuilder().getBuilder();
+        return getItemsFieldBuilder().getBuilder();
       }
       /**
-       * <pre>
-       * 检查信息
-       * </pre>
-       *
-       * <code>.data.medical.TMedicalRecordInspect check_info = 1;</code>
+       * <code>.device.CheckRecordVo items = 4;</code>
        */
-      public data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder getCheckInfoOrBuilder() {
-        if (checkInfoBuilder_ != null) {
-          return checkInfoBuilder_.getMessageOrBuilder();
+      public device.Check.CheckRecordVoOrBuilder getItemsOrBuilder() {
+        if (itemsBuilder_ != null) {
+          return itemsBuilder_.getMessageOrBuilder();
         } else {
-          return checkInfo_ == null ?
-              data.medical.MedicalRecordInspect.TMedicalRecordInspect.getDefaultInstance() : checkInfo_;
+          return items_ == null ?
+              device.Check.CheckRecordVo.getDefaultInstance() : items_;
         }
       }
       /**
-       * <pre>
-       * 检查信息
-       * </pre>
-       *
-       * <code>.data.medical.TMedicalRecordInspect check_info = 1;</code>
+       * <code>.device.CheckRecordVo items = 4;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
-          data.medical.MedicalRecordInspect.TMedicalRecordInspect, data.medical.MedicalRecordInspect.TMedicalRecordInspect.Builder, data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder> 
-          getCheckInfoFieldBuilder() {
-        if (checkInfoBuilder_ == null) {
-          checkInfoBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-              data.medical.MedicalRecordInspect.TMedicalRecordInspect, data.medical.MedicalRecordInspect.TMedicalRecordInspect.Builder, data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder>(
-                  getCheckInfo(),
+          device.Check.CheckRecordVo, device.Check.CheckRecordVo.Builder, device.Check.CheckRecordVoOrBuilder> 
+          getItemsFieldBuilder() {
+        if (itemsBuilder_ == null) {
+          itemsBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              device.Check.CheckRecordVo, device.Check.CheckRecordVo.Builder, device.Check.CheckRecordVoOrBuilder>(
+                  getItems(),
                   getParentForChildren(),
                   isClean());
-          checkInfo_ = null;
+          items_ = null;
         }
-        return checkInfoBuilder_;
+        return itemsBuilder_;
       }
 
       private java.util.List<data.medical.InfraredMedicalReportClass.ReportSimpleInfo> reportList_ =
@@ -6134,136 +6074,136 @@ public final class OpenapiV1Class {
       " \001(\t\022\n\n\002sk\030\002 \001(\t\"3\n\014AuthResponse\022\r\n\005toke" +
       "n\030\001 \001(\t\022\024\n\014expired_time\030\002 \001(\002\"P\n\037Infrare" +
       "dDetectionReportListResp\022-\n\006report\030\001 \003(\013" +
-      "2\035.openapi.v1.InfraredDetection\"\201\001\n\021Infr" +
-      "aredDetection\0227\n\ncheck_info\030\001 \001(\0132#.data" +
-      ".medical.TMedicalRecordInspect\0223\n\013report" +
-      "_list\030\002 \003(\0132\036.data.medical.ReportSimpleI" +
-      "nfo\"4\n InfraredMedicalReportPdfResponse\022" +
-      "\020\n\010pdf_data\030\001 \001(\t\"*\n\013Temperature\022\014\n\004type" +
-      "\030\001 \001(\t\022\r\n\005Value\030\002 \001(\t\"&\n\026GetTAlgoRecordD" +
-      "ataResp\022\014\n\004data\030\001 \001(\t\"5\n\027MedicalReportDe" +
-      "tailResp\022\032\n\022report_detail_data\030\001 \001(\t2\215%\n" +
-      "\007Openapi\022V\n\004Auth\022\027.openapi.v1.AuthReques" +
-      "t\032\030.openapi.v1.AuthResponse\"\033\202\323\344\223\002\025\"\020/op" +
-      "enapi/v1/auth:\001*\022\226\001\n\rPatientCreate\0221.dat" +
-      "a.medical.CreateTMedicalRecordUserInfoRe" +
-      "quest\0322.data.medical.CreateTMedicalRecor" +
-      "dUserInfoResponse\"\036\202\323\344\223\002\030\"\023/openapi/v1/p" +
-      "atient:\001*\022\242\001\n\rPatientUpdate\0221.data.medic" +
-      "al.UpdateTMedicalRecordUserInfoRequest\0322" +
-      ".data.medical.UpdateTMedicalRecordUserIn" +
-      "foResponse\"*\202\323\344\223\002$\032\037/openapi/v1/patient/" +
-      "{patientId}:\001*\022\213\001\n\nPatientGet\022..data.med" +
-      "ical.GetTMedicalRecordUserInfoRequest\032$." +
-      "data.medical.TMedicalRecordUserInfo\"\'\202\323\344" +
-      "\223\002!\022\037/openapi/v1/patient/{patientId}\022\215\001\n" +
-      "\013PatientList\0220.data.medical.QueryTMedica" +
-      "lRecordUserInfoRequest\032/.data.medical.Li" +
-      "stMedicalRecordUserInfoResponse\"\033\202\323\344\223\002\025\022" +
-      "\023/openapi/v1/patient\022\266\001\n\032PatientMedicalR" +
-      "ecordCreate\0223.data.medical.CreateTMedica" +
-      "lRecordOutpatientRequest\0324.data.medical." +
-      "CreateTMedicalRecordOutpatientResponse\"-" +
-      "\202\323\344\223\002\'\"\"/openapi/v1/patient/medical/reco" +
-      "rd:\001*\022\305\001\n\032PatientMedicalRecordUpdate\0223.d" +
-      "ata.medical.UpdateTMedicalRecordOutpatie" +
-      "ntRequest\0324.data.medical.UpdateTMedicalR" +
-      "ecordOutpatientResponse\"<\202\323\344\223\0026\0321/openap" +
+      "2\035.openapi.v1.InfraredDetection\"n\n\021Infra" +
+      "redDetection\022$\n\005items\030\004 \001(\0132\025.device.Che" +
+      "ckRecordVo\0223\n\013report_list\030\002 \003(\0132\036.data.m" +
+      "edical.ReportSimpleInfo\"4\n InfraredMedic" +
+      "alReportPdfResponse\022\020\n\010pdf_data\030\001 \001(\t\"*\n" +
+      "\013Temperature\022\014\n\004type\030\001 \001(\t\022\r\n\005Value\030\002 \001(" +
+      "\t\"&\n\026GetTAlgoRecordDataResp\022\014\n\004data\030\001 \001(" +
+      "\t\"5\n\027MedicalReportDetailResp\022\032\n\022report_d" +
+      "etail_data\030\001 \001(\t2\215%\n\007Openapi\022V\n\004Auth\022\027.o" +
+      "penapi.v1.AuthRequest\032\030.openapi.v1.AuthR" +
+      "esponse\"\033\202\323\344\223\002\025\"\020/openapi/v1/auth:\001*\022\226\001\n" +
+      "\rPatientCreate\0221.data.medical.CreateTMed" +
+      "icalRecordUserInfoRequest\0322.data.medical" +
+      ".CreateTMedicalRecordUserInfoResponse\"\036\202" +
+      "\323\344\223\002\030\"\023/openapi/v1/patient:\001*\022\242\001\n\rPatien" +
+      "tUpdate\0221.data.medical.UpdateTMedicalRec" +
+      "ordUserInfoRequest\0322.data.medical.Update" +
+      "TMedicalRecordUserInfoResponse\"*\202\323\344\223\002$\032\037" +
+      "/openapi/v1/patient/{patientId}:\001*\022\213\001\n\nP" +
+      "atientGet\022..data.medical.GetTMedicalReco" +
+      "rdUserInfoRequest\032$.data.medical.TMedica" +
+      "lRecordUserInfo\"\'\202\323\344\223\002!\022\037/openapi/v1/pat" +
+      "ient/{patientId}\022\215\001\n\013PatientList\0220.data." +
+      "medical.QueryTMedicalRecordUserInfoReque" +
+      "st\032/.data.medical.ListMedicalRecordUserI" +
+      "nfoResponse\"\033\202\323\344\223\002\025\022\023/openapi/v1/patient" +
+      "\022\266\001\n\032PatientMedicalRecordCreate\0223.data.m" +
+      "edical.CreateTMedicalRecordOutpatientReq" +
+      "uest\0324.data.medical.CreateTMedicalRecord" +
+      "OutpatientResponse\"-\202\323\344\223\002\'\"\"/openapi/v1/" +
+      "patient/medical/record:\001*\022\305\001\n\032PatientMed" +
+      "icalRecordUpdate\0223.data.medical.UpdateTM" +
+      "edicalRecordOutpatientRequest\0324.data.med" +
+      "ical.UpdateTMedicalRecordOutpatientRespo" +
+      "nse\"<\202\323\344\223\0026\0321/openapi/v1/patient/medical" +
+      "/record/{outpatientId}:\001*\022\256\001\n\027PatientMed" +
+      "icalRecordGet\0220.data.medical.GetTMedical" +
+      "RecordOutpatientRequest\032&.data.medical.T" +
+      "MedicalRecordOutpatient\"9\202\323\344\223\0023\0221/openap" +
       "i/v1/patient/medical/record/{outpatientI" +
-      "d}:\001*\022\256\001\n\027PatientMedicalRecordGet\0220.data" +
-      ".medical.GetTMedicalRecordOutpatientRequ" +
-      "est\032&.data.medical.TMedicalRecordOutpati" +
-      "ent\"9\202\323\344\223\0023\0221/openapi/v1/patient/medical" +
-      "/record/{outpatientId}\022\255\001\n\030PatientMedica" +
-      "lRecordList\0222.data.medical.QueryTMedical" +
-      "RecordOutpatientRequest\0321.data.medical.L" +
-      "istMedicalRecordOutpatientResponse\"*\202\323\344\223" +
-      "\002$\022\"/openapi/v1/patient/medical/record\022\220" +
-      "\001\n\021MedicalRecordFile\022/.zeus.medical_reco" +
-      "rd.UpdateMedicalRecordRequest\032\026.google.p" +
-      "rotobuf.Empty\"2\202\323\344\223\002,\"\'/openapi/v1/patie" +
-      "nt/medical/record/file:\001*\022\250\001\n\026CheckTypeF" +
-      "romMechanism\0223.apollo.mechanism_config.M" +
-      "echanismConfigListRequest\0324.apollo.mecha" +
-      "nism_config.MechanismConfigListResponse\"" +
-      "#\202\323\344\223\002\035\022\033/openapi/v1/check/mechanism\022\205\001\n" +
-      "\030CheckReportFromMechanism\022 .apollo.repor" +
-      "t.MechanismCheckReq\032\033.apollo.report.List" +
-      "Response\"*\202\323\344\223\002$\022\"/openapi/v1/check/mech" +
-      "anism/report\022\227\001\n\022CreatePatientCheck\0220.da" +
-      "ta.medical.CreateTMedicalRecordInspectRe" +
-      "quest\0321.data.medical.CreateTMedicalRecor" +
-      "dInspectResponse\"\034\202\323\344\223\002\026\"\021/openapi/v1/ch" +
-      "eck:\001*\022s\n\022CancelPatientCheck\022\034.device.Ch" +
-      "eckIdStatusRequest\032\035.device.CheckIdStatu" +
-      "sResponse\" \202\323\344\223\002\032\022\030/openapi/v1/check/can" +
-      "cel\022Z\n\tCheckInfo\022\026.device.CheckIdRequest" +
-      "\032\025.device.CheckRecordVo\"\036\202\323\344\223\002\030\022\026/openap" +
-      "i/v1/check/info\022u\n\tCheckList\022\".device.Cl" +
-      "inicCheckQueryDtoRequest\032#.device.CheckI" +
-      "nfoListVoPageResponse\"\037\202\323\344\223\002\031\022\027/openapi/" +
-      "v1/check/query\022\203\001\n\007GetList\022\034.data.medica" +
-      "l.GetListRequest\032\035.data.medical.GetListR" +
-      "esponse\";\202\323\344\223\0025\0223/openapi/v1/infrared/me" +
-      "dical/report/list/{check_id}\022\216\001\n\rInfrare" +
-      "dImage\022&.data.medical.GetTInfraredCheckR" +
-      "equest\032\'.data.medical.ListInfraredCheckR" +
-      "esponse\",\202\323\344\223\002&\022$/openapi/v1/infrared/ch" +
-      "eck/{checkId}\022q\n\016GetTAlgoRecord\022#.data.m" +
-      "edical.GetTAlgoRecordRequest\032\031.data.medi" +
-      "cal.TAlgoRecord\"\037\202\323\344\223\002\031\022\027/openapi/v1/alg" +
-      "o/record\022\307\001\n(GetInfraredDetectionReportB" +
-      "yOutpatientNo\022/.apollo.medical_record.Ge" +
-      "tByOutpatientNoRequest\032+.openapi.v1.Infr" +
-      "aredDetectionReportListResp\"=\202\323\344\223\0027\0225/op" +
-      "enapi/v1/infrared/detection/report/{outp" +
-      "atient_no}\022\220\001\n\022GetTAlgoRecordData\022#.data" +
-      ".medical.GetTAlgoRecordRequest\032\".openapi" +
-      ".v1.GetTAlgoRecordDataResp\"1\202\323\344\223\002+\022)/ope" +
-      "napi/v1/algorithm/prescription/record\022\247\001" +
-      "\n\034ExternalTreatmentPlanTypeGet\022\026.google." +
-      "protobuf.Empty\032=.apollo.external_treatme" +
-      "nt_plan.ExternalTreatmentPlanTypeResp\"0\202" +
-      "\323\344\223\002*\022(/openapi/v1/external_treatment_pl" +
-      "an/type\022\322\001\n\036ExternalTreatmentPlanMechani" +
-      "sm\022;.apollo.external_treatment_medical_a" +
-      "dvice.SearchPlanRequest\032<.apollo.externa" +
-      "l_treatment_medical_advice.SearchPlanRes" +
-      "ponse\"5\202\323\344\223\002/\022-/openapi/v1/external_trea" +
-      "tment_plan/mechanism\022\260\001\n\031ExternalTreatme" +
-      "ntPlanList\022/.apollo.external_treatment_p" +
-      "lan.ListPlanRequest\0320.apollo.external_tr" +
-      "eatment_plan.ListPlanResponse\"0\202\323\344\223\002*\022(/" +
-      "openapi/v1/external_treatment_plan/list\022" +
-      "\275\001\n\031ExternalTreatmentPlanInfo\022<.apollo.e" +
-      "xternal_treatment_plan.ExternalTreatment" +
-      "PlanInfoReq\0320.apollo.external_treatment_" +
-      "plan.ListPlanResponse\"0\202\323\344\223\002*\022(/openapi/" +
-      "v1/external_treatment_plan/info\022\273\001\n\033Exte" +
-      "rnalTreatmentPlanCreate\0225.apollo.externa" +
-      "l_treatment_plan.ExternalTreatmentPlan\0325" +
-      ".apollo.external_treatment_plan.External" +
-      "TreatmentPlan\".\202\323\344\223\002(\"#/openapi/v1/exter" +
-      "nal_treatment_plan:\001*\022\260\001\n\033ExternalTreatm" +
-      "entPlanCancel\022>.apollo.external_treatmen" +
-      "t_plan.ExternalTreatmentPlanCancelReq\032\026." +
-      "google.protobuf.Empty\"9\202\323\344\223\0023\0321/openapi/" +
-      "v1/external_treatment_plan/cancel/{code}" +
-      "\022\326\001\n\037ExternalTreatmentExecPlanCreate\0227.a" +
-      "pollo.external_treatment_execution_plan." +
-      "CreateRequest\032@.apollo.external_treatmen" +
-      "t_execution_plan.ExternalTreatmentOrder\"" +
-      "8\202\323\344\223\0022\"-/openapi/v1/external_treatment_" +
-      "execution_plan:\001*\022\211\001\n\023MedicalReportDetai" +
-      "l\022\036.data.medical.GetDetailRequest\032#.open" +
-      "api.v1.MedicalReportDetailResp\"-\202\323\344\223\002\'\022%" +
-      "/openapi/v1/report/detail/{report_id}\022\224\001" +
-      "\n\030InfraredMedicalReportPdf\022\036.data.medica" +
-      "l.GetDetailRequest\032,.openapi.v1.Infrared" +
-      "MedicalReportPdfResponse\"*\202\323\344\223\002$\022\"/opena" +
-      "pi/v1/report/pdf/{report_id}BI\n\topenapiV" +
-      "1B\016OpenapiV1ClassZ,gitlab.yzygs.com/phys" +
-      "ician/idl/go/openapi/v1b\006proto3"
+      "d}\022\255\001\n\030PatientMedicalRecordList\0222.data.m" +
+      "edical.QueryTMedicalRecordOutpatientRequ" +
+      "est\0321.data.medical.ListMedicalRecordOutp" +
+      "atientResponse\"*\202\323\344\223\002$\022\"/openapi/v1/pati" +
+      "ent/medical/record\022\220\001\n\021MedicalRecordFile" +
+      "\022/.zeus.medical_record.UpdateMedicalReco" +
+      "rdRequest\032\026.google.protobuf.Empty\"2\202\323\344\223\002" +
+      ",\"\'/openapi/v1/patient/medical/record/fi" +
+      "le:\001*\022\250\001\n\026CheckTypeFromMechanism\0223.apoll" +
+      "o.mechanism_config.MechanismConfigListRe" +
+      "quest\0324.apollo.mechanism_config.Mechanis" +
+      "mConfigListResponse\"#\202\323\344\223\002\035\022\033/openapi/v1" +
+      "/check/mechanism\022\205\001\n\030CheckReportFromMech" +
+      "anism\022 .apollo.report.MechanismCheckReq\032" +
+      "\033.apollo.report.ListResponse\"*\202\323\344\223\002$\022\"/o" +
+      "penapi/v1/check/mechanism/report\022\227\001\n\022Cre" +
+      "atePatientCheck\0220.data.medical.CreateTMe" +
+      "dicalRecordInspectRequest\0321.data.medical" +
+      ".CreateTMedicalRecordInspectResponse\"\034\202\323" +
+      "\344\223\002\026\"\021/openapi/v1/check:\001*\022s\n\022CancelPati" +
+      "entCheck\022\034.device.CheckIdStatusRequest\032\035" +
+      ".device.CheckIdStatusResponse\" \202\323\344\223\002\032\022\030/" +
+      "openapi/v1/check/cancel\022Z\n\tCheckInfo\022\026.d" +
+      "evice.CheckIdRequest\032\025.device.CheckRecor" +
+      "dVo\"\036\202\323\344\223\002\030\022\026/openapi/v1/check/info\022u\n\tC" +
+      "heckList\022\".device.ClinicCheckQueryDtoReq" +
+      "uest\032#.device.CheckInfoListVoPageRespons" +
+      "e\"\037\202\323\344\223\002\031\022\027/openapi/v1/check/query\022\203\001\n\007G" +
+      "etList\022\034.data.medical.GetListRequest\032\035.d" +
+      "ata.medical.GetListResponse\";\202\323\344\223\0025\0223/op" +
+      "enapi/v1/infrared/medical/report/list/{c" +
+      "heck_id}\022\216\001\n\rInfraredImage\022&.data.medica" +
+      "l.GetTInfraredCheckRequest\032\'.data.medica" +
+      "l.ListInfraredCheckResponse\",\202\323\344\223\002&\022$/op" +
+      "enapi/v1/infrared/check/{checkId}\022q\n\016Get" +
+      "TAlgoRecord\022#.data.medical.GetTAlgoRecor" +
+      "dRequest\032\031.data.medical.TAlgoRecord\"\037\202\323\344" +
+      "\223\002\031\022\027/openapi/v1/algo/record\022\307\001\n(GetInfr" +
+      "aredDetectionReportByOutpatientNo\022/.apol" +
+      "lo.medical_record.GetByOutpatientNoReque" +
+      "st\032+.openapi.v1.InfraredDetectionReportL" +
+      "istResp\"=\202\323\344\223\0027\0225/openapi/v1/infrared/de" +
+      "tection/report/{outpatient_no}\022\220\001\n\022GetTA" +
+      "lgoRecordData\022#.data.medical.GetTAlgoRec" +
+      "ordRequest\032\".openapi.v1.GetTAlgoRecordDa" +
+      "taResp\"1\202\323\344\223\002+\022)/openapi/v1/algorithm/pr" +
+      "escription/record\022\247\001\n\034ExternalTreatmentP" +
+      "lanTypeGet\022\026.google.protobuf.Empty\032=.apo" +
+      "llo.external_treatment_plan.ExternalTrea" +
+      "tmentPlanTypeResp\"0\202\323\344\223\002*\022(/openapi/v1/e" +
+      "xternal_treatment_plan/type\022\322\001\n\036External" +
+      "TreatmentPlanMechanism\022;.apollo.external" +
+      "_treatment_medical_advice.SearchPlanRequ" +
+      "est\032<.apollo.external_treatment_medical_" +
+      "advice.SearchPlanResponse\"5\202\323\344\223\002/\022-/open" +
+      "api/v1/external_treatment_plan/mechanism" +
+      "\022\260\001\n\031ExternalTreatmentPlanList\022/.apollo." +
+      "external_treatment_plan.ListPlanRequest\032" +
+      "0.apollo.external_treatment_plan.ListPla" +
+      "nResponse\"0\202\323\344\223\002*\022(/openapi/v1/external_" +
+      "treatment_plan/list\022\275\001\n\031ExternalTreatmen" +
+      "tPlanInfo\022<.apollo.external_treatment_pl" +
+      "an.ExternalTreatmentPlanInfoReq\0320.apollo" +
+      ".external_treatment_plan.ListPlanRespons" +
+      "e\"0\202\323\344\223\002*\022(/openapi/v1/external_treatmen" +
+      "t_plan/info\022\273\001\n\033ExternalTreatmentPlanCre" +
+      "ate\0225.apollo.external_treatment_plan.Ext" +
+      "ernalTreatmentPlan\0325.apollo.external_tre" +
+      "atment_plan.ExternalTreatmentPlan\".\202\323\344\223\002" +
+      "(\"#/openapi/v1/external_treatment_plan:\001" +
+      "*\022\260\001\n\033ExternalTreatmentPlanCancel\022>.apol" +
+      "lo.external_treatment_plan.ExternalTreat" +
+      "mentPlanCancelReq\032\026.google.protobuf.Empt" +
+      "y\"9\202\323\344\223\0023\0321/openapi/v1/external_treatmen" +
+      "t_plan/cancel/{code}\022\326\001\n\037ExternalTreatme" +
+      "ntExecPlanCreate\0227.apollo.external_treat" +
+      "ment_execution_plan.CreateRequest\032@.apol" +
+      "lo.external_treatment_execution_plan.Ext" +
+      "ernalTreatmentOrder\"8\202\323\344\223\0022\"-/openapi/v1" +
+      "/external_treatment_execution_plan:\001*\022\211\001" +
+      "\n\023MedicalReportDetail\022\036.data.medical.Get" +
+      "DetailRequest\032#.openapi.v1.MedicalReport" +
+      "DetailResp\"-\202\323\344\223\002\'\022%/openapi/v1/report/d" +
+      "etail/{report_id}\022\224\001\n\030InfraredMedicalRep" +
+      "ortPdf\022\036.data.medical.GetDetailRequest\032," +
+      ".openapi.v1.InfraredMedicalReportPdfResp" +
+      "onse\"*\202\323\344\223\002$\022\"/openapi/v1/report/pdf/{re" +
+      "port_id}BI\n\topenapiV1B\016OpenapiV1ClassZ,g" +
+      "itlab.yzygs.com/physician/idl/go/openapi" +
+      "/v1b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -6308,7 +6248,7 @@ public final class OpenapiV1Class {
     internal_static_openapi_v1_InfraredDetection_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_openapi_v1_InfraredDetection_descriptor,
-        new java.lang.String[] { "CheckInfo", "ReportList", });
+        new java.lang.String[] { "Items", "ReportList", });
     internal_static_openapi_v1_InfraredMedicalReportPdfResponse_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_openapi_v1_InfraredMedicalReportPdfResponse_fieldAccessorTable = new

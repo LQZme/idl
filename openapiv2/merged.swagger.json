@@ -33397,9 +33397,8 @@
 		},
 		"v1InfraredDetection": {
 			"properties": {
-				"check_info": {
-					"$ref": "#/definitions/medicalTMedicalRecordInspect",
-					"title": "检查信息"
+				"items": {
+					"$ref": "#/definitions/deviceCheckRecordVo"
 				},
 				"report_list": {
 					"items": {
