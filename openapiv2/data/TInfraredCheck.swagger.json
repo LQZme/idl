@@ -82,6 +82,37 @@
         ]
       }
     },
+    "/v1/infrared/check/record/{checkId}": {
+      "get": {
+        "summary": "查询红外检查影像数据",
+        "operationId": "InfraredCheckService_GetTInfraredCheckRecord",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalListInfraredCheckRecordResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "checkId",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "InfraredCheckService"
+        ]
+      }
+    },
     "/v1/infrared/check/{checkId}": {
       "get": {
         "summary": "查询红外检查影像数据",
@@ -554,6 +585,18 @@
         "warmWidth": {
           "type": "string",
           "title": "温宽"
+        }
+      }
+    },
+    "medicalListInfraredCheckRecordResponse": {
+      "type": "object",
+      "properties": {
+        "checkRecordList": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalCheckRecordVo"
+          }
         }
       }
     },
