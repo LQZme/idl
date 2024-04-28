@@ -23,8 +23,8 @@ message GetPrescriptionAndPdfResponse {
   uint32 code = 1; // 返回码
   string message = 2; // 返回内容信息
   Data data = 3; // 返回数据
-  string requestTime = 4; // 请求时间戳
-  string traceId = 5; // 追踪 id
+  string request_time = 4; // 请求时间戳
+  string trace_id = 5; // 追踪 id
 }
 
 message Data {
@@ -32,23 +32,23 @@ message Data {
 }
 
 message Items {
-  string prescriptionCode = 1; // 处方 code
-  string patientName = 2; // 处方患者姓名
-  uint32 patientGender = 3; // 处方患者性别:0-未知,1-男,2-女
-  uint32 patientAgeYear = 4; // 患者年龄
-  uint32 patientAgeMonth = 5; // 患者月龄（6 岁以下会有月份 ）
-  string diseaseDiagnosis = 6; // 诊断
-  uint32 prescType = 7; // 药态：0：中药饮片 1：中药颗粒
-  uint32 prescUsage = 8; // 用法： 0：内服 1：外用
-  uint32 doseCount = 9; // 总剂数
-  uint32 dosePerDay = 10; // 每天几剂
-  uint32 timesPerDose = 11; // 1 剂分几次服用
-  repeated Herbinfolist herbInfoList = 12; // 医嘱提醒
+  string prescription_code = 1; // 处方 code
+  string patient_name = 2; // 处方患者姓名
+  uint32 patient_gender = 3; // 处方患者性别:0-未知,1-男,2-女
+  uint32 patient_age_year = 4; // 患者年龄
+  uint32 patient_age_month = 5; // 患者月龄（6 岁以下会有月份 ）
+  string disease_diagnosis = 6; // 诊断
+  uint32 presc_type = 7;// 药态：0：中药饮片 1：中药颗粒
+  uint32 presc_usage = 8;// 用法： 0：内服 1：外用
+  uint32 dose_count = 9;// 总剂数
+  uint32 dose_per_day = 10; // 每天几剂
+  uint32 times_per_dose = 11; // 1 剂分几次服用
+  repeated Herbinfolist herb_info_list = 12; // 医嘱提醒
   string advice = 13; // 开方时间 格式:yyyy-MM-dd HH:mm:ss
-  string createTime = 14; // 审方人姓名
-  string auditUser = 15; // 审方时间 格式:yyyy-MM-dd HH:mm:ss
-  string auditTime = 16; // 电子处方文件地址, 有效期 48 小时
-  string pdfFileUrl = 17; // 药材信息
+  string create_time = 14; // 审方人姓名
+  string audit_user = 15; // 审方时间 格式:yyyy-MM-dd HH:mm:ss
+  string audit_time = 16; // 电子处方文件地址, 有效期 48 小时
+  string pdf_file_url = 17; // 药材信息
 }
 
 message Herbinfolist {
@@ -56,5 +56,5 @@ message Herbinfolist {
   string name = 2; // 药材名字
   string weight = 3; // 药材重量
   string unit = 4; // 英文单位
-  string chineseUnit = 5; // 中文单位
+  string chinese_unit = 5; // 中文单位
 }

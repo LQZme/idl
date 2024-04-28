@@ -259,8 +259,9 @@ message InfraredDetectionReportListResp {
 }
 
 message InfraredDetection {
-  device.CheckRecordVo check_info = 4; // 检查信息
-  repeated data.medical.ReportSimpleInfo report_list = 2; // 报告列表
+  string check_id = 1; // 检查id
+  data.medical.TMedicalRecordInspect check_info = 2; // 检查信息
+  repeated data.medical.ReportSimpleInfo report_list = 3; // 报告列表
 }
 
 message InfraredMedicalReportPdfResponse{
@@ -272,7 +273,7 @@ message Temperature {
   string Value = 2; // 压缩加密后的密文
 }
 message GetTAlgoRecordDataResp {
-  string data  = 1; // 全部算法数据
+  string data = 1; // 全部算法数据
 }
 
 message MedicalReportDetailResp {
