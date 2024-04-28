@@ -78,11 +78,11 @@
           "$ref": "#/definitions/hospital_dockData",
           "title": "返回数据"
         },
-        "requestTime": {
+        "request_time": {
           "type": "string",
           "title": "请求时间戳"
         },
-        "traceId": {
+        "trace_id": {
           "type": "string",
           "title": "追踪 id"
         }
@@ -107,7 +107,7 @@
           "type": "string",
           "title": "英文单位"
         },
-        "chineseUnit": {
+        "chinese_unit": {
           "type": "string",
           "title": "中文单位"
         }
@@ -116,59 +116,59 @@
     "hospital_dockItems": {
       "type": "object",
       "properties": {
-        "prescriptionCode": {
+        "prescription_code": {
           "type": "string",
           "title": "处方 code"
         },
-        "patientName": {
+        "patient_name": {
           "type": "string",
           "title": "处方患者姓名"
         },
-        "patientGender": {
+        "patient_gender": {
           "type": "integer",
           "format": "int64",
           "title": "处方患者性别:0-未知,1-男,2-女"
         },
-        "patientAgeYear": {
+        "patient_age_year": {
           "type": "integer",
           "format": "int64",
           "title": "患者年龄"
         },
-        "patientAgeMonth": {
+        "patient_age_month": {
           "type": "integer",
           "format": "int64",
           "title": "患者月龄（6 岁以下会有月份 ）"
         },
-        "diseaseDiagnosis": {
+        "disease_diagnosis": {
           "type": "string",
           "title": "诊断"
         },
-        "prescType": {
+        "presc_type": {
           "type": "integer",
           "format": "int64",
           "title": "药态：0：中药饮片 1：中药颗粒"
         },
-        "prescUsage": {
+        "presc_usage": {
           "type": "integer",
           "format": "int64",
           "title": "用法： 0：内服 1：外用"
         },
-        "doseCount": {
+        "dose_count": {
           "type": "integer",
           "format": "int64",
           "title": "总剂数"
         },
-        "dosePerDay": {
+        "dose_per_day": {
           "type": "integer",
           "format": "int64",
           "title": "每天几剂"
         },
-        "timesPerDose": {
+        "times_per_dose": {
           "type": "integer",
           "format": "int64",
           "title": "1 剂分几次服用"
         },
-        "herbInfoList": {
+        "herb_info_list": {
           "type": "array",
           "items": {
             "type": "object",
@@ -180,19 +180,19 @@
           "type": "string",
           "title": "开方时间 格式:yyyy-MM-dd HH:mm:ss"
         },
-        "createTime": {
+        "create_time": {
           "type": "string",
           "title": "审方人姓名"
         },
-        "auditUser": {
+        "audit_user": {
           "type": "string",
           "title": "审方时间 格式:yyyy-MM-dd HH:mm:ss"
         },
-        "auditTime": {
+        "audit_time": {
           "type": "string",
           "title": "电子处方文件地址, 有效期 48 小时"
         },
-        "pdfFileUrl": {
+        "pdf_file_url": {
           "type": "string",
           "title": "药材信息"
         }

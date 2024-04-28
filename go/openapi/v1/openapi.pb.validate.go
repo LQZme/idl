@@ -400,6 +400,8 @@ func (m *InfraredDetection) validate(all bool) error {
 
 	var errors []error
 
+	// no validation rules for CheckId
+
 	if all {
 		switch v := interface{}(m.GetCheckInfo()).(type) {
 		case interface{ ValidateAll() error }:

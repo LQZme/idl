@@ -5627,8 +5627,12 @@
     "v1InfraredDetection": {
       "type": "object",
       "properties": {
+        "check_id": {
+          "type": "string",
+          "title": "检查id"
+        },
         "check_info": {
-          "$ref": "#/definitions/deviceCheckRecordVo",
+          "$ref": "#/definitions/medicalTMedicalRecordInspect",
           "title": "检查信息"
         },
         "report_list": {
