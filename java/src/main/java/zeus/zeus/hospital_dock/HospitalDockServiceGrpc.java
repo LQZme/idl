@@ -126,6 +126,9 @@ public final class HospitalDockServiceGrpc {
   public static abstract class HospitalDockServiceImplBase implements io.grpc.BindableService {
 
     /**
+     * <pre>
+     * 根据就诊流水号获取医生开的处方和pdf签方（链接）
+     * </pre>
      */
     public void getPrescriptionAndPdf(zeus.hospital_dock.HospitalDockOuterClass.GetPrescriptionAndPdfRequest request,
         io.grpc.stub.StreamObserver<zeus.hospital_dock.HospitalDockOuterClass.GetPrescriptionAndPdfResponse> responseObserver) {
@@ -177,6 +180,9 @@ public final class HospitalDockServiceGrpc {
     }
 
     /**
+     * <pre>
+     * 根据就诊流水号获取医生开的处方和pdf签方（链接）
+     * </pre>
      */
     public void getPrescriptionAndPdf(zeus.hospital_dock.HospitalDockOuterClass.GetPrescriptionAndPdfRequest request,
         io.grpc.stub.StreamObserver<zeus.hospital_dock.HospitalDockOuterClass.GetPrescriptionAndPdfResponse> responseObserver) {
@@ -211,6 +217,9 @@ public final class HospitalDockServiceGrpc {
     }
 
     /**
+     * <pre>
+     * 根据就诊流水号获取医生开的处方和pdf签方（链接）
+     * </pre>
      */
     public zeus.hospital_dock.HospitalDockOuterClass.GetPrescriptionAndPdfResponse getPrescriptionAndPdf(zeus.hospital_dock.HospitalDockOuterClass.GetPrescriptionAndPdfRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
@@ -243,6 +252,9 @@ public final class HospitalDockServiceGrpc {
     }
 
     /**
+     * <pre>
+     * 根据就诊流水号获取医生开的处方和pdf签方（链接）
+     * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<zeus.hospital_dock.HospitalDockOuterClass.GetPrescriptionAndPdfResponse> getPrescriptionAndPdf(
         zeus.hospital_dock.HospitalDockOuterClass.GetPrescriptionAndPdfRequest request) {

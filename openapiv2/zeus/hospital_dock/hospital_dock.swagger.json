@@ -94,6 +94,7 @@
     },
     "/v1/hospital_dock/prescriptionAndPdf": {
       "get": {
+        "summary": "根据就诊流水号获取医生开的处方和pdf签方（链接）",
         "operationId": "HospitalDockService_GetPrescriptionAndPdf",
         "responses": {
           "200": {

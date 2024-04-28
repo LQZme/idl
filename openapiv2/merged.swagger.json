@@ -7102,6 +7102,7 @@
 						}
 					}
 				},
+				"summary": "根据就诊流水号获取医生开的处方和pdf签方（链接）",
 				"tags": [
 					"HospitalDockService"
 				]

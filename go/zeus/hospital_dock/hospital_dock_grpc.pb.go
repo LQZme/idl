@@ -22,6 +22,7 @@ const _ = grpc.SupportPackageIsVersion7
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type HospitalDockServiceClient interface {
+	// 根据就诊流水号获取医生开的处方和pdf签方（链接）
 	GetPrescriptionAndPdf(ctx context.Context, in *GetPrescriptionAndPdfRequest, opts ...grpc.CallOption) (*GetPrescriptionAndPdfResponse, error)
 	// 获取互联网医院二维码
 	GetRapidQrCode(ctx context.Context, in *GetRapidQrCodeRequest, opts ...grpc.CallOption) (*GetRapidQrCodeResponse, error)
@@ -57,6 +58,7 @@ func (c *hospitalDockServiceClient) GetRapidQrCode(ctx context.Context, in *GetR
 // All implementations must embed UnimplementedHospitalDockServiceServer
 // for forward compatibility
 type HospitalDockServiceServer interface {
+	// 根据就诊流水号获取医生开的处方和pdf签方（链接）
 	GetPrescriptionAndPdf(context.Context, *GetPrescriptionAndPdfRequest) (*GetPrescriptionAndPdfResponse, error)
 	// 获取互联网医院二维码
 	GetRapidQrCode(context.Context, *GetRapidQrCodeRequest) (*GetRapidQrCodeResponse, error)
