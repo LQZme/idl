@@ -259,7 +259,7 @@ message InfraredDetectionReportListResp {
 }
 
 message InfraredDetection {
-  data.medical.TMedicalRecordInspect check_info = 1; // 检查信息
+  device.CheckRecordVo items = 4;
   repeated data.medical.ReportSimpleInfo report_list = 2; // 报告列表
 }
 
