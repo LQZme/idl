@@ -98,10 +98,15 @@ message GetPlanByCodeRequest {
 }
 
 message ExternalTreatmentPlanInfoReq {
+
+  int32 page = 1;
+
+  int32 pageSize = 2;
+
   // 机构code
-  string mechanism_code = 1;
+  string mechanism_code = 3;
   //外治方案code
-  string plan_code = 2;
+  string plan_code = 4;
 }
 
 message ChangePlanStatusRequest {
