@@ -6,7 +6,7 @@ import static io.grpc.MethodDescriptor.generateFullMethodName;
  */
 @javax.annotation.Generated(
     value = "by gRPC proto compiler (version 1.50.1)",
-    comments = "Source: apollo/external_consumable/external_consumable.proto")
+    comments = "Source: apollo/external_consumable/consumable.proto")
 @io.grpc.stub.annotations.GrpcGenerated
 public final class ExternalConsumableServiceGrpc {
 
