@@ -5856,14 +5856,14 @@
 		},
 		"/v1/external_treatment_plan_allocation/batch": {
 			"put": {
-				"operationId": "ExternalTreatmentPlanAllocationService_BatchChangeStatus",
+				"operationId": "AllocationService_BatchChangeStatus",
 				"parameters": [
 					{
 						"in": "body",
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/external_treatment_planBatchChangeStatusRequest"
+							"$ref": "#/definitions/thalloBatchChangeStatusRequest"
 						}
 					}
 				],
@@ -5882,9 +5882,9 @@
 						}
 					}
 				},
-				"summary": "批量启用、停用",
+				"summary": "批量启用",
 				"tags": [
-					"ExternalTreatmentPlanAllocationService"
+					"AllocationService"
 				]
 			}
 		},
@@ -5923,7 +5923,7 @@
 		},
 		"/v1/external_treatment_plan_allocation/{id}": {
 			"put": {
-				"operationId": "ExternalTreatmentPlanAllocationService_ChangeStatus",
+				"operationId": "AllocationService_ChangeStatus",
 				"parameters": [
 					{
 						"format": "int64",
@@ -5965,7 +5965,7 @@
 				},
 				"summary": "启用、停用",
 				"tags": [
-					"ExternalTreatmentPlanAllocationService"
+					"AllocationService"
 				]
 			}
 		},
@@ -33271,6 +33271,18 @@
 			},
 			"type": "object"
 		},
+		"thalloBatchChangeStatusRequest": {
+			"properties": {
+				"id": {
+					"items": {
+						"format": "int64",
+						"type": "string"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"thalloCustomStep": {
 			"properties": {
 				"content": {
@@ -33508,6 +33520,75 @@
 			},
 			"type": "object"
 		},
+		"thalloExternalTreatmentPlanAllocation": {
+			"properties": {
+				"attribute": {
+					"format": "int64",
+					"title": "项目属性， 1官方 2机构自定义",
+					"type": "string"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"creator": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"duration": {
+					"format": "int64",
+					"title": "时长(分钟)",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"mechanism_name": {
+					"title": "机构名称",
+					"type": "string"
+				},
+				"pinyin": {
+					"title": "拼音全拼",
+					"type": "string"
+				},
+				"pinyin_mf": {
+					"title": "拼音声目",
+					"type": "string"
+				},
+				"plan_code": {
+					"title": "项目编码",
+					"type": "string"
+				},
+				"plan_name": {
+					"title": "项目名称",
+					"type": "string"
+				},
+				"status": {
+					"format": "int64",
+					"title": "状态 1启用 -1停用",
+					"type": "string"
+				},
+				"type": {
+					"format": "int64",
+					"title": "项目类型",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				},
+				"updater": {
+					"title": "更新人",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"thalloExternalTreatmentPlanType": {
 			"properties": {
 				"code": {
@@ -33639,6 +33720,24 @@
 					},
 					"title": "频次列表",
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"thalloListPlanAllocationResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/thalloExternalTreatmentPlanAllocation",
+						"type": "object"
+					},
+					"title": "外治服务列表",
+					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"title": "总数",
+					"type": "string"
 				}
 			},
 			"type": "object"
