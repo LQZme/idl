@@ -35,15 +35,15 @@ message CreatePlanAllocationRequest {
 }
 
 message ExternalTreatmentPlanAllocation {
-  int64 id = 1;
+  int32 id = 1;
   // 项目名称
   string plan_name = 2;
   // 项目编码
   string plan_code = 3;
   //项目类型
-  int64 type = 4;
+  int32 type = 4;
   // 时长(分钟)
-  int64 duration = 5;
+  int32 duration = 5;
   // 更新人
   string updater = 6;
   // 更新时间
@@ -53,13 +53,13 @@ message ExternalTreatmentPlanAllocation {
   // 创建时间
   string create_time = 13;
   // 状态 1启用 -1停用
-  int64 status = 8;
+  int32 status = 8;
   // 机构code
   string mechanism_code = 9;
   // 机构名称
   string mechanism_name = 10;
   // 项目属性， 1官方 2机构自定义
-  int64 attribute = 11;
+  int32 attribute = 11;
   //拼音声目
   string pinyin_mf = 14;
   //拼音全拼
@@ -67,14 +67,14 @@ message ExternalTreatmentPlanAllocation {
 }
 
 message ListPlanAllocationRequest {
-  int64 page = 1;
-  int64 page_size = 2;
+  int32 page = 1;
+  int32 page_size = 2;
   // 项目编码
   string plan_code = 3;
   // 项目名称
   string plan_name = 4;
   // 分类
-  int64 type = 5;
+  int32 type = 5;
   // 操作人
   string operator = 6;
   // 开始时间（操作时间）
@@ -82,43 +82,43 @@ message ListPlanAllocationRequest {
   // 结束时间（操作时间）
   string end_time = 12;
   // 状态 1启用 -1停用
-  int64 status = 8;
+  int32 status = 8;
   // 机构code
   string mechanism_code = 9;
   // 机构名称
   string mechanism_name = 10;
   // 来源，1运营后台 2机构自定义
-  int64 source = 11;
+  int32 source = 11;
 }
 
 message ListPlanAllocationResponse {
-  int64 total = 1; // 总数
+  int32 total = 1; // 总数
   repeated ExternalTreatmentPlanAllocation items = 2; // 外治服务列表
 }
 
 message ListPlanRequest {
-  int64 page = 1;
-  int64 page_size = 2;
+  int32 page = 1;
+  int32 page_size = 2;
   // 项目名称
   string name = 3;
   // 项目类型
-  int64 type = 4;
+  int32 type = 4;
   // 状态， 1启用 -1停用
-  int64 status = 5;
+  int32 status = 5;
   // 创建人
   string creator = 6;
   // 机构code
   string mechanism_code = 7;
   // 来源，1运营后台 2机构自定义
-  int64 source = 8;
+  int32 source = 8;
 }
 
 message ChangeStatusRequest {
-  int64 id = 1;
+  int32 id = 1;
   // 状态 1启用 -1停用
-  int64 status = 2;
+  int32 status = 2;
 }
 
 message BatchChangeStatusRequest {
-  repeated int64 id = 1;
+  repeated int32 id = 1;
 }
