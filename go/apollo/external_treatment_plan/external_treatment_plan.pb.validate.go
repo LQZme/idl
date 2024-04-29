@@ -1369,6 +1369,10 @@ func (m *ExternalTreatmentPlanInfoReq) validate(all bool) error {
 
 	var errors []error
 
+	// no validation rules for Page
+
+	// no validation rules for PageSize
+
 	// no validation rules for MechanismCode
 
 	// no validation rules for PlanCode

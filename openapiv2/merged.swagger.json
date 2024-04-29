@@ -1589,6 +1589,20 @@
 				"operationId": "Openapi_ExternalTreatmentPlanInfo",
 				"parameters": [
 					{
+						"format": "int64",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page_size",
+						"required": false,
+						"type": "string"
+					},
+					{
 						"description": "机构code",
 						"in": "query",
 						"name": "mechanism_code",
