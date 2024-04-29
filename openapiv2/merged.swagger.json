@@ -5590,6 +5590,20 @@
 				"operationId": "PlanService_GetDetails",
 				"parameters": [
 					{
+						"format": "int32",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"format": "int32",
+						"in": "query",
+						"name": "pageSize",
+						"required": false,
+						"type": "integer"
+					},
+					{
 						"description": "机构code",
 						"in": "query",
 						"name": "mechanism_code",
