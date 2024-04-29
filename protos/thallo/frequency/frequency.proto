@@ -4,7 +4,7 @@ package thallo;
 
 option go_package = "gitlab.yzygs.com/physician/idl/go/thallo";
 option java_package = "thallo";
-option java_outer_classname = "Frequency";
+option java_outer_classname = "ThalloFrequency";
 
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
