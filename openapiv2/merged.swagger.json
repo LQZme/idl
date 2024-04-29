@@ -18361,39 +18361,26 @@
 			},
 			"type": "object"
 		},
-		"hospital_dockData": {
-			"properties": {
-				"items": {
-					"items": {
-						"$ref": "#/definitions/hospital_dockItems",
-						"type": "object"
-					},
-					"title": "处方列表",
-					"type": "array"
-				}
-			},
-			"type": "object"
-		},
 		"hospital_dockGetPrescriptionAndPdfResponse": {
 			"properties": {
+				"RequestTime": {
+					"title": "请求时间戳",
+					"type": "string"
+				},
 				"code": {
 					"format": "int64",
 					"title": "返回码",
 					"type": "integer"
 				},
 				"data": {
-					"$ref": "#/definitions/hospital_dockData",
+					"$ref": "#/definitions/hospital_dockPrescriptions",
 					"title": "返回数据"
 				},
 				"message": {
 					"title": "返回内容信息",
 					"type": "string"
 				},
-				"request_time": {
-					"title": "请求时间戳",
-					"type": "string"
-				},
-				"trace_id": {
+				"traceId": {
 					"title": "追踪 id",
 					"type": "string"
 				}
@@ -18409,9 +18396,107 @@
 			},
 			"type": "object"
 		},
-		"hospital_dockHerbinfolist": {
+		"hospital_dockPrescription": {
 			"properties": {
-				"chinese_unit": {
+				"advice": {
+					"title": "开方时间 格式:yyyy-MM-dd HH:mm:ss",
+					"type": "string"
+				},
+				"auditTime": {
+					"title": "电子处方文件地址, 有效期 48 小时",
+					"type": "string"
+				},
+				"auditUser": {
+					"title": "审方时间 格式:yyyy-MM-dd HH:mm:ss",
+					"type": "string"
+				},
+				"createTime": {
+					"title": "审方人姓名",
+					"type": "string"
+				},
+				"diseaseDiagnosis": {
+					"title": "诊断",
+					"type": "string"
+				},
+				"doseCount": {
+					"format": "int64",
+					"title": "总剂数",
+					"type": "integer"
+				},
+				"dosePerDay": {
+					"format": "int64",
+					"title": "每天几剂",
+					"type": "integer"
+				},
+				"list": {
+					"items": {
+						"$ref": "#/definitions/hospital_dockherbInfoList",
+						"type": "object"
+					},
+					"title": "医嘱提醒",
+					"type": "array"
+				},
+				"patientAgeMonth": {
+					"format": "int64",
+					"title": "患者月龄（6 岁以下会有月份 ）",
+					"type": "integer"
+				},
+				"patientAgeYear": {
+					"format": "int64",
+					"title": "患者年龄",
+					"type": "integer"
+				},
+				"patientGender": {
+					"format": "int64",
+					"title": "处方患者性别:0-未知,1-男,2-女",
+					"type": "integer"
+				},
+				"patientName": {
+					"title": "处方患者姓名",
+					"type": "string"
+				},
+				"pdfFileUrl": {
+					"title": "药材信息",
+					"type": "string"
+				},
+				"prescType": {
+					"format": "int64",
+					"title": "药态：0：中药饮片 1：中药颗粒",
+					"type": "integer"
+				},
+				"prescUsage": {
+					"format": "int64",
+					"title": "用法： 0：内服 1：外用",
+					"type": "integer"
+				},
+				"prescriptionCode": {
+					"title": "处方 code",
+					"type": "string"
+				},
+				"timesPerDose": {
+					"format": "int64",
+					"title": "1 剂分几次服用",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"hospital_dockPrescriptions": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/hospital_dockPrescription",
+						"type": "object"
+					},
+					"title": "处方列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"hospital_dockherbInfoList": {
+			"properties": {
+				"chineseUnit": {
 					"title": "中文单位",
 					"type": "string"
 				},
@@ -18430,91 +18515,6 @@
 				"weight": {
 					"title": "药材重量",
 					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"hospital_dockItems": {
-			"properties": {
-				"advice": {
-					"title": "开方时间 格式:yyyy-MM-dd HH:mm:ss",
-					"type": "string"
-				},
-				"audit_time": {
-					"title": "电子处方文件地址, 有效期 48 小时",
-					"type": "string"
-				},
-				"audit_user": {
-					"title": "审方时间 格式:yyyy-MM-dd HH:mm:ss",
-					"type": "string"
-				},
-				"create_time": {
-					"title": "审方人姓名",
-					"type": "string"
-				},
-				"disease_diagnosis": {
-					"title": "诊断",
-					"type": "string"
-				},
-				"dose_count": {
-					"format": "int64",
-					"title": "总剂数",
-					"type": "integer"
-				},
-				"dose_per_day": {
-					"format": "int64",
-					"title": "每天几剂",
-					"type": "integer"
-				},
-				"herb_info_list": {
-					"items": {
-						"$ref": "#/definitions/hospital_dockHerbinfolist",
-						"type": "object"
-					},
-					"title": "医嘱提醒",
-					"type": "array"
-				},
-				"patient_age_month": {
-					"format": "int64",
-					"title": "患者月龄（6 岁以下会有月份 ）",
-					"type": "integer"
-				},
-				"patient_age_year": {
-					"format": "int64",
-					"title": "患者年龄",
-					"type": "integer"
-				},
-				"patient_gender": {
-					"format": "int64",
-					"title": "处方患者性别:0-未知,1-男,2-女",
-					"type": "integer"
-				},
-				"patient_name": {
-					"title": "处方患者姓名",
-					"type": "string"
-				},
-				"pdf_file_url": {
-					"title": "药材信息",
-					"type": "string"
-				},
-				"presc_type": {
-					"format": "int64",
-					"title": "药态：0：中药饮片 1：中药颗粒",
-					"type": "integer"
-				},
-				"presc_usage": {
-					"format": "int64",
-					"title": "用法： 0：内服 1：外用",
-					"type": "integer"
-				},
-				"prescription_code": {
-					"title": "处方 code",
-					"type": "string"
-				},
-				"times_per_dose": {
-					"format": "int64",
-					"title": "1 剂分几次服用",
-					"type": "integer"
 				}
 			},
 			"type": "object"
