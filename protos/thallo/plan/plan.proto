@@ -101,7 +101,7 @@ message ExternalTreatmentPlanInfoReq {
 
   int32 page = 1;
 
-  int32 pageSize = 2;
+  int32 page_size = 2;
 
   // 机构code
   string mechanism_code = 3;
