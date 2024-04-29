@@ -62,6 +62,46 @@ public final class TongueAlgorithmClass {
      */
     com.google.protobuf.ByteString
         getCodeBytes(int index);
+
+    /**
+     * <pre>
+     * 病理意义
+     * </pre>
+     *
+     * <code>string clinical_significance = 3;</code>
+     * @return The clinicalSignificance.
+     */
+    java.lang.String getClinicalSignificance();
+    /**
+     * <pre>
+     * 病理意义
+     * </pre>
+     *
+     * <code>string clinical_significance = 3;</code>
+     * @return The bytes for clinicalSignificance.
+     */
+    com.google.protobuf.ByteString
+        getClinicalSignificanceBytes();
+
+    /**
+     * <pre>
+     * 中医描述
+     * </pre>
+     *
+     * <code>string explain = 4;</code>
+     * @return The explain.
+     */
+    java.lang.String getExplain();
+    /**
+     * <pre>
+     * 中医描述
+     * </pre>
+     *
+     * <code>string explain = 4;</code>
+     * @return The bytes for explain.
+     */
+    com.google.protobuf.ByteString
+        getExplainBytes();
   }
   /**
    * <pre>
@@ -83,6 +123,8 @@ public final class TongueAlgorithmClass {
       tongueColor_ = "";
       code_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
+      clinicalSignificance_ = "";
+      explain_ = "";
     }
 
     @java.lang.Override
@@ -189,6 +231,100 @@ public final class TongueAlgorithmClass {
       return code_.getByteString(index);
     }
 
+    public static final int CLINICAL_SIGNIFICANCE_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object clinicalSignificance_ = "";
+    /**
+     * <pre>
+     * 病理意义
+     * </pre>
+     *
+     * <code>string clinical_significance = 3;</code>
+     * @return The clinicalSignificance.
+     */
+    @java.lang.Override
+    public java.lang.String getClinicalSignificance() {
+      java.lang.Object ref = clinicalSignificance_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        clinicalSignificance_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 病理意义
+     * </pre>
+     *
+     * <code>string clinical_significance = 3;</code>
+     * @return The bytes for clinicalSignificance.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getClinicalSignificanceBytes() {
+      java.lang.Object ref = clinicalSignificance_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        clinicalSignificance_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int EXPLAIN_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object explain_ = "";
+    /**
+     * <pre>
+     * 中医描述
+     * </pre>
+     *
+     * <code>string explain = 4;</code>
+     * @return The explain.
+     */
+    @java.lang.Override
+    public java.lang.String getExplain() {
+      java.lang.Object ref = explain_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        explain_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 中医描述
+     * </pre>
+     *
+     * <code>string explain = 4;</code>
+     * @return The bytes for explain.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getExplainBytes() {
+      java.lang.Object ref = explain_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        explain_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -208,6 +344,12 @@ public final class TongueAlgorithmClass {
       }
       for (int i = 0; i < code_.size(); i++) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, code_.getRaw(i));
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clinicalSignificance_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, clinicalSignificance_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(explain_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, explain_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -229,6 +371,12 @@ public final class TongueAlgorithmClass {
         size += dataSize;
         size += 1 * getCodeList().size();
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clinicalSignificance_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, clinicalSignificance_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(explain_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, explain_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -248,6 +396,10 @@ public final class TongueAlgorithmClass {
           .equals(other.getTongueColor())) return false;
       if (!getCodeList()
           .equals(other.getCodeList())) return false;
+      if (!getClinicalSignificance()
+          .equals(other.getClinicalSignificance())) return false;
+      if (!getExplain()
+          .equals(other.getExplain())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -265,6 +417,10 @@ public final class TongueAlgorithmClass {
         hash = (37 * hash) + CODE_FIELD_NUMBER;
         hash = (53 * hash) + getCodeList().hashCode();
       }
+      hash = (37 * hash) + CLINICAL_SIGNIFICANCE_FIELD_NUMBER;
+      hash = (53 * hash) + getClinicalSignificance().hashCode();
+      hash = (37 * hash) + EXPLAIN_FIELD_NUMBER;
+      hash = (53 * hash) + getExplain().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -403,6 +559,8 @@ public final class TongueAlgorithmClass {
         tongueColor_ = "";
         code_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
+        clinicalSignificance_ = "";
+        explain_ = "";
         return this;
       }
 
@@ -442,6 +600,12 @@ public final class TongueAlgorithmClass {
         if (((from_bitField0_ & 0x00000002) != 0)) {
           code_.makeImmutable();
           result.code_ = code_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.clinicalSignificance_ = clinicalSignificance_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.explain_ = explain_;
         }
       }
 
@@ -504,6 +668,16 @@ public final class TongueAlgorithmClass {
           }
           onChanged();
         }
+        if (!other.getClinicalSignificance().isEmpty()) {
+          clinicalSignificance_ = other.clinicalSignificance_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (!other.getExplain().isEmpty()) {
+          explain_ = other.explain_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -541,6 +715,16 @@ public final class TongueAlgorithmClass {
                 code_.add(s);
                 break;
               } // case 18
+              case 26: {
+                clinicalSignificance_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 34: {
+                explain_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -760,6 +944,190 @@ public final class TongueAlgorithmClass {
         onChanged();
         return this;
       }
+
+      private java.lang.Object clinicalSignificance_ = "";
+      /**
+       * <pre>
+       * 病理意义
+       * </pre>
+       *
+       * <code>string clinical_significance = 3;</code>
+       * @return The clinicalSignificance.
+       */
+      public java.lang.String getClinicalSignificance() {
+        java.lang.Object ref = clinicalSignificance_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          clinicalSignificance_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 病理意义
+       * </pre>
+       *
+       * <code>string clinical_significance = 3;</code>
+       * @return The bytes for clinicalSignificance.
+       */
+      public com.google.protobuf.ByteString
+          getClinicalSignificanceBytes() {
+        java.lang.Object ref = clinicalSignificance_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          clinicalSignificance_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 病理意义
+       * </pre>
+       *
+       * <code>string clinical_significance = 3;</code>
+       * @param value The clinicalSignificance to set.
+       * @return This builder for chaining.
+       */
+      public Builder setClinicalSignificance(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        clinicalSignificance_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 病理意义
+       * </pre>
+       *
+       * <code>string clinical_significance = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearClinicalSignificance() {
+        clinicalSignificance_ = getDefaultInstance().getClinicalSignificance();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 病理意义
+       * </pre>
+       *
+       * <code>string clinical_significance = 3;</code>
+       * @param value The bytes for clinicalSignificance to set.
+       * @return This builder for chaining.
+       */
+      public Builder setClinicalSignificanceBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        clinicalSignificance_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object explain_ = "";
+      /**
+       * <pre>
+       * 中医描述
+       * </pre>
+       *
+       * <code>string explain = 4;</code>
+       * @return The explain.
+       */
+      public java.lang.String getExplain() {
+        java.lang.Object ref = explain_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          explain_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 中医描述
+       * </pre>
+       *
+       * <code>string explain = 4;</code>
+       * @return The bytes for explain.
+       */
+      public com.google.protobuf.ByteString
+          getExplainBytes() {
+        java.lang.Object ref = explain_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          explain_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 中医描述
+       * </pre>
+       *
+       * <code>string explain = 4;</code>
+       * @param value The explain to set.
+       * @return This builder for chaining.
+       */
+      public Builder setExplain(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        explain_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 中医描述
+       * </pre>
+       *
+       * <code>string explain = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearExplain() {
+        explain_ = getDefaultInstance().getExplain();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 中医描述
+       * </pre>
+       *
+       * <code>string explain = 4;</code>
+       * @param value The bytes for explain to set.
+       * @return This builder for chaining.
+       */
+      public Builder setExplainBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        explain_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -972,6 +1340,46 @@ public final class TongueAlgorithmClass {
      */
     com.google.protobuf.ByteString
         getCodeBytes(int index);
+
+    /**
+     * <pre>
+     * 病理意义
+     * </pre>
+     *
+     * <code>string clinical_significance = 8;</code>
+     * @return The clinicalSignificance.
+     */
+    java.lang.String getClinicalSignificance();
+    /**
+     * <pre>
+     * 病理意义
+     * </pre>
+     *
+     * <code>string clinical_significance = 8;</code>
+     * @return The bytes for clinicalSignificance.
+     */
+    com.google.protobuf.ByteString
+        getClinicalSignificanceBytes();
+
+    /**
+     * <pre>
+     * 中医描述
+     * </pre>
+     *
+     * <code>string explain = 9;</code>
+     * @return The explain.
+     */
+    java.lang.String getExplain();
+    /**
+     * <pre>
+     * 中医描述
+     * </pre>
+     *
+     * <code>string explain = 9;</code>
+     * @return The bytes for explain.
+     */
+    com.google.protobuf.ByteString
+        getExplainBytes();
   }
   /**
    * <pre>
@@ -998,6 +1406,8 @@ public final class TongueAlgorithmClass {
       baopangzhang_ = "";
       code_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
+      clinicalSignificance_ = "";
+      explain_ = "";
     }
 
     @java.lang.Override
@@ -1339,6 +1749,100 @@ public final class TongueAlgorithmClass {
       return code_.getByteString(index);
     }
 
+    public static final int CLINICAL_SIGNIFICANCE_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object clinicalSignificance_ = "";
+    /**
+     * <pre>
+     * 病理意义
+     * </pre>
+     *
+     * <code>string clinical_significance = 8;</code>
+     * @return The clinicalSignificance.
+     */
+    @java.lang.Override
+    public java.lang.String getClinicalSignificance() {
+      java.lang.Object ref = clinicalSignificance_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        clinicalSignificance_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 病理意义
+     * </pre>
+     *
+     * <code>string clinical_significance = 8;</code>
+     * @return The bytes for clinicalSignificance.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getClinicalSignificanceBytes() {
+      java.lang.Object ref = clinicalSignificance_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        clinicalSignificance_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int EXPLAIN_FIELD_NUMBER = 9;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object explain_ = "";
+    /**
+     * <pre>
+     * 中医描述
+     * </pre>
+     *
+     * <code>string explain = 9;</code>
+     * @return The explain.
+     */
+    @java.lang.Override
+    public java.lang.String getExplain() {
+      java.lang.Object ref = explain_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        explain_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 中医描述
+     * </pre>
+     *
+     * <code>string explain = 9;</code>
+     * @return The bytes for explain.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getExplainBytes() {
+      java.lang.Object ref = explain_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        explain_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -1373,6 +1877,12 @@ public final class TongueAlgorithmClass {
       }
       for (int i = 0; i < code_.size(); i++) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 7, code_.getRaw(i));
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clinicalSignificance_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, clinicalSignificance_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(explain_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, explain_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -1409,6 +1919,12 @@ public final class TongueAlgorithmClass {
         size += dataSize;
         size += 1 * getCodeList().size();
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clinicalSignificance_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, clinicalSignificance_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(explain_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, explain_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -1438,6 +1954,10 @@ public final class TongueAlgorithmClass {
           .equals(other.getBaopangzhang())) return false;
       if (!getCodeList()
           .equals(other.getCodeList())) return false;
+      if (!getClinicalSignificance()
+          .equals(other.getClinicalSignificance())) return false;
+      if (!getExplain()
+          .equals(other.getExplain())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1465,6 +1985,10 @@ public final class TongueAlgorithmClass {
         hash = (37 * hash) + CODE_FIELD_NUMBER;
         hash = (53 * hash) + getCodeList().hashCode();
       }
+      hash = (37 * hash) + CLINICAL_SIGNIFICANCE_FIELD_NUMBER;
+      hash = (53 * hash) + getClinicalSignificance().hashCode();
+      hash = (37 * hash) + EXPLAIN_FIELD_NUMBER;
+      hash = (53 * hash) + getExplain().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -1608,6 +2132,8 @@ public final class TongueAlgorithmClass {
         baopangzhang_ = "";
         code_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
+        clinicalSignificance_ = "";
+        explain_ = "";
         return this;
       }
 
@@ -1662,6 +2188,12 @@ public final class TongueAlgorithmClass {
         if (((from_bitField0_ & 0x00000040) != 0)) {
           code_.makeImmutable();
           result.code_ = code_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.clinicalSignificance_ = clinicalSignificance_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.explain_ = explain_;
         }
       }
 
@@ -1749,6 +2281,16 @@ public final class TongueAlgorithmClass {
           }
           onChanged();
         }
+        if (!other.getClinicalSignificance().isEmpty()) {
+          clinicalSignificance_ = other.clinicalSignificance_;
+          bitField0_ |= 0x00000080;
+          onChanged();
+        }
+        if (!other.getExplain().isEmpty()) {
+          explain_ = other.explain_;
+          bitField0_ |= 0x00000100;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -1811,6 +2353,16 @@ public final class TongueAlgorithmClass {
                 code_.add(s);
                 break;
               } // case 58
+              case 66: {
+                clinicalSignificance_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 66
+              case 74: {
+                explain_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 74
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2490,6 +3042,190 @@ public final class TongueAlgorithmClass {
         onChanged();
         return this;
       }
+
+      private java.lang.Object clinicalSignificance_ = "";
+      /**
+       * <pre>
+       * 病理意义
+       * </pre>
+       *
+       * <code>string clinical_significance = 8;</code>
+       * @return The clinicalSignificance.
+       */
+      public java.lang.String getClinicalSignificance() {
+        java.lang.Object ref = clinicalSignificance_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          clinicalSignificance_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 病理意义
+       * </pre>
+       *
+       * <code>string clinical_significance = 8;</code>
+       * @return The bytes for clinicalSignificance.
+       */
+      public com.google.protobuf.ByteString
+          getClinicalSignificanceBytes() {
+        java.lang.Object ref = clinicalSignificance_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          clinicalSignificance_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 病理意义
+       * </pre>
+       *
+       * <code>string clinical_significance = 8;</code>
+       * @param value The clinicalSignificance to set.
+       * @return This builder for chaining.
+       */
+      public Builder setClinicalSignificance(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        clinicalSignificance_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 病理意义
+       * </pre>
+       *
+       * <code>string clinical_significance = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearClinicalSignificance() {
+        clinicalSignificance_ = getDefaultInstance().getClinicalSignificance();
+        bitField0_ = (bitField0_ & ~0x00000080);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 病理意义
+       * </pre>
+       *
+       * <code>string clinical_significance = 8;</code>
+       * @param value The bytes for clinicalSignificance to set.
+       * @return This builder for chaining.
+       */
+      public Builder setClinicalSignificanceBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        clinicalSignificance_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object explain_ = "";
+      /**
+       * <pre>
+       * 中医描述
+       * </pre>
+       *
+       * <code>string explain = 9;</code>
+       * @return The explain.
+       */
+      public java.lang.String getExplain() {
+        java.lang.Object ref = explain_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          explain_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 中医描述
+       * </pre>
+       *
+       * <code>string explain = 9;</code>
+       * @return The bytes for explain.
+       */
+      public com.google.protobuf.ByteString
+          getExplainBytes() {
+        java.lang.Object ref = explain_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          explain_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 中医描述
+       * </pre>
+       *
+       * <code>string explain = 9;</code>
+       * @param value The explain to set.
+       * @return This builder for chaining.
+       */
+      public Builder setExplain(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        explain_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 中医描述
+       * </pre>
+       *
+       * <code>string explain = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearExplain() {
+        explain_ = getDefaultInstance().getExplain();
+        bitField0_ = (bitField0_ & ~0x00000100);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 中医描述
+       * </pre>
+       *
+       * <code>string explain = 9;</code>
+       * @param value The bytes for explain to set.
+       * @return This builder for chaining.
+       */
+      public Builder setExplainBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        explain_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -2742,6 +3478,46 @@ public final class TongueAlgorithmClass {
      */
     com.google.protobuf.ByteString
         getCodeBytes(int index);
+
+    /**
+     * <pre>
+     * 病理意义
+     * </pre>
+     *
+     * <code>string clinical_significance = 10;</code>
+     * @return The clinicalSignificance.
+     */
+    java.lang.String getClinicalSignificance();
+    /**
+     * <pre>
+     * 病理意义
+     * </pre>
+     *
+     * <code>string clinical_significance = 10;</code>
+     * @return The bytes for clinicalSignificance.
+     */
+    com.google.protobuf.ByteString
+        getClinicalSignificanceBytes();
+
+    /**
+     * <pre>
+     * 中医描述
+     * </pre>
+     *
+     * <code>string explain = 11;</code>
+     * @return The explain.
+     */
+    java.lang.String getExplain();
+    /**
+     * <pre>
+     * 中医描述
+     * </pre>
+     *
+     * <code>string explain = 11;</code>
+     * @return The bytes for explain.
+     */
+    com.google.protobuf.ByteString
+        getExplainBytes();
   }
   /**
    * <pre>
@@ -2770,6 +3546,8 @@ public final class TongueAlgorithmClass {
       fu_ = "";
       code_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
+      clinicalSignificance_ = "";
+      explain_ = "";
     }
 
     @java.lang.Override
@@ -3205,6 +3983,100 @@ public final class TongueAlgorithmClass {
       return code_.getByteString(index);
     }
 
+    public static final int CLINICAL_SIGNIFICANCE_FIELD_NUMBER = 10;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object clinicalSignificance_ = "";
+    /**
+     * <pre>
+     * 病理意义
+     * </pre>
+     *
+     * <code>string clinical_significance = 10;</code>
+     * @return The clinicalSignificance.
+     */
+    @java.lang.Override
+    public java.lang.String getClinicalSignificance() {
+      java.lang.Object ref = clinicalSignificance_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        clinicalSignificance_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 病理意义
+     * </pre>
+     *
+     * <code>string clinical_significance = 10;</code>
+     * @return The bytes for clinicalSignificance.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getClinicalSignificanceBytes() {
+      java.lang.Object ref = clinicalSignificance_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        clinicalSignificance_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int EXPLAIN_FIELD_NUMBER = 11;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object explain_ = "";
+    /**
+     * <pre>
+     * 中医描述
+     * </pre>
+     *
+     * <code>string explain = 11;</code>
+     * @return The explain.
+     */
+    @java.lang.Override
+    public java.lang.String getExplain() {
+      java.lang.Object ref = explain_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        explain_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 中医描述
+     * </pre>
+     *
+     * <code>string explain = 11;</code>
+     * @return The bytes for explain.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getExplainBytes() {
+      java.lang.Object ref = explain_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        explain_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -3245,6 +4117,12 @@ public final class TongueAlgorithmClass {
       }
       for (int i = 0; i < code_.size(); i++) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 9, code_.getRaw(i));
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clinicalSignificance_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, clinicalSignificance_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(explain_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, explain_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -3287,6 +4165,12 @@ public final class TongueAlgorithmClass {
         size += dataSize;
         size += 1 * getCodeList().size();
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clinicalSignificance_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, clinicalSignificance_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(explain_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, explain_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -3320,6 +4204,10 @@ public final class TongueAlgorithmClass {
           .equals(other.getFu())) return false;
       if (!getCodeList()
           .equals(other.getCodeList())) return false;
+      if (!getClinicalSignificance()
+          .equals(other.getClinicalSignificance())) return false;
+      if (!getExplain()
+          .equals(other.getExplain())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -3351,6 +4239,10 @@ public final class TongueAlgorithmClass {
         hash = (37 * hash) + CODE_FIELD_NUMBER;
         hash = (53 * hash) + getCodeList().hashCode();
       }
+      hash = (37 * hash) + CLINICAL_SIGNIFICANCE_FIELD_NUMBER;
+      hash = (53 * hash) + getClinicalSignificance().hashCode();
+      hash = (37 * hash) + EXPLAIN_FIELD_NUMBER;
+      hash = (53 * hash) + getExplain().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -3496,6 +4388,8 @@ public final class TongueAlgorithmClass {
         fu_ = "";
         code_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
+        clinicalSignificance_ = "";
+        explain_ = "";
         return this;
       }
 
@@ -3556,6 +4450,12 @@ public final class TongueAlgorithmClass {
         if (((from_bitField0_ & 0x00000100) != 0)) {
           code_.makeImmutable();
           result.code_ = code_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.clinicalSignificance_ = clinicalSignificance_;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
+          result.explain_ = explain_;
         }
       }
 
@@ -3653,6 +4553,16 @@ public final class TongueAlgorithmClass {
           }
           onChanged();
         }
+        if (!other.getClinicalSignificance().isEmpty()) {
+          clinicalSignificance_ = other.clinicalSignificance_;
+          bitField0_ |= 0x00000200;
+          onChanged();
+        }
+        if (!other.getExplain().isEmpty()) {
+          explain_ = other.explain_;
+          bitField0_ |= 0x00000400;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -3725,6 +4635,16 @@ public final class TongueAlgorithmClass {
                 code_.add(s);
                 break;
               } // case 74
+              case 82: {
+                clinicalSignificance_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 82
+              case 90: {
+                explain_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 90
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -4588,6 +5508,190 @@ public final class TongueAlgorithmClass {
         onChanged();
         return this;
       }
+
+      private java.lang.Object clinicalSignificance_ = "";
+      /**
+       * <pre>
+       * 病理意义
+       * </pre>
+       *
+       * <code>string clinical_significance = 10;</code>
+       * @return The clinicalSignificance.
+       */
+      public java.lang.String getClinicalSignificance() {
+        java.lang.Object ref = clinicalSignificance_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          clinicalSignificance_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 病理意义
+       * </pre>
+       *
+       * <code>string clinical_significance = 10;</code>
+       * @return The bytes for clinicalSignificance.
+       */
+      public com.google.protobuf.ByteString
+          getClinicalSignificanceBytes() {
+        java.lang.Object ref = clinicalSignificance_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          clinicalSignificance_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 病理意义
+       * </pre>
+       *
+       * <code>string clinical_significance = 10;</code>
+       * @param value The clinicalSignificance to set.
+       * @return This builder for chaining.
+       */
+      public Builder setClinicalSignificance(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        clinicalSignificance_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 病理意义
+       * </pre>
+       *
+       * <code>string clinical_significance = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearClinicalSignificance() {
+        clinicalSignificance_ = getDefaultInstance().getClinicalSignificance();
+        bitField0_ = (bitField0_ & ~0x00000200);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 病理意义
+       * </pre>
+       *
+       * <code>string clinical_significance = 10;</code>
+       * @param value The bytes for clinicalSignificance to set.
+       * @return This builder for chaining.
+       */
+      public Builder setClinicalSignificanceBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        clinicalSignificance_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object explain_ = "";
+      /**
+       * <pre>
+       * 中医描述
+       * </pre>
+       *
+       * <code>string explain = 11;</code>
+       * @return The explain.
+       */
+      public java.lang.String getExplain() {
+        java.lang.Object ref = explain_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          explain_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 中医描述
+       * </pre>
+       *
+       * <code>string explain = 11;</code>
+       * @return The bytes for explain.
+       */
+      public com.google.protobuf.ByteString
+          getExplainBytes() {
+        java.lang.Object ref = explain_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          explain_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 中医描述
+       * </pre>
+       *
+       * <code>string explain = 11;</code>
+       * @param value The explain to set.
+       * @return This builder for chaining.
+       */
+      public Builder setExplain(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        explain_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 中医描述
+       * </pre>
+       *
+       * <code>string explain = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearExplain() {
+        explain_ = getDefaultInstance().getExplain();
+        bitField0_ = (bitField0_ & ~0x00000400);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 中医描述
+       * </pre>
+       *
+       * <code>string explain = 11;</code>
+       * @param value The bytes for explain to set.
+       * @return This builder for chaining.
+       */
+      public Builder setExplainBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        explain_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -4720,6 +5824,46 @@ public final class TongueAlgorithmClass {
      */
     com.google.protobuf.ByteString
         getCodeBytes(int index);
+
+    /**
+     * <pre>
+     * 病理意义
+     * </pre>
+     *
+     * <code>string clinical_significance = 4;</code>
+     * @return The clinicalSignificance.
+     */
+    java.lang.String getClinicalSignificance();
+    /**
+     * <pre>
+     * 病理意义
+     * </pre>
+     *
+     * <code>string clinical_significance = 4;</code>
+     * @return The bytes for clinicalSignificance.
+     */
+    com.google.protobuf.ByteString
+        getClinicalSignificanceBytes();
+
+    /**
+     * <pre>
+     * 中医描述
+     * </pre>
+     *
+     * <code>string explain = 5;</code>
+     * @return The explain.
+     */
+    java.lang.String getExplain();
+    /**
+     * <pre>
+     * 中医描述
+     * </pre>
+     *
+     * <code>string explain = 5;</code>
+     * @return The bytes for explain.
+     */
+    com.google.protobuf.ByteString
+        getExplainBytes();
   }
   /**
    * <pre>
@@ -4742,6 +5886,8 @@ public final class TongueAlgorithmClass {
       taise_ = "";
       code_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
+      clinicalSignificance_ = "";
+      explain_ = "";
     }
 
     @java.lang.Override
@@ -4895,6 +6041,100 @@ public final class TongueAlgorithmClass {
       return code_.getByteString(index);
     }
 
+    public static final int CLINICAL_SIGNIFICANCE_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object clinicalSignificance_ = "";
+    /**
+     * <pre>
+     * 病理意义
+     * </pre>
+     *
+     * <code>string clinical_significance = 4;</code>
+     * @return The clinicalSignificance.
+     */
+    @java.lang.Override
+    public java.lang.String getClinicalSignificance() {
+      java.lang.Object ref = clinicalSignificance_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        clinicalSignificance_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 病理意义
+     * </pre>
+     *
+     * <code>string clinical_significance = 4;</code>
+     * @return The bytes for clinicalSignificance.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getClinicalSignificanceBytes() {
+      java.lang.Object ref = clinicalSignificance_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        clinicalSignificance_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int EXPLAIN_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object explain_ = "";
+    /**
+     * <pre>
+     * 中医描述
+     * </pre>
+     *
+     * <code>string explain = 5;</code>
+     * @return The explain.
+     */
+    @java.lang.Override
+    public java.lang.String getExplain() {
+      java.lang.Object ref = explain_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        explain_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 中医描述
+     * </pre>
+     *
+     * <code>string explain = 5;</code>
+     * @return The bytes for explain.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getExplainBytes() {
+      java.lang.Object ref = explain_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        explain_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -4917,6 +6157,12 @@ public final class TongueAlgorithmClass {
       }
       for (int i = 0; i < code_.size(); i++) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, code_.getRaw(i));
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clinicalSignificance_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, clinicalSignificance_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(explain_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, explain_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -4941,6 +6187,12 @@ public final class TongueAlgorithmClass {
         size += dataSize;
         size += 1 * getCodeList().size();
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clinicalSignificance_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, clinicalSignificance_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(explain_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, explain_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -4962,6 +6214,10 @@ public final class TongueAlgorithmClass {
           .equals(other.getTaise())) return false;
       if (!getCodeList()
           .equals(other.getCodeList())) return false;
+      if (!getClinicalSignificance()
+          .equals(other.getClinicalSignificance())) return false;
+      if (!getExplain()
+          .equals(other.getExplain())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -4981,6 +6237,10 @@ public final class TongueAlgorithmClass {
         hash = (37 * hash) + CODE_FIELD_NUMBER;
         hash = (53 * hash) + getCodeList().hashCode();
       }
+      hash = (37 * hash) + CLINICAL_SIGNIFICANCE_FIELD_NUMBER;
+      hash = (53 * hash) + getClinicalSignificance().hashCode();
+      hash = (37 * hash) + EXPLAIN_FIELD_NUMBER;
+      hash = (53 * hash) + getExplain().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -5120,6 +6380,8 @@ public final class TongueAlgorithmClass {
         taise_ = "";
         code_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
+        clinicalSignificance_ = "";
+        explain_ = "";
         return this;
       }
 
@@ -5162,6 +6424,12 @@ public final class TongueAlgorithmClass {
         if (((from_bitField0_ & 0x00000004) != 0)) {
           code_.makeImmutable();
           result.code_ = code_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.clinicalSignificance_ = clinicalSignificance_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.explain_ = explain_;
         }
       }
 
@@ -5229,6 +6497,16 @@ public final class TongueAlgorithmClass {
           }
           onChanged();
         }
+        if (!other.getClinicalSignificance().isEmpty()) {
+          clinicalSignificance_ = other.clinicalSignificance_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
+        if (!other.getExplain().isEmpty()) {
+          explain_ = other.explain_;
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -5271,6 +6549,16 @@ public final class TongueAlgorithmClass {
                 code_.add(s);
                 break;
               } // case 26
+              case 34: {
+                clinicalSignificance_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
+              case 42: {
+                explain_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 42
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -5582,6 +6870,190 @@ public final class TongueAlgorithmClass {
         onChanged();
         return this;
       }
+
+      private java.lang.Object clinicalSignificance_ = "";
+      /**
+       * <pre>
+       * 病理意义
+       * </pre>
+       *
+       * <code>string clinical_significance = 4;</code>
+       * @return The clinicalSignificance.
+       */
+      public java.lang.String getClinicalSignificance() {
+        java.lang.Object ref = clinicalSignificance_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          clinicalSignificance_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 病理意义
+       * </pre>
+       *
+       * <code>string clinical_significance = 4;</code>
+       * @return The bytes for clinicalSignificance.
+       */
+      public com.google.protobuf.ByteString
+          getClinicalSignificanceBytes() {
+        java.lang.Object ref = clinicalSignificance_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          clinicalSignificance_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 病理意义
+       * </pre>
+       *
+       * <code>string clinical_significance = 4;</code>
+       * @param value The clinicalSignificance to set.
+       * @return This builder for chaining.
+       */
+      public Builder setClinicalSignificance(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        clinicalSignificance_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 病理意义
+       * </pre>
+       *
+       * <code>string clinical_significance = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearClinicalSignificance() {
+        clinicalSignificance_ = getDefaultInstance().getClinicalSignificance();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 病理意义
+       * </pre>
+       *
+       * <code>string clinical_significance = 4;</code>
+       * @param value The bytes for clinicalSignificance to set.
+       * @return This builder for chaining.
+       */
+      public Builder setClinicalSignificanceBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        clinicalSignificance_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object explain_ = "";
+      /**
+       * <pre>
+       * 中医描述
+       * </pre>
+       *
+       * <code>string explain = 5;</code>
+       * @return The explain.
+       */
+      public java.lang.String getExplain() {
+        java.lang.Object ref = explain_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          explain_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 中医描述
+       * </pre>
+       *
+       * <code>string explain = 5;</code>
+       * @return The bytes for explain.
+       */
+      public com.google.protobuf.ByteString
+          getExplainBytes() {
+        java.lang.Object ref = explain_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          explain_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 中医描述
+       * </pre>
+       *
+       * <code>string explain = 5;</code>
+       * @param value The explain to set.
+       * @return This builder for chaining.
+       */
+      public Builder setExplain(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        explain_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 中医描述
+       * </pre>
+       *
+       * <code>string explain = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearExplain() {
+        explain_ = getDefaultInstance().getExplain();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 中医描述
+       * </pre>
+       *
+       * <code>string explain = 5;</code>
+       * @param value The bytes for explain to set.
+       * @return This builder for chaining.
+       */
+      public Builder setExplainBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        explain_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -5694,6 +7166,46 @@ public final class TongueAlgorithmClass {
      */
     com.google.protobuf.ByteString
         getCodeBytes(int index);
+
+    /**
+     * <pre>
+     * 病理意义
+     * </pre>
+     *
+     * <code>string clinical_significance = 3;</code>
+     * @return The clinicalSignificance.
+     */
+    java.lang.String getClinicalSignificance();
+    /**
+     * <pre>
+     * 病理意义
+     * </pre>
+     *
+     * <code>string clinical_significance = 3;</code>
+     * @return The bytes for clinicalSignificance.
+     */
+    com.google.protobuf.ByteString
+        getClinicalSignificanceBytes();
+
+    /**
+     * <pre>
+     * 中医描述
+     * </pre>
+     *
+     * <code>string explain = 4;</code>
+     * @return The explain.
+     */
+    java.lang.String getExplain();
+    /**
+     * <pre>
+     * 中医描述
+     * </pre>
+     *
+     * <code>string explain = 4;</code>
+     * @return The bytes for explain.
+     */
+    com.google.protobuf.ByteString
+        getExplainBytes();
   }
   /**
    * <pre>
@@ -5715,6 +7227,8 @@ public final class TongueAlgorithmClass {
       waixie_ = "";
       code_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
+      clinicalSignificance_ = "";
+      explain_ = "";
     }
 
     @java.lang.Override
@@ -5821,6 +7335,100 @@ public final class TongueAlgorithmClass {
       return code_.getByteString(index);
     }
 
+    public static final int CLINICAL_SIGNIFICANCE_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object clinicalSignificance_ = "";
+    /**
+     * <pre>
+     * 病理意义
+     * </pre>
+     *
+     * <code>string clinical_significance = 3;</code>
+     * @return The clinicalSignificance.
+     */
+    @java.lang.Override
+    public java.lang.String getClinicalSignificance() {
+      java.lang.Object ref = clinicalSignificance_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        clinicalSignificance_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 病理意义
+     * </pre>
+     *
+     * <code>string clinical_significance = 3;</code>
+     * @return The bytes for clinicalSignificance.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getClinicalSignificanceBytes() {
+      java.lang.Object ref = clinicalSignificance_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        clinicalSignificance_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int EXPLAIN_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object explain_ = "";
+    /**
+     * <pre>
+     * 中医描述
+     * </pre>
+     *
+     * <code>string explain = 4;</code>
+     * @return The explain.
+     */
+    @java.lang.Override
+    public java.lang.String getExplain() {
+      java.lang.Object ref = explain_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        explain_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 中医描述
+     * </pre>
+     *
+     * <code>string explain = 4;</code>
+     * @return The bytes for explain.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getExplainBytes() {
+      java.lang.Object ref = explain_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        explain_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -5840,6 +7448,12 @@ public final class TongueAlgorithmClass {
       }
       for (int i = 0; i < code_.size(); i++) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, code_.getRaw(i));
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clinicalSignificance_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, clinicalSignificance_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(explain_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, explain_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -5861,6 +7475,12 @@ public final class TongueAlgorithmClass {
         size += dataSize;
         size += 1 * getCodeList().size();
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clinicalSignificance_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, clinicalSignificance_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(explain_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, explain_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -5880,6 +7500,10 @@ public final class TongueAlgorithmClass {
           .equals(other.getWaixie())) return false;
       if (!getCodeList()
           .equals(other.getCodeList())) return false;
+      if (!getClinicalSignificance()
+          .equals(other.getClinicalSignificance())) return false;
+      if (!getExplain()
+          .equals(other.getExplain())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -5897,6 +7521,10 @@ public final class TongueAlgorithmClass {
         hash = (37 * hash) + CODE_FIELD_NUMBER;
         hash = (53 * hash) + getCodeList().hashCode();
       }
+      hash = (37 * hash) + CLINICAL_SIGNIFICANCE_FIELD_NUMBER;
+      hash = (53 * hash) + getClinicalSignificance().hashCode();
+      hash = (37 * hash) + EXPLAIN_FIELD_NUMBER;
+      hash = (53 * hash) + getExplain().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -6035,6 +7663,8 @@ public final class TongueAlgorithmClass {
         waixie_ = "";
         code_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
+        clinicalSignificance_ = "";
+        explain_ = "";
         return this;
       }
 
@@ -6074,6 +7704,12 @@ public final class TongueAlgorithmClass {
         if (((from_bitField0_ & 0x00000002) != 0)) {
           code_.makeImmutable();
           result.code_ = code_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.clinicalSignificance_ = clinicalSignificance_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.explain_ = explain_;
         }
       }
 
@@ -6136,6 +7772,16 @@ public final class TongueAlgorithmClass {
           }
           onChanged();
         }
+        if (!other.getClinicalSignificance().isEmpty()) {
+          clinicalSignificance_ = other.clinicalSignificance_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (!other.getExplain().isEmpty()) {
+          explain_ = other.explain_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -6173,6 +7819,16 @@ public final class TongueAlgorithmClass {
                 code_.add(s);
                 break;
               } // case 18
+              case 26: {
+                clinicalSignificance_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 34: {
+                explain_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -6389,6 +8045,190 @@ public final class TongueAlgorithmClass {
         ensureCodeIsMutable();
         code_.add(value);
         bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object clinicalSignificance_ = "";
+      /**
+       * <pre>
+       * 病理意义
+       * </pre>
+       *
+       * <code>string clinical_significance = 3;</code>
+       * @return The clinicalSignificance.
+       */
+      public java.lang.String getClinicalSignificance() {
+        java.lang.Object ref = clinicalSignificance_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          clinicalSignificance_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 病理意义
+       * </pre>
+       *
+       * <code>string clinical_significance = 3;</code>
+       * @return The bytes for clinicalSignificance.
+       */
+      public com.google.protobuf.ByteString
+          getClinicalSignificanceBytes() {
+        java.lang.Object ref = clinicalSignificance_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          clinicalSignificance_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 病理意义
+       * </pre>
+       *
+       * <code>string clinical_significance = 3;</code>
+       * @param value The clinicalSignificance to set.
+       * @return This builder for chaining.
+       */
+      public Builder setClinicalSignificance(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        clinicalSignificance_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 病理意义
+       * </pre>
+       *
+       * <code>string clinical_significance = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearClinicalSignificance() {
+        clinicalSignificance_ = getDefaultInstance().getClinicalSignificance();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 病理意义
+       * </pre>
+       *
+       * <code>string clinical_significance = 3;</code>
+       * @param value The bytes for clinicalSignificance to set.
+       * @return This builder for chaining.
+       */
+      public Builder setClinicalSignificanceBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        clinicalSignificance_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object explain_ = "";
+      /**
+       * <pre>
+       * 中医描述
+       * </pre>
+       *
+       * <code>string explain = 4;</code>
+       * @return The explain.
+       */
+      public java.lang.String getExplain() {
+        java.lang.Object ref = explain_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          explain_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 中医描述
+       * </pre>
+       *
+       * <code>string explain = 4;</code>
+       * @return The bytes for explain.
+       */
+      public com.google.protobuf.ByteString
+          getExplainBytes() {
+        java.lang.Object ref = explain_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          explain_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 中医描述
+       * </pre>
+       *
+       * <code>string explain = 4;</code>
+       * @param value The explain to set.
+       * @return This builder for chaining.
+       */
+      public Builder setExplain(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        explain_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 中医描述
+       * </pre>
+       *
+       * <code>string explain = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearExplain() {
+        explain_ = getDefaultInstance().getExplain();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 中医描述
+       * </pre>
+       *
+       * <code>string explain = 4;</code>
+       * @param value The bytes for explain to set.
+       * @return This builder for chaining.
+       */
+      public Builder setExplainBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        explain_ = value;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -21051,18 +22891,24 @@ public final class TongueAlgorithmClass {
   static {
     java.lang.String[] descriptorData = {
       "\n,algo/tongue_algorithm/tongue_algorithm" +
-      ".proto\022\020tongue_algorithm\"2\n\014TongueNature" +
-      "\022\024\n\014tongue_color\030\001 \001(\t\022\014\n\004code\030\002 \003(\t\"\204\001\n" +
-      "\013TongueShape\022\021\n\tganyudian\030\001 \001(\t\022\r\n\005crack" +
-      "\030\002 \001(\t\022\017\n\007prickly\030\003 \001(\t\022\016\n\006chihen\030\004 \001(\t\022" +
-      "\016\n\006laonen\030\005 \001(\t\022\024\n\014baopangzhang\030\006 \001(\t\022\014\n" +
-      "\004code\030\007 \003(\t\"\231\001\n\024TongueCoatingTexture\022\016\n\006" +
-      "runzao\030\001 \001(\t\022\013\n\003cao\030\002 \001(\t\022\013\n\003bao\030\003 \001(\t\022\020" +
-      "\n\010yingxian\030\004 \001(\t\022\016\n\006baohou\030\005 \001(\t\022\n\n\002ni\030\006" +
-      " \001(\t\022\017\n\007shuihua\030\007 \001(\t\022\n\n\002fu\030\010 \001(\t\022\014\n\004cod" +
-      "e\030\t \003(\t\"<\n\014CoatingColor\022\017\n\007piantai\030\001 \001(\t" +
-      "\022\r\n\005taise\030\002 \001(\t\022\014\n\004code\030\003 \003(\t\",\n\014TongueS" +
-      "tatus\022\016\n\006waixie\030\001 \001(\t\022\014\n\004code\030\002 \003(\t\"\253\002\n\007" +
+      ".proto\022\020tongue_algorithm\"b\n\014TongueNature" +
+      "\022\024\n\014tongue_color\030\001 \001(\t\022\014\n\004code\030\002 \003(\t\022\035\n\025" +
+      "clinical_significance\030\003 \001(\t\022\017\n\007explain\030\004" +
+      " \001(\t\"\264\001\n\013TongueShape\022\021\n\tganyudian\030\001 \001(\t\022" +
+      "\r\n\005crack\030\002 \001(\t\022\017\n\007prickly\030\003 \001(\t\022\016\n\006chihe" +
+      "n\030\004 \001(\t\022\016\n\006laonen\030\005 \001(\t\022\024\n\014baopangzhang\030" +
+      "\006 \001(\t\022\014\n\004code\030\007 \003(\t\022\035\n\025clinical_signific" +
+      "ance\030\010 \001(\t\022\017\n\007explain\030\t \001(\t\"\311\001\n\024TongueCo" +
+      "atingTexture\022\016\n\006runzao\030\001 \001(\t\022\013\n\003cao\030\002 \001(" +
+      "\t\022\013\n\003bao\030\003 \001(\t\022\020\n\010yingxian\030\004 \001(\t\022\016\n\006baoh" +
+      "ou\030\005 \001(\t\022\n\n\002ni\030\006 \001(\t\022\017\n\007shuihua\030\007 \001(\t\022\n\n" +
+      "\002fu\030\010 \001(\t\022\014\n\004code\030\t \003(\t\022\035\n\025clinical_sign" +
+      "ificance\030\n \001(\t\022\017\n\007explain\030\013 \001(\t\"l\n\014Coati" +
+      "ngColor\022\017\n\007piantai\030\001 \001(\t\022\r\n\005taise\030\002 \001(\t\022" +
+      "\014\n\004code\030\003 \003(\t\022\035\n\025clinical_significance\030\004" +
+      " \001(\t\022\017\n\007explain\030\005 \001(\t\"\\\n\014TongueStatus\022\016\n" +
+      "\006waixie\030\001 \001(\t\022\014\n\004code\030\002 \003(\t\022\035\n\025clinical_" +
+      "significance\030\003 \001(\t\022\017\n\007explain\030\004 \001(\t\"\253\002\n\007" +
       "Feature\0225\n\rtongue_nature\030\001 \001(\0132\036.tongue_" +
       "algorithm.TongueNature\0223\n\014tongue_shape\030\002" +
       " \001(\0132\035.tongue_algorithm.TongueShape\022F\n\026t" +
@@ -21109,31 +22955,31 @@ public final class TongueAlgorithmClass {
     internal_static_tongue_algorithm_TongueNature_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_tongue_algorithm_TongueNature_descriptor,
-        new java.lang.String[] { "TongueColor", "Code", });
+        new java.lang.String[] { "TongueColor", "Code", "ClinicalSignificance", "Explain", });
     internal_static_tongue_algorithm_TongueShape_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_tongue_algorithm_TongueShape_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_tongue_algorithm_TongueShape_descriptor,
-        new java.lang.String[] { "Ganyudian", "Crack", "Prickly", "Chihen", "Laonen", "Baopangzhang", "Code", });
+        new java.lang.String[] { "Ganyudian", "Crack", "Prickly", "Chihen", "Laonen", "Baopangzhang", "Code", "ClinicalSignificance", "Explain", });
     internal_static_tongue_algorithm_TongueCoatingTexture_descriptor =
       getDescriptor().getMessageTypes().get(2);
     internal_static_tongue_algorithm_TongueCoatingTexture_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_tongue_algorithm_TongueCoatingTexture_descriptor,
-        new java.lang.String[] { "Runzao", "Cao", "Bao", "Yingxian", "Baohou", "Ni", "Shuihua", "Fu", "Code", });
+        new java.lang.String[] { "Runzao", "Cao", "Bao", "Yingxian", "Baohou", "Ni", "Shuihua", "Fu", "Code", "ClinicalSignificance", "Explain", });
     internal_static_tongue_algorithm_CoatingColor_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_tongue_algorithm_CoatingColor_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_tongue_algorithm_CoatingColor_descriptor,
-        new java.lang.String[] { "Piantai", "Taise", "Code", });
+        new java.lang.String[] { "Piantai", "Taise", "Code", "ClinicalSignificance", "Explain", });
     internal_static_tongue_algorithm_TongueStatus_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_tongue_algorithm_TongueStatus_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_tongue_algorithm_TongueStatus_descriptor,
-        new java.lang.String[] { "Waixie", "Code", });
+        new java.lang.String[] { "Waixie", "Code", "ClinicalSignificance", "Explain", });
     internal_static_tongue_algorithm_Feature_descriptor =
       getDescriptor().getMessageTypes().get(5);
     internal_static_tongue_algorithm_Feature_fieldAccessorTable = new
