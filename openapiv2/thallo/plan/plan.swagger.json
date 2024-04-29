@@ -225,7 +225,7 @@
             "format": "int32"
           },
           {
-            "name": "pageSize",
+            "name": "page_size",
             "in": "query",
             "required": false,
             "type": "integer",

@@ -5599,7 +5599,7 @@
 					{
 						"format": "int32",
 						"in": "query",
-						"name": "pageSize",
+						"name": "page_size",
 						"required": false,
 						"type": "integer"
 					},

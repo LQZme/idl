@@ -2811,7 +2811,7 @@ public final class ThalloExternalTreatmentPlan {
     int getPage();
 
     /**
-     * <code>int32 pageSize = 2;</code>
+     * <code>int32 page_size = 2;</code>
      * @return The pageSize.
      */
     int getPageSize();
@@ -2904,10 +2904,10 @@ public final class ThalloExternalTreatmentPlan {
       return page_;
     }
 
-    public static final int PAGESIZE_FIELD_NUMBER = 2;
+    public static final int PAGE_SIZE_FIELD_NUMBER = 2;
     private int pageSize_ = 0;
     /**
-     * <code>int32 pageSize = 2;</code>
+     * <code>int32 page_size = 2;</code>
      * @return The pageSize.
      */
     @java.lang.Override
@@ -3094,7 +3094,7 @@ public final class ThalloExternalTreatmentPlan {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + PAGE_FIELD_NUMBER;
       hash = (53 * hash) + getPage();
-      hash = (37 * hash) + PAGESIZE_FIELD_NUMBER;
+      hash = (37 * hash) + PAGE_SIZE_FIELD_NUMBER;
       hash = (53 * hash) + getPageSize();
       hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getMechanismCode().hashCode();
@@ -3439,7 +3439,7 @@ public final class ThalloExternalTreatmentPlan {
 
       private int pageSize_ ;
       /**
-       * <code>int32 pageSize = 2;</code>
+       * <code>int32 page_size = 2;</code>
        * @return The pageSize.
        */
       @java.lang.Override
@@ -3447,7 +3447,7 @@ public final class ThalloExternalTreatmentPlan {
         return pageSize_;
       }
       /**
-       * <code>int32 pageSize = 2;</code>
+       * <code>int32 page_size = 2;</code>
        * @param value The pageSize to set.
        * @return This builder for chaining.
        */
@@ -3459,7 +3459,7 @@ public final class ThalloExternalTreatmentPlan {
         return this;
       }
       /**
-       * <code>int32 pageSize = 2;</code>
+       * <code>int32 page_size = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearPageSize() {
@@ -28459,91 +28459,91 @@ public final class ThalloExternalTreatmentPlan {
       "\001(\t\022\016\n\006status\030\004 \001(\005\022\017\n\007creator\030\005 \001(\t\022\023\n\013" +
       "create_time\030\006 \001(\t\022\023\n\013update_time\030\007 \001(\t\")" +
       "\n\024GetPlanByCodeRequest\022\021\n\tplan_code\030\001 \001(" +
-      "\t\"i\n\034ExternalTreatmentPlanInfoReq\022\014\n\004pag" +
-      "e\030\001 \001(\005\022\020\n\010pageSize\030\002 \001(\005\022\026\n\016mechanism_c" +
-      "ode\030\003 \001(\t\022\021\n\tplan_code\030\004 \001(\t\"7\n\027ChangePl" +
-      "anStatusRequest\022\014\n\004code\030\001 \001(\t\022\016\n\006status\030" +
-      "\002 \001(\005\"\246\007\n\025ExternalTreatmentPlan\022\014\n\004code\030" +
-      "\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004desc\030\004 \001(\t\022\024\n\014dis" +
-      "ease_code\030\027 \001(\t\022\017\n\007disease\030\r \001(\t\022\"\n\032dial" +
-      "ectical_classification\030\016 \001(\t\022\'\n\037dialecti" +
-      "cal_classification_code\030\030 \001(\t\022\025\n\rmain_ac" +
-      "upoint\030\017 \001(\t\022\031\n\021matching_acupoint\030\020 \001(\t\022" +
-      "\020\n\010physique\030\021 \001(\t\022\020\n\010syndrome\030\022 \001(\t\022\026\n\016t" +
-      "otal_duration\030\006 \001(\005\022\030\n\020classic_original\030" +
-      "\007 \001(\t\022\014\n\004type\030\010 \001(\005\022\017\n\007creator\030\t \001(\t\022\023\n\013" +
-      "create_time\030\n \001(\t\022\016\n\006status\030\013 \001(\005\022\020\n\010pic" +
-      "tures\030\014 \001(\t\022\016\n\006remark\030\023 \001(\t\022\026\n\016mechanism" +
-      "_code\030\024 \001(\t\022\021\n\tattribute\030\025 \001(\005\022\032\n\022therap" +
-      "eutic_method\030\026 \001(\t\022\017\n\007updater\030\031 \001(\t\022\023\n\013u" +
-      "pdate_time\030\032 \001(\t\022\024\n\014service_name\030# \001(\t\022%" +
-      "\n\010services\030  \003(\0132\023.thallo.ServiceInfo\022*\n" +
-      "\rmassage_steps\030\033 \003(\0132\023.thallo.MassageSte" +
-      "p\022\"\n\tpot_steps\030\034 \003(\0132\017.thallo.PotStep\0222\n" +
-      "\021moxibustion_steps\030\035 \003(\0132\027.thallo.Moxibu" +
-      "stionStep\022,\n\016physical_steps\030\036 \003(\0132\024.thal" +
-      "lo.PhysicalStep\022\"\n\tpat_steps\030\037 \003(\0132\017.tha" +
-      "llo.PatStep\022,\n\021life_energy_steps\030! \003(\0132\021" +
-      ".thallo.FiveSStep\022)\n\016regulate_steps\030\" \003(" +
-      "\0132\021.thallo.FiveSStep\022(\n\014custom_steps\030$ \003" +
-      "(\0132\022.thallo.CustomStep\"N\n\013ServiceInfo\022\014\n" +
-      "\004name\030\001 \001(\t\022\017\n\007details\030\002 \001(\t\022\020\n\010pictures" +
-      "\030\003 \001(\t\022\016\n\006remark\030\004 \001(\t\"\255\001\n\013MassageStep\022\017" +
-      "\n\007content\030\004 \001(\t\022\024\n\014key_acupoint\030\005 \001(\t\022\020\n" +
-      "\010position\030\006 \001(\t\022\022\n\ntechniques\030\007 \003(\t\022\033\n\023o" +
-      "peration_direction\030\010 \001(\t\022\020\n\010duration\030\t \001" +
-      "(\005\022\020\n\010efficacy\030\n \001(\t\022\020\n\010pictures\030\013 \001(\t\"\201" +
-      "\001\n\007PotStep\022\017\n\007content\030\004 \001(\t\022\033\n\023acupoint_" +
-      "extraction\030\005 \001(\t\022\022\n\ntechniques\030\006 \003(\t\022\020\n\010" +
-      "duration\030\007 \001(\005\022\020\n\010efficacy\030\010 \001(\t\022\020\n\010pict" +
-      "ures\030\t \001(\t\"g\n\017MoxibustionStep\022\017\n\007content" +
-      "\030\004 \001(\t\022\014\n\004part\030\005 \001(\t\022\021\n\toperation\030\006 \001(\t\022" +
-      "\020\n\010efficacy\030\007 \001(\t\022\020\n\010pictures\030\010 \001(\t\"?\n\014P" +
-      "hysicalStep\022\014\n\004name\030\004 \001(\t\022\017\n\007content\030\005 \001" +
-      "(\t\022\020\n\010pictures\030\006 \001(\t\"\251\001\n\007PatStep\022\017\n\007cont" +
-      "ent\030\004 \001(\t\022\024\n\014key_acupoint\030\005 \001(\t\022\020\n\010posit" +
-      "ion\030\006 \001(\t\022\022\n\ntechniques\030\007 \003(\t\022\033\n\023operati" +
-      "on_direction\030\010 \001(\t\022\020\n\010duration\030\t \001(\005\022\020\n\010" +
-      "efficacy\030\n \001(\t\022\020\n\010pictures\030\013 \001(\t\"\225\001\n\tFiv" +
-      "eSStep\022\017\n\007content\030\004 \001(\t\022\020\n\010position\030\006 \001(" +
-      "\t\022\022\n\ntechniques\030\007 \003(\t\022\033\n\023operation_direc" +
-      "tion\030\010 \001(\t\022\020\n\010duration\030\t \001(\005\022\020\n\010efficacy" +
-      "\030\n \001(\t\022\020\n\010pictures\030\013 \001(\t\"7\n\nCustomStep\022\017" +
-      "\n\007content\030\001 \001(\t\022\030\n\020picture_or_video\030\002 \003(" +
-      "\t\"&\n\030BatchChangeStatusRequest\022\n\n\002id\030\001 \003(" +
-      "\005\",\n\034BatchChangePlanStatusRequest\022\014\n\004cod" +
-      "e\030\001 \003(\t\"\227\001\n\017ListPlanRequest\022\014\n\004page\030\001 \001(" +
-      "\005\022\021\n\tpage_size\030\002 \001(\005\022\014\n\004name\030\003 \001(\t\022\014\n\004ty" +
-      "pe\030\004 \001(\005\022\016\n\006status\030\005 \001(\005\022\017\n\007creator\030\006 \001(" +
-      "\t\022\026\n\016mechanism_code\030\007 \001(\t\022\016\n\006source\030\010 \001(" +
-      "\005\"O\n\020ListPlanResponse\022\r\n\005total\030\001 \001(\005\022,\n\005" +
-      "items\030\002 \003(\0132\035.thallo.ExternalTreatmentPl" +
-      "an2\257\007\n\013PlanService\022|\n\013GetTypeList\022\026.goog" +
-      "le.protobuf.Empty\032%.thallo.ExternalTreat" +
-      "mentPlanTypeResp\".\202\323\344\223\002(\022&/v1/external_t" +
-      "reatment_plan/fetch/type\022|\n\nGetDetails\022$" +
-      ".thallo.ExternalTreatmentPlanInfoReq\032\030.t" +
-      "hallo.ListPlanResponse\".\202\323\344\223\002(\022&/v1/exte" +
-      "rnal_treatment_plan/fetch/info\022y\n\tGetByC" +
-      "ode\022\034.thallo.GetPlanByCodeRequest\032\035.thal" +
-      "lo.ExternalTreatmentPlan\"/\202\323\344\223\002)\022\'/v1/ex" +
-      "ternal_treatment_plan/{plan_code}\022^\n\004Lis" +
-      "t\022\027.thallo.ListPlanRequest\032\030.thallo.List" +
-      "PlanResponse\"#\202\323\344\223\002\035\022\033/v1/external_treat" +
-      "ment_plan\022v\n\014ChangeStatus\022\037.thallo.Chang" +
-      "ePlanStatusRequest\032\026.google.protobuf.Emp" +
-      "ty\"-\202\323\344\223\002\'\032\"/v1/external_treatment_plan/" +
-      "{code}:\001*\022\177\n\021BatchChangeStatus\022$.thallo." +
-      "BatchChangePlanStatusRequest\032\026.google.pr" +
-      "otobuf.Empty\",\202\323\344\223\002&\032!/v1/external_treat" +
-      "ment_plan/batch:\001*\022g\n\006Create\022\035.thallo.Ex" +
-      "ternalTreatmentPlan\032\026.google.protobuf.Em" +
-      "pty\"&\202\323\344\223\002 \"\033/v1/external_treatment_plan" +
-      ":\001*\022g\n\006Update\022\035.thallo.ExternalTreatment" +
-      "Plan\032\026.google.protobuf.Empty\"&\202\323\344\223\002 \032\033/v" +
-      "1/external_treatment_plan:\001*BO\n\006thalloB\033" +
-      "ThalloExternalTreatmentPlanZ(gitlab.yzyg" +
-      "s.com/physician/idl/go/thallob\006proto3"
+      "\t\"j\n\034ExternalTreatmentPlanInfoReq\022\014\n\004pag" +
+      "e\030\001 \001(\005\022\021\n\tpage_size\030\002 \001(\005\022\026\n\016mechanism_" +
+      "code\030\003 \001(\t\022\021\n\tplan_code\030\004 \001(\t\"7\n\027ChangeP" +
+      "lanStatusRequest\022\014\n\004code\030\001 \001(\t\022\016\n\006status" +
+      "\030\002 \001(\005\"\246\007\n\025ExternalTreatmentPlan\022\014\n\004code" +
+      "\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004desc\030\004 \001(\t\022\024\n\014di" +
+      "sease_code\030\027 \001(\t\022\017\n\007disease\030\r \001(\t\022\"\n\032dia" +
+      "lectical_classification\030\016 \001(\t\022\'\n\037dialect" +
+      "ical_classification_code\030\030 \001(\t\022\025\n\rmain_a" +
+      "cupoint\030\017 \001(\t\022\031\n\021matching_acupoint\030\020 \001(\t" +
+      "\022\020\n\010physique\030\021 \001(\t\022\020\n\010syndrome\030\022 \001(\t\022\026\n\016" +
+      "total_duration\030\006 \001(\005\022\030\n\020classic_original" +
+      "\030\007 \001(\t\022\014\n\004type\030\010 \001(\005\022\017\n\007creator\030\t \001(\t\022\023\n" +
+      "\013create_time\030\n \001(\t\022\016\n\006status\030\013 \001(\005\022\020\n\010pi" +
+      "ctures\030\014 \001(\t\022\016\n\006remark\030\023 \001(\t\022\026\n\016mechanis" +
+      "m_code\030\024 \001(\t\022\021\n\tattribute\030\025 \001(\005\022\032\n\022thera" +
+      "peutic_method\030\026 \001(\t\022\017\n\007updater\030\031 \001(\t\022\023\n\013" +
+      "update_time\030\032 \001(\t\022\024\n\014service_name\030# \001(\t\022" +
+      "%\n\010services\030  \003(\0132\023.thallo.ServiceInfo\022*" +
+      "\n\rmassage_steps\030\033 \003(\0132\023.thallo.MassageSt" +
+      "ep\022\"\n\tpot_steps\030\034 \003(\0132\017.thallo.PotStep\0222" +
+      "\n\021moxibustion_steps\030\035 \003(\0132\027.thallo.Moxib" +
+      "ustionStep\022,\n\016physical_steps\030\036 \003(\0132\024.tha" +
+      "llo.PhysicalStep\022\"\n\tpat_steps\030\037 \003(\0132\017.th" +
+      "allo.PatStep\022,\n\021life_energy_steps\030! \003(\0132" +
+      "\021.thallo.FiveSStep\022)\n\016regulate_steps\030\" \003" +
+      "(\0132\021.thallo.FiveSStep\022(\n\014custom_steps\030$ " +
+      "\003(\0132\022.thallo.CustomStep\"N\n\013ServiceInfo\022\014" +
+      "\n\004name\030\001 \001(\t\022\017\n\007details\030\002 \001(\t\022\020\n\010picture" +
+      "s\030\003 \001(\t\022\016\n\006remark\030\004 \001(\t\"\255\001\n\013MassageStep\022" +
+      "\017\n\007content\030\004 \001(\t\022\024\n\014key_acupoint\030\005 \001(\t\022\020" +
+      "\n\010position\030\006 \001(\t\022\022\n\ntechniques\030\007 \003(\t\022\033\n\023" +
+      "operation_direction\030\010 \001(\t\022\020\n\010duration\030\t " +
+      "\001(\005\022\020\n\010efficacy\030\n \001(\t\022\020\n\010pictures\030\013 \001(\t\"" +
+      "\201\001\n\007PotStep\022\017\n\007content\030\004 \001(\t\022\033\n\023acupoint" +
+      "_extraction\030\005 \001(\t\022\022\n\ntechniques\030\006 \003(\t\022\020\n" +
+      "\010duration\030\007 \001(\005\022\020\n\010efficacy\030\010 \001(\t\022\020\n\010pic" +
+      "tures\030\t \001(\t\"g\n\017MoxibustionStep\022\017\n\007conten" +
+      "t\030\004 \001(\t\022\014\n\004part\030\005 \001(\t\022\021\n\toperation\030\006 \001(\t" +
+      "\022\020\n\010efficacy\030\007 \001(\t\022\020\n\010pictures\030\010 \001(\t\"?\n\014" +
+      "PhysicalStep\022\014\n\004name\030\004 \001(\t\022\017\n\007content\030\005 " +
+      "\001(\t\022\020\n\010pictures\030\006 \001(\t\"\251\001\n\007PatStep\022\017\n\007con" +
+      "tent\030\004 \001(\t\022\024\n\014key_acupoint\030\005 \001(\t\022\020\n\010posi" +
+      "tion\030\006 \001(\t\022\022\n\ntechniques\030\007 \003(\t\022\033\n\023operat" +
+      "ion_direction\030\010 \001(\t\022\020\n\010duration\030\t \001(\005\022\020\n" +
+      "\010efficacy\030\n \001(\t\022\020\n\010pictures\030\013 \001(\t\"\225\001\n\tFi" +
+      "veSStep\022\017\n\007content\030\004 \001(\t\022\020\n\010position\030\006 \001" +
+      "(\t\022\022\n\ntechniques\030\007 \003(\t\022\033\n\023operation_dire" +
+      "ction\030\010 \001(\t\022\020\n\010duration\030\t \001(\005\022\020\n\010efficac" +
+      "y\030\n \001(\t\022\020\n\010pictures\030\013 \001(\t\"7\n\nCustomStep\022" +
+      "\017\n\007content\030\001 \001(\t\022\030\n\020picture_or_video\030\002 \003" +
+      "(\t\"&\n\030BatchChangeStatusRequest\022\n\n\002id\030\001 \003" +
+      "(\005\",\n\034BatchChangePlanStatusRequest\022\014\n\004co" +
+      "de\030\001 \003(\t\"\227\001\n\017ListPlanRequest\022\014\n\004page\030\001 \001" +
+      "(\005\022\021\n\tpage_size\030\002 \001(\005\022\014\n\004name\030\003 \001(\t\022\014\n\004t" +
+      "ype\030\004 \001(\005\022\016\n\006status\030\005 \001(\005\022\017\n\007creator\030\006 \001" +
+      "(\t\022\026\n\016mechanism_code\030\007 \001(\t\022\016\n\006source\030\010 \001" +
+      "(\005\"O\n\020ListPlanResponse\022\r\n\005total\030\001 \001(\005\022,\n" +
+      "\005items\030\002 \003(\0132\035.thallo.ExternalTreatmentP" +
+      "lan2\257\007\n\013PlanService\022|\n\013GetTypeList\022\026.goo" +
+      "gle.protobuf.Empty\032%.thallo.ExternalTrea" +
+      "tmentPlanTypeResp\".\202\323\344\223\002(\022&/v1/external_" +
+      "treatment_plan/fetch/type\022|\n\nGetDetails\022" +
+      "$.thallo.ExternalTreatmentPlanInfoReq\032\030." +
+      "thallo.ListPlanResponse\".\202\323\344\223\002(\022&/v1/ext" +
+      "ernal_treatment_plan/fetch/info\022y\n\tGetBy" +
+      "Code\022\034.thallo.GetPlanByCodeRequest\032\035.tha" +
+      "llo.ExternalTreatmentPlan\"/\202\323\344\223\002)\022\'/v1/e" +
+      "xternal_treatment_plan/{plan_code}\022^\n\004Li" +
+      "st\022\027.thallo.ListPlanRequest\032\030.thallo.Lis" +
+      "tPlanResponse\"#\202\323\344\223\002\035\022\033/v1/external_trea" +
+      "tment_plan\022v\n\014ChangeStatus\022\037.thallo.Chan" +
+      "gePlanStatusRequest\032\026.google.protobuf.Em" +
+      "pty\"-\202\323\344\223\002\'\032\"/v1/external_treatment_plan" +
+      "/{code}:\001*\022\177\n\021BatchChangeStatus\022$.thallo" +
+      ".BatchChangePlanStatusRequest\032\026.google.p" +
+      "rotobuf.Empty\",\202\323\344\223\002&\032!/v1/external_trea" +
+      "tment_plan/batch:\001*\022g\n\006Create\022\035.thallo.E" +
+      "xternalTreatmentPlan\032\026.google.protobuf.E" +
+      "mpty\"&\202\323\344\223\002 \"\033/v1/external_treatment_pla" +
+      "n:\001*\022g\n\006Update\022\035.thallo.ExternalTreatmen" +
+      "tPlan\032\026.google.protobuf.Empty\"&\202\323\344\223\002 \032\033/" +
+      "v1/external_treatment_plan:\001*BO\n\006thalloB" +
+      "\033ThalloExternalTreatmentPlanZ(gitlab.yzy" +
+      "gs.com/physician/idl/go/thallob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
