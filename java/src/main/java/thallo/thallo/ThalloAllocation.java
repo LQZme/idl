@@ -801,10 +801,10 @@ public final class ThalloAllocation {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int64 id = 1;</code>
+     * <code>int32 id = 1;</code>
      * @return The id.
      */
-    long getId();
+    int getId();
 
     /**
      * <pre>
@@ -851,20 +851,20 @@ public final class ThalloAllocation {
      *项目类型
      * </pre>
      *
-     * <code>int64 type = 4;</code>
+     * <code>int32 type = 4;</code>
      * @return The type.
      */
-    long getType();
+    int getType();
 
     /**
      * <pre>
      * 时长(分钟)
      * </pre>
      *
-     * <code>int64 duration = 5;</code>
+     * <code>int32 duration = 5;</code>
      * @return The duration.
      */
-    long getDuration();
+    int getDuration();
 
     /**
      * <pre>
@@ -951,10 +951,10 @@ public final class ThalloAllocation {
      * 状态 1启用 -1停用
      * </pre>
      *
-     * <code>int64 status = 8;</code>
+     * <code>int32 status = 8;</code>
      * @return The status.
      */
-    long getStatus();
+    int getStatus();
 
     /**
      * <pre>
@@ -1001,10 +1001,10 @@ public final class ThalloAllocation {
      * 项目属性， 1官方 2机构自定义
      * </pre>
      *
-     * <code>int64 attribute = 11;</code>
+     * <code>int32 attribute = 11;</code>
      * @return The attribute.
      */
-    long getAttribute();
+    int getAttribute();
 
     /**
      * <pre>
@@ -1092,13 +1092,13 @@ public final class ThalloAllocation {
     }
 
     public static final int ID_FIELD_NUMBER = 1;
-    private long id_ = 0L;
+    private int id_ = 0;
     /**
-     * <code>int64 id = 1;</code>
+     * <code>int32 id = 1;</code>
      * @return The id.
      */
     @java.lang.Override
-    public long getId() {
+    public int getId() {
       return id_;
     }
 
@@ -1197,32 +1197,32 @@ public final class ThalloAllocation {
     }
 
     public static final int TYPE_FIELD_NUMBER = 4;
-    private long type_ = 0L;
+    private int type_ = 0;
     /**
      * <pre>
      *项目类型
      * </pre>
      *
-     * <code>int64 type = 4;</code>
+     * <code>int32 type = 4;</code>
      * @return The type.
      */
     @java.lang.Override
-    public long getType() {
+    public int getType() {
       return type_;
     }
 
     public static final int DURATION_FIELD_NUMBER = 5;
-    private long duration_ = 0L;
+    private int duration_ = 0;
     /**
      * <pre>
      * 时长(分钟)
      * </pre>
      *
-     * <code>int64 duration = 5;</code>
+     * <code>int32 duration = 5;</code>
      * @return The duration.
      */
     @java.lang.Override
-    public long getDuration() {
+    public int getDuration() {
       return duration_;
     }
 
@@ -1415,17 +1415,17 @@ public final class ThalloAllocation {
     }
 
     public static final int STATUS_FIELD_NUMBER = 8;
-    private long status_ = 0L;
+    private int status_ = 0;
     /**
      * <pre>
      * 状态 1启用 -1停用
      * </pre>
      *
-     * <code>int64 status = 8;</code>
+     * <code>int32 status = 8;</code>
      * @return The status.
      */
     @java.lang.Override
-    public long getStatus() {
+    public int getStatus() {
       return status_;
     }
 
@@ -1524,17 +1524,17 @@ public final class ThalloAllocation {
     }
 
     public static final int ATTRIBUTE_FIELD_NUMBER = 11;
-    private long attribute_ = 0L;
+    private int attribute_ = 0;
     /**
      * <pre>
      * 项目属性， 1官方 2机构自定义
      * </pre>
      *
-     * <code>int64 attribute = 11;</code>
+     * <code>int32 attribute = 11;</code>
      * @return The attribute.
      */
     @java.lang.Override
-    public long getAttribute() {
+    public int getAttribute() {
       return attribute_;
     }
 
@@ -1646,8 +1646,8 @@ public final class ThalloAllocation {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (id_ != 0L) {
-        output.writeInt64(1, id_);
+      if (id_ != 0) {
+        output.writeInt32(1, id_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, planName_);
@@ -1655,11 +1655,11 @@ public final class ThalloAllocation {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, planCode_);
       }
-      if (type_ != 0L) {
-        output.writeInt64(4, type_);
+      if (type_ != 0) {
+        output.writeInt32(4, type_);
       }
-      if (duration_ != 0L) {
-        output.writeInt64(5, duration_);
+      if (duration_ != 0) {
+        output.writeInt32(5, duration_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updater_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 6, updater_);
@@ -1667,8 +1667,8 @@ public final class ThalloAllocation {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 7, updateTime_);
       }
-      if (status_ != 0L) {
-        output.writeInt64(8, status_);
+      if (status_ != 0) {
+        output.writeInt32(8, status_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 9, mechanismCode_);
@@ -1676,8 +1676,8 @@ public final class ThalloAllocation {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 10, mechanismName_);
       }
-      if (attribute_ != 0L) {
-        output.writeInt64(11, attribute_);
+      if (attribute_ != 0) {
+        output.writeInt32(11, attribute_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(creator_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 12, creator_);
@@ -1700,9 +1700,9 @@ public final class ThalloAllocation {
       if (size != -1) return size;
 
       size = 0;
-      if (id_ != 0L) {
+      if (id_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(1, id_);
+          .computeInt32Size(1, id_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, planName_);
@@ -1710,13 +1710,13 @@ public final class ThalloAllocation {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, planCode_);
       }
-      if (type_ != 0L) {
+      if (type_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(4, type_);
+          .computeInt32Size(4, type_);
       }
-      if (duration_ != 0L) {
+      if (duration_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(5, duration_);
+          .computeInt32Size(5, duration_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updater_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, updater_);
@@ -1724,9 +1724,9 @@ public final class ThalloAllocation {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, updateTime_);
       }
-      if (status_ != 0L) {
+      if (status_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(8, status_);
+          .computeInt32Size(8, status_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, mechanismCode_);
@@ -1734,9 +1734,9 @@ public final class ThalloAllocation {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, mechanismName_);
       }
-      if (attribute_ != 0L) {
+      if (attribute_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(11, attribute_);
+          .computeInt32Size(11, attribute_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(creator_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(12, creator_);
@@ -1807,18 +1807,15 @@ public final class ThalloAllocation {
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + ID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getId());
+      hash = (53 * hash) + getId();
       hash = (37 * hash) + PLAN_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getPlanName().hashCode();
       hash = (37 * hash) + PLAN_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getPlanCode().hashCode();
       hash = (37 * hash) + TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getType());
+      hash = (53 * hash) + getType();
       hash = (37 * hash) + DURATION_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getDuration());
+      hash = (53 * hash) + getDuration();
       hash = (37 * hash) + UPDATER_FIELD_NUMBER;
       hash = (53 * hash) + getUpdater().hashCode();
       hash = (37 * hash) + UPDATE_TIME_FIELD_NUMBER;
@@ -1828,15 +1825,13 @@ public final class ThalloAllocation {
       hash = (37 * hash) + CREATE_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getCreateTime().hashCode();
       hash = (37 * hash) + STATUS_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getStatus());
+      hash = (53 * hash) + getStatus();
       hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getMechanismCode().hashCode();
       hash = (37 * hash) + MECHANISM_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getMechanismName().hashCode();
       hash = (37 * hash) + ATTRIBUTE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getAttribute());
+      hash = (53 * hash) + getAttribute();
       hash = (37 * hash) + PINYIN_MF_FIELD_NUMBER;
       hash = (53 * hash) + getPinyinMf().hashCode();
       hash = (37 * hash) + PINYIN_FIELD_NUMBER;
@@ -1972,19 +1967,19 @@ public final class ThalloAllocation {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        id_ = 0L;
+        id_ = 0;
         planName_ = "";
         planCode_ = "";
-        type_ = 0L;
-        duration_ = 0L;
+        type_ = 0;
+        duration_ = 0;
         updater_ = "";
         updateTime_ = "";
         creator_ = "";
         createTime_ = "";
-        status_ = 0L;
+        status_ = 0;
         mechanismCode_ = "";
         mechanismName_ = "";
-        attribute_ = 0L;
+        attribute_ = 0;
         pinyinMf_ = "";
         pinyin_ = "";
         return this;
@@ -2111,7 +2106,7 @@ public final class ThalloAllocation {
 
       public Builder mergeFrom(thallo.ThalloAllocation.ExternalTreatmentPlanAllocation other) {
         if (other == thallo.ThalloAllocation.ExternalTreatmentPlanAllocation.getDefaultInstance()) return this;
-        if (other.getId() != 0L) {
+        if (other.getId() != 0) {
           setId(other.getId());
         }
         if (!other.getPlanName().isEmpty()) {
@@ -2124,10 +2119,10 @@ public final class ThalloAllocation {
           bitField0_ |= 0x00000004;
           onChanged();
         }
-        if (other.getType() != 0L) {
+        if (other.getType() != 0) {
           setType(other.getType());
         }
-        if (other.getDuration() != 0L) {
+        if (other.getDuration() != 0) {
           setDuration(other.getDuration());
         }
         if (!other.getUpdater().isEmpty()) {
@@ -2150,7 +2145,7 @@ public final class ThalloAllocation {
           bitField0_ |= 0x00000100;
           onChanged();
         }
-        if (other.getStatus() != 0L) {
+        if (other.getStatus() != 0) {
           setStatus(other.getStatus());
         }
         if (!other.getMechanismCode().isEmpty()) {
@@ -2163,7 +2158,7 @@ public final class ThalloAllocation {
           bitField0_ |= 0x00000800;
           onChanged();
         }
-        if (other.getAttribute() != 0L) {
+        if (other.getAttribute() != 0) {
           setAttribute(other.getAttribute());
         }
         if (!other.getPinyinMf().isEmpty()) {
@@ -2203,7 +2198,7 @@ public final class ThalloAllocation {
                 done = true;
                 break;
               case 8: {
-                id_ = input.readInt64();
+                id_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
@@ -2218,12 +2213,12 @@ public final class ThalloAllocation {
                 break;
               } // case 26
               case 32: {
-                type_ = input.readInt64();
+                type_ = input.readInt32();
                 bitField0_ |= 0x00000008;
                 break;
               } // case 32
               case 40: {
-                duration_ = input.readInt64();
+                duration_ = input.readInt32();
                 bitField0_ |= 0x00000010;
                 break;
               } // case 40
@@ -2238,7 +2233,7 @@ public final class ThalloAllocation {
                 break;
               } // case 58
               case 64: {
-                status_ = input.readInt64();
+                status_ = input.readInt32();
                 bitField0_ |= 0x00000200;
                 break;
               } // case 64
@@ -2253,7 +2248,7 @@ public final class ThalloAllocation {
                 break;
               } // case 82
               case 88: {
-                attribute_ = input.readInt64();
+                attribute_ = input.readInt32();
                 bitField0_ |= 0x00001000;
                 break;
               } // case 88
@@ -2294,21 +2289,21 @@ public final class ThalloAllocation {
       }
       private int bitField0_;
 
-      private long id_ ;
+      private int id_ ;
       /**
-       * <code>int64 id = 1;</code>
+       * <code>int32 id = 1;</code>
        * @return The id.
        */
       @java.lang.Override
-      public long getId() {
+      public int getId() {
         return id_;
       }
       /**
-       * <code>int64 id = 1;</code>
+       * <code>int32 id = 1;</code>
        * @param value The id to set.
        * @return This builder for chaining.
        */
-      public Builder setId(long value) {
+      public Builder setId(int value) {
 
         id_ = value;
         bitField0_ |= 0x00000001;
@@ -2316,12 +2311,12 @@ public final class ThalloAllocation {
         return this;
       }
       /**
-       * <code>int64 id = 1;</code>
+       * <code>int32 id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearId() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        id_ = 0L;
+        id_ = 0;
         onChanged();
         return this;
       }
@@ -2510,17 +2505,17 @@ public final class ThalloAllocation {
         return this;
       }
 
-      private long type_ ;
+      private int type_ ;
       /**
        * <pre>
        *项目类型
        * </pre>
        *
-       * <code>int64 type = 4;</code>
+       * <code>int32 type = 4;</code>
        * @return The type.
        */
       @java.lang.Override
-      public long getType() {
+      public int getType() {
         return type_;
       }
       /**
@@ -2528,11 +2523,11 @@ public final class ThalloAllocation {
        *项目类型
        * </pre>
        *
-       * <code>int64 type = 4;</code>
+       * <code>int32 type = 4;</code>
        * @param value The type to set.
        * @return This builder for chaining.
        */
-      public Builder setType(long value) {
+      public Builder setType(int value) {
 
         type_ = value;
         bitField0_ |= 0x00000008;
@@ -2544,27 +2539,27 @@ public final class ThalloAllocation {
        *项目类型
        * </pre>
        *
-       * <code>int64 type = 4;</code>
+       * <code>int32 type = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearType() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        type_ = 0L;
+        type_ = 0;
         onChanged();
         return this;
       }
 
-      private long duration_ ;
+      private int duration_ ;
       /**
        * <pre>
        * 时长(分钟)
        * </pre>
        *
-       * <code>int64 duration = 5;</code>
+       * <code>int32 duration = 5;</code>
        * @return The duration.
        */
       @java.lang.Override
-      public long getDuration() {
+      public int getDuration() {
         return duration_;
       }
       /**
@@ -2572,11 +2567,11 @@ public final class ThalloAllocation {
        * 时长(分钟)
        * </pre>
        *
-       * <code>int64 duration = 5;</code>
+       * <code>int32 duration = 5;</code>
        * @param value The duration to set.
        * @return This builder for chaining.
        */
-      public Builder setDuration(long value) {
+      public Builder setDuration(int value) {
 
         duration_ = value;
         bitField0_ |= 0x00000010;
@@ -2588,12 +2583,12 @@ public final class ThalloAllocation {
        * 时长(分钟)
        * </pre>
        *
-       * <code>int64 duration = 5;</code>
+       * <code>int32 duration = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearDuration() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        duration_ = 0L;
+        duration_ = 0;
         onChanged();
         return this;
       }
@@ -2966,17 +2961,17 @@ public final class ThalloAllocation {
         return this;
       }
 
-      private long status_ ;
+      private int status_ ;
       /**
        * <pre>
        * 状态 1启用 -1停用
        * </pre>
        *
-       * <code>int64 status = 8;</code>
+       * <code>int32 status = 8;</code>
        * @return The status.
        */
       @java.lang.Override
-      public long getStatus() {
+      public int getStatus() {
         return status_;
       }
       /**
@@ -2984,11 +2979,11 @@ public final class ThalloAllocation {
        * 状态 1启用 -1停用
        * </pre>
        *
-       * <code>int64 status = 8;</code>
+       * <code>int32 status = 8;</code>
        * @param value The status to set.
        * @return This builder for chaining.
        */
-      public Builder setStatus(long value) {
+      public Builder setStatus(int value) {
 
         status_ = value;
         bitField0_ |= 0x00000200;
@@ -3000,12 +2995,12 @@ public final class ThalloAllocation {
        * 状态 1启用 -1停用
        * </pre>
        *
-       * <code>int64 status = 8;</code>
+       * <code>int32 status = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearStatus() {
         bitField0_ = (bitField0_ & ~0x00000200);
-        status_ = 0L;
+        status_ = 0;
         onChanged();
         return this;
       }
@@ -3194,17 +3189,17 @@ public final class ThalloAllocation {
         return this;
       }
 
-      private long attribute_ ;
+      private int attribute_ ;
       /**
        * <pre>
        * 项目属性， 1官方 2机构自定义
        * </pre>
        *
-       * <code>int64 attribute = 11;</code>
+       * <code>int32 attribute = 11;</code>
        * @return The attribute.
        */
       @java.lang.Override
-      public long getAttribute() {
+      public int getAttribute() {
         return attribute_;
       }
       /**
@@ -3212,11 +3207,11 @@ public final class ThalloAllocation {
        * 项目属性， 1官方 2机构自定义
        * </pre>
        *
-       * <code>int64 attribute = 11;</code>
+       * <code>int32 attribute = 11;</code>
        * @param value The attribute to set.
        * @return This builder for chaining.
        */
-      public Builder setAttribute(long value) {
+      public Builder setAttribute(int value) {
 
         attribute_ = value;
         bitField0_ |= 0x00001000;
@@ -3228,12 +3223,12 @@ public final class ThalloAllocation {
        * 项目属性， 1官方 2机构自定义
        * </pre>
        *
-       * <code>int64 attribute = 11;</code>
+       * <code>int32 attribute = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearAttribute() {
         bitField0_ = (bitField0_ & ~0x00001000);
-        attribute_ = 0L;
+        attribute_ = 0;
         onChanged();
         return this;
       }
@@ -3490,16 +3485,16 @@ public final class ThalloAllocation {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int64 page = 1;</code>
+     * <code>int32 page = 1;</code>
      * @return The page.
      */
-    long getPage();
+    int getPage();
 
     /**
-     * <code>int64 page_size = 2;</code>
+     * <code>int32 page_size = 2;</code>
      * @return The pageSize.
      */
-    long getPageSize();
+    int getPageSize();
 
     /**
      * <pre>
@@ -3546,10 +3541,10 @@ public final class ThalloAllocation {
      * 分类
      * </pre>
      *
-     * <code>int64 type = 5;</code>
+     * <code>int32 type = 5;</code>
      * @return The type.
      */
-    long getType();
+    int getType();
 
     /**
      * <pre>
@@ -3616,10 +3611,10 @@ public final class ThalloAllocation {
      * 状态 1启用 -1停用
      * </pre>
      *
-     * <code>int64 status = 8;</code>
+     * <code>int32 status = 8;</code>
      * @return The status.
      */
-    long getStatus();
+    int getStatus();
 
     /**
      * <pre>
@@ -3666,10 +3661,10 @@ public final class ThalloAllocation {
      * 来源，1运营后台 2机构自定义
      * </pre>
      *
-     * <code>int64 source = 11;</code>
+     * <code>int32 source = 11;</code>
      * @return The source.
      */
-    long getSource();
+    int getSource();
   }
   /**
    * Protobuf type {@code thallo.ListPlanAllocationRequest}
@@ -3714,24 +3709,24 @@ public final class ThalloAllocation {
     }
 
     public static final int PAGE_FIELD_NUMBER = 1;
-    private long page_ = 0L;
+    private int page_ = 0;
     /**
-     * <code>int64 page = 1;</code>
+     * <code>int32 page = 1;</code>
      * @return The page.
      */
     @java.lang.Override
-    public long getPage() {
+    public int getPage() {
       return page_;
     }
 
     public static final int PAGE_SIZE_FIELD_NUMBER = 2;
-    private long pageSize_ = 0L;
+    private int pageSize_ = 0;
     /**
-     * <code>int64 page_size = 2;</code>
+     * <code>int32 page_size = 2;</code>
      * @return The pageSize.
      */
     @java.lang.Override
-    public long getPageSize() {
+    public int getPageSize() {
       return pageSize_;
     }
 
@@ -3830,17 +3825,17 @@ public final class ThalloAllocation {
     }
 
     public static final int TYPE_FIELD_NUMBER = 5;
-    private long type_ = 0L;
+    private int type_ = 0;
     /**
      * <pre>
      * 分类
      * </pre>
      *
-     * <code>int64 type = 5;</code>
+     * <code>int32 type = 5;</code>
      * @return The type.
      */
     @java.lang.Override
-    public long getType() {
+    public int getType() {
       return type_;
     }
 
@@ -3986,17 +3981,17 @@ public final class ThalloAllocation {
     }
 
     public static final int STATUS_FIELD_NUMBER = 8;
-    private long status_ = 0L;
+    private int status_ = 0;
     /**
      * <pre>
      * 状态 1启用 -1停用
      * </pre>
      *
-     * <code>int64 status = 8;</code>
+     * <code>int32 status = 8;</code>
      * @return The status.
      */
     @java.lang.Override
-    public long getStatus() {
+    public int getStatus() {
       return status_;
     }
 
@@ -4095,17 +4090,17 @@ public final class ThalloAllocation {
     }
 
     public static final int SOURCE_FIELD_NUMBER = 11;
-    private long source_ = 0L;
+    private int source_ = 0;
     /**
      * <pre>
      * 来源，1运营后台 2机构自定义
      * </pre>
      *
-     * <code>int64 source = 11;</code>
+     * <code>int32 source = 11;</code>
      * @return The source.
      */
     @java.lang.Override
-    public long getSource() {
+    public int getSource() {
       return source_;
     }
 
@@ -4123,11 +4118,11 @@ public final class ThalloAllocation {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (page_ != 0L) {
-        output.writeInt64(1, page_);
+      if (page_ != 0) {
+        output.writeInt32(1, page_);
       }
-      if (pageSize_ != 0L) {
-        output.writeInt64(2, pageSize_);
+      if (pageSize_ != 0) {
+        output.writeInt32(2, pageSize_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, planCode_);
@@ -4135,8 +4130,8 @@ public final class ThalloAllocation {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, planName_);
       }
-      if (type_ != 0L) {
-        output.writeInt64(5, type_);
+      if (type_ != 0) {
+        output.writeInt32(5, type_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operator_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 6, operator_);
@@ -4144,8 +4139,8 @@ public final class ThalloAllocation {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(startTime_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 7, startTime_);
       }
-      if (status_ != 0L) {
-        output.writeInt64(8, status_);
+      if (status_ != 0) {
+        output.writeInt32(8, status_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 9, mechanismCode_);
@@ -4153,8 +4148,8 @@ public final class ThalloAllocation {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 10, mechanismName_);
       }
-      if (source_ != 0L) {
-        output.writeInt64(11, source_);
+      if (source_ != 0) {
+        output.writeInt32(11, source_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(endTime_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 12, endTime_);
@@ -4168,13 +4163,13 @@ public final class ThalloAllocation {
       if (size != -1) return size;
 
       size = 0;
-      if (page_ != 0L) {
+      if (page_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(1, page_);
+          .computeInt32Size(1, page_);
       }
-      if (pageSize_ != 0L) {
+      if (pageSize_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(2, pageSize_);
+          .computeInt32Size(2, pageSize_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, planCode_);
@@ -4182,9 +4177,9 @@ public final class ThalloAllocation {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, planName_);
       }
-      if (type_ != 0L) {
+      if (type_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(5, type_);
+          .computeInt32Size(5, type_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operator_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, operator_);
@@ -4192,9 +4187,9 @@ public final class ThalloAllocation {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(startTime_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, startTime_);
       }
-      if (status_ != 0L) {
+      if (status_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(8, status_);
+          .computeInt32Size(8, status_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, mechanismCode_);
@@ -4202,9 +4197,9 @@ public final class ThalloAllocation {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, mechanismName_);
       }
-      if (source_ != 0L) {
+      if (source_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(11, source_);
+          .computeInt32Size(11, source_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(endTime_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(12, endTime_);
@@ -4260,18 +4255,15 @@ public final class ThalloAllocation {
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + PAGE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getPage());
+      hash = (53 * hash) + getPage();
       hash = (37 * hash) + PAGE_SIZE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getPageSize());
+      hash = (53 * hash) + getPageSize();
       hash = (37 * hash) + PLAN_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getPlanCode().hashCode();
       hash = (37 * hash) + PLAN_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getPlanName().hashCode();
       hash = (37 * hash) + TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getType());
+      hash = (53 * hash) + getType();
       hash = (37 * hash) + OPERATOR_FIELD_NUMBER;
       hash = (53 * hash) + getOperator().hashCode();
       hash = (37 * hash) + START_TIME_FIELD_NUMBER;
@@ -4279,15 +4271,13 @@ public final class ThalloAllocation {
       hash = (37 * hash) + END_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getEndTime().hashCode();
       hash = (37 * hash) + STATUS_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getStatus());
+      hash = (53 * hash) + getStatus();
       hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getMechanismCode().hashCode();
       hash = (37 * hash) + MECHANISM_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getMechanismName().hashCode();
       hash = (37 * hash) + SOURCE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getSource());
+      hash = (53 * hash) + getSource();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -4419,18 +4409,18 @@ public final class ThalloAllocation {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        page_ = 0L;
-        pageSize_ = 0L;
+        page_ = 0;
+        pageSize_ = 0;
         planCode_ = "";
         planName_ = "";
-        type_ = 0L;
+        type_ = 0;
         operator_ = "";
         startTime_ = "";
         endTime_ = "";
-        status_ = 0L;
+        status_ = 0;
         mechanismCode_ = "";
         mechanismName_ = "";
-        source_ = 0L;
+        source_ = 0;
         return this;
       }
 
@@ -4546,10 +4536,10 @@ public final class ThalloAllocation {
 
       public Builder mergeFrom(thallo.ThalloAllocation.ListPlanAllocationRequest other) {
         if (other == thallo.ThalloAllocation.ListPlanAllocationRequest.getDefaultInstance()) return this;
-        if (other.getPage() != 0L) {
+        if (other.getPage() != 0) {
           setPage(other.getPage());
         }
-        if (other.getPageSize() != 0L) {
+        if (other.getPageSize() != 0) {
           setPageSize(other.getPageSize());
         }
         if (!other.getPlanCode().isEmpty()) {
@@ -4562,7 +4552,7 @@ public final class ThalloAllocation {
           bitField0_ |= 0x00000008;
           onChanged();
         }
-        if (other.getType() != 0L) {
+        if (other.getType() != 0) {
           setType(other.getType());
         }
         if (!other.getOperator().isEmpty()) {
@@ -4580,7 +4570,7 @@ public final class ThalloAllocation {
           bitField0_ |= 0x00000080;
           onChanged();
         }
-        if (other.getStatus() != 0L) {
+        if (other.getStatus() != 0) {
           setStatus(other.getStatus());
         }
         if (!other.getMechanismCode().isEmpty()) {
@@ -4593,7 +4583,7 @@ public final class ThalloAllocation {
           bitField0_ |= 0x00000400;
           onChanged();
         }
-        if (other.getSource() != 0L) {
+        if (other.getSource() != 0) {
           setSource(other.getSource());
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -4623,12 +4613,12 @@ public final class ThalloAllocation {
                 done = true;
                 break;
               case 8: {
-                page_ = input.readInt64();
+                page_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
-                pageSize_ = input.readInt64();
+                pageSize_ = input.readInt32();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
@@ -4643,7 +4633,7 @@ public final class ThalloAllocation {
                 break;
               } // case 34
               case 40: {
-                type_ = input.readInt64();
+                type_ = input.readInt32();
                 bitField0_ |= 0x00000010;
                 break;
               } // case 40
@@ -4658,7 +4648,7 @@ public final class ThalloAllocation {
                 break;
               } // case 58
               case 64: {
-                status_ = input.readInt64();
+                status_ = input.readInt32();
                 bitField0_ |= 0x00000100;
                 break;
               } // case 64
@@ -4673,7 +4663,7 @@ public final class ThalloAllocation {
                 break;
               } // case 82
               case 88: {
-                source_ = input.readInt64();
+                source_ = input.readInt32();
                 bitField0_ |= 0x00000800;
                 break;
               } // case 88
@@ -4699,21 +4689,21 @@ public final class ThalloAllocation {
       }
       private int bitField0_;
 
-      private long page_ ;
+      private int page_ ;
       /**
-       * <code>int64 page = 1;</code>
+       * <code>int32 page = 1;</code>
        * @return The page.
        */
       @java.lang.Override
-      public long getPage() {
+      public int getPage() {
         return page_;
       }
       /**
-       * <code>int64 page = 1;</code>
+       * <code>int32 page = 1;</code>
        * @param value The page to set.
        * @return This builder for chaining.
        */
-      public Builder setPage(long value) {
+      public Builder setPage(int value) {
 
         page_ = value;
         bitField0_ |= 0x00000001;
@@ -4721,31 +4711,31 @@ public final class ThalloAllocation {
         return this;
       }
       /**
-       * <code>int64 page = 1;</code>
+       * <code>int32 page = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearPage() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        page_ = 0L;
+        page_ = 0;
         onChanged();
         return this;
       }
 
-      private long pageSize_ ;
+      private int pageSize_ ;
       /**
-       * <code>int64 page_size = 2;</code>
+       * <code>int32 page_size = 2;</code>
        * @return The pageSize.
        */
       @java.lang.Override
-      public long getPageSize() {
+      public int getPageSize() {
         return pageSize_;
       }
       /**
-       * <code>int64 page_size = 2;</code>
+       * <code>int32 page_size = 2;</code>
        * @param value The pageSize to set.
        * @return This builder for chaining.
        */
-      public Builder setPageSize(long value) {
+      public Builder setPageSize(int value) {
 
         pageSize_ = value;
         bitField0_ |= 0x00000002;
@@ -4753,12 +4743,12 @@ public final class ThalloAllocation {
         return this;
       }
       /**
-       * <code>int64 page_size = 2;</code>
+       * <code>int32 page_size = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearPageSize() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        pageSize_ = 0L;
+        pageSize_ = 0;
         onChanged();
         return this;
       }
@@ -4947,17 +4937,17 @@ public final class ThalloAllocation {
         return this;
       }
 
-      private long type_ ;
+      private int type_ ;
       /**
        * <pre>
        * 分类
        * </pre>
        *
-       * <code>int64 type = 5;</code>
+       * <code>int32 type = 5;</code>
        * @return The type.
        */
       @java.lang.Override
-      public long getType() {
+      public int getType() {
         return type_;
       }
       /**
@@ -4965,11 +4955,11 @@ public final class ThalloAllocation {
        * 分类
        * </pre>
        *
-       * <code>int64 type = 5;</code>
+       * <code>int32 type = 5;</code>
        * @param value The type to set.
        * @return This builder for chaining.
        */
-      public Builder setType(long value) {
+      public Builder setType(int value) {
 
         type_ = value;
         bitField0_ |= 0x00000010;
@@ -4981,12 +4971,12 @@ public final class ThalloAllocation {
        * 分类
        * </pre>
        *
-       * <code>int64 type = 5;</code>
+       * <code>int32 type = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearType() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        type_ = 0L;
+        type_ = 0;
         onChanged();
         return this;
       }
@@ -5267,17 +5257,17 @@ public final class ThalloAllocation {
         return this;
       }
 
-      private long status_ ;
+      private int status_ ;
       /**
        * <pre>
        * 状态 1启用 -1停用
        * </pre>
        *
-       * <code>int64 status = 8;</code>
+       * <code>int32 status = 8;</code>
        * @return The status.
        */
       @java.lang.Override
-      public long getStatus() {
+      public int getStatus() {
         return status_;
       }
       /**
@@ -5285,11 +5275,11 @@ public final class ThalloAllocation {
        * 状态 1启用 -1停用
        * </pre>
        *
-       * <code>int64 status = 8;</code>
+       * <code>int32 status = 8;</code>
        * @param value The status to set.
        * @return This builder for chaining.
        */
-      public Builder setStatus(long value) {
+      public Builder setStatus(int value) {
 
         status_ = value;
         bitField0_ |= 0x00000100;
@@ -5301,12 +5291,12 @@ public final class ThalloAllocation {
        * 状态 1启用 -1停用
        * </pre>
        *
-       * <code>int64 status = 8;</code>
+       * <code>int32 status = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearStatus() {
         bitField0_ = (bitField0_ & ~0x00000100);
-        status_ = 0L;
+        status_ = 0;
         onChanged();
         return this;
       }
@@ -5495,17 +5485,17 @@ public final class ThalloAllocation {
         return this;
       }
 
-      private long source_ ;
+      private int source_ ;
       /**
        * <pre>
        * 来源，1运营后台 2机构自定义
        * </pre>
        *
-       * <code>int64 source = 11;</code>
+       * <code>int32 source = 11;</code>
        * @return The source.
        */
       @java.lang.Override
-      public long getSource() {
+      public int getSource() {
         return source_;
       }
       /**
@@ -5513,11 +5503,11 @@ public final class ThalloAllocation {
        * 来源，1运营后台 2机构自定义
        * </pre>
        *
-       * <code>int64 source = 11;</code>
+       * <code>int32 source = 11;</code>
        * @param value The source to set.
        * @return This builder for chaining.
        */
-      public Builder setSource(long value) {
+      public Builder setSource(int value) {
 
         source_ = value;
         bitField0_ |= 0x00000800;
@@ -5529,12 +5519,12 @@ public final class ThalloAllocation {
        * 来源，1运营后台 2机构自定义
        * </pre>
        *
-       * <code>int64 source = 11;</code>
+       * <code>int32 source = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearSource() {
         bitField0_ = (bitField0_ & ~0x00000800);
-        source_ = 0L;
+        source_ = 0;
         onChanged();
         return this;
       }
@@ -5611,10 +5601,10 @@ public final class ThalloAllocation {
      * 总数
      * </pre>
      *
-     * <code>int64 total = 1;</code>
+     * <code>int32 total = 1;</code>
      * @return The total.
      */
-    long getTotal();
+    int getTotal();
 
     /**
      * <pre>
@@ -5697,17 +5687,17 @@ public final class ThalloAllocation {
     }
 
     public static final int TOTAL_FIELD_NUMBER = 1;
-    private long total_ = 0L;
+    private int total_ = 0;
     /**
      * <pre>
      * 总数
      * </pre>
      *
-     * <code>int64 total = 1;</code>
+     * <code>int32 total = 1;</code>
      * @return The total.
      */
     @java.lang.Override
-    public long getTotal() {
+    public int getTotal() {
       return total_;
     }
 
@@ -5786,8 +5776,8 @@ public final class ThalloAllocation {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (total_ != 0L) {
-        output.writeInt64(1, total_);
+      if (total_ != 0) {
+        output.writeInt32(1, total_);
       }
       for (int i = 0; i < items_.size(); i++) {
         output.writeMessage(2, items_.get(i));
@@ -5801,9 +5791,9 @@ public final class ThalloAllocation {
       if (size != -1) return size;
 
       size = 0;
-      if (total_ != 0L) {
+      if (total_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(1, total_);
+          .computeInt32Size(1, total_);
       }
       for (int i = 0; i < items_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
@@ -5840,8 +5830,7 @@ public final class ThalloAllocation {
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + TOTAL_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getTotal());
+      hash = (53 * hash) + getTotal();
       if (getItemsCount() > 0) {
         hash = (37 * hash) + ITEMS_FIELD_NUMBER;
         hash = (53 * hash) + getItemsList().hashCode();
@@ -5977,7 +5966,7 @@ public final class ThalloAllocation {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        total_ = 0L;
+        total_ = 0;
         if (itemsBuilder_ == null) {
           items_ = java.util.Collections.emptyList();
         } else {
@@ -6080,7 +6069,7 @@ public final class ThalloAllocation {
 
       public Builder mergeFrom(thallo.ThalloAllocation.ListPlanAllocationResponse other) {
         if (other == thallo.ThalloAllocation.ListPlanAllocationResponse.getDefaultInstance()) return this;
-        if (other.getTotal() != 0L) {
+        if (other.getTotal() != 0) {
           setTotal(other.getTotal());
         }
         if (itemsBuilder_ == null) {
@@ -6136,7 +6125,7 @@ public final class ThalloAllocation {
                 done = true;
                 break;
               case 8: {
-                total_ = input.readInt64();
+                total_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
@@ -6170,17 +6159,17 @@ public final class ThalloAllocation {
       }
       private int bitField0_;
 
-      private long total_ ;
+      private int total_ ;
       /**
        * <pre>
        * 总数
        * </pre>
        *
-       * <code>int64 total = 1;</code>
+       * <code>int32 total = 1;</code>
        * @return The total.
        */
       @java.lang.Override
-      public long getTotal() {
+      public int getTotal() {
         return total_;
       }
       /**
@@ -6188,11 +6177,11 @@ public final class ThalloAllocation {
        * 总数
        * </pre>
        *
-       * <code>int64 total = 1;</code>
+       * <code>int32 total = 1;</code>
        * @param value The total to set.
        * @return This builder for chaining.
        */
-      public Builder setTotal(long value) {
+      public Builder setTotal(int value) {
 
         total_ = value;
         bitField0_ |= 0x00000001;
@@ -6204,12 +6193,12 @@ public final class ThalloAllocation {
        * 总数
        * </pre>
        *
-       * <code>int64 total = 1;</code>
+       * <code>int32 total = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearTotal() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        total_ = 0L;
+        total_ = 0;
         onChanged();
         return this;
       }
@@ -6594,16 +6583,16 @@ public final class ThalloAllocation {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int64 page = 1;</code>
+     * <code>int32 page = 1;</code>
      * @return The page.
      */
-    long getPage();
+    int getPage();
 
     /**
-     * <code>int64 page_size = 2;</code>
+     * <code>int32 page_size = 2;</code>
      * @return The pageSize.
      */
-    long getPageSize();
+    int getPageSize();
 
     /**
      * <pre>
@@ -6630,20 +6619,20 @@ public final class ThalloAllocation {
      * 项目类型
      * </pre>
      *
-     * <code>int64 type = 4;</code>
+     * <code>int32 type = 4;</code>
      * @return The type.
      */
-    long getType();
+    int getType();
 
     /**
      * <pre>
      * 状态， 1启用 -1停用
      * </pre>
      *
-     * <code>int64 status = 5;</code>
+     * <code>int32 status = 5;</code>
      * @return The status.
      */
-    long getStatus();
+    int getStatus();
 
     /**
      * <pre>
@@ -6690,10 +6679,10 @@ public final class ThalloAllocation {
      * 来源，1运营后台 2机构自定义
      * </pre>
      *
-     * <code>int64 source = 8;</code>
+     * <code>int32 source = 8;</code>
      * @return The source.
      */
-    long getSource();
+    int getSource();
   }
   /**
    * Protobuf type {@code thallo.ListPlanRequest}
@@ -6734,24 +6723,24 @@ public final class ThalloAllocation {
     }
 
     public static final int PAGE_FIELD_NUMBER = 1;
-    private long page_ = 0L;
+    private int page_ = 0;
     /**
-     * <code>int64 page = 1;</code>
+     * <code>int32 page = 1;</code>
      * @return The page.
      */
     @java.lang.Override
-    public long getPage() {
+    public int getPage() {
       return page_;
     }
 
     public static final int PAGE_SIZE_FIELD_NUMBER = 2;
-    private long pageSize_ = 0L;
+    private int pageSize_ = 0;
     /**
-     * <code>int64 page_size = 2;</code>
+     * <code>int32 page_size = 2;</code>
      * @return The pageSize.
      */
     @java.lang.Override
-    public long getPageSize() {
+    public int getPageSize() {
       return pageSize_;
     }
 
@@ -6803,32 +6792,32 @@ public final class ThalloAllocation {
     }
 
     public static final int TYPE_FIELD_NUMBER = 4;
-    private long type_ = 0L;
+    private int type_ = 0;
     /**
      * <pre>
      * 项目类型
      * </pre>
      *
-     * <code>int64 type = 4;</code>
+     * <code>int32 type = 4;</code>
      * @return The type.
      */
     @java.lang.Override
-    public long getType() {
+    public int getType() {
       return type_;
     }
 
     public static final int STATUS_FIELD_NUMBER = 5;
-    private long status_ = 0L;
+    private int status_ = 0;
     /**
      * <pre>
      * 状态， 1启用 -1停用
      * </pre>
      *
-     * <code>int64 status = 5;</code>
+     * <code>int32 status = 5;</code>
      * @return The status.
      */
     @java.lang.Override
-    public long getStatus() {
+    public int getStatus() {
       return status_;
     }
 
@@ -6927,17 +6916,17 @@ public final class ThalloAllocation {
     }
 
     public static final int SOURCE_FIELD_NUMBER = 8;
-    private long source_ = 0L;
+    private int source_ = 0;
     /**
      * <pre>
      * 来源，1运营后台 2机构自定义
      * </pre>
      *
-     * <code>int64 source = 8;</code>
+     * <code>int32 source = 8;</code>
      * @return The source.
      */
     @java.lang.Override
-    public long getSource() {
+    public int getSource() {
       return source_;
     }
 
@@ -6955,20 +6944,20 @@ public final class ThalloAllocation {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (page_ != 0L) {
-        output.writeInt64(1, page_);
+      if (page_ != 0) {
+        output.writeInt32(1, page_);
       }
-      if (pageSize_ != 0L) {
-        output.writeInt64(2, pageSize_);
+      if (pageSize_ != 0) {
+        output.writeInt32(2, pageSize_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, name_);
       }
-      if (type_ != 0L) {
-        output.writeInt64(4, type_);
+      if (type_ != 0) {
+        output.writeInt32(4, type_);
       }
-      if (status_ != 0L) {
-        output.writeInt64(5, status_);
+      if (status_ != 0) {
+        output.writeInt32(5, status_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(creator_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 6, creator_);
@@ -6976,8 +6965,8 @@ public final class ThalloAllocation {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 7, mechanismCode_);
       }
-      if (source_ != 0L) {
-        output.writeInt64(8, source_);
+      if (source_ != 0) {
+        output.writeInt32(8, source_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -6988,24 +6977,24 @@ public final class ThalloAllocation {
       if (size != -1) return size;
 
       size = 0;
-      if (page_ != 0L) {
+      if (page_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(1, page_);
+          .computeInt32Size(1, page_);
       }
-      if (pageSize_ != 0L) {
+      if (pageSize_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(2, pageSize_);
+          .computeInt32Size(2, pageSize_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, name_);
       }
-      if (type_ != 0L) {
+      if (type_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(4, type_);
+          .computeInt32Size(4, type_);
       }
-      if (status_ != 0L) {
+      if (status_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(5, status_);
+          .computeInt32Size(5, status_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(creator_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, creator_);
@@ -7013,9 +7002,9 @@ public final class ThalloAllocation {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, mechanismCode_);
       }
-      if (source_ != 0L) {
+      if (source_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(8, source_);
+          .computeInt32Size(8, source_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -7060,26 +7049,21 @@ public final class ThalloAllocation {
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + PAGE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getPage());
+      hash = (53 * hash) + getPage();
       hash = (37 * hash) + PAGE_SIZE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getPageSize());
+      hash = (53 * hash) + getPageSize();
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
       hash = (37 * hash) + TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getType());
+      hash = (53 * hash) + getType();
       hash = (37 * hash) + STATUS_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getStatus());
+      hash = (53 * hash) + getStatus();
       hash = (37 * hash) + CREATOR_FIELD_NUMBER;
       hash = (53 * hash) + getCreator().hashCode();
       hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getMechanismCode().hashCode();
       hash = (37 * hash) + SOURCE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getSource());
+      hash = (53 * hash) + getSource();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -7211,14 +7195,14 @@ public final class ThalloAllocation {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        page_ = 0L;
-        pageSize_ = 0L;
+        page_ = 0;
+        pageSize_ = 0;
         name_ = "";
-        type_ = 0L;
-        status_ = 0L;
+        type_ = 0;
+        status_ = 0;
         creator_ = "";
         mechanismCode_ = "";
-        source_ = 0L;
+        source_ = 0;
         return this;
       }
 
@@ -7322,10 +7306,10 @@ public final class ThalloAllocation {
 
       public Builder mergeFrom(thallo.ThalloAllocation.ListPlanRequest other) {
         if (other == thallo.ThalloAllocation.ListPlanRequest.getDefaultInstance()) return this;
-        if (other.getPage() != 0L) {
+        if (other.getPage() != 0) {
           setPage(other.getPage());
         }
-        if (other.getPageSize() != 0L) {
+        if (other.getPageSize() != 0) {
           setPageSize(other.getPageSize());
         }
         if (!other.getName().isEmpty()) {
@@ -7333,10 +7317,10 @@ public final class ThalloAllocation {
           bitField0_ |= 0x00000004;
           onChanged();
         }
-        if (other.getType() != 0L) {
+        if (other.getType() != 0) {
           setType(other.getType());
         }
-        if (other.getStatus() != 0L) {
+        if (other.getStatus() != 0) {
           setStatus(other.getStatus());
         }
         if (!other.getCreator().isEmpty()) {
@@ -7349,7 +7333,7 @@ public final class ThalloAllocation {
           bitField0_ |= 0x00000040;
           onChanged();
         }
-        if (other.getSource() != 0L) {
+        if (other.getSource() != 0) {
           setSource(other.getSource());
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -7379,12 +7363,12 @@ public final class ThalloAllocation {
                 done = true;
                 break;
               case 8: {
-                page_ = input.readInt64();
+                page_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
-                pageSize_ = input.readInt64();
+                pageSize_ = input.readInt32();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
@@ -7394,12 +7378,12 @@ public final class ThalloAllocation {
                 break;
               } // case 26
               case 32: {
-                type_ = input.readInt64();
+                type_ = input.readInt32();
                 bitField0_ |= 0x00000008;
                 break;
               } // case 32
               case 40: {
-                status_ = input.readInt64();
+                status_ = input.readInt32();
                 bitField0_ |= 0x00000010;
                 break;
               } // case 40
@@ -7414,7 +7398,7 @@ public final class ThalloAllocation {
                 break;
               } // case 58
               case 64: {
-                source_ = input.readInt64();
+                source_ = input.readInt32();
                 bitField0_ |= 0x00000080;
                 break;
               } // case 64
@@ -7435,21 +7419,21 @@ public final class ThalloAllocation {
       }
       private int bitField0_;
 
-      private long page_ ;
+      private int page_ ;
       /**
-       * <code>int64 page = 1;</code>
+       * <code>int32 page = 1;</code>
        * @return The page.
        */
       @java.lang.Override
-      public long getPage() {
+      public int getPage() {
         return page_;
       }
       /**
-       * <code>int64 page = 1;</code>
+       * <code>int32 page = 1;</code>
        * @param value The page to set.
        * @return This builder for chaining.
        */
-      public Builder setPage(long value) {
+      public Builder setPage(int value) {
 
         page_ = value;
         bitField0_ |= 0x00000001;
@@ -7457,31 +7441,31 @@ public final class ThalloAllocation {
         return this;
       }
       /**
-       * <code>int64 page = 1;</code>
+       * <code>int32 page = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearPage() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        page_ = 0L;
+        page_ = 0;
         onChanged();
         return this;
       }
 
-      private long pageSize_ ;
+      private int pageSize_ ;
       /**
-       * <code>int64 page_size = 2;</code>
+       * <code>int32 page_size = 2;</code>
        * @return The pageSize.
        */
       @java.lang.Override
-      public long getPageSize() {
+      public int getPageSize() {
         return pageSize_;
       }
       /**
-       * <code>int64 page_size = 2;</code>
+       * <code>int32 page_size = 2;</code>
        * @param value The pageSize to set.
        * @return This builder for chaining.
        */
-      public Builder setPageSize(long value) {
+      public Builder setPageSize(int value) {
 
         pageSize_ = value;
         bitField0_ |= 0x00000002;
@@ -7489,12 +7473,12 @@ public final class ThalloAllocation {
         return this;
       }
       /**
-       * <code>int64 page_size = 2;</code>
+       * <code>int32 page_size = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearPageSize() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        pageSize_ = 0L;
+        pageSize_ = 0;
         onChanged();
         return this;
       }
@@ -7591,17 +7575,17 @@ public final class ThalloAllocation {
         return this;
       }
 
-      private long type_ ;
+      private int type_ ;
       /**
        * <pre>
        * 项目类型
        * </pre>
        *
-       * <code>int64 type = 4;</code>
+       * <code>int32 type = 4;</code>
        * @return The type.
        */
       @java.lang.Override
-      public long getType() {
+      public int getType() {
         return type_;
       }
       /**
@@ -7609,11 +7593,11 @@ public final class ThalloAllocation {
        * 项目类型
        * </pre>
        *
-       * <code>int64 type = 4;</code>
+       * <code>int32 type = 4;</code>
        * @param value The type to set.
        * @return This builder for chaining.
        */
-      public Builder setType(long value) {
+      public Builder setType(int value) {
 
         type_ = value;
         bitField0_ |= 0x00000008;
@@ -7625,27 +7609,27 @@ public final class ThalloAllocation {
        * 项目类型
        * </pre>
        *
-       * <code>int64 type = 4;</code>
+       * <code>int32 type = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearType() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        type_ = 0L;
+        type_ = 0;
         onChanged();
         return this;
       }
 
-      private long status_ ;
+      private int status_ ;
       /**
        * <pre>
        * 状态， 1启用 -1停用
        * </pre>
        *
-       * <code>int64 status = 5;</code>
+       * <code>int32 status = 5;</code>
        * @return The status.
        */
       @java.lang.Override
-      public long getStatus() {
+      public int getStatus() {
         return status_;
       }
       /**
@@ -7653,11 +7637,11 @@ public final class ThalloAllocation {
        * 状态， 1启用 -1停用
        * </pre>
        *
-       * <code>int64 status = 5;</code>
+       * <code>int32 status = 5;</code>
        * @param value The status to set.
        * @return This builder for chaining.
        */
-      public Builder setStatus(long value) {
+      public Builder setStatus(int value) {
 
         status_ = value;
         bitField0_ |= 0x00000010;
@@ -7669,12 +7653,12 @@ public final class ThalloAllocation {
        * 状态， 1启用 -1停用
        * </pre>
        *
-       * <code>int64 status = 5;</code>
+       * <code>int32 status = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearStatus() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        status_ = 0L;
+        status_ = 0;
         onChanged();
         return this;
       }
@@ -7863,17 +7847,17 @@ public final class ThalloAllocation {
         return this;
       }
 
-      private long source_ ;
+      private int source_ ;
       /**
        * <pre>
        * 来源，1运营后台 2机构自定义
        * </pre>
        *
-       * <code>int64 source = 8;</code>
+       * <code>int32 source = 8;</code>
        * @return The source.
        */
       @java.lang.Override
-      public long getSource() {
+      public int getSource() {
         return source_;
       }
       /**
@@ -7881,11 +7865,11 @@ public final class ThalloAllocation {
        * 来源，1运营后台 2机构自定义
        * </pre>
        *
-       * <code>int64 source = 8;</code>
+       * <code>int32 source = 8;</code>
        * @param value The source to set.
        * @return This builder for chaining.
        */
-      public Builder setSource(long value) {
+      public Builder setSource(int value) {
 
         source_ = value;
         bitField0_ |= 0x00000080;
@@ -7897,12 +7881,12 @@ public final class ThalloAllocation {
        * 来源，1运营后台 2机构自定义
        * </pre>
        *
-       * <code>int64 source = 8;</code>
+       * <code>int32 source = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearSource() {
         bitField0_ = (bitField0_ & ~0x00000080);
-        source_ = 0L;
+        source_ = 0;
         onChanged();
         return this;
       }
@@ -7975,20 +7959,20 @@ public final class ThalloAllocation {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int64 id = 1;</code>
+     * <code>int32 id = 1;</code>
      * @return The id.
      */
-    long getId();
+    int getId();
 
     /**
      * <pre>
      * 状态 1启用 -1停用
      * </pre>
      *
-     * <code>int64 status = 2;</code>
+     * <code>int32 status = 2;</code>
      * @return The status.
      */
-    long getStatus();
+    int getStatus();
   }
   /**
    * Protobuf type {@code thallo.ChangeStatusRequest}
@@ -8026,28 +8010,28 @@ public final class ThalloAllocation {
     }
 
     public static final int ID_FIELD_NUMBER = 1;
-    private long id_ = 0L;
+    private int id_ = 0;
     /**
-     * <code>int64 id = 1;</code>
+     * <code>int32 id = 1;</code>
      * @return The id.
      */
     @java.lang.Override
-    public long getId() {
+    public int getId() {
       return id_;
     }
 
     public static final int STATUS_FIELD_NUMBER = 2;
-    private long status_ = 0L;
+    private int status_ = 0;
     /**
      * <pre>
      * 状态 1启用 -1停用
      * </pre>
      *
-     * <code>int64 status = 2;</code>
+     * <code>int32 status = 2;</code>
      * @return The status.
      */
     @java.lang.Override
-    public long getStatus() {
+    public int getStatus() {
       return status_;
     }
 
@@ -8065,11 +8049,11 @@ public final class ThalloAllocation {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (id_ != 0L) {
-        output.writeInt64(1, id_);
+      if (id_ != 0) {
+        output.writeInt32(1, id_);
       }
-      if (status_ != 0L) {
-        output.writeInt64(2, status_);
+      if (status_ != 0) {
+        output.writeInt32(2, status_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -8080,13 +8064,13 @@ public final class ThalloAllocation {
       if (size != -1) return size;
 
       size = 0;
-      if (id_ != 0L) {
+      if (id_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(1, id_);
+          .computeInt32Size(1, id_);
       }
-      if (status_ != 0L) {
+      if (status_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(2, status_);
+          .computeInt32Size(2, status_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -8119,11 +8103,9 @@ public final class ThalloAllocation {
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + ID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getId());
+      hash = (53 * hash) + getId();
       hash = (37 * hash) + STATUS_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getStatus());
+      hash = (53 * hash) + getStatus();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -8255,8 +8237,8 @@ public final class ThalloAllocation {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        id_ = 0L;
-        status_ = 0L;
+        id_ = 0;
+        status_ = 0;
         return this;
       }
 
@@ -8342,10 +8324,10 @@ public final class ThalloAllocation {
 
       public Builder mergeFrom(thallo.ThalloAllocation.ChangeStatusRequest other) {
         if (other == thallo.ThalloAllocation.ChangeStatusRequest.getDefaultInstance()) return this;
-        if (other.getId() != 0L) {
+        if (other.getId() != 0) {
           setId(other.getId());
         }
-        if (other.getStatus() != 0L) {
+        if (other.getStatus() != 0) {
           setStatus(other.getStatus());
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -8375,12 +8357,12 @@ public final class ThalloAllocation {
                 done = true;
                 break;
               case 8: {
-                id_ = input.readInt64();
+                id_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
-                status_ = input.readInt64();
+                status_ = input.readInt32();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
@@ -8401,21 +8383,21 @@ public final class ThalloAllocation {
       }
       private int bitField0_;
 
-      private long id_ ;
+      private int id_ ;
       /**
-       * <code>int64 id = 1;</code>
+       * <code>int32 id = 1;</code>
        * @return The id.
        */
       @java.lang.Override
-      public long getId() {
+      public int getId() {
         return id_;
       }
       /**
-       * <code>int64 id = 1;</code>
+       * <code>int32 id = 1;</code>
        * @param value The id to set.
        * @return This builder for chaining.
        */
-      public Builder setId(long value) {
+      public Builder setId(int value) {
 
         id_ = value;
         bitField0_ |= 0x00000001;
@@ -8423,27 +8405,27 @@ public final class ThalloAllocation {
         return this;
       }
       /**
-       * <code>int64 id = 1;</code>
+       * <code>int32 id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearId() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        id_ = 0L;
+        id_ = 0;
         onChanged();
         return this;
       }
 
-      private long status_ ;
+      private int status_ ;
       /**
        * <pre>
        * 状态 1启用 -1停用
        * </pre>
        *
-       * <code>int64 status = 2;</code>
+       * <code>int32 status = 2;</code>
        * @return The status.
        */
       @java.lang.Override
-      public long getStatus() {
+      public int getStatus() {
         return status_;
       }
       /**
@@ -8451,11 +8433,11 @@ public final class ThalloAllocation {
        * 状态 1启用 -1停用
        * </pre>
        *
-       * <code>int64 status = 2;</code>
+       * <code>int32 status = 2;</code>
        * @param value The status to set.
        * @return This builder for chaining.
        */
-      public Builder setStatus(long value) {
+      public Builder setStatus(int value) {
 
         status_ = value;
         bitField0_ |= 0x00000002;
@@ -8467,12 +8449,12 @@ public final class ThalloAllocation {
        * 状态 1启用 -1停用
        * </pre>
        *
-       * <code>int64 status = 2;</code>
+       * <code>int32 status = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearStatus() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        status_ = 0L;
+        status_ = 0;
         onChanged();
         return this;
       }
@@ -8545,21 +8527,21 @@ public final class ThalloAllocation {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated int64 id = 1;</code>
+     * <code>repeated int32 id = 1;</code>
      * @return A list containing the id.
      */
-    java.util.List<java.lang.Long> getIdList();
+    java.util.List<java.lang.Integer> getIdList();
     /**
-     * <code>repeated int64 id = 1;</code>
+     * <code>repeated int32 id = 1;</code>
      * @return The count of id.
      */
     int getIdCount();
     /**
-     * <code>repeated int64 id = 1;</code>
+     * <code>repeated int32 id = 1;</code>
      * @param index The index of the element to return.
      * @return The id at the given index.
      */
-    long getId(int index);
+    int getId(int index);
   }
   /**
    * Protobuf type {@code thallo.BatchChangeStatusRequest}
@@ -8574,7 +8556,7 @@ public final class ThalloAllocation {
       super(builder);
     }
     private BatchChangeStatusRequest() {
-      id_ = emptyLongList();
+      id_ = emptyIntList();
     }
 
     @java.lang.Override
@@ -8599,30 +8581,30 @@ public final class ThalloAllocation {
 
     public static final int ID_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.LongList id_;
+    private com.google.protobuf.Internal.IntList id_;
     /**
-     * <code>repeated int64 id = 1;</code>
+     * <code>repeated int32 id = 1;</code>
      * @return A list containing the id.
      */
     @java.lang.Override
-    public java.util.List<java.lang.Long>
+    public java.util.List<java.lang.Integer>
         getIdList() {
       return id_;
     }
     /**
-     * <code>repeated int64 id = 1;</code>
+     * <code>repeated int32 id = 1;</code>
      * @return The count of id.
      */
     public int getIdCount() {
       return id_.size();
     }
     /**
-     * <code>repeated int64 id = 1;</code>
+     * <code>repeated int32 id = 1;</code>
      * @param index The index of the element to return.
      * @return The id at the given index.
      */
-    public long getId(int index) {
-      return id_.getLong(index);
+    public int getId(int index) {
+      return id_.getInt(index);
     }
     private int idMemoizedSerializedSize = -1;
 
@@ -8646,7 +8628,7 @@ public final class ThalloAllocation {
         output.writeUInt32NoTag(idMemoizedSerializedSize);
       }
       for (int i = 0; i < id_.size(); i++) {
-        output.writeInt64NoTag(id_.getLong(i));
+        output.writeInt32NoTag(id_.getInt(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -8661,7 +8643,7 @@ public final class ThalloAllocation {
         int dataSize = 0;
         for (int i = 0; i < id_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeInt64SizeNoTag(id_.getLong(i));
+            .computeInt32SizeNoTag(id_.getInt(i));
         }
         size += dataSize;
         if (!getIdList().isEmpty()) {
@@ -8834,7 +8816,7 @@ public final class ThalloAllocation {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        id_ = emptyLongList();
+        id_ = emptyIntList();
         return this;
       }
 
@@ -8960,9 +8942,9 @@ public final class ThalloAllocation {
                 done = true;
                 break;
               case 8: {
-                long v = input.readInt64();
+                int v = input.readInt32();
                 ensureIdIsMutable();
-                id_.addLong(v);
+                id_.addInt(v);
                 break;
               } // case 8
               case 10: {
@@ -8970,7 +8952,7 @@ public final class ThalloAllocation {
                 int limit = input.pushLimit(length);
                 ensureIdIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  id_.addLong(input.readInt64());
+                  id_.addInt(input.readInt32());
                 }
                 input.popLimit(limit);
                 break;
@@ -8992,7 +8974,7 @@ public final class ThalloAllocation {
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.LongList id_ = emptyLongList();
+      private com.google.protobuf.Internal.IntList id_ = emptyIntList();
       private void ensureIdIsMutable() {
         if (!((bitField0_ & 0x00000001) != 0)) {
           id_ = mutableCopy(id_);
@@ -9000,62 +8982,62 @@ public final class ThalloAllocation {
         }
       }
       /**
-       * <code>repeated int64 id = 1;</code>
+       * <code>repeated int32 id = 1;</code>
        * @return A list containing the id.
        */
-      public java.util.List<java.lang.Long>
+      public java.util.List<java.lang.Integer>
           getIdList() {
         return ((bitField0_ & 0x00000001) != 0) ?
                  java.util.Collections.unmodifiableList(id_) : id_;
       }
       /**
-       * <code>repeated int64 id = 1;</code>
+       * <code>repeated int32 id = 1;</code>
        * @return The count of id.
        */
       public int getIdCount() {
         return id_.size();
       }
       /**
-       * <code>repeated int64 id = 1;</code>
+       * <code>repeated int32 id = 1;</code>
        * @param index The index of the element to return.
        * @return The id at the given index.
        */
-      public long getId(int index) {
-        return id_.getLong(index);
+      public int getId(int index) {
+        return id_.getInt(index);
       }
       /**
-       * <code>repeated int64 id = 1;</code>
+       * <code>repeated int32 id = 1;</code>
        * @param index The index to set the value at.
        * @param value The id to set.
        * @return This builder for chaining.
        */
       public Builder setId(
-          int index, long value) {
+          int index, int value) {
 
         ensureIdIsMutable();
-        id_.setLong(index, value);
+        id_.setInt(index, value);
         onChanged();
         return this;
       }
       /**
-       * <code>repeated int64 id = 1;</code>
+       * <code>repeated int32 id = 1;</code>
        * @param value The id to add.
        * @return This builder for chaining.
        */
-      public Builder addId(long value) {
+      public Builder addId(int value) {
 
         ensureIdIsMutable();
-        id_.addLong(value);
+        id_.addInt(value);
         onChanged();
         return this;
       }
       /**
-       * <code>repeated int64 id = 1;</code>
+       * <code>repeated int32 id = 1;</code>
        * @param values The id to add.
        * @return This builder for chaining.
        */
       public Builder addAllId(
-          java.lang.Iterable<? extends java.lang.Long> values) {
+          java.lang.Iterable<? extends java.lang.Integer> values) {
         ensureIdIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, id_);
@@ -9063,11 +9045,11 @@ public final class ThalloAllocation {
         return this;
       }
       /**
-       * <code>repeated int64 id = 1;</code>
+       * <code>repeated int32 id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearId() {
-        id_ = emptyLongList();
+        id_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
@@ -9185,29 +9167,29 @@ public final class ThalloAllocation {
       "e/api/annotations.proto\"U\n\033CreatePlanAll" +
       "ocationRequest\0226\n\005items\030\001 \003(\0132\'.thallo.E" +
       "xternalTreatmentPlanAllocation\"\265\002\n\037Exter" +
-      "nalTreatmentPlanAllocation\022\n\n\002id\030\001 \001(\003\022\021" +
+      "nalTreatmentPlanAllocation\022\n\n\002id\030\001 \001(\005\022\021" +
       "\n\tplan_name\030\002 \001(\t\022\021\n\tplan_code\030\003 \001(\t\022\014\n\004" +
-      "type\030\004 \001(\003\022\020\n\010duration\030\005 \001(\003\022\017\n\007updater\030" +
+      "type\030\004 \001(\005\022\020\n\010duration\030\005 \001(\005\022\017\n\007updater\030" +
       "\006 \001(\t\022\023\n\013update_time\030\007 \001(\t\022\017\n\007creator\030\014 " +
-      "\001(\t\022\023\n\013create_time\030\r \001(\t\022\016\n\006status\030\010 \001(\003" +
+      "\001(\t\022\023\n\013create_time\030\r \001(\t\022\016\n\006status\030\010 \001(\005" +
       "\022\026\n\016mechanism_code\030\t \001(\t\022\026\n\016mechanism_na" +
-      "me\030\n \001(\t\022\021\n\tattribute\030\013 \001(\003\022\021\n\tpinyin_mf" +
+      "me\030\n \001(\t\022\021\n\tattribute\030\013 \001(\005\022\021\n\tpinyin_mf" +
       "\030\016 \001(\t\022\016\n\006pinyin\030\017 \001(\t\"\370\001\n\031ListPlanAlloc" +
-      "ationRequest\022\014\n\004page\030\001 \001(\003\022\021\n\tpage_size\030" +
-      "\002 \001(\003\022\021\n\tplan_code\030\003 \001(\t\022\021\n\tplan_name\030\004 " +
-      "\001(\t\022\014\n\004type\030\005 \001(\003\022\020\n\010operator\030\006 \001(\t\022\022\n\ns" +
+      "ationRequest\022\014\n\004page\030\001 \001(\005\022\021\n\tpage_size\030" +
+      "\002 \001(\005\022\021\n\tplan_code\030\003 \001(\t\022\021\n\tplan_name\030\004 " +
+      "\001(\t\022\014\n\004type\030\005 \001(\005\022\020\n\010operator\030\006 \001(\t\022\022\n\ns" +
       "tart_time\030\007 \001(\t\022\020\n\010end_time\030\014 \001(\t\022\016\n\006sta" +
-      "tus\030\010 \001(\003\022\026\n\016mechanism_code\030\t \001(\t\022\026\n\016mec" +
-      "hanism_name\030\n \001(\t\022\016\n\006source\030\013 \001(\003\"c\n\032Lis" +
-      "tPlanAllocationResponse\022\r\n\005total\030\001 \001(\003\0226" +
+      "tus\030\010 \001(\005\022\026\n\016mechanism_code\030\t \001(\t\022\026\n\016mec" +
+      "hanism_name\030\n \001(\t\022\016\n\006source\030\013 \001(\005\"c\n\032Lis" +
+      "tPlanAllocationResponse\022\r\n\005total\030\001 \001(\005\0226" +
       "\n\005items\030\002 \003(\0132\'.thallo.ExternalTreatment" +
       "PlanAllocation\"\227\001\n\017ListPlanRequest\022\014\n\004pa" +
-      "ge\030\001 \001(\003\022\021\n\tpage_size\030\002 \001(\003\022\014\n\004name\030\003 \001(" +
-      "\t\022\014\n\004type\030\004 \001(\003\022\016\n\006status\030\005 \001(\003\022\017\n\007creat" +
+      "ge\030\001 \001(\005\022\021\n\tpage_size\030\002 \001(\005\022\014\n\004name\030\003 \001(" +
+      "\t\022\014\n\004type\030\004 \001(\005\022\016\n\006status\030\005 \001(\005\022\017\n\007creat" +
       "or\030\006 \001(\t\022\026\n\016mechanism_code\030\007 \001(\t\022\016\n\006sour" +
-      "ce\030\010 \001(\003\"1\n\023ChangeStatusRequest\022\n\n\002id\030\001 " +
-      "\001(\003\022\016\n\006status\030\002 \001(\003\"&\n\030BatchChangeStatus" +
-      "Request\022\n\n\002id\030\001 \003(\0032\263\003\n\021AllocationServic" +
+      "ce\030\010 \001(\005\"1\n\023ChangeStatusRequest\022\n\n\002id\030\001 " +
+      "\001(\005\022\016\n\006status\030\002 \001(\005\"&\n\030BatchChangeStatus" +
+      "Request\022\n\n\002id\030\001 \003(\0052\263\003\n\021AllocationServic" +
       "e\022G\n\006Create\022#.thallo.CreatePlanAllocatio" +
       "nRequest\032\026.google.protobuf.Empty\"\000\022O\n\004Li" +
       "st\022!.thallo.ListPlanAllocationRequest\032\"." +

@@ -74,8 +74,8 @@
             "name": "id",
             "in": "path",
             "required": true,
-            "type": "string",
-            "format": "int64"
+            "type": "integer",
+            "format": "int32"
           },
           {
             "name": "body",
@@ -85,8 +85,8 @@
               "type": "object",
               "properties": {
                 "status": {
-                  "type": "string",
-                  "format": "int64",
+                  "type": "integer",
+                  "format": "int32",
                   "title": "状态 1启用 -1停用"
                 }
               }
@@ -134,8 +134,8 @@
         "id": {
           "type": "array",
           "items": {
-            "type": "string",
-            "format": "int64"
+            "type": "integer",
+            "format": "int32"
           }
         }
       }
@@ -144,8 +144,8 @@
       "type": "object",
       "properties": {
         "id": {
-          "type": "string",
-          "format": "int64"
+          "type": "integer",
+          "format": "int32"
         },
         "plan_name": {
           "type": "string",
@@ -156,13 +156,13 @@
           "title": "项目编码"
         },
         "type": {
-          "type": "string",
-          "format": "int64",
+          "type": "integer",
+          "format": "int32",
           "title": "项目类型"
         },
         "duration": {
-          "type": "string",
-          "format": "int64",
+          "type": "integer",
+          "format": "int32",
           "title": "时长(分钟)"
         },
         "updater": {
@@ -182,8 +182,8 @@
           "title": "创建时间"
         },
         "status": {
-          "type": "string",
-          "format": "int64",
+          "type": "integer",
+          "format": "int32",
           "title": "状态 1启用 -1停用"
         },
         "mechanism_code": {
@@ -195,8 +195,8 @@
           "title": "机构名称"
         },
         "attribute": {
-          "type": "string",
-          "format": "int64",
+          "type": "integer",
+          "format": "int32",
           "title": "项目属性， 1官方 2机构自定义"
         },
         "pinyin_mf": {
@@ -213,8 +213,8 @@
       "type": "object",
       "properties": {
         "total": {
-          "type": "string",
-          "format": "int64",
+          "type": "integer",
+          "format": "int32",
           "title": "总数"
         },
         "items": {

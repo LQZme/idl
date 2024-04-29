@@ -5926,11 +5926,11 @@
 				"operationId": "AllocationService_ChangeStatus",
 				"parameters": [
 					{
-						"format": "int64",
+						"format": "int32",
 						"in": "path",
 						"name": "id",
 						"required": true,
-						"type": "string"
+						"type": "integer"
 					},
 					{
 						"in": "body",
@@ -5939,9 +5939,9 @@
 						"schema": {
 							"properties": {
 								"status": {
-									"format": "int64",
+									"format": "int32",
 									"title": "状态 1启用 -1停用",
-									"type": "string"
+									"type": "integer"
 								}
 							},
 							"type": "object"
@@ -33275,8 +33275,8 @@
 			"properties": {
 				"id": {
 					"items": {
-						"format": "int64",
-						"type": "string"
+						"format": "int32",
+						"type": "integer"
 					},
 					"type": "array"
 				}
@@ -33523,9 +33523,9 @@
 		"thalloExternalTreatmentPlanAllocation": {
 			"properties": {
 				"attribute": {
-					"format": "int64",
+					"format": "int32",
 					"title": "项目属性， 1官方 2机构自定义",
-					"type": "string"
+					"type": "integer"
 				},
 				"create_time": {
 					"title": "创建时间",
@@ -33536,13 +33536,13 @@
 					"type": "string"
 				},
 				"duration": {
-					"format": "int64",
+					"format": "int32",
 					"title": "时长(分钟)",
-					"type": "string"
+					"type": "integer"
 				},
 				"id": {
-					"format": "int64",
-					"type": "string"
+					"format": "int32",
+					"type": "integer"
 				},
 				"mechanism_code": {
 					"title": "机构code",
@@ -33569,14 +33569,14 @@
 					"type": "string"
 				},
 				"status": {
-					"format": "int64",
+					"format": "int32",
 					"title": "状态 1启用 -1停用",
-					"type": "string"
+					"type": "integer"
 				},
 				"type": {
-					"format": "int64",
+					"format": "int32",
 					"title": "项目类型",
-					"type": "string"
+					"type": "integer"
 				},
 				"update_time": {
 					"title": "更新时间",
@@ -33735,9 +33735,9 @@
 					"type": "array"
 				},
 				"total": {
-					"format": "int64",
+					"format": "int32",
 					"title": "总数",
-					"type": "string"
+					"type": "integer"
 				}
 			},
 			"type": "object"
