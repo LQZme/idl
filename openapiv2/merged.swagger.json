@@ -4734,7 +4734,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/external_consumableListResponse"
+							"$ref": "#/definitions/thalloListResponse"
 						}
 					},
 					"default": {
@@ -4757,7 +4757,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/external_consumableExternalConsumable"
+							"$ref": "#/definitions/thalloExternalConsumable"
 						}
 					}
 				],
@@ -4765,7 +4765,8 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/external_consumableExternalConsumable"
+							"properties": {},
+							"type": "object"
 						}
 					},
 					"default": {
@@ -4788,7 +4789,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/external_consumableExternalConsumable"
+							"$ref": "#/definitions/thalloExternalConsumable"
 						}
 					}
 				],
@@ -4796,7 +4797,8 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/external_consumableExternalConsumable"
+							"properties": {},
+							"type": "object"
 						}
 					},
 					"default": {
@@ -4817,11 +4819,11 @@
 				"operationId": "ExternalConsumableService_Delete",
 				"parameters": [
 					{
-						"format": "int64",
+						"format": "int32",
 						"in": "path",
 						"name": "id",
 						"required": true,
-						"type": "string"
+						"type": "integer"
 					}
 				],
 				"responses": {
@@ -6011,7 +6013,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/frequencyListResponse"
+							"$ref": "#/definitions/thalloListResponse"
 						}
 					},
 					"default": {
@@ -6034,7 +6036,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/frequencyFrequency"
+							"$ref": "#/definitions/thalloFrequency"
 						}
 					}
 				],
@@ -6042,7 +6044,8 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/frequencyFrequency"
+							"properties": {},
+							"type": "object"
 						}
 					},
 					"default": {
@@ -6065,7 +6068,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/frequencyFrequency"
+							"$ref": "#/definitions/thalloFrequency"
 						}
 					}
 				],
@@ -6073,7 +6076,8 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/frequencyFrequency"
+							"properties": {},
+							"type": "object"
 						}
 					},
 					"default": {
@@ -6094,11 +6098,11 @@
 				"operationId": "FrequencyService_Delete",
 				"parameters": [
 					{
-						"format": "int64",
+						"format": "int32",
 						"in": "path",
 						"name": "id",
 						"required": true,
-						"type": "string"
+						"type": "integer"
 					}
 				],
 				"responses": {
@@ -33221,6 +33225,82 @@
 					"format": "int64",
 					"title": "总数",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"thalloExternalConsumable": {
+			"properties": {
+				"code": {
+					"title": "编码",
+					"type": "string"
+				},
+				"id": {
+					"format": "int32",
+					"title": "数据id",
+					"type": "integer"
+				},
+				"name": {
+					"title": "名称",
+					"type": "string"
+				},
+				"type": {
+					"title": "类型",
+					"type": "string"
+				},
+				"unit": {
+					"title": "单位",
+					"type": "string"
+				}
+			},
+			"title": "外治耗材表",
+			"type": "object"
+		},
+		"thalloFrequency": {
+			"properties": {
+				"code": {
+					"title": "编码",
+					"type": "string"
+				},
+				"daily_usage_times": {
+					"format": "int32",
+					"title": "日用次数",
+					"type": "integer"
+				},
+				"id": {
+					"format": "int32",
+					"title": "数据id",
+					"type": "integer"
+				},
+				"lx_type": {
+					"format": "int32",
+					"title": "LX类型 0：每天执行 1：隔天执行 2：按周执行  时间：当类型为0，时间为（8,），每天八点执行；当类型为2，时间为（3,），每周三执行",
+					"type": "integer"
+				},
+				"name": {
+					"title": "名称",
+					"type": "string"
+				},
+				"remark": {
+					"title": "备注",
+					"type": "string"
+				},
+				"time": {
+					"title": "时间",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"thalloListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/thalloFrequency",
+						"type": "object"
+					},
+					"title": "频次列表",
+					"type": "array"
 				}
 			},
 			"type": "object"
