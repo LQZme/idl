@@ -12,7 +12,7 @@ import "google/api/annotations.proto";
 
 service ExternalConsumableService {
   // 获取列表
-  rpc List(google.protobuf.Empty) returns(ListResponse) {
+  rpc List(google.protobuf.Empty) returns(ExternalConsumableListResponse) {
     option (google.api.http) = {
       get: "/v1/external_consumable"
     };
@@ -32,7 +32,7 @@ service ExternalConsumableService {
     };
   };
   // 删除
-  rpc Delete(DeleteRequest) returns(google.protobuf.Empty) {
+  rpc Delete(ExternalConsumableDeleteRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       delete: "/v1/external_consumable/{id}"
     };
@@ -53,11 +53,11 @@ message ExternalConsumable {
   string unit = 5;
 }
 
-message ListResponse {
+message ExternalConsumableListResponse {
   // 耗材列表
   repeated ExternalConsumable items = 1;
 }
 
-message DeleteRequest {
+message ExternalConsumableDeleteRequest {
   int32 id = 1;
 }

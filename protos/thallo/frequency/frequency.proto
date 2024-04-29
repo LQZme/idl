@@ -11,7 +11,7 @@ import "google/api/annotations.proto";
 
 service FrequencyService {
   // 获取列表
-  rpc List(google.protobuf.Empty) returns(ListResponse) {
+  rpc List(google.protobuf.Empty) returns(FrequencyListResponse) {
     option (google.api.http) = {
       get: "/v1/frequency"
     };
@@ -31,14 +31,14 @@ service FrequencyService {
     };
   };
   // 删除
-  rpc Delete(DeleteRequest) returns(google.protobuf.Empty) {
+  rpc Delete(FrequencyDeleteRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       delete: "/v1/frequency/{id}"
     };
   };
 }
 
-message ListResponse {
+message FrequencyListResponse {
   // 频次列表
   repeated Frequency items = 1;
 }
@@ -60,6 +60,6 @@ message Frequency {
   string remark = 7;
 }
 
-message DeleteRequest {
+message FrequencyDeleteRequest {
   int32 id = 1;
 }
