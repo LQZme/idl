@@ -14,8 +14,8 @@ public final class ThalloFrequency {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
-  public interface ListResponseOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:thallo.ListResponse)
+  public interface FrequencyListResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:thallo.FrequencyListResponse)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -63,18 +63,18 @@ public final class ThalloFrequency {
         int index);
   }
   /**
-   * Protobuf type {@code thallo.ListResponse}
+   * Protobuf type {@code thallo.FrequencyListResponse}
    */
-  public static final class ListResponse extends
+  public static final class FrequencyListResponse extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:thallo.ListResponse)
-      ListResponseOrBuilder {
+      // @@protoc_insertion_point(message_implements:thallo.FrequencyListResponse)
+      FrequencyListResponseOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use ListResponse.newBuilder() to construct.
-    private ListResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use FrequencyListResponse.newBuilder() to construct.
+    private FrequencyListResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private ListResponse() {
+    private FrequencyListResponse() {
       items_ = java.util.Collections.emptyList();
     }
 
@@ -82,20 +82,20 @@ public final class ThalloFrequency {
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new ListResponse();
+      return new FrequencyListResponse();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return thallo.ThalloFrequency.internal_static_thallo_ListResponse_descriptor;
+      return thallo.ThalloFrequency.internal_static_thallo_FrequencyListResponse_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return thallo.ThalloFrequency.internal_static_thallo_ListResponse_fieldAccessorTable
+      return thallo.ThalloFrequency.internal_static_thallo_FrequencyListResponse_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              thallo.ThalloFrequency.ListResponse.class, thallo.ThalloFrequency.ListResponse.Builder.class);
+              thallo.ThalloFrequency.FrequencyListResponse.class, thallo.ThalloFrequency.FrequencyListResponse.Builder.class);
     }
 
     public static final int ITEMS_FIELD_NUMBER = 1;
@@ -199,10 +199,10 @@ public final class ThalloFrequency {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof thallo.ThalloFrequency.ListResponse)) {
+      if (!(obj instanceof thallo.ThalloFrequency.FrequencyListResponse)) {
         return super.equals(obj);
       }
-      thallo.ThalloFrequency.ListResponse other = (thallo.ThalloFrequency.ListResponse) obj;
+      thallo.ThalloFrequency.FrequencyListResponse other = (thallo.ThalloFrequency.FrequencyListResponse) obj;
 
       if (!getItemsList()
           .equals(other.getItemsList())) return false;
@@ -226,44 +226,44 @@ public final class ThalloFrequency {
       return hash;
     }
 
-    public static thallo.ThalloFrequency.ListResponse parseFrom(
+    public static thallo.ThalloFrequency.FrequencyListResponse parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static thallo.ThalloFrequency.ListResponse parseFrom(
+    public static thallo.ThalloFrequency.FrequencyListResponse parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static thallo.ThalloFrequency.ListResponse parseFrom(
+    public static thallo.ThalloFrequency.FrequencyListResponse parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static thallo.ThalloFrequency.ListResponse parseFrom(
+    public static thallo.ThalloFrequency.FrequencyListResponse parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static thallo.ThalloFrequency.ListResponse parseFrom(byte[] data)
+    public static thallo.ThalloFrequency.FrequencyListResponse parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static thallo.ThalloFrequency.ListResponse parseFrom(
+    public static thallo.ThalloFrequency.FrequencyListResponse parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static thallo.ThalloFrequency.ListResponse parseFrom(java.io.InputStream input)
+    public static thallo.ThalloFrequency.FrequencyListResponse parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static thallo.ThalloFrequency.ListResponse parseFrom(
+    public static thallo.ThalloFrequency.FrequencyListResponse parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -271,26 +271,26 @@ public final class ThalloFrequency {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static thallo.ThalloFrequency.ListResponse parseDelimitedFrom(java.io.InputStream input)
+    public static thallo.ThalloFrequency.FrequencyListResponse parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static thallo.ThalloFrequency.ListResponse parseDelimitedFrom(
+    public static thallo.ThalloFrequency.FrequencyListResponse parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static thallo.ThalloFrequency.ListResponse parseFrom(
+    public static thallo.ThalloFrequency.FrequencyListResponse parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static thallo.ThalloFrequency.ListResponse parseFrom(
+    public static thallo.ThalloFrequency.FrequencyListResponse parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -303,7 +303,7 @@ public final class ThalloFrequency {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(thallo.ThalloFrequency.ListResponse prototype) {
+    public static Builder newBuilder(thallo.ThalloFrequency.FrequencyListResponse prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -319,26 +319,26 @@ public final class ThalloFrequency {
       return builder;
     }
     /**
-     * Protobuf type {@code thallo.ListResponse}
+     * Protobuf type {@code thallo.FrequencyListResponse}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:thallo.ListResponse)
-        thallo.ThalloFrequency.ListResponseOrBuilder {
+        // @@protoc_insertion_point(builder_implements:thallo.FrequencyListResponse)
+        thallo.ThalloFrequency.FrequencyListResponseOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return thallo.ThalloFrequency.internal_static_thallo_ListResponse_descriptor;
+        return thallo.ThalloFrequency.internal_static_thallo_FrequencyListResponse_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return thallo.ThalloFrequency.internal_static_thallo_ListResponse_fieldAccessorTable
+        return thallo.ThalloFrequency.internal_static_thallo_FrequencyListResponse_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                thallo.ThalloFrequency.ListResponse.class, thallo.ThalloFrequency.ListResponse.Builder.class);
+                thallo.ThalloFrequency.FrequencyListResponse.class, thallo.ThalloFrequency.FrequencyListResponse.Builder.class);
       }
 
-      // Construct using thallo.ThalloFrequency.ListResponse.newBuilder()
+      // Construct using thallo.ThalloFrequency.FrequencyListResponse.newBuilder()
       private Builder() {
 
       }
@@ -365,17 +365,17 @@ public final class ThalloFrequency {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return thallo.ThalloFrequency.internal_static_thallo_ListResponse_descriptor;
+        return thallo.ThalloFrequency.internal_static_thallo_FrequencyListResponse_descriptor;
       }
 
       @java.lang.Override
-      public thallo.ThalloFrequency.ListResponse getDefaultInstanceForType() {
-        return thallo.ThalloFrequency.ListResponse.getDefaultInstance();
+      public thallo.ThalloFrequency.FrequencyListResponse getDefaultInstanceForType() {
+        return thallo.ThalloFrequency.FrequencyListResponse.getDefaultInstance();
       }
 
       @java.lang.Override
-      public thallo.ThalloFrequency.ListResponse build() {
-        thallo.ThalloFrequency.ListResponse result = buildPartial();
+      public thallo.ThalloFrequency.FrequencyListResponse build() {
+        thallo.ThalloFrequency.FrequencyListResponse result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -383,15 +383,15 @@ public final class ThalloFrequency {
       }
 
       @java.lang.Override
-      public thallo.ThalloFrequency.ListResponse buildPartial() {
-        thallo.ThalloFrequency.ListResponse result = new thallo.ThalloFrequency.ListResponse(this);
+      public thallo.ThalloFrequency.FrequencyListResponse buildPartial() {
+        thallo.ThalloFrequency.FrequencyListResponse result = new thallo.ThalloFrequency.FrequencyListResponse(this);
         buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartialRepeatedFields(thallo.ThalloFrequency.ListResponse result) {
+      private void buildPartialRepeatedFields(thallo.ThalloFrequency.FrequencyListResponse result) {
         if (itemsBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0)) {
             items_ = java.util.Collections.unmodifiableList(items_);
@@ -403,7 +403,7 @@ public final class ThalloFrequency {
         }
       }
 
-      private void buildPartial0(thallo.ThalloFrequency.ListResponse result) {
+      private void buildPartial0(thallo.ThalloFrequency.FrequencyListResponse result) {
         int from_bitField0_ = bitField0_;
       }
 
@@ -441,16 +441,16 @@ public final class ThalloFrequency {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof thallo.ThalloFrequency.ListResponse) {
-          return mergeFrom((thallo.ThalloFrequency.ListResponse)other);
+        if (other instanceof thallo.ThalloFrequency.FrequencyListResponse) {
+          return mergeFrom((thallo.ThalloFrequency.FrequencyListResponse)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(thallo.ThalloFrequency.ListResponse other) {
-        if (other == thallo.ThalloFrequency.ListResponse.getDefaultInstance()) return this;
+      public Builder mergeFrom(thallo.ThalloFrequency.FrequencyListResponse other) {
+        if (other == thallo.ThalloFrequency.FrequencyListResponse.getDefaultInstance()) return this;
         if (itemsBuilder_ == null) {
           if (!other.items_.isEmpty()) {
             if (items_.isEmpty()) {
@@ -857,23 +857,23 @@ public final class ThalloFrequency {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:thallo.ListResponse)
+      // @@protoc_insertion_point(builder_scope:thallo.FrequencyListResponse)
     }
 
-    // @@protoc_insertion_point(class_scope:thallo.ListResponse)
-    private static final thallo.ThalloFrequency.ListResponse DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:thallo.FrequencyListResponse)
+    private static final thallo.ThalloFrequency.FrequencyListResponse DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new thallo.ThalloFrequency.ListResponse();
+      DEFAULT_INSTANCE = new thallo.ThalloFrequency.FrequencyListResponse();
     }
 
-    public static thallo.ThalloFrequency.ListResponse getDefaultInstance() {
+    public static thallo.ThalloFrequency.FrequencyListResponse getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<ListResponse>
-        PARSER = new com.google.protobuf.AbstractParser<ListResponse>() {
+    private static final com.google.protobuf.Parser<FrequencyListResponse>
+        PARSER = new com.google.protobuf.AbstractParser<FrequencyListResponse>() {
       @java.lang.Override
-      public ListResponse parsePartialFrom(
+      public FrequencyListResponse parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -892,17 +892,17 @@ public final class ThalloFrequency {
       }
     };
 
-    public static com.google.protobuf.Parser<ListResponse> parser() {
+    public static com.google.protobuf.Parser<FrequencyListResponse> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<ListResponse> getParserForType() {
+    public com.google.protobuf.Parser<FrequencyListResponse> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public thallo.ThalloFrequency.ListResponse getDefaultInstanceForType() {
+    public thallo.ThalloFrequency.FrequencyListResponse getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -2324,8 +2324,8 @@ public final class ThalloFrequency {
 
   }
 
-  public interface DeleteRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:thallo.DeleteRequest)
+  public interface FrequencyDeleteRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:thallo.FrequencyDeleteRequest)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -2335,38 +2335,38 @@ public final class ThalloFrequency {
     int getId();
   }
   /**
-   * Protobuf type {@code thallo.DeleteRequest}
+   * Protobuf type {@code thallo.FrequencyDeleteRequest}
    */
-  public static final class DeleteRequest extends
+  public static final class FrequencyDeleteRequest extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:thallo.DeleteRequest)
-      DeleteRequestOrBuilder {
+      // @@protoc_insertion_point(message_implements:thallo.FrequencyDeleteRequest)
+      FrequencyDeleteRequestOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use DeleteRequest.newBuilder() to construct.
-    private DeleteRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use FrequencyDeleteRequest.newBuilder() to construct.
+    private FrequencyDeleteRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private DeleteRequest() {
+    private FrequencyDeleteRequest() {
     }
 
     @java.lang.Override
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new DeleteRequest();
+      return new FrequencyDeleteRequest();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return thallo.ThalloFrequency.internal_static_thallo_DeleteRequest_descriptor;
+      return thallo.ThalloFrequency.internal_static_thallo_FrequencyDeleteRequest_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return thallo.ThalloFrequency.internal_static_thallo_DeleteRequest_fieldAccessorTable
+      return thallo.ThalloFrequency.internal_static_thallo_FrequencyDeleteRequest_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              thallo.ThalloFrequency.DeleteRequest.class, thallo.ThalloFrequency.DeleteRequest.Builder.class);
+              thallo.ThalloFrequency.FrequencyDeleteRequest.class, thallo.ThalloFrequency.FrequencyDeleteRequest.Builder.class);
     }
 
     public static final int ID_FIELD_NUMBER = 1;
@@ -2420,10 +2420,10 @@ public final class ThalloFrequency {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof thallo.ThalloFrequency.DeleteRequest)) {
+      if (!(obj instanceof thallo.ThalloFrequency.FrequencyDeleteRequest)) {
         return super.equals(obj);
       }
-      thallo.ThalloFrequency.DeleteRequest other = (thallo.ThalloFrequency.DeleteRequest) obj;
+      thallo.ThalloFrequency.FrequencyDeleteRequest other = (thallo.ThalloFrequency.FrequencyDeleteRequest) obj;
 
       if (getId()
           != other.getId()) return false;
@@ -2445,44 +2445,44 @@ public final class ThalloFrequency {
       return hash;
     }
 
-    public static thallo.ThalloFrequency.DeleteRequest parseFrom(
+    public static thallo.ThalloFrequency.FrequencyDeleteRequest parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static thallo.ThalloFrequency.DeleteRequest parseFrom(
+    public static thallo.ThalloFrequency.FrequencyDeleteRequest parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static thallo.ThalloFrequency.DeleteRequest parseFrom(
+    public static thallo.ThalloFrequency.FrequencyDeleteRequest parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static thallo.ThalloFrequency.DeleteRequest parseFrom(
+    public static thallo.ThalloFrequency.FrequencyDeleteRequest parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static thallo.ThalloFrequency.DeleteRequest parseFrom(byte[] data)
+    public static thallo.ThalloFrequency.FrequencyDeleteRequest parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static thallo.ThalloFrequency.DeleteRequest parseFrom(
+    public static thallo.ThalloFrequency.FrequencyDeleteRequest parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static thallo.ThalloFrequency.DeleteRequest parseFrom(java.io.InputStream input)
+    public static thallo.ThalloFrequency.FrequencyDeleteRequest parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static thallo.ThalloFrequency.DeleteRequest parseFrom(
+    public static thallo.ThalloFrequency.FrequencyDeleteRequest parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -2490,26 +2490,26 @@ public final class ThalloFrequency {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static thallo.ThalloFrequency.DeleteRequest parseDelimitedFrom(java.io.InputStream input)
+    public static thallo.ThalloFrequency.FrequencyDeleteRequest parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static thallo.ThalloFrequency.DeleteRequest parseDelimitedFrom(
+    public static thallo.ThalloFrequency.FrequencyDeleteRequest parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static thallo.ThalloFrequency.DeleteRequest parseFrom(
+    public static thallo.ThalloFrequency.FrequencyDeleteRequest parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static thallo.ThalloFrequency.DeleteRequest parseFrom(
+    public static thallo.ThalloFrequency.FrequencyDeleteRequest parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -2522,7 +2522,7 @@ public final class ThalloFrequency {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(thallo.ThalloFrequency.DeleteRequest prototype) {
+    public static Builder newBuilder(thallo.ThalloFrequency.FrequencyDeleteRequest prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -2538,26 +2538,26 @@ public final class ThalloFrequency {
       return builder;
     }
     /**
-     * Protobuf type {@code thallo.DeleteRequest}
+     * Protobuf type {@code thallo.FrequencyDeleteRequest}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:thallo.DeleteRequest)
-        thallo.ThalloFrequency.DeleteRequestOrBuilder {
+        // @@protoc_insertion_point(builder_implements:thallo.FrequencyDeleteRequest)
+        thallo.ThalloFrequency.FrequencyDeleteRequestOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return thallo.ThalloFrequency.internal_static_thallo_DeleteRequest_descriptor;
+        return thallo.ThalloFrequency.internal_static_thallo_FrequencyDeleteRequest_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return thallo.ThalloFrequency.internal_static_thallo_DeleteRequest_fieldAccessorTable
+        return thallo.ThalloFrequency.internal_static_thallo_FrequencyDeleteRequest_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                thallo.ThalloFrequency.DeleteRequest.class, thallo.ThalloFrequency.DeleteRequest.Builder.class);
+                thallo.ThalloFrequency.FrequencyDeleteRequest.class, thallo.ThalloFrequency.FrequencyDeleteRequest.Builder.class);
       }
 
-      // Construct using thallo.ThalloFrequency.DeleteRequest.newBuilder()
+      // Construct using thallo.ThalloFrequency.FrequencyDeleteRequest.newBuilder()
       private Builder() {
 
       }
@@ -2578,17 +2578,17 @@ public final class ThalloFrequency {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return thallo.ThalloFrequency.internal_static_thallo_DeleteRequest_descriptor;
+        return thallo.ThalloFrequency.internal_static_thallo_FrequencyDeleteRequest_descriptor;
       }
 
       @java.lang.Override
-      public thallo.ThalloFrequency.DeleteRequest getDefaultInstanceForType() {
-        return thallo.ThalloFrequency.DeleteRequest.getDefaultInstance();
+      public thallo.ThalloFrequency.FrequencyDeleteRequest getDefaultInstanceForType() {
+        return thallo.ThalloFrequency.FrequencyDeleteRequest.getDefaultInstance();
       }
 
       @java.lang.Override
-      public thallo.ThalloFrequency.DeleteRequest build() {
-        thallo.ThalloFrequency.DeleteRequest result = buildPartial();
+      public thallo.ThalloFrequency.FrequencyDeleteRequest build() {
+        thallo.ThalloFrequency.FrequencyDeleteRequest result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -2596,14 +2596,14 @@ public final class ThalloFrequency {
       }
 
       @java.lang.Override
-      public thallo.ThalloFrequency.DeleteRequest buildPartial() {
-        thallo.ThalloFrequency.DeleteRequest result = new thallo.ThalloFrequency.DeleteRequest(this);
+      public thallo.ThalloFrequency.FrequencyDeleteRequest buildPartial() {
+        thallo.ThalloFrequency.FrequencyDeleteRequest result = new thallo.ThalloFrequency.FrequencyDeleteRequest(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(thallo.ThalloFrequency.DeleteRequest result) {
+      private void buildPartial0(thallo.ThalloFrequency.FrequencyDeleteRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.id_ = id_;
@@ -2644,16 +2644,16 @@ public final class ThalloFrequency {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof thallo.ThalloFrequency.DeleteRequest) {
-          return mergeFrom((thallo.ThalloFrequency.DeleteRequest)other);
+        if (other instanceof thallo.ThalloFrequency.FrequencyDeleteRequest) {
+          return mergeFrom((thallo.ThalloFrequency.FrequencyDeleteRequest)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(thallo.ThalloFrequency.DeleteRequest other) {
-        if (other == thallo.ThalloFrequency.DeleteRequest.getDefaultInstance()) return this;
+      public Builder mergeFrom(thallo.ThalloFrequency.FrequencyDeleteRequest other) {
+        if (other == thallo.ThalloFrequency.FrequencyDeleteRequest.getDefaultInstance()) return this;
         if (other.getId() != 0) {
           setId(other.getId());
         }
@@ -2749,23 +2749,23 @@ public final class ThalloFrequency {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:thallo.DeleteRequest)
+      // @@protoc_insertion_point(builder_scope:thallo.FrequencyDeleteRequest)
     }
 
-    // @@protoc_insertion_point(class_scope:thallo.DeleteRequest)
-    private static final thallo.ThalloFrequency.DeleteRequest DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:thallo.FrequencyDeleteRequest)
+    private static final thallo.ThalloFrequency.FrequencyDeleteRequest DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new thallo.ThalloFrequency.DeleteRequest();
+      DEFAULT_INSTANCE = new thallo.ThalloFrequency.FrequencyDeleteRequest();
     }
 
-    public static thallo.ThalloFrequency.DeleteRequest getDefaultInstance() {
+    public static thallo.ThalloFrequency.FrequencyDeleteRequest getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<DeleteRequest>
-        PARSER = new com.google.protobuf.AbstractParser<DeleteRequest>() {
+    private static final com.google.protobuf.Parser<FrequencyDeleteRequest>
+        PARSER = new com.google.protobuf.AbstractParser<FrequencyDeleteRequest>() {
       @java.lang.Override
-      public DeleteRequest parsePartialFrom(
+      public FrequencyDeleteRequest parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -2784,37 +2784,37 @@ public final class ThalloFrequency {
       }
     };
 
-    public static com.google.protobuf.Parser<DeleteRequest> parser() {
+    public static com.google.protobuf.Parser<FrequencyDeleteRequest> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<DeleteRequest> getParserForType() {
+    public com.google.protobuf.Parser<FrequencyDeleteRequest> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public thallo.ThalloFrequency.DeleteRequest getDefaultInstanceForType() {
+    public thallo.ThalloFrequency.FrequencyDeleteRequest getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
   }
 
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_thallo_ListResponse_descriptor;
+    internal_static_thallo_FrequencyListResponse_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_thallo_ListResponse_fieldAccessorTable;
+      internal_static_thallo_FrequencyListResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_thallo_Frequency_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_thallo_Frequency_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_thallo_DeleteRequest_descriptor;
+    internal_static_thallo_FrequencyDeleteRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_thallo_DeleteRequest_fieldAccessorTable;
+      internal_static_thallo_FrequencyDeleteRequest_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -2826,23 +2826,24 @@ public final class ThalloFrequency {
     java.lang.String[] descriptorData = {
       "\n thallo/frequency/frequency.proto\022\006thal" +
       "lo\032\033google/protobuf/empty.proto\032\034google/" +
-      "api/annotations.proto\"0\n\014ListResponse\022 \n" +
-      "\005items\030\001 \003(\0132\021.thallo.Frequency\"}\n\tFrequ" +
-      "ency\022\n\n\002id\030\001 \001(\005\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003" +
-      " \001(\t\022\031\n\021daily_usage_times\030\004 \001(\005\022\014\n\004time\030" +
-      "\005 \001(\t\022\017\n\007lx_type\030\006 \001(\005\022\016\n\006remark\030\007 \001(\t\"\033" +
-      "\n\rDeleteRequest\022\n\n\002id\030\001 \001(\0052\322\002\n\020Frequenc" +
-      "yService\022K\n\004List\022\026.google.protobuf.Empty" +
-      "\032\024.thallo.ListResponse\"\025\202\323\344\223\002\017\022\r/v1/freq" +
-      "uency\022M\n\006Create\022\021.thallo.Frequency\032\026.goo" +
-      "gle.protobuf.Empty\"\030\202\323\344\223\002\022\"\r/v1/frequenc" +
-      "y:\001*\022M\n\006Update\022\021.thallo.Frequency\032\026.goog" +
-      "le.protobuf.Empty\"\030\202\323\344\223\002\022\032\r/v1/frequency" +
-      ":\001*\022S\n\006Delete\022\025.thallo.DeleteRequest\032\026.g" +
-      "oogle.protobuf.Empty\"\032\202\323\344\223\002\024*\022/v1/freque" +
-      "ncy/{id}BC\n\006thalloB\017ThalloFrequencyZ(git" +
-      "lab.yzygs.com/physician/idl/go/thallob\006p" +
-      "roto3"
+      "api/annotations.proto\"9\n\025FrequencyListRe" +
+      "sponse\022 \n\005items\030\001 \003(\0132\021.thallo.Frequency" +
+      "\"}\n\tFrequency\022\n\n\002id\030\001 \001(\005\022\014\n\004code\030\002 \001(\t\022" +
+      "\014\n\004name\030\003 \001(\t\022\031\n\021daily_usage_times\030\004 \001(\005" +
+      "\022\014\n\004time\030\005 \001(\t\022\017\n\007lx_type\030\006 \001(\005\022\016\n\006remar" +
+      "k\030\007 \001(\t\"$\n\026FrequencyDeleteRequest\022\n\n\002id\030" +
+      "\001 \001(\0052\344\002\n\020FrequencyService\022T\n\004List\022\026.goo" +
+      "gle.protobuf.Empty\032\035.thallo.FrequencyLis" +
+      "tResponse\"\025\202\323\344\223\002\017\022\r/v1/frequency\022M\n\006Crea" +
+      "te\022\021.thallo.Frequency\032\026.google.protobuf." +
+      "Empty\"\030\202\323\344\223\002\022\"\r/v1/frequency:\001*\022M\n\006Updat" +
+      "e\022\021.thallo.Frequency\032\026.google.protobuf.E" +
+      "mpty\"\030\202\323\344\223\002\022\032\r/v1/frequency:\001*\022\\\n\006Delete" +
+      "\022\036.thallo.FrequencyDeleteRequest\032\026.googl" +
+      "e.protobuf.Empty\"\032\202\323\344\223\002\024*\022/v1/frequency/" +
+      "{id}BC\n\006thalloB\017ThalloFrequencyZ(gitlab." +
+      "yzygs.com/physician/idl/go/thallob\006proto" +
+      "3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -2850,11 +2851,11 @@ public final class ThalloFrequency {
           com.google.protobuf.EmptyProto.getDescriptor(),
           com.google.api.AnnotationsProto.getDescriptor(),
         });
-    internal_static_thallo_ListResponse_descriptor =
+    internal_static_thallo_FrequencyListResponse_descriptor =
       getDescriptor().getMessageTypes().get(0);
-    internal_static_thallo_ListResponse_fieldAccessorTable = new
+    internal_static_thallo_FrequencyListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_thallo_ListResponse_descriptor,
+        internal_static_thallo_FrequencyListResponse_descriptor,
         new java.lang.String[] { "Items", });
     internal_static_thallo_Frequency_descriptor =
       getDescriptor().getMessageTypes().get(1);
@@ -2862,11 +2863,11 @@ public final class ThalloFrequency {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_Frequency_descriptor,
         new java.lang.String[] { "Id", "Code", "Name", "DailyUsageTimes", "Time", "LxType", "Remark", });
-    internal_static_thallo_DeleteRequest_descriptor =
+    internal_static_thallo_FrequencyDeleteRequest_descriptor =
       getDescriptor().getMessageTypes().get(2);
-    internal_static_thallo_DeleteRequest_fieldAccessorTable = new
+    internal_static_thallo_FrequencyDeleteRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_thallo_DeleteRequest_descriptor,
+        internal_static_thallo_FrequencyDeleteRequest_descriptor,
         new java.lang.String[] { "Id", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();

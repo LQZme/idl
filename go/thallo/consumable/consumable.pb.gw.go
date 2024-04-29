@@ -119,7 +119,7 @@ func local_request_ExternalConsumableService_Update_0(ctx context.Context, marsh
 }
 
 func request_ExternalConsumableService_Delete_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalConsumableServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq DeleteRequest
+	var protoReq ExternalConsumableDeleteRequest
 	var metadata runtime.ServerMetadata
 
 	var (
@@ -145,7 +145,7 @@ func request_ExternalConsumableService_Delete_0(ctx context.Context, marshaler r
 }
 
 func local_request_ExternalConsumableService_Delete_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalConsumableServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq DeleteRequest
+	var protoReq ExternalConsumableDeleteRequest
 	var metadata runtime.ServerMetadata
 
 	var (

@@ -24,7 +24,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/thalloListResponse"
+              "$ref": "#/definitions/thalloExternalConsumableListResponse"
             }
           },
           "default": {
@@ -193,7 +193,7 @@
       },
       "title": "外治耗材表"
     },
-    "thalloListResponse": {
+    "thalloExternalConsumableListResponse": {
       "type": "object",
       "properties": {
         "items": {

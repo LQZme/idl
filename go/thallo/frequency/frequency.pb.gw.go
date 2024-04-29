@@ -119,7 +119,7 @@ func local_request_FrequencyService_Update_0(ctx context.Context, marshaler runt
 }
 
 func request_FrequencyService_Delete_0(ctx context.Context, marshaler runtime.Marshaler, client FrequencyServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq DeleteRequest
+	var protoReq FrequencyDeleteRequest
 	var metadata runtime.ServerMetadata
 
 	var (
@@ -145,7 +145,7 @@ func request_FrequencyService_Delete_0(ctx context.Context, marshaler runtime.Ma
 }
 
 func local_request_FrequencyService_Delete_0(ctx context.Context, marshaler runtime.Marshaler, server FrequencyServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq DeleteRequest
+	var protoReq FrequencyDeleteRequest
 	var metadata runtime.ServerMetadata
 
 	var (

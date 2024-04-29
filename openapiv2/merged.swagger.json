@@ -4734,7 +4734,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/thalloListResponse"
+							"$ref": "#/definitions/thalloExternalConsumableListResponse"
 						}
 					},
 					"default": {
@@ -6013,7 +6013,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/thalloListResponse"
+							"$ref": "#/definitions/thalloFrequencyListResponse"
 						}
 					},
 					"default": {
@@ -33256,6 +33256,19 @@
 			"title": "外治耗材表",
 			"type": "object"
 		},
+		"thalloExternalConsumableListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/thalloExternalConsumable",
+						"type": "object"
+					},
+					"title": "耗材列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"thalloFrequency": {
 			"properties": {
 				"code": {
@@ -33292,7 +33305,7 @@
 			},
 			"type": "object"
 		},
-		"thalloListResponse": {
+		"thalloFrequencyListResponse": {
 			"properties": {
 				"items": {
 					"items": {

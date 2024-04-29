@@ -24,13 +24,13 @@ const _ = grpc.SupportPackageIsVersion7
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type ExternalConsumableServiceClient interface {
 	// 获取列表
-	List(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*ListResponse, error)
+	List(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*ExternalConsumableListResponse, error)
 	// 创建
 	Create(ctx context.Context, in *ExternalConsumable, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 更新
 	Update(ctx context.Context, in *ExternalConsumable, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 删除
-	Delete(ctx context.Context, in *DeleteRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	Delete(ctx context.Context, in *ExternalConsumableDeleteRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
 type externalConsumableServiceClient struct {
@@ -41,8 +41,8 @@ func NewExternalConsumableServiceClient(cc grpc.ClientConnInterface) ExternalCon
 	return &externalConsumableServiceClient{cc}
 }
 
-func (c *externalConsumableServiceClient) List(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*ListResponse, error) {
-	out := new(ListResponse)
+func (c *externalConsumableServiceClient) List(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*ExternalConsumableListResponse, error) {
+	out := new(ExternalConsumableListResponse)
 	err := c.cc.Invoke(ctx, "/thallo.ExternalConsumableService/List", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -68,7 +68,7 @@ func (c *externalConsumableServiceClient) Update(ctx context.Context, in *Extern
 	return out, nil
 }
 
-func (c *externalConsumableServiceClient) Delete(ctx context.Context, in *DeleteRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+func (c *externalConsumableServiceClient) Delete(ctx context.Context, in *ExternalConsumableDeleteRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/thallo.ExternalConsumableService/Delete", in, out, opts...)
 	if err != nil {
@@ -82,13 +82,13 @@ func (c *externalConsumableServiceClient) Delete(ctx context.Context, in *Delete
 // for forward compatibility
 type ExternalConsumableServiceServer interface {
 	// 获取列表
-	List(context.Context, *emptypb.Empty) (*ListResponse, error)
+	List(context.Context, *emptypb.Empty) (*ExternalConsumableListResponse, error)
 	// 创建
 	Create(context.Context, *ExternalConsumable) (*emptypb.Empty, error)
 	// 更新
 	Update(context.Context, *ExternalConsumable) (*emptypb.Empty, error)
 	// 删除
-	Delete(context.Context, *DeleteRequest) (*emptypb.Empty, error)
+	Delete(context.Context, *ExternalConsumableDeleteRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedExternalConsumableServiceServer()
 }
 
@@ -96,7 +96,7 @@ type ExternalConsumableServiceServer interface {
 type UnimplementedExternalConsumableServiceServer struct {
 }
 
-func (UnimplementedExternalConsumableServiceServer) List(context.Context, *emptypb.Empty) (*ListResponse, error) {
+func (UnimplementedExternalConsumableServiceServer) List(context.Context, *emptypb.Empty) (*ExternalConsumableListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
 }
 func (UnimplementedExternalConsumableServiceServer) Create(context.Context, *ExternalConsumable) (*emptypb.Empty, error) {
@@ -105,7 +105,7 @@ func (UnimplementedExternalConsumableServiceServer) Create(context.Context, *Ext
 func (UnimplementedExternalConsumableServiceServer) Update(context.Context, *ExternalConsumable) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Update not implemented")
 }
-func (UnimplementedExternalConsumableServiceServer) Delete(context.Context, *DeleteRequest) (*emptypb.Empty, error) {
+func (UnimplementedExternalConsumableServiceServer) Delete(context.Context, *ExternalConsumableDeleteRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Delete not implemented")
 }
 func (UnimplementedExternalConsumableServiceServer) mustEmbedUnimplementedExternalConsumableServiceServer() {
@@ -177,7 +177,7 @@ func _ExternalConsumableService_Update_Handler(srv interface{}, ctx context.Cont
 }
 
 func _ExternalConsumableService_Delete_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(DeleteRequest)
+	in := new(ExternalConsumableDeleteRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -189,7 +189,7 @@ func _ExternalConsumableService_Delete_Handler(srv interface{}, ctx context.Cont
 		FullMethod: "/thallo.ExternalConsumableService/Delete",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalConsumableServiceServer).Delete(ctx, req.(*DeleteRequest))
+		return srv.(ExternalConsumableServiceServer).Delete(ctx, req.(*ExternalConsumableDeleteRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }

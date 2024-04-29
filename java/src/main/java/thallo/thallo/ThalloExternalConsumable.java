@@ -1254,8 +1254,8 @@ public final class ThalloExternalConsumable {
 
   }
 
-  public interface ListResponseOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:thallo.ListResponse)
+  public interface ExternalConsumableListResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:thallo.ExternalConsumableListResponse)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -1303,18 +1303,18 @@ public final class ThalloExternalConsumable {
         int index);
   }
   /**
-   * Protobuf type {@code thallo.ListResponse}
+   * Protobuf type {@code thallo.ExternalConsumableListResponse}
    */
-  public static final class ListResponse extends
+  public static final class ExternalConsumableListResponse extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:thallo.ListResponse)
-      ListResponseOrBuilder {
+      // @@protoc_insertion_point(message_implements:thallo.ExternalConsumableListResponse)
+      ExternalConsumableListResponseOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use ListResponse.newBuilder() to construct.
-    private ListResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use ExternalConsumableListResponse.newBuilder() to construct.
+    private ExternalConsumableListResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private ListResponse() {
+    private ExternalConsumableListResponse() {
       items_ = java.util.Collections.emptyList();
     }
 
@@ -1322,20 +1322,20 @@ public final class ThalloExternalConsumable {
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new ListResponse();
+      return new ExternalConsumableListResponse();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return thallo.ThalloExternalConsumable.internal_static_thallo_ListResponse_descriptor;
+      return thallo.ThalloExternalConsumable.internal_static_thallo_ExternalConsumableListResponse_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return thallo.ThalloExternalConsumable.internal_static_thallo_ListResponse_fieldAccessorTable
+      return thallo.ThalloExternalConsumable.internal_static_thallo_ExternalConsumableListResponse_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              thallo.ThalloExternalConsumable.ListResponse.class, thallo.ThalloExternalConsumable.ListResponse.Builder.class);
+              thallo.ThalloExternalConsumable.ExternalConsumableListResponse.class, thallo.ThalloExternalConsumable.ExternalConsumableListResponse.Builder.class);
     }
 
     public static final int ITEMS_FIELD_NUMBER = 1;
@@ -1439,10 +1439,10 @@ public final class ThalloExternalConsumable {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof thallo.ThalloExternalConsumable.ListResponse)) {
+      if (!(obj instanceof thallo.ThalloExternalConsumable.ExternalConsumableListResponse)) {
         return super.equals(obj);
       }
-      thallo.ThalloExternalConsumable.ListResponse other = (thallo.ThalloExternalConsumable.ListResponse) obj;
+      thallo.ThalloExternalConsumable.ExternalConsumableListResponse other = (thallo.ThalloExternalConsumable.ExternalConsumableListResponse) obj;
 
       if (!getItemsList()
           .equals(other.getItemsList())) return false;
@@ -1466,44 +1466,44 @@ public final class ThalloExternalConsumable {
       return hash;
     }
 
-    public static thallo.ThalloExternalConsumable.ListResponse parseFrom(
+    public static thallo.ThalloExternalConsumable.ExternalConsumableListResponse parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static thallo.ThalloExternalConsumable.ListResponse parseFrom(
+    public static thallo.ThalloExternalConsumable.ExternalConsumableListResponse parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static thallo.ThalloExternalConsumable.ListResponse parseFrom(
+    public static thallo.ThalloExternalConsumable.ExternalConsumableListResponse parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static thallo.ThalloExternalConsumable.ListResponse parseFrom(
+    public static thallo.ThalloExternalConsumable.ExternalConsumableListResponse parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static thallo.ThalloExternalConsumable.ListResponse parseFrom(byte[] data)
+    public static thallo.ThalloExternalConsumable.ExternalConsumableListResponse parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static thallo.ThalloExternalConsumable.ListResponse parseFrom(
+    public static thallo.ThalloExternalConsumable.ExternalConsumableListResponse parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static thallo.ThalloExternalConsumable.ListResponse parseFrom(java.io.InputStream input)
+    public static thallo.ThalloExternalConsumable.ExternalConsumableListResponse parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static thallo.ThalloExternalConsumable.ListResponse parseFrom(
+    public static thallo.ThalloExternalConsumable.ExternalConsumableListResponse parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -1511,26 +1511,26 @@ public final class ThalloExternalConsumable {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static thallo.ThalloExternalConsumable.ListResponse parseDelimitedFrom(java.io.InputStream input)
+    public static thallo.ThalloExternalConsumable.ExternalConsumableListResponse parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static thallo.ThalloExternalConsumable.ListResponse parseDelimitedFrom(
+    public static thallo.ThalloExternalConsumable.ExternalConsumableListResponse parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static thallo.ThalloExternalConsumable.ListResponse parseFrom(
+    public static thallo.ThalloExternalConsumable.ExternalConsumableListResponse parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static thallo.ThalloExternalConsumable.ListResponse parseFrom(
+    public static thallo.ThalloExternalConsumable.ExternalConsumableListResponse parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -1543,7 +1543,7 @@ public final class ThalloExternalConsumable {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(thallo.ThalloExternalConsumable.ListResponse prototype) {
+    public static Builder newBuilder(thallo.ThalloExternalConsumable.ExternalConsumableListResponse prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -1559,26 +1559,26 @@ public final class ThalloExternalConsumable {
       return builder;
     }
     /**
-     * Protobuf type {@code thallo.ListResponse}
+     * Protobuf type {@code thallo.ExternalConsumableListResponse}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:thallo.ListResponse)
-        thallo.ThalloExternalConsumable.ListResponseOrBuilder {
+        // @@protoc_insertion_point(builder_implements:thallo.ExternalConsumableListResponse)
+        thallo.ThalloExternalConsumable.ExternalConsumableListResponseOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return thallo.ThalloExternalConsumable.internal_static_thallo_ListResponse_descriptor;
+        return thallo.ThalloExternalConsumable.internal_static_thallo_ExternalConsumableListResponse_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return thallo.ThalloExternalConsumable.internal_static_thallo_ListResponse_fieldAccessorTable
+        return thallo.ThalloExternalConsumable.internal_static_thallo_ExternalConsumableListResponse_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                thallo.ThalloExternalConsumable.ListResponse.class, thallo.ThalloExternalConsumable.ListResponse.Builder.class);
+                thallo.ThalloExternalConsumable.ExternalConsumableListResponse.class, thallo.ThalloExternalConsumable.ExternalConsumableListResponse.Builder.class);
       }
 
-      // Construct using thallo.ThalloExternalConsumable.ListResponse.newBuilder()
+      // Construct using thallo.ThalloExternalConsumable.ExternalConsumableListResponse.newBuilder()
       private Builder() {
 
       }
@@ -1605,17 +1605,17 @@ public final class ThalloExternalConsumable {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return thallo.ThalloExternalConsumable.internal_static_thallo_ListResponse_descriptor;
+        return thallo.ThalloExternalConsumable.internal_static_thallo_ExternalConsumableListResponse_descriptor;
       }
 
       @java.lang.Override
-      public thallo.ThalloExternalConsumable.ListResponse getDefaultInstanceForType() {
-        return thallo.ThalloExternalConsumable.ListResponse.getDefaultInstance();
+      public thallo.ThalloExternalConsumable.ExternalConsumableListResponse getDefaultInstanceForType() {
+        return thallo.ThalloExternalConsumable.ExternalConsumableListResponse.getDefaultInstance();
       }
 
       @java.lang.Override
-      public thallo.ThalloExternalConsumable.ListResponse build() {
-        thallo.ThalloExternalConsumable.ListResponse result = buildPartial();
+      public thallo.ThalloExternalConsumable.ExternalConsumableListResponse build() {
+        thallo.ThalloExternalConsumable.ExternalConsumableListResponse result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -1623,15 +1623,15 @@ public final class ThalloExternalConsumable {
       }
 
       @java.lang.Override
-      public thallo.ThalloExternalConsumable.ListResponse buildPartial() {
-        thallo.ThalloExternalConsumable.ListResponse result = new thallo.ThalloExternalConsumable.ListResponse(this);
+      public thallo.ThalloExternalConsumable.ExternalConsumableListResponse buildPartial() {
+        thallo.ThalloExternalConsumable.ExternalConsumableListResponse result = new thallo.ThalloExternalConsumable.ExternalConsumableListResponse(this);
         buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartialRepeatedFields(thallo.ThalloExternalConsumable.ListResponse result) {
+      private void buildPartialRepeatedFields(thallo.ThalloExternalConsumable.ExternalConsumableListResponse result) {
         if (itemsBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0)) {
             items_ = java.util.Collections.unmodifiableList(items_);
@@ -1643,7 +1643,7 @@ public final class ThalloExternalConsumable {
         }
       }
 
-      private void buildPartial0(thallo.ThalloExternalConsumable.ListResponse result) {
+      private void buildPartial0(thallo.ThalloExternalConsumable.ExternalConsumableListResponse result) {
         int from_bitField0_ = bitField0_;
       }
 
@@ -1681,16 +1681,16 @@ public final class ThalloExternalConsumable {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof thallo.ThalloExternalConsumable.ListResponse) {
-          return mergeFrom((thallo.ThalloExternalConsumable.ListResponse)other);
+        if (other instanceof thallo.ThalloExternalConsumable.ExternalConsumableListResponse) {
+          return mergeFrom((thallo.ThalloExternalConsumable.ExternalConsumableListResponse)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(thallo.ThalloExternalConsumable.ListResponse other) {
-        if (other == thallo.ThalloExternalConsumable.ListResponse.getDefaultInstance()) return this;
+      public Builder mergeFrom(thallo.ThalloExternalConsumable.ExternalConsumableListResponse other) {
+        if (other == thallo.ThalloExternalConsumable.ExternalConsumableListResponse.getDefaultInstance()) return this;
         if (itemsBuilder_ == null) {
           if (!other.items_.isEmpty()) {
             if (items_.isEmpty()) {
@@ -2097,23 +2097,23 @@ public final class ThalloExternalConsumable {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:thallo.ListResponse)
+      // @@protoc_insertion_point(builder_scope:thallo.ExternalConsumableListResponse)
     }
 
-    // @@protoc_insertion_point(class_scope:thallo.ListResponse)
-    private static final thallo.ThalloExternalConsumable.ListResponse DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:thallo.ExternalConsumableListResponse)
+    private static final thallo.ThalloExternalConsumable.ExternalConsumableListResponse DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new thallo.ThalloExternalConsumable.ListResponse();
+      DEFAULT_INSTANCE = new thallo.ThalloExternalConsumable.ExternalConsumableListResponse();
     }
 
-    public static thallo.ThalloExternalConsumable.ListResponse getDefaultInstance() {
+    public static thallo.ThalloExternalConsumable.ExternalConsumableListResponse getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<ListResponse>
-        PARSER = new com.google.protobuf.AbstractParser<ListResponse>() {
+    private static final com.google.protobuf.Parser<ExternalConsumableListResponse>
+        PARSER = new com.google.protobuf.AbstractParser<ExternalConsumableListResponse>() {
       @java.lang.Override
-      public ListResponse parsePartialFrom(
+      public ExternalConsumableListResponse parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -2132,24 +2132,24 @@ public final class ThalloExternalConsumable {
       }
     };
 
-    public static com.google.protobuf.Parser<ListResponse> parser() {
+    public static com.google.protobuf.Parser<ExternalConsumableListResponse> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<ListResponse> getParserForType() {
+    public com.google.protobuf.Parser<ExternalConsumableListResponse> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public thallo.ThalloExternalConsumable.ListResponse getDefaultInstanceForType() {
+    public thallo.ThalloExternalConsumable.ExternalConsumableListResponse getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
   }
 
-  public interface DeleteRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:thallo.DeleteRequest)
+  public interface ExternalConsumableDeleteRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:thallo.ExternalConsumableDeleteRequest)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -2159,38 +2159,38 @@ public final class ThalloExternalConsumable {
     int getId();
   }
   /**
-   * Protobuf type {@code thallo.DeleteRequest}
+   * Protobuf type {@code thallo.ExternalConsumableDeleteRequest}
    */
-  public static final class DeleteRequest extends
+  public static final class ExternalConsumableDeleteRequest extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:thallo.DeleteRequest)
-      DeleteRequestOrBuilder {
+      // @@protoc_insertion_point(message_implements:thallo.ExternalConsumableDeleteRequest)
+      ExternalConsumableDeleteRequestOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use DeleteRequest.newBuilder() to construct.
-    private DeleteRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use ExternalConsumableDeleteRequest.newBuilder() to construct.
+    private ExternalConsumableDeleteRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private DeleteRequest() {
+    private ExternalConsumableDeleteRequest() {
     }
 
     @java.lang.Override
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new DeleteRequest();
+      return new ExternalConsumableDeleteRequest();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return thallo.ThalloExternalConsumable.internal_static_thallo_DeleteRequest_descriptor;
+      return thallo.ThalloExternalConsumable.internal_static_thallo_ExternalConsumableDeleteRequest_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return thallo.ThalloExternalConsumable.internal_static_thallo_DeleteRequest_fieldAccessorTable
+      return thallo.ThalloExternalConsumable.internal_static_thallo_ExternalConsumableDeleteRequest_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              thallo.ThalloExternalConsumable.DeleteRequest.class, thallo.ThalloExternalConsumable.DeleteRequest.Builder.class);
+              thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest.class, thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest.Builder.class);
     }
 
     public static final int ID_FIELD_NUMBER = 1;
@@ -2244,10 +2244,10 @@ public final class ThalloExternalConsumable {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof thallo.ThalloExternalConsumable.DeleteRequest)) {
+      if (!(obj instanceof thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest)) {
         return super.equals(obj);
       }
-      thallo.ThalloExternalConsumable.DeleteRequest other = (thallo.ThalloExternalConsumable.DeleteRequest) obj;
+      thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest other = (thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest) obj;
 
       if (getId()
           != other.getId()) return false;
@@ -2269,44 +2269,44 @@ public final class ThalloExternalConsumable {
       return hash;
     }
 
-    public static thallo.ThalloExternalConsumable.DeleteRequest parseFrom(
+    public static thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static thallo.ThalloExternalConsumable.DeleteRequest parseFrom(
+    public static thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static thallo.ThalloExternalConsumable.DeleteRequest parseFrom(
+    public static thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static thallo.ThalloExternalConsumable.DeleteRequest parseFrom(
+    public static thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static thallo.ThalloExternalConsumable.DeleteRequest parseFrom(byte[] data)
+    public static thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static thallo.ThalloExternalConsumable.DeleteRequest parseFrom(
+    public static thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static thallo.ThalloExternalConsumable.DeleteRequest parseFrom(java.io.InputStream input)
+    public static thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static thallo.ThalloExternalConsumable.DeleteRequest parseFrom(
+    public static thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -2314,26 +2314,26 @@ public final class ThalloExternalConsumable {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static thallo.ThalloExternalConsumable.DeleteRequest parseDelimitedFrom(java.io.InputStream input)
+    public static thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static thallo.ThalloExternalConsumable.DeleteRequest parseDelimitedFrom(
+    public static thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static thallo.ThalloExternalConsumable.DeleteRequest parseFrom(
+    public static thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static thallo.ThalloExternalConsumable.DeleteRequest parseFrom(
+    public static thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -2346,7 +2346,7 @@ public final class ThalloExternalConsumable {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(thallo.ThalloExternalConsumable.DeleteRequest prototype) {
+    public static Builder newBuilder(thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -2362,26 +2362,26 @@ public final class ThalloExternalConsumable {
       return builder;
     }
     /**
-     * Protobuf type {@code thallo.DeleteRequest}
+     * Protobuf type {@code thallo.ExternalConsumableDeleteRequest}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:thallo.DeleteRequest)
-        thallo.ThalloExternalConsumable.DeleteRequestOrBuilder {
+        // @@protoc_insertion_point(builder_implements:thallo.ExternalConsumableDeleteRequest)
+        thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequestOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return thallo.ThalloExternalConsumable.internal_static_thallo_DeleteRequest_descriptor;
+        return thallo.ThalloExternalConsumable.internal_static_thallo_ExternalConsumableDeleteRequest_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return thallo.ThalloExternalConsumable.internal_static_thallo_DeleteRequest_fieldAccessorTable
+        return thallo.ThalloExternalConsumable.internal_static_thallo_ExternalConsumableDeleteRequest_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                thallo.ThalloExternalConsumable.DeleteRequest.class, thallo.ThalloExternalConsumable.DeleteRequest.Builder.class);
+                thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest.class, thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest.Builder.class);
       }
 
-      // Construct using thallo.ThalloExternalConsumable.DeleteRequest.newBuilder()
+      // Construct using thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest.newBuilder()
       private Builder() {
 
       }
@@ -2402,17 +2402,17 @@ public final class ThalloExternalConsumable {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return thallo.ThalloExternalConsumable.internal_static_thallo_DeleteRequest_descriptor;
+        return thallo.ThalloExternalConsumable.internal_static_thallo_ExternalConsumableDeleteRequest_descriptor;
       }
 
       @java.lang.Override
-      public thallo.ThalloExternalConsumable.DeleteRequest getDefaultInstanceForType() {
-        return thallo.ThalloExternalConsumable.DeleteRequest.getDefaultInstance();
+      public thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest getDefaultInstanceForType() {
+        return thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest.getDefaultInstance();
       }
 
       @java.lang.Override
-      public thallo.ThalloExternalConsumable.DeleteRequest build() {
-        thallo.ThalloExternalConsumable.DeleteRequest result = buildPartial();
+      public thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest build() {
+        thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -2420,14 +2420,14 @@ public final class ThalloExternalConsumable {
       }
 
       @java.lang.Override
-      public thallo.ThalloExternalConsumable.DeleteRequest buildPartial() {
-        thallo.ThalloExternalConsumable.DeleteRequest result = new thallo.ThalloExternalConsumable.DeleteRequest(this);
+      public thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest buildPartial() {
+        thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest result = new thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(thallo.ThalloExternalConsumable.DeleteRequest result) {
+      private void buildPartial0(thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.id_ = id_;
@@ -2468,16 +2468,16 @@ public final class ThalloExternalConsumable {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof thallo.ThalloExternalConsumable.DeleteRequest) {
-          return mergeFrom((thallo.ThalloExternalConsumable.DeleteRequest)other);
+        if (other instanceof thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest) {
+          return mergeFrom((thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(thallo.ThalloExternalConsumable.DeleteRequest other) {
-        if (other == thallo.ThalloExternalConsumable.DeleteRequest.getDefaultInstance()) return this;
+      public Builder mergeFrom(thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest other) {
+        if (other == thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest.getDefaultInstance()) return this;
         if (other.getId() != 0) {
           setId(other.getId());
         }
@@ -2573,23 +2573,23 @@ public final class ThalloExternalConsumable {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:thallo.DeleteRequest)
+      // @@protoc_insertion_point(builder_scope:thallo.ExternalConsumableDeleteRequest)
     }
 
-    // @@protoc_insertion_point(class_scope:thallo.DeleteRequest)
-    private static final thallo.ThalloExternalConsumable.DeleteRequest DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:thallo.ExternalConsumableDeleteRequest)
+    private static final thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new thallo.ThalloExternalConsumable.DeleteRequest();
+      DEFAULT_INSTANCE = new thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest();
     }
 
-    public static thallo.ThalloExternalConsumable.DeleteRequest getDefaultInstance() {
+    public static thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<DeleteRequest>
-        PARSER = new com.google.protobuf.AbstractParser<DeleteRequest>() {
+    private static final com.google.protobuf.Parser<ExternalConsumableDeleteRequest>
+        PARSER = new com.google.protobuf.AbstractParser<ExternalConsumableDeleteRequest>() {
       @java.lang.Override
-      public DeleteRequest parsePartialFrom(
+      public ExternalConsumableDeleteRequest parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -2608,17 +2608,17 @@ public final class ThalloExternalConsumable {
       }
     };
 
-    public static com.google.protobuf.Parser<DeleteRequest> parser() {
+    public static com.google.protobuf.Parser<ExternalConsumableDeleteRequest> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<DeleteRequest> getParserForType() {
+    public com.google.protobuf.Parser<ExternalConsumableDeleteRequest> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public thallo.ThalloExternalConsumable.DeleteRequest getDefaultInstanceForType() {
+    public thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -2630,15 +2630,15 @@ public final class ThalloExternalConsumable {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_thallo_ExternalConsumable_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_thallo_ListResponse_descriptor;
+    internal_static_thallo_ExternalConsumableListResponse_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_thallo_ListResponse_fieldAccessorTable;
+      internal_static_thallo_ExternalConsumableListResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_thallo_DeleteRequest_descriptor;
+    internal_static_thallo_ExternalConsumableDeleteRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_thallo_DeleteRequest_fieldAccessorTable;
+      internal_static_thallo_ExternalConsumableDeleteRequest_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -2652,22 +2652,24 @@ public final class ThalloExternalConsumable {
       "allo\032\033google/protobuf/empty.proto\032\034googl" +
       "e/api/annotations.proto\"X\n\022ExternalConsu" +
       "mable\022\n\n\002id\030\001 \001(\005\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030" +
-      "\003 \001(\t\022\014\n\004type\030\004 \001(\t\022\014\n\004unit\030\005 \001(\t\"9\n\014Lis" +
-      "tResponse\022)\n\005items\030\001 \003(\0132\032.thallo.Extern" +
-      "alConsumable\"\033\n\rDeleteRequest\022\n\n\002id\030\001 \001(" +
-      "\0052\225\003\n\031ExternalConsumableService\022U\n\004List\022" +
-      "\026.google.protobuf.Empty\032\024.thallo.ListRes" +
-      "ponse\"\037\202\323\344\223\002\031\022\027/v1/external_consumable\022`" +
-      "\n\006Create\022\032.thallo.ExternalConsumable\032\026.g" +
-      "oogle.protobuf.Empty\"\"\202\323\344\223\002\034\"\027/v1/extern" +
-      "al_consumable:\001*\022`\n\006Update\022\032.thallo.Exte" +
-      "rnalConsumable\032\026.google.protobuf.Empty\"\"" +
-      "\202\323\344\223\002\034\032\027/v1/external_consumable:\001*\022]\n\006De" +
-      "lete\022\025.thallo.DeleteRequest\032\026.google.pro" +
-      "tobuf.Empty\"$\202\323\344\223\002\036*\034/v1/external_consum" +
-      "able/{id}BL\n\006thalloB\030ThalloExternalConsu" +
-      "mableZ(gitlab.yzygs.com/physician/idl/go" +
-      "/thallob\006proto3"
+      "\003 \001(\t\022\014\n\004type\030\004 \001(\t\022\014\n\004unit\030\005 \001(\t\"K\n\036Ext" +
+      "ernalConsumableListResponse\022)\n\005items\030\001 \003" +
+      "(\0132\032.thallo.ExternalConsumable\"-\n\037Extern" +
+      "alConsumableDeleteRequest\022\n\n\002id\030\001 \001(\0052\271\003" +
+      "\n\031ExternalConsumableService\022g\n\004List\022\026.go" +
+      "ogle.protobuf.Empty\032&.thallo.ExternalCon" +
+      "sumableListResponse\"\037\202\323\344\223\002\031\022\027/v1/externa" +
+      "l_consumable\022`\n\006Create\022\032.thallo.External" +
+      "Consumable\032\026.google.protobuf.Empty\"\"\202\323\344\223" +
+      "\002\034\"\027/v1/external_consumable:\001*\022`\n\006Update" +
+      "\022\032.thallo.ExternalConsumable\032\026.google.pr" +
+      "otobuf.Empty\"\"\202\323\344\223\002\034\032\027/v1/external_consu" +
+      "mable:\001*\022o\n\006Delete\022\'.thallo.ExternalCons" +
+      "umableDeleteRequest\032\026.google.protobuf.Em" +
+      "pty\"$\202\323\344\223\002\036*\034/v1/external_consumable/{id" +
+      "}BL\n\006thalloB\030ThalloExternalConsumableZ(g" +
+      "itlab.yzygs.com/physician/idl/go/thallob" +
+      "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -2681,17 +2683,17 @@ public final class ThalloExternalConsumable {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_ExternalConsumable_descriptor,
         new java.lang.String[] { "Id", "Code", "Name", "Type", "Unit", });
-    internal_static_thallo_ListResponse_descriptor =
+    internal_static_thallo_ExternalConsumableListResponse_descriptor =
       getDescriptor().getMessageTypes().get(1);
-    internal_static_thallo_ListResponse_fieldAccessorTable = new
+    internal_static_thallo_ExternalConsumableListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_thallo_ListResponse_descriptor,
+        internal_static_thallo_ExternalConsumableListResponse_descriptor,
         new java.lang.String[] { "Items", });
-    internal_static_thallo_DeleteRequest_descriptor =
+    internal_static_thallo_ExternalConsumableDeleteRequest_descriptor =
       getDescriptor().getMessageTypes().get(2);
-    internal_static_thallo_DeleteRequest_fieldAccessorTable = new
+    internal_static_thallo_ExternalConsumableDeleteRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_thallo_DeleteRequest_descriptor,
+        internal_static_thallo_ExternalConsumableDeleteRequest_descriptor,
         new java.lang.String[] { "Id", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();

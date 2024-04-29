@@ -16,28 +16,28 @@ public final class FrequencyServiceGrpc {
 
   // Static method descriptors that strictly reflect the proto.
   private static volatile io.grpc.MethodDescriptor<com.google.protobuf.Empty,
-      thallo.ThalloFrequency.ListResponse> getListMethod;
+      thallo.ThalloFrequency.FrequencyListResponse> getListMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "List",
       requestType = com.google.protobuf.Empty.class,
-      responseType = thallo.ThalloFrequency.ListResponse.class,
+      responseType = thallo.ThalloFrequency.FrequencyListResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<com.google.protobuf.Empty,
-      thallo.ThalloFrequency.ListResponse> getListMethod() {
-    io.grpc.MethodDescriptor<com.google.protobuf.Empty, thallo.ThalloFrequency.ListResponse> getListMethod;
+      thallo.ThalloFrequency.FrequencyListResponse> getListMethod() {
+    io.grpc.MethodDescriptor<com.google.protobuf.Empty, thallo.ThalloFrequency.FrequencyListResponse> getListMethod;
     if ((getListMethod = FrequencyServiceGrpc.getListMethod) == null) {
       synchronized (FrequencyServiceGrpc.class) {
         if ((getListMethod = FrequencyServiceGrpc.getListMethod) == null) {
           FrequencyServiceGrpc.getListMethod = getListMethod =
-              io.grpc.MethodDescriptor.<com.google.protobuf.Empty, thallo.ThalloFrequency.ListResponse>newBuilder()
+              io.grpc.MethodDescriptor.<com.google.protobuf.Empty, thallo.ThalloFrequency.FrequencyListResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "List"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   com.google.protobuf.Empty.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  thallo.ThalloFrequency.ListResponse.getDefaultInstance()))
+                  thallo.ThalloFrequency.FrequencyListResponse.getDefaultInstance()))
               .setSchemaDescriptor(new FrequencyServiceMethodDescriptorSupplier("List"))
               .build();
         }
@@ -108,27 +108,27 @@ public final class FrequencyServiceGrpc {
     return getUpdateMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<thallo.ThalloFrequency.DeleteRequest,
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloFrequency.FrequencyDeleteRequest,
       com.google.protobuf.Empty> getDeleteMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "Delete",
-      requestType = thallo.ThalloFrequency.DeleteRequest.class,
+      requestType = thallo.ThalloFrequency.FrequencyDeleteRequest.class,
       responseType = com.google.protobuf.Empty.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<thallo.ThalloFrequency.DeleteRequest,
+  public static io.grpc.MethodDescriptor<thallo.ThalloFrequency.FrequencyDeleteRequest,
       com.google.protobuf.Empty> getDeleteMethod() {
-    io.grpc.MethodDescriptor<thallo.ThalloFrequency.DeleteRequest, com.google.protobuf.Empty> getDeleteMethod;
+    io.grpc.MethodDescriptor<thallo.ThalloFrequency.FrequencyDeleteRequest, com.google.protobuf.Empty> getDeleteMethod;
     if ((getDeleteMethod = FrequencyServiceGrpc.getDeleteMethod) == null) {
       synchronized (FrequencyServiceGrpc.class) {
         if ((getDeleteMethod = FrequencyServiceGrpc.getDeleteMethod) == null) {
           FrequencyServiceGrpc.getDeleteMethod = getDeleteMethod =
-              io.grpc.MethodDescriptor.<thallo.ThalloFrequency.DeleteRequest, com.google.protobuf.Empty>newBuilder()
+              io.grpc.MethodDescriptor.<thallo.ThalloFrequency.FrequencyDeleteRequest, com.google.protobuf.Empty>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Delete"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  thallo.ThalloFrequency.DeleteRequest.getDefaultInstance()))
+                  thallo.ThalloFrequency.FrequencyDeleteRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   com.google.protobuf.Empty.getDefaultInstance()))
               .setSchemaDescriptor(new FrequencyServiceMethodDescriptorSupplier("Delete"))
@@ -193,7 +193,7 @@ public final class FrequencyServiceGrpc {
      * </pre>
      */
     public void list(com.google.protobuf.Empty request,
-        io.grpc.stub.StreamObserver<thallo.ThalloFrequency.ListResponse> responseObserver) {
+        io.grpc.stub.StreamObserver<thallo.ThalloFrequency.FrequencyListResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getListMethod(), responseObserver);
     }
 
@@ -222,7 +222,7 @@ public final class FrequencyServiceGrpc {
      * 删除
      * </pre>
      */
-    public void delete(thallo.ThalloFrequency.DeleteRequest request,
+    public void delete(thallo.ThalloFrequency.FrequencyDeleteRequest request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getDeleteMethod(), responseObserver);
     }
@@ -234,7 +234,7 @@ public final class FrequencyServiceGrpc {
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 com.google.protobuf.Empty,
-                thallo.ThalloFrequency.ListResponse>(
+                thallo.ThalloFrequency.FrequencyListResponse>(
                   this, METHODID_LIST)))
           .addMethod(
             getCreateMethod(),
@@ -254,7 +254,7 @@ public final class FrequencyServiceGrpc {
             getDeleteMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                thallo.ThalloFrequency.DeleteRequest,
+                thallo.ThalloFrequency.FrequencyDeleteRequest,
                 com.google.protobuf.Empty>(
                   this, METHODID_DELETE)))
           .build();
@@ -281,7 +281,7 @@ public final class FrequencyServiceGrpc {
      * </pre>
      */
     public void list(com.google.protobuf.Empty request,
-        io.grpc.stub.StreamObserver<thallo.ThalloFrequency.ListResponse> responseObserver) {
+        io.grpc.stub.StreamObserver<thallo.ThalloFrequency.FrequencyListResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getListMethod(), getCallOptions()), request, responseObserver);
     }
@@ -313,7 +313,7 @@ public final class FrequencyServiceGrpc {
      * 删除
      * </pre>
      */
-    public void delete(thallo.ThalloFrequency.DeleteRequest request,
+    public void delete(thallo.ThalloFrequency.FrequencyDeleteRequest request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getDeleteMethod(), getCallOptions()), request, responseObserver);
@@ -339,7 +339,7 @@ public final class FrequencyServiceGrpc {
      * 获取列表
      * </pre>
      */
-    public thallo.ThalloFrequency.ListResponse list(com.google.protobuf.Empty request) {
+    public thallo.ThalloFrequency.FrequencyListResponse list(com.google.protobuf.Empty request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getListMethod(), getCallOptions(), request);
     }
@@ -369,7 +369,7 @@ public final class FrequencyServiceGrpc {
      * 删除
      * </pre>
      */
-    public com.google.protobuf.Empty delete(thallo.ThalloFrequency.DeleteRequest request) {
+    public com.google.protobuf.Empty delete(thallo.ThalloFrequency.FrequencyDeleteRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getDeleteMethod(), getCallOptions(), request);
     }
@@ -394,7 +394,7 @@ public final class FrequencyServiceGrpc {
      * 获取列表
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloFrequency.ListResponse> list(
+    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloFrequency.FrequencyListResponse> list(
         com.google.protobuf.Empty request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getListMethod(), getCallOptions()), request);
@@ -428,7 +428,7 @@ public final class FrequencyServiceGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> delete(
-        thallo.ThalloFrequency.DeleteRequest request) {
+        thallo.ThalloFrequency.FrequencyDeleteRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getDeleteMethod(), getCallOptions()), request);
     }
@@ -458,7 +458,7 @@ public final class FrequencyServiceGrpc {
       switch (methodId) {
         case METHODID_LIST:
           serviceImpl.list((com.google.protobuf.Empty) request,
-              (io.grpc.stub.StreamObserver<thallo.ThalloFrequency.ListResponse>) responseObserver);
+              (io.grpc.stub.StreamObserver<thallo.ThalloFrequency.FrequencyListResponse>) responseObserver);
           break;
         case METHODID_CREATE:
           serviceImpl.create((thallo.ThalloFrequency.Frequency) request,
@@ -469,7 +469,7 @@ public final class FrequencyServiceGrpc {
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_DELETE:
-          serviceImpl.delete((thallo.ThalloFrequency.DeleteRequest) request,
+          serviceImpl.delete((thallo.ThalloFrequency.FrequencyDeleteRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         default:

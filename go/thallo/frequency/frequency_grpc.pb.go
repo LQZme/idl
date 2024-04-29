@@ -24,13 +24,13 @@ const _ = grpc.SupportPackageIsVersion7
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type FrequencyServiceClient interface {
 	// 获取列表
-	List(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*ListResponse, error)
+	List(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*FrequencyListResponse, error)
 	// 创建
 	Create(ctx context.Context, in *Frequency, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 更新
 	Update(ctx context.Context, in *Frequency, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 删除
-	Delete(ctx context.Context, in *DeleteRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	Delete(ctx context.Context, in *FrequencyDeleteRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
 type frequencyServiceClient struct {
@@ -41,8 +41,8 @@ func NewFrequencyServiceClient(cc grpc.ClientConnInterface) FrequencyServiceClie
 	return &frequencyServiceClient{cc}
 }
 
-func (c *frequencyServiceClient) List(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*ListResponse, error) {
-	out := new(ListResponse)
+func (c *frequencyServiceClient) List(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*FrequencyListResponse, error) {
+	out := new(FrequencyListResponse)
 	err := c.cc.Invoke(ctx, "/thallo.FrequencyService/List", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -68,7 +68,7 @@ func (c *frequencyServiceClient) Update(ctx context.Context, in *Frequency, opts
 	return out, nil
 }
 
-func (c *frequencyServiceClient) Delete(ctx context.Context, in *DeleteRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+func (c *frequencyServiceClient) Delete(ctx context.Context, in *FrequencyDeleteRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/thallo.FrequencyService/Delete", in, out, opts...)
 	if err != nil {
@@ -82,13 +82,13 @@ func (c *frequencyServiceClient) Delete(ctx context.Context, in *DeleteRequest, 
 // for forward compatibility
 type FrequencyServiceServer interface {
 	// 获取列表
-	List(context.Context, *emptypb.Empty) (*ListResponse, error)
+	List(context.Context, *emptypb.Empty) (*FrequencyListResponse, error)
 	// 创建
 	Create(context.Context, *Frequency) (*emptypb.Empty, error)
 	// 更新
 	Update(context.Context, *Frequency) (*emptypb.Empty, error)
 	// 删除
-	Delete(context.Context, *DeleteRequest) (*emptypb.Empty, error)
+	Delete(context.Context, *FrequencyDeleteRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedFrequencyServiceServer()
 }
 
@@ -96,7 +96,7 @@ type FrequencyServiceServer interface {
 type UnimplementedFrequencyServiceServer struct {
 }
 
-func (UnimplementedFrequencyServiceServer) List(context.Context, *emptypb.Empty) (*ListResponse, error) {
+func (UnimplementedFrequencyServiceServer) List(context.Context, *emptypb.Empty) (*FrequencyListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
 }
 func (UnimplementedFrequencyServiceServer) Create(context.Context, *Frequency) (*emptypb.Empty, error) {
@@ -105,7 +105,7 @@ func (UnimplementedFrequencyServiceServer) Create(context.Context, *Frequency) (
 func (UnimplementedFrequencyServiceServer) Update(context.Context, *Frequency) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Update not implemented")
 }
-func (UnimplementedFrequencyServiceServer) Delete(context.Context, *DeleteRequest) (*emptypb.Empty, error) {
+func (UnimplementedFrequencyServiceServer) Delete(context.Context, *FrequencyDeleteRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Delete not implemented")
 }
 func (UnimplementedFrequencyServiceServer) mustEmbedUnimplementedFrequencyServiceServer() {}
@@ -176,7 +176,7 @@ func _FrequencyService_Update_Handler(srv interface{}, ctx context.Context, dec 
 }
 
 func _FrequencyService_Delete_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(DeleteRequest)
+	in := new(FrequencyDeleteRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -188,7 +188,7 @@ func _FrequencyService_Delete_Handler(srv interface{}, ctx context.Context, dec 
 		FullMethod: "/thallo.FrequencyService/Delete",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(FrequencyServiceServer).Delete(ctx, req.(*DeleteRequest))
+		return srv.(FrequencyServiceServer).Delete(ctx, req.(*FrequencyDeleteRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
