@@ -5856,14 +5856,14 @@
 		},
 		"/v1/external_treatment_plan_allocation/batch": {
 			"put": {
-				"operationId": "ExternalTreatmentPlanAllocationService_BatchChangeStatus",
+				"operationId": "AllocationService_BatchChangeStatus",
 				"parameters": [
 					{
 						"in": "body",
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/external_treatment_planBatchChangeStatusRequest"
+							"$ref": "#/definitions/thalloBatchChangeStatusRequest"
 						}
 					}
 				],
@@ -5882,9 +5882,9 @@
 						}
 					}
 				},
-				"summary": "批量启用、停用",
+				"summary": "批量启用",
 				"tags": [
-					"ExternalTreatmentPlanAllocationService"
+					"AllocationService"
 				]
 			}
 		},
@@ -5923,14 +5923,14 @@
 		},
 		"/v1/external_treatment_plan_allocation/{id}": {
 			"put": {
-				"operationId": "ExternalTreatmentPlanAllocationService_ChangeStatus",
+				"operationId": "AllocationService_ChangeStatus",
 				"parameters": [
 					{
-						"format": "int64",
+						"format": "int32",
 						"in": "path",
 						"name": "id",
 						"required": true,
-						"type": "string"
+						"type": "integer"
 					},
 					{
 						"in": "body",
@@ -5939,9 +5939,9 @@
 						"schema": {
 							"properties": {
 								"status": {
-									"format": "int64",
+									"format": "int32",
 									"title": "状态 1启用 -1停用",
-									"type": "string"
+									"type": "integer"
 								}
 							},
 							"type": "object"
@@ -5965,7 +5965,7 @@
 				},
 				"summary": "启用、停用",
 				"tags": [
-					"ExternalTreatmentPlanAllocationService"
+					"AllocationService"
 				]
 			}
 		},
@@ -33271,6 +33271,18 @@
 			},
 			"type": "object"
 		},
+		"thalloBatchChangeStatusRequest": {
+			"properties": {
+				"id": {
+					"items": {
+						"format": "int32",
+						"type": "integer"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"thalloCustomStep": {
 			"properties": {
 				"content": {
@@ -33406,6 +33418,10 @@
 					"title": "机构code",
 					"type": "string"
 				},
+				"mechanism_name": {
+					"title": "机构名称",
+					"type": "string"
+				},
 				"moxibustion_steps": {
 					"items": {
 						"$ref": "#/definitions/thalloMoxibustionStep",
@@ -33495,6 +33511,75 @@
 				"type": {
 					"format": "int32",
 					"title": "项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义",
+					"type": "integer"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				},
+				"updater": {
+					"title": "更新人",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"thalloExternalTreatmentPlanAllocation": {
+			"properties": {
+				"attribute": {
+					"format": "int32",
+					"title": "项目属性， 1官方 2机构自定义",
+					"type": "integer"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"creator": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"duration": {
+					"format": "int32",
+					"title": "时长(分钟)",
+					"type": "integer"
+				},
+				"id": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"mechanism_name": {
+					"title": "机构名称",
+					"type": "string"
+				},
+				"pinyin": {
+					"title": "拼音全拼",
+					"type": "string"
+				},
+				"pinyin_mf": {
+					"title": "拼音声目",
+					"type": "string"
+				},
+				"plan_code": {
+					"title": "项目编码",
+					"type": "string"
+				},
+				"plan_name": {
+					"title": "项目名称",
+					"type": "string"
+				},
+				"status": {
+					"format": "int32",
+					"title": "状态 1启用 -1停用",
+					"type": "integer"
+				},
+				"type": {
+					"format": "int32",
+					"title": "项目类型",
 					"type": "integer"
 				},
 				"update_time": {
@@ -33639,6 +33724,24 @@
 					},
 					"title": "频次列表",
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"thalloListPlanAllocationResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/thalloExternalTreatmentPlanAllocation",
+						"type": "object"
+					},
+					"title": "外治服务列表",
+					"type": "array"
+				},
+				"total": {
+					"format": "int32",
+					"title": "总数",
+					"type": "integer"
 				}
 			},
 			"type": "object"

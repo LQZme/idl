@@ -5255,6 +5255,26 @@ public final class ThalloExternalTreatmentPlan {
      */
     thallo.ThalloExternalTreatmentPlan.CustomStepOrBuilder getCustomStepsOrBuilder(
         int index);
+
+    /**
+     * <pre>
+     * 机构名称
+     * </pre>
+     *
+     * <code>string mechanism_name = 37;</code>
+     * @return The mechanismName.
+     */
+    java.lang.String getMechanismName();
+    /**
+     * <pre>
+     * 机构名称
+     * </pre>
+     *
+     * <code>string mechanism_name = 37;</code>
+     * @return The bytes for mechanismName.
+     */
+    com.google.protobuf.ByteString
+        getMechanismNameBytes();
   }
   /**
    * Protobuf type {@code thallo.ExternalTreatmentPlan}
@@ -5299,6 +5319,7 @@ public final class ThalloExternalTreatmentPlan {
       lifeEnergySteps_ = java.util.Collections.emptyList();
       regulateSteps_ = java.util.Collections.emptyList();
       customSteps_ = java.util.Collections.emptyList();
+      mechanismName_ = "";
     }
 
     @java.lang.Override
@@ -6917,6 +6938,53 @@ public final class ThalloExternalTreatmentPlan {
       return customSteps_.get(index);
     }
 
+    public static final int MECHANISM_NAME_FIELD_NUMBER = 37;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismName_ = "";
+    /**
+     * <pre>
+     * 机构名称
+     * </pre>
+     *
+     * <code>string mechanism_name = 37;</code>
+     * @return The mechanismName.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismName() {
+      java.lang.Object ref = mechanismName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 机构名称
+     * </pre>
+     *
+     * <code>string mechanism_name = 37;</code>
+     * @return The bytes for mechanismName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismNameBytes() {
+      java.lang.Object ref = mechanismName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -7032,6 +7100,9 @@ public final class ThalloExternalTreatmentPlan {
       }
       for (int i = 0; i < customSteps_.size(); i++) {
         output.writeMessage(36, customSteps_.get(i));
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 37, mechanismName_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -7157,6 +7228,9 @@ public final class ThalloExternalTreatmentPlan {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(36, customSteps_.get(i));
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(37, mechanismName_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -7240,6 +7314,8 @@ public final class ThalloExternalTreatmentPlan {
           .equals(other.getRegulateStepsList())) return false;
       if (!getCustomStepsList()
           .equals(other.getCustomStepsList())) return false;
+      if (!getMechanismName()
+          .equals(other.getMechanismName())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -7337,6 +7413,8 @@ public final class ThalloExternalTreatmentPlan {
         hash = (37 * hash) + CUSTOM_STEPS_FIELD_NUMBER;
         hash = (53 * hash) + getCustomStepsList().hashCode();
       }
+      hash = (37 * hash) + MECHANISM_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismName().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -7557,6 +7635,7 @@ public final class ThalloExternalTreatmentPlan {
           customStepsBuilder_.clear();
         }
         bitField1_ = (bitField1_ & ~0x00000002);
+        mechanismName_ = "";
         return this;
       }
 
@@ -7755,6 +7834,9 @@ public final class ThalloExternalTreatmentPlan {
 
       private void buildPartial1(thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan result) {
         int from_bitField1_ = bitField1_;
+        if (((from_bitField1_ & 0x00000004) != 0)) {
+          result.mechanismName_ = mechanismName_;
+        }
       }
 
       @java.lang.Override
@@ -8152,6 +8234,11 @@ public final class ThalloExternalTreatmentPlan {
             }
           }
         }
+        if (!other.getMechanismName().isEmpty()) {
+          mechanismName_ = other.mechanismName_;
+          bitField1_ |= 0x00000004;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -8420,6 +8507,11 @@ public final class ThalloExternalTreatmentPlan {
                 }
                 break;
               } // case 290
+              case 298: {
+                mechanismName_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000004;
+                break;
+              } // case 298
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -13352,6 +13444,98 @@ public final class ThalloExternalTreatmentPlan {
           customSteps_ = null;
         }
         return customStepsBuilder_;
+      }
+
+      private java.lang.Object mechanismName_ = "";
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 37;</code>
+       * @return The mechanismName.
+       */
+      public java.lang.String getMechanismName() {
+        java.lang.Object ref = mechanismName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 37;</code>
+       * @return The bytes for mechanismName.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismNameBytes() {
+        java.lang.Object ref = mechanismName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 37;</code>
+       * @param value The mechanismName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismName_ = value;
+        bitField1_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 37;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismName() {
+        mechanismName_ = getDefaultInstance().getMechanismName();
+        bitField1_ = (bitField1_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 37;</code>
+       * @param value The bytes for mechanismName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismName_ = value;
+        bitField1_ |= 0x00000004;
+        onChanged();
+        return this;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -28463,7 +28647,7 @@ public final class ThalloExternalTreatmentPlan {
       "e\030\001 \001(\005\022\021\n\tpage_size\030\002 \001(\005\022\026\n\016mechanism_" +
       "code\030\003 \001(\t\022\021\n\tplan_code\030\004 \001(\t\"7\n\027ChangeP" +
       "lanStatusRequest\022\014\n\004code\030\001 \001(\t\022\016\n\006status" +
-      "\030\002 \001(\005\"\246\007\n\025ExternalTreatmentPlan\022\014\n\004code" +
+      "\030\002 \001(\005\"\276\007\n\025ExternalTreatmentPlan\022\014\n\004code" +
       "\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004desc\030\004 \001(\t\022\024\n\014di" +
       "sease_code\030\027 \001(\t\022\017\n\007disease\030\r \001(\t\022\"\n\032dia" +
       "lectical_classification\030\016 \001(\t\022\'\n\037dialect" +
@@ -28486,64 +28670,65 @@ public final class ThalloExternalTreatmentPlan {
       "allo.PatStep\022,\n\021life_energy_steps\030! \003(\0132" +
       "\021.thallo.FiveSStep\022)\n\016regulate_steps\030\" \003" +
       "(\0132\021.thallo.FiveSStep\022(\n\014custom_steps\030$ " +
-      "\003(\0132\022.thallo.CustomStep\"N\n\013ServiceInfo\022\014" +
-      "\n\004name\030\001 \001(\t\022\017\n\007details\030\002 \001(\t\022\020\n\010picture" +
-      "s\030\003 \001(\t\022\016\n\006remark\030\004 \001(\t\"\255\001\n\013MassageStep\022" +
-      "\017\n\007content\030\004 \001(\t\022\024\n\014key_acupoint\030\005 \001(\t\022\020" +
-      "\n\010position\030\006 \001(\t\022\022\n\ntechniques\030\007 \003(\t\022\033\n\023" +
-      "operation_direction\030\010 \001(\t\022\020\n\010duration\030\t " +
-      "\001(\005\022\020\n\010efficacy\030\n \001(\t\022\020\n\010pictures\030\013 \001(\t\"" +
-      "\201\001\n\007PotStep\022\017\n\007content\030\004 \001(\t\022\033\n\023acupoint" +
-      "_extraction\030\005 \001(\t\022\022\n\ntechniques\030\006 \003(\t\022\020\n" +
-      "\010duration\030\007 \001(\005\022\020\n\010efficacy\030\010 \001(\t\022\020\n\010pic" +
-      "tures\030\t \001(\t\"g\n\017MoxibustionStep\022\017\n\007conten" +
-      "t\030\004 \001(\t\022\014\n\004part\030\005 \001(\t\022\021\n\toperation\030\006 \001(\t" +
-      "\022\020\n\010efficacy\030\007 \001(\t\022\020\n\010pictures\030\010 \001(\t\"?\n\014" +
-      "PhysicalStep\022\014\n\004name\030\004 \001(\t\022\017\n\007content\030\005 " +
-      "\001(\t\022\020\n\010pictures\030\006 \001(\t\"\251\001\n\007PatStep\022\017\n\007con" +
-      "tent\030\004 \001(\t\022\024\n\014key_acupoint\030\005 \001(\t\022\020\n\010posi" +
-      "tion\030\006 \001(\t\022\022\n\ntechniques\030\007 \003(\t\022\033\n\023operat" +
-      "ion_direction\030\010 \001(\t\022\020\n\010duration\030\t \001(\005\022\020\n" +
-      "\010efficacy\030\n \001(\t\022\020\n\010pictures\030\013 \001(\t\"\225\001\n\tFi" +
-      "veSStep\022\017\n\007content\030\004 \001(\t\022\020\n\010position\030\006 \001" +
-      "(\t\022\022\n\ntechniques\030\007 \003(\t\022\033\n\023operation_dire" +
-      "ction\030\010 \001(\t\022\020\n\010duration\030\t \001(\005\022\020\n\010efficac" +
-      "y\030\n \001(\t\022\020\n\010pictures\030\013 \001(\t\"7\n\nCustomStep\022" +
-      "\017\n\007content\030\001 \001(\t\022\030\n\020picture_or_video\030\002 \003" +
-      "(\t\"&\n\030BatchChangeStatusRequest\022\n\n\002id\030\001 \003" +
-      "(\005\",\n\034BatchChangePlanStatusRequest\022\014\n\004co" +
-      "de\030\001 \003(\t\"\227\001\n\017ListPlanRequest\022\014\n\004page\030\001 \001" +
-      "(\005\022\021\n\tpage_size\030\002 \001(\005\022\014\n\004name\030\003 \001(\t\022\014\n\004t" +
-      "ype\030\004 \001(\005\022\016\n\006status\030\005 \001(\005\022\017\n\007creator\030\006 \001" +
-      "(\t\022\026\n\016mechanism_code\030\007 \001(\t\022\016\n\006source\030\010 \001" +
-      "(\005\"O\n\020ListPlanResponse\022\r\n\005total\030\001 \001(\005\022,\n" +
-      "\005items\030\002 \003(\0132\035.thallo.ExternalTreatmentP" +
-      "lan2\257\007\n\013PlanService\022|\n\013GetTypeList\022\026.goo" +
-      "gle.protobuf.Empty\032%.thallo.ExternalTrea" +
-      "tmentPlanTypeResp\".\202\323\344\223\002(\022&/v1/external_" +
-      "treatment_plan/fetch/type\022|\n\nGetDetails\022" +
-      "$.thallo.ExternalTreatmentPlanInfoReq\032\030." +
-      "thallo.ListPlanResponse\".\202\323\344\223\002(\022&/v1/ext" +
-      "ernal_treatment_plan/fetch/info\022y\n\tGetBy" +
-      "Code\022\034.thallo.GetPlanByCodeRequest\032\035.tha" +
-      "llo.ExternalTreatmentPlan\"/\202\323\344\223\002)\022\'/v1/e" +
-      "xternal_treatment_plan/{plan_code}\022^\n\004Li" +
-      "st\022\027.thallo.ListPlanRequest\032\030.thallo.Lis" +
-      "tPlanResponse\"#\202\323\344\223\002\035\022\033/v1/external_trea" +
-      "tment_plan\022v\n\014ChangeStatus\022\037.thallo.Chan" +
-      "gePlanStatusRequest\032\026.google.protobuf.Em" +
-      "pty\"-\202\323\344\223\002\'\032\"/v1/external_treatment_plan" +
-      "/{code}:\001*\022\177\n\021BatchChangeStatus\022$.thallo" +
-      ".BatchChangePlanStatusRequest\032\026.google.p" +
-      "rotobuf.Empty\",\202\323\344\223\002&\032!/v1/external_trea" +
-      "tment_plan/batch:\001*\022g\n\006Create\022\035.thallo.E" +
-      "xternalTreatmentPlan\032\026.google.protobuf.E" +
-      "mpty\"&\202\323\344\223\002 \"\033/v1/external_treatment_pla" +
-      "n:\001*\022g\n\006Update\022\035.thallo.ExternalTreatmen" +
-      "tPlan\032\026.google.protobuf.Empty\"&\202\323\344\223\002 \032\033/" +
-      "v1/external_treatment_plan:\001*BO\n\006thalloB" +
-      "\033ThalloExternalTreatmentPlanZ(gitlab.yzy" +
-      "gs.com/physician/idl/go/thallob\006proto3"
+      "\003(\0132\022.thallo.CustomStep\022\026\n\016mechanism_nam" +
+      "e\030% \001(\t\"N\n\013ServiceInfo\022\014\n\004name\030\001 \001(\t\022\017\n\007" +
+      "details\030\002 \001(\t\022\020\n\010pictures\030\003 \001(\t\022\016\n\006remar" +
+      "k\030\004 \001(\t\"\255\001\n\013MassageStep\022\017\n\007content\030\004 \001(\t" +
+      "\022\024\n\014key_acupoint\030\005 \001(\t\022\020\n\010position\030\006 \001(\t" +
+      "\022\022\n\ntechniques\030\007 \003(\t\022\033\n\023operation_direct" +
+      "ion\030\010 \001(\t\022\020\n\010duration\030\t \001(\005\022\020\n\010efficacy\030" +
+      "\n \001(\t\022\020\n\010pictures\030\013 \001(\t\"\201\001\n\007PotStep\022\017\n\007c" +
+      "ontent\030\004 \001(\t\022\033\n\023acupoint_extraction\030\005 \001(" +
+      "\t\022\022\n\ntechniques\030\006 \003(\t\022\020\n\010duration\030\007 \001(\005\022" +
+      "\020\n\010efficacy\030\010 \001(\t\022\020\n\010pictures\030\t \001(\t\"g\n\017M" +
+      "oxibustionStep\022\017\n\007content\030\004 \001(\t\022\014\n\004part\030" +
+      "\005 \001(\t\022\021\n\toperation\030\006 \001(\t\022\020\n\010efficacy\030\007 \001" +
+      "(\t\022\020\n\010pictures\030\010 \001(\t\"?\n\014PhysicalStep\022\014\n\004" +
+      "name\030\004 \001(\t\022\017\n\007content\030\005 \001(\t\022\020\n\010pictures\030" +
+      "\006 \001(\t\"\251\001\n\007PatStep\022\017\n\007content\030\004 \001(\t\022\024\n\014ke" +
+      "y_acupoint\030\005 \001(\t\022\020\n\010position\030\006 \001(\t\022\022\n\nte" +
+      "chniques\030\007 \003(\t\022\033\n\023operation_direction\030\010 " +
+      "\001(\t\022\020\n\010duration\030\t \001(\005\022\020\n\010efficacy\030\n \001(\t\022" +
+      "\020\n\010pictures\030\013 \001(\t\"\225\001\n\tFiveSStep\022\017\n\007conte" +
+      "nt\030\004 \001(\t\022\020\n\010position\030\006 \001(\t\022\022\n\ntechniques" +
+      "\030\007 \003(\t\022\033\n\023operation_direction\030\010 \001(\t\022\020\n\010d" +
+      "uration\030\t \001(\005\022\020\n\010efficacy\030\n \001(\t\022\020\n\010pictu" +
+      "res\030\013 \001(\t\"7\n\nCustomStep\022\017\n\007content\030\001 \001(\t" +
+      "\022\030\n\020picture_or_video\030\002 \003(\t\"&\n\030BatchChang" +
+      "eStatusRequest\022\n\n\002id\030\001 \003(\005\",\n\034BatchChang" +
+      "ePlanStatusRequest\022\014\n\004code\030\001 \003(\t\"\227\001\n\017Lis" +
+      "tPlanRequest\022\014\n\004page\030\001 \001(\005\022\021\n\tpage_size\030" +
+      "\002 \001(\005\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004 \001(\005\022\016\n\006sta" +
+      "tus\030\005 \001(\005\022\017\n\007creator\030\006 \001(\t\022\026\n\016mechanism_" +
+      "code\030\007 \001(\t\022\016\n\006source\030\010 \001(\005\"O\n\020ListPlanRe" +
+      "sponse\022\r\n\005total\030\001 \001(\005\022,\n\005items\030\002 \003(\0132\035.t" +
+      "hallo.ExternalTreatmentPlan2\257\007\n\013PlanServ" +
+      "ice\022|\n\013GetTypeList\022\026.google.protobuf.Emp" +
+      "ty\032%.thallo.ExternalTreatmentPlanTypeRes" +
+      "p\".\202\323\344\223\002(\022&/v1/external_treatment_plan/f" +
+      "etch/type\022|\n\nGetDetails\022$.thallo.Externa" +
+      "lTreatmentPlanInfoReq\032\030.thallo.ListPlanR" +
+      "esponse\".\202\323\344\223\002(\022&/v1/external_treatment_" +
+      "plan/fetch/info\022y\n\tGetByCode\022\034.thallo.Ge" +
+      "tPlanByCodeRequest\032\035.thallo.ExternalTrea" +
+      "tmentPlan\"/\202\323\344\223\002)\022\'/v1/external_treatmen" +
+      "t_plan/{plan_code}\022^\n\004List\022\027.thallo.List" +
+      "PlanRequest\032\030.thallo.ListPlanResponse\"#\202" +
+      "\323\344\223\002\035\022\033/v1/external_treatment_plan\022v\n\014Ch" +
+      "angeStatus\022\037.thallo.ChangePlanStatusRequ" +
+      "est\032\026.google.protobuf.Empty\"-\202\323\344\223\002\'\032\"/v1" +
+      "/external_treatment_plan/{code}:\001*\022\177\n\021Ba" +
+      "tchChangeStatus\022$.thallo.BatchChangePlan" +
+      "StatusRequest\032\026.google.protobuf.Empty\",\202" +
+      "\323\344\223\002&\032!/v1/external_treatment_plan/batch" +
+      ":\001*\022g\n\006Create\022\035.thallo.ExternalTreatment" +
+      "Plan\032\026.google.protobuf.Empty\"&\202\323\344\223\002 \"\033/v" +
+      "1/external_treatment_plan:\001*\022g\n\006Update\022\035" +
+      ".thallo.ExternalTreatmentPlan\032\026.google.p" +
+      "rotobuf.Empty\"&\202\323\344\223\002 \032\033/v1/external_trea" +
+      "tment_plan:\001*BO\n\006thalloB\033ThalloExternalT" +
+      "reatmentPlanZ(gitlab.yzygs.com/physician" +
+      "/idl/go/thallob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -28586,7 +28771,7 @@ public final class ThalloExternalTreatmentPlan {
     internal_static_thallo_ExternalTreatmentPlan_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_ExternalTreatmentPlan_descriptor,
-        new java.lang.String[] { "Code", "Name", "Desc", "DiseaseCode", "Disease", "DialecticalClassification", "DialecticalClassificationCode", "MainAcupoint", "MatchingAcupoint", "Physique", "Syndrome", "TotalDuration", "ClassicOriginal", "Type", "Creator", "CreateTime", "Status", "Pictures", "Remark", "MechanismCode", "Attribute", "TherapeuticMethod", "Updater", "UpdateTime", "ServiceName", "Services", "MassageSteps", "PotSteps", "MoxibustionSteps", "PhysicalSteps", "PatSteps", "LifeEnergySteps", "RegulateSteps", "CustomSteps", });
+        new java.lang.String[] { "Code", "Name", "Desc", "DiseaseCode", "Disease", "DialecticalClassification", "DialecticalClassificationCode", "MainAcupoint", "MatchingAcupoint", "Physique", "Syndrome", "TotalDuration", "ClassicOriginal", "Type", "Creator", "CreateTime", "Status", "Pictures", "Remark", "MechanismCode", "Attribute", "TherapeuticMethod", "Updater", "UpdateTime", "ServiceName", "Services", "MassageSteps", "PotSteps", "MoxibustionSteps", "PhysicalSteps", "PatSteps", "LifeEnergySteps", "RegulateSteps", "CustomSteps", "MechanismName", });
     internal_static_thallo_ServiceInfo_descriptor =
       getDescriptor().getMessageTypes().get(6);
     internal_static_thallo_ServiceInfo_fieldAccessorTable = new

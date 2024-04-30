@@ -987,6 +987,8 @@ func (m *ExternalTreatmentPlan) validate(all bool) error {
 
 	}
 
+	// no validation rules for MechanismName
+
 	if len(errors) > 0 {
 		return ExternalTreatmentPlanMultiError(errors)
 	}

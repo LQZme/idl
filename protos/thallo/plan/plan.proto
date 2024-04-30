@@ -151,6 +151,7 @@ message ExternalTreatmentPlan {
   repeated FiveSStep life_energy_steps = 33; // 生命能量5S疗法操作列表
   repeated FiveSStep regulate_steps = 34; // 九象5S特色调理操作列表
   repeated CustomStep custom_steps = 36; // 自定义操作列表
+  string mechanism_name = 37; // 机构名称
 }
 
 message ServiceInfo {
@@ -161,50 +162,80 @@ message ServiceInfo {
 }
 
 message MassageStep {
-  string content = 4; // 步骤内容
-  string key_acupoint = 5; // 重点穴位
-  string position = 6; // 体位
-  repeated string techniques = 7; // 手法
-  string operation_direction = 8; // 操作方向
-  int32 duration = 9; // 时长（分钟）
-  string efficacy = 10; // 功效
-  string pictures = 11; // 配图
+  // 步骤内容
+  string content = 4;
+  // 重点穴位
+  string key_acupoint = 5;
+  // 体位
+  string position = 6;
+  // 手法
+  repeated string techniques = 7;
+  // 操作方向
+  string operation_direction = 8;
+  // 时长（分钟）
+  int32 duration = 9;
+  // 功效
+  string efficacy = 10;
+  // 配图
+  string pictures = 11;
 }
 
 message PotStep {
-  string content = 4; // 步骤内容
-  string acupoint_extraction = 5; // 取穴
-  repeated string techniques = 6; // 手法
-  int32 duration = 7; // 时长（分钟）
-  string efficacy = 8; // 功效
-  string pictures = 9; // 配图
+  // 步骤内容
+  string content = 4;
+  // 取穴
+  string acupoint_extraction = 5;
+  // 手法
+  repeated string techniques = 6;
+  // 时长（分钟）
+  int32 duration = 7;
+  // 功效
+  string efficacy = 8;
+  // 配图
+  string pictures = 9;
 }
 
 // 智能红外光灸步骤表
 message MoxibustionStep {
-  string content = 4; // 步骤内容
-  string part = 5; // 部位
-  string operation = 6; // 操作
-  string efficacy = 7; // 功效
-  string pictures = 8; // 配图
+  // 步骤内容
+  string content = 4;
+  // 部位
+  string part = 5;
+  // 操作
+  string operation = 6;
+  // 功效
+  string efficacy = 7;
+  // 配图
+  string pictures = 8;
 }
 
 // 九象特色体质调理步骤表
 message PhysicalStep {
-  string name = 4; // 步骤名称
-  string content = 5; // 步骤内容
-  string pictures = 6; // 配图
+  // 步骤名称
+  string name = 4;
+  // 步骤内容
+  string content = 5;
+  // 配图
+  string pictures = 6;
 }
 
 message PatStep {
-  string content = 4; // 步骤内容
-  string key_acupoint = 5; // 重点穴位
-  string position = 6; // 体位
-  repeated string techniques = 7; // 手法
-  string operation_direction = 8; // 操作方向
-  int32 duration = 9; // 时长（分钟）
-  string efficacy = 10; // 功效
-  string pictures = 11; // 配图
+  // 步骤内容
+  string content = 4;
+  // 重点穴位
+  string key_acupoint = 5;
+  // 体位
+  string position = 6;
+  // 手法
+  repeated string techniques = 7;
+  // 操作方向
+  string operation_direction = 8;
+  // 时长（分钟）
+  int32 duration = 9;
+  // 功效
+  string efficacy = 10;
+  // 配图
+  string pictures = 11;
 }
 
 // 生命能量5s疗法和九象5S特色调理
