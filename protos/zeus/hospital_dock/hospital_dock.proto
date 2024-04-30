@@ -50,7 +50,7 @@ message Prescription {
   uint32 doseCount = 9;//总剂数
   uint32 dosePerDay = 10; // 每天几剂
   uint32 timesPerDose = 11; // 1 剂分几次服用
-  repeated herbInfoList list = 12; // 医嘱提醒
+  repeated herbInfoList herbInfoList = 12; // 医嘱提醒
   string advice = 13; // 开方时间 格式:yyyy-MM-dd HH:mm:ss
   string createTime = 14; // 审方人姓名
   string auditUser = 15; // 审方时间 格式:yyyy-MM-dd HH:mm:ss
