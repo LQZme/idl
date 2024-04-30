@@ -8,6 +8,7 @@ option java_outer_classname = "ThalloMedicalAdvice";
 
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
+import "thallo/plan/plan.proto";
 
 service MedicalAdviceService{
   // 保存外治方案
