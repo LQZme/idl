@@ -1,0 +1,304 @@
+syntax = "proto3";
+package thallo;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/thallo";
+option java_package = "thallo";
+option java_outer_classname = "ThalloOrderService";
+
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+import "thallo/plan/plan.proto";
+
+service OrderService{
+  // 创建外治订单
+  rpc Create(OrderCreateRequest) returns(ExternalTreatmentOrder) {
+    option (google.api.http) = {
+      post: "/v1/external_treatment_execution_plan"
+      body: "*"
+    };
+  };
+  // 获取详情
+  rpc Get(OrderGetRequest) returns(OrderDetail) {
+    option (google.api.http) = {
+      get: "/v1/external_treatment_execution_plan/{id}"
+    };
+  };
+  // 获取列表
+  rpc List(OrderListRequest) returns(OrderListResponse) {
+    option (google.api.http) = {
+      get: "/v1/external_treatment_execution_plan"
+    };
+  };
+  // 获取各项目执行情况列表
+  rpc ListExecRecord(ListExecRecordRequest) returns (ListExecRecordResponse) {
+    option (google.api.http) = {
+      get: "/v1/external_treatment_execution_plan/record"
+    };
+  };
+  // 获取该机构所有已开始的执行列表
+  rpc ListAllExecRecord(ListAllRecordRequest) returns (ListExecRecordResponse) {
+    option (google.api.http) = {
+      get: "/v1/external_treatment_execution_plan/all_record"
+    };
+  };
+  // 执行某项目
+  rpc Exec(ExecRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/v1/external_treatment_execution_plan/record/{id}"
+      body: "*"
+    };
+  };
+  // 获取打印时项目执行情况
+  rpc PrintSituation(PrintSituationRequest) returns(PrintSituationResponse) {
+    option (google.api.http) = {
+      get: "/v1/external_treatment_execution_plan/record/{id}"
+    };
+  };
+  // 获取执行详情
+  rpc GetExecRecord(GetExecRecordRequest) returns(GetExecRecordResponse) {
+    option (google.api.http) = {
+      get: "/v1/external_treatment_execution_plan/record/detail/{id}"
+    };
+  };
+  // 作废
+  rpc Invalid(InvalidRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/v1/external_treatment_execution_plan/record/invalid"
+      body: "*"
+    };
+  };
+}
+
+// 外治订单表
+message ExternalTreatmentOrder {
+  int32 id = 1;
+  // 订单编号（his接入）
+  string order_no = 2;
+  // 姓名
+  string name = 3;
+  // 1男 2女
+  int32 gender = 4;
+  // 年龄
+  int32 age = 5;
+  // 手机号
+  string phone = 6;
+  // 诊断（取自问诊病历的中医诊断）
+  string diagnosis = 7;
+  // 创建时间
+  string create_time = 8;
+  // 状态 1正常 2已完成 3全作废
+  int32 status = 9;
+  // 开方医生
+  string doctor = 10;
+  // 医嘱开立时间
+  string medical_advice_time = 11;
+  // 备注（取自问诊病历外治医嘱）
+  string remark = 12;
+  // 机构code
+  string mechanism_code = 13;
+}
+
+// 外治订单项目执行记录表
+message ExternalTreatmentOrderExecRecord {
+  int32 id = 1;
+  // 订单id
+  int32 order_id = 10;
+  // 方案编码
+  string plan_code = 11;
+  // 方案名称
+  string plan_name = 2;
+  // 治疗室
+  string treatment_room = 3;
+  // 医生（开方医生）
+  string doctor = 4;
+  // 理疗师
+  string physiotherapist = 5;
+  // 时长(分钟)
+  int32 duration = 6;
+  // 状态 1未开始 2待执行 3执行中 4已完成 5已撤回
+  int32 status = 8;
+  // 创建时间
+  string create_time = 9;
+  // 执行时间
+  string exec_time = 15;
+  // 服务开始时间
+  string start_time = 12;
+  // 服务结束时间
+  string end_time = 13;
+  // 操作步骤详情
+  string step = 14;
+  // 机构code
+  string mechanism_code = 16;
+  // 患者姓名
+  string patient_name = 17;
+  // 作废状态 1未作废 2已作废 3不可作废
+  int32 invalid_status = 18;
+}
+
+message OrderCreateRequest {
+  // 患者id 患者表中的patient_id字段
+  string patient_id = 1;
+  // 门诊流水号
+  string outpatient_no = 2;
+  // 该订单下的项目列表
+  repeated int32 implement_ids = 3;
+  // 订单编号（his）
+  string order_no = 4;
+  // 机构code
+  string mechanism_code = 5;
+  // 患者名称
+  string patient_name = 6;
+  // 手机号
+  string phone = 7;
+  // 中医诊断
+  string diagnosis = 8;
+  // 开方医生
+  string doctor = 9;
+  // 诊断时间
+  string diagnosis_time = 10;
+  // 医嘱事项
+  string remark = 11;
+  // 性别 1男 2女
+  int32 gender = 12;
+  // 年龄
+  int32 age = 13;
+}
+
+message OrderGetRequest {
+  int32 id = 1;
+}
+
+message OrderDetail {
+  // 基本信息
+  ExternalTreatmentOrder basic = 1;
+  // 该订单下的项目详情
+  repeated ExternalTreatmentOrderProjectDetail projects = 2;
+}
+
+message ExternalTreatmentOrderProjectDetail {
+  // 方案编码
+  string plan_code = 1;
+  // 方案名称
+  string plan_name = 2;
+  // 总次数
+  int32 total_times = 3;
+  // 剩余次数
+  int32 surplus_times = 4;
+}
+
+message OrderListRequest {
+  int32 page = 1;
+  int32 page_size = 2;
+  // 订单编号
+  string order_no = 3;
+  // 姓名
+  string name = 5;
+  // 手机号
+  string phone = 6;
+  // 开始时间（下单时间）
+  string start_time = 7;
+  // 结束时间（下单时间）
+  string end_time = 8;
+  // 机构code
+  string mechanism_code = 9;
+}
+
+message OrderListResponse {
+  // 总数
+  int32 total = 1;
+  // 外治订单详情列表
+  repeated OrderDetail items = 2;
+}
+
+message ListExecRecordRequest {
+  int32 id = 1; // 订单id
+  int32 status = 2; // 执行状态，1未开始 2待执行 3执行中 4已完成 5已撤回
+  string mechanism_code = 3; // 机构code
+  string patient_name = 4; // 患者姓名
+  string plan_name = 5; // 项目名称
+  string physiotherapist = 6; // 理疗师
+  int32 source = 7; // 来源 1订单管理 2外治屏
+  int32 page = 8;
+  int32 page_size = 9;
+  int32 position = 10; // 外治订单详情列表位置，1执行列表 2历史列表
+}
+
+message ListAllRecordRequest {
+  int32 status = 1; // 执行状态，1未开始 2待执行 3执行中 4已完成 5已撤回
+  string mechanism_code = 2; // 机构code
+  string patient_name =3; // 患者姓名
+  string plan_name = 4; // 项目名称
+  int32 mine = 5; // 是否仅看我的，1是 2否
+  int32 page = 6;
+  int32 page_size = 7;
+}
+
+message ListExecRecordResponse {
+  repeated ExternalTreatmentOrderExecRecord records = 1; // 执行记录列表
+  int32 total = 2; // 总数
+}
+
+message ExecRequest {
+  int32 id = 1; // 外治订单项目执行记录id
+  int32 operation = 2; // 操作选项， 1执行 -1取消 -2撤回 3开始 4结束
+  string physiotherapist = 3; // 理疗师
+  string treatment_room = 4; // 治疗室
+}
+
+message PrintSituationRequest {
+  int32 id = 1; // 外治订单项目执行记录id
+}
+
+message PrintSituationResponse {
+  repeated ExternalTreatmentOrderProjectDetail projects = 1; // 各项目剩余次数详情
+}
+
+message GetExecRecordRequest {
+  int32 id = 1; // 执行记录id
+}
+
+message GetExecRecordResponse {
+  int32 id = 1;
+  int32 order_id = 10; // 订单id
+  string plan_code = 11; // 项目编码
+  string plan_name = 2; // 项目名称
+  string treatment_room = 3; // 治疗室
+  string doctor = 4; // 医生（开方医生）
+  string physiotherapist = 5; // 理疗师
+  int32 duration = 6; // 时长(分钟)
+  int32 status = 8; // 状态 1未开始 2待执行 3执行中 4已完成 5已撤回
+  string create_time = 9; // 创建时间
+  string exec_time = 15; // 执行时间
+  string start_time = 12; // 服务开始时间
+  string end_time = 13; // 服务结束时间
+  string mechanism_code = 16; // 机构code
+  string patient_name = 17; // 患者姓名
+  repeated Acupoint acupoints = 39; // 穴位对照信息
+  int32 gender = 40; // 1男 2女
+  int32 age = 41; // 年龄
+  string phone = 42; // 手机号
+  thallo.ExternalTreatmentPlan plan_info = 18; // 方案详情
+}
+
+message Acupoint {
+  string acupoint_code = 1;
+  string acupoint_name = 2;
+}
+
+// 订单补偿表
+message OrderCompensation {
+  int32 id = 1;
+  string patient_id = 2; // 患者id 患者表中的patient_id字段
+  string outpatient_no = 3; // 门诊流水号
+  string implement_ids = 4; // 该订单下的项目列表
+  string order_no = 5; // 订单编号（his）
+  int32 status = 6; // 状态, 1开始 2成功 3失败
+  string result = 7; // 补偿结果
+  string create_time = 8; // 创建时间
+  string update_time = 9; // 更新时间
+}
+
+message InvalidRequest {
+  repeated int32 ids = 1; // 待作废的执行记录id列表
+}
+
