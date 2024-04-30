@@ -1,0 +1,64 @@
+syntax = "proto3";
+package thallo;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/thallo";
+option java_package = "thallo";
+option java_outer_classname = "ThalloOpenApi";
+
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+import "thallo/plan/plan.proto";
+import "thallo/medicaldavice/MedicalAdviceService.proto";
+import "thallo/order/OrderService.proto";
+
+service OpenApiService{
+  //获取全部外治类型
+  rpc ExternalTreatmentPlanTypeGet(google.protobuf.Empty) returns(thallo.ExternalTreatmentPlanTypeResp){
+    option (google.api.http) = {
+      get: "/openapi/v1/external_treatment_plan/type"
+    };
+  }
+  //获取机构支持的外治方案列表
+  rpc ExternalTreatmentPlanMechanism(thallo.SearchPlanRequest) returns (thallo.SearchPlanResponse) {
+    option (google.api.http) = {
+      get: "/openapi/v1/external_treatment_plan/mechanism"
+    };
+  };
+  // 搜索外治方案
+  rpc ExternalTreatmentPlanList(thallo.ListPlanRequest) returns(thallo.ListPlanResponse) {
+    option (google.api.http) = {
+      get: "/openapi/v1/external_treatment_plan/list"
+    };
+  };
+  //获取机构支持的外治详情
+  rpc ExternalTreatmentPlanInfo(thallo.ExternalTreatmentPlanInfoReq) returns(thallo.ListPlanResponse) {
+    option (google.api.http) = {
+      get: "/openapi/v1/external_treatment_plan/info"
+    };
+  };
+  //创建外治方案
+  rpc ExternalTreatmentPlanCreate(thallo.ExternalTreatmentPlan) returns(thallo.ExternalTreatmentPlan) {
+    option (google.api.http) = {
+      post: "/openapi/v1/external_treatment_plan"
+      body: "*"
+    };
+  };
+  //停用外治方案
+  rpc ExternalTreatmentPlanCancel(ExternalTreatmentPlanCancelReq) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/openapi/v1/external_treatment_plan/cancel/{code}"
+    };
+  }
+  // 创建外治订单
+  rpc ExternalTreatmentExecPlanCreate(thallo.OrderCreateRequest) returns(thallo.ExternalTreatmentOrder) {
+    option (google.api.http) = {
+      post: "/openapi/v1/external_treatment_execution_plan"
+      body: "*"
+    };
+  };
+}
+
+message ExternalTreatmentPlanCancelReq{
+  //方案编码
+  string code = 1;
+}
