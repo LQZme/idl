@@ -19810,10 +19810,37 @@ public final class TongueAlgorithmClass {
      * @return The score.
      */
     long getScore();
+
+    /**
+     * <pre>
+     * 脉诊结果
+     * </pre>
+     *
+     * <code>.tongue_algorithm.PulseResult pulse_result = 8;</code>
+     * @return Whether the pulseResult field is set.
+     */
+    boolean hasPulseResult();
+    /**
+     * <pre>
+     * 脉诊结果
+     * </pre>
+     *
+     * <code>.tongue_algorithm.PulseResult pulse_result = 8;</code>
+     * @return The pulseResult.
+     */
+    tongue_algorithm.TongueAlgorithmClass.PulseResult getPulseResult();
+    /**
+     * <pre>
+     * 脉诊结果
+     * </pre>
+     *
+     * <code>.tongue_algorithm.PulseResult pulse_result = 8;</code>
+     */
+    tongue_algorithm.TongueAlgorithmClass.PulseResultOrBuilder getPulseResultOrBuilder();
   }
   /**
    * <pre>
-   *舌面算法data
+   *舌脉算法data
    * </pre>
    *
    * Protobuf type {@code tongue_algorithm.Data}
@@ -20171,6 +20198,44 @@ public final class TongueAlgorithmClass {
       return score_;
     }
 
+    public static final int PULSE_RESULT_FIELD_NUMBER = 8;
+    private tongue_algorithm.TongueAlgorithmClass.PulseResult pulseResult_;
+    /**
+     * <pre>
+     * 脉诊结果
+     * </pre>
+     *
+     * <code>.tongue_algorithm.PulseResult pulse_result = 8;</code>
+     * @return Whether the pulseResult field is set.
+     */
+    @java.lang.Override
+    public boolean hasPulseResult() {
+      return pulseResult_ != null;
+    }
+    /**
+     * <pre>
+     * 脉诊结果
+     * </pre>
+     *
+     * <code>.tongue_algorithm.PulseResult pulse_result = 8;</code>
+     * @return The pulseResult.
+     */
+    @java.lang.Override
+    public tongue_algorithm.TongueAlgorithmClass.PulseResult getPulseResult() {
+      return pulseResult_ == null ? tongue_algorithm.TongueAlgorithmClass.PulseResult.getDefaultInstance() : pulseResult_;
+    }
+    /**
+     * <pre>
+     * 脉诊结果
+     * </pre>
+     *
+     * <code>.tongue_algorithm.PulseResult pulse_result = 8;</code>
+     */
+    @java.lang.Override
+    public tongue_algorithm.TongueAlgorithmClass.PulseResultOrBuilder getPulseResultOrBuilder() {
+      return pulseResult_ == null ? tongue_algorithm.TongueAlgorithmClass.PulseResult.getDefaultInstance() : pulseResult_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -20206,6 +20271,9 @@ public final class TongueAlgorithmClass {
       if (score_ != 0L) {
         output.writeInt64(7, score_);
       }
+      if (pulseResult_ != null) {
+        output.writeMessage(8, getPulseResult());
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -20240,6 +20308,10 @@ public final class TongueAlgorithmClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(7, score_);
       }
+      if (pulseResult_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(8, getPulseResult());
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -20272,6 +20344,11 @@ public final class TongueAlgorithmClass {
           .equals(other.getRecommendList())) return false;
       if (getScore()
           != other.getScore()) return false;
+      if (hasPulseResult() != other.hasPulseResult()) return false;
+      if (hasPulseResult()) {
+        if (!getPulseResult()
+            .equals(other.getPulseResult())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -20304,6 +20381,10 @@ public final class TongueAlgorithmClass {
       hash = (37 * hash) + SCORE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getScore());
+      if (hasPulseResult()) {
+        hash = (37 * hash) + PULSE_RESULT_FIELD_NUMBER;
+        hash = (53 * hash) + getPulseResult().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -20403,7 +20484,7 @@ public final class TongueAlgorithmClass {
     }
     /**
      * <pre>
-     *舌面算法data
+     *舌脉算法data
      * </pre>
      *
      * Protobuf type {@code tongue_algorithm.Data}
@@ -20462,6 +20543,11 @@ public final class TongueAlgorithmClass {
         }
         bitField0_ = (bitField0_ & ~0x00000020);
         score_ = 0L;
+        pulseResult_ = null;
+        if (pulseResultBuilder_ != null) {
+          pulseResultBuilder_.dispose();
+          pulseResultBuilder_ = null;
+        }
         return this;
       }
 
@@ -20533,6 +20619,11 @@ public final class TongueAlgorithmClass {
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
           result.score_ = score_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.pulseResult_ = pulseResultBuilder_ == null
+              ? pulseResult_
+              : pulseResultBuilder_.build();
         }
       }
 
@@ -20653,6 +20744,9 @@ public final class TongueAlgorithmClass {
         if (other.getScore() != 0L) {
           setScore(other.getScore());
         }
+        if (other.hasPulseResult()) {
+          mergePulseResult(other.getPulseResult());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -20732,6 +20826,13 @@ public final class TongueAlgorithmClass {
                 bitField0_ |= 0x00000040;
                 break;
               } // case 56
+              case 66: {
+                input.readMessage(
+                    getPulseResultFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 66
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -21847,6 +21948,161 @@ public final class TongueAlgorithmClass {
         onChanged();
         return this;
       }
+
+      private tongue_algorithm.TongueAlgorithmClass.PulseResult pulseResult_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          tongue_algorithm.TongueAlgorithmClass.PulseResult, tongue_algorithm.TongueAlgorithmClass.PulseResult.Builder, tongue_algorithm.TongueAlgorithmClass.PulseResultOrBuilder> pulseResultBuilder_;
+      /**
+       * <pre>
+       * 脉诊结果
+       * </pre>
+       *
+       * <code>.tongue_algorithm.PulseResult pulse_result = 8;</code>
+       * @return Whether the pulseResult field is set.
+       */
+      public boolean hasPulseResult() {
+        return ((bitField0_ & 0x00000080) != 0);
+      }
+      /**
+       * <pre>
+       * 脉诊结果
+       * </pre>
+       *
+       * <code>.tongue_algorithm.PulseResult pulse_result = 8;</code>
+       * @return The pulseResult.
+       */
+      public tongue_algorithm.TongueAlgorithmClass.PulseResult getPulseResult() {
+        if (pulseResultBuilder_ == null) {
+          return pulseResult_ == null ? tongue_algorithm.TongueAlgorithmClass.PulseResult.getDefaultInstance() : pulseResult_;
+        } else {
+          return pulseResultBuilder_.getMessage();
+        }
+      }
+      /**
+       * <pre>
+       * 脉诊结果
+       * </pre>
+       *
+       * <code>.tongue_algorithm.PulseResult pulse_result = 8;</code>
+       */
+      public Builder setPulseResult(tongue_algorithm.TongueAlgorithmClass.PulseResult value) {
+        if (pulseResultBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          pulseResult_ = value;
+        } else {
+          pulseResultBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 脉诊结果
+       * </pre>
+       *
+       * <code>.tongue_algorithm.PulseResult pulse_result = 8;</code>
+       */
+      public Builder setPulseResult(
+          tongue_algorithm.TongueAlgorithmClass.PulseResult.Builder builderForValue) {
+        if (pulseResultBuilder_ == null) {
+          pulseResult_ = builderForValue.build();
+        } else {
+          pulseResultBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 脉诊结果
+       * </pre>
+       *
+       * <code>.tongue_algorithm.PulseResult pulse_result = 8;</code>
+       */
+      public Builder mergePulseResult(tongue_algorithm.TongueAlgorithmClass.PulseResult value) {
+        if (pulseResultBuilder_ == null) {
+          if (((bitField0_ & 0x00000080) != 0) &&
+            pulseResult_ != null &&
+            pulseResult_ != tongue_algorithm.TongueAlgorithmClass.PulseResult.getDefaultInstance()) {
+            getPulseResultBuilder().mergeFrom(value);
+          } else {
+            pulseResult_ = value;
+          }
+        } else {
+          pulseResultBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 脉诊结果
+       * </pre>
+       *
+       * <code>.tongue_algorithm.PulseResult pulse_result = 8;</code>
+       */
+      public Builder clearPulseResult() {
+        bitField0_ = (bitField0_ & ~0x00000080);
+        pulseResult_ = null;
+        if (pulseResultBuilder_ != null) {
+          pulseResultBuilder_.dispose();
+          pulseResultBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 脉诊结果
+       * </pre>
+       *
+       * <code>.tongue_algorithm.PulseResult pulse_result = 8;</code>
+       */
+      public tongue_algorithm.TongueAlgorithmClass.PulseResult.Builder getPulseResultBuilder() {
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return getPulseResultFieldBuilder().getBuilder();
+      }
+      /**
+       * <pre>
+       * 脉诊结果
+       * </pre>
+       *
+       * <code>.tongue_algorithm.PulseResult pulse_result = 8;</code>
+       */
+      public tongue_algorithm.TongueAlgorithmClass.PulseResultOrBuilder getPulseResultOrBuilder() {
+        if (pulseResultBuilder_ != null) {
+          return pulseResultBuilder_.getMessageOrBuilder();
+        } else {
+          return pulseResult_ == null ?
+              tongue_algorithm.TongueAlgorithmClass.PulseResult.getDefaultInstance() : pulseResult_;
+        }
+      }
+      /**
+       * <pre>
+       * 脉诊结果
+       * </pre>
+       *
+       * <code>.tongue_algorithm.PulseResult pulse_result = 8;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          tongue_algorithm.TongueAlgorithmClass.PulseResult, tongue_algorithm.TongueAlgorithmClass.PulseResult.Builder, tongue_algorithm.TongueAlgorithmClass.PulseResultOrBuilder> 
+          getPulseResultFieldBuilder() {
+        if (pulseResultBuilder_ == null) {
+          pulseResultBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              tongue_algorithm.TongueAlgorithmClass.PulseResult, tongue_algorithm.TongueAlgorithmClass.PulseResult.Builder, tongue_algorithm.TongueAlgorithmClass.PulseResultOrBuilder>(
+                  getPulseResult(),
+                  getParentForChildren(),
+                  isClean());
+          pulseResult_ = null;
+        }
+        return pulseResultBuilder_;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -21906,6 +22162,2342 @@ public final class TongueAlgorithmClass {
 
     @java.lang.Override
     public tongue_algorithm.TongueAlgorithmClass.Data getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface PulseResultOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:tongue_algorithm.PulseResult)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 左脉象特征
+     * </pre>
+     *
+     * <code>repeated .tongue_algorithm.PulseFeature left_pulse_feature = 1;</code>
+     */
+    java.util.List<tongue_algorithm.TongueAlgorithmClass.PulseFeature> 
+        getLeftPulseFeatureList();
+    /**
+     * <pre>
+     * 左脉象特征
+     * </pre>
+     *
+     * <code>repeated .tongue_algorithm.PulseFeature left_pulse_feature = 1;</code>
+     */
+    tongue_algorithm.TongueAlgorithmClass.PulseFeature getLeftPulseFeature(int index);
+    /**
+     * <pre>
+     * 左脉象特征
+     * </pre>
+     *
+     * <code>repeated .tongue_algorithm.PulseFeature left_pulse_feature = 1;</code>
+     */
+    int getLeftPulseFeatureCount();
+    /**
+     * <pre>
+     * 左脉象特征
+     * </pre>
+     *
+     * <code>repeated .tongue_algorithm.PulseFeature left_pulse_feature = 1;</code>
+     */
+    java.util.List<? extends tongue_algorithm.TongueAlgorithmClass.PulseFeatureOrBuilder> 
+        getLeftPulseFeatureOrBuilderList();
+    /**
+     * <pre>
+     * 左脉象特征
+     * </pre>
+     *
+     * <code>repeated .tongue_algorithm.PulseFeature left_pulse_feature = 1;</code>
+     */
+    tongue_algorithm.TongueAlgorithmClass.PulseFeatureOrBuilder getLeftPulseFeatureOrBuilder(
+        int index);
+
+    /**
+     * <pre>
+     * 右脉象特征
+     * </pre>
+     *
+     * <code>repeated .tongue_algorithm.PulseFeature right_pulse_feature = 2;</code>
+     */
+    java.util.List<tongue_algorithm.TongueAlgorithmClass.PulseFeature> 
+        getRightPulseFeatureList();
+    /**
+     * <pre>
+     * 右脉象特征
+     * </pre>
+     *
+     * <code>repeated .tongue_algorithm.PulseFeature right_pulse_feature = 2;</code>
+     */
+    tongue_algorithm.TongueAlgorithmClass.PulseFeature getRightPulseFeature(int index);
+    /**
+     * <pre>
+     * 右脉象特征
+     * </pre>
+     *
+     * <code>repeated .tongue_algorithm.PulseFeature right_pulse_feature = 2;</code>
+     */
+    int getRightPulseFeatureCount();
+    /**
+     * <pre>
+     * 右脉象特征
+     * </pre>
+     *
+     * <code>repeated .tongue_algorithm.PulseFeature right_pulse_feature = 2;</code>
+     */
+    java.util.List<? extends tongue_algorithm.TongueAlgorithmClass.PulseFeatureOrBuilder> 
+        getRightPulseFeatureOrBuilderList();
+    /**
+     * <pre>
+     * 右脉象特征
+     * </pre>
+     *
+     * <code>repeated .tongue_algorithm.PulseFeature right_pulse_feature = 2;</code>
+     */
+    tongue_algorithm.TongueAlgorithmClass.PulseFeatureOrBuilder getRightPulseFeatureOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code tongue_algorithm.PulseResult}
+   */
+  public static final class PulseResult extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:tongue_algorithm.PulseResult)
+      PulseResultOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use PulseResult.newBuilder() to construct.
+    private PulseResult(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private PulseResult() {
+      leftPulseFeature_ = java.util.Collections.emptyList();
+      rightPulseFeature_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new PulseResult();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return tongue_algorithm.TongueAlgorithmClass.internal_static_tongue_algorithm_PulseResult_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return tongue_algorithm.TongueAlgorithmClass.internal_static_tongue_algorithm_PulseResult_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              tongue_algorithm.TongueAlgorithmClass.PulseResult.class, tongue_algorithm.TongueAlgorithmClass.PulseResult.Builder.class);
+    }
+
+    public static final int LEFT_PULSE_FEATURE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private java.util.List<tongue_algorithm.TongueAlgorithmClass.PulseFeature> leftPulseFeature_;
+    /**
+     * <pre>
+     * 左脉象特征
+     * </pre>
+     *
+     * <code>repeated .tongue_algorithm.PulseFeature left_pulse_feature = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<tongue_algorithm.TongueAlgorithmClass.PulseFeature> getLeftPulseFeatureList() {
+      return leftPulseFeature_;
+    }
+    /**
+     * <pre>
+     * 左脉象特征
+     * </pre>
+     *
+     * <code>repeated .tongue_algorithm.PulseFeature left_pulse_feature = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends tongue_algorithm.TongueAlgorithmClass.PulseFeatureOrBuilder> 
+        getLeftPulseFeatureOrBuilderList() {
+      return leftPulseFeature_;
+    }
+    /**
+     * <pre>
+     * 左脉象特征
+     * </pre>
+     *
+     * <code>repeated .tongue_algorithm.PulseFeature left_pulse_feature = 1;</code>
+     */
+    @java.lang.Override
+    public int getLeftPulseFeatureCount() {
+      return leftPulseFeature_.size();
+    }
+    /**
+     * <pre>
+     * 左脉象特征
+     * </pre>
+     *
+     * <code>repeated .tongue_algorithm.PulseFeature left_pulse_feature = 1;</code>
+     */
+    @java.lang.Override
+    public tongue_algorithm.TongueAlgorithmClass.PulseFeature getLeftPulseFeature(int index) {
+      return leftPulseFeature_.get(index);
+    }
+    /**
+     * <pre>
+     * 左脉象特征
+     * </pre>
+     *
+     * <code>repeated .tongue_algorithm.PulseFeature left_pulse_feature = 1;</code>
+     */
+    @java.lang.Override
+    public tongue_algorithm.TongueAlgorithmClass.PulseFeatureOrBuilder getLeftPulseFeatureOrBuilder(
+        int index) {
+      return leftPulseFeature_.get(index);
+    }
+
+    public static final int RIGHT_PULSE_FEATURE_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private java.util.List<tongue_algorithm.TongueAlgorithmClass.PulseFeature> rightPulseFeature_;
+    /**
+     * <pre>
+     * 右脉象特征
+     * </pre>
+     *
+     * <code>repeated .tongue_algorithm.PulseFeature right_pulse_feature = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<tongue_algorithm.TongueAlgorithmClass.PulseFeature> getRightPulseFeatureList() {
+      return rightPulseFeature_;
+    }
+    /**
+     * <pre>
+     * 右脉象特征
+     * </pre>
+     *
+     * <code>repeated .tongue_algorithm.PulseFeature right_pulse_feature = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends tongue_algorithm.TongueAlgorithmClass.PulseFeatureOrBuilder> 
+        getRightPulseFeatureOrBuilderList() {
+      return rightPulseFeature_;
+    }
+    /**
+     * <pre>
+     * 右脉象特征
+     * </pre>
+     *
+     * <code>repeated .tongue_algorithm.PulseFeature right_pulse_feature = 2;</code>
+     */
+    @java.lang.Override
+    public int getRightPulseFeatureCount() {
+      return rightPulseFeature_.size();
+    }
+    /**
+     * <pre>
+     * 右脉象特征
+     * </pre>
+     *
+     * <code>repeated .tongue_algorithm.PulseFeature right_pulse_feature = 2;</code>
+     */
+    @java.lang.Override
+    public tongue_algorithm.TongueAlgorithmClass.PulseFeature getRightPulseFeature(int index) {
+      return rightPulseFeature_.get(index);
+    }
+    /**
+     * <pre>
+     * 右脉象特征
+     * </pre>
+     *
+     * <code>repeated .tongue_algorithm.PulseFeature right_pulse_feature = 2;</code>
+     */
+    @java.lang.Override
+    public tongue_algorithm.TongueAlgorithmClass.PulseFeatureOrBuilder getRightPulseFeatureOrBuilder(
+        int index) {
+      return rightPulseFeature_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      for (int i = 0; i < leftPulseFeature_.size(); i++) {
+        output.writeMessage(1, leftPulseFeature_.get(i));
+      }
+      for (int i = 0; i < rightPulseFeature_.size(); i++) {
+        output.writeMessage(2, rightPulseFeature_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      for (int i = 0; i < leftPulseFeature_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, leftPulseFeature_.get(i));
+      }
+      for (int i = 0; i < rightPulseFeature_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(2, rightPulseFeature_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof tongue_algorithm.TongueAlgorithmClass.PulseResult)) {
+        return super.equals(obj);
+      }
+      tongue_algorithm.TongueAlgorithmClass.PulseResult other = (tongue_algorithm.TongueAlgorithmClass.PulseResult) obj;
+
+      if (!getLeftPulseFeatureList()
+          .equals(other.getLeftPulseFeatureList())) return false;
+      if (!getRightPulseFeatureList()
+          .equals(other.getRightPulseFeatureList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (getLeftPulseFeatureCount() > 0) {
+        hash = (37 * hash) + LEFT_PULSE_FEATURE_FIELD_NUMBER;
+        hash = (53 * hash) + getLeftPulseFeatureList().hashCode();
+      }
+      if (getRightPulseFeatureCount() > 0) {
+        hash = (37 * hash) + RIGHT_PULSE_FEATURE_FIELD_NUMBER;
+        hash = (53 * hash) + getRightPulseFeatureList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static tongue_algorithm.TongueAlgorithmClass.PulseResult parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static tongue_algorithm.TongueAlgorithmClass.PulseResult parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static tongue_algorithm.TongueAlgorithmClass.PulseResult parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static tongue_algorithm.TongueAlgorithmClass.PulseResult parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static tongue_algorithm.TongueAlgorithmClass.PulseResult parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static tongue_algorithm.TongueAlgorithmClass.PulseResult parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static tongue_algorithm.TongueAlgorithmClass.PulseResult parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static tongue_algorithm.TongueAlgorithmClass.PulseResult parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static tongue_algorithm.TongueAlgorithmClass.PulseResult parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static tongue_algorithm.TongueAlgorithmClass.PulseResult parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static tongue_algorithm.TongueAlgorithmClass.PulseResult parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static tongue_algorithm.TongueAlgorithmClass.PulseResult parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(tongue_algorithm.TongueAlgorithmClass.PulseResult prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code tongue_algorithm.PulseResult}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:tongue_algorithm.PulseResult)
+        tongue_algorithm.TongueAlgorithmClass.PulseResultOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return tongue_algorithm.TongueAlgorithmClass.internal_static_tongue_algorithm_PulseResult_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return tongue_algorithm.TongueAlgorithmClass.internal_static_tongue_algorithm_PulseResult_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                tongue_algorithm.TongueAlgorithmClass.PulseResult.class, tongue_algorithm.TongueAlgorithmClass.PulseResult.Builder.class);
+      }
+
+      // Construct using tongue_algorithm.TongueAlgorithmClass.PulseResult.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        if (leftPulseFeatureBuilder_ == null) {
+          leftPulseFeature_ = java.util.Collections.emptyList();
+        } else {
+          leftPulseFeature_ = null;
+          leftPulseFeatureBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000001);
+        if (rightPulseFeatureBuilder_ == null) {
+          rightPulseFeature_ = java.util.Collections.emptyList();
+        } else {
+          rightPulseFeature_ = null;
+          rightPulseFeatureBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000002);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return tongue_algorithm.TongueAlgorithmClass.internal_static_tongue_algorithm_PulseResult_descriptor;
+      }
+
+      @java.lang.Override
+      public tongue_algorithm.TongueAlgorithmClass.PulseResult getDefaultInstanceForType() {
+        return tongue_algorithm.TongueAlgorithmClass.PulseResult.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public tongue_algorithm.TongueAlgorithmClass.PulseResult build() {
+        tongue_algorithm.TongueAlgorithmClass.PulseResult result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public tongue_algorithm.TongueAlgorithmClass.PulseResult buildPartial() {
+        tongue_algorithm.TongueAlgorithmClass.PulseResult result = new tongue_algorithm.TongueAlgorithmClass.PulseResult(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(tongue_algorithm.TongueAlgorithmClass.PulseResult result) {
+        if (leftPulseFeatureBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0)) {
+            leftPulseFeature_ = java.util.Collections.unmodifiableList(leftPulseFeature_);
+            bitField0_ = (bitField0_ & ~0x00000001);
+          }
+          result.leftPulseFeature_ = leftPulseFeature_;
+        } else {
+          result.leftPulseFeature_ = leftPulseFeatureBuilder_.build();
+        }
+        if (rightPulseFeatureBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0)) {
+            rightPulseFeature_ = java.util.Collections.unmodifiableList(rightPulseFeature_);
+            bitField0_ = (bitField0_ & ~0x00000002);
+          }
+          result.rightPulseFeature_ = rightPulseFeature_;
+        } else {
+          result.rightPulseFeature_ = rightPulseFeatureBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(tongue_algorithm.TongueAlgorithmClass.PulseResult result) {
+        int from_bitField0_ = bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof tongue_algorithm.TongueAlgorithmClass.PulseResult) {
+          return mergeFrom((tongue_algorithm.TongueAlgorithmClass.PulseResult)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(tongue_algorithm.TongueAlgorithmClass.PulseResult other) {
+        if (other == tongue_algorithm.TongueAlgorithmClass.PulseResult.getDefaultInstance()) return this;
+        if (leftPulseFeatureBuilder_ == null) {
+          if (!other.leftPulseFeature_.isEmpty()) {
+            if (leftPulseFeature_.isEmpty()) {
+              leftPulseFeature_ = other.leftPulseFeature_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+            } else {
+              ensureLeftPulseFeatureIsMutable();
+              leftPulseFeature_.addAll(other.leftPulseFeature_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.leftPulseFeature_.isEmpty()) {
+            if (leftPulseFeatureBuilder_.isEmpty()) {
+              leftPulseFeatureBuilder_.dispose();
+              leftPulseFeatureBuilder_ = null;
+              leftPulseFeature_ = other.leftPulseFeature_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              leftPulseFeatureBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getLeftPulseFeatureFieldBuilder() : null;
+            } else {
+              leftPulseFeatureBuilder_.addAllMessages(other.leftPulseFeature_);
+            }
+          }
+        }
+        if (rightPulseFeatureBuilder_ == null) {
+          if (!other.rightPulseFeature_.isEmpty()) {
+            if (rightPulseFeature_.isEmpty()) {
+              rightPulseFeature_ = other.rightPulseFeature_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+            } else {
+              ensureRightPulseFeatureIsMutable();
+              rightPulseFeature_.addAll(other.rightPulseFeature_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.rightPulseFeature_.isEmpty()) {
+            if (rightPulseFeatureBuilder_.isEmpty()) {
+              rightPulseFeatureBuilder_.dispose();
+              rightPulseFeatureBuilder_ = null;
+              rightPulseFeature_ = other.rightPulseFeature_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+              rightPulseFeatureBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getRightPulseFeatureFieldBuilder() : null;
+            } else {
+              rightPulseFeatureBuilder_.addAllMessages(other.rightPulseFeature_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                tongue_algorithm.TongueAlgorithmClass.PulseFeature m =
+                    input.readMessage(
+                        tongue_algorithm.TongueAlgorithmClass.PulseFeature.parser(),
+                        extensionRegistry);
+                if (leftPulseFeatureBuilder_ == null) {
+                  ensureLeftPulseFeatureIsMutable();
+                  leftPulseFeature_.add(m);
+                } else {
+                  leftPulseFeatureBuilder_.addMessage(m);
+                }
+                break;
+              } // case 10
+              case 18: {
+                tongue_algorithm.TongueAlgorithmClass.PulseFeature m =
+                    input.readMessage(
+                        tongue_algorithm.TongueAlgorithmClass.PulseFeature.parser(),
+                        extensionRegistry);
+                if (rightPulseFeatureBuilder_ == null) {
+                  ensureRightPulseFeatureIsMutable();
+                  rightPulseFeature_.add(m);
+                } else {
+                  rightPulseFeatureBuilder_.addMessage(m);
+                }
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.util.List<tongue_algorithm.TongueAlgorithmClass.PulseFeature> leftPulseFeature_ =
+        java.util.Collections.emptyList();
+      private void ensureLeftPulseFeatureIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          leftPulseFeature_ = new java.util.ArrayList<tongue_algorithm.TongueAlgorithmClass.PulseFeature>(leftPulseFeature_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          tongue_algorithm.TongueAlgorithmClass.PulseFeature, tongue_algorithm.TongueAlgorithmClass.PulseFeature.Builder, tongue_algorithm.TongueAlgorithmClass.PulseFeatureOrBuilder> leftPulseFeatureBuilder_;
+
+      /**
+       * <pre>
+       * 左脉象特征
+       * </pre>
+       *
+       * <code>repeated .tongue_algorithm.PulseFeature left_pulse_feature = 1;</code>
+       */
+      public java.util.List<tongue_algorithm.TongueAlgorithmClass.PulseFeature> getLeftPulseFeatureList() {
+        if (leftPulseFeatureBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(leftPulseFeature_);
+        } else {
+          return leftPulseFeatureBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       * 左脉象特征
+       * </pre>
+       *
+       * <code>repeated .tongue_algorithm.PulseFeature left_pulse_feature = 1;</code>
+       */
+      public int getLeftPulseFeatureCount() {
+        if (leftPulseFeatureBuilder_ == null) {
+          return leftPulseFeature_.size();
+        } else {
+          return leftPulseFeatureBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       * 左脉象特征
+       * </pre>
+       *
+       * <code>repeated .tongue_algorithm.PulseFeature left_pulse_feature = 1;</code>
+       */
+      public tongue_algorithm.TongueAlgorithmClass.PulseFeature getLeftPulseFeature(int index) {
+        if (leftPulseFeatureBuilder_ == null) {
+          return leftPulseFeature_.get(index);
+        } else {
+          return leftPulseFeatureBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 左脉象特征
+       * </pre>
+       *
+       * <code>repeated .tongue_algorithm.PulseFeature left_pulse_feature = 1;</code>
+       */
+      public Builder setLeftPulseFeature(
+          int index, tongue_algorithm.TongueAlgorithmClass.PulseFeature value) {
+        if (leftPulseFeatureBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureLeftPulseFeatureIsMutable();
+          leftPulseFeature_.set(index, value);
+          onChanged();
+        } else {
+          leftPulseFeatureBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 左脉象特征
+       * </pre>
+       *
+       * <code>repeated .tongue_algorithm.PulseFeature left_pulse_feature = 1;</code>
+       */
+      public Builder setLeftPulseFeature(
+          int index, tongue_algorithm.TongueAlgorithmClass.PulseFeature.Builder builderForValue) {
+        if (leftPulseFeatureBuilder_ == null) {
+          ensureLeftPulseFeatureIsMutable();
+          leftPulseFeature_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          leftPulseFeatureBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 左脉象特征
+       * </pre>
+       *
+       * <code>repeated .tongue_algorithm.PulseFeature left_pulse_feature = 1;</code>
+       */
+      public Builder addLeftPulseFeature(tongue_algorithm.TongueAlgorithmClass.PulseFeature value) {
+        if (leftPulseFeatureBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureLeftPulseFeatureIsMutable();
+          leftPulseFeature_.add(value);
+          onChanged();
+        } else {
+          leftPulseFeatureBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 左脉象特征
+       * </pre>
+       *
+       * <code>repeated .tongue_algorithm.PulseFeature left_pulse_feature = 1;</code>
+       */
+      public Builder addLeftPulseFeature(
+          int index, tongue_algorithm.TongueAlgorithmClass.PulseFeature value) {
+        if (leftPulseFeatureBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureLeftPulseFeatureIsMutable();
+          leftPulseFeature_.add(index, value);
+          onChanged();
+        } else {
+          leftPulseFeatureBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 左脉象特征
+       * </pre>
+       *
+       * <code>repeated .tongue_algorithm.PulseFeature left_pulse_feature = 1;</code>
+       */
+      public Builder addLeftPulseFeature(
+          tongue_algorithm.TongueAlgorithmClass.PulseFeature.Builder builderForValue) {
+        if (leftPulseFeatureBuilder_ == null) {
+          ensureLeftPulseFeatureIsMutable();
+          leftPulseFeature_.add(builderForValue.build());
+          onChanged();
+        } else {
+          leftPulseFeatureBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 左脉象特征
+       * </pre>
+       *
+       * <code>repeated .tongue_algorithm.PulseFeature left_pulse_feature = 1;</code>
+       */
+      public Builder addLeftPulseFeature(
+          int index, tongue_algorithm.TongueAlgorithmClass.PulseFeature.Builder builderForValue) {
+        if (leftPulseFeatureBuilder_ == null) {
+          ensureLeftPulseFeatureIsMutable();
+          leftPulseFeature_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          leftPulseFeatureBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 左脉象特征
+       * </pre>
+       *
+       * <code>repeated .tongue_algorithm.PulseFeature left_pulse_feature = 1;</code>
+       */
+      public Builder addAllLeftPulseFeature(
+          java.lang.Iterable<? extends tongue_algorithm.TongueAlgorithmClass.PulseFeature> values) {
+        if (leftPulseFeatureBuilder_ == null) {
+          ensureLeftPulseFeatureIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, leftPulseFeature_);
+          onChanged();
+        } else {
+          leftPulseFeatureBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 左脉象特征
+       * </pre>
+       *
+       * <code>repeated .tongue_algorithm.PulseFeature left_pulse_feature = 1;</code>
+       */
+      public Builder clearLeftPulseFeature() {
+        if (leftPulseFeatureBuilder_ == null) {
+          leftPulseFeature_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          leftPulseFeatureBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 左脉象特征
+       * </pre>
+       *
+       * <code>repeated .tongue_algorithm.PulseFeature left_pulse_feature = 1;</code>
+       */
+      public Builder removeLeftPulseFeature(int index) {
+        if (leftPulseFeatureBuilder_ == null) {
+          ensureLeftPulseFeatureIsMutable();
+          leftPulseFeature_.remove(index);
+          onChanged();
+        } else {
+          leftPulseFeatureBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 左脉象特征
+       * </pre>
+       *
+       * <code>repeated .tongue_algorithm.PulseFeature left_pulse_feature = 1;</code>
+       */
+      public tongue_algorithm.TongueAlgorithmClass.PulseFeature.Builder getLeftPulseFeatureBuilder(
+          int index) {
+        return getLeftPulseFeatureFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 左脉象特征
+       * </pre>
+       *
+       * <code>repeated .tongue_algorithm.PulseFeature left_pulse_feature = 1;</code>
+       */
+      public tongue_algorithm.TongueAlgorithmClass.PulseFeatureOrBuilder getLeftPulseFeatureOrBuilder(
+          int index) {
+        if (leftPulseFeatureBuilder_ == null) {
+          return leftPulseFeature_.get(index);  } else {
+          return leftPulseFeatureBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 左脉象特征
+       * </pre>
+       *
+       * <code>repeated .tongue_algorithm.PulseFeature left_pulse_feature = 1;</code>
+       */
+      public java.util.List<? extends tongue_algorithm.TongueAlgorithmClass.PulseFeatureOrBuilder> 
+           getLeftPulseFeatureOrBuilderList() {
+        if (leftPulseFeatureBuilder_ != null) {
+          return leftPulseFeatureBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(leftPulseFeature_);
+        }
+      }
+      /**
+       * <pre>
+       * 左脉象特征
+       * </pre>
+       *
+       * <code>repeated .tongue_algorithm.PulseFeature left_pulse_feature = 1;</code>
+       */
+      public tongue_algorithm.TongueAlgorithmClass.PulseFeature.Builder addLeftPulseFeatureBuilder() {
+        return getLeftPulseFeatureFieldBuilder().addBuilder(
+            tongue_algorithm.TongueAlgorithmClass.PulseFeature.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 左脉象特征
+       * </pre>
+       *
+       * <code>repeated .tongue_algorithm.PulseFeature left_pulse_feature = 1;</code>
+       */
+      public tongue_algorithm.TongueAlgorithmClass.PulseFeature.Builder addLeftPulseFeatureBuilder(
+          int index) {
+        return getLeftPulseFeatureFieldBuilder().addBuilder(
+            index, tongue_algorithm.TongueAlgorithmClass.PulseFeature.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 左脉象特征
+       * </pre>
+       *
+       * <code>repeated .tongue_algorithm.PulseFeature left_pulse_feature = 1;</code>
+       */
+      public java.util.List<tongue_algorithm.TongueAlgorithmClass.PulseFeature.Builder> 
+           getLeftPulseFeatureBuilderList() {
+        return getLeftPulseFeatureFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          tongue_algorithm.TongueAlgorithmClass.PulseFeature, tongue_algorithm.TongueAlgorithmClass.PulseFeature.Builder, tongue_algorithm.TongueAlgorithmClass.PulseFeatureOrBuilder> 
+          getLeftPulseFeatureFieldBuilder() {
+        if (leftPulseFeatureBuilder_ == null) {
+          leftPulseFeatureBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              tongue_algorithm.TongueAlgorithmClass.PulseFeature, tongue_algorithm.TongueAlgorithmClass.PulseFeature.Builder, tongue_algorithm.TongueAlgorithmClass.PulseFeatureOrBuilder>(
+                  leftPulseFeature_,
+                  ((bitField0_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          leftPulseFeature_ = null;
+        }
+        return leftPulseFeatureBuilder_;
+      }
+
+      private java.util.List<tongue_algorithm.TongueAlgorithmClass.PulseFeature> rightPulseFeature_ =
+        java.util.Collections.emptyList();
+      private void ensureRightPulseFeatureIsMutable() {
+        if (!((bitField0_ & 0x00000002) != 0)) {
+          rightPulseFeature_ = new java.util.ArrayList<tongue_algorithm.TongueAlgorithmClass.PulseFeature>(rightPulseFeature_);
+          bitField0_ |= 0x00000002;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          tongue_algorithm.TongueAlgorithmClass.PulseFeature, tongue_algorithm.TongueAlgorithmClass.PulseFeature.Builder, tongue_algorithm.TongueAlgorithmClass.PulseFeatureOrBuilder> rightPulseFeatureBuilder_;
+
+      /**
+       * <pre>
+       * 右脉象特征
+       * </pre>
+       *
+       * <code>repeated .tongue_algorithm.PulseFeature right_pulse_feature = 2;</code>
+       */
+      public java.util.List<tongue_algorithm.TongueAlgorithmClass.PulseFeature> getRightPulseFeatureList() {
+        if (rightPulseFeatureBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(rightPulseFeature_);
+        } else {
+          return rightPulseFeatureBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       * 右脉象特征
+       * </pre>
+       *
+       * <code>repeated .tongue_algorithm.PulseFeature right_pulse_feature = 2;</code>
+       */
+      public int getRightPulseFeatureCount() {
+        if (rightPulseFeatureBuilder_ == null) {
+          return rightPulseFeature_.size();
+        } else {
+          return rightPulseFeatureBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       * 右脉象特征
+       * </pre>
+       *
+       * <code>repeated .tongue_algorithm.PulseFeature right_pulse_feature = 2;</code>
+       */
+      public tongue_algorithm.TongueAlgorithmClass.PulseFeature getRightPulseFeature(int index) {
+        if (rightPulseFeatureBuilder_ == null) {
+          return rightPulseFeature_.get(index);
+        } else {
+          return rightPulseFeatureBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 右脉象特征
+       * </pre>
+       *
+       * <code>repeated .tongue_algorithm.PulseFeature right_pulse_feature = 2;</code>
+       */
+      public Builder setRightPulseFeature(
+          int index, tongue_algorithm.TongueAlgorithmClass.PulseFeature value) {
+        if (rightPulseFeatureBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureRightPulseFeatureIsMutable();
+          rightPulseFeature_.set(index, value);
+          onChanged();
+        } else {
+          rightPulseFeatureBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 右脉象特征
+       * </pre>
+       *
+       * <code>repeated .tongue_algorithm.PulseFeature right_pulse_feature = 2;</code>
+       */
+      public Builder setRightPulseFeature(
+          int index, tongue_algorithm.TongueAlgorithmClass.PulseFeature.Builder builderForValue) {
+        if (rightPulseFeatureBuilder_ == null) {
+          ensureRightPulseFeatureIsMutable();
+          rightPulseFeature_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          rightPulseFeatureBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 右脉象特征
+       * </pre>
+       *
+       * <code>repeated .tongue_algorithm.PulseFeature right_pulse_feature = 2;</code>
+       */
+      public Builder addRightPulseFeature(tongue_algorithm.TongueAlgorithmClass.PulseFeature value) {
+        if (rightPulseFeatureBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureRightPulseFeatureIsMutable();
+          rightPulseFeature_.add(value);
+          onChanged();
+        } else {
+          rightPulseFeatureBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 右脉象特征
+       * </pre>
+       *
+       * <code>repeated .tongue_algorithm.PulseFeature right_pulse_feature = 2;</code>
+       */
+      public Builder addRightPulseFeature(
+          int index, tongue_algorithm.TongueAlgorithmClass.PulseFeature value) {
+        if (rightPulseFeatureBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureRightPulseFeatureIsMutable();
+          rightPulseFeature_.add(index, value);
+          onChanged();
+        } else {
+          rightPulseFeatureBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 右脉象特征
+       * </pre>
+       *
+       * <code>repeated .tongue_algorithm.PulseFeature right_pulse_feature = 2;</code>
+       */
+      public Builder addRightPulseFeature(
+          tongue_algorithm.TongueAlgorithmClass.PulseFeature.Builder builderForValue) {
+        if (rightPulseFeatureBuilder_ == null) {
+          ensureRightPulseFeatureIsMutable();
+          rightPulseFeature_.add(builderForValue.build());
+          onChanged();
+        } else {
+          rightPulseFeatureBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 右脉象特征
+       * </pre>
+       *
+       * <code>repeated .tongue_algorithm.PulseFeature right_pulse_feature = 2;</code>
+       */
+      public Builder addRightPulseFeature(
+          int index, tongue_algorithm.TongueAlgorithmClass.PulseFeature.Builder builderForValue) {
+        if (rightPulseFeatureBuilder_ == null) {
+          ensureRightPulseFeatureIsMutable();
+          rightPulseFeature_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          rightPulseFeatureBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 右脉象特征
+       * </pre>
+       *
+       * <code>repeated .tongue_algorithm.PulseFeature right_pulse_feature = 2;</code>
+       */
+      public Builder addAllRightPulseFeature(
+          java.lang.Iterable<? extends tongue_algorithm.TongueAlgorithmClass.PulseFeature> values) {
+        if (rightPulseFeatureBuilder_ == null) {
+          ensureRightPulseFeatureIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, rightPulseFeature_);
+          onChanged();
+        } else {
+          rightPulseFeatureBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 右脉象特征
+       * </pre>
+       *
+       * <code>repeated .tongue_algorithm.PulseFeature right_pulse_feature = 2;</code>
+       */
+      public Builder clearRightPulseFeature() {
+        if (rightPulseFeatureBuilder_ == null) {
+          rightPulseFeature_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000002);
+          onChanged();
+        } else {
+          rightPulseFeatureBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 右脉象特征
+       * </pre>
+       *
+       * <code>repeated .tongue_algorithm.PulseFeature right_pulse_feature = 2;</code>
+       */
+      public Builder removeRightPulseFeature(int index) {
+        if (rightPulseFeatureBuilder_ == null) {
+          ensureRightPulseFeatureIsMutable();
+          rightPulseFeature_.remove(index);
+          onChanged();
+        } else {
+          rightPulseFeatureBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 右脉象特征
+       * </pre>
+       *
+       * <code>repeated .tongue_algorithm.PulseFeature right_pulse_feature = 2;</code>
+       */
+      public tongue_algorithm.TongueAlgorithmClass.PulseFeature.Builder getRightPulseFeatureBuilder(
+          int index) {
+        return getRightPulseFeatureFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 右脉象特征
+       * </pre>
+       *
+       * <code>repeated .tongue_algorithm.PulseFeature right_pulse_feature = 2;</code>
+       */
+      public tongue_algorithm.TongueAlgorithmClass.PulseFeatureOrBuilder getRightPulseFeatureOrBuilder(
+          int index) {
+        if (rightPulseFeatureBuilder_ == null) {
+          return rightPulseFeature_.get(index);  } else {
+          return rightPulseFeatureBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 右脉象特征
+       * </pre>
+       *
+       * <code>repeated .tongue_algorithm.PulseFeature right_pulse_feature = 2;</code>
+       */
+      public java.util.List<? extends tongue_algorithm.TongueAlgorithmClass.PulseFeatureOrBuilder> 
+           getRightPulseFeatureOrBuilderList() {
+        if (rightPulseFeatureBuilder_ != null) {
+          return rightPulseFeatureBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(rightPulseFeature_);
+        }
+      }
+      /**
+       * <pre>
+       * 右脉象特征
+       * </pre>
+       *
+       * <code>repeated .tongue_algorithm.PulseFeature right_pulse_feature = 2;</code>
+       */
+      public tongue_algorithm.TongueAlgorithmClass.PulseFeature.Builder addRightPulseFeatureBuilder() {
+        return getRightPulseFeatureFieldBuilder().addBuilder(
+            tongue_algorithm.TongueAlgorithmClass.PulseFeature.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 右脉象特征
+       * </pre>
+       *
+       * <code>repeated .tongue_algorithm.PulseFeature right_pulse_feature = 2;</code>
+       */
+      public tongue_algorithm.TongueAlgorithmClass.PulseFeature.Builder addRightPulseFeatureBuilder(
+          int index) {
+        return getRightPulseFeatureFieldBuilder().addBuilder(
+            index, tongue_algorithm.TongueAlgorithmClass.PulseFeature.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 右脉象特征
+       * </pre>
+       *
+       * <code>repeated .tongue_algorithm.PulseFeature right_pulse_feature = 2;</code>
+       */
+      public java.util.List<tongue_algorithm.TongueAlgorithmClass.PulseFeature.Builder> 
+           getRightPulseFeatureBuilderList() {
+        return getRightPulseFeatureFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          tongue_algorithm.TongueAlgorithmClass.PulseFeature, tongue_algorithm.TongueAlgorithmClass.PulseFeature.Builder, tongue_algorithm.TongueAlgorithmClass.PulseFeatureOrBuilder> 
+          getRightPulseFeatureFieldBuilder() {
+        if (rightPulseFeatureBuilder_ == null) {
+          rightPulseFeatureBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              tongue_algorithm.TongueAlgorithmClass.PulseFeature, tongue_algorithm.TongueAlgorithmClass.PulseFeature.Builder, tongue_algorithm.TongueAlgorithmClass.PulseFeatureOrBuilder>(
+                  rightPulseFeature_,
+                  ((bitField0_ & 0x00000002) != 0),
+                  getParentForChildren(),
+                  isClean());
+          rightPulseFeature_ = null;
+        }
+        return rightPulseFeatureBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:tongue_algorithm.PulseResult)
+    }
+
+    // @@protoc_insertion_point(class_scope:tongue_algorithm.PulseResult)
+    private static final tongue_algorithm.TongueAlgorithmClass.PulseResult DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new tongue_algorithm.TongueAlgorithmClass.PulseResult();
+    }
+
+    public static tongue_algorithm.TongueAlgorithmClass.PulseResult getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<PulseResult>
+        PARSER = new com.google.protobuf.AbstractParser<PulseResult>() {
+      @java.lang.Override
+      public PulseResult parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<PulseResult> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<PulseResult> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public tongue_algorithm.TongueAlgorithmClass.PulseResult getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface PulseFeatureOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:tongue_algorithm.PulseFeature)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 部位
+     * </pre>
+     *
+     * <code>string position = 1;</code>
+     * @return The position.
+     */
+    java.lang.String getPosition();
+    /**
+     * <pre>
+     * 部位
+     * </pre>
+     *
+     * <code>string position = 1;</code>
+     * @return The bytes for position.
+     */
+    com.google.protobuf.ByteString
+        getPositionBytes();
+
+    /**
+     * <pre>
+     * 脉象
+     * </pre>
+     *
+     * <code>string pulse_condition = 2;</code>
+     * @return The pulseCondition.
+     */
+    java.lang.String getPulseCondition();
+    /**
+     * <pre>
+     * 脉象
+     * </pre>
+     *
+     * <code>string pulse_condition = 2;</code>
+     * @return The bytes for pulseCondition.
+     */
+    com.google.protobuf.ByteString
+        getPulseConditionBytes();
+
+    /**
+     * <pre>
+     * 中医描述
+     * </pre>
+     *
+     * <code>string explain = 3;</code>
+     * @return The explain.
+     */
+    java.lang.String getExplain();
+    /**
+     * <pre>
+     * 中医描述
+     * </pre>
+     *
+     * <code>string explain = 3;</code>
+     * @return The bytes for explain.
+     */
+    com.google.protobuf.ByteString
+        getExplainBytes();
+  }
+  /**
+   * Protobuf type {@code tongue_algorithm.PulseFeature}
+   */
+  public static final class PulseFeature extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:tongue_algorithm.PulseFeature)
+      PulseFeatureOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use PulseFeature.newBuilder() to construct.
+    private PulseFeature(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private PulseFeature() {
+      position_ = "";
+      pulseCondition_ = "";
+      explain_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new PulseFeature();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return tongue_algorithm.TongueAlgorithmClass.internal_static_tongue_algorithm_PulseFeature_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return tongue_algorithm.TongueAlgorithmClass.internal_static_tongue_algorithm_PulseFeature_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              tongue_algorithm.TongueAlgorithmClass.PulseFeature.class, tongue_algorithm.TongueAlgorithmClass.PulseFeature.Builder.class);
+    }
+
+    public static final int POSITION_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object position_ = "";
+    /**
+     * <pre>
+     * 部位
+     * </pre>
+     *
+     * <code>string position = 1;</code>
+     * @return The position.
+     */
+    @java.lang.Override
+    public java.lang.String getPosition() {
+      java.lang.Object ref = position_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        position_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 部位
+     * </pre>
+     *
+     * <code>string position = 1;</code>
+     * @return The bytes for position.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPositionBytes() {
+      java.lang.Object ref = position_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        position_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PULSE_CONDITION_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object pulseCondition_ = "";
+    /**
+     * <pre>
+     * 脉象
+     * </pre>
+     *
+     * <code>string pulse_condition = 2;</code>
+     * @return The pulseCondition.
+     */
+    @java.lang.Override
+    public java.lang.String getPulseCondition() {
+      java.lang.Object ref = pulseCondition_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        pulseCondition_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 脉象
+     * </pre>
+     *
+     * <code>string pulse_condition = 2;</code>
+     * @return The bytes for pulseCondition.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPulseConditionBytes() {
+      java.lang.Object ref = pulseCondition_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        pulseCondition_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int EXPLAIN_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object explain_ = "";
+    /**
+     * <pre>
+     * 中医描述
+     * </pre>
+     *
+     * <code>string explain = 3;</code>
+     * @return The explain.
+     */
+    @java.lang.Override
+    public java.lang.String getExplain() {
+      java.lang.Object ref = explain_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        explain_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 中医描述
+     * </pre>
+     *
+     * <code>string explain = 3;</code>
+     * @return The bytes for explain.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getExplainBytes() {
+      java.lang.Object ref = explain_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        explain_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(position_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, position_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(pulseCondition_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, pulseCondition_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(explain_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, explain_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(position_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, position_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(pulseCondition_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, pulseCondition_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(explain_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, explain_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof tongue_algorithm.TongueAlgorithmClass.PulseFeature)) {
+        return super.equals(obj);
+      }
+      tongue_algorithm.TongueAlgorithmClass.PulseFeature other = (tongue_algorithm.TongueAlgorithmClass.PulseFeature) obj;
+
+      if (!getPosition()
+          .equals(other.getPosition())) return false;
+      if (!getPulseCondition()
+          .equals(other.getPulseCondition())) return false;
+      if (!getExplain()
+          .equals(other.getExplain())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + POSITION_FIELD_NUMBER;
+      hash = (53 * hash) + getPosition().hashCode();
+      hash = (37 * hash) + PULSE_CONDITION_FIELD_NUMBER;
+      hash = (53 * hash) + getPulseCondition().hashCode();
+      hash = (37 * hash) + EXPLAIN_FIELD_NUMBER;
+      hash = (53 * hash) + getExplain().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static tongue_algorithm.TongueAlgorithmClass.PulseFeature parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static tongue_algorithm.TongueAlgorithmClass.PulseFeature parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static tongue_algorithm.TongueAlgorithmClass.PulseFeature parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static tongue_algorithm.TongueAlgorithmClass.PulseFeature parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static tongue_algorithm.TongueAlgorithmClass.PulseFeature parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static tongue_algorithm.TongueAlgorithmClass.PulseFeature parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static tongue_algorithm.TongueAlgorithmClass.PulseFeature parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static tongue_algorithm.TongueAlgorithmClass.PulseFeature parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static tongue_algorithm.TongueAlgorithmClass.PulseFeature parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static tongue_algorithm.TongueAlgorithmClass.PulseFeature parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static tongue_algorithm.TongueAlgorithmClass.PulseFeature parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static tongue_algorithm.TongueAlgorithmClass.PulseFeature parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(tongue_algorithm.TongueAlgorithmClass.PulseFeature prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code tongue_algorithm.PulseFeature}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:tongue_algorithm.PulseFeature)
+        tongue_algorithm.TongueAlgorithmClass.PulseFeatureOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return tongue_algorithm.TongueAlgorithmClass.internal_static_tongue_algorithm_PulseFeature_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return tongue_algorithm.TongueAlgorithmClass.internal_static_tongue_algorithm_PulseFeature_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                tongue_algorithm.TongueAlgorithmClass.PulseFeature.class, tongue_algorithm.TongueAlgorithmClass.PulseFeature.Builder.class);
+      }
+
+      // Construct using tongue_algorithm.TongueAlgorithmClass.PulseFeature.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        position_ = "";
+        pulseCondition_ = "";
+        explain_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return tongue_algorithm.TongueAlgorithmClass.internal_static_tongue_algorithm_PulseFeature_descriptor;
+      }
+
+      @java.lang.Override
+      public tongue_algorithm.TongueAlgorithmClass.PulseFeature getDefaultInstanceForType() {
+        return tongue_algorithm.TongueAlgorithmClass.PulseFeature.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public tongue_algorithm.TongueAlgorithmClass.PulseFeature build() {
+        tongue_algorithm.TongueAlgorithmClass.PulseFeature result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public tongue_algorithm.TongueAlgorithmClass.PulseFeature buildPartial() {
+        tongue_algorithm.TongueAlgorithmClass.PulseFeature result = new tongue_algorithm.TongueAlgorithmClass.PulseFeature(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(tongue_algorithm.TongueAlgorithmClass.PulseFeature result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.position_ = position_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.pulseCondition_ = pulseCondition_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.explain_ = explain_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof tongue_algorithm.TongueAlgorithmClass.PulseFeature) {
+          return mergeFrom((tongue_algorithm.TongueAlgorithmClass.PulseFeature)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(tongue_algorithm.TongueAlgorithmClass.PulseFeature other) {
+        if (other == tongue_algorithm.TongueAlgorithmClass.PulseFeature.getDefaultInstance()) return this;
+        if (!other.getPosition().isEmpty()) {
+          position_ = other.position_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getPulseCondition().isEmpty()) {
+          pulseCondition_ = other.pulseCondition_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getExplain().isEmpty()) {
+          explain_ = other.explain_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                position_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                pulseCondition_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                explain_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object position_ = "";
+      /**
+       * <pre>
+       * 部位
+       * </pre>
+       *
+       * <code>string position = 1;</code>
+       * @return The position.
+       */
+      public java.lang.String getPosition() {
+        java.lang.Object ref = position_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          position_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 部位
+       * </pre>
+       *
+       * <code>string position = 1;</code>
+       * @return The bytes for position.
+       */
+      public com.google.protobuf.ByteString
+          getPositionBytes() {
+        java.lang.Object ref = position_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          position_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 部位
+       * </pre>
+       *
+       * <code>string position = 1;</code>
+       * @param value The position to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPosition(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        position_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 部位
+       * </pre>
+       *
+       * <code>string position = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPosition() {
+        position_ = getDefaultInstance().getPosition();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 部位
+       * </pre>
+       *
+       * <code>string position = 1;</code>
+       * @param value The bytes for position to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPositionBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        position_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object pulseCondition_ = "";
+      /**
+       * <pre>
+       * 脉象
+       * </pre>
+       *
+       * <code>string pulse_condition = 2;</code>
+       * @return The pulseCondition.
+       */
+      public java.lang.String getPulseCondition() {
+        java.lang.Object ref = pulseCondition_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          pulseCondition_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 脉象
+       * </pre>
+       *
+       * <code>string pulse_condition = 2;</code>
+       * @return The bytes for pulseCondition.
+       */
+      public com.google.protobuf.ByteString
+          getPulseConditionBytes() {
+        java.lang.Object ref = pulseCondition_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          pulseCondition_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 脉象
+       * </pre>
+       *
+       * <code>string pulse_condition = 2;</code>
+       * @param value The pulseCondition to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPulseCondition(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        pulseCondition_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 脉象
+       * </pre>
+       *
+       * <code>string pulse_condition = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPulseCondition() {
+        pulseCondition_ = getDefaultInstance().getPulseCondition();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 脉象
+       * </pre>
+       *
+       * <code>string pulse_condition = 2;</code>
+       * @param value The bytes for pulseCondition to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPulseConditionBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        pulseCondition_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object explain_ = "";
+      /**
+       * <pre>
+       * 中医描述
+       * </pre>
+       *
+       * <code>string explain = 3;</code>
+       * @return The explain.
+       */
+      public java.lang.String getExplain() {
+        java.lang.Object ref = explain_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          explain_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 中医描述
+       * </pre>
+       *
+       * <code>string explain = 3;</code>
+       * @return The bytes for explain.
+       */
+      public com.google.protobuf.ByteString
+          getExplainBytes() {
+        java.lang.Object ref = explain_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          explain_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 中医描述
+       * </pre>
+       *
+       * <code>string explain = 3;</code>
+       * @param value The explain to set.
+       * @return This builder for chaining.
+       */
+      public Builder setExplain(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        explain_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 中医描述
+       * </pre>
+       *
+       * <code>string explain = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearExplain() {
+        explain_ = getDefaultInstance().getExplain();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 中医描述
+       * </pre>
+       *
+       * <code>string explain = 3;</code>
+       * @param value The bytes for explain to set.
+       * @return This builder for chaining.
+       */
+      public Builder setExplainBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        explain_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:tongue_algorithm.PulseFeature)
+    }
+
+    // @@protoc_insertion_point(class_scope:tongue_algorithm.PulseFeature)
+    private static final tongue_algorithm.TongueAlgorithmClass.PulseFeature DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new tongue_algorithm.TongueAlgorithmClass.PulseFeature();
+    }
+
+    public static tongue_algorithm.TongueAlgorithmClass.PulseFeature getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<PulseFeature>
+        PARSER = new com.google.protobuf.AbstractParser<PulseFeature>() {
+      @java.lang.Override
+      public PulseFeature parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<PulseFeature> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<PulseFeature> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public tongue_algorithm.TongueAlgorithmClass.PulseFeature getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -22877,6 +25469,16 @@ public final class TongueAlgorithmClass {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_tongue_algorithm_Data_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_tongue_algorithm_PulseResult_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_tongue_algorithm_PulseResult_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_tongue_algorithm_PulseFeature_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_tongue_algorithm_PulseFeature_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_tongue_algorithm_TongueAlgorithmResponse_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -22933,18 +25535,25 @@ public final class TongueAlgorithmClass {
       "ithm.Sport\"B\n\010Syndrome\022\014\n\004code\030\001 \001(\t\022\014\n\004" +
       "name\030\002 \001(\t\022\014\n\004risk\030\003 \001(\t\022\014\n\004desc\030\004 \001(\t\"M" +
       "\n\tRecommend\022\014\n\004code\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022" +
-      "$\n\004plan\030\003 \003(\0132\026.tongue_algorithm.Plan\"\334\001" +
+      "$\n\004plan\030\003 \003(\0132\026.tongue_algorithm.Plan\"\221\002" +
       "\n\004Data\022\022\n\nrequest_id\030\001 \001(\t\022\020\n\010check_id\030\002" +
       " \001(\t\022\024\n\014algo_version\030\003 \001(\t\022*\n\007feature\030\004 " +
       "\001(\0132\031.tongue_algorithm.Feature\022-\n\tsyndro" +
       "mes\030\005 \003(\0132\032.tongue_algorithm.Syndrome\022.\n" +
       "\trecommend\030\006 \003(\0132\033.tongue_algorithm.Reco" +
-      "mmend\022\r\n\005score\030\007 \001(\003\"Z\n\027TongueAlgorithmR" +
-      "esponse\022\014\n\004code\030\001 \001(\003\022\013\n\003msg\030\002 \001(\t\022$\n\004da" +
-      "ta\030\003 \001(\0132\026.tongue_algorithm.DataBa\n\020tong" +
-      "ue_algorithmB\024TongueAlgorithmClassZ7gitl" +
-      "ab.yzygs.com/physician/idl/go/algo/tongu" +
-      "e_algorithmb\006proto3"
+      "mmend\022\r\n\005score\030\007 \001(\003\0223\n\014pulse_result\030\010 \001" +
+      "(\0132\035.tongue_algorithm.PulseResult\"\206\001\n\013Pu" +
+      "lseResult\022:\n\022left_pulse_feature\030\001 \003(\0132\036." +
+      "tongue_algorithm.PulseFeature\022;\n\023right_p" +
+      "ulse_feature\030\002 \003(\0132\036.tongue_algorithm.Pu" +
+      "lseFeature\"J\n\014PulseFeature\022\020\n\010position\030\001" +
+      " \001(\t\022\027\n\017pulse_condition\030\002 \001(\t\022\017\n\007explain" +
+      "\030\003 \001(\t\"Z\n\027TongueAlgorithmResponse\022\014\n\004cod" +
+      "e\030\001 \001(\003\022\013\n\003msg\030\002 \001(\t\022$\n\004data\030\003 \001(\0132\026.ton" +
+      "gue_algorithm.DataBa\n\020tongue_algorithmB\024" +
+      "TongueAlgorithmClassZ7gitlab.yzygs.com/p" +
+      "hysician/idl/go/algo/tongue_algorithmb\006p" +
+      "roto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -23045,9 +25654,21 @@ public final class TongueAlgorithmClass {
     internal_static_tongue_algorithm_Data_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_tongue_algorithm_Data_descriptor,
-        new java.lang.String[] { "RequestId", "CheckId", "AlgoVersion", "Feature", "Syndromes", "Recommend", "Score", });
-    internal_static_tongue_algorithm_TongueAlgorithmResponse_descriptor =
+        new java.lang.String[] { "RequestId", "CheckId", "AlgoVersion", "Feature", "Syndromes", "Recommend", "Score", "PulseResult", });
+    internal_static_tongue_algorithm_PulseResult_descriptor =
       getDescriptor().getMessageTypes().get(16);
+    internal_static_tongue_algorithm_PulseResult_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_tongue_algorithm_PulseResult_descriptor,
+        new java.lang.String[] { "LeftPulseFeature", "RightPulseFeature", });
+    internal_static_tongue_algorithm_PulseFeature_descriptor =
+      getDescriptor().getMessageTypes().get(17);
+    internal_static_tongue_algorithm_PulseFeature_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_tongue_algorithm_PulseFeature_descriptor,
+        new java.lang.String[] { "Position", "PulseCondition", "Explain", });
+    internal_static_tongue_algorithm_TongueAlgorithmResponse_descriptor =
+      getDescriptor().getMessageTypes().get(18);
     internal_static_tongue_algorithm_TongueAlgorithmResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_tongue_algorithm_TongueAlgorithmResponse_descriptor,
