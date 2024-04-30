@@ -2949,43 +2949,43 @@ public final class HospitalDockOuterClass {
      * 医嘱提醒
      * </pre>
      *
-     * <code>repeated .zeus.hospital_dock.herbInfoList list = 12;</code>
+     * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
      */
     java.util.List<zeus.hospital_dock.HospitalDockOuterClass.herbInfoList> 
-        getListList();
+        getHerbInfoListList();
     /**
      * <pre>
      * 医嘱提醒
      * </pre>
      *
-     * <code>repeated .zeus.hospital_dock.herbInfoList list = 12;</code>
+     * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
      */
-    zeus.hospital_dock.HospitalDockOuterClass.herbInfoList getList(int index);
+    zeus.hospital_dock.HospitalDockOuterClass.herbInfoList getHerbInfoList(int index);
     /**
      * <pre>
      * 医嘱提醒
      * </pre>
      *
-     * <code>repeated .zeus.hospital_dock.herbInfoList list = 12;</code>
+     * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
      */
-    int getListCount();
+    int getHerbInfoListCount();
     /**
      * <pre>
      * 医嘱提醒
      * </pre>
      *
-     * <code>repeated .zeus.hospital_dock.herbInfoList list = 12;</code>
+     * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
      */
     java.util.List<? extends zeus.hospital_dock.HospitalDockOuterClass.herbInfoListOrBuilder> 
-        getListOrBuilderList();
+        getHerbInfoListOrBuilderList();
     /**
      * <pre>
      * 医嘱提醒
      * </pre>
      *
-     * <code>repeated .zeus.hospital_dock.herbInfoList list = 12;</code>
+     * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
      */
-    zeus.hospital_dock.HospitalDockOuterClass.herbInfoListOrBuilder getListOrBuilder(
+    zeus.hospital_dock.HospitalDockOuterClass.herbInfoListOrBuilder getHerbInfoListOrBuilder(
         int index);
 
     /**
@@ -3104,7 +3104,7 @@ public final class HospitalDockOuterClass {
       prescriptionCode_ = "";
       patientName_ = "";
       diseaseDiagnosis_ = "";
-      list_ = java.util.Collections.emptyList();
+      herbInfoList_ = java.util.Collections.emptyList();
       advice_ = "";
       createTime_ = "";
       auditUser_ = "";
@@ -3393,65 +3393,65 @@ public final class HospitalDockOuterClass {
       return timesPerDose_;
     }
 
-    public static final int LIST_FIELD_NUMBER = 12;
+    public static final int HERBINFOLIST_FIELD_NUMBER = 12;
     @SuppressWarnings("serial")
-    private java.util.List<zeus.hospital_dock.HospitalDockOuterClass.herbInfoList> list_;
+    private java.util.List<zeus.hospital_dock.HospitalDockOuterClass.herbInfoList> herbInfoList_;
     /**
      * <pre>
      * 医嘱提醒
      * </pre>
      *
-     * <code>repeated .zeus.hospital_dock.herbInfoList list = 12;</code>
+     * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
      */
     @java.lang.Override
-    public java.util.List<zeus.hospital_dock.HospitalDockOuterClass.herbInfoList> getListList() {
-      return list_;
+    public java.util.List<zeus.hospital_dock.HospitalDockOuterClass.herbInfoList> getHerbInfoListList() {
+      return herbInfoList_;
     }
     /**
      * <pre>
      * 医嘱提醒
      * </pre>
      *
-     * <code>repeated .zeus.hospital_dock.herbInfoList list = 12;</code>
+     * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
      */
     @java.lang.Override
     public java.util.List<? extends zeus.hospital_dock.HospitalDockOuterClass.herbInfoListOrBuilder> 
-        getListOrBuilderList() {
-      return list_;
+        getHerbInfoListOrBuilderList() {
+      return herbInfoList_;
     }
     /**
      * <pre>
      * 医嘱提醒
      * </pre>
      *
-     * <code>repeated .zeus.hospital_dock.herbInfoList list = 12;</code>
+     * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
      */
     @java.lang.Override
-    public int getListCount() {
-      return list_.size();
+    public int getHerbInfoListCount() {
+      return herbInfoList_.size();
     }
     /**
      * <pre>
      * 医嘱提醒
      * </pre>
      *
-     * <code>repeated .zeus.hospital_dock.herbInfoList list = 12;</code>
+     * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
      */
     @java.lang.Override
-    public zeus.hospital_dock.HospitalDockOuterClass.herbInfoList getList(int index) {
-      return list_.get(index);
+    public zeus.hospital_dock.HospitalDockOuterClass.herbInfoList getHerbInfoList(int index) {
+      return herbInfoList_.get(index);
     }
     /**
      * <pre>
      * 医嘱提醒
      * </pre>
      *
-     * <code>repeated .zeus.hospital_dock.herbInfoList list = 12;</code>
+     * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
      */
     @java.lang.Override
-    public zeus.hospital_dock.HospitalDockOuterClass.herbInfoListOrBuilder getListOrBuilder(
+    public zeus.hospital_dock.HospitalDockOuterClass.herbInfoListOrBuilder getHerbInfoListOrBuilder(
         int index) {
-      return list_.get(index);
+      return herbInfoList_.get(index);
     }
 
     public static final int ADVICE_FIELD_NUMBER = 13;
@@ -3736,8 +3736,8 @@ public final class HospitalDockOuterClass {
       if (timesPerDose_ != 0) {
         output.writeUInt32(11, timesPerDose_);
       }
-      for (int i = 0; i < list_.size(); i++) {
-        output.writeMessage(12, list_.get(i));
+      for (int i = 0; i < herbInfoList_.size(); i++) {
+        output.writeMessage(12, herbInfoList_.get(i));
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(advice_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 13, advice_);
@@ -3804,9 +3804,9 @@ public final class HospitalDockOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(11, timesPerDose_);
       }
-      for (int i = 0; i < list_.size(); i++) {
+      for (int i = 0; i < herbInfoList_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(12, list_.get(i));
+          .computeMessageSize(12, herbInfoList_.get(i));
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(advice_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(13, advice_);
@@ -3860,8 +3860,8 @@ public final class HospitalDockOuterClass {
           != other.getDosePerDay()) return false;
       if (getTimesPerDose()
           != other.getTimesPerDose()) return false;
-      if (!getListList()
-          .equals(other.getListList())) return false;
+      if (!getHerbInfoListList()
+          .equals(other.getHerbInfoListList())) return false;
       if (!getAdvice()
           .equals(other.getAdvice())) return false;
       if (!getCreateTime()
@@ -3905,9 +3905,9 @@ public final class HospitalDockOuterClass {
       hash = (53 * hash) + getDosePerDay();
       hash = (37 * hash) + TIMESPERDOSE_FIELD_NUMBER;
       hash = (53 * hash) + getTimesPerDose();
-      if (getListCount() > 0) {
-        hash = (37 * hash) + LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getListList().hashCode();
+      if (getHerbInfoListCount() > 0) {
+        hash = (37 * hash) + HERBINFOLIST_FIELD_NUMBER;
+        hash = (53 * hash) + getHerbInfoListList().hashCode();
       }
       hash = (37 * hash) + ADVICE_FIELD_NUMBER;
       hash = (53 * hash) + getAdvice().hashCode();
@@ -4061,11 +4061,11 @@ public final class HospitalDockOuterClass {
         doseCount_ = 0;
         dosePerDay_ = 0;
         timesPerDose_ = 0;
-        if (listBuilder_ == null) {
-          list_ = java.util.Collections.emptyList();
+        if (herbInfoListBuilder_ == null) {
+          herbInfoList_ = java.util.Collections.emptyList();
         } else {
-          list_ = null;
-          listBuilder_.clear();
+          herbInfoList_ = null;
+          herbInfoListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000800);
         advice_ = "";
@@ -4106,14 +4106,14 @@ public final class HospitalDockOuterClass {
       }
 
       private void buildPartialRepeatedFields(zeus.hospital_dock.HospitalDockOuterClass.Prescription result) {
-        if (listBuilder_ == null) {
+        if (herbInfoListBuilder_ == null) {
           if (((bitField0_ & 0x00000800) != 0)) {
-            list_ = java.util.Collections.unmodifiableList(list_);
+            herbInfoList_ = java.util.Collections.unmodifiableList(herbInfoList_);
             bitField0_ = (bitField0_ & ~0x00000800);
           }
-          result.list_ = list_;
+          result.herbInfoList_ = herbInfoList_;
         } else {
-          result.list_ = listBuilder_.build();
+          result.herbInfoList_ = herbInfoListBuilder_.build();
         }
       }
 
@@ -4252,29 +4252,29 @@ public final class HospitalDockOuterClass {
         if (other.getTimesPerDose() != 0) {
           setTimesPerDose(other.getTimesPerDose());
         }
-        if (listBuilder_ == null) {
-          if (!other.list_.isEmpty()) {
-            if (list_.isEmpty()) {
-              list_ = other.list_;
+        if (herbInfoListBuilder_ == null) {
+          if (!other.herbInfoList_.isEmpty()) {
+            if (herbInfoList_.isEmpty()) {
+              herbInfoList_ = other.herbInfoList_;
               bitField0_ = (bitField0_ & ~0x00000800);
             } else {
-              ensureListIsMutable();
-              list_.addAll(other.list_);
+              ensureHerbInfoListIsMutable();
+              herbInfoList_.addAll(other.herbInfoList_);
             }
             onChanged();
           }
         } else {
-          if (!other.list_.isEmpty()) {
-            if (listBuilder_.isEmpty()) {
-              listBuilder_.dispose();
-              listBuilder_ = null;
-              list_ = other.list_;
+          if (!other.herbInfoList_.isEmpty()) {
+            if (herbInfoListBuilder_.isEmpty()) {
+              herbInfoListBuilder_.dispose();
+              herbInfoListBuilder_ = null;
+              herbInfoList_ = other.herbInfoList_;
               bitField0_ = (bitField0_ & ~0x00000800);
-              listBuilder_ = 
+              herbInfoListBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
-                   getListFieldBuilder() : null;
+                   getHerbInfoListFieldBuilder() : null;
             } else {
-              listBuilder_.addAllMessages(other.list_);
+              herbInfoListBuilder_.addAllMessages(other.herbInfoList_);
             }
           }
         }
@@ -4389,11 +4389,11 @@ public final class HospitalDockOuterClass {
                     input.readMessage(
                         zeus.hospital_dock.HospitalDockOuterClass.herbInfoList.parser(),
                         extensionRegistry);
-                if (listBuilder_ == null) {
-                  ensureListIsMutable();
-                  list_.add(m);
+                if (herbInfoListBuilder_ == null) {
+                  ensureHerbInfoListIsMutable();
+                  herbInfoList_.add(m);
                 } else {
-                  listBuilder_.addMessage(m);
+                  herbInfoListBuilder_.addMessage(m);
                 }
                 break;
               } // case 98
@@ -5067,30 +5067,30 @@ public final class HospitalDockOuterClass {
         return this;
       }
 
-      private java.util.List<zeus.hospital_dock.HospitalDockOuterClass.herbInfoList> list_ =
+      private java.util.List<zeus.hospital_dock.HospitalDockOuterClass.herbInfoList> herbInfoList_ =
         java.util.Collections.emptyList();
-      private void ensureListIsMutable() {
+      private void ensureHerbInfoListIsMutable() {
         if (!((bitField0_ & 0x00000800) != 0)) {
-          list_ = new java.util.ArrayList<zeus.hospital_dock.HospitalDockOuterClass.herbInfoList>(list_);
+          herbInfoList_ = new java.util.ArrayList<zeus.hospital_dock.HospitalDockOuterClass.herbInfoList>(herbInfoList_);
           bitField0_ |= 0x00000800;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          zeus.hospital_dock.HospitalDockOuterClass.herbInfoList, zeus.hospital_dock.HospitalDockOuterClass.herbInfoList.Builder, zeus.hospital_dock.HospitalDockOuterClass.herbInfoListOrBuilder> listBuilder_;
+          zeus.hospital_dock.HospitalDockOuterClass.herbInfoList, zeus.hospital_dock.HospitalDockOuterClass.herbInfoList.Builder, zeus.hospital_dock.HospitalDockOuterClass.herbInfoListOrBuilder> herbInfoListBuilder_;
 
       /**
        * <pre>
        * 医嘱提醒
        * </pre>
        *
-       * <code>repeated .zeus.hospital_dock.herbInfoList list = 12;</code>
+       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
        */
-      public java.util.List<zeus.hospital_dock.HospitalDockOuterClass.herbInfoList> getListList() {
-        if (listBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(list_);
+      public java.util.List<zeus.hospital_dock.HospitalDockOuterClass.herbInfoList> getHerbInfoListList() {
+        if (herbInfoListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(herbInfoList_);
         } else {
-          return listBuilder_.getMessageList();
+          return herbInfoListBuilder_.getMessageList();
         }
       }
       /**
@@ -5098,13 +5098,13 @@ public final class HospitalDockOuterClass {
        * 医嘱提醒
        * </pre>
        *
-       * <code>repeated .zeus.hospital_dock.herbInfoList list = 12;</code>
+       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
        */
-      public int getListCount() {
-        if (listBuilder_ == null) {
-          return list_.size();
+      public int getHerbInfoListCount() {
+        if (herbInfoListBuilder_ == null) {
+          return herbInfoList_.size();
         } else {
-          return listBuilder_.getCount();
+          return herbInfoListBuilder_.getCount();
         }
       }
       /**
@@ -5112,13 +5112,13 @@ public final class HospitalDockOuterClass {
        * 医嘱提醒
        * </pre>
        *
-       * <code>repeated .zeus.hospital_dock.herbInfoList list = 12;</code>
+       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
        */
-      public zeus.hospital_dock.HospitalDockOuterClass.herbInfoList getList(int index) {
-        if (listBuilder_ == null) {
-          return list_.get(index);
+      public zeus.hospital_dock.HospitalDockOuterClass.herbInfoList getHerbInfoList(int index) {
+        if (herbInfoListBuilder_ == null) {
+          return herbInfoList_.get(index);
         } else {
-          return listBuilder_.getMessage(index);
+          return herbInfoListBuilder_.getMessage(index);
         }
       }
       /**
@@ -5126,19 +5126,19 @@ public final class HospitalDockOuterClass {
        * 医嘱提醒
        * </pre>
        *
-       * <code>repeated .zeus.hospital_dock.herbInfoList list = 12;</code>
+       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
        */
-      public Builder setList(
+      public Builder setHerbInfoList(
           int index, zeus.hospital_dock.HospitalDockOuterClass.herbInfoList value) {
-        if (listBuilder_ == null) {
+        if (herbInfoListBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensureListIsMutable();
-          list_.set(index, value);
+          ensureHerbInfoListIsMutable();
+          herbInfoList_.set(index, value);
           onChanged();
         } else {
-          listBuilder_.setMessage(index, value);
+          herbInfoListBuilder_.setMessage(index, value);
         }
         return this;
       }
@@ -5147,16 +5147,16 @@ public final class HospitalDockOuterClass {
        * 医嘱提醒
        * </pre>
        *
-       * <code>repeated .zeus.hospital_dock.herbInfoList list = 12;</code>
+       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
        */
-      public Builder setList(
+      public Builder setHerbInfoList(
           int index, zeus.hospital_dock.HospitalDockOuterClass.herbInfoList.Builder builderForValue) {
-        if (listBuilder_ == null) {
-          ensureListIsMutable();
-          list_.set(index, builderForValue.build());
+        if (herbInfoListBuilder_ == null) {
+          ensureHerbInfoListIsMutable();
+          herbInfoList_.set(index, builderForValue.build());
           onChanged();
         } else {
-          listBuilder_.setMessage(index, builderForValue.build());
+          herbInfoListBuilder_.setMessage(index, builderForValue.build());
         }
         return this;
       }
@@ -5165,18 +5165,18 @@ public final class HospitalDockOuterClass {
        * 医嘱提醒
        * </pre>
        *
-       * <code>repeated .zeus.hospital_dock.herbInfoList list = 12;</code>
+       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
        */
-      public Builder addList(zeus.hospital_dock.HospitalDockOuterClass.herbInfoList value) {
-        if (listBuilder_ == null) {
+      public Builder addHerbInfoList(zeus.hospital_dock.HospitalDockOuterClass.herbInfoList value) {
+        if (herbInfoListBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensureListIsMutable();
-          list_.add(value);
+          ensureHerbInfoListIsMutable();
+          herbInfoList_.add(value);
           onChanged();
         } else {
-          listBuilder_.addMessage(value);
+          herbInfoListBuilder_.addMessage(value);
         }
         return this;
       }
@@ -5185,19 +5185,19 @@ public final class HospitalDockOuterClass {
        * 医嘱提醒
        * </pre>
        *
-       * <code>repeated .zeus.hospital_dock.herbInfoList list = 12;</code>
+       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
        */
-      public Builder addList(
+      public Builder addHerbInfoList(
           int index, zeus.hospital_dock.HospitalDockOuterClass.herbInfoList value) {
-        if (listBuilder_ == null) {
+        if (herbInfoListBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensureListIsMutable();
-          list_.add(index, value);
+          ensureHerbInfoListIsMutable();
+          herbInfoList_.add(index, value);
           onChanged();
         } else {
-          listBuilder_.addMessage(index, value);
+          herbInfoListBuilder_.addMessage(index, value);
         }
         return this;
       }
@@ -5206,16 +5206,16 @@ public final class HospitalDockOuterClass {
        * 医嘱提醒
        * </pre>
        *
-       * <code>repeated .zeus.hospital_dock.herbInfoList list = 12;</code>
+       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
        */
-      public Builder addList(
+      public Builder addHerbInfoList(
           zeus.hospital_dock.HospitalDockOuterClass.herbInfoList.Builder builderForValue) {
-        if (listBuilder_ == null) {
-          ensureListIsMutable();
-          list_.add(builderForValue.build());
+        if (herbInfoListBuilder_ == null) {
+          ensureHerbInfoListIsMutable();
+          herbInfoList_.add(builderForValue.build());
           onChanged();
         } else {
-          listBuilder_.addMessage(builderForValue.build());
+          herbInfoListBuilder_.addMessage(builderForValue.build());
         }
         return this;
       }
@@ -5224,16 +5224,16 @@ public final class HospitalDockOuterClass {
        * 医嘱提醒
        * </pre>
        *
-       * <code>repeated .zeus.hospital_dock.herbInfoList list = 12;</code>
+       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
        */
-      public Builder addList(
+      public Builder addHerbInfoList(
           int index, zeus.hospital_dock.HospitalDockOuterClass.herbInfoList.Builder builderForValue) {
-        if (listBuilder_ == null) {
-          ensureListIsMutable();
-          list_.add(index, builderForValue.build());
+        if (herbInfoListBuilder_ == null) {
+          ensureHerbInfoListIsMutable();
+          herbInfoList_.add(index, builderForValue.build());
           onChanged();
         } else {
-          listBuilder_.addMessage(index, builderForValue.build());
+          herbInfoListBuilder_.addMessage(index, builderForValue.build());
         }
         return this;
       }
@@ -5242,17 +5242,17 @@ public final class HospitalDockOuterClass {
        * 医嘱提醒
        * </pre>
        *
-       * <code>repeated .zeus.hospital_dock.herbInfoList list = 12;</code>
+       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
        */
-      public Builder addAllList(
+      public Builder addAllHerbInfoList(
           java.lang.Iterable<? extends zeus.hospital_dock.HospitalDockOuterClass.herbInfoList> values) {
-        if (listBuilder_ == null) {
-          ensureListIsMutable();
+        if (herbInfoListBuilder_ == null) {
+          ensureHerbInfoListIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, list_);
+              values, herbInfoList_);
           onChanged();
         } else {
-          listBuilder_.addAllMessages(values);
+          herbInfoListBuilder_.addAllMessages(values);
         }
         return this;
       }
@@ -5261,15 +5261,15 @@ public final class HospitalDockOuterClass {
        * 医嘱提醒
        * </pre>
        *
-       * <code>repeated .zeus.hospital_dock.herbInfoList list = 12;</code>
+       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
        */
-      public Builder clearList() {
-        if (listBuilder_ == null) {
-          list_ = java.util.Collections.emptyList();
+      public Builder clearHerbInfoList() {
+        if (herbInfoListBuilder_ == null) {
+          herbInfoList_ = java.util.Collections.emptyList();
           bitField0_ = (bitField0_ & ~0x00000800);
           onChanged();
         } else {
-          listBuilder_.clear();
+          herbInfoListBuilder_.clear();
         }
         return this;
       }
@@ -5278,15 +5278,15 @@ public final class HospitalDockOuterClass {
        * 医嘱提醒
        * </pre>
        *
-       * <code>repeated .zeus.hospital_dock.herbInfoList list = 12;</code>
+       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
        */
-      public Builder removeList(int index) {
-        if (listBuilder_ == null) {
-          ensureListIsMutable();
-          list_.remove(index);
+      public Builder removeHerbInfoList(int index) {
+        if (herbInfoListBuilder_ == null) {
+          ensureHerbInfoListIsMutable();
+          herbInfoList_.remove(index);
           onChanged();
         } else {
-          listBuilder_.remove(index);
+          herbInfoListBuilder_.remove(index);
         }
         return this;
       }
@@ -5295,24 +5295,24 @@ public final class HospitalDockOuterClass {
        * 医嘱提醒
        * </pre>
        *
-       * <code>repeated .zeus.hospital_dock.herbInfoList list = 12;</code>
+       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
        */
-      public zeus.hospital_dock.HospitalDockOuterClass.herbInfoList.Builder getListBuilder(
+      public zeus.hospital_dock.HospitalDockOuterClass.herbInfoList.Builder getHerbInfoListBuilder(
           int index) {
-        return getListFieldBuilder().getBuilder(index);
+        return getHerbInfoListFieldBuilder().getBuilder(index);
       }
       /**
        * <pre>
        * 医嘱提醒
        * </pre>
        *
-       * <code>repeated .zeus.hospital_dock.herbInfoList list = 12;</code>
+       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
        */
-      public zeus.hospital_dock.HospitalDockOuterClass.herbInfoListOrBuilder getListOrBuilder(
+      public zeus.hospital_dock.HospitalDockOuterClass.herbInfoListOrBuilder getHerbInfoListOrBuilder(
           int index) {
-        if (listBuilder_ == null) {
-          return list_.get(index);  } else {
-          return listBuilder_.getMessageOrBuilder(index);
+        if (herbInfoListBuilder_ == null) {
+          return herbInfoList_.get(index);  } else {
+          return herbInfoListBuilder_.getMessageOrBuilder(index);
         }
       }
       /**
@@ -5320,14 +5320,14 @@ public final class HospitalDockOuterClass {
        * 医嘱提醒
        * </pre>
        *
-       * <code>repeated .zeus.hospital_dock.herbInfoList list = 12;</code>
+       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
        */
       public java.util.List<? extends zeus.hospital_dock.HospitalDockOuterClass.herbInfoListOrBuilder> 
-           getListOrBuilderList() {
-        if (listBuilder_ != null) {
-          return listBuilder_.getMessageOrBuilderList();
+           getHerbInfoListOrBuilderList() {
+        if (herbInfoListBuilder_ != null) {
+          return herbInfoListBuilder_.getMessageOrBuilderList();
         } else {
-          return java.util.Collections.unmodifiableList(list_);
+          return java.util.Collections.unmodifiableList(herbInfoList_);
         }
       }
       /**
@@ -5335,10 +5335,10 @@ public final class HospitalDockOuterClass {
        * 医嘱提醒
        * </pre>
        *
-       * <code>repeated .zeus.hospital_dock.herbInfoList list = 12;</code>
+       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
        */
-      public zeus.hospital_dock.HospitalDockOuterClass.herbInfoList.Builder addListBuilder() {
-        return getListFieldBuilder().addBuilder(
+      public zeus.hospital_dock.HospitalDockOuterClass.herbInfoList.Builder addHerbInfoListBuilder() {
+        return getHerbInfoListFieldBuilder().addBuilder(
             zeus.hospital_dock.HospitalDockOuterClass.herbInfoList.getDefaultInstance());
       }
       /**
@@ -5346,11 +5346,11 @@ public final class HospitalDockOuterClass {
        * 医嘱提醒
        * </pre>
        *
-       * <code>repeated .zeus.hospital_dock.herbInfoList list = 12;</code>
+       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
        */
-      public zeus.hospital_dock.HospitalDockOuterClass.herbInfoList.Builder addListBuilder(
+      public zeus.hospital_dock.HospitalDockOuterClass.herbInfoList.Builder addHerbInfoListBuilder(
           int index) {
-        return getListFieldBuilder().addBuilder(
+        return getHerbInfoListFieldBuilder().addBuilder(
             index, zeus.hospital_dock.HospitalDockOuterClass.herbInfoList.getDefaultInstance());
       }
       /**
@@ -5358,25 +5358,25 @@ public final class HospitalDockOuterClass {
        * 医嘱提醒
        * </pre>
        *
-       * <code>repeated .zeus.hospital_dock.herbInfoList list = 12;</code>
+       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
        */
       public java.util.List<zeus.hospital_dock.HospitalDockOuterClass.herbInfoList.Builder> 
-           getListBuilderList() {
-        return getListFieldBuilder().getBuilderList();
+           getHerbInfoListBuilderList() {
+        return getHerbInfoListFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
           zeus.hospital_dock.HospitalDockOuterClass.herbInfoList, zeus.hospital_dock.HospitalDockOuterClass.herbInfoList.Builder, zeus.hospital_dock.HospitalDockOuterClass.herbInfoListOrBuilder> 
-          getListFieldBuilder() {
-        if (listBuilder_ == null) {
-          listBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+          getHerbInfoListFieldBuilder() {
+        if (herbInfoListBuilder_ == null) {
+          herbInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               zeus.hospital_dock.HospitalDockOuterClass.herbInfoList, zeus.hospital_dock.HospitalDockOuterClass.herbInfoList.Builder, zeus.hospital_dock.HospitalDockOuterClass.herbInfoListOrBuilder>(
-                  list_,
+                  herbInfoList_,
                   ((bitField0_ & 0x00000800) != 0),
                   getParentForChildren(),
                   isClean());
-          list_ = null;
+          herbInfoList_ = null;
         }
-        return listBuilder_;
+        return herbInfoListBuilder_;
       }
 
       private java.lang.Object advice_ = "";
@@ -8455,33 +8455,33 @@ public final class HospitalDockOuterClass {
       "_dock.Prescriptions\022\023\n\013RequestTime\030\004 \001(\t" +
       "\022\017\n\007traceId\030\005 \001(\t\"@\n\rPrescriptions\022/\n\005it" +
       "ems\030\001 \003(\0132 .zeus.hospital_dock.Prescript" +
-      "ion\"\221\003\n\014Prescription\022\030\n\020prescriptionCode" +
+      "ion\"\231\003\n\014Prescription\022\030\n\020prescriptionCode" +
       "\030\001 \001(\t\022\023\n\013patientName\030\002 \001(\t\022\025\n\rpatientGe" +
       "nder\030\003 \001(\r\022\026\n\016patientAgeYear\030\004 \001(\r\022\027\n\017pa" +
       "tientAgeMonth\030\005 \001(\r\022\030\n\020diseaseDiagnosis\030" +
       "\006 \001(\t\022\021\n\tprescType\030\007 \001(\r\022\022\n\nprescUsage\030\010" +
       " \001(\r\022\021\n\tdoseCount\030\t \001(\r\022\022\n\ndosePerDay\030\n " +
-      "\001(\r\022\024\n\014timesPerDose\030\013 \001(\r\022.\n\004list\030\014 \003(\0132" +
-      " .zeus.hospital_dock.herbInfoList\022\016\n\006adv" +
-      "ice\030\r \001(\t\022\022\n\ncreateTime\030\016 \001(\t\022\021\n\tauditUs" +
-      "er\030\017 \001(\t\022\021\n\tauditTime\030\020 \001(\t\022\022\n\npdfFileUr" +
-      "l\030\021 \001(\t\"]\n\014herbInfoList\022\014\n\004code\030\001 \001(\t\022\014\n" +
-      "\004name\030\002 \001(\t\022\016\n\006weight\030\003 \001(\t\022\014\n\004unit\030\004 \001(" +
-      "\t\022\023\n\013chineseUnit\030\005 \001(\t\".\n\025GetRapidQrCode" +
-      "Request\022\025\n\routpatient_no\030\001 \001(\t\")\n\026GetRap" +
-      "idQrCodeResponse\022\017\n\007or_code\030\001 \001(\t2\326\002\n\023Ho" +
-      "spitalDockService\022\252\001\n\025GetPrescriptionAnd" +
-      "Pdf\0220.zeus.hospital_dock.GetPrescription" +
-      "AndPdfRequest\0321.zeus.hospital_dock.GetPr" +
-      "escriptionAndPdfResponse\",\202\323\344\223\002&\022$/v1/ho" +
-      "spital_dock/prescriptionAndPdf\022\221\001\n\016GetRa" +
-      "pidQrCode\022).zeus.hospital_dock.GetRapidQ" +
-      "rCodeRequest\032*.zeus.hospital_dock.GetRap" +
-      "idQrCodeResponse\"(\202\323\344\223\002\"\022 /v1/hospital-d" +
-      "ock/GetRapidQrCodeBb\n\022zeus.hospital_dock" +
-      "B\026HospitalDockOuterClassZ4gitlab.yzygs.c" +
-      "om/physician/idl/go/zeus/hospital_dockb\006" +
-      "proto3"
+      "\001(\r\022\024\n\014timesPerDose\030\013 \001(\r\0226\n\014herbInfoLis" +
+      "t\030\014 \003(\0132 .zeus.hospital_dock.herbInfoLis" +
+      "t\022\016\n\006advice\030\r \001(\t\022\022\n\ncreateTime\030\016 \001(\t\022\021\n" +
+      "\tauditUser\030\017 \001(\t\022\021\n\tauditTime\030\020 \001(\t\022\022\n\np" +
+      "dfFileUrl\030\021 \001(\t\"]\n\014herbInfoList\022\014\n\004code\030" +
+      "\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\016\n\006weight\030\003 \001(\t\022\014\n\004u" +
+      "nit\030\004 \001(\t\022\023\n\013chineseUnit\030\005 \001(\t\".\n\025GetRap" +
+      "idQrCodeRequest\022\025\n\routpatient_no\030\001 \001(\t\")" +
+      "\n\026GetRapidQrCodeResponse\022\017\n\007or_code\030\001 \001(" +
+      "\t2\326\002\n\023HospitalDockService\022\252\001\n\025GetPrescri" +
+      "ptionAndPdf\0220.zeus.hospital_dock.GetPres" +
+      "criptionAndPdfRequest\0321.zeus.hospital_do" +
+      "ck.GetPrescriptionAndPdfResponse\",\202\323\344\223\002&" +
+      "\022$/v1/hospital_dock/prescriptionAndPdf\022\221" +
+      "\001\n\016GetRapidQrCode\022).zeus.hospital_dock.G" +
+      "etRapidQrCodeRequest\032*.zeus.hospital_doc" +
+      "k.GetRapidQrCodeResponse\"(\202\323\344\223\002\"\022 /v1/ho" +
+      "spital-dock/GetRapidQrCodeBb\n\022zeus.hospi" +
+      "tal_dockB\026HospitalDockOuterClassZ4gitlab" +
+      ".yzygs.com/physician/idl/go/zeus/hospita" +
+      "l_dockb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -8511,7 +8511,7 @@ public final class HospitalDockOuterClass {
     internal_static_zeus_hospital_dock_Prescription_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_hospital_dock_Prescription_descriptor,
-        new java.lang.String[] { "PrescriptionCode", "PatientName", "PatientGender", "PatientAgeYear", "PatientAgeMonth", "DiseaseDiagnosis", "PrescType", "PrescUsage", "DoseCount", "DosePerDay", "TimesPerDose", "List", "Advice", "CreateTime", "AuditUser", "AuditTime", "PdfFileUrl", });
+        new java.lang.String[] { "PrescriptionCode", "PatientName", "PatientGender", "PatientAgeYear", "PatientAgeMonth", "DiseaseDiagnosis", "PrescType", "PrescUsage", "DoseCount", "DosePerDay", "TimesPerDose", "HerbInfoList", "Advice", "CreateTime", "AuditUser", "AuditTime", "PdfFileUrl", });
     internal_static_zeus_hospital_dock_herbInfoList_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_zeus_hospital_dock_herbInfoList_fieldAccessorTable = new

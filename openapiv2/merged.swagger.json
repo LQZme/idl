@@ -18467,7 +18467,7 @@
 					"title": "每天几剂",
 					"type": "integer"
 				},
-				"list": {
+				"herbInfoList": {
 					"items": {
 						"$ref": "#/definitions/hospital_dockherbInfoList",
 						"type": "object"

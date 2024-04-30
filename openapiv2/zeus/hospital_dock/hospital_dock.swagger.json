@@ -172,7 +172,7 @@
           "format": "int64",
           "title": "1 剂分几次服用"
         },
-        "list": {
+        "herbInfoList": {
           "type": "array",
           "items": {
             "type": "object",
