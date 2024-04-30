@@ -47,7 +47,7 @@ message SearchPlanRequest {
 }
 
 message SearchPlanResponse {
-  repeated thallo.plan.ExternalTreatmentPlan items = 1;
+  repeated thallo.ExternalTreatmentPlan items = 1;
 }
 
 message GetPlansRequest {
@@ -59,7 +59,7 @@ message GetPlansRequest {
 
 message GetPlansResponse {
   int32 total = 1;
-  repeated thallo.plan.ExternalTreatmentPlan items = 2;
+  repeated thallo.ExternalTreatmentPlan items = 2;
 }
 
 message CreateUpdateResponse {
