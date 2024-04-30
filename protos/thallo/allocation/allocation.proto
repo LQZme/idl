@@ -15,14 +15,14 @@ service AllocationService{
   // 获取列表
   rpc List(ListPlanAllocationRequest) returns(ListPlanAllocationResponse) {};
   // 启用、停用
-  rpc ChangeStatus(ChangeStatusRequest) returns(google.protobuf.Empty){
+  rpc ChangeStatus(AllocationChangeStatusRequest) returns(google.protobuf.Empty){
     option (google.api.http) = {
       put: "/v1/external_treatment_plan_allocation/{id}"
       body: "*"
     };
   };
   // 批量启用
-  rpc BatchChangeStatus(BatchChangeStatusRequest) returns(google.protobuf.Empty){
+  rpc BatchChangeStatus(AllocationBatchChangeStatusRequest) returns(google.protobuf.Empty){
     option (google.api.http) = {
       put: "/v1/external_treatment_plan_allocation/batch"
       body: "*"
@@ -113,12 +113,12 @@ message ListPlanRequest {
   int32 source = 8;
 }
 
-message ChangeStatusRequest {
+message AllocationChangeStatusRequest {
   int32 id = 1;
   // 状态 1启用 -1停用
   int32 status = 2;
 }
 
-message BatchChangeStatusRequest {
+message AllocationBatchChangeStatusRequest {
   repeated int32 id = 1;
 }
