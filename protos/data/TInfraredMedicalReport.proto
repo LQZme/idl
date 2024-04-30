@@ -57,7 +57,7 @@ service InfraredMedicalReportService {
   // 更新红外医疗报告
   rpc Update(InfraredMedicalReport) returns (InfraredMedicalReport) {
     option (google.api.http) = {
-      post: "/v1/infrared/medical/report/{check_id}"
+      post: "/v1/infrared/medical/report/{report_id}"
       body: "*"
     };
   }
@@ -298,7 +298,7 @@ message InfraredMedicalReport{
   // 门急诊号
   string outpatient_number = 41;
 
-
+  string report_name = 45;
 
 
 }

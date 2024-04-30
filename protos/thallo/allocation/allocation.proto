@@ -1,0 +1,124 @@
+syntax = "proto3";
+
+package thallo;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/thallo";
+option java_package = "thallo";
+option java_outer_classname = "ThalloAllocation";
+
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+service AllocationService{
+  // 授权外治方案
+  rpc Create(CreatePlanAllocationRequest) returns(google.protobuf.Empty) {};
+  // 获取列表
+  rpc List(ListPlanAllocationRequest) returns(ListPlanAllocationResponse) {};
+  // 启用、停用
+  rpc ChangeStatus(AllocationChangeStatusRequest) returns(google.protobuf.Empty){
+    option (google.api.http) = {
+      put: "/v1/external_treatment_plan_allocation/{id}"
+      body: "*"
+    };
+  };
+  // 批量启用
+  rpc BatchChangeStatus(AllocationBatchChangeStatusRequest) returns(google.protobuf.Empty){
+    option (google.api.http) = {
+      put: "/v1/external_treatment_plan_allocation/batch"
+      body: "*"
+    };
+  };
+}
+
+message CreatePlanAllocationRequest {
+  repeated ExternalTreatmentPlanAllocation items = 1;
+}
+
+message ExternalTreatmentPlanAllocation {
+  int32 id = 1;
+  // 项目名称
+  string plan_name = 2;
+  // 项目编码
+  string plan_code = 3;
+  //项目类型
+  int32 type = 4;
+  // 时长(分钟)
+  int32 duration = 5;
+  // 更新人
+  string updater = 6;
+  // 更新时间
+  string update_time = 7;
+  // 创建人
+  string creator = 12;
+  // 创建时间
+  string create_time = 13;
+  // 状态 1启用 -1停用
+  int32 status = 8;
+  // 机构code
+  string mechanism_code = 9;
+  // 机构名称
+  string mechanism_name = 10;
+  // 项目属性， 1官方 2机构自定义
+  int32 attribute = 11;
+  //拼音声目
+  string pinyin_mf = 14;
+  //拼音全拼
+  string pinyin = 15;
+}
+
+message ListPlanAllocationRequest {
+  int32 page = 1;
+  int32 page_size = 2;
+  // 项目编码
+  string plan_code = 3;
+  // 项目名称
+  string plan_name = 4;
+  // 分类
+  int32 type = 5;
+  // 操作人
+  string operator = 6;
+  // 开始时间（操作时间）
+  string start_time = 7;
+  // 结束时间（操作时间）
+  string end_time = 12;
+  // 状态 1启用 -1停用
+  int32 status = 8;
+  // 机构code
+  string mechanism_code = 9;
+  // 机构名称
+  string mechanism_name = 10;
+  // 来源，1运营后台 2机构自定义
+  int32 source = 11;
+}
+
+message ListPlanAllocationResponse {
+  int32 total = 1; // 总数
+  repeated ExternalTreatmentPlanAllocation items = 2; // 外治服务列表
+}
+
+message ListPlanRequest {
+  int32 page = 1;
+  int32 page_size = 2;
+  // 项目名称
+  string name = 3;
+  // 项目类型
+  int32 type = 4;
+  // 状态， 1启用 -1停用
+  int32 status = 5;
+  // 创建人
+  string creator = 6;
+  // 机构code
+  string mechanism_code = 7;
+  // 来源，1运营后台 2机构自定义
+  int32 source = 8;
+}
+
+message AllocationChangeStatusRequest {
+  int32 id = 1;
+  // 状态 1启用 -1停用
+  int32 status = 2;
+}
+
+message AllocationBatchChangeStatusRequest {
+  repeated int32 id = 1;
+}

@@ -1,0 +1,65 @@
+syntax = "proto3";
+
+package thallo;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/thallo";
+option java_package = "thallo";
+option java_outer_classname = "ThalloFrequency";
+
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+service FrequencyService {
+  // 获取列表
+  rpc List(google.protobuf.Empty) returns(FrequencyListResponse) {
+    option (google.api.http) = {
+      get: "/v1/frequency"
+    };
+  };
+  // 创建
+  rpc Create(Frequency) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/frequency"
+      body: "*"
+    };
+  };
+  // 更新
+  rpc Update(Frequency) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/v1/frequency"
+      body: "*"
+    };
+  };
+  // 删除
+  rpc Delete(FrequencyDeleteRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/frequency/{id}"
+    };
+  };
+}
+
+message FrequencyListResponse {
+  // 频次列表
+  repeated Frequency items = 1;
+}
+
+message Frequency {
+  // 数据id
+  int32 id = 1;
+  // 编码
+  string code = 2;
+  // 名称
+  string name = 3;
+  // 日用次数
+  int32 daily_usage_times = 4;
+  // 时间
+  string time = 5;
+  // LX类型 0：每天执行 1：隔天执行 2：按周执行  时间：当类型为0，时间为（8,），每天八点执行；当类型为2，时间为（3,），每周三执行
+  int32 lx_type = 6;
+  // 备注
+  string remark = 7;
+}
+
+message FrequencyDeleteRequest {
+  int32 id = 1;
+}

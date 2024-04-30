@@ -523,6 +523,20 @@
         },
         "parameters": [
           {
+            "name": "page",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "page_size",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
             "name": "mechanism_code",
             "description": "机构code",
             "in": "query",
@@ -4193,6 +4207,9 @@
         "outpatient_number": {
           "type": "string",
           "title": "门急诊号"
+        },
+        "report_name": {
+          "type": "string"
         }
       },
       "title": "报告主体"

@@ -364,14 +364,14 @@ func request_InfraredMedicalReportService_Update_0(ctx context.Context, marshale
 		_   = err
 	)
 
-	val, ok = pathParams["check_id"]
+	val, ok = pathParams["report_id"]
 	if !ok {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "check_id")
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "report_id")
 	}
 
-	protoReq.CheckId, err = runtime.String(val)
+	protoReq.ReportId, err = runtime.String(val)
 	if err != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "check_id", err)
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "report_id", err)
 	}
 
 	msg, err := client.Update(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
@@ -398,14 +398,14 @@ func local_request_InfraredMedicalReportService_Update_0(ctx context.Context, ma
 		_   = err
 	)
 
-	val, ok = pathParams["check_id"]
+	val, ok = pathParams["report_id"]
 	if !ok {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "check_id")
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "report_id")
 	}
 
-	protoReq.CheckId, err = runtime.String(val)
+	protoReq.ReportId, err = runtime.String(val)
 	if err != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "check_id", err)
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "report_id", err)
 	}
 
 	msg, err := server.Update(ctx, &protoReq)
@@ -577,7 +577,7 @@ func RegisterInfraredMedicalReportServiceHandlerServer(ctx context.Context, mux 
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.InfraredMedicalReportService/Update", runtime.WithHTTPPathPattern("/v1/infrared/medical/report/{check_id}"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.InfraredMedicalReportService/Update", runtime.WithHTTPPathPattern("/v1/infrared/medical/report/{report_id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -773,7 +773,7 @@ func RegisterInfraredMedicalReportServiceHandlerClient(ctx context.Context, mux 
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.InfraredMedicalReportService/Update", runtime.WithHTTPPathPattern("/v1/infrared/medical/report/{check_id}"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.InfraredMedicalReportService/Update", runtime.WithHTTPPathPattern("/v1/infrared/medical/report/{report_id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -805,7 +805,7 @@ var (
 
 	pattern_InfraredMedicalReportService_Create_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"v1", "infrared", "medical", "report"}, ""))
 
-	pattern_InfraredMedicalReportService_Update_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3, 1, 0, 4, 1, 5, 4}, []string{"v1", "infrared", "medical", "report", "check_id"}, ""))
+	pattern_InfraredMedicalReportService_Update_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3, 1, 0, 4, 1, 5, 4}, []string{"v1", "infrared", "medical", "report", "report_id"}, ""))
 )
 
 var (
