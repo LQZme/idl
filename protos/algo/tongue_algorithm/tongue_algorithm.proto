@@ -134,7 +134,7 @@ message Recommend {
   repeated Plan plan = 3;
 }
 
-//舌面算法data
+//舌脉算法data
 message Data {
   string request_id = 1; // 请求id
   string check_id = 2;//检查记录ID
@@ -143,8 +143,19 @@ message Data {
   repeated Syndrome syndromes = 5;//证型list
   repeated Recommend recommend = 6;//干预内容
   int64 score = 7; // 健康分数
+  PulseResult pulse_result = 8; // 脉诊结果
 
+}
 
+message PulseResult {
+  repeated PulseFeature left_pulse_feature = 1; // 左脉象特征
+  repeated PulseFeature right_pulse_feature = 2; // 右脉象特征
+}
+
+message PulseFeature {
+  string position = 1; // 部位
+  string pulse_condition = 2; // 脉象
+  string explain = 3; // 中医描述
 }
 
 //舌面算法
