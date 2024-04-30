@@ -3,7 +3,7 @@ package thallo;
 
 option go_package = "gitlab.yzygs.com/physician/idl/go/thallo";
 option java_package = "thallo";
-option java_outer_classname = "ThalloOrderService";
+option java_outer_classname = "ThalloOpenApi";
 
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
