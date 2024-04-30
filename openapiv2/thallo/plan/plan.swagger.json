@@ -590,6 +590,10 @@
             "$ref": "#/definitions/thalloCustomStep"
           },
           "title": "自定义操作列表"
+        },
+        "mechanism_name": {
+          "type": "string",
+          "title": "机构名称"
         }
       }
     },

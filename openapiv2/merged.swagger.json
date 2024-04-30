@@ -33418,6 +33418,10 @@
 					"title": "机构code",
 					"type": "string"
 				},
+				"mechanism_name": {
+					"title": "机构名称",
+					"type": "string"
+				},
 				"moxibustion_steps": {
 					"items": {
 						"$ref": "#/definitions/thalloMoxibustionStep",
