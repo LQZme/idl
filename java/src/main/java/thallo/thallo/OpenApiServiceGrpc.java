@@ -170,27 +170,27 @@ public final class OpenApiServiceGrpc {
     return getExternalTreatmentPlanCreateMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<thallo.ThalloOrderService.ExternalTreatmentPlanCancelReq,
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloOpenApi.ExternalTreatmentPlanCancelReq,
       com.google.protobuf.Empty> getExternalTreatmentPlanCancelMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "ExternalTreatmentPlanCancel",
-      requestType = thallo.ThalloOrderService.ExternalTreatmentPlanCancelReq.class,
+      requestType = thallo.ThalloOpenApi.ExternalTreatmentPlanCancelReq.class,
       responseType = com.google.protobuf.Empty.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<thallo.ThalloOrderService.ExternalTreatmentPlanCancelReq,
+  public static io.grpc.MethodDescriptor<thallo.ThalloOpenApi.ExternalTreatmentPlanCancelReq,
       com.google.protobuf.Empty> getExternalTreatmentPlanCancelMethod() {
-    io.grpc.MethodDescriptor<thallo.ThalloOrderService.ExternalTreatmentPlanCancelReq, com.google.protobuf.Empty> getExternalTreatmentPlanCancelMethod;
+    io.grpc.MethodDescriptor<thallo.ThalloOpenApi.ExternalTreatmentPlanCancelReq, com.google.protobuf.Empty> getExternalTreatmentPlanCancelMethod;
     if ((getExternalTreatmentPlanCancelMethod = OpenApiServiceGrpc.getExternalTreatmentPlanCancelMethod) == null) {
       synchronized (OpenApiServiceGrpc.class) {
         if ((getExternalTreatmentPlanCancelMethod = OpenApiServiceGrpc.getExternalTreatmentPlanCancelMethod) == null) {
           OpenApiServiceGrpc.getExternalTreatmentPlanCancelMethod = getExternalTreatmentPlanCancelMethod =
-              io.grpc.MethodDescriptor.<thallo.ThalloOrderService.ExternalTreatmentPlanCancelReq, com.google.protobuf.Empty>newBuilder()
+              io.grpc.MethodDescriptor.<thallo.ThalloOpenApi.ExternalTreatmentPlanCancelReq, com.google.protobuf.Empty>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ExternalTreatmentPlanCancel"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  thallo.ThalloOrderService.ExternalTreatmentPlanCancelReq.getDefaultInstance()))
+                  thallo.ThalloOpenApi.ExternalTreatmentPlanCancelReq.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   com.google.protobuf.Empty.getDefaultInstance()))
               .setSchemaDescriptor(new OpenApiServiceMethodDescriptorSupplier("ExternalTreatmentPlanCancel"))
@@ -335,7 +335,7 @@ public final class OpenApiServiceGrpc {
      *停用外治方案
      * </pre>
      */
-    public void externalTreatmentPlanCancel(thallo.ThalloOrderService.ExternalTreatmentPlanCancelReq request,
+    public void externalTreatmentPlanCancel(thallo.ThalloOpenApi.ExternalTreatmentPlanCancelReq request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getExternalTreatmentPlanCancelMethod(), responseObserver);
     }
@@ -391,7 +391,7 @@ public final class OpenApiServiceGrpc {
             getExternalTreatmentPlanCancelMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                thallo.ThalloOrderService.ExternalTreatmentPlanCancelReq,
+                thallo.ThalloOpenApi.ExternalTreatmentPlanCancelReq,
                 com.google.protobuf.Empty>(
                   this, METHODID_EXTERNAL_TREATMENT_PLAN_CANCEL)))
           .addMethod(
@@ -479,7 +479,7 @@ public final class OpenApiServiceGrpc {
      *停用外治方案
      * </pre>
      */
-    public void externalTreatmentPlanCancel(thallo.ThalloOrderService.ExternalTreatmentPlanCancelReq request,
+    public void externalTreatmentPlanCancel(thallo.ThalloOpenApi.ExternalTreatmentPlanCancelReq request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getExternalTreatmentPlanCancelMethod(), getCallOptions()), request, responseObserver);
@@ -566,7 +566,7 @@ public final class OpenApiServiceGrpc {
      *停用外治方案
      * </pre>
      */
-    public com.google.protobuf.Empty externalTreatmentPlanCancel(thallo.ThalloOrderService.ExternalTreatmentPlanCancelReq request) {
+    public com.google.protobuf.Empty externalTreatmentPlanCancel(thallo.ThalloOpenApi.ExternalTreatmentPlanCancelReq request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getExternalTreatmentPlanCancelMethod(), getCallOptions(), request);
     }
@@ -657,7 +657,7 @@ public final class OpenApiServiceGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> externalTreatmentPlanCancel(
-        thallo.ThalloOrderService.ExternalTreatmentPlanCancelReq request) {
+        thallo.ThalloOpenApi.ExternalTreatmentPlanCancelReq request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getExternalTreatmentPlanCancelMethod(), getCallOptions()), request);
     }
@@ -720,7 +720,7 @@ public final class OpenApiServiceGrpc {
               (io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan>) responseObserver);
           break;
         case METHODID_EXTERNAL_TREATMENT_PLAN_CANCEL:
-          serviceImpl.externalTreatmentPlanCancel((thallo.ThalloOrderService.ExternalTreatmentPlanCancelReq) request,
+          serviceImpl.externalTreatmentPlanCancel((thallo.ThalloOpenApi.ExternalTreatmentPlanCancelReq) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_EXTERNAL_TREATMENT_EXEC_PLAN_CREATE:
@@ -749,7 +749,7 @@ public final class OpenApiServiceGrpc {
 
     @java.lang.Override
     public com.google.protobuf.Descriptors.FileDescriptor getFileDescriptor() {
-      return thallo.ThalloOrderService.getDescriptor();
+      return thallo.ThalloOpenApi.getDescriptor();
     }
 
     @java.lang.Override
