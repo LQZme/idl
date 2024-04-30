@@ -685,22 +685,22 @@ var _ interface {
 	ErrorName() string
 } = ListPlanRequestValidationError{}
 
-// Validate checks the field values on ChangeStatusRequest with the rules
-// defined in the proto definition for this message. If any rules are
+// Validate checks the field values on AllocationChangeStatusRequest with the
+// rules defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
-func (m *ChangeStatusRequest) Validate() error {
+func (m *AllocationChangeStatusRequest) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on ChangeStatusRequest with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the result is a list of violation errors wrapped in
-// ChangeStatusRequestMultiError, or nil if none found.
-func (m *ChangeStatusRequest) ValidateAll() error {
+// ValidateAll checks the field values on AllocationChangeStatusRequest with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// AllocationChangeStatusRequestMultiError, or nil if none found.
+func (m *AllocationChangeStatusRequest) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *ChangeStatusRequest) validate(all bool) error {
+func (m *AllocationChangeStatusRequest) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -712,19 +712,19 @@ func (m *ChangeStatusRequest) validate(all bool) error {
 	// no validation rules for Status
 
 	if len(errors) > 0 {
-		return ChangeStatusRequestMultiError(errors)
+		return AllocationChangeStatusRequestMultiError(errors)
 	}
 
 	return nil
 }
 
-// ChangeStatusRequestMultiError is an error wrapping multiple validation
-// errors returned by ChangeStatusRequest.ValidateAll() if the designated
-// constraints aren't met.
-type ChangeStatusRequestMultiError []error
+// AllocationChangeStatusRequestMultiError is an error wrapping multiple
+// validation errors returned by AllocationChangeStatusRequest.ValidateAll()
+// if the designated constraints aren't met.
+type AllocationChangeStatusRequestMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m ChangeStatusRequestMultiError) Error() string {
+func (m AllocationChangeStatusRequestMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -733,11 +733,12 @@ func (m ChangeStatusRequestMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m ChangeStatusRequestMultiError) AllErrors() []error { return m }
+func (m AllocationChangeStatusRequestMultiError) AllErrors() []error { return m }
 
-// ChangeStatusRequestValidationError is the validation error returned by
-// ChangeStatusRequest.Validate if the designated constraints aren't met.
-type ChangeStatusRequestValidationError struct {
+// AllocationChangeStatusRequestValidationError is the validation error
+// returned by AllocationChangeStatusRequest.Validate if the designated
+// constraints aren't met.
+type AllocationChangeStatusRequestValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -745,24 +746,24 @@ type ChangeStatusRequestValidationError struct {
 }
 
 // Field function returns field value.
-func (e ChangeStatusRequestValidationError) Field() string { return e.field }
+func (e AllocationChangeStatusRequestValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e ChangeStatusRequestValidationError) Reason() string { return e.reason }
+func (e AllocationChangeStatusRequestValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e ChangeStatusRequestValidationError) Cause() error { return e.cause }
+func (e AllocationChangeStatusRequestValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e ChangeStatusRequestValidationError) Key() bool { return e.key }
+func (e AllocationChangeStatusRequestValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e ChangeStatusRequestValidationError) ErrorName() string {
-	return "ChangeStatusRequestValidationError"
+func (e AllocationChangeStatusRequestValidationError) ErrorName() string {
+	return "AllocationChangeStatusRequestValidationError"
 }
 
 // Error satisfies the builtin error interface
-func (e ChangeStatusRequestValidationError) Error() string {
+func (e AllocationChangeStatusRequestValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -774,14 +775,14 @@ func (e ChangeStatusRequestValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sChangeStatusRequest.%s: %s%s",
+		"invalid %sAllocationChangeStatusRequest.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = ChangeStatusRequestValidationError{}
+var _ error = AllocationChangeStatusRequestValidationError{}
 
 var _ interface {
 	Field() string
@@ -789,24 +790,25 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = ChangeStatusRequestValidationError{}
+} = AllocationChangeStatusRequestValidationError{}
 
-// Validate checks the field values on BatchChangeStatusRequest with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *BatchChangeStatusRequest) Validate() error {
+// Validate checks the field values on AllocationBatchChangeStatusRequest with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the first error encountered is returned, or nil if there are
+// no violations.
+func (m *AllocationBatchChangeStatusRequest) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on BatchChangeStatusRequest with the
-// rules defined in the proto definition for this message. If any rules are
-// violated, the result is a list of violation errors wrapped in
-// BatchChangeStatusRequestMultiError, or nil if none found.
-func (m *BatchChangeStatusRequest) ValidateAll() error {
+// ValidateAll checks the field values on AllocationBatchChangeStatusRequest
+// with the rules defined in the proto definition for this message. If any
+// rules are violated, the result is a list of violation errors wrapped in
+// AllocationBatchChangeStatusRequestMultiError, or nil if none found.
+func (m *AllocationBatchChangeStatusRequest) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *BatchChangeStatusRequest) validate(all bool) error {
+func (m *AllocationBatchChangeStatusRequest) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -814,19 +816,20 @@ func (m *BatchChangeStatusRequest) validate(all bool) error {
 	var errors []error
 
 	if len(errors) > 0 {
-		return BatchChangeStatusRequestMultiError(errors)
+		return AllocationBatchChangeStatusRequestMultiError(errors)
 	}
 
 	return nil
 }
 
-// BatchChangeStatusRequestMultiError is an error wrapping multiple validation
-// errors returned by BatchChangeStatusRequest.ValidateAll() if the designated
+// AllocationBatchChangeStatusRequestMultiError is an error wrapping multiple
+// validation errors returned by
+// AllocationBatchChangeStatusRequest.ValidateAll() if the designated
 // constraints aren't met.
-type BatchChangeStatusRequestMultiError []error
+type AllocationBatchChangeStatusRequestMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m BatchChangeStatusRequestMultiError) Error() string {
+func (m AllocationBatchChangeStatusRequestMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -835,11 +838,12 @@ func (m BatchChangeStatusRequestMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m BatchChangeStatusRequestMultiError) AllErrors() []error { return m }
+func (m AllocationBatchChangeStatusRequestMultiError) AllErrors() []error { return m }
 
-// BatchChangeStatusRequestValidationError is the validation error returned by
-// BatchChangeStatusRequest.Validate if the designated constraints aren't met.
-type BatchChangeStatusRequestValidationError struct {
+// AllocationBatchChangeStatusRequestValidationError is the validation error
+// returned by AllocationBatchChangeStatusRequest.Validate if the designated
+// constraints aren't met.
+type AllocationBatchChangeStatusRequestValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -847,24 +851,24 @@ type BatchChangeStatusRequestValidationError struct {
 }
 
 // Field function returns field value.
-func (e BatchChangeStatusRequestValidationError) Field() string { return e.field }
+func (e AllocationBatchChangeStatusRequestValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e BatchChangeStatusRequestValidationError) Reason() string { return e.reason }
+func (e AllocationBatchChangeStatusRequestValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e BatchChangeStatusRequestValidationError) Cause() error { return e.cause }
+func (e AllocationBatchChangeStatusRequestValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e BatchChangeStatusRequestValidationError) Key() bool { return e.key }
+func (e AllocationBatchChangeStatusRequestValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e BatchChangeStatusRequestValidationError) ErrorName() string {
-	return "BatchChangeStatusRequestValidationError"
+func (e AllocationBatchChangeStatusRequestValidationError) ErrorName() string {
+	return "AllocationBatchChangeStatusRequestValidationError"
 }
 
 // Error satisfies the builtin error interface
-func (e BatchChangeStatusRequestValidationError) Error() string {
+func (e AllocationBatchChangeStatusRequestValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -876,14 +880,14 @@ func (e BatchChangeStatusRequestValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sBatchChangeStatusRequest.%s: %s%s",
+		"invalid %sAllocationBatchChangeStatusRequest.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = BatchChangeStatusRequestValidationError{}
+var _ error = AllocationBatchChangeStatusRequestValidationError{}
 
 var _ interface {
 	Field() string
@@ -891,4 +895,4 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = BatchChangeStatusRequestValidationError{}
+} = AllocationBatchChangeStatusRequestValidationError{}

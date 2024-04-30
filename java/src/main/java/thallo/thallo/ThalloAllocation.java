@@ -7954,8 +7954,8 @@ public final class ThalloAllocation {
 
   }
 
-  public interface ChangeStatusRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:thallo.ChangeStatusRequest)
+  public interface AllocationChangeStatusRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:thallo.AllocationChangeStatusRequest)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -7975,38 +7975,38 @@ public final class ThalloAllocation {
     int getStatus();
   }
   /**
-   * Protobuf type {@code thallo.ChangeStatusRequest}
+   * Protobuf type {@code thallo.AllocationChangeStatusRequest}
    */
-  public static final class ChangeStatusRequest extends
+  public static final class AllocationChangeStatusRequest extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:thallo.ChangeStatusRequest)
-      ChangeStatusRequestOrBuilder {
+      // @@protoc_insertion_point(message_implements:thallo.AllocationChangeStatusRequest)
+      AllocationChangeStatusRequestOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use ChangeStatusRequest.newBuilder() to construct.
-    private ChangeStatusRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use AllocationChangeStatusRequest.newBuilder() to construct.
+    private AllocationChangeStatusRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private ChangeStatusRequest() {
+    private AllocationChangeStatusRequest() {
     }
 
     @java.lang.Override
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new ChangeStatusRequest();
+      return new AllocationChangeStatusRequest();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return thallo.ThalloAllocation.internal_static_thallo_ChangeStatusRequest_descriptor;
+      return thallo.ThalloAllocation.internal_static_thallo_AllocationChangeStatusRequest_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return thallo.ThalloAllocation.internal_static_thallo_ChangeStatusRequest_fieldAccessorTable
+      return thallo.ThalloAllocation.internal_static_thallo_AllocationChangeStatusRequest_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              thallo.ThalloAllocation.ChangeStatusRequest.class, thallo.ThalloAllocation.ChangeStatusRequest.Builder.class);
+              thallo.ThalloAllocation.AllocationChangeStatusRequest.class, thallo.ThalloAllocation.AllocationChangeStatusRequest.Builder.class);
     }
 
     public static final int ID_FIELD_NUMBER = 1;
@@ -8082,10 +8082,10 @@ public final class ThalloAllocation {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof thallo.ThalloAllocation.ChangeStatusRequest)) {
+      if (!(obj instanceof thallo.ThalloAllocation.AllocationChangeStatusRequest)) {
         return super.equals(obj);
       }
-      thallo.ThalloAllocation.ChangeStatusRequest other = (thallo.ThalloAllocation.ChangeStatusRequest) obj;
+      thallo.ThalloAllocation.AllocationChangeStatusRequest other = (thallo.ThalloAllocation.AllocationChangeStatusRequest) obj;
 
       if (getId()
           != other.getId()) return false;
@@ -8111,44 +8111,44 @@ public final class ThalloAllocation {
       return hash;
     }
 
-    public static thallo.ThalloAllocation.ChangeStatusRequest parseFrom(
+    public static thallo.ThalloAllocation.AllocationChangeStatusRequest parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static thallo.ThalloAllocation.ChangeStatusRequest parseFrom(
+    public static thallo.ThalloAllocation.AllocationChangeStatusRequest parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static thallo.ThalloAllocation.ChangeStatusRequest parseFrom(
+    public static thallo.ThalloAllocation.AllocationChangeStatusRequest parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static thallo.ThalloAllocation.ChangeStatusRequest parseFrom(
+    public static thallo.ThalloAllocation.AllocationChangeStatusRequest parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static thallo.ThalloAllocation.ChangeStatusRequest parseFrom(byte[] data)
+    public static thallo.ThalloAllocation.AllocationChangeStatusRequest parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static thallo.ThalloAllocation.ChangeStatusRequest parseFrom(
+    public static thallo.ThalloAllocation.AllocationChangeStatusRequest parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static thallo.ThalloAllocation.ChangeStatusRequest parseFrom(java.io.InputStream input)
+    public static thallo.ThalloAllocation.AllocationChangeStatusRequest parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static thallo.ThalloAllocation.ChangeStatusRequest parseFrom(
+    public static thallo.ThalloAllocation.AllocationChangeStatusRequest parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -8156,26 +8156,26 @@ public final class ThalloAllocation {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static thallo.ThalloAllocation.ChangeStatusRequest parseDelimitedFrom(java.io.InputStream input)
+    public static thallo.ThalloAllocation.AllocationChangeStatusRequest parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static thallo.ThalloAllocation.ChangeStatusRequest parseDelimitedFrom(
+    public static thallo.ThalloAllocation.AllocationChangeStatusRequest parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static thallo.ThalloAllocation.ChangeStatusRequest parseFrom(
+    public static thallo.ThalloAllocation.AllocationChangeStatusRequest parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static thallo.ThalloAllocation.ChangeStatusRequest parseFrom(
+    public static thallo.ThalloAllocation.AllocationChangeStatusRequest parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -8188,7 +8188,7 @@ public final class ThalloAllocation {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(thallo.ThalloAllocation.ChangeStatusRequest prototype) {
+    public static Builder newBuilder(thallo.ThalloAllocation.AllocationChangeStatusRequest prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -8204,26 +8204,26 @@ public final class ThalloAllocation {
       return builder;
     }
     /**
-     * Protobuf type {@code thallo.ChangeStatusRequest}
+     * Protobuf type {@code thallo.AllocationChangeStatusRequest}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:thallo.ChangeStatusRequest)
-        thallo.ThalloAllocation.ChangeStatusRequestOrBuilder {
+        // @@protoc_insertion_point(builder_implements:thallo.AllocationChangeStatusRequest)
+        thallo.ThalloAllocation.AllocationChangeStatusRequestOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return thallo.ThalloAllocation.internal_static_thallo_ChangeStatusRequest_descriptor;
+        return thallo.ThalloAllocation.internal_static_thallo_AllocationChangeStatusRequest_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return thallo.ThalloAllocation.internal_static_thallo_ChangeStatusRequest_fieldAccessorTable
+        return thallo.ThalloAllocation.internal_static_thallo_AllocationChangeStatusRequest_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                thallo.ThalloAllocation.ChangeStatusRequest.class, thallo.ThalloAllocation.ChangeStatusRequest.Builder.class);
+                thallo.ThalloAllocation.AllocationChangeStatusRequest.class, thallo.ThalloAllocation.AllocationChangeStatusRequest.Builder.class);
       }
 
-      // Construct using thallo.ThalloAllocation.ChangeStatusRequest.newBuilder()
+      // Construct using thallo.ThalloAllocation.AllocationChangeStatusRequest.newBuilder()
       private Builder() {
 
       }
@@ -8245,17 +8245,17 @@ public final class ThalloAllocation {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return thallo.ThalloAllocation.internal_static_thallo_ChangeStatusRequest_descriptor;
+        return thallo.ThalloAllocation.internal_static_thallo_AllocationChangeStatusRequest_descriptor;
       }
 
       @java.lang.Override
-      public thallo.ThalloAllocation.ChangeStatusRequest getDefaultInstanceForType() {
-        return thallo.ThalloAllocation.ChangeStatusRequest.getDefaultInstance();
+      public thallo.ThalloAllocation.AllocationChangeStatusRequest getDefaultInstanceForType() {
+        return thallo.ThalloAllocation.AllocationChangeStatusRequest.getDefaultInstance();
       }
 
       @java.lang.Override
-      public thallo.ThalloAllocation.ChangeStatusRequest build() {
-        thallo.ThalloAllocation.ChangeStatusRequest result = buildPartial();
+      public thallo.ThalloAllocation.AllocationChangeStatusRequest build() {
+        thallo.ThalloAllocation.AllocationChangeStatusRequest result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -8263,14 +8263,14 @@ public final class ThalloAllocation {
       }
 
       @java.lang.Override
-      public thallo.ThalloAllocation.ChangeStatusRequest buildPartial() {
-        thallo.ThalloAllocation.ChangeStatusRequest result = new thallo.ThalloAllocation.ChangeStatusRequest(this);
+      public thallo.ThalloAllocation.AllocationChangeStatusRequest buildPartial() {
+        thallo.ThalloAllocation.AllocationChangeStatusRequest result = new thallo.ThalloAllocation.AllocationChangeStatusRequest(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(thallo.ThalloAllocation.ChangeStatusRequest result) {
+      private void buildPartial0(thallo.ThalloAllocation.AllocationChangeStatusRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.id_ = id_;
@@ -8314,16 +8314,16 @@ public final class ThalloAllocation {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof thallo.ThalloAllocation.ChangeStatusRequest) {
-          return mergeFrom((thallo.ThalloAllocation.ChangeStatusRequest)other);
+        if (other instanceof thallo.ThalloAllocation.AllocationChangeStatusRequest) {
+          return mergeFrom((thallo.ThalloAllocation.AllocationChangeStatusRequest)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(thallo.ThalloAllocation.ChangeStatusRequest other) {
-        if (other == thallo.ThalloAllocation.ChangeStatusRequest.getDefaultInstance()) return this;
+      public Builder mergeFrom(thallo.ThalloAllocation.AllocationChangeStatusRequest other) {
+        if (other == thallo.ThalloAllocation.AllocationChangeStatusRequest.getDefaultInstance()) return this;
         if (other.getId() != 0) {
           setId(other.getId());
         }
@@ -8471,23 +8471,23 @@ public final class ThalloAllocation {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:thallo.ChangeStatusRequest)
+      // @@protoc_insertion_point(builder_scope:thallo.AllocationChangeStatusRequest)
     }
 
-    // @@protoc_insertion_point(class_scope:thallo.ChangeStatusRequest)
-    private static final thallo.ThalloAllocation.ChangeStatusRequest DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:thallo.AllocationChangeStatusRequest)
+    private static final thallo.ThalloAllocation.AllocationChangeStatusRequest DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new thallo.ThalloAllocation.ChangeStatusRequest();
+      DEFAULT_INSTANCE = new thallo.ThalloAllocation.AllocationChangeStatusRequest();
     }
 
-    public static thallo.ThalloAllocation.ChangeStatusRequest getDefaultInstance() {
+    public static thallo.ThalloAllocation.AllocationChangeStatusRequest getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<ChangeStatusRequest>
-        PARSER = new com.google.protobuf.AbstractParser<ChangeStatusRequest>() {
+    private static final com.google.protobuf.Parser<AllocationChangeStatusRequest>
+        PARSER = new com.google.protobuf.AbstractParser<AllocationChangeStatusRequest>() {
       @java.lang.Override
-      public ChangeStatusRequest parsePartialFrom(
+      public AllocationChangeStatusRequest parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -8506,24 +8506,24 @@ public final class ThalloAllocation {
       }
     };
 
-    public static com.google.protobuf.Parser<ChangeStatusRequest> parser() {
+    public static com.google.protobuf.Parser<AllocationChangeStatusRequest> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<ChangeStatusRequest> getParserForType() {
+    public com.google.protobuf.Parser<AllocationChangeStatusRequest> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public thallo.ThalloAllocation.ChangeStatusRequest getDefaultInstanceForType() {
+    public thallo.ThalloAllocation.AllocationChangeStatusRequest getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
   }
 
-  public interface BatchChangeStatusRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:thallo.BatchChangeStatusRequest)
+  public interface AllocationBatchChangeStatusRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:thallo.AllocationBatchChangeStatusRequest)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -8544,18 +8544,18 @@ public final class ThalloAllocation {
     int getId(int index);
   }
   /**
-   * Protobuf type {@code thallo.BatchChangeStatusRequest}
+   * Protobuf type {@code thallo.AllocationBatchChangeStatusRequest}
    */
-  public static final class BatchChangeStatusRequest extends
+  public static final class AllocationBatchChangeStatusRequest extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:thallo.BatchChangeStatusRequest)
-      BatchChangeStatusRequestOrBuilder {
+      // @@protoc_insertion_point(message_implements:thallo.AllocationBatchChangeStatusRequest)
+      AllocationBatchChangeStatusRequestOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use BatchChangeStatusRequest.newBuilder() to construct.
-    private BatchChangeStatusRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use AllocationBatchChangeStatusRequest.newBuilder() to construct.
+    private AllocationBatchChangeStatusRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private BatchChangeStatusRequest() {
+    private AllocationBatchChangeStatusRequest() {
       id_ = emptyIntList();
     }
 
@@ -8563,20 +8563,20 @@ public final class ThalloAllocation {
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new BatchChangeStatusRequest();
+      return new AllocationBatchChangeStatusRequest();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return thallo.ThalloAllocation.internal_static_thallo_BatchChangeStatusRequest_descriptor;
+      return thallo.ThalloAllocation.internal_static_thallo_AllocationBatchChangeStatusRequest_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return thallo.ThalloAllocation.internal_static_thallo_BatchChangeStatusRequest_fieldAccessorTable
+      return thallo.ThalloAllocation.internal_static_thallo_AllocationBatchChangeStatusRequest_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              thallo.ThalloAllocation.BatchChangeStatusRequest.class, thallo.ThalloAllocation.BatchChangeStatusRequest.Builder.class);
+              thallo.ThalloAllocation.AllocationBatchChangeStatusRequest.class, thallo.ThalloAllocation.AllocationBatchChangeStatusRequest.Builder.class);
     }
 
     public static final int ID_FIELD_NUMBER = 1;
@@ -8663,10 +8663,10 @@ public final class ThalloAllocation {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof thallo.ThalloAllocation.BatchChangeStatusRequest)) {
+      if (!(obj instanceof thallo.ThalloAllocation.AllocationBatchChangeStatusRequest)) {
         return super.equals(obj);
       }
-      thallo.ThalloAllocation.BatchChangeStatusRequest other = (thallo.ThalloAllocation.BatchChangeStatusRequest) obj;
+      thallo.ThalloAllocation.AllocationBatchChangeStatusRequest other = (thallo.ThalloAllocation.AllocationBatchChangeStatusRequest) obj;
 
       if (!getIdList()
           .equals(other.getIdList())) return false;
@@ -8690,44 +8690,44 @@ public final class ThalloAllocation {
       return hash;
     }
 
-    public static thallo.ThalloAllocation.BatchChangeStatusRequest parseFrom(
+    public static thallo.ThalloAllocation.AllocationBatchChangeStatusRequest parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static thallo.ThalloAllocation.BatchChangeStatusRequest parseFrom(
+    public static thallo.ThalloAllocation.AllocationBatchChangeStatusRequest parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static thallo.ThalloAllocation.BatchChangeStatusRequest parseFrom(
+    public static thallo.ThalloAllocation.AllocationBatchChangeStatusRequest parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static thallo.ThalloAllocation.BatchChangeStatusRequest parseFrom(
+    public static thallo.ThalloAllocation.AllocationBatchChangeStatusRequest parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static thallo.ThalloAllocation.BatchChangeStatusRequest parseFrom(byte[] data)
+    public static thallo.ThalloAllocation.AllocationBatchChangeStatusRequest parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static thallo.ThalloAllocation.BatchChangeStatusRequest parseFrom(
+    public static thallo.ThalloAllocation.AllocationBatchChangeStatusRequest parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static thallo.ThalloAllocation.BatchChangeStatusRequest parseFrom(java.io.InputStream input)
+    public static thallo.ThalloAllocation.AllocationBatchChangeStatusRequest parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static thallo.ThalloAllocation.BatchChangeStatusRequest parseFrom(
+    public static thallo.ThalloAllocation.AllocationBatchChangeStatusRequest parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -8735,26 +8735,26 @@ public final class ThalloAllocation {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static thallo.ThalloAllocation.BatchChangeStatusRequest parseDelimitedFrom(java.io.InputStream input)
+    public static thallo.ThalloAllocation.AllocationBatchChangeStatusRequest parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static thallo.ThalloAllocation.BatchChangeStatusRequest parseDelimitedFrom(
+    public static thallo.ThalloAllocation.AllocationBatchChangeStatusRequest parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static thallo.ThalloAllocation.BatchChangeStatusRequest parseFrom(
+    public static thallo.ThalloAllocation.AllocationBatchChangeStatusRequest parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static thallo.ThalloAllocation.BatchChangeStatusRequest parseFrom(
+    public static thallo.ThalloAllocation.AllocationBatchChangeStatusRequest parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -8767,7 +8767,7 @@ public final class ThalloAllocation {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(thallo.ThalloAllocation.BatchChangeStatusRequest prototype) {
+    public static Builder newBuilder(thallo.ThalloAllocation.AllocationBatchChangeStatusRequest prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -8783,26 +8783,26 @@ public final class ThalloAllocation {
       return builder;
     }
     /**
-     * Protobuf type {@code thallo.BatchChangeStatusRequest}
+     * Protobuf type {@code thallo.AllocationBatchChangeStatusRequest}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:thallo.BatchChangeStatusRequest)
-        thallo.ThalloAllocation.BatchChangeStatusRequestOrBuilder {
+        // @@protoc_insertion_point(builder_implements:thallo.AllocationBatchChangeStatusRequest)
+        thallo.ThalloAllocation.AllocationBatchChangeStatusRequestOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return thallo.ThalloAllocation.internal_static_thallo_BatchChangeStatusRequest_descriptor;
+        return thallo.ThalloAllocation.internal_static_thallo_AllocationBatchChangeStatusRequest_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return thallo.ThalloAllocation.internal_static_thallo_BatchChangeStatusRequest_fieldAccessorTable
+        return thallo.ThalloAllocation.internal_static_thallo_AllocationBatchChangeStatusRequest_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                thallo.ThalloAllocation.BatchChangeStatusRequest.class, thallo.ThalloAllocation.BatchChangeStatusRequest.Builder.class);
+                thallo.ThalloAllocation.AllocationBatchChangeStatusRequest.class, thallo.ThalloAllocation.AllocationBatchChangeStatusRequest.Builder.class);
       }
 
-      // Construct using thallo.ThalloAllocation.BatchChangeStatusRequest.newBuilder()
+      // Construct using thallo.ThalloAllocation.AllocationBatchChangeStatusRequest.newBuilder()
       private Builder() {
 
       }
@@ -8823,17 +8823,17 @@ public final class ThalloAllocation {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return thallo.ThalloAllocation.internal_static_thallo_BatchChangeStatusRequest_descriptor;
+        return thallo.ThalloAllocation.internal_static_thallo_AllocationBatchChangeStatusRequest_descriptor;
       }
 
       @java.lang.Override
-      public thallo.ThalloAllocation.BatchChangeStatusRequest getDefaultInstanceForType() {
-        return thallo.ThalloAllocation.BatchChangeStatusRequest.getDefaultInstance();
+      public thallo.ThalloAllocation.AllocationBatchChangeStatusRequest getDefaultInstanceForType() {
+        return thallo.ThalloAllocation.AllocationBatchChangeStatusRequest.getDefaultInstance();
       }
 
       @java.lang.Override
-      public thallo.ThalloAllocation.BatchChangeStatusRequest build() {
-        thallo.ThalloAllocation.BatchChangeStatusRequest result = buildPartial();
+      public thallo.ThalloAllocation.AllocationBatchChangeStatusRequest build() {
+        thallo.ThalloAllocation.AllocationBatchChangeStatusRequest result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -8841,15 +8841,15 @@ public final class ThalloAllocation {
       }
 
       @java.lang.Override
-      public thallo.ThalloAllocation.BatchChangeStatusRequest buildPartial() {
-        thallo.ThalloAllocation.BatchChangeStatusRequest result = new thallo.ThalloAllocation.BatchChangeStatusRequest(this);
+      public thallo.ThalloAllocation.AllocationBatchChangeStatusRequest buildPartial() {
+        thallo.ThalloAllocation.AllocationBatchChangeStatusRequest result = new thallo.ThalloAllocation.AllocationBatchChangeStatusRequest(this);
         buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartialRepeatedFields(thallo.ThalloAllocation.BatchChangeStatusRequest result) {
+      private void buildPartialRepeatedFields(thallo.ThalloAllocation.AllocationBatchChangeStatusRequest result) {
         if (((bitField0_ & 0x00000001) != 0)) {
           id_.makeImmutable();
           bitField0_ = (bitField0_ & ~0x00000001);
@@ -8857,7 +8857,7 @@ public final class ThalloAllocation {
         result.id_ = id_;
       }
 
-      private void buildPartial0(thallo.ThalloAllocation.BatchChangeStatusRequest result) {
+      private void buildPartial0(thallo.ThalloAllocation.AllocationBatchChangeStatusRequest result) {
         int from_bitField0_ = bitField0_;
       }
 
@@ -8895,16 +8895,16 @@ public final class ThalloAllocation {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof thallo.ThalloAllocation.BatchChangeStatusRequest) {
-          return mergeFrom((thallo.ThalloAllocation.BatchChangeStatusRequest)other);
+        if (other instanceof thallo.ThalloAllocation.AllocationBatchChangeStatusRequest) {
+          return mergeFrom((thallo.ThalloAllocation.AllocationBatchChangeStatusRequest)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(thallo.ThalloAllocation.BatchChangeStatusRequest other) {
-        if (other == thallo.ThalloAllocation.BatchChangeStatusRequest.getDefaultInstance()) return this;
+      public Builder mergeFrom(thallo.ThalloAllocation.AllocationBatchChangeStatusRequest other) {
+        if (other == thallo.ThalloAllocation.AllocationBatchChangeStatusRequest.getDefaultInstance()) return this;
         if (!other.id_.isEmpty()) {
           if (id_.isEmpty()) {
             id_ = other.id_;
@@ -9067,23 +9067,23 @@ public final class ThalloAllocation {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:thallo.BatchChangeStatusRequest)
+      // @@protoc_insertion_point(builder_scope:thallo.AllocationBatchChangeStatusRequest)
     }
 
-    // @@protoc_insertion_point(class_scope:thallo.BatchChangeStatusRequest)
-    private static final thallo.ThalloAllocation.BatchChangeStatusRequest DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:thallo.AllocationBatchChangeStatusRequest)
+    private static final thallo.ThalloAllocation.AllocationBatchChangeStatusRequest DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new thallo.ThalloAllocation.BatchChangeStatusRequest();
+      DEFAULT_INSTANCE = new thallo.ThalloAllocation.AllocationBatchChangeStatusRequest();
     }
 
-    public static thallo.ThalloAllocation.BatchChangeStatusRequest getDefaultInstance() {
+    public static thallo.ThalloAllocation.AllocationBatchChangeStatusRequest getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<BatchChangeStatusRequest>
-        PARSER = new com.google.protobuf.AbstractParser<BatchChangeStatusRequest>() {
+    private static final com.google.protobuf.Parser<AllocationBatchChangeStatusRequest>
+        PARSER = new com.google.protobuf.AbstractParser<AllocationBatchChangeStatusRequest>() {
       @java.lang.Override
-      public BatchChangeStatusRequest parsePartialFrom(
+      public AllocationBatchChangeStatusRequest parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -9102,17 +9102,17 @@ public final class ThalloAllocation {
       }
     };
 
-    public static com.google.protobuf.Parser<BatchChangeStatusRequest> parser() {
+    public static com.google.protobuf.Parser<AllocationBatchChangeStatusRequest> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<BatchChangeStatusRequest> getParserForType() {
+    public com.google.protobuf.Parser<AllocationBatchChangeStatusRequest> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public thallo.ThalloAllocation.BatchChangeStatusRequest getDefaultInstanceForType() {
+    public thallo.ThalloAllocation.AllocationBatchChangeStatusRequest getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -9144,15 +9144,15 @@ public final class ThalloAllocation {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_thallo_ListPlanRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_thallo_ChangeStatusRequest_descriptor;
+    internal_static_thallo_AllocationChangeStatusRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_thallo_ChangeStatusRequest_fieldAccessorTable;
+      internal_static_thallo_AllocationChangeStatusRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_thallo_BatchChangeStatusRequest_descriptor;
+    internal_static_thallo_AllocationBatchChangeStatusRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_thallo_BatchChangeStatusRequest_fieldAccessorTable;
+      internal_static_thallo_AllocationBatchChangeStatusRequest_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -9187,22 +9187,23 @@ public final class ThalloAllocation {
       "ge\030\001 \001(\005\022\021\n\tpage_size\030\002 \001(\005\022\014\n\004name\030\003 \001(" +
       "\t\022\014\n\004type\030\004 \001(\005\022\016\n\006status\030\005 \001(\005\022\017\n\007creat" +
       "or\030\006 \001(\t\022\026\n\016mechanism_code\030\007 \001(\t\022\016\n\006sour" +
-      "ce\030\010 \001(\005\"1\n\023ChangeStatusRequest\022\n\n\002id\030\001 " +
-      "\001(\005\022\016\n\006status\030\002 \001(\005\"&\n\030BatchChangeStatus" +
-      "Request\022\n\n\002id\030\001 \003(\0052\263\003\n\021AllocationServic" +
-      "e\022G\n\006Create\022#.thallo.CreatePlanAllocatio" +
-      "nRequest\032\026.google.protobuf.Empty\"\000\022O\n\004Li" +
-      "st\022!.thallo.ListPlanAllocationRequest\032\"." +
-      "thallo.ListPlanAllocationResponse\"\000\022{\n\014C" +
-      "hangeStatus\022\033.thallo.ChangeStatusRequest" +
-      "\032\026.google.protobuf.Empty\"6\202\323\344\223\0020\032+/v1/ex" +
-      "ternal_treatment_plan_allocation/{id}:\001*" +
-      "\022\206\001\n\021BatchChangeStatus\022 .thallo.BatchCha" +
-      "ngeStatusRequest\032\026.google.protobuf.Empty" +
-      "\"7\202\323\344\223\0021\032,/v1/external_treatment_plan_al" +
-      "location/batch:\001*BD\n\006thalloB\020ThalloAlloc" +
-      "ationZ(gitlab.yzygs.com/physician/idl/go" +
-      "/thallob\006proto3"
+      "ce\030\010 \001(\005\";\n\035AllocationChangeStatusReques" +
+      "t\022\n\n\002id\030\001 \001(\005\022\016\n\006status\030\002 \001(\005\"0\n\"Allocat" +
+      "ionBatchChangeStatusRequest\022\n\n\002id\030\001 \003(\0052" +
+      "\310\003\n\021AllocationService\022G\n\006Create\022#.thallo" +
+      ".CreatePlanAllocationRequest\032\026.google.pr" +
+      "otobuf.Empty\"\000\022O\n\004List\022!.thallo.ListPlan" +
+      "AllocationRequest\032\".thallo.ListPlanAlloc" +
+      "ationResponse\"\000\022\205\001\n\014ChangeStatus\022%.thall" +
+      "o.AllocationChangeStatusRequest\032\026.google" +
+      ".protobuf.Empty\"6\202\323\344\223\0020\032+/v1/external_tr" +
+      "eatment_plan_allocation/{id}:\001*\022\220\001\n\021Batc" +
+      "hChangeStatus\022*.thallo.AllocationBatchCh" +
+      "angeStatusRequest\032\026.google.protobuf.Empt" +
+      "y\"7\202\323\344\223\0021\032,/v1/external_treatment_plan_a" +
+      "llocation/batch:\001*BD\n\006thalloB\020ThalloAllo" +
+      "cationZ(gitlab.yzygs.com/physician/idl/g" +
+      "o/thallob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -9240,17 +9241,17 @@ public final class ThalloAllocation {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_ListPlanRequest_descriptor,
         new java.lang.String[] { "Page", "PageSize", "Name", "Type", "Status", "Creator", "MechanismCode", "Source", });
-    internal_static_thallo_ChangeStatusRequest_descriptor =
+    internal_static_thallo_AllocationChangeStatusRequest_descriptor =
       getDescriptor().getMessageTypes().get(5);
-    internal_static_thallo_ChangeStatusRequest_fieldAccessorTable = new
+    internal_static_thallo_AllocationChangeStatusRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_thallo_ChangeStatusRequest_descriptor,
+        internal_static_thallo_AllocationChangeStatusRequest_descriptor,
         new java.lang.String[] { "Id", "Status", });
-    internal_static_thallo_BatchChangeStatusRequest_descriptor =
+    internal_static_thallo_AllocationBatchChangeStatusRequest_descriptor =
       getDescriptor().getMessageTypes().get(6);
-    internal_static_thallo_BatchChangeStatusRequest_fieldAccessorTable = new
+    internal_static_thallo_AllocationBatchChangeStatusRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_thallo_BatchChangeStatusRequest_descriptor,
+        internal_static_thallo_AllocationBatchChangeStatusRequest_descriptor,
         new java.lang.String[] { "Id", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();

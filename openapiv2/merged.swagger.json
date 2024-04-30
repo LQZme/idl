@@ -5863,7 +5863,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/thalloBatchChangeStatusRequest"
+							"$ref": "#/definitions/thalloAllocationBatchChangeStatusRequest"
 						}
 					}
 				],
@@ -33267,6 +33267,18 @@
 			},
 			"type": "object"
 		},
+		"thalloAllocationBatchChangeStatusRequest": {
+			"properties": {
+				"id": {
+					"items": {
+						"format": "int32",
+						"type": "integer"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"thalloBatchChangePlanStatusRequest": {
 			"properties": {
 				"code": {
@@ -33274,18 +33286,6 @@
 						"type": "string"
 					},
 					"title": "方案编码",
-					"type": "array"
-				}
-			},
-			"type": "object"
-		},
-		"thalloBatchChangeStatusRequest": {
-			"properties": {
-				"id": {
-					"items": {
-						"format": "int32",
-						"type": "integer"
-					},
 					"type": "array"
 				}
 			},

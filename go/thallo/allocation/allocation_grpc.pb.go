@@ -28,9 +28,9 @@ type AllocationServiceClient interface {
 	// 获取列表
 	List(ctx context.Context, in *ListPlanAllocationRequest, opts ...grpc.CallOption) (*ListPlanAllocationResponse, error)
 	// 启用、停用
-	ChangeStatus(ctx context.Context, in *ChangeStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	ChangeStatus(ctx context.Context, in *AllocationChangeStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 批量启用
-	BatchChangeStatus(ctx context.Context, in *BatchChangeStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	BatchChangeStatus(ctx context.Context, in *AllocationBatchChangeStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
 type allocationServiceClient struct {
@@ -59,7 +59,7 @@ func (c *allocationServiceClient) List(ctx context.Context, in *ListPlanAllocati
 	return out, nil
 }
 
-func (c *allocationServiceClient) ChangeStatus(ctx context.Context, in *ChangeStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+func (c *allocationServiceClient) ChangeStatus(ctx context.Context, in *AllocationChangeStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/thallo.AllocationService/ChangeStatus", in, out, opts...)
 	if err != nil {
@@ -68,7 +68,7 @@ func (c *allocationServiceClient) ChangeStatus(ctx context.Context, in *ChangeSt
 	return out, nil
 }
 
-func (c *allocationServiceClient) BatchChangeStatus(ctx context.Context, in *BatchChangeStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+func (c *allocationServiceClient) BatchChangeStatus(ctx context.Context, in *AllocationBatchChangeStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/thallo.AllocationService/BatchChangeStatus", in, out, opts...)
 	if err != nil {
@@ -86,9 +86,9 @@ type AllocationServiceServer interface {
 	// 获取列表
 	List(context.Context, *ListPlanAllocationRequest) (*ListPlanAllocationResponse, error)
 	// 启用、停用
-	ChangeStatus(context.Context, *ChangeStatusRequest) (*emptypb.Empty, error)
+	ChangeStatus(context.Context, *AllocationChangeStatusRequest) (*emptypb.Empty, error)
 	// 批量启用
-	BatchChangeStatus(context.Context, *BatchChangeStatusRequest) (*emptypb.Empty, error)
+	BatchChangeStatus(context.Context, *AllocationBatchChangeStatusRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedAllocationServiceServer()
 }
 
@@ -102,10 +102,10 @@ func (UnimplementedAllocationServiceServer) Create(context.Context, *CreatePlanA
 func (UnimplementedAllocationServiceServer) List(context.Context, *ListPlanAllocationRequest) (*ListPlanAllocationResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
 }
-func (UnimplementedAllocationServiceServer) ChangeStatus(context.Context, *ChangeStatusRequest) (*emptypb.Empty, error) {
+func (UnimplementedAllocationServiceServer) ChangeStatus(context.Context, *AllocationChangeStatusRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ChangeStatus not implemented")
 }
-func (UnimplementedAllocationServiceServer) BatchChangeStatus(context.Context, *BatchChangeStatusRequest) (*emptypb.Empty, error) {
+func (UnimplementedAllocationServiceServer) BatchChangeStatus(context.Context, *AllocationBatchChangeStatusRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method BatchChangeStatus not implemented")
 }
 func (UnimplementedAllocationServiceServer) mustEmbedUnimplementedAllocationServiceServer() {}
@@ -158,7 +158,7 @@ func _AllocationService_List_Handler(srv interface{}, ctx context.Context, dec f
 }
 
 func _AllocationService_ChangeStatus_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(ChangeStatusRequest)
+	in := new(AllocationChangeStatusRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -170,13 +170,13 @@ func _AllocationService_ChangeStatus_Handler(srv interface{}, ctx context.Contex
 		FullMethod: "/thallo.AllocationService/ChangeStatus",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(AllocationServiceServer).ChangeStatus(ctx, req.(*ChangeStatusRequest))
+		return srv.(AllocationServiceServer).ChangeStatus(ctx, req.(*AllocationChangeStatusRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
 func _AllocationService_BatchChangeStatus_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(BatchChangeStatusRequest)
+	in := new(AllocationBatchChangeStatusRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -188,7 +188,7 @@ func _AllocationService_BatchChangeStatus_Handler(srv interface{}, ctx context.C
 		FullMethod: "/thallo.AllocationService/BatchChangeStatus",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(AllocationServiceServer).BatchChangeStatus(ctx, req.(*BatchChangeStatusRequest))
+		return srv.(AllocationServiceServer).BatchChangeStatus(ctx, req.(*AllocationBatchChangeStatusRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }

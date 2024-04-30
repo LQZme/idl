@@ -77,27 +77,27 @@ public final class AllocationServiceGrpc {
     return getListMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<thallo.ThalloAllocation.ChangeStatusRequest,
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloAllocation.AllocationChangeStatusRequest,
       com.google.protobuf.Empty> getChangeStatusMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "ChangeStatus",
-      requestType = thallo.ThalloAllocation.ChangeStatusRequest.class,
+      requestType = thallo.ThalloAllocation.AllocationChangeStatusRequest.class,
       responseType = com.google.protobuf.Empty.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<thallo.ThalloAllocation.ChangeStatusRequest,
+  public static io.grpc.MethodDescriptor<thallo.ThalloAllocation.AllocationChangeStatusRequest,
       com.google.protobuf.Empty> getChangeStatusMethod() {
-    io.grpc.MethodDescriptor<thallo.ThalloAllocation.ChangeStatusRequest, com.google.protobuf.Empty> getChangeStatusMethod;
+    io.grpc.MethodDescriptor<thallo.ThalloAllocation.AllocationChangeStatusRequest, com.google.protobuf.Empty> getChangeStatusMethod;
     if ((getChangeStatusMethod = AllocationServiceGrpc.getChangeStatusMethod) == null) {
       synchronized (AllocationServiceGrpc.class) {
         if ((getChangeStatusMethod = AllocationServiceGrpc.getChangeStatusMethod) == null) {
           AllocationServiceGrpc.getChangeStatusMethod = getChangeStatusMethod =
-              io.grpc.MethodDescriptor.<thallo.ThalloAllocation.ChangeStatusRequest, com.google.protobuf.Empty>newBuilder()
+              io.grpc.MethodDescriptor.<thallo.ThalloAllocation.AllocationChangeStatusRequest, com.google.protobuf.Empty>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ChangeStatus"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  thallo.ThalloAllocation.ChangeStatusRequest.getDefaultInstance()))
+                  thallo.ThalloAllocation.AllocationChangeStatusRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   com.google.protobuf.Empty.getDefaultInstance()))
               .setSchemaDescriptor(new AllocationServiceMethodDescriptorSupplier("ChangeStatus"))
@@ -108,27 +108,27 @@ public final class AllocationServiceGrpc {
     return getChangeStatusMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<thallo.ThalloAllocation.BatchChangeStatusRequest,
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloAllocation.AllocationBatchChangeStatusRequest,
       com.google.protobuf.Empty> getBatchChangeStatusMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "BatchChangeStatus",
-      requestType = thallo.ThalloAllocation.BatchChangeStatusRequest.class,
+      requestType = thallo.ThalloAllocation.AllocationBatchChangeStatusRequest.class,
       responseType = com.google.protobuf.Empty.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<thallo.ThalloAllocation.BatchChangeStatusRequest,
+  public static io.grpc.MethodDescriptor<thallo.ThalloAllocation.AllocationBatchChangeStatusRequest,
       com.google.protobuf.Empty> getBatchChangeStatusMethod() {
-    io.grpc.MethodDescriptor<thallo.ThalloAllocation.BatchChangeStatusRequest, com.google.protobuf.Empty> getBatchChangeStatusMethod;
+    io.grpc.MethodDescriptor<thallo.ThalloAllocation.AllocationBatchChangeStatusRequest, com.google.protobuf.Empty> getBatchChangeStatusMethod;
     if ((getBatchChangeStatusMethod = AllocationServiceGrpc.getBatchChangeStatusMethod) == null) {
       synchronized (AllocationServiceGrpc.class) {
         if ((getBatchChangeStatusMethod = AllocationServiceGrpc.getBatchChangeStatusMethod) == null) {
           AllocationServiceGrpc.getBatchChangeStatusMethod = getBatchChangeStatusMethod =
-              io.grpc.MethodDescriptor.<thallo.ThalloAllocation.BatchChangeStatusRequest, com.google.protobuf.Empty>newBuilder()
+              io.grpc.MethodDescriptor.<thallo.ThalloAllocation.AllocationBatchChangeStatusRequest, com.google.protobuf.Empty>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "BatchChangeStatus"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  thallo.ThalloAllocation.BatchChangeStatusRequest.getDefaultInstance()))
+                  thallo.ThalloAllocation.AllocationBatchChangeStatusRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   com.google.protobuf.Empty.getDefaultInstance()))
               .setSchemaDescriptor(new AllocationServiceMethodDescriptorSupplier("BatchChangeStatus"))
@@ -212,7 +212,7 @@ public final class AllocationServiceGrpc {
      * 启用、停用
      * </pre>
      */
-    public void changeStatus(thallo.ThalloAllocation.ChangeStatusRequest request,
+    public void changeStatus(thallo.ThalloAllocation.AllocationChangeStatusRequest request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getChangeStatusMethod(), responseObserver);
     }
@@ -222,7 +222,7 @@ public final class AllocationServiceGrpc {
      * 批量启用
      * </pre>
      */
-    public void batchChangeStatus(thallo.ThalloAllocation.BatchChangeStatusRequest request,
+    public void batchChangeStatus(thallo.ThalloAllocation.AllocationBatchChangeStatusRequest request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getBatchChangeStatusMethod(), responseObserver);
     }
@@ -247,14 +247,14 @@ public final class AllocationServiceGrpc {
             getChangeStatusMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                thallo.ThalloAllocation.ChangeStatusRequest,
+                thallo.ThalloAllocation.AllocationChangeStatusRequest,
                 com.google.protobuf.Empty>(
                   this, METHODID_CHANGE_STATUS)))
           .addMethod(
             getBatchChangeStatusMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                thallo.ThalloAllocation.BatchChangeStatusRequest,
+                thallo.ThalloAllocation.AllocationBatchChangeStatusRequest,
                 com.google.protobuf.Empty>(
                   this, METHODID_BATCH_CHANGE_STATUS)))
           .build();
@@ -302,7 +302,7 @@ public final class AllocationServiceGrpc {
      * 启用、停用
      * </pre>
      */
-    public void changeStatus(thallo.ThalloAllocation.ChangeStatusRequest request,
+    public void changeStatus(thallo.ThalloAllocation.AllocationChangeStatusRequest request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getChangeStatusMethod(), getCallOptions()), request, responseObserver);
@@ -313,7 +313,7 @@ public final class AllocationServiceGrpc {
      * 批量启用
      * </pre>
      */
-    public void batchChangeStatus(thallo.ThalloAllocation.BatchChangeStatusRequest request,
+    public void batchChangeStatus(thallo.ThalloAllocation.AllocationBatchChangeStatusRequest request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getBatchChangeStatusMethod(), getCallOptions()), request, responseObserver);
@@ -359,7 +359,7 @@ public final class AllocationServiceGrpc {
      * 启用、停用
      * </pre>
      */
-    public com.google.protobuf.Empty changeStatus(thallo.ThalloAllocation.ChangeStatusRequest request) {
+    public com.google.protobuf.Empty changeStatus(thallo.ThalloAllocation.AllocationChangeStatusRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getChangeStatusMethod(), getCallOptions(), request);
     }
@@ -369,7 +369,7 @@ public final class AllocationServiceGrpc {
      * 批量启用
      * </pre>
      */
-    public com.google.protobuf.Empty batchChangeStatus(thallo.ThalloAllocation.BatchChangeStatusRequest request) {
+    public com.google.protobuf.Empty batchChangeStatus(thallo.ThalloAllocation.AllocationBatchChangeStatusRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getBatchChangeStatusMethod(), getCallOptions(), request);
     }
@@ -417,7 +417,7 @@ public final class AllocationServiceGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> changeStatus(
-        thallo.ThalloAllocation.ChangeStatusRequest request) {
+        thallo.ThalloAllocation.AllocationChangeStatusRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getChangeStatusMethod(), getCallOptions()), request);
     }
@@ -428,7 +428,7 @@ public final class AllocationServiceGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> batchChangeStatus(
-        thallo.ThalloAllocation.BatchChangeStatusRequest request) {
+        thallo.ThalloAllocation.AllocationBatchChangeStatusRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getBatchChangeStatusMethod(), getCallOptions()), request);
     }
@@ -465,11 +465,11 @@ public final class AllocationServiceGrpc {
               (io.grpc.stub.StreamObserver<thallo.ThalloAllocation.ListPlanAllocationResponse>) responseObserver);
           break;
         case METHODID_CHANGE_STATUS:
-          serviceImpl.changeStatus((thallo.ThalloAllocation.ChangeStatusRequest) request,
+          serviceImpl.changeStatus((thallo.ThalloAllocation.AllocationChangeStatusRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_BATCH_CHANGE_STATUS:
-          serviceImpl.batchChangeStatus((thallo.ThalloAllocation.BatchChangeStatusRequest) request,
+          serviceImpl.batchChangeStatus((thallo.ThalloAllocation.AllocationBatchChangeStatusRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         default:

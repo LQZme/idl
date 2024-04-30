@@ -100,7 +100,7 @@ func local_request_AllocationService_List_0(ctx context.Context, marshaler runti
 }
 
 func request_AllocationService_ChangeStatus_0(ctx context.Context, marshaler runtime.Marshaler, client AllocationServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq ChangeStatusRequest
+	var protoReq AllocationChangeStatusRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -134,7 +134,7 @@ func request_AllocationService_ChangeStatus_0(ctx context.Context, marshaler run
 }
 
 func local_request_AllocationService_ChangeStatus_0(ctx context.Context, marshaler runtime.Marshaler, server AllocationServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq ChangeStatusRequest
+	var protoReq AllocationChangeStatusRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -168,7 +168,7 @@ func local_request_AllocationService_ChangeStatus_0(ctx context.Context, marshal
 }
 
 func request_AllocationService_BatchChangeStatus_0(ctx context.Context, marshaler runtime.Marshaler, client AllocationServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq BatchChangeStatusRequest
+	var protoReq AllocationBatchChangeStatusRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -185,7 +185,7 @@ func request_AllocationService_BatchChangeStatus_0(ctx context.Context, marshale
 }
 
 func local_request_AllocationService_BatchChangeStatus_0(ctx context.Context, marshaler runtime.Marshaler, server AllocationServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq BatchChangeStatusRequest
+	var protoReq AllocationBatchChangeStatusRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)

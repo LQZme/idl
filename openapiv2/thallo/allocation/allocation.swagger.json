@@ -41,7 +41,7 @@
             "in": "body",
             "required": true,
             "schema": {
-              "$ref": "#/definitions/thalloBatchChangeStatusRequest"
+              "$ref": "#/definitions/thalloAllocationBatchChangeStatusRequest"
             }
           }
         ],
@@ -128,7 +128,7 @@
         }
       }
     },
-    "thalloBatchChangeStatusRequest": {
+    "thalloAllocationBatchChangeStatusRequest": {
       "type": "object",
       "properties": {
         "id": {
