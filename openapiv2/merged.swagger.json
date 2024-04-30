@@ -5099,22 +5099,22 @@
 		},
 		"/v1/external_treatment_execution_plan/record/detail/{id}": {
 			"get": {
-				"operationId": "ExternalTreatmentExecutionPlanService_GetExecRecord",
+				"operationId": "OrderService_GetExecRecord",
 				"parameters": [
 					{
 						"description": "执行记录id",
-						"format": "int64",
+						"format": "int32",
 						"in": "path",
 						"name": "id",
 						"required": true,
-						"type": "string"
+						"type": "integer"
 					}
 				],
 				"responses": {
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/external_treatment_execution_planGetExecRecordResponse"
+							"$ref": "#/definitions/thalloGetExecRecordResponse"
 						}
 					},
 					"default": {
@@ -5126,20 +5126,20 @@
 				},
 				"summary": "获取执行详情",
 				"tags": [
-					"ExternalTreatmentExecutionPlanService"
+					"OrderService"
 				]
 			}
 		},
 		"/v1/external_treatment_execution_plan/record/invalid": {
 			"put": {
-				"operationId": "ExternalTreatmentExecutionPlanService_Invalid",
+				"operationId": "OrderService_Invalid",
 				"parameters": [
 					{
 						"in": "body",
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/external_treatment_execution_planInvalidRequest"
+							"$ref": "#/definitions/thalloInvalidRequest"
 						}
 					}
 				],
@@ -5160,7 +5160,7 @@
 				},
 				"summary": "作废",
 				"tags": [
-					"ExternalTreatmentExecutionPlanService"
+					"OrderService"
 				]
 			}
 		},
@@ -5223,21 +5223,21 @@
 		},
 		"/v1/external_treatment_execution_plan/{id}": {
 			"get": {
-				"operationId": "ExternalTreatmentExecutionPlanService_Get",
+				"operationId": "OrderService_Get",
 				"parameters": [
 					{
-						"format": "int64",
+						"format": "int32",
 						"in": "path",
 						"name": "id",
 						"required": true,
-						"type": "string"
+						"type": "integer"
 					}
 				],
 				"responses": {
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/external_treatment_execution_planOrderDetail"
+							"$ref": "#/definitions/thalloOrderDetail"
 						}
 					},
 					"default": {
@@ -5249,7 +5249,7 @@
 				},
 				"summary": "获取详情",
 				"tags": [
-					"ExternalTreatmentExecutionPlanService"
+					"OrderService"
 				]
 			}
 		},
@@ -33267,6 +33267,17 @@
 			},
 			"type": "object"
 		},
+		"thalloAcupoint": {
+			"properties": {
+				"acupoint_code": {
+					"type": "string"
+				},
+				"acupoint_name": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"thalloAllocationBatchChangeStatusRequest": {
 			"properties": {
 				"id": {
@@ -33390,6 +33401,168 @@
 				"price": {
 					"format": "int32",
 					"title": "总价(分)",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"thalloExternalTreatmentOrder": {
+			"properties": {
+				"age": {
+					"format": "int32",
+					"title": "年龄",
+					"type": "integer"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"diagnosis": {
+					"title": "诊断（取自问诊病历的中医诊断）",
+					"type": "string"
+				},
+				"doctor": {
+					"title": "开方医生",
+					"type": "string"
+				},
+				"gender": {
+					"format": "int32",
+					"title": "1男 2女",
+					"type": "integer"
+				},
+				"id": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"medical_advice_time": {
+					"title": "医嘱开立时间",
+					"type": "string"
+				},
+				"name": {
+					"title": "姓名",
+					"type": "string"
+				},
+				"order_no": {
+					"title": "订单编号（his接入）",
+					"type": "string"
+				},
+				"phone": {
+					"title": "手机号",
+					"type": "string"
+				},
+				"remark": {
+					"title": "备注（取自问诊病历外治医嘱）",
+					"type": "string"
+				},
+				"status": {
+					"format": "int32",
+					"title": "状态 1正常 2已完成 3全作废",
+					"type": "integer"
+				}
+			},
+			"title": "外治订单表",
+			"type": "object"
+		},
+		"thalloExternalTreatmentOrderExecRecord": {
+			"properties": {
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"doctor": {
+					"title": "医生（开方医生）",
+					"type": "string"
+				},
+				"duration": {
+					"format": "int32",
+					"title": "时长(分钟)",
+					"type": "integer"
+				},
+				"end_time": {
+					"title": "服务结束时间",
+					"type": "string"
+				},
+				"exec_time": {
+					"title": "执行时间",
+					"type": "string"
+				},
+				"id": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"invalid_status": {
+					"format": "int32",
+					"title": "作废状态 1未作废 2已作废 3不可作废",
+					"type": "integer"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"order_id": {
+					"format": "int32",
+					"title": "订单id",
+					"type": "integer"
+				},
+				"patient_name": {
+					"title": "患者姓名",
+					"type": "string"
+				},
+				"physiotherapist": {
+					"title": "理疗师",
+					"type": "string"
+				},
+				"plan_code": {
+					"title": "方案编码",
+					"type": "string"
+				},
+				"plan_name": {
+					"title": "方案名称",
+					"type": "string"
+				},
+				"start_time": {
+					"title": "服务开始时间",
+					"type": "string"
+				},
+				"status": {
+					"format": "int32",
+					"title": "状态 1未开始 2待执行 3执行中 4已完成 5已撤回",
+					"type": "integer"
+				},
+				"step": {
+					"title": "操作步骤详情",
+					"type": "string"
+				},
+				"treatment_room": {
+					"title": "治疗室",
+					"type": "string"
+				}
+			},
+			"title": "外治订单项目执行记录表",
+			"type": "object"
+		},
+		"thalloExternalTreatmentOrderProjectDetail": {
+			"properties": {
+				"plan_code": {
+					"title": "方案编码",
+					"type": "string"
+				},
+				"plan_name": {
+					"title": "方案名称",
+					"type": "string"
+				},
+				"surplus_times": {
+					"format": "int32",
+					"title": "剩余次数",
+					"type": "integer"
+				},
+				"total_times": {
+					"format": "int32",
+					"title": "总次数",
 					"type": "integer"
 				}
 			},
@@ -33851,6 +34024,100 @@
 			},
 			"type": "object"
 		},
+		"thalloGetExecRecordResponse": {
+			"properties": {
+				"acupoints": {
+					"items": {
+						"$ref": "#/definitions/thalloAcupoint",
+						"type": "object"
+					},
+					"title": "穴位对照信息",
+					"type": "array"
+				},
+				"age": {
+					"format": "int32",
+					"title": "年龄",
+					"type": "integer"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"doctor": {
+					"title": "医生（开方医生）",
+					"type": "string"
+				},
+				"duration": {
+					"format": "int32",
+					"title": "时长(分钟)",
+					"type": "integer"
+				},
+				"end_time": {
+					"title": "服务结束时间",
+					"type": "string"
+				},
+				"exec_time": {
+					"title": "执行时间",
+					"type": "string"
+				},
+				"gender": {
+					"format": "int32",
+					"title": "1男 2女",
+					"type": "integer"
+				},
+				"id": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"order_id": {
+					"format": "int32",
+					"title": "订单id",
+					"type": "integer"
+				},
+				"patient_name": {
+					"title": "患者姓名",
+					"type": "string"
+				},
+				"phone": {
+					"title": "手机号",
+					"type": "string"
+				},
+				"physiotherapist": {
+					"title": "理疗师",
+					"type": "string"
+				},
+				"plan_code": {
+					"title": "项目编码",
+					"type": "string"
+				},
+				"plan_info": {
+					"$ref": "#/definitions/thalloExternalTreatmentPlan",
+					"title": "方案详情"
+				},
+				"plan_name": {
+					"title": "项目名称",
+					"type": "string"
+				},
+				"start_time": {
+					"title": "服务开始时间",
+					"type": "string"
+				},
+				"status": {
+					"format": "int32",
+					"title": "状态 1未开始 2待执行 3执行中 4已完成 5已撤回",
+					"type": "integer"
+				},
+				"treatment_room": {
+					"title": "治疗室",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"thalloGetPlansResponse": {
 			"properties": {
 				"items": {
@@ -33862,6 +34129,37 @@
 				},
 				"total": {
 					"format": "int32",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"thalloInvalidRequest": {
+			"properties": {
+				"ids": {
+					"items": {
+						"format": "int32",
+						"type": "integer"
+					},
+					"title": "待作废的执行记录id列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"thalloListExecRecordResponse": {
+			"properties": {
+				"records": {
+					"items": {
+						"$ref": "#/definitions/thalloExternalTreatmentOrderExecRecord",
+						"type": "object"
+					},
+					"title": "执行记录列表",
+					"type": "array"
+				},
+				"total": {
+					"format": "int32",
+					"title": "总数",
 					"type": "integer"
 				}
 			},
@@ -33970,6 +34268,104 @@
 			"title": "智能红外光灸步骤表",
 			"type": "object"
 		},
+		"thalloOrderCreateRequest": {
+			"properties": {
+				"age": {
+					"format": "int32",
+					"title": "年龄",
+					"type": "integer"
+				},
+				"diagnosis": {
+					"title": "中医诊断",
+					"type": "string"
+				},
+				"diagnosis_time": {
+					"title": "诊断时间",
+					"type": "string"
+				},
+				"doctor": {
+					"title": "开方医生",
+					"type": "string"
+				},
+				"gender": {
+					"format": "int32",
+					"title": "性别 1男 2女",
+					"type": "integer"
+				},
+				"implement_ids": {
+					"items": {
+						"format": "int32",
+						"type": "integer"
+					},
+					"title": "该订单下的项目列表",
+					"type": "array"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"order_no": {
+					"title": "订单编号（his）",
+					"type": "string"
+				},
+				"outpatient_no": {
+					"title": "门诊流水号",
+					"type": "string"
+				},
+				"patient_id": {
+					"title": "患者id 患者表中的patient_id字段",
+					"type": "string"
+				},
+				"patient_name": {
+					"title": "患者名称",
+					"type": "string"
+				},
+				"phone": {
+					"title": "手机号",
+					"type": "string"
+				},
+				"remark": {
+					"title": "医嘱事项",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"thalloOrderDetail": {
+			"properties": {
+				"basic": {
+					"$ref": "#/definitions/thalloExternalTreatmentOrder",
+					"title": "基本信息"
+				},
+				"projects": {
+					"items": {
+						"$ref": "#/definitions/thalloExternalTreatmentOrderProjectDetail",
+						"type": "object"
+					},
+					"title": "该订单下的项目详情",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"thalloOrderListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/thalloOrderDetail",
+						"type": "object"
+					},
+					"title": "外治订单详情列表",
+					"type": "array"
+				},
+				"total": {
+					"format": "int32",
+					"title": "总数",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
 		"thalloPatStep": {
 			"properties": {
 				"content": {
@@ -34057,6 +34453,19 @@
 						"type": "string"
 					},
 					"title": "手法",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"thalloPrintSituationResponse": {
+			"properties": {
+				"projects": {
+					"items": {
+						"$ref": "#/definitions/thalloExternalTreatmentOrderProjectDetail",
+						"type": "object"
+					},
+					"title": "各项目剩余次数详情",
 					"type": "array"
 				}
 			},
