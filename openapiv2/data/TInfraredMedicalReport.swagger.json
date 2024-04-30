@@ -171,7 +171,46 @@
         "tags": [
           "InfraredMedicalReportService"
         ]
-      },
+      }
+    },
+    "/v1/infrared/medical/report/{check_id}/{type}": {
+      "get": {
+        "summary": "根据报告id及类型获取报告",
+        "operationId": "InfraredMedicalReportService_GetOne",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalGetOneResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "check_id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "type",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "InfraredMedicalReportService"
+        ]
+      }
+    },
+    "/v1/infrared/medical/report/{report_id}": {
       "post": {
         "summary": "更新红外医疗报告",
         "operationId": "InfraredMedicalReportService_Update",
@@ -191,8 +230,8 @@
         },
         "parameters": [
           {
-            "name": "check_id",
-            "description": "检查id",
+            "name": "report_id",
+            "description": "报告id",
             "in": "path",
             "required": true,
             "type": "string"
@@ -208,9 +247,9 @@
                   "type": "string",
                   "format": "int64"
                 },
-                "report_id": {
+                "check_id": {
                   "type": "string",
-                  "title": "报告id"
+                  "title": "检查id"
                 },
                 "report_time": {
                   "type": "string",
@@ -421,47 +460,13 @@
                 "outpatient_number": {
                   "type": "string",
                   "title": "门急诊号"
+                },
+                "report_name": {
+                  "type": "string"
                 }
               },
               "title": "报告主体"
             }
-          }
-        ],
-        "tags": [
-          "InfraredMedicalReportService"
-        ]
-      }
-    },
-    "/v1/infrared/medical/report/{check_id}/{type}": {
-      "get": {
-        "summary": "根据报告id及类型获取报告",
-        "operationId": "InfraredMedicalReportService_GetOne",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/medicalGetOneResponse"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "check_id",
-            "in": "path",
-            "required": true,
-            "type": "string"
-          },
-          {
-            "name": "type",
-            "in": "path",
-            "required": true,
-            "type": "string"
           }
         ],
         "tags": [
@@ -1225,6 +1230,9 @@
         "outpatient_number": {
           "type": "string",
           "title": "门急诊号"
+        },
+        "report_name": {
+          "type": "string"
         }
       },
       "title": "报告主体"

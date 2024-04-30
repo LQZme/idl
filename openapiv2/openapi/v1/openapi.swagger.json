@@ -4178,6 +4178,9 @@
         "outpatient_number": {
           "type": "string",
           "title": "门急诊号"
+        },
+        "report_name": {
+          "type": "string"
         }
       },
       "title": "报告主体"

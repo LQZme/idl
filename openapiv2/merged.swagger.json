@@ -7312,14 +7312,53 @@
 				"tags": [
 					"InfraredMedicalReportService"
 				]
-			},
+			}
+		},
+		"/v1/infrared/medical/report/{check_id}/{type}": {
+			"get": {
+				"operationId": "InfraredMedicalReportService_GetOne",
+				"parameters": [
+					{
+						"in": "path",
+						"name": "check_id",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "path",
+						"name": "type",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalGetOneResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据报告id及类型获取报告",
+				"tags": [
+					"InfraredMedicalReportService"
+				]
+			}
+		},
+		"/v1/infrared/medical/report/{report_id}": {
 			"post": {
 				"operationId": "InfraredMedicalReportService_Update",
 				"parameters": [
 					{
-						"description": "检查id",
+						"description": "报告id",
 						"in": "path",
-						"name": "check_id",
+						"name": "report_id",
 						"required": true,
 						"type": "string"
 					},
@@ -7359,6 +7398,10 @@
 								},
 								"bed_number": {
 									"title": "病床号",
+									"type": "string"
+								},
+								"check_id": {
+									"title": "检查id",
 									"type": "string"
 								},
 								"check_list": {
@@ -7501,8 +7544,7 @@
 									"title": "任督脉温度数据(不支持修改)",
 									"type": "array"
 								},
-								"report_id": {
-									"title": "报告id",
+								"report_name": {
 									"type": "string"
 								},
 								"report_recommendations": {
@@ -7568,43 +7610,6 @@
 					}
 				},
 				"summary": "更新红外医疗报告",
-				"tags": [
-					"InfraredMedicalReportService"
-				]
-			}
-		},
-		"/v1/infrared/medical/report/{check_id}/{type}": {
-			"get": {
-				"operationId": "InfraredMedicalReportService_GetOne",
-				"parameters": [
-					{
-						"in": "path",
-						"name": "check_id",
-						"required": true,
-						"type": "string"
-					},
-					{
-						"in": "path",
-						"name": "type",
-						"required": true,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/medicalGetOneResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "根据报告id及类型获取报告",
 				"tags": [
 					"InfraredMedicalReportService"
 				]
@@ -22637,6 +22642,9 @@
 				},
 				"report_id": {
 					"title": "报告id",
+					"type": "string"
+				},
+				"report_name": {
 					"type": "string"
 				},
 				"report_recommendations": {
