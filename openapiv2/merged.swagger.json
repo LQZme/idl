@@ -1487,14 +1487,14 @@
 		},
 		"/openapi/v1/external_treatment_execution_plan": {
 			"post": {
-				"operationId": "Openapi_ExternalTreatmentExecPlanCreate",
+				"operationId": "OpenApiService_ExternalTreatmentExecPlanCreate",
 				"parameters": [
 					{
 						"in": "body",
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/apolloexternal_treatment_execution_planCreateRequest"
+							"$ref": "#/definitions/thalloOrderCreateRequest"
 						}
 					}
 				],
@@ -1502,7 +1502,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/external_treatment_execution_planExternalTreatmentOrder"
+							"$ref": "#/definitions/thalloExternalTreatmentOrder"
 						}
 					},
 					"default": {
@@ -1514,20 +1514,20 @@
 				},
 				"summary": "创建外治订单",
 				"tags": [
-					"Openapi"
+					"OpenApiService"
 				]
 			}
 		},
 		"/openapi/v1/external_treatment_plan": {
 			"post": {
-				"operationId": "Openapi_ExternalTreatmentPlanCreate",
+				"operationId": "OpenApiService_ExternalTreatmentPlanCreate",
 				"parameters": [
 					{
 						"in": "body",
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
+							"$ref": "#/definitions/thalloExternalTreatmentPlan"
 						}
 					}
 				],
@@ -1535,7 +1535,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
+							"$ref": "#/definitions/thalloExternalTreatmentPlan"
 						}
 					},
 					"default": {
@@ -1547,13 +1547,13 @@
 				},
 				"summary": "创建外治方案",
 				"tags": [
-					"Openapi"
+					"OpenApiService"
 				]
 			}
 		},
 		"/openapi/v1/external_treatment_plan/cancel/{code}": {
 			"put": {
-				"operationId": "Openapi_ExternalTreatmentPlanCancel",
+				"operationId": "OpenApiService_ExternalTreatmentPlanCancel",
 				"parameters": [
 					{
 						"description": "方案编码",
@@ -1580,27 +1580,27 @@
 				},
 				"summary": "停用外治方案",
 				"tags": [
-					"Openapi"
+					"OpenApiService"
 				]
 			}
 		},
 		"/openapi/v1/external_treatment_plan/info": {
 			"get": {
-				"operationId": "Openapi_ExternalTreatmentPlanInfo",
+				"operationId": "OpenApiService_ExternalTreatmentPlanInfo",
 				"parameters": [
 					{
-						"format": "int64",
+						"format": "int32",
 						"in": "query",
 						"name": "page",
 						"required": false,
-						"type": "string"
+						"type": "integer"
 					},
 					{
-						"format": "int64",
+						"format": "int32",
 						"in": "query",
 						"name": "page_size",
 						"required": false,
-						"type": "string"
+						"type": "integer"
 					},
 					{
 						"description": "机构code",
@@ -1621,7 +1621,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/external_treatment_planListPlanResponse"
+							"$ref": "#/definitions/thalloListPlanResponse"
 						}
 					},
 					"default": {
@@ -1633,27 +1633,27 @@
 				},
 				"summary": "获取机构支持的外治详情",
 				"tags": [
-					"Openapi"
+					"OpenApiService"
 				]
 			}
 		},
 		"/openapi/v1/external_treatment_plan/list": {
 			"get": {
-				"operationId": "Openapi_ExternalTreatmentPlanList",
+				"operationId": "OpenApiService_ExternalTreatmentPlanList",
 				"parameters": [
 					{
-						"format": "int64",
+						"format": "int32",
 						"in": "query",
 						"name": "page",
 						"required": false,
-						"type": "string"
+						"type": "integer"
 					},
 					{
-						"format": "int64",
+						"format": "int32",
 						"in": "query",
 						"name": "page_size",
 						"required": false,
-						"type": "string"
+						"type": "integer"
 					},
 					{
 						"description": "项目名称",
@@ -1663,20 +1663,20 @@
 						"type": "string"
 					},
 					{
-						"description": "项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义",
-						"format": "int64",
+						"description": "项目类型",
+						"format": "int32",
 						"in": "query",
 						"name": "type",
 						"required": false,
-						"type": "string"
+						"type": "integer"
 					},
 					{
-						"description": "状态， 1启用 -1停用",
-						"format": "int64",
+						"description": "状态 1启用 -1停用",
+						"format": "int32",
 						"in": "query",
 						"name": "status",
 						"required": false,
-						"type": "string"
+						"type": "integer"
 					},
 					{
 						"description": "创建人",
@@ -1694,18 +1694,18 @@
 					},
 					{
 						"description": "来源，1运营后台 2机构自定义",
-						"format": "int64",
+						"format": "int32",
 						"in": "query",
 						"name": "source",
 						"required": false,
-						"type": "string"
+						"type": "integer"
 					}
 				],
 				"responses": {
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/external_treatment_planListPlanResponse"
+							"$ref": "#/definitions/thalloListPlanResponse"
 						}
 					},
 					"default": {
@@ -1717,13 +1717,13 @@
 				},
 				"summary": "搜索外治方案",
 				"tags": [
-					"Openapi"
+					"OpenApiService"
 				]
 			}
 		},
 		"/openapi/v1/external_treatment_plan/mechanism": {
 			"get": {
-				"operationId": "Openapi_ExternalTreatmentPlanMechanism",
+				"operationId": "OpenApiService_ExternalTreatmentPlanMechanism",
 				"parameters": [
 					{
 						"in": "query",
@@ -1743,7 +1743,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/external_treatment_medical_adviceSearchPlanResponse"
+							"$ref": "#/definitions/thalloSearchPlanResponse"
 						}
 					},
 					"default": {
@@ -1755,18 +1755,18 @@
 				},
 				"summary": "获取机构支持的外治方案列表",
 				"tags": [
-					"Openapi"
+					"OpenApiService"
 				]
 			}
 		},
 		"/openapi/v1/external_treatment_plan/type": {
 			"get": {
-				"operationId": "Openapi_ExternalTreatmentPlanTypeGet",
+				"operationId": "OpenApiService_ExternalTreatmentPlanTypeGet",
 				"responses": {
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/external_treatment_planExternalTreatmentPlanTypeResp"
+							"$ref": "#/definitions/thalloExternalTreatmentPlanTypeResp"
 						}
 					},
 					"default": {
@@ -1776,9 +1776,9 @@
 						}
 					}
 				},
-				"summary": "外治\n获取全部外治类型",
+				"summary": "获取全部外治类型",
 				"tags": [
-					"Openapi"
+					"OpenApiService"
 				]
 			}
 		},
