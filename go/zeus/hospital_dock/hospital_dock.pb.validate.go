@@ -438,6 +438,8 @@ func (m *Prescription) validate(all bool) error {
 
 	// no validation rules for PrescriptionCode
 
+	// no validation rules for PrescriptionName
+
 	// no validation rules for PatientName
 
 	// no validation rules for PatientGender

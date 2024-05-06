@@ -2826,10 +2826,30 @@ public final class HospitalDockOuterClass {
 
     /**
      * <pre>
+     * 处方名称
+     * </pre>
+     *
+     * <code>string prescriptionName = 2;</code>
+     * @return The prescriptionName.
+     */
+    java.lang.String getPrescriptionName();
+    /**
+     * <pre>
+     * 处方名称
+     * </pre>
+     *
+     * <code>string prescriptionName = 2;</code>
+     * @return The bytes for prescriptionName.
+     */
+    com.google.protobuf.ByteString
+        getPrescriptionNameBytes();
+
+    /**
+     * <pre>
      * 处方患者姓名
      * </pre>
      *
-     * <code>string patientName = 2;</code>
+     * <code>string patientName = 3;</code>
      * @return The patientName.
      */
     java.lang.String getPatientName();
@@ -2838,7 +2858,7 @@ public final class HospitalDockOuterClass {
      * 处方患者姓名
      * </pre>
      *
-     * <code>string patientName = 2;</code>
+     * <code>string patientName = 3;</code>
      * @return The bytes for patientName.
      */
     com.google.protobuf.ByteString
@@ -2849,7 +2869,7 @@ public final class HospitalDockOuterClass {
      * 处方患者性别:0-未知,1-男,2-女
      * </pre>
      *
-     * <code>uint32 patientGender = 3;</code>
+     * <code>uint32 patientGender = 4;</code>
      * @return The patientGender.
      */
     int getPatientGender();
@@ -2859,7 +2879,7 @@ public final class HospitalDockOuterClass {
      * 患者年龄
      * </pre>
      *
-     * <code>uint32 patientAgeYear = 4;</code>
+     * <code>uint32 patientAgeYear = 5;</code>
      * @return The patientAgeYear.
      */
     int getPatientAgeYear();
@@ -2869,7 +2889,7 @@ public final class HospitalDockOuterClass {
      * 患者月龄（6 岁以下会有月份 ）
      * </pre>
      *
-     * <code>uint32 patientAgeMonth = 5;</code>
+     * <code>uint32 patientAgeMonth = 6;</code>
      * @return The patientAgeMonth.
      */
     int getPatientAgeMonth();
@@ -2879,7 +2899,7 @@ public final class HospitalDockOuterClass {
      * 诊断
      * </pre>
      *
-     * <code>string diseaseDiagnosis = 6;</code>
+     * <code>string diseaseDiagnosis = 7;</code>
      * @return The diseaseDiagnosis.
      */
     java.lang.String getDiseaseDiagnosis();
@@ -2888,7 +2908,7 @@ public final class HospitalDockOuterClass {
      * 诊断
      * </pre>
      *
-     * <code>string diseaseDiagnosis = 6;</code>
+     * <code>string diseaseDiagnosis = 7;</code>
      * @return The bytes for diseaseDiagnosis.
      */
     com.google.protobuf.ByteString
@@ -2899,7 +2919,7 @@ public final class HospitalDockOuterClass {
      *药态：0：中药饮片 1：中药颗粒
      * </pre>
      *
-     * <code>uint32 prescType = 7;</code>
+     * <code>uint32 prescType = 8;</code>
      * @return The prescType.
      */
     int getPrescType();
@@ -2909,7 +2929,7 @@ public final class HospitalDockOuterClass {
      * 用法： 0：内服 1：外用
      * </pre>
      *
-     * <code>uint32 prescUsage = 8;</code>
+     * <code>uint32 prescUsage = 9;</code>
      * @return The prescUsage.
      */
     int getPrescUsage();
@@ -2919,7 +2939,7 @@ public final class HospitalDockOuterClass {
      *总剂数
      * </pre>
      *
-     * <code>uint32 doseCount = 9;</code>
+     * <code>uint32 doseCount = 10;</code>
      * @return The doseCount.
      */
     int getDoseCount();
@@ -2929,7 +2949,7 @@ public final class HospitalDockOuterClass {
      * 每天几剂
      * </pre>
      *
-     * <code>uint32 dosePerDay = 10;</code>
+     * <code>uint32 dosePerDay = 11;</code>
      * @return The dosePerDay.
      */
     int getDosePerDay();
@@ -2939,7 +2959,7 @@ public final class HospitalDockOuterClass {
      * 1 剂分几次服用
      * </pre>
      *
-     * <code>uint32 timesPerDose = 11;</code>
+     * <code>uint32 timesPerDose = 12;</code>
      * @return The timesPerDose.
      */
     int getTimesPerDose();
@@ -2949,7 +2969,7 @@ public final class HospitalDockOuterClass {
      * 医嘱提醒
      * </pre>
      *
-     * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
+     * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 13;</code>
      */
     java.util.List<zeus.hospital_dock.HospitalDockOuterClass.herbInfoList> 
         getHerbInfoListList();
@@ -2958,7 +2978,7 @@ public final class HospitalDockOuterClass {
      * 医嘱提醒
      * </pre>
      *
-     * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
+     * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 13;</code>
      */
     zeus.hospital_dock.HospitalDockOuterClass.herbInfoList getHerbInfoList(int index);
     /**
@@ -2966,7 +2986,7 @@ public final class HospitalDockOuterClass {
      * 医嘱提醒
      * </pre>
      *
-     * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
+     * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 13;</code>
      */
     int getHerbInfoListCount();
     /**
@@ -2974,7 +2994,7 @@ public final class HospitalDockOuterClass {
      * 医嘱提醒
      * </pre>
      *
-     * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
+     * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 13;</code>
      */
     java.util.List<? extends zeus.hospital_dock.HospitalDockOuterClass.herbInfoListOrBuilder> 
         getHerbInfoListOrBuilderList();
@@ -2983,7 +3003,7 @@ public final class HospitalDockOuterClass {
      * 医嘱提醒
      * </pre>
      *
-     * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
+     * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 13;</code>
      */
     zeus.hospital_dock.HospitalDockOuterClass.herbInfoListOrBuilder getHerbInfoListOrBuilder(
         int index);
@@ -2993,7 +3013,7 @@ public final class HospitalDockOuterClass {
      * 开方时间 格式:yyyy-MM-dd HH:mm:ss
      * </pre>
      *
-     * <code>string advice = 13;</code>
+     * <code>string advice = 14;</code>
      * @return The advice.
      */
     java.lang.String getAdvice();
@@ -3002,7 +3022,7 @@ public final class HospitalDockOuterClass {
      * 开方时间 格式:yyyy-MM-dd HH:mm:ss
      * </pre>
      *
-     * <code>string advice = 13;</code>
+     * <code>string advice = 14;</code>
      * @return The bytes for advice.
      */
     com.google.protobuf.ByteString
@@ -3013,7 +3033,7 @@ public final class HospitalDockOuterClass {
      * 审方人姓名
      * </pre>
      *
-     * <code>string createTime = 14;</code>
+     * <code>string createTime = 15;</code>
      * @return The createTime.
      */
     java.lang.String getCreateTime();
@@ -3022,7 +3042,7 @@ public final class HospitalDockOuterClass {
      * 审方人姓名
      * </pre>
      *
-     * <code>string createTime = 14;</code>
+     * <code>string createTime = 15;</code>
      * @return The bytes for createTime.
      */
     com.google.protobuf.ByteString
@@ -3033,7 +3053,7 @@ public final class HospitalDockOuterClass {
      * 审方时间 格式:yyyy-MM-dd HH:mm:ss
      * </pre>
      *
-     * <code>string auditUser = 15;</code>
+     * <code>string auditUser = 16;</code>
      * @return The auditUser.
      */
     java.lang.String getAuditUser();
@@ -3042,7 +3062,7 @@ public final class HospitalDockOuterClass {
      * 审方时间 格式:yyyy-MM-dd HH:mm:ss
      * </pre>
      *
-     * <code>string auditUser = 15;</code>
+     * <code>string auditUser = 16;</code>
      * @return The bytes for auditUser.
      */
     com.google.protobuf.ByteString
@@ -3053,7 +3073,7 @@ public final class HospitalDockOuterClass {
      * 电子处方文件地址, 有效期 48 小时
      * </pre>
      *
-     * <code>string auditTime = 16;</code>
+     * <code>string auditTime = 17;</code>
      * @return The auditTime.
      */
     java.lang.String getAuditTime();
@@ -3062,7 +3082,7 @@ public final class HospitalDockOuterClass {
      * 电子处方文件地址, 有效期 48 小时
      * </pre>
      *
-     * <code>string auditTime = 16;</code>
+     * <code>string auditTime = 17;</code>
      * @return The bytes for auditTime.
      */
     com.google.protobuf.ByteString
@@ -3073,7 +3093,7 @@ public final class HospitalDockOuterClass {
      * 药材信息
      * </pre>
      *
-     * <code>string pdfFileUrl = 17;</code>
+     * <code>string pdfFileUrl = 18;</code>
      * @return The pdfFileUrl.
      */
     java.lang.String getPdfFileUrl();
@@ -3082,7 +3102,7 @@ public final class HospitalDockOuterClass {
      * 药材信息
      * </pre>
      *
-     * <code>string pdfFileUrl = 17;</code>
+     * <code>string pdfFileUrl = 18;</code>
      * @return The bytes for pdfFileUrl.
      */
     com.google.protobuf.ByteString
@@ -3102,6 +3122,7 @@ public final class HospitalDockOuterClass {
     }
     private Prescription() {
       prescriptionCode_ = "";
+      prescriptionName_ = "";
       patientName_ = "";
       diseaseDiagnosis_ = "";
       herbInfoList_ = java.util.Collections.emptyList();
@@ -3179,7 +3200,54 @@ public final class HospitalDockOuterClass {
       }
     }
 
-    public static final int PATIENTNAME_FIELD_NUMBER = 2;
+    public static final int PRESCRIPTIONNAME_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object prescriptionName_ = "";
+    /**
+     * <pre>
+     * 处方名称
+     * </pre>
+     *
+     * <code>string prescriptionName = 2;</code>
+     * @return The prescriptionName.
+     */
+    @java.lang.Override
+    public java.lang.String getPrescriptionName() {
+      java.lang.Object ref = prescriptionName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        prescriptionName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 处方名称
+     * </pre>
+     *
+     * <code>string prescriptionName = 2;</code>
+     * @return The bytes for prescriptionName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPrescriptionNameBytes() {
+      java.lang.Object ref = prescriptionName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        prescriptionName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PATIENTNAME_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private volatile java.lang.Object patientName_ = "";
     /**
@@ -3187,7 +3255,7 @@ public final class HospitalDockOuterClass {
      * 处方患者姓名
      * </pre>
      *
-     * <code>string patientName = 2;</code>
+     * <code>string patientName = 3;</code>
      * @return The patientName.
      */
     @java.lang.Override
@@ -3208,7 +3276,7 @@ public final class HospitalDockOuterClass {
      * 处方患者姓名
      * </pre>
      *
-     * <code>string patientName = 2;</code>
+     * <code>string patientName = 3;</code>
      * @return The bytes for patientName.
      */
     @java.lang.Override
@@ -3226,14 +3294,14 @@ public final class HospitalDockOuterClass {
       }
     }
 
-    public static final int PATIENTGENDER_FIELD_NUMBER = 3;
+    public static final int PATIENTGENDER_FIELD_NUMBER = 4;
     private int patientGender_ = 0;
     /**
      * <pre>
      * 处方患者性别:0-未知,1-男,2-女
      * </pre>
      *
-     * <code>uint32 patientGender = 3;</code>
+     * <code>uint32 patientGender = 4;</code>
      * @return The patientGender.
      */
     @java.lang.Override
@@ -3241,14 +3309,14 @@ public final class HospitalDockOuterClass {
       return patientGender_;
     }
 
-    public static final int PATIENTAGEYEAR_FIELD_NUMBER = 4;
+    public static final int PATIENTAGEYEAR_FIELD_NUMBER = 5;
     private int patientAgeYear_ = 0;
     /**
      * <pre>
      * 患者年龄
      * </pre>
      *
-     * <code>uint32 patientAgeYear = 4;</code>
+     * <code>uint32 patientAgeYear = 5;</code>
      * @return The patientAgeYear.
      */
     @java.lang.Override
@@ -3256,14 +3324,14 @@ public final class HospitalDockOuterClass {
       return patientAgeYear_;
     }
 
-    public static final int PATIENTAGEMONTH_FIELD_NUMBER = 5;
+    public static final int PATIENTAGEMONTH_FIELD_NUMBER = 6;
     private int patientAgeMonth_ = 0;
     /**
      * <pre>
      * 患者月龄（6 岁以下会有月份 ）
      * </pre>
      *
-     * <code>uint32 patientAgeMonth = 5;</code>
+     * <code>uint32 patientAgeMonth = 6;</code>
      * @return The patientAgeMonth.
      */
     @java.lang.Override
@@ -3271,7 +3339,7 @@ public final class HospitalDockOuterClass {
       return patientAgeMonth_;
     }
 
-    public static final int DISEASEDIAGNOSIS_FIELD_NUMBER = 6;
+    public static final int DISEASEDIAGNOSIS_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private volatile java.lang.Object diseaseDiagnosis_ = "";
     /**
@@ -3279,7 +3347,7 @@ public final class HospitalDockOuterClass {
      * 诊断
      * </pre>
      *
-     * <code>string diseaseDiagnosis = 6;</code>
+     * <code>string diseaseDiagnosis = 7;</code>
      * @return The diseaseDiagnosis.
      */
     @java.lang.Override
@@ -3300,7 +3368,7 @@ public final class HospitalDockOuterClass {
      * 诊断
      * </pre>
      *
-     * <code>string diseaseDiagnosis = 6;</code>
+     * <code>string diseaseDiagnosis = 7;</code>
      * @return The bytes for diseaseDiagnosis.
      */
     @java.lang.Override
@@ -3318,14 +3386,14 @@ public final class HospitalDockOuterClass {
       }
     }
 
-    public static final int PRESCTYPE_FIELD_NUMBER = 7;
+    public static final int PRESCTYPE_FIELD_NUMBER = 8;
     private int prescType_ = 0;
     /**
      * <pre>
      *药态：0：中药饮片 1：中药颗粒
      * </pre>
      *
-     * <code>uint32 prescType = 7;</code>
+     * <code>uint32 prescType = 8;</code>
      * @return The prescType.
      */
     @java.lang.Override
@@ -3333,14 +3401,14 @@ public final class HospitalDockOuterClass {
       return prescType_;
     }
 
-    public static final int PRESCUSAGE_FIELD_NUMBER = 8;
+    public static final int PRESCUSAGE_FIELD_NUMBER = 9;
     private int prescUsage_ = 0;
     /**
      * <pre>
      * 用法： 0：内服 1：外用
      * </pre>
      *
-     * <code>uint32 prescUsage = 8;</code>
+     * <code>uint32 prescUsage = 9;</code>
      * @return The prescUsage.
      */
     @java.lang.Override
@@ -3348,14 +3416,14 @@ public final class HospitalDockOuterClass {
       return prescUsage_;
     }
 
-    public static final int DOSECOUNT_FIELD_NUMBER = 9;
+    public static final int DOSECOUNT_FIELD_NUMBER = 10;
     private int doseCount_ = 0;
     /**
      * <pre>
      *总剂数
      * </pre>
      *
-     * <code>uint32 doseCount = 9;</code>
+     * <code>uint32 doseCount = 10;</code>
      * @return The doseCount.
      */
     @java.lang.Override
@@ -3363,14 +3431,14 @@ public final class HospitalDockOuterClass {
       return doseCount_;
     }
 
-    public static final int DOSEPERDAY_FIELD_NUMBER = 10;
+    public static final int DOSEPERDAY_FIELD_NUMBER = 11;
     private int dosePerDay_ = 0;
     /**
      * <pre>
      * 每天几剂
      * </pre>
      *
-     * <code>uint32 dosePerDay = 10;</code>
+     * <code>uint32 dosePerDay = 11;</code>
      * @return The dosePerDay.
      */
     @java.lang.Override
@@ -3378,14 +3446,14 @@ public final class HospitalDockOuterClass {
       return dosePerDay_;
     }
 
-    public static final int TIMESPERDOSE_FIELD_NUMBER = 11;
+    public static final int TIMESPERDOSE_FIELD_NUMBER = 12;
     private int timesPerDose_ = 0;
     /**
      * <pre>
      * 1 剂分几次服用
      * </pre>
      *
-     * <code>uint32 timesPerDose = 11;</code>
+     * <code>uint32 timesPerDose = 12;</code>
      * @return The timesPerDose.
      */
     @java.lang.Override
@@ -3393,7 +3461,7 @@ public final class HospitalDockOuterClass {
       return timesPerDose_;
     }
 
-    public static final int HERBINFOLIST_FIELD_NUMBER = 12;
+    public static final int HERBINFOLIST_FIELD_NUMBER = 13;
     @SuppressWarnings("serial")
     private java.util.List<zeus.hospital_dock.HospitalDockOuterClass.herbInfoList> herbInfoList_;
     /**
@@ -3401,7 +3469,7 @@ public final class HospitalDockOuterClass {
      * 医嘱提醒
      * </pre>
      *
-     * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
+     * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 13;</code>
      */
     @java.lang.Override
     public java.util.List<zeus.hospital_dock.HospitalDockOuterClass.herbInfoList> getHerbInfoListList() {
@@ -3412,7 +3480,7 @@ public final class HospitalDockOuterClass {
      * 医嘱提醒
      * </pre>
      *
-     * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
+     * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 13;</code>
      */
     @java.lang.Override
     public java.util.List<? extends zeus.hospital_dock.HospitalDockOuterClass.herbInfoListOrBuilder> 
@@ -3424,7 +3492,7 @@ public final class HospitalDockOuterClass {
      * 医嘱提醒
      * </pre>
      *
-     * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
+     * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 13;</code>
      */
     @java.lang.Override
     public int getHerbInfoListCount() {
@@ -3435,7 +3503,7 @@ public final class HospitalDockOuterClass {
      * 医嘱提醒
      * </pre>
      *
-     * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
+     * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 13;</code>
      */
     @java.lang.Override
     public zeus.hospital_dock.HospitalDockOuterClass.herbInfoList getHerbInfoList(int index) {
@@ -3446,7 +3514,7 @@ public final class HospitalDockOuterClass {
      * 医嘱提醒
      * </pre>
      *
-     * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
+     * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 13;</code>
      */
     @java.lang.Override
     public zeus.hospital_dock.HospitalDockOuterClass.herbInfoListOrBuilder getHerbInfoListOrBuilder(
@@ -3454,7 +3522,7 @@ public final class HospitalDockOuterClass {
       return herbInfoList_.get(index);
     }
 
-    public static final int ADVICE_FIELD_NUMBER = 13;
+    public static final int ADVICE_FIELD_NUMBER = 14;
     @SuppressWarnings("serial")
     private volatile java.lang.Object advice_ = "";
     /**
@@ -3462,7 +3530,7 @@ public final class HospitalDockOuterClass {
      * 开方时间 格式:yyyy-MM-dd HH:mm:ss
      * </pre>
      *
-     * <code>string advice = 13;</code>
+     * <code>string advice = 14;</code>
      * @return The advice.
      */
     @java.lang.Override
@@ -3483,7 +3551,7 @@ public final class HospitalDockOuterClass {
      * 开方时间 格式:yyyy-MM-dd HH:mm:ss
      * </pre>
      *
-     * <code>string advice = 13;</code>
+     * <code>string advice = 14;</code>
      * @return The bytes for advice.
      */
     @java.lang.Override
@@ -3501,7 +3569,7 @@ public final class HospitalDockOuterClass {
       }
     }
 
-    public static final int CREATETIME_FIELD_NUMBER = 14;
+    public static final int CREATETIME_FIELD_NUMBER = 15;
     @SuppressWarnings("serial")
     private volatile java.lang.Object createTime_ = "";
     /**
@@ -3509,7 +3577,7 @@ public final class HospitalDockOuterClass {
      * 审方人姓名
      * </pre>
      *
-     * <code>string createTime = 14;</code>
+     * <code>string createTime = 15;</code>
      * @return The createTime.
      */
     @java.lang.Override
@@ -3530,7 +3598,7 @@ public final class HospitalDockOuterClass {
      * 审方人姓名
      * </pre>
      *
-     * <code>string createTime = 14;</code>
+     * <code>string createTime = 15;</code>
      * @return The bytes for createTime.
      */
     @java.lang.Override
@@ -3548,7 +3616,7 @@ public final class HospitalDockOuterClass {
       }
     }
 
-    public static final int AUDITUSER_FIELD_NUMBER = 15;
+    public static final int AUDITUSER_FIELD_NUMBER = 16;
     @SuppressWarnings("serial")
     private volatile java.lang.Object auditUser_ = "";
     /**
@@ -3556,7 +3624,7 @@ public final class HospitalDockOuterClass {
      * 审方时间 格式:yyyy-MM-dd HH:mm:ss
      * </pre>
      *
-     * <code>string auditUser = 15;</code>
+     * <code>string auditUser = 16;</code>
      * @return The auditUser.
      */
     @java.lang.Override
@@ -3577,7 +3645,7 @@ public final class HospitalDockOuterClass {
      * 审方时间 格式:yyyy-MM-dd HH:mm:ss
      * </pre>
      *
-     * <code>string auditUser = 15;</code>
+     * <code>string auditUser = 16;</code>
      * @return The bytes for auditUser.
      */
     @java.lang.Override
@@ -3595,7 +3663,7 @@ public final class HospitalDockOuterClass {
       }
     }
 
-    public static final int AUDITTIME_FIELD_NUMBER = 16;
+    public static final int AUDITTIME_FIELD_NUMBER = 17;
     @SuppressWarnings("serial")
     private volatile java.lang.Object auditTime_ = "";
     /**
@@ -3603,7 +3671,7 @@ public final class HospitalDockOuterClass {
      * 电子处方文件地址, 有效期 48 小时
      * </pre>
      *
-     * <code>string auditTime = 16;</code>
+     * <code>string auditTime = 17;</code>
      * @return The auditTime.
      */
     @java.lang.Override
@@ -3624,7 +3692,7 @@ public final class HospitalDockOuterClass {
      * 电子处方文件地址, 有效期 48 小时
      * </pre>
      *
-     * <code>string auditTime = 16;</code>
+     * <code>string auditTime = 17;</code>
      * @return The bytes for auditTime.
      */
     @java.lang.Override
@@ -3642,7 +3710,7 @@ public final class HospitalDockOuterClass {
       }
     }
 
-    public static final int PDFFILEURL_FIELD_NUMBER = 17;
+    public static final int PDFFILEURL_FIELD_NUMBER = 18;
     @SuppressWarnings("serial")
     private volatile java.lang.Object pdfFileUrl_ = "";
     /**
@@ -3650,7 +3718,7 @@ public final class HospitalDockOuterClass {
      * 药材信息
      * </pre>
      *
-     * <code>string pdfFileUrl = 17;</code>
+     * <code>string pdfFileUrl = 18;</code>
      * @return The pdfFileUrl.
      */
     @java.lang.Override
@@ -3671,7 +3739,7 @@ public final class HospitalDockOuterClass {
      * 药材信息
      * </pre>
      *
-     * <code>string pdfFileUrl = 17;</code>
+     * <code>string pdfFileUrl = 18;</code>
      * @return The bytes for pdfFileUrl.
      */
     @java.lang.Override
@@ -3706,53 +3774,56 @@ public final class HospitalDockOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(prescriptionCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, prescriptionCode_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(prescriptionName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, prescriptionName_);
+      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientName_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, patientName_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, patientName_);
       }
       if (patientGender_ != 0) {
-        output.writeUInt32(3, patientGender_);
+        output.writeUInt32(4, patientGender_);
       }
       if (patientAgeYear_ != 0) {
-        output.writeUInt32(4, patientAgeYear_);
+        output.writeUInt32(5, patientAgeYear_);
       }
       if (patientAgeMonth_ != 0) {
-        output.writeUInt32(5, patientAgeMonth_);
+        output.writeUInt32(6, patientAgeMonth_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diseaseDiagnosis_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, diseaseDiagnosis_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, diseaseDiagnosis_);
       }
       if (prescType_ != 0) {
-        output.writeUInt32(7, prescType_);
+        output.writeUInt32(8, prescType_);
       }
       if (prescUsage_ != 0) {
-        output.writeUInt32(8, prescUsage_);
+        output.writeUInt32(9, prescUsage_);
       }
       if (doseCount_ != 0) {
-        output.writeUInt32(9, doseCount_);
+        output.writeUInt32(10, doseCount_);
       }
       if (dosePerDay_ != 0) {
-        output.writeUInt32(10, dosePerDay_);
+        output.writeUInt32(11, dosePerDay_);
       }
       if (timesPerDose_ != 0) {
-        output.writeUInt32(11, timesPerDose_);
+        output.writeUInt32(12, timesPerDose_);
       }
       for (int i = 0; i < herbInfoList_.size(); i++) {
-        output.writeMessage(12, herbInfoList_.get(i));
+        output.writeMessage(13, herbInfoList_.get(i));
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(advice_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 13, advice_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 14, advice_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 14, createTime_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 15, createTime_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(auditUser_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 15, auditUser_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 16, auditUser_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(auditTime_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 16, auditTime_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 17, auditTime_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(pdfFileUrl_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 17, pdfFileUrl_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 18, pdfFileUrl_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -3766,62 +3837,65 @@ public final class HospitalDockOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(prescriptionCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, prescriptionCode_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(prescriptionName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, prescriptionName_);
+      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientName_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, patientName_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, patientName_);
       }
       if (patientGender_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, patientGender_);
+          .computeUInt32Size(4, patientGender_);
       }
       if (patientAgeYear_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, patientAgeYear_);
+          .computeUInt32Size(5, patientAgeYear_);
       }
       if (patientAgeMonth_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, patientAgeMonth_);
+          .computeUInt32Size(6, patientAgeMonth_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diseaseDiagnosis_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, diseaseDiagnosis_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, diseaseDiagnosis_);
       }
       if (prescType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, prescType_);
+          .computeUInt32Size(8, prescType_);
       }
       if (prescUsage_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, prescUsage_);
+          .computeUInt32Size(9, prescUsage_);
       }
       if (doseCount_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, doseCount_);
+          .computeUInt32Size(10, doseCount_);
       }
       if (dosePerDay_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, dosePerDay_);
+          .computeUInt32Size(11, dosePerDay_);
       }
       if (timesPerDose_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, timesPerDose_);
+          .computeUInt32Size(12, timesPerDose_);
       }
       for (int i = 0; i < herbInfoList_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(12, herbInfoList_.get(i));
+          .computeMessageSize(13, herbInfoList_.get(i));
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(advice_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(13, advice_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(14, advice_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(14, createTime_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(15, createTime_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(auditUser_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(15, auditUser_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(16, auditUser_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(auditTime_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(16, auditTime_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(17, auditTime_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(pdfFileUrl_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(17, pdfFileUrl_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(18, pdfFileUrl_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -3840,6 +3914,8 @@ public final class HospitalDockOuterClass {
 
       if (!getPrescriptionCode()
           .equals(other.getPrescriptionCode())) return false;
+      if (!getPrescriptionName()
+          .equals(other.getPrescriptionName())) return false;
       if (!getPatientName()
           .equals(other.getPatientName())) return false;
       if (getPatientGender()
@@ -3885,6 +3961,8 @@ public final class HospitalDockOuterClass {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + PRESCRIPTIONCODE_FIELD_NUMBER;
       hash = (53 * hash) + getPrescriptionCode().hashCode();
+      hash = (37 * hash) + PRESCRIPTIONNAME_FIELD_NUMBER;
+      hash = (53 * hash) + getPrescriptionName().hashCode();
       hash = (37 * hash) + PATIENTNAME_FIELD_NUMBER;
       hash = (53 * hash) + getPatientName().hashCode();
       hash = (37 * hash) + PATIENTGENDER_FIELD_NUMBER;
@@ -4051,6 +4129,7 @@ public final class HospitalDockOuterClass {
         super.clear();
         bitField0_ = 0;
         prescriptionCode_ = "";
+        prescriptionName_ = "";
         patientName_ = "";
         patientGender_ = 0;
         patientAgeYear_ = 0;
@@ -4067,7 +4146,7 @@ public final class HospitalDockOuterClass {
           herbInfoList_ = null;
           herbInfoListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000800);
+        bitField0_ = (bitField0_ & ~0x00001000);
         advice_ = "";
         createTime_ = "";
         auditUser_ = "";
@@ -4107,9 +4186,9 @@ public final class HospitalDockOuterClass {
 
       private void buildPartialRepeatedFields(zeus.hospital_dock.HospitalDockOuterClass.Prescription result) {
         if (herbInfoListBuilder_ == null) {
-          if (((bitField0_ & 0x00000800) != 0)) {
+          if (((bitField0_ & 0x00001000) != 0)) {
             herbInfoList_ = java.util.Collections.unmodifiableList(herbInfoList_);
-            bitField0_ = (bitField0_ & ~0x00000800);
+            bitField0_ = (bitField0_ & ~0x00001000);
           }
           result.herbInfoList_ = herbInfoList_;
         } else {
@@ -4123,48 +4202,51 @@ public final class HospitalDockOuterClass {
           result.prescriptionCode_ = prescriptionCode_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.patientName_ = patientName_;
+          result.prescriptionName_ = prescriptionName_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.patientGender_ = patientGender_;
+          result.patientName_ = patientName_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.patientAgeYear_ = patientAgeYear_;
+          result.patientGender_ = patientGender_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.patientAgeMonth_ = patientAgeMonth_;
+          result.patientAgeYear_ = patientAgeYear_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.diseaseDiagnosis_ = diseaseDiagnosis_;
+          result.patientAgeMonth_ = patientAgeMonth_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.prescType_ = prescType_;
+          result.diseaseDiagnosis_ = diseaseDiagnosis_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.prescUsage_ = prescUsage_;
+          result.prescType_ = prescType_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.doseCount_ = doseCount_;
+          result.prescUsage_ = prescUsage_;
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
-          result.dosePerDay_ = dosePerDay_;
+          result.doseCount_ = doseCount_;
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {
+          result.dosePerDay_ = dosePerDay_;
+        }
+        if (((from_bitField0_ & 0x00000800) != 0)) {
           result.timesPerDose_ = timesPerDose_;
         }
-        if (((from_bitField0_ & 0x00001000) != 0)) {
+        if (((from_bitField0_ & 0x00002000) != 0)) {
           result.advice_ = advice_;
         }
-        if (((from_bitField0_ & 0x00002000) != 0)) {
+        if (((from_bitField0_ & 0x00004000) != 0)) {
           result.createTime_ = createTime_;
         }
-        if (((from_bitField0_ & 0x00004000) != 0)) {
+        if (((from_bitField0_ & 0x00008000) != 0)) {
           result.auditUser_ = auditUser_;
         }
-        if (((from_bitField0_ & 0x00008000) != 0)) {
+        if (((from_bitField0_ & 0x00010000) != 0)) {
           result.auditTime_ = auditTime_;
         }
-        if (((from_bitField0_ & 0x00010000) != 0)) {
+        if (((from_bitField0_ & 0x00020000) != 0)) {
           result.pdfFileUrl_ = pdfFileUrl_;
         }
       }
@@ -4218,9 +4300,14 @@ public final class HospitalDockOuterClass {
           bitField0_ |= 0x00000001;
           onChanged();
         }
+        if (!other.getPrescriptionName().isEmpty()) {
+          prescriptionName_ = other.prescriptionName_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
         if (!other.getPatientName().isEmpty()) {
           patientName_ = other.patientName_;
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         if (other.getPatientGender() != 0) {
@@ -4234,7 +4321,7 @@ public final class HospitalDockOuterClass {
         }
         if (!other.getDiseaseDiagnosis().isEmpty()) {
           diseaseDiagnosis_ = other.diseaseDiagnosis_;
-          bitField0_ |= 0x00000020;
+          bitField0_ |= 0x00000040;
           onChanged();
         }
         if (other.getPrescType() != 0) {
@@ -4256,7 +4343,7 @@ public final class HospitalDockOuterClass {
           if (!other.herbInfoList_.isEmpty()) {
             if (herbInfoList_.isEmpty()) {
               herbInfoList_ = other.herbInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000800);
+              bitField0_ = (bitField0_ & ~0x00001000);
             } else {
               ensureHerbInfoListIsMutable();
               herbInfoList_.addAll(other.herbInfoList_);
@@ -4269,7 +4356,7 @@ public final class HospitalDockOuterClass {
               herbInfoListBuilder_.dispose();
               herbInfoListBuilder_ = null;
               herbInfoList_ = other.herbInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000800);
+              bitField0_ = (bitField0_ & ~0x00001000);
               herbInfoListBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getHerbInfoListFieldBuilder() : null;
@@ -4280,27 +4367,27 @@ public final class HospitalDockOuterClass {
         }
         if (!other.getAdvice().isEmpty()) {
           advice_ = other.advice_;
-          bitField0_ |= 0x00001000;
+          bitField0_ |= 0x00002000;
           onChanged();
         }
         if (!other.getCreateTime().isEmpty()) {
           createTime_ = other.createTime_;
-          bitField0_ |= 0x00002000;
+          bitField0_ |= 0x00004000;
           onChanged();
         }
         if (!other.getAuditUser().isEmpty()) {
           auditUser_ = other.auditUser_;
-          bitField0_ |= 0x00004000;
+          bitField0_ |= 0x00008000;
           onChanged();
         }
         if (!other.getAuditTime().isEmpty()) {
           auditTime_ = other.auditTime_;
-          bitField0_ |= 0x00008000;
+          bitField0_ |= 0x00010000;
           onChanged();
         }
         if (!other.getPdfFileUrl().isEmpty()) {
           pdfFileUrl_ = other.pdfFileUrl_;
-          bitField0_ |= 0x00010000;
+          bitField0_ |= 0x00020000;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -4335,56 +4422,61 @@ public final class HospitalDockOuterClass {
                 break;
               } // case 10
               case 18: {
-                patientName_ = input.readStringRequireUtf8();
+                prescriptionName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
-              case 24: {
-                patientGender_ = input.readUInt32();
+              case 26: {
+                patientName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 24
+              } // case 26
               case 32: {
-                patientAgeYear_ = input.readUInt32();
+                patientGender_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
               } // case 32
               case 40: {
-                patientAgeMonth_ = input.readUInt32();
+                patientAgeYear_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
                 break;
               } // case 40
-              case 50: {
-                diseaseDiagnosis_ = input.readStringRequireUtf8();
+              case 48: {
+                patientAgeMonth_ = input.readUInt32();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 50
-              case 56: {
-                prescType_ = input.readUInt32();
+              } // case 48
+              case 58: {
+                diseaseDiagnosis_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 56
+              } // case 58
               case 64: {
-                prescUsage_ = input.readUInt32();
+                prescType_ = input.readUInt32();
                 bitField0_ |= 0x00000080;
                 break;
               } // case 64
               case 72: {
-                doseCount_ = input.readUInt32();
+                prescUsage_ = input.readUInt32();
                 bitField0_ |= 0x00000100;
                 break;
               } // case 72
               case 80: {
-                dosePerDay_ = input.readUInt32();
+                doseCount_ = input.readUInt32();
                 bitField0_ |= 0x00000200;
                 break;
               } // case 80
               case 88: {
-                timesPerDose_ = input.readUInt32();
+                dosePerDay_ = input.readUInt32();
                 bitField0_ |= 0x00000400;
                 break;
               } // case 88
-              case 98: {
+              case 96: {
+                timesPerDose_ = input.readUInt32();
+                bitField0_ |= 0x00000800;
+                break;
+              } // case 96
+              case 106: {
                 zeus.hospital_dock.HospitalDockOuterClass.herbInfoList m =
                     input.readMessage(
                         zeus.hospital_dock.HospitalDockOuterClass.herbInfoList.parser(),
@@ -4396,32 +4488,32 @@ public final class HospitalDockOuterClass {
                   herbInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 98
-              case 106: {
-                advice_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00001000;
-                break;
               } // case 106
               case 114: {
-                createTime_ = input.readStringRequireUtf8();
+                advice_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00002000;
                 break;
               } // case 114
               case 122: {
-                auditUser_ = input.readStringRequireUtf8();
+                createTime_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00004000;
                 break;
               } // case 122
               case 130: {
-                auditTime_ = input.readStringRequireUtf8();
+                auditUser_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00008000;
                 break;
               } // case 130
               case 138: {
-                pdfFileUrl_ = input.readStringRequireUtf8();
+                auditTime_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00010000;
                 break;
               } // case 138
+              case 146: {
+                pdfFileUrl_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00020000;
+                break;
+              } // case 146
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -4531,13 +4623,105 @@ public final class HospitalDockOuterClass {
         return this;
       }
 
+      private java.lang.Object prescriptionName_ = "";
+      /**
+       * <pre>
+       * 处方名称
+       * </pre>
+       *
+       * <code>string prescriptionName = 2;</code>
+       * @return The prescriptionName.
+       */
+      public java.lang.String getPrescriptionName() {
+        java.lang.Object ref = prescriptionName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          prescriptionName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 处方名称
+       * </pre>
+       *
+       * <code>string prescriptionName = 2;</code>
+       * @return The bytes for prescriptionName.
+       */
+      public com.google.protobuf.ByteString
+          getPrescriptionNameBytes() {
+        java.lang.Object ref = prescriptionName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          prescriptionName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 处方名称
+       * </pre>
+       *
+       * <code>string prescriptionName = 2;</code>
+       * @param value The prescriptionName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPrescriptionName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        prescriptionName_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 处方名称
+       * </pre>
+       *
+       * <code>string prescriptionName = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPrescriptionName() {
+        prescriptionName_ = getDefaultInstance().getPrescriptionName();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 处方名称
+       * </pre>
+       *
+       * <code>string prescriptionName = 2;</code>
+       * @param value The bytes for prescriptionName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPrescriptionNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        prescriptionName_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
       private java.lang.Object patientName_ = "";
       /**
        * <pre>
        * 处方患者姓名
        * </pre>
        *
-       * <code>string patientName = 2;</code>
+       * <code>string patientName = 3;</code>
        * @return The patientName.
        */
       public java.lang.String getPatientName() {
@@ -4557,7 +4741,7 @@ public final class HospitalDockOuterClass {
        * 处方患者姓名
        * </pre>
        *
-       * <code>string patientName = 2;</code>
+       * <code>string patientName = 3;</code>
        * @return The bytes for patientName.
        */
       public com.google.protobuf.ByteString
@@ -4578,7 +4762,7 @@ public final class HospitalDockOuterClass {
        * 处方患者姓名
        * </pre>
        *
-       * <code>string patientName = 2;</code>
+       * <code>string patientName = 3;</code>
        * @param value The patientName to set.
        * @return This builder for chaining.
        */
@@ -4586,7 +4770,7 @@ public final class HospitalDockOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         patientName_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -4595,12 +4779,12 @@ public final class HospitalDockOuterClass {
        * 处方患者姓名
        * </pre>
        *
-       * <code>string patientName = 2;</code>
+       * <code>string patientName = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearPatientName() {
         patientName_ = getDefaultInstance().getPatientName();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
@@ -4609,7 +4793,7 @@ public final class HospitalDockOuterClass {
        * 处方患者姓名
        * </pre>
        *
-       * <code>string patientName = 2;</code>
+       * <code>string patientName = 3;</code>
        * @param value The bytes for patientName to set.
        * @return This builder for chaining.
        */
@@ -4618,7 +4802,7 @@ public final class HospitalDockOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         patientName_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -4629,7 +4813,7 @@ public final class HospitalDockOuterClass {
        * 处方患者性别:0-未知,1-男,2-女
        * </pre>
        *
-       * <code>uint32 patientGender = 3;</code>
+       * <code>uint32 patientGender = 4;</code>
        * @return The patientGender.
        */
       @java.lang.Override
@@ -4641,14 +4825,14 @@ public final class HospitalDockOuterClass {
        * 处方患者性别:0-未知,1-男,2-女
        * </pre>
        *
-       * <code>uint32 patientGender = 3;</code>
+       * <code>uint32 patientGender = 4;</code>
        * @param value The patientGender to set.
        * @return This builder for chaining.
        */
       public Builder setPatientGender(int value) {
 
         patientGender_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -4657,11 +4841,11 @@ public final class HospitalDockOuterClass {
        * 处方患者性别:0-未知,1-男,2-女
        * </pre>
        *
-       * <code>uint32 patientGender = 3;</code>
+       * <code>uint32 patientGender = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearPatientGender() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000008);
         patientGender_ = 0;
         onChanged();
         return this;
@@ -4673,7 +4857,7 @@ public final class HospitalDockOuterClass {
        * 患者年龄
        * </pre>
        *
-       * <code>uint32 patientAgeYear = 4;</code>
+       * <code>uint32 patientAgeYear = 5;</code>
        * @return The patientAgeYear.
        */
       @java.lang.Override
@@ -4685,14 +4869,14 @@ public final class HospitalDockOuterClass {
        * 患者年龄
        * </pre>
        *
-       * <code>uint32 patientAgeYear = 4;</code>
+       * <code>uint32 patientAgeYear = 5;</code>
        * @param value The patientAgeYear to set.
        * @return This builder for chaining.
        */
       public Builder setPatientAgeYear(int value) {
 
         patientAgeYear_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -4701,11 +4885,11 @@ public final class HospitalDockOuterClass {
        * 患者年龄
        * </pre>
        *
-       * <code>uint32 patientAgeYear = 4;</code>
+       * <code>uint32 patientAgeYear = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearPatientAgeYear() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000010);
         patientAgeYear_ = 0;
         onChanged();
         return this;
@@ -4717,7 +4901,7 @@ public final class HospitalDockOuterClass {
        * 患者月龄（6 岁以下会有月份 ）
        * </pre>
        *
-       * <code>uint32 patientAgeMonth = 5;</code>
+       * <code>uint32 patientAgeMonth = 6;</code>
        * @return The patientAgeMonth.
        */
       @java.lang.Override
@@ -4729,14 +4913,14 @@ public final class HospitalDockOuterClass {
        * 患者月龄（6 岁以下会有月份 ）
        * </pre>
        *
-       * <code>uint32 patientAgeMonth = 5;</code>
+       * <code>uint32 patientAgeMonth = 6;</code>
        * @param value The patientAgeMonth to set.
        * @return This builder for chaining.
        */
       public Builder setPatientAgeMonth(int value) {
 
         patientAgeMonth_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -4745,11 +4929,11 @@ public final class HospitalDockOuterClass {
        * 患者月龄（6 岁以下会有月份 ）
        * </pre>
        *
-       * <code>uint32 patientAgeMonth = 5;</code>
+       * <code>uint32 patientAgeMonth = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearPatientAgeMonth() {
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000020);
         patientAgeMonth_ = 0;
         onChanged();
         return this;
@@ -4761,7 +4945,7 @@ public final class HospitalDockOuterClass {
        * 诊断
        * </pre>
        *
-       * <code>string diseaseDiagnosis = 6;</code>
+       * <code>string diseaseDiagnosis = 7;</code>
        * @return The diseaseDiagnosis.
        */
       public java.lang.String getDiseaseDiagnosis() {
@@ -4781,7 +4965,7 @@ public final class HospitalDockOuterClass {
        * 诊断
        * </pre>
        *
-       * <code>string diseaseDiagnosis = 6;</code>
+       * <code>string diseaseDiagnosis = 7;</code>
        * @return The bytes for diseaseDiagnosis.
        */
       public com.google.protobuf.ByteString
@@ -4802,7 +4986,7 @@ public final class HospitalDockOuterClass {
        * 诊断
        * </pre>
        *
-       * <code>string diseaseDiagnosis = 6;</code>
+       * <code>string diseaseDiagnosis = 7;</code>
        * @param value The diseaseDiagnosis to set.
        * @return This builder for chaining.
        */
@@ -4810,7 +4994,7 @@ public final class HospitalDockOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         diseaseDiagnosis_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -4819,12 +5003,12 @@ public final class HospitalDockOuterClass {
        * 诊断
        * </pre>
        *
-       * <code>string diseaseDiagnosis = 6;</code>
+       * <code>string diseaseDiagnosis = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearDiseaseDiagnosis() {
         diseaseDiagnosis_ = getDefaultInstance().getDiseaseDiagnosis();
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000040);
         onChanged();
         return this;
       }
@@ -4833,7 +5017,7 @@ public final class HospitalDockOuterClass {
        * 诊断
        * </pre>
        *
-       * <code>string diseaseDiagnosis = 6;</code>
+       * <code>string diseaseDiagnosis = 7;</code>
        * @param value The bytes for diseaseDiagnosis to set.
        * @return This builder for chaining.
        */
@@ -4842,7 +5026,7 @@ public final class HospitalDockOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         diseaseDiagnosis_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -4853,7 +5037,7 @@ public final class HospitalDockOuterClass {
        *药态：0：中药饮片 1：中药颗粒
        * </pre>
        *
-       * <code>uint32 prescType = 7;</code>
+       * <code>uint32 prescType = 8;</code>
        * @return The prescType.
        */
       @java.lang.Override
@@ -4865,14 +5049,14 @@ public final class HospitalDockOuterClass {
        *药态：0：中药饮片 1：中药颗粒
        * </pre>
        *
-       * <code>uint32 prescType = 7;</code>
+       * <code>uint32 prescType = 8;</code>
        * @param value The prescType to set.
        * @return This builder for chaining.
        */
       public Builder setPrescType(int value) {
 
         prescType_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -4881,11 +5065,11 @@ public final class HospitalDockOuterClass {
        *药态：0：中药饮片 1：中药颗粒
        * </pre>
        *
-       * <code>uint32 prescType = 7;</code>
+       * <code>uint32 prescType = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearPrescType() {
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000080);
         prescType_ = 0;
         onChanged();
         return this;
@@ -4897,7 +5081,7 @@ public final class HospitalDockOuterClass {
        * 用法： 0：内服 1：外用
        * </pre>
        *
-       * <code>uint32 prescUsage = 8;</code>
+       * <code>uint32 prescUsage = 9;</code>
        * @return The prescUsage.
        */
       @java.lang.Override
@@ -4909,14 +5093,14 @@ public final class HospitalDockOuterClass {
        * 用法： 0：内服 1：外用
        * </pre>
        *
-       * <code>uint32 prescUsage = 8;</code>
+       * <code>uint32 prescUsage = 9;</code>
        * @param value The prescUsage to set.
        * @return This builder for chaining.
        */
       public Builder setPrescUsage(int value) {
 
         prescUsage_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -4925,11 +5109,11 @@ public final class HospitalDockOuterClass {
        * 用法： 0：内服 1：外用
        * </pre>
        *
-       * <code>uint32 prescUsage = 8;</code>
+       * <code>uint32 prescUsage = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearPrescUsage() {
-        bitField0_ = (bitField0_ & ~0x00000080);
+        bitField0_ = (bitField0_ & ~0x00000100);
         prescUsage_ = 0;
         onChanged();
         return this;
@@ -4941,7 +5125,7 @@ public final class HospitalDockOuterClass {
        *总剂数
        * </pre>
        *
-       * <code>uint32 doseCount = 9;</code>
+       * <code>uint32 doseCount = 10;</code>
        * @return The doseCount.
        */
       @java.lang.Override
@@ -4953,14 +5137,14 @@ public final class HospitalDockOuterClass {
        *总剂数
        * </pre>
        *
-       * <code>uint32 doseCount = 9;</code>
+       * <code>uint32 doseCount = 10;</code>
        * @param value The doseCount to set.
        * @return This builder for chaining.
        */
       public Builder setDoseCount(int value) {
 
         doseCount_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -4969,11 +5153,11 @@ public final class HospitalDockOuterClass {
        *总剂数
        * </pre>
        *
-       * <code>uint32 doseCount = 9;</code>
+       * <code>uint32 doseCount = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearDoseCount() {
-        bitField0_ = (bitField0_ & ~0x00000100);
+        bitField0_ = (bitField0_ & ~0x00000200);
         doseCount_ = 0;
         onChanged();
         return this;
@@ -4985,7 +5169,7 @@ public final class HospitalDockOuterClass {
        * 每天几剂
        * </pre>
        *
-       * <code>uint32 dosePerDay = 10;</code>
+       * <code>uint32 dosePerDay = 11;</code>
        * @return The dosePerDay.
        */
       @java.lang.Override
@@ -4997,14 +5181,14 @@ public final class HospitalDockOuterClass {
        * 每天几剂
        * </pre>
        *
-       * <code>uint32 dosePerDay = 10;</code>
+       * <code>uint32 dosePerDay = 11;</code>
        * @param value The dosePerDay to set.
        * @return This builder for chaining.
        */
       public Builder setDosePerDay(int value) {
 
         dosePerDay_ = value;
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -5013,11 +5197,11 @@ public final class HospitalDockOuterClass {
        * 每天几剂
        * </pre>
        *
-       * <code>uint32 dosePerDay = 10;</code>
+       * <code>uint32 dosePerDay = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearDosePerDay() {
-        bitField0_ = (bitField0_ & ~0x00000200);
+        bitField0_ = (bitField0_ & ~0x00000400);
         dosePerDay_ = 0;
         onChanged();
         return this;
@@ -5029,7 +5213,7 @@ public final class HospitalDockOuterClass {
        * 1 剂分几次服用
        * </pre>
        *
-       * <code>uint32 timesPerDose = 11;</code>
+       * <code>uint32 timesPerDose = 12;</code>
        * @return The timesPerDose.
        */
       @java.lang.Override
@@ -5041,14 +5225,14 @@ public final class HospitalDockOuterClass {
        * 1 剂分几次服用
        * </pre>
        *
-       * <code>uint32 timesPerDose = 11;</code>
+       * <code>uint32 timesPerDose = 12;</code>
        * @param value The timesPerDose to set.
        * @return This builder for chaining.
        */
       public Builder setTimesPerDose(int value) {
 
         timesPerDose_ = value;
-        bitField0_ |= 0x00000400;
+        bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
@@ -5057,11 +5241,11 @@ public final class HospitalDockOuterClass {
        * 1 剂分几次服用
        * </pre>
        *
-       * <code>uint32 timesPerDose = 11;</code>
+       * <code>uint32 timesPerDose = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearTimesPerDose() {
-        bitField0_ = (bitField0_ & ~0x00000400);
+        bitField0_ = (bitField0_ & ~0x00000800);
         timesPerDose_ = 0;
         onChanged();
         return this;
@@ -5070,9 +5254,9 @@ public final class HospitalDockOuterClass {
       private java.util.List<zeus.hospital_dock.HospitalDockOuterClass.herbInfoList> herbInfoList_ =
         java.util.Collections.emptyList();
       private void ensureHerbInfoListIsMutable() {
-        if (!((bitField0_ & 0x00000800) != 0)) {
+        if (!((bitField0_ & 0x00001000) != 0)) {
           herbInfoList_ = new java.util.ArrayList<zeus.hospital_dock.HospitalDockOuterClass.herbInfoList>(herbInfoList_);
-          bitField0_ |= 0x00000800;
+          bitField0_ |= 0x00001000;
          }
       }
 
@@ -5084,7 +5268,7 @@ public final class HospitalDockOuterClass {
        * 医嘱提醒
        * </pre>
        *
-       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
+       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 13;</code>
        */
       public java.util.List<zeus.hospital_dock.HospitalDockOuterClass.herbInfoList> getHerbInfoListList() {
         if (herbInfoListBuilder_ == null) {
@@ -5098,7 +5282,7 @@ public final class HospitalDockOuterClass {
        * 医嘱提醒
        * </pre>
        *
-       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
+       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 13;</code>
        */
       public int getHerbInfoListCount() {
         if (herbInfoListBuilder_ == null) {
@@ -5112,7 +5296,7 @@ public final class HospitalDockOuterClass {
        * 医嘱提醒
        * </pre>
        *
-       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
+       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 13;</code>
        */
       public zeus.hospital_dock.HospitalDockOuterClass.herbInfoList getHerbInfoList(int index) {
         if (herbInfoListBuilder_ == null) {
@@ -5126,7 +5310,7 @@ public final class HospitalDockOuterClass {
        * 医嘱提醒
        * </pre>
        *
-       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
+       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 13;</code>
        */
       public Builder setHerbInfoList(
           int index, zeus.hospital_dock.HospitalDockOuterClass.herbInfoList value) {
@@ -5147,7 +5331,7 @@ public final class HospitalDockOuterClass {
        * 医嘱提醒
        * </pre>
        *
-       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
+       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 13;</code>
        */
       public Builder setHerbInfoList(
           int index, zeus.hospital_dock.HospitalDockOuterClass.herbInfoList.Builder builderForValue) {
@@ -5165,7 +5349,7 @@ public final class HospitalDockOuterClass {
        * 医嘱提醒
        * </pre>
        *
-       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
+       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 13;</code>
        */
       public Builder addHerbInfoList(zeus.hospital_dock.HospitalDockOuterClass.herbInfoList value) {
         if (herbInfoListBuilder_ == null) {
@@ -5185,7 +5369,7 @@ public final class HospitalDockOuterClass {
        * 医嘱提醒
        * </pre>
        *
-       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
+       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 13;</code>
        */
       public Builder addHerbInfoList(
           int index, zeus.hospital_dock.HospitalDockOuterClass.herbInfoList value) {
@@ -5206,7 +5390,7 @@ public final class HospitalDockOuterClass {
        * 医嘱提醒
        * </pre>
        *
-       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
+       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 13;</code>
        */
       public Builder addHerbInfoList(
           zeus.hospital_dock.HospitalDockOuterClass.herbInfoList.Builder builderForValue) {
@@ -5224,7 +5408,7 @@ public final class HospitalDockOuterClass {
        * 医嘱提醒
        * </pre>
        *
-       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
+       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 13;</code>
        */
       public Builder addHerbInfoList(
           int index, zeus.hospital_dock.HospitalDockOuterClass.herbInfoList.Builder builderForValue) {
@@ -5242,7 +5426,7 @@ public final class HospitalDockOuterClass {
        * 医嘱提醒
        * </pre>
        *
-       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
+       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 13;</code>
        */
       public Builder addAllHerbInfoList(
           java.lang.Iterable<? extends zeus.hospital_dock.HospitalDockOuterClass.herbInfoList> values) {
@@ -5261,12 +5445,12 @@ public final class HospitalDockOuterClass {
        * 医嘱提醒
        * </pre>
        *
-       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
+       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 13;</code>
        */
       public Builder clearHerbInfoList() {
         if (herbInfoListBuilder_ == null) {
           herbInfoList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000800);
+          bitField0_ = (bitField0_ & ~0x00001000);
           onChanged();
         } else {
           herbInfoListBuilder_.clear();
@@ -5278,7 +5462,7 @@ public final class HospitalDockOuterClass {
        * 医嘱提醒
        * </pre>
        *
-       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
+       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 13;</code>
        */
       public Builder removeHerbInfoList(int index) {
         if (herbInfoListBuilder_ == null) {
@@ -5295,7 +5479,7 @@ public final class HospitalDockOuterClass {
        * 医嘱提醒
        * </pre>
        *
-       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
+       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 13;</code>
        */
       public zeus.hospital_dock.HospitalDockOuterClass.herbInfoList.Builder getHerbInfoListBuilder(
           int index) {
@@ -5306,7 +5490,7 @@ public final class HospitalDockOuterClass {
        * 医嘱提醒
        * </pre>
        *
-       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
+       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 13;</code>
        */
       public zeus.hospital_dock.HospitalDockOuterClass.herbInfoListOrBuilder getHerbInfoListOrBuilder(
           int index) {
@@ -5320,7 +5504,7 @@ public final class HospitalDockOuterClass {
        * 医嘱提醒
        * </pre>
        *
-       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
+       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 13;</code>
        */
       public java.util.List<? extends zeus.hospital_dock.HospitalDockOuterClass.herbInfoListOrBuilder> 
            getHerbInfoListOrBuilderList() {
@@ -5335,7 +5519,7 @@ public final class HospitalDockOuterClass {
        * 医嘱提醒
        * </pre>
        *
-       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
+       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 13;</code>
        */
       public zeus.hospital_dock.HospitalDockOuterClass.herbInfoList.Builder addHerbInfoListBuilder() {
         return getHerbInfoListFieldBuilder().addBuilder(
@@ -5346,7 +5530,7 @@ public final class HospitalDockOuterClass {
        * 医嘱提醒
        * </pre>
        *
-       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
+       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 13;</code>
        */
       public zeus.hospital_dock.HospitalDockOuterClass.herbInfoList.Builder addHerbInfoListBuilder(
           int index) {
@@ -5358,7 +5542,7 @@ public final class HospitalDockOuterClass {
        * 医嘱提醒
        * </pre>
        *
-       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 12;</code>
+       * <code>repeated .zeus.hospital_dock.herbInfoList herbInfoList = 13;</code>
        */
       public java.util.List<zeus.hospital_dock.HospitalDockOuterClass.herbInfoList.Builder> 
            getHerbInfoListBuilderList() {
@@ -5371,7 +5555,7 @@ public final class HospitalDockOuterClass {
           herbInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               zeus.hospital_dock.HospitalDockOuterClass.herbInfoList, zeus.hospital_dock.HospitalDockOuterClass.herbInfoList.Builder, zeus.hospital_dock.HospitalDockOuterClass.herbInfoListOrBuilder>(
                   herbInfoList_,
-                  ((bitField0_ & 0x00000800) != 0),
+                  ((bitField0_ & 0x00001000) != 0),
                   getParentForChildren(),
                   isClean());
           herbInfoList_ = null;
@@ -5385,7 +5569,7 @@ public final class HospitalDockOuterClass {
        * 开方时间 格式:yyyy-MM-dd HH:mm:ss
        * </pre>
        *
-       * <code>string advice = 13;</code>
+       * <code>string advice = 14;</code>
        * @return The advice.
        */
       public java.lang.String getAdvice() {
@@ -5405,7 +5589,7 @@ public final class HospitalDockOuterClass {
        * 开方时间 格式:yyyy-MM-dd HH:mm:ss
        * </pre>
        *
-       * <code>string advice = 13;</code>
+       * <code>string advice = 14;</code>
        * @return The bytes for advice.
        */
       public com.google.protobuf.ByteString
@@ -5426,7 +5610,7 @@ public final class HospitalDockOuterClass {
        * 开方时间 格式:yyyy-MM-dd HH:mm:ss
        * </pre>
        *
-       * <code>string advice = 13;</code>
+       * <code>string advice = 14;</code>
        * @param value The advice to set.
        * @return This builder for chaining.
        */
@@ -5434,7 +5618,7 @@ public final class HospitalDockOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         advice_ = value;
-        bitField0_ |= 0x00001000;
+        bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
@@ -5443,12 +5627,12 @@ public final class HospitalDockOuterClass {
        * 开方时间 格式:yyyy-MM-dd HH:mm:ss
        * </pre>
        *
-       * <code>string advice = 13;</code>
+       * <code>string advice = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearAdvice() {
         advice_ = getDefaultInstance().getAdvice();
-        bitField0_ = (bitField0_ & ~0x00001000);
+        bitField0_ = (bitField0_ & ~0x00002000);
         onChanged();
         return this;
       }
@@ -5457,7 +5641,7 @@ public final class HospitalDockOuterClass {
        * 开方时间 格式:yyyy-MM-dd HH:mm:ss
        * </pre>
        *
-       * <code>string advice = 13;</code>
+       * <code>string advice = 14;</code>
        * @param value The bytes for advice to set.
        * @return This builder for chaining.
        */
@@ -5466,7 +5650,7 @@ public final class HospitalDockOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         advice_ = value;
-        bitField0_ |= 0x00001000;
+        bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
@@ -5477,7 +5661,7 @@ public final class HospitalDockOuterClass {
        * 审方人姓名
        * </pre>
        *
-       * <code>string createTime = 14;</code>
+       * <code>string createTime = 15;</code>
        * @return The createTime.
        */
       public java.lang.String getCreateTime() {
@@ -5497,7 +5681,7 @@ public final class HospitalDockOuterClass {
        * 审方人姓名
        * </pre>
        *
-       * <code>string createTime = 14;</code>
+       * <code>string createTime = 15;</code>
        * @return The bytes for createTime.
        */
       public com.google.protobuf.ByteString
@@ -5518,7 +5702,7 @@ public final class HospitalDockOuterClass {
        * 审方人姓名
        * </pre>
        *
-       * <code>string createTime = 14;</code>
+       * <code>string createTime = 15;</code>
        * @param value The createTime to set.
        * @return This builder for chaining.
        */
@@ -5526,7 +5710,7 @@ public final class HospitalDockOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         createTime_ = value;
-        bitField0_ |= 0x00002000;
+        bitField0_ |= 0x00004000;
         onChanged();
         return this;
       }
@@ -5535,12 +5719,12 @@ public final class HospitalDockOuterClass {
        * 审方人姓名
        * </pre>
        *
-       * <code>string createTime = 14;</code>
+       * <code>string createTime = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearCreateTime() {
         createTime_ = getDefaultInstance().getCreateTime();
-        bitField0_ = (bitField0_ & ~0x00002000);
+        bitField0_ = (bitField0_ & ~0x00004000);
         onChanged();
         return this;
       }
@@ -5549,7 +5733,7 @@ public final class HospitalDockOuterClass {
        * 审方人姓名
        * </pre>
        *
-       * <code>string createTime = 14;</code>
+       * <code>string createTime = 15;</code>
        * @param value The bytes for createTime to set.
        * @return This builder for chaining.
        */
@@ -5558,7 +5742,7 @@ public final class HospitalDockOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         createTime_ = value;
-        bitField0_ |= 0x00002000;
+        bitField0_ |= 0x00004000;
         onChanged();
         return this;
       }
@@ -5569,7 +5753,7 @@ public final class HospitalDockOuterClass {
        * 审方时间 格式:yyyy-MM-dd HH:mm:ss
        * </pre>
        *
-       * <code>string auditUser = 15;</code>
+       * <code>string auditUser = 16;</code>
        * @return The auditUser.
        */
       public java.lang.String getAuditUser() {
@@ -5589,7 +5773,7 @@ public final class HospitalDockOuterClass {
        * 审方时间 格式:yyyy-MM-dd HH:mm:ss
        * </pre>
        *
-       * <code>string auditUser = 15;</code>
+       * <code>string auditUser = 16;</code>
        * @return The bytes for auditUser.
        */
       public com.google.protobuf.ByteString
@@ -5610,7 +5794,7 @@ public final class HospitalDockOuterClass {
        * 审方时间 格式:yyyy-MM-dd HH:mm:ss
        * </pre>
        *
-       * <code>string auditUser = 15;</code>
+       * <code>string auditUser = 16;</code>
        * @param value The auditUser to set.
        * @return This builder for chaining.
        */
@@ -5618,7 +5802,7 @@ public final class HospitalDockOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         auditUser_ = value;
-        bitField0_ |= 0x00004000;
+        bitField0_ |= 0x00008000;
         onChanged();
         return this;
       }
@@ -5627,12 +5811,12 @@ public final class HospitalDockOuterClass {
        * 审方时间 格式:yyyy-MM-dd HH:mm:ss
        * </pre>
        *
-       * <code>string auditUser = 15;</code>
+       * <code>string auditUser = 16;</code>
        * @return This builder for chaining.
        */
       public Builder clearAuditUser() {
         auditUser_ = getDefaultInstance().getAuditUser();
-        bitField0_ = (bitField0_ & ~0x00004000);
+        bitField0_ = (bitField0_ & ~0x00008000);
         onChanged();
         return this;
       }
@@ -5641,7 +5825,7 @@ public final class HospitalDockOuterClass {
        * 审方时间 格式:yyyy-MM-dd HH:mm:ss
        * </pre>
        *
-       * <code>string auditUser = 15;</code>
+       * <code>string auditUser = 16;</code>
        * @param value The bytes for auditUser to set.
        * @return This builder for chaining.
        */
@@ -5650,7 +5834,7 @@ public final class HospitalDockOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         auditUser_ = value;
-        bitField0_ |= 0x00004000;
+        bitField0_ |= 0x00008000;
         onChanged();
         return this;
       }
@@ -5661,7 +5845,7 @@ public final class HospitalDockOuterClass {
        * 电子处方文件地址, 有效期 48 小时
        * </pre>
        *
-       * <code>string auditTime = 16;</code>
+       * <code>string auditTime = 17;</code>
        * @return The auditTime.
        */
       public java.lang.String getAuditTime() {
@@ -5681,7 +5865,7 @@ public final class HospitalDockOuterClass {
        * 电子处方文件地址, 有效期 48 小时
        * </pre>
        *
-       * <code>string auditTime = 16;</code>
+       * <code>string auditTime = 17;</code>
        * @return The bytes for auditTime.
        */
       public com.google.protobuf.ByteString
@@ -5702,7 +5886,7 @@ public final class HospitalDockOuterClass {
        * 电子处方文件地址, 有效期 48 小时
        * </pre>
        *
-       * <code>string auditTime = 16;</code>
+       * <code>string auditTime = 17;</code>
        * @param value The auditTime to set.
        * @return This builder for chaining.
        */
@@ -5710,7 +5894,7 @@ public final class HospitalDockOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         auditTime_ = value;
-        bitField0_ |= 0x00008000;
+        bitField0_ |= 0x00010000;
         onChanged();
         return this;
       }
@@ -5719,12 +5903,12 @@ public final class HospitalDockOuterClass {
        * 电子处方文件地址, 有效期 48 小时
        * </pre>
        *
-       * <code>string auditTime = 16;</code>
+       * <code>string auditTime = 17;</code>
        * @return This builder for chaining.
        */
       public Builder clearAuditTime() {
         auditTime_ = getDefaultInstance().getAuditTime();
-        bitField0_ = (bitField0_ & ~0x00008000);
+        bitField0_ = (bitField0_ & ~0x00010000);
         onChanged();
         return this;
       }
@@ -5733,7 +5917,7 @@ public final class HospitalDockOuterClass {
        * 电子处方文件地址, 有效期 48 小时
        * </pre>
        *
-       * <code>string auditTime = 16;</code>
+       * <code>string auditTime = 17;</code>
        * @param value The bytes for auditTime to set.
        * @return This builder for chaining.
        */
@@ -5742,7 +5926,7 @@ public final class HospitalDockOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         auditTime_ = value;
-        bitField0_ |= 0x00008000;
+        bitField0_ |= 0x00010000;
         onChanged();
         return this;
       }
@@ -5753,7 +5937,7 @@ public final class HospitalDockOuterClass {
        * 药材信息
        * </pre>
        *
-       * <code>string pdfFileUrl = 17;</code>
+       * <code>string pdfFileUrl = 18;</code>
        * @return The pdfFileUrl.
        */
       public java.lang.String getPdfFileUrl() {
@@ -5773,7 +5957,7 @@ public final class HospitalDockOuterClass {
        * 药材信息
        * </pre>
        *
-       * <code>string pdfFileUrl = 17;</code>
+       * <code>string pdfFileUrl = 18;</code>
        * @return The bytes for pdfFileUrl.
        */
       public com.google.protobuf.ByteString
@@ -5794,7 +5978,7 @@ public final class HospitalDockOuterClass {
        * 药材信息
        * </pre>
        *
-       * <code>string pdfFileUrl = 17;</code>
+       * <code>string pdfFileUrl = 18;</code>
        * @param value The pdfFileUrl to set.
        * @return This builder for chaining.
        */
@@ -5802,7 +5986,7 @@ public final class HospitalDockOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         pdfFileUrl_ = value;
-        bitField0_ |= 0x00010000;
+        bitField0_ |= 0x00020000;
         onChanged();
         return this;
       }
@@ -5811,12 +5995,12 @@ public final class HospitalDockOuterClass {
        * 药材信息
        * </pre>
        *
-       * <code>string pdfFileUrl = 17;</code>
+       * <code>string pdfFileUrl = 18;</code>
        * @return This builder for chaining.
        */
       public Builder clearPdfFileUrl() {
         pdfFileUrl_ = getDefaultInstance().getPdfFileUrl();
-        bitField0_ = (bitField0_ & ~0x00010000);
+        bitField0_ = (bitField0_ & ~0x00020000);
         onChanged();
         return this;
       }
@@ -5825,7 +6009,7 @@ public final class HospitalDockOuterClass {
        * 药材信息
        * </pre>
        *
-       * <code>string pdfFileUrl = 17;</code>
+       * <code>string pdfFileUrl = 18;</code>
        * @param value The bytes for pdfFileUrl to set.
        * @return This builder for chaining.
        */
@@ -5834,7 +6018,7 @@ public final class HospitalDockOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         pdfFileUrl_ = value;
-        bitField0_ |= 0x00010000;
+        bitField0_ |= 0x00020000;
         onChanged();
         return this;
       }
@@ -8455,33 +8639,33 @@ public final class HospitalDockOuterClass {
       "_dock.Prescriptions\022\023\n\013RequestTime\030\004 \001(\t" +
       "\022\017\n\007traceId\030\005 \001(\t\"@\n\rPrescriptions\022/\n\005it" +
       "ems\030\001 \003(\0132 .zeus.hospital_dock.Prescript" +
-      "ion\"\231\003\n\014Prescription\022\030\n\020prescriptionCode" +
-      "\030\001 \001(\t\022\023\n\013patientName\030\002 \001(\t\022\025\n\rpatientGe" +
-      "nder\030\003 \001(\r\022\026\n\016patientAgeYear\030\004 \001(\r\022\027\n\017pa" +
-      "tientAgeMonth\030\005 \001(\r\022\030\n\020diseaseDiagnosis\030" +
-      "\006 \001(\t\022\021\n\tprescType\030\007 \001(\r\022\022\n\nprescUsage\030\010" +
-      " \001(\r\022\021\n\tdoseCount\030\t \001(\r\022\022\n\ndosePerDay\030\n " +
-      "\001(\r\022\024\n\014timesPerDose\030\013 \001(\r\0226\n\014herbInfoLis" +
-      "t\030\014 \003(\0132 .zeus.hospital_dock.herbInfoLis" +
-      "t\022\016\n\006advice\030\r \001(\t\022\022\n\ncreateTime\030\016 \001(\t\022\021\n" +
-      "\tauditUser\030\017 \001(\t\022\021\n\tauditTime\030\020 \001(\t\022\022\n\np" +
-      "dfFileUrl\030\021 \001(\t\"]\n\014herbInfoList\022\014\n\004code\030" +
-      "\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\016\n\006weight\030\003 \001(\t\022\014\n\004u" +
-      "nit\030\004 \001(\t\022\023\n\013chineseUnit\030\005 \001(\t\".\n\025GetRap" +
-      "idQrCodeRequest\022\025\n\routpatient_no\030\001 \001(\t\")" +
-      "\n\026GetRapidQrCodeResponse\022\017\n\007or_code\030\001 \001(" +
-      "\t2\326\002\n\023HospitalDockService\022\252\001\n\025GetPrescri" +
-      "ptionAndPdf\0220.zeus.hospital_dock.GetPres" +
-      "criptionAndPdfRequest\0321.zeus.hospital_do" +
-      "ck.GetPrescriptionAndPdfResponse\",\202\323\344\223\002&" +
-      "\022$/v1/hospital_dock/prescriptionAndPdf\022\221" +
-      "\001\n\016GetRapidQrCode\022).zeus.hospital_dock.G" +
-      "etRapidQrCodeRequest\032*.zeus.hospital_doc" +
-      "k.GetRapidQrCodeResponse\"(\202\323\344\223\002\"\022 /v1/ho" +
-      "spital-dock/GetRapidQrCodeBb\n\022zeus.hospi" +
-      "tal_dockB\026HospitalDockOuterClassZ4gitlab" +
-      ".yzygs.com/physician/idl/go/zeus/hospita" +
-      "l_dockb\006proto3"
+      "ion\"\263\003\n\014Prescription\022\030\n\020prescriptionCode" +
+      "\030\001 \001(\t\022\030\n\020prescriptionName\030\002 \001(\t\022\023\n\013pati" +
+      "entName\030\003 \001(\t\022\025\n\rpatientGender\030\004 \001(\r\022\026\n\016" +
+      "patientAgeYear\030\005 \001(\r\022\027\n\017patientAgeMonth\030" +
+      "\006 \001(\r\022\030\n\020diseaseDiagnosis\030\007 \001(\t\022\021\n\tpresc" +
+      "Type\030\010 \001(\r\022\022\n\nprescUsage\030\t \001(\r\022\021\n\tdoseCo" +
+      "unt\030\n \001(\r\022\022\n\ndosePerDay\030\013 \001(\r\022\024\n\014timesPe" +
+      "rDose\030\014 \001(\r\0226\n\014herbInfoList\030\r \003(\0132 .zeus" +
+      ".hospital_dock.herbInfoList\022\016\n\006advice\030\016 " +
+      "\001(\t\022\022\n\ncreateTime\030\017 \001(\t\022\021\n\tauditUser\030\020 \001" +
+      "(\t\022\021\n\tauditTime\030\021 \001(\t\022\022\n\npdfFileUrl\030\022 \001(" +
+      "\t\"]\n\014herbInfoList\022\014\n\004code\030\001 \001(\t\022\014\n\004name\030" +
+      "\002 \001(\t\022\016\n\006weight\030\003 \001(\t\022\014\n\004unit\030\004 \001(\t\022\023\n\013c" +
+      "hineseUnit\030\005 \001(\t\".\n\025GetRapidQrCodeReques" +
+      "t\022\025\n\routpatient_no\030\001 \001(\t\")\n\026GetRapidQrCo" +
+      "deResponse\022\017\n\007or_code\030\001 \001(\t2\326\002\n\023Hospital" +
+      "DockService\022\252\001\n\025GetPrescriptionAndPdf\0220." +
+      "zeus.hospital_dock.GetPrescriptionAndPdf" +
+      "Request\0321.zeus.hospital_dock.GetPrescrip" +
+      "tionAndPdfResponse\",\202\323\344\223\002&\022$/v1/hospital" +
+      "_dock/prescriptionAndPdf\022\221\001\n\016GetRapidQrC" +
+      "ode\022).zeus.hospital_dock.GetRapidQrCodeR" +
+      "equest\032*.zeus.hospital_dock.GetRapidQrCo" +
+      "deResponse\"(\202\323\344\223\002\"\022 /v1/hospital-dock/Ge" +
+      "tRapidQrCodeBb\n\022zeus.hospital_dockB\026Hosp" +
+      "italDockOuterClassZ4gitlab.yzygs.com/phy" +
+      "sician/idl/go/zeus/hospital_dockb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -8511,7 +8695,7 @@ public final class HospitalDockOuterClass {
     internal_static_zeus_hospital_dock_Prescription_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_hospital_dock_Prescription_descriptor,
-        new java.lang.String[] { "PrescriptionCode", "PatientName", "PatientGender", "PatientAgeYear", "PatientAgeMonth", "DiseaseDiagnosis", "PrescType", "PrescUsage", "DoseCount", "DosePerDay", "TimesPerDose", "HerbInfoList", "Advice", "CreateTime", "AuditUser", "AuditTime", "PdfFileUrl", });
+        new java.lang.String[] { "PrescriptionCode", "PrescriptionName", "PatientName", "PatientGender", "PatientAgeYear", "PatientAgeMonth", "DiseaseDiagnosis", "PrescType", "PrescUsage", "DoseCount", "DosePerDay", "TimesPerDose", "HerbInfoList", "Advice", "CreateTime", "AuditUser", "AuditTime", "PdfFileUrl", });
     internal_static_zeus_hospital_dock_herbInfoList_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_zeus_hospital_dock_herbInfoList_fieldAccessorTable = new

@@ -124,6 +124,10 @@
           "type": "string",
           "title": "处方 code"
         },
+        "prescriptionName": {
+          "type": "string",
+          "title": "处方名称"
+        },
         "patientName": {
           "type": "string",
           "title": "处方患者姓名"
