@@ -62,7 +62,7 @@ message Prescription {
 message herbInfoList {
   string code = 1; // 药材 code
   string name = 2; // 药材名字
-  string weight = 3; // 药材重量
+  uint32 weight = 3; // 药材重量
   string unit = 4; // 英文单位
   string chineseUnit = 5; // 中文单位
 }
