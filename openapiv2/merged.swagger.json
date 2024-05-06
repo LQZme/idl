@@ -18556,8 +18556,9 @@
 					"type": "string"
 				},
 				"weight": {
+					"format": "int64",
 					"title": "药材重量",
-					"type": "string"
+					"type": "integer"
 				}
 			},
 			"type": "object"

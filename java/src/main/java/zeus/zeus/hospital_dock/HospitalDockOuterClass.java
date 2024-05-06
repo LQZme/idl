@@ -6135,20 +6135,10 @@ public final class HospitalDockOuterClass {
      * 药材重量
      * </pre>
      *
-     * <code>string weight = 3;</code>
+     * <code>uint32 weight = 3;</code>
      * @return The weight.
      */
-    java.lang.String getWeight();
-    /**
-     * <pre>
-     * 药材重量
-     * </pre>
-     *
-     * <code>string weight = 3;</code>
-     * @return The bytes for weight.
-     */
-    com.google.protobuf.ByteString
-        getWeightBytes();
+    int getWeight();
 
     /**
      * <pre>
@@ -6205,7 +6195,6 @@ public final class HospitalDockOuterClass {
     private herbInfoList() {
       code_ = "";
       name_ = "";
-      weight_ = "";
       unit_ = "";
       chineseUnit_ = "";
     }
@@ -6325,50 +6314,18 @@ public final class HospitalDockOuterClass {
     }
 
     public static final int WEIGHT_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object weight_ = "";
+    private int weight_ = 0;
     /**
      * <pre>
      * 药材重量
      * </pre>
      *
-     * <code>string weight = 3;</code>
+     * <code>uint32 weight = 3;</code>
      * @return The weight.
      */
     @java.lang.Override
-    public java.lang.String getWeight() {
-      java.lang.Object ref = weight_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        weight_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 药材重量
-     * </pre>
-     *
-     * <code>string weight = 3;</code>
-     * @return The bytes for weight.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getWeightBytes() {
-      java.lang.Object ref = weight_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        weight_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public int getWeight() {
+      return weight_;
     }
 
     public static final int UNIT_FIELD_NUMBER = 4;
@@ -6485,8 +6442,8 @@ public final class HospitalDockOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, name_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(weight_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, weight_);
+      if (weight_ != 0) {
+        output.writeUInt32(3, weight_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(unit_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, unit_);
@@ -6509,8 +6466,9 @@ public final class HospitalDockOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, name_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(weight_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, weight_);
+      if (weight_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(3, weight_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(unit_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, unit_);
@@ -6537,8 +6495,8 @@ public final class HospitalDockOuterClass {
           .equals(other.getCode())) return false;
       if (!getName()
           .equals(other.getName())) return false;
-      if (!getWeight()
-          .equals(other.getWeight())) return false;
+      if (getWeight()
+          != other.getWeight()) return false;
       if (!getUnit()
           .equals(other.getUnit())) return false;
       if (!getChineseUnit()
@@ -6559,7 +6517,7 @@ public final class HospitalDockOuterClass {
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
       hash = (37 * hash) + WEIGHT_FIELD_NUMBER;
-      hash = (53 * hash) + getWeight().hashCode();
+      hash = (53 * hash) + getWeight();
       hash = (37 * hash) + UNIT_FIELD_NUMBER;
       hash = (53 * hash) + getUnit().hashCode();
       hash = (37 * hash) + CHINESEUNIT_FIELD_NUMBER;
@@ -6697,7 +6655,7 @@ public final class HospitalDockOuterClass {
         bitField0_ = 0;
         code_ = "";
         name_ = "";
-        weight_ = "";
+        weight_ = 0;
         unit_ = "";
         chineseUnit_ = "";
         return this;
@@ -6804,10 +6762,8 @@ public final class HospitalDockOuterClass {
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (!other.getWeight().isEmpty()) {
-          weight_ = other.weight_;
-          bitField0_ |= 0x00000004;
-          onChanged();
+        if (other.getWeight() != 0) {
+          setWeight(other.getWeight());
         }
         if (!other.getUnit().isEmpty()) {
           unit_ = other.unit_;
@@ -6855,11 +6811,11 @@ public final class HospitalDockOuterClass {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
-              case 26: {
-                weight_ = input.readStringRequireUtf8();
+              case 24: {
+                weight_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 26
+              } // case 24
               case 34: {
                 unit_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000008;
@@ -7071,60 +7027,30 @@ public final class HospitalDockOuterClass {
         return this;
       }
 
-      private java.lang.Object weight_ = "";
+      private int weight_ ;
       /**
        * <pre>
        * 药材重量
        * </pre>
        *
-       * <code>string weight = 3;</code>
+       * <code>uint32 weight = 3;</code>
        * @return The weight.
        */
-      public java.lang.String getWeight() {
-        java.lang.Object ref = weight_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          weight_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public int getWeight() {
+        return weight_;
       }
       /**
        * <pre>
        * 药材重量
        * </pre>
        *
-       * <code>string weight = 3;</code>
-       * @return The bytes for weight.
-       */
-      public com.google.protobuf.ByteString
-          getWeightBytes() {
-        java.lang.Object ref = weight_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          weight_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 药材重量
-       * </pre>
-       *
-       * <code>string weight = 3;</code>
+       * <code>uint32 weight = 3;</code>
        * @param value The weight to set.
        * @return This builder for chaining.
        */
-      public Builder setWeight(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setWeight(int value) {
+
         weight_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
@@ -7135,30 +7061,12 @@ public final class HospitalDockOuterClass {
        * 药材重量
        * </pre>
        *
-       * <code>string weight = 3;</code>
+       * <code>uint32 weight = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearWeight() {
-        weight_ = getDefaultInstance().getWeight();
         bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 药材重量
-       * </pre>
-       *
-       * <code>string weight = 3;</code>
-       * @param value The bytes for weight to set.
-       * @return This builder for chaining.
-       */
-      public Builder setWeightBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        weight_ = value;
-        bitField0_ |= 0x00000004;
+        weight_ = 0;
         onChanged();
         return this;
       }
@@ -8651,7 +8559,7 @@ public final class HospitalDockOuterClass {
       "\001(\t\022\022\n\ncreateTime\030\017 \001(\t\022\021\n\tauditUser\030\020 \001" +
       "(\t\022\021\n\tauditTime\030\021 \001(\t\022\022\n\npdfFileUrl\030\022 \001(" +
       "\t\"]\n\014herbInfoList\022\014\n\004code\030\001 \001(\t\022\014\n\004name\030" +
-      "\002 \001(\t\022\016\n\006weight\030\003 \001(\t\022\014\n\004unit\030\004 \001(\t\022\023\n\013c" +
+      "\002 \001(\t\022\016\n\006weight\030\003 \001(\r\022\014\n\004unit\030\004 \001(\t\022\023\n\013c" +
       "hineseUnit\030\005 \001(\t\".\n\025GetRapidQrCodeReques" +
       "t\022\025\n\routpatient_no\030\001 \001(\t\")\n\026GetRapidQrCo" +
       "deResponse\022\017\n\007or_code\030\001 \001(\t2\326\002\n\023Hospital" +

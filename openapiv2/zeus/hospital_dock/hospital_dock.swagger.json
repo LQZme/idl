@@ -231,7 +231,8 @@
           "title": "药材名字"
         },
         "weight": {
-          "type": "string",
+          "type": "integer",
+          "format": "int64",
           "title": "药材重量"
         },
         "unit": {
