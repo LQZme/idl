@@ -181,31 +181,29 @@
         "gender": {
           "type": "string",
           "format": "int64",
-          "title": "性别 1.男 2.女"
+          "title": "性别 0.未知性别 1.男性 2.女性 9.未说明的性别"
         },
         "age": {
           "type": "string",
           "format": "int64",
           "title": "年龄"
         },
-        "checkType": {
+        "inspectTypeCode": {
           "type": "string",
-          "format": "int64",
-          "title": "检查类别 1.红外检查 2.舌面检查"
+          "title": "检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】"
         },
-        "project": {
+        "inspectProjectCode": {
           "type": "string",
-          "format": "int64",
-          "title": "检查项目 1.全身红外检查 2.头面红外检查"
+          "title": "检查项目编码   【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】"
         },
-        "projectName": {
+        "inspectProjectName": {
           "type": "string",
-          "title": "检查项目名称 1.全身红外检查 2.头面红外检查"
+          "title": "检查项目名称  【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】"
         },
         "checkStatus": {
           "type": "string",
           "format": "int64",
-          "title": "检查状态 0 待检查 10 已检查 20 已出报告 30 已取消"
+          "title": "检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布"
         },
         "applicationTime": {
           "type": "string",
@@ -217,11 +215,11 @@
         },
         "aliasCode": {
           "type": "string",
-          "title": "前端实际展示的项目code   (此字段为外部his自己内部的检测名称别名，如果是素问内部检查和project属性一致)"
+          "title": "前端实际展示的项目code   (此字段为外部his自己内部的检测名称别名，如果是素问内部检查和inspectProjectCode属性一致)"
         },
         "aliasName": {
           "type": "string",
-          "title": "前端实际展示的项目名称   (此字段为外部his自己内部的检测名称别名，如果是素问内部检查和projectName属性一致)"
+          "title": "前端实际展示的项目名称   (此字段为外部his自己内部的检测名称别名，如果是素问内部检查和inspectProjectName属性一致)"
         },
         "errorMessage": {
           "type": "string",
@@ -231,9 +229,9 @@
           "type": "string",
           "title": "机构名称"
         },
-        "complexCode": {
+        "inspectTypeName": {
           "type": "string",
-          "title": "素问项目code"
+          "title": "检查类型名称 【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】"
         },
         "outpatientNumber": {
           "type": "string",

@@ -503,39 +503,73 @@ func (m *CheckRecordVo) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Id
+	if m.Id != nil {
+		// no validation rules for Id
+	}
 
-	// no validation rules for ClinicCode
+	if m.ClinicCode != nil {
+		// no validation rules for ClinicCode
+	}
 
-	// no validation rules for PatientId
+	if m.PatientId != nil {
+		// no validation rules for PatientId
+	}
 
-	// no validation rules for CheckId
+	if m.CheckId != nil {
+		// no validation rules for CheckId
+	}
 
-	// no validation rules for VisitNo
+	if m.VisitNo != nil {
+		// no validation rules for VisitNo
+	}
 
-	// no validation rules for Username
+	if m.Username != nil {
+		// no validation rules for Username
+	}
 
-	// no validation rules for Phone
+	if m.Phone != nil {
+		// no validation rules for Phone
+	}
 
-	// no validation rules for Gender
+	if m.Gender != nil {
+		// no validation rules for Gender
+	}
 
-	// no validation rules for Age
+	if m.Age != nil {
+		// no validation rules for Age
+	}
 
-	// no validation rules for CheckType
+	if m.InspectTypeCode != nil {
+		// no validation rules for InspectTypeCode
+	}
 
-	// no validation rules for Project
+	if m.InspectProjectCode != nil {
+		// no validation rules for InspectProjectCode
+	}
 
-	// no validation rules for ProjectName
+	if m.InspectProjectName != nil {
+		// no validation rules for InspectProjectName
+	}
 
-	// no validation rules for CheckStatus
+	if m.CheckStatus != nil {
+		// no validation rules for CheckStatus
+	}
 
-	// no validation rules for ApplicationTime
+	if m.ApplicationTime != nil {
+		// no validation rules for ApplicationTime
+	}
 
-	// no validation rules for CheckTime
+	if m.CheckTime != nil {
+		// no validation rules for CheckTime
+	}
 
-	// no validation rules for AliasCode
+	if m.AliasCode != nil {
+		// no validation rules for AliasCode
+	}
 
-	// no validation rules for AliasName
+	if m.AliasName != nil {
+		// no validation rules for AliasName
+	}
 
 	if m.ErrorMessage != nil {
 		// no validation rules for ErrorMessage
@@ -545,8 +579,8 @@ func (m *CheckRecordVo) validate(all bool) error {
 		// no validation rules for ClinicName
 	}
 
-	if m.ComplexCode != nil {
-		// no validation rules for ComplexCode
+	if m.InspectTypeName != nil {
+		// no validation rules for InspectTypeName
 	}
 
 	if m.OutpatientNumber != nil {
