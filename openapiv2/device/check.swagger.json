@@ -90,20 +90,18 @@
             "type": "string"
           },
           {
-            "name": "checkType",
-            "description": "检查类别 1.红外检查 2.舌面检查 3.脉诊检查",
+            "name": "inspectTypeCode",
+            "description": "检查类型名称 【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】",
             "in": "query",
             "required": false,
-            "type": "integer",
-            "format": "int32"
+            "type": "string"
           },
           {
-            "name": "project",
-            "description": "检查项目 2舌面检查  5 红外全身检查 6 红外头面检查  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别) 10 脉诊检查(脉诊检查类别)",
+            "name": "inspectProjectCode",
+            "description": "检查项目编码   【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】",
             "in": "query",
             "required": false,
-            "type": "integer",
-            "format": "int32"
+            "type": "string"
           }
         ],
         "tags": [
@@ -152,20 +150,18 @@
             "type": "string"
           },
           {
-            "name": "checkType",
-            "description": "检查类别 1.红外检查 2.舌面检查 3.脉诊检查",
+            "name": "inspectTypeCode",
+            "description": "检查类型名称 【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】",
             "in": "query",
             "required": false,
-            "type": "integer",
-            "format": "int32"
+            "type": "string"
           },
           {
-            "name": "project",
-            "description": "检查项目 2舌面检查  5 红外全身检查 6 红外头面检查  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别) 10 脉诊检查(脉诊检查类别)",
+            "name": "inspectProjectCode",
+            "description": "检查项目编码   【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】",
             "in": "query",
             "required": false,
-            "type": "integer",
-            "format": "int32"
+            "type": "string"
           }
         ],
         "tags": [
@@ -416,12 +412,11 @@
           "type": "string",
           "title": "机构code"
         },
-        "project": {
+        "inspectProjectCode": {
           "type": "string",
-          "format": "int64",
-          "title": "设备实际识别的服务code  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别) 10 脉诊检查(脉诊检查类别)"
+          "title": "设备实际识别的服务code  【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】"
         },
-        "projectName": {
+        "inspectProjectName": {
           "type": "string",
           "title": "设备实际识别的服务名称"
         },
@@ -542,20 +537,26 @@
           "format": "int64",
           "title": "年龄"
         },
-        "checkType": {
+        "inspectTypeCode": {
           "type": "string",
-          "format": "int64",
-          "title": "检查类别 1.红外检查 2.舌面检查 3.脉诊检查"
+          "title": "检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】"
         },
-        "project": {
+        "inspectTypeName": {
           "type": "string",
-          "format": "int64",
-          "title": "检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别) 10 脉诊检查(脉诊检查类别)"
+          "title": "检查类型名称 【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】"
         },
         "checkStatus": {
           "type": "string",
           "format": "int64",
           "title": "检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布"
+        },
+        "inspectProjectCode": {
+          "type": "string",
+          "title": "检查项目编码   【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】"
+        },
+        "inspectProjectName": {
+          "type": "string",
+          "title": "检查项目名称  【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】"
         }
       },
       "title": "外部his,素问检查创建实体"
@@ -602,19 +603,17 @@
           "format": "int64",
           "title": "年龄"
         },
-        "checkType": {
+        "inspectTypeCode": {
           "type": "string",
-          "format": "int64",
-          "title": "检查类别 1.红外检查 2.舌面检查 3.脉诊检查"
+          "title": "检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】"
         },
-        "project": {
+        "inspectProjectCode": {
           "type": "string",
-          "format": "int64",
-          "title": "检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别)  10 脉诊检查(脉诊检查类别)"
+          "title": "检查项目编码   【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】"
         },
-        "projectName": {
+        "inspectProjectName": {
           "type": "string",
-          "title": "检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别) 10 脉诊检查(脉诊检查类别)"
+          "title": "检查项目名称  【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】"
         },
         "checkStatus": {
           "type": "string",
@@ -631,11 +630,11 @@
         },
         "aliasCode": {
           "type": "string",
-          "title": "前端实际展示的项目code   (此字段为外部his自己内部的检测名称别名，如果是素问内部检查和project属性一致)"
+          "title": "前端实际展示的项目code   (此字段为外部his自己内部的检测名称别名，如果是素问内部检查和inspectProjectCode属性一致)"
         },
         "aliasName": {
           "type": "string",
-          "title": "前端实际展示的项目名称   (此字段为外部his自己内部的检测名称别名，如果是素问内部检查和projectName属性一致)"
+          "title": "前端实际展示的项目名称   (此字段为外部his自己内部的检测名称别名，如果是素问内部检查和inspectProjectName属性一致)"
         },
         "errorMessage": {
           "type": "string",
@@ -645,9 +644,9 @@
           "type": "string",
           "title": "机构名称"
         },
-        "complexCode": {
+        "inspectTypeName": {
           "type": "string",
-          "title": "素问项目code"
+          "title": "检查类型名称 【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】"
         },
         "outpatientNumber": {
           "type": "string",
@@ -728,10 +727,9 @@
           "type": "string",
           "title": "机构code"
         },
-        "checkType": {
+        "inspectTypeCode": {
           "type": "string",
-          "format": "int64",
-          "title": "检查类别 0.全部  1.红外检查  2.舌面检查 3.脉诊检查"
+          "title": "检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】"
         },
         "startTime": {
           "type": "string",
@@ -792,10 +790,9 @@
           "type": "string",
           "title": "电话号"
         },
-        "checkType": {
+        "inspectTypeCode": {
           "type": "string",
-          "format": "int64",
-          "title": "检查类别 1.红外检查 2.舌面检查 3.脉诊检查"
+          "title": "检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】"
         },
         "checkStatus": {
           "type": "string",
