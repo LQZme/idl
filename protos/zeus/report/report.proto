@@ -44,8 +44,7 @@ message GetPlatformReportAddressResp{
 
 message GetReportListRequest{
   string check_id = 1;  //检查id
-  string mechanism_code = 2; //机构code
-  string config_code = 3; //配置唯一标识code
+  string config_code = 2; //配置唯一标识code
 }
 
 message GeneReleaseReportRequest {

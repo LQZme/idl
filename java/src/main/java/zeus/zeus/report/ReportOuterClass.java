@@ -905,30 +905,10 @@ public final class ReportOuterClass {
 
     /**
      * <pre>
-     *机构code
-     * </pre>
-     *
-     * <code>string mechanism_code = 2;</code>
-     * @return The mechanismCode.
-     */
-    java.lang.String getMechanismCode();
-    /**
-     * <pre>
-     *机构code
-     * </pre>
-     *
-     * <code>string mechanism_code = 2;</code>
-     * @return The bytes for mechanismCode.
-     */
-    com.google.protobuf.ByteString
-        getMechanismCodeBytes();
-
-    /**
-     * <pre>
      *配置唯一标识code
      * </pre>
      *
-     * <code>string config_code = 3;</code>
+     * <code>string config_code = 2;</code>
      * @return The configCode.
      */
     java.lang.String getConfigCode();
@@ -937,7 +917,7 @@ public final class ReportOuterClass {
      *配置唯一标识code
      * </pre>
      *
-     * <code>string config_code = 3;</code>
+     * <code>string config_code = 2;</code>
      * @return The bytes for configCode.
      */
     com.google.protobuf.ByteString
@@ -957,7 +937,6 @@ public final class ReportOuterClass {
     }
     private GetReportListRequest() {
       checkId_ = "";
-      mechanismCode_ = "";
       configCode_ = "";
     }
 
@@ -1028,54 +1007,7 @@ public final class ReportOuterClass {
       }
     }
 
-    public static final int MECHANISM_CODE_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object mechanismCode_ = "";
-    /**
-     * <pre>
-     *机构code
-     * </pre>
-     *
-     * <code>string mechanism_code = 2;</code>
-     * @return The mechanismCode.
-     */
-    @java.lang.Override
-    public java.lang.String getMechanismCode() {
-      java.lang.Object ref = mechanismCode_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        mechanismCode_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *机构code
-     * </pre>
-     *
-     * <code>string mechanism_code = 2;</code>
-     * @return The bytes for mechanismCode.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getMechanismCodeBytes() {
-      java.lang.Object ref = mechanismCode_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        mechanismCode_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int CONFIG_CODE_FIELD_NUMBER = 3;
+    public static final int CONFIG_CODE_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private volatile java.lang.Object configCode_ = "";
     /**
@@ -1083,7 +1015,7 @@ public final class ReportOuterClass {
      *配置唯一标识code
      * </pre>
      *
-     * <code>string config_code = 3;</code>
+     * <code>string config_code = 2;</code>
      * @return The configCode.
      */
     @java.lang.Override
@@ -1104,7 +1036,7 @@ public final class ReportOuterClass {
      *配置唯一标识code
      * </pre>
      *
-     * <code>string config_code = 3;</code>
+     * <code>string config_code = 2;</code>
      * @return The bytes for configCode.
      */
     @java.lang.Override
@@ -1139,11 +1071,8 @@ public final class ReportOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, checkId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, mechanismCode_);
-      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(configCode_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, configCode_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, configCode_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -1157,11 +1086,8 @@ public final class ReportOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, checkId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, mechanismCode_);
-      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(configCode_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, configCode_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, configCode_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -1180,8 +1106,6 @@ public final class ReportOuterClass {
 
       if (!getCheckId()
           .equals(other.getCheckId())) return false;
-      if (!getMechanismCode()
-          .equals(other.getMechanismCode())) return false;
       if (!getConfigCode()
           .equals(other.getConfigCode())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -1197,8 +1121,6 @@ public final class ReportOuterClass {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + CHECK_ID_FIELD_NUMBER;
       hash = (53 * hash) + getCheckId().hashCode();
-      hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
-      hash = (53 * hash) + getMechanismCode().hashCode();
       hash = (37 * hash) + CONFIG_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getConfigCode().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -1333,7 +1255,6 @@ public final class ReportOuterClass {
         super.clear();
         bitField0_ = 0;
         checkId_ = "";
-        mechanismCode_ = "";
         configCode_ = "";
         return this;
       }
@@ -1372,9 +1293,6 @@ public final class ReportOuterClass {
           result.checkId_ = checkId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.mechanismCode_ = mechanismCode_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.configCode_ = configCode_;
         }
       }
@@ -1428,14 +1346,9 @@ public final class ReportOuterClass {
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (!other.getMechanismCode().isEmpty()) {
-          mechanismCode_ = other.mechanismCode_;
-          bitField0_ |= 0x00000002;
-          onChanged();
-        }
         if (!other.getConfigCode().isEmpty()) {
           configCode_ = other.configCode_;
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -1470,15 +1383,10 @@ public final class ReportOuterClass {
                 break;
               } // case 10
               case 18: {
-                mechanismCode_ = input.readStringRequireUtf8();
+                configCode_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
-              case 26: {
-                configCode_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 26
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1588,105 +1496,13 @@ public final class ReportOuterClass {
         return this;
       }
 
-      private java.lang.Object mechanismCode_ = "";
-      /**
-       * <pre>
-       *机构code
-       * </pre>
-       *
-       * <code>string mechanism_code = 2;</code>
-       * @return The mechanismCode.
-       */
-      public java.lang.String getMechanismCode() {
-        java.lang.Object ref = mechanismCode_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          mechanismCode_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       *机构code
-       * </pre>
-       *
-       * <code>string mechanism_code = 2;</code>
-       * @return The bytes for mechanismCode.
-       */
-      public com.google.protobuf.ByteString
-          getMechanismCodeBytes() {
-        java.lang.Object ref = mechanismCode_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          mechanismCode_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *机构code
-       * </pre>
-       *
-       * <code>string mechanism_code = 2;</code>
-       * @param value The mechanismCode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMechanismCode(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        mechanismCode_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *机构code
-       * </pre>
-       *
-       * <code>string mechanism_code = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMechanismCode() {
-        mechanismCode_ = getDefaultInstance().getMechanismCode();
-        bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *机构code
-       * </pre>
-       *
-       * <code>string mechanism_code = 2;</code>
-       * @param value The bytes for mechanismCode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMechanismCodeBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        mechanismCode_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-
       private java.lang.Object configCode_ = "";
       /**
        * <pre>
        *配置唯一标识code
        * </pre>
        *
-       * <code>string config_code = 3;</code>
+       * <code>string config_code = 2;</code>
        * @return The configCode.
        */
       public java.lang.String getConfigCode() {
@@ -1706,7 +1522,7 @@ public final class ReportOuterClass {
        *配置唯一标识code
        * </pre>
        *
-       * <code>string config_code = 3;</code>
+       * <code>string config_code = 2;</code>
        * @return The bytes for configCode.
        */
       public com.google.protobuf.ByteString
@@ -1727,7 +1543,7 @@ public final class ReportOuterClass {
        *配置唯一标识code
        * </pre>
        *
-       * <code>string config_code = 3;</code>
+       * <code>string config_code = 2;</code>
        * @param value The configCode to set.
        * @return This builder for chaining.
        */
@@ -1735,7 +1551,7 @@ public final class ReportOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         configCode_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -1744,12 +1560,12 @@ public final class ReportOuterClass {
        *配置唯一标识code
        * </pre>
        *
-       * <code>string config_code = 3;</code>
+       * <code>string config_code = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearConfigCode() {
         configCode_ = getDefaultInstance().getConfigCode();
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
@@ -1758,7 +1574,7 @@ public final class ReportOuterClass {
        *配置唯一标识code
        * </pre>
        *
-       * <code>string config_code = 3;</code>
+       * <code>string config_code = 2;</code>
        * @param value The bytes for configCode to set.
        * @return This builder for chaining.
        */
@@ -1767,7 +1583,7 @@ public final class ReportOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         configCode_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -2452,22 +2268,22 @@ public final class ReportOuterClass {
       "otobuf/empty.proto\032!data/TInfraredMedica" +
       "lReport.proto\"X\n\034GetPlatformReportAddres" +
       "sResp\022\020\n\010appToken\030\001 \001(\t\022\022\n\nrequestUrl\030\002 " +
-      "\001(\t\022\022\n\nexpireTime\030\003 \001(\003\"U\n\024GetReportList" +
-      "Request\022\020\n\010check_id\030\001 \001(\t\022\026\n\016mechanism_c" +
-      "ode\030\002 \001(\t\022\023\n\013config_code\030\003 \001(\t\",\n\030GeneRe" +
-      "leaseReportRequest\022\020\n\010reportId\030\001 \001(\t2\202\003\n" +
-      "\rReportService\022\200\001\n\030GetPlatformReportAddr" +
-      "ess\022\026.google.protobuf.Empty\032).zeus.repor" +
-      "t.GetPlatformReportAddressResp\"!\202\323\344\223\002\033\022\031" +
-      "/v1/report/report_address\022w\n\rGetReportLi" +
-      "st\022!.zeus.report.GetReportListRequest\032#." +
-      "data.medical.GetSimpleListResponse\"\036\202\323\344\223" +
-      "\002\030\022\026/v1/report/report/list\022u\n\021GeneReleas" +
-      "eReport\022%.zeus.report.GeneReleaseReportR" +
-      "equest\032\026.google.protobuf.Empty\"!\202\323\344\223\002\033\022\031" +
-      "/v1/report/release/reportBN\n\013zeus.report" +
-      "B\020ReportOuterClassZ-gitlab.yzygs.com/phy" +
-      "sician/idl/go/zeus/reportb\006proto3"
+      "\001(\t\022\022\n\nexpireTime\030\003 \001(\003\"=\n\024GetReportList" +
+      "Request\022\020\n\010check_id\030\001 \001(\t\022\023\n\013config_code" +
+      "\030\002 \001(\t\",\n\030GeneReleaseReportRequest\022\020\n\010re" +
+      "portId\030\001 \001(\t2\202\003\n\rReportService\022\200\001\n\030GetPl" +
+      "atformReportAddress\022\026.google.protobuf.Em" +
+      "pty\032).zeus.report.GetPlatformReportAddre" +
+      "ssResp\"!\202\323\344\223\002\033\022\031/v1/report/report_addres" +
+      "s\022w\n\rGetReportList\022!.zeus.report.GetRepo" +
+      "rtListRequest\032#.data.medical.GetSimpleLi" +
+      "stResponse\"\036\202\323\344\223\002\030\022\026/v1/report/report/li" +
+      "st\022u\n\021GeneReleaseReport\022%.zeus.report.Ge" +
+      "neReleaseReportRequest\032\026.google.protobuf" +
+      ".Empty\"!\202\323\344\223\002\033\022\031/v1/report/release/repor" +
+      "tBN\n\013zeus.reportB\020ReportOuterClassZ-gitl" +
+      "ab.yzygs.com/physician/idl/go/zeus/repor" +
+      "tb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -2487,7 +2303,7 @@ public final class ReportOuterClass {
     internal_static_zeus_report_GetReportListRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_report_GetReportListRequest_descriptor,
-        new java.lang.String[] { "CheckId", "MechanismCode", "ConfigCode", });
+        new java.lang.String[] { "CheckId", "ConfigCode", });
     internal_static_zeus_report_GeneReleaseReportRequest_descriptor =
       getDescriptor().getMessageTypes().get(2);
     internal_static_zeus_report_GeneReleaseReportRequest_fieldAccessorTable = new
