@@ -404,15 +404,16 @@
         ]
       }
     },
-    "/openapi/v1/external_treatment_execution_plan": {
+    "/openapi/v1/external_treatment_execution_plan/record/invalid": {
       "post": {
-        "summary": "创建外治订单",
-        "operationId": "Openapi_ExternalTreatmentExecPlanCreate",
+        "summary": "作废外治外治执行记录",
+        "operationId": "Openapi_ExternalTreatmentExecPlanCancel",
         "responses": {
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/external_treatment_execution_planExternalTreatmentOrder"
+              "type": "object",
+              "properties": {}
             }
           },
           "default": {
@@ -428,7 +429,7 @@
             "in": "body",
             "required": true,
             "schema": {
-              "$ref": "#/definitions/apolloexternal_treatment_execution_planCreateRequest"
+              "$ref": "#/definitions/external_treatment_execution_planInvalidRequest"
             }
           }
         ],
@@ -1736,69 +1737,6 @@
     }
   },
   "definitions": {
-    "apolloexternal_treatment_execution_planCreateRequest": {
-      "type": "object",
-      "properties": {
-        "patient_id": {
-          "type": "string",
-          "title": "患者id 患者表中的patient_id字段"
-        },
-        "outpatient_no": {
-          "type": "string",
-          "title": "门诊流水号"
-        },
-        "implement_ids": {
-          "type": "array",
-          "items": {
-            "type": "string",
-            "format": "int64"
-          },
-          "title": "该订单下的项目列表"
-        },
-        "order_no": {
-          "type": "string",
-          "title": "订单编号（his）"
-        },
-        "mechanism_code": {
-          "type": "string",
-          "title": "机构code"
-        },
-        "patient_name": {
-          "type": "string",
-          "title": "患者名称"
-        },
-        "phone": {
-          "type": "string",
-          "title": "手机号"
-        },
-        "diagnosis": {
-          "type": "string",
-          "title": "中医诊断"
-        },
-        "doctor": {
-          "type": "string",
-          "title": "开方医生"
-        },
-        "diagnosis_time": {
-          "type": "string",
-          "title": "诊断时间"
-        },
-        "remark": {
-          "type": "string",
-          "title": "医嘱事项"
-        },
-        "gender": {
-          "type": "string",
-          "format": "int64",
-          "title": "性别 1男 2女"
-        },
-        "age": {
-          "type": "string",
-          "format": "int64",
-          "title": "年龄"
-        }
-      }
-    },
     "apolloreportListResponse": {
       "type": "object",
       "properties": {
@@ -2185,66 +2123,18 @@
       },
       "title": "检查记录信息"
     },
-    "external_treatment_execution_planExternalTreatmentOrder": {
+    "external_treatment_execution_planInvalidRequest": {
       "type": "object",
       "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64"
-        },
-        "order_no": {
-          "type": "string",
-          "title": "订单编号（his接入）"
-        },
-        "name": {
-          "type": "string",
-          "title": "姓名"
-        },
-        "gender": {
-          "type": "string",
-          "format": "int64",
-          "title": "1男 2女"
-        },
-        "age": {
-          "type": "string",
-          "format": "int64",
-          "title": "年龄"
-        },
-        "phone": {
-          "type": "string",
-          "title": "手机号"
-        },
-        "diagnosis": {
-          "type": "string",
-          "title": "诊断（取自问诊病历的中医诊断）"
-        },
-        "create_time": {
-          "type": "string",
-          "title": "创建时间"
-        },
-        "status": {
-          "type": "string",
-          "format": "int64",
-          "title": "状态 1正常 2已完成 3全作废"
-        },
-        "doctor": {
-          "type": "string",
-          "title": "开方医生"
-        },
-        "medical_advice_time": {
-          "type": "string",
-          "title": "医嘱开立时间"
-        },
-        "remark": {
-          "type": "string",
-          "title": "备注（取自问诊病历外治医嘱）"
-        },
-        "mechanism_code": {
-          "type": "string",
-          "title": "机构code"
+        "ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "int64"
+          },
+          "title": "待作废的执行记录id列表"
         }
-      },
-      "title": "外治订单表"
+      }
     },
     "external_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail": {
       "type": "object",

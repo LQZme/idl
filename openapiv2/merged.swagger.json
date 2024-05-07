@@ -1555,6 +1555,40 @@
 				]
 			}
 		},
+		"/openapi/v1/external_treatment_execution_plan/record/invalid": {
+			"post": {
+				"operationId": "Openapi_ExternalTreatmentExecPlanCancel",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/external_treatment_execution_planInvalidRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "作废外治外治执行记录",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
 		"/openapi/v1/external_treatment_plan": {
 			"post": {
 				"operationId": "OpenApiService_ExternalTreatmentPlanCreate",
@@ -13674,69 +13708,6 @@
 				"total": {
 					"format": "int64",
 					"title": "总数",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"apolloexternal_treatment_execution_planCreateRequest": {
-			"properties": {
-				"age": {
-					"format": "int64",
-					"title": "年龄",
-					"type": "string"
-				},
-				"diagnosis": {
-					"title": "中医诊断",
-					"type": "string"
-				},
-				"diagnosis_time": {
-					"title": "诊断时间",
-					"type": "string"
-				},
-				"doctor": {
-					"title": "开方医生",
-					"type": "string"
-				},
-				"gender": {
-					"format": "int64",
-					"title": "性别 1男 2女",
-					"type": "string"
-				},
-				"implement_ids": {
-					"items": {
-						"format": "int64",
-						"type": "string"
-					},
-					"title": "该订单下的项目列表",
-					"type": "array"
-				},
-				"mechanism_code": {
-					"title": "机构code",
-					"type": "string"
-				},
-				"order_no": {
-					"title": "订单编号（his）",
-					"type": "string"
-				},
-				"outpatient_no": {
-					"title": "门诊流水号",
-					"type": "string"
-				},
-				"patient_id": {
-					"title": "患者id 患者表中的patient_id字段",
-					"type": "string"
-				},
-				"patient_name": {
-					"title": "患者名称",
-					"type": "string"
-				},
-				"phone": {
-					"title": "手机号",
-					"type": "string"
-				},
-				"remark": {
-					"title": "医嘱事项",
 					"type": "string"
 				}
 			},

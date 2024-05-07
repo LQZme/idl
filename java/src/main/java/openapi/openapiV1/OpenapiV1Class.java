@@ -6327,7 +6327,7 @@ public final class OpenapiV1Class {
       "emperature\022\014\n\004type\030\001 \001(\t\022\r\n\005Value\030\002 \001(\t\"" +
       "*\n\026GetTAlgoRecordDataResp\022\020\n\010algoData\030\001 " +
       "\001(\t\"5\n\027MedicalReportDetailResp\022\032\n\022report" +
-      "_detail_data\030\001 \001(\t2\215%\n\007Openapi\022V\n\004Auth\022\027" +
+      "_detail_data\030\001 \001(\t2\363$\n\007Openapi\022V\n\004Auth\022\027" +
       ".openapi.v1.AuthRequest\032\030.openapi.v1.Aut" +
       "hResponse\"\033\202\323\344\223\002\025\"\020/openapi/v1/auth:\001*\022\226" +
       "\001\n\rPatientCreate\0221.data.medical.CreateTM" +
@@ -6433,22 +6433,21 @@ public final class OpenapiV1Class {
       "ollo.external_treatment_plan.ExternalTre" +
       "atmentPlanCancelReq\032\026.google.protobuf.Em" +
       "pty\"9\202\323\344\223\0023\0321/openapi/v1/external_treatm" +
-      "ent_plan/cancel/{code}\022\326\001\n\037ExternalTreat" +
-      "mentExecPlanCreate\0227.apollo.external_tre" +
-      "atment_execution_plan.CreateRequest\032@.ap" +
-      "ollo.external_treatment_execution_plan.E" +
-      "xternalTreatmentOrder\"8\202\323\344\223\0022\"-/openapi/" +
-      "v1/external_treatment_execution_plan:\001*\022" +
-      "\211\001\n\023MedicalReportDetail\022\036.data.medical.G" +
-      "etDetailRequest\032#.openapi.v1.MedicalRepo" +
-      "rtDetailResp\"-\202\323\344\223\002\'\022%/openapi/v1/report" +
-      "/detail/{report_id}\022\224\001\n\030InfraredMedicalR" +
-      "eportPdf\022\036.data.medical.GetDetailRequest" +
-      "\032,.openapi.v1.InfraredMedicalReportPdfRe" +
-      "sponse\"*\202\323\344\223\002$\022\"/openapi/v1/report/pdf/{" +
-      "report_id}BI\n\topenapiV1B\016OpenapiV1ClassZ" +
-      ",gitlab.yzygs.com/physician/idl/go/opena" +
-      "pi/v1b\006proto3"
+      "ent_plan/cancel/{code}\022\274\001\n\037ExternalTreat" +
+      "mentExecPlanCancel\0228.apollo.external_tre" +
+      "atment_execution_plan.InvalidRequest\032\026.g" +
+      "oogle.protobuf.Empty\"G\202\323\344\223\002A\"</openapi/v" +
+      "1/external_treatment_execution_plan/reco" +
+      "rd/invalid:\001*\022\211\001\n\023MedicalReportDetail\022\036." +
+      "data.medical.GetDetailRequest\032#.openapi." +
+      "v1.MedicalReportDetailResp\"-\202\323\344\223\002\'\022%/ope" +
+      "napi/v1/report/detail/{report_id}\022\224\001\n\030In" +
+      "fraredMedicalReportPdf\022\036.data.medical.Ge" +
+      "tDetailRequest\032,.openapi.v1.InfraredMedi" +
+      "calReportPdfResponse\"*\202\323\344\223\002$\022\"/openapi/v" +
+      "1/report/pdf/{report_id}BI\n\topenapiV1B\016O" +
+      "penapiV1ClassZ,gitlab.yzygs.com/physicia" +
+      "n/idl/go/openapi/v1b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
