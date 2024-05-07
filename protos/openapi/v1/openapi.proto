@@ -211,37 +211,34 @@ service Openapi{
     option (google.api.http) = {
       put: "/openapi/v1/external_treatment_plan/cancel/{code}"
     };
-  }
-  // 创建外治订单
-  rpc ExternalTreatmentExecPlanCreate(apollo.external_treatment_execution_plan.CreateRequest) returns(apollo.external_treatment_execution_plan.ExternalTreatmentOrder) {
+  };
+//  // 创建外治订单
+//  rpc ExternalTreatmentExecPlanCreate(apollo.external_treatment_execution_plan.CreateRequest) returns(apollo.external_treatment_execution_plan.ExternalTreatmentOrder) {
+//    option (google.api.http) = {
+//      post: "/openapi/v1/external_treatment_execution_plan"
+//      body: "*"
+//    };
+//  };
+
+  // 作废外治外治执行记录
+  rpc ExternalTreatmentExecPlanCancel(apollo.external_treatment_execution_plan.InvalidRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
-      post: "/openapi/v1/external_treatment_execution_plan"
+      post: "/openapi/v1/external_treatment_execution_plan/record/invalid"
       body: "*"
     };
   };
-
-  //todo 作废外治订单
-  //  rpc ExternalTreatmentExecPlanCancel(apollo.external_treatment_execution_plan.CreateRequest) returns(apollo.external_treatment_execution_plan.ExternalTreatmentOrder) {
-  //    option (google.api.http) = {
-  //      post: "/openapi/v1/external_treatment_execution_plan/cancel/{code}"
-  //      body: "*"
-  //    };
-  //  };
-
-
-
   // 根据报告id获取报告结构化数据 //todo 包装报告平台的接口，返回string
   rpc MedicalReportDetail(data.medical.GetDetailRequest) returns (MedicalReportDetailResp) {
     option (google.api.http) = {
       get: "/openapi/v1/report/detail/{report_id}"
     };
-  }
+  };
   // 根据报告id获取报告pdf string
   rpc InfraredMedicalReportPdf(data.medical.GetDetailRequest) returns (InfraredMedicalReportPdfResponse) {
     option (google.api.http) = {
       get: "/openapi/v1/report/pdf/{report_id}"
     };
-  }
+  };
 }
 //认证请求
 message AuthRequest{
