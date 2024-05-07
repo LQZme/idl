@@ -76,13 +76,6 @@
             "type": "string"
           },
           {
-            "name": "mechanism_code",
-            "description": "机构code",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
             "name": "config_code",
             "description": "配置唯一标识code",
             "in": "query",
