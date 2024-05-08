@@ -11,13 +11,13 @@ service HospitalDockService {
   // 根据就诊流水号获取医生开的处方和pdf签方（链接）
   rpc GetPrescriptionAndPdf(GetPrescriptionAndPdfRequest) returns(GetPrescriptionAndPdfResponse) {
     option (google.api.http) = {
-      get: "/v1/hospital_dock/prescriptionAndPdf"
+      get: "/v1/hospital_dock/prescription_and_pdf"
     };
   };
   // 获取互联网医院二维码
   rpc GetRapidQrCode(GetRapidQrCodeRequest) returns(GetRapidQrCodeResponse) {
     option (google.api.http) = {
-      get: "/v1/hospital-dock/GetRapidQrCode"
+      get: "/v1/hospital_dock/rapid_qr_code"
     };
   };
 }
