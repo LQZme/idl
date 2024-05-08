@@ -7068,39 +7068,7 @@
 				]
 			}
 		},
-		"/v1/hospital-dock/GetRapidQrCode": {
-			"get": {
-				"operationId": "HospitalDockService_GetRapidQrCode",
-				"parameters": [
-					{
-						"description": "本次就诊流水号",
-						"in": "query",
-						"name": "outpatient_no",
-						"required": false,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/hospital_dockGetRapidQrCodeResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "获取互联网医院二维码",
-				"tags": [
-					"HospitalDockService"
-				]
-			}
-		},
-		"/v1/hospital_dock/prescriptionAndPdf": {
+		"/v1/hospital_dock/prescription_and_pdf": {
 			"get": {
 				"operationId": "HospitalDockService_GetPrescriptionAndPdf",
 				"parameters": [
@@ -7127,6 +7095,38 @@
 					}
 				},
 				"summary": "根据就诊流水号获取医生开的处方和pdf签方（链接）",
+				"tags": [
+					"HospitalDockService"
+				]
+			}
+		},
+		"/v1/hospital_dock/rapid_qr_code": {
+			"get": {
+				"operationId": "HospitalDockService_GetRapidQrCode",
+				"parameters": [
+					{
+						"description": "本次就诊流水号",
+						"in": "query",
+						"name": "outpatient_no",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/hospital_dockGetRapidQrCodeResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取互联网医院二维码",
 				"tags": [
 					"HospitalDockService"
 				]

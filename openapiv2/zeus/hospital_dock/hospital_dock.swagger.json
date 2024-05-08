@@ -16,39 +16,7 @@
     "application/json"
   ],
   "paths": {
-    "/v1/hospital-dock/GetRapidQrCode": {
-      "get": {
-        "summary": "获取互联网医院二维码",
-        "operationId": "HospitalDockService_GetRapidQrCode",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/hospital_dockGetRapidQrCodeResponse"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "outpatient_no",
-            "description": "本次就诊流水号",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          }
-        ],
-        "tags": [
-          "HospitalDockService"
-        ]
-      }
-    },
-    "/v1/hospital_dock/prescriptionAndPdf": {
+    "/v1/hospital_dock/prescription_and_pdf": {
       "get": {
         "summary": "根据就诊流水号获取医生开的处方和pdf签方（链接）",
         "operationId": "HospitalDockService_GetPrescriptionAndPdf",
@@ -70,6 +38,38 @@
           {
             "name": "outpatient_no",
             "description": "就诊流水号",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "HospitalDockService"
+        ]
+      }
+    },
+    "/v1/hospital_dock/rapid_qr_code": {
+      "get": {
+        "summary": "获取互联网医院二维码",
+        "operationId": "HospitalDockService_GetRapidQrCode",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/hospital_dockGetRapidQrCodeResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "outpatient_no",
+            "description": "本次就诊流水号",
             "in": "query",
             "required": false,
             "type": "string"

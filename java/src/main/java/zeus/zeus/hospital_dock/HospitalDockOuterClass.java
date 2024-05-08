@@ -8562,18 +8562,19 @@ public final class HospitalDockOuterClass {
       "\002 \001(\t\022\016\n\006weight\030\003 \001(\r\022\014\n\004unit\030\004 \001(\t\022\023\n\013c" +
       "hineseUnit\030\005 \001(\t\".\n\025GetRapidQrCodeReques" +
       "t\022\025\n\routpatient_no\030\001 \001(\t\")\n\026GetRapidQrCo" +
-      "deResponse\022\017\n\007or_code\030\001 \001(\t2\326\002\n\023Hospital" +
-      "DockService\022\252\001\n\025GetPrescriptionAndPdf\0220." +
+      "deResponse\022\017\n\007or_code\030\001 \001(\t2\327\002\n\023Hospital" +
+      "DockService\022\254\001\n\025GetPrescriptionAndPdf\0220." +
       "zeus.hospital_dock.GetPrescriptionAndPdf" +
       "Request\0321.zeus.hospital_dock.GetPrescrip" +
-      "tionAndPdfResponse\",\202\323\344\223\002&\022$/v1/hospital" +
-      "_dock/prescriptionAndPdf\022\221\001\n\016GetRapidQrC" +
-      "ode\022).zeus.hospital_dock.GetRapidQrCodeR" +
-      "equest\032*.zeus.hospital_dock.GetRapidQrCo" +
-      "deResponse\"(\202\323\344\223\002\"\022 /v1/hospital-dock/Ge" +
-      "tRapidQrCodeBb\n\022zeus.hospital_dockB\026Hosp" +
-      "italDockOuterClassZ4gitlab.yzygs.com/phy" +
-      "sician/idl/go/zeus/hospital_dockb\006proto3"
+      "tionAndPdfResponse\".\202\323\344\223\002(\022&/v1/hospital" +
+      "_dock/prescription_and_pdf\022\220\001\n\016GetRapidQ" +
+      "rCode\022).zeus.hospital_dock.GetRapidQrCod" +
+      "eRequest\032*.zeus.hospital_dock.GetRapidQr" +
+      "CodeResponse\"\'\202\323\344\223\002!\022\037/v1/hospital_dock/" +
+      "rapid_qr_codeBb\n\022zeus.hospital_dockB\026Hos" +
+      "pitalDockOuterClassZ4gitlab.yzygs.com/ph" +
+      "ysician/idl/go/zeus/hospital_dockb\006proto" +
+      "3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

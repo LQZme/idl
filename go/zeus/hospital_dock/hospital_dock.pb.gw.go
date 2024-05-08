@@ -117,7 +117,7 @@ func RegisterHospitalDockServiceHandlerServer(ctx context.Context, mux *runtime.
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.hospital_dock.HospitalDockService/GetPrescriptionAndPdf", runtime.WithHTTPPathPattern("/v1/hospital_dock/prescriptionAndPdf"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.hospital_dock.HospitalDockService/GetPrescriptionAndPdf", runtime.WithHTTPPathPattern("/v1/hospital_dock/prescription_and_pdf"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -142,7 +142,7 @@ func RegisterHospitalDockServiceHandlerServer(ctx context.Context, mux *runtime.
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.hospital_dock.HospitalDockService/GetRapidQrCode", runtime.WithHTTPPathPattern("/v1/hospital-dock/GetRapidQrCode"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.hospital_dock.HospitalDockService/GetRapidQrCode", runtime.WithHTTPPathPattern("/v1/hospital_dock/rapid_qr_code"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -206,7 +206,7 @@ func RegisterHospitalDockServiceHandlerClient(ctx context.Context, mux *runtime.
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.hospital_dock.HospitalDockService/GetPrescriptionAndPdf", runtime.WithHTTPPathPattern("/v1/hospital_dock/prescriptionAndPdf"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.hospital_dock.HospitalDockService/GetPrescriptionAndPdf", runtime.WithHTTPPathPattern("/v1/hospital_dock/prescription_and_pdf"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -228,7 +228,7 @@ func RegisterHospitalDockServiceHandlerClient(ctx context.Context, mux *runtime.
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.hospital_dock.HospitalDockService/GetRapidQrCode", runtime.WithHTTPPathPattern("/v1/hospital-dock/GetRapidQrCode"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.hospital_dock.HospitalDockService/GetRapidQrCode", runtime.WithHTTPPathPattern("/v1/hospital_dock/rapid_qr_code"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -248,9 +248,9 @@ func RegisterHospitalDockServiceHandlerClient(ctx context.Context, mux *runtime.
 }
 
 var (
-	pattern_HospitalDockService_GetPrescriptionAndPdf_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "hospital_dock", "prescriptionAndPdf"}, ""))
+	pattern_HospitalDockService_GetPrescriptionAndPdf_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "hospital_dock", "prescription_and_pdf"}, ""))
 
-	pattern_HospitalDockService_GetRapidQrCode_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "hospital-dock", "GetRapidQrCode"}, ""))
+	pattern_HospitalDockService_GetRapidQrCode_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "hospital_dock", "rapid_qr_code"}, ""))
 )
 
 var (
