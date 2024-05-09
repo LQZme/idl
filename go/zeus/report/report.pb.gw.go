@@ -161,7 +161,7 @@ func RegisterReportServiceHandlerServer(ctx context.Context, mux *runtime.ServeM
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.report.ReportService/GetReportList", runtime.WithHTTPPathPattern("/v1/report/report/list"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.report.ReportService/GetReportList", runtime.WithHTTPPathPattern("/v1/report/report_list"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -272,7 +272,7 @@ func RegisterReportServiceHandlerClient(ctx context.Context, mux *runtime.ServeM
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.report.ReportService/GetReportList", runtime.WithHTTPPathPattern("/v1/report/report/list"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.report.ReportService/GetReportList", runtime.WithHTTPPathPattern("/v1/report/report_list"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -316,7 +316,7 @@ func RegisterReportServiceHandlerClient(ctx context.Context, mux *runtime.ServeM
 var (
 	pattern_ReportService_GetPlatformReportAddress_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "report", "report_address"}, ""))
 
-	pattern_ReportService_GetReportList_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 1, 2, 2}, []string{"v1", "report", "list"}, ""))
+	pattern_ReportService_GetReportList_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "report", "report_list"}, ""))
 
 	pattern_ReportService_GeneReleaseReport_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 1}, []string{"v1", "report", "release"}, ""))
 )

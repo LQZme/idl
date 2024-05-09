@@ -12207,7 +12207,30 @@
 				]
 			}
 		},
-		"/v1/report/report/list": {
+		"/v1/report/report_address": {
+			"get": {
+				"operationId": "ReportService_GetPlatformReportAddress",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/reportGetPlatformReportAddressResp"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取带签名的报告平台报告编辑地址",
+				"tags": [
+					"ReportService"
+				]
+			}
+		},
+		"/v1/report/report_list": {
 			"get": {
 				"operationId": "ReportService_GetReportList",
 				"parameters": [
@@ -12219,9 +12242,9 @@
 						"type": "string"
 					},
 					{
-						"description": "配置唯一标识code",
+						"description": "检查项目编码 code",
 						"in": "query",
-						"name": "config_code",
+						"name": "inspect_project_code",
 						"required": false,
 						"type": "string"
 					}
@@ -12241,29 +12264,6 @@
 					}
 				},
 				"summary": "获取报告平台报告列表",
-				"tags": [
-					"ReportService"
-				]
-			}
-		},
-		"/v1/report/report_address": {
-			"get": {
-				"operationId": "ReportService_GetPlatformReportAddress",
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/reportGetPlatformReportAddressResp"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "获取带签名的报告平台报告编辑地址",
 				"tags": [
 					"ReportService"
 				]

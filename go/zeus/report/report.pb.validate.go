@@ -168,7 +168,7 @@ func (m *GetReportListRequest) validate(all bool) error {
 
 	// no validation rules for CheckId
 
-	// no validation rules for ConfigCode
+	// no validation rules for InspectProjectCode
 
 	if len(errors) > 0 {
 		return GetReportListRequestMultiError(errors)

@@ -905,23 +905,23 @@ public final class ReportOuterClass {
 
     /**
      * <pre>
-     *配置唯一标识code
+     *检查项目编码 code
      * </pre>
      *
-     * <code>string config_code = 2;</code>
-     * @return The configCode.
+     * <code>string inspect_project_code = 2;</code>
+     * @return The inspectProjectCode.
      */
-    java.lang.String getConfigCode();
+    java.lang.String getInspectProjectCode();
     /**
      * <pre>
-     *配置唯一标识code
+     *检查项目编码 code
      * </pre>
      *
-     * <code>string config_code = 2;</code>
-     * @return The bytes for configCode.
+     * <code>string inspect_project_code = 2;</code>
+     * @return The bytes for inspectProjectCode.
      */
     com.google.protobuf.ByteString
-        getConfigCodeBytes();
+        getInspectProjectCodeBytes();
   }
   /**
    * Protobuf type {@code zeus.report.GetReportListRequest}
@@ -937,7 +937,7 @@ public final class ReportOuterClass {
     }
     private GetReportListRequest() {
       checkId_ = "";
-      configCode_ = "";
+      inspectProjectCode_ = "";
     }
 
     @java.lang.Override
@@ -1007,47 +1007,47 @@ public final class ReportOuterClass {
       }
     }
 
-    public static final int CONFIG_CODE_FIELD_NUMBER = 2;
+    public static final int INSPECT_PROJECT_CODE_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object configCode_ = "";
+    private volatile java.lang.Object inspectProjectCode_ = "";
     /**
      * <pre>
-     *配置唯一标识code
+     *检查项目编码 code
      * </pre>
      *
-     * <code>string config_code = 2;</code>
-     * @return The configCode.
+     * <code>string inspect_project_code = 2;</code>
+     * @return The inspectProjectCode.
      */
     @java.lang.Override
-    public java.lang.String getConfigCode() {
-      java.lang.Object ref = configCode_;
+    public java.lang.String getInspectProjectCode() {
+      java.lang.Object ref = inspectProjectCode_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        configCode_ = s;
+        inspectProjectCode_ = s;
         return s;
       }
     }
     /**
      * <pre>
-     *配置唯一标识code
+     *检查项目编码 code
      * </pre>
      *
-     * <code>string config_code = 2;</code>
-     * @return The bytes for configCode.
+     * <code>string inspect_project_code = 2;</code>
+     * @return The bytes for inspectProjectCode.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getConfigCodeBytes() {
-      java.lang.Object ref = configCode_;
+        getInspectProjectCodeBytes() {
+      java.lang.Object ref = inspectProjectCode_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        configCode_ = b;
+        inspectProjectCode_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -1071,8 +1071,8 @@ public final class ReportOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, checkId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(configCode_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, configCode_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(inspectProjectCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, inspectProjectCode_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -1086,8 +1086,8 @@ public final class ReportOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, checkId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(configCode_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, configCode_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(inspectProjectCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, inspectProjectCode_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -1106,8 +1106,8 @@ public final class ReportOuterClass {
 
       if (!getCheckId()
           .equals(other.getCheckId())) return false;
-      if (!getConfigCode()
-          .equals(other.getConfigCode())) return false;
+      if (!getInspectProjectCode()
+          .equals(other.getInspectProjectCode())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1121,8 +1121,8 @@ public final class ReportOuterClass {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + CHECK_ID_FIELD_NUMBER;
       hash = (53 * hash) + getCheckId().hashCode();
-      hash = (37 * hash) + CONFIG_CODE_FIELD_NUMBER;
-      hash = (53 * hash) + getConfigCode().hashCode();
+      hash = (37 * hash) + INSPECT_PROJECT_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getInspectProjectCode().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -1255,7 +1255,7 @@ public final class ReportOuterClass {
         super.clear();
         bitField0_ = 0;
         checkId_ = "";
-        configCode_ = "";
+        inspectProjectCode_ = "";
         return this;
       }
 
@@ -1293,7 +1293,7 @@ public final class ReportOuterClass {
           result.checkId_ = checkId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.configCode_ = configCode_;
+          result.inspectProjectCode_ = inspectProjectCode_;
         }
       }
 
@@ -1346,8 +1346,8 @@ public final class ReportOuterClass {
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (!other.getConfigCode().isEmpty()) {
-          configCode_ = other.configCode_;
+        if (!other.getInspectProjectCode().isEmpty()) {
+          inspectProjectCode_ = other.inspectProjectCode_;
           bitField0_ |= 0x00000002;
           onChanged();
         }
@@ -1383,7 +1383,7 @@ public final class ReportOuterClass {
                 break;
               } // case 10
               case 18: {
-                configCode_ = input.readStringRequireUtf8();
+                inspectProjectCode_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
@@ -1496,22 +1496,22 @@ public final class ReportOuterClass {
         return this;
       }
 
-      private java.lang.Object configCode_ = "";
+      private java.lang.Object inspectProjectCode_ = "";
       /**
        * <pre>
-       *配置唯一标识code
+       *检查项目编码 code
        * </pre>
        *
-       * <code>string config_code = 2;</code>
-       * @return The configCode.
+       * <code>string inspect_project_code = 2;</code>
+       * @return The inspectProjectCode.
        */
-      public java.lang.String getConfigCode() {
-        java.lang.Object ref = configCode_;
+      public java.lang.String getInspectProjectCode() {
+        java.lang.Object ref = inspectProjectCode_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          configCode_ = s;
+          inspectProjectCode_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -1519,20 +1519,20 @@ public final class ReportOuterClass {
       }
       /**
        * <pre>
-       *配置唯一标识code
+       *检查项目编码 code
        * </pre>
        *
-       * <code>string config_code = 2;</code>
-       * @return The bytes for configCode.
+       * <code>string inspect_project_code = 2;</code>
+       * @return The bytes for inspectProjectCode.
        */
       public com.google.protobuf.ByteString
-          getConfigCodeBytes() {
-        java.lang.Object ref = configCode_;
+          getInspectProjectCodeBytes() {
+        java.lang.Object ref = inspectProjectCode_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          configCode_ = b;
+          inspectProjectCode_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -1540,49 +1540,49 @@ public final class ReportOuterClass {
       }
       /**
        * <pre>
-       *配置唯一标识code
+       *检查项目编码 code
        * </pre>
        *
-       * <code>string config_code = 2;</code>
-       * @param value The configCode to set.
+       * <code>string inspect_project_code = 2;</code>
+       * @param value The inspectProjectCode to set.
        * @return This builder for chaining.
        */
-      public Builder setConfigCode(
+      public Builder setInspectProjectCode(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        configCode_ = value;
+        inspectProjectCode_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       *配置唯一标识code
+       *检查项目编码 code
        * </pre>
        *
-       * <code>string config_code = 2;</code>
+       * <code>string inspect_project_code = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearConfigCode() {
-        configCode_ = getDefaultInstance().getConfigCode();
+      public Builder clearInspectProjectCode() {
+        inspectProjectCode_ = getDefaultInstance().getInspectProjectCode();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
       /**
        * <pre>
-       *配置唯一标识code
+       *检查项目编码 code
        * </pre>
        *
-       * <code>string config_code = 2;</code>
-       * @param value The bytes for configCode to set.
+       * <code>string inspect_project_code = 2;</code>
+       * @param value The bytes for inspectProjectCode to set.
        * @return This builder for chaining.
        */
-      public Builder setConfigCodeBytes(
+      public Builder setInspectProjectCodeBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        configCode_ = value;
+        inspectProjectCode_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
@@ -2268,22 +2268,22 @@ public final class ReportOuterClass {
       "otobuf/empty.proto\032!data/TInfraredMedica" +
       "lReport.proto\"X\n\034GetPlatformReportAddres" +
       "sResp\022\020\n\010appToken\030\001 \001(\t\022\022\n\nrequestUrl\030\002 " +
-      "\001(\t\022\022\n\nexpireTime\030\003 \001(\003\"=\n\024GetReportList" +
-      "Request\022\020\n\010check_id\030\001 \001(\t\022\023\n\013config_code" +
-      "\030\002 \001(\t\",\n\030GeneReleaseReportRequest\022\020\n\010re" +
-      "portId\030\001 \001(\t2\202\003\n\rReportService\022\200\001\n\030GetPl" +
-      "atformReportAddress\022\026.google.protobuf.Em" +
-      "pty\032).zeus.report.GetPlatformReportAddre" +
-      "ssResp\"!\202\323\344\223\002\033\022\031/v1/report/report_addres" +
-      "s\022w\n\rGetReportList\022!.zeus.report.GetRepo" +
-      "rtListRequest\032#.data.medical.GetSimpleLi" +
-      "stResponse\"\036\202\323\344\223\002\030\022\026/v1/report/report/li" +
-      "st\022u\n\021GeneReleaseReport\022%.zeus.report.Ge" +
-      "neReleaseReportRequest\032\026.google.protobuf" +
-      ".Empty\"!\202\323\344\223\002\033\022\031/v1/report/release/repor" +
-      "tBN\n\013zeus.reportB\020ReportOuterClassZ-gitl" +
-      "ab.yzygs.com/physician/idl/go/zeus/repor" +
-      "tb\006proto3"
+      "\001(\t\022\022\n\nexpireTime\030\003 \001(\003\"F\n\024GetReportList" +
+      "Request\022\020\n\010check_id\030\001 \001(\t\022\034\n\024inspect_pro" +
+      "ject_code\030\002 \001(\t\",\n\030GeneReleaseReportRequ" +
+      "est\022\020\n\010reportId\030\001 \001(\t2\202\003\n\rReportService\022" +
+      "\200\001\n\030GetPlatformReportAddress\022\026.google.pr" +
+      "otobuf.Empty\032).zeus.report.GetPlatformRe" +
+      "portAddressResp\"!\202\323\344\223\002\033\022\031/v1/report/repo" +
+      "rt_address\022w\n\rGetReportList\022!.zeus.repor" +
+      "t.GetReportListRequest\032#.data.medical.Ge" +
+      "tSimpleListResponse\"\036\202\323\344\223\002\030\022\026/v1/report/" +
+      "report_list\022u\n\021GeneReleaseReport\022%.zeus." +
+      "report.GeneReleaseReportRequest\032\026.google" +
+      ".protobuf.Empty\"!\202\323\344\223\002\033\022\031/v1/report/rele" +
+      "ase/reportBN\n\013zeus.reportB\020ReportOuterCl" +
+      "assZ-gitlab.yzygs.com/physician/idl/go/z" +
+      "eus/reportb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -2303,7 +2303,7 @@ public final class ReportOuterClass {
     internal_static_zeus_report_GetReportListRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_report_GetReportListRequest_descriptor,
-        new java.lang.String[] { "CheckId", "ConfigCode", });
+        new java.lang.String[] { "CheckId", "InspectProjectCode", });
     internal_static_zeus_report_GeneReleaseReportRequest_descriptor =
       getDescriptor().getMessageTypes().get(2);
     internal_static_zeus_report_GeneReleaseReportRequest_fieldAccessorTable = new
