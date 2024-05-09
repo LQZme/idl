@@ -59,6 +59,10 @@ func (m *TongueNature) validate(all bool) error {
 
 	// no validation rules for TongueColor
 
+	// no validation rules for ClinicalSignificance
+
+	// no validation rules for Explain
+
 	if len(errors) > 0 {
 		return TongueNatureMultiError(errors)
 	}
@@ -169,6 +173,10 @@ func (m *TongueShape) validate(all bool) error {
 	// no validation rules for Laonen
 
 	// no validation rules for Baopangzhang
+
+	// no validation rules for ClinicalSignificance
+
+	// no validation rules for Explain
 
 	if len(errors) > 0 {
 		return TongueShapeMultiError(errors)
@@ -285,6 +293,10 @@ func (m *TongueCoatingTexture) validate(all bool) error {
 
 	// no validation rules for Fu
 
+	// no validation rules for ClinicalSignificance
+
+	// no validation rules for Explain
+
 	if len(errors) > 0 {
 		return TongueCoatingTextureMultiError(errors)
 	}
@@ -391,6 +403,10 @@ func (m *CoatingColor) validate(all bool) error {
 
 	// no validation rules for Taise
 
+	// no validation rules for ClinicalSignificance
+
+	// no validation rules for Explain
+
 	if len(errors) > 0 {
 		return CoatingColorMultiError(errors)
 	}
@@ -491,6 +507,10 @@ func (m *TongueStatus) validate(all bool) error {
 	var errors []error
 
 	// no validation rules for Waixie
+
+	// no validation rules for ClinicalSignificance
+
+	// no validation rules for Explain
 
 	if len(errors) > 0 {
 		return TongueStatusMultiError(errors)
@@ -2104,6 +2124,35 @@ func (m *Data) validate(all bool) error {
 
 	// no validation rules for Score
 
+	if all {
+		switch v := interface{}(m.GetPulseResult()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, DataValidationError{
+					field:  "PulseResult",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, DataValidationError{
+					field:  "PulseResult",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetPulseResult()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return DataValidationError{
+				field:  "PulseResult",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
+
 	if len(errors) > 0 {
 		return DataMultiError(errors)
 	}
@@ -2180,6 +2229,278 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = DataValidationError{}
+
+// Validate checks the field values on PulseResult with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *PulseResult) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on PulseResult with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in PulseResultMultiError, or
+// nil if none found.
+func (m *PulseResult) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *PulseResult) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetLeftPulseFeature() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, PulseResultValidationError{
+						field:  fmt.Sprintf("LeftPulseFeature[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, PulseResultValidationError{
+						field:  fmt.Sprintf("LeftPulseFeature[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return PulseResultValidationError{
+					field:  fmt.Sprintf("LeftPulseFeature[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	for idx, item := range m.GetRightPulseFeature() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, PulseResultValidationError{
+						field:  fmt.Sprintf("RightPulseFeature[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, PulseResultValidationError{
+						field:  fmt.Sprintf("RightPulseFeature[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return PulseResultValidationError{
+					field:  fmt.Sprintf("RightPulseFeature[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return PulseResultMultiError(errors)
+	}
+
+	return nil
+}
+
+// PulseResultMultiError is an error wrapping multiple validation errors
+// returned by PulseResult.ValidateAll() if the designated constraints aren't met.
+type PulseResultMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m PulseResultMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m PulseResultMultiError) AllErrors() []error { return m }
+
+// PulseResultValidationError is the validation error returned by
+// PulseResult.Validate if the designated constraints aren't met.
+type PulseResultValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e PulseResultValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e PulseResultValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e PulseResultValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e PulseResultValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e PulseResultValidationError) ErrorName() string { return "PulseResultValidationError" }
+
+// Error satisfies the builtin error interface
+func (e PulseResultValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sPulseResult.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = PulseResultValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = PulseResultValidationError{}
+
+// Validate checks the field values on PulseFeature with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *PulseFeature) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on PulseFeature with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in PulseFeatureMultiError, or
+// nil if none found.
+func (m *PulseFeature) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *PulseFeature) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Position
+
+	// no validation rules for PulseCondition
+
+	// no validation rules for Explain
+
+	if len(errors) > 0 {
+		return PulseFeatureMultiError(errors)
+	}
+
+	return nil
+}
+
+// PulseFeatureMultiError is an error wrapping multiple validation errors
+// returned by PulseFeature.ValidateAll() if the designated constraints aren't met.
+type PulseFeatureMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m PulseFeatureMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m PulseFeatureMultiError) AllErrors() []error { return m }
+
+// PulseFeatureValidationError is the validation error returned by
+// PulseFeature.Validate if the designated constraints aren't met.
+type PulseFeatureValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e PulseFeatureValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e PulseFeatureValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e PulseFeatureValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e PulseFeatureValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e PulseFeatureValidationError) ErrorName() string { return "PulseFeatureValidationError" }
+
+// Error satisfies the builtin error interface
+func (e PulseFeatureValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sPulseFeature.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = PulseFeatureValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = PulseFeatureValidationError{}
 
 // Validate checks the field values on TongueAlgorithmResponse with the rules
 // defined in the proto definition for this message. If any rules are
