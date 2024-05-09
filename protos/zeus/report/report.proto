@@ -21,7 +21,7 @@ service ReportService {
   // 获取报告平台报告列表
   rpc GetReportList(GetReportListRequest) returns (data.medical.GetSimpleListResponse) {
     option (google.api.http) = {
-      get: "/v1/report/report/list"
+      get: "/v1/report/report_list"
     };
   };
   // 编辑报告数据后更新pdf
@@ -44,7 +44,7 @@ message GetPlatformReportAddressResp{
 
 message GetReportListRequest{
   string check_id = 1;  //检查id
-  string config_code = 2; //配置唯一标识code
+  string inspect_project_code = 2; //检查项目编码 code
 }
 
 message GeneReleaseReportRequest {
