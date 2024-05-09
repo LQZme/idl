@@ -1171,6 +1171,43 @@
 				]
 			}
 		},
+		"/openapi/v1/algorithm/prescription/record": {
+			"get": {
+				"operationId": "Openapi_GetTAlgoRecordData",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "checkId",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"in": "query",
+						"name": "algoVersion",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/v1GetTAlgoRecordDataResp"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据检查号和算法标志获取算法结果（全部算法数据）",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
 		"/openapi/v1/auth": {
 			"post": {
 				"operationId": "Openapi_Auth",
@@ -1518,6 +1555,40 @@
 				]
 			}
 		},
+		"/openapi/v1/external_treatment_execution_plan/record/invalid": {
+			"post": {
+				"operationId": "Openapi_ExternalTreatmentExecPlanCancel",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/external_treatment_execution_planInvalidRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "作废外治外治执行记录",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
 		"/openapi/v1/external_treatment_plan": {
 			"post": {
 				"operationId": "OpenApiService_ExternalTreatmentPlanCreate",
@@ -1829,7 +1900,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/v1InfraredDetectionReportList"
+							"$ref": "#/definitions/v1InfraredDetectionReportListResp"
 						}
 					},
 					"default": {
@@ -1871,68 +1942,6 @@
 					}
 				},
 				"summary": "根据检查号获取检查生成的报告列表",
-				"tags": [
-					"Openapi"
-				]
-			}
-		},
-		"/openapi/v1/infrared_medical_report/detail/{report_id}": {
-			"get": {
-				"operationId": "Openapi_InfraredMedicalReportDetail",
-				"parameters": [
-					{
-						"in": "path",
-						"name": "report_id",
-						"required": true,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/medicalGetDetailResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "根据报告id获取报告",
-				"tags": [
-					"Openapi"
-				]
-			}
-		},
-		"/openapi/v1/infrared_medical_report/pdf/{report_id}": {
-			"get": {
-				"operationId": "Openapi_InfraredMedicalReportPdf",
-				"parameters": [
-					{
-						"in": "path",
-						"name": "report_id",
-						"required": true,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/v1InfraredMedicalReportPdfResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "根据报告id获取报告pdf 二进制数组",
 				"tags": [
 					"Openapi"
 				]
@@ -2810,6 +2819,68 @@
 					}
 				},
 				"summary": "修改患者信息",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
+		"/openapi/v1/report/detail/{report_id}": {
+			"get": {
+				"operationId": "Openapi_MedicalReportDetail",
+				"parameters": [
+					{
+						"in": "path",
+						"name": "report_id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/v1MedicalReportDetailResp"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据报告id获取报告结构化数据 //todo 包装报告平台的接口，返回string",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
+		"/openapi/v1/report/pdf/{report_id}": {
+			"get": {
+				"operationId": "Openapi_InfraredMedicalReportPdf",
+				"parameters": [
+					{
+						"in": "path",
+						"name": "report_id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/v1InfraredMedicalReportPdfResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据报告id获取报告pdf string",
 				"tags": [
 					"Openapi"
 				]
@@ -6994,6 +7065,70 @@
 				"summary": "热源列表列表",
 				"tags": [
 					"MammaryDictService"
+				]
+			}
+		},
+		"/v1/hospital_dock/prescription_and_pdf": {
+			"get": {
+				"operationId": "HospitalDockService_GetPrescriptionAndPdf",
+				"parameters": [
+					{
+						"description": "就诊流水号",
+						"in": "query",
+						"name": "outpatient_no",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/hospital_dockGetPrescriptionAndPdfResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据就诊流水号获取医生开的处方和pdf签方（链接）",
+				"tags": [
+					"HospitalDockService"
+				]
+			}
+		},
+		"/v1/hospital_dock/rapid_qr_code": {
+			"get": {
+				"operationId": "HospitalDockService_GetRapidQrCode",
+				"parameters": [
+					{
+						"description": "本次就诊流水号",
+						"in": "query",
+						"name": "outpatient_no",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/hospital_dockGetRapidQrCodeResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取互联网医院二维码",
+				"tags": [
+					"HospitalDockService"
 				]
 			}
 		},
@@ -13571,69 +13706,6 @@
 			},
 			"type": "object"
 		},
-		"apolloexternal_treatment_execution_planCreateRequest": {
-			"properties": {
-				"age": {
-					"format": "int64",
-					"title": "年龄",
-					"type": "string"
-				},
-				"diagnosis": {
-					"title": "中医诊断",
-					"type": "string"
-				},
-				"diagnosis_time": {
-					"title": "诊断时间",
-					"type": "string"
-				},
-				"doctor": {
-					"title": "开方医生",
-					"type": "string"
-				},
-				"gender": {
-					"format": "int64",
-					"title": "性别 1男 2女",
-					"type": "string"
-				},
-				"implement_ids": {
-					"items": {
-						"format": "int64",
-						"type": "string"
-					},
-					"title": "该订单下的项目列表",
-					"type": "array"
-				},
-				"mechanism_code": {
-					"title": "机构code",
-					"type": "string"
-				},
-				"order_no": {
-					"title": "订单编号（his）",
-					"type": "string"
-				},
-				"outpatient_no": {
-					"title": "门诊流水号",
-					"type": "string"
-				},
-				"patient_id": {
-					"title": "患者id 患者表中的patient_id字段",
-					"type": "string"
-				},
-				"patient_name": {
-					"title": "患者名称",
-					"type": "string"
-				},
-				"phone": {
-					"title": "手机号",
-					"type": "string"
-				},
-				"remark": {
-					"title": "医嘱事项",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
 		"apolloexternal_treatment_medical_adviceCreateUpdateResponse": {
 			"properties": {
 				"create_time": {
@@ -18288,6 +18360,169 @@
 						"type": "string"
 					},
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"hospital_dockGetPrescriptionAndPdfResponse": {
+			"properties": {
+				"RequestTime": {
+					"title": "请求时间戳",
+					"type": "string"
+				},
+				"code": {
+					"format": "int64",
+					"title": "返回码",
+					"type": "integer"
+				},
+				"data": {
+					"$ref": "#/definitions/hospital_dockPrescriptions",
+					"title": "返回数据"
+				},
+				"message": {
+					"title": "返回内容信息",
+					"type": "string"
+				},
+				"traceId": {
+					"title": "追踪 id",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"hospital_dockGetRapidQrCodeResponse": {
+			"properties": {
+				"or_code": {
+					"title": "二维码base64数据",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"hospital_dockPrescription": {
+			"properties": {
+				"advice": {
+					"title": "开方时间 格式:yyyy-MM-dd HH:mm:ss",
+					"type": "string"
+				},
+				"auditTime": {
+					"title": "电子处方文件地址, 有效期 48 小时",
+					"type": "string"
+				},
+				"auditUser": {
+					"title": "审方时间 格式:yyyy-MM-dd HH:mm:ss",
+					"type": "string"
+				},
+				"createTime": {
+					"title": "审方人姓名",
+					"type": "string"
+				},
+				"diseaseDiagnosis": {
+					"title": "诊断",
+					"type": "string"
+				},
+				"doseCount": {
+					"format": "int64",
+					"title": "总剂数",
+					"type": "integer"
+				},
+				"dosePerDay": {
+					"format": "int64",
+					"title": "每天几剂",
+					"type": "integer"
+				},
+				"herbInfoList": {
+					"items": {
+						"$ref": "#/definitions/hospital_dockherbInfoList",
+						"type": "object"
+					},
+					"title": "医嘱提醒",
+					"type": "array"
+				},
+				"patientAgeMonth": {
+					"format": "int64",
+					"title": "患者月龄（6 岁以下会有月份 ）",
+					"type": "integer"
+				},
+				"patientAgeYear": {
+					"format": "int64",
+					"title": "患者年龄",
+					"type": "integer"
+				},
+				"patientGender": {
+					"format": "int64",
+					"title": "处方患者性别:0-未知,1-男,2-女",
+					"type": "integer"
+				},
+				"patientName": {
+					"title": "处方患者姓名",
+					"type": "string"
+				},
+				"pdfFileUrl": {
+					"title": "药材信息",
+					"type": "string"
+				},
+				"prescType": {
+					"format": "int64",
+					"title": "药态：0：中药饮片 1：中药颗粒",
+					"type": "integer"
+				},
+				"prescUsage": {
+					"format": "int64",
+					"title": "用法： 0：内服 1：外用",
+					"type": "integer"
+				},
+				"prescriptionCode": {
+					"title": "处方 code",
+					"type": "string"
+				},
+				"prescriptionName": {
+					"title": "处方名称",
+					"type": "string"
+				},
+				"timesPerDose": {
+					"format": "int64",
+					"title": "1 剂分几次服用",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"hospital_dockPrescriptions": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/hospital_dockPrescription",
+						"type": "object"
+					},
+					"title": "处方列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"hospital_dockherbInfoList": {
+			"properties": {
+				"chineseUnit": {
+					"title": "中文单位",
+					"type": "string"
+				},
+				"code": {
+					"title": "药材 code",
+					"type": "string"
+				},
+				"name": {
+					"title": "药材名字",
+					"type": "string"
+				},
+				"unit": {
+					"title": "英文单位",
+					"type": "string"
+				},
+				"weight": {
+					"format": "int64",
+					"title": "药材重量",
+					"type": "integer"
 				}
 			},
 			"type": "object"
@@ -34693,7 +34928,7 @@
 		},
 		"v1AuthResponse": {
 			"properties": {
-				"expiredTime": {
+				"expired_time": {
 					"format": "float",
 					"title": "token有效时长",
 					"type": "number"
@@ -34706,15 +34941,28 @@
 			"title": "认证结果",
 			"type": "object"
 		},
+		"v1GetTAlgoRecordDataResp": {
+			"properties": {
+				"algoData": {
+					"title": "全部算法数据",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"v1InfraredDetection": {
 			"properties": {
-				"checkInfo": {
+				"check_id": {
+					"title": "检查id",
+					"type": "string"
+				},
+				"check_info": {
 					"$ref": "#/definitions/medicalTMedicalRecordInspect",
 					"title": "检查信息"
 				},
-				"reportList": {
+				"report_list": {
 					"items": {
-						"$ref": "#/definitions/medicalInfraredMedicalReport",
+						"$ref": "#/definitions/medicalReportSimpleInfo",
 						"type": "object"
 					},
 					"title": "报告列表",
@@ -34723,7 +34971,7 @@
 			},
 			"type": "object"
 		},
-		"v1InfraredDetectionReportList": {
+		"v1InfraredDetectionReportListResp": {
 			"properties": {
 				"report": {
 					"items": {
@@ -34740,6 +34988,15 @@
 			"properties": {
 				"pdf_data": {
 					"title": "pdf 二进制数据base64",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"v1MedicalReportDetailResp": {
+			"properties": {
+				"report_detail_data": {
+					"title": "报告数据",
 					"type": "string"
 				}
 			},

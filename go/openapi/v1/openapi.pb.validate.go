@@ -241,22 +241,22 @@ var _ interface {
 	ErrorName() string
 } = AuthResponseValidationError{}
 
-// Validate checks the field values on InfraredDetectionReportList with the
+// Validate checks the field values on InfraredDetectionReportListResp with the
 // rules defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
-func (m *InfraredDetectionReportList) Validate() error {
+func (m *InfraredDetectionReportListResp) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on InfraredDetectionReportList with the
-// rules defined in the proto definition for this message. If any rules are
-// violated, the result is a list of violation errors wrapped in
-// InfraredDetectionReportListMultiError, or nil if none found.
-func (m *InfraredDetectionReportList) ValidateAll() error {
+// ValidateAll checks the field values on InfraredDetectionReportListResp with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// InfraredDetectionReportListRespMultiError, or nil if none found.
+func (m *InfraredDetectionReportListResp) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *InfraredDetectionReportList) validate(all bool) error {
+func (m *InfraredDetectionReportListResp) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -270,7 +270,7 @@ func (m *InfraredDetectionReportList) validate(all bool) error {
 			switch v := interface{}(item).(type) {
 			case interface{ ValidateAll() error }:
 				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, InfraredDetectionReportListValidationError{
+					errors = append(errors, InfraredDetectionReportListRespValidationError{
 						field:  fmt.Sprintf("Report[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
@@ -278,7 +278,7 @@ func (m *InfraredDetectionReportList) validate(all bool) error {
 				}
 			case interface{ Validate() error }:
 				if err := v.Validate(); err != nil {
-					errors = append(errors, InfraredDetectionReportListValidationError{
+					errors = append(errors, InfraredDetectionReportListRespValidationError{
 						field:  fmt.Sprintf("Report[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
@@ -287,7 +287,7 @@ func (m *InfraredDetectionReportList) validate(all bool) error {
 			}
 		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
-				return InfraredDetectionReportListValidationError{
+				return InfraredDetectionReportListRespValidationError{
 					field:  fmt.Sprintf("Report[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
@@ -298,19 +298,19 @@ func (m *InfraredDetectionReportList) validate(all bool) error {
 	}
 
 	if len(errors) > 0 {
-		return InfraredDetectionReportListMultiError(errors)
+		return InfraredDetectionReportListRespMultiError(errors)
 	}
 
 	return nil
 }
 
-// InfraredDetectionReportListMultiError is an error wrapping multiple
-// validation errors returned by InfraredDetectionReportList.ValidateAll() if
-// the designated constraints aren't met.
-type InfraredDetectionReportListMultiError []error
+// InfraredDetectionReportListRespMultiError is an error wrapping multiple
+// validation errors returned by InfraredDetectionReportListResp.ValidateAll()
+// if the designated constraints aren't met.
+type InfraredDetectionReportListRespMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m InfraredDetectionReportListMultiError) Error() string {
+func (m InfraredDetectionReportListRespMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -319,12 +319,12 @@ func (m InfraredDetectionReportListMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m InfraredDetectionReportListMultiError) AllErrors() []error { return m }
+func (m InfraredDetectionReportListRespMultiError) AllErrors() []error { return m }
 
-// InfraredDetectionReportListValidationError is the validation error returned
-// by InfraredDetectionReportList.Validate if the designated constraints
-// aren't met.
-type InfraredDetectionReportListValidationError struct {
+// InfraredDetectionReportListRespValidationError is the validation error
+// returned by InfraredDetectionReportListResp.Validate if the designated
+// constraints aren't met.
+type InfraredDetectionReportListRespValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -332,24 +332,24 @@ type InfraredDetectionReportListValidationError struct {
 }
 
 // Field function returns field value.
-func (e InfraredDetectionReportListValidationError) Field() string { return e.field }
+func (e InfraredDetectionReportListRespValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e InfraredDetectionReportListValidationError) Reason() string { return e.reason }
+func (e InfraredDetectionReportListRespValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e InfraredDetectionReportListValidationError) Cause() error { return e.cause }
+func (e InfraredDetectionReportListRespValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e InfraredDetectionReportListValidationError) Key() bool { return e.key }
+func (e InfraredDetectionReportListRespValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e InfraredDetectionReportListValidationError) ErrorName() string {
-	return "InfraredDetectionReportListValidationError"
+func (e InfraredDetectionReportListRespValidationError) ErrorName() string {
+	return "InfraredDetectionReportListRespValidationError"
 }
 
 // Error satisfies the builtin error interface
-func (e InfraredDetectionReportListValidationError) Error() string {
+func (e InfraredDetectionReportListRespValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -361,14 +361,14 @@ func (e InfraredDetectionReportListValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sInfraredDetectionReportList.%s: %s%s",
+		"invalid %sInfraredDetectionReportListResp.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = InfraredDetectionReportListValidationError{}
+var _ error = InfraredDetectionReportListRespValidationError{}
 
 var _ interface {
 	Field() string
@@ -376,7 +376,7 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = InfraredDetectionReportListValidationError{}
+} = InfraredDetectionReportListRespValidationError{}
 
 // Validate checks the field values on InfraredDetection with the rules defined
 // in the proto definition for this message. If any rules are violated, the
@@ -399,6 +399,8 @@ func (m *InfraredDetection) validate(all bool) error {
 	}
 
 	var errors []error
+
+	// no validation rules for CheckId
 
 	if all {
 		switch v := interface{}(m.GetCheckInfo()).(type) {
@@ -649,3 +651,314 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = InfraredMedicalReportPdfResponseValidationError{}
+
+// Validate checks the field values on Temperature with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *Temperature) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on Temperature with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in TemperatureMultiError, or
+// nil if none found.
+func (m *Temperature) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *Temperature) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Type
+
+	// no validation rules for Value
+
+	if len(errors) > 0 {
+		return TemperatureMultiError(errors)
+	}
+
+	return nil
+}
+
+// TemperatureMultiError is an error wrapping multiple validation errors
+// returned by Temperature.ValidateAll() if the designated constraints aren't met.
+type TemperatureMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m TemperatureMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m TemperatureMultiError) AllErrors() []error { return m }
+
+// TemperatureValidationError is the validation error returned by
+// Temperature.Validate if the designated constraints aren't met.
+type TemperatureValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e TemperatureValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e TemperatureValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e TemperatureValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e TemperatureValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e TemperatureValidationError) ErrorName() string { return "TemperatureValidationError" }
+
+// Error satisfies the builtin error interface
+func (e TemperatureValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sTemperature.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = TemperatureValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = TemperatureValidationError{}
+
+// Validate checks the field values on GetTAlgoRecordDataResp with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GetTAlgoRecordDataResp) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetTAlgoRecordDataResp with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetTAlgoRecordDataRespMultiError, or nil if none found.
+func (m *GetTAlgoRecordDataResp) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetTAlgoRecordDataResp) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for AlgoData
+
+	if len(errors) > 0 {
+		return GetTAlgoRecordDataRespMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetTAlgoRecordDataRespMultiError is an error wrapping multiple validation
+// errors returned by GetTAlgoRecordDataResp.ValidateAll() if the designated
+// constraints aren't met.
+type GetTAlgoRecordDataRespMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetTAlgoRecordDataRespMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetTAlgoRecordDataRespMultiError) AllErrors() []error { return m }
+
+// GetTAlgoRecordDataRespValidationError is the validation error returned by
+// GetTAlgoRecordDataResp.Validate if the designated constraints aren't met.
+type GetTAlgoRecordDataRespValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetTAlgoRecordDataRespValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetTAlgoRecordDataRespValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetTAlgoRecordDataRespValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetTAlgoRecordDataRespValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetTAlgoRecordDataRespValidationError) ErrorName() string {
+	return "GetTAlgoRecordDataRespValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetTAlgoRecordDataRespValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetTAlgoRecordDataResp.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetTAlgoRecordDataRespValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetTAlgoRecordDataRespValidationError{}
+
+// Validate checks the field values on MedicalReportDetailResp with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *MedicalReportDetailResp) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on MedicalReportDetailResp with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// MedicalReportDetailRespMultiError, or nil if none found.
+func (m *MedicalReportDetailResp) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *MedicalReportDetailResp) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for ReportDetailData
+
+	if len(errors) > 0 {
+		return MedicalReportDetailRespMultiError(errors)
+	}
+
+	return nil
+}
+
+// MedicalReportDetailRespMultiError is an error wrapping multiple validation
+// errors returned by MedicalReportDetailResp.ValidateAll() if the designated
+// constraints aren't met.
+type MedicalReportDetailRespMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m MedicalReportDetailRespMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m MedicalReportDetailRespMultiError) AllErrors() []error { return m }
+
+// MedicalReportDetailRespValidationError is the validation error returned by
+// MedicalReportDetailResp.Validate if the designated constraints aren't met.
+type MedicalReportDetailRespValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e MedicalReportDetailRespValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e MedicalReportDetailRespValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e MedicalReportDetailRespValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e MedicalReportDetailRespValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e MedicalReportDetailRespValidationError) ErrorName() string {
+	return "MedicalReportDetailRespValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e MedicalReportDetailRespValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sMedicalReportDetailResp.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = MedicalReportDetailRespValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = MedicalReportDetailRespValidationError{}
