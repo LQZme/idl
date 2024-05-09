@@ -15337,6 +15337,15 @@
 				"inspectProjectName": {
 					"title": "设备实际识别的服务名称",
 					"type": "string"
+				},
+				"project": {
+					"format": "int64",
+					"title": "设备实际识别的服务code  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别) 10 脉诊检查(脉诊检查类别)",
+					"type": "string"
+				},
+				"projectName": {
+					"title": "设备实际识别的服务名称",
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -15422,6 +15431,11 @@
 					"title": "检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布",
 					"type": "string"
 				},
+				"checkType": {
+					"format": "int64",
+					"title": "检查类别 1.红外检查 2.舌面检查 3.脉诊检查",
+					"type": "string"
+				},
 				"clinicCode": {
 					"title": "诊所code",
 					"type": "string"
@@ -15458,6 +15472,11 @@
 				},
 				"phone": {
 					"title": "电话号",
+					"type": "string"
+				},
+				"project": {
+					"format": "int64",
+					"title": "检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别) 10 脉诊检查(脉诊检查类别)",
 					"type": "string"
 				},
 				"username": {
@@ -15506,6 +15525,11 @@
 				},
 				"checkTime": {
 					"title": "检查时间",
+					"type": "string"
+				},
+				"checkType": {
+					"format": "int64",
+					"title": "检查类别 1.红外检查 2.舌面检查 3.脉诊检查",
 					"type": "string"
 				},
 				"clinicCode": {
@@ -15588,6 +15612,15 @@
 				},
 				"phone": {
 					"title": "电话号",
+					"type": "string"
+				},
+				"project": {
+					"format": "int64",
+					"title": "检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别)  10 脉诊检查(脉诊检查类别)",
+					"type": "string"
+				},
+				"projectName": {
+					"title": "检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别) 10 脉诊检查(脉诊检查类别)",
 					"type": "string"
 				},
 				"remark": {
@@ -15774,6 +15807,11 @@
 				"checkStatus": {
 					"format": "int64",
 					"title": "检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布",
+					"type": "string"
+				},
+				"checkType": {
+					"format": "int64",
+					"title": "检查类别 1.红外检查 2.舌面检查 3.脉诊检查",
 					"type": "string"
 				},
 				"current": {
@@ -32615,14 +32653,17 @@
 					"title": "检查号",
 					"type": "string"
 				},
-				"check_type": {
-					"format": "int64",
-					"title": "检查项目  2 舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)",
+				"inspect_project_code": {
+					"title": "检查项目编码",
+					"type": "string"
+				},
+				"inspect_type_code": {
+					"title": "检查类型编码",
 					"type": "string"
 				},
 				"status": {
 					"format": "int64",
-					"title": "状态 -1未做检查，1报告生成中，2报告已发布",
+					"title": "状态 -1未做检查，1报告生成中，2报告已发布 3 待检查",
 					"type": "string"
 				}
 			},
