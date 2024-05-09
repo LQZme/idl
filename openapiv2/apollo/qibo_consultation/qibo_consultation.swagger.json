@@ -911,12 +911,15 @@
         "status": {
           "type": "string",
           "format": "int64",
-          "title": "状态 -1未做检查，1报告生成中，2报告已发布"
+          "title": "状态 -1未做检查，1报告生成中，2报告已发布 3 待检查"
         },
-        "check_type": {
+        "inspect_type_code": {
           "type": "string",
-          "format": "int64",
-          "title": "检查项目  2 舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)"
+          "title": "检查类型编码"
+        },
+        "inspect_project_code": {
+          "type": "string",
+          "title": "检查项目编码"
         }
       }
     },
