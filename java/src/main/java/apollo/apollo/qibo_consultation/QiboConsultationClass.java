@@ -23627,7 +23627,7 @@ public final class QiboConsultationClass {
 
     /**
      * <pre>
-     * 状态 -1未做检查，1报告生成中，2报告已发布
+     * 状态 -1未做检查，1报告生成中，2报告已发布 3 待检查
      * </pre>
      *
      * <code>int64 status = 2;</code>
@@ -23637,13 +23637,43 @@ public final class QiboConsultationClass {
 
     /**
      * <pre>
-     * 检查项目  2 舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
+     * 检查类型编码
      * </pre>
      *
-     * <code>int64 check_type = 3;</code>
-     * @return The checkType.
+     * <code>string inspect_type_code = 3;</code>
+     * @return The inspectTypeCode.
      */
-    long getCheckType();
+    java.lang.String getInspectTypeCode();
+    /**
+     * <pre>
+     * 检查类型编码
+     * </pre>
+     *
+     * <code>string inspect_type_code = 3;</code>
+     * @return The bytes for inspectTypeCode.
+     */
+    com.google.protobuf.ByteString
+        getInspectTypeCodeBytes();
+
+    /**
+     * <pre>
+     * 检查项目编码
+     * </pre>
+     *
+     * <code>string inspect_project_code = 4;</code>
+     * @return The inspectProjectCode.
+     */
+    java.lang.String getInspectProjectCode();
+    /**
+     * <pre>
+     * 检查项目编码
+     * </pre>
+     *
+     * <code>string inspect_project_code = 4;</code>
+     * @return The bytes for inspectProjectCode.
+     */
+    com.google.protobuf.ByteString
+        getInspectProjectCodeBytes();
   }
   /**
    * Protobuf type {@code apollo.qibo_consultation.CheckInfo}
@@ -23659,6 +23689,8 @@ public final class QiboConsultationClass {
     }
     private CheckInfo() {
       checkId_ = "";
+      inspectTypeCode_ = "";
+      inspectProjectCode_ = "";
     }
 
     @java.lang.Override
@@ -23732,7 +23764,7 @@ public final class QiboConsultationClass {
     private long status_ = 0L;
     /**
      * <pre>
-     * 状态 -1未做检查，1报告生成中，2报告已发布
+     * 状态 -1未做检查，1报告生成中，2报告已发布 3 待检查
      * </pre>
      *
      * <code>int64 status = 2;</code>
@@ -23743,19 +23775,98 @@ public final class QiboConsultationClass {
       return status_;
     }
 
-    public static final int CHECK_TYPE_FIELD_NUMBER = 3;
-    private long checkType_ = 0L;
+    public static final int INSPECT_TYPE_CODE_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object inspectTypeCode_ = "";
     /**
      * <pre>
-     * 检查项目  2 舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
+     * 检查类型编码
      * </pre>
      *
-     * <code>int64 check_type = 3;</code>
-     * @return The checkType.
+     * <code>string inspect_type_code = 3;</code>
+     * @return The inspectTypeCode.
      */
     @java.lang.Override
-    public long getCheckType() {
-      return checkType_;
+    public java.lang.String getInspectTypeCode() {
+      java.lang.Object ref = inspectTypeCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        inspectTypeCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 检查类型编码
+     * </pre>
+     *
+     * <code>string inspect_type_code = 3;</code>
+     * @return The bytes for inspectTypeCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getInspectTypeCodeBytes() {
+      java.lang.Object ref = inspectTypeCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        inspectTypeCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int INSPECT_PROJECT_CODE_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object inspectProjectCode_ = "";
+    /**
+     * <pre>
+     * 检查项目编码
+     * </pre>
+     *
+     * <code>string inspect_project_code = 4;</code>
+     * @return The inspectProjectCode.
+     */
+    @java.lang.Override
+    public java.lang.String getInspectProjectCode() {
+      java.lang.Object ref = inspectProjectCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        inspectProjectCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 检查项目编码
+     * </pre>
+     *
+     * <code>string inspect_project_code = 4;</code>
+     * @return The bytes for inspectProjectCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getInspectProjectCodeBytes() {
+      java.lang.Object ref = inspectProjectCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        inspectProjectCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     private byte memoizedIsInitialized = -1;
@@ -23778,8 +23889,11 @@ public final class QiboConsultationClass {
       if (status_ != 0L) {
         output.writeInt64(2, status_);
       }
-      if (checkType_ != 0L) {
-        output.writeInt64(3, checkType_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(inspectTypeCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, inspectTypeCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(inspectProjectCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, inspectProjectCode_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -23797,9 +23911,11 @@ public final class QiboConsultationClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(2, status_);
       }
-      if (checkType_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(3, checkType_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(inspectTypeCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, inspectTypeCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(inspectProjectCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, inspectProjectCode_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -23820,8 +23936,10 @@ public final class QiboConsultationClass {
           .equals(other.getCheckId())) return false;
       if (getStatus()
           != other.getStatus()) return false;
-      if (getCheckType()
-          != other.getCheckType()) return false;
+      if (!getInspectTypeCode()
+          .equals(other.getInspectTypeCode())) return false;
+      if (!getInspectProjectCode()
+          .equals(other.getInspectProjectCode())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -23838,9 +23956,10 @@ public final class QiboConsultationClass {
       hash = (37 * hash) + STATUS_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getStatus());
-      hash = (37 * hash) + CHECK_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getCheckType());
+      hash = (37 * hash) + INSPECT_TYPE_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getInspectTypeCode().hashCode();
+      hash = (37 * hash) + INSPECT_PROJECT_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getInspectProjectCode().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -23974,7 +24093,8 @@ public final class QiboConsultationClass {
         bitField0_ = 0;
         checkId_ = "";
         status_ = 0L;
-        checkType_ = 0L;
+        inspectTypeCode_ = "";
+        inspectProjectCode_ = "";
         return this;
       }
 
@@ -24015,7 +24135,10 @@ public final class QiboConsultationClass {
           result.status_ = status_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.checkType_ = checkType_;
+          result.inspectTypeCode_ = inspectTypeCode_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.inspectProjectCode_ = inspectProjectCode_;
         }
       }
 
@@ -24071,8 +24194,15 @@ public final class QiboConsultationClass {
         if (other.getStatus() != 0L) {
           setStatus(other.getStatus());
         }
-        if (other.getCheckType() != 0L) {
-          setCheckType(other.getCheckType());
+        if (!other.getInspectTypeCode().isEmpty()) {
+          inspectTypeCode_ = other.inspectTypeCode_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (!other.getInspectProjectCode().isEmpty()) {
+          inspectProjectCode_ = other.inspectProjectCode_;
+          bitField0_ |= 0x00000008;
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -24110,11 +24240,16 @@ public final class QiboConsultationClass {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
-              case 24: {
-                checkType_ = input.readInt64();
+              case 26: {
+                inspectTypeCode_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 24
+              } // case 26
+              case 34: {
+                inspectProjectCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -24227,7 +24362,7 @@ public final class QiboConsultationClass {
       private long status_ ;
       /**
        * <pre>
-       * 状态 -1未做检查，1报告生成中，2报告已发布
+       * 状态 -1未做检查，1报告生成中，2报告已发布 3 待检查
        * </pre>
        *
        * <code>int64 status = 2;</code>
@@ -24239,7 +24374,7 @@ public final class QiboConsultationClass {
       }
       /**
        * <pre>
-       * 状态 -1未做检查，1报告生成中，2报告已发布
+       * 状态 -1未做检查，1报告生成中，2报告已发布 3 待检查
        * </pre>
        *
        * <code>int64 status = 2;</code>
@@ -24255,7 +24390,7 @@ public final class QiboConsultationClass {
       }
       /**
        * <pre>
-       * 状态 -1未做检查，1报告生成中，2报告已发布
+       * 状态 -1未做检查，1报告生成中，2报告已发布 3 待检查
        * </pre>
        *
        * <code>int64 status = 2;</code>
@@ -24268,46 +24403,186 @@ public final class QiboConsultationClass {
         return this;
       }
 
-      private long checkType_ ;
+      private java.lang.Object inspectTypeCode_ = "";
       /**
        * <pre>
-       * 检查项目  2 舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
+       * 检查类型编码
        * </pre>
        *
-       * <code>int64 check_type = 3;</code>
-       * @return The checkType.
+       * <code>string inspect_type_code = 3;</code>
+       * @return The inspectTypeCode.
        */
-      @java.lang.Override
-      public long getCheckType() {
-        return checkType_;
+      public java.lang.String getInspectTypeCode() {
+        java.lang.Object ref = inspectTypeCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          inspectTypeCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
-       * 检查项目  2 舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
+       * 检查类型编码
        * </pre>
        *
-       * <code>int64 check_type = 3;</code>
-       * @param value The checkType to set.
+       * <code>string inspect_type_code = 3;</code>
+       * @return The bytes for inspectTypeCode.
+       */
+      public com.google.protobuf.ByteString
+          getInspectTypeCodeBytes() {
+        java.lang.Object ref = inspectTypeCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          inspectTypeCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 检查类型编码
+       * </pre>
+       *
+       * <code>string inspect_type_code = 3;</code>
+       * @param value The inspectTypeCode to set.
        * @return This builder for chaining.
        */
-      public Builder setCheckType(long value) {
-
-        checkType_ = value;
+      public Builder setInspectTypeCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        inspectTypeCode_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 检查项目  2 舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
+       * 检查类型编码
        * </pre>
        *
-       * <code>int64 check_type = 3;</code>
+       * <code>string inspect_type_code = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCheckType() {
+      public Builder clearInspectTypeCode() {
+        inspectTypeCode_ = getDefaultInstance().getInspectTypeCode();
         bitField0_ = (bitField0_ & ~0x00000004);
-        checkType_ = 0L;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 检查类型编码
+       * </pre>
+       *
+       * <code>string inspect_type_code = 3;</code>
+       * @param value The bytes for inspectTypeCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setInspectTypeCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        inspectTypeCode_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object inspectProjectCode_ = "";
+      /**
+       * <pre>
+       * 检查项目编码
+       * </pre>
+       *
+       * <code>string inspect_project_code = 4;</code>
+       * @return The inspectProjectCode.
+       */
+      public java.lang.String getInspectProjectCode() {
+        java.lang.Object ref = inspectProjectCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          inspectProjectCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 检查项目编码
+       * </pre>
+       *
+       * <code>string inspect_project_code = 4;</code>
+       * @return The bytes for inspectProjectCode.
+       */
+      public com.google.protobuf.ByteString
+          getInspectProjectCodeBytes() {
+        java.lang.Object ref = inspectProjectCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          inspectProjectCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 检查项目编码
+       * </pre>
+       *
+       * <code>string inspect_project_code = 4;</code>
+       * @param value The inspectProjectCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setInspectProjectCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        inspectProjectCode_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 检查项目编码
+       * </pre>
+       *
+       * <code>string inspect_project_code = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearInspectProjectCode() {
+        inspectProjectCode_ = getDefaultInstance().getInspectProjectCode();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 检查项目编码
+       * </pre>
+       *
+       * <code>string inspect_project_code = 4;</code>
+       * @param value The bytes for inspectProjectCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setInspectProjectCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        inspectProjectCode_ = value;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -26029,44 +26304,45 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
       "tLastChecksStatusRequest\022\022\n\npatient_id\030\001" +
       " \001(\t\"Q\n\033GetLastChecksStatusResponse\0222\n\005i" +
       "tems\030\001 \003(\0132#.apollo.qibo_consultation.Ch" +
-      "eckInfo\"A\n\tCheckInfo\022\020\n\010check_id\030\001 \001(\t\022\016" +
-      "\n\006status\030\002 \001(\003\022\022\n\ncheck_type\030\003 \001(\003\"5\n\021Pa" +
-      "rticipleRequest\022\020\n\010contents\030\001 \003(\t\022\016\n\006sou" +
-      "rce\030\002 \001(\003\"\271\001\n\022ParticipleResponse\022H\n\006resu" +
-      "lt\030\001 \003(\01328.apollo.qibo_consultation.Part" +
-      "icipleResponse.ResultEntry\032Y\n\013ResultEntr" +
-      "y\022\013\n\003key\030\001 \001(\t\0229\n\005value\030\002 \001(\0132*.apollo.q" +
-      "ibo_consultation.MainSuitResponse:\0028\0012\252\010" +
-      "\n\027QiboConsultationService\022\217\001\n\014Consultati" +
-      "on\022-.apollo.qibo_consultation.Consultati" +
-      "onRequest\032..apollo.qibo_consultation.Con" +
-      "sultationResponse\" \202\323\344\223\002\032\"\025/v1/qibo/cons" +
-      "ultation:\001*\022\212\001\n\010MainSuit\022).apollo.qibo_c" +
-      "onsultation.MainSuitRequest\032*.apollo.qib" +
-      "o_consultation.MainSuitResponse\"\'\202\323\344\223\002!\022" +
-      "\037/v1/qibo/consultation/main_suit\022\237\001\n\tDia" +
-      "gnosis\022-.apollo.qibo_consultation.Consul" +
-      "tationRequest\032D.apollo.assisted_consulta" +
-      "tion.GetDiseaseInfoAndTreatmentPlanRespo" +
-      "nse\"\035\202\323\344\223\002\027\"\022/v1/qibo/diagnosis:\001*\022\242\001\n\022T" +
-      "reatmentRecommend\022-.apollo.qibo_consulta" +
-      "tion.ConsultationRequest\0324.apollo.qibo_c" +
-      "onsultation.TreatmentRecommendResponse\"\'" +
-      "\202\323\344\223\002!\"\034/v1/qibo/treatment_recommend:\001*\022" +
-      "\204\001\n\010Feedback\022,.apollo.qibo_consultation." +
-      "QiboFeedbackRecord\032,.apollo.qibo_consult" +
-      "ation.QiboFeedbackRecord\"\034\202\323\344\223\002\026\"\021/v1/qi" +
-      "bo/feedback:\001*\022\232\001\n\rGetLastChecks\0224.apoll" +
-      "o.qibo_consultation.GetLastChecksStatusR" +
-      "equest\0325.apollo.qibo_consultation.GetLas" +
-      "tChecksStatusResponse\"\034\202\323\344\223\002\026\022\024/v1/qibo/" +
-      "last_checks\022\204\001\n\nParticiple\022+.apollo.qibo" +
-      "_consultation.ParticipleRequest\032,.apollo" +
-      ".qibo_consultation.ParticipleResponse\"\033\202" +
-      "\323\344\223\002\025\022\023/v1/qibo/participleBm\n\030apollo.qib" +
-      "o_consultationB\025QiboConsultationClassZ:g" +
-      "itlab.yzygs.com/physician/idl/go/apollo/" +
-      "qibo_consultationb\006proto3"
+      "eckInfo\"f\n\tCheckInfo\022\020\n\010check_id\030\001 \001(\t\022\016" +
+      "\n\006status\030\002 \001(\003\022\031\n\021inspect_type_code\030\003 \001(" +
+      "\t\022\034\n\024inspect_project_code\030\004 \001(\t\"5\n\021Parti" +
+      "cipleRequest\022\020\n\010contents\030\001 \003(\t\022\016\n\006source" +
+      "\030\002 \001(\003\"\271\001\n\022ParticipleResponse\022H\n\006result\030" +
+      "\001 \003(\01328.apollo.qibo_consultation.Partici" +
+      "pleResponse.ResultEntry\032Y\n\013ResultEntry\022\013" +
+      "\n\003key\030\001 \001(\t\0229\n\005value\030\002 \001(\0132*.apollo.qibo" +
+      "_consultation.MainSuitResponse:\0028\0012\252\010\n\027Q" +
+      "iboConsultationService\022\217\001\n\014Consultation\022" +
+      "-.apollo.qibo_consultation.ConsultationR" +
+      "equest\032..apollo.qibo_consultation.Consul" +
+      "tationResponse\" \202\323\344\223\002\032\"\025/v1/qibo/consult" +
+      "ation:\001*\022\212\001\n\010MainSuit\022).apollo.qibo_cons" +
+      "ultation.MainSuitRequest\032*.apollo.qibo_c" +
+      "onsultation.MainSuitResponse\"\'\202\323\344\223\002!\022\037/v" +
+      "1/qibo/consultation/main_suit\022\237\001\n\tDiagno" +
+      "sis\022-.apollo.qibo_consultation.Consultat" +
+      "ionRequest\032D.apollo.assisted_consultatio" +
+      "n.GetDiseaseInfoAndTreatmentPlanResponse" +
+      "\"\035\202\323\344\223\002\027\"\022/v1/qibo/diagnosis:\001*\022\242\001\n\022Trea" +
+      "tmentRecommend\022-.apollo.qibo_consultatio" +
+      "n.ConsultationRequest\0324.apollo.qibo_cons" +
+      "ultation.TreatmentRecommendResponse\"\'\202\323\344" +
+      "\223\002!\"\034/v1/qibo/treatment_recommend:\001*\022\204\001\n" +
+      "\010Feedback\022,.apollo.qibo_consultation.Qib" +
+      "oFeedbackRecord\032,.apollo.qibo_consultati" +
+      "on.QiboFeedbackRecord\"\034\202\323\344\223\002\026\"\021/v1/qibo/" +
+      "feedback:\001*\022\232\001\n\rGetLastChecks\0224.apollo.q" +
+      "ibo_consultation.GetLastChecksStatusRequ" +
+      "est\0325.apollo.qibo_consultation.GetLastCh" +
+      "ecksStatusResponse\"\034\202\323\344\223\002\026\022\024/v1/qibo/las" +
+      "t_checks\022\204\001\n\nParticiple\022+.apollo.qibo_co" +
+      "nsultation.ParticipleRequest\032,.apollo.qi" +
+      "bo_consultation.ParticipleResponse\"\033\202\323\344\223" +
+      "\002\025\022\023/v1/qibo/participleBm\n\030apollo.qibo_c" +
+      "onsultationB\025QiboConsultationClassZ:gitl" +
+      "ab.yzygs.com/physician/idl/go/apollo/qib" +
+      "o_consultationb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -26152,7 +26428,7 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
     internal_static_apollo_qibo_consultation_CheckInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_qibo_consultation_CheckInfo_descriptor,
-        new java.lang.String[] { "CheckId", "Status", "CheckType", });
+        new java.lang.String[] { "CheckId", "Status", "InspectTypeCode", "InspectProjectCode", });
     internal_static_apollo_qibo_consultation_ParticipleRequest_descriptor =
       getDescriptor().getMessageTypes().get(13);
     internal_static_apollo_qibo_consultation_ParticipleRequest_fieldAccessorTable = new
