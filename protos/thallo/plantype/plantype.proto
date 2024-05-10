@@ -61,15 +61,19 @@ message PageListResponse{
   string name = 3;
   // 状态 1启用 -1停用
   int32 status = 4;
-  // 创建人
-  string creator = 5;
-  // 创建时间
-  string create_time = 6;
-  // 更新时间
-  string update_time = 7;
+  // 操作人
+  string userName = 5;
+  // 操作时间
+  string optTime = 6;
 }
 
 message ListResponse{
+
+  repeated ListItem list = 1;
+}
+
+message ListItem{
+
   // 编码
   int32 code = 2;
   // 名称
@@ -84,7 +88,7 @@ message CreateExternalTreatmentPlanType {
 }
 
 message ChangeExternalTreatmentPlanTypeStatusRequest {
-  string id = 1;
+  int32 id = 1;
   // 状态 1启用 -1停用
   int32 status = 2;
 }
