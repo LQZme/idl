@@ -225,6 +225,10 @@ func (m *DeviceCheckQueryDtoRequest) validate(all bool) error {
 		// no validation rules for EndTime
 	}
 
+	if m.CheckType != nil {
+		// no validation rules for CheckType
+	}
+
 	if len(errors) > 0 {
 		return DeviceCheckQueryDtoRequestMultiError(errors)
 	}
@@ -1125,6 +1129,18 @@ func (m *CheckRecordVo) validate(all bool) error {
 		// no validation rules for Remark
 	}
 
+	if m.CheckType != nil {
+		// no validation rules for CheckType
+	}
+
+	if m.Project != nil {
+		// no validation rules for Project
+	}
+
+	if m.ProjectName != nil {
+		// no validation rules for ProjectName
+	}
+
 	if len(errors) > 0 {
 		return CheckRecordVoMultiError(errors)
 	}
@@ -1411,6 +1427,14 @@ func (m *CheckRecord) validate(all bool) error {
 
 	if m.InspectProjectName != nil {
 		// no validation rules for InspectProjectName
+	}
+
+	if m.CheckType != nil {
+		// no validation rules for CheckType
+	}
+
+	if m.Project != nil {
+		// no validation rules for Project
 	}
 
 	if len(errors) > 0 {
@@ -1865,6 +1889,10 @@ func (m *CheckAliasVo) validate(all bool) error {
 	// no validation rules for AliasCode
 
 	// no validation rules for AliasName
+
+	// no validation rules for Project
+
+	// no validation rules for ProjectName
 
 	if len(errors) > 0 {
 		return CheckAliasVoMultiError(errors)

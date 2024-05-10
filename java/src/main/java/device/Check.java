@@ -2728,6 +2728,25 @@ public final class Check {
      * @return The size.
      */
     int getSize();
+
+    /**
+     * <pre>
+     *检查类别 1.红外检查 2.舌面检查 3.脉诊检查
+     * </pre>
+     *
+     * <code>optional int64 checkType = 10;</code>
+     * @return Whether the checkType field is set.
+     */
+    boolean hasCheckType();
+    /**
+     * <pre>
+     *检查类别 1.红外检查 2.舌面检查 3.脉诊检查
+     * </pre>
+     *
+     * <code>optional int64 checkType = 10;</code>
+     * @return The checkType.
+     */
+    long getCheckType();
   }
   /**
    * <pre>
@@ -3177,6 +3196,33 @@ public final class Check {
       return size_;
     }
 
+    public static final int CHECKTYPE_FIELD_NUMBER = 10;
+    private long checkType_ = 0L;
+    /**
+     * <pre>
+     *检查类别 1.红外检查 2.舌面检查 3.脉诊检查
+     * </pre>
+     *
+     * <code>optional int64 checkType = 10;</code>
+     * @return Whether the checkType field is set.
+     */
+    @java.lang.Override
+    public boolean hasCheckType() {
+      return ((bitField0_ & 0x00000040) != 0);
+    }
+    /**
+     * <pre>
+     *检查类别 1.红外检查 2.舌面检查 3.脉诊检查
+     * </pre>
+     *
+     * <code>optional int64 checkType = 10;</code>
+     * @return The checkType.
+     */
+    @java.lang.Override
+    public long getCheckType() {
+      return checkType_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -3218,6 +3264,9 @@ public final class Check {
       if (size_ != 0) {
         output.writeInt32(9, size_);
       }
+      if (((bitField0_ & 0x00000040) != 0)) {
+        output.writeInt64(10, checkType_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -3256,6 +3305,10 @@ public final class Check {
       if (size_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(9, size_);
+      }
+      if (((bitField0_ & 0x00000040) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(10, checkType_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -3308,6 +3361,11 @@ public final class Check {
           != other.getCurrent()) return false;
       if (getSize()
           != other.getSize()) return false;
+      if (hasCheckType() != other.hasCheckType()) return false;
+      if (hasCheckType()) {
+        if (getCheckType()
+            != other.getCheckType()) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -3350,6 +3408,11 @@ public final class Check {
       hash = (53 * hash) + getCurrent();
       hash = (37 * hash) + SIZE_FIELD_NUMBER;
       hash = (53 * hash) + getSize();
+      if (hasCheckType()) {
+        hash = (37 * hash) + CHECKTYPE_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+            getCheckType());
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -3494,6 +3557,7 @@ public final class Check {
         endTime_ = "";
         current_ = 0;
         size_ = 0;
+        checkType_ = 0L;
         return this;
       }
 
@@ -3560,6 +3624,10 @@ public final class Check {
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
           result.size_ = size_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.checkType_ = checkType_;
+          to_bitField0_ |= 0x00000040;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -3647,6 +3715,9 @@ public final class Check {
         if (other.getSize() != 0) {
           setSize(other.getSize());
         }
+        if (other.hasCheckType()) {
+          setCheckType(other.getCheckType());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -3718,6 +3789,11 @@ public final class Check {
                 bitField0_ |= 0x00000100;
                 break;
               } // case 72
+              case 80: {
+                checkType_ = input.readInt64();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 80
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -4490,6 +4566,62 @@ public final class Check {
       public Builder clearSize() {
         bitField0_ = (bitField0_ & ~0x00000100);
         size_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private long checkType_ ;
+      /**
+       * <pre>
+       *检查类别 1.红外检查 2.舌面检查 3.脉诊检查
+       * </pre>
+       *
+       * <code>optional int64 checkType = 10;</code>
+       * @return Whether the checkType field is set.
+       */
+      @java.lang.Override
+      public boolean hasCheckType() {
+        return ((bitField0_ & 0x00000200) != 0);
+      }
+      /**
+       * <pre>
+       *检查类别 1.红外检查 2.舌面检查 3.脉诊检查
+       * </pre>
+       *
+       * <code>optional int64 checkType = 10;</code>
+       * @return The checkType.
+       */
+      @java.lang.Override
+      public long getCheckType() {
+        return checkType_;
+      }
+      /**
+       * <pre>
+       *检查类别 1.红外检查 2.舌面检查 3.脉诊检查
+       * </pre>
+       *
+       * <code>optional int64 checkType = 10;</code>
+       * @param value The checkType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckType(long value) {
+
+        checkType_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查类别 1.红外检查 2.舌面检查 3.脉诊检查
+       * </pre>
+       *
+       * <code>optional int64 checkType = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCheckType() {
+        bitField0_ = (bitField0_ & ~0x00000200);
+        checkType_ = 0L;
         onChanged();
         return this;
       }
@@ -15196,6 +15328,73 @@ public final class Check {
      */
     com.google.protobuf.ByteString
         getRemarkBytes();
+
+    /**
+     * <pre>
+     *检查类别 1.红外检查 2.舌面检查 3.脉诊检查
+     * </pre>
+     *
+     * <code>optional int64 checkType = 34;</code>
+     * @return Whether the checkType field is set.
+     */
+    boolean hasCheckType();
+    /**
+     * <pre>
+     *检查类别 1.红外检查 2.舌面检查 3.脉诊检查
+     * </pre>
+     *
+     * <code>optional int64 checkType = 34;</code>
+     * @return The checkType.
+     */
+    long getCheckType();
+
+    /**
+     * <pre>
+     *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别)  10 脉诊检查(脉诊检查类别)
+     * </pre>
+     *
+     * <code>optional int64 project = 35;</code>
+     * @return Whether the project field is set.
+     */
+    boolean hasProject();
+    /**
+     * <pre>
+     *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别)  10 脉诊检查(脉诊检查类别)
+     * </pre>
+     *
+     * <code>optional int64 project = 35;</code>
+     * @return The project.
+     */
+    long getProject();
+
+    /**
+     * <pre>
+     *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别) 10 脉诊检查(脉诊检查类别)
+     * </pre>
+     *
+     * <code>optional string projectName = 36;</code>
+     * @return Whether the projectName field is set.
+     */
+    boolean hasProjectName();
+    /**
+     * <pre>
+     *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别) 10 脉诊检查(脉诊检查类别)
+     * </pre>
+     *
+     * <code>optional string projectName = 36;</code>
+     * @return The projectName.
+     */
+    java.lang.String getProjectName();
+    /**
+     * <pre>
+     *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别) 10 脉诊检查(脉诊检查类别)
+     * </pre>
+     *
+     * <code>optional string projectName = 36;</code>
+     * @return The bytes for projectName.
+     */
+    com.google.protobuf.ByteString
+        getProjectNameBytes();
   }
   /**
    * <pre>
@@ -15243,6 +15442,7 @@ public final class Check {
       westernMedicineName_ = "";
       diseaseAbstract_ = "";
       remark_ = "";
+      projectName_ = "";
     }
 
     @java.lang.Override
@@ -17086,6 +17286,119 @@ public final class Check {
       }
     }
 
+    public static final int CHECKTYPE_FIELD_NUMBER = 34;
+    private long checkType_ = 0L;
+    /**
+     * <pre>
+     *检查类别 1.红外检查 2.舌面检查 3.脉诊检查
+     * </pre>
+     *
+     * <code>optional int64 checkType = 34;</code>
+     * @return Whether the checkType field is set.
+     */
+    @java.lang.Override
+    public boolean hasCheckType() {
+      return ((bitField1_ & 0x00000002) != 0);
+    }
+    /**
+     * <pre>
+     *检查类别 1.红外检查 2.舌面检查 3.脉诊检查
+     * </pre>
+     *
+     * <code>optional int64 checkType = 34;</code>
+     * @return The checkType.
+     */
+    @java.lang.Override
+    public long getCheckType() {
+      return checkType_;
+    }
+
+    public static final int PROJECT_FIELD_NUMBER = 35;
+    private long project_ = 0L;
+    /**
+     * <pre>
+     *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别)  10 脉诊检查(脉诊检查类别)
+     * </pre>
+     *
+     * <code>optional int64 project = 35;</code>
+     * @return Whether the project field is set.
+     */
+    @java.lang.Override
+    public boolean hasProject() {
+      return ((bitField1_ & 0x00000004) != 0);
+    }
+    /**
+     * <pre>
+     *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别)  10 脉诊检查(脉诊检查类别)
+     * </pre>
+     *
+     * <code>optional int64 project = 35;</code>
+     * @return The project.
+     */
+    @java.lang.Override
+    public long getProject() {
+      return project_;
+    }
+
+    public static final int PROJECTNAME_FIELD_NUMBER = 36;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object projectName_ = "";
+    /**
+     * <pre>
+     *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别) 10 脉诊检查(脉诊检查类别)
+     * </pre>
+     *
+     * <code>optional string projectName = 36;</code>
+     * @return Whether the projectName field is set.
+     */
+    @java.lang.Override
+    public boolean hasProjectName() {
+      return ((bitField1_ & 0x00000008) != 0);
+    }
+    /**
+     * <pre>
+     *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别) 10 脉诊检查(脉诊检查类别)
+     * </pre>
+     *
+     * <code>optional string projectName = 36;</code>
+     * @return The projectName.
+     */
+    @java.lang.Override
+    public java.lang.String getProjectName() {
+      java.lang.Object ref = projectName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        projectName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别) 10 脉诊检查(脉诊检查类别)
+     * </pre>
+     *
+     * <code>optional string projectName = 36;</code>
+     * @return The bytes for projectName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getProjectNameBytes() {
+      java.lang.Object ref = projectName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        projectName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -17199,6 +17512,15 @@ public final class Check {
       if (((bitField0_ & 0x00100000) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 33, outpatientNumber_);
       }
+      if (((bitField1_ & 0x00000002) != 0)) {
+        output.writeInt64(34, checkType_);
+      }
+      if (((bitField1_ & 0x00000004) != 0)) {
+        output.writeInt64(35, project_);
+      }
+      if (((bitField1_ & 0x00000008) != 0)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 36, projectName_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -17310,6 +17632,17 @@ public final class Check {
       }
       if (((bitField0_ & 0x00100000) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(33, outpatientNumber_);
+      }
+      if (((bitField1_ & 0x00000002) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(34, checkType_);
+      }
+      if (((bitField1_ & 0x00000004) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(35, project_);
+      }
+      if (((bitField1_ & 0x00000008) != 0)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(36, projectName_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -17491,6 +17824,21 @@ public final class Check {
         if (!getRemark()
             .equals(other.getRemark())) return false;
       }
+      if (hasCheckType() != other.hasCheckType()) return false;
+      if (hasCheckType()) {
+        if (getCheckType()
+            != other.getCheckType()) return false;
+      }
+      if (hasProject() != other.hasProject()) return false;
+      if (hasProject()) {
+        if (getProject()
+            != other.getProject()) return false;
+      }
+      if (hasProjectName() != other.hasProjectName()) return false;
+      if (hasProjectName()) {
+        if (!getProjectName()
+            .equals(other.getProjectName())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -17637,6 +17985,20 @@ public final class Check {
       if (hasRemark()) {
         hash = (37 * hash) + REMARK_FIELD_NUMBER;
         hash = (53 * hash) + getRemark().hashCode();
+      }
+      if (hasCheckType()) {
+        hash = (37 * hash) + CHECKTYPE_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+            getCheckType());
+      }
+      if (hasProject()) {
+        hash = (37 * hash) + PROJECT_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+            getProject());
+      }
+      if (hasProjectName()) {
+        hash = (37 * hash) + PROJECTNAME_FIELD_NUMBER;
+        hash = (53 * hash) + getProjectName().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -17807,6 +18169,9 @@ public final class Check {
         westernMedicineName_ = "";
         diseaseAbstract_ = "";
         remark_ = "";
+        checkType_ = 0L;
+        project_ = 0L;
+        projectName_ = "";
         return this;
       }
 
@@ -17979,6 +18344,18 @@ public final class Check {
         if (((from_bitField1_ & 0x00000001) != 0)) {
           result.remark_ = remark_;
           to_bitField1_ |= 0x00000001;
+        }
+        if (((from_bitField1_ & 0x00000002) != 0)) {
+          result.checkType_ = checkType_;
+          to_bitField1_ |= 0x00000002;
+        }
+        if (((from_bitField1_ & 0x00000004) != 0)) {
+          result.project_ = project_;
+          to_bitField1_ |= 0x00000004;
+        }
+        if (((from_bitField1_ & 0x00000008) != 0)) {
+          result.projectName_ = projectName_;
+          to_bitField1_ |= 0x00000008;
         }
         result.bitField1_ |= to_bitField1_;
       }
@@ -18184,6 +18561,17 @@ public final class Check {
           bitField1_ |= 0x00000001;
           onChanged();
         }
+        if (other.hasCheckType()) {
+          setCheckType(other.getCheckType());
+        }
+        if (other.hasProject()) {
+          setProject(other.getProject());
+        }
+        if (other.hasProjectName()) {
+          projectName_ = other.projectName_;
+          bitField1_ |= 0x00000008;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -18375,6 +18763,21 @@ public final class Check {
                 bitField0_ |= 0x00100000;
                 break;
               } // case 266
+              case 272: {
+                checkType_ = input.readInt64();
+                bitField1_ |= 0x00000002;
+                break;
+              } // case 272
+              case 280: {
+                project_ = input.readInt64();
+                bitField1_ |= 0x00000004;
+                break;
+              } // case 280
+              case 290: {
+                projectName_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000008;
+                break;
+              } // case 290
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -21603,6 +22006,221 @@ public final class Check {
         onChanged();
         return this;
       }
+
+      private long checkType_ ;
+      /**
+       * <pre>
+       *检查类别 1.红外检查 2.舌面检查 3.脉诊检查
+       * </pre>
+       *
+       * <code>optional int64 checkType = 34;</code>
+       * @return Whether the checkType field is set.
+       */
+      @java.lang.Override
+      public boolean hasCheckType() {
+        return ((bitField1_ & 0x00000002) != 0);
+      }
+      /**
+       * <pre>
+       *检查类别 1.红外检查 2.舌面检查 3.脉诊检查
+       * </pre>
+       *
+       * <code>optional int64 checkType = 34;</code>
+       * @return The checkType.
+       */
+      @java.lang.Override
+      public long getCheckType() {
+        return checkType_;
+      }
+      /**
+       * <pre>
+       *检查类别 1.红外检查 2.舌面检查 3.脉诊检查
+       * </pre>
+       *
+       * <code>optional int64 checkType = 34;</code>
+       * @param value The checkType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckType(long value) {
+
+        checkType_ = value;
+        bitField1_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查类别 1.红外检查 2.舌面检查 3.脉诊检查
+       * </pre>
+       *
+       * <code>optional int64 checkType = 34;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCheckType() {
+        bitField1_ = (bitField1_ & ~0x00000002);
+        checkType_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long project_ ;
+      /**
+       * <pre>
+       *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别)  10 脉诊检查(脉诊检查类别)
+       * </pre>
+       *
+       * <code>optional int64 project = 35;</code>
+       * @return Whether the project field is set.
+       */
+      @java.lang.Override
+      public boolean hasProject() {
+        return ((bitField1_ & 0x00000004) != 0);
+      }
+      /**
+       * <pre>
+       *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别)  10 脉诊检查(脉诊检查类别)
+       * </pre>
+       *
+       * <code>optional int64 project = 35;</code>
+       * @return The project.
+       */
+      @java.lang.Override
+      public long getProject() {
+        return project_;
+      }
+      /**
+       * <pre>
+       *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别)  10 脉诊检查(脉诊检查类别)
+       * </pre>
+       *
+       * <code>optional int64 project = 35;</code>
+       * @param value The project to set.
+       * @return This builder for chaining.
+       */
+      public Builder setProject(long value) {
+
+        project_ = value;
+        bitField1_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别)  10 脉诊检查(脉诊检查类别)
+       * </pre>
+       *
+       * <code>optional int64 project = 35;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearProject() {
+        bitField1_ = (bitField1_ & ~0x00000004);
+        project_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object projectName_ = "";
+      /**
+       * <pre>
+       *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别) 10 脉诊检查(脉诊检查类别)
+       * </pre>
+       *
+       * <code>optional string projectName = 36;</code>
+       * @return Whether the projectName field is set.
+       */
+      public boolean hasProjectName() {
+        return ((bitField1_ & 0x00000008) != 0);
+      }
+      /**
+       * <pre>
+       *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别) 10 脉诊检查(脉诊检查类别)
+       * </pre>
+       *
+       * <code>optional string projectName = 36;</code>
+       * @return The projectName.
+       */
+      public java.lang.String getProjectName() {
+        java.lang.Object ref = projectName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          projectName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别) 10 脉诊检查(脉诊检查类别)
+       * </pre>
+       *
+       * <code>optional string projectName = 36;</code>
+       * @return The bytes for projectName.
+       */
+      public com.google.protobuf.ByteString
+          getProjectNameBytes() {
+        java.lang.Object ref = projectName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          projectName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别) 10 脉诊检查(脉诊检查类别)
+       * </pre>
+       *
+       * <code>optional string projectName = 36;</code>
+       * @param value The projectName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setProjectName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        projectName_ = value;
+        bitField1_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别) 10 脉诊检查(脉诊检查类别)
+       * </pre>
+       *
+       * <code>optional string projectName = 36;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearProjectName() {
+        projectName_ = getDefaultInstance().getProjectName();
+        bitField1_ = (bitField1_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别) 10 脉诊检查(脉诊检查类别)
+       * </pre>
+       *
+       * <code>optional string projectName = 36;</code>
+       * @param value The bytes for projectName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setProjectNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        projectName_ = value;
+        bitField1_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -22879,6 +23497,44 @@ public final class Check {
      */
     com.google.protobuf.ByteString
         getInspectProjectNameBytes();
+
+    /**
+     * <pre>
+     *检查类别 1.红外检查 2.舌面检查 3.脉诊检查
+     * </pre>
+     *
+     * <code>optional int64 checkType = 15;</code>
+     * @return Whether the checkType field is set.
+     */
+    boolean hasCheckType();
+    /**
+     * <pre>
+     *检查类别 1.红外检查 2.舌面检查 3.脉诊检查
+     * </pre>
+     *
+     * <code>optional int64 checkType = 15;</code>
+     * @return The checkType.
+     */
+    long getCheckType();
+
+    /**
+     * <pre>
+     *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别) 10 脉诊检查(脉诊检查类别)
+     * </pre>
+     *
+     * <code>optional int64 project = 16;</code>
+     * @return Whether the project field is set.
+     */
+    boolean hasProject();
+    /**
+     * <pre>
+     *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别) 10 脉诊检查(脉诊检查类别)
+     * </pre>
+     *
+     * <code>optional int64 project = 16;</code>
+     * @return The project.
+     */
+    long getProject();
   }
   /**
    * <pre>
@@ -23604,6 +24260,60 @@ public final class Check {
       }
     }
 
+    public static final int CHECKTYPE_FIELD_NUMBER = 15;
+    private long checkType_ = 0L;
+    /**
+     * <pre>
+     *检查类别 1.红外检查 2.舌面检查 3.脉诊检查
+     * </pre>
+     *
+     * <code>optional int64 checkType = 15;</code>
+     * @return Whether the checkType field is set.
+     */
+    @java.lang.Override
+    public boolean hasCheckType() {
+      return ((bitField0_ & 0x00001000) != 0);
+    }
+    /**
+     * <pre>
+     *检查类别 1.红外检查 2.舌面检查 3.脉诊检查
+     * </pre>
+     *
+     * <code>optional int64 checkType = 15;</code>
+     * @return The checkType.
+     */
+    @java.lang.Override
+    public long getCheckType() {
+      return checkType_;
+    }
+
+    public static final int PROJECT_FIELD_NUMBER = 16;
+    private long project_ = 0L;
+    /**
+     * <pre>
+     *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别) 10 脉诊检查(脉诊检查类别)
+     * </pre>
+     *
+     * <code>optional int64 project = 16;</code>
+     * @return Whether the project field is set.
+     */
+    @java.lang.Override
+    public boolean hasProject() {
+      return ((bitField0_ & 0x00002000) != 0);
+    }
+    /**
+     * <pre>
+     *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别) 10 脉诊检查(脉诊检查类别)
+     * </pre>
+     *
+     * <code>optional int64 project = 16;</code>
+     * @return The project.
+     */
+    @java.lang.Override
+    public long getProject() {
+      return project_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -23660,6 +24370,12 @@ public final class Check {
       if (((bitField0_ & 0x00000800) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 14, inspectProjectName_);
       }
+      if (((bitField0_ & 0x00001000) != 0)) {
+        output.writeInt64(15, checkType_);
+      }
+      if (((bitField0_ & 0x00002000) != 0)) {
+        output.writeInt64(16, project_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -23714,6 +24430,14 @@ public final class Check {
       }
       if (((bitField0_ & 0x00000800) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(14, inspectProjectName_);
+      }
+      if (((bitField0_ & 0x00001000) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(15, checkType_);
+      }
+      if (((bitField0_ & 0x00002000) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(16, project_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -23794,6 +24518,16 @@ public final class Check {
         if (!getInspectProjectName()
             .equals(other.getInspectProjectName())) return false;
       }
+      if (hasCheckType() != other.hasCheckType()) return false;
+      if (hasCheckType()) {
+        if (getCheckType()
+            != other.getCheckType()) return false;
+      }
+      if (hasProject() != other.hasProject()) return false;
+      if (hasProject()) {
+        if (getProject()
+            != other.getProject()) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -23860,6 +24594,16 @@ public final class Check {
       if (hasInspectProjectName()) {
         hash = (37 * hash) + INSPECTPROJECTNAME_FIELD_NUMBER;
         hash = (53 * hash) + getInspectProjectName().hashCode();
+      }
+      if (hasCheckType()) {
+        hash = (37 * hash) + CHECKTYPE_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+            getCheckType());
+      }
+      if (hasProject()) {
+        hash = (37 * hash) + PROJECT_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+            getProject());
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -24010,6 +24754,8 @@ public final class Check {
         checkStatus_ = 0L;
         inspectProjectCode_ = "";
         inspectProjectName_ = "";
+        checkType_ = 0L;
+        project_ = 0L;
         return this;
       }
 
@@ -24097,6 +24843,14 @@ public final class Check {
         if (((from_bitField0_ & 0x00002000) != 0)) {
           result.inspectProjectName_ = inspectProjectName_;
           to_bitField0_ |= 0x00000800;
+        }
+        if (((from_bitField0_ & 0x00004000) != 0)) {
+          result.checkType_ = checkType_;
+          to_bitField0_ |= 0x00001000;
+        }
+        if (((from_bitField0_ & 0x00008000) != 0)) {
+          result.project_ = project_;
+          to_bitField0_ |= 0x00002000;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -24207,6 +24961,12 @@ public final class Check {
           bitField0_ |= 0x00002000;
           onChanged();
         }
+        if (other.hasCheckType()) {
+          setCheckType(other.getCheckType());
+        }
+        if (other.hasProject()) {
+          setProject(other.getProject());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -24303,6 +25063,16 @@ public final class Check {
                 bitField0_ |= 0x00002000;
                 break;
               } // case 114
+              case 120: {
+                checkType_ = input.readInt64();
+                bitField0_ |= 0x00004000;
+                break;
+              } // case 120
+              case 128: {
+                project_ = input.readInt64();
+                bitField0_ |= 0x00008000;
+                break;
+              } // case 128
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -25548,6 +26318,118 @@ public final class Check {
         checkByteStringIsUtf8(value);
         inspectProjectName_ = value;
         bitField0_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+
+      private long checkType_ ;
+      /**
+       * <pre>
+       *检查类别 1.红外检查 2.舌面检查 3.脉诊检查
+       * </pre>
+       *
+       * <code>optional int64 checkType = 15;</code>
+       * @return Whether the checkType field is set.
+       */
+      @java.lang.Override
+      public boolean hasCheckType() {
+        return ((bitField0_ & 0x00004000) != 0);
+      }
+      /**
+       * <pre>
+       *检查类别 1.红外检查 2.舌面检查 3.脉诊检查
+       * </pre>
+       *
+       * <code>optional int64 checkType = 15;</code>
+       * @return The checkType.
+       */
+      @java.lang.Override
+      public long getCheckType() {
+        return checkType_;
+      }
+      /**
+       * <pre>
+       *检查类别 1.红外检查 2.舌面检查 3.脉诊检查
+       * </pre>
+       *
+       * <code>optional int64 checkType = 15;</code>
+       * @param value The checkType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckType(long value) {
+
+        checkType_ = value;
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查类别 1.红外检查 2.舌面检查 3.脉诊检查
+       * </pre>
+       *
+       * <code>optional int64 checkType = 15;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCheckType() {
+        bitField0_ = (bitField0_ & ~0x00004000);
+        checkType_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long project_ ;
+      /**
+       * <pre>
+       *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别) 10 脉诊检查(脉诊检查类别)
+       * </pre>
+       *
+       * <code>optional int64 project = 16;</code>
+       * @return Whether the project field is set.
+       */
+      @java.lang.Override
+      public boolean hasProject() {
+        return ((bitField0_ & 0x00008000) != 0);
+      }
+      /**
+       * <pre>
+       *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别) 10 脉诊检查(脉诊检查类别)
+       * </pre>
+       *
+       * <code>optional int64 project = 16;</code>
+       * @return The project.
+       */
+      @java.lang.Override
+      public long getProject() {
+        return project_;
+      }
+      /**
+       * <pre>
+       *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别) 10 脉诊检查(脉诊检查类别)
+       * </pre>
+       *
+       * <code>optional int64 project = 16;</code>
+       * @param value The project to set.
+       * @return This builder for chaining.
+       */
+      public Builder setProject(long value) {
+
+        project_ = value;
+        bitField0_ |= 0x00008000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别) 10 脉诊检查(脉诊检查类别)
+       * </pre>
+       *
+       * <code>optional int64 project = 16;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearProject() {
+        bitField0_ = (bitField0_ & ~0x00008000);
+        project_ = 0L;
         onChanged();
         return this;
       }
@@ -27716,6 +28598,36 @@ public final class Check {
      */
     com.google.protobuf.ByteString
         getAliasNameBytes();
+
+    /**
+     * <pre>
+     *设备实际识别的服务code  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别) 10 脉诊检查(脉诊检查类别)
+     * </pre>
+     *
+     * <code>int64 project = 7;</code>
+     * @return The project.
+     */
+    long getProject();
+
+    /**
+     * <pre>
+     *设备实际识别的服务名称
+     * </pre>
+     *
+     * <code>string projectName = 8;</code>
+     * @return The projectName.
+     */
+    java.lang.String getProjectName();
+    /**
+     * <pre>
+     *设备实际识别的服务名称
+     * </pre>
+     *
+     * <code>string projectName = 8;</code>
+     * @return The bytes for projectName.
+     */
+    com.google.protobuf.ByteString
+        getProjectNameBytes();
   }
   /**
    * Protobuf type {@code device.CheckAliasVo}
@@ -27735,6 +28647,7 @@ public final class Check {
       inspectProjectName_ = "";
       aliasCode_ = "";
       aliasName_ = "";
+      projectName_ = "";
     }
 
     @java.lang.Override
@@ -28007,6 +28920,68 @@ public final class Check {
       }
     }
 
+    public static final int PROJECT_FIELD_NUMBER = 7;
+    private long project_ = 0L;
+    /**
+     * <pre>
+     *设备实际识别的服务code  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别) 10 脉诊检查(脉诊检查类别)
+     * </pre>
+     *
+     * <code>int64 project = 7;</code>
+     * @return The project.
+     */
+    @java.lang.Override
+    public long getProject() {
+      return project_;
+    }
+
+    public static final int PROJECTNAME_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object projectName_ = "";
+    /**
+     * <pre>
+     *设备实际识别的服务名称
+     * </pre>
+     *
+     * <code>string projectName = 8;</code>
+     * @return The projectName.
+     */
+    @java.lang.Override
+    public java.lang.String getProjectName() {
+      java.lang.Object ref = projectName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        projectName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *设备实际识别的服务名称
+     * </pre>
+     *
+     * <code>string projectName = 8;</code>
+     * @return The bytes for projectName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getProjectNameBytes() {
+      java.lang.Object ref = projectName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        projectName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -28039,6 +29014,12 @@ public final class Check {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(aliasName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 6, aliasName_);
       }
+      if (project_ != 0L) {
+        output.writeInt64(7, project_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(projectName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, projectName_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -28067,6 +29048,13 @@ public final class Check {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(aliasName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, aliasName_);
       }
+      if (project_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(7, project_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(projectName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, projectName_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -28094,6 +29082,10 @@ public final class Check {
           .equals(other.getAliasCode())) return false;
       if (!getAliasName()
           .equals(other.getAliasName())) return false;
+      if (getProject()
+          != other.getProject()) return false;
+      if (!getProjectName()
+          .equals(other.getProjectName())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -28117,6 +29109,11 @@ public final class Check {
       hash = (53 * hash) + getAliasCode().hashCode();
       hash = (37 * hash) + ALIASNAME_FIELD_NUMBER;
       hash = (53 * hash) + getAliasName().hashCode();
+      hash = (37 * hash) + PROJECT_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getProject());
+      hash = (37 * hash) + PROJECTNAME_FIELD_NUMBER;
+      hash = (53 * hash) + getProjectName().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -28254,6 +29251,8 @@ public final class Check {
         inspectProjectName_ = "";
         aliasCode_ = "";
         aliasName_ = "";
+        project_ = 0L;
+        projectName_ = "";
         return this;
       }
 
@@ -28304,6 +29303,12 @@ public final class Check {
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
           result.aliasName_ = aliasName_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.project_ = project_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.projectName_ = projectName_;
         }
       }
 
@@ -28379,6 +29384,14 @@ public final class Check {
           bitField0_ |= 0x00000020;
           onChanged();
         }
+        if (other.getProject() != 0L) {
+          setProject(other.getProject());
+        }
+        if (!other.getProjectName().isEmpty()) {
+          projectName_ = other.projectName_;
+          bitField0_ |= 0x00000080;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -28435,6 +29448,16 @@ public final class Check {
                 bitField0_ |= 0x00000020;
                 break;
               } // case 50
+              case 56: {
+                project_ = input.readInt64();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 56
+              case 66: {
+                projectName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 66
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -28952,6 +29975,142 @@ public final class Check {
         checkByteStringIsUtf8(value);
         aliasName_ = value;
         bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+
+      private long project_ ;
+      /**
+       * <pre>
+       *设备实际识别的服务code  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别) 10 脉诊检查(脉诊检查类别)
+       * </pre>
+       *
+       * <code>int64 project = 7;</code>
+       * @return The project.
+       */
+      @java.lang.Override
+      public long getProject() {
+        return project_;
+      }
+      /**
+       * <pre>
+       *设备实际识别的服务code  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别) 10 脉诊检查(脉诊检查类别)
+       * </pre>
+       *
+       * <code>int64 project = 7;</code>
+       * @param value The project to set.
+       * @return This builder for chaining.
+       */
+      public Builder setProject(long value) {
+
+        project_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *设备实际识别的服务code  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别) 10 脉诊检查(脉诊检查类别)
+       * </pre>
+       *
+       * <code>int64 project = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearProject() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        project_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object projectName_ = "";
+      /**
+       * <pre>
+       *设备实际识别的服务名称
+       * </pre>
+       *
+       * <code>string projectName = 8;</code>
+       * @return The projectName.
+       */
+      public java.lang.String getProjectName() {
+        java.lang.Object ref = projectName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          projectName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *设备实际识别的服务名称
+       * </pre>
+       *
+       * <code>string projectName = 8;</code>
+       * @return The bytes for projectName.
+       */
+      public com.google.protobuf.ByteString
+          getProjectNameBytes() {
+        java.lang.Object ref = projectName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          projectName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *设备实际识别的服务名称
+       * </pre>
+       *
+       * <code>string projectName = 8;</code>
+       * @param value The projectName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setProjectName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        projectName_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *设备实际识别的服务名称
+       * </pre>
+       *
+       * <code>string projectName = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearProjectName() {
+        projectName_ = getDefaultInstance().getProjectName();
+        bitField0_ = (bitField0_ & ~0x00000080);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *设备实际识别的服务名称
+       * </pre>
+       *
+       * <code>string projectName = 8;</code>
+       * @param value The bytes for projectName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setProjectNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        projectName_ = value;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -32437,161 +33596,167 @@ public final class Check {
       "\210\001\001\022\017\n\007current\030\t \001(\005\022\014\n\004size\030\n \001(\005B\t\n\007_s" +
       "earchB\n\n\010_checkIdB\014\n\n_patientIdB\016\n\014_chec" +
       "kStatusB\r\n\013_clinicCodeB\022\n\020_inspectTypeCo" +
-      "deB\014\n\n_startTimeB\n\n\010_endTime\"\255\002\n\032DeviceC" +
+      "deB\014\n\n_startTimeB\n\n\010_endTime\"\323\002\n\032DeviceC" +
       "heckQueryDtoRequest\022\n\n\002sn\030\001 \001(\t\022\025\n\010usern" +
       "ame\030\002 \001(\tH\000\210\001\001\022\022\n\005phone\030\003 \001(\tH\001\210\001\001\022\034\n\017in" +
       "spectTypeCode\030\004 \001(\tH\002\210\001\001\022\030\n\013checkStatus\030" +
       "\005 \001(\003H\003\210\001\001\022\026\n\tstartTime\030\006 \001(\tH\004\210\001\001\022\024\n\007en" +
       "dTime\030\007 \001(\tH\005\210\001\001\022\017\n\007current\030\010 \001(\005\022\014\n\004siz" +
-      "e\030\t \001(\005B\013\n\t_usernameB\010\n\006_phoneB\022\n\020_inspe" +
-      "ctTypeCodeB\016\n\014_checkStatusB\014\n\n_startTime" +
-      "B\n\n\010_endTime\"q\n\033CheckInfoListVoPageRespo" +
-      "nse\022\017\n\007current\030\001 \001(\003\022\014\n\004size\030\002 \001(\003\022\r\n\005to" +
-      "tal\030\003 \001(\003\022$\n\005items\030\004 \003(\0132\025.device.CheckR" +
-      "ecordVo\"\304\002\n\023InfraredDataRequest\022\022\n\005msgId" +
-      "\030\001 \001(\tH\000\210\001\001\022\024\n\014temperatures\030\002 \003(\005\022\036\n\026tem" +
-      "peratureCoefficient\030\003 \001(\005\022\022\n\nimageWidth\030" +
-      "\004 \001(\005\022\023\n\013imageHeight\030\005 \001(\005\022\024\n\014positionTy" +
-      "pe\030\006 \001(\t\022\034\n\017acquisitionTime\030\007 \001(\tH\001\210\001\001\0222" +
-      "\n\renvironParams\030\010 \003(\0132\033.device.EnvironPa" +
-      "ramRequest\022\n\n\002sn\030\t \001(\t\022\017\n\007checkId\030\n \001(\t\022" +
-      "\027\n\017temperaturesRaw\030\013 \001(\tB\010\n\006_msgIdB\022\n\020_a" +
-      "cquisitionTime\"o\n\023EnvironParamRequest\022\014\n" +
-      "\004type\030\001 \001(\005\022\020\n\010typeText\030\002 \001(\t\022\021\n\tparamNa" +
-      "me\030\003 \001(\t\022\022\n\nparamValue\030\004 \001(\t\022\021\n\tasDefaul" +
-      "t\030\005 \001(\010\"\301\007\n\022InfraredVoResponse\022\017\n\002id\030\001 \001" +
-      "(\003H\000\210\001\001\022\022\n\005msgId\030\002 \001(\tH\001\210\001\001\022\034\n\017temperatu" +
-      "resUrl\030\003 \001(\tH\002\210\001\001\022\031\n\014grayscaleUrl\030\004 \001(\tH" +
-      "\003\210\001\001\022\025\n\010imageUrl\030\005 \001(\tH\004\210\001\001\022\027\n\nimageWidt" +
-      "h\030\006 \001(\003H\005\210\001\001\022\030\n\013imageHeight\030\007 \001(\003H\006\210\001\001\022\031" +
-      "\n\014positionType\030\010 \001(\tH\007\210\001\001\022\031\n\014positionNam" +
-      "e\030\t \001(\tH\010\210\001\001\022\027\n\ncreateTime\030\n \001(\tH\t\210\001\001\022#\n" +
-      "\026temperatureCoefficient\030\013 \001(\003H\n\210\001\001\022\025\n\010un" +
-      "iqueId\030\014 \001(\tH\013\210\001\001\022\034\n\017acquisitionTime\030\r \001" +
-      "(\tH\014\210\001\001\0222\n\renvironParams\030\016 \003(\0132\033.device." +
-      "EnvironParamRequest\0221\n\rcheckRecordVo\030\017 \001" +
-      "(\0132\025.device.CheckRecordVoH\r\210\001\001\022\023\n\006temMax" +
-      "\030\020 \001(\001H\016\210\001\001\022\023\n\006temMin\030\021 \001(\001H\017\210\001\001\022\024\n\007gray" +
-      "Max\030\022 \001(\005H\020\210\001\001\022\024\n\007grayMin\030\023 \001(\005H\021\210\001\001\022\023\n\006" +
-      "temAvg\030\024 \001(\001H\022\210\001\001\022\026\n\ttemPosDev\030\025 \001(\001H\023\210\001" +
-      "\001\022\026\n\ttemNegDev\030\026 \001(\001H\024\210\001\001\022\025\n\010temRange\030\027 " +
-      "\001(\001H\025\210\001\001B\005\n\003_idB\010\n\006_msgIdB\022\n\020_temperatur" +
-      "esUrlB\017\n\r_grayscaleUrlB\013\n\t_imageUrlB\r\n\013_" +
-      "imageWidthB\016\n\014_imageHeightB\017\n\r_positionT" +
-      "ypeB\017\n\r_positionNameB\r\n\013_createTimeB\031\n\027_" +
-      "temperatureCoefficientB\013\n\t_uniqueIdB\022\n\020_" +
-      "acquisitionTimeB\020\n\016_checkRecordVoB\t\n\007_te" +
-      "mMaxB\t\n\007_temMinB\n\n\010_grayMaxB\n\n\010_grayMinB" +
-      "\t\n\007_temAvgB\014\n\n_temPosDevB\014\n\n_temNegDevB\013" +
-      "\n\t_temRange\"\321\013\n\rCheckRecordVo\022\017\n\002id\030\001 \001(" +
-      "\003H\000\210\001\001\022\027\n\nclinicCode\030\002 \001(\tH\001\210\001\001\022\026\n\tpatie" +
-      "ntId\030\003 \001(\tH\002\210\001\001\022\024\n\007checkId\030\004 \001(\tH\003\210\001\001\022\024\n" +
-      "\007visitNo\030\005 \001(\tH\004\210\001\001\022\025\n\010username\030\006 \001(\tH\005\210" +
-      "\001\001\022\022\n\005phone\030\007 \001(\tH\006\210\001\001\022\023\n\006gender\030\010 \001(\003H\007" +
-      "\210\001\001\022\020\n\003age\030\t \001(\003H\010\210\001\001\022\034\n\017inspectTypeCode" +
-      "\030\n \001(\tH\t\210\001\001\022\037\n\022inspectProjectCode\030\013 \001(\tH" +
-      "\n\210\001\001\022\037\n\022inspectProjectName\030\014 \001(\tH\013\210\001\001\022\030\n" +
-      "\013checkStatus\030\r \001(\003H\014\210\001\001\022\034\n\017applicationTi" +
-      "me\030\016 \001(\tH\r\210\001\001\022\026\n\tcheckTime\030\017 \001(\tH\016\210\001\001\022\026\n" +
-      "\taliasCode\030\020 \001(\tH\017\210\001\001\022\026\n\taliasName\030\021 \001(\t" +
-      "H\020\210\001\001\022\031\n\014errorMessage\030\022 \001(\tH\021\210\001\001\022\027\n\nclin" +
-      "icName\030\023 \001(\tH\022\210\001\001\022\034\n\017inspectTypeName\030\024 \001" +
-      "(\tH\023\210\001\001\022\035\n\020outpatientNumber\030! \001(\tH\024\210\001\001\022\034" +
-      "\n\017inpatientNumber\030\025 \001(\tH\025\210\001\001\022\035\n\020hospital" +
-      "AreaName\030\026 \001(\tH\026\210\001\001\022\026\n\tbedNumber\030\027 \001(\tH\027" +
-      "\210\001\001\022)\n\034inspectMedicalDepartmentName\030\030 \001(" +
-      "\tH\030\210\001\001\022%\n\030inspectMedicalDoctorName\030\031 \001(\t" +
-      "H\031\210\001\001\022\"\n\025medicalDepartmentName\030\032 \001(\tH\032\210\001" +
-      "\001\022\036\n\021medicalDoctorName\030\033 \001(\tH\033\210\001\001\022\026\n\tobj" +
-      "ective\030\034 \001(\tH\034\210\001\001\022\033\n\016tmcDiseaseName\030\035 \001(" +
-      "\tH\035\210\001\001\022 \n\023westernMedicineName\030\036 \001(\tH\036\210\001\001" +
-      "\022\034\n\017diseaseAbstract\030\037 \001(\tH\037\210\001\001\022\023\n\006remark" +
-      "\030  \001(\tH \210\001\001B\005\n\003_idB\r\n\013_clinicCodeB\014\n\n_pa" +
-      "tientIdB\n\n\010_checkIdB\n\n\010_visitNoB\013\n\t_user" +
-      "nameB\010\n\006_phoneB\t\n\007_genderB\006\n\004_ageB\022\n\020_in" +
-      "spectTypeCodeB\025\n\023_inspectProjectCodeB\025\n\023" +
-      "_inspectProjectNameB\016\n\014_checkStatusB\022\n\020_" +
-      "applicationTimeB\014\n\n_checkTimeB\014\n\n_aliasC" +
-      "odeB\014\n\n_aliasNameB\017\n\r_errorMessageB\r\n\013_c" +
-      "linicNameB\022\n\020_inspectTypeNameB\023\n\021_outpat" +
-      "ientNumberB\022\n\020_inpatientNumberB\023\n\021_hospi" +
-      "talAreaNameB\014\n\n_bedNumberB\037\n\035_inspectMed" +
-      "icalDepartmentNameB\033\n\031_inspectMedicalDoc" +
-      "torNameB\030\n\026_medicalDepartmentNameB\024\n\022_me" +
-      "dicalDoctorNameB\014\n\n_objectiveB\021\n\017_tmcDis" +
-      "easeNameB\026\n\024_westernMedicineNameB\022\n\020_dis" +
-      "easeAbstractB\t\n\007_remark\"Y\n!CreateCheckRe" +
-      "cordInsertDtoRequest\022\n\n\002sn\030\001 \001(\t\022(\n\013chec" +
-      "kRecord\030\002 \001(\0132\023.device.CheckRecord\"\212\004\n\013C" +
-      "heckRecord\022\017\n\002id\030\001 \001(\003H\000\210\001\001\022\022\n\nclinicCod" +
-      "e\030\002 \001(\t\022\021\n\tpatientId\030\003 \001(\t\022\024\n\007checkId\030\004 " +
-      "\001(\tH\001\210\001\001\022\024\n\007visitNo\030\005 \001(\tH\002\210\001\001\022\025\n\010userna" +
-      "me\030\006 \001(\tH\003\210\001\001\022\022\n\005phone\030\007 \001(\tH\004\210\001\001\022\023\n\006gen" +
-      "der\030\010 \001(\003H\005\210\001\001\022\020\n\003age\030\t \001(\003H\006\210\001\001\022\034\n\017insp" +
-      "ectTypeCode\030\n \001(\tH\007\210\001\001\022\034\n\017inspectTypeNam" +
-      "e\030\013 \001(\tH\010\210\001\001\022\030\n\013checkStatus\030\014 \001(\003H\t\210\001\001\022\037" +
-      "\n\022inspectProjectCode\030\r \001(\tH\n\210\001\001\022\037\n\022inspe" +
-      "ctProjectName\030\016 \001(\tH\013\210\001\001B\005\n\003_idB\n\n\010_chec" +
-      "kIdB\n\n\010_visitNoB\013\n\t_usernameB\010\n\006_phoneB\t" +
-      "\n\007_genderB\006\n\004_ageB\022\n\020_inspectTypeCodeB\022\n" +
-      "\020_inspectTypeNameB\016\n\014_checkStatusB\025\n\023_in" +
-      "spectProjectCodeB\025\n\023_inspectProjectName\"" +
-      "#\n\023CreateCheckResponse\022\014\n\004flag\030\001 \001(\010\"\035\n\017" +
-      "DeviceSnRequest\022\n\n\002sn\030\001 \001(\t\"B\n\024CheckAlia" +
-      "sVoResponse\022*\n\014checkAliasVo\030\001 \003(\0132\024.devi" +
-      "ce.CheckAliasVo\"\214\001\n\014CheckAliasVo\022\n\n\002id\030\001" +
-      " \001(\005\022\022\n\nclinicCode\030\002 \001(\t\022\032\n\022inspectProje" +
-      "ctCode\030\003 \001(\t\022\032\n\022inspectProjectName\030\004 \001(\t" +
-      "\022\021\n\taliasCode\030\005 \001(\t\022\021\n\taliasName\030\006 \001(\t\"<" +
-      "\n\024CheckIdStatusRequest\022\017\n\007checkId\030\001 \001(\t\022" +
-      "\023\n\013checkStatus\030\002 \001(\003\"\354\001\n\020CheckLastReques" +
-      "t\022\026\n\tpatientId\030\001 \001(\tH\000\210\001\001\022\027\n\nclinicCode\030" +
-      "\002 \001(\tH\001\210\001\001\022\024\n\007visitNo\030\003 \001(\tH\002\210\001\001\022\034\n\017insp" +
-      "ectTypeCode\030\004 \001(\tH\003\210\001\001\022\037\n\022inspectProject" +
-      "Code\030\005 \001(\tH\004\210\001\001B\014\n\n_patientIdB\r\n\013_clinic" +
-      "CodeB\n\n\010_visitNoB\022\n\020_inspectTypeCodeB\025\n\023" +
-      "_inspectProjectCode\"%\n\025CheckIdStatusResp" +
-      "onse\022\014\n\004flag\030\001 \001(\010\"!\n\016CheckIdRequest\022\017\n\007" +
-      "checkId\030\001 \001(\t*\227\001\n\014Check_Status\022\013\n\007WAITIN" +
-      "G\020\000\022\010\n\004DONE\020\n\022\r\n\tCANCELLED\020\024\022\025\n\021REPORT_G" +
-      "ENERATING\020\036\022\032\n\026REPORT_GENERATE_FAILED\020(\022" +
-      "\030\n\024REPORT_WAITING_EDITE\0202\022\024\n\020REPORT_PUBL" +
-      "ISHED\020<2\257\n\n\014CheckService\022u\n\016UploadInfrar" +
-      "ed\022\033.device.InfraredDataRequest\032\032.device" +
-      ".InfraredVoResponse\"*\202\323\344\223\002$\"\037/infrared-c" +
-      "heck/infrared/upload:\001*\022\214\001\n\024QueryClinicC" +
-      "heckList\022\".device.ClinicCheckQueryDtoReq" +
-      "uest\032#.device.CheckInfoListVoPageRespons" +
-      "e\"+\202\323\344\223\002%\" /infrared-check/clinicCheck/l" +
-      "ist:\001*\022\214\001\n\024QueryDeviceCheckList\022\".device" +
-      ".DeviceCheckQueryDtoRequest\032#.device.Che" +
-      "ckInfoListVoPageResponse\"+\202\323\344\223\002%\" /infra" +
-      "red-check/deviceCheck/list:\001*\022\200\001\n\027Create" +
-      "ClinicCheckRecord\022\023.device.CheckRecord\032\033" +
-      ".device.CreateCheckResponse\"3\202\323\344\223\002-\"(/in" +
-      "frared-check/clinicCheck/createRecord:\001*" +
-      "\022\220\001\n\027CreateDeviceCheckRecord\022).device.Cr" +
-      "eateCheckRecordInsertDtoRequest\032\025.device" +
-      ".CheckRecordVo\"3\202\323\344\223\002-\"(/infrared-check/" +
-      "deviceCheck/createRecord:\001*\022\177\n\023GetDevice" +
-      "CheckAlias\022\027.device.DeviceSnRequest\032\034.de" +
-      "vice.CheckAliasVoResponse\"1\202\323\344\223\002+\022)/infr" +
-      "ared-check/deviceCheck/getCheckAlias\022q\n\r" +
-      "GetRecordById\022\026.device.CheckIdRequest\032\025." +
-      "device.CheckRecordVo\"1\202\323\344\223\002+\022)/infrared-" +
-      "check/clinicCheck/getRecordById\022\206\001\n\025Upda" +
-      "teStatusByCheckId\022\034.device.CheckIdStatus" +
-      "Request\032\035.device.CheckIdStatusResponse\"0" +
-      "\202\323\344\223\002*\"%/infrared-check/updateStatusByCh" +
-      "eckId:\001*\022q\n\014GetLastCheck\022\030.device.CheckL" +
-      "astRequest\032\025.device.CheckRecordVo\"0\202\323\344\223\002" +
-      "*\022(/infrared-check/clinicCheck/getLastCh" +
-      "eck\022\203\001\n\025GetLastCheckAllStatus\022\030.device.C" +
-      "heckLastRequest\032\025.device.CheckRecordVo\"9" +
-      "\202\323\344\223\0023\0221/infrared-check/clinicCheck/getL" +
-      "astCheckAllStatusB9\n\006deviceB\005CheckZ(gitl" +
-      "ab.yzygs.com/physician/idl/go/deviceb\006pr" +
-      "oto3"
+      "e\030\t \001(\005\022\026\n\tcheckType\030\n \001(\003H\006\210\001\001B\013\n\t_user" +
+      "nameB\010\n\006_phoneB\022\n\020_inspectTypeCodeB\016\n\014_c" +
+      "heckStatusB\014\n\n_startTimeB\n\n\010_endTimeB\014\n\n" +
+      "_checkType\"q\n\033CheckInfoListVoPageRespons" +
+      "e\022\017\n\007current\030\001 \001(\003\022\014\n\004size\030\002 \001(\003\022\r\n\005tota" +
+      "l\030\003 \001(\003\022$\n\005items\030\004 \003(\0132\025.device.CheckRec" +
+      "ordVo\"\304\002\n\023InfraredDataRequest\022\022\n\005msgId\030\001" +
+      " \001(\tH\000\210\001\001\022\024\n\014temperatures\030\002 \003(\005\022\036\n\026tempe" +
+      "ratureCoefficient\030\003 \001(\005\022\022\n\nimageWidth\030\004 " +
+      "\001(\005\022\023\n\013imageHeight\030\005 \001(\005\022\024\n\014positionType" +
+      "\030\006 \001(\t\022\034\n\017acquisitionTime\030\007 \001(\tH\001\210\001\001\0222\n\r" +
+      "environParams\030\010 \003(\0132\033.device.EnvironPara" +
+      "mRequest\022\n\n\002sn\030\t \001(\t\022\017\n\007checkId\030\n \001(\t\022\027\n" +
+      "\017temperaturesRaw\030\013 \001(\tB\010\n\006_msgIdB\022\n\020_acq" +
+      "uisitionTime\"o\n\023EnvironParamRequest\022\014\n\004t" +
+      "ype\030\001 \001(\005\022\020\n\010typeText\030\002 \001(\t\022\021\n\tparamName" +
+      "\030\003 \001(\t\022\022\n\nparamValue\030\004 \001(\t\022\021\n\tasDefault\030" +
+      "\005 \001(\010\"\301\007\n\022InfraredVoResponse\022\017\n\002id\030\001 \001(\003" +
+      "H\000\210\001\001\022\022\n\005msgId\030\002 \001(\tH\001\210\001\001\022\034\n\017temperature" +
+      "sUrl\030\003 \001(\tH\002\210\001\001\022\031\n\014grayscaleUrl\030\004 \001(\tH\003\210" +
+      "\001\001\022\025\n\010imageUrl\030\005 \001(\tH\004\210\001\001\022\027\n\nimageWidth\030" +
+      "\006 \001(\003H\005\210\001\001\022\030\n\013imageHeight\030\007 \001(\003H\006\210\001\001\022\031\n\014" +
+      "positionType\030\010 \001(\tH\007\210\001\001\022\031\n\014positionName\030" +
+      "\t \001(\tH\010\210\001\001\022\027\n\ncreateTime\030\n \001(\tH\t\210\001\001\022#\n\026t" +
+      "emperatureCoefficient\030\013 \001(\003H\n\210\001\001\022\025\n\010uniq" +
+      "ueId\030\014 \001(\tH\013\210\001\001\022\034\n\017acquisitionTime\030\r \001(\t" +
+      "H\014\210\001\001\0222\n\renvironParams\030\016 \003(\0132\033.device.En" +
+      "vironParamRequest\0221\n\rcheckRecordVo\030\017 \001(\013" +
+      "2\025.device.CheckRecordVoH\r\210\001\001\022\023\n\006temMax\030\020" +
+      " \001(\001H\016\210\001\001\022\023\n\006temMin\030\021 \001(\001H\017\210\001\001\022\024\n\007grayMa" +
+      "x\030\022 \001(\005H\020\210\001\001\022\024\n\007grayMin\030\023 \001(\005H\021\210\001\001\022\023\n\006te" +
+      "mAvg\030\024 \001(\001H\022\210\001\001\022\026\n\ttemPosDev\030\025 \001(\001H\023\210\001\001\022" +
+      "\026\n\ttemNegDev\030\026 \001(\001H\024\210\001\001\022\025\n\010temRange\030\027 \001(" +
+      "\001H\025\210\001\001B\005\n\003_idB\010\n\006_msgIdB\022\n\020_temperatures" +
+      "UrlB\017\n\r_grayscaleUrlB\013\n\t_imageUrlB\r\n\013_im" +
+      "ageWidthB\016\n\014_imageHeightB\017\n\r_positionTyp" +
+      "eB\017\n\r_positionNameB\r\n\013_createTimeB\031\n\027_te" +
+      "mperatureCoefficientB\013\n\t_uniqueIdB\022\n\020_ac" +
+      "quisitionTimeB\020\n\016_checkRecordVoB\t\n\007_temM" +
+      "axB\t\n\007_temMinB\n\n\010_grayMaxB\n\n\010_grayMinB\t\n" +
+      "\007_temAvgB\014\n\n_temPosDevB\014\n\n_temNegDevB\013\n\t" +
+      "_temRange\"\303\014\n\rCheckRecordVo\022\017\n\002id\030\001 \001(\003H" +
+      "\000\210\001\001\022\027\n\nclinicCode\030\002 \001(\tH\001\210\001\001\022\026\n\tpatient" +
+      "Id\030\003 \001(\tH\002\210\001\001\022\024\n\007checkId\030\004 \001(\tH\003\210\001\001\022\024\n\007v" +
+      "isitNo\030\005 \001(\tH\004\210\001\001\022\025\n\010username\030\006 \001(\tH\005\210\001\001" +
+      "\022\022\n\005phone\030\007 \001(\tH\006\210\001\001\022\023\n\006gender\030\010 \001(\003H\007\210\001" +
+      "\001\022\020\n\003age\030\t \001(\003H\010\210\001\001\022\034\n\017inspectTypeCode\030\n" +
+      " \001(\tH\t\210\001\001\022\037\n\022inspectProjectCode\030\013 \001(\tH\n\210" +
+      "\001\001\022\037\n\022inspectProjectName\030\014 \001(\tH\013\210\001\001\022\030\n\013c" +
+      "heckStatus\030\r \001(\003H\014\210\001\001\022\034\n\017applicationTime" +
+      "\030\016 \001(\tH\r\210\001\001\022\026\n\tcheckTime\030\017 \001(\tH\016\210\001\001\022\026\n\ta" +
+      "liasCode\030\020 \001(\tH\017\210\001\001\022\026\n\taliasName\030\021 \001(\tH\020" +
+      "\210\001\001\022\031\n\014errorMessage\030\022 \001(\tH\021\210\001\001\022\027\n\nclinic" +
+      "Name\030\023 \001(\tH\022\210\001\001\022\034\n\017inspectTypeName\030\024 \001(\t" +
+      "H\023\210\001\001\022\035\n\020outpatientNumber\030! \001(\tH\024\210\001\001\022\034\n\017" +
+      "inpatientNumber\030\025 \001(\tH\025\210\001\001\022\035\n\020hospitalAr" +
+      "eaName\030\026 \001(\tH\026\210\001\001\022\026\n\tbedNumber\030\027 \001(\tH\027\210\001" +
+      "\001\022)\n\034inspectMedicalDepartmentName\030\030 \001(\tH" +
+      "\030\210\001\001\022%\n\030inspectMedicalDoctorName\030\031 \001(\tH\031" +
+      "\210\001\001\022\"\n\025medicalDepartmentName\030\032 \001(\tH\032\210\001\001\022" +
+      "\036\n\021medicalDoctorName\030\033 \001(\tH\033\210\001\001\022\026\n\tobjec" +
+      "tive\030\034 \001(\tH\034\210\001\001\022\033\n\016tmcDiseaseName\030\035 \001(\tH" +
+      "\035\210\001\001\022 \n\023westernMedicineName\030\036 \001(\tH\036\210\001\001\022\034" +
+      "\n\017diseaseAbstract\030\037 \001(\tH\037\210\001\001\022\023\n\006remark\030 " +
+      " \001(\tH \210\001\001\022\026\n\tcheckType\030\" \001(\003H!\210\001\001\022\024\n\007pro" +
+      "ject\030# \001(\003H\"\210\001\001\022\030\n\013projectName\030$ \001(\tH#\210\001" +
+      "\001B\005\n\003_idB\r\n\013_clinicCodeB\014\n\n_patientIdB\n\n" +
+      "\010_checkIdB\n\n\010_visitNoB\013\n\t_usernameB\010\n\006_p" +
+      "honeB\t\n\007_genderB\006\n\004_ageB\022\n\020_inspectTypeC" +
+      "odeB\025\n\023_inspectProjectCodeB\025\n\023_inspectPr" +
+      "ojectNameB\016\n\014_checkStatusB\022\n\020_applicatio" +
+      "nTimeB\014\n\n_checkTimeB\014\n\n_aliasCodeB\014\n\n_al" +
+      "iasNameB\017\n\r_errorMessageB\r\n\013_clinicNameB" +
+      "\022\n\020_inspectTypeNameB\023\n\021_outpatientNumber" +
+      "B\022\n\020_inpatientNumberB\023\n\021_hospitalAreaNam" +
+      "eB\014\n\n_bedNumberB\037\n\035_inspectMedicalDepart" +
+      "mentNameB\033\n\031_inspectMedicalDoctorNameB\030\n" +
+      "\026_medicalDepartmentNameB\024\n\022_medicalDocto" +
+      "rNameB\014\n\n_objectiveB\021\n\017_tmcDiseaseNameB\026" +
+      "\n\024_westernMedicineNameB\022\n\020_diseaseAbstra" +
+      "ctB\t\n\007_remarkB\014\n\n_checkTypeB\n\n\010_projectB" +
+      "\016\n\014_projectName\"Y\n!CreateCheckRecordInse" +
+      "rtDtoRequest\022\n\n\002sn\030\001 \001(\t\022(\n\013checkRecord\030" +
+      "\002 \001(\0132\023.device.CheckRecord\"\322\004\n\013CheckReco" +
+      "rd\022\017\n\002id\030\001 \001(\003H\000\210\001\001\022\022\n\nclinicCode\030\002 \001(\t\022" +
+      "\021\n\tpatientId\030\003 \001(\t\022\024\n\007checkId\030\004 \001(\tH\001\210\001\001" +
+      "\022\024\n\007visitNo\030\005 \001(\tH\002\210\001\001\022\025\n\010username\030\006 \001(\t" +
+      "H\003\210\001\001\022\022\n\005phone\030\007 \001(\tH\004\210\001\001\022\023\n\006gender\030\010 \001(" +
+      "\003H\005\210\001\001\022\020\n\003age\030\t \001(\003H\006\210\001\001\022\034\n\017inspectTypeC" +
+      "ode\030\n \001(\tH\007\210\001\001\022\034\n\017inspectTypeName\030\013 \001(\tH" +
+      "\010\210\001\001\022\030\n\013checkStatus\030\014 \001(\003H\t\210\001\001\022\037\n\022inspec" +
+      "tProjectCode\030\r \001(\tH\n\210\001\001\022\037\n\022inspectProjec" +
+      "tName\030\016 \001(\tH\013\210\001\001\022\026\n\tcheckType\030\017 \001(\003H\014\210\001\001" +
+      "\022\024\n\007project\030\020 \001(\003H\r\210\001\001B\005\n\003_idB\n\n\010_checkI" +
+      "dB\n\n\010_visitNoB\013\n\t_usernameB\010\n\006_phoneB\t\n\007" +
+      "_genderB\006\n\004_ageB\022\n\020_inspectTypeCodeB\022\n\020_" +
+      "inspectTypeNameB\016\n\014_checkStatusB\025\n\023_insp" +
+      "ectProjectCodeB\025\n\023_inspectProjectNameB\014\n" +
+      "\n_checkTypeB\n\n\010_project\"#\n\023CreateCheckRe" +
+      "sponse\022\014\n\004flag\030\001 \001(\010\"\035\n\017DeviceSnRequest\022" +
+      "\n\n\002sn\030\001 \001(\t\"B\n\024CheckAliasVoResponse\022*\n\014c" +
+      "heckAliasVo\030\001 \003(\0132\024.device.CheckAliasVo\"" +
+      "\262\001\n\014CheckAliasVo\022\n\n\002id\030\001 \001(\005\022\022\n\nclinicCo" +
+      "de\030\002 \001(\t\022\032\n\022inspectProjectCode\030\003 \001(\t\022\032\n\022" +
+      "inspectProjectName\030\004 \001(\t\022\021\n\taliasCode\030\005 " +
+      "\001(\t\022\021\n\taliasName\030\006 \001(\t\022\017\n\007project\030\007 \001(\003\022" +
+      "\023\n\013projectName\030\010 \001(\t\"<\n\024CheckIdStatusReq" +
+      "uest\022\017\n\007checkId\030\001 \001(\t\022\023\n\013checkStatus\030\002 \001" +
+      "(\003\"\354\001\n\020CheckLastRequest\022\026\n\tpatientId\030\001 \001" +
+      "(\tH\000\210\001\001\022\027\n\nclinicCode\030\002 \001(\tH\001\210\001\001\022\024\n\007visi" +
+      "tNo\030\003 \001(\tH\002\210\001\001\022\034\n\017inspectTypeCode\030\004 \001(\tH" +
+      "\003\210\001\001\022\037\n\022inspectProjectCode\030\005 \001(\tH\004\210\001\001B\014\n" +
+      "\n_patientIdB\r\n\013_clinicCodeB\n\n\010_visitNoB\022" +
+      "\n\020_inspectTypeCodeB\025\n\023_inspectProjectCod" +
+      "e\"%\n\025CheckIdStatusResponse\022\014\n\004flag\030\001 \001(\010" +
+      "\"!\n\016CheckIdRequest\022\017\n\007checkId\030\001 \001(\t*\227\001\n\014" +
+      "Check_Status\022\013\n\007WAITING\020\000\022\010\n\004DONE\020\n\022\r\n\tC" +
+      "ANCELLED\020\024\022\025\n\021REPORT_GENERATING\020\036\022\032\n\026REP" +
+      "ORT_GENERATE_FAILED\020(\022\030\n\024REPORT_WAITING_" +
+      "EDITE\0202\022\024\n\020REPORT_PUBLISHED\020<2\257\n\n\014CheckS" +
+      "ervice\022u\n\016UploadInfrared\022\033.device.Infrar" +
+      "edDataRequest\032\032.device.InfraredVoRespons" +
+      "e\"*\202\323\344\223\002$\"\037/infrared-check/infrared/uplo" +
+      "ad:\001*\022\214\001\n\024QueryClinicCheckList\022\".device." +
+      "ClinicCheckQueryDtoRequest\032#.device.Chec" +
+      "kInfoListVoPageResponse\"+\202\323\344\223\002%\" /infrar" +
+      "ed-check/clinicCheck/list:\001*\022\214\001\n\024QueryDe" +
+      "viceCheckList\022\".device.DeviceCheckQueryD" +
+      "toRequest\032#.device.CheckInfoListVoPageRe" +
+      "sponse\"+\202\323\344\223\002%\" /infrared-check/deviceCh" +
+      "eck/list:\001*\022\200\001\n\027CreateClinicCheckRecord\022" +
+      "\023.device.CheckRecord\032\033.device.CreateChec" +
+      "kResponse\"3\202\323\344\223\002-\"(/infrared-check/clini" +
+      "cCheck/createRecord:\001*\022\220\001\n\027CreateDeviceC" +
+      "heckRecord\022).device.CreateCheckRecordIns" +
+      "ertDtoRequest\032\025.device.CheckRecordVo\"3\202\323" +
+      "\344\223\002-\"(/infrared-check/deviceCheck/create" +
+      "Record:\001*\022\177\n\023GetDeviceCheckAlias\022\027.devic" +
+      "e.DeviceSnRequest\032\034.device.CheckAliasVoR" +
+      "esponse\"1\202\323\344\223\002+\022)/infrared-check/deviceC" +
+      "heck/getCheckAlias\022q\n\rGetRecordById\022\026.de" +
+      "vice.CheckIdRequest\032\025.device.CheckRecord" +
+      "Vo\"1\202\323\344\223\002+\022)/infrared-check/clinicCheck/" +
+      "getRecordById\022\206\001\n\025UpdateStatusByCheckId\022" +
+      "\034.device.CheckIdStatusRequest\032\035.device.C" +
+      "heckIdStatusResponse\"0\202\323\344\223\002*\"%/infrared-" +
+      "check/updateStatusByCheckId:\001*\022q\n\014GetLas" +
+      "tCheck\022\030.device.CheckLastRequest\032\025.devic" +
+      "e.CheckRecordVo\"0\202\323\344\223\002*\022(/infrared-check" +
+      "/clinicCheck/getLastCheck\022\203\001\n\025GetLastChe" +
+      "ckAllStatus\022\030.device.CheckLastRequest\032\025." +
+      "device.CheckRecordVo\"9\202\323\344\223\0023\0221/infrared-" +
+      "check/clinicCheck/getLastCheckAllStatusB" +
+      "9\n\006deviceB\005CheckZ(gitlab.yzygs.com/physi" +
+      "cian/idl/go/deviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -32609,7 +33774,7 @@ public final class Check {
     internal_static_device_DeviceCheckQueryDtoRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_DeviceCheckQueryDtoRequest_descriptor,
-        new java.lang.String[] { "Sn", "Username", "Phone", "InspectTypeCode", "CheckStatus", "StartTime", "EndTime", "Current", "Size", "Username", "Phone", "InspectTypeCode", "CheckStatus", "StartTime", "EndTime", });
+        new java.lang.String[] { "Sn", "Username", "Phone", "InspectTypeCode", "CheckStatus", "StartTime", "EndTime", "Current", "Size", "CheckType", "Username", "Phone", "InspectTypeCode", "CheckStatus", "StartTime", "EndTime", "CheckType", });
     internal_static_device_CheckInfoListVoPageResponse_descriptor =
       getDescriptor().getMessageTypes().get(2);
     internal_static_device_CheckInfoListVoPageResponse_fieldAccessorTable = new
@@ -32639,7 +33804,7 @@ public final class Check {
     internal_static_device_CheckRecordVo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_CheckRecordVo_descriptor,
-        new java.lang.String[] { "Id", "ClinicCode", "PatientId", "CheckId", "VisitNo", "Username", "Phone", "Gender", "Age", "InspectTypeCode", "InspectProjectCode", "InspectProjectName", "CheckStatus", "ApplicationTime", "CheckTime", "AliasCode", "AliasName", "ErrorMessage", "ClinicName", "InspectTypeName", "OutpatientNumber", "InpatientNumber", "HospitalAreaName", "BedNumber", "InspectMedicalDepartmentName", "InspectMedicalDoctorName", "MedicalDepartmentName", "MedicalDoctorName", "Objective", "TmcDiseaseName", "WesternMedicineName", "DiseaseAbstract", "Remark", "Id", "ClinicCode", "PatientId", "CheckId", "VisitNo", "Username", "Phone", "Gender", "Age", "InspectTypeCode", "InspectProjectCode", "InspectProjectName", "CheckStatus", "ApplicationTime", "CheckTime", "AliasCode", "AliasName", "ErrorMessage", "ClinicName", "InspectTypeName", "OutpatientNumber", "InpatientNumber", "HospitalAreaName", "BedNumber", "InspectMedicalDepartmentName", "InspectMedicalDoctorName", "MedicalDepartmentName", "MedicalDoctorName", "Objective", "TmcDiseaseName", "WesternMedicineName", "DiseaseAbstract", "Remark", });
+        new java.lang.String[] { "Id", "ClinicCode", "PatientId", "CheckId", "VisitNo", "Username", "Phone", "Gender", "Age", "InspectTypeCode", "InspectProjectCode", "InspectProjectName", "CheckStatus", "ApplicationTime", "CheckTime", "AliasCode", "AliasName", "ErrorMessage", "ClinicName", "InspectTypeName", "OutpatientNumber", "InpatientNumber", "HospitalAreaName", "BedNumber", "InspectMedicalDepartmentName", "InspectMedicalDoctorName", "MedicalDepartmentName", "MedicalDoctorName", "Objective", "TmcDiseaseName", "WesternMedicineName", "DiseaseAbstract", "Remark", "CheckType", "Project", "ProjectName", "Id", "ClinicCode", "PatientId", "CheckId", "VisitNo", "Username", "Phone", "Gender", "Age", "InspectTypeCode", "InspectProjectCode", "InspectProjectName", "CheckStatus", "ApplicationTime", "CheckTime", "AliasCode", "AliasName", "ErrorMessage", "ClinicName", "InspectTypeName", "OutpatientNumber", "InpatientNumber", "HospitalAreaName", "BedNumber", "InspectMedicalDepartmentName", "InspectMedicalDoctorName", "MedicalDepartmentName", "MedicalDoctorName", "Objective", "TmcDiseaseName", "WesternMedicineName", "DiseaseAbstract", "Remark", "CheckType", "Project", "ProjectName", });
     internal_static_device_CreateCheckRecordInsertDtoRequest_descriptor =
       getDescriptor().getMessageTypes().get(7);
     internal_static_device_CreateCheckRecordInsertDtoRequest_fieldAccessorTable = new
@@ -32651,7 +33816,7 @@ public final class Check {
     internal_static_device_CheckRecord_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_CheckRecord_descriptor,
-        new java.lang.String[] { "Id", "ClinicCode", "PatientId", "CheckId", "VisitNo", "Username", "Phone", "Gender", "Age", "InspectTypeCode", "InspectTypeName", "CheckStatus", "InspectProjectCode", "InspectProjectName", "Id", "CheckId", "VisitNo", "Username", "Phone", "Gender", "Age", "InspectTypeCode", "InspectTypeName", "CheckStatus", "InspectProjectCode", "InspectProjectName", });
+        new java.lang.String[] { "Id", "ClinicCode", "PatientId", "CheckId", "VisitNo", "Username", "Phone", "Gender", "Age", "InspectTypeCode", "InspectTypeName", "CheckStatus", "InspectProjectCode", "InspectProjectName", "CheckType", "Project", "Id", "CheckId", "VisitNo", "Username", "Phone", "Gender", "Age", "InspectTypeCode", "InspectTypeName", "CheckStatus", "InspectProjectCode", "InspectProjectName", "CheckType", "Project", });
     internal_static_device_CreateCheckResponse_descriptor =
       getDescriptor().getMessageTypes().get(9);
     internal_static_device_CreateCheckResponse_fieldAccessorTable = new
@@ -32675,7 +33840,7 @@ public final class Check {
     internal_static_device_CheckAliasVo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_CheckAliasVo_descriptor,
-        new java.lang.String[] { "Id", "ClinicCode", "InspectProjectCode", "InspectProjectName", "AliasCode", "AliasName", });
+        new java.lang.String[] { "Id", "ClinicCode", "InspectProjectCode", "InspectProjectName", "AliasCode", "AliasName", "Project", "ProjectName", });
     internal_static_device_CheckIdStatusRequest_descriptor =
       getDescriptor().getMessageTypes().get(13);
     internal_static_device_CheckIdStatusRequest_fieldAccessorTable = new
