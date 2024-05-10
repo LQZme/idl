@@ -40,7 +40,8 @@
             "name": "id",
             "in": "path",
             "required": true,
-            "type": "string"
+            "type": "integer",
+            "format": "int32"
           },
           {
             "name": "body",
@@ -209,7 +210,7 @@
         }
       }
     },
-    "thalloListResponse": {
+    "thalloListItem": {
       "type": "object",
       "properties": {
         "code": {
@@ -220,6 +221,18 @@
         "name": {
           "type": "string",
           "title": "名称"
+        }
+      }
+    },
+    "thalloListResponse": {
+      "type": "object",
+      "properties": {
+        "list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloListItem"
+          }
         }
       }
     },
@@ -245,17 +258,13 @@
           "format": "int32",
           "title": "状态 1启用 -1停用"
         },
-        "creator": {
+        "userName": {
           "type": "string",
-          "title": "创建人"
+          "title": "操作人"
         },
-        "create_time": {
+        "optTime": {
           "type": "string",
-          "title": "创建时间"
-        },
-        "update_time": {
-          "type": "string",
-          "title": "更新时间"
+          "title": "操作时间"
         }
       }
     },

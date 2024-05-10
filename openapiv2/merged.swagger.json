@@ -5780,10 +5780,11 @@
 				"operationId": "ExternalTreatmentPlanTypeService_ChangeStatus",
 				"parameters": [
 					{
+						"format": "int32",
 						"in": "path",
 						"name": "id",
 						"required": true,
-						"type": "string"
+						"type": "integer"
 					},
 					{
 						"in": "body",
@@ -34589,6 +34590,20 @@
 			},
 			"type": "object"
 		},
+		"thalloListItem": {
+			"properties": {
+				"code": {
+					"format": "int32",
+					"title": "编码",
+					"type": "integer"
+				},
+				"name": {
+					"title": "名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"thalloListPlanAllocationResponse": {
 			"properties": {
 				"items": {
@@ -34627,14 +34642,12 @@
 		},
 		"thalloListResponse": {
 			"properties": {
-				"code": {
-					"format": "int32",
-					"title": "编码",
-					"type": "integer"
-				},
-				"name": {
-					"title": "名称",
-					"type": "string"
+				"list": {
+					"items": {
+						"$ref": "#/definitions/thalloListItem",
+						"type": "object"
+					},
+					"type": "array"
 				}
 			},
 			"type": "object"
@@ -34811,14 +34824,6 @@
 					"title": "编码",
 					"type": "integer"
 				},
-				"create_time": {
-					"title": "创建时间",
-					"type": "string"
-				},
-				"creator": {
-					"title": "创建人",
-					"type": "string"
-				},
 				"id": {
 					"format": "int32",
 					"title": "数据id",
@@ -34828,13 +34833,17 @@
 					"title": "名称",
 					"type": "string"
 				},
+				"optTime": {
+					"title": "操作时间",
+					"type": "string"
+				},
 				"status": {
 					"format": "int32",
 					"title": "状态 1启用 -1停用",
 					"type": "integer"
 				},
-				"update_time": {
-					"title": "更新时间",
+				"userName": {
+					"title": "操作人",
 					"type": "string"
 				}
 			},
