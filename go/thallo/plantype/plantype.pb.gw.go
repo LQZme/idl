@@ -33,17 +33,17 @@ var _ = utilities.NewDoubleArray
 var _ = metadata.Join
 
 var (
-	filter_ExternalTreatmentPlanTypeService_Page_0 = &utilities.DoubleArray{Encoding: map[string]int{}, Base: []int(nil), Check: []int(nil)}
+	filter_PlanTypeService_Page_0 = &utilities.DoubleArray{Encoding: map[string]int{}, Base: []int(nil), Check: []int(nil)}
 )
 
-func request_ExternalTreatmentPlanTypeService_Page_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalTreatmentPlanTypeServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func request_PlanTypeService_Page_0(ctx context.Context, marshaler runtime.Marshaler, client PlanTypeServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq PageRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
-	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_ExternalTreatmentPlanTypeService_Page_0); err != nil {
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_PlanTypeService_Page_0); err != nil {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
@@ -52,14 +52,14 @@ func request_ExternalTreatmentPlanTypeService_Page_0(ctx context.Context, marsha
 
 }
 
-func local_request_ExternalTreatmentPlanTypeService_Page_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalTreatmentPlanTypeServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func local_request_PlanTypeService_Page_0(ctx context.Context, marshaler runtime.Marshaler, server PlanTypeServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq PageRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
-	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_ExternalTreatmentPlanTypeService_Page_0); err != nil {
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_PlanTypeService_Page_0); err != nil {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
@@ -68,7 +68,25 @@ func local_request_ExternalTreatmentPlanTypeService_Page_0(ctx context.Context, 
 
 }
 
-func request_ExternalTreatmentPlanTypeService_EnableList_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalTreatmentPlanTypeServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func request_PlanTypeService_GetTypeList_0(ctx context.Context, marshaler runtime.Marshaler, client PlanTypeServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq emptypb.Empty
+	var metadata runtime.ServerMetadata
+
+	msg, err := client.GetTypeList(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
+	return msg, metadata, err
+
+}
+
+func local_request_PlanTypeService_GetTypeList_0(ctx context.Context, marshaler runtime.Marshaler, server PlanTypeServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq emptypb.Empty
+	var metadata runtime.ServerMetadata
+
+	msg, err := server.GetTypeList(ctx, &protoReq)
+	return msg, metadata, err
+
+}
+
+func request_PlanTypeService_EnableList_0(ctx context.Context, marshaler runtime.Marshaler, client PlanTypeServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq emptypb.Empty
 	var metadata runtime.ServerMetadata
 
@@ -77,7 +95,7 @@ func request_ExternalTreatmentPlanTypeService_EnableList_0(ctx context.Context, 
 
 }
 
-func local_request_ExternalTreatmentPlanTypeService_EnableList_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalTreatmentPlanTypeServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func local_request_PlanTypeService_EnableList_0(ctx context.Context, marshaler runtime.Marshaler, server PlanTypeServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq emptypb.Empty
 	var metadata runtime.ServerMetadata
 
@@ -86,7 +104,7 @@ func local_request_ExternalTreatmentPlanTypeService_EnableList_0(ctx context.Con
 
 }
 
-func request_ExternalTreatmentPlanTypeService_Create_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalTreatmentPlanTypeServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func request_PlanTypeService_Create_0(ctx context.Context, marshaler runtime.Marshaler, client PlanTypeServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq CreateExternalTreatmentPlanType
 	var metadata runtime.ServerMetadata
 
@@ -103,7 +121,7 @@ func request_ExternalTreatmentPlanTypeService_Create_0(ctx context.Context, mars
 
 }
 
-func local_request_ExternalTreatmentPlanTypeService_Create_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalTreatmentPlanTypeServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func local_request_PlanTypeService_Create_0(ctx context.Context, marshaler runtime.Marshaler, server PlanTypeServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq CreateExternalTreatmentPlanType
 	var metadata runtime.ServerMetadata
 
@@ -120,7 +138,7 @@ func local_request_ExternalTreatmentPlanTypeService_Create_0(ctx context.Context
 
 }
 
-func request_ExternalTreatmentPlanTypeService_ChangeStatus_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalTreatmentPlanTypeServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func request_PlanTypeService_ChangeStatus_0(ctx context.Context, marshaler runtime.Marshaler, client PlanTypeServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq ChangeExternalTreatmentPlanTypeStatusRequest
 	var metadata runtime.ServerMetadata
 
@@ -154,7 +172,7 @@ func request_ExternalTreatmentPlanTypeService_ChangeStatus_0(ctx context.Context
 
 }
 
-func local_request_ExternalTreatmentPlanTypeService_ChangeStatus_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalTreatmentPlanTypeServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func local_request_PlanTypeService_ChangeStatus_0(ctx context.Context, marshaler runtime.Marshaler, server PlanTypeServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq ChangeExternalTreatmentPlanTypeStatusRequest
 	var metadata runtime.ServerMetadata
 
@@ -188,13 +206,13 @@ func local_request_ExternalTreatmentPlanTypeService_ChangeStatus_0(ctx context.C
 
 }
 
-// RegisterExternalTreatmentPlanTypeServiceHandlerServer registers the http handlers for service ExternalTreatmentPlanTypeService to "mux".
-// UnaryRPC     :call ExternalTreatmentPlanTypeServiceServer directly.
+// RegisterPlanTypeServiceHandlerServer registers the http handlers for service PlanTypeService to "mux".
+// UnaryRPC     :call PlanTypeServiceServer directly.
 // StreamingRPC :currently unsupported pending https://github.com/grpc/grpc-go/issues/906.
-// Note that using this registration option will cause many gRPC library features to stop working. Consider using RegisterExternalTreatmentPlanTypeServiceHandlerFromEndpoint instead.
-func RegisterExternalTreatmentPlanTypeServiceHandlerServer(ctx context.Context, mux *runtime.ServeMux, server ExternalTreatmentPlanTypeServiceServer) error {
+// Note that using this registration option will cause many gRPC library features to stop working. Consider using RegisterPlanTypeServiceHandlerFromEndpoint instead.
+func RegisterPlanTypeServiceHandlerServer(ctx context.Context, mux *runtime.ServeMux, server PlanTypeServiceServer) error {
 
-	mux.Handle("GET", pattern_ExternalTreatmentPlanTypeService_Page_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_PlanTypeService_Page_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -202,12 +220,12 @@ func RegisterExternalTreatmentPlanTypeServiceHandlerServer(ctx context.Context, 
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/thallo.ExternalTreatmentPlanTypeService/Page", runtime.WithHTTPPathPattern("/v1/external_treatment_plan_type/page"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/thallo.PlanTypeService/Page", runtime.WithHTTPPathPattern("/v1/external_treatment_plan_type/page"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := local_request_ExternalTreatmentPlanTypeService_Page_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		resp, md, err := local_request_PlanTypeService_Page_0(annotatedContext, inboundMarshaler, server, req, pathParams)
 		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
@@ -215,11 +233,11 @@ func RegisterExternalTreatmentPlanTypeServiceHandlerServer(ctx context.Context, 
 			return
 		}
 
-		forward_ExternalTreatmentPlanTypeService_Page_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_PlanTypeService_Page_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
-	mux.Handle("GET", pattern_ExternalTreatmentPlanTypeService_EnableList_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_PlanTypeService_GetTypeList_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -227,12 +245,12 @@ func RegisterExternalTreatmentPlanTypeServiceHandlerServer(ctx context.Context, 
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/thallo.ExternalTreatmentPlanTypeService/EnableList", runtime.WithHTTPPathPattern("/v1/external_treatment_plan_type/enable/list"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/thallo.PlanTypeService/GetTypeList", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/fetch/type"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := local_request_ExternalTreatmentPlanTypeService_EnableList_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		resp, md, err := local_request_PlanTypeService_GetTypeList_0(annotatedContext, inboundMarshaler, server, req, pathParams)
 		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
@@ -240,11 +258,11 @@ func RegisterExternalTreatmentPlanTypeServiceHandlerServer(ctx context.Context, 
 			return
 		}
 
-		forward_ExternalTreatmentPlanTypeService_EnableList_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_PlanTypeService_GetTypeList_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
-	mux.Handle("POST", pattern_ExternalTreatmentPlanTypeService_Create_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_PlanTypeService_EnableList_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -252,12 +270,12 @@ func RegisterExternalTreatmentPlanTypeServiceHandlerServer(ctx context.Context, 
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/thallo.ExternalTreatmentPlanTypeService/Create", runtime.WithHTTPPathPattern("/v1/external_treatment_plan_type"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/thallo.PlanTypeService/EnableList", runtime.WithHTTPPathPattern("/v1/external_treatment_plan_type/enable/list"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := local_request_ExternalTreatmentPlanTypeService_Create_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		resp, md, err := local_request_PlanTypeService_EnableList_0(annotatedContext, inboundMarshaler, server, req, pathParams)
 		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
@@ -265,11 +283,11 @@ func RegisterExternalTreatmentPlanTypeServiceHandlerServer(ctx context.Context, 
 			return
 		}
 
-		forward_ExternalTreatmentPlanTypeService_Create_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_PlanTypeService_EnableList_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
-	mux.Handle("PUT", pattern_ExternalTreatmentPlanTypeService_ChangeStatus_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("POST", pattern_PlanTypeService_Create_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -277,12 +295,12 @@ func RegisterExternalTreatmentPlanTypeServiceHandlerServer(ctx context.Context, 
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/thallo.ExternalTreatmentPlanTypeService/ChangeStatus", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/{id}"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/thallo.PlanTypeService/Create", runtime.WithHTTPPathPattern("/v1/external_treatment_plan_type"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := local_request_ExternalTreatmentPlanTypeService_ChangeStatus_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		resp, md, err := local_request_PlanTypeService_Create_0(annotatedContext, inboundMarshaler, server, req, pathParams)
 		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
@@ -290,16 +308,41 @@ func RegisterExternalTreatmentPlanTypeServiceHandlerServer(ctx context.Context, 
 			return
 		}
 
-		forward_ExternalTreatmentPlanTypeService_ChangeStatus_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_PlanTypeService_Create_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+
+	})
+
+	mux.Handle("PUT", pattern_PlanTypeService_ChangeStatus_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+		ctx, cancel := context.WithCancel(req.Context())
+		defer cancel()
+		var stream runtime.ServerTransportStream
+		ctx = grpc.NewContextWithServerTransportStream(ctx, &stream)
+		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
+		var err error
+		var annotatedContext context.Context
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/thallo.PlanTypeService/ChangeStatus", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/{id}"))
+		if err != nil {
+			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
+			return
+		}
+		resp, md, err := local_request_PlanTypeService_ChangeStatus_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
+		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
+		if err != nil {
+			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
+			return
+		}
+
+		forward_PlanTypeService_ChangeStatus_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
 	return nil
 }
 
-// RegisterExternalTreatmentPlanTypeServiceHandlerFromEndpoint is same as RegisterExternalTreatmentPlanTypeServiceHandler but
+// RegisterPlanTypeServiceHandlerFromEndpoint is same as RegisterPlanTypeServiceHandler but
 // automatically dials to "endpoint" and closes the connection when "ctx" gets done.
-func RegisterExternalTreatmentPlanTypeServiceHandlerFromEndpoint(ctx context.Context, mux *runtime.ServeMux, endpoint string, opts []grpc.DialOption) (err error) {
+func RegisterPlanTypeServiceHandlerFromEndpoint(ctx context.Context, mux *runtime.ServeMux, endpoint string, opts []grpc.DialOption) (err error) {
 	conn, err := grpc.DialContext(ctx, endpoint, opts...)
 	if err != nil {
 		return err
@@ -319,107 +362,129 @@ func RegisterExternalTreatmentPlanTypeServiceHandlerFromEndpoint(ctx context.Con
 		}()
 	}()
 
-	return RegisterExternalTreatmentPlanTypeServiceHandler(ctx, mux, conn)
+	return RegisterPlanTypeServiceHandler(ctx, mux, conn)
 }
 
-// RegisterExternalTreatmentPlanTypeServiceHandler registers the http handlers for service ExternalTreatmentPlanTypeService to "mux".
+// RegisterPlanTypeServiceHandler registers the http handlers for service PlanTypeService to "mux".
 // The handlers forward requests to the grpc endpoint over "conn".
-func RegisterExternalTreatmentPlanTypeServiceHandler(ctx context.Context, mux *runtime.ServeMux, conn *grpc.ClientConn) error {
-	return RegisterExternalTreatmentPlanTypeServiceHandlerClient(ctx, mux, NewExternalTreatmentPlanTypeServiceClient(conn))
+func RegisterPlanTypeServiceHandler(ctx context.Context, mux *runtime.ServeMux, conn *grpc.ClientConn) error {
+	return RegisterPlanTypeServiceHandlerClient(ctx, mux, NewPlanTypeServiceClient(conn))
 }
 
-// RegisterExternalTreatmentPlanTypeServiceHandlerClient registers the http handlers for service ExternalTreatmentPlanTypeService
-// to "mux". The handlers forward requests to the grpc endpoint over the given implementation of "ExternalTreatmentPlanTypeServiceClient".
-// Note: the gRPC framework executes interceptors within the gRPC handler. If the passed in "ExternalTreatmentPlanTypeServiceClient"
+// RegisterPlanTypeServiceHandlerClient registers the http handlers for service PlanTypeService
+// to "mux". The handlers forward requests to the grpc endpoint over the given implementation of "PlanTypeServiceClient".
+// Note: the gRPC framework executes interceptors within the gRPC handler. If the passed in "PlanTypeServiceClient"
 // doesn't go through the normal gRPC flow (creating a gRPC client etc.) then it will be up to the passed in
-// "ExternalTreatmentPlanTypeServiceClient" to call the correct interceptors.
-func RegisterExternalTreatmentPlanTypeServiceHandlerClient(ctx context.Context, mux *runtime.ServeMux, client ExternalTreatmentPlanTypeServiceClient) error {
+// "PlanTypeServiceClient" to call the correct interceptors.
+func RegisterPlanTypeServiceHandlerClient(ctx context.Context, mux *runtime.ServeMux, client PlanTypeServiceClient) error {
 
-	mux.Handle("GET", pattern_ExternalTreatmentPlanTypeService_Page_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_PlanTypeService_Page_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/thallo.ExternalTreatmentPlanTypeService/Page", runtime.WithHTTPPathPattern("/v1/external_treatment_plan_type/page"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/thallo.PlanTypeService/Page", runtime.WithHTTPPathPattern("/v1/external_treatment_plan_type/page"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := request_ExternalTreatmentPlanTypeService_Page_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		resp, md, err := request_PlanTypeService_Page_0(annotatedContext, inboundMarshaler, client, req, pathParams)
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
 			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
 			return
 		}
 
-		forward_ExternalTreatmentPlanTypeService_Page_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_PlanTypeService_Page_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
-	mux.Handle("GET", pattern_ExternalTreatmentPlanTypeService_EnableList_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_PlanTypeService_GetTypeList_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/thallo.ExternalTreatmentPlanTypeService/EnableList", runtime.WithHTTPPathPattern("/v1/external_treatment_plan_type/enable/list"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/thallo.PlanTypeService/GetTypeList", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/fetch/type"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := request_ExternalTreatmentPlanTypeService_EnableList_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		resp, md, err := request_PlanTypeService_GetTypeList_0(annotatedContext, inboundMarshaler, client, req, pathParams)
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
 			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
 			return
 		}
 
-		forward_ExternalTreatmentPlanTypeService_EnableList_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_PlanTypeService_GetTypeList_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
-	mux.Handle("POST", pattern_ExternalTreatmentPlanTypeService_Create_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_PlanTypeService_EnableList_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/thallo.ExternalTreatmentPlanTypeService/Create", runtime.WithHTTPPathPattern("/v1/external_treatment_plan_type"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/thallo.PlanTypeService/EnableList", runtime.WithHTTPPathPattern("/v1/external_treatment_plan_type/enable/list"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := request_ExternalTreatmentPlanTypeService_Create_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		resp, md, err := request_PlanTypeService_EnableList_0(annotatedContext, inboundMarshaler, client, req, pathParams)
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
 			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
 			return
 		}
 
-		forward_ExternalTreatmentPlanTypeService_Create_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_PlanTypeService_EnableList_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
-	mux.Handle("PUT", pattern_ExternalTreatmentPlanTypeService_ChangeStatus_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("POST", pattern_PlanTypeService_Create_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/thallo.ExternalTreatmentPlanTypeService/ChangeStatus", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/{id}"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/thallo.PlanTypeService/Create", runtime.WithHTTPPathPattern("/v1/external_treatment_plan_type"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := request_ExternalTreatmentPlanTypeService_ChangeStatus_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		resp, md, err := request_PlanTypeService_Create_0(annotatedContext, inboundMarshaler, client, req, pathParams)
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
 			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
 			return
 		}
 
-		forward_ExternalTreatmentPlanTypeService_ChangeStatus_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_PlanTypeService_Create_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+
+	})
+
+	mux.Handle("PUT", pattern_PlanTypeService_ChangeStatus_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+		ctx, cancel := context.WithCancel(req.Context())
+		defer cancel()
+		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
+		var err error
+		var annotatedContext context.Context
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/thallo.PlanTypeService/ChangeStatus", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/{id}"))
+		if err != nil {
+			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
+			return
+		}
+		resp, md, err := request_PlanTypeService_ChangeStatus_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
+		if err != nil {
+			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
+			return
+		}
+
+		forward_PlanTypeService_ChangeStatus_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
@@ -427,21 +492,25 @@ func RegisterExternalTreatmentPlanTypeServiceHandlerClient(ctx context.Context, 
 }
 
 var (
-	pattern_ExternalTreatmentPlanTypeService_Page_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "external_treatment_plan_type", "page"}, ""))
+	pattern_PlanTypeService_Page_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "external_treatment_plan_type", "page"}, ""))
 
-	pattern_ExternalTreatmentPlanTypeService_EnableList_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"v1", "external_treatment_plan_type", "enable", "list"}, ""))
+	pattern_PlanTypeService_GetTypeList_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"v1", "external_treatment_plan", "fetch", "type"}, ""))
 
-	pattern_ExternalTreatmentPlanTypeService_Create_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "external_treatment_plan_type"}, ""))
+	pattern_PlanTypeService_EnableList_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"v1", "external_treatment_plan_type", "enable", "list"}, ""))
 
-	pattern_ExternalTreatmentPlanTypeService_ChangeStatus_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "external_treatment_plan", "id"}, ""))
+	pattern_PlanTypeService_Create_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "external_treatment_plan_type"}, ""))
+
+	pattern_PlanTypeService_ChangeStatus_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "external_treatment_plan", "id"}, ""))
 )
 
 var (
-	forward_ExternalTreatmentPlanTypeService_Page_0 = runtime.ForwardResponseMessage
+	forward_PlanTypeService_Page_0 = runtime.ForwardResponseMessage
 
-	forward_ExternalTreatmentPlanTypeService_EnableList_0 = runtime.ForwardResponseMessage
+	forward_PlanTypeService_GetTypeList_0 = runtime.ForwardResponseMessage
 
-	forward_ExternalTreatmentPlanTypeService_Create_0 = runtime.ForwardResponseMessage
+	forward_PlanTypeService_EnableList_0 = runtime.ForwardResponseMessage
 
-	forward_ExternalTreatmentPlanTypeService_ChangeStatus_0 = runtime.ForwardResponseMessage
+	forward_PlanTypeService_Create_0 = runtime.ForwardResponseMessage
+
+	forward_PlanTypeService_ChangeStatus_0 = runtime.ForwardResponseMessage
 )

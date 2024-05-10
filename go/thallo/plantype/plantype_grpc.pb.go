@@ -19,12 +19,14 @@ import (
 // Requires gRPC-Go v1.32.0 or later.
 const _ = grpc.SupportPackageIsVersion7
 
-// ExternalTreatmentPlanTypeServiceClient is the client API for ExternalTreatmentPlanTypeService service.
+// PlanTypeServiceClient is the client API for PlanTypeService service.
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
-type ExternalTreatmentPlanTypeServiceClient interface {
+type PlanTypeServiceClient interface {
 	// 分页查询
 	Page(ctx context.Context, in *PageRequest, opts ...grpc.CallOption) (*PageResponse, error)
+	// 获取全部外治方案类型
+	GetTypeList(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*ExternalTreatmentPlanTypeResp, error)
 	// 获取启用列表
 	EnableList(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*ListResponse, error)
 	// 创建
@@ -33,189 +35,224 @@ type ExternalTreatmentPlanTypeServiceClient interface {
 	ChangeStatus(ctx context.Context, in *ChangeExternalTreatmentPlanTypeStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
-type externalTreatmentPlanTypeServiceClient struct {
+type planTypeServiceClient struct {
 	cc grpc.ClientConnInterface
 }
 
-func NewExternalTreatmentPlanTypeServiceClient(cc grpc.ClientConnInterface) ExternalTreatmentPlanTypeServiceClient {
-	return &externalTreatmentPlanTypeServiceClient{cc}
+func NewPlanTypeServiceClient(cc grpc.ClientConnInterface) PlanTypeServiceClient {
+	return &planTypeServiceClient{cc}
 }
 
-func (c *externalTreatmentPlanTypeServiceClient) Page(ctx context.Context, in *PageRequest, opts ...grpc.CallOption) (*PageResponse, error) {
+func (c *planTypeServiceClient) Page(ctx context.Context, in *PageRequest, opts ...grpc.CallOption) (*PageResponse, error) {
 	out := new(PageResponse)
-	err := c.cc.Invoke(ctx, "/thallo.ExternalTreatmentPlanTypeService/page", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/thallo.PlanTypeService/page", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
 	return out, nil
 }
 
-func (c *externalTreatmentPlanTypeServiceClient) EnableList(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*ListResponse, error) {
+func (c *planTypeServiceClient) GetTypeList(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*ExternalTreatmentPlanTypeResp, error) {
+	out := new(ExternalTreatmentPlanTypeResp)
+	err := c.cc.Invoke(ctx, "/thallo.PlanTypeService/GetTypeList", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *planTypeServiceClient) EnableList(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*ListResponse, error) {
 	out := new(ListResponse)
-	err := c.cc.Invoke(ctx, "/thallo.ExternalTreatmentPlanTypeService/EnableList", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/thallo.PlanTypeService/EnableList", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
 	return out, nil
 }
 
-func (c *externalTreatmentPlanTypeServiceClient) Create(ctx context.Context, in *CreateExternalTreatmentPlanType, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+func (c *planTypeServiceClient) Create(ctx context.Context, in *CreateExternalTreatmentPlanType, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
-	err := c.cc.Invoke(ctx, "/thallo.ExternalTreatmentPlanTypeService/Create", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/thallo.PlanTypeService/Create", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
 	return out, nil
 }
 
-func (c *externalTreatmentPlanTypeServiceClient) ChangeStatus(ctx context.Context, in *ChangeExternalTreatmentPlanTypeStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+func (c *planTypeServiceClient) ChangeStatus(ctx context.Context, in *ChangeExternalTreatmentPlanTypeStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
-	err := c.cc.Invoke(ctx, "/thallo.ExternalTreatmentPlanTypeService/ChangeStatus", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/thallo.PlanTypeService/ChangeStatus", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
 	return out, nil
 }
 
-// ExternalTreatmentPlanTypeServiceServer is the server API for ExternalTreatmentPlanTypeService service.
-// All implementations must embed UnimplementedExternalTreatmentPlanTypeServiceServer
+// PlanTypeServiceServer is the server API for PlanTypeService service.
+// All implementations must embed UnimplementedPlanTypeServiceServer
 // for forward compatibility
-type ExternalTreatmentPlanTypeServiceServer interface {
+type PlanTypeServiceServer interface {
 	// 分页查询
 	Page(context.Context, *PageRequest) (*PageResponse, error)
+	// 获取全部外治方案类型
+	GetTypeList(context.Context, *emptypb.Empty) (*ExternalTreatmentPlanTypeResp, error)
 	// 获取启用列表
 	EnableList(context.Context, *emptypb.Empty) (*ListResponse, error)
 	// 创建
 	Create(context.Context, *CreateExternalTreatmentPlanType) (*emptypb.Empty, error)
 	// 启用、停用
 	ChangeStatus(context.Context, *ChangeExternalTreatmentPlanTypeStatusRequest) (*emptypb.Empty, error)
-	mustEmbedUnimplementedExternalTreatmentPlanTypeServiceServer()
+	mustEmbedUnimplementedPlanTypeServiceServer()
 }
 
-// UnimplementedExternalTreatmentPlanTypeServiceServer must be embedded to have forward compatible implementations.
-type UnimplementedExternalTreatmentPlanTypeServiceServer struct {
+// UnimplementedPlanTypeServiceServer must be embedded to have forward compatible implementations.
+type UnimplementedPlanTypeServiceServer struct {
 }
 
-func (UnimplementedExternalTreatmentPlanTypeServiceServer) Page(context.Context, *PageRequest) (*PageResponse, error) {
+func (UnimplementedPlanTypeServiceServer) Page(context.Context, *PageRequest) (*PageResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Page not implemented")
 }
-func (UnimplementedExternalTreatmentPlanTypeServiceServer) EnableList(context.Context, *emptypb.Empty) (*ListResponse, error) {
+func (UnimplementedPlanTypeServiceServer) GetTypeList(context.Context, *emptypb.Empty) (*ExternalTreatmentPlanTypeResp, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetTypeList not implemented")
+}
+func (UnimplementedPlanTypeServiceServer) EnableList(context.Context, *emptypb.Empty) (*ListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method EnableList not implemented")
 }
-func (UnimplementedExternalTreatmentPlanTypeServiceServer) Create(context.Context, *CreateExternalTreatmentPlanType) (*emptypb.Empty, error) {
+func (UnimplementedPlanTypeServiceServer) Create(context.Context, *CreateExternalTreatmentPlanType) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Create not implemented")
 }
-func (UnimplementedExternalTreatmentPlanTypeServiceServer) ChangeStatus(context.Context, *ChangeExternalTreatmentPlanTypeStatusRequest) (*emptypb.Empty, error) {
+func (UnimplementedPlanTypeServiceServer) ChangeStatus(context.Context, *ChangeExternalTreatmentPlanTypeStatusRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ChangeStatus not implemented")
 }
-func (UnimplementedExternalTreatmentPlanTypeServiceServer) mustEmbedUnimplementedExternalTreatmentPlanTypeServiceServer() {
-}
+func (UnimplementedPlanTypeServiceServer) mustEmbedUnimplementedPlanTypeServiceServer() {}
 
-// UnsafeExternalTreatmentPlanTypeServiceServer may be embedded to opt out of forward compatibility for this service.
-// Use of this interface is not recommended, as added methods to ExternalTreatmentPlanTypeServiceServer will
+// UnsafePlanTypeServiceServer may be embedded to opt out of forward compatibility for this service.
+// Use of this interface is not recommended, as added methods to PlanTypeServiceServer will
 // result in compilation errors.
-type UnsafeExternalTreatmentPlanTypeServiceServer interface {
-	mustEmbedUnimplementedExternalTreatmentPlanTypeServiceServer()
+type UnsafePlanTypeServiceServer interface {
+	mustEmbedUnimplementedPlanTypeServiceServer()
 }
 
-func RegisterExternalTreatmentPlanTypeServiceServer(s grpc.ServiceRegistrar, srv ExternalTreatmentPlanTypeServiceServer) {
-	s.RegisterService(&ExternalTreatmentPlanTypeService_ServiceDesc, srv)
+func RegisterPlanTypeServiceServer(s grpc.ServiceRegistrar, srv PlanTypeServiceServer) {
+	s.RegisterService(&PlanTypeService_ServiceDesc, srv)
 }
 
-func _ExternalTreatmentPlanTypeService_Page_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _PlanTypeService_Page_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(PageRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(ExternalTreatmentPlanTypeServiceServer).Page(ctx, in)
+		return srv.(PlanTypeServiceServer).Page(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/thallo.ExternalTreatmentPlanTypeService/page",
+		FullMethod: "/thallo.PlanTypeService/page",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatmentPlanTypeServiceServer).Page(ctx, req.(*PageRequest))
+		return srv.(PlanTypeServiceServer).Page(ctx, req.(*PageRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-func _ExternalTreatmentPlanTypeService_EnableList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _PlanTypeService_GetTypeList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(emptypb.Empty)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(ExternalTreatmentPlanTypeServiceServer).EnableList(ctx, in)
+		return srv.(PlanTypeServiceServer).GetTypeList(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/thallo.ExternalTreatmentPlanTypeService/EnableList",
+		FullMethod: "/thallo.PlanTypeService/GetTypeList",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatmentPlanTypeServiceServer).EnableList(ctx, req.(*emptypb.Empty))
+		return srv.(PlanTypeServiceServer).GetTypeList(ctx, req.(*emptypb.Empty))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-func _ExternalTreatmentPlanTypeService_Create_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _PlanTypeService_EnableList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(emptypb.Empty)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(PlanTypeServiceServer).EnableList(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.PlanTypeService/EnableList",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(PlanTypeServiceServer).EnableList(ctx, req.(*emptypb.Empty))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _PlanTypeService_Create_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(CreateExternalTreatmentPlanType)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(ExternalTreatmentPlanTypeServiceServer).Create(ctx, in)
+		return srv.(PlanTypeServiceServer).Create(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/thallo.ExternalTreatmentPlanTypeService/Create",
+		FullMethod: "/thallo.PlanTypeService/Create",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatmentPlanTypeServiceServer).Create(ctx, req.(*CreateExternalTreatmentPlanType))
+		return srv.(PlanTypeServiceServer).Create(ctx, req.(*CreateExternalTreatmentPlanType))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-func _ExternalTreatmentPlanTypeService_ChangeStatus_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _PlanTypeService_ChangeStatus_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(ChangeExternalTreatmentPlanTypeStatusRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(ExternalTreatmentPlanTypeServiceServer).ChangeStatus(ctx, in)
+		return srv.(PlanTypeServiceServer).ChangeStatus(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/thallo.ExternalTreatmentPlanTypeService/ChangeStatus",
+		FullMethod: "/thallo.PlanTypeService/ChangeStatus",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatmentPlanTypeServiceServer).ChangeStatus(ctx, req.(*ChangeExternalTreatmentPlanTypeStatusRequest))
+		return srv.(PlanTypeServiceServer).ChangeStatus(ctx, req.(*ChangeExternalTreatmentPlanTypeStatusRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-// ExternalTreatmentPlanTypeService_ServiceDesc is the grpc.ServiceDesc for ExternalTreatmentPlanTypeService service.
+// PlanTypeService_ServiceDesc is the grpc.ServiceDesc for PlanTypeService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
-var ExternalTreatmentPlanTypeService_ServiceDesc = grpc.ServiceDesc{
-	ServiceName: "thallo.ExternalTreatmentPlanTypeService",
-	HandlerType: (*ExternalTreatmentPlanTypeServiceServer)(nil),
+var PlanTypeService_ServiceDesc = grpc.ServiceDesc{
+	ServiceName: "thallo.PlanTypeService",
+	HandlerType: (*PlanTypeServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
 			MethodName: "page",
-			Handler:    _ExternalTreatmentPlanTypeService_Page_Handler,
+			Handler:    _PlanTypeService_Page_Handler,
+		},
+		{
+			MethodName: "GetTypeList",
+			Handler:    _PlanTypeService_GetTypeList_Handler,
 		},
 		{
 			MethodName: "EnableList",
-			Handler:    _ExternalTreatmentPlanTypeService_EnableList_Handler,
+			Handler:    _PlanTypeService_EnableList_Handler,
 		},
 		{
 			MethodName: "Create",
-			Handler:    _ExternalTreatmentPlanTypeService_Create_Handler,
+			Handler:    _PlanTypeService_Create_Handler,
 		},
 		{
 			MethodName: "ChangeStatus",
-			Handler:    _ExternalTreatmentPlanTypeService_ChangeStatus_Handler,
+			Handler:    _PlanTypeService_ChangeStatus_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

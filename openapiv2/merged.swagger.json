@@ -5706,7 +5706,7 @@
 		},
 		"/v1/external_treatment_plan/fetch/type": {
 			"get": {
-				"operationId": "PlanService_GetTypeList",
+				"operationId": "PlanTypeService_GetTypeList",
 				"responses": {
 					"200": {
 						"description": "A successful response.",
@@ -5721,9 +5721,9 @@
 						}
 					}
 				},
-				"summary": "获取全部外治类型",
+				"summary": "获取全部外治方案类型",
 				"tags": [
-					"PlanService"
+					"PlanTypeService"
 				]
 			}
 		},
@@ -5777,7 +5777,7 @@
 		},
 		"/v1/external_treatment_plan/{id}": {
 			"put": {
-				"operationId": "ExternalTreatmentPlanTypeService_ChangeStatus",
+				"operationId": "PlanTypeService_ChangeStatus",
 				"parameters": [
 					{
 						"format": "int32",
@@ -5819,7 +5819,7 @@
 				},
 				"summary": "启用、停用",
 				"tags": [
-					"ExternalTreatmentPlanTypeService"
+					"PlanTypeService"
 				]
 			}
 		},
@@ -6085,7 +6085,7 @@
 		},
 		"/v1/external_treatment_plan_type": {
 			"post": {
-				"operationId": "ExternalTreatmentPlanTypeService_Create",
+				"operationId": "PlanTypeService_Create",
 				"parameters": [
 					{
 						"in": "body",
@@ -6113,13 +6113,13 @@
 				},
 				"summary": "创建",
 				"tags": [
-					"ExternalTreatmentPlanTypeService"
+					"PlanTypeService"
 				]
 			}
 		},
 		"/v1/external_treatment_plan_type/enable/list": {
 			"get": {
-				"operationId": "ExternalTreatmentPlanTypeService_EnableList",
+				"operationId": "PlanTypeService_EnableList",
 				"responses": {
 					"200": {
 						"description": "A successful response.",
@@ -6136,13 +6136,13 @@
 				},
 				"summary": "获取启用列表",
 				"tags": [
-					"ExternalTreatmentPlanTypeService"
+					"PlanTypeService"
 				]
 			}
 		},
 		"/v1/external_treatment_plan_type/page": {
 			"get": {
-				"operationId": "ExternalTreatmentPlanTypeService_page",
+				"operationId": "PlanTypeService_page",
 				"parameters": [
 					{
 						"format": "int32",
@@ -6182,7 +6182,7 @@
 				},
 				"summary": "分页查询",
 				"tags": [
-					"ExternalTreatmentPlanTypeService"
+					"PlanTypeService"
 				]
 			}
 		},

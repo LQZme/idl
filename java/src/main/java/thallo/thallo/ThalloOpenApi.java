@@ -619,38 +619,38 @@ public final class ThalloOpenApi {
       "\n\034thallo/openapi/openApi.proto\022\006thallo\032\033" +
       "google/protobuf/empty.proto\032\034google/api/" +
       "annotations.proto\032\026thallo/plan/plan.prot" +
-      "o\032/thallo/medicaldavice/MedicalAdviceSer" +
-      "vice.proto\032\037thallo/order/OrderService.pr" +
-      "oto\".\n\036ExternalTreatmentPlanCancelReq\022\014\n" +
-      "\004code\030\001 \001(\t2\211\010\n\016OpenApiService\022\217\001\n\034Exter" +
-      "nalTreatmentPlanTypeGet\022\026.google.protobu" +
-      "f.Empty\032%.thallo.ExternalTreatmentPlanTy" +
-      "peResp\"0\202\323\344\223\002*\022(/openapi/v1/external_tre" +
-      "atment_plan/type\022\216\001\n\036ExternalTreatmentPl" +
-      "anMechanism\022\031.thallo.SearchPlanRequest\032\032" +
-      ".thallo.SearchPlanResponse\"5\202\323\344\223\002/\022-/ope" +
-      "napi/v1/external_treatment_plan/mechanis" +
-      "m\022\200\001\n\031ExternalTreatmentPlanList\022\027.thallo" +
-      ".ListPlanRequest\032\030.thallo.ListPlanRespon" +
-      "se\"0\202\323\344\223\002*\022(/openapi/v1/external_treatme" +
-      "nt_plan/list\022\215\001\n\031ExternalTreatmentPlanIn" +
-      "fo\022$.thallo.ExternalTreatmentPlanInfoReq" +
-      "\032\030.thallo.ListPlanResponse\"0\202\323\344\223\002*\022(/ope" +
-      "napi/v1/external_treatment_plan/info\022\213\001\n" +
-      "\033ExternalTreatmentPlanCreate\022\035.thallo.Ex" +
-      "ternalTreatmentPlan\032\035.thallo.ExternalTre" +
-      "atmentPlan\".\202\323\344\223\002(\"#/openapi/v1/external" +
-      "_treatment_plan:\001*\022\230\001\n\033ExternalTreatment" +
-      "PlanCancel\022&.thallo.ExternalTreatmentPla" +
-      "nCancelReq\032\026.google.protobuf.Empty\"9\202\323\344\223" +
-      "\0023\0321/openapi/v1/external_treatment_plan/" +
-      "cancel/{code}\022\227\001\n\037ExternalTreatmentExecP" +
-      "lanCreate\022\032.thallo.OrderCreateRequest\032\036." +
-      "thallo.ExternalTreatmentOrder\"8\202\323\344\223\0022\"-/" +
-      "openapi/v1/external_treatment_execution_" +
-      "plan:\001*BA\n\006thalloB\rThalloOpenApiZ(gitlab" +
-      ".yzygs.com/physician/idl/go/thallob\006prot" +
-      "o3"
+      "o\032\036thallo/plantype/plantype.proto\032/thall" +
+      "o/medicaldavice/MedicalAdviceService.pro" +
+      "to\032\037thallo/order/OrderService.proto\".\n\036E" +
+      "xternalTreatmentPlanCancelReq\022\014\n\004code\030\001 " +
+      "\001(\t2\211\010\n\016OpenApiService\022\217\001\n\034ExternalTreat" +
+      "mentPlanTypeGet\022\026.google.protobuf.Empty\032" +
+      "%.thallo.ExternalTreatmentPlanTypeResp\"0" +
+      "\202\323\344\223\002*\022(/openapi/v1/external_treatment_p" +
+      "lan/type\022\216\001\n\036ExternalTreatmentPlanMechan" +
+      "ism\022\031.thallo.SearchPlanRequest\032\032.thallo." +
+      "SearchPlanResponse\"5\202\323\344\223\002/\022-/openapi/v1/" +
+      "external_treatment_plan/mechanism\022\200\001\n\031Ex" +
+      "ternalTreatmentPlanList\022\027.thallo.ListPla" +
+      "nRequest\032\030.thallo.ListPlanResponse\"0\202\323\344\223" +
+      "\002*\022(/openapi/v1/external_treatment_plan/" +
+      "list\022\215\001\n\031ExternalTreatmentPlanInfo\022$.tha" +
+      "llo.ExternalTreatmentPlanInfoReq\032\030.thall" +
+      "o.ListPlanResponse\"0\202\323\344\223\002*\022(/openapi/v1/" +
+      "external_treatment_plan/info\022\213\001\n\033Externa" +
+      "lTreatmentPlanCreate\022\035.thallo.ExternalTr" +
+      "eatmentPlan\032\035.thallo.ExternalTreatmentPl" +
+      "an\".\202\323\344\223\002(\"#/openapi/v1/external_treatme" +
+      "nt_plan:\001*\022\230\001\n\033ExternalTreatmentPlanCanc" +
+      "el\022&.thallo.ExternalTreatmentPlanCancelR" +
+      "eq\032\026.google.protobuf.Empty\"9\202\323\344\223\0023\0321/ope" +
+      "napi/v1/external_treatment_plan/cancel/{" +
+      "code}\022\227\001\n\037ExternalTreatmentExecPlanCreat" +
+      "e\022\032.thallo.OrderCreateRequest\032\036.thallo.E" +
+      "xternalTreatmentOrder\"8\202\323\344\223\0022\"-/openapi/" +
+      "v1/external_treatment_execution_plan:\001*B" +
+      "A\n\006thalloB\rThalloOpenApiZ(gitlab.yzygs.c" +
+      "om/physician/idl/go/thallob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -658,6 +658,7 @@ public final class ThalloOpenApi {
           com.google.protobuf.EmptyProto.getDescriptor(),
           com.google.api.AnnotationsProto.getDescriptor(),
           thallo.ThalloExternalTreatmentPlan.getDescriptor(),
+          thallo.ThalloExternalTreatmentPlanType.getDescriptor(),
           thallo.ThalloMedicalAdvice.getDescriptor(),
           thallo.ThalloOrderService.getDescriptor(),
         });
@@ -675,6 +676,7 @@ public final class ThalloOpenApi {
     com.google.protobuf.EmptyProto.getDescriptor();
     com.google.api.AnnotationsProto.getDescriptor();
     thallo.ThalloExternalTreatmentPlan.getDescriptor();
+    thallo.ThalloExternalTreatmentPlanType.getDescriptor();
     thallo.ThalloMedicalAdvice.getDescriptor();
     thallo.ThalloOrderService.getDescriptor();
   }

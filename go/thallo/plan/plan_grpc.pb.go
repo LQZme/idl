@@ -23,8 +23,6 @@ const _ = grpc.SupportPackageIsVersion7
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type PlanServiceClient interface {
-	// 获取全部外治类型
-	GetTypeList(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*ExternalTreatmentPlanTypeResp, error)
 	// 获取机构支持的外治详情
 	GetDetails(ctx context.Context, in *ExternalTreatmentPlanInfoReq, opts ...grpc.CallOption) (*ListPlanResponse, error)
 	// 根据方案编码获取方案详情
@@ -47,15 +45,6 @@ type planServiceClient struct {
 
 func NewPlanServiceClient(cc grpc.ClientConnInterface) PlanServiceClient {
 	return &planServiceClient{cc}
-}
-
-func (c *planServiceClient) GetTypeList(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*ExternalTreatmentPlanTypeResp, error) {
-	out := new(ExternalTreatmentPlanTypeResp)
-	err := c.cc.Invoke(ctx, "/thallo.PlanService/GetTypeList", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
 }
 
 func (c *planServiceClient) GetDetails(ctx context.Context, in *ExternalTreatmentPlanInfoReq, opts ...grpc.CallOption) (*ListPlanResponse, error) {
@@ -125,8 +114,6 @@ func (c *planServiceClient) Update(ctx context.Context, in *ExternalTreatmentPla
 // All implementations must embed UnimplementedPlanServiceServer
 // for forward compatibility
 type PlanServiceServer interface {
-	// 获取全部外治类型
-	GetTypeList(context.Context, *emptypb.Empty) (*ExternalTreatmentPlanTypeResp, error)
 	// 获取机构支持的外治详情
 	GetDetails(context.Context, *ExternalTreatmentPlanInfoReq) (*ListPlanResponse, error)
 	// 根据方案编码获取方案详情
@@ -148,9 +135,6 @@ type PlanServiceServer interface {
 type UnimplementedPlanServiceServer struct {
 }
 
-func (UnimplementedPlanServiceServer) GetTypeList(context.Context, *emptypb.Empty) (*ExternalTreatmentPlanTypeResp, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method GetTypeList not implemented")
-}
 func (UnimplementedPlanServiceServer) GetDetails(context.Context, *ExternalTreatmentPlanInfoReq) (*ListPlanResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetDetails not implemented")
 }
@@ -183,24 +167,6 @@ type UnsafePlanServiceServer interface {
 
 func RegisterPlanServiceServer(s grpc.ServiceRegistrar, srv PlanServiceServer) {
 	s.RegisterService(&PlanService_ServiceDesc, srv)
-}
-
-func _PlanService_GetTypeList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(emptypb.Empty)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(PlanServiceServer).GetTypeList(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/thallo.PlanService/GetTypeList",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(PlanServiceServer).GetTypeList(ctx, req.(*emptypb.Empty))
-	}
-	return interceptor(ctx, in, info, handler)
 }
 
 func _PlanService_GetDetails_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
@@ -336,10 +302,6 @@ var PlanService_ServiceDesc = grpc.ServiceDesc{
 	ServiceName: "thallo.PlanService",
 	HandlerType: (*PlanServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
-		{
-			MethodName: "GetTypeList",
-			Handler:    _PlanService_GetTypeList_Handler,
-		},
 		{
 			MethodName: "GetDetails",
 			Handler:    _PlanService_GetDetails_Handler,

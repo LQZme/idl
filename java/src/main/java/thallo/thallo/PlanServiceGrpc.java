@@ -15,37 +15,6 @@ public final class PlanServiceGrpc {
   public static final String SERVICE_NAME = "thallo.PlanService";
 
   // Static method descriptors that strictly reflect the proto.
-  private static volatile io.grpc.MethodDescriptor<com.google.protobuf.Empty,
-      thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanTypeResp> getGetTypeListMethod;
-
-  @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "GetTypeList",
-      requestType = com.google.protobuf.Empty.class,
-      responseType = thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanTypeResp.class,
-      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<com.google.protobuf.Empty,
-      thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanTypeResp> getGetTypeListMethod() {
-    io.grpc.MethodDescriptor<com.google.protobuf.Empty, thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanTypeResp> getGetTypeListMethod;
-    if ((getGetTypeListMethod = PlanServiceGrpc.getGetTypeListMethod) == null) {
-      synchronized (PlanServiceGrpc.class) {
-        if ((getGetTypeListMethod = PlanServiceGrpc.getGetTypeListMethod) == null) {
-          PlanServiceGrpc.getGetTypeListMethod = getGetTypeListMethod =
-              io.grpc.MethodDescriptor.<com.google.protobuf.Empty, thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanTypeResp>newBuilder()
-              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetTypeList"))
-              .setSampledToLocalTracing(true)
-              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  com.google.protobuf.Empty.getDefaultInstance()))
-              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanTypeResp.getDefaultInstance()))
-              .setSchemaDescriptor(new PlanServiceMethodDescriptorSupplier("GetTypeList"))
-              .build();
-        }
-      }
-    }
-    return getGetTypeListMethod;
-  }
-
   private static volatile io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanInfoReq,
       thallo.ThalloExternalTreatmentPlan.ListPlanResponse> getGetDetailsMethod;
 
@@ -313,16 +282,6 @@ public final class PlanServiceGrpc {
 
     /**
      * <pre>
-     * 获取全部外治类型
-     * </pre>
-     */
-    public void getTypeList(com.google.protobuf.Empty request,
-        io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanTypeResp> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetTypeListMethod(), responseObserver);
-    }
-
-    /**
-     * <pre>
      * 获取机构支持的外治详情
      * </pre>
      */
@@ -394,13 +353,6 @@ public final class PlanServiceGrpc {
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
-            getGetTypeListMethod(),
-            io.grpc.stub.ServerCalls.asyncUnaryCall(
-              new MethodHandlers<
-                com.google.protobuf.Empty,
-                thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanTypeResp>(
-                  this, METHODID_GET_TYPE_LIST)))
-          .addMethod(
             getGetDetailsMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
@@ -465,17 +417,6 @@ public final class PlanServiceGrpc {
     protected PlanServiceStub build(
         io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
       return new PlanServiceStub(channel, callOptions);
-    }
-
-    /**
-     * <pre>
-     * 获取全部外治类型
-     * </pre>
-     */
-    public void getTypeList(com.google.protobuf.Empty request,
-        io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanTypeResp> responseObserver) {
-      io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getGetTypeListMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -572,16 +513,6 @@ public final class PlanServiceGrpc {
 
     /**
      * <pre>
-     * 获取全部外治类型
-     * </pre>
-     */
-    public thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanTypeResp getTypeList(com.google.protobuf.Empty request) {
-      return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getGetTypeListMethod(), getCallOptions(), request);
-    }
-
-    /**
-     * <pre>
      * 获取机构支持的外治详情
      * </pre>
      */
@@ -667,17 +598,6 @@ public final class PlanServiceGrpc {
 
     /**
      * <pre>
-     * 获取全部外治类型
-     * </pre>
-     */
-    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanTypeResp> getTypeList(
-        com.google.protobuf.Empty request) {
-      return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getGetTypeListMethod(), getCallOptions()), request);
-    }
-
-    /**
-     * <pre>
      * 获取机构支持的外治详情
      * </pre>
      */
@@ -754,14 +674,13 @@ public final class PlanServiceGrpc {
     }
   }
 
-  private static final int METHODID_GET_TYPE_LIST = 0;
-  private static final int METHODID_GET_DETAILS = 1;
-  private static final int METHODID_GET_BY_CODE = 2;
-  private static final int METHODID_LIST = 3;
-  private static final int METHODID_CHANGE_STATUS = 4;
-  private static final int METHODID_BATCH_CHANGE_STATUS = 5;
-  private static final int METHODID_CREATE = 6;
-  private static final int METHODID_UPDATE = 7;
+  private static final int METHODID_GET_DETAILS = 0;
+  private static final int METHODID_GET_BY_CODE = 1;
+  private static final int METHODID_LIST = 2;
+  private static final int METHODID_CHANGE_STATUS = 3;
+  private static final int METHODID_BATCH_CHANGE_STATUS = 4;
+  private static final int METHODID_CREATE = 5;
+  private static final int METHODID_UPDATE = 6;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -780,10 +699,6 @@ public final class PlanServiceGrpc {
     @java.lang.SuppressWarnings("unchecked")
     public void invoke(Req request, io.grpc.stub.StreamObserver<Resp> responseObserver) {
       switch (methodId) {
-        case METHODID_GET_TYPE_LIST:
-          serviceImpl.getTypeList((com.google.protobuf.Empty) request,
-              (io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanTypeResp>) responseObserver);
-          break;
         case METHODID_GET_DETAILS:
           serviceImpl.getDetails((thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanInfoReq) request,
               (io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlan.ListPlanResponse>) responseObserver);
@@ -873,7 +788,6 @@ public final class PlanServiceGrpc {
         if (result == null) {
           serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
               .setSchemaDescriptor(new PlanServiceFileDescriptorSupplier())
-              .addMethod(getGetTypeListMethod())
               .addMethod(getGetDetailsMethod())
               .addMethod(getGetByCodeMethod())
               .addMethod(getListMethod())

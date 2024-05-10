@@ -6,7 +6,7 @@
   },
   "tags": [
     {
-      "name": "ExternalTreatmentPlanTypeService"
+      "name": "PlanTypeService"
     }
   ],
   "consumes": [
@@ -16,10 +16,33 @@
     "application/json"
   ],
   "paths": {
+    "/v1/external_treatment_plan/fetch/type": {
+      "get": {
+        "summary": "获取全部外治方案类型",
+        "operationId": "PlanTypeService_GetTypeList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/thalloExternalTreatmentPlanTypeResp"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "tags": [
+          "PlanTypeService"
+        ]
+      }
+    },
     "/v1/external_treatment_plan/{id}": {
       "put": {
         "summary": "启用、停用",
-        "operationId": "ExternalTreatmentPlanTypeService_ChangeStatus",
+        "operationId": "PlanTypeService_ChangeStatus",
         "responses": {
           "200": {
             "description": "A successful response.",
@@ -60,14 +83,14 @@
           }
         ],
         "tags": [
-          "ExternalTreatmentPlanTypeService"
+          "PlanTypeService"
         ]
       }
     },
     "/v1/external_treatment_plan_type": {
       "post": {
         "summary": "创建",
-        "operationId": "ExternalTreatmentPlanTypeService_Create",
+        "operationId": "PlanTypeService_Create",
         "responses": {
           "200": {
             "description": "A successful response.",
@@ -94,14 +117,14 @@
           }
         ],
         "tags": [
-          "ExternalTreatmentPlanTypeService"
+          "PlanTypeService"
         ]
       }
     },
     "/v1/external_treatment_plan_type/enable/list": {
       "get": {
         "summary": "获取启用列表",
-        "operationId": "ExternalTreatmentPlanTypeService_EnableList",
+        "operationId": "PlanTypeService_EnableList",
         "responses": {
           "200": {
             "description": "A successful response.",
@@ -117,14 +140,14 @@
           }
         },
         "tags": [
-          "ExternalTreatmentPlanTypeService"
+          "PlanTypeService"
         ]
       }
     },
     "/v1/external_treatment_plan_type/page": {
       "get": {
         "summary": "分页查询",
-        "operationId": "ExternalTreatmentPlanTypeService_page",
+        "operationId": "PlanTypeService_page",
         "responses": {
           "200": {
             "description": "A successful response.",
@@ -163,7 +186,7 @@
           }
         ],
         "tags": [
-          "ExternalTreatmentPlanTypeService"
+          "PlanTypeService"
         ]
       }
     }
@@ -207,6 +230,54 @@
         "userName": {
           "type": "string",
           "title": "创建人"
+        }
+      }
+    },
+    "thalloExternalTreatmentPlanType": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "format": "int32",
+          "title": "数据id"
+        },
+        "code": {
+          "type": "integer",
+          "format": "int32",
+          "title": "编码"
+        },
+        "name": {
+          "type": "string",
+          "title": "名称"
+        },
+        "status": {
+          "type": "integer",
+          "format": "int32",
+          "title": "状态 1启用 -1停用"
+        },
+        "creator": {
+          "type": "string",
+          "title": "创建人"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
+        }
+      }
+    },
+    "thalloExternalTreatmentPlanTypeResp": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloExternalTreatmentPlanType"
+          }
         }
       }
     },
