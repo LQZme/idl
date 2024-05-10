@@ -5775,6 +5775,53 @@
 				]
 			}
 		},
+		"/v1/external_treatment_plan/{id}": {
+			"put": {
+				"operationId": "ExternalTreatmentPlanTypeService_ChangeStatus",
+				"parameters": [
+					{
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"properties": {
+								"status": {
+									"format": "int32",
+									"title": "状态 1启用 -1停用",
+									"type": "integer"
+								}
+							},
+							"type": "object"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "启用、停用",
+				"tags": [
+					"ExternalTreatmentPlanTypeService"
+				]
+			}
+		},
 		"/v1/external_treatment_plan/{plan_code}": {
 			"get": {
 				"operationId": "PlanService_GetByCode",
@@ -6032,6 +6079,109 @@
 				"summary": "启用、停用",
 				"tags": [
 					"AllocationService"
+				]
+			}
+		},
+		"/v1/external_treatment_plan_type": {
+			"post": {
+				"operationId": "ExternalTreatmentPlanTypeService_Create",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/thalloCreateExternalTreatmentPlanType"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建",
+				"tags": [
+					"ExternalTreatmentPlanTypeService"
+				]
+			}
+		},
+		"/v1/external_treatment_plan_type/enable/list": {
+			"get": {
+				"operationId": "ExternalTreatmentPlanTypeService_EnableList",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取启用列表",
+				"tags": [
+					"ExternalTreatmentPlanTypeService"
+				]
+			}
+		},
+		"/v1/external_treatment_plan_type/page": {
+			"get": {
+				"operationId": "ExternalTreatmentPlanTypeService_page",
+				"parameters": [
+					{
+						"format": "int32",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"format": "int32",
+						"in": "query",
+						"name": "pageSize",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "名称",
+						"in": "query",
+						"name": "name",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloPageResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "分页查询",
+				"tags": [
+					"ExternalTreatmentPlanTypeService"
 				]
 			}
 		},
@@ -33563,6 +33713,19 @@
 			},
 			"type": "object"
 		},
+		"thalloCreateExternalTreatmentPlanType": {
+			"properties": {
+				"name": {
+					"title": "名称",
+					"type": "string"
+				},
+				"userName": {
+					"title": "创建人",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"thalloCreateUpdateResponse": {
 			"properties": {
 				"create_time": {
@@ -34462,6 +34625,20 @@
 			},
 			"type": "object"
 		},
+		"thalloListResponse": {
+			"properties": {
+				"code": {
+					"format": "int32",
+					"title": "编码",
+					"type": "integer"
+				},
+				"name": {
+					"title": "名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"thalloMassageStep": {
 			"properties": {
 				"content": {
@@ -34617,6 +34794,60 @@
 						"type": "object"
 					},
 					"title": "外治订单详情列表",
+					"type": "array"
+				},
+				"total": {
+					"format": "int32",
+					"title": "总数",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"thalloPageListResponse": {
+			"properties": {
+				"code": {
+					"format": "int32",
+					"title": "编码",
+					"type": "integer"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"creator": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"id": {
+					"format": "int32",
+					"title": "数据id",
+					"type": "integer"
+				},
+				"name": {
+					"title": "名称",
+					"type": "string"
+				},
+				"status": {
+					"format": "int32",
+					"title": "状态 1启用 -1停用",
+					"type": "integer"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"thalloPageResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/thalloPageListResponse",
+						"type": "object"
+					},
+					"title": "集合列表",
 					"type": "array"
 				},
 				"total": {
