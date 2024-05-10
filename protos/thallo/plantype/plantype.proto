@@ -9,11 +9,17 @@ option java_outer_classname = "ThalloExternalTreatmentPlanType";
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
 
-service ExternalTreatmentPlanTypeService {
+service PlanTypeService {
   // 分页查询
   rpc page(PageRequest) returns(PageResponse) {
     option (google.api.http) = {
       get: "/v1/external_treatment_plan_type/page"
+    };
+  };
+  // 获取全部外治方案类型
+  rpc GetTypeList(google.protobuf.Empty) returns(ExternalTreatmentPlanTypeResp) {
+    option (google.api.http) = {
+      get: "/v1/external_treatment_plan/fetch/type"
     };
   };
   // 获取启用列表
@@ -91,4 +97,27 @@ message ChangeExternalTreatmentPlanTypeStatusRequest {
   int32 id = 1;
   // 状态 1启用 -1停用
   int32 status = 2;
+}
+
+message ExternalTreatmentPlanTypeResp {
+
+  repeated ExternalTreatmentPlanType type = 1;
+
+}
+
+message ExternalTreatmentPlanType {
+  //数据id
+  int32 id = 1;
+  // 编码
+  int32 code = 2;
+  // 名称
+  string name = 3;
+  // 状态 1启用 -1停用
+  int32 status = 4;
+  // 创建人
+  string creator = 5;
+  // 创建时间
+  string create_time = 6;
+  // 更新时间
+  string update_time = 7;
 }
