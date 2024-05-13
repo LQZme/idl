@@ -8374,6 +8374,21 @@ public final class TongueAlgorithmClass {
      * <code>.tongue_algorithm.TongueStatus tongue_status = 5;</code>
      */
     tongue_algorithm.TongueAlgorithmClass.TongueStatusOrBuilder getTongueStatusOrBuilder();
+
+    /**
+     * <code>.tongue_algorithm.Face face = 6;</code>
+     * @return Whether the face field is set.
+     */
+    boolean hasFace();
+    /**
+     * <code>.tongue_algorithm.Face face = 6;</code>
+     * @return The face.
+     */
+    tongue_algorithm.TongueAlgorithmClass.Face getFace();
+    /**
+     * <code>.tongue_algorithm.Face face = 6;</code>
+     */
+    tongue_algorithm.TongueAlgorithmClass.FaceOrBuilder getFaceOrBuilder();
   }
   /**
    * <pre>
@@ -8544,6 +8559,32 @@ public final class TongueAlgorithmClass {
       return tongueStatus_ == null ? tongue_algorithm.TongueAlgorithmClass.TongueStatus.getDefaultInstance() : tongueStatus_;
     }
 
+    public static final int FACE_FIELD_NUMBER = 6;
+    private tongue_algorithm.TongueAlgorithmClass.Face face_;
+    /**
+     * <code>.tongue_algorithm.Face face = 6;</code>
+     * @return Whether the face field is set.
+     */
+    @java.lang.Override
+    public boolean hasFace() {
+      return face_ != null;
+    }
+    /**
+     * <code>.tongue_algorithm.Face face = 6;</code>
+     * @return The face.
+     */
+    @java.lang.Override
+    public tongue_algorithm.TongueAlgorithmClass.Face getFace() {
+      return face_ == null ? tongue_algorithm.TongueAlgorithmClass.Face.getDefaultInstance() : face_;
+    }
+    /**
+     * <code>.tongue_algorithm.Face face = 6;</code>
+     */
+    @java.lang.Override
+    public tongue_algorithm.TongueAlgorithmClass.FaceOrBuilder getFaceOrBuilder() {
+      return face_ == null ? tongue_algorithm.TongueAlgorithmClass.Face.getDefaultInstance() : face_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -8573,6 +8614,9 @@ public final class TongueAlgorithmClass {
       if (tongueStatus_ != null) {
         output.writeMessage(5, getTongueStatus());
       }
+      if (face_ != null) {
+        output.writeMessage(6, getFace());
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -8601,6 +8645,10 @@ public final class TongueAlgorithmClass {
       if (tongueStatus_ != null) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(5, getTongueStatus());
+      }
+      if (face_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(6, getFace());
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -8642,6 +8690,11 @@ public final class TongueAlgorithmClass {
         if (!getTongueStatus()
             .equals(other.getTongueStatus())) return false;
       }
+      if (hasFace() != other.hasFace()) return false;
+      if (hasFace()) {
+        if (!getFace()
+            .equals(other.getFace())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -8672,6 +8725,10 @@ public final class TongueAlgorithmClass {
       if (hasTongueStatus()) {
         hash = (37 * hash) + TONGUE_STATUS_FIELD_NUMBER;
         hash = (53 * hash) + getTongueStatus().hashCode();
+      }
+      if (hasFace()) {
+        hash = (37 * hash) + FACE_FIELD_NUMBER;
+        hash = (53 * hash) + getFace().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -8833,6 +8890,11 @@ public final class TongueAlgorithmClass {
           tongueStatusBuilder_.dispose();
           tongueStatusBuilder_ = null;
         }
+        face_ = null;
+        if (faceBuilder_ != null) {
+          faceBuilder_.dispose();
+          faceBuilder_ = null;
+        }
         return this;
       }
 
@@ -8890,6 +8952,11 @@ public final class TongueAlgorithmClass {
           result.tongueStatus_ = tongueStatusBuilder_ == null
               ? tongueStatus_
               : tongueStatusBuilder_.build();
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.face_ = faceBuilder_ == null
+              ? face_
+              : faceBuilder_.build();
         }
       }
 
@@ -8952,6 +9019,9 @@ public final class TongueAlgorithmClass {
         if (other.hasTongueStatus()) {
           mergeTongueStatus(other.getTongueStatus());
         }
+        if (other.hasFace()) {
+          mergeFace(other.getFace());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -9013,6 +9083,13 @@ public final class TongueAlgorithmClass {
                 bitField0_ |= 0x00000010;
                 break;
               } // case 42
+              case 50: {
+                input.readMessage(
+                    getFaceFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 50
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -9624,6 +9701,125 @@ public final class TongueAlgorithmClass {
         }
         return tongueStatusBuilder_;
       }
+
+      private tongue_algorithm.TongueAlgorithmClass.Face face_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          tongue_algorithm.TongueAlgorithmClass.Face, tongue_algorithm.TongueAlgorithmClass.Face.Builder, tongue_algorithm.TongueAlgorithmClass.FaceOrBuilder> faceBuilder_;
+      /**
+       * <code>.tongue_algorithm.Face face = 6;</code>
+       * @return Whether the face field is set.
+       */
+      public boolean hasFace() {
+        return ((bitField0_ & 0x00000020) != 0);
+      }
+      /**
+       * <code>.tongue_algorithm.Face face = 6;</code>
+       * @return The face.
+       */
+      public tongue_algorithm.TongueAlgorithmClass.Face getFace() {
+        if (faceBuilder_ == null) {
+          return face_ == null ? tongue_algorithm.TongueAlgorithmClass.Face.getDefaultInstance() : face_;
+        } else {
+          return faceBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.tongue_algorithm.Face face = 6;</code>
+       */
+      public Builder setFace(tongue_algorithm.TongueAlgorithmClass.Face value) {
+        if (faceBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          face_ = value;
+        } else {
+          faceBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.tongue_algorithm.Face face = 6;</code>
+       */
+      public Builder setFace(
+          tongue_algorithm.TongueAlgorithmClass.Face.Builder builderForValue) {
+        if (faceBuilder_ == null) {
+          face_ = builderForValue.build();
+        } else {
+          faceBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.tongue_algorithm.Face face = 6;</code>
+       */
+      public Builder mergeFace(tongue_algorithm.TongueAlgorithmClass.Face value) {
+        if (faceBuilder_ == null) {
+          if (((bitField0_ & 0x00000020) != 0) &&
+            face_ != null &&
+            face_ != tongue_algorithm.TongueAlgorithmClass.Face.getDefaultInstance()) {
+            getFaceBuilder().mergeFrom(value);
+          } else {
+            face_ = value;
+          }
+        } else {
+          faceBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.tongue_algorithm.Face face = 6;</code>
+       */
+      public Builder clearFace() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        face_ = null;
+        if (faceBuilder_ != null) {
+          faceBuilder_.dispose();
+          faceBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.tongue_algorithm.Face face = 6;</code>
+       */
+      public tongue_algorithm.TongueAlgorithmClass.Face.Builder getFaceBuilder() {
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return getFaceFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.tongue_algorithm.Face face = 6;</code>
+       */
+      public tongue_algorithm.TongueAlgorithmClass.FaceOrBuilder getFaceOrBuilder() {
+        if (faceBuilder_ != null) {
+          return faceBuilder_.getMessageOrBuilder();
+        } else {
+          return face_ == null ?
+              tongue_algorithm.TongueAlgorithmClass.Face.getDefaultInstance() : face_;
+        }
+      }
+      /**
+       * <code>.tongue_algorithm.Face face = 6;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          tongue_algorithm.TongueAlgorithmClass.Face, tongue_algorithm.TongueAlgorithmClass.Face.Builder, tongue_algorithm.TongueAlgorithmClass.FaceOrBuilder> 
+          getFaceFieldBuilder() {
+        if (faceBuilder_ == null) {
+          faceBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              tongue_algorithm.TongueAlgorithmClass.Face, tongue_algorithm.TongueAlgorithmClass.Face.Builder, tongue_algorithm.TongueAlgorithmClass.FaceOrBuilder>(
+                  getFace(),
+                  getParentForChildren(),
+                  isClean());
+          face_ = null;
+        }
+        return faceBuilder_;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -9683,6 +9879,962 @@ public final class TongueAlgorithmClass {
 
     @java.lang.Override
     public tongue_algorithm.TongueAlgorithmClass.Feature getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface FaceOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:tongue_algorithm.Face)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 检查结果
+     * </pre>
+     *
+     * <code>string result = 1;</code>
+     * @return The result.
+     */
+    java.lang.String getResult();
+    /**
+     * <pre>
+     * 检查结果
+     * </pre>
+     *
+     * <code>string result = 1;</code>
+     * @return The bytes for result.
+     */
+    com.google.protobuf.ByteString
+        getResultBytes();
+
+    /**
+     * <pre>
+     * 病理意义
+     * </pre>
+     *
+     * <code>string clinical_significance = 3;</code>
+     * @return The clinicalSignificance.
+     */
+    java.lang.String getClinicalSignificance();
+    /**
+     * <pre>
+     * 病理意义
+     * </pre>
+     *
+     * <code>string clinical_significance = 3;</code>
+     * @return The bytes for clinicalSignificance.
+     */
+    com.google.protobuf.ByteString
+        getClinicalSignificanceBytes();
+
+    /**
+     * <pre>
+     * 中医描述
+     * </pre>
+     *
+     * <code>string explain = 4;</code>
+     * @return The explain.
+     */
+    java.lang.String getExplain();
+    /**
+     * <pre>
+     * 中医描述
+     * </pre>
+     *
+     * <code>string explain = 4;</code>
+     * @return The bytes for explain.
+     */
+    com.google.protobuf.ByteString
+        getExplainBytes();
+  }
+  /**
+   * Protobuf type {@code tongue_algorithm.Face}
+   */
+  public static final class Face extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:tongue_algorithm.Face)
+      FaceOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use Face.newBuilder() to construct.
+    private Face(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private Face() {
+      result_ = "";
+      clinicalSignificance_ = "";
+      explain_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new Face();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return tongue_algorithm.TongueAlgorithmClass.internal_static_tongue_algorithm_Face_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return tongue_algorithm.TongueAlgorithmClass.internal_static_tongue_algorithm_Face_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              tongue_algorithm.TongueAlgorithmClass.Face.class, tongue_algorithm.TongueAlgorithmClass.Face.Builder.class);
+    }
+
+    public static final int RESULT_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object result_ = "";
+    /**
+     * <pre>
+     * 检查结果
+     * </pre>
+     *
+     * <code>string result = 1;</code>
+     * @return The result.
+     */
+    @java.lang.Override
+    public java.lang.String getResult() {
+      java.lang.Object ref = result_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        result_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 检查结果
+     * </pre>
+     *
+     * <code>string result = 1;</code>
+     * @return The bytes for result.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getResultBytes() {
+      java.lang.Object ref = result_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        result_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CLINICAL_SIGNIFICANCE_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object clinicalSignificance_ = "";
+    /**
+     * <pre>
+     * 病理意义
+     * </pre>
+     *
+     * <code>string clinical_significance = 3;</code>
+     * @return The clinicalSignificance.
+     */
+    @java.lang.Override
+    public java.lang.String getClinicalSignificance() {
+      java.lang.Object ref = clinicalSignificance_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        clinicalSignificance_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 病理意义
+     * </pre>
+     *
+     * <code>string clinical_significance = 3;</code>
+     * @return The bytes for clinicalSignificance.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getClinicalSignificanceBytes() {
+      java.lang.Object ref = clinicalSignificance_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        clinicalSignificance_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int EXPLAIN_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object explain_ = "";
+    /**
+     * <pre>
+     * 中医描述
+     * </pre>
+     *
+     * <code>string explain = 4;</code>
+     * @return The explain.
+     */
+    @java.lang.Override
+    public java.lang.String getExplain() {
+      java.lang.Object ref = explain_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        explain_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 中医描述
+     * </pre>
+     *
+     * <code>string explain = 4;</code>
+     * @return The bytes for explain.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getExplainBytes() {
+      java.lang.Object ref = explain_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        explain_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(result_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, result_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clinicalSignificance_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, clinicalSignificance_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(explain_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, explain_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(result_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, result_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clinicalSignificance_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, clinicalSignificance_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(explain_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, explain_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof tongue_algorithm.TongueAlgorithmClass.Face)) {
+        return super.equals(obj);
+      }
+      tongue_algorithm.TongueAlgorithmClass.Face other = (tongue_algorithm.TongueAlgorithmClass.Face) obj;
+
+      if (!getResult()
+          .equals(other.getResult())) return false;
+      if (!getClinicalSignificance()
+          .equals(other.getClinicalSignificance())) return false;
+      if (!getExplain()
+          .equals(other.getExplain())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + RESULT_FIELD_NUMBER;
+      hash = (53 * hash) + getResult().hashCode();
+      hash = (37 * hash) + CLINICAL_SIGNIFICANCE_FIELD_NUMBER;
+      hash = (53 * hash) + getClinicalSignificance().hashCode();
+      hash = (37 * hash) + EXPLAIN_FIELD_NUMBER;
+      hash = (53 * hash) + getExplain().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static tongue_algorithm.TongueAlgorithmClass.Face parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static tongue_algorithm.TongueAlgorithmClass.Face parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static tongue_algorithm.TongueAlgorithmClass.Face parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static tongue_algorithm.TongueAlgorithmClass.Face parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static tongue_algorithm.TongueAlgorithmClass.Face parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static tongue_algorithm.TongueAlgorithmClass.Face parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static tongue_algorithm.TongueAlgorithmClass.Face parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static tongue_algorithm.TongueAlgorithmClass.Face parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static tongue_algorithm.TongueAlgorithmClass.Face parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static tongue_algorithm.TongueAlgorithmClass.Face parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static tongue_algorithm.TongueAlgorithmClass.Face parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static tongue_algorithm.TongueAlgorithmClass.Face parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(tongue_algorithm.TongueAlgorithmClass.Face prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code tongue_algorithm.Face}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:tongue_algorithm.Face)
+        tongue_algorithm.TongueAlgorithmClass.FaceOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return tongue_algorithm.TongueAlgorithmClass.internal_static_tongue_algorithm_Face_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return tongue_algorithm.TongueAlgorithmClass.internal_static_tongue_algorithm_Face_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                tongue_algorithm.TongueAlgorithmClass.Face.class, tongue_algorithm.TongueAlgorithmClass.Face.Builder.class);
+      }
+
+      // Construct using tongue_algorithm.TongueAlgorithmClass.Face.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        result_ = "";
+        clinicalSignificance_ = "";
+        explain_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return tongue_algorithm.TongueAlgorithmClass.internal_static_tongue_algorithm_Face_descriptor;
+      }
+
+      @java.lang.Override
+      public tongue_algorithm.TongueAlgorithmClass.Face getDefaultInstanceForType() {
+        return tongue_algorithm.TongueAlgorithmClass.Face.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public tongue_algorithm.TongueAlgorithmClass.Face build() {
+        tongue_algorithm.TongueAlgorithmClass.Face result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public tongue_algorithm.TongueAlgorithmClass.Face buildPartial() {
+        tongue_algorithm.TongueAlgorithmClass.Face result = new tongue_algorithm.TongueAlgorithmClass.Face(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(tongue_algorithm.TongueAlgorithmClass.Face result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.result_ = result_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.clinicalSignificance_ = clinicalSignificance_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.explain_ = explain_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof tongue_algorithm.TongueAlgorithmClass.Face) {
+          return mergeFrom((tongue_algorithm.TongueAlgorithmClass.Face)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(tongue_algorithm.TongueAlgorithmClass.Face other) {
+        if (other == tongue_algorithm.TongueAlgorithmClass.Face.getDefaultInstance()) return this;
+        if (!other.getResult().isEmpty()) {
+          result_ = other.result_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getClinicalSignificance().isEmpty()) {
+          clinicalSignificance_ = other.clinicalSignificance_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getExplain().isEmpty()) {
+          explain_ = other.explain_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                result_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 26: {
+                clinicalSignificance_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 26
+              case 34: {
+                explain_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 34
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object result_ = "";
+      /**
+       * <pre>
+       * 检查结果
+       * </pre>
+       *
+       * <code>string result = 1;</code>
+       * @return The result.
+       */
+      public java.lang.String getResult() {
+        java.lang.Object ref = result_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          result_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 检查结果
+       * </pre>
+       *
+       * <code>string result = 1;</code>
+       * @return The bytes for result.
+       */
+      public com.google.protobuf.ByteString
+          getResultBytes() {
+        java.lang.Object ref = result_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          result_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 检查结果
+       * </pre>
+       *
+       * <code>string result = 1;</code>
+       * @param value The result to set.
+       * @return This builder for chaining.
+       */
+      public Builder setResult(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        result_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 检查结果
+       * </pre>
+       *
+       * <code>string result = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearResult() {
+        result_ = getDefaultInstance().getResult();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 检查结果
+       * </pre>
+       *
+       * <code>string result = 1;</code>
+       * @param value The bytes for result to set.
+       * @return This builder for chaining.
+       */
+      public Builder setResultBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        result_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object clinicalSignificance_ = "";
+      /**
+       * <pre>
+       * 病理意义
+       * </pre>
+       *
+       * <code>string clinical_significance = 3;</code>
+       * @return The clinicalSignificance.
+       */
+      public java.lang.String getClinicalSignificance() {
+        java.lang.Object ref = clinicalSignificance_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          clinicalSignificance_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 病理意义
+       * </pre>
+       *
+       * <code>string clinical_significance = 3;</code>
+       * @return The bytes for clinicalSignificance.
+       */
+      public com.google.protobuf.ByteString
+          getClinicalSignificanceBytes() {
+        java.lang.Object ref = clinicalSignificance_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          clinicalSignificance_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 病理意义
+       * </pre>
+       *
+       * <code>string clinical_significance = 3;</code>
+       * @param value The clinicalSignificance to set.
+       * @return This builder for chaining.
+       */
+      public Builder setClinicalSignificance(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        clinicalSignificance_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 病理意义
+       * </pre>
+       *
+       * <code>string clinical_significance = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearClinicalSignificance() {
+        clinicalSignificance_ = getDefaultInstance().getClinicalSignificance();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 病理意义
+       * </pre>
+       *
+       * <code>string clinical_significance = 3;</code>
+       * @param value The bytes for clinicalSignificance to set.
+       * @return This builder for chaining.
+       */
+      public Builder setClinicalSignificanceBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        clinicalSignificance_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object explain_ = "";
+      /**
+       * <pre>
+       * 中医描述
+       * </pre>
+       *
+       * <code>string explain = 4;</code>
+       * @return The explain.
+       */
+      public java.lang.String getExplain() {
+        java.lang.Object ref = explain_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          explain_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 中医描述
+       * </pre>
+       *
+       * <code>string explain = 4;</code>
+       * @return The bytes for explain.
+       */
+      public com.google.protobuf.ByteString
+          getExplainBytes() {
+        java.lang.Object ref = explain_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          explain_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 中医描述
+       * </pre>
+       *
+       * <code>string explain = 4;</code>
+       * @param value The explain to set.
+       * @return This builder for chaining.
+       */
+      public Builder setExplain(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        explain_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 中医描述
+       * </pre>
+       *
+       * <code>string explain = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearExplain() {
+        explain_ = getDefaultInstance().getExplain();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 中医描述
+       * </pre>
+       *
+       * <code>string explain = 4;</code>
+       * @param value The bytes for explain to set.
+       * @return This builder for chaining.
+       */
+      public Builder setExplainBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        explain_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:tongue_algorithm.Face)
+    }
+
+    // @@protoc_insertion_point(class_scope:tongue_algorithm.Face)
+    private static final tongue_algorithm.TongueAlgorithmClass.Face DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new tongue_algorithm.TongueAlgorithmClass.Face();
+    }
+
+    public static tongue_algorithm.TongueAlgorithmClass.Face getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<Face>
+        PARSER = new com.google.protobuf.AbstractParser<Face>() {
+      @java.lang.Override
+      public Face parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<Face> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<Face> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public tongue_algorithm.TongueAlgorithmClass.Face getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -25419,6 +26571,11 @@ public final class TongueAlgorithmClass {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_tongue_algorithm_Feature_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_tongue_algorithm_Face_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_tongue_algorithm_Face_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_tongue_algorithm_Food_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -25510,7 +26667,7 @@ public final class TongueAlgorithmClass {
       "\014\n\004code\030\003 \003(\t\022\035\n\025clinical_significance\030\004" +
       " \001(\t\022\017\n\007explain\030\005 \001(\t\"\\\n\014TongueStatus\022\016\n" +
       "\006waixie\030\001 \001(\t\022\014\n\004code\030\002 \003(\t\022\035\n\025clinical_" +
-      "significance\030\003 \001(\t\022\017\n\007explain\030\004 \001(\t\"\253\002\n\007" +
+      "significance\030\003 \001(\t\022\017\n\007explain\030\004 \001(\t\"\321\002\n\007" +
       "Feature\0225\n\rtongue_nature\030\001 \001(\0132\036.tongue_" +
       "algorithm.TongueNature\0223\n\014tongue_shape\030\002" +
       " \001(\0132\035.tongue_algorithm.TongueShape\022F\n\026t" +
@@ -25518,42 +26675,44 @@ public final class TongueAlgorithmClass {
       "orithm.TongueCoatingTexture\0225\n\rcoating_c" +
       "olor\030\004 \001(\0132\036.tongue_algorithm.CoatingCol" +
       "or\0225\n\rtongue_status\030\005 \001(\0132\036.tongue_algor" +
-      "ithm.TongueStatus\"\"\n\004Food\022\014\n\004name\030\001 \001(\t\022" +
-      "\014\n\004desc\030\002 \001(\t\"\'\n\tHomologou\022\014\n\004name\030\001 \001(\t" +
-      "\022\014\n\004desc\030\002 \001(\t\"7\n\010Cookbook\022\014\n\004name\030\001 \001(\t" +
-      "\022\014\n\004desc\030\002 \001(\t\022\017\n\007formula\030\003 \001(\t\"%\n\007Emoti" +
-      "on\022\014\n\004name\030\001 \001(\t\022\014\n\004desc\030\002 \001(\t\"+\n\rEntert" +
-      "ainment\022\014\n\004name\030\001 \001(\t\022\014\n\004desc\030\002 \001(\t\"2\n\005S" +
-      "port\022\014\n\004name\030\001 \001(\t\022\014\n\004desc\030\002 \001(\t\022\r\n\005tabo" +
-      "o\030\003 \001(\t\"\230\002\n\004Plan\022$\n\004food\030\001 \003(\0132\026.tongue_" +
-      "algorithm.Food\022/\n\nhomologous\030\002 \003(\0132\033.ton" +
-      "gue_algorithm.Homologou\022,\n\010cookbook\030\003 \003(" +
-      "\0132\032.tongue_algorithm.Cookbook\022*\n\007emotion" +
-      "\030\004 \003(\0132\031.tongue_algorithm.Emotion\0226\n\rent" +
-      "ertainment\030\005 \003(\0132\037.tongue_algorithm.Ente" +
-      "rtainment\022\'\n\006sports\030\006 \003(\0132\027.tongue_algor" +
-      "ithm.Sport\"B\n\010Syndrome\022\014\n\004code\030\001 \001(\t\022\014\n\004" +
-      "name\030\002 \001(\t\022\014\n\004risk\030\003 \001(\t\022\014\n\004desc\030\004 \001(\t\"M" +
-      "\n\tRecommend\022\014\n\004code\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022" +
-      "$\n\004plan\030\003 \003(\0132\026.tongue_algorithm.Plan\"\221\002" +
-      "\n\004Data\022\022\n\nrequest_id\030\001 \001(\t\022\020\n\010check_id\030\002" +
-      " \001(\t\022\024\n\014algo_version\030\003 \001(\t\022*\n\007feature\030\004 " +
-      "\001(\0132\031.tongue_algorithm.Feature\022-\n\tsyndro" +
-      "mes\030\005 \003(\0132\032.tongue_algorithm.Syndrome\022.\n" +
-      "\trecommend\030\006 \003(\0132\033.tongue_algorithm.Reco" +
-      "mmend\022\r\n\005score\030\007 \001(\003\0223\n\014pulse_result\030\010 \001" +
-      "(\0132\035.tongue_algorithm.PulseResult\"\206\001\n\013Pu" +
-      "lseResult\022:\n\022left_pulse_feature\030\001 \003(\0132\036." +
-      "tongue_algorithm.PulseFeature\022;\n\023right_p" +
-      "ulse_feature\030\002 \003(\0132\036.tongue_algorithm.Pu" +
-      "lseFeature\"J\n\014PulseFeature\022\020\n\010position\030\001" +
-      " \001(\t\022\027\n\017pulse_condition\030\002 \001(\t\022\017\n\007explain" +
-      "\030\003 \001(\t\"Z\n\027TongueAlgorithmResponse\022\014\n\004cod" +
-      "e\030\001 \001(\003\022\013\n\003msg\030\002 \001(\t\022$\n\004data\030\003 \001(\0132\026.ton" +
-      "gue_algorithm.DataBa\n\020tongue_algorithmB\024" +
-      "TongueAlgorithmClassZ7gitlab.yzygs.com/p" +
-      "hysician/idl/go/algo/tongue_algorithmb\006p" +
-      "roto3"
+      "ithm.TongueStatus\022$\n\004face\030\006 \001(\0132\026.tongue" +
+      "_algorithm.Face\"F\n\004Face\022\016\n\006result\030\001 \001(\t\022" +
+      "\035\n\025clinical_significance\030\003 \001(\t\022\017\n\007explai" +
+      "n\030\004 \001(\t\"\"\n\004Food\022\014\n\004name\030\001 \001(\t\022\014\n\004desc\030\002 " +
+      "\001(\t\"\'\n\tHomologou\022\014\n\004name\030\001 \001(\t\022\014\n\004desc\030\002" +
+      " \001(\t\"7\n\010Cookbook\022\014\n\004name\030\001 \001(\t\022\014\n\004desc\030\002" +
+      " \001(\t\022\017\n\007formula\030\003 \001(\t\"%\n\007Emotion\022\014\n\004name" +
+      "\030\001 \001(\t\022\014\n\004desc\030\002 \001(\t\"+\n\rEntertainment\022\014\n" +
+      "\004name\030\001 \001(\t\022\014\n\004desc\030\002 \001(\t\"2\n\005Sport\022\014\n\004na" +
+      "me\030\001 \001(\t\022\014\n\004desc\030\002 \001(\t\022\r\n\005taboo\030\003 \001(\t\"\230\002" +
+      "\n\004Plan\022$\n\004food\030\001 \003(\0132\026.tongue_algorithm." +
+      "Food\022/\n\nhomologous\030\002 \003(\0132\033.tongue_algori" +
+      "thm.Homologou\022,\n\010cookbook\030\003 \003(\0132\032.tongue" +
+      "_algorithm.Cookbook\022*\n\007emotion\030\004 \003(\0132\031.t" +
+      "ongue_algorithm.Emotion\0226\n\rentertainment" +
+      "\030\005 \003(\0132\037.tongue_algorithm.Entertainment\022" +
+      "\'\n\006sports\030\006 \003(\0132\027.tongue_algorithm.Sport" +
+      "\"B\n\010Syndrome\022\014\n\004code\030\001 \001(\t\022\014\n\004name\030\002 \001(\t" +
+      "\022\014\n\004risk\030\003 \001(\t\022\014\n\004desc\030\004 \001(\t\"M\n\tRecommen" +
+      "d\022\014\n\004code\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022$\n\004plan\030\003 " +
+      "\003(\0132\026.tongue_algorithm.Plan\"\221\002\n\004Data\022\022\n\n" +
+      "request_id\030\001 \001(\t\022\020\n\010check_id\030\002 \001(\t\022\024\n\014al" +
+      "go_version\030\003 \001(\t\022*\n\007feature\030\004 \001(\0132\031.tong" +
+      "ue_algorithm.Feature\022-\n\tsyndromes\030\005 \003(\0132" +
+      "\032.tongue_algorithm.Syndrome\022.\n\trecommend" +
+      "\030\006 \003(\0132\033.tongue_algorithm.Recommend\022\r\n\005s" +
+      "core\030\007 \001(\003\0223\n\014pulse_result\030\010 \001(\0132\035.tongu" +
+      "e_algorithm.PulseResult\"\206\001\n\013PulseResult\022" +
+      ":\n\022left_pulse_feature\030\001 \003(\0132\036.tongue_alg" +
+      "orithm.PulseFeature\022;\n\023right_pulse_featu" +
+      "re\030\002 \003(\0132\036.tongue_algorithm.PulseFeature" +
+      "\"J\n\014PulseFeature\022\020\n\010position\030\001 \001(\t\022\027\n\017pu" +
+      "lse_condition\030\002 \001(\t\022\017\n\007explain\030\003 \001(\t\"Z\n\027" +
+      "TongueAlgorithmResponse\022\014\n\004code\030\001 \001(\003\022\013\n" +
+      "\003msg\030\002 \001(\t\022$\n\004data\030\003 \001(\0132\026.tongue_algori" +
+      "thm.DataBa\n\020tongue_algorithmB\024TongueAlgo" +
+      "rithmClassZ7gitlab.yzygs.com/physician/i" +
+      "dl/go/algo/tongue_algorithmb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -25594,81 +26753,87 @@ public final class TongueAlgorithmClass {
     internal_static_tongue_algorithm_Feature_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_tongue_algorithm_Feature_descriptor,
-        new java.lang.String[] { "TongueNature", "TongueShape", "TongueCoatingTexture", "CoatingColor", "TongueStatus", });
-    internal_static_tongue_algorithm_Food_descriptor =
+        new java.lang.String[] { "TongueNature", "TongueShape", "TongueCoatingTexture", "CoatingColor", "TongueStatus", "Face", });
+    internal_static_tongue_algorithm_Face_descriptor =
       getDescriptor().getMessageTypes().get(6);
+    internal_static_tongue_algorithm_Face_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_tongue_algorithm_Face_descriptor,
+        new java.lang.String[] { "Result", "ClinicalSignificance", "Explain", });
+    internal_static_tongue_algorithm_Food_descriptor =
+      getDescriptor().getMessageTypes().get(7);
     internal_static_tongue_algorithm_Food_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_tongue_algorithm_Food_descriptor,
         new java.lang.String[] { "Name", "Desc", });
     internal_static_tongue_algorithm_Homologou_descriptor =
-      getDescriptor().getMessageTypes().get(7);
+      getDescriptor().getMessageTypes().get(8);
     internal_static_tongue_algorithm_Homologou_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_tongue_algorithm_Homologou_descriptor,
         new java.lang.String[] { "Name", "Desc", });
     internal_static_tongue_algorithm_Cookbook_descriptor =
-      getDescriptor().getMessageTypes().get(8);
+      getDescriptor().getMessageTypes().get(9);
     internal_static_tongue_algorithm_Cookbook_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_tongue_algorithm_Cookbook_descriptor,
         new java.lang.String[] { "Name", "Desc", "Formula", });
     internal_static_tongue_algorithm_Emotion_descriptor =
-      getDescriptor().getMessageTypes().get(9);
+      getDescriptor().getMessageTypes().get(10);
     internal_static_tongue_algorithm_Emotion_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_tongue_algorithm_Emotion_descriptor,
         new java.lang.String[] { "Name", "Desc", });
     internal_static_tongue_algorithm_Entertainment_descriptor =
-      getDescriptor().getMessageTypes().get(10);
+      getDescriptor().getMessageTypes().get(11);
     internal_static_tongue_algorithm_Entertainment_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_tongue_algorithm_Entertainment_descriptor,
         new java.lang.String[] { "Name", "Desc", });
     internal_static_tongue_algorithm_Sport_descriptor =
-      getDescriptor().getMessageTypes().get(11);
+      getDescriptor().getMessageTypes().get(12);
     internal_static_tongue_algorithm_Sport_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_tongue_algorithm_Sport_descriptor,
         new java.lang.String[] { "Name", "Desc", "Taboo", });
     internal_static_tongue_algorithm_Plan_descriptor =
-      getDescriptor().getMessageTypes().get(12);
+      getDescriptor().getMessageTypes().get(13);
     internal_static_tongue_algorithm_Plan_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_tongue_algorithm_Plan_descriptor,
         new java.lang.String[] { "Food", "Homologous", "Cookbook", "Emotion", "Entertainment", "Sports", });
     internal_static_tongue_algorithm_Syndrome_descriptor =
-      getDescriptor().getMessageTypes().get(13);
+      getDescriptor().getMessageTypes().get(14);
     internal_static_tongue_algorithm_Syndrome_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_tongue_algorithm_Syndrome_descriptor,
         new java.lang.String[] { "Code", "Name", "Risk", "Desc", });
     internal_static_tongue_algorithm_Recommend_descriptor =
-      getDescriptor().getMessageTypes().get(14);
+      getDescriptor().getMessageTypes().get(15);
     internal_static_tongue_algorithm_Recommend_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_tongue_algorithm_Recommend_descriptor,
         new java.lang.String[] { "Code", "Name", "Plan", });
     internal_static_tongue_algorithm_Data_descriptor =
-      getDescriptor().getMessageTypes().get(15);
+      getDescriptor().getMessageTypes().get(16);
     internal_static_tongue_algorithm_Data_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_tongue_algorithm_Data_descriptor,
         new java.lang.String[] { "RequestId", "CheckId", "AlgoVersion", "Feature", "Syndromes", "Recommend", "Score", "PulseResult", });
     internal_static_tongue_algorithm_PulseResult_descriptor =
-      getDescriptor().getMessageTypes().get(16);
+      getDescriptor().getMessageTypes().get(17);
     internal_static_tongue_algorithm_PulseResult_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_tongue_algorithm_PulseResult_descriptor,
         new java.lang.String[] { "LeftPulseFeature", "RightPulseFeature", });
     internal_static_tongue_algorithm_PulseFeature_descriptor =
-      getDescriptor().getMessageTypes().get(17);
+      getDescriptor().getMessageTypes().get(18);
     internal_static_tongue_algorithm_PulseFeature_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_tongue_algorithm_PulseFeature_descriptor,
         new java.lang.String[] { "Position", "PulseCondition", "Explain", });
     internal_static_tongue_algorithm_TongueAlgorithmResponse_descriptor =
-      getDescriptor().getMessageTypes().get(18);
+      getDescriptor().getMessageTypes().get(19);
     internal_static_tongue_algorithm_TongueAlgorithmResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_tongue_algorithm_TongueAlgorithmResponse_descriptor,
