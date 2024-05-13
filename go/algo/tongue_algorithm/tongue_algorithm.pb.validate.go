@@ -755,6 +755,35 @@ func (m *Feature) validate(all bool) error {
 		}
 	}
 
+	if all {
+		switch v := interface{}(m.GetFace()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, FeatureValidationError{
+					field:  "Face",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, FeatureValidationError{
+					field:  "Face",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetFace()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return FeatureValidationError{
+				field:  "Face",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
+
 	if len(errors) > 0 {
 		return FeatureMultiError(errors)
 	}
@@ -831,6 +860,110 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = FeatureValidationError{}
+
+// Validate checks the field values on Face with the rules defined in the proto
+// definition for this message. If any rules are violated, the first error
+// encountered is returned, or nil if there are no violations.
+func (m *Face) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on Face with the rules defined in the
+// proto definition for this message. If any rules are violated, the result is
+// a list of violation errors wrapped in FaceMultiError, or nil if none found.
+func (m *Face) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *Face) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Result
+
+	// no validation rules for ClinicalSignificance
+
+	// no validation rules for Explain
+
+	if len(errors) > 0 {
+		return FaceMultiError(errors)
+	}
+
+	return nil
+}
+
+// FaceMultiError is an error wrapping multiple validation errors returned by
+// Face.ValidateAll() if the designated constraints aren't met.
+type FaceMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m FaceMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m FaceMultiError) AllErrors() []error { return m }
+
+// FaceValidationError is the validation error returned by Face.Validate if the
+// designated constraints aren't met.
+type FaceValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e FaceValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e FaceValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e FaceValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e FaceValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e FaceValidationError) ErrorName() string { return "FaceValidationError" }
+
+// Error satisfies the builtin error interface
+func (e FaceValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sFace.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = FaceValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = FaceValidationError{}
 
 // Validate checks the field values on Food with the rules defined in the proto
 // definition for this message. If any rules are violated, the first error
