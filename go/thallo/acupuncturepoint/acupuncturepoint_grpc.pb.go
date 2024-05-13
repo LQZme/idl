@@ -24,7 +24,7 @@ const _ = grpc.SupportPackageIsVersion7
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type AcupuncturePointServiceClient interface {
 	// 国标穴位列表
-	GetTypeList(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*AcupuncturePointListResponse, error)
+	GetList(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*AcupuncturePointListResponse, error)
 }
 
 type acupuncturePointServiceClient struct {
@@ -35,9 +35,9 @@ func NewAcupuncturePointServiceClient(cc grpc.ClientConnInterface) AcupuncturePo
 	return &acupuncturePointServiceClient{cc}
 }
 
-func (c *acupuncturePointServiceClient) GetTypeList(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*AcupuncturePointListResponse, error) {
+func (c *acupuncturePointServiceClient) GetList(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*AcupuncturePointListResponse, error) {
 	out := new(AcupuncturePointListResponse)
-	err := c.cc.Invoke(ctx, "/thallo.AcupuncturePointService/GetTypeList", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/thallo.AcupuncturePointService/GetList", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -49,7 +49,7 @@ func (c *acupuncturePointServiceClient) GetTypeList(ctx context.Context, in *emp
 // for forward compatibility
 type AcupuncturePointServiceServer interface {
 	// 国标穴位列表
-	GetTypeList(context.Context, *emptypb.Empty) (*AcupuncturePointListResponse, error)
+	GetList(context.Context, *emptypb.Empty) (*AcupuncturePointListResponse, error)
 	mustEmbedUnimplementedAcupuncturePointServiceServer()
 }
 
@@ -57,8 +57,8 @@ type AcupuncturePointServiceServer interface {
 type UnimplementedAcupuncturePointServiceServer struct {
 }
 
-func (UnimplementedAcupuncturePointServiceServer) GetTypeList(context.Context, *emptypb.Empty) (*AcupuncturePointListResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method GetTypeList not implemented")
+func (UnimplementedAcupuncturePointServiceServer) GetList(context.Context, *emptypb.Empty) (*AcupuncturePointListResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetList not implemented")
 }
 func (UnimplementedAcupuncturePointServiceServer) mustEmbedUnimplementedAcupuncturePointServiceServer() {
 }
@@ -74,20 +74,20 @@ func RegisterAcupuncturePointServiceServer(s grpc.ServiceRegistrar, srv Acupunct
 	s.RegisterService(&AcupuncturePointService_ServiceDesc, srv)
 }
 
-func _AcupuncturePointService_GetTypeList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _AcupuncturePointService_GetList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(emptypb.Empty)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(AcupuncturePointServiceServer).GetTypeList(ctx, in)
+		return srv.(AcupuncturePointServiceServer).GetList(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/thallo.AcupuncturePointService/GetTypeList",
+		FullMethod: "/thallo.AcupuncturePointService/GetList",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(AcupuncturePointServiceServer).GetTypeList(ctx, req.(*emptypb.Empty))
+		return srv.(AcupuncturePointServiceServer).GetList(ctx, req.(*emptypb.Empty))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -100,8 +100,8 @@ var AcupuncturePointService_ServiceDesc = grpc.ServiceDesc{
 	HandlerType: (*AcupuncturePointServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
-			MethodName: "GetTypeList",
-			Handler:    _AcupuncturePointService_GetTypeList_Handler,
+			MethodName: "GetList",
+			Handler:    _AcupuncturePointService_GetList_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

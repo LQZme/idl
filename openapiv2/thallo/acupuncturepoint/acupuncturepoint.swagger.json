@@ -19,7 +19,7 @@
     "/v1/acupuncture_point/list": {
       "get": {
         "summary": "国标穴位列表",
-        "operationId": "AcupuncturePointService_GetTypeList",
+        "operationId": "AcupuncturePointService_GetList",
         "responses": {
           "200": {
             "description": "A successful response.",
@@ -41,6 +41,27 @@
     }
   },
   "definitions": {
+    "AcupuncturePointListResponseAcupuncturePointListItem": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "title": "穴位编码"
+        },
+        "name": {
+          "type": "string",
+          "title": "穴位名称"
+        },
+        "groupCode": {
+          "type": "string",
+          "title": "所属经络编码"
+        },
+        "groupName": {
+          "type": "string",
+          "title": "所属经络名称"
+        }
+      }
+    },
     "protobufAny": {
       "type": "object",
       "properties": {
@@ -69,27 +90,6 @@
         }
       }
     },
-    "thalloAcupuncturePointListItem": {
-      "type": "object",
-      "properties": {
-        "code": {
-          "type": "string",
-          "title": "穴位编码"
-        },
-        "name": {
-          "type": "string",
-          "title": "穴位名称"
-        },
-        "groupCode": {
-          "type": "string",
-          "title": "所属经络编码"
-        },
-        "groupName": {
-          "type": "string",
-          "title": "所属经络名称"
-        }
-      }
-    },
     "thalloAcupuncturePointListResponse": {
       "type": "object",
       "properties": {
@@ -97,7 +97,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/thalloAcupuncturePointListItem"
+            "$ref": "#/definitions/AcupuncturePointListResponseAcupuncturePointListItem"
           }
         }
       }

@@ -19,27 +19,27 @@ public final class ThalloAcupuncturepoint {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .thallo.AcupuncturePointListItem list = 1;</code>
+     * <code>repeated .thallo.AcupuncturePointListResponse.AcupuncturePointListItem list = 1;</code>
      */
-    java.util.List<thallo.ThalloAcupuncturepoint.AcupuncturePointListItem> 
+    java.util.List<thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem> 
         getListList();
     /**
-     * <code>repeated .thallo.AcupuncturePointListItem list = 1;</code>
+     * <code>repeated .thallo.AcupuncturePointListResponse.AcupuncturePointListItem list = 1;</code>
      */
-    thallo.ThalloAcupuncturepoint.AcupuncturePointListItem getList(int index);
+    thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem getList(int index);
     /**
-     * <code>repeated .thallo.AcupuncturePointListItem list = 1;</code>
+     * <code>repeated .thallo.AcupuncturePointListResponse.AcupuncturePointListItem list = 1;</code>
      */
     int getListCount();
     /**
-     * <code>repeated .thallo.AcupuncturePointListItem list = 1;</code>
+     * <code>repeated .thallo.AcupuncturePointListResponse.AcupuncturePointListItem list = 1;</code>
      */
-    java.util.List<? extends thallo.ThalloAcupuncturepoint.AcupuncturePointListItemOrBuilder> 
+    java.util.List<? extends thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItemOrBuilder> 
         getListOrBuilderList();
     /**
-     * <code>repeated .thallo.AcupuncturePointListItem list = 1;</code>
+     * <code>repeated .thallo.AcupuncturePointListResponse.AcupuncturePointListItem list = 1;</code>
      */
-    thallo.ThalloAcupuncturepoint.AcupuncturePointListItemOrBuilder getListOrBuilder(
+    thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItemOrBuilder getListOrBuilder(
         int index);
   }
   /**
@@ -78,43 +78,1183 @@ public final class ThalloAcupuncturepoint {
               thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.class, thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.Builder.class);
     }
 
+    public interface AcupuncturePointListItemOrBuilder extends
+        // @@protoc_insertion_point(interface_extends:thallo.AcupuncturePointListResponse.AcupuncturePointListItem)
+        com.google.protobuf.MessageOrBuilder {
+
+      /**
+       * <pre>
+       * 穴位编码
+       * </pre>
+       *
+       * <code>string code = 1;</code>
+       * @return The code.
+       */
+      java.lang.String getCode();
+      /**
+       * <pre>
+       * 穴位编码
+       * </pre>
+       *
+       * <code>string code = 1;</code>
+       * @return The bytes for code.
+       */
+      com.google.protobuf.ByteString
+          getCodeBytes();
+
+      /**
+       * <pre>
+       * 穴位名称
+       * </pre>
+       *
+       * <code>string name = 2;</code>
+       * @return The name.
+       */
+      java.lang.String getName();
+      /**
+       * <pre>
+       * 穴位名称
+       * </pre>
+       *
+       * <code>string name = 2;</code>
+       * @return The bytes for name.
+       */
+      com.google.protobuf.ByteString
+          getNameBytes();
+
+      /**
+       * <pre>
+       * 所属经络编码
+       * </pre>
+       *
+       * <code>string groupCode = 3;</code>
+       * @return The groupCode.
+       */
+      java.lang.String getGroupCode();
+      /**
+       * <pre>
+       * 所属经络编码
+       * </pre>
+       *
+       * <code>string groupCode = 3;</code>
+       * @return The bytes for groupCode.
+       */
+      com.google.protobuf.ByteString
+          getGroupCodeBytes();
+
+      /**
+       * <pre>
+       * 所属经络名称
+       * </pre>
+       *
+       * <code>string groupName = 4;</code>
+       * @return The groupName.
+       */
+      java.lang.String getGroupName();
+      /**
+       * <pre>
+       * 所属经络名称
+       * </pre>
+       *
+       * <code>string groupName = 4;</code>
+       * @return The bytes for groupName.
+       */
+      com.google.protobuf.ByteString
+          getGroupNameBytes();
+    }
+    /**
+     * Protobuf type {@code thallo.AcupuncturePointListResponse.AcupuncturePointListItem}
+     */
+    public static final class AcupuncturePointListItem extends
+        com.google.protobuf.GeneratedMessageV3 implements
+        // @@protoc_insertion_point(message_implements:thallo.AcupuncturePointListResponse.AcupuncturePointListItem)
+        AcupuncturePointListItemOrBuilder {
+    private static final long serialVersionUID = 0L;
+      // Use AcupuncturePointListItem.newBuilder() to construct.
+      private AcupuncturePointListItem(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+        super(builder);
+      }
+      private AcupuncturePointListItem() {
+        code_ = "";
+        name_ = "";
+        groupCode_ = "";
+        groupName_ = "";
+      }
+
+      @java.lang.Override
+      @SuppressWarnings({"unused"})
+      protected java.lang.Object newInstance(
+          UnusedPrivateParameter unused) {
+        return new AcupuncturePointListItem();
+      }
+
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return thallo.ThalloAcupuncturepoint.internal_static_thallo_AcupuncturePointListResponse_AcupuncturePointListItem_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return thallo.ThalloAcupuncturepoint.internal_static_thallo_AcupuncturePointListResponse_AcupuncturePointListItem_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem.class, thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem.Builder.class);
+      }
+
+      public static final int CODE_FIELD_NUMBER = 1;
+      @SuppressWarnings("serial")
+      private volatile java.lang.Object code_ = "";
+      /**
+       * <pre>
+       * 穴位编码
+       * </pre>
+       *
+       * <code>string code = 1;</code>
+       * @return The code.
+       */
+      @java.lang.Override
+      public java.lang.String getCode() {
+        java.lang.Object ref = code_;
+        if (ref instanceof java.lang.String) {
+          return (java.lang.String) ref;
+        } else {
+          com.google.protobuf.ByteString bs = 
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          code_ = s;
+          return s;
+        }
+      }
+      /**
+       * <pre>
+       * 穴位编码
+       * </pre>
+       *
+       * <code>string code = 1;</code>
+       * @return The bytes for code.
+       */
+      @java.lang.Override
+      public com.google.protobuf.ByteString
+          getCodeBytes() {
+        java.lang.Object ref = code_;
+        if (ref instanceof java.lang.String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          code_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+
+      public static final int NAME_FIELD_NUMBER = 2;
+      @SuppressWarnings("serial")
+      private volatile java.lang.Object name_ = "";
+      /**
+       * <pre>
+       * 穴位名称
+       * </pre>
+       *
+       * <code>string name = 2;</code>
+       * @return The name.
+       */
+      @java.lang.Override
+      public java.lang.String getName() {
+        java.lang.Object ref = name_;
+        if (ref instanceof java.lang.String) {
+          return (java.lang.String) ref;
+        } else {
+          com.google.protobuf.ByteString bs = 
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          name_ = s;
+          return s;
+        }
+      }
+      /**
+       * <pre>
+       * 穴位名称
+       * </pre>
+       *
+       * <code>string name = 2;</code>
+       * @return The bytes for name.
+       */
+      @java.lang.Override
+      public com.google.protobuf.ByteString
+          getNameBytes() {
+        java.lang.Object ref = name_;
+        if (ref instanceof java.lang.String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          name_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+
+      public static final int GROUPCODE_FIELD_NUMBER = 3;
+      @SuppressWarnings("serial")
+      private volatile java.lang.Object groupCode_ = "";
+      /**
+       * <pre>
+       * 所属经络编码
+       * </pre>
+       *
+       * <code>string groupCode = 3;</code>
+       * @return The groupCode.
+       */
+      @java.lang.Override
+      public java.lang.String getGroupCode() {
+        java.lang.Object ref = groupCode_;
+        if (ref instanceof java.lang.String) {
+          return (java.lang.String) ref;
+        } else {
+          com.google.protobuf.ByteString bs = 
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          groupCode_ = s;
+          return s;
+        }
+      }
+      /**
+       * <pre>
+       * 所属经络编码
+       * </pre>
+       *
+       * <code>string groupCode = 3;</code>
+       * @return The bytes for groupCode.
+       */
+      @java.lang.Override
+      public com.google.protobuf.ByteString
+          getGroupCodeBytes() {
+        java.lang.Object ref = groupCode_;
+        if (ref instanceof java.lang.String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          groupCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+
+      public static final int GROUPNAME_FIELD_NUMBER = 4;
+      @SuppressWarnings("serial")
+      private volatile java.lang.Object groupName_ = "";
+      /**
+       * <pre>
+       * 所属经络名称
+       * </pre>
+       *
+       * <code>string groupName = 4;</code>
+       * @return The groupName.
+       */
+      @java.lang.Override
+      public java.lang.String getGroupName() {
+        java.lang.Object ref = groupName_;
+        if (ref instanceof java.lang.String) {
+          return (java.lang.String) ref;
+        } else {
+          com.google.protobuf.ByteString bs = 
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          groupName_ = s;
+          return s;
+        }
+      }
+      /**
+       * <pre>
+       * 所属经络名称
+       * </pre>
+       *
+       * <code>string groupName = 4;</code>
+       * @return The bytes for groupName.
+       */
+      @java.lang.Override
+      public com.google.protobuf.ByteString
+          getGroupNameBytes() {
+        java.lang.Object ref = groupName_;
+        if (ref instanceof java.lang.String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          groupName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+
+      private byte memoizedIsInitialized = -1;
+      @java.lang.Override
+      public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
+      }
+
+      @java.lang.Override
+      public void writeTo(com.google.protobuf.CodedOutputStream output)
+                          throws java.io.IOException {
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+          com.google.protobuf.GeneratedMessageV3.writeString(output, 1, code_);
+        }
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+          com.google.protobuf.GeneratedMessageV3.writeString(output, 2, name_);
+        }
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(groupCode_)) {
+          com.google.protobuf.GeneratedMessageV3.writeString(output, 3, groupCode_);
+        }
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(groupName_)) {
+          com.google.protobuf.GeneratedMessageV3.writeString(output, 4, groupName_);
+        }
+        getUnknownFields().writeTo(output);
+      }
+
+      @java.lang.Override
+      public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+          size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, code_);
+        }
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+          size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, name_);
+        }
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(groupCode_)) {
+          size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, groupCode_);
+        }
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(groupName_)) {
+          size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, groupName_);
+        }
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+      }
+
+      @java.lang.Override
+      public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+         return true;
+        }
+        if (!(obj instanceof thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem)) {
+          return super.equals(obj);
+        }
+        thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem other = (thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem) obj;
+
+        if (!getCode()
+            .equals(other.getCode())) return false;
+        if (!getName()
+            .equals(other.getName())) return false;
+        if (!getGroupCode()
+            .equals(other.getGroupCode())) return false;
+        if (!getGroupName()
+            .equals(other.getGroupName())) return false;
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+      }
+
+      @java.lang.Override
+      public int hashCode() {
+        if (memoizedHashCode != 0) {
+          return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        hash = (37 * hash) + CODE_FIELD_NUMBER;
+        hash = (53 * hash) + getCode().hashCode();
+        hash = (37 * hash) + NAME_FIELD_NUMBER;
+        hash = (53 * hash) + getName().hashCode();
+        hash = (37 * hash) + GROUPCODE_FIELD_NUMBER;
+        hash = (53 * hash) + getGroupCode().hashCode();
+        hash = (37 * hash) + GROUPNAME_FIELD_NUMBER;
+        hash = (53 * hash) + getGroupName().hashCode();
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+      }
+
+      public static thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem parseFrom(
+          java.nio.ByteBuffer data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem parseFrom(
+          java.nio.ByteBuffer data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem parseFrom(
+          com.google.protobuf.ByteString data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem parseFrom(
+          com.google.protobuf.ByteString data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem parseFrom(byte[] data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem parseFrom(
+          byte[] data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem parseFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseWithIOException(PARSER, input);
+      }
+      public static thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem parseFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      public static thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem parseDelimitedFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseDelimitedWithIOException(PARSER, input);
+      }
+
+      public static thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem parseDelimitedFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+      }
+      public static thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem parseFrom(
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseWithIOException(PARSER, input);
+      }
+      public static thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem parseFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      @java.lang.Override
+      public Builder newBuilderForType() { return newBuilder(); }
+      public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+      }
+      public static Builder newBuilder(thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+      }
+      @java.lang.Override
+      public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+            ? new Builder() : new Builder().mergeFrom(this);
+      }
+
+      @java.lang.Override
+      protected Builder newBuilderForType(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+      }
+      /**
+       * Protobuf type {@code thallo.AcupuncturePointListResponse.AcupuncturePointListItem}
+       */
+      public static final class Builder extends
+          com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+          // @@protoc_insertion_point(builder_implements:thallo.AcupuncturePointListResponse.AcupuncturePointListItem)
+          thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItemOrBuilder {
+        public static final com.google.protobuf.Descriptors.Descriptor
+            getDescriptor() {
+          return thallo.ThalloAcupuncturepoint.internal_static_thallo_AcupuncturePointListResponse_AcupuncturePointListItem_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+            internalGetFieldAccessorTable() {
+          return thallo.ThalloAcupuncturepoint.internal_static_thallo_AcupuncturePointListResponse_AcupuncturePointListItem_fieldAccessorTable
+              .ensureFieldAccessorsInitialized(
+                  thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem.class, thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem.Builder.class);
+        }
+
+        // Construct using thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+            com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+          super(parent);
+
+        }
+        @java.lang.Override
+        public Builder clear() {
+          super.clear();
+          bitField0_ = 0;
+          code_ = "";
+          name_ = "";
+          groupCode_ = "";
+          groupName_ = "";
+          return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+            getDescriptorForType() {
+          return thallo.ThalloAcupuncturepoint.internal_static_thallo_AcupuncturePointListResponse_AcupuncturePointListItem_descriptor;
+        }
+
+        @java.lang.Override
+        public thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem getDefaultInstanceForType() {
+          return thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem build() {
+          thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem result = buildPartial();
+          if (!result.isInitialized()) {
+            throw newUninitializedMessageException(result);
+          }
+          return result;
+        }
+
+        @java.lang.Override
+        public thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem buildPartial() {
+          thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem result = new thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem(this);
+          if (bitField0_ != 0) { buildPartial0(result); }
+          onBuilt();
+          return result;
+        }
+
+        private void buildPartial0(thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem result) {
+          int from_bitField0_ = bitField0_;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            result.code_ = code_;
+          }
+          if (((from_bitField0_ & 0x00000002) != 0)) {
+            result.name_ = name_;
+          }
+          if (((from_bitField0_ & 0x00000004) != 0)) {
+            result.groupCode_ = groupCode_;
+          }
+          if (((from_bitField0_ & 0x00000008) != 0)) {
+            result.groupName_ = groupName_;
+          }
+        }
+
+        @java.lang.Override
+        public Builder clone() {
+          return super.clone();
+        }
+        @java.lang.Override
+        public Builder setField(
+            com.google.protobuf.Descriptors.FieldDescriptor field,
+            java.lang.Object value) {
+          return super.setField(field, value);
+        }
+        @java.lang.Override
+        public Builder clearField(
+            com.google.protobuf.Descriptors.FieldDescriptor field) {
+          return super.clearField(field);
+        }
+        @java.lang.Override
+        public Builder clearOneof(
+            com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+          return super.clearOneof(oneof);
+        }
+        @java.lang.Override
+        public Builder setRepeatedField(
+            com.google.protobuf.Descriptors.FieldDescriptor field,
+            int index, java.lang.Object value) {
+          return super.setRepeatedField(field, index, value);
+        }
+        @java.lang.Override
+        public Builder addRepeatedField(
+            com.google.protobuf.Descriptors.FieldDescriptor field,
+            java.lang.Object value) {
+          return super.addRepeatedField(field, value);
+        }
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+          if (other instanceof thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem) {
+            return mergeFrom((thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem)other);
+          } else {
+            super.mergeFrom(other);
+            return this;
+          }
+        }
+
+        public Builder mergeFrom(thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem other) {
+          if (other == thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem.getDefaultInstance()) return this;
+          if (!other.getCode().isEmpty()) {
+            code_ = other.code_;
+            bitField0_ |= 0x00000001;
+            onChanged();
+          }
+          if (!other.getName().isEmpty()) {
+            name_ = other.name_;
+            bitField0_ |= 0x00000002;
+            onChanged();
+          }
+          if (!other.getGroupCode().isEmpty()) {
+            groupCode_ = other.groupCode_;
+            bitField0_ |= 0x00000004;
+            onChanged();
+          }
+          if (!other.getGroupName().isEmpty()) {
+            groupName_ = other.groupName_;
+            bitField0_ |= 0x00000008;
+            onChanged();
+          }
+          this.mergeUnknownFields(other.getUnknownFields());
+          onChanged();
+          return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+          return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          if (extensionRegistry == null) {
+            throw new java.lang.NullPointerException();
+          }
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 10: {
+                  code_ = input.readStringRequireUtf8();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 10
+                case 18: {
+                  name_ = input.readStringRequireUtf8();
+                  bitField0_ |= 0x00000002;
+                  break;
+                } // case 18
+                case 26: {
+                  groupCode_ = input.readStringRequireUtf8();
+                  bitField0_ |= 0x00000004;
+                  break;
+                } // case 26
+                case 34: {
+                  groupName_ = input.readStringRequireUtf8();
+                  bitField0_ |= 0x00000008;
+                  break;
+                } // case 34
+                default: {
+                  if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                    done = true; // was an endgroup tag
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          } finally {
+            onChanged();
+          } // finally
+          return this;
+        }
+        private int bitField0_;
+
+        private java.lang.Object code_ = "";
+        /**
+         * <pre>
+         * 穴位编码
+         * </pre>
+         *
+         * <code>string code = 1;</code>
+         * @return The code.
+         */
+        public java.lang.String getCode() {
+          java.lang.Object ref = code_;
+          if (!(ref instanceof java.lang.String)) {
+            com.google.protobuf.ByteString bs =
+                (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            code_ = s;
+            return s;
+          } else {
+            return (java.lang.String) ref;
+          }
+        }
+        /**
+         * <pre>
+         * 穴位编码
+         * </pre>
+         *
+         * <code>string code = 1;</code>
+         * @return The bytes for code.
+         */
+        public com.google.protobuf.ByteString
+            getCodeBytes() {
+          java.lang.Object ref = code_;
+          if (ref instanceof String) {
+            com.google.protobuf.ByteString b = 
+                com.google.protobuf.ByteString.copyFromUtf8(
+                    (java.lang.String) ref);
+            code_ = b;
+            return b;
+          } else {
+            return (com.google.protobuf.ByteString) ref;
+          }
+        }
+        /**
+         * <pre>
+         * 穴位编码
+         * </pre>
+         *
+         * <code>string code = 1;</code>
+         * @param value The code to set.
+         * @return This builder for chaining.
+         */
+        public Builder setCode(
+            java.lang.String value) {
+          if (value == null) { throw new NullPointerException(); }
+          code_ = value;
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         * 穴位编码
+         * </pre>
+         *
+         * <code>string code = 1;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearCode() {
+          code_ = getDefaultInstance().getCode();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         * 穴位编码
+         * </pre>
+         *
+         * <code>string code = 1;</code>
+         * @param value The bytes for code to set.
+         * @return This builder for chaining.
+         */
+        public Builder setCodeBytes(
+            com.google.protobuf.ByteString value) {
+          if (value == null) { throw new NullPointerException(); }
+          checkByteStringIsUtf8(value);
+          code_ = value;
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+
+        private java.lang.Object name_ = "";
+        /**
+         * <pre>
+         * 穴位名称
+         * </pre>
+         *
+         * <code>string name = 2;</code>
+         * @return The name.
+         */
+        public java.lang.String getName() {
+          java.lang.Object ref = name_;
+          if (!(ref instanceof java.lang.String)) {
+            com.google.protobuf.ByteString bs =
+                (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            name_ = s;
+            return s;
+          } else {
+            return (java.lang.String) ref;
+          }
+        }
+        /**
+         * <pre>
+         * 穴位名称
+         * </pre>
+         *
+         * <code>string name = 2;</code>
+         * @return The bytes for name.
+         */
+        public com.google.protobuf.ByteString
+            getNameBytes() {
+          java.lang.Object ref = name_;
+          if (ref instanceof String) {
+            com.google.protobuf.ByteString b = 
+                com.google.protobuf.ByteString.copyFromUtf8(
+                    (java.lang.String) ref);
+            name_ = b;
+            return b;
+          } else {
+            return (com.google.protobuf.ByteString) ref;
+          }
+        }
+        /**
+         * <pre>
+         * 穴位名称
+         * </pre>
+         *
+         * <code>string name = 2;</code>
+         * @param value The name to set.
+         * @return This builder for chaining.
+         */
+        public Builder setName(
+            java.lang.String value) {
+          if (value == null) { throw new NullPointerException(); }
+          name_ = value;
+          bitField0_ |= 0x00000002;
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         * 穴位名称
+         * </pre>
+         *
+         * <code>string name = 2;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearName() {
+          name_ = getDefaultInstance().getName();
+          bitField0_ = (bitField0_ & ~0x00000002);
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         * 穴位名称
+         * </pre>
+         *
+         * <code>string name = 2;</code>
+         * @param value The bytes for name to set.
+         * @return This builder for chaining.
+         */
+        public Builder setNameBytes(
+            com.google.protobuf.ByteString value) {
+          if (value == null) { throw new NullPointerException(); }
+          checkByteStringIsUtf8(value);
+          name_ = value;
+          bitField0_ |= 0x00000002;
+          onChanged();
+          return this;
+        }
+
+        private java.lang.Object groupCode_ = "";
+        /**
+         * <pre>
+         * 所属经络编码
+         * </pre>
+         *
+         * <code>string groupCode = 3;</code>
+         * @return The groupCode.
+         */
+        public java.lang.String getGroupCode() {
+          java.lang.Object ref = groupCode_;
+          if (!(ref instanceof java.lang.String)) {
+            com.google.protobuf.ByteString bs =
+                (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            groupCode_ = s;
+            return s;
+          } else {
+            return (java.lang.String) ref;
+          }
+        }
+        /**
+         * <pre>
+         * 所属经络编码
+         * </pre>
+         *
+         * <code>string groupCode = 3;</code>
+         * @return The bytes for groupCode.
+         */
+        public com.google.protobuf.ByteString
+            getGroupCodeBytes() {
+          java.lang.Object ref = groupCode_;
+          if (ref instanceof String) {
+            com.google.protobuf.ByteString b = 
+                com.google.protobuf.ByteString.copyFromUtf8(
+                    (java.lang.String) ref);
+            groupCode_ = b;
+            return b;
+          } else {
+            return (com.google.protobuf.ByteString) ref;
+          }
+        }
+        /**
+         * <pre>
+         * 所属经络编码
+         * </pre>
+         *
+         * <code>string groupCode = 3;</code>
+         * @param value The groupCode to set.
+         * @return This builder for chaining.
+         */
+        public Builder setGroupCode(
+            java.lang.String value) {
+          if (value == null) { throw new NullPointerException(); }
+          groupCode_ = value;
+          bitField0_ |= 0x00000004;
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         * 所属经络编码
+         * </pre>
+         *
+         * <code>string groupCode = 3;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearGroupCode() {
+          groupCode_ = getDefaultInstance().getGroupCode();
+          bitField0_ = (bitField0_ & ~0x00000004);
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         * 所属经络编码
+         * </pre>
+         *
+         * <code>string groupCode = 3;</code>
+         * @param value The bytes for groupCode to set.
+         * @return This builder for chaining.
+         */
+        public Builder setGroupCodeBytes(
+            com.google.protobuf.ByteString value) {
+          if (value == null) { throw new NullPointerException(); }
+          checkByteStringIsUtf8(value);
+          groupCode_ = value;
+          bitField0_ |= 0x00000004;
+          onChanged();
+          return this;
+        }
+
+        private java.lang.Object groupName_ = "";
+        /**
+         * <pre>
+         * 所属经络名称
+         * </pre>
+         *
+         * <code>string groupName = 4;</code>
+         * @return The groupName.
+         */
+        public java.lang.String getGroupName() {
+          java.lang.Object ref = groupName_;
+          if (!(ref instanceof java.lang.String)) {
+            com.google.protobuf.ByteString bs =
+                (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            groupName_ = s;
+            return s;
+          } else {
+            return (java.lang.String) ref;
+          }
+        }
+        /**
+         * <pre>
+         * 所属经络名称
+         * </pre>
+         *
+         * <code>string groupName = 4;</code>
+         * @return The bytes for groupName.
+         */
+        public com.google.protobuf.ByteString
+            getGroupNameBytes() {
+          java.lang.Object ref = groupName_;
+          if (ref instanceof String) {
+            com.google.protobuf.ByteString b = 
+                com.google.protobuf.ByteString.copyFromUtf8(
+                    (java.lang.String) ref);
+            groupName_ = b;
+            return b;
+          } else {
+            return (com.google.protobuf.ByteString) ref;
+          }
+        }
+        /**
+         * <pre>
+         * 所属经络名称
+         * </pre>
+         *
+         * <code>string groupName = 4;</code>
+         * @param value The groupName to set.
+         * @return This builder for chaining.
+         */
+        public Builder setGroupName(
+            java.lang.String value) {
+          if (value == null) { throw new NullPointerException(); }
+          groupName_ = value;
+          bitField0_ |= 0x00000008;
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         * 所属经络名称
+         * </pre>
+         *
+         * <code>string groupName = 4;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearGroupName() {
+          groupName_ = getDefaultInstance().getGroupName();
+          bitField0_ = (bitField0_ & ~0x00000008);
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         * 所属经络名称
+         * </pre>
+         *
+         * <code>string groupName = 4;</code>
+         * @param value The bytes for groupName to set.
+         * @return This builder for chaining.
+         */
+        public Builder setGroupNameBytes(
+            com.google.protobuf.ByteString value) {
+          if (value == null) { throw new NullPointerException(); }
+          checkByteStringIsUtf8(value);
+          groupName_ = value;
+          bitField0_ |= 0x00000008;
+          onChanged();
+          return this;
+        }
+        @java.lang.Override
+        public final Builder setUnknownFields(
+            final com.google.protobuf.UnknownFieldSet unknownFields) {
+          return super.setUnknownFields(unknownFields);
+        }
+
+        @java.lang.Override
+        public final Builder mergeUnknownFields(
+            final com.google.protobuf.UnknownFieldSet unknownFields) {
+          return super.mergeUnknownFields(unknownFields);
+        }
+
+
+        // @@protoc_insertion_point(builder_scope:thallo.AcupuncturePointListResponse.AcupuncturePointListItem)
+      }
+
+      // @@protoc_insertion_point(class_scope:thallo.AcupuncturePointListResponse.AcupuncturePointListItem)
+      private static final thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem DEFAULT_INSTANCE;
+      static {
+        DEFAULT_INSTANCE = new thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem();
+      }
+
+      public static thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+      }
+
+      private static final com.google.protobuf.Parser<AcupuncturePointListItem>
+          PARSER = new com.google.protobuf.AbstractParser<AcupuncturePointListItem>() {
+        @java.lang.Override
+        public AcupuncturePointListItem parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.setUnfinishedMessage(builder.buildPartial());
+          } catch (com.google.protobuf.UninitializedMessageException e) {
+            throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+          } catch (java.io.IOException e) {
+            throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                .setUnfinishedMessage(builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+      };
+
+      public static com.google.protobuf.Parser<AcupuncturePointListItem> parser() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Parser<AcupuncturePointListItem> getParserForType() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+      }
+
+    }
+
     public static final int LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private java.util.List<thallo.ThalloAcupuncturepoint.AcupuncturePointListItem> list_;
+    private java.util.List<thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem> list_;
     /**
-     * <code>repeated .thallo.AcupuncturePointListItem list = 1;</code>
+     * <code>repeated .thallo.AcupuncturePointListResponse.AcupuncturePointListItem list = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<thallo.ThalloAcupuncturepoint.AcupuncturePointListItem> getListList() {
+    public java.util.List<thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem> getListList() {
       return list_;
     }
     /**
-     * <code>repeated .thallo.AcupuncturePointListItem list = 1;</code>
+     * <code>repeated .thallo.AcupuncturePointListResponse.AcupuncturePointListItem list = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends thallo.ThalloAcupuncturepoint.AcupuncturePointListItemOrBuilder> 
+    public java.util.List<? extends thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItemOrBuilder> 
         getListOrBuilderList() {
       return list_;
     }
     /**
-     * <code>repeated .thallo.AcupuncturePointListItem list = 1;</code>
+     * <code>repeated .thallo.AcupuncturePointListResponse.AcupuncturePointListItem list = 1;</code>
      */
     @java.lang.Override
     public int getListCount() {
       return list_.size();
     }
     /**
-     * <code>repeated .thallo.AcupuncturePointListItem list = 1;</code>
+     * <code>repeated .thallo.AcupuncturePointListResponse.AcupuncturePointListItem list = 1;</code>
      */
     @java.lang.Override
-    public thallo.ThalloAcupuncturepoint.AcupuncturePointListItem getList(int index) {
+    public thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem getList(int index) {
       return list_.get(index);
     }
     /**
-     * <code>repeated .thallo.AcupuncturePointListItem list = 1;</code>
+     * <code>repeated .thallo.AcupuncturePointListResponse.AcupuncturePointListItem list = 1;</code>
      */
     @java.lang.Override
-    public thallo.ThalloAcupuncturepoint.AcupuncturePointListItemOrBuilder getListOrBuilder(
+    public thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItemOrBuilder getListOrBuilder(
         int index) {
       return list_.get(index);
     }
@@ -464,9 +1604,9 @@ public final class ThalloAcupuncturepoint {
                 done = true;
                 break;
               case 10: {
-                thallo.ThalloAcupuncturepoint.AcupuncturePointListItem m =
+                thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem m =
                     input.readMessage(
-                        thallo.ThalloAcupuncturepoint.AcupuncturePointListItem.parser(),
+                        thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem.parser(),
                         extensionRegistry);
                 if (listBuilder_ == null) {
                   ensureListIsMutable();
@@ -493,22 +1633,22 @@ public final class ThalloAcupuncturepoint {
       }
       private int bitField0_;
 
-      private java.util.List<thallo.ThalloAcupuncturepoint.AcupuncturePointListItem> list_ =
+      private java.util.List<thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem> list_ =
         java.util.Collections.emptyList();
       private void ensureListIsMutable() {
         if (!((bitField0_ & 0x00000001) != 0)) {
-          list_ = new java.util.ArrayList<thallo.ThalloAcupuncturepoint.AcupuncturePointListItem>(list_);
+          list_ = new java.util.ArrayList<thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem>(list_);
           bitField0_ |= 0x00000001;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          thallo.ThalloAcupuncturepoint.AcupuncturePointListItem, thallo.ThalloAcupuncturepoint.AcupuncturePointListItem.Builder, thallo.ThalloAcupuncturepoint.AcupuncturePointListItemOrBuilder> listBuilder_;
+          thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem, thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem.Builder, thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItemOrBuilder> listBuilder_;
 
       /**
-       * <code>repeated .thallo.AcupuncturePointListItem list = 1;</code>
+       * <code>repeated .thallo.AcupuncturePointListResponse.AcupuncturePointListItem list = 1;</code>
        */
-      public java.util.List<thallo.ThalloAcupuncturepoint.AcupuncturePointListItem> getListList() {
+      public java.util.List<thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem> getListList() {
         if (listBuilder_ == null) {
           return java.util.Collections.unmodifiableList(list_);
         } else {
@@ -516,7 +1656,7 @@ public final class ThalloAcupuncturepoint {
         }
       }
       /**
-       * <code>repeated .thallo.AcupuncturePointListItem list = 1;</code>
+       * <code>repeated .thallo.AcupuncturePointListResponse.AcupuncturePointListItem list = 1;</code>
        */
       public int getListCount() {
         if (listBuilder_ == null) {
@@ -526,9 +1666,9 @@ public final class ThalloAcupuncturepoint {
         }
       }
       /**
-       * <code>repeated .thallo.AcupuncturePointListItem list = 1;</code>
+       * <code>repeated .thallo.AcupuncturePointListResponse.AcupuncturePointListItem list = 1;</code>
        */
-      public thallo.ThalloAcupuncturepoint.AcupuncturePointListItem getList(int index) {
+      public thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem getList(int index) {
         if (listBuilder_ == null) {
           return list_.get(index);
         } else {
@@ -536,10 +1676,10 @@ public final class ThalloAcupuncturepoint {
         }
       }
       /**
-       * <code>repeated .thallo.AcupuncturePointListItem list = 1;</code>
+       * <code>repeated .thallo.AcupuncturePointListResponse.AcupuncturePointListItem list = 1;</code>
        */
       public Builder setList(
-          int index, thallo.ThalloAcupuncturepoint.AcupuncturePointListItem value) {
+          int index, thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem value) {
         if (listBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -553,10 +1693,10 @@ public final class ThalloAcupuncturepoint {
         return this;
       }
       /**
-       * <code>repeated .thallo.AcupuncturePointListItem list = 1;</code>
+       * <code>repeated .thallo.AcupuncturePointListResponse.AcupuncturePointListItem list = 1;</code>
        */
       public Builder setList(
-          int index, thallo.ThalloAcupuncturepoint.AcupuncturePointListItem.Builder builderForValue) {
+          int index, thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem.Builder builderForValue) {
         if (listBuilder_ == null) {
           ensureListIsMutable();
           list_.set(index, builderForValue.build());
@@ -567,9 +1707,9 @@ public final class ThalloAcupuncturepoint {
         return this;
       }
       /**
-       * <code>repeated .thallo.AcupuncturePointListItem list = 1;</code>
+       * <code>repeated .thallo.AcupuncturePointListResponse.AcupuncturePointListItem list = 1;</code>
        */
-      public Builder addList(thallo.ThalloAcupuncturepoint.AcupuncturePointListItem value) {
+      public Builder addList(thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem value) {
         if (listBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -583,10 +1723,10 @@ public final class ThalloAcupuncturepoint {
         return this;
       }
       /**
-       * <code>repeated .thallo.AcupuncturePointListItem list = 1;</code>
+       * <code>repeated .thallo.AcupuncturePointListResponse.AcupuncturePointListItem list = 1;</code>
        */
       public Builder addList(
-          int index, thallo.ThalloAcupuncturepoint.AcupuncturePointListItem value) {
+          int index, thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem value) {
         if (listBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -600,10 +1740,10 @@ public final class ThalloAcupuncturepoint {
         return this;
       }
       /**
-       * <code>repeated .thallo.AcupuncturePointListItem list = 1;</code>
+       * <code>repeated .thallo.AcupuncturePointListResponse.AcupuncturePointListItem list = 1;</code>
        */
       public Builder addList(
-          thallo.ThalloAcupuncturepoint.AcupuncturePointListItem.Builder builderForValue) {
+          thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem.Builder builderForValue) {
         if (listBuilder_ == null) {
           ensureListIsMutable();
           list_.add(builderForValue.build());
@@ -614,10 +1754,10 @@ public final class ThalloAcupuncturepoint {
         return this;
       }
       /**
-       * <code>repeated .thallo.AcupuncturePointListItem list = 1;</code>
+       * <code>repeated .thallo.AcupuncturePointListResponse.AcupuncturePointListItem list = 1;</code>
        */
       public Builder addList(
-          int index, thallo.ThalloAcupuncturepoint.AcupuncturePointListItem.Builder builderForValue) {
+          int index, thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem.Builder builderForValue) {
         if (listBuilder_ == null) {
           ensureListIsMutable();
           list_.add(index, builderForValue.build());
@@ -628,10 +1768,10 @@ public final class ThalloAcupuncturepoint {
         return this;
       }
       /**
-       * <code>repeated .thallo.AcupuncturePointListItem list = 1;</code>
+       * <code>repeated .thallo.AcupuncturePointListResponse.AcupuncturePointListItem list = 1;</code>
        */
       public Builder addAllList(
-          java.lang.Iterable<? extends thallo.ThalloAcupuncturepoint.AcupuncturePointListItem> values) {
+          java.lang.Iterable<? extends thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem> values) {
         if (listBuilder_ == null) {
           ensureListIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -643,7 +1783,7 @@ public final class ThalloAcupuncturepoint {
         return this;
       }
       /**
-       * <code>repeated .thallo.AcupuncturePointListItem list = 1;</code>
+       * <code>repeated .thallo.AcupuncturePointListResponse.AcupuncturePointListItem list = 1;</code>
        */
       public Builder clearList() {
         if (listBuilder_ == null) {
@@ -656,7 +1796,7 @@ public final class ThalloAcupuncturepoint {
         return this;
       }
       /**
-       * <code>repeated .thallo.AcupuncturePointListItem list = 1;</code>
+       * <code>repeated .thallo.AcupuncturePointListResponse.AcupuncturePointListItem list = 1;</code>
        */
       public Builder removeList(int index) {
         if (listBuilder_ == null) {
@@ -669,16 +1809,16 @@ public final class ThalloAcupuncturepoint {
         return this;
       }
       /**
-       * <code>repeated .thallo.AcupuncturePointListItem list = 1;</code>
+       * <code>repeated .thallo.AcupuncturePointListResponse.AcupuncturePointListItem list = 1;</code>
        */
-      public thallo.ThalloAcupuncturepoint.AcupuncturePointListItem.Builder getListBuilder(
+      public thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem.Builder getListBuilder(
           int index) {
         return getListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .thallo.AcupuncturePointListItem list = 1;</code>
+       * <code>repeated .thallo.AcupuncturePointListResponse.AcupuncturePointListItem list = 1;</code>
        */
-      public thallo.ThalloAcupuncturepoint.AcupuncturePointListItemOrBuilder getListOrBuilder(
+      public thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItemOrBuilder getListOrBuilder(
           int index) {
         if (listBuilder_ == null) {
           return list_.get(index);  } else {
@@ -686,9 +1826,9 @@ public final class ThalloAcupuncturepoint {
         }
       }
       /**
-       * <code>repeated .thallo.AcupuncturePointListItem list = 1;</code>
+       * <code>repeated .thallo.AcupuncturePointListResponse.AcupuncturePointListItem list = 1;</code>
        */
-      public java.util.List<? extends thallo.ThalloAcupuncturepoint.AcupuncturePointListItemOrBuilder> 
+      public java.util.List<? extends thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItemOrBuilder> 
            getListOrBuilderList() {
         if (listBuilder_ != null) {
           return listBuilder_.getMessageOrBuilderList();
@@ -697,33 +1837,33 @@ public final class ThalloAcupuncturepoint {
         }
       }
       /**
-       * <code>repeated .thallo.AcupuncturePointListItem list = 1;</code>
+       * <code>repeated .thallo.AcupuncturePointListResponse.AcupuncturePointListItem list = 1;</code>
        */
-      public thallo.ThalloAcupuncturepoint.AcupuncturePointListItem.Builder addListBuilder() {
+      public thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem.Builder addListBuilder() {
         return getListFieldBuilder().addBuilder(
-            thallo.ThalloAcupuncturepoint.AcupuncturePointListItem.getDefaultInstance());
+            thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem.getDefaultInstance());
       }
       /**
-       * <code>repeated .thallo.AcupuncturePointListItem list = 1;</code>
+       * <code>repeated .thallo.AcupuncturePointListResponse.AcupuncturePointListItem list = 1;</code>
        */
-      public thallo.ThalloAcupuncturepoint.AcupuncturePointListItem.Builder addListBuilder(
+      public thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem.Builder addListBuilder(
           int index) {
         return getListFieldBuilder().addBuilder(
-            index, thallo.ThalloAcupuncturepoint.AcupuncturePointListItem.getDefaultInstance());
+            index, thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem.getDefaultInstance());
       }
       /**
-       * <code>repeated .thallo.AcupuncturePointListItem list = 1;</code>
+       * <code>repeated .thallo.AcupuncturePointListResponse.AcupuncturePointListItem list = 1;</code>
        */
-      public java.util.List<thallo.ThalloAcupuncturepoint.AcupuncturePointListItem.Builder> 
+      public java.util.List<thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem.Builder> 
            getListBuilderList() {
         return getListFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          thallo.ThalloAcupuncturepoint.AcupuncturePointListItem, thallo.ThalloAcupuncturepoint.AcupuncturePointListItem.Builder, thallo.ThalloAcupuncturepoint.AcupuncturePointListItemOrBuilder> 
+          thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem, thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem.Builder, thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItemOrBuilder> 
           getListFieldBuilder() {
         if (listBuilder_ == null) {
           listBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              thallo.ThalloAcupuncturepoint.AcupuncturePointListItem, thallo.ThalloAcupuncturepoint.AcupuncturePointListItem.Builder, thallo.ThalloAcupuncturepoint.AcupuncturePointListItemOrBuilder>(
+              thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem, thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItem.Builder, thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.AcupuncturePointListItemOrBuilder>(
                   list_,
                   ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
@@ -796,1156 +1936,16 @@ public final class ThalloAcupuncturepoint {
 
   }
 
-  public interface AcupuncturePointListItemOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:thallo.AcupuncturePointListItem)
-      com.google.protobuf.MessageOrBuilder {
-
-    /**
-     * <pre>
-     * 穴位编码
-     * </pre>
-     *
-     * <code>string code = 1;</code>
-     * @return The code.
-     */
-    java.lang.String getCode();
-    /**
-     * <pre>
-     * 穴位编码
-     * </pre>
-     *
-     * <code>string code = 1;</code>
-     * @return The bytes for code.
-     */
-    com.google.protobuf.ByteString
-        getCodeBytes();
-
-    /**
-     * <pre>
-     * 穴位名称
-     * </pre>
-     *
-     * <code>string name = 2;</code>
-     * @return The name.
-     */
-    java.lang.String getName();
-    /**
-     * <pre>
-     * 穴位名称
-     * </pre>
-     *
-     * <code>string name = 2;</code>
-     * @return The bytes for name.
-     */
-    com.google.protobuf.ByteString
-        getNameBytes();
-
-    /**
-     * <pre>
-     * 所属经络编码
-     * </pre>
-     *
-     * <code>string groupCode = 3;</code>
-     * @return The groupCode.
-     */
-    java.lang.String getGroupCode();
-    /**
-     * <pre>
-     * 所属经络编码
-     * </pre>
-     *
-     * <code>string groupCode = 3;</code>
-     * @return The bytes for groupCode.
-     */
-    com.google.protobuf.ByteString
-        getGroupCodeBytes();
-
-    /**
-     * <pre>
-     * 所属经络名称
-     * </pre>
-     *
-     * <code>string groupName = 4;</code>
-     * @return The groupName.
-     */
-    java.lang.String getGroupName();
-    /**
-     * <pre>
-     * 所属经络名称
-     * </pre>
-     *
-     * <code>string groupName = 4;</code>
-     * @return The bytes for groupName.
-     */
-    com.google.protobuf.ByteString
-        getGroupNameBytes();
-  }
-  /**
-   * Protobuf type {@code thallo.AcupuncturePointListItem}
-   */
-  public static final class AcupuncturePointListItem extends
-      com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:thallo.AcupuncturePointListItem)
-      AcupuncturePointListItemOrBuilder {
-  private static final long serialVersionUID = 0L;
-    // Use AcupuncturePointListItem.newBuilder() to construct.
-    private AcupuncturePointListItem(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
-      super(builder);
-    }
-    private AcupuncturePointListItem() {
-      code_ = "";
-      name_ = "";
-      groupCode_ = "";
-      groupName_ = "";
-    }
-
-    @java.lang.Override
-    @SuppressWarnings({"unused"})
-    protected java.lang.Object newInstance(
-        UnusedPrivateParameter unused) {
-      return new AcupuncturePointListItem();
-    }
-
-    public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return thallo.ThalloAcupuncturepoint.internal_static_thallo_AcupuncturePointListItem_descriptor;
-    }
-
-    @java.lang.Override
-    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return thallo.ThalloAcupuncturepoint.internal_static_thallo_AcupuncturePointListItem_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              thallo.ThalloAcupuncturepoint.AcupuncturePointListItem.class, thallo.ThalloAcupuncturepoint.AcupuncturePointListItem.Builder.class);
-    }
-
-    public static final int CODE_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object code_ = "";
-    /**
-     * <pre>
-     * 穴位编码
-     * </pre>
-     *
-     * <code>string code = 1;</code>
-     * @return The code.
-     */
-    @java.lang.Override
-    public java.lang.String getCode() {
-      java.lang.Object ref = code_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        code_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 穴位编码
-     * </pre>
-     *
-     * <code>string code = 1;</code>
-     * @return The bytes for code.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getCodeBytes() {
-      java.lang.Object ref = code_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        code_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int NAME_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object name_ = "";
-    /**
-     * <pre>
-     * 穴位名称
-     * </pre>
-     *
-     * <code>string name = 2;</code>
-     * @return The name.
-     */
-    @java.lang.Override
-    public java.lang.String getName() {
-      java.lang.Object ref = name_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        name_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 穴位名称
-     * </pre>
-     *
-     * <code>string name = 2;</code>
-     * @return The bytes for name.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getNameBytes() {
-      java.lang.Object ref = name_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        name_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int GROUPCODE_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object groupCode_ = "";
-    /**
-     * <pre>
-     * 所属经络编码
-     * </pre>
-     *
-     * <code>string groupCode = 3;</code>
-     * @return The groupCode.
-     */
-    @java.lang.Override
-    public java.lang.String getGroupCode() {
-      java.lang.Object ref = groupCode_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        groupCode_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 所属经络编码
-     * </pre>
-     *
-     * <code>string groupCode = 3;</code>
-     * @return The bytes for groupCode.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getGroupCodeBytes() {
-      java.lang.Object ref = groupCode_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        groupCode_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int GROUPNAME_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object groupName_ = "";
-    /**
-     * <pre>
-     * 所属经络名称
-     * </pre>
-     *
-     * <code>string groupName = 4;</code>
-     * @return The groupName.
-     */
-    @java.lang.Override
-    public java.lang.String getGroupName() {
-      java.lang.Object ref = groupName_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        groupName_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 所属经络名称
-     * </pre>
-     *
-     * <code>string groupName = 4;</code>
-     * @return The bytes for groupName.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getGroupNameBytes() {
-      java.lang.Object ref = groupName_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        groupName_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    private byte memoizedIsInitialized = -1;
-    @java.lang.Override
-    public final boolean isInitialized() {
-      byte isInitialized = memoizedIsInitialized;
-      if (isInitialized == 1) return true;
-      if (isInitialized == 0) return false;
-
-      memoizedIsInitialized = 1;
-      return true;
-    }
-
-    @java.lang.Override
-    public void writeTo(com.google.protobuf.CodedOutputStream output)
-                        throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, code_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, name_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(groupCode_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, groupCode_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(groupName_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, groupName_);
-      }
-      getUnknownFields().writeTo(output);
-    }
-
-    @java.lang.Override
-    public int getSerializedSize() {
-      int size = memoizedSize;
-      if (size != -1) return size;
-
-      size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, code_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, name_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(groupCode_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, groupCode_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(groupName_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, groupName_);
-      }
-      size += getUnknownFields().getSerializedSize();
-      memoizedSize = size;
-      return size;
-    }
-
-    @java.lang.Override
-    public boolean equals(final java.lang.Object obj) {
-      if (obj == this) {
-       return true;
-      }
-      if (!(obj instanceof thallo.ThalloAcupuncturepoint.AcupuncturePointListItem)) {
-        return super.equals(obj);
-      }
-      thallo.ThalloAcupuncturepoint.AcupuncturePointListItem other = (thallo.ThalloAcupuncturepoint.AcupuncturePointListItem) obj;
-
-      if (!getCode()
-          .equals(other.getCode())) return false;
-      if (!getName()
-          .equals(other.getName())) return false;
-      if (!getGroupCode()
-          .equals(other.getGroupCode())) return false;
-      if (!getGroupName()
-          .equals(other.getGroupName())) return false;
-      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-      return true;
-    }
-
-    @java.lang.Override
-    public int hashCode() {
-      if (memoizedHashCode != 0) {
-        return memoizedHashCode;
-      }
-      int hash = 41;
-      hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + CODE_FIELD_NUMBER;
-      hash = (53 * hash) + getCode().hashCode();
-      hash = (37 * hash) + NAME_FIELD_NUMBER;
-      hash = (53 * hash) + getName().hashCode();
-      hash = (37 * hash) + GROUPCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getGroupCode().hashCode();
-      hash = (37 * hash) + GROUPNAME_FIELD_NUMBER;
-      hash = (53 * hash) + getGroupName().hashCode();
-      hash = (29 * hash) + getUnknownFields().hashCode();
-      memoizedHashCode = hash;
-      return hash;
-    }
-
-    public static thallo.ThalloAcupuncturepoint.AcupuncturePointListItem parseFrom(
-        java.nio.ByteBuffer data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static thallo.ThalloAcupuncturepoint.AcupuncturePointListItem parseFrom(
-        java.nio.ByteBuffer data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static thallo.ThalloAcupuncturepoint.AcupuncturePointListItem parseFrom(
-        com.google.protobuf.ByteString data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static thallo.ThalloAcupuncturepoint.AcupuncturePointListItem parseFrom(
-        com.google.protobuf.ByteString data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static thallo.ThalloAcupuncturepoint.AcupuncturePointListItem parseFrom(byte[] data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static thallo.ThalloAcupuncturepoint.AcupuncturePointListItem parseFrom(
-        byte[] data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static thallo.ThalloAcupuncturepoint.AcupuncturePointListItem parseFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input);
-    }
-    public static thallo.ThalloAcupuncturepoint.AcupuncturePointListItem parseFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    public static thallo.ThalloAcupuncturepoint.AcupuncturePointListItem parseDelimitedFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseDelimitedWithIOException(PARSER, input);
-    }
-
-    public static thallo.ThalloAcupuncturepoint.AcupuncturePointListItem parseDelimitedFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-    }
-    public static thallo.ThalloAcupuncturepoint.AcupuncturePointListItem parseFrom(
-        com.google.protobuf.CodedInputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input);
-    }
-    public static thallo.ThalloAcupuncturepoint.AcupuncturePointListItem parseFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    @java.lang.Override
-    public Builder newBuilderForType() { return newBuilder(); }
-    public static Builder newBuilder() {
-      return DEFAULT_INSTANCE.toBuilder();
-    }
-    public static Builder newBuilder(thallo.ThalloAcupuncturepoint.AcupuncturePointListItem prototype) {
-      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-    }
-    @java.lang.Override
-    public Builder toBuilder() {
-      return this == DEFAULT_INSTANCE
-          ? new Builder() : new Builder().mergeFrom(this);
-    }
-
-    @java.lang.Override
-    protected Builder newBuilderForType(
-        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-      Builder builder = new Builder(parent);
-      return builder;
-    }
-    /**
-     * Protobuf type {@code thallo.AcupuncturePointListItem}
-     */
-    public static final class Builder extends
-        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:thallo.AcupuncturePointListItem)
-        thallo.ThalloAcupuncturepoint.AcupuncturePointListItemOrBuilder {
-      public static final com.google.protobuf.Descriptors.Descriptor
-          getDescriptor() {
-        return thallo.ThalloAcupuncturepoint.internal_static_thallo_AcupuncturePointListItem_descriptor;
-      }
-
-      @java.lang.Override
-      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-          internalGetFieldAccessorTable() {
-        return thallo.ThalloAcupuncturepoint.internal_static_thallo_AcupuncturePointListItem_fieldAccessorTable
-            .ensureFieldAccessorsInitialized(
-                thallo.ThalloAcupuncturepoint.AcupuncturePointListItem.class, thallo.ThalloAcupuncturepoint.AcupuncturePointListItem.Builder.class);
-      }
-
-      // Construct using thallo.ThalloAcupuncturepoint.AcupuncturePointListItem.newBuilder()
-      private Builder() {
-
-      }
-
-      private Builder(
-          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-        super(parent);
-
-      }
-      @java.lang.Override
-      public Builder clear() {
-        super.clear();
-        bitField0_ = 0;
-        code_ = "";
-        name_ = "";
-        groupCode_ = "";
-        groupName_ = "";
-        return this;
-      }
-
-      @java.lang.Override
-      public com.google.protobuf.Descriptors.Descriptor
-          getDescriptorForType() {
-        return thallo.ThalloAcupuncturepoint.internal_static_thallo_AcupuncturePointListItem_descriptor;
-      }
-
-      @java.lang.Override
-      public thallo.ThalloAcupuncturepoint.AcupuncturePointListItem getDefaultInstanceForType() {
-        return thallo.ThalloAcupuncturepoint.AcupuncturePointListItem.getDefaultInstance();
-      }
-
-      @java.lang.Override
-      public thallo.ThalloAcupuncturepoint.AcupuncturePointListItem build() {
-        thallo.ThalloAcupuncturepoint.AcupuncturePointListItem result = buildPartial();
-        if (!result.isInitialized()) {
-          throw newUninitializedMessageException(result);
-        }
-        return result;
-      }
-
-      @java.lang.Override
-      public thallo.ThalloAcupuncturepoint.AcupuncturePointListItem buildPartial() {
-        thallo.ThalloAcupuncturepoint.AcupuncturePointListItem result = new thallo.ThalloAcupuncturepoint.AcupuncturePointListItem(this);
-        if (bitField0_ != 0) { buildPartial0(result); }
-        onBuilt();
-        return result;
-      }
-
-      private void buildPartial0(thallo.ThalloAcupuncturepoint.AcupuncturePointListItem result) {
-        int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.code_ = code_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.name_ = name_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.groupCode_ = groupCode_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.groupName_ = groupName_;
-        }
-      }
-
-      @java.lang.Override
-      public Builder clone() {
-        return super.clone();
-      }
-      @java.lang.Override
-      public Builder setField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          java.lang.Object value) {
-        return super.setField(field, value);
-      }
-      @java.lang.Override
-      public Builder clearField(
-          com.google.protobuf.Descriptors.FieldDescriptor field) {
-        return super.clearField(field);
-      }
-      @java.lang.Override
-      public Builder clearOneof(
-          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-        return super.clearOneof(oneof);
-      }
-      @java.lang.Override
-      public Builder setRepeatedField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          int index, java.lang.Object value) {
-        return super.setRepeatedField(field, index, value);
-      }
-      @java.lang.Override
-      public Builder addRepeatedField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          java.lang.Object value) {
-        return super.addRepeatedField(field, value);
-      }
-      @java.lang.Override
-      public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof thallo.ThalloAcupuncturepoint.AcupuncturePointListItem) {
-          return mergeFrom((thallo.ThalloAcupuncturepoint.AcupuncturePointListItem)other);
-        } else {
-          super.mergeFrom(other);
-          return this;
-        }
-      }
-
-      public Builder mergeFrom(thallo.ThalloAcupuncturepoint.AcupuncturePointListItem other) {
-        if (other == thallo.ThalloAcupuncturepoint.AcupuncturePointListItem.getDefaultInstance()) return this;
-        if (!other.getCode().isEmpty()) {
-          code_ = other.code_;
-          bitField0_ |= 0x00000001;
-          onChanged();
-        }
-        if (!other.getName().isEmpty()) {
-          name_ = other.name_;
-          bitField0_ |= 0x00000002;
-          onChanged();
-        }
-        if (!other.getGroupCode().isEmpty()) {
-          groupCode_ = other.groupCode_;
-          bitField0_ |= 0x00000004;
-          onChanged();
-        }
-        if (!other.getGroupName().isEmpty()) {
-          groupName_ = other.groupName_;
-          bitField0_ |= 0x00000008;
-          onChanged();
-        }
-        this.mergeUnknownFields(other.getUnknownFields());
-        onChanged();
-        return this;
-      }
-
-      @java.lang.Override
-      public final boolean isInitialized() {
-        return true;
-      }
-
-      @java.lang.Override
-      public Builder mergeFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws java.io.IOException {
-        if (extensionRegistry == null) {
-          throw new java.lang.NullPointerException();
-        }
-        try {
-          boolean done = false;
-          while (!done) {
-            int tag = input.readTag();
-            switch (tag) {
-              case 0:
-                done = true;
-                break;
-              case 10: {
-                code_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 10
-              case 18: {
-                name_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 18
-              case 26: {
-                groupCode_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 26
-              case 34: {
-                groupName_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 34
-              default: {
-                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                  done = true; // was an endgroup tag
-                }
-                break;
-              } // default:
-            } // switch (tag)
-          } // while (!done)
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.unwrapIOException();
-        } finally {
-          onChanged();
-        } // finally
-        return this;
-      }
-      private int bitField0_;
-
-      private java.lang.Object code_ = "";
-      /**
-       * <pre>
-       * 穴位编码
-       * </pre>
-       *
-       * <code>string code = 1;</code>
-       * @return The code.
-       */
-      public java.lang.String getCode() {
-        java.lang.Object ref = code_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          code_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 穴位编码
-       * </pre>
-       *
-       * <code>string code = 1;</code>
-       * @return The bytes for code.
-       */
-      public com.google.protobuf.ByteString
-          getCodeBytes() {
-        java.lang.Object ref = code_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          code_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 穴位编码
-       * </pre>
-       *
-       * <code>string code = 1;</code>
-       * @param value The code to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCode(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        code_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 穴位编码
-       * </pre>
-       *
-       * <code>string code = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCode() {
-        code_ = getDefaultInstance().getCode();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 穴位编码
-       * </pre>
-       *
-       * <code>string code = 1;</code>
-       * @param value The bytes for code to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCodeBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        code_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object name_ = "";
-      /**
-       * <pre>
-       * 穴位名称
-       * </pre>
-       *
-       * <code>string name = 2;</code>
-       * @return The name.
-       */
-      public java.lang.String getName() {
-        java.lang.Object ref = name_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          name_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 穴位名称
-       * </pre>
-       *
-       * <code>string name = 2;</code>
-       * @return The bytes for name.
-       */
-      public com.google.protobuf.ByteString
-          getNameBytes() {
-        java.lang.Object ref = name_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          name_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 穴位名称
-       * </pre>
-       *
-       * <code>string name = 2;</code>
-       * @param value The name to set.
-       * @return This builder for chaining.
-       */
-      public Builder setName(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        name_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 穴位名称
-       * </pre>
-       *
-       * <code>string name = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearName() {
-        name_ = getDefaultInstance().getName();
-        bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 穴位名称
-       * </pre>
-       *
-       * <code>string name = 2;</code>
-       * @param value The bytes for name to set.
-       * @return This builder for chaining.
-       */
-      public Builder setNameBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        name_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object groupCode_ = "";
-      /**
-       * <pre>
-       * 所属经络编码
-       * </pre>
-       *
-       * <code>string groupCode = 3;</code>
-       * @return The groupCode.
-       */
-      public java.lang.String getGroupCode() {
-        java.lang.Object ref = groupCode_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          groupCode_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 所属经络编码
-       * </pre>
-       *
-       * <code>string groupCode = 3;</code>
-       * @return The bytes for groupCode.
-       */
-      public com.google.protobuf.ByteString
-          getGroupCodeBytes() {
-        java.lang.Object ref = groupCode_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          groupCode_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 所属经络编码
-       * </pre>
-       *
-       * <code>string groupCode = 3;</code>
-       * @param value The groupCode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGroupCode(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        groupCode_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 所属经络编码
-       * </pre>
-       *
-       * <code>string groupCode = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearGroupCode() {
-        groupCode_ = getDefaultInstance().getGroupCode();
-        bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 所属经络编码
-       * </pre>
-       *
-       * <code>string groupCode = 3;</code>
-       * @param value The bytes for groupCode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGroupCodeBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        groupCode_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object groupName_ = "";
-      /**
-       * <pre>
-       * 所属经络名称
-       * </pre>
-       *
-       * <code>string groupName = 4;</code>
-       * @return The groupName.
-       */
-      public java.lang.String getGroupName() {
-        java.lang.Object ref = groupName_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          groupName_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 所属经络名称
-       * </pre>
-       *
-       * <code>string groupName = 4;</code>
-       * @return The bytes for groupName.
-       */
-      public com.google.protobuf.ByteString
-          getGroupNameBytes() {
-        java.lang.Object ref = groupName_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          groupName_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 所属经络名称
-       * </pre>
-       *
-       * <code>string groupName = 4;</code>
-       * @param value The groupName to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGroupName(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        groupName_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 所属经络名称
-       * </pre>
-       *
-       * <code>string groupName = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearGroupName() {
-        groupName_ = getDefaultInstance().getGroupName();
-        bitField0_ = (bitField0_ & ~0x00000008);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 所属经络名称
-       * </pre>
-       *
-       * <code>string groupName = 4;</code>
-       * @param value The bytes for groupName to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGroupNameBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        groupName_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      @java.lang.Override
-      public final Builder setUnknownFields(
-          final com.google.protobuf.UnknownFieldSet unknownFields) {
-        return super.setUnknownFields(unknownFields);
-      }
-
-      @java.lang.Override
-      public final Builder mergeUnknownFields(
-          final com.google.protobuf.UnknownFieldSet unknownFields) {
-        return super.mergeUnknownFields(unknownFields);
-      }
-
-
-      // @@protoc_insertion_point(builder_scope:thallo.AcupuncturePointListItem)
-    }
-
-    // @@protoc_insertion_point(class_scope:thallo.AcupuncturePointListItem)
-    private static final thallo.ThalloAcupuncturepoint.AcupuncturePointListItem DEFAULT_INSTANCE;
-    static {
-      DEFAULT_INSTANCE = new thallo.ThalloAcupuncturepoint.AcupuncturePointListItem();
-    }
-
-    public static thallo.ThalloAcupuncturepoint.AcupuncturePointListItem getDefaultInstance() {
-      return DEFAULT_INSTANCE;
-    }
-
-    private static final com.google.protobuf.Parser<AcupuncturePointListItem>
-        PARSER = new com.google.protobuf.AbstractParser<AcupuncturePointListItem>() {
-      @java.lang.Override
-      public AcupuncturePointListItem parsePartialFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.setUnfinishedMessage(builder.buildPartial());
-        } catch (com.google.protobuf.UninitializedMessageException e) {
-          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-        } catch (java.io.IOException e) {
-          throw new com.google.protobuf.InvalidProtocolBufferException(e)
-              .setUnfinishedMessage(builder.buildPartial());
-        }
-        return builder.buildPartial();
-      }
-    };
-
-    public static com.google.protobuf.Parser<AcupuncturePointListItem> parser() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public com.google.protobuf.Parser<AcupuncturePointListItem> getParserForType() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public thallo.ThalloAcupuncturepoint.AcupuncturePointListItem getDefaultInstanceForType() {
-      return DEFAULT_INSTANCE;
-    }
-
-  }
-
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_thallo_AcupuncturePointListResponse_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_thallo_AcupuncturePointListResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_thallo_AcupuncturePointListItem_descriptor;
+    internal_static_thallo_AcupuncturePointListResponse_AcupuncturePointListItem_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_thallo_AcupuncturePointListItem_fieldAccessorTable;
+      internal_static_thallo_AcupuncturePointListResponse_AcupuncturePointListItem_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -1957,17 +1957,18 @@ public final class ThalloAcupuncturepoint {
     java.lang.String[] descriptorData = {
       "\n.thallo/acupuncturepoint/acupuncturepoi" +
       "nt.proto\022\006thallo\032\033google/protobuf/empty." +
-      "proto\032\034google/api/annotations.proto\"N\n\034A" +
-      "cupuncturePointListResponse\022.\n\004list\030\001 \003(" +
-      "\0132 .thallo.AcupuncturePointListItem\"\\\n\030A" +
-      "cupuncturePointListItem\022\014\n\004code\030\001 \001(\t\022\014\n" +
-      "\004name\030\002 \001(\t\022\021\n\tgroupCode\030\003 \001(\t\022\021\n\tgroupN" +
-      "ame\030\004 \001(\t2\212\001\n\027AcupuncturePointService\022o\n" +
-      "\013GetTypeList\022\026.google.protobuf.Empty\032$.t" +
-      "hallo.AcupuncturePointListResponse\"\"\202\323\344\223" +
-      "\002\034\022\032/v1/acupuncture_point/listBJ\n\006thallo" +
-      "B\026ThalloAcupuncturepointZ(gitlab.yzygs.c" +
-      "om/physician/idl/go/thallob\006proto3"
+      "proto\032\034google/api/annotations.proto\"\311\001\n\034" +
+      "AcupuncturePointListResponse\022K\n\004list\030\001 \003" +
+      "(\0132=.thallo.AcupuncturePointListResponse" +
+      ".AcupuncturePointListItem\032\\\n\030Acupuncture" +
+      "PointListItem\022\014\n\004code\030\001 \001(\t\022\014\n\004name\030\002 \001(" +
+      "\t\022\021\n\tgroupCode\030\003 \001(\t\022\021\n\tgroupName\030\004 \001(\t2" +
+      "\206\001\n\027AcupuncturePointService\022k\n\007GetList\022\026" +
+      ".google.protobuf.Empty\032$.thallo.Acupunct" +
+      "urePointListResponse\"\"\202\323\344\223\002\034\022\032/v1/acupun" +
+      "cture_point/listBJ\n\006thalloB\026ThalloAcupun" +
+      "cturepointZ(gitlab.yzygs.com/physician/i" +
+      "dl/go/thallob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1981,11 +1982,11 @@ public final class ThalloAcupuncturepoint {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_AcupuncturePointListResponse_descriptor,
         new java.lang.String[] { "List", });
-    internal_static_thallo_AcupuncturePointListItem_descriptor =
-      getDescriptor().getMessageTypes().get(1);
-    internal_static_thallo_AcupuncturePointListItem_fieldAccessorTable = new
+    internal_static_thallo_AcupuncturePointListResponse_AcupuncturePointListItem_descriptor =
+      internal_static_thallo_AcupuncturePointListResponse_descriptor.getNestedTypes().get(0);
+    internal_static_thallo_AcupuncturePointListResponse_AcupuncturePointListItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_thallo_AcupuncturePointListItem_descriptor,
+        internal_static_thallo_AcupuncturePointListResponse_AcupuncturePointListItem_descriptor,
         new java.lang.String[] { "Code", "Name", "GroupCode", "GroupName", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();

@@ -3147,7 +3147,7 @@
 		},
 		"/v1/acupuncture_point/list": {
 			"get": {
-				"operationId": "AcupuncturePointService_GetTypeList",
+				"operationId": "AcupuncturePointService_GetList",
 				"responses": {
 					"200": {
 						"description": "A successful response.",
@@ -13728,6 +13728,27 @@
 		}
 	},
 	"definitions": {
+		"AcupuncturePointListResponseAcupuncturePointListItem": {
+			"properties": {
+				"code": {
+					"title": "穴位编码",
+					"type": "string"
+				},
+				"groupCode": {
+					"title": "所属经络编码",
+					"type": "string"
+				},
+				"groupName": {
+					"title": "所属经络名称",
+					"type": "string"
+				},
+				"name": {
+					"title": "穴位名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"FastCreateCheckMedicalRequestItems": {
 			"properties": {
 				"department": {
@@ -33713,32 +33734,11 @@
 			},
 			"type": "object"
 		},
-		"thalloAcupuncturePointListItem": {
-			"properties": {
-				"code": {
-					"title": "穴位编码",
-					"type": "string"
-				},
-				"groupCode": {
-					"title": "所属经络编码",
-					"type": "string"
-				},
-				"groupName": {
-					"title": "所属经络名称",
-					"type": "string"
-				},
-				"name": {
-					"title": "穴位名称",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
 		"thalloAcupuncturePointListResponse": {
 			"properties": {
 				"list": {
 					"items": {
-						"$ref": "#/definitions/thalloAcupuncturePointListItem",
+						"$ref": "#/definitions/AcupuncturePointListResponseAcupuncturePointListItem",
 						"type": "object"
 					},
 					"type": "array"
