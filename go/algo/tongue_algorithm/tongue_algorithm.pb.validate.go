@@ -63,6 +63,8 @@ func (m *TongueNature) validate(all bool) error {
 
 	// no validation rules for Explain
 
+	// no validation rules for Result
+
 	if len(errors) > 0 {
 		return TongueNatureMultiError(errors)
 	}
@@ -177,6 +179,8 @@ func (m *TongueShape) validate(all bool) error {
 	// no validation rules for ClinicalSignificance
 
 	// no validation rules for Explain
+
+	// no validation rules for Result
 
 	if len(errors) > 0 {
 		return TongueShapeMultiError(errors)
@@ -297,6 +301,8 @@ func (m *TongueCoatingTexture) validate(all bool) error {
 
 	// no validation rules for Explain
 
+	// no validation rules for Result
+
 	if len(errors) > 0 {
 		return TongueCoatingTextureMultiError(errors)
 	}
@@ -407,6 +413,8 @@ func (m *CoatingColor) validate(all bool) error {
 
 	// no validation rules for Explain
 
+	// no validation rules for Result
+
 	if len(errors) > 0 {
 		return CoatingColorMultiError(errors)
 	}
@@ -511,6 +519,8 @@ func (m *TongueStatus) validate(all bool) error {
 	// no validation rules for ClinicalSignificance
 
 	// no validation rules for Explain
+
+	// no validation rules for Result
 
 	if len(errors) > 0 {
 		return TongueStatusMultiError(errors)

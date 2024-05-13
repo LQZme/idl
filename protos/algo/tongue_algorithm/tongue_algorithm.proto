@@ -12,6 +12,7 @@ message TongueNature {
   repeated string code = 2;
   string clinical_significance = 3; // 病理意义
   string explain = 4; // 中医描述
+  string result = 5; // 检查结果
 }
 
 // 舌形实体
@@ -25,6 +26,7 @@ message TongueShape {
   repeated string code = 7;
   string clinical_significance = 8; // 病理意义
   string explain = 9; // 中医描述
+  string result = 10; // 检查结果
 }
 
 // 舌苔形质实体
@@ -40,6 +42,7 @@ message TongueCoatingTexture {
   repeated string code = 9;
   string clinical_significance = 10; // 病理意义
   string explain = 11; // 中医描述
+  string result = 12; // 检查结果
 }
 
 // 苔色实体
@@ -49,6 +52,7 @@ message CoatingColor {
   repeated string code = 3;
   string clinical_significance = 4; // 病理意义
   string explain = 5; // 中医描述
+  string result = 6; // 检查结果
 }
 
 // 舌态实体
@@ -57,6 +61,7 @@ message TongueStatus {
   repeated string code = 2;
   string clinical_significance = 3; // 病理意义
   string explain = 4; // 中医描述
+  string result = 5; // 检查结果
 }
 
 // 特征内容

@@ -192,6 +192,55 @@
     }
   },
   "definitions": {
+    "ListResponseListItem": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "format": "int32",
+          "title": "id"
+        },
+        "code": {
+          "type": "string",
+          "title": "编码"
+        },
+        "name": {
+          "type": "string",
+          "title": "名称"
+        }
+      }
+    },
+    "PageResponsePageListResponse": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "format": "int32",
+          "title": "数据id"
+        },
+        "code": {
+          "type": "string",
+          "title": "编码"
+        },
+        "name": {
+          "type": "string",
+          "title": "名称"
+        },
+        "status": {
+          "type": "integer",
+          "format": "int32",
+          "title": "状态 1启用 -1停用"
+        },
+        "userName": {
+          "type": "string",
+          "title": "操作人"
+        },
+        "optTime": {
+          "type": "string",
+          "title": "操作时间"
+        }
+      }
+    },
     "protobufAny": {
       "type": "object",
       "properties": {
@@ -242,8 +291,7 @@
           "title": "数据id"
         },
         "code": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "编码"
         },
         "name": {
@@ -281,24 +329,6 @@
         }
       }
     },
-    "thalloListItem": {
-      "type": "object",
-      "properties": {
-        "id": {
-          "type": "integer",
-          "format": "int32",
-          "title": "id"
-        },
-        "code": {
-          "type": "string",
-          "title": "编码"
-        },
-        "name": {
-          "type": "string",
-          "title": "名称"
-        }
-      }
-    },
     "thalloListResponse": {
       "type": "object",
       "properties": {
@@ -306,40 +336,8 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/thalloListItem"
+            "$ref": "#/definitions/ListResponseListItem"
           }
-        }
-      }
-    },
-    "thalloPageListResponse": {
-      "type": "object",
-      "properties": {
-        "id": {
-          "type": "integer",
-          "format": "int32",
-          "title": "数据id"
-        },
-        "code": {
-          "type": "integer",
-          "format": "int32",
-          "title": "编码"
-        },
-        "name": {
-          "type": "string",
-          "title": "名称"
-        },
-        "status": {
-          "type": "integer",
-          "format": "int32",
-          "title": "状态 1启用 -1停用"
-        },
-        "userName": {
-          "type": "string",
-          "title": "操作人"
-        },
-        "optTime": {
-          "type": "string",
-          "title": "操作时间"
         }
       }
     },
@@ -355,7 +353,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/thalloPageListResponse"
+            "$ref": "#/definitions/PageResponsePageListResponse"
           },
           "title": "集合列表"
         }

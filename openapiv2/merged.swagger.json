@@ -13795,6 +13795,55 @@
 			},
 			"type": "object"
 		},
+		"ListResponseListItem": {
+			"properties": {
+				"code": {
+					"title": "编码",
+					"type": "string"
+				},
+				"id": {
+					"format": "int32",
+					"title": "id",
+					"type": "integer"
+				},
+				"name": {
+					"title": "名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"PageResponsePageListResponse": {
+			"properties": {
+				"code": {
+					"title": "编码",
+					"type": "string"
+				},
+				"id": {
+					"format": "int32",
+					"title": "数据id",
+					"type": "integer"
+				},
+				"name": {
+					"title": "名称",
+					"type": "string"
+				},
+				"optTime": {
+					"title": "操作时间",
+					"type": "string"
+				},
+				"status": {
+					"format": "int32",
+					"title": "状态 1启用 -1停用",
+					"type": "integer"
+				},
+				"userName": {
+					"title": "操作人",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"SurveyQuestionCreateRequestAnswerData": {
 			"properties": {
 				"answer_content": {
@@ -34323,9 +34372,8 @@
 		"thalloExternalTreatmentPlanType": {
 			"properties": {
 				"code": {
-					"format": "int32",
 					"title": "编码",
-					"type": "integer"
+					"type": "string"
 				},
 				"create_time": {
 					"title": "创建时间",
@@ -34646,24 +34694,6 @@
 			},
 			"type": "object"
 		},
-		"thalloListItem": {
-			"properties": {
-				"code": {
-					"title": "编码",
-					"type": "string"
-				},
-				"id": {
-					"format": "int32",
-					"title": "id",
-					"type": "integer"
-				},
-				"name": {
-					"title": "名称",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
 		"thalloListPlanAllocationResponse": {
 			"properties": {
 				"items": {
@@ -34704,7 +34734,7 @@
 			"properties": {
 				"list": {
 					"items": {
-						"$ref": "#/definitions/thalloListItem",
+						"$ref": "#/definitions/ListResponseListItem",
 						"type": "object"
 					},
 					"type": "array"
@@ -34877,43 +34907,11 @@
 			},
 			"type": "object"
 		},
-		"thalloPageListResponse": {
-			"properties": {
-				"code": {
-					"format": "int32",
-					"title": "编码",
-					"type": "integer"
-				},
-				"id": {
-					"format": "int32",
-					"title": "数据id",
-					"type": "integer"
-				},
-				"name": {
-					"title": "名称",
-					"type": "string"
-				},
-				"optTime": {
-					"title": "操作时间",
-					"type": "string"
-				},
-				"status": {
-					"format": "int32",
-					"title": "状态 1启用 -1停用",
-					"type": "integer"
-				},
-				"userName": {
-					"title": "操作人",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
 		"thalloPageResponse": {
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/thalloPageListResponse",
+						"$ref": "#/definitions/PageResponsePageListResponse",
 						"type": "object"
 					},
 					"title": "集合列表",
