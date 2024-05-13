@@ -16,34 +16,34 @@ public final class AcupuncturePointServiceGrpc {
 
   // Static method descriptors that strictly reflect the proto.
   private static volatile io.grpc.MethodDescriptor<com.google.protobuf.Empty,
-      thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse> getGetTypeListMethod;
+      thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse> getGetListMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "GetTypeList",
+      fullMethodName = SERVICE_NAME + '/' + "GetList",
       requestType = com.google.protobuf.Empty.class,
       responseType = thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<com.google.protobuf.Empty,
-      thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse> getGetTypeListMethod() {
-    io.grpc.MethodDescriptor<com.google.protobuf.Empty, thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse> getGetTypeListMethod;
-    if ((getGetTypeListMethod = AcupuncturePointServiceGrpc.getGetTypeListMethod) == null) {
+      thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse> getGetListMethod() {
+    io.grpc.MethodDescriptor<com.google.protobuf.Empty, thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse> getGetListMethod;
+    if ((getGetListMethod = AcupuncturePointServiceGrpc.getGetListMethod) == null) {
       synchronized (AcupuncturePointServiceGrpc.class) {
-        if ((getGetTypeListMethod = AcupuncturePointServiceGrpc.getGetTypeListMethod) == null) {
-          AcupuncturePointServiceGrpc.getGetTypeListMethod = getGetTypeListMethod =
+        if ((getGetListMethod = AcupuncturePointServiceGrpc.getGetListMethod) == null) {
+          AcupuncturePointServiceGrpc.getGetListMethod = getGetListMethod =
               io.grpc.MethodDescriptor.<com.google.protobuf.Empty, thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetTypeList"))
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetList"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   com.google.protobuf.Empty.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse.getDefaultInstance()))
-              .setSchemaDescriptor(new AcupuncturePointServiceMethodDescriptorSupplier("GetTypeList"))
+              .setSchemaDescriptor(new AcupuncturePointServiceMethodDescriptorSupplier("GetList"))
               .build();
         }
       }
     }
-    return getGetTypeListMethod;
+    return getGetListMethod;
   }
 
   /**
@@ -99,20 +99,20 @@ public final class AcupuncturePointServiceGrpc {
      *国标穴位列表
      * </pre>
      */
-    public void getTypeList(com.google.protobuf.Empty request,
+    public void getList(com.google.protobuf.Empty request,
         io.grpc.stub.StreamObserver<thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetTypeListMethod(), responseObserver);
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetListMethod(), responseObserver);
     }
 
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
-            getGetTypeListMethod(),
+            getGetListMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 com.google.protobuf.Empty,
                 thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse>(
-                  this, METHODID_GET_TYPE_LIST)))
+                  this, METHODID_GET_LIST)))
           .build();
     }
   }
@@ -136,10 +136,10 @@ public final class AcupuncturePointServiceGrpc {
      *国标穴位列表
      * </pre>
      */
-    public void getTypeList(com.google.protobuf.Empty request,
+    public void getList(com.google.protobuf.Empty request,
         io.grpc.stub.StreamObserver<thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getGetTypeListMethod(), getCallOptions()), request, responseObserver);
+          getChannel().newCall(getGetListMethod(), getCallOptions()), request, responseObserver);
     }
   }
 
@@ -162,9 +162,9 @@ public final class AcupuncturePointServiceGrpc {
      *国标穴位列表
      * </pre>
      */
-    public thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse getTypeList(com.google.protobuf.Empty request) {
+    public thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse getList(com.google.protobuf.Empty request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getGetTypeListMethod(), getCallOptions(), request);
+          getChannel(), getGetListMethod(), getCallOptions(), request);
     }
   }
 
@@ -187,14 +187,14 @@ public final class AcupuncturePointServiceGrpc {
      *国标穴位列表
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse> getTypeList(
+    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse> getList(
         com.google.protobuf.Empty request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getGetTypeListMethod(), getCallOptions()), request);
+          getChannel().newCall(getGetListMethod(), getCallOptions()), request);
     }
   }
 
-  private static final int METHODID_GET_TYPE_LIST = 0;
+  private static final int METHODID_GET_LIST = 0;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -213,8 +213,8 @@ public final class AcupuncturePointServiceGrpc {
     @java.lang.SuppressWarnings("unchecked")
     public void invoke(Req request, io.grpc.stub.StreamObserver<Resp> responseObserver) {
       switch (methodId) {
-        case METHODID_GET_TYPE_LIST:
-          serviceImpl.getTypeList((com.google.protobuf.Empty) request,
+        case METHODID_GET_LIST:
+          serviceImpl.getList((com.google.protobuf.Empty) request,
               (io.grpc.stub.StreamObserver<thallo.ThalloAcupuncturepoint.AcupuncturePointListResponse>) responseObserver);
           break;
         default:
@@ -278,7 +278,7 @@ public final class AcupuncturePointServiceGrpc {
         if (result == null) {
           serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
               .setSchemaDescriptor(new AcupuncturePointServiceFileDescriptorSupplier())
-              .addMethod(getGetTypeListMethod())
+              .addMethod(getGetListMethod())
               .build();
         }
       }

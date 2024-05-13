@@ -172,22 +172,25 @@ var _ interface {
 	ErrorName() string
 } = AcupuncturePointListResponseValidationError{}
 
-// Validate checks the field values on AcupuncturePointListItem with the rules
+// Validate checks the field values on
+// AcupuncturePointListResponse_AcupuncturePointListItem with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
-func (m *AcupuncturePointListItem) Validate() error {
+func (m *AcupuncturePointListResponse_AcupuncturePointListItem) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on AcupuncturePointListItem with the
-// rules defined in the proto definition for this message. If any rules are
+// ValidateAll checks the field values on
+// AcupuncturePointListResponse_AcupuncturePointListItem with the rules
+// defined in the proto definition for this message. If any rules are
 // violated, the result is a list of violation errors wrapped in
-// AcupuncturePointListItemMultiError, or nil if none found.
-func (m *AcupuncturePointListItem) ValidateAll() error {
+// AcupuncturePointListResponse_AcupuncturePointListItemMultiError, or nil if
+// none found.
+func (m *AcupuncturePointListResponse_AcupuncturePointListItem) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *AcupuncturePointListItem) validate(all bool) error {
+func (m *AcupuncturePointListResponse_AcupuncturePointListItem) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -203,19 +206,20 @@ func (m *AcupuncturePointListItem) validate(all bool) error {
 	// no validation rules for GroupName
 
 	if len(errors) > 0 {
-		return AcupuncturePointListItemMultiError(errors)
+		return AcupuncturePointListResponse_AcupuncturePointListItemMultiError(errors)
 	}
 
 	return nil
 }
 
-// AcupuncturePointListItemMultiError is an error wrapping multiple validation
-// errors returned by AcupuncturePointListItem.ValidateAll() if the designated
-// constraints aren't met.
-type AcupuncturePointListItemMultiError []error
+// AcupuncturePointListResponse_AcupuncturePointListItemMultiError is an error
+// wrapping multiple validation errors returned by
+// AcupuncturePointListResponse_AcupuncturePointListItem.ValidateAll() if the
+// designated constraints aren't met.
+type AcupuncturePointListResponse_AcupuncturePointListItemMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m AcupuncturePointListItemMultiError) Error() string {
+func (m AcupuncturePointListResponse_AcupuncturePointListItemMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -224,11 +228,15 @@ func (m AcupuncturePointListItemMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m AcupuncturePointListItemMultiError) AllErrors() []error { return m }
+func (m AcupuncturePointListResponse_AcupuncturePointListItemMultiError) AllErrors() []error {
+	return m
+}
 
-// AcupuncturePointListItemValidationError is the validation error returned by
-// AcupuncturePointListItem.Validate if the designated constraints aren't met.
-type AcupuncturePointListItemValidationError struct {
+// AcupuncturePointListResponse_AcupuncturePointListItemValidationError is the
+// validation error returned by
+// AcupuncturePointListResponse_AcupuncturePointListItem.Validate if the
+// designated constraints aren't met.
+type AcupuncturePointListResponse_AcupuncturePointListItemValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -236,24 +244,32 @@ type AcupuncturePointListItemValidationError struct {
 }
 
 // Field function returns field value.
-func (e AcupuncturePointListItemValidationError) Field() string { return e.field }
+func (e AcupuncturePointListResponse_AcupuncturePointListItemValidationError) Field() string {
+	return e.field
+}
 
 // Reason function returns reason value.
-func (e AcupuncturePointListItemValidationError) Reason() string { return e.reason }
+func (e AcupuncturePointListResponse_AcupuncturePointListItemValidationError) Reason() string {
+	return e.reason
+}
 
 // Cause function returns cause value.
-func (e AcupuncturePointListItemValidationError) Cause() error { return e.cause }
+func (e AcupuncturePointListResponse_AcupuncturePointListItemValidationError) Cause() error {
+	return e.cause
+}
 
 // Key function returns key value.
-func (e AcupuncturePointListItemValidationError) Key() bool { return e.key }
+func (e AcupuncturePointListResponse_AcupuncturePointListItemValidationError) Key() bool {
+	return e.key
+}
 
 // ErrorName returns error name.
-func (e AcupuncturePointListItemValidationError) ErrorName() string {
-	return "AcupuncturePointListItemValidationError"
+func (e AcupuncturePointListResponse_AcupuncturePointListItemValidationError) ErrorName() string {
+	return "AcupuncturePointListResponse_AcupuncturePointListItemValidationError"
 }
 
 // Error satisfies the builtin error interface
-func (e AcupuncturePointListItemValidationError) Error() string {
+func (e AcupuncturePointListResponse_AcupuncturePointListItemValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -265,14 +281,14 @@ func (e AcupuncturePointListItemValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sAcupuncturePointListItem.%s: %s%s",
+		"invalid %sAcupuncturePointListResponse_AcupuncturePointListItem.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = AcupuncturePointListItemValidationError{}
+var _ error = AcupuncturePointListResponse_AcupuncturePointListItemValidationError{}
 
 var _ interface {
 	Field() string
@@ -280,4 +296,4 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = AcupuncturePointListItemValidationError{}
+} = AcupuncturePointListResponse_AcupuncturePointListItemValidationError{}
