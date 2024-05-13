@@ -14,7 +14,7 @@ service AcupuncturePointService{
   //国标穴位列表
   rpc GetList(google.protobuf.Empty) returns(AcupuncturePointListResponse) {
     option (google.api.http) = {
-      get: "/v1/acupuncture_point//list"
+      get: "/v1/acupuncture_point/list"
     };
   };
 }
