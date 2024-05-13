@@ -66,7 +66,13 @@ message Feature {
   TongueCoatingTexture tongue_coating_texture = 3;
   CoatingColor coating_color = 4;
   TongueStatus tongue_status = 5;
+  Face face = 6;
+}
 
+message Face {
+  string result = 1; // 检查结果
+  string clinical_significance = 3; // 病理意义
+  string explain = 4; // 中医描述
 }
 
 // 日常食物
