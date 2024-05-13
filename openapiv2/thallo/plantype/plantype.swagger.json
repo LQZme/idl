@@ -284,9 +284,13 @@
     "thalloListItem": {
       "type": "object",
       "properties": {
-        "code": {
+        "id": {
           "type": "integer",
           "format": "int32",
+          "title": "id"
+        },
+        "code": {
+          "type": "string",
           "title": "编码"
         },
         "name": {

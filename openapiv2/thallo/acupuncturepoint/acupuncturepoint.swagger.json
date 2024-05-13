@@ -1,0 +1,106 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "thallo/acupuncturepoint/acupuncturepoint.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "AcupuncturePointService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/acupuncture_point/list": {
+      "get": {
+        "summary": "国标穴位列表",
+        "operationId": "AcupuncturePointService_GetTypeList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/thalloAcupuncturePointListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "tags": [
+          "AcupuncturePointService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    },
+    "thalloAcupuncturePointListItem": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "title": "穴位编码"
+        },
+        "name": {
+          "type": "string",
+          "title": "穴位名称"
+        },
+        "groupCode": {
+          "type": "string",
+          "title": "所属经络编码"
+        },
+        "groupName": {
+          "type": "string",
+          "title": "所属经络名称"
+        }
+      }
+    },
+    "thalloAcupuncturePointListResponse": {
+      "type": "object",
+      "properties": {
+        "list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloAcupuncturePointListItem"
+          }
+        }
+      }
+    }
+  }
+}

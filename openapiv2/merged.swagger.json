@@ -3145,6 +3145,29 @@
 				]
 			}
 		},
+		"/v1/acupuncture_point/list": {
+			"get": {
+				"operationId": "AcupuncturePointService_GetTypeList",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloAcupuncturePointListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "国标穴位列表",
+				"tags": [
+					"AcupuncturePointService"
+				]
+			}
+		},
 		"/v1/agency_push_switch": {
 			"get": {
 				"operationId": "AgencyPushSwitchService_List",
@@ -33690,6 +33713,39 @@
 			},
 			"type": "object"
 		},
+		"thalloAcupuncturePointListItem": {
+			"properties": {
+				"code": {
+					"title": "穴位编码",
+					"type": "string"
+				},
+				"groupCode": {
+					"title": "所属经络编码",
+					"type": "string"
+				},
+				"groupName": {
+					"title": "所属经络名称",
+					"type": "string"
+				},
+				"name": {
+					"title": "穴位名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"thalloAcupuncturePointListResponse": {
+			"properties": {
+				"list": {
+					"items": {
+						"$ref": "#/definitions/thalloAcupuncturePointListItem",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"thalloAllocationBatchChangeStatusRequest": {
 			"properties": {
 				"id": {
@@ -34593,8 +34649,12 @@
 		"thalloListItem": {
 			"properties": {
 				"code": {
-					"format": "int32",
 					"title": "编码",
+					"type": "string"
+				},
+				"id": {
+					"format": "int32",
+					"title": "id",
 					"type": "integer"
 				},
 				"name": {
