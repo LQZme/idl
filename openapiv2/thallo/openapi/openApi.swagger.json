@@ -614,8 +614,7 @@
           "title": "数据id"
         },
         "code": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "编码"
         },
         "name": {
