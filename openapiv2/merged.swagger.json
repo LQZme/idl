@@ -16335,6 +16335,10 @@
 					"title": "所属机构名称",
 					"type": "string"
 				},
+				"deviceName": {
+					"title": "设备名称",
+					"type": "string"
+				},
 				"deviceStatus": {
 					"format": "int32",
 					"title": "设备状态 1:在线；2:离线;3:停用",

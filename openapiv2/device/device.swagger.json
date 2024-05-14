@@ -886,6 +886,10 @@
         "clinicCode": {
           "type": "string",
           "title": "机构编码"
+        },
+        "deviceName": {
+          "type": "string",
+          "title": "设备名称"
         }
       }
     },

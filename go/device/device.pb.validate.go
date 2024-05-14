@@ -1717,6 +1717,10 @@ func (m *DeviceInfoVoResponse) validate(all bool) error {
 		// no validation rules for ClinicCode
 	}
 
+	if m.DeviceName != nil {
+		// no validation rules for DeviceName
+	}
+
 	if len(errors) > 0 {
 		return DeviceInfoVoResponseMultiError(errors)
 	}

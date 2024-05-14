@@ -13480,6 +13480,35 @@ public final class Device {
      */
     com.google.protobuf.ByteString
         getClinicCodeBytes();
+
+    /**
+     * <pre>
+     * 设备名称
+     * </pre>
+     *
+     * <code>optional string deviceName = 12;</code>
+     * @return Whether the deviceName field is set.
+     */
+    boolean hasDeviceName();
+    /**
+     * <pre>
+     * 设备名称
+     * </pre>
+     *
+     * <code>optional string deviceName = 12;</code>
+     * @return The deviceName.
+     */
+    java.lang.String getDeviceName();
+    /**
+     * <pre>
+     * 设备名称
+     * </pre>
+     *
+     * <code>optional string deviceName = 12;</code>
+     * @return The bytes for deviceName.
+     */
+    com.google.protobuf.ByteString
+        getDeviceNameBytes();
   }
   /**
    * Protobuf type {@code device.DeviceInfoVoResponse}
@@ -13504,6 +13533,7 @@ public final class Device {
       bindDate_ = "";
       deviceStatusStr_ = "";
       clinicCode_ = "";
+      deviceName_ = "";
     }
 
     @java.lang.Override
@@ -14108,6 +14138,65 @@ public final class Device {
       }
     }
 
+    public static final int DEVICENAME_FIELD_NUMBER = 12;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object deviceName_ = "";
+    /**
+     * <pre>
+     * 设备名称
+     * </pre>
+     *
+     * <code>optional string deviceName = 12;</code>
+     * @return Whether the deviceName field is set.
+     */
+    @java.lang.Override
+    public boolean hasDeviceName() {
+      return ((bitField0_ & 0x00000100) != 0);
+    }
+    /**
+     * <pre>
+     * 设备名称
+     * </pre>
+     *
+     * <code>optional string deviceName = 12;</code>
+     * @return The deviceName.
+     */
+    @java.lang.Override
+    public java.lang.String getDeviceName() {
+      java.lang.Object ref = deviceName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        deviceName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 设备名称
+     * </pre>
+     *
+     * <code>optional string deviceName = 12;</code>
+     * @return The bytes for deviceName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDeviceNameBytes() {
+      java.lang.Object ref = deviceName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        deviceName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -14155,6 +14244,9 @@ public final class Device {
       if (((bitField0_ & 0x00000080) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 11, clinicCode_);
       }
+      if (((bitField0_ & 0x00000100) != 0)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 12, deviceName_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -14197,6 +14289,9 @@ public final class Device {
       }
       if (((bitField0_ & 0x00000080) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, clinicCode_);
+      }
+      if (((bitField0_ & 0x00000100) != 0)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(12, deviceName_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -14259,6 +14354,11 @@ public final class Device {
         if (!getClinicCode()
             .equals(other.getClinicCode())) return false;
       }
+      if (hasDeviceName() != other.hasDeviceName()) return false;
+      if (hasDeviceName()) {
+        if (!getDeviceName()
+            .equals(other.getDeviceName())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -14307,6 +14407,10 @@ public final class Device {
       if (hasClinicCode()) {
         hash = (37 * hash) + CLINICCODE_FIELD_NUMBER;
         hash = (53 * hash) + getClinicCode().hashCode();
+      }
+      if (hasDeviceName()) {
+        hash = (37 * hash) + DEVICENAME_FIELD_NUMBER;
+        hash = (53 * hash) + getDeviceName().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -14450,6 +14554,7 @@ public final class Device {
         deviceStatusStr_ = "";
         deviceStatus_ = 0;
         clinicCode_ = "";
+        deviceName_ = "";
         return this;
       }
 
@@ -14524,6 +14629,10 @@ public final class Device {
         if (((from_bitField0_ & 0x00000400) != 0)) {
           result.clinicCode_ = clinicCode_;
           to_bitField0_ |= 0x00000080;
+        }
+        if (((from_bitField0_ & 0x00000800) != 0)) {
+          result.deviceName_ = deviceName_;
+          to_bitField0_ |= 0x00000100;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -14625,6 +14734,11 @@ public final class Device {
           bitField0_ |= 0x00000400;
           onChanged();
         }
+        if (other.hasDeviceName()) {
+          deviceName_ = other.deviceName_;
+          bitField0_ |= 0x00000800;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -14706,6 +14820,11 @@ public final class Device {
                 bitField0_ |= 0x00000400;
                 break;
               } // case 90
+              case 98: {
+                deviceName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000800;
+                break;
+              } // case 98
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -15771,6 +15890,109 @@ public final class Device {
         checkByteStringIsUtf8(value);
         clinicCode_ = value;
         bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object deviceName_ = "";
+      /**
+       * <pre>
+       * 设备名称
+       * </pre>
+       *
+       * <code>optional string deviceName = 12;</code>
+       * @return Whether the deviceName field is set.
+       */
+      public boolean hasDeviceName() {
+        return ((bitField0_ & 0x00000800) != 0);
+      }
+      /**
+       * <pre>
+       * 设备名称
+       * </pre>
+       *
+       * <code>optional string deviceName = 12;</code>
+       * @return The deviceName.
+       */
+      public java.lang.String getDeviceName() {
+        java.lang.Object ref = deviceName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          deviceName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 设备名称
+       * </pre>
+       *
+       * <code>optional string deviceName = 12;</code>
+       * @return The bytes for deviceName.
+       */
+      public com.google.protobuf.ByteString
+          getDeviceNameBytes() {
+        java.lang.Object ref = deviceName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          deviceName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 设备名称
+       * </pre>
+       *
+       * <code>optional string deviceName = 12;</code>
+       * @param value The deviceName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDeviceName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        deviceName_ = value;
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 设备名称
+       * </pre>
+       *
+       * <code>optional string deviceName = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDeviceName() {
+        deviceName_ = getDefaultInstance().getDeviceName();
+        bitField0_ = (bitField0_ & ~0x00000800);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 设备名称
+       * </pre>
+       *
+       * <code>optional string deviceName = 12;</code>
+       * @param value The bytes for deviceName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDeviceNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        deviceName_ = value;
+        bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
@@ -33815,17 +34037,18 @@ public final class Device {
       "\005 \001(\003H\004\210\001\001B\013\n\t_countNumB\014\n\n_onLineNumB\r\n" +
       "\013_offLineNumB\013\n\t_unUseNumB\020\n\016_unActivate" +
       "Num\"$\n\026QueryDeviceInfoRequest\022\n\n\002sn\030\001 \001(" +
-      "\t\"\253\003\n\024DeviceInfoVoResponse\022\n\n\002sn\030\001 \001(\t\022\017" +
+      "\t\"\323\003\n\024DeviceInfoVoResponse\022\n\n\002sn\030\001 \001(\t\022\017" +
       "\n\007typeStr\030\002 \001(\t\022\031\n\014productionNo\030\003 \001(\tH\000\210" +
       "\001\001\022\034\n\017softwareVersion\030\004 \001(\tH\001\210\001\001\022\034\n\017hard" +
       "wareVersion\030\005 \001(\tH\002\210\001\001\022\027\n\nclinicName\030\006 \001" +
       "(\tH\003\210\001\001\022\031\n\014activateDate\030\007 \001(\tH\004\210\001\001\022\025\n\010bi" +
       "ndDate\030\010 \001(\tH\005\210\001\001\022\034\n\017deviceStatusStr\030\t \001" +
       "(\tH\006\210\001\001\022\024\n\014deviceStatus\030\n \001(\005\022\027\n\nclinicC" +
-      "ode\030\013 \001(\tH\007\210\001\001B\017\n\r_productionNoB\022\n\020_soft" +
-      "wareVersionB\022\n\020_hardwareVersionB\r\n\013_clin" +
-      "icNameB\017\n\r_activateDateB\013\n\t_bindDateB\022\n\020" +
-      "_deviceStatusStrB\r\n\013_clinicCode\":\n\034Query" +
+      "ode\030\013 \001(\tH\007\210\001\001\022\027\n\ndeviceName\030\014 \001(\tH\010\210\001\001B" +
+      "\017\n\r_productionNoB\022\n\020_softwareVersionB\022\n\020" +
+      "_hardwareVersionB\r\n\013_clinicNameB\017\n\r_acti" +
+      "vateDateB\013\n\t_bindDateB\022\n\020_deviceStatusSt" +
+      "rB\r\n\013_clinicCodeB\r\n\013_deviceName\":\n\034Query" +
       "DeviceServiceNumRequest\022\n\n\002sn\030\001 \001(\t\022\016\n\006o" +
       "ffset\030\002 \001(\005\"F\n\032DeviceServiceNumVoRespons" +
       "e\022(\n\004item\030\001 \003(\0132\032.device.DeviceServiceNu" +
@@ -34012,7 +34235,7 @@ public final class Device {
     internal_static_device_DeviceInfoVoResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_DeviceInfoVoResponse_descriptor,
-        new java.lang.String[] { "Sn", "TypeStr", "ProductionNo", "SoftwareVersion", "HardwareVersion", "ClinicName", "ActivateDate", "BindDate", "DeviceStatusStr", "DeviceStatus", "ClinicCode", "ProductionNo", "SoftwareVersion", "HardwareVersion", "ClinicName", "ActivateDate", "BindDate", "DeviceStatusStr", "ClinicCode", });
+        new java.lang.String[] { "Sn", "TypeStr", "ProductionNo", "SoftwareVersion", "HardwareVersion", "ClinicName", "ActivateDate", "BindDate", "DeviceStatusStr", "DeviceStatus", "ClinicCode", "DeviceName", "ProductionNo", "SoftwareVersion", "HardwareVersion", "ClinicName", "ActivateDate", "BindDate", "DeviceStatusStr", "ClinicCode", "DeviceName", });
     internal_static_device_QueryDeviceServiceNumRequest_descriptor =
       getDescriptor().getMessageTypes().get(15);
     internal_static_device_QueryDeviceServiceNumRequest_fieldAccessorTable = new
