@@ -11,7 +11,7 @@ import "google/protobuf/wrappers.proto";
 service MenuOptInfoService{
 
   //机构下菜单-功能模块展示
-  rpc mechanismMenuList(mechanismQuery) returns(menuOptListQueryResponse) {
+  rpc mechanismMenuList(mechanismQuery) returns(zeusMechanismMenuListResponse) {
     option (google.api.http) = {
       get: "/v1/mechanism/menu/list"
     };
@@ -45,7 +45,7 @@ message menuOptListQuery{
 
 }
 
-message menuOptListQueryResponse{
+message zeusMechanismMenuListResponse{
 
   repeated ModuleVO moduleList = 1 ; // 数据
 
@@ -68,6 +68,11 @@ message ModuleMenuVO{
   string menuName = 2 ;//二级级菜单名称
 
   repeated menuOptListQueryResponseResult optList = 3;//功能操作项目 集合
+}
+
+message menuOptListQueryResponse{
+
+  repeated menuOptListQueryResponseResult items = 1 ; // 分页数据
 }
 
 message menuOptListQueryResponseResult{

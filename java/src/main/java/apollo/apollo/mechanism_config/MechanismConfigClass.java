@@ -2257,20 +2257,10 @@ public final class MechanismConfigClass {
      *报告id
      * </pre>
      *
-     * <code>string report_version_id = 1;</code>
+     * <code>int64 report_version_id = 1;</code>
      * @return The reportVersionId.
      */
-    java.lang.String getReportVersionId();
-    /**
-     * <pre>
-     *报告id
-     * </pre>
-     *
-     * <code>string report_version_id = 1;</code>
-     * @return The bytes for reportVersionId.
-     */
-    com.google.protobuf.ByteString
-        getReportVersionIdBytes();
+    long getReportVersionId();
 
     /**
      * <pre>
@@ -2325,7 +2315,6 @@ public final class MechanismConfigClass {
       super(builder);
     }
     private ReportVersion() {
-      reportVersionId_ = "";
       reportVersion_ = "";
       reportName_ = "";
     }
@@ -2351,50 +2340,18 @@ public final class MechanismConfigClass {
     }
 
     public static final int REPORT_VERSION_ID_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object reportVersionId_ = "";
+    private long reportVersionId_ = 0L;
     /**
      * <pre>
      *报告id
      * </pre>
      *
-     * <code>string report_version_id = 1;</code>
+     * <code>int64 report_version_id = 1;</code>
      * @return The reportVersionId.
      */
     @java.lang.Override
-    public java.lang.String getReportVersionId() {
-      java.lang.Object ref = reportVersionId_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        reportVersionId_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *报告id
-     * </pre>
-     *
-     * <code>string report_version_id = 1;</code>
-     * @return The bytes for reportVersionId.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getReportVersionIdBytes() {
-      java.lang.Object ref = reportVersionId_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        reportVersionId_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public long getReportVersionId() {
+      return reportVersionId_;
     }
 
     public static final int REPORT_VERSION_FIELD_NUMBER = 2;
@@ -2505,8 +2462,8 @@ public final class MechanismConfigClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportVersionId_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, reportVersionId_);
+      if (reportVersionId_ != 0L) {
+        output.writeInt64(1, reportVersionId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportVersion_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, reportVersion_);
@@ -2523,8 +2480,9 @@ public final class MechanismConfigClass {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportVersionId_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, reportVersionId_);
+      if (reportVersionId_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(1, reportVersionId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportVersion_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, reportVersion_);
@@ -2547,8 +2505,8 @@ public final class MechanismConfigClass {
       }
       apollo.mechanism_config.MechanismConfigClass.ReportVersion other = (apollo.mechanism_config.MechanismConfigClass.ReportVersion) obj;
 
-      if (!getReportVersionId()
-          .equals(other.getReportVersionId())) return false;
+      if (getReportVersionId()
+          != other.getReportVersionId()) return false;
       if (!getReportVersion()
           .equals(other.getReportVersion())) return false;
       if (!getReportName()
@@ -2565,7 +2523,8 @@ public final class MechanismConfigClass {
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + REPORT_VERSION_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getReportVersionId().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getReportVersionId());
       hash = (37 * hash) + REPORT_VERSION_FIELD_NUMBER;
       hash = (53 * hash) + getReportVersion().hashCode();
       hash = (37 * hash) + REPORT_NAME_FIELD_NUMBER;
@@ -2701,7 +2660,7 @@ public final class MechanismConfigClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        reportVersionId_ = "";
+        reportVersionId_ = 0L;
         reportVersion_ = "";
         reportName_ = "";
         return this;
@@ -2792,10 +2751,8 @@ public final class MechanismConfigClass {
 
       public Builder mergeFrom(apollo.mechanism_config.MechanismConfigClass.ReportVersion other) {
         if (other == apollo.mechanism_config.MechanismConfigClass.ReportVersion.getDefaultInstance()) return this;
-        if (!other.getReportVersionId().isEmpty()) {
-          reportVersionId_ = other.reportVersionId_;
-          bitField0_ |= 0x00000001;
-          onChanged();
+        if (other.getReportVersionId() != 0L) {
+          setReportVersionId(other.getReportVersionId());
         }
         if (!other.getReportVersion().isEmpty()) {
           reportVersion_ = other.reportVersion_;
@@ -2833,11 +2790,11 @@ public final class MechanismConfigClass {
               case 0:
                 done = true;
                 break;
-              case 10: {
-                reportVersionId_ = input.readStringRequireUtf8();
+              case 8: {
+                reportVersionId_ = input.readInt64();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 10
+              } // case 8
               case 18: {
                 reportVersion_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
@@ -2865,60 +2822,30 @@ public final class MechanismConfigClass {
       }
       private int bitField0_;
 
-      private java.lang.Object reportVersionId_ = "";
+      private long reportVersionId_ ;
       /**
        * <pre>
        *报告id
        * </pre>
        *
-       * <code>string report_version_id = 1;</code>
+       * <code>int64 report_version_id = 1;</code>
        * @return The reportVersionId.
        */
-      public java.lang.String getReportVersionId() {
-        java.lang.Object ref = reportVersionId_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          reportVersionId_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public long getReportVersionId() {
+        return reportVersionId_;
       }
       /**
        * <pre>
        *报告id
        * </pre>
        *
-       * <code>string report_version_id = 1;</code>
-       * @return The bytes for reportVersionId.
-       */
-      public com.google.protobuf.ByteString
-          getReportVersionIdBytes() {
-        java.lang.Object ref = reportVersionId_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          reportVersionId_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *报告id
-       * </pre>
-       *
-       * <code>string report_version_id = 1;</code>
+       * <code>int64 report_version_id = 1;</code>
        * @param value The reportVersionId to set.
        * @return This builder for chaining.
        */
-      public Builder setReportVersionId(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setReportVersionId(long value) {
+
         reportVersionId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
@@ -2929,30 +2856,12 @@ public final class MechanismConfigClass {
        *报告id
        * </pre>
        *
-       * <code>string report_version_id = 1;</code>
+       * <code>int64 report_version_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearReportVersionId() {
-        reportVersionId_ = getDefaultInstance().getReportVersionId();
         bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *报告id
-       * </pre>
-       *
-       * <code>string report_version_id = 1;</code>
-       * @param value The bytes for reportVersionId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setReportVersionIdBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        reportVersionId_ = value;
-        bitField0_ |= 0x00000001;
+        reportVersionId_ = 0L;
         onChanged();
         return this;
       }
@@ -21548,7 +21457,7 @@ public final class MechanismConfigClass {
       "(\t\022\024\n\014config_value\030\007 \001(\t\022\r\n\005scope\030\010 \001(\003\022" +
       "\027\n\017report_versions\030\t \001(\t\022\020\n\010operator\030\n \001" +
       "(\t\022\026\n\016operation_time\030\013 \001(\t\"W\n\rReportVers" +
-      "ion\022\031\n\021report_version_id\030\001 \001(\t\022\026\n\016report" +
+      "ion\022\031\n\021report_version_id\030\001 \001(\003\022\026\n\016report" +
       "_version\030\002 \001(\t\022\023\n\013report_name\030\003 \001(\t\"\212\001\n\022" +
       "MechanismAuthorize\022\n\n\002id\030\001 \001(\003\022\026\n\016mechan" +
       "ism_code\030\002 \001(\t\022\026\n\016mechanism_name\030\003 \001(\t\022\016" +

@@ -171,7 +171,46 @@
         "tags": [
           "InfraredMedicalReportService"
         ]
-      },
+      }
+    },
+    "/v1/infrared/medical/report/{check_id}/{type}": {
+      "get": {
+        "summary": "根据报告id及类型获取报告",
+        "operationId": "InfraredMedicalReportService_GetOne",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalGetOneResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "check_id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "type",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "InfraredMedicalReportService"
+        ]
+      }
+    },
+    "/v1/infrared/medical/report/{report_id}": {
       "post": {
         "summary": "更新红外医疗报告",
         "operationId": "InfraredMedicalReportService_Update",
@@ -191,8 +230,8 @@
         },
         "parameters": [
           {
-            "name": "check_id",
-            "description": "检查id",
+            "name": "report_id",
+            "description": "报告id",
             "in": "path",
             "required": true,
             "type": "string"
@@ -208,9 +247,9 @@
                   "type": "string",
                   "format": "int64"
                 },
-                "report_id": {
+                "check_id": {
                   "type": "string",
-                  "title": "报告id"
+                  "title": "检查id"
                 },
                 "report_time": {
                   "type": "string",
@@ -421,47 +460,13 @@
                 "outpatient_number": {
                   "type": "string",
                   "title": "门急诊号"
+                },
+                "report_name": {
+                  "type": "string"
                 }
               },
               "title": "报告主体"
             }
-          }
-        ],
-        "tags": [
-          "InfraredMedicalReportService"
-        ]
-      }
-    },
-    "/v1/infrared/medical/report/{check_id}/{type}": {
-      "get": {
-        "summary": "根据报告id及类型获取报告",
-        "operationId": "InfraredMedicalReportService_GetOne",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/medicalGetOneResponse"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "check_id",
-            "in": "path",
-            "required": true,
-            "type": "string"
-          },
-          {
-            "name": "type",
-            "in": "path",
-            "required": true,
-            "type": "string"
           }
         ],
         "tags": [
@@ -645,31 +650,29 @@
         "gender": {
           "type": "string",
           "format": "int64",
-          "title": "性别 1.男 2.女"
+          "title": "性别 0.未知性别 1.男性 2.女性 9.未说明的性别"
         },
         "age": {
           "type": "string",
           "format": "int64",
           "title": "年龄"
         },
-        "checkType": {
+        "inspectTypeCode": {
           "type": "string",
-          "format": "int64",
-          "title": "检查类别 1.红外检查 2.舌面检查"
+          "title": "检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】"
         },
-        "project": {
+        "inspectProjectCode": {
           "type": "string",
-          "format": "int64",
-          "title": "检查项目 1.全身红外检查 2.头面红外检查"
+          "title": "检查项目编码   【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】"
         },
-        "projectName": {
+        "inspectProjectName": {
           "type": "string",
-          "title": "检查项目名称 1.全身红外检查 2.头面红外检查"
+          "title": "检查项目名称  【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】"
         },
         "checkStatus": {
           "type": "string",
           "format": "int64",
-          "title": "检查状态 0 待检查 10 已检查 20 已出报告 30 已取消"
+          "title": "检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布"
         },
         "applicationTime": {
           "type": "string",
@@ -681,11 +684,11 @@
         },
         "aliasCode": {
           "type": "string",
-          "title": "前端实际展示的项目code   (此字段为外部his自己内部的检测名称别名，如果是素问内部检查和project属性一致)"
+          "title": "前端实际展示的项目code   (此字段为外部his自己内部的检测名称别名，如果是素问内部检查和inspectProjectCode属性一致)"
         },
         "aliasName": {
           "type": "string",
-          "title": "前端实际展示的项目名称   (此字段为外部his自己内部的检测名称别名，如果是素问内部检查和projectName属性一致)"
+          "title": "前端实际展示的项目名称   (此字段为外部his自己内部的检测名称别名，如果是素问内部检查和inspectProjectName属性一致)"
         },
         "errorMessage": {
           "type": "string",
@@ -695,9 +698,9 @@
           "type": "string",
           "title": "机构名称"
         },
-        "complexCode": {
+        "inspectTypeName": {
           "type": "string",
-          "title": "素问项目code"
+          "title": "检查类型名称 【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】"
         },
         "outpatientNumber": {
           "type": "string",
@@ -1225,6 +1228,9 @@
         "outpatient_number": {
           "type": "string",
           "title": "门急诊号"
+        },
+        "report_name": {
+          "type": "string"
         }
       },
       "title": "报告主体"
@@ -1260,6 +1266,9 @@
           "type": "string"
         },
         "report_version": {
+          "type": "string"
+        },
+        "report_name": {
           "type": "string"
         }
       }
@@ -1572,6 +1581,23 @@
         "westernMedicineName": {
           "type": "string",
           "title": "中医诊断"
+        },
+        "inspectTypeCode": {
+          "type": "string",
+          "title": "检查类型code"
+        },
+        "inspectTypeName": {
+          "type": "string",
+          "title": "检查类型name"
+        },
+        "reportVersion": {
+          "type": "string",
+          "title": "报告版本，逗号分割的id字段：1,2,3"
+        },
+        "inspectStatus": {
+          "type": "integer",
+          "format": "int32",
+          "title": "检查状态0待检查 10已检查"
         }
       }
     },

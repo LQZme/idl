@@ -20468,6 +20468,18 @@ public final class InfraredMedicalReportClass {
      */
     com.google.protobuf.ByteString
         getReportVersionBytes();
+
+    /**
+     * <code>string report_name = 11;</code>
+     * @return The reportName.
+     */
+    java.lang.String getReportName();
+    /**
+     * <code>string report_name = 11;</code>
+     * @return The bytes for reportName.
+     */
+    com.google.protobuf.ByteString
+        getReportNameBytes();
   }
   /**
    * Protobuf type {@code data.medical.ReportSimpleInfo}
@@ -20492,6 +20504,7 @@ public final class InfraredMedicalReportClass {
       createTime_ = "";
       updateTime_ = "";
       reportVersion_ = "";
+      reportName_ = "";
     }
 
     @java.lang.Override
@@ -20904,6 +20917,45 @@ public final class InfraredMedicalReportClass {
       }
     }
 
+    public static final int REPORT_NAME_FIELD_NUMBER = 11;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object reportName_ = "";
+    /**
+     * <code>string report_name = 11;</code>
+     * @return The reportName.
+     */
+    @java.lang.Override
+    public java.lang.String getReportName() {
+      java.lang.Object ref = reportName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        reportName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string report_name = 11;</code>
+     * @return The bytes for reportName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getReportNameBytes() {
+      java.lang.Object ref = reportName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        reportName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -20948,6 +21000,9 @@ public final class InfraredMedicalReportClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportVersion_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 10, reportVersion_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, reportName_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -20987,6 +21042,9 @@ public final class InfraredMedicalReportClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportVersion_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, reportVersion_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, reportName_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -21022,6 +21080,8 @@ public final class InfraredMedicalReportClass {
           .equals(other.getUpdateTime())) return false;
       if (!getReportVersion()
           .equals(other.getReportVersion())) return false;
+      if (!getReportName()
+          .equals(other.getReportName())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -21053,6 +21113,8 @@ public final class InfraredMedicalReportClass {
       hash = (53 * hash) + getUpdateTime().hashCode();
       hash = (37 * hash) + REPORT_VERSION_FIELD_NUMBER;
       hash = (53 * hash) + getReportVersion().hashCode();
+      hash = (37 * hash) + REPORT_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getReportName().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -21194,6 +21256,7 @@ public final class InfraredMedicalReportClass {
         createTime_ = "";
         updateTime_ = "";
         reportVersion_ = "";
+        reportName_ = "";
         return this;
       }
 
@@ -21256,6 +21319,9 @@ public final class InfraredMedicalReportClass {
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
           result.reportVersion_ = reportVersion_;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
+          result.reportName_ = reportName_;
         }
       }
 
@@ -21353,6 +21419,11 @@ public final class InfraredMedicalReportClass {
           bitField0_ |= 0x00000200;
           onChanged();
         }
+        if (!other.getReportName().isEmpty()) {
+          reportName_ = other.reportName_;
+          bitField0_ |= 0x00000400;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -21429,6 +21500,11 @@ public final class InfraredMedicalReportClass {
                 bitField0_ |= 0x00000200;
                 break;
               } // case 82
+              case 90: {
+                reportName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 90
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -22162,6 +22238,78 @@ public final class InfraredMedicalReportClass {
         checkByteStringIsUtf8(value);
         reportVersion_ = value;
         bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object reportName_ = "";
+      /**
+       * <code>string report_name = 11;</code>
+       * @return The reportName.
+       */
+      public java.lang.String getReportName() {
+        java.lang.Object ref = reportName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          reportName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string report_name = 11;</code>
+       * @return The bytes for reportName.
+       */
+      public com.google.protobuf.ByteString
+          getReportNameBytes() {
+        java.lang.Object ref = reportName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          reportName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string report_name = 11;</code>
+       * @param value The reportName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setReportName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        reportName_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string report_name = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearReportName() {
+        reportName_ = getDefaultInstance().getReportName();
+        bitField0_ = (bitField0_ & ~0x00000400);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string report_name = 11;</code>
+       * @param value The bytes for reportName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setReportNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        reportName_ = value;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -24682,6 +24830,18 @@ public final class InfraredMedicalReportClass {
      */
     com.google.protobuf.ByteString
         getOutpatientNumberBytes();
+
+    /**
+     * <code>string report_name = 45;</code>
+     * @return The reportName.
+     */
+    java.lang.String getReportName();
+    /**
+     * <code>string report_name = 45;</code>
+     * @return The bytes for reportName.
+     */
+    com.google.protobuf.ByteString
+        getReportNameBytes();
   }
   /**
    * <pre>
@@ -24740,6 +24900,7 @@ public final class InfraredMedicalReportClass {
       checkPosition_ = "";
       phone_ = "";
       outpatientNumber_ = "";
+      reportName_ = "";
     }
 
     @java.lang.Override
@@ -26830,6 +26991,45 @@ public final class InfraredMedicalReportClass {
       }
     }
 
+    public static final int REPORT_NAME_FIELD_NUMBER = 45;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object reportName_ = "";
+    /**
+     * <code>string report_name = 45;</code>
+     * @return The reportName.
+     */
+    @java.lang.Override
+    public java.lang.String getReportName() {
+      java.lang.Object ref = reportName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        reportName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string report_name = 45;</code>
+     * @return The bytes for reportName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getReportNameBytes() {
+      java.lang.Object ref = reportName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        reportName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -26975,6 +27175,9 @@ public final class InfraredMedicalReportClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hospitalAreaName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 44, hospitalAreaName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 45, reportName_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -27131,6 +27334,9 @@ public final class InfraredMedicalReportClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hospitalAreaName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(44, hospitalAreaName_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(45, reportName_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -27234,6 +27440,8 @@ public final class InfraredMedicalReportClass {
           .equals(other.getPhone())) return false;
       if (!getOutpatientNumber()
           .equals(other.getOutpatientNumber())) return false;
+      if (!getReportName()
+          .equals(other.getReportName())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -27357,6 +27565,8 @@ public final class InfraredMedicalReportClass {
       hash = (53 * hash) + getPhone().hashCode();
       hash = (37 * hash) + OUTPATIENT_NUMBER_FIELD_NUMBER;
       hash = (53 * hash) + getOutpatientNumber().hashCode();
+      hash = (37 * hash) + REPORT_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getReportName().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -27597,6 +27807,7 @@ public final class InfraredMedicalReportClass {
         checkPosition_ = "";
         phone_ = "";
         outpatientNumber_ = "";
+        reportName_ = "";
         return this;
       }
 
@@ -27830,6 +28041,9 @@ public final class InfraredMedicalReportClass {
         }
         if (((from_bitField1_ & 0x00000800) != 0)) {
           result.outpatientNumber_ = outpatientNumber_;
+        }
+        if (((from_bitField1_ & 0x00001000) != 0)) {
+          result.reportName_ = reportName_;
         }
       }
 
@@ -28299,6 +28513,11 @@ public final class InfraredMedicalReportClass {
           bitField1_ |= 0x00000800;
           onChanged();
         }
+        if (!other.getReportName().isEmpty()) {
+          reportName_ = other.reportName_;
+          bitField1_ |= 0x00001000;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -28625,6 +28844,11 @@ public final class InfraredMedicalReportClass {
                 bitField1_ |= 0x00000020;
                 break;
               } // case 354
+              case 362: {
+                reportName_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00001000;
+                break;
+              } // case 362
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -34666,6 +34890,78 @@ public final class InfraredMedicalReportClass {
         onChanged();
         return this;
       }
+
+      private java.lang.Object reportName_ = "";
+      /**
+       * <code>string report_name = 45;</code>
+       * @return The reportName.
+       */
+      public java.lang.String getReportName() {
+        java.lang.Object ref = reportName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          reportName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string report_name = 45;</code>
+       * @return The bytes for reportName.
+       */
+      public com.google.protobuf.ByteString
+          getReportNameBytes() {
+        java.lang.Object ref = reportName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          reportName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string report_name = 45;</code>
+       * @param value The reportName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setReportName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        reportName_ = value;
+        bitField1_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string report_name = 45;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearReportName() {
+        reportName_ = getDefaultInstance().getReportName();
+        bitField1_ = (bitField1_ & ~0x00001000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string report_name = 45;</code>
+       * @param value The bytes for reportName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setReportNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        reportName_ = value;
+        bitField1_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -36056,77 +36352,78 @@ public final class InfraredMedicalReportClass {
       "medical.CheckRecordVo\0227\n\ncheck_info\030\003 \003(" +
       "\0132#.data.medical.InfraredCheckResponse\022C" +
       "\n\026medical_record_inspect\030\004 \001(\0132#.data.me" +
-      "dical.TMedicalRecordInspect\"\316\001\n\020ReportSi" +
+      "dical.TMedicalRecordInspect\"\343\001\n\020ReportSi" +
       "mpleInfo\022\021\n\treport_id\030\001 \001(\t\022\020\n\010check_id\030" +
       "\002 \001(\t\022\017\n\007pdf_url\030\003 \001(\t\022\016\n\006status\030\004 \001(\t\022\014" +
       "\n\004type\030\005 \001(\t\022\017\n\007message\030\006 \001(\t\022\023\n\013report_" +
       "time\030\007 \001(\t\022\023\n\013create_time\030\010 \001(\t\022\023\n\013updat" +
-      "e_time\030\t \001(\t\022\026\n\016report_version\030\n \001(\t\"E\n\025" +
-      "GetSimpleListResponse\022,\n\004list\030\001 \003(\0132\036.da" +
-      "ta.medical.ReportSimpleInfo\"H\n\021GetDetail" +
-      "Response\0223\n\006report\030\001 \001(\0132#.data.medical." +
-      "InfraredMedicalReport\"\273\n\n\025InfraredMedica" +
-      "lReport\022\n\n\002id\030\001 \001(\003\022\021\n\treport_id\030\002 \001(\t\022\020" +
-      "\n\010check_id\030\003 \001(\t\022\023\n\013report_time\030\004 \001(\t\022\021\n" +
-      "\tdoctor_id\030\005 \001(\t\022\023\n\013doctor_name\030\006 \001(\t\022\030\n" +
-      "\020last_update_time\030\007 \001(\t\022\036\n\026report_recomm" +
-      "endations\030\010 \001(\t\022\022\n\npatient_id\030\t \001(\t\022\024\n\014p" +
-      "atient_name\030\n \001(\t\022\023\n\013patient_age\030\013 \001(\003\022\023" +
-      "\n\013patient_sex\030\014 \001(\003\0224\n\ncheck_list\030\r \003(\0132" +
-      " .western_algorithm.CheckListItem\022:\n\rpos" +
-      "itive_list\030\016 \003(\0132#.western_algorithm.Pos" +
-      "itiveListItem\022>\n\021alg_positive_list\030\023 \003(\013" +
-      "2#.western_algorithm.PositiveListItem\0220\n" +
-      "\010hb_temps\030\017 \003(\0132\036.infrared_v2_algorithm." +
-      "HbTemps\022:\n\022ren_du_temperature\030\020 \003(\0132\036.in" +
-      "frared_v2_algorithm.HbTemps\022,\n\014sympton_l" +
-      "ist\030\021 \003(\0132\026.data.medical.Syndrome\0229\n\020alg" +
-      "_sympton_list\030\024 \003(\0132\037.infrared_v2_algori" +
-      "thm.Syndrome\0229\n\014constitution\030\022 \003(\0132#.inf" +
-      "rared_v2_algorithm.Constitution\022=\n\020alg_c" +
-      "onstitution\030\025 \003(\0132#.infrared_v2_algorith" +
-      "m.Constitution\022\016\n\006status\030\026 \001(\003\022\023\n\013clinic" +
-      "_code\030\027 \001(\t\022\023\n\013clinic_name\030\030 \001(\t\022\030\n\020appl" +
-      "ication_time\030\031 \001(\t\022\022\n\ncheck_time\030\032 \001(\t\022=" +
-      "\n\017sub_health_list\030\033 \003(\0132$.western_algori" +
-      "thm.SubHealthListItem\022\014\n\004type\030\034 \001(\t\022\017\n\007v" +
-      "ersion\030\035 \001(\t\022\024\n\014display_name\030\036 \001(\t\022\017\n\007co" +
-      "ntent\030\037 \001(\t\022\021\n\trequestId\030! \001(\t\022\016\n\006pdfUrl" +
-      "\030\" \001(\t\022\017\n\007message\030# \001(\t\022\025\n\routpatient_no" +
-      "\030  \001(\t\022\030\n\020inpatient_number\030* \001(\t\022\037\n\027medi" +
-      "cal_department_name\030+ \001(\t\022\032\n\022hospital_ar" +
-      "ea_name\030, \001(\t\022\022\n\nbed_number\030$ \001(\t\022#\n\033ins" +
-      "pect_medical_doctor_name\030% \001(\t\022\031\n\021inspec" +
-      "tion_result\030& \001(\t\022\026\n\016check_position\030\' \001(" +
-      "\t\022\r\n\005phone\030( \001(\t\022\031\n\021outpatient_number\030) " +
-      "\001(\t\"K\n\010Syndrome\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 " +
-      "\001(\t\022\023\n\013performance\030\003 \001(\t\022\016\n\006notice\030\004 \001(\t" +
-      "2\244\007\n\034InfraredMedicalReportService\022j\n\003Get" +
-      "\022\030.data.medical.GetRequest\032\031.data.medica" +
-      "l.GetResponse\".\202\323\344\223\002(\022&/v1/infrared/medi" +
-      "cal/report/{check_id}\022z\n\006GetOne\022\033.data.m" +
-      "edical.GetOneRequest\032\034.data.medical.GetO" +
-      "neResponse\"5\202\323\344\223\002/\022-/v1/infrared/medical" +
-      "/report/{check_id}/{type}\022{\n\007GetList\022\034.d" +
-      "ata.medical.GetListRequest\032\035.data.medica" +
-      "l.GetListResponse\"3\202\323\344\223\002-\022+/v1/infrared/" +
-      "medical/report/list/{check_id}\022\223\001\n\rGetSi" +
-      "mpleList\022\".data.medical.GetSimpleListReq" +
-      "uest\032#.data.medical.GetSimpleListRespons" +
-      "e\"9\202\323\344\223\0023\0221/v1/infrared/medical/report/s" +
-      "implelist/{check_id}\022\204\001\n\tGetDetail\022\036.dat" +
-      "a.medical.GetDetailRequest\032\037.data.medica" +
-      "l.GetDetailResponse\"6\202\323\344\223\0020\022./v1/infrare" +
-      "d/medical/report/detail/{report_id}\022z\n\006C" +
-      "reate\022#.data.medical.InfraredMedicalRepo" +
-      "rt\032#.data.medical.InfraredMedicalReport\"" +
-      "&\202\323\344\223\002 \"\033/v1/infrared/medical/report:\001*\022" +
-      "\205\001\n\006Update\022#.data.medical.InfraredMedica" +
-      "lReport\032#.data.medical.InfraredMedicalRe" +
-      "port\"1\202\323\344\223\002+\"&/v1/infrared/medical/repor" +
-      "t/{check_id}:\001*BR\n\014data.medicalB\032Infrare" +
-      "dMedicalReportClassZ&gitlab.yzygs.com/ph" +
-      "ysician/idl/go/datab\006proto3"
+      "e_time\030\t \001(\t\022\026\n\016report_version\030\n \001(\t\022\023\n\013" +
+      "report_name\030\013 \001(\t\"E\n\025GetSimpleListRespon" +
+      "se\022,\n\004list\030\001 \003(\0132\036.data.medical.ReportSi" +
+      "mpleInfo\"H\n\021GetDetailResponse\0223\n\006report\030" +
+      "\001 \001(\0132#.data.medical.InfraredMedicalRepo" +
+      "rt\"\320\n\n\025InfraredMedicalReport\022\n\n\002id\030\001 \001(\003" +
+      "\022\021\n\treport_id\030\002 \001(\t\022\020\n\010check_id\030\003 \001(\t\022\023\n" +
+      "\013report_time\030\004 \001(\t\022\021\n\tdoctor_id\030\005 \001(\t\022\023\n" +
+      "\013doctor_name\030\006 \001(\t\022\030\n\020last_update_time\030\007" +
+      " \001(\t\022\036\n\026report_recommendations\030\010 \001(\t\022\022\n\n" +
+      "patient_id\030\t \001(\t\022\024\n\014patient_name\030\n \001(\t\022\023" +
+      "\n\013patient_age\030\013 \001(\003\022\023\n\013patient_sex\030\014 \001(\003" +
+      "\0224\n\ncheck_list\030\r \003(\0132 .western_algorithm" +
+      ".CheckListItem\022:\n\rpositive_list\030\016 \003(\0132#." +
+      "western_algorithm.PositiveListItem\022>\n\021al" +
+      "g_positive_list\030\023 \003(\0132#.western_algorith" +
+      "m.PositiveListItem\0220\n\010hb_temps\030\017 \003(\0132\036.i" +
+      "nfrared_v2_algorithm.HbTemps\022:\n\022ren_du_t" +
+      "emperature\030\020 \003(\0132\036.infrared_v2_algorithm" +
+      ".HbTemps\022,\n\014sympton_list\030\021 \003(\0132\026.data.me" +
+      "dical.Syndrome\0229\n\020alg_sympton_list\030\024 \003(\013" +
+      "2\037.infrared_v2_algorithm.Syndrome\0229\n\014con" +
+      "stitution\030\022 \003(\0132#.infrared_v2_algorithm." +
+      "Constitution\022=\n\020alg_constitution\030\025 \003(\0132#" +
+      ".infrared_v2_algorithm.Constitution\022\016\n\006s" +
+      "tatus\030\026 \001(\003\022\023\n\013clinic_code\030\027 \001(\t\022\023\n\013clin" +
+      "ic_name\030\030 \001(\t\022\030\n\020application_time\030\031 \001(\t\022" +
+      "\022\n\ncheck_time\030\032 \001(\t\022=\n\017sub_health_list\030\033" +
+      " \003(\0132$.western_algorithm.SubHealthListIt" +
+      "em\022\014\n\004type\030\034 \001(\t\022\017\n\007version\030\035 \001(\t\022\024\n\014dis" +
+      "play_name\030\036 \001(\t\022\017\n\007content\030\037 \001(\t\022\021\n\trequ" +
+      "estId\030! \001(\t\022\016\n\006pdfUrl\030\" \001(\t\022\017\n\007message\030#" +
+      " \001(\t\022\025\n\routpatient_no\030  \001(\t\022\030\n\020inpatient" +
+      "_number\030* \001(\t\022\037\n\027medical_department_name" +
+      "\030+ \001(\t\022\032\n\022hospital_area_name\030, \001(\t\022\022\n\nbe" +
+      "d_number\030$ \001(\t\022#\n\033inspect_medical_doctor" +
+      "_name\030% \001(\t\022\031\n\021inspection_result\030& \001(\t\022\026" +
+      "\n\016check_position\030\' \001(\t\022\r\n\005phone\030( \001(\t\022\031\n" +
+      "\021outpatient_number\030) \001(\t\022\023\n\013report_name\030" +
+      "- \001(\t\"K\n\010Syndrome\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030" +
+      "\002 \001(\t\022\023\n\013performance\030\003 \001(\t\022\016\n\006notice\030\004 \001" +
+      "(\t2\245\007\n\034InfraredMedicalReportService\022j\n\003G" +
+      "et\022\030.data.medical.GetRequest\032\031.data.medi" +
+      "cal.GetResponse\".\202\323\344\223\002(\022&/v1/infrared/me" +
+      "dical/report/{check_id}\022z\n\006GetOne\022\033.data" +
+      ".medical.GetOneRequest\032\034.data.medical.Ge" +
+      "tOneResponse\"5\202\323\344\223\002/\022-/v1/infrared/medic" +
+      "al/report/{check_id}/{type}\022{\n\007GetList\022\034" +
+      ".data.medical.GetListRequest\032\035.data.medi" +
+      "cal.GetListResponse\"3\202\323\344\223\002-\022+/v1/infrare" +
+      "d/medical/report/list/{check_id}\022\223\001\n\rGet" +
+      "SimpleList\022\".data.medical.GetSimpleListR" +
+      "equest\032#.data.medical.GetSimpleListRespo" +
+      "nse\"9\202\323\344\223\0023\0221/v1/infrared/medical/report" +
+      "/simplelist/{check_id}\022\204\001\n\tGetDetail\022\036.d" +
+      "ata.medical.GetDetailRequest\032\037.data.medi" +
+      "cal.GetDetailResponse\"6\202\323\344\223\0020\022./v1/infra" +
+      "red/medical/report/detail/{report_id}\022z\n" +
+      "\006Create\022#.data.medical.InfraredMedicalRe" +
+      "port\032#.data.medical.InfraredMedicalRepor" +
+      "t\"&\202\323\344\223\002 \"\033/v1/infrared/medical/report:\001" +
+      "*\022\206\001\n\006Update\022#.data.medical.InfraredMedi" +
+      "calReport\032#.data.medical.InfraredMedical" +
+      "Report\"2\202\323\344\223\002,\"\'/v1/infrared/medical/rep" +
+      "ort/{report_id}:\001*BR\n\014data.medicalB\032Infr" +
+      "aredMedicalReportClassZ&gitlab.yzygs.com" +
+      "/physician/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -36250,7 +36547,7 @@ public final class InfraredMedicalReportClass {
     internal_static_data_medical_ReportSimpleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_ReportSimpleInfo_descriptor,
-        new java.lang.String[] { "ReportId", "CheckId", "PdfUrl", "Status", "Type", "Message", "ReportTime", "CreateTime", "UpdateTime", "ReportVersion", });
+        new java.lang.String[] { "ReportId", "CheckId", "PdfUrl", "Status", "Type", "Message", "ReportTime", "CreateTime", "UpdateTime", "ReportVersion", "ReportName", });
     internal_static_data_medical_GetSimpleListResponse_descriptor =
       getDescriptor().getMessageTypes().get(19);
     internal_static_data_medical_GetSimpleListResponse_fieldAccessorTable = new
@@ -36268,7 +36565,7 @@ public final class InfraredMedicalReportClass {
     internal_static_data_medical_InfraredMedicalReport_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_InfraredMedicalReport_descriptor,
-        new java.lang.String[] { "Id", "ReportId", "CheckId", "ReportTime", "DoctorId", "DoctorName", "LastUpdateTime", "ReportRecommendations", "PatientId", "PatientName", "PatientAge", "PatientSex", "CheckList", "PositiveList", "AlgPositiveList", "HbTemps", "RenDuTemperature", "SymptonList", "AlgSymptonList", "Constitution", "AlgConstitution", "Status", "ClinicCode", "ClinicName", "ApplicationTime", "CheckTime", "SubHealthList", "Type", "Version", "DisplayName", "Content", "RequestId", "PdfUrl", "Message", "OutpatientNo", "InpatientNumber", "MedicalDepartmentName", "HospitalAreaName", "BedNumber", "InspectMedicalDoctorName", "InspectionResult", "CheckPosition", "Phone", "OutpatientNumber", });
+        new java.lang.String[] { "Id", "ReportId", "CheckId", "ReportTime", "DoctorId", "DoctorName", "LastUpdateTime", "ReportRecommendations", "PatientId", "PatientName", "PatientAge", "PatientSex", "CheckList", "PositiveList", "AlgPositiveList", "HbTemps", "RenDuTemperature", "SymptonList", "AlgSymptonList", "Constitution", "AlgConstitution", "Status", "ClinicCode", "ClinicName", "ApplicationTime", "CheckTime", "SubHealthList", "Type", "Version", "DisplayName", "Content", "RequestId", "PdfUrl", "Message", "OutpatientNo", "InpatientNumber", "MedicalDepartmentName", "HospitalAreaName", "BedNumber", "InspectMedicalDoctorName", "InspectionResult", "CheckPosition", "Phone", "OutpatientNumber", "ReportName", });
     internal_static_data_medical_Syndrome_descriptor =
       getDescriptor().getMessageTypes().get(22);
     internal_static_data_medical_Syndrome_fieldAccessorTable = new

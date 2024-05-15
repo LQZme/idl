@@ -475,6 +475,23 @@
         "westernMedicineName": {
           "type": "string",
           "title": "中医诊断"
+        },
+        "inspectTypeCode": {
+          "type": "string",
+          "title": "检查类型code"
+        },
+        "inspectTypeName": {
+          "type": "string",
+          "title": "检查类型name"
+        },
+        "reportVersion": {
+          "type": "string",
+          "title": "报告版本，逗号分割的id字段：1,2,3"
+        },
+        "inspectStatus": {
+          "type": "integer",
+          "format": "int32",
+          "title": "检查状态0待检查 10已检查"
         }
       }
     },
@@ -1009,6 +1026,23 @@
         "westernMedicineName": {
           "type": "string",
           "title": "中医诊断"
+        },
+        "inspectTypeCode": {
+          "type": "string",
+          "title": "检查类型code"
+        },
+        "inspectTypeName": {
+          "type": "string",
+          "title": "检查类型name"
+        },
+        "reportVersion": {
+          "type": "string",
+          "title": "报告版本，逗号分割的id字段：1,2,3"
+        },
+        "inspectStatus": {
+          "type": "integer",
+          "format": "int32",
+          "title": "检查状态0待检查 10已检查"
         }
       }
     },
@@ -1457,6 +1491,23 @@
         "westernMedicineName": {
           "type": "string",
           "title": "中医诊断"
+        },
+        "inspectTypeCode": {
+          "type": "string",
+          "title": "检查类型code"
+        },
+        "inspectTypeName": {
+          "type": "string",
+          "title": "检查类型name"
+        },
+        "reportVersion": {
+          "type": "string",
+          "title": "报告版本，逗号分割的id字段：1,2,3"
+        },
+        "inspectStatus": {
+          "type": "integer",
+          "format": "int32",
+          "title": "检查状态0待检查 10已检查"
         }
       }
     },

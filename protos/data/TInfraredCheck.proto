@@ -28,6 +28,13 @@ service InfraredCheckService {
       body: "*"
     };
   };
+
+  // 查询红外检查影像数据
+  rpc GetTInfraredCheckRecord(GetTInfraredCheckRequest) returns (ListInfraredCheckRecordResponse) {
+    option (google.api.http) = {
+      get: "/v1/infrared/check/record/{checkId}"
+    };
+  };
 }
 
 message GetTInfraredCheckRequest {
@@ -109,45 +116,46 @@ message EnvironParamRequest {
 // 检查记录信息
 message CheckRecordVo {
   // id
-  int64 id = 1;
+  optional  int64 id = 1;
   // 诊所code
-  string clinicCode = 2;
+  optional string clinicCode = 2;
   //患者id
-  string patientId = 3;
+  optional  string patientId = 3;
   // 检查id
-  string checkId = 4;
+  optional  string checkId = 4;
   //就诊单号
-  string visitNo = 5;
+  optional string visitNo = 5;
   //用户名
-  string username = 6;
+  optional  string username = 6;
   //电话号
-  string phone = 7;
-  //性别 1.男 2.女
-  int64 gender = 8;
+  optional string phone = 7;
+  //性别 0.未知性别 1.男性 2.女性 9.未说明的性别
+  optional int64 gender = 8;
   //年龄
-  int64 age = 9;
-  //检查类别 1.红外检查 2.舌面检查
-  int64 checkType = 10;
-  //检查项目 1.全身红外检查 2.头面红外检查
-  int64 project = 11;
-  //检查项目名称 1.全身红外检查 2.头面红外检查
-  string projectName = 12;
-  //检查状态 0 待检查 10 已检查 20 已出报告 30 已取消
-  int64 checkStatus = 13;
+  optional int64 age = 9;
+  //检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+  optional  string inspectTypeCode = 10;
+  //检查项目编码   【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】
+  optional string inspectProjectCode = 11;
+  //检查项目名称  【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】
+  optional  string inspectProjectName = 12;
+  //检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+  optional  int64 checkStatus = 13;
   //申请时间
-  string applicationTime = 14;
+  optional string applicationTime = 14;
   //检查时间
-  string checkTime = 15;
-  //前端实际展示的项目code   (此字段为外部his自己内部的检测名称别名，如果是素问内部检查和project属性一致)
-  string aliasCode = 16;
-  //前端实际展示的项目名称   (此字段为外部his自己内部的检测名称别名，如果是素问内部检查和projectName属性一致)
-  string aliasName = 17;
+  optional string checkTime = 15;
+  //前端实际展示的项目code   (此字段为外部his自己内部的检测名称别名，如果是素问内部检查和inspectProjectCode属性一致)
+  optional string aliasCode = 16;
+  //前端实际展示的项目名称   (此字段为外部his自己内部的检测名称别名，如果是素问内部检查和inspectProjectName属性一致)
+  optional string aliasName = 17;
   //当检查状态为40报告生成失败时  显示失败原因
   optional string errorMessage = 18;
   //机构名称
   optional string clinicName = 19;
-  //素问项目code
-  optional string complexCode = 20;
+
+  //检查类型名称 【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+  optional string inspectTypeName = 20;
 
   //门诊号
   optional string outpatientNumber = 33;
@@ -251,6 +259,11 @@ message InfraredCheckResponse {
 message ListInfraredCheckResponse {
   repeated InfraredCheckResponse infraredCheckResponses = 1;
 }
+
+message ListInfraredCheckRecordResponse {
+  repeated CheckRecordVo checkRecordList = 1;
+}
+
 
 message InfraredCheckFinishRequest {
   string checkId = 1;

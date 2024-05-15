@@ -2576,6 +2576,8 @@ func (m *ReportSimpleInfo) validate(all bool) error {
 
 	// no validation rules for ReportVersion
 
+	// no validation rules for ReportName
+
 	if len(errors) > 0 {
 		return ReportSimpleInfoMultiError(errors)
 	}
@@ -3350,6 +3352,8 @@ func (m *InfraredMedicalReport) validate(all bool) error {
 	// no validation rules for Phone
 
 	// no validation rules for OutpatientNumber
+
+	// no validation rules for ReportName
 
 	if len(errors) > 0 {
 		return InfraredMedicalReportMultiError(errors)

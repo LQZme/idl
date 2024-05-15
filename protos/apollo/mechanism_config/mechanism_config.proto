@@ -84,7 +84,7 @@ message SystemConfig {
 }
 
 message ReportVersion {
-  string  report_version_id = 1; //报告id
+  int64  report_version_id = 1; //报告id
   string  report_version = 2; //报告版本
   string  report_name = 3; //报告名称
 }

@@ -23,7 +23,7 @@ const _ = grpc.SupportPackageIsVersion7
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type MenuOptInfoServiceClient interface {
 	// 机构下菜单-功能模块展示
-	MechanismMenuList(ctx context.Context, in *MechanismQuery, opts ...grpc.CallOption) (*MenuOptListQueryResponse, error)
+	MechanismMenuList(ctx context.Context, in *MechanismQuery, opts ...grpc.CallOption) (*ZeusMechanismMenuListResponse, error)
 	// 菜单下模块展示控制
 	MenuOptList(ctx context.Context, in *MenuOptListQuery, opts ...grpc.CallOption) (*MenuOptListQueryResponse, error)
 }
@@ -36,8 +36,8 @@ func NewMenuOptInfoServiceClient(cc grpc.ClientConnInterface) MenuOptInfoService
 	return &menuOptInfoServiceClient{cc}
 }
 
-func (c *menuOptInfoServiceClient) MechanismMenuList(ctx context.Context, in *MechanismQuery, opts ...grpc.CallOption) (*MenuOptListQueryResponse, error) {
-	out := new(MenuOptListQueryResponse)
+func (c *menuOptInfoServiceClient) MechanismMenuList(ctx context.Context, in *MechanismQuery, opts ...grpc.CallOption) (*ZeusMechanismMenuListResponse, error) {
+	out := new(ZeusMechanismMenuListResponse)
 	err := c.cc.Invoke(ctx, "/perseus.MenuOptInfoService/mechanismMenuList", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -59,7 +59,7 @@ func (c *menuOptInfoServiceClient) MenuOptList(ctx context.Context, in *MenuOptL
 // for forward compatibility
 type MenuOptInfoServiceServer interface {
 	// 机构下菜单-功能模块展示
-	MechanismMenuList(context.Context, *MechanismQuery) (*MenuOptListQueryResponse, error)
+	MechanismMenuList(context.Context, *MechanismQuery) (*ZeusMechanismMenuListResponse, error)
 	// 菜单下模块展示控制
 	MenuOptList(context.Context, *MenuOptListQuery) (*MenuOptListQueryResponse, error)
 	mustEmbedUnimplementedMenuOptInfoServiceServer()
@@ -69,7 +69,7 @@ type MenuOptInfoServiceServer interface {
 type UnimplementedMenuOptInfoServiceServer struct {
 }
 
-func (UnimplementedMenuOptInfoServiceServer) MechanismMenuList(context.Context, *MechanismQuery) (*MenuOptListQueryResponse, error) {
+func (UnimplementedMenuOptInfoServiceServer) MechanismMenuList(context.Context, *MechanismQuery) (*ZeusMechanismMenuListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method MechanismMenuList not implemented")
 }
 func (UnimplementedMenuOptInfoServiceServer) MenuOptList(context.Context, *MenuOptListQuery) (*MenuOptListQueryResponse, error) {

@@ -2899,10 +2899,20 @@ public final class MechanismOptInfoServiceClass {
      *显示状态 1：显示 0:不显示
      * </pre>
      *
-     * <code>int32 enableStatus = 5;</code>
+     * <code>string enableStatus = 5;</code>
      * @return The enableStatus.
      */
-    int getEnableStatus();
+    java.lang.String getEnableStatus();
+    /**
+     * <pre>
+     *显示状态 1：显示 0:不显示
+     * </pre>
+     *
+     * <code>string enableStatus = 5;</code>
+     * @return The bytes for enableStatus.
+     */
+    com.google.protobuf.ByteString
+        getEnableStatusBytes();
   }
   /**
    * Protobuf type {@code perseus.MechanismMenuInfoPageResponseResult}
@@ -2920,6 +2930,7 @@ public final class MechanismOptInfoServiceClass {
       code_ = "";
       name_ = "";
       parentName_ = "";
+      enableStatus_ = "";
     }
 
     @java.lang.Override
@@ -3099,18 +3110,50 @@ public final class MechanismOptInfoServiceClass {
     }
 
     public static final int ENABLESTATUS_FIELD_NUMBER = 5;
-    private int enableStatus_ = 0;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object enableStatus_ = "";
     /**
      * <pre>
      *显示状态 1：显示 0:不显示
      * </pre>
      *
-     * <code>int32 enableStatus = 5;</code>
+     * <code>string enableStatus = 5;</code>
      * @return The enableStatus.
      */
     @java.lang.Override
-    public int getEnableStatus() {
-      return enableStatus_;
+    public java.lang.String getEnableStatus() {
+      java.lang.Object ref = enableStatus_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        enableStatus_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *显示状态 1：显示 0:不显示
+     * </pre>
+     *
+     * <code>string enableStatus = 5;</code>
+     * @return The bytes for enableStatus.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getEnableStatusBytes() {
+      java.lang.Object ref = enableStatus_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        enableStatus_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     private byte memoizedIsInitialized = -1;
@@ -3139,8 +3182,8 @@ public final class MechanismOptInfoServiceClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(parentName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, parentName_);
       }
-      if (enableStatus_ != 0) {
-        output.writeInt32(5, enableStatus_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(enableStatus_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, enableStatus_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -3164,9 +3207,8 @@ public final class MechanismOptInfoServiceClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(parentName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, parentName_);
       }
-      if (enableStatus_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(5, enableStatus_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(enableStatus_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, enableStatus_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -3191,8 +3233,8 @@ public final class MechanismOptInfoServiceClass {
           .equals(other.getName())) return false;
       if (!getParentName()
           .equals(other.getParentName())) return false;
-      if (getEnableStatus()
-          != other.getEnableStatus()) return false;
+      if (!getEnableStatus()
+          .equals(other.getEnableStatus())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -3213,7 +3255,7 @@ public final class MechanismOptInfoServiceClass {
       hash = (37 * hash) + PARENTNAME_FIELD_NUMBER;
       hash = (53 * hash) + getParentName().hashCode();
       hash = (37 * hash) + ENABLESTATUS_FIELD_NUMBER;
-      hash = (53 * hash) + getEnableStatus();
+      hash = (53 * hash) + getEnableStatus().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -3349,7 +3391,7 @@ public final class MechanismOptInfoServiceClass {
         code_ = "";
         name_ = "";
         parentName_ = "";
-        enableStatus_ = 0;
+        enableStatus_ = "";
         return this;
       }
 
@@ -3462,8 +3504,10 @@ public final class MechanismOptInfoServiceClass {
           bitField0_ |= 0x00000008;
           onChanged();
         }
-        if (other.getEnableStatus() != 0) {
-          setEnableStatus(other.getEnableStatus());
+        if (!other.getEnableStatus().isEmpty()) {
+          enableStatus_ = other.enableStatus_;
+          bitField0_ |= 0x00000010;
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -3511,11 +3555,11 @@ public final class MechanismOptInfoServiceClass {
                 bitField0_ |= 0x00000008;
                 break;
               } // case 34
-              case 40: {
-                enableStatus_ = input.readInt32();
+              case 42: {
+                enableStatus_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 40
+              } // case 42
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -3853,30 +3897,60 @@ public final class MechanismOptInfoServiceClass {
         return this;
       }
 
-      private int enableStatus_ ;
+      private java.lang.Object enableStatus_ = "";
       /**
        * <pre>
        *显示状态 1：显示 0:不显示
        * </pre>
        *
-       * <code>int32 enableStatus = 5;</code>
+       * <code>string enableStatus = 5;</code>
        * @return The enableStatus.
        */
-      @java.lang.Override
-      public int getEnableStatus() {
-        return enableStatus_;
+      public java.lang.String getEnableStatus() {
+        java.lang.Object ref = enableStatus_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          enableStatus_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
        *显示状态 1：显示 0:不显示
        * </pre>
        *
-       * <code>int32 enableStatus = 5;</code>
+       * <code>string enableStatus = 5;</code>
+       * @return The bytes for enableStatus.
+       */
+      public com.google.protobuf.ByteString
+          getEnableStatusBytes() {
+        java.lang.Object ref = enableStatus_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          enableStatus_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *显示状态 1：显示 0:不显示
+       * </pre>
+       *
+       * <code>string enableStatus = 5;</code>
        * @param value The enableStatus to set.
        * @return This builder for chaining.
        */
-      public Builder setEnableStatus(int value) {
-
+      public Builder setEnableStatus(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         enableStatus_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
@@ -3887,12 +3961,30 @@ public final class MechanismOptInfoServiceClass {
        *显示状态 1：显示 0:不显示
        * </pre>
        *
-       * <code>int32 enableStatus = 5;</code>
+       * <code>string enableStatus = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearEnableStatus() {
+        enableStatus_ = getDefaultInstance().getEnableStatus();
         bitField0_ = (bitField0_ & ~0x00000010);
-        enableStatus_ = 0;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *显示状态 1：显示 0:不显示
+       * </pre>
+       *
+       * <code>string enableStatus = 5;</code>
+       * @param value The bytes for enableStatus to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEnableStatusBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        enableStatus_ = value;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -17289,7 +17381,7 @@ public final class MechanismOptInfoServiceClass {
       "nismMenuInfoPageResponseResult\"w\n#Mechan" +
       "ismMenuInfoPageResponseResult\022\n\n\002id\030\001 \001(" +
       "\005\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\022\n\nparentN" +
-      "ame\030\004 \001(\t\022\024\n\014enableStatus\030\005 \001(\005\"T\n\031Mecha" +
+      "ame\030\004 \001(\t\022\024\n\014enableStatus\030\005 \001(\t\"T\n\031Mecha" +
       "nismOptInfoPageQuery\022\025\n\rmechanismCode\030\001 " +
       "\001(\t\022\016\n\006pageNo\030\002 \001(\005\022\020\n\010pageSize\030\003 \001(\005\"i\n" +
       "\034MechanismOptInfoPageResponse\022\r\n\005total\030\001" +

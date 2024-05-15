@@ -373,8 +373,7 @@
           "title": "父节点名称"
         },
         "enableStatus": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "显示状态 1：显示 0:不显示"
         }
       }

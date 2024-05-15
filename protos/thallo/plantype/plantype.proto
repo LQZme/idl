@@ -1,0 +1,124 @@
+syntax = "proto3";
+
+package thallo;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/thallo";
+option java_package = "thallo";
+option java_outer_classname = "ThalloExternalTreatmentPlanType";
+
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+service PlanTypeService {
+  // 分页查询
+  rpc page(PageRequest) returns(PageResponse) {
+    option (google.api.http) = {
+      get: "/v1/external_treatment_plan_type/page"
+    };
+  };
+  // 获取全部外治方案类型
+  rpc GetTypeList(google.protobuf.Empty) returns(ExternalTreatmentPlanTypeResp) {
+    option (google.api.http) = {
+      get: "/v1/external_treatment_plan/fetch/type"
+    };
+  };
+  // 获取启用列表
+  rpc EnableList(google.protobuf.Empty) returns(ListResponse) {
+    option (google.api.http) = {
+      get: "/v1/external_treatment_plan_type/enable/list"
+    };
+  };
+  // 创建
+  rpc Create(CreateExternalTreatmentPlanType) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/external_treatment_plan_type"
+      body: "*"
+    };
+  };
+  // 启用、停用
+  rpc ChangeStatus(ChangeExternalTreatmentPlanTypeStatusRequest) returns(google.protobuf.Empty){
+    option (google.api.http) = {
+      put: "/v1/external_treatment_plan/{id}"
+      body: "*"
+    };
+  };
+}
+
+message PageRequest {
+  int32 page = 1;
+  int32 pageSize = 2;
+  // 名称
+  string name = 3;
+}
+
+message PageResponse {
+  // 总数
+  int32 total = 1;
+  // 集合列表
+  repeated PageListResponse items = 2;
+
+  message PageListResponse{
+    //数据id
+    int32 id = 1;
+    // 编码
+    string code = 2;
+    // 名称
+    string name = 3;
+    // 状态 1启用 -1停用
+    int32 status = 4;
+    // 操作人
+    string userName = 5;
+    // 操作时间
+    string optTime = 6;
+  }
+}
+
+message ListResponse{
+
+  repeated ListItem list = 1;
+
+  message ListItem{
+    // id
+    int32 id = 1;
+    // 编码
+    string code = 2;
+    // 名称
+    string name = 3;
+  }
+}
+
+message CreateExternalTreatmentPlanType {
+  // 名称
+  string name = 3;
+  // 创建人
+  string userName = 5;
+}
+
+message ChangeExternalTreatmentPlanTypeStatusRequest {
+  int32 id = 1;
+  // 状态 1启用 -1停用
+  int32 status = 2;
+}
+
+message ExternalTreatmentPlanTypeResp {
+
+  repeated ExternalTreatmentPlanType type = 1;
+
+}
+
+message ExternalTreatmentPlanType {
+  //数据id
+  int32 id = 1;
+  // 编码
+  string code = 2;
+  // 名称
+  string name = 3;
+  // 状态 1启用 -1停用
+  int32 status = 4;
+  // 创建人
+  string creator = 5;
+  // 创建时间
+  string create_time = 6;
+  // 更新时间
+  string update_time = 7;
+}

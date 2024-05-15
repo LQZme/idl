@@ -270,6 +270,8 @@ message DeviceInfoVoResponse {
   int32 deviceStatus = 10;
   // 机构编码
   optional string clinicCode = 11;
+  // 设备名称
+  optional string deviceName = 12;
 }
 
 message QueryDeviceServiceNumRequest {

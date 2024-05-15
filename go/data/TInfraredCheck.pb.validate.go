@@ -503,39 +503,73 @@ func (m *CheckRecordVo) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Id
+	if m.Id != nil {
+		// no validation rules for Id
+	}
 
-	// no validation rules for ClinicCode
+	if m.ClinicCode != nil {
+		// no validation rules for ClinicCode
+	}
 
-	// no validation rules for PatientId
+	if m.PatientId != nil {
+		// no validation rules for PatientId
+	}
 
-	// no validation rules for CheckId
+	if m.CheckId != nil {
+		// no validation rules for CheckId
+	}
 
-	// no validation rules for VisitNo
+	if m.VisitNo != nil {
+		// no validation rules for VisitNo
+	}
 
-	// no validation rules for Username
+	if m.Username != nil {
+		// no validation rules for Username
+	}
 
-	// no validation rules for Phone
+	if m.Phone != nil {
+		// no validation rules for Phone
+	}
 
-	// no validation rules for Gender
+	if m.Gender != nil {
+		// no validation rules for Gender
+	}
 
-	// no validation rules for Age
+	if m.Age != nil {
+		// no validation rules for Age
+	}
 
-	// no validation rules for CheckType
+	if m.InspectTypeCode != nil {
+		// no validation rules for InspectTypeCode
+	}
 
-	// no validation rules for Project
+	if m.InspectProjectCode != nil {
+		// no validation rules for InspectProjectCode
+	}
 
-	// no validation rules for ProjectName
+	if m.InspectProjectName != nil {
+		// no validation rules for InspectProjectName
+	}
 
-	// no validation rules for CheckStatus
+	if m.CheckStatus != nil {
+		// no validation rules for CheckStatus
+	}
 
-	// no validation rules for ApplicationTime
+	if m.ApplicationTime != nil {
+		// no validation rules for ApplicationTime
+	}
 
-	// no validation rules for CheckTime
+	if m.CheckTime != nil {
+		// no validation rules for CheckTime
+	}
 
-	// no validation rules for AliasCode
+	if m.AliasCode != nil {
+		// no validation rules for AliasCode
+	}
 
-	// no validation rules for AliasName
+	if m.AliasName != nil {
+		// no validation rules for AliasName
+	}
 
 	if m.ErrorMessage != nil {
 		// no validation rules for ErrorMessage
@@ -545,8 +579,8 @@ func (m *CheckRecordVo) validate(all bool) error {
 		// no validation rules for ClinicName
 	}
 
-	if m.ComplexCode != nil {
-		// no validation rules for ComplexCode
+	if m.InspectTypeName != nil {
+		// no validation rules for InspectTypeName
 	}
 
 	if m.OutpatientNumber != nil {
@@ -1119,6 +1153,143 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = ListInfraredCheckResponseValidationError{}
+
+// Validate checks the field values on ListInfraredCheckRecordResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ListInfraredCheckRecordResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ListInfraredCheckRecordResponse with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// ListInfraredCheckRecordResponseMultiError, or nil if none found.
+func (m *ListInfraredCheckRecordResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ListInfraredCheckRecordResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetCheckRecordList() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, ListInfraredCheckRecordResponseValidationError{
+						field:  fmt.Sprintf("CheckRecordList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, ListInfraredCheckRecordResponseValidationError{
+						field:  fmt.Sprintf("CheckRecordList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return ListInfraredCheckRecordResponseValidationError{
+					field:  fmt.Sprintf("CheckRecordList[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return ListInfraredCheckRecordResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// ListInfraredCheckRecordResponseMultiError is an error wrapping multiple
+// validation errors returned by ListInfraredCheckRecordResponse.ValidateAll()
+// if the designated constraints aren't met.
+type ListInfraredCheckRecordResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ListInfraredCheckRecordResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ListInfraredCheckRecordResponseMultiError) AllErrors() []error { return m }
+
+// ListInfraredCheckRecordResponseValidationError is the validation error
+// returned by ListInfraredCheckRecordResponse.Validate if the designated
+// constraints aren't met.
+type ListInfraredCheckRecordResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ListInfraredCheckRecordResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ListInfraredCheckRecordResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ListInfraredCheckRecordResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ListInfraredCheckRecordResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ListInfraredCheckRecordResponseValidationError) ErrorName() string {
+	return "ListInfraredCheckRecordResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ListInfraredCheckRecordResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sListInfraredCheckRecordResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ListInfraredCheckRecordResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ListInfraredCheckRecordResponseValidationError{}
 
 // Validate checks the field values on InfraredCheckFinishRequest with the
 // rules defined in the proto definition for this message. If any rules are

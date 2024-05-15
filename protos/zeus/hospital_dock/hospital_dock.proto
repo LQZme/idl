@@ -1,0 +1,76 @@
+syntax = "proto3";
+
+package zeus.hospital_dock;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/zeus/hospital_dock";
+option java_package = "zeus.hospital_dock";
+option java_outer_classname = "HospitalDockOuterClass";
+import "google/api/annotations.proto";
+
+service HospitalDockService {
+  // 根据就诊流水号获取医生开的处方和pdf签方（链接）
+  rpc GetPrescriptionAndPdf(GetPrescriptionAndPdfRequest) returns(GetPrescriptionAndPdfResponse) {
+    option (google.api.http) = {
+      get: "/v1/hospital_dock/prescription_and_pdf"
+    };
+  };
+  // 获取互联网医院二维码
+  rpc GetRapidQrCode(GetRapidQrCodeRequest) returns(GetRapidQrCodeResponse) {
+    option (google.api.http) = {
+      get: "/v1/hospital_dock/rapid_qr_code"
+    };
+  };
+}
+
+message GetPrescriptionAndPdfRequest {
+  string outpatient_no = 1; // 就诊流水号
+}
+
+message GetPrescriptionAndPdfResponse {
+  uint32 code = 1; // 返回码
+  string message = 2; // 返回内容信息
+  Prescriptions data = 3; // 返回数据
+  string RequestTime = 4; // 请求时间戳
+  string traceId = 5; // 追踪 id
+}
+
+message Prescriptions {
+  repeated Prescription items = 1; // 处方列表
+}
+
+message Prescription {
+  string prescriptionCode = 1; // 处方 code
+  string prescriptionName = 2; // 处方名称
+  string patientName = 3;// 处方患者姓名
+  uint32 patientGender = 4; // 处方患者性别:0-未知,1-男,2-女
+  uint32 patientAgeYear = 5; // 患者年龄
+  uint32 patientAgeMonth = 6; // 患者月龄（6 岁以下会有月份 ）
+  string diseaseDiagnosis = 7; // 诊断
+  uint32 prescType = 8;//药态：0：中药饮片 1：中药颗粒
+  uint32 prescUsage = 9;// 用法： 0：内服 1：外用
+  uint32 doseCount = 10;//总剂数
+  uint32 dosePerDay = 11; // 每天几剂
+  uint32 timesPerDose = 12; // 1 剂分几次服用
+  repeated herbInfoList herbInfoList = 13; // 医嘱提醒
+  string advice = 14; // 开方时间 格式:yyyy-MM-dd HH:mm:ss
+  string createTime = 15; // 审方人姓名
+  string auditUser = 16; // 审方时间 格式:yyyy-MM-dd HH:mm:ss
+  string auditTime = 17; // 电子处方文件地址, 有效期 48 小时
+  string pdfFileUrl = 18; // 药材信息
+}
+
+message herbInfoList {
+  string code = 1; // 药材 code
+  string name = 2; // 药材名字
+  uint32 weight = 3; // 药材重量
+  string unit = 4; // 英文单位
+  string chineseUnit = 5; // 中文单位
+}
+
+message GetRapidQrCodeRequest{
+  string  outpatient_no = 1;// 本次就诊流水号
+}
+
+message GetRapidQrCodeResponse{
+  string or_code = 1;//二维码base64数据
+}

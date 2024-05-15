@@ -12368,11 +12368,23 @@ public final class ExternalTreatmentPlanOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>int64 page = 1;</code>
+     * @return The page.
+     */
+    long getPage();
+
+    /**
+     * <code>int64 page_size = 2;</code>
+     * @return The pageSize.
+     */
+    long getPageSize();
+
+    /**
      * <pre>
      * 机构code
      * </pre>
      *
-     * <code>string mechanism_code = 1;</code>
+     * <code>string mechanism_code = 3;</code>
      * @return The mechanismCode.
      */
     java.lang.String getMechanismCode();
@@ -12381,7 +12393,7 @@ public final class ExternalTreatmentPlanOuterClass {
      * 机构code
      * </pre>
      *
-     * <code>string mechanism_code = 1;</code>
+     * <code>string mechanism_code = 3;</code>
      * @return The bytes for mechanismCode.
      */
     com.google.protobuf.ByteString
@@ -12392,7 +12404,7 @@ public final class ExternalTreatmentPlanOuterClass {
      *外治方案code
      * </pre>
      *
-     * <code>string plan_code = 2;</code>
+     * <code>string plan_code = 4;</code>
      * @return The planCode.
      */
     java.lang.String getPlanCode();
@@ -12401,7 +12413,7 @@ public final class ExternalTreatmentPlanOuterClass {
      *外治方案code
      * </pre>
      *
-     * <code>string plan_code = 2;</code>
+     * <code>string plan_code = 4;</code>
      * @return The bytes for planCode.
      */
     com.google.protobuf.ByteString
@@ -12444,7 +12456,29 @@ public final class ExternalTreatmentPlanOuterClass {
               apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanInfoReq.class, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanInfoReq.Builder.class);
     }
 
-    public static final int MECHANISM_CODE_FIELD_NUMBER = 1;
+    public static final int PAGE_FIELD_NUMBER = 1;
+    private long page_ = 0L;
+    /**
+     * <code>int64 page = 1;</code>
+     * @return The page.
+     */
+    @java.lang.Override
+    public long getPage() {
+      return page_;
+    }
+
+    public static final int PAGE_SIZE_FIELD_NUMBER = 2;
+    private long pageSize_ = 0L;
+    /**
+     * <code>int64 page_size = 2;</code>
+     * @return The pageSize.
+     */
+    @java.lang.Override
+    public long getPageSize() {
+      return pageSize_;
+    }
+
+    public static final int MECHANISM_CODE_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private volatile java.lang.Object mechanismCode_ = "";
     /**
@@ -12452,7 +12486,7 @@ public final class ExternalTreatmentPlanOuterClass {
      * 机构code
      * </pre>
      *
-     * <code>string mechanism_code = 1;</code>
+     * <code>string mechanism_code = 3;</code>
      * @return The mechanismCode.
      */
     @java.lang.Override
@@ -12473,7 +12507,7 @@ public final class ExternalTreatmentPlanOuterClass {
      * 机构code
      * </pre>
      *
-     * <code>string mechanism_code = 1;</code>
+     * <code>string mechanism_code = 3;</code>
      * @return The bytes for mechanismCode.
      */
     @java.lang.Override
@@ -12491,7 +12525,7 @@ public final class ExternalTreatmentPlanOuterClass {
       }
     }
 
-    public static final int PLAN_CODE_FIELD_NUMBER = 2;
+    public static final int PLAN_CODE_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private volatile java.lang.Object planCode_ = "";
     /**
@@ -12499,7 +12533,7 @@ public final class ExternalTreatmentPlanOuterClass {
      *外治方案code
      * </pre>
      *
-     * <code>string plan_code = 2;</code>
+     * <code>string plan_code = 4;</code>
      * @return The planCode.
      */
     @java.lang.Override
@@ -12520,7 +12554,7 @@ public final class ExternalTreatmentPlanOuterClass {
      *外治方案code
      * </pre>
      *
-     * <code>string plan_code = 2;</code>
+     * <code>string plan_code = 4;</code>
      * @return The bytes for planCode.
      */
     @java.lang.Override
@@ -12552,11 +12586,17 @@ public final class ExternalTreatmentPlanOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (page_ != 0L) {
+        output.writeInt64(1, page_);
+      }
+      if (pageSize_ != 0L) {
+        output.writeInt64(2, pageSize_);
+      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, mechanismCode_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, mechanismCode_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planCode_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, planCode_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, planCode_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -12567,11 +12607,19 @@ public final class ExternalTreatmentPlanOuterClass {
       if (size != -1) return size;
 
       size = 0;
+      if (page_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(1, page_);
+      }
+      if (pageSize_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(2, pageSize_);
+      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, mechanismCode_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, mechanismCode_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planCode_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, planCode_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, planCode_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -12588,6 +12636,10 @@ public final class ExternalTreatmentPlanOuterClass {
       }
       apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanInfoReq other = (apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanInfoReq) obj;
 
+      if (getPage()
+          != other.getPage()) return false;
+      if (getPageSize()
+          != other.getPageSize()) return false;
       if (!getMechanismCode()
           .equals(other.getMechanismCode())) return false;
       if (!getPlanCode()
@@ -12603,6 +12655,12 @@ public final class ExternalTreatmentPlanOuterClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + PAGE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getPage());
+      hash = (37 * hash) + PAGE_SIZE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getPageSize());
       hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getMechanismCode().hashCode();
       hash = (37 * hash) + PLAN_CODE_FIELD_NUMBER;
@@ -12738,6 +12796,8 @@ public final class ExternalTreatmentPlanOuterClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        page_ = 0L;
+        pageSize_ = 0L;
         mechanismCode_ = "";
         planCode_ = "";
         return this;
@@ -12774,9 +12834,15 @@ public final class ExternalTreatmentPlanOuterClass {
       private void buildPartial0(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanInfoReq result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.mechanismCode_ = mechanismCode_;
+          result.page_ = page_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.pageSize_ = pageSize_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.mechanismCode_ = mechanismCode_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.planCode_ = planCode_;
         }
       }
@@ -12825,14 +12891,20 @@ public final class ExternalTreatmentPlanOuterClass {
 
       public Builder mergeFrom(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanInfoReq other) {
         if (other == apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanInfoReq.getDefaultInstance()) return this;
+        if (other.getPage() != 0L) {
+          setPage(other.getPage());
+        }
+        if (other.getPageSize() != 0L) {
+          setPageSize(other.getPageSize());
+        }
         if (!other.getMechanismCode().isEmpty()) {
           mechanismCode_ = other.mechanismCode_;
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         if (!other.getPlanCode().isEmpty()) {
           planCode_ = other.planCode_;
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000008;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -12861,16 +12933,26 @@ public final class ExternalTreatmentPlanOuterClass {
               case 0:
                 done = true;
                 break;
-              case 10: {
-                mechanismCode_ = input.readStringRequireUtf8();
+              case 8: {
+                page_ = input.readInt64();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 10
-              case 18: {
-                planCode_ = input.readStringRequireUtf8();
+              } // case 8
+              case 16: {
+                pageSize_ = input.readInt64();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 18
+              } // case 16
+              case 26: {
+                mechanismCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 34: {
+                planCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -12888,13 +12970,77 @@ public final class ExternalTreatmentPlanOuterClass {
       }
       private int bitField0_;
 
+      private long page_ ;
+      /**
+       * <code>int64 page = 1;</code>
+       * @return The page.
+       */
+      @java.lang.Override
+      public long getPage() {
+        return page_;
+      }
+      /**
+       * <code>int64 page = 1;</code>
+       * @param value The page to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPage(long value) {
+
+        page_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 page = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPage() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        page_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long pageSize_ ;
+      /**
+       * <code>int64 page_size = 2;</code>
+       * @return The pageSize.
+       */
+      @java.lang.Override
+      public long getPageSize() {
+        return pageSize_;
+      }
+      /**
+       * <code>int64 page_size = 2;</code>
+       * @param value The pageSize to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPageSize(long value) {
+
+        pageSize_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 page_size = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPageSize() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        pageSize_ = 0L;
+        onChanged();
+        return this;
+      }
+
       private java.lang.Object mechanismCode_ = "";
       /**
        * <pre>
        * 机构code
        * </pre>
        *
-       * <code>string mechanism_code = 1;</code>
+       * <code>string mechanism_code = 3;</code>
        * @return The mechanismCode.
        */
       public java.lang.String getMechanismCode() {
@@ -12914,7 +13060,7 @@ public final class ExternalTreatmentPlanOuterClass {
        * 机构code
        * </pre>
        *
-       * <code>string mechanism_code = 1;</code>
+       * <code>string mechanism_code = 3;</code>
        * @return The bytes for mechanismCode.
        */
       public com.google.protobuf.ByteString
@@ -12935,7 +13081,7 @@ public final class ExternalTreatmentPlanOuterClass {
        * 机构code
        * </pre>
        *
-       * <code>string mechanism_code = 1;</code>
+       * <code>string mechanism_code = 3;</code>
        * @param value The mechanismCode to set.
        * @return This builder for chaining.
        */
@@ -12943,7 +13089,7 @@ public final class ExternalTreatmentPlanOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         mechanismCode_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -12952,12 +13098,12 @@ public final class ExternalTreatmentPlanOuterClass {
        * 机构code
        * </pre>
        *
-       * <code>string mechanism_code = 1;</code>
+       * <code>string mechanism_code = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearMechanismCode() {
         mechanismCode_ = getDefaultInstance().getMechanismCode();
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
@@ -12966,7 +13112,7 @@ public final class ExternalTreatmentPlanOuterClass {
        * 机构code
        * </pre>
        *
-       * <code>string mechanism_code = 1;</code>
+       * <code>string mechanism_code = 3;</code>
        * @param value The bytes for mechanismCode to set.
        * @return This builder for chaining.
        */
@@ -12975,7 +13121,7 @@ public final class ExternalTreatmentPlanOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         mechanismCode_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -12986,7 +13132,7 @@ public final class ExternalTreatmentPlanOuterClass {
        *外治方案code
        * </pre>
        *
-       * <code>string plan_code = 2;</code>
+       * <code>string plan_code = 4;</code>
        * @return The planCode.
        */
       public java.lang.String getPlanCode() {
@@ -13006,7 +13152,7 @@ public final class ExternalTreatmentPlanOuterClass {
        *外治方案code
        * </pre>
        *
-       * <code>string plan_code = 2;</code>
+       * <code>string plan_code = 4;</code>
        * @return The bytes for planCode.
        */
       public com.google.protobuf.ByteString
@@ -13027,7 +13173,7 @@ public final class ExternalTreatmentPlanOuterClass {
        *外治方案code
        * </pre>
        *
-       * <code>string plan_code = 2;</code>
+       * <code>string plan_code = 4;</code>
        * @param value The planCode to set.
        * @return This builder for chaining.
        */
@@ -13035,7 +13181,7 @@ public final class ExternalTreatmentPlanOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         planCode_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -13044,12 +13190,12 @@ public final class ExternalTreatmentPlanOuterClass {
        *外治方案code
        * </pre>
        *
-       * <code>string plan_code = 2;</code>
+       * <code>string plan_code = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearPlanCode() {
         planCode_ = getDefaultInstance().getPlanCode();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
@@ -13058,7 +13204,7 @@ public final class ExternalTreatmentPlanOuterClass {
        *外治方案code
        * </pre>
        *
-       * <code>string plan_code = 2;</code>
+       * <code>string plan_code = 4;</code>
        * @param value The bytes for planCode to set.
        * @return This builder for chaining.
        */
@@ -13067,7 +13213,7 @@ public final class ExternalTreatmentPlanOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         planCode_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -40290,138 +40436,139 @@ public final class ExternalTreatmentPlanOuterClass {
       "ode\030\007 \001(\t\022\016\n\006source\030\010 \001(\003\"g\n\020ListPlanRes" +
       "ponse\022\r\n\005total\030\001 \001(\003\022D\n\005items\030\002 \003(\01325.ap" +
       "ollo.external_treatment_plan.ExternalTre" +
-      "atmentPlan\"I\n\034ExternalTreatmentPlanInfoR" +
-      "eq\022\026\n\016mechanism_code\030\001 \001(\t\022\021\n\tplan_code\030" +
-      "\002 \001(\t\"\376\010\n\025ExternalTreatmentPlan\022\014\n\004code\030" +
-      "\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004desc\030\004 \001(\t\022\024\n\014dis" +
-      "ease_code\030\027 \001(\t\022\017\n\007disease\030\r \001(\t\022\"\n\032dial" +
-      "ectical_classification\030\016 \001(\t\022\'\n\037dialecti" +
-      "cal_classification_code\030\030 \001(\t\022\025\n\rmain_ac" +
-      "upoint\030\017 \001(\t\022\031\n\021matching_acupoint\030\020 \001(\t\022" +
-      "\020\n\010physique\030\021 \001(\t\022\020\n\010syndrome\030\022 \001(\t\022\026\n\016t" +
-      "otal_duration\030\006 \001(\003\022\030\n\020classic_original\030" +
-      "\007 \001(\t\022\014\n\004type\030\010 \001(\003\022\017\n\007creator\030\t \001(\t\022\023\n\013" +
-      "create_time\030\n \001(\t\022\016\n\006status\030\013 \001(\003\022\020\n\010pic" +
-      "tures\030\014 \001(\t\022\016\n\006remark\030\023 \001(\t\022\026\n\016mechanism" +
-      "_code\030\024 \001(\t\022\021\n\tattribute\030\025 \001(\003\022\032\n\022therap" +
-      "eutic_method\030\026 \001(\t\022\017\n\007updater\030\031 \001(\t\022\023\n\013u" +
-      "pdate_time\030\032 \001(\t\022\024\n\014service_name\030# \001(\t\022=" +
-      "\n\010services\030  \003(\0132+.apollo.external_treat" +
-      "ment_plan.ServiceInfo\022B\n\rmassage_steps\030\033" +
-      " \003(\0132+.apollo.external_treatment_plan.Ma" +
-      "ssageStep\022:\n\tpot_steps\030\034 \003(\0132\'.apollo.ex" +
-      "ternal_treatment_plan.PotStep\022J\n\021moxibus" +
-      "tion_steps\030\035 \003(\0132/.apollo.external_treat" +
-      "ment_plan.MoxibustionStep\022D\n\016physical_st" +
-      "eps\030\036 \003(\0132,.apollo.external_treatment_pl" +
-      "an.PhysicalStep\022:\n\tpat_steps\030\037 \003(\0132\'.apo" +
-      "llo.external_treatment_plan.PatStep\022D\n\021l" +
-      "ife_energy_steps\030! \003(\0132).apollo.external" +
-      "_treatment_plan.FiveSStep\022A\n\016regulate_st" +
-      "eps\030\" \003(\0132).apollo.external_treatment_pl" +
-      "an.FiveSStep\022@\n\014custom_steps\030$ \003(\0132*.apo" +
-      "llo.external_treatment_plan.CustomStep\"N" +
-      "\n\013ServiceInfo\022\014\n\004name\030\001 \001(\t\022\017\n\007details\030\002" +
-      " \001(\t\022\020\n\010pictures\030\003 \001(\t\022\016\n\006remark\030\004 \001(\t\"\255" +
-      "\001\n\013MassageStep\022\017\n\007content\030\004 \001(\t\022\024\n\014key_a" +
-      "cupoint\030\005 \001(\t\022\020\n\010position\030\006 \001(\t\022\022\n\ntechn" +
-      "iques\030\007 \003(\t\022\033\n\023operation_direction\030\010 \001(\t" +
-      "\022\020\n\010duration\030\t \001(\003\022\020\n\010efficacy\030\n \001(\t\022\020\n\010" +
-      "pictures\030\013 \001(\t\"\201\001\n\007PotStep\022\017\n\007content\030\004 " +
-      "\001(\t\022\033\n\023acupoint_extraction\030\005 \001(\t\022\022\n\ntech" +
-      "niques\030\006 \003(\t\022\020\n\010duration\030\007 \001(\003\022\020\n\010effica" +
-      "cy\030\010 \001(\t\022\020\n\010pictures\030\t \001(\t\"g\n\017Moxibustio" +
-      "nStep\022\017\n\007content\030\004 \001(\t\022\014\n\004part\030\005 \001(\t\022\021\n\t" +
-      "operation\030\006 \001(\t\022\020\n\010efficacy\030\007 \001(\t\022\020\n\010pic" +
-      "tures\030\010 \001(\t\"?\n\014PhysicalStep\022\014\n\004name\030\004 \001(" +
-      "\t\022\017\n\007content\030\005 \001(\t\022\020\n\010pictures\030\006 \001(\t\"\251\001\n" +
-      "\007PatStep\022\017\n\007content\030\004 \001(\t\022\024\n\014key_acupoin" +
-      "t\030\005 \001(\t\022\020\n\010position\030\006 \001(\t\022\022\n\ntechniques\030" +
-      "\007 \003(\t\022\033\n\023operation_direction\030\010 \001(\t\022\020\n\010du" +
-      "ration\030\t \001(\003\022\020\n\010efficacy\030\n \001(\t\022\020\n\010pictur" +
-      "es\030\013 \001(\t\"\225\001\n\tFiveSStep\022\017\n\007content\030\004 \001(\t\022" +
-      "\020\n\010position\030\006 \001(\t\022\022\n\ntechniques\030\007 \003(\t\022\033\n" +
-      "\023operation_direction\030\010 \001(\t\022\020\n\010duration\030\t" +
-      " \001(\003\022\020\n\010efficacy\030\n \001(\t\022\020\n\010pictures\030\013 \001(\t" +
-      "\"\037\n\021DeletePlanRequest\022\n\n\002id\030\001 \001(\003\"\364\001\n\025Ex" +
-      "ternalTreatExecPlan\022\n\n\002id\030\001 \001(\003\022\014\n\004code\030" +
-      "\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\021\n\texec_info\030\004 \001(\t\022\026" +
-      "\n\016total_duration\030\005 \001(\003\022\017\n\007disease\030\006 \001(\t\022" +
-      "\017\n\007creator\030\007 \001(\t\022\023\n\013create_time\030\010 \001(\t\022\021\n" +
-      "\tfrequency\030\t \001(\003\022\020\n\010his_code\030\n \001(\t\022,\n$ex" +
-      "ternal_treatment_medical_advice_id\030\013 \001(\003" +
-      "\")\n\024GetPlanByCodeRequest\022\021\n\tplan_code\030\001 " +
-      "\001(\t\"?\n\rMechanismInfo\022\026\n\016mechanism_code\030\001" +
-      " \001(\t\022\026\n\016mechanism_name\030\002 \001(\t\"h\n\035External" +
-      "TreatmentPlanTypeResp\022G\n\004type\030\001 \003(\01329.ap" +
-      "ollo.external_treatment_plan.ExternalTre" +
-      "atmentPlanType\"\216\001\n\031ExternalTreatmentPlan" +
-      "Type\022\n\n\002id\030\001 \001(\003\022\014\n\004code\030\002 \001(\003\022\014\n\004name\030\003" +
-      " \001(\t\022\016\n\006status\030\004 \001(\003\022\017\n\007creator\030\005 \001(\t\022\023\n" +
-      "\013create_time\030\006 \001(\t\022\023\n\013update_time\030\007 \001(\t\"" +
-      ".\n\036ExternalTreatmentPlanCancelReq\022\014\n\004cod" +
-      "e\030\001 \001(\t\"7\n\nCustomStep\022\017\n\007content\030\001 \001(\t\022\030" +
-      "\n\020picture_or_video\030\002 \003(\t2\216\n\n\034ExternalTre" +
-      "atmentPlanService\022\224\001\n\013GetTypeList\022\026.goog" +
-      "le.protobuf.Empty\032=.apollo.external_trea" +
-      "tment_plan.ExternalTreatmentPlanTypeResp" +
-      "\".\202\323\344\223\002(\022&/v1/external_treatment_plan/fe" +
-      "tch/type\022\254\001\n\nGetDetails\022<.apollo.externa" +
-      "l_treatment_plan.ExternalTreatmentPlanIn" +
-      "foReq\0320.apollo.external_treatment_plan.L" +
-      "istPlanResponse\".\202\323\344\223\002(\022&/v1/external_tr" +
-      "eatment_plan/fetch/info\022\251\001\n\tGetByCode\0224." +
-      "apollo.external_treatment_plan.GetPlanBy" +
-      "CodeRequest\0325.apollo.external_treatment_" +
-      "plan.ExternalTreatmentPlan\"/\202\323\344\223\002)\022\'/v1/" +
-      "external_treatment_plan/{plan_code}\022\216\001\n\004" +
-      "List\022/.apollo.external_treatment_plan.Li" +
-      "stPlanRequest\0320.apollo.external_treatmen" +
-      "t_plan.ListPlanResponse\"#\202\323\344\223\002\035\022\033/v1/ext" +
-      "ernal_treatment_plan\022\216\001\n\014ChangeStatus\0227." +
-      "apollo.external_treatment_plan.ChangePla" +
-      "nStatusRequest\032\026.google.protobuf.Empty\"-" +
-      "\202\323\344\223\002\'\032\"/v1/external_treatment_plan/{cod" +
-      "e}:\001*\022\227\001\n\021BatchChangeStatus\022<.apollo.ext" +
-      "ernal_treatment_plan.BatchChangePlanStat" +
-      "usRequest\032\026.google.protobuf.Empty\",\202\323\344\223\002" +
-      "&\032!/v1/external_treatment_plan/batch:\001*\022" +
-      "\236\001\n\006Create\0225.apollo.external_treatment_p" +
-      "lan.ExternalTreatmentPlan\0325.apollo.exter" +
-      "nal_treatment_plan.ExternalTreatmentPlan" +
-      "\"&\202\323\344\223\002 \"\033/v1/external_treatment_plan:\001*" +
-      "\022\236\001\n\006Update\0225.apollo.external_treatment_" +
-      "plan.ExternalTreatmentPlan\0325.apollo.exte" +
-      "rnal_treatment_plan.ExternalTreatmentPla" +
-      "n\"&\202\323\344\223\002 \032\033/v1/external_treatment_plan:\001" +
-      "*2\326\005\n&ExternalTreatmentPlanAllocationSer" +
-      "vice\022\204\001\n\006Create\022;.apollo.external_treatm" +
-      "ent_plan.CreatePlanAllocationRequest\032;.a" +
-      "pollo.external_treatment_plan.CreatePlan" +
-      "AllocationRequest\"\000\022\177\n\004List\0229.apollo.ext" +
-      "ernal_treatment_plan.ListPlanAllocationR" +
-      "equest\032:.apollo.external_treatment_plan." +
-      "ListPlanAllocationResponse\"\000\022\223\001\n\014ChangeS" +
-      "tatus\0223.apollo.external_treatment_plan.C" +
-      "hangeStatusRequest\032\026.google.protobuf.Emp" +
-      "ty\"6\202\323\344\223\0020\032+/v1/external_treatment_plan_" +
-      "allocation/{id}:\001*\022\236\001\n\021BatchChangeStatus" +
-      "\0228.apollo.external_treatment_plan.BatchC" +
-      "hangeStatusRequest\032\026.google.protobuf.Emp" +
-      "ty\"7\202\323\344\223\0021\032,/v1/external_treatment_plan_" +
-      "allocation/batch:\001*\022m\n\024UpdatePlanAllocat" +
-      "ion\022;.apollo.external_treatment_plan.Upd" +
-      "atePlanAllocationRequest\032\026.google.protob" +
-      "uf.Empty\"\0002\335\001\n ExternalTreatmentExecPlan" +
-      "Service\022\\\n\013AddExecPlan\0225.apollo.external" +
-      "_treatment_plan.ExternalTreatExecPlan\032\026." +
-      "google.protobuf.Empty\022[\n\016RemoveExecPlan\022" +
-      "1.apollo.external_treatment_plan.DeleteP" +
-      "lanRequest\032\026.google.protobuf.EmptyB\203\001\n\036a" +
-      "pollo.external_treatment_planB\037ExternalT" +
-      "reatmentPlanOuterClassZ@gitlab.yzygs.com" +
-      "/physician/idl/go/apollo/external_treatm" +
-      "ent_planb\006proto3"
+      "atmentPlan\"j\n\034ExternalTreatmentPlanInfoR" +
+      "eq\022\014\n\004page\030\001 \001(\003\022\021\n\tpage_size\030\002 \001(\003\022\026\n\016m" +
+      "echanism_code\030\003 \001(\t\022\021\n\tplan_code\030\004 \001(\t\"\376" +
+      "\010\n\025ExternalTreatmentPlan\022\014\n\004code\030\002 \001(\t\022\014" +
+      "\n\004name\030\003 \001(\t\022\014\n\004desc\030\004 \001(\t\022\024\n\014disease_co" +
+      "de\030\027 \001(\t\022\017\n\007disease\030\r \001(\t\022\"\n\032dialectical" +
+      "_classification\030\016 \001(\t\022\'\n\037dialectical_cla" +
+      "ssification_code\030\030 \001(\t\022\025\n\rmain_acupoint\030" +
+      "\017 \001(\t\022\031\n\021matching_acupoint\030\020 \001(\t\022\020\n\010phys" +
+      "ique\030\021 \001(\t\022\020\n\010syndrome\030\022 \001(\t\022\026\n\016total_du" +
+      "ration\030\006 \001(\003\022\030\n\020classic_original\030\007 \001(\t\022\014" +
+      "\n\004type\030\010 \001(\003\022\017\n\007creator\030\t \001(\t\022\023\n\013create_" +
+      "time\030\n \001(\t\022\016\n\006status\030\013 \001(\003\022\020\n\010pictures\030\014" +
+      " \001(\t\022\016\n\006remark\030\023 \001(\t\022\026\n\016mechanism_code\030\024" +
+      " \001(\t\022\021\n\tattribute\030\025 \001(\003\022\032\n\022therapeutic_m" +
+      "ethod\030\026 \001(\t\022\017\n\007updater\030\031 \001(\t\022\023\n\013update_t" +
+      "ime\030\032 \001(\t\022\024\n\014service_name\030# \001(\t\022=\n\010servi" +
+      "ces\030  \003(\0132+.apollo.external_treatment_pl" +
+      "an.ServiceInfo\022B\n\rmassage_steps\030\033 \003(\0132+." +
+      "apollo.external_treatment_plan.MassageSt" +
+      "ep\022:\n\tpot_steps\030\034 \003(\0132\'.apollo.external_" +
+      "treatment_plan.PotStep\022J\n\021moxibustion_st" +
+      "eps\030\035 \003(\0132/.apollo.external_treatment_pl" +
+      "an.MoxibustionStep\022D\n\016physical_steps\030\036 \003" +
+      "(\0132,.apollo.external_treatment_plan.Phys" +
+      "icalStep\022:\n\tpat_steps\030\037 \003(\0132\'.apollo.ext" +
+      "ernal_treatment_plan.PatStep\022D\n\021life_ene" +
+      "rgy_steps\030! \003(\0132).apollo.external_treatm" +
+      "ent_plan.FiveSStep\022A\n\016regulate_steps\030\" \003" +
+      "(\0132).apollo.external_treatment_plan.Five" +
+      "SStep\022@\n\014custom_steps\030$ \003(\0132*.apollo.ext" +
+      "ernal_treatment_plan.CustomStep\"N\n\013Servi" +
+      "ceInfo\022\014\n\004name\030\001 \001(\t\022\017\n\007details\030\002 \001(\t\022\020\n" +
+      "\010pictures\030\003 \001(\t\022\016\n\006remark\030\004 \001(\t\"\255\001\n\013Mass" +
+      "ageStep\022\017\n\007content\030\004 \001(\t\022\024\n\014key_acupoint" +
+      "\030\005 \001(\t\022\020\n\010position\030\006 \001(\t\022\022\n\ntechniques\030\007" +
+      " \003(\t\022\033\n\023operation_direction\030\010 \001(\t\022\020\n\010dur" +
+      "ation\030\t \001(\003\022\020\n\010efficacy\030\n \001(\t\022\020\n\010picture" +
+      "s\030\013 \001(\t\"\201\001\n\007PotStep\022\017\n\007content\030\004 \001(\t\022\033\n\023" +
+      "acupoint_extraction\030\005 \001(\t\022\022\n\ntechniques\030" +
+      "\006 \003(\t\022\020\n\010duration\030\007 \001(\003\022\020\n\010efficacy\030\010 \001(" +
+      "\t\022\020\n\010pictures\030\t \001(\t\"g\n\017MoxibustionStep\022\017" +
+      "\n\007content\030\004 \001(\t\022\014\n\004part\030\005 \001(\t\022\021\n\toperati" +
+      "on\030\006 \001(\t\022\020\n\010efficacy\030\007 \001(\t\022\020\n\010pictures\030\010" +
+      " \001(\t\"?\n\014PhysicalStep\022\014\n\004name\030\004 \001(\t\022\017\n\007co" +
+      "ntent\030\005 \001(\t\022\020\n\010pictures\030\006 \001(\t\"\251\001\n\007PatSte" +
+      "p\022\017\n\007content\030\004 \001(\t\022\024\n\014key_acupoint\030\005 \001(\t" +
+      "\022\020\n\010position\030\006 \001(\t\022\022\n\ntechniques\030\007 \003(\t\022\033" +
+      "\n\023operation_direction\030\010 \001(\t\022\020\n\010duration\030" +
+      "\t \001(\003\022\020\n\010efficacy\030\n \001(\t\022\020\n\010pictures\030\013 \001(" +
+      "\t\"\225\001\n\tFiveSStep\022\017\n\007content\030\004 \001(\t\022\020\n\010posi" +
+      "tion\030\006 \001(\t\022\022\n\ntechniques\030\007 \003(\t\022\033\n\023operat" +
+      "ion_direction\030\010 \001(\t\022\020\n\010duration\030\t \001(\003\022\020\n" +
+      "\010efficacy\030\n \001(\t\022\020\n\010pictures\030\013 \001(\t\"\037\n\021Del" +
+      "etePlanRequest\022\n\n\002id\030\001 \001(\003\"\364\001\n\025ExternalT" +
+      "reatExecPlan\022\n\n\002id\030\001 \001(\003\022\014\n\004code\030\002 \001(\t\022\014" +
+      "\n\004name\030\003 \001(\t\022\021\n\texec_info\030\004 \001(\t\022\026\n\016total" +
+      "_duration\030\005 \001(\003\022\017\n\007disease\030\006 \001(\t\022\017\n\007crea" +
+      "tor\030\007 \001(\t\022\023\n\013create_time\030\010 \001(\t\022\021\n\tfreque" +
+      "ncy\030\t \001(\003\022\020\n\010his_code\030\n \001(\t\022,\n$external_" +
+      "treatment_medical_advice_id\030\013 \001(\003\")\n\024Get" +
+      "PlanByCodeRequest\022\021\n\tplan_code\030\001 \001(\t\"?\n\r" +
+      "MechanismInfo\022\026\n\016mechanism_code\030\001 \001(\t\022\026\n" +
+      "\016mechanism_name\030\002 \001(\t\"h\n\035ExternalTreatme" +
+      "ntPlanTypeResp\022G\n\004type\030\001 \003(\01329.apollo.ex" +
+      "ternal_treatment_plan.ExternalTreatmentP" +
+      "lanType\"\216\001\n\031ExternalTreatmentPlanType\022\n\n" +
+      "\002id\030\001 \001(\003\022\014\n\004code\030\002 \001(\003\022\014\n\004name\030\003 \001(\t\022\016\n" +
+      "\006status\030\004 \001(\003\022\017\n\007creator\030\005 \001(\t\022\023\n\013create" +
+      "_time\030\006 \001(\t\022\023\n\013update_time\030\007 \001(\t\".\n\036Exte" +
+      "rnalTreatmentPlanCancelReq\022\014\n\004code\030\001 \001(\t" +
+      "\"7\n\nCustomStep\022\017\n\007content\030\001 \001(\t\022\030\n\020pictu" +
+      "re_or_video\030\002 \003(\t2\216\n\n\034ExternalTreatmentP" +
+      "lanService\022\224\001\n\013GetTypeList\022\026.google.prot" +
+      "obuf.Empty\032=.apollo.external_treatment_p" +
+      "lan.ExternalTreatmentPlanTypeResp\".\202\323\344\223\002" +
+      "(\022&/v1/external_treatment_plan/fetch/typ" +
+      "e\022\254\001\n\nGetDetails\022<.apollo.external_treat" +
+      "ment_plan.ExternalTreatmentPlanInfoReq\0320" +
+      ".apollo.external_treatment_plan.ListPlan" +
+      "Response\".\202\323\344\223\002(\022&/v1/external_treatment" +
+      "_plan/fetch/info\022\251\001\n\tGetByCode\0224.apollo." +
+      "external_treatment_plan.GetPlanByCodeReq" +
+      "uest\0325.apollo.external_treatment_plan.Ex" +
+      "ternalTreatmentPlan\"/\202\323\344\223\002)\022\'/v1/externa" +
+      "l_treatment_plan/{plan_code}\022\216\001\n\004List\022/." +
+      "apollo.external_treatment_plan.ListPlanR" +
+      "equest\0320.apollo.external_treatment_plan." +
+      "ListPlanResponse\"#\202\323\344\223\002\035\022\033/v1/external_t" +
+      "reatment_plan\022\216\001\n\014ChangeStatus\0227.apollo." +
+      "external_treatment_plan.ChangePlanStatus" +
+      "Request\032\026.google.protobuf.Empty\"-\202\323\344\223\002\'\032" +
+      "\"/v1/external_treatment_plan/{code}:\001*\022\227" +
+      "\001\n\021BatchChangeStatus\022<.apollo.external_t" +
+      "reatment_plan.BatchChangePlanStatusReque" +
+      "st\032\026.google.protobuf.Empty\",\202\323\344\223\002&\032!/v1/" +
+      "external_treatment_plan/batch:\001*\022\236\001\n\006Cre" +
+      "ate\0225.apollo.external_treatment_plan.Ext" +
+      "ernalTreatmentPlan\0325.apollo.external_tre" +
+      "atment_plan.ExternalTreatmentPlan\"&\202\323\344\223\002" +
+      " \"\033/v1/external_treatment_plan:\001*\022\236\001\n\006Up" +
+      "date\0225.apollo.external_treatment_plan.Ex" +
+      "ternalTreatmentPlan\0325.apollo.external_tr" +
+      "eatment_plan.ExternalTreatmentPlan\"&\202\323\344\223" +
+      "\002 \032\033/v1/external_treatment_plan:\001*2\326\005\n&E" +
+      "xternalTreatmentPlanAllocationService\022\204\001" +
+      "\n\006Create\022;.apollo.external_treatment_pla" +
+      "n.CreatePlanAllocationRequest\032;.apollo.e" +
+      "xternal_treatment_plan.CreatePlanAllocat" +
+      "ionRequest\"\000\022\177\n\004List\0229.apollo.external_t" +
+      "reatment_plan.ListPlanAllocationRequest\032" +
+      ":.apollo.external_treatment_plan.ListPla" +
+      "nAllocationResponse\"\000\022\223\001\n\014ChangeStatus\0223" +
+      ".apollo.external_treatment_plan.ChangeSt" +
+      "atusRequest\032\026.google.protobuf.Empty\"6\202\323\344" +
+      "\223\0020\032+/v1/external_treatment_plan_allocat" +
+      "ion/{id}:\001*\022\236\001\n\021BatchChangeStatus\0228.apol" +
+      "lo.external_treatment_plan.BatchChangeSt" +
+      "atusRequest\032\026.google.protobuf.Empty\"7\202\323\344" +
+      "\223\0021\032,/v1/external_treatment_plan_allocat" +
+      "ion/batch:\001*\022m\n\024UpdatePlanAllocation\022;.a" +
+      "pollo.external_treatment_plan.UpdatePlan" +
+      "AllocationRequest\032\026.google.protobuf.Empt" +
+      "y\"\0002\335\001\n ExternalTreatmentExecPlanService" +
+      "\022\\\n\013AddExecPlan\0225.apollo.external_treatm" +
+      "ent_plan.ExternalTreatExecPlan\032\026.google." +
+      "protobuf.Empty\022[\n\016RemoveExecPlan\0221.apoll" +
+      "o.external_treatment_plan.DeletePlanRequ" +
+      "est\032\026.google.protobuf.EmptyB\203\001\n\036apollo.e" +
+      "xternal_treatment_planB\037ExternalTreatmen" +
+      "tPlanOuterClassZ@gitlab.yzygs.com/physic" +
+      "ian/idl/go/apollo/external_treatment_pla" +
+      "nb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -40500,7 +40647,7 @@ public final class ExternalTreatmentPlanOuterClass {
     internal_static_apollo_external_treatment_plan_ExternalTreatmentPlanInfoReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_plan_ExternalTreatmentPlanInfoReq_descriptor,
-        new java.lang.String[] { "MechanismCode", "PlanCode", });
+        new java.lang.String[] { "Page", "PageSize", "MechanismCode", "PlanCode", });
     internal_static_apollo_external_treatment_plan_ExternalTreatmentPlan_descriptor =
       getDescriptor().getMessageTypes().get(12);
     internal_static_apollo_external_treatment_plan_ExternalTreatmentPlan_fieldAccessorTable = new

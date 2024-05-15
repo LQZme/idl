@@ -81,8 +81,8 @@ func (m *ClinicCheckQueryDtoRequest) validate(all bool) error {
 		// no validation rules for ClinicCode
 	}
 
-	if m.CheckType != nil {
-		// no validation rules for CheckType
+	if m.InspectTypeCode != nil {
+		// no validation rules for InspectTypeCode
 	}
 
 	if m.StartTime != nil {
@@ -209,8 +209,8 @@ func (m *DeviceCheckQueryDtoRequest) validate(all bool) error {
 		// no validation rules for Phone
 	}
 
-	if m.CheckType != nil {
-		// no validation rules for CheckType
+	if m.InspectTypeCode != nil {
+		// no validation rules for InspectTypeCode
 	}
 
 	if m.CheckStatus != nil {
@@ -223,6 +223,10 @@ func (m *DeviceCheckQueryDtoRequest) validate(all bool) error {
 
 	if m.EndTime != nil {
 		// no validation rules for EndTime
+	}
+
+	if m.CheckType != nil {
+		// no validation rules for CheckType
 	}
 
 	if len(errors) > 0 {
@@ -1029,16 +1033,16 @@ func (m *CheckRecordVo) validate(all bool) error {
 		// no validation rules for Age
 	}
 
-	if m.CheckType != nil {
-		// no validation rules for CheckType
+	if m.InspectTypeCode != nil {
+		// no validation rules for InspectTypeCode
 	}
 
-	if m.Project != nil {
-		// no validation rules for Project
+	if m.InspectProjectCode != nil {
+		// no validation rules for InspectProjectCode
 	}
 
-	if m.ProjectName != nil {
-		// no validation rules for ProjectName
+	if m.InspectProjectName != nil {
+		// no validation rules for InspectProjectName
 	}
 
 	if m.CheckStatus != nil {
@@ -1069,8 +1073,8 @@ func (m *CheckRecordVo) validate(all bool) error {
 		// no validation rules for ClinicName
 	}
 
-	if m.ComplexCode != nil {
-		// no validation rules for ComplexCode
+	if m.InspectTypeName != nil {
+		// no validation rules for InspectTypeName
 	}
 
 	if m.OutpatientNumber != nil {
@@ -1123,6 +1127,18 @@ func (m *CheckRecordVo) validate(all bool) error {
 
 	if m.Remark != nil {
 		// no validation rules for Remark
+	}
+
+	if m.CheckType != nil {
+		// no validation rules for CheckType
+	}
+
+	if m.Project != nil {
+		// no validation rules for Project
+	}
+
+	if m.ProjectName != nil {
+		// no validation rules for ProjectName
 	}
 
 	if len(errors) > 0 {
@@ -1393,16 +1409,32 @@ func (m *CheckRecord) validate(all bool) error {
 		// no validation rules for Age
 	}
 
+	if m.InspectTypeCode != nil {
+		// no validation rules for InspectTypeCode
+	}
+
+	if m.InspectTypeName != nil {
+		// no validation rules for InspectTypeName
+	}
+
+	if m.CheckStatus != nil {
+		// no validation rules for CheckStatus
+	}
+
+	if m.InspectProjectCode != nil {
+		// no validation rules for InspectProjectCode
+	}
+
+	if m.InspectProjectName != nil {
+		// no validation rules for InspectProjectName
+	}
+
 	if m.CheckType != nil {
 		// no validation rules for CheckType
 	}
 
 	if m.Project != nil {
 		// no validation rules for Project
-	}
-
-	if m.CheckStatus != nil {
-		// no validation rules for CheckStatus
 	}
 
 	if len(errors) > 0 {
@@ -1850,13 +1882,17 @@ func (m *CheckAliasVo) validate(all bool) error {
 
 	// no validation rules for ClinicCode
 
-	// no validation rules for Project
+	// no validation rules for InspectProjectCode
 
-	// no validation rules for ProjectName
+	// no validation rules for InspectProjectName
 
 	// no validation rules for AliasCode
 
 	// no validation rules for AliasName
+
+	// no validation rules for Project
+
+	// no validation rules for ProjectName
 
 	if len(errors) > 0 {
 		return CheckAliasVoMultiError(errors)
@@ -2075,12 +2111,12 @@ func (m *CheckLastRequest) validate(all bool) error {
 		// no validation rules for VisitNo
 	}
 
-	if m.CheckType != nil {
-		// no validation rules for CheckType
+	if m.InspectTypeCode != nil {
+		// no validation rules for InspectTypeCode
 	}
 
-	if m.Project != nil {
-		// no validation rules for Project
+	if m.InspectProjectCode != nil {
+		// no validation rules for InspectProjectCode
 	}
 
 	if len(errors) > 0 {

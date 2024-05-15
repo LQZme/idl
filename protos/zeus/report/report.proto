@@ -1,0 +1,52 @@
+syntax = "proto3";
+
+package zeus.report;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/zeus/report";
+option java_package = "zeus.report";
+option java_outer_classname = "ReportOuterClass";
+import "google/api/annotations.proto";
+import "google/protobuf/empty.proto";
+import "data/TInfraredMedicalReport.proto";
+
+
+
+service ReportService {
+  // 获取带签名的报告平台报告编辑地址
+  rpc GetPlatformReportAddress(google.protobuf.Empty) returns (GetPlatformReportAddressResp) {
+    option (google.api.http) = {
+      get: "/v1/report/report_address"
+    };
+  };
+  // 获取报告平台报告列表
+  rpc GetReportList(GetReportListRequest) returns (data.medical.GetSimpleListResponse) {
+    option (google.api.http) = {
+      get: "/v1/report/report_list"
+    };
+  };
+  // 编辑报告数据后更新pdf
+  rpc GeneReleaseReport(GeneReleaseReportRequest) returns (google.protobuf.Empty) {
+    option (google.api.http) = {
+      get: "/v1/report/release/report"
+    };
+  };
+
+}
+
+message GetPlatformReportAddressResp{
+  // 请求token
+  string appToken = 1;
+  // 请求路径
+  string requestUrl = 2;
+  // token的过期剩余时间
+  int64 expireTime = 3;
+}
+
+message GetReportListRequest{
+  string check_id = 1;  //检查id
+  string inspect_project_code = 2; //检查项目编码 code
+}
+
+message GeneReleaseReportRequest {
+  string reportId = 1; // 报告ID
+}

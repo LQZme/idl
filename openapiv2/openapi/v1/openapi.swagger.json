@@ -53,6 +53,43 @@
         ]
       }
     },
+    "/openapi/v1/algorithm/prescription/record": {
+      "get": {
+        "summary": "根据检查号和算法标志获取算法结果（全部算法数据）",
+        "operationId": "Openapi_GetTAlgoRecordData",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/v1GetTAlgoRecordDataResp"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "checkId",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "algoVersion",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "Openapi"
+        ]
+      }
+    },
     "/openapi/v1/auth": {
       "post": {
         "summary": "认证",
@@ -324,12 +361,11 @@
             "type": "string"
           },
           {
-            "name": "checkType",
-            "description": "检查类别 0.全部  1.红外检查  2.舌面检查",
+            "name": "inspectTypeCode",
+            "description": "检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】",
             "in": "query",
             "required": false,
-            "type": "string",
-            "format": "int64"
+            "type": "string"
           },
           {
             "name": "startTime",
@@ -367,15 +403,16 @@
         ]
       }
     },
-    "/openapi/v1/external_treatment_execution_plan": {
+    "/openapi/v1/external_treatment_execution_plan/record/invalid": {
       "post": {
-        "summary": "创建外治订单",
-        "operationId": "Openapi_ExternalTreatmentExecPlanCreate",
+        "summary": "作废外治外治执行记录",
+        "operationId": "Openapi_ExternalTreatmentExecPlanCancel",
         "responses": {
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/external_treatment_execution_planExternalTreatmentOrder"
+              "type": "object",
+              "properties": {}
             }
           },
           "default": {
@@ -391,7 +428,7 @@
             "in": "body",
             "required": true,
             "schema": {
-              "$ref": "#/definitions/apolloexternal_treatment_execution_planCreateRequest"
+              "$ref": "#/definitions/external_treatment_execution_planInvalidRequest"
             }
           }
         ],
@@ -485,6 +522,20 @@
           }
         },
         "parameters": [
+          {
+            "name": "page",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "page_size",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
           {
             "name": "mechanism_code",
             "description": "机构code",
@@ -671,6 +722,38 @@
         "parameters": [
           {
             "name": "checkId",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "Openapi"
+        ]
+      }
+    },
+    "/openapi/v1/infrared/detection/report/{outpatient_no}": {
+      "get": {
+        "summary": "根据就诊流水号获取本次就诊的所有红外检测报告列表:返回检查和报告信息",
+        "operationId": "Openapi_GetInfraredDetectionReportByOutpatientNo",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/v1InfraredDetectionReportListResp"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "outpatient_no",
+            "description": "门诊流水号",
             "in": "path",
             "required": true,
             "type": "string"
@@ -1588,72 +1671,71 @@
           "Openapi"
         ]
       }
+    },
+    "/openapi/v1/report/detail/{report_id}": {
+      "get": {
+        "summary": "根据报告id获取报告结构化数据 //todo 包装报告平台的接口，返回string",
+        "operationId": "Openapi_MedicalReportDetail",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/v1MedicalReportDetailResp"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "report_id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "Openapi"
+        ]
+      }
+    },
+    "/openapi/v1/report/pdf/{report_id}": {
+      "get": {
+        "summary": "根据报告id获取报告pdf string",
+        "operationId": "Openapi_InfraredMedicalReportPdf",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/v1InfraredMedicalReportPdfResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "report_id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "Openapi"
+        ]
+      }
     }
   },
   "definitions": {
-    "apolloexternal_treatment_execution_planCreateRequest": {
-      "type": "object",
-      "properties": {
-        "patient_id": {
-          "type": "string",
-          "title": "患者id 患者表中的patient_id字段"
-        },
-        "outpatient_no": {
-          "type": "string",
-          "title": "门诊流水号"
-        },
-        "implement_ids": {
-          "type": "array",
-          "items": {
-            "type": "string",
-            "format": "int64"
-          },
-          "title": "该订单下的项目列表"
-        },
-        "order_no": {
-          "type": "string",
-          "title": "订单编号（his）"
-        },
-        "mechanism_code": {
-          "type": "string",
-          "title": "机构code"
-        },
-        "patient_name": {
-          "type": "string",
-          "title": "患者名称"
-        },
-        "phone": {
-          "type": "string",
-          "title": "手机号"
-        },
-        "diagnosis": {
-          "type": "string",
-          "title": "中医诊断"
-        },
-        "doctor": {
-          "type": "string",
-          "title": "开方医生"
-        },
-        "diagnosis_time": {
-          "type": "string",
-          "title": "诊断时间"
-        },
-        "remark": {
-          "type": "string",
-          "title": "医嘱事项"
-        },
-        "gender": {
-          "type": "string",
-          "format": "int64",
-          "title": "性别 1男 2女"
-        },
-        "age": {
-          "type": "string",
-          "format": "int64",
-          "title": "年龄"
-        }
-      }
-    },
     "apolloreportListResponse": {
       "type": "object",
       "properties": {
@@ -1701,31 +1783,29 @@
         "gender": {
           "type": "string",
           "format": "int64",
-          "title": "性别 1.男 2.女"
+          "title": "性别 0.未知性别 1.男性 2.女性 9.未说明的性别"
         },
         "age": {
           "type": "string",
           "format": "int64",
           "title": "年龄"
         },
-        "checkType": {
+        "inspectTypeCode": {
           "type": "string",
-          "format": "int64",
-          "title": "检查类别 1.红外检查 2.舌面检查"
+          "title": "检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】"
         },
-        "project": {
+        "inspectProjectCode": {
           "type": "string",
-          "format": "int64",
-          "title": "检查项目 1.全身红外检查 2.头面红外检查"
+          "title": "检查项目编码   【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】"
         },
-        "projectName": {
+        "inspectProjectName": {
           "type": "string",
-          "title": "检查项目名称 1.全身红外检查 2.头面红外检查"
+          "title": "检查项目名称  【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】"
         },
         "checkStatus": {
           "type": "string",
           "format": "int64",
-          "title": "检查状态 0 待检查 10 已检查 20 已出报告 30 已取消"
+          "title": "检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布"
         },
         "applicationTime": {
           "type": "string",
@@ -1737,11 +1817,11 @@
         },
         "aliasCode": {
           "type": "string",
-          "title": "前端实际展示的项目code   (此字段为外部his自己内部的检测名称别名，如果是素问内部检查和project属性一致)"
+          "title": "前端实际展示的项目code   (此字段为外部his自己内部的检测名称别名，如果是素问内部检查和inspectProjectCode属性一致)"
         },
         "aliasName": {
           "type": "string",
-          "title": "前端实际展示的项目名称   (此字段为外部his自己内部的检测名称别名，如果是素问内部检查和projectName属性一致)"
+          "title": "前端实际展示的项目名称   (此字段为外部his自己内部的检测名称别名，如果是素问内部检查和inspectProjectName属性一致)"
         },
         "errorMessage": {
           "type": "string",
@@ -1751,9 +1831,9 @@
           "type": "string",
           "title": "机构名称"
         },
-        "complexCode": {
+        "inspectTypeName": {
           "type": "string",
-          "title": "素问项目code"
+          "title": "检查类型名称 【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】"
         },
         "outpatientNumber": {
           "type": "string",
@@ -1938,19 +2018,17 @@
           "format": "int64",
           "title": "年龄"
         },
-        "checkType": {
+        "inspectTypeCode": {
           "type": "string",
-          "format": "int64",
-          "title": "检查类别 1.红外检查 2.舌面检查"
+          "title": "检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】"
         },
-        "project": {
+        "inspectProjectCode": {
           "type": "string",
-          "format": "int64",
-          "title": "检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别)"
+          "title": "检查项目编码   【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】"
         },
-        "projectName": {
+        "inspectProjectName": {
           "type": "string",
-          "title": "检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别)"
+          "title": "检查项目名称  【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】"
         },
         "checkStatus": {
           "type": "string",
@@ -1967,11 +2045,11 @@
         },
         "aliasCode": {
           "type": "string",
-          "title": "前端实际展示的项目code   (此字段为外部his自己内部的检测名称别名，如果是素问内部检查和project属性一致)"
+          "title": "前端实际展示的项目code   (此字段为外部his自己内部的检测名称别名，如果是素问内部检查和inspectProjectCode属性一致)"
         },
         "aliasName": {
           "type": "string",
-          "title": "前端实际展示的项目名称   (此字段为外部his自己内部的检测名称别名，如果是素问内部检查和projectName属性一致)"
+          "title": "前端实际展示的项目名称   (此字段为外部his自己内部的检测名称别名，如果是素问内部检查和inspectProjectName属性一致)"
         },
         "errorMessage": {
           "type": "string",
@@ -1981,9 +2059,9 @@
           "type": "string",
           "title": "机构名称"
         },
-        "complexCode": {
+        "inspectTypeName": {
           "type": "string",
-          "title": "素问项目code"
+          "title": "检查类型名称 【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】"
         },
         "outpatientNumber": {
           "type": "string",
@@ -2036,70 +2114,36 @@
         "remark": {
           "type": "string",
           "title": "检查部位备注"
+        },
+        "checkType": {
+          "type": "string",
+          "format": "int64",
+          "title": "检查类别 1.红外检查 2.舌面检查 3.脉诊检查"
+        },
+        "project": {
+          "type": "string",
+          "format": "int64",
+          "title": "检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别)  10 脉诊检查(脉诊检查类别)"
+        },
+        "projectName": {
+          "type": "string",
+          "title": "检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别) 10 脉诊检查(脉诊检查类别)"
         }
       },
       "title": "检查记录信息"
     },
-    "external_treatment_execution_planExternalTreatmentOrder": {
+    "external_treatment_execution_planInvalidRequest": {
       "type": "object",
       "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64"
-        },
-        "order_no": {
-          "type": "string",
-          "title": "订单编号（his接入）"
-        },
-        "name": {
-          "type": "string",
-          "title": "姓名"
-        },
-        "gender": {
-          "type": "string",
-          "format": "int64",
-          "title": "1男 2女"
-        },
-        "age": {
-          "type": "string",
-          "format": "int64",
-          "title": "年龄"
-        },
-        "phone": {
-          "type": "string",
-          "title": "手机号"
-        },
-        "diagnosis": {
-          "type": "string",
-          "title": "诊断（取自问诊病历的中医诊断）"
-        },
-        "create_time": {
-          "type": "string",
-          "title": "创建时间"
-        },
-        "status": {
-          "type": "string",
-          "format": "int64",
-          "title": "状态 1正常 2已完成 3全作废"
-        },
-        "doctor": {
-          "type": "string",
-          "title": "开方医生"
-        },
-        "medical_advice_time": {
-          "type": "string",
-          "title": "医嘱开立时间"
-        },
-        "remark": {
-          "type": "string",
-          "title": "备注（取自问诊病历外治医嘱）"
-        },
-        "mechanism_code": {
-          "type": "string",
-          "title": "机构code"
+        "ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "int64"
+          },
+          "title": "待作废的执行记录id列表"
         }
-      },
-      "title": "外治订单表"
+      }
     },
     "external_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail": {
       "type": "object",
@@ -2921,6 +2965,7 @@
       "properties": {
         "report_version_id": {
           "type": "string",
+          "format": "int64",
           "title": "报告id"
         },
         "report_version": {
@@ -3231,6 +3276,23 @@
         "westernMedicineName": {
           "type": "string",
           "title": "中医诊断"
+        },
+        "inspectTypeCode": {
+          "type": "string",
+          "title": "检查类型code"
+        },
+        "inspectTypeName": {
+          "type": "string",
+          "title": "检查类型name"
+        },
+        "reportVersion": {
+          "type": "string",
+          "title": "报告版本，逗号分割的id字段：1,2,3"
+        },
+        "inspectStatus": {
+          "type": "integer",
+          "format": "int32",
+          "title": "检查状态0待检查 10已检查"
         }
       }
     },
@@ -4044,6 +4106,9 @@
         "outpatient_number": {
           "type": "string",
           "title": "门急诊号"
+        },
+        "report_name": {
+          "type": "string"
         }
       },
       "title": "报告主体"
@@ -4091,6 +4156,44 @@
         "count": {
           "type": "string",
           "format": "int64"
+        }
+      }
+    },
+    "medicalReportSimpleInfo": {
+      "type": "object",
+      "properties": {
+        "report_id": {
+          "type": "string"
+        },
+        "check_id": {
+          "type": "string"
+        },
+        "pdf_url": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string"
+        },
+        "message": {
+          "type": "string"
+        },
+        "report_time": {
+          "type": "string"
+        },
+        "create_time": {
+          "type": "string"
+        },
+        "update_time": {
+          "type": "string"
+        },
+        "report_version": {
+          "type": "string"
+        },
+        "report_name": {
+          "type": "string"
         }
       }
     },
@@ -4428,6 +4531,23 @@
         "westernMedicineName": {
           "type": "string",
           "title": "中医诊断"
+        },
+        "inspectTypeCode": {
+          "type": "string",
+          "title": "检查类型code"
+        },
+        "inspectTypeName": {
+          "type": "string",
+          "title": "检查类型name"
+        },
+        "reportVersion": {
+          "type": "string",
+          "title": "报告版本，逗号分割的id字段：1,2,3"
+        },
+        "inspectStatus": {
+          "type": "integer",
+          "format": "int32",
+          "title": "检查状态0待检查 10已检查"
         }
       }
     },
@@ -5404,13 +5524,74 @@
           "type": "string",
           "title": "认证token，加入http请求的Authorization中，Authorization: Bearer ${token}"
         },
-        "expiredTime": {
+        "expired_time": {
           "type": "number",
           "format": "float",
           "title": "token有效时长"
         }
       },
       "title": "认证结果"
+    },
+    "v1GetTAlgoRecordDataResp": {
+      "type": "object",
+      "properties": {
+        "algoData": {
+          "type": "string",
+          "title": "全部算法数据"
+        }
+      }
+    },
+    "v1InfraredDetection": {
+      "type": "object",
+      "properties": {
+        "check_id": {
+          "type": "string",
+          "title": "检查id"
+        },
+        "check_info": {
+          "$ref": "#/definitions/medicalTMedicalRecordInspect",
+          "title": "检查信息"
+        },
+        "report_list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalReportSimpleInfo"
+          },
+          "title": "报告列表"
+        }
+      }
+    },
+    "v1InfraredDetectionReportListResp": {
+      "type": "object",
+      "properties": {
+        "report": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/v1InfraredDetection"
+          },
+          "title": "红外检查信息"
+        }
+      }
+    },
+    "v1InfraredMedicalReportPdfResponse": {
+      "type": "object",
+      "properties": {
+        "pdf_data": {
+          "type": "string",
+          "title": "pdf 二进制数据base64"
+        }
+      }
+    },
+    "v1MedicalReportDetailResp": {
+      "type": "object",
+      "properties": {
+        "report_detail_data": {
+          "type": "string",
+          "title": "报告数据"
+        }
+      }
     },
     "western_algorithmCheckListItem": {
       "type": "object",

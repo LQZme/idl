@@ -2016,7 +2016,9 @@ func (m *CheckInfo) validate(all bool) error {
 
 	// no validation rules for Status
 
-	// no validation rules for CheckType
+	// no validation rules for InspectTypeCode
+
+	// no validation rules for InspectProjectCode
 
 	if len(errors) > 0 {
 		return CheckInfoMultiError(errors)
