@@ -251,20 +251,13 @@ message FiveSStep {
   string pictures = 11;
 }
 
-message CustomStep {
-  // 项目介绍内容
-  string content = 1;
-  // 图片或视频
-  repeated string picture_or_video = 2;
-}
-
 // 耗材信息
 message Consumable {
   int32 id = 1; // 耗材id
   string code = 2; // 耗材编码
   string name = 3; // 耗材名称
   string type = 4; // 耗材类型 
-  string unit = 4; // 耗材单位
+  string unit = 5; // 耗材单位
 }
 
 // 裹养调理
