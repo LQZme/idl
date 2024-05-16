@@ -5819,6 +5819,10 @@
 									"format": "int32",
 									"title": "状态 1启用 -1停用",
 									"type": "integer"
+								},
+								"userName": {
+									"title": "操作人",
+									"type": "string"
 								}
 							},
 							"type": "object"
@@ -33857,7 +33861,7 @@
 					"type": "string"
 				},
 				"userName": {
-					"title": "创建人",
+					"title": "操作人",
 					"type": "string"
 				}
 			},

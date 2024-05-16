@@ -4711,7 +4711,7 @@ public final class ThalloExternalTreatmentPlanType {
      * 名称
      * </pre>
      *
-     * <code>string name = 3;</code>
+     * <code>string name = 1;</code>
      * @return The name.
      */
     java.lang.String getName();
@@ -4720,7 +4720,7 @@ public final class ThalloExternalTreatmentPlanType {
      * 名称
      * </pre>
      *
-     * <code>string name = 3;</code>
+     * <code>string name = 1;</code>
      * @return The bytes for name.
      */
     com.google.protobuf.ByteString
@@ -4728,19 +4728,19 @@ public final class ThalloExternalTreatmentPlanType {
 
     /**
      * <pre>
-     * 创建人
+     * 操作人
      * </pre>
      *
-     * <code>string userName = 5;</code>
+     * <code>string userName = 2;</code>
      * @return The userName.
      */
     java.lang.String getUserName();
     /**
      * <pre>
-     * 创建人
+     * 操作人
      * </pre>
      *
-     * <code>string userName = 5;</code>
+     * <code>string userName = 2;</code>
      * @return The bytes for userName.
      */
     com.google.protobuf.ByteString
@@ -4783,7 +4783,7 @@ public final class ThalloExternalTreatmentPlanType {
               thallo.ThalloExternalTreatmentPlanType.CreateExternalTreatmentPlanType.class, thallo.ThalloExternalTreatmentPlanType.CreateExternalTreatmentPlanType.Builder.class);
     }
 
-    public static final int NAME_FIELD_NUMBER = 3;
+    public static final int NAME_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private volatile java.lang.Object name_ = "";
     /**
@@ -4791,7 +4791,7 @@ public final class ThalloExternalTreatmentPlanType {
      * 名称
      * </pre>
      *
-     * <code>string name = 3;</code>
+     * <code>string name = 1;</code>
      * @return The name.
      */
     @java.lang.Override
@@ -4812,7 +4812,7 @@ public final class ThalloExternalTreatmentPlanType {
      * 名称
      * </pre>
      *
-     * <code>string name = 3;</code>
+     * <code>string name = 1;</code>
      * @return The bytes for name.
      */
     @java.lang.Override
@@ -4830,15 +4830,15 @@ public final class ThalloExternalTreatmentPlanType {
       }
     }
 
-    public static final int USERNAME_FIELD_NUMBER = 5;
+    public static final int USERNAME_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private volatile java.lang.Object userName_ = "";
     /**
      * <pre>
-     * 创建人
+     * 操作人
      * </pre>
      *
-     * <code>string userName = 5;</code>
+     * <code>string userName = 2;</code>
      * @return The userName.
      */
     @java.lang.Override
@@ -4856,10 +4856,10 @@ public final class ThalloExternalTreatmentPlanType {
     }
     /**
      * <pre>
-     * 创建人
+     * 操作人
      * </pre>
      *
-     * <code>string userName = 5;</code>
+     * <code>string userName = 2;</code>
      * @return The bytes for userName.
      */
     @java.lang.Override
@@ -4892,10 +4892,10 @@ public final class ThalloExternalTreatmentPlanType {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, name_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, name_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userName_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, userName_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, userName_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -4907,10 +4907,10 @@ public final class ThalloExternalTreatmentPlanType {
 
       size = 0;
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, name_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, name_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userName_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, userName_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, userName_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -5200,16 +5200,16 @@ public final class ThalloExternalTreatmentPlanType {
               case 0:
                 done = true;
                 break;
-              case 26: {
+              case 10: {
                 name_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 26
-              case 42: {
+              } // case 10
+              case 18: {
                 userName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 42
+              } // case 18
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -5233,7 +5233,7 @@ public final class ThalloExternalTreatmentPlanType {
        * 名称
        * </pre>
        *
-       * <code>string name = 3;</code>
+       * <code>string name = 1;</code>
        * @return The name.
        */
       public java.lang.String getName() {
@@ -5253,7 +5253,7 @@ public final class ThalloExternalTreatmentPlanType {
        * 名称
        * </pre>
        *
-       * <code>string name = 3;</code>
+       * <code>string name = 1;</code>
        * @return The bytes for name.
        */
       public com.google.protobuf.ByteString
@@ -5274,7 +5274,7 @@ public final class ThalloExternalTreatmentPlanType {
        * 名称
        * </pre>
        *
-       * <code>string name = 3;</code>
+       * <code>string name = 1;</code>
        * @param value The name to set.
        * @return This builder for chaining.
        */
@@ -5291,7 +5291,7 @@ public final class ThalloExternalTreatmentPlanType {
        * 名称
        * </pre>
        *
-       * <code>string name = 3;</code>
+       * <code>string name = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearName() {
@@ -5305,7 +5305,7 @@ public final class ThalloExternalTreatmentPlanType {
        * 名称
        * </pre>
        *
-       * <code>string name = 3;</code>
+       * <code>string name = 1;</code>
        * @param value The bytes for name to set.
        * @return This builder for chaining.
        */
@@ -5322,10 +5322,10 @@ public final class ThalloExternalTreatmentPlanType {
       private java.lang.Object userName_ = "";
       /**
        * <pre>
-       * 创建人
+       * 操作人
        * </pre>
        *
-       * <code>string userName = 5;</code>
+       * <code>string userName = 2;</code>
        * @return The userName.
        */
       public java.lang.String getUserName() {
@@ -5342,10 +5342,10 @@ public final class ThalloExternalTreatmentPlanType {
       }
       /**
        * <pre>
-       * 创建人
+       * 操作人
        * </pre>
        *
-       * <code>string userName = 5;</code>
+       * <code>string userName = 2;</code>
        * @return The bytes for userName.
        */
       public com.google.protobuf.ByteString
@@ -5363,10 +5363,10 @@ public final class ThalloExternalTreatmentPlanType {
       }
       /**
        * <pre>
-       * 创建人
+       * 操作人
        * </pre>
        *
-       * <code>string userName = 5;</code>
+       * <code>string userName = 2;</code>
        * @param value The userName to set.
        * @return This builder for chaining.
        */
@@ -5380,10 +5380,10 @@ public final class ThalloExternalTreatmentPlanType {
       }
       /**
        * <pre>
-       * 创建人
+       * 操作人
        * </pre>
        *
-       * <code>string userName = 5;</code>
+       * <code>string userName = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearUserName() {
@@ -5394,10 +5394,10 @@ public final class ThalloExternalTreatmentPlanType {
       }
       /**
        * <pre>
-       * 创建人
+       * 操作人
        * </pre>
        *
-       * <code>string userName = 5;</code>
+       * <code>string userName = 2;</code>
        * @param value The bytes for userName to set.
        * @return This builder for chaining.
        */
@@ -5493,6 +5493,26 @@ public final class ThalloExternalTreatmentPlanType {
      * @return The status.
      */
     int getStatus();
+
+    /**
+     * <pre>
+     * 操作人
+     * </pre>
+     *
+     * <code>string userName = 3;</code>
+     * @return The userName.
+     */
+    java.lang.String getUserName();
+    /**
+     * <pre>
+     * 操作人
+     * </pre>
+     *
+     * <code>string userName = 3;</code>
+     * @return The bytes for userName.
+     */
+    com.google.protobuf.ByteString
+        getUserNameBytes();
   }
   /**
    * Protobuf type {@code thallo.ChangeExternalTreatmentPlanTypeStatusRequest}
@@ -5507,6 +5527,7 @@ public final class ThalloExternalTreatmentPlanType {
       super(builder);
     }
     private ChangeExternalTreatmentPlanTypeStatusRequest() {
+      userName_ = "";
     }
 
     @java.lang.Override
@@ -5555,6 +5576,53 @@ public final class ThalloExternalTreatmentPlanType {
       return status_;
     }
 
+    public static final int USERNAME_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object userName_ = "";
+    /**
+     * <pre>
+     * 操作人
+     * </pre>
+     *
+     * <code>string userName = 3;</code>
+     * @return The userName.
+     */
+    @java.lang.Override
+    public java.lang.String getUserName() {
+      java.lang.Object ref = userName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        userName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 操作人
+     * </pre>
+     *
+     * <code>string userName = 3;</code>
+     * @return The bytes for userName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUserNameBytes() {
+      java.lang.Object ref = userName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        userName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -5575,6 +5643,9 @@ public final class ThalloExternalTreatmentPlanType {
       if (status_ != 0) {
         output.writeInt32(2, status_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, userName_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -5591,6 +5662,9 @@ public final class ThalloExternalTreatmentPlanType {
       if (status_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(2, status_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, userName_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -5611,6 +5685,8 @@ public final class ThalloExternalTreatmentPlanType {
           != other.getId()) return false;
       if (getStatus()
           != other.getStatus()) return false;
+      if (!getUserName()
+          .equals(other.getUserName())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -5626,6 +5702,8 @@ public final class ThalloExternalTreatmentPlanType {
       hash = (53 * hash) + getId();
       hash = (37 * hash) + STATUS_FIELD_NUMBER;
       hash = (53 * hash) + getStatus();
+      hash = (37 * hash) + USERNAME_FIELD_NUMBER;
+      hash = (53 * hash) + getUserName().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -5759,6 +5837,7 @@ public final class ThalloExternalTreatmentPlanType {
         bitField0_ = 0;
         id_ = 0;
         status_ = 0;
+        userName_ = "";
         return this;
       }
 
@@ -5797,6 +5876,9 @@ public final class ThalloExternalTreatmentPlanType {
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.status_ = status_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.userName_ = userName_;
         }
       }
 
@@ -5850,6 +5932,11 @@ public final class ThalloExternalTreatmentPlanType {
         if (other.getStatus() != 0) {
           setStatus(other.getStatus());
         }
+        if (!other.getUserName().isEmpty()) {
+          userName_ = other.userName_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -5886,6 +5973,11 @@ public final class ThalloExternalTreatmentPlanType {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
+              case 26: {
+                userName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -5975,6 +6067,98 @@ public final class ThalloExternalTreatmentPlanType {
       public Builder clearStatus() {
         bitField0_ = (bitField0_ & ~0x00000002);
         status_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object userName_ = "";
+      /**
+       * <pre>
+       * 操作人
+       * </pre>
+       *
+       * <code>string userName = 3;</code>
+       * @return The userName.
+       */
+      public java.lang.String getUserName() {
+        java.lang.Object ref = userName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          userName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 操作人
+       * </pre>
+       *
+       * <code>string userName = 3;</code>
+       * @return The bytes for userName.
+       */
+      public com.google.protobuf.ByteString
+          getUserNameBytes() {
+        java.lang.Object ref = userName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          userName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 操作人
+       * </pre>
+       *
+       * <code>string userName = 3;</code>
+       * @param value The userName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUserName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        userName_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 操作人
+       * </pre>
+       *
+       * <code>string userName = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUserName() {
+        userName_ = getDefaultInstance().getUserName();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 操作人
+       * </pre>
+       *
+       * <code>string userName = 3;</code>
+       * @param value The bytes for userName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUserNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        userName_ = value;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -8398,33 +8582,34 @@ public final class ThalloExternalTreatmentPlanType {
       "\n\014ListResponse\022+\n\004list\030\001 \003(\0132\035.thallo.Li" +
       "stResponse.ListItem\0322\n\010ListItem\022\n\n\002id\030\001 " +
       "\001(\005\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\"A\n\037Creat" +
-      "eExternalTreatmentPlanType\022\014\n\004name\030\003 \001(\t" +
-      "\022\020\n\010userName\030\005 \001(\t\"J\n,ChangeExternalTrea" +
+      "eExternalTreatmentPlanType\022\014\n\004name\030\001 \001(\t" +
+      "\022\020\n\010userName\030\002 \001(\t\"\\\n,ChangeExternalTrea" +
       "tmentPlanTypeStatusRequest\022\n\n\002id\030\001 \001(\005\022\016" +
-      "\n\006status\030\002 \001(\005\"P\n\035ExternalTreatmentPlanT" +
-      "ypeResp\022/\n\004type\030\001 \003(\0132!.thallo.ExternalT" +
-      "reatmentPlanType\"\216\001\n\031ExternalTreatmentPl" +
-      "anType\022\n\n\002id\030\001 \001(\005\022\014\n\004code\030\002 \001(\t\022\014\n\004name" +
-      "\030\003 \001(\t\022\016\n\006status\030\004 \001(\005\022\017\n\007creator\030\005 \001(\t\022" +
-      "\023\n\013create_time\030\006 \001(\t\022\023\n\013update_time\030\007 \001(" +
-      "\t2\347\004\n\017PlanTypeService\022`\n\004page\022\023.thallo.P" +
-      "ageRequest\032\024.thallo.PageResponse\"-\202\323\344\223\002\'" +
-      "\022%/v1/external_treatment_plan_type/page\022" +
-      "|\n\013GetTypeList\022\026.google.protobuf.Empty\032%" +
-      ".thallo.ExternalTreatmentPlanTypeResp\".\202" +
-      "\323\344\223\002(\022&/v1/external_treatment_plan/fetch" +
-      "/type\022p\n\nEnableList\022\026.google.protobuf.Em" +
-      "pty\032\024.thallo.ListResponse\"4\202\323\344\223\002.\022,/v1/e" +
-      "xternal_treatment_plan_type/enable/list\022" +
-      "v\n\006Create\022\'.thallo.CreateExternalTreatme" +
-      "ntPlanType\032\026.google.protobuf.Empty\"+\202\323\344\223" +
-      "\002%\" /v1/external_treatment_plan_type:\001*\022" +
-      "\211\001\n\014ChangeStatus\0224.thallo.ChangeExternal" +
-      "TreatmentPlanTypeStatusRequest\032\026.google." +
-      "protobuf.Empty\"+\202\323\344\223\002%\032 /v1/external_tre" +
-      "atment_plan/{id}:\001*BS\n\006thalloB\037ThalloExt" +
-      "ernalTreatmentPlanTypeZ(gitlab.yzygs.com" +
-      "/physician/idl/go/thallob\006proto3"
+      "\n\006status\030\002 \001(\005\022\020\n\010userName\030\003 \001(\t\"P\n\035Exte" +
+      "rnalTreatmentPlanTypeResp\022/\n\004type\030\001 \003(\0132" +
+      "!.thallo.ExternalTreatmentPlanType\"\216\001\n\031E" +
+      "xternalTreatmentPlanType\022\n\n\002id\030\001 \001(\005\022\014\n\004" +
+      "code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\016\n\006status\030\004 \001(\005" +
+      "\022\017\n\007creator\030\005 \001(\t\022\023\n\013create_time\030\006 \001(\t\022\023" +
+      "\n\013update_time\030\007 \001(\t2\347\004\n\017PlanTypeService\022" +
+      "`\n\004page\022\023.thallo.PageRequest\032\024.thallo.Pa" +
+      "geResponse\"-\202\323\344\223\002\'\022%/v1/external_treatme" +
+      "nt_plan_type/page\022|\n\013GetTypeList\022\026.googl" +
+      "e.protobuf.Empty\032%.thallo.ExternalTreatm" +
+      "entPlanTypeResp\".\202\323\344\223\002(\022&/v1/external_tr" +
+      "eatment_plan/fetch/type\022p\n\nEnableList\022\026." +
+      "google.protobuf.Empty\032\024.thallo.ListRespo" +
+      "nse\"4\202\323\344\223\002.\022,/v1/external_treatment_plan" +
+      "_type/enable/list\022v\n\006Create\022\'.thallo.Cre" +
+      "ateExternalTreatmentPlanType\032\026.google.pr" +
+      "otobuf.Empty\"+\202\323\344\223\002%\" /v1/external_treat" +
+      "ment_plan_type:\001*\022\211\001\n\014ChangeStatus\0224.tha" +
+      "llo.ChangeExternalTreatmentPlanTypeStatu" +
+      "sRequest\032\026.google.protobuf.Empty\"+\202\323\344\223\002%" +
+      "\032 /v1/external_treatment_plan/{id}:\001*BS\n" +
+      "\006thalloB\037ThalloExternalTreatmentPlanType" +
+      "Z(gitlab.yzygs.com/physician/idl/go/thal" +
+      "lob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -8473,7 +8658,7 @@ public final class ThalloExternalTreatmentPlanType {
     internal_static_thallo_ChangeExternalTreatmentPlanTypeStatusRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_ChangeExternalTreatmentPlanTypeStatusRequest_descriptor,
-        new java.lang.String[] { "Id", "Status", });
+        new java.lang.String[] { "Id", "Status", "UserName", });
     internal_static_thallo_ExternalTreatmentPlanTypeResp_descriptor =
       getDescriptor().getMessageTypes().get(5);
     internal_static_thallo_ExternalTreatmentPlanTypeResp_fieldAccessorTable = new

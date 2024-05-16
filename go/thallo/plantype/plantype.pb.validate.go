@@ -543,6 +543,8 @@ func (m *ChangeExternalTreatmentPlanTypeStatusRequest) validate(all bool) error 
 
 	// no validation rules for Status
 
+	// no validation rules for UserName
+
 	if len(errors) > 0 {
 		return ChangeExternalTreatmentPlanTypeStatusRequestMultiError(errors)
 	}
