@@ -89,15 +89,17 @@ message ListResponse{
 
 message CreateExternalTreatmentPlanType {
   // 名称
-  string name = 3;
-  // 创建人
-  string userName = 5;
+  string name = 1;
+  // 操作人
+  string userName = 2;
 }
 
 message ChangeExternalTreatmentPlanTypeStatusRequest {
   int32 id = 1;
   // 状态 1启用 -1停用
   int32 status = 2;
+  // 操作人
+  string userName = 3;
 }
 
 message ExternalTreatmentPlanTypeResp {
