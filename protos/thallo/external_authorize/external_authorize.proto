@@ -4,9 +4,8 @@ package thallo;
 
 option go_package = "gitlab.yzygs.com/physician/idl/go/thallo";
 option java_package = "thallo";
-option java_outer_classname = "MechanismExternalAuthorize";
+option java_outer_classname = "ThalloMechanismExternalAuthorize";
 
-import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
 
 service AuthorizeService {
