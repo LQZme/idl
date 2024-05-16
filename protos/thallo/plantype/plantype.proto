@@ -46,7 +46,7 @@ service PlanTypeService {
 
 message PageRequest {
   int32 page = 1;
-  int32 pageSize = 2;
+  int32 page_size = 2;
   // 名称
   string name = 3;
 }
