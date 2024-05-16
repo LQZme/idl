@@ -230,7 +230,7 @@ type ExternalTreatmentPlan struct {
 	Updater                       string             `protobuf:"bytes,25,opt,name=updater,proto3" json:"updater,omitempty"`                                                                                    // 更新人
 	UpdateTime                    string             `protobuf:"bytes,26,opt,name=update_time,json=updateTime,proto3" json:"update_time,omitempty"`                                                            // 更新时间
 	ServiceName                   string             `protobuf:"bytes,35,opt,name=service_name,json=serviceName,proto3" json:"service_name,omitempty"`                                                         // 服务名称
-	DisplayType                   string             `protobuf:"bytes,40,opt,name=display_type,json=displayType,proto3" json:"display_type,omitempty"`                                                         // 展示方式 1 3d 2 图文
+	DisplayType                   int32              `protobuf:"varint,40,opt,name=display_type,json=displayType,proto3" json:"display_type,omitempty"`                                                        // 展示方式 1 3d 2 图文
 	RecommendGroup                string             `protobuf:"bytes,41,opt,name=recommend_group,json=recommendGroup,proto3" json:"recommend_group,omitempty"`                                                // 推荐经络
 	RecommendAction               string             `protobuf:"bytes,42,opt,name=recommend_action,json=recommendAction,proto3" json:"recommend_action,omitempty"`                                             // 推荐操作
 	RecommendCourse               string             `protobuf:"bytes,43,opt,name=recommend_course,json=recommendCourse,proto3" json:"recommend_course,omitempty"`                                             // 推荐疗程
@@ -461,11 +461,11 @@ func (x *ExternalTreatmentPlan) GetServiceName() string {
 	return ""
 }
 
-func (x *ExternalTreatmentPlan) GetDisplayType() string {
+func (x *ExternalTreatmentPlan) GetDisplayType() int32 {
 	if x != nil {
 		return x.DisplayType
 	}
-	return ""
+	return 0
 }
 
 func (x *ExternalTreatmentPlan) GetRecommendGroup() string {
@@ -1978,7 +1978,7 @@ var file_thallo_plan_plan_proto_rawDesc = []byte{
 	0x0c, 0x73, 0x65, 0x72, 0x76, 0x69, 0x63, 0x65, 0x5f, 0x6e, 0x61, 0x6d, 0x65, 0x18, 0x23, 0x20,
 	0x01, 0x28, 0x09, 0x52, 0x0b, 0x73, 0x65, 0x72, 0x76, 0x69, 0x63, 0x65, 0x4e, 0x61, 0x6d, 0x65,
 	0x12, 0x21, 0x0a, 0x0c, 0x64, 0x69, 0x73, 0x70, 0x6c, 0x61, 0x79, 0x5f, 0x74, 0x79, 0x70, 0x65,
-	0x18, 0x28, 0x20, 0x01, 0x28, 0x09, 0x52, 0x0b, 0x64, 0x69, 0x73, 0x70, 0x6c, 0x61, 0x79, 0x54,
+	0x18, 0x28, 0x20, 0x01, 0x28, 0x05, 0x52, 0x0b, 0x64, 0x69, 0x73, 0x70, 0x6c, 0x61, 0x79, 0x54,
 	0x79, 0x70, 0x65, 0x12, 0x27, 0x0a, 0x0f, 0x72, 0x65, 0x63, 0x6f, 0x6d, 0x6d, 0x65, 0x6e, 0x64,
 	0x5f, 0x67, 0x72, 0x6f, 0x75, 0x70, 0x18, 0x29, 0x20, 0x01, 0x28, 0x09, 0x52, 0x0e, 0x72, 0x65,
 	0x63, 0x6f, 0x6d, 0x6d, 0x65, 0x6e, 0x64, 0x47, 0x72, 0x6f, 0x75, 0x70, 0x12, 0x29, 0x0a, 0x10,

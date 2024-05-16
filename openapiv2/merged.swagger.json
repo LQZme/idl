@@ -6063,8 +6063,8 @@
 			}
 		},
 		"/v1/external_treatment_plan_allocation/{id}": {
-			"put": {
-				"operationId": "AllocationService_ChangeStatus",
+			"get": {
+				"operationId": "AuthorizeService_Detail",
 				"parameters": [
 					{
 						"format": "int32",
@@ -6072,29 +6072,13 @@
 						"name": "id",
 						"required": true,
 						"type": "integer"
-					},
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"properties": {
-								"status": {
-									"format": "int32",
-									"title": "状态 1启用 -1停用",
-									"type": "integer"
-								}
-							},
-							"type": "object"
-						}
 					}
 				],
 				"responses": {
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"properties": {},
-							"type": "object"
+							"$ref": "#/definitions/thalloMechanismExternalAuthorize"
 						}
 					},
 					"default": {
@@ -6104,9 +6088,9 @@
 						}
 					}
 				},
-				"summary": "启用、停用",
+				"summary": "获取方案详情",
 				"tags": [
-					"AllocationService"
+					"AuthorizeService"
 				]
 			}
 		},
@@ -33815,6 +33799,71 @@
 			},
 			"type": "object"
 		},
+		"thalloAuthorizeCreate": {
+			"properties": {
+				"consumable_list": {
+					"items": {
+						"$ref": "#/definitions/thalloMechanismConsumable",
+						"type": "object"
+					},
+					"title": "方案耗材列表",
+					"type": "array"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"creator": {
+					"title": "创建者",
+					"type": "string"
+				},
+				"id": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"mechanism_code": {
+					"title": "机构代码",
+					"type": "string"
+				},
+				"mechanism_name": {
+					"title": "机构名称",
+					"type": "string"
+				},
+				"type_list": {
+					"items": {
+						"$ref": "#/definitions/thalloMechanismType",
+						"type": "object"
+					},
+					"title": "方案类型列表",
+					"type": "array"
+				},
+				"update_time": {
+					"title": "机构地址",
+					"type": "string"
+				},
+				"updater": {
+					"title": "更新者",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"thalloAuthorizeListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/thalloMechanismExternalAuthorize",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"total": {
+					"format": "int32",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
 		"thalloBatchChangePlanStatusRequest": {
 			"properties": {
 				"code": {
@@ -34195,8 +34244,9 @@
 					"type": "string"
 				},
 				"display_type": {
+					"format": "int32",
 					"title": "展示方式 1 3d 2 图文",
-					"type": "string"
+					"type": "integer"
 				},
 				"life_energy_steps": {
 					"items": {
@@ -34880,6 +34930,83 @@
 				}
 			},
 			"title": "自定义操作列表",
+			"type": "object"
+		},
+		"thalloMechanismConsumable": {
+			"properties": {
+				"consumable_id": {
+					"format": "int32",
+					"title": "关联耗材id",
+					"type": "integer"
+				},
+				"consumable_name": {
+					"title": "关联耗材名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"thalloMechanismExternalAuthorize": {
+			"properties": {
+				"consumable_list": {
+					"items": {
+						"$ref": "#/definitions/thalloMechanismConsumable",
+						"type": "object"
+					},
+					"title": "方案耗材列表",
+					"type": "array"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"creator": {
+					"title": "创建者",
+					"type": "string"
+				},
+				"id": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"mechanism_code": {
+					"title": "机构代码",
+					"type": "string"
+				},
+				"mechanism_name": {
+					"title": "机构名称",
+					"type": "string"
+				},
+				"type_list": {
+					"items": {
+						"$ref": "#/definitions/thalloMechanismType",
+						"type": "object"
+					},
+					"title": "方案类型列表",
+					"type": "array"
+				},
+				"update_time": {
+					"title": "机构地址",
+					"type": "string"
+				},
+				"updater": {
+					"title": "更新者",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"thalloMechanismType": {
+			"properties": {
+				"plan_type_id": {
+					"format": "int32",
+					"title": "关联外治分类id",
+					"type": "integer"
+				},
+				"plan_type_name": {
+					"title": "外治分类名称",
+					"type": "string"
+				}
+			},
 			"type": "object"
 		},
 		"thalloMoxibustionStep": {

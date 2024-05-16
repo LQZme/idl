@@ -526,7 +526,8 @@
           "title": "服务名称"
         },
         "display_type": {
-          "type": "string",
+          "type": "integer",
+          "format": "int32",
           "title": "展示方式 1 3d 2 图文"
         },
         "recommend_group": {

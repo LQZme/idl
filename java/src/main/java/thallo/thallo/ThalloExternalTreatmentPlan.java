@@ -2667,20 +2667,10 @@ public final class ThalloExternalTreatmentPlan {
      * 展示方式 1 3d 2 图文
      * </pre>
      *
-     * <code>string display_type = 40;</code>
+     * <code>int32 display_type = 40;</code>
      * @return The displayType.
      */
-    java.lang.String getDisplayType();
-    /**
-     * <pre>
-     * 展示方式 1 3d 2 图文
-     * </pre>
-     *
-     * <code>string display_type = 40;</code>
-     * @return The bytes for displayType.
-     */
-    com.google.protobuf.ByteString
-        getDisplayTypeBytes();
+    int getDisplayType();
 
     /**
      * <pre>
@@ -3414,7 +3404,6 @@ public final class ThalloExternalTreatmentPlan {
       updater_ = "";
       updateTime_ = "";
       serviceName_ = "";
-      displayType_ = "";
       recommendGroup_ = "";
       recommendAction_ = "";
       recommendCourse_ = "";
@@ -4505,50 +4494,18 @@ public final class ThalloExternalTreatmentPlan {
     }
 
     public static final int DISPLAY_TYPE_FIELD_NUMBER = 40;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object displayType_ = "";
+    private int displayType_ = 0;
     /**
      * <pre>
      * 展示方式 1 3d 2 图文
      * </pre>
      *
-     * <code>string display_type = 40;</code>
+     * <code>int32 display_type = 40;</code>
      * @return The displayType.
      */
     @java.lang.Override
-    public java.lang.String getDisplayType() {
-      java.lang.Object ref = displayType_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        displayType_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 展示方式 1 3d 2 图文
-     * </pre>
-     *
-     * <code>string display_type = 40;</code>
-     * @return The bytes for displayType.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getDisplayTypeBytes() {
-      java.lang.Object ref = displayType_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        displayType_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public int getDisplayType() {
+      return displayType_;
     }
 
     public static final int RECOMMEND_GROUP_FIELD_NUMBER = 41;
@@ -5793,8 +5750,8 @@ public final class ThalloExternalTreatmentPlan {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 37, mechanismName_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(displayType_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 40, displayType_);
+      if (displayType_ != 0) {
+        output.writeInt32(40, displayType_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(recommendGroup_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 41, recommendGroup_);
@@ -5956,8 +5913,9 @@ public final class ThalloExternalTreatmentPlan {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(37, mechanismName_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(displayType_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(40, displayType_);
+      if (displayType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(40, displayType_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(recommendGroup_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(41, recommendGroup_);
@@ -6061,8 +6019,8 @@ public final class ThalloExternalTreatmentPlan {
           .equals(other.getUpdateTime())) return false;
       if (!getServiceName()
           .equals(other.getServiceName())) return false;
-      if (!getDisplayType()
-          .equals(other.getDisplayType())) return false;
+      if (getDisplayType()
+          != other.getDisplayType()) return false;
       if (!getRecommendGroup()
           .equals(other.getRecommendGroup())) return false;
       if (!getRecommendAction()
@@ -6168,7 +6126,7 @@ public final class ThalloExternalTreatmentPlan {
       hash = (37 * hash) + SERVICE_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getServiceName().hashCode();
       hash = (37 * hash) + DISPLAY_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + getDisplayType().hashCode();
+      hash = (53 * hash) + getDisplayType();
       hash = (37 * hash) + RECOMMEND_GROUP_FIELD_NUMBER;
       hash = (53 * hash) + getRecommendGroup().hashCode();
       hash = (37 * hash) + RECOMMEND_ACTION_FIELD_NUMBER;
@@ -6393,7 +6351,7 @@ public final class ThalloExternalTreatmentPlan {
         updater_ = "";
         updateTime_ = "";
         serviceName_ = "";
-        displayType_ = "";
+        displayType_ = 0;
         recommendGroup_ = "";
         recommendAction_ = "";
         recommendCourse_ = "";
@@ -6905,10 +6863,8 @@ public final class ThalloExternalTreatmentPlan {
           bitField0_ |= 0x01000000;
           onChanged();
         }
-        if (!other.getDisplayType().isEmpty()) {
-          displayType_ = other.displayType_;
-          bitField0_ |= 0x02000000;
-          onChanged();
+        if (other.getDisplayType() != 0) {
+          setDisplayType(other.getDisplayType());
         }
         if (!other.getRecommendGroup().isEmpty()) {
           recommendGroup_ = other.recommendGroup_;
@@ -7538,11 +7494,11 @@ public final class ThalloExternalTreatmentPlan {
                 bitField1_ |= 0x00000004;
                 break;
               } // case 298
-              case 322: {
-                displayType_ = input.readStringRequireUtf8();
+              case 320: {
+                displayType_ = input.readInt32();
                 bitField0_ |= 0x02000000;
                 break;
-              } // case 322
+              } // case 320
               case 330: {
                 recommendGroup_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x04000000;
@@ -9748,60 +9704,30 @@ public final class ThalloExternalTreatmentPlan {
         return this;
       }
 
-      private java.lang.Object displayType_ = "";
+      private int displayType_ ;
       /**
        * <pre>
        * 展示方式 1 3d 2 图文
        * </pre>
        *
-       * <code>string display_type = 40;</code>
+       * <code>int32 display_type = 40;</code>
        * @return The displayType.
        */
-      public java.lang.String getDisplayType() {
-        java.lang.Object ref = displayType_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          displayType_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public int getDisplayType() {
+        return displayType_;
       }
       /**
        * <pre>
        * 展示方式 1 3d 2 图文
        * </pre>
        *
-       * <code>string display_type = 40;</code>
-       * @return The bytes for displayType.
-       */
-      public com.google.protobuf.ByteString
-          getDisplayTypeBytes() {
-        java.lang.Object ref = displayType_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          displayType_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 展示方式 1 3d 2 图文
-       * </pre>
-       *
-       * <code>string display_type = 40;</code>
+       * <code>int32 display_type = 40;</code>
        * @param value The displayType to set.
        * @return This builder for chaining.
        */
-      public Builder setDisplayType(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setDisplayType(int value) {
+
         displayType_ = value;
         bitField0_ |= 0x02000000;
         onChanged();
@@ -9812,30 +9738,12 @@ public final class ThalloExternalTreatmentPlan {
        * 展示方式 1 3d 2 图文
        * </pre>
        *
-       * <code>string display_type = 40;</code>
+       * <code>int32 display_type = 40;</code>
        * @return This builder for chaining.
        */
       public Builder clearDisplayType() {
-        displayType_ = getDefaultInstance().getDisplayType();
         bitField0_ = (bitField0_ & ~0x02000000);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 展示方式 1 3d 2 图文
-       * </pre>
-       *
-       * <code>string display_type = 40;</code>
-       * @param value The bytes for displayType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDisplayTypeBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        displayType_ = value;
-        bitField0_ |= 0x02000000;
+        displayType_ = 0;
         onChanged();
         return this;
       }
@@ -34423,7 +34331,7 @@ public final class ThalloExternalTreatmentPlan {
       "\t\022\026\n\016mechanism_code\030\024 \001(\t\022\021\n\tattribute\030\025" +
       " \001(\005\022\032\n\022therapeutic_method\030\026 \001(\t\022\017\n\007upda" +
       "ter\030\031 \001(\t\022\023\n\013update_time\030\032 \001(\t\022\024\n\014servic" +
-      "e_name\030# \001(\t\022\024\n\014display_type\030( \001(\t\022\027\n\017re" +
+      "e_name\030# \001(\t\022\024\n\014display_type\030( \001(\005\022\027\n\017re" +
       "commend_group\030) \001(\t\022\030\n\020recommend_action\030" +
       "* \001(\t\022\030\n\020recommend_course\030+ \001(\t\022\026\n\016recom" +
       "mend_star\030, \001(\002\022\016\n\006source\030- \001(\t\022\022\n\nliter" +
