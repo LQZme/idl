@@ -1,0 +1,86 @@
+syntax = "proto3";
+
+package thallo;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/thallo";
+option java_package = "thallo";
+option java_outer_classname = "MechanismExternalAuthorize";
+
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+service AuthorizeService {
+
+    // 获取方案列表
+    rpc List(AuthorizeListRequest) returns(AuthorizeListResponse) {
+        option (google.api.http) = {
+            get: "/v1/external_treatment_plan_allocation"
+        };
+    };
+
+    // 获取方案详情
+    rpc Detail(AuthorizeDetailRequest) returns(MechanismExternalAuthorize) {
+        option (google.api.http) = {
+            get: "/v1/external_treatment_plan_allocation/{id}"
+        };
+    };
+
+    // 创建方案
+    rpc Create(AuthorizeCreate) returns(AuthorizeCreate) {
+        option (google.api.http) = {
+            post: "/v1/external_treatment_plan_type"
+            body: "*"
+        };
+    }
+}
+
+message AuthorizeCreate {
+    int32 id = 1;
+    string mechanism_code = 2; // 机构代码
+    string mechanism_name = 3; // 机构名称
+    string creator = 4;        // 创建者
+    string create_time = 5;    // 创建时间
+    string updater = 6;        // 更新者
+    string update_time = 7;    // 机构地址
+    repeated MechanismType type_list = 8; // 方案类型列表
+    repeated MechanismConsumable consumable_list = 9; // 方案耗材列表
+}
+
+message MechanismExternalAuthorize {
+    int32 id = 1;
+    string mechanism_code = 2; // 机构代码
+    string mechanism_name = 3; // 机构名称
+    string creator = 4;        // 创建者
+    string create_time = 5;    // 创建时间
+    string updater = 6;        // 更新者
+    string update_time = 7;    // 机构地址
+    repeated MechanismType type_list = 8; // 方案类型列表
+    repeated MechanismConsumable consumable_list = 9; // 方案耗材列表
+}
+
+message MechanismType {
+    int32 plan_type_id = 2;    // 关联外治分类id
+    string plan_type_name = 3; // 外治分类名称
+}
+
+message MechanismConsumable {
+    int32 consumable_id = 2;    // 关联耗材id
+    string consumable_name = 3; // 关联耗材名称
+}
+
+message AuthorizeListRequest {
+    int32 page = 1;
+    int32 page_size = 2;
+    string mechanism_code = 7;
+    // 来源，1运营后台 2机构自定义
+    int32 source = 8;
+}
+
+message AuthorizeListResponse {
+    int32 total = 1;
+    repeated MechanismExternalAuthorize items = 2;
+}
+
+message AuthorizeDetailRequest {
+    int32 id = 1;
+}

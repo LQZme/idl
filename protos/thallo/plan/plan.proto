@@ -113,7 +113,7 @@ message ExternalTreatmentPlan {
   string updater = 25; // 更新人
   string update_time = 26; // 更新时间
   string service_name = 35; // 服务名称
-  string display_type = 40; // 展示方式 1 3d 2 图文
+  int32 display_type = 40; // 展示方式 1 3d 2 图文
   string recommend_group = 41; // 推荐经络
   string recommend_action = 42; // 推荐操作
   string recommend_course = 43; // 推荐疗程
