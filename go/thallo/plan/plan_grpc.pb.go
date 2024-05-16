@@ -23,20 +23,20 @@ const _ = grpc.SupportPackageIsVersion7
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type PlanServiceClient interface {
-	// 获取机构支持的外治详情
-	GetDetails(ctx context.Context, in *ExternalTreatmentPlanInfoReq, opts ...grpc.CallOption) (*ListPlanResponse, error)
-	// 根据方案编码获取方案详情
-	GetByCode(ctx context.Context, in *GetPlanByCodeRequest, opts ...grpc.CallOption) (*ExternalTreatmentPlan, error)
 	// 获取方案列表
 	List(ctx context.Context, in *ListPlanRequest, opts ...grpc.CallOption) (*ListPlanResponse, error)
-	// 启用、停用
-	ChangeStatus(ctx context.Context, in *ChangePlanStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
-	// 批量启用、停用
-	BatchChangeStatus(ctx context.Context, in *BatchChangePlanStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 根据方案编码获取方案详情
+	GetByCode(ctx context.Context, in *GetPlanByCodeRequest, opts ...grpc.CallOption) (*ExternalTreatmentPlan, error)
 	// 创建
 	Create(ctx context.Context, in *ExternalTreatmentPlan, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 更新
 	Update(ctx context.Context, in *ExternalTreatmentPlan, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 获取机构支持的外治详情
+	GetDetails(ctx context.Context, in *ExternalTreatmentPlanInfoReq, opts ...grpc.CallOption) (*ListPlanResponse, error)
+	// 启用、停用
+	ChangeStatus(ctx context.Context, in *ChangePlanStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 批量启用、停用
+	BatchChangeStatus(ctx context.Context, in *BatchChangePlanStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
 type planServiceClient struct {
@@ -45,24 +45,6 @@ type planServiceClient struct {
 
 func NewPlanServiceClient(cc grpc.ClientConnInterface) PlanServiceClient {
 	return &planServiceClient{cc}
-}
-
-func (c *planServiceClient) GetDetails(ctx context.Context, in *ExternalTreatmentPlanInfoReq, opts ...grpc.CallOption) (*ListPlanResponse, error) {
-	out := new(ListPlanResponse)
-	err := c.cc.Invoke(ctx, "/thallo.PlanService/GetDetails", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
-func (c *planServiceClient) GetByCode(ctx context.Context, in *GetPlanByCodeRequest, opts ...grpc.CallOption) (*ExternalTreatmentPlan, error) {
-	out := new(ExternalTreatmentPlan)
-	err := c.cc.Invoke(ctx, "/thallo.PlanService/GetByCode", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
 }
 
 func (c *planServiceClient) List(ctx context.Context, in *ListPlanRequest, opts ...grpc.CallOption) (*ListPlanResponse, error) {
@@ -74,18 +56,9 @@ func (c *planServiceClient) List(ctx context.Context, in *ListPlanRequest, opts 
 	return out, nil
 }
 
-func (c *planServiceClient) ChangeStatus(ctx context.Context, in *ChangePlanStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
-	out := new(emptypb.Empty)
-	err := c.cc.Invoke(ctx, "/thallo.PlanService/ChangeStatus", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
-func (c *planServiceClient) BatchChangeStatus(ctx context.Context, in *BatchChangePlanStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
-	out := new(emptypb.Empty)
-	err := c.cc.Invoke(ctx, "/thallo.PlanService/BatchChangeStatus", in, out, opts...)
+func (c *planServiceClient) GetByCode(ctx context.Context, in *GetPlanByCodeRequest, opts ...grpc.CallOption) (*ExternalTreatmentPlan, error) {
+	out := new(ExternalTreatmentPlan)
+	err := c.cc.Invoke(ctx, "/thallo.PlanService/GetByCode", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -110,24 +83,51 @@ func (c *planServiceClient) Update(ctx context.Context, in *ExternalTreatmentPla
 	return out, nil
 }
 
+func (c *planServiceClient) GetDetails(ctx context.Context, in *ExternalTreatmentPlanInfoReq, opts ...grpc.CallOption) (*ListPlanResponse, error) {
+	out := new(ListPlanResponse)
+	err := c.cc.Invoke(ctx, "/thallo.PlanService/GetDetails", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *planServiceClient) ChangeStatus(ctx context.Context, in *ChangePlanStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/thallo.PlanService/ChangeStatus", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *planServiceClient) BatchChangeStatus(ctx context.Context, in *BatchChangePlanStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/thallo.PlanService/BatchChangeStatus", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // PlanServiceServer is the server API for PlanService service.
 // All implementations must embed UnimplementedPlanServiceServer
 // for forward compatibility
 type PlanServiceServer interface {
-	// 获取机构支持的外治详情
-	GetDetails(context.Context, *ExternalTreatmentPlanInfoReq) (*ListPlanResponse, error)
-	// 根据方案编码获取方案详情
-	GetByCode(context.Context, *GetPlanByCodeRequest) (*ExternalTreatmentPlan, error)
 	// 获取方案列表
 	List(context.Context, *ListPlanRequest) (*ListPlanResponse, error)
-	// 启用、停用
-	ChangeStatus(context.Context, *ChangePlanStatusRequest) (*emptypb.Empty, error)
-	// 批量启用、停用
-	BatchChangeStatus(context.Context, *BatchChangePlanStatusRequest) (*emptypb.Empty, error)
+	// 根据方案编码获取方案详情
+	GetByCode(context.Context, *GetPlanByCodeRequest) (*ExternalTreatmentPlan, error)
 	// 创建
 	Create(context.Context, *ExternalTreatmentPlan) (*emptypb.Empty, error)
 	// 更新
 	Update(context.Context, *ExternalTreatmentPlan) (*emptypb.Empty, error)
+	// 获取机构支持的外治详情
+	GetDetails(context.Context, *ExternalTreatmentPlanInfoReq) (*ListPlanResponse, error)
+	// 启用、停用
+	ChangeStatus(context.Context, *ChangePlanStatusRequest) (*emptypb.Empty, error)
+	// 批量启用、停用
+	BatchChangeStatus(context.Context, *BatchChangePlanStatusRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedPlanServiceServer()
 }
 
@@ -135,26 +135,26 @@ type PlanServiceServer interface {
 type UnimplementedPlanServiceServer struct {
 }
 
-func (UnimplementedPlanServiceServer) GetDetails(context.Context, *ExternalTreatmentPlanInfoReq) (*ListPlanResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method GetDetails not implemented")
-}
-func (UnimplementedPlanServiceServer) GetByCode(context.Context, *GetPlanByCodeRequest) (*ExternalTreatmentPlan, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method GetByCode not implemented")
-}
 func (UnimplementedPlanServiceServer) List(context.Context, *ListPlanRequest) (*ListPlanResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
 }
-func (UnimplementedPlanServiceServer) ChangeStatus(context.Context, *ChangePlanStatusRequest) (*emptypb.Empty, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method ChangeStatus not implemented")
-}
-func (UnimplementedPlanServiceServer) BatchChangeStatus(context.Context, *BatchChangePlanStatusRequest) (*emptypb.Empty, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method BatchChangeStatus not implemented")
+func (UnimplementedPlanServiceServer) GetByCode(context.Context, *GetPlanByCodeRequest) (*ExternalTreatmentPlan, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetByCode not implemented")
 }
 func (UnimplementedPlanServiceServer) Create(context.Context, *ExternalTreatmentPlan) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Create not implemented")
 }
 func (UnimplementedPlanServiceServer) Update(context.Context, *ExternalTreatmentPlan) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Update not implemented")
+}
+func (UnimplementedPlanServiceServer) GetDetails(context.Context, *ExternalTreatmentPlanInfoReq) (*ListPlanResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetDetails not implemented")
+}
+func (UnimplementedPlanServiceServer) ChangeStatus(context.Context, *ChangePlanStatusRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method ChangeStatus not implemented")
+}
+func (UnimplementedPlanServiceServer) BatchChangeStatus(context.Context, *BatchChangePlanStatusRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method BatchChangeStatus not implemented")
 }
 func (UnimplementedPlanServiceServer) mustEmbedUnimplementedPlanServiceServer() {}
 
@@ -167,42 +167,6 @@ type UnsafePlanServiceServer interface {
 
 func RegisterPlanServiceServer(s grpc.ServiceRegistrar, srv PlanServiceServer) {
 	s.RegisterService(&PlanService_ServiceDesc, srv)
-}
-
-func _PlanService_GetDetails_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(ExternalTreatmentPlanInfoReq)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(PlanServiceServer).GetDetails(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/thallo.PlanService/GetDetails",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(PlanServiceServer).GetDetails(ctx, req.(*ExternalTreatmentPlanInfoReq))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
-func _PlanService_GetByCode_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(GetPlanByCodeRequest)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(PlanServiceServer).GetByCode(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/thallo.PlanService/GetByCode",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(PlanServiceServer).GetByCode(ctx, req.(*GetPlanByCodeRequest))
-	}
-	return interceptor(ctx, in, info, handler)
 }
 
 func _PlanService_List_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
@@ -223,38 +187,20 @@ func _PlanService_List_Handler(srv interface{}, ctx context.Context, dec func(in
 	return interceptor(ctx, in, info, handler)
 }
 
-func _PlanService_ChangeStatus_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(ChangePlanStatusRequest)
+func _PlanService_GetByCode_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetPlanByCodeRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(PlanServiceServer).ChangeStatus(ctx, in)
+		return srv.(PlanServiceServer).GetByCode(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/thallo.PlanService/ChangeStatus",
+		FullMethod: "/thallo.PlanService/GetByCode",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(PlanServiceServer).ChangeStatus(ctx, req.(*ChangePlanStatusRequest))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
-func _PlanService_BatchChangeStatus_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(BatchChangePlanStatusRequest)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(PlanServiceServer).BatchChangeStatus(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/thallo.PlanService/BatchChangeStatus",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(PlanServiceServer).BatchChangeStatus(ctx, req.(*BatchChangePlanStatusRequest))
+		return srv.(PlanServiceServer).GetByCode(ctx, req.(*GetPlanByCodeRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -295,6 +241,60 @@ func _PlanService_Update_Handler(srv interface{}, ctx context.Context, dec func(
 	return interceptor(ctx, in, info, handler)
 }
 
+func _PlanService_GetDetails_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ExternalTreatmentPlanInfoReq)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(PlanServiceServer).GetDetails(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.PlanService/GetDetails",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(PlanServiceServer).GetDetails(ctx, req.(*ExternalTreatmentPlanInfoReq))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _PlanService_ChangeStatus_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ChangePlanStatusRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(PlanServiceServer).ChangeStatus(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.PlanService/ChangeStatus",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(PlanServiceServer).ChangeStatus(ctx, req.(*ChangePlanStatusRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _PlanService_BatchChangeStatus_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(BatchChangePlanStatusRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(PlanServiceServer).BatchChangeStatus(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.PlanService/BatchChangeStatus",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(PlanServiceServer).BatchChangeStatus(ctx, req.(*BatchChangePlanStatusRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // PlanService_ServiceDesc is the grpc.ServiceDesc for PlanService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -303,24 +303,12 @@ var PlanService_ServiceDesc = grpc.ServiceDesc{
 	HandlerType: (*PlanServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
-			MethodName: "GetDetails",
-			Handler:    _PlanService_GetDetails_Handler,
-		},
-		{
-			MethodName: "GetByCode",
-			Handler:    _PlanService_GetByCode_Handler,
-		},
-		{
 			MethodName: "List",
 			Handler:    _PlanService_List_Handler,
 		},
 		{
-			MethodName: "ChangeStatus",
-			Handler:    _PlanService_ChangeStatus_Handler,
-		},
-		{
-			MethodName: "BatchChangeStatus",
-			Handler:    _PlanService_BatchChangeStatus_Handler,
+			MethodName: "GetByCode",
+			Handler:    _PlanService_GetByCode_Handler,
 		},
 		{
 			MethodName: "Create",
@@ -329,6 +317,18 @@ var PlanService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "Update",
 			Handler:    _PlanService_Update_Handler,
+		},
+		{
+			MethodName: "GetDetails",
+			Handler:    _PlanService_GetDetails_Handler,
+		},
+		{
+			MethodName: "ChangeStatus",
+			Handler:    _PlanService_ChangeStatus_Handler,
+		},
+		{
+			MethodName: "BatchChangeStatus",
+			Handler:    _PlanService_BatchChangeStatus_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

@@ -25,7 +25,7 @@ public final class ThalloExternalTreatmentPlanType {
     int getPage();
 
     /**
-     * <code>int32 pageSize = 2;</code>
+     * <code>int32 page_size = 2;</code>
      * @return The pageSize.
      */
     int getPageSize();
@@ -97,10 +97,10 @@ public final class ThalloExternalTreatmentPlanType {
       return page_;
     }
 
-    public static final int PAGESIZE_FIELD_NUMBER = 2;
+    public static final int PAGE_SIZE_FIELD_NUMBER = 2;
     private int pageSize_ = 0;
     /**
-     * <code>int32 pageSize = 2;</code>
+     * <code>int32 page_size = 2;</code>
      * @return The pageSize.
      */
     @java.lang.Override
@@ -232,7 +232,7 @@ public final class ThalloExternalTreatmentPlanType {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + PAGE_FIELD_NUMBER;
       hash = (53 * hash) + getPage();
-      hash = (37 * hash) + PAGESIZE_FIELD_NUMBER;
+      hash = (37 * hash) + PAGE_SIZE_FIELD_NUMBER;
       hash = (53 * hash) + getPageSize();
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
@@ -561,7 +561,7 @@ public final class ThalloExternalTreatmentPlanType {
 
       private int pageSize_ ;
       /**
-       * <code>int32 pageSize = 2;</code>
+       * <code>int32 page_size = 2;</code>
        * @return The pageSize.
        */
       @java.lang.Override
@@ -569,7 +569,7 @@ public final class ThalloExternalTreatmentPlanType {
         return pageSize_;
       }
       /**
-       * <code>int32 pageSize = 2;</code>
+       * <code>int32 page_size = 2;</code>
        * @param value The pageSize to set.
        * @return This builder for chaining.
        */
@@ -581,7 +581,7 @@ public final class ThalloExternalTreatmentPlanType {
         return this;
       }
       /**
-       * <code>int32 pageSize = 2;</code>
+       * <code>int32 page_size = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearPageSize() {
@@ -8388,43 +8388,43 @@ public final class ThalloExternalTreatmentPlanType {
     java.lang.String[] descriptorData = {
       "\n\036thallo/plantype/plantype.proto\022\006thallo" +
       "\032\033google/protobuf/empty.proto\032\034google/ap" +
-      "i/annotations.proto\";\n\013PageRequest\022\014\n\004pa" +
-      "ge\030\001 \001(\005\022\020\n\010pageSize\030\002 \001(\005\022\014\n\004name\030\003 \001(\t" +
-      "\"\302\001\n\014PageResponse\022\r\n\005total\030\001 \001(\005\0224\n\005item" +
-      "s\030\002 \003(\0132%.thallo.PageResponse.PageListRe" +
-      "sponse\032m\n\020PageListResponse\022\n\n\002id\030\001 \001(\005\022\014" +
-      "\n\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\016\n\006status\030\004 \001" +
-      "(\005\022\020\n\010userName\030\005 \001(\t\022\017\n\007optTime\030\006 \001(\t\"o\n" +
-      "\014ListResponse\022+\n\004list\030\001 \003(\0132\035.thallo.Lis" +
-      "tResponse.ListItem\0322\n\010ListItem\022\n\n\002id\030\001 \001" +
-      "(\005\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\"A\n\037Create" +
-      "ExternalTreatmentPlanType\022\014\n\004name\030\003 \001(\t\022" +
-      "\020\n\010userName\030\005 \001(\t\"J\n,ChangeExternalTreat" +
-      "mentPlanTypeStatusRequest\022\n\n\002id\030\001 \001(\005\022\016\n" +
-      "\006status\030\002 \001(\005\"P\n\035ExternalTreatmentPlanTy" +
-      "peResp\022/\n\004type\030\001 \003(\0132!.thallo.ExternalTr" +
-      "eatmentPlanType\"\216\001\n\031ExternalTreatmentPla" +
-      "nType\022\n\n\002id\030\001 \001(\005\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030" +
-      "\003 \001(\t\022\016\n\006status\030\004 \001(\005\022\017\n\007creator\030\005 \001(\t\022\023" +
-      "\n\013create_time\030\006 \001(\t\022\023\n\013update_time\030\007 \001(\t" +
-      "2\347\004\n\017PlanTypeService\022`\n\004page\022\023.thallo.Pa" +
-      "geRequest\032\024.thallo.PageResponse\"-\202\323\344\223\002\'\022" +
-      "%/v1/external_treatment_plan_type/page\022|" +
-      "\n\013GetTypeList\022\026.google.protobuf.Empty\032%." +
-      "thallo.ExternalTreatmentPlanTypeResp\".\202\323" +
-      "\344\223\002(\022&/v1/external_treatment_plan/fetch/" +
-      "type\022p\n\nEnableList\022\026.google.protobuf.Emp" +
-      "ty\032\024.thallo.ListResponse\"4\202\323\344\223\002.\022,/v1/ex" +
-      "ternal_treatment_plan_type/enable/list\022v" +
-      "\n\006Create\022\'.thallo.CreateExternalTreatmen" +
-      "tPlanType\032\026.google.protobuf.Empty\"+\202\323\344\223\002" +
-      "%\" /v1/external_treatment_plan_type:\001*\022\211" +
-      "\001\n\014ChangeStatus\0224.thallo.ChangeExternalT" +
-      "reatmentPlanTypeStatusRequest\032\026.google.p" +
-      "rotobuf.Empty\"+\202\323\344\223\002%\032 /v1/external_trea" +
-      "tment_plan/{id}:\001*BS\n\006thalloB\037ThalloExte" +
-      "rnalTreatmentPlanTypeZ(gitlab.yzygs.com/" +
-      "physician/idl/go/thallob\006proto3"
+      "i/annotations.proto\"<\n\013PageRequest\022\014\n\004pa" +
+      "ge\030\001 \001(\005\022\021\n\tpage_size\030\002 \001(\005\022\014\n\004name\030\003 \001(" +
+      "\t\"\302\001\n\014PageResponse\022\r\n\005total\030\001 \001(\005\0224\n\005ite" +
+      "ms\030\002 \003(\0132%.thallo.PageResponse.PageListR" +
+      "esponse\032m\n\020PageListResponse\022\n\n\002id\030\001 \001(\005\022" +
+      "\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\016\n\006status\030\004 " +
+      "\001(\005\022\020\n\010userName\030\005 \001(\t\022\017\n\007optTime\030\006 \001(\t\"o" +
+      "\n\014ListResponse\022+\n\004list\030\001 \003(\0132\035.thallo.Li" +
+      "stResponse.ListItem\0322\n\010ListItem\022\n\n\002id\030\001 " +
+      "\001(\005\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\"A\n\037Creat" +
+      "eExternalTreatmentPlanType\022\014\n\004name\030\003 \001(\t" +
+      "\022\020\n\010userName\030\005 \001(\t\"J\n,ChangeExternalTrea" +
+      "tmentPlanTypeStatusRequest\022\n\n\002id\030\001 \001(\005\022\016" +
+      "\n\006status\030\002 \001(\005\"P\n\035ExternalTreatmentPlanT" +
+      "ypeResp\022/\n\004type\030\001 \003(\0132!.thallo.ExternalT" +
+      "reatmentPlanType\"\216\001\n\031ExternalTreatmentPl" +
+      "anType\022\n\n\002id\030\001 \001(\005\022\014\n\004code\030\002 \001(\t\022\014\n\004name" +
+      "\030\003 \001(\t\022\016\n\006status\030\004 \001(\005\022\017\n\007creator\030\005 \001(\t\022" +
+      "\023\n\013create_time\030\006 \001(\t\022\023\n\013update_time\030\007 \001(" +
+      "\t2\347\004\n\017PlanTypeService\022`\n\004page\022\023.thallo.P" +
+      "ageRequest\032\024.thallo.PageResponse\"-\202\323\344\223\002\'" +
+      "\022%/v1/external_treatment_plan_type/page\022" +
+      "|\n\013GetTypeList\022\026.google.protobuf.Empty\032%" +
+      ".thallo.ExternalTreatmentPlanTypeResp\".\202" +
+      "\323\344\223\002(\022&/v1/external_treatment_plan/fetch" +
+      "/type\022p\n\nEnableList\022\026.google.protobuf.Em" +
+      "pty\032\024.thallo.ListResponse\"4\202\323\344\223\002.\022,/v1/e" +
+      "xternal_treatment_plan_type/enable/list\022" +
+      "v\n\006Create\022\'.thallo.CreateExternalTreatme" +
+      "ntPlanType\032\026.google.protobuf.Empty\"+\202\323\344\223" +
+      "\002%\" /v1/external_treatment_plan_type:\001*\022" +
+      "\211\001\n\014ChangeStatus\0224.thallo.ChangeExternal" +
+      "TreatmentPlanTypeStatusRequest\032\026.google." +
+      "protobuf.Empty\"+\202\323\344\223\002%\032 /v1/external_tre" +
+      "atment_plan/{id}:\001*BS\n\006thalloB\037ThalloExt" +
+      "ernalTreatmentPlanTypeZ(gitlab.yzygs.com" +
+      "/physician/idl/go/thallob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

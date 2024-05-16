@@ -531,21 +531,50 @@
         }
       }
     },
+    "thalloConsumable": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "format": "int32",
+          "title": "耗材id"
+        },
+        "code": {
+          "type": "string",
+          "title": "耗材编码"
+        },
+        "name": {
+          "type": "string",
+          "title": "耗材名称"
+        },
+        "type": {
+          "type": "string",
+          "title": "耗材类型"
+        },
+        "unit": {
+          "type": "string",
+          "title": "耗材单位"
+        }
+      },
+      "title": "耗材信息"
+    },
     "thalloCustomStep": {
       "type": "object",
       "properties": {
+        "name": {
+          "type": "string",
+          "title": "步骤名称"
+        },
         "content": {
           "type": "string",
-          "title": "项目介绍内容"
+          "title": "步骤内容"
         },
-        "picture_or_video": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          },
-          "title": "图片或视频"
+        "pictures": {
+          "type": "string",
+          "title": "配图"
         }
-      }
+      },
+      "title": "自定义操作列表"
     },
     "thalloExternalTreatmentOrder": {
       "type": "object",
@@ -768,7 +797,7 @@
         "type": {
           "type": "integer",
           "format": "int32",
-          "title": "项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义"
+          "title": "项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义, 14九象疼痛调理方案（新增）"
         },
         "creator": {
           "type": "string",
@@ -815,6 +844,55 @@
         "service_name": {
           "type": "string",
           "title": "服务名称"
+        },
+        "display_type": {
+          "type": "string",
+          "title": "展示方式 1 3d 2 图文"
+        },
+        "recommend_group": {
+          "type": "string",
+          "title": "推荐经络"
+        },
+        "recommend_action": {
+          "type": "string",
+          "title": "推荐操作"
+        },
+        "recommend_course": {
+          "type": "string",
+          "title": "推荐疗程"
+        },
+        "recommend_star": {
+          "type": "number",
+          "format": "float",
+          "title": "推荐星级"
+        },
+        "source": {
+          "type": "string",
+          "title": "出处"
+        },
+        "literature": {
+          "type": "string",
+          "title": "文献补充"
+        },
+        "pinyin_mf": {
+          "type": "string",
+          "title": "拼音声母"
+        },
+        "pinyin": {
+          "type": "string",
+          "title": "拼音全拼"
+        },
+        "mechanism_name": {
+          "type": "string",
+          "title": "机构名称"
+        },
+        "consumable_list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloConsumable"
+          },
+          "title": "关联耗材"
         },
         "services": {
           "type": "array",
@@ -888,9 +966,21 @@
           },
           "title": "自定义操作列表"
         },
-        "mechanism_name": {
-          "type": "string",
-          "title": "机构名称"
+        "wrap_list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloWrapInfo"
+          },
+          "title": "裹养调理"
+        },
+        "painList": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloPainInfo"
+          },
+          "title": "九象疼痛调理方案（新增）"
         }
       }
     },
@@ -1096,7 +1186,8 @@
           "type": "string",
           "title": "配图"
         }
-      }
+      },
+      "title": "自定义操作列表"
     },
     "thalloMoxibustionStep": {
       "type": "object",
@@ -1222,6 +1313,38 @@
         }
       }
     },
+    "thalloPainInfo": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "服务名称"
+        },
+        "contents": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloPainInfoContent"
+          },
+          "title": "服务内容"
+        }
+      },
+      "title": "九象疼痛调理方案（新增）"
+    },
+    "thalloPainInfoContent": {
+      "type": "object",
+      "properties": {
+        "content": {
+          "type": "string",
+          "title": "服务内容"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        }
+      },
+      "title": "九象疼痛调理方案（新增） - 服务内容"
+    },
     "thalloPatStep": {
       "type": "object",
       "properties": {
@@ -1261,7 +1384,8 @@
           "type": "string",
           "title": "配图"
         }
-      }
+      },
+      "title": "自然拍打法操作列表"
     },
     "thalloPhysicalStep": {
       "type": "object",
@@ -1312,7 +1436,8 @@
           "type": "string",
           "title": "配图"
         }
-      }
+      },
+      "title": "纳米国瓷能量罐操作列表"
     },
     "thalloPrintSituationResponse": {
       "type": "object",
@@ -1346,7 +1471,60 @@
           "type": "string",
           "title": "备注"
         }
-      }
+      },
+      "title": "古法经络按摩操作列表"
+    },
+    "thalloWrapInfo": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "服务名称"
+        },
+        "content": {
+          "type": "string",
+          "title": "服务内容"
+        },
+        "top_energy": {
+          "type": "integer",
+          "format": "int32",
+          "title": "上仓能量"
+        },
+        "bottom_energy": {
+          "type": "integer",
+          "format": "int32",
+          "title": "下仓能量"
+        },
+        "moxibustion_energy": {
+          "type": "integer",
+          "format": "int32",
+          "title": "艾灸能量"
+        },
+        "work_time": {
+          "type": "integer",
+          "format": "int32",
+          "title": "工作时间（min)"
+        },
+        "infrared_time": {
+          "type": "integer",
+          "format": "int32",
+          "title": "远红外时间（min）"
+        },
+        "sterilize_time": {
+          "type": "integer",
+          "format": "int32",
+          "title": "杀菌时间（min）"
+        },
+        "remark": {
+          "type": "string",
+          "title": "备注"
+        },
+        "tips": {
+          "type": "string",
+          "title": "注意事项"
+        }
+      },
+      "title": "裹养调理"
     }
   }
 }
