@@ -6754,18 +6754,18 @@
 				"operationId": "GlobalExternalTreatmentPlanService_List",
 				"parameters": [
 					{
-						"format": "int64",
+						"format": "int32",
 						"in": "query",
 						"name": "page",
 						"required": false,
-						"type": "string"
+						"type": "integer"
 					},
 					{
-						"format": "int64",
+						"format": "int32",
 						"in": "query",
 						"name": "page_size",
 						"required": false,
-						"type": "string"
+						"type": "integer"
 					},
 					{
 						"description": "项目名称",
@@ -6775,20 +6775,20 @@
 						"type": "string"
 					},
 					{
-						"description": "项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义",
-						"format": "int64",
+						"description": "项目类型",
+						"format": "int32",
 						"in": "query",
 						"name": "type",
 						"required": false,
-						"type": "string"
+						"type": "integer"
 					},
 					{
-						"description": "状态， 1启用 -1停用",
-						"format": "int64",
+						"description": "状态 1启用 -1停用",
+						"format": "int32",
 						"in": "query",
 						"name": "status",
 						"required": false,
-						"type": "string"
+						"type": "integer"
 					},
 					{
 						"description": "创建人",
@@ -6806,18 +6806,18 @@
 					},
 					{
 						"description": "来源，1运营后台 2机构自定义",
-						"format": "int64",
+						"format": "int32",
 						"in": "query",
 						"name": "source",
 						"required": false,
-						"type": "string"
+						"type": "integer"
 					}
 				],
 				"responses": {
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/external_treatment_planListPlanResponse"
+							"$ref": "#/definitions/thalloListPlanResponse"
 						}
 					},
 					"default": {
@@ -6839,7 +6839,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
+							"$ref": "#/definitions/thalloExternalTreatmentPlan"
 						}
 					}
 				],
@@ -6847,7 +6847,8 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
+							"properties": {},
+							"type": "object"
 						}
 					},
 					"default": {
@@ -6870,7 +6871,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
+							"$ref": "#/definitions/apolloexternal_treatment_planExternalTreatmentPlan"
 						}
 					}
 				],
@@ -6878,7 +6879,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
+							"$ref": "#/definitions/apolloexternal_treatment_planExternalTreatmentPlan"
 						}
 					},
 					"default": {
@@ -6912,9 +6913,9 @@
 						"schema": {
 							"properties": {
 								"status": {
-									"format": "int64",
+									"format": "int32",
 									"title": "状态 1启用 -1停用",
-									"type": "string"
+									"type": "integer"
 								}
 							},
 							"type": "object"
@@ -6958,7 +6959,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
+							"$ref": "#/definitions/thalloExternalTreatmentPlan"
 						}
 					},
 					"default": {
@@ -6979,98 +6980,39 @@
 				"operationId": "ExternalTreatmentAllocationService_List",
 				"parameters": [
 					{
-						"format": "int64",
+						"format": "int32",
 						"in": "query",
 						"name": "page",
 						"required": false,
-						"type": "string"
+						"type": "integer"
 					},
 					{
-						"format": "int64",
+						"format": "int32",
 						"in": "query",
 						"name": "page_size",
 						"required": false,
-						"type": "string"
+						"type": "integer"
 					},
 					{
-						"description": "项目编码",
-						"in": "query",
-						"name": "plan_code",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "项目名称",
-						"in": "query",
-						"name": "plan_name",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "分类",
-						"format": "int64",
-						"in": "query",
-						"name": "type",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "操作人",
-						"in": "query",
-						"name": "operator",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "开始时间（操作时间）",
-						"in": "query",
-						"name": "start_time",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "结束时间（操作时间）",
-						"in": "query",
-						"name": "end_time",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "状态 1启用 -1停用",
-						"format": "int64",
-						"in": "query",
-						"name": "status",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "机构code",
 						"in": "query",
 						"name": "mechanism_code",
 						"required": false,
 						"type": "string"
 					},
 					{
-						"description": "机构名称",
-						"in": "query",
-						"name": "mechanism_name",
-						"required": false,
-						"type": "string"
-					},
-					{
 						"description": "来源，1运营后台 2机构自定义",
-						"format": "int64",
+						"format": "int32",
 						"in": "query",
 						"name": "source",
 						"required": false,
-						"type": "string"
+						"type": "integer"
 					}
 				],
 				"responses": {
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/external_treatment_planListPlanAllocationResponse"
+							"$ref": "#/definitions/thalloAuthorizeListResponse"
 						}
 					},
 					"default": {
@@ -7093,7 +7035,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/heraexternal_treatment_planCreatePlanAllocationRequest"
+							"$ref": "#/definitions/thalloAuthorizeCreate"
 						}
 					}
 				],
@@ -7101,7 +7043,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/apolloexternal_treatment_planCreatePlanAllocationRequest"
+							"$ref": "#/definitions/thalloAuthorizeCreate"
 						}
 					},
 					"default": {
@@ -7118,6 +7060,36 @@
 			}
 		},
 		"/v1/global/external_treatment_plan_allocation/{id}": {
+			"get": {
+				"operationId": "ExternalTreatmentAllocationService_Detail",
+				"parameters": [
+					{
+						"format": "int32",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloMechanismExternalAuthorize"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取方案详情",
+				"tags": [
+					"ExternalTreatmentAllocationService"
+				]
+			},
 			"put": {
 				"operationId": "ExternalTreatmentAllocationService_ChangeStatus",
 				"parameters": [
@@ -14260,6 +14232,421 @@
 			},
 			"type": "object"
 		},
+		"apolloexternal_treatment_planCustomStep": {
+			"properties": {
+				"content": {
+					"title": "项目介绍内容",
+					"type": "string"
+				},
+				"picture_or_video": {
+					"items": {
+						"type": "string"
+					},
+					"title": "图片或视频",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"apolloexternal_treatment_planExternalTreatmentPlan": {
+			"properties": {
+				"attribute": {
+					"format": "int64",
+					"title": "项目属性， 1官方 2机构自定义 3知识库",
+					"type": "string"
+				},
+				"classic_original": {
+					"title": "经典原文",
+					"type": "string"
+				},
+				"code": {
+					"title": "编码",
+					"type": "string"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"creator": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"custom_steps": {
+					"items": {
+						"$ref": "#/definitions/apolloexternal_treatment_planCustomStep",
+						"type": "object"
+					},
+					"title": "自定义操作列表",
+					"type": "array"
+				},
+				"desc": {
+					"title": "项目介绍(方法、服务介绍)",
+					"type": "string"
+				},
+				"dialectical_classification": {
+					"title": "辩证分型",
+					"type": "string"
+				},
+				"dialectical_classification_code": {
+					"title": "辩证分型编码",
+					"type": "string"
+				},
+				"disease": {
+					"title": "病名",
+					"type": "string"
+				},
+				"disease_code": {
+					"title": "病症编码",
+					"type": "string"
+				},
+				"life_energy_steps": {
+					"items": {
+						"$ref": "#/definitions/apolloexternal_treatment_planFiveSStep",
+						"type": "object"
+					},
+					"title": "生命能量5S疗法操作列表",
+					"type": "array"
+				},
+				"main_acupoint": {
+					"title": "主穴",
+					"type": "string"
+				},
+				"massage_steps": {
+					"items": {
+						"$ref": "#/definitions/apolloexternal_treatment_planMassageStep",
+						"type": "object"
+					},
+					"title": "古法经络按摩操作列表",
+					"type": "array"
+				},
+				"matching_acupoint": {
+					"title": "配穴",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"moxibustion_steps": {
+					"items": {
+						"$ref": "#/definitions/apolloexternal_treatment_planMoxibustionStep",
+						"type": "object"
+					},
+					"title": "智能红外光灸操作列表",
+					"type": "array"
+				},
+				"name": {
+					"title": "项目名称",
+					"type": "string"
+				},
+				"pat_steps": {
+					"items": {
+						"$ref": "#/definitions/apolloexternal_treatment_planPatStep",
+						"type": "object"
+					},
+					"title": "自然拍打法操作列表",
+					"type": "array"
+				},
+				"physical_steps": {
+					"items": {
+						"$ref": "#/definitions/apolloexternal_treatment_planPhysicalStep",
+						"type": "object"
+					},
+					"title": "九象特色体质调理操作列表",
+					"type": "array"
+				},
+				"physique": {
+					"title": "体质",
+					"type": "string"
+				},
+				"pictures": {
+					"title": "配图",
+					"type": "string"
+				},
+				"pot_steps": {
+					"items": {
+						"$ref": "#/definitions/apolloexternal_treatment_planPotStep",
+						"type": "object"
+					},
+					"title": "纳米国瓷能量罐操作列表",
+					"type": "array"
+				},
+				"regulate_steps": {
+					"items": {
+						"$ref": "#/definitions/apolloexternal_treatment_planFiveSStep",
+						"type": "object"
+					},
+					"title": "九象5S特色调理操作列表",
+					"type": "array"
+				},
+				"remark": {
+					"title": "备注",
+					"type": "string"
+				},
+				"service_name": {
+					"title": "服务名称",
+					"type": "string"
+				},
+				"services": {
+					"items": {
+						"$ref": "#/definitions/apolloexternal_treatment_planServiceInfo",
+						"type": "object"
+					},
+					"title": "服务列表",
+					"type": "array"
+				},
+				"status": {
+					"format": "int64",
+					"title": "状态， 1启用 -1停用",
+					"type": "string"
+				},
+				"syndrome": {
+					"title": "证候",
+					"type": "string"
+				},
+				"therapeutic_method": {
+					"title": "治法",
+					"type": "string"
+				},
+				"total_duration": {
+					"format": "int64",
+					"title": "总时长（分钟）",
+					"type": "string"
+				},
+				"type": {
+					"format": "int64",
+					"title": "项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				},
+				"updater": {
+					"title": "更新人",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"apolloexternal_treatment_planFiveSStep": {
+			"properties": {
+				"content": {
+					"title": "步骤内容",
+					"type": "string"
+				},
+				"duration": {
+					"format": "int64",
+					"title": "时长（分钟）",
+					"type": "string"
+				},
+				"efficacy": {
+					"title": "功效",
+					"type": "string"
+				},
+				"operation_direction": {
+					"title": "操作方向",
+					"type": "string"
+				},
+				"pictures": {
+					"title": "配图",
+					"type": "string"
+				},
+				"position": {
+					"title": "体位",
+					"type": "string"
+				},
+				"techniques": {
+					"items": {
+						"type": "string"
+					},
+					"title": "手法",
+					"type": "array"
+				}
+			},
+			"title": "生命能量5s疗法和九象5S特色调理",
+			"type": "object"
+		},
+		"apolloexternal_treatment_planMassageStep": {
+			"properties": {
+				"content": {
+					"title": "步骤内容",
+					"type": "string"
+				},
+				"duration": {
+					"format": "int64",
+					"title": "时长（分钟）",
+					"type": "string"
+				},
+				"efficacy": {
+					"title": "功效",
+					"type": "string"
+				},
+				"key_acupoint": {
+					"title": "重点穴位",
+					"type": "string"
+				},
+				"operation_direction": {
+					"title": "操作方向",
+					"type": "string"
+				},
+				"pictures": {
+					"title": "配图",
+					"type": "string"
+				},
+				"position": {
+					"title": "体位",
+					"type": "string"
+				},
+				"techniques": {
+					"items": {
+						"type": "string"
+					},
+					"title": "手法",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"apolloexternal_treatment_planMoxibustionStep": {
+			"properties": {
+				"content": {
+					"title": "步骤内容",
+					"type": "string"
+				},
+				"efficacy": {
+					"title": "功效",
+					"type": "string"
+				},
+				"operation": {
+					"title": "操作",
+					"type": "string"
+				},
+				"part": {
+					"title": "部位",
+					"type": "string"
+				},
+				"pictures": {
+					"title": "配图",
+					"type": "string"
+				}
+			},
+			"title": "智能红外光灸步骤表",
+			"type": "object"
+		},
+		"apolloexternal_treatment_planPatStep": {
+			"properties": {
+				"content": {
+					"title": "步骤内容",
+					"type": "string"
+				},
+				"duration": {
+					"format": "int64",
+					"title": "时长（分钟）",
+					"type": "string"
+				},
+				"efficacy": {
+					"title": "功效",
+					"type": "string"
+				},
+				"key_acupoint": {
+					"title": "重点穴位",
+					"type": "string"
+				},
+				"operation_direction": {
+					"title": "操作方向",
+					"type": "string"
+				},
+				"pictures": {
+					"title": "配图",
+					"type": "string"
+				},
+				"position": {
+					"title": "体位",
+					"type": "string"
+				},
+				"techniques": {
+					"items": {
+						"type": "string"
+					},
+					"title": "手法",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"apolloexternal_treatment_planPhysicalStep": {
+			"properties": {
+				"content": {
+					"title": "步骤内容",
+					"type": "string"
+				},
+				"name": {
+					"title": "步骤名称",
+					"type": "string"
+				},
+				"pictures": {
+					"title": "配图",
+					"type": "string"
+				}
+			},
+			"title": "九象特色体质调理步骤表",
+			"type": "object"
+		},
+		"apolloexternal_treatment_planPotStep": {
+			"properties": {
+				"acupoint_extraction": {
+					"title": "取穴",
+					"type": "string"
+				},
+				"content": {
+					"title": "步骤内容",
+					"type": "string"
+				},
+				"duration": {
+					"format": "int64",
+					"title": "时长（分钟）",
+					"type": "string"
+				},
+				"efficacy": {
+					"title": "功效",
+					"type": "string"
+				},
+				"pictures": {
+					"title": "配图",
+					"type": "string"
+				},
+				"techniques": {
+					"items": {
+						"type": "string"
+					},
+					"title": "手法",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"apolloexternal_treatment_planServiceInfo": {
+			"properties": {
+				"details": {
+					"title": "详情",
+					"type": "string"
+				},
+				"name": {
+					"title": "服务详情",
+					"type": "string"
+				},
+				"pictures": {
+					"title": "配图",
+					"type": "string"
+				},
+				"remark": {
+					"title": "备注",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"apollofast_medical_recordExternalTreatmentPlanRequest": {
 			"properties": {
 				"external_treatment_project": {
@@ -18802,24 +19189,6 @@
 				}
 			},
 			"title": "服法字典",
-			"type": "object"
-		},
-		"heraexternal_treatment_planCreatePlanAllocationRequest": {
-			"properties": {
-				"mechanisms": {
-					"items": {
-						"$ref": "#/definitions/external_treatment_planMechanismInfo",
-						"type": "object"
-					},
-					"type": "array"
-				},
-				"plan_codes": {
-					"items": {
-						"type": "string"
-					},
-					"type": "array"
-				}
-			},
 			"type": "object"
 		},
 		"hospital_dockGetPrescriptionAndPdfResponse": {

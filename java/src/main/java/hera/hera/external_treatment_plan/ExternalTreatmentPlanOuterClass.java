@@ -1029,49 +1029,46 @@ public final class ExternalTreatmentPlanOuterClass {
       "tment_plan\032\033google/protobuf/empty.proto\032" +
       "\034google/api/annotations.proto\032<apollo/ex" +
       "ternal_treatment_plan/external_treatment" +
-      "_plan.proto\"t\n\033CreatePlanAllocationReque" +
-      "st\022A\n\nmechanisms\030\001 \003(\0132-.apollo.external" +
-      "_treatment_plan.MechanismInfo\022\022\n\nplan_co" +
-      "des\030\002 \003(\t2\327\006\n\"GlobalExternalTreatmentPla" +
-      "nService\022\260\001\n\tGetByCode\0224.apollo.external" +
-      "_treatment_plan.GetPlanByCodeRequest\0325.a" +
-      "pollo.external_treatment_plan.ExternalTr" +
-      "eatmentPlan\"6\202\323\344\223\0020\022./v1/global/external" +
-      "_treatment_plan/{plan_code}\022\225\001\n\004List\022/.a" +
-      "pollo.external_treatment_plan.ListPlanRe" +
-      "quest\0320.apollo.external_treatment_plan.L" +
-      "istPlanResponse\"*\202\323\344\223\002$\022\"/v1/global/exte" +
-      "rnal_treatment_plan\022\225\001\n\014ChangeStatus\0227.a" +
-      "pollo.external_treatment_plan.ChangePlan" +
-      "StatusRequest\032\026.google.protobuf.Empty\"4\202" +
-      "\323\344\223\002.\032)/v1/global/external_treatment_pla" +
-      "n/{code}:\001*\022\245\001\n\006Create\0225.apollo.external" +
-      "_treatment_plan.ExternalTreatmentPlan\0325." +
-      "apollo.external_treatment_plan.ExternalT" +
-      "reatmentPlan\"-\202\323\344\223\002\'\"\"/v1/global/externa" +
-      "l_treatment_plan:\001*\022\245\001\n\006Update\0225.apollo." +
-      "external_treatment_plan.ExternalTreatmen" +
-      "tPlan\0325.apollo.external_treatment_plan.E" +
-      "xternalTreatmentPlan\"-\202\323\344\223\002\'\032\"/v1/global" +
-      "/external_treatment_plan:\001*2\265\004\n\"External" +
-      "TreatmentAllocationService\022\272\001\n\006Create\0229." +
-      "hera.external_treatment_plan.CreatePlanA" +
-      "llocationRequest\032;.apollo.external_treat" +
-      "ment_plan.CreatePlanAllocationRequest\"8\202" +
-      "\323\344\223\0022\"-/v1/global/external_treatment_pla" +
-      "n_allocation:\001*\022\264\001\n\004List\0229.apollo.extern" +
-      "al_treatment_plan.ListPlanAllocationRequ" +
-      "est\032:.apollo.external_treatment_plan.Lis" +
-      "tPlanAllocationResponse\"5\202\323\344\223\002/\022-/v1/glo" +
-      "bal/external_treatment_plan_allocation\022\232" +
-      "\001\n\014ChangeStatus\0223.apollo.external_treatm" +
-      "ent_plan.ChangeStatusRequest\032\026.google.pr" +
-      "otobuf.Empty\"=\202\323\344\223\0027\0322/v1/global/externa" +
-      "l_treatment_plan_allocation/{id}:\001*B\177\n\034h" +
-      "era.external_treatment_planB\037ExternalTre" +
-      "atmentPlanOuterClassZ>gitlab.yzygs.com/p" +
-      "hysician/idl/go/hera/external_treatment_" +
-      "planb\006proto3"
+      "_plan.proto\032\026thallo/plan/plan.proto\0322tha" +
+      "llo/external_authorize/external_authoriz" +
+      "e.proto\"t\n\033CreatePlanAllocationRequest\022A" +
+      "\n\nmechanisms\030\001 \003(\0132-.apollo.external_tre" +
+      "atment_plan.MechanismInfo\022\022\n\nplan_codes\030" +
+      "\002 \003(\t2\245\005\n\"GlobalExternalTreatmentPlanSer" +
+      "vice\022\200\001\n\tGetByCode\022\034.thallo.GetPlanByCod" +
+      "eRequest\032\035.thallo.ExternalTreatmentPlan\"" +
+      "6\202\323\344\223\0020\022./v1/global/external_treatment_p" +
+      "lan/{plan_code}\022e\n\004List\022\027.thallo.ListPla" +
+      "nRequest\032\030.thallo.ListPlanResponse\"*\202\323\344\223" +
+      "\002$\022\"/v1/global/external_treatment_plan\022}" +
+      "\n\014ChangeStatus\022\037.thallo.ChangePlanStatus" +
+      "Request\032\026.google.protobuf.Empty\"4\202\323\344\223\002.\032" +
+      ")/v1/global/external_treatment_plan/{cod" +
+      "e}:\001*\022n\n\006Create\022\035.thallo.ExternalTreatme" +
+      "ntPlan\032\026.google.protobuf.Empty\"-\202\323\344\223\002\'\"\"" +
+      "/v1/global/external_treatment_plan:\001*\022\245\001" +
+      "\n\006Update\0225.apollo.external_treatment_pla" +
+      "n.ExternalTreatmentPlan\0325.apollo.externa" +
+      "l_treatment_plan.ExternalTreatmentPlan\"-" +
+      "\202\323\344\223\002\'\032\"/v1/global/external_treatment_pl" +
+      "an:\001*2\276\004\n\"ExternalTreatmentAllocationSer" +
+      "vice\022t\n\006Create\022\027.thallo.AuthorizeCreate\032" +
+      "\027.thallo.AuthorizeCreate\"8\202\323\344\223\0022\"-/v1/gl" +
+      "obal/external_treatment_plan_allocation:" +
+      "\001*\022z\n\004List\022\034.thallo.AuthorizeListRequest" +
+      "\032\035.thallo.AuthorizeListResponse\"5\202\323\344\223\002/\022" +
+      "-/v1/global/external_treatment_plan_allo" +
+      "cation\022\232\001\n\014ChangeStatus\0223.apollo.externa" +
+      "l_treatment_plan.ChangeStatusRequest\032\026.g" +
+      "oogle.protobuf.Empty\"=\202\323\344\223\0027\0322/v1/global" +
+      "/external_treatment_plan_allocation/{id}" +
+      ":\001*\022\210\001\n\006Detail\022\036.thallo.AuthorizeDetailR" +
+      "equest\032\".thallo.MechanismExternalAuthori" +
+      "ze\":\202\323\344\223\0024\0222/v1/global/external_treatmen" +
+      "t_plan_allocation/{id}B\177\n\034hera.external_" +
+      "treatment_planB\037ExternalTreatmentPlanOut" +
+      "erClassZ>gitlab.yzygs.com/physician/idl/" +
+      "go/hera/external_treatment_planb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1079,6 +1076,8 @@ public final class ExternalTreatmentPlanOuterClass {
           com.google.protobuf.EmptyProto.getDescriptor(),
           com.google.api.AnnotationsProto.getDescriptor(),
           apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.getDescriptor(),
+          thallo.ThalloExternalTreatmentPlan.getDescriptor(),
+          thallo.ThalloMechanismExternalAuthorize.getDescriptor(),
         });
     internal_static_hera_external_treatment_plan_CreatePlanAllocationRequest_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -1094,6 +1093,8 @@ public final class ExternalTreatmentPlanOuterClass {
     com.google.protobuf.EmptyProto.getDescriptor();
     com.google.api.AnnotationsProto.getDescriptor();
     apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.getDescriptor();
+    thallo.ThalloExternalTreatmentPlan.getDescriptor();
+    thallo.ThalloMechanismExternalAuthorize.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)
