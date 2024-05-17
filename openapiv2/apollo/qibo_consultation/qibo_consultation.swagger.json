@@ -1058,6 +1058,19 @@
         }
       }
     },
+    "qibo_consultationDisplayPrescriptionInfo": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "名称"
+        },
+        "data": {
+          "type": "string",
+          "title": "方剂"
+        }
+      }
+    },
     "qibo_consultationGetLastChecksStatusResponse": {
       "type": "object",
       "properties": {
@@ -1250,11 +1263,11 @@
           },
           "title": "处方信息"
         },
-        "diaplay_prescription_info": {
+        "display_prescription_info": {
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/qibo_consultationDiagnosisItem"
+            "$ref": "#/definitions/qibo_consultationDisplayPrescriptionInfo"
           }
         },
         "score": {
