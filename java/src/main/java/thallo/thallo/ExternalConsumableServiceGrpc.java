@@ -140,28 +140,28 @@ public final class ExternalConsumableServiceGrpc {
   }
 
   private static volatile io.grpc.MethodDescriptor<thallo.ThalloExternalConsumable.IdRequest,
-      thallo.ThalloExternalConsumable.ExternalConsumableVO> getGetSingleMethod;
+      thallo.ThalloExternalConsumable.ExternalConsumableVOResponse> getGetSingleMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "GetSingle",
       requestType = thallo.ThalloExternalConsumable.IdRequest.class,
-      responseType = thallo.ThalloExternalConsumable.ExternalConsumableVO.class,
+      responseType = thallo.ThalloExternalConsumable.ExternalConsumableVOResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<thallo.ThalloExternalConsumable.IdRequest,
-      thallo.ThalloExternalConsumable.ExternalConsumableVO> getGetSingleMethod() {
-    io.grpc.MethodDescriptor<thallo.ThalloExternalConsumable.IdRequest, thallo.ThalloExternalConsumable.ExternalConsumableVO> getGetSingleMethod;
+      thallo.ThalloExternalConsumable.ExternalConsumableVOResponse> getGetSingleMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloExternalConsumable.IdRequest, thallo.ThalloExternalConsumable.ExternalConsumableVOResponse> getGetSingleMethod;
     if ((getGetSingleMethod = ExternalConsumableServiceGrpc.getGetSingleMethod) == null) {
       synchronized (ExternalConsumableServiceGrpc.class) {
         if ((getGetSingleMethod = ExternalConsumableServiceGrpc.getGetSingleMethod) == null) {
           ExternalConsumableServiceGrpc.getGetSingleMethod = getGetSingleMethod =
-              io.grpc.MethodDescriptor.<thallo.ThalloExternalConsumable.IdRequest, thallo.ThalloExternalConsumable.ExternalConsumableVO>newBuilder()
+              io.grpc.MethodDescriptor.<thallo.ThalloExternalConsumable.IdRequest, thallo.ThalloExternalConsumable.ExternalConsumableVOResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetSingle"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   thallo.ThalloExternalConsumable.IdRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  thallo.ThalloExternalConsumable.ExternalConsumableVO.getDefaultInstance()))
+                  thallo.ThalloExternalConsumable.ExternalConsumableVOResponse.getDefaultInstance()))
               .setSchemaDescriptor(new ExternalConsumableServiceMethodDescriptorSupplier("GetSingle"))
               .build();
         }
@@ -264,7 +264,7 @@ public final class ExternalConsumableServiceGrpc {
      * </pre>
      */
     public void getSingle(thallo.ThalloExternalConsumable.IdRequest request,
-        io.grpc.stub.StreamObserver<thallo.ThalloExternalConsumable.ExternalConsumableVO> responseObserver) {
+        io.grpc.stub.StreamObserver<thallo.ThalloExternalConsumable.ExternalConsumableVOResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetSingleMethod(), responseObserver);
     }
 
@@ -303,7 +303,7 @@ public final class ExternalConsumableServiceGrpc {
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 thallo.ThalloExternalConsumable.IdRequest,
-                thallo.ThalloExternalConsumable.ExternalConsumableVO>(
+                thallo.ThalloExternalConsumable.ExternalConsumableVOResponse>(
                   this, METHODID_GET_SINGLE)))
           .build();
     }
@@ -373,7 +373,7 @@ public final class ExternalConsumableServiceGrpc {
      * </pre>
      */
     public void getSingle(thallo.ThalloExternalConsumable.IdRequest request,
-        io.grpc.stub.StreamObserver<thallo.ThalloExternalConsumable.ExternalConsumableVO> responseObserver) {
+        io.grpc.stub.StreamObserver<thallo.ThalloExternalConsumable.ExternalConsumableVOResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetSingleMethod(), getCallOptions()), request, responseObserver);
     }
@@ -438,7 +438,7 @@ public final class ExternalConsumableServiceGrpc {
      * 获取单个记录
      * </pre>
      */
-    public thallo.ThalloExternalConsumable.ExternalConsumableVO getSingle(thallo.ThalloExternalConsumable.IdRequest request) {
+    public thallo.ThalloExternalConsumable.ExternalConsumableVOResponse getSingle(thallo.ThalloExternalConsumable.IdRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetSingleMethod(), getCallOptions(), request);
     }
@@ -507,7 +507,7 @@ public final class ExternalConsumableServiceGrpc {
      * 获取单个记录
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloExternalConsumable.ExternalConsumableVO> getSingle(
+    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloExternalConsumable.ExternalConsumableVOResponse> getSingle(
         thallo.ThalloExternalConsumable.IdRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetSingleMethod(), getCallOptions()), request);
@@ -555,7 +555,7 @@ public final class ExternalConsumableServiceGrpc {
           break;
         case METHODID_GET_SINGLE:
           serviceImpl.getSingle((thallo.ThalloExternalConsumable.IdRequest) request,
-              (io.grpc.stub.StreamObserver<thallo.ThalloExternalConsumable.ExternalConsumableVO>) responseObserver);
+              (io.grpc.stub.StreamObserver<thallo.ThalloExternalConsumable.ExternalConsumableVOResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();

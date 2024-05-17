@@ -3162,24 +3162,24 @@ public final class ThalloExternalConsumable {
      * 集合列表
      * </pre>
      *
-     * <code>repeated .thallo.ExternalConsumableVO items = 2;</code>
+     * <code>repeated .thallo.ExternalConsumableVOResponse items = 2;</code>
      */
-    java.util.List<thallo.ThalloExternalConsumable.ExternalConsumableVO> 
+    java.util.List<thallo.ThalloExternalConsumable.ExternalConsumableVOResponse> 
         getItemsList();
     /**
      * <pre>
      * 集合列表
      * </pre>
      *
-     * <code>repeated .thallo.ExternalConsumableVO items = 2;</code>
+     * <code>repeated .thallo.ExternalConsumableVOResponse items = 2;</code>
      */
-    thallo.ThalloExternalConsumable.ExternalConsumableVO getItems(int index);
+    thallo.ThalloExternalConsumable.ExternalConsumableVOResponse getItems(int index);
     /**
      * <pre>
      * 集合列表
      * </pre>
      *
-     * <code>repeated .thallo.ExternalConsumableVO items = 2;</code>
+     * <code>repeated .thallo.ExternalConsumableVOResponse items = 2;</code>
      */
     int getItemsCount();
     /**
@@ -3187,18 +3187,18 @@ public final class ThalloExternalConsumable {
      * 集合列表
      * </pre>
      *
-     * <code>repeated .thallo.ExternalConsumableVO items = 2;</code>
+     * <code>repeated .thallo.ExternalConsumableVOResponse items = 2;</code>
      */
-    java.util.List<? extends thallo.ThalloExternalConsumable.ExternalConsumableVOOrBuilder> 
+    java.util.List<? extends thallo.ThalloExternalConsumable.ExternalConsumableVOResponseOrBuilder> 
         getItemsOrBuilderList();
     /**
      * <pre>
      * 集合列表
      * </pre>
      *
-     * <code>repeated .thallo.ExternalConsumableVO items = 2;</code>
+     * <code>repeated .thallo.ExternalConsumableVOResponse items = 2;</code>
      */
-    thallo.ThalloExternalConsumable.ExternalConsumableVOOrBuilder getItemsOrBuilder(
+    thallo.ThalloExternalConsumable.ExternalConsumableVOResponseOrBuilder getItemsOrBuilder(
         int index);
   }
   /**
@@ -3254,16 +3254,16 @@ public final class ThalloExternalConsumable {
 
     public static final int ITEMS_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private java.util.List<thallo.ThalloExternalConsumable.ExternalConsumableVO> items_;
+    private java.util.List<thallo.ThalloExternalConsumable.ExternalConsumableVOResponse> items_;
     /**
      * <pre>
      * 集合列表
      * </pre>
      *
-     * <code>repeated .thallo.ExternalConsumableVO items = 2;</code>
+     * <code>repeated .thallo.ExternalConsumableVOResponse items = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<thallo.ThalloExternalConsumable.ExternalConsumableVO> getItemsList() {
+    public java.util.List<thallo.ThalloExternalConsumable.ExternalConsumableVOResponse> getItemsList() {
       return items_;
     }
     /**
@@ -3271,10 +3271,10 @@ public final class ThalloExternalConsumable {
      * 集合列表
      * </pre>
      *
-     * <code>repeated .thallo.ExternalConsumableVO items = 2;</code>
+     * <code>repeated .thallo.ExternalConsumableVOResponse items = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends thallo.ThalloExternalConsumable.ExternalConsumableVOOrBuilder> 
+    public java.util.List<? extends thallo.ThalloExternalConsumable.ExternalConsumableVOResponseOrBuilder> 
         getItemsOrBuilderList() {
       return items_;
     }
@@ -3283,7 +3283,7 @@ public final class ThalloExternalConsumable {
      * 集合列表
      * </pre>
      *
-     * <code>repeated .thallo.ExternalConsumableVO items = 2;</code>
+     * <code>repeated .thallo.ExternalConsumableVOResponse items = 2;</code>
      */
     @java.lang.Override
     public int getItemsCount() {
@@ -3294,10 +3294,10 @@ public final class ThalloExternalConsumable {
      * 集合列表
      * </pre>
      *
-     * <code>repeated .thallo.ExternalConsumableVO items = 2;</code>
+     * <code>repeated .thallo.ExternalConsumableVOResponse items = 2;</code>
      */
     @java.lang.Override
-    public thallo.ThalloExternalConsumable.ExternalConsumableVO getItems(int index) {
+    public thallo.ThalloExternalConsumable.ExternalConsumableVOResponse getItems(int index) {
       return items_.get(index);
     }
     /**
@@ -3305,10 +3305,10 @@ public final class ThalloExternalConsumable {
      * 集合列表
      * </pre>
      *
-     * <code>repeated .thallo.ExternalConsumableVO items = 2;</code>
+     * <code>repeated .thallo.ExternalConsumableVOResponse items = 2;</code>
      */
     @java.lang.Override
-    public thallo.ThalloExternalConsumable.ExternalConsumableVOOrBuilder getItemsOrBuilder(
+    public thallo.ThalloExternalConsumable.ExternalConsumableVOResponseOrBuilder getItemsOrBuilder(
         int index) {
       return items_.get(index);
     }
@@ -3681,9 +3681,9 @@ public final class ThalloExternalConsumable {
                 break;
               } // case 8
               case 18: {
-                thallo.ThalloExternalConsumable.ExternalConsumableVO m =
+                thallo.ThalloExternalConsumable.ExternalConsumableVOResponse m =
                     input.readMessage(
-                        thallo.ThalloExternalConsumable.ExternalConsumableVO.parser(),
+                        thallo.ThalloExternalConsumable.ExternalConsumableVOResponse.parser(),
                         extensionRegistry);
                 if (itemsBuilder_ == null) {
                   ensureItemsIsMutable();
@@ -3754,26 +3754,26 @@ public final class ThalloExternalConsumable {
         return this;
       }
 
-      private java.util.List<thallo.ThalloExternalConsumable.ExternalConsumableVO> items_ =
+      private java.util.List<thallo.ThalloExternalConsumable.ExternalConsumableVOResponse> items_ =
         java.util.Collections.emptyList();
       private void ensureItemsIsMutable() {
         if (!((bitField0_ & 0x00000002) != 0)) {
-          items_ = new java.util.ArrayList<thallo.ThalloExternalConsumable.ExternalConsumableVO>(items_);
+          items_ = new java.util.ArrayList<thallo.ThalloExternalConsumable.ExternalConsumableVOResponse>(items_);
           bitField0_ |= 0x00000002;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          thallo.ThalloExternalConsumable.ExternalConsumableVO, thallo.ThalloExternalConsumable.ExternalConsumableVO.Builder, thallo.ThalloExternalConsumable.ExternalConsumableVOOrBuilder> itemsBuilder_;
+          thallo.ThalloExternalConsumable.ExternalConsumableVOResponse, thallo.ThalloExternalConsumable.ExternalConsumableVOResponse.Builder, thallo.ThalloExternalConsumable.ExternalConsumableVOResponseOrBuilder> itemsBuilder_;
 
       /**
        * <pre>
        * 集合列表
        * </pre>
        *
-       * <code>repeated .thallo.ExternalConsumableVO items = 2;</code>
+       * <code>repeated .thallo.ExternalConsumableVOResponse items = 2;</code>
        */
-      public java.util.List<thallo.ThalloExternalConsumable.ExternalConsumableVO> getItemsList() {
+      public java.util.List<thallo.ThalloExternalConsumable.ExternalConsumableVOResponse> getItemsList() {
         if (itemsBuilder_ == null) {
           return java.util.Collections.unmodifiableList(items_);
         } else {
@@ -3785,7 +3785,7 @@ public final class ThalloExternalConsumable {
        * 集合列表
        * </pre>
        *
-       * <code>repeated .thallo.ExternalConsumableVO items = 2;</code>
+       * <code>repeated .thallo.ExternalConsumableVOResponse items = 2;</code>
        */
       public int getItemsCount() {
         if (itemsBuilder_ == null) {
@@ -3799,9 +3799,9 @@ public final class ThalloExternalConsumable {
        * 集合列表
        * </pre>
        *
-       * <code>repeated .thallo.ExternalConsumableVO items = 2;</code>
+       * <code>repeated .thallo.ExternalConsumableVOResponse items = 2;</code>
        */
-      public thallo.ThalloExternalConsumable.ExternalConsumableVO getItems(int index) {
+      public thallo.ThalloExternalConsumable.ExternalConsumableVOResponse getItems(int index) {
         if (itemsBuilder_ == null) {
           return items_.get(index);
         } else {
@@ -3813,10 +3813,10 @@ public final class ThalloExternalConsumable {
        * 集合列表
        * </pre>
        *
-       * <code>repeated .thallo.ExternalConsumableVO items = 2;</code>
+       * <code>repeated .thallo.ExternalConsumableVOResponse items = 2;</code>
        */
       public Builder setItems(
-          int index, thallo.ThalloExternalConsumable.ExternalConsumableVO value) {
+          int index, thallo.ThalloExternalConsumable.ExternalConsumableVOResponse value) {
         if (itemsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -3834,10 +3834,10 @@ public final class ThalloExternalConsumable {
        * 集合列表
        * </pre>
        *
-       * <code>repeated .thallo.ExternalConsumableVO items = 2;</code>
+       * <code>repeated .thallo.ExternalConsumableVOResponse items = 2;</code>
        */
       public Builder setItems(
-          int index, thallo.ThalloExternalConsumable.ExternalConsumableVO.Builder builderForValue) {
+          int index, thallo.ThalloExternalConsumable.ExternalConsumableVOResponse.Builder builderForValue) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           items_.set(index, builderForValue.build());
@@ -3852,9 +3852,9 @@ public final class ThalloExternalConsumable {
        * 集合列表
        * </pre>
        *
-       * <code>repeated .thallo.ExternalConsumableVO items = 2;</code>
+       * <code>repeated .thallo.ExternalConsumableVOResponse items = 2;</code>
        */
-      public Builder addItems(thallo.ThalloExternalConsumable.ExternalConsumableVO value) {
+      public Builder addItems(thallo.ThalloExternalConsumable.ExternalConsumableVOResponse value) {
         if (itemsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -3872,10 +3872,10 @@ public final class ThalloExternalConsumable {
        * 集合列表
        * </pre>
        *
-       * <code>repeated .thallo.ExternalConsumableVO items = 2;</code>
+       * <code>repeated .thallo.ExternalConsumableVOResponse items = 2;</code>
        */
       public Builder addItems(
-          int index, thallo.ThalloExternalConsumable.ExternalConsumableVO value) {
+          int index, thallo.ThalloExternalConsumable.ExternalConsumableVOResponse value) {
         if (itemsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -3893,10 +3893,10 @@ public final class ThalloExternalConsumable {
        * 集合列表
        * </pre>
        *
-       * <code>repeated .thallo.ExternalConsumableVO items = 2;</code>
+       * <code>repeated .thallo.ExternalConsumableVOResponse items = 2;</code>
        */
       public Builder addItems(
-          thallo.ThalloExternalConsumable.ExternalConsumableVO.Builder builderForValue) {
+          thallo.ThalloExternalConsumable.ExternalConsumableVOResponse.Builder builderForValue) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           items_.add(builderForValue.build());
@@ -3911,10 +3911,10 @@ public final class ThalloExternalConsumable {
        * 集合列表
        * </pre>
        *
-       * <code>repeated .thallo.ExternalConsumableVO items = 2;</code>
+       * <code>repeated .thallo.ExternalConsumableVOResponse items = 2;</code>
        */
       public Builder addItems(
-          int index, thallo.ThalloExternalConsumable.ExternalConsumableVO.Builder builderForValue) {
+          int index, thallo.ThalloExternalConsumable.ExternalConsumableVOResponse.Builder builderForValue) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           items_.add(index, builderForValue.build());
@@ -3929,10 +3929,10 @@ public final class ThalloExternalConsumable {
        * 集合列表
        * </pre>
        *
-       * <code>repeated .thallo.ExternalConsumableVO items = 2;</code>
+       * <code>repeated .thallo.ExternalConsumableVOResponse items = 2;</code>
        */
       public Builder addAllItems(
-          java.lang.Iterable<? extends thallo.ThalloExternalConsumable.ExternalConsumableVO> values) {
+          java.lang.Iterable<? extends thallo.ThalloExternalConsumable.ExternalConsumableVOResponse> values) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -3948,7 +3948,7 @@ public final class ThalloExternalConsumable {
        * 集合列表
        * </pre>
        *
-       * <code>repeated .thallo.ExternalConsumableVO items = 2;</code>
+       * <code>repeated .thallo.ExternalConsumableVOResponse items = 2;</code>
        */
       public Builder clearItems() {
         if (itemsBuilder_ == null) {
@@ -3965,7 +3965,7 @@ public final class ThalloExternalConsumable {
        * 集合列表
        * </pre>
        *
-       * <code>repeated .thallo.ExternalConsumableVO items = 2;</code>
+       * <code>repeated .thallo.ExternalConsumableVOResponse items = 2;</code>
        */
       public Builder removeItems(int index) {
         if (itemsBuilder_ == null) {
@@ -3982,9 +3982,9 @@ public final class ThalloExternalConsumable {
        * 集合列表
        * </pre>
        *
-       * <code>repeated .thallo.ExternalConsumableVO items = 2;</code>
+       * <code>repeated .thallo.ExternalConsumableVOResponse items = 2;</code>
        */
-      public thallo.ThalloExternalConsumable.ExternalConsumableVO.Builder getItemsBuilder(
+      public thallo.ThalloExternalConsumable.ExternalConsumableVOResponse.Builder getItemsBuilder(
           int index) {
         return getItemsFieldBuilder().getBuilder(index);
       }
@@ -3993,9 +3993,9 @@ public final class ThalloExternalConsumable {
        * 集合列表
        * </pre>
        *
-       * <code>repeated .thallo.ExternalConsumableVO items = 2;</code>
+       * <code>repeated .thallo.ExternalConsumableVOResponse items = 2;</code>
        */
-      public thallo.ThalloExternalConsumable.ExternalConsumableVOOrBuilder getItemsOrBuilder(
+      public thallo.ThalloExternalConsumable.ExternalConsumableVOResponseOrBuilder getItemsOrBuilder(
           int index) {
         if (itemsBuilder_ == null) {
           return items_.get(index);  } else {
@@ -4007,9 +4007,9 @@ public final class ThalloExternalConsumable {
        * 集合列表
        * </pre>
        *
-       * <code>repeated .thallo.ExternalConsumableVO items = 2;</code>
+       * <code>repeated .thallo.ExternalConsumableVOResponse items = 2;</code>
        */
-      public java.util.List<? extends thallo.ThalloExternalConsumable.ExternalConsumableVOOrBuilder> 
+      public java.util.List<? extends thallo.ThalloExternalConsumable.ExternalConsumableVOResponseOrBuilder> 
            getItemsOrBuilderList() {
         if (itemsBuilder_ != null) {
           return itemsBuilder_.getMessageOrBuilderList();
@@ -4022,41 +4022,41 @@ public final class ThalloExternalConsumable {
        * 集合列表
        * </pre>
        *
-       * <code>repeated .thallo.ExternalConsumableVO items = 2;</code>
+       * <code>repeated .thallo.ExternalConsumableVOResponse items = 2;</code>
        */
-      public thallo.ThalloExternalConsumable.ExternalConsumableVO.Builder addItemsBuilder() {
+      public thallo.ThalloExternalConsumable.ExternalConsumableVOResponse.Builder addItemsBuilder() {
         return getItemsFieldBuilder().addBuilder(
-            thallo.ThalloExternalConsumable.ExternalConsumableVO.getDefaultInstance());
+            thallo.ThalloExternalConsumable.ExternalConsumableVOResponse.getDefaultInstance());
       }
       /**
        * <pre>
        * 集合列表
        * </pre>
        *
-       * <code>repeated .thallo.ExternalConsumableVO items = 2;</code>
+       * <code>repeated .thallo.ExternalConsumableVOResponse items = 2;</code>
        */
-      public thallo.ThalloExternalConsumable.ExternalConsumableVO.Builder addItemsBuilder(
+      public thallo.ThalloExternalConsumable.ExternalConsumableVOResponse.Builder addItemsBuilder(
           int index) {
         return getItemsFieldBuilder().addBuilder(
-            index, thallo.ThalloExternalConsumable.ExternalConsumableVO.getDefaultInstance());
+            index, thallo.ThalloExternalConsumable.ExternalConsumableVOResponse.getDefaultInstance());
       }
       /**
        * <pre>
        * 集合列表
        * </pre>
        *
-       * <code>repeated .thallo.ExternalConsumableVO items = 2;</code>
+       * <code>repeated .thallo.ExternalConsumableVOResponse items = 2;</code>
        */
-      public java.util.List<thallo.ThalloExternalConsumable.ExternalConsumableVO.Builder> 
+      public java.util.List<thallo.ThalloExternalConsumable.ExternalConsumableVOResponse.Builder> 
            getItemsBuilderList() {
         return getItemsFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          thallo.ThalloExternalConsumable.ExternalConsumableVO, thallo.ThalloExternalConsumable.ExternalConsumableVO.Builder, thallo.ThalloExternalConsumable.ExternalConsumableVOOrBuilder> 
+          thallo.ThalloExternalConsumable.ExternalConsumableVOResponse, thallo.ThalloExternalConsumable.ExternalConsumableVOResponse.Builder, thallo.ThalloExternalConsumable.ExternalConsumableVOResponseOrBuilder> 
           getItemsFieldBuilder() {
         if (itemsBuilder_ == null) {
           itemsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              thallo.ThalloExternalConsumable.ExternalConsumableVO, thallo.ThalloExternalConsumable.ExternalConsumableVO.Builder, thallo.ThalloExternalConsumable.ExternalConsumableVOOrBuilder>(
+              thallo.ThalloExternalConsumable.ExternalConsumableVOResponse, thallo.ThalloExternalConsumable.ExternalConsumableVOResponse.Builder, thallo.ThalloExternalConsumable.ExternalConsumableVOResponseOrBuilder>(
                   items_,
                   ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
@@ -4129,8 +4129,8 @@ public final class ThalloExternalConsumable {
 
   }
 
-  public interface ExternalConsumableVOOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:thallo.ExternalConsumableVO)
+  public interface ExternalConsumableVOResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:thallo.ExternalConsumableVOResponse)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -4268,18 +4268,18 @@ public final class ThalloExternalConsumable {
         getUpdaterBytes();
   }
   /**
-   * Protobuf type {@code thallo.ExternalConsumableVO}
+   * Protobuf type {@code thallo.ExternalConsumableVOResponse}
    */
-  public static final class ExternalConsumableVO extends
+  public static final class ExternalConsumableVOResponse extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:thallo.ExternalConsumableVO)
-      ExternalConsumableVOOrBuilder {
+      // @@protoc_insertion_point(message_implements:thallo.ExternalConsumableVOResponse)
+      ExternalConsumableVOResponseOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use ExternalConsumableVO.newBuilder() to construct.
-    private ExternalConsumableVO(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use ExternalConsumableVOResponse.newBuilder() to construct.
+    private ExternalConsumableVOResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private ExternalConsumableVO() {
+    private ExternalConsumableVOResponse() {
       code_ = "";
       name_ = "";
       unit_ = "";
@@ -4294,20 +4294,20 @@ public final class ThalloExternalConsumable {
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new ExternalConsumableVO();
+      return new ExternalConsumableVOResponse();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return thallo.ThalloExternalConsumable.internal_static_thallo_ExternalConsumableVO_descriptor;
+      return thallo.ThalloExternalConsumable.internal_static_thallo_ExternalConsumableVOResponse_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return thallo.ThalloExternalConsumable.internal_static_thallo_ExternalConsumableVO_fieldAccessorTable
+      return thallo.ThalloExternalConsumable.internal_static_thallo_ExternalConsumableVOResponse_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              thallo.ThalloExternalConsumable.ExternalConsumableVO.class, thallo.ThalloExternalConsumable.ExternalConsumableVO.Builder.class);
+              thallo.ThalloExternalConsumable.ExternalConsumableVOResponse.class, thallo.ThalloExternalConsumable.ExternalConsumableVOResponse.Builder.class);
     }
 
     public static final int ID_FIELD_NUMBER = 1;
@@ -4753,10 +4753,10 @@ public final class ThalloExternalConsumable {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof thallo.ThalloExternalConsumable.ExternalConsumableVO)) {
+      if (!(obj instanceof thallo.ThalloExternalConsumable.ExternalConsumableVOResponse)) {
         return super.equals(obj);
       }
-      thallo.ThalloExternalConsumable.ExternalConsumableVO other = (thallo.ThalloExternalConsumable.ExternalConsumableVO) obj;
+      thallo.ThalloExternalConsumable.ExternalConsumableVOResponse other = (thallo.ThalloExternalConsumable.ExternalConsumableVOResponse) obj;
 
       if (getId()
           != other.getId()) return false;
@@ -4810,44 +4810,44 @@ public final class ThalloExternalConsumable {
       return hash;
     }
 
-    public static thallo.ThalloExternalConsumable.ExternalConsumableVO parseFrom(
+    public static thallo.ThalloExternalConsumable.ExternalConsumableVOResponse parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static thallo.ThalloExternalConsumable.ExternalConsumableVO parseFrom(
+    public static thallo.ThalloExternalConsumable.ExternalConsumableVOResponse parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static thallo.ThalloExternalConsumable.ExternalConsumableVO parseFrom(
+    public static thallo.ThalloExternalConsumable.ExternalConsumableVOResponse parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static thallo.ThalloExternalConsumable.ExternalConsumableVO parseFrom(
+    public static thallo.ThalloExternalConsumable.ExternalConsumableVOResponse parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static thallo.ThalloExternalConsumable.ExternalConsumableVO parseFrom(byte[] data)
+    public static thallo.ThalloExternalConsumable.ExternalConsumableVOResponse parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static thallo.ThalloExternalConsumable.ExternalConsumableVO parseFrom(
+    public static thallo.ThalloExternalConsumable.ExternalConsumableVOResponse parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static thallo.ThalloExternalConsumable.ExternalConsumableVO parseFrom(java.io.InputStream input)
+    public static thallo.ThalloExternalConsumable.ExternalConsumableVOResponse parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static thallo.ThalloExternalConsumable.ExternalConsumableVO parseFrom(
+    public static thallo.ThalloExternalConsumable.ExternalConsumableVOResponse parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -4855,26 +4855,26 @@ public final class ThalloExternalConsumable {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static thallo.ThalloExternalConsumable.ExternalConsumableVO parseDelimitedFrom(java.io.InputStream input)
+    public static thallo.ThalloExternalConsumable.ExternalConsumableVOResponse parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static thallo.ThalloExternalConsumable.ExternalConsumableVO parseDelimitedFrom(
+    public static thallo.ThalloExternalConsumable.ExternalConsumableVOResponse parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static thallo.ThalloExternalConsumable.ExternalConsumableVO parseFrom(
+    public static thallo.ThalloExternalConsumable.ExternalConsumableVOResponse parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static thallo.ThalloExternalConsumable.ExternalConsumableVO parseFrom(
+    public static thallo.ThalloExternalConsumable.ExternalConsumableVOResponse parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -4887,7 +4887,7 @@ public final class ThalloExternalConsumable {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(thallo.ThalloExternalConsumable.ExternalConsumableVO prototype) {
+    public static Builder newBuilder(thallo.ThalloExternalConsumable.ExternalConsumableVOResponse prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -4903,26 +4903,26 @@ public final class ThalloExternalConsumable {
       return builder;
     }
     /**
-     * Protobuf type {@code thallo.ExternalConsumableVO}
+     * Protobuf type {@code thallo.ExternalConsumableVOResponse}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:thallo.ExternalConsumableVO)
-        thallo.ThalloExternalConsumable.ExternalConsumableVOOrBuilder {
+        // @@protoc_insertion_point(builder_implements:thallo.ExternalConsumableVOResponse)
+        thallo.ThalloExternalConsumable.ExternalConsumableVOResponseOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return thallo.ThalloExternalConsumable.internal_static_thallo_ExternalConsumableVO_descriptor;
+        return thallo.ThalloExternalConsumable.internal_static_thallo_ExternalConsumableVOResponse_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return thallo.ThalloExternalConsumable.internal_static_thallo_ExternalConsumableVO_fieldAccessorTable
+        return thallo.ThalloExternalConsumable.internal_static_thallo_ExternalConsumableVOResponse_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                thallo.ThalloExternalConsumable.ExternalConsumableVO.class, thallo.ThalloExternalConsumable.ExternalConsumableVO.Builder.class);
+                thallo.ThalloExternalConsumable.ExternalConsumableVOResponse.class, thallo.ThalloExternalConsumable.ExternalConsumableVOResponse.Builder.class);
       }
 
-      // Construct using thallo.ThalloExternalConsumable.ExternalConsumableVO.newBuilder()
+      // Construct using thallo.ThalloExternalConsumable.ExternalConsumableVOResponse.newBuilder()
       private Builder() {
 
       }
@@ -4951,17 +4951,17 @@ public final class ThalloExternalConsumable {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return thallo.ThalloExternalConsumable.internal_static_thallo_ExternalConsumableVO_descriptor;
+        return thallo.ThalloExternalConsumable.internal_static_thallo_ExternalConsumableVOResponse_descriptor;
       }
 
       @java.lang.Override
-      public thallo.ThalloExternalConsumable.ExternalConsumableVO getDefaultInstanceForType() {
-        return thallo.ThalloExternalConsumable.ExternalConsumableVO.getDefaultInstance();
+      public thallo.ThalloExternalConsumable.ExternalConsumableVOResponse getDefaultInstanceForType() {
+        return thallo.ThalloExternalConsumable.ExternalConsumableVOResponse.getDefaultInstance();
       }
 
       @java.lang.Override
-      public thallo.ThalloExternalConsumable.ExternalConsumableVO build() {
-        thallo.ThalloExternalConsumable.ExternalConsumableVO result = buildPartial();
+      public thallo.ThalloExternalConsumable.ExternalConsumableVOResponse build() {
+        thallo.ThalloExternalConsumable.ExternalConsumableVOResponse result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -4969,14 +4969,14 @@ public final class ThalloExternalConsumable {
       }
 
       @java.lang.Override
-      public thallo.ThalloExternalConsumable.ExternalConsumableVO buildPartial() {
-        thallo.ThalloExternalConsumable.ExternalConsumableVO result = new thallo.ThalloExternalConsumable.ExternalConsumableVO(this);
+      public thallo.ThalloExternalConsumable.ExternalConsumableVOResponse buildPartial() {
+        thallo.ThalloExternalConsumable.ExternalConsumableVOResponse result = new thallo.ThalloExternalConsumable.ExternalConsumableVOResponse(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(thallo.ThalloExternalConsumable.ExternalConsumableVO result) {
+      private void buildPartial0(thallo.ThalloExternalConsumable.ExternalConsumableVOResponse result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.id_ = id_;
@@ -5041,16 +5041,16 @@ public final class ThalloExternalConsumable {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof thallo.ThalloExternalConsumable.ExternalConsumableVO) {
-          return mergeFrom((thallo.ThalloExternalConsumable.ExternalConsumableVO)other);
+        if (other instanceof thallo.ThalloExternalConsumable.ExternalConsumableVOResponse) {
+          return mergeFrom((thallo.ThalloExternalConsumable.ExternalConsumableVOResponse)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(thallo.ThalloExternalConsumable.ExternalConsumableVO other) {
-        if (other == thallo.ThalloExternalConsumable.ExternalConsumableVO.getDefaultInstance()) return this;
+      public Builder mergeFrom(thallo.ThalloExternalConsumable.ExternalConsumableVOResponse other) {
+        if (other == thallo.ThalloExternalConsumable.ExternalConsumableVOResponse.getDefaultInstance()) return this;
         if (other.getId() != 0) {
           setId(other.getId());
         }
@@ -5882,23 +5882,23 @@ public final class ThalloExternalConsumable {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:thallo.ExternalConsumableVO)
+      // @@protoc_insertion_point(builder_scope:thallo.ExternalConsumableVOResponse)
     }
 
-    // @@protoc_insertion_point(class_scope:thallo.ExternalConsumableVO)
-    private static final thallo.ThalloExternalConsumable.ExternalConsumableVO DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:thallo.ExternalConsumableVOResponse)
+    private static final thallo.ThalloExternalConsumable.ExternalConsumableVOResponse DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new thallo.ThalloExternalConsumable.ExternalConsumableVO();
+      DEFAULT_INSTANCE = new thallo.ThalloExternalConsumable.ExternalConsumableVOResponse();
     }
 
-    public static thallo.ThalloExternalConsumable.ExternalConsumableVO getDefaultInstance() {
+    public static thallo.ThalloExternalConsumable.ExternalConsumableVOResponse getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<ExternalConsumableVO>
-        PARSER = new com.google.protobuf.AbstractParser<ExternalConsumableVO>() {
+    private static final com.google.protobuf.Parser<ExternalConsumableVOResponse>
+        PARSER = new com.google.protobuf.AbstractParser<ExternalConsumableVOResponse>() {
       @java.lang.Override
-      public ExternalConsumableVO parsePartialFrom(
+      public ExternalConsumableVOResponse parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -5917,17 +5917,17 @@ public final class ThalloExternalConsumable {
       }
     };
 
-    public static com.google.protobuf.Parser<ExternalConsumableVO> parser() {
+    public static com.google.protobuf.Parser<ExternalConsumableVOResponse> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<ExternalConsumableVO> getParserForType() {
+    public com.google.protobuf.Parser<ExternalConsumableVOResponse> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public thallo.ThalloExternalConsumable.ExternalConsumableVO getDefaultInstanceForType() {
+    public thallo.ThalloExternalConsumable.ExternalConsumableVOResponse getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -9980,10 +9980,10 @@ public final class ThalloExternalConsumable {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_thallo_ExternalConsumablePageResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_thallo_ExternalConsumableVO_descriptor;
+    internal_static_thallo_ExternalConsumableVOResponse_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_thallo_ExternalConsumableVO_fieldAccessorTable;
+      internal_static_thallo_ExternalConsumableVOResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_thallo_ExternalConsumableAddRequest_descriptor;
   private static final 
@@ -10017,43 +10017,44 @@ public final class ThalloExternalConsumable {
       "(\0132\032.thallo.ExternalConsumable\"}\n\035Extern" +
       "alConsumablePageRequest\022\014\n\004page\030\001 \001(\005\022\020\n" +
       "\010pageSize\030\002 \001(\005\022\021\n\004name\030\003 \001(\tH\000\210\001\001\022\024\n\007cr" +
-      "eator\030\004 \001(\tH\001\210\001\001B\007\n\005_nameB\n\n\010_creator\"\\\n" +
+      "eator\030\004 \001(\tH\001\210\001\001B\007\n\005_nameB\n\n\010_creator\"d\n" +
       "\036ExternalConsumablePageResponse\022\r\n\005total" +
-      "\030\001 \001(\005\022+\n\005items\030\002 \003(\0132\034.thallo.ExternalC" +
-      "onsumableVO\"\246\001\n\024ExternalConsumableVO\022\n\n\002" +
-      "id\030\001 \001(\005\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004" +
-      "unit\030\004 \001(\t\022\022\n\ncreateTime\030\005 \001(\t\022\022\n\nupdate" +
-      "Time\030\006 \001(\t\022\016\n\006remark\030\007 \001(\t\022\017\n\007creator\030\010 " +
-      "\001(\t\022\017\n\007updater\030\t \001(\t\"\320\001\n\034ExternalConsuma" +
-      "bleAddRequest\022\021\n\004code\030\001 \001(\tH\000\210\001\001\022\021\n\004name" +
-      "\030\002 \001(\tH\001\210\001\001\022\021\n\004type\030\003 \001(\tH\002\210\001\001\022\021\n\004unit\030\004" +
-      " \001(\tH\003\210\001\001\022\023\n\006remark\030\005 \001(\tH\004\210\001\001\022\024\n\007creato" +
-      "r\030\006 \001(\tH\005\210\001\001B\007\n\005_codeB\007\n\005_nameB\007\n\005_typeB" +
-      "\007\n\005_unitB\t\n\007_remarkB\n\n\010_creator\"\337\001\n\037Exte" +
-      "rnalConsumableModifyRequest\022\021\n\004code\030\001 \001(" +
-      "\tH\000\210\001\001\022\021\n\004name\030\002 \001(\tH\001\210\001\001\022\021\n\004type\030\003 \001(\tH" +
-      "\002\210\001\001\022\021\n\004unit\030\004 \001(\tH\003\210\001\001\022\023\n\006remark\030\005 \001(\tH" +
-      "\004\210\001\001\022\024\n\007updater\030\006 \001(\tH\005\210\001\001\022\n\n\002id\030\007 \001(\005B\007" +
-      "\n\005_codeB\007\n\005_nameB\007\n\005_typeB\007\n\005_unitB\t\n\007_r" +
-      "emarkB\n\n\010_updater\"\027\n\tIdRequest\022\n\n\002id\030\001 \001" +
-      "(\0052\350\004\n\031ExternalConsumableService\022r\n\007GetL" +
-      "ist\022\026.google.protobuf.Empty\032&.thallo.Ext" +
-      "ernalConsumableListResponse\"\'\202\323\344\223\002!\022\037/v1" +
-      "/external_consumable/getList\022\210\001\n\tQueryPa" +
-      "ge\022%.thallo.ExternalConsumablePageReques" +
-      "t\032&.thallo.ExternalConsumablePageRespons" +
-      "e\",\202\323\344\223\002&\"!/v1/external_consumable/query" +
-      "Page:\001*\022m\n\004Save\022$.thallo.ExternalConsuma" +
-      "bleAddRequest\032\026.google.protobuf.Empty\"\'\202" +
-      "\323\344\223\002!\"\034/v1/external_consumable/save:\001*\022t" +
-      "\n\006Update\022\'.thallo.ExternalConsumableModi" +
-      "fyRequest\032\026.google.protobuf.Empty\")\202\323\344\223\002" +
-      "#\032\036/v1/external_consumable/update:\001*\022g\n\t" +
-      "GetSingle\022\021.thallo.IdRequest\032\034.thallo.Ex" +
-      "ternalConsumableVO\")\202\323\344\223\002#\022!/v1/external" +
-      "_consumable/getSingleBL\n\006thalloB\030ThalloE" +
-      "xternalConsumableZ(gitlab.yzygs.com/phys" +
-      "ician/idl/go/thallob\006proto3"
+      "\030\001 \001(\005\0223\n\005items\030\002 \003(\0132$.thallo.ExternalC" +
+      "onsumableVOResponse\"\256\001\n\034ExternalConsumab" +
+      "leVOResponse\022\n\n\002id\030\001 \001(\005\022\014\n\004code\030\002 \001(\t\022\014" +
+      "\n\004name\030\003 \001(\t\022\014\n\004unit\030\004 \001(\t\022\022\n\ncreateTime" +
+      "\030\005 \001(\t\022\022\n\nupdateTime\030\006 \001(\t\022\016\n\006remark\030\007 \001" +
+      "(\t\022\017\n\007creator\030\010 \001(\t\022\017\n\007updater\030\t \001(\t\"\320\001\n" +
+      "\034ExternalConsumableAddRequest\022\021\n\004code\030\001 " +
+      "\001(\tH\000\210\001\001\022\021\n\004name\030\002 \001(\tH\001\210\001\001\022\021\n\004type\030\003 \001(" +
+      "\tH\002\210\001\001\022\021\n\004unit\030\004 \001(\tH\003\210\001\001\022\023\n\006remark\030\005 \001(" +
+      "\tH\004\210\001\001\022\024\n\007creator\030\006 \001(\tH\005\210\001\001B\007\n\005_codeB\007\n" +
+      "\005_nameB\007\n\005_typeB\007\n\005_unitB\t\n\007_remarkB\n\n\010_" +
+      "creator\"\337\001\n\037ExternalConsumableModifyRequ" +
+      "est\022\021\n\004code\030\001 \001(\tH\000\210\001\001\022\021\n\004name\030\002 \001(\tH\001\210\001" +
+      "\001\022\021\n\004type\030\003 \001(\tH\002\210\001\001\022\021\n\004unit\030\004 \001(\tH\003\210\001\001\022" +
+      "\023\n\006remark\030\005 \001(\tH\004\210\001\001\022\024\n\007updater\030\006 \001(\tH\005\210" +
+      "\001\001\022\n\n\002id\030\007 \001(\005B\007\n\005_codeB\007\n\005_nameB\007\n\005_typ" +
+      "eB\007\n\005_unitB\t\n\007_remarkB\n\n\010_updater\"\027\n\tIdR" +
+      "equest\022\n\n\002id\030\001 \001(\0052\360\004\n\031ExternalConsumabl" +
+      "eService\022r\n\007GetList\022\026.google.protobuf.Em" +
+      "pty\032&.thallo.ExternalConsumableListRespo" +
+      "nse\"\'\202\323\344\223\002!\022\037/v1/external_consumable/get" +
+      "List\022\210\001\n\tQueryPage\022%.thallo.ExternalCons" +
+      "umablePageRequest\032&.thallo.ExternalConsu" +
+      "mablePageResponse\",\202\323\344\223\002&\"!/v1/external_" +
+      "consumable/queryPage:\001*\022m\n\004Save\022$.thallo" +
+      ".ExternalConsumableAddRequest\032\026.google.p" +
+      "rotobuf.Empty\"\'\202\323\344\223\002!\"\034/v1/external_cons" +
+      "umable/save:\001*\022t\n\006Update\022\'.thallo.Extern" +
+      "alConsumableModifyRequest\032\026.google.proto" +
+      "buf.Empty\")\202\323\344\223\002#\032\036/v1/external_consumab" +
+      "le/update:\001*\022o\n\tGetSingle\022\021.thallo.IdReq" +
+      "uest\032$.thallo.ExternalConsumableVORespon" +
+      "se\")\202\323\344\223\002#\022!/v1/external_consumable/getS" +
+      "ingleBL\n\006thalloB\030ThalloExternalConsumabl" +
+      "eZ(gitlab.yzygs.com/physician/idl/go/tha" +
+      "llob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -10085,11 +10086,11 @@ public final class ThalloExternalConsumable {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_ExternalConsumablePageResponse_descriptor,
         new java.lang.String[] { "Total", "Items", });
-    internal_static_thallo_ExternalConsumableVO_descriptor =
+    internal_static_thallo_ExternalConsumableVOResponse_descriptor =
       getDescriptor().getMessageTypes().get(4);
-    internal_static_thallo_ExternalConsumableVO_fieldAccessorTable = new
+    internal_static_thallo_ExternalConsumableVOResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_thallo_ExternalConsumableVO_descriptor,
+        internal_static_thallo_ExternalConsumableVOResponse_descriptor,
         new java.lang.String[] { "Id", "Code", "Name", "Unit", "CreateTime", "UpdateTime", "Remark", "Creator", "Updater", });
     internal_static_thallo_ExternalConsumableAddRequest_descriptor =
       getDescriptor().getMessageTypes().get(5);

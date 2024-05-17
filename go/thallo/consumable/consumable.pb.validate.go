@@ -538,22 +538,22 @@ var _ interface {
 	ErrorName() string
 } = ExternalConsumablePageResponseValidationError{}
 
-// Validate checks the field values on ExternalConsumableVO with the rules
-// defined in the proto definition for this message. If any rules are
+// Validate checks the field values on ExternalConsumableVOResponse with the
+// rules defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
-func (m *ExternalConsumableVO) Validate() error {
+func (m *ExternalConsumableVOResponse) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on ExternalConsumableVO with the rules
-// defined in the proto definition for this message. If any rules are
+// ValidateAll checks the field values on ExternalConsumableVOResponse with the
+// rules defined in the proto definition for this message. If any rules are
 // violated, the result is a list of violation errors wrapped in
-// ExternalConsumableVOMultiError, or nil if none found.
-func (m *ExternalConsumableVO) ValidateAll() error {
+// ExternalConsumableVOResponseMultiError, or nil if none found.
+func (m *ExternalConsumableVOResponse) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *ExternalConsumableVO) validate(all bool) error {
+func (m *ExternalConsumableVOResponse) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -579,19 +579,19 @@ func (m *ExternalConsumableVO) validate(all bool) error {
 	// no validation rules for Updater
 
 	if len(errors) > 0 {
-		return ExternalConsumableVOMultiError(errors)
+		return ExternalConsumableVOResponseMultiError(errors)
 	}
 
 	return nil
 }
 
-// ExternalConsumableVOMultiError is an error wrapping multiple validation
-// errors returned by ExternalConsumableVO.ValidateAll() if the designated
-// constraints aren't met.
-type ExternalConsumableVOMultiError []error
+// ExternalConsumableVOResponseMultiError is an error wrapping multiple
+// validation errors returned by ExternalConsumableVOResponse.ValidateAll() if
+// the designated constraints aren't met.
+type ExternalConsumableVOResponseMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m ExternalConsumableVOMultiError) Error() string {
+func (m ExternalConsumableVOResponseMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -600,11 +600,12 @@ func (m ExternalConsumableVOMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m ExternalConsumableVOMultiError) AllErrors() []error { return m }
+func (m ExternalConsumableVOResponseMultiError) AllErrors() []error { return m }
 
-// ExternalConsumableVOValidationError is the validation error returned by
-// ExternalConsumableVO.Validate if the designated constraints aren't met.
-type ExternalConsumableVOValidationError struct {
+// ExternalConsumableVOResponseValidationError is the validation error returned
+// by ExternalConsumableVOResponse.Validate if the designated constraints
+// aren't met.
+type ExternalConsumableVOResponseValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -612,24 +613,24 @@ type ExternalConsumableVOValidationError struct {
 }
 
 // Field function returns field value.
-func (e ExternalConsumableVOValidationError) Field() string { return e.field }
+func (e ExternalConsumableVOResponseValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e ExternalConsumableVOValidationError) Reason() string { return e.reason }
+func (e ExternalConsumableVOResponseValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e ExternalConsumableVOValidationError) Cause() error { return e.cause }
+func (e ExternalConsumableVOResponseValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e ExternalConsumableVOValidationError) Key() bool { return e.key }
+func (e ExternalConsumableVOResponseValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e ExternalConsumableVOValidationError) ErrorName() string {
-	return "ExternalConsumableVOValidationError"
+func (e ExternalConsumableVOResponseValidationError) ErrorName() string {
+	return "ExternalConsumableVOResponseValidationError"
 }
 
 // Error satisfies the builtin error interface
-func (e ExternalConsumableVOValidationError) Error() string {
+func (e ExternalConsumableVOResponseValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -641,14 +642,14 @@ func (e ExternalConsumableVOValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sExternalConsumableVO.%s: %s%s",
+		"invalid %sExternalConsumableVOResponse.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = ExternalConsumableVOValidationError{}
+var _ error = ExternalConsumableVOResponseValidationError{}
 
 var _ interface {
 	Field() string
@@ -656,7 +657,7 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = ExternalConsumableVOValidationError{}
+} = ExternalConsumableVOResponseValidationError{}
 
 // Validate checks the field values on ExternalConsumableAddRequest with the
 // rules defined in the proto definition for this message. If any rules are

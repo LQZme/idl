@@ -4954,7 +4954,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/thalloExternalConsumableVO"
+							"$ref": "#/definitions/thalloExternalConsumableVOResponse"
 						}
 					},
 					"default": {
@@ -34637,7 +34637,7 @@
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/thalloExternalConsumableVO",
+						"$ref": "#/definitions/thalloExternalConsumableVOResponse",
 						"type": "object"
 					},
 					"title": "集合列表",
@@ -34651,7 +34651,7 @@
 			},
 			"type": "object"
 		},
-		"thalloExternalConsumableVO": {
+		"thalloExternalConsumableVOResponse": {
 			"properties": {
 				"code": {
 					"title": "耗材编码",

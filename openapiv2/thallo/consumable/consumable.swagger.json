@@ -47,7 +47,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/thalloExternalConsumableVO"
+              "$ref": "#/definitions/thalloExternalConsumableVOResponse"
             }
           },
           "default": {
@@ -337,13 +337,13 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/thalloExternalConsumableVO"
+            "$ref": "#/definitions/thalloExternalConsumableVOResponse"
           },
           "title": "集合列表"
         }
       }
     },
-    "thalloExternalConsumableVO": {
+    "thalloExternalConsumableVOResponse": {
       "type": "object",
       "properties": {
         "id": {

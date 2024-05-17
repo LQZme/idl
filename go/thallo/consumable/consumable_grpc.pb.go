@@ -32,7 +32,7 @@ type ExternalConsumableServiceClient interface {
 	// 更新
 	Update(ctx context.Context, in *ExternalConsumableModifyRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 获取单个记录
-	GetSingle(ctx context.Context, in *IdRequest, opts ...grpc.CallOption) (*ExternalConsumableVO, error)
+	GetSingle(ctx context.Context, in *IdRequest, opts ...grpc.CallOption) (*ExternalConsumableVOResponse, error)
 }
 
 type externalConsumableServiceClient struct {
@@ -79,8 +79,8 @@ func (c *externalConsumableServiceClient) Update(ctx context.Context, in *Extern
 	return out, nil
 }
 
-func (c *externalConsumableServiceClient) GetSingle(ctx context.Context, in *IdRequest, opts ...grpc.CallOption) (*ExternalConsumableVO, error) {
-	out := new(ExternalConsumableVO)
+func (c *externalConsumableServiceClient) GetSingle(ctx context.Context, in *IdRequest, opts ...grpc.CallOption) (*ExternalConsumableVOResponse, error) {
+	out := new(ExternalConsumableVOResponse)
 	err := c.cc.Invoke(ctx, "/thallo.ExternalConsumableService/GetSingle", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -101,7 +101,7 @@ type ExternalConsumableServiceServer interface {
 	// 更新
 	Update(context.Context, *ExternalConsumableModifyRequest) (*emptypb.Empty, error)
 	// 获取单个记录
-	GetSingle(context.Context, *IdRequest) (*ExternalConsumableVO, error)
+	GetSingle(context.Context, *IdRequest) (*ExternalConsumableVOResponse, error)
 	mustEmbedUnimplementedExternalConsumableServiceServer()
 }
 
@@ -121,7 +121,7 @@ func (UnimplementedExternalConsumableServiceServer) Save(context.Context, *Exter
 func (UnimplementedExternalConsumableServiceServer) Update(context.Context, *ExternalConsumableModifyRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Update not implemented")
 }
-func (UnimplementedExternalConsumableServiceServer) GetSingle(context.Context, *IdRequest) (*ExternalConsumableVO, error) {
+func (UnimplementedExternalConsumableServiceServer) GetSingle(context.Context, *IdRequest) (*ExternalConsumableVOResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetSingle not implemented")
 }
 func (UnimplementedExternalConsumableServiceServer) mustEmbedUnimplementedExternalConsumableServiceServer() {
