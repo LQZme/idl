@@ -202,33 +202,6 @@
         }
       }
     },
-    "thalloExternalConsumable": {
-      "type": "object",
-      "properties": {
-        "id": {
-          "type": "integer",
-          "format": "int32",
-          "title": "数据id"
-        },
-        "code": {
-          "type": "string",
-          "title": "编码"
-        },
-        "name": {
-          "type": "string",
-          "title": "名称"
-        },
-        "type": {
-          "type": "string",
-          "title": "类型"
-        },
-        "unit": {
-          "type": "string",
-          "title": "单位"
-        }
-      },
-      "title": "外治耗材表"
-    },
     "thalloExternalConsumableAddRequest": {
       "type": "object",
       "properties": {
@@ -265,7 +238,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/thalloExternalConsumable"
+            "$ref": "#/definitions/thalloExternalConsumableVOResponse"
           },
           "title": "耗材列表"
         }
@@ -377,6 +350,9 @@
           "type": "string"
         },
         "updater": {
+          "type": "string"
+        },
+        "type": {
           "type": "string"
         }
       }

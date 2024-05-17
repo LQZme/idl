@@ -14,1246 +14,6 @@ public final class ThalloExternalConsumable {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
-  public interface ExternalConsumableOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:thallo.ExternalConsumable)
-      com.google.protobuf.MessageOrBuilder {
-
-    /**
-     * <pre>
-     * 数据id
-     * </pre>
-     *
-     * <code>int32 id = 1;</code>
-     * @return The id.
-     */
-    int getId();
-
-    /**
-     * <pre>
-     * 编码
-     * </pre>
-     *
-     * <code>string code = 2;</code>
-     * @return The code.
-     */
-    java.lang.String getCode();
-    /**
-     * <pre>
-     * 编码
-     * </pre>
-     *
-     * <code>string code = 2;</code>
-     * @return The bytes for code.
-     */
-    com.google.protobuf.ByteString
-        getCodeBytes();
-
-    /**
-     * <pre>
-     * 名称
-     * </pre>
-     *
-     * <code>string name = 3;</code>
-     * @return The name.
-     */
-    java.lang.String getName();
-    /**
-     * <pre>
-     * 名称
-     * </pre>
-     *
-     * <code>string name = 3;</code>
-     * @return The bytes for name.
-     */
-    com.google.protobuf.ByteString
-        getNameBytes();
-
-    /**
-     * <pre>
-     * 类型
-     * </pre>
-     *
-     * <code>string type = 4;</code>
-     * @return The type.
-     */
-    java.lang.String getType();
-    /**
-     * <pre>
-     * 类型
-     * </pre>
-     *
-     * <code>string type = 4;</code>
-     * @return The bytes for type.
-     */
-    com.google.protobuf.ByteString
-        getTypeBytes();
-
-    /**
-     * <pre>
-     * 单位
-     * </pre>
-     *
-     * <code>string unit = 5;</code>
-     * @return The unit.
-     */
-    java.lang.String getUnit();
-    /**
-     * <pre>
-     * 单位
-     * </pre>
-     *
-     * <code>string unit = 5;</code>
-     * @return The bytes for unit.
-     */
-    com.google.protobuf.ByteString
-        getUnitBytes();
-  }
-  /**
-   * <pre>
-   * 外治耗材表
-   * </pre>
-   *
-   * Protobuf type {@code thallo.ExternalConsumable}
-   */
-  public static final class ExternalConsumable extends
-      com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:thallo.ExternalConsumable)
-      ExternalConsumableOrBuilder {
-  private static final long serialVersionUID = 0L;
-    // Use ExternalConsumable.newBuilder() to construct.
-    private ExternalConsumable(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
-      super(builder);
-    }
-    private ExternalConsumable() {
-      code_ = "";
-      name_ = "";
-      type_ = "";
-      unit_ = "";
-    }
-
-    @java.lang.Override
-    @SuppressWarnings({"unused"})
-    protected java.lang.Object newInstance(
-        UnusedPrivateParameter unused) {
-      return new ExternalConsumable();
-    }
-
-    public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return thallo.ThalloExternalConsumable.internal_static_thallo_ExternalConsumable_descriptor;
-    }
-
-    @java.lang.Override
-    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return thallo.ThalloExternalConsumable.internal_static_thallo_ExternalConsumable_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              thallo.ThalloExternalConsumable.ExternalConsumable.class, thallo.ThalloExternalConsumable.ExternalConsumable.Builder.class);
-    }
-
-    public static final int ID_FIELD_NUMBER = 1;
-    private int id_ = 0;
-    /**
-     * <pre>
-     * 数据id
-     * </pre>
-     *
-     * <code>int32 id = 1;</code>
-     * @return The id.
-     */
-    @java.lang.Override
-    public int getId() {
-      return id_;
-    }
-
-    public static final int CODE_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object code_ = "";
-    /**
-     * <pre>
-     * 编码
-     * </pre>
-     *
-     * <code>string code = 2;</code>
-     * @return The code.
-     */
-    @java.lang.Override
-    public java.lang.String getCode() {
-      java.lang.Object ref = code_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        code_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 编码
-     * </pre>
-     *
-     * <code>string code = 2;</code>
-     * @return The bytes for code.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getCodeBytes() {
-      java.lang.Object ref = code_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        code_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int NAME_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object name_ = "";
-    /**
-     * <pre>
-     * 名称
-     * </pre>
-     *
-     * <code>string name = 3;</code>
-     * @return The name.
-     */
-    @java.lang.Override
-    public java.lang.String getName() {
-      java.lang.Object ref = name_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        name_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 名称
-     * </pre>
-     *
-     * <code>string name = 3;</code>
-     * @return The bytes for name.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getNameBytes() {
-      java.lang.Object ref = name_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        name_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int TYPE_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object type_ = "";
-    /**
-     * <pre>
-     * 类型
-     * </pre>
-     *
-     * <code>string type = 4;</code>
-     * @return The type.
-     */
-    @java.lang.Override
-    public java.lang.String getType() {
-      java.lang.Object ref = type_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        type_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 类型
-     * </pre>
-     *
-     * <code>string type = 4;</code>
-     * @return The bytes for type.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getTypeBytes() {
-      java.lang.Object ref = type_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        type_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int UNIT_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object unit_ = "";
-    /**
-     * <pre>
-     * 单位
-     * </pre>
-     *
-     * <code>string unit = 5;</code>
-     * @return The unit.
-     */
-    @java.lang.Override
-    public java.lang.String getUnit() {
-      java.lang.Object ref = unit_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        unit_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 单位
-     * </pre>
-     *
-     * <code>string unit = 5;</code>
-     * @return The bytes for unit.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getUnitBytes() {
-      java.lang.Object ref = unit_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        unit_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    private byte memoizedIsInitialized = -1;
-    @java.lang.Override
-    public final boolean isInitialized() {
-      byte isInitialized = memoizedIsInitialized;
-      if (isInitialized == 1) return true;
-      if (isInitialized == 0) return false;
-
-      memoizedIsInitialized = 1;
-      return true;
-    }
-
-    @java.lang.Override
-    public void writeTo(com.google.protobuf.CodedOutputStream output)
-                        throws java.io.IOException {
-      if (id_ != 0) {
-        output.writeInt32(1, id_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, code_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, name_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(type_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, type_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(unit_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, unit_);
-      }
-      getUnknownFields().writeTo(output);
-    }
-
-    @java.lang.Override
-    public int getSerializedSize() {
-      int size = memoizedSize;
-      if (size != -1) return size;
-
-      size = 0;
-      if (id_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1, id_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, code_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, name_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(type_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, type_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(unit_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, unit_);
-      }
-      size += getUnknownFields().getSerializedSize();
-      memoizedSize = size;
-      return size;
-    }
-
-    @java.lang.Override
-    public boolean equals(final java.lang.Object obj) {
-      if (obj == this) {
-       return true;
-      }
-      if (!(obj instanceof thallo.ThalloExternalConsumable.ExternalConsumable)) {
-        return super.equals(obj);
-      }
-      thallo.ThalloExternalConsumable.ExternalConsumable other = (thallo.ThalloExternalConsumable.ExternalConsumable) obj;
-
-      if (getId()
-          != other.getId()) return false;
-      if (!getCode()
-          .equals(other.getCode())) return false;
-      if (!getName()
-          .equals(other.getName())) return false;
-      if (!getType()
-          .equals(other.getType())) return false;
-      if (!getUnit()
-          .equals(other.getUnit())) return false;
-      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-      return true;
-    }
-
-    @java.lang.Override
-    public int hashCode() {
-      if (memoizedHashCode != 0) {
-        return memoizedHashCode;
-      }
-      int hash = 41;
-      hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + ID_FIELD_NUMBER;
-      hash = (53 * hash) + getId();
-      hash = (37 * hash) + CODE_FIELD_NUMBER;
-      hash = (53 * hash) + getCode().hashCode();
-      hash = (37 * hash) + NAME_FIELD_NUMBER;
-      hash = (53 * hash) + getName().hashCode();
-      hash = (37 * hash) + TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + getType().hashCode();
-      hash = (37 * hash) + UNIT_FIELD_NUMBER;
-      hash = (53 * hash) + getUnit().hashCode();
-      hash = (29 * hash) + getUnknownFields().hashCode();
-      memoizedHashCode = hash;
-      return hash;
-    }
-
-    public static thallo.ThalloExternalConsumable.ExternalConsumable parseFrom(
-        java.nio.ByteBuffer data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static thallo.ThalloExternalConsumable.ExternalConsumable parseFrom(
-        java.nio.ByteBuffer data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static thallo.ThalloExternalConsumable.ExternalConsumable parseFrom(
-        com.google.protobuf.ByteString data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static thallo.ThalloExternalConsumable.ExternalConsumable parseFrom(
-        com.google.protobuf.ByteString data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static thallo.ThalloExternalConsumable.ExternalConsumable parseFrom(byte[] data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static thallo.ThalloExternalConsumable.ExternalConsumable parseFrom(
-        byte[] data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static thallo.ThalloExternalConsumable.ExternalConsumable parseFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input);
-    }
-    public static thallo.ThalloExternalConsumable.ExternalConsumable parseFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    public static thallo.ThalloExternalConsumable.ExternalConsumable parseDelimitedFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseDelimitedWithIOException(PARSER, input);
-    }
-
-    public static thallo.ThalloExternalConsumable.ExternalConsumable parseDelimitedFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-    }
-    public static thallo.ThalloExternalConsumable.ExternalConsumable parseFrom(
-        com.google.protobuf.CodedInputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input);
-    }
-    public static thallo.ThalloExternalConsumable.ExternalConsumable parseFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    @java.lang.Override
-    public Builder newBuilderForType() { return newBuilder(); }
-    public static Builder newBuilder() {
-      return DEFAULT_INSTANCE.toBuilder();
-    }
-    public static Builder newBuilder(thallo.ThalloExternalConsumable.ExternalConsumable prototype) {
-      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-    }
-    @java.lang.Override
-    public Builder toBuilder() {
-      return this == DEFAULT_INSTANCE
-          ? new Builder() : new Builder().mergeFrom(this);
-    }
-
-    @java.lang.Override
-    protected Builder newBuilderForType(
-        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-      Builder builder = new Builder(parent);
-      return builder;
-    }
-    /**
-     * <pre>
-     * 外治耗材表
-     * </pre>
-     *
-     * Protobuf type {@code thallo.ExternalConsumable}
-     */
-    public static final class Builder extends
-        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:thallo.ExternalConsumable)
-        thallo.ThalloExternalConsumable.ExternalConsumableOrBuilder {
-      public static final com.google.protobuf.Descriptors.Descriptor
-          getDescriptor() {
-        return thallo.ThalloExternalConsumable.internal_static_thallo_ExternalConsumable_descriptor;
-      }
-
-      @java.lang.Override
-      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-          internalGetFieldAccessorTable() {
-        return thallo.ThalloExternalConsumable.internal_static_thallo_ExternalConsumable_fieldAccessorTable
-            .ensureFieldAccessorsInitialized(
-                thallo.ThalloExternalConsumable.ExternalConsumable.class, thallo.ThalloExternalConsumable.ExternalConsumable.Builder.class);
-      }
-
-      // Construct using thallo.ThalloExternalConsumable.ExternalConsumable.newBuilder()
-      private Builder() {
-
-      }
-
-      private Builder(
-          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-        super(parent);
-
-      }
-      @java.lang.Override
-      public Builder clear() {
-        super.clear();
-        bitField0_ = 0;
-        id_ = 0;
-        code_ = "";
-        name_ = "";
-        type_ = "";
-        unit_ = "";
-        return this;
-      }
-
-      @java.lang.Override
-      public com.google.protobuf.Descriptors.Descriptor
-          getDescriptorForType() {
-        return thallo.ThalloExternalConsumable.internal_static_thallo_ExternalConsumable_descriptor;
-      }
-
-      @java.lang.Override
-      public thallo.ThalloExternalConsumable.ExternalConsumable getDefaultInstanceForType() {
-        return thallo.ThalloExternalConsumable.ExternalConsumable.getDefaultInstance();
-      }
-
-      @java.lang.Override
-      public thallo.ThalloExternalConsumable.ExternalConsumable build() {
-        thallo.ThalloExternalConsumable.ExternalConsumable result = buildPartial();
-        if (!result.isInitialized()) {
-          throw newUninitializedMessageException(result);
-        }
-        return result;
-      }
-
-      @java.lang.Override
-      public thallo.ThalloExternalConsumable.ExternalConsumable buildPartial() {
-        thallo.ThalloExternalConsumable.ExternalConsumable result = new thallo.ThalloExternalConsumable.ExternalConsumable(this);
-        if (bitField0_ != 0) { buildPartial0(result); }
-        onBuilt();
-        return result;
-      }
-
-      private void buildPartial0(thallo.ThalloExternalConsumable.ExternalConsumable result) {
-        int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.id_ = id_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.code_ = code_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.name_ = name_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.type_ = type_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.unit_ = unit_;
-        }
-      }
-
-      @java.lang.Override
-      public Builder clone() {
-        return super.clone();
-      }
-      @java.lang.Override
-      public Builder setField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          java.lang.Object value) {
-        return super.setField(field, value);
-      }
-      @java.lang.Override
-      public Builder clearField(
-          com.google.protobuf.Descriptors.FieldDescriptor field) {
-        return super.clearField(field);
-      }
-      @java.lang.Override
-      public Builder clearOneof(
-          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-        return super.clearOneof(oneof);
-      }
-      @java.lang.Override
-      public Builder setRepeatedField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          int index, java.lang.Object value) {
-        return super.setRepeatedField(field, index, value);
-      }
-      @java.lang.Override
-      public Builder addRepeatedField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          java.lang.Object value) {
-        return super.addRepeatedField(field, value);
-      }
-      @java.lang.Override
-      public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof thallo.ThalloExternalConsumable.ExternalConsumable) {
-          return mergeFrom((thallo.ThalloExternalConsumable.ExternalConsumable)other);
-        } else {
-          super.mergeFrom(other);
-          return this;
-        }
-      }
-
-      public Builder mergeFrom(thallo.ThalloExternalConsumable.ExternalConsumable other) {
-        if (other == thallo.ThalloExternalConsumable.ExternalConsumable.getDefaultInstance()) return this;
-        if (other.getId() != 0) {
-          setId(other.getId());
-        }
-        if (!other.getCode().isEmpty()) {
-          code_ = other.code_;
-          bitField0_ |= 0x00000002;
-          onChanged();
-        }
-        if (!other.getName().isEmpty()) {
-          name_ = other.name_;
-          bitField0_ |= 0x00000004;
-          onChanged();
-        }
-        if (!other.getType().isEmpty()) {
-          type_ = other.type_;
-          bitField0_ |= 0x00000008;
-          onChanged();
-        }
-        if (!other.getUnit().isEmpty()) {
-          unit_ = other.unit_;
-          bitField0_ |= 0x00000010;
-          onChanged();
-        }
-        this.mergeUnknownFields(other.getUnknownFields());
-        onChanged();
-        return this;
-      }
-
-      @java.lang.Override
-      public final boolean isInitialized() {
-        return true;
-      }
-
-      @java.lang.Override
-      public Builder mergeFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws java.io.IOException {
-        if (extensionRegistry == null) {
-          throw new java.lang.NullPointerException();
-        }
-        try {
-          boolean done = false;
-          while (!done) {
-            int tag = input.readTag();
-            switch (tag) {
-              case 0:
-                done = true;
-                break;
-              case 8: {
-                id_ = input.readInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 8
-              case 18: {
-                code_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 18
-              case 26: {
-                name_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 26
-              case 34: {
-                type_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 34
-              case 42: {
-                unit_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 42
-              default: {
-                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                  done = true; // was an endgroup tag
-                }
-                break;
-              } // default:
-            } // switch (tag)
-          } // while (!done)
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.unwrapIOException();
-        } finally {
-          onChanged();
-        } // finally
-        return this;
-      }
-      private int bitField0_;
-
-      private int id_ ;
-      /**
-       * <pre>
-       * 数据id
-       * </pre>
-       *
-       * <code>int32 id = 1;</code>
-       * @return The id.
-       */
-      @java.lang.Override
-      public int getId() {
-        return id_;
-      }
-      /**
-       * <pre>
-       * 数据id
-       * </pre>
-       *
-       * <code>int32 id = 1;</code>
-       * @param value The id to set.
-       * @return This builder for chaining.
-       */
-      public Builder setId(int value) {
-
-        id_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 数据id
-       * </pre>
-       *
-       * <code>int32 id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        id_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object code_ = "";
-      /**
-       * <pre>
-       * 编码
-       * </pre>
-       *
-       * <code>string code = 2;</code>
-       * @return The code.
-       */
-      public java.lang.String getCode() {
-        java.lang.Object ref = code_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          code_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 编码
-       * </pre>
-       *
-       * <code>string code = 2;</code>
-       * @return The bytes for code.
-       */
-      public com.google.protobuf.ByteString
-          getCodeBytes() {
-        java.lang.Object ref = code_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          code_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 编码
-       * </pre>
-       *
-       * <code>string code = 2;</code>
-       * @param value The code to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCode(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        code_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 编码
-       * </pre>
-       *
-       * <code>string code = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCode() {
-        code_ = getDefaultInstance().getCode();
-        bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 编码
-       * </pre>
-       *
-       * <code>string code = 2;</code>
-       * @param value The bytes for code to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCodeBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        code_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object name_ = "";
-      /**
-       * <pre>
-       * 名称
-       * </pre>
-       *
-       * <code>string name = 3;</code>
-       * @return The name.
-       */
-      public java.lang.String getName() {
-        java.lang.Object ref = name_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          name_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 名称
-       * </pre>
-       *
-       * <code>string name = 3;</code>
-       * @return The bytes for name.
-       */
-      public com.google.protobuf.ByteString
-          getNameBytes() {
-        java.lang.Object ref = name_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          name_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 名称
-       * </pre>
-       *
-       * <code>string name = 3;</code>
-       * @param value The name to set.
-       * @return This builder for chaining.
-       */
-      public Builder setName(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        name_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 名称
-       * </pre>
-       *
-       * <code>string name = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearName() {
-        name_ = getDefaultInstance().getName();
-        bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 名称
-       * </pre>
-       *
-       * <code>string name = 3;</code>
-       * @param value The bytes for name to set.
-       * @return This builder for chaining.
-       */
-      public Builder setNameBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        name_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object type_ = "";
-      /**
-       * <pre>
-       * 类型
-       * </pre>
-       *
-       * <code>string type = 4;</code>
-       * @return The type.
-       */
-      public java.lang.String getType() {
-        java.lang.Object ref = type_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          type_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 类型
-       * </pre>
-       *
-       * <code>string type = 4;</code>
-       * @return The bytes for type.
-       */
-      public com.google.protobuf.ByteString
-          getTypeBytes() {
-        java.lang.Object ref = type_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          type_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 类型
-       * </pre>
-       *
-       * <code>string type = 4;</code>
-       * @param value The type to set.
-       * @return This builder for chaining.
-       */
-      public Builder setType(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        type_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 类型
-       * </pre>
-       *
-       * <code>string type = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearType() {
-        type_ = getDefaultInstance().getType();
-        bitField0_ = (bitField0_ & ~0x00000008);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 类型
-       * </pre>
-       *
-       * <code>string type = 4;</code>
-       * @param value The bytes for type to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTypeBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        type_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object unit_ = "";
-      /**
-       * <pre>
-       * 单位
-       * </pre>
-       *
-       * <code>string unit = 5;</code>
-       * @return The unit.
-       */
-      public java.lang.String getUnit() {
-        java.lang.Object ref = unit_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          unit_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 单位
-       * </pre>
-       *
-       * <code>string unit = 5;</code>
-       * @return The bytes for unit.
-       */
-      public com.google.protobuf.ByteString
-          getUnitBytes() {
-        java.lang.Object ref = unit_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          unit_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 单位
-       * </pre>
-       *
-       * <code>string unit = 5;</code>
-       * @param value The unit to set.
-       * @return This builder for chaining.
-       */
-      public Builder setUnit(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        unit_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 单位
-       * </pre>
-       *
-       * <code>string unit = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearUnit() {
-        unit_ = getDefaultInstance().getUnit();
-        bitField0_ = (bitField0_ & ~0x00000010);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 单位
-       * </pre>
-       *
-       * <code>string unit = 5;</code>
-       * @param value The bytes for unit to set.
-       * @return This builder for chaining.
-       */
-      public Builder setUnitBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        unit_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      @java.lang.Override
-      public final Builder setUnknownFields(
-          final com.google.protobuf.UnknownFieldSet unknownFields) {
-        return super.setUnknownFields(unknownFields);
-      }
-
-      @java.lang.Override
-      public final Builder mergeUnknownFields(
-          final com.google.protobuf.UnknownFieldSet unknownFields) {
-        return super.mergeUnknownFields(unknownFields);
-      }
-
-
-      // @@protoc_insertion_point(builder_scope:thallo.ExternalConsumable)
-    }
-
-    // @@protoc_insertion_point(class_scope:thallo.ExternalConsumable)
-    private static final thallo.ThalloExternalConsumable.ExternalConsumable DEFAULT_INSTANCE;
-    static {
-      DEFAULT_INSTANCE = new thallo.ThalloExternalConsumable.ExternalConsumable();
-    }
-
-    public static thallo.ThalloExternalConsumable.ExternalConsumable getDefaultInstance() {
-      return DEFAULT_INSTANCE;
-    }
-
-    private static final com.google.protobuf.Parser<ExternalConsumable>
-        PARSER = new com.google.protobuf.AbstractParser<ExternalConsumable>() {
-      @java.lang.Override
-      public ExternalConsumable parsePartialFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.setUnfinishedMessage(builder.buildPartial());
-        } catch (com.google.protobuf.UninitializedMessageException e) {
-          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-        } catch (java.io.IOException e) {
-          throw new com.google.protobuf.InvalidProtocolBufferException(e)
-              .setUnfinishedMessage(builder.buildPartial());
-        }
-        return builder.buildPartial();
-      }
-    };
-
-    public static com.google.protobuf.Parser<ExternalConsumable> parser() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public com.google.protobuf.Parser<ExternalConsumable> getParserForType() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public thallo.ThalloExternalConsumable.ExternalConsumable getDefaultInstanceForType() {
-      return DEFAULT_INSTANCE;
-    }
-
-  }
-
   public interface ExternalConsumableListResponseOrBuilder extends
       // @@protoc_insertion_point(interface_extends:thallo.ExternalConsumableListResponse)
       com.google.protobuf.MessageOrBuilder {
@@ -1263,24 +23,24 @@ public final class ThalloExternalConsumable {
      * 耗材列表
      * </pre>
      *
-     * <code>repeated .thallo.ExternalConsumable items = 1;</code>
+     * <code>repeated .thallo.ExternalConsumableVOResponse items = 1;</code>
      */
-    java.util.List<thallo.ThalloExternalConsumable.ExternalConsumable> 
+    java.util.List<thallo.ThalloExternalConsumable.ExternalConsumableVOResponse> 
         getItemsList();
     /**
      * <pre>
      * 耗材列表
      * </pre>
      *
-     * <code>repeated .thallo.ExternalConsumable items = 1;</code>
+     * <code>repeated .thallo.ExternalConsumableVOResponse items = 1;</code>
      */
-    thallo.ThalloExternalConsumable.ExternalConsumable getItems(int index);
+    thallo.ThalloExternalConsumable.ExternalConsumableVOResponse getItems(int index);
     /**
      * <pre>
      * 耗材列表
      * </pre>
      *
-     * <code>repeated .thallo.ExternalConsumable items = 1;</code>
+     * <code>repeated .thallo.ExternalConsumableVOResponse items = 1;</code>
      */
     int getItemsCount();
     /**
@@ -1288,18 +48,18 @@ public final class ThalloExternalConsumable {
      * 耗材列表
      * </pre>
      *
-     * <code>repeated .thallo.ExternalConsumable items = 1;</code>
+     * <code>repeated .thallo.ExternalConsumableVOResponse items = 1;</code>
      */
-    java.util.List<? extends thallo.ThalloExternalConsumable.ExternalConsumableOrBuilder> 
+    java.util.List<? extends thallo.ThalloExternalConsumable.ExternalConsumableVOResponseOrBuilder> 
         getItemsOrBuilderList();
     /**
      * <pre>
      * 耗材列表
      * </pre>
      *
-     * <code>repeated .thallo.ExternalConsumable items = 1;</code>
+     * <code>repeated .thallo.ExternalConsumableVOResponse items = 1;</code>
      */
-    thallo.ThalloExternalConsumable.ExternalConsumableOrBuilder getItemsOrBuilder(
+    thallo.ThalloExternalConsumable.ExternalConsumableVOResponseOrBuilder getItemsOrBuilder(
         int index);
   }
   /**
@@ -1340,16 +100,16 @@ public final class ThalloExternalConsumable {
 
     public static final int ITEMS_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private java.util.List<thallo.ThalloExternalConsumable.ExternalConsumable> items_;
+    private java.util.List<thallo.ThalloExternalConsumable.ExternalConsumableVOResponse> items_;
     /**
      * <pre>
      * 耗材列表
      * </pre>
      *
-     * <code>repeated .thallo.ExternalConsumable items = 1;</code>
+     * <code>repeated .thallo.ExternalConsumableVOResponse items = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<thallo.ThalloExternalConsumable.ExternalConsumable> getItemsList() {
+    public java.util.List<thallo.ThalloExternalConsumable.ExternalConsumableVOResponse> getItemsList() {
       return items_;
     }
     /**
@@ -1357,10 +117,10 @@ public final class ThalloExternalConsumable {
      * 耗材列表
      * </pre>
      *
-     * <code>repeated .thallo.ExternalConsumable items = 1;</code>
+     * <code>repeated .thallo.ExternalConsumableVOResponse items = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends thallo.ThalloExternalConsumable.ExternalConsumableOrBuilder> 
+    public java.util.List<? extends thallo.ThalloExternalConsumable.ExternalConsumableVOResponseOrBuilder> 
         getItemsOrBuilderList() {
       return items_;
     }
@@ -1369,7 +129,7 @@ public final class ThalloExternalConsumable {
      * 耗材列表
      * </pre>
      *
-     * <code>repeated .thallo.ExternalConsumable items = 1;</code>
+     * <code>repeated .thallo.ExternalConsumableVOResponse items = 1;</code>
      */
     @java.lang.Override
     public int getItemsCount() {
@@ -1380,10 +140,10 @@ public final class ThalloExternalConsumable {
      * 耗材列表
      * </pre>
      *
-     * <code>repeated .thallo.ExternalConsumable items = 1;</code>
+     * <code>repeated .thallo.ExternalConsumableVOResponse items = 1;</code>
      */
     @java.lang.Override
-    public thallo.ThalloExternalConsumable.ExternalConsumable getItems(int index) {
+    public thallo.ThalloExternalConsumable.ExternalConsumableVOResponse getItems(int index) {
       return items_.get(index);
     }
     /**
@@ -1391,10 +151,10 @@ public final class ThalloExternalConsumable {
      * 耗材列表
      * </pre>
      *
-     * <code>repeated .thallo.ExternalConsumable items = 1;</code>
+     * <code>repeated .thallo.ExternalConsumableVOResponse items = 1;</code>
      */
     @java.lang.Override
-    public thallo.ThalloExternalConsumable.ExternalConsumableOrBuilder getItemsOrBuilder(
+    public thallo.ThalloExternalConsumable.ExternalConsumableVOResponseOrBuilder getItemsOrBuilder(
         int index) {
       return items_.get(index);
     }
@@ -1744,9 +504,9 @@ public final class ThalloExternalConsumable {
                 done = true;
                 break;
               case 10: {
-                thallo.ThalloExternalConsumable.ExternalConsumable m =
+                thallo.ThalloExternalConsumable.ExternalConsumableVOResponse m =
                     input.readMessage(
-                        thallo.ThalloExternalConsumable.ExternalConsumable.parser(),
+                        thallo.ThalloExternalConsumable.ExternalConsumableVOResponse.parser(),
                         extensionRegistry);
                 if (itemsBuilder_ == null) {
                   ensureItemsIsMutable();
@@ -1773,26 +533,26 @@ public final class ThalloExternalConsumable {
       }
       private int bitField0_;
 
-      private java.util.List<thallo.ThalloExternalConsumable.ExternalConsumable> items_ =
+      private java.util.List<thallo.ThalloExternalConsumable.ExternalConsumableVOResponse> items_ =
         java.util.Collections.emptyList();
       private void ensureItemsIsMutable() {
         if (!((bitField0_ & 0x00000001) != 0)) {
-          items_ = new java.util.ArrayList<thallo.ThalloExternalConsumable.ExternalConsumable>(items_);
+          items_ = new java.util.ArrayList<thallo.ThalloExternalConsumable.ExternalConsumableVOResponse>(items_);
           bitField0_ |= 0x00000001;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          thallo.ThalloExternalConsumable.ExternalConsumable, thallo.ThalloExternalConsumable.ExternalConsumable.Builder, thallo.ThalloExternalConsumable.ExternalConsumableOrBuilder> itemsBuilder_;
+          thallo.ThalloExternalConsumable.ExternalConsumableVOResponse, thallo.ThalloExternalConsumable.ExternalConsumableVOResponse.Builder, thallo.ThalloExternalConsumable.ExternalConsumableVOResponseOrBuilder> itemsBuilder_;
 
       /**
        * <pre>
        * 耗材列表
        * </pre>
        *
-       * <code>repeated .thallo.ExternalConsumable items = 1;</code>
+       * <code>repeated .thallo.ExternalConsumableVOResponse items = 1;</code>
        */
-      public java.util.List<thallo.ThalloExternalConsumable.ExternalConsumable> getItemsList() {
+      public java.util.List<thallo.ThalloExternalConsumable.ExternalConsumableVOResponse> getItemsList() {
         if (itemsBuilder_ == null) {
           return java.util.Collections.unmodifiableList(items_);
         } else {
@@ -1804,7 +564,7 @@ public final class ThalloExternalConsumable {
        * 耗材列表
        * </pre>
        *
-       * <code>repeated .thallo.ExternalConsumable items = 1;</code>
+       * <code>repeated .thallo.ExternalConsumableVOResponse items = 1;</code>
        */
       public int getItemsCount() {
         if (itemsBuilder_ == null) {
@@ -1818,9 +578,9 @@ public final class ThalloExternalConsumable {
        * 耗材列表
        * </pre>
        *
-       * <code>repeated .thallo.ExternalConsumable items = 1;</code>
+       * <code>repeated .thallo.ExternalConsumableVOResponse items = 1;</code>
        */
-      public thallo.ThalloExternalConsumable.ExternalConsumable getItems(int index) {
+      public thallo.ThalloExternalConsumable.ExternalConsumableVOResponse getItems(int index) {
         if (itemsBuilder_ == null) {
           return items_.get(index);
         } else {
@@ -1832,10 +592,10 @@ public final class ThalloExternalConsumable {
        * 耗材列表
        * </pre>
        *
-       * <code>repeated .thallo.ExternalConsumable items = 1;</code>
+       * <code>repeated .thallo.ExternalConsumableVOResponse items = 1;</code>
        */
       public Builder setItems(
-          int index, thallo.ThalloExternalConsumable.ExternalConsumable value) {
+          int index, thallo.ThalloExternalConsumable.ExternalConsumableVOResponse value) {
         if (itemsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -1853,10 +613,10 @@ public final class ThalloExternalConsumable {
        * 耗材列表
        * </pre>
        *
-       * <code>repeated .thallo.ExternalConsumable items = 1;</code>
+       * <code>repeated .thallo.ExternalConsumableVOResponse items = 1;</code>
        */
       public Builder setItems(
-          int index, thallo.ThalloExternalConsumable.ExternalConsumable.Builder builderForValue) {
+          int index, thallo.ThalloExternalConsumable.ExternalConsumableVOResponse.Builder builderForValue) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           items_.set(index, builderForValue.build());
@@ -1871,9 +631,9 @@ public final class ThalloExternalConsumable {
        * 耗材列表
        * </pre>
        *
-       * <code>repeated .thallo.ExternalConsumable items = 1;</code>
+       * <code>repeated .thallo.ExternalConsumableVOResponse items = 1;</code>
        */
-      public Builder addItems(thallo.ThalloExternalConsumable.ExternalConsumable value) {
+      public Builder addItems(thallo.ThalloExternalConsumable.ExternalConsumableVOResponse value) {
         if (itemsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -1891,10 +651,10 @@ public final class ThalloExternalConsumable {
        * 耗材列表
        * </pre>
        *
-       * <code>repeated .thallo.ExternalConsumable items = 1;</code>
+       * <code>repeated .thallo.ExternalConsumableVOResponse items = 1;</code>
        */
       public Builder addItems(
-          int index, thallo.ThalloExternalConsumable.ExternalConsumable value) {
+          int index, thallo.ThalloExternalConsumable.ExternalConsumableVOResponse value) {
         if (itemsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -1912,10 +672,10 @@ public final class ThalloExternalConsumable {
        * 耗材列表
        * </pre>
        *
-       * <code>repeated .thallo.ExternalConsumable items = 1;</code>
+       * <code>repeated .thallo.ExternalConsumableVOResponse items = 1;</code>
        */
       public Builder addItems(
-          thallo.ThalloExternalConsumable.ExternalConsumable.Builder builderForValue) {
+          thallo.ThalloExternalConsumable.ExternalConsumableVOResponse.Builder builderForValue) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           items_.add(builderForValue.build());
@@ -1930,10 +690,10 @@ public final class ThalloExternalConsumable {
        * 耗材列表
        * </pre>
        *
-       * <code>repeated .thallo.ExternalConsumable items = 1;</code>
+       * <code>repeated .thallo.ExternalConsumableVOResponse items = 1;</code>
        */
       public Builder addItems(
-          int index, thallo.ThalloExternalConsumable.ExternalConsumable.Builder builderForValue) {
+          int index, thallo.ThalloExternalConsumable.ExternalConsumableVOResponse.Builder builderForValue) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           items_.add(index, builderForValue.build());
@@ -1948,10 +708,10 @@ public final class ThalloExternalConsumable {
        * 耗材列表
        * </pre>
        *
-       * <code>repeated .thallo.ExternalConsumable items = 1;</code>
+       * <code>repeated .thallo.ExternalConsumableVOResponse items = 1;</code>
        */
       public Builder addAllItems(
-          java.lang.Iterable<? extends thallo.ThalloExternalConsumable.ExternalConsumable> values) {
+          java.lang.Iterable<? extends thallo.ThalloExternalConsumable.ExternalConsumableVOResponse> values) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -1967,7 +727,7 @@ public final class ThalloExternalConsumable {
        * 耗材列表
        * </pre>
        *
-       * <code>repeated .thallo.ExternalConsumable items = 1;</code>
+       * <code>repeated .thallo.ExternalConsumableVOResponse items = 1;</code>
        */
       public Builder clearItems() {
         if (itemsBuilder_ == null) {
@@ -1984,7 +744,7 @@ public final class ThalloExternalConsumable {
        * 耗材列表
        * </pre>
        *
-       * <code>repeated .thallo.ExternalConsumable items = 1;</code>
+       * <code>repeated .thallo.ExternalConsumableVOResponse items = 1;</code>
        */
       public Builder removeItems(int index) {
         if (itemsBuilder_ == null) {
@@ -2001,9 +761,9 @@ public final class ThalloExternalConsumable {
        * 耗材列表
        * </pre>
        *
-       * <code>repeated .thallo.ExternalConsumable items = 1;</code>
+       * <code>repeated .thallo.ExternalConsumableVOResponse items = 1;</code>
        */
-      public thallo.ThalloExternalConsumable.ExternalConsumable.Builder getItemsBuilder(
+      public thallo.ThalloExternalConsumable.ExternalConsumableVOResponse.Builder getItemsBuilder(
           int index) {
         return getItemsFieldBuilder().getBuilder(index);
       }
@@ -2012,9 +772,9 @@ public final class ThalloExternalConsumable {
        * 耗材列表
        * </pre>
        *
-       * <code>repeated .thallo.ExternalConsumable items = 1;</code>
+       * <code>repeated .thallo.ExternalConsumableVOResponse items = 1;</code>
        */
-      public thallo.ThalloExternalConsumable.ExternalConsumableOrBuilder getItemsOrBuilder(
+      public thallo.ThalloExternalConsumable.ExternalConsumableVOResponseOrBuilder getItemsOrBuilder(
           int index) {
         if (itemsBuilder_ == null) {
           return items_.get(index);  } else {
@@ -2026,9 +786,9 @@ public final class ThalloExternalConsumable {
        * 耗材列表
        * </pre>
        *
-       * <code>repeated .thallo.ExternalConsumable items = 1;</code>
+       * <code>repeated .thallo.ExternalConsumableVOResponse items = 1;</code>
        */
-      public java.util.List<? extends thallo.ThalloExternalConsumable.ExternalConsumableOrBuilder> 
+      public java.util.List<? extends thallo.ThalloExternalConsumable.ExternalConsumableVOResponseOrBuilder> 
            getItemsOrBuilderList() {
         if (itemsBuilder_ != null) {
           return itemsBuilder_.getMessageOrBuilderList();
@@ -2041,41 +801,41 @@ public final class ThalloExternalConsumable {
        * 耗材列表
        * </pre>
        *
-       * <code>repeated .thallo.ExternalConsumable items = 1;</code>
+       * <code>repeated .thallo.ExternalConsumableVOResponse items = 1;</code>
        */
-      public thallo.ThalloExternalConsumable.ExternalConsumable.Builder addItemsBuilder() {
+      public thallo.ThalloExternalConsumable.ExternalConsumableVOResponse.Builder addItemsBuilder() {
         return getItemsFieldBuilder().addBuilder(
-            thallo.ThalloExternalConsumable.ExternalConsumable.getDefaultInstance());
+            thallo.ThalloExternalConsumable.ExternalConsumableVOResponse.getDefaultInstance());
       }
       /**
        * <pre>
        * 耗材列表
        * </pre>
        *
-       * <code>repeated .thallo.ExternalConsumable items = 1;</code>
+       * <code>repeated .thallo.ExternalConsumableVOResponse items = 1;</code>
        */
-      public thallo.ThalloExternalConsumable.ExternalConsumable.Builder addItemsBuilder(
+      public thallo.ThalloExternalConsumable.ExternalConsumableVOResponse.Builder addItemsBuilder(
           int index) {
         return getItemsFieldBuilder().addBuilder(
-            index, thallo.ThalloExternalConsumable.ExternalConsumable.getDefaultInstance());
+            index, thallo.ThalloExternalConsumable.ExternalConsumableVOResponse.getDefaultInstance());
       }
       /**
        * <pre>
        * 耗材列表
        * </pre>
        *
-       * <code>repeated .thallo.ExternalConsumable items = 1;</code>
+       * <code>repeated .thallo.ExternalConsumableVOResponse items = 1;</code>
        */
-      public java.util.List<thallo.ThalloExternalConsumable.ExternalConsumable.Builder> 
+      public java.util.List<thallo.ThalloExternalConsumable.ExternalConsumableVOResponse.Builder> 
            getItemsBuilderList() {
         return getItemsFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          thallo.ThalloExternalConsumable.ExternalConsumable, thallo.ThalloExternalConsumable.ExternalConsumable.Builder, thallo.ThalloExternalConsumable.ExternalConsumableOrBuilder> 
+          thallo.ThalloExternalConsumable.ExternalConsumableVOResponse, thallo.ThalloExternalConsumable.ExternalConsumableVOResponse.Builder, thallo.ThalloExternalConsumable.ExternalConsumableVOResponseOrBuilder> 
           getItemsFieldBuilder() {
         if (itemsBuilder_ == null) {
           itemsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              thallo.ThalloExternalConsumable.ExternalConsumable, thallo.ThalloExternalConsumable.ExternalConsumable.Builder, thallo.ThalloExternalConsumable.ExternalConsumableOrBuilder>(
+              thallo.ThalloExternalConsumable.ExternalConsumableVOResponse, thallo.ThalloExternalConsumable.ExternalConsumableVOResponse.Builder, thallo.ThalloExternalConsumable.ExternalConsumableVOResponseOrBuilder>(
                   items_,
                   ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
@@ -4286,6 +3046,18 @@ public final class ThalloExternalConsumable {
      */
     com.google.protobuf.ByteString
         getUpdaterBytes();
+
+    /**
+     * <code>string type = 10;</code>
+     * @return The type.
+     */
+    java.lang.String getType();
+    /**
+     * <code>string type = 10;</code>
+     * @return The bytes for type.
+     */
+    com.google.protobuf.ByteString
+        getTypeBytes();
   }
   /**
    * Protobuf type {@code thallo.ExternalConsumableVOResponse}
@@ -4308,6 +3080,7 @@ public final class ThalloExternalConsumable {
       remark_ = "";
       creator_ = "";
       updater_ = "";
+      type_ = "";
     }
 
     @java.lang.Override
@@ -4685,6 +3458,45 @@ public final class ThalloExternalConsumable {
       }
     }
 
+    public static final int TYPE_FIELD_NUMBER = 10;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object type_ = "";
+    /**
+     * <code>string type = 10;</code>
+     * @return The type.
+     */
+    @java.lang.Override
+    public java.lang.String getType() {
+      java.lang.Object ref = type_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        type_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string type = 10;</code>
+     * @return The bytes for type.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getTypeBytes() {
+      java.lang.Object ref = type_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        type_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -4726,6 +3538,9 @@ public final class ThalloExternalConsumable {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updater_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 9, updater_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(type_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, type_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -4763,6 +3578,9 @@ public final class ThalloExternalConsumable {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updater_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, updater_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(type_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, type_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -4796,6 +3614,8 @@ public final class ThalloExternalConsumable {
           .equals(other.getCreator())) return false;
       if (!getUpdater()
           .equals(other.getUpdater())) return false;
+      if (!getType()
+          .equals(other.getType())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -4825,6 +3645,8 @@ public final class ThalloExternalConsumable {
       hash = (53 * hash) + getCreator().hashCode();
       hash = (37 * hash) + UPDATER_FIELD_NUMBER;
       hash = (53 * hash) + getUpdater().hashCode();
+      hash = (37 * hash) + TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getType().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -4965,6 +3787,7 @@ public final class ThalloExternalConsumable {
         remark_ = "";
         creator_ = "";
         updater_ = "";
+        type_ = "";
         return this;
       }
 
@@ -5024,6 +3847,9 @@ public final class ThalloExternalConsumable {
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
           result.updater_ = updater_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.type_ = type_;
         }
       }
 
@@ -5114,6 +3940,11 @@ public final class ThalloExternalConsumable {
           bitField0_ |= 0x00000100;
           onChanged();
         }
+        if (!other.getType().isEmpty()) {
+          type_ = other.type_;
+          bitField0_ |= 0x00000200;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -5185,6 +4016,11 @@ public final class ThalloExternalConsumable {
                 bitField0_ |= 0x00000100;
                 break;
               } // case 74
+              case 82: {
+                type_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -5886,6 +4722,78 @@ public final class ThalloExternalConsumable {
         checkByteStringIsUtf8(value);
         updater_ = value;
         bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object type_ = "";
+      /**
+       * <code>string type = 10;</code>
+       * @return The type.
+       */
+      public java.lang.String getType() {
+        java.lang.Object ref = type_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          type_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string type = 10;</code>
+       * @return The bytes for type.
+       */
+      public com.google.protobuf.ByteString
+          getTypeBytes() {
+        java.lang.Object ref = type_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          type_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string type = 10;</code>
+       * @param value The type to set.
+       * @return This builder for chaining.
+       */
+      public Builder setType(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        type_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string type = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearType() {
+        type_ = getDefaultInstance().getType();
+        bitField0_ = (bitField0_ & ~0x00000200);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string type = 10;</code>
+       * @param value The bytes for type to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTypeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        type_ = value;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -9980,11 +8888,6 @@ public final class ThalloExternalConsumable {
   }
 
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_thallo_ExternalConsumable_descriptor;
-  private static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_thallo_ExternalConsumable_fieldAccessorTable;
-  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_thallo_ExternalConsumableListResponse_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -10030,51 +8933,49 @@ public final class ThalloExternalConsumable {
     java.lang.String[] descriptorData = {
       "\n\"thallo/consumable/consumable.proto\022\006th" +
       "allo\032\033google/protobuf/empty.proto\032\034googl" +
-      "e/api/annotations.proto\"X\n\022ExternalConsu" +
-      "mable\022\n\n\002id\030\001 \001(\005\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030" +
-      "\003 \001(\t\022\014\n\004type\030\004 \001(\t\022\014\n\004unit\030\005 \001(\t\"K\n\036Ext" +
-      "ernalConsumableListResponse\022)\n\005items\030\001 \003" +
-      "(\0132\032.thallo.ExternalConsumable\"}\n\035Extern" +
+      "e/api/annotations.proto\"U\n\036ExternalConsu" +
+      "mableListResponse\0223\n\005items\030\001 \003(\0132$.thall" +
+      "o.ExternalConsumableVOResponse\"}\n\035Extern" +
       "alConsumablePageRequest\022\014\n\004page\030\001 \001(\005\022\020\n" +
       "\010pageSize\030\002 \001(\005\022\021\n\004name\030\003 \001(\tH\000\210\001\001\022\024\n\007cr" +
       "eator\030\004 \001(\tH\001\210\001\001B\007\n\005_nameB\n\n\010_creator\"d\n" +
       "\036ExternalConsumablePageResponse\022\r\n\005total" +
       "\030\001 \001(\005\0223\n\005items\030\002 \003(\0132$.thallo.ExternalC" +
-      "onsumableVOResponse\"\256\001\n\034ExternalConsumab" +
+      "onsumableVOResponse\"\274\001\n\034ExternalConsumab" +
       "leVOResponse\022\n\n\002id\030\001 \001(\005\022\014\n\004code\030\002 \001(\t\022\014" +
       "\n\004name\030\003 \001(\t\022\014\n\004unit\030\004 \001(\t\022\022\n\ncreateTime" +
       "\030\005 \001(\t\022\022\n\nupdateTime\030\006 \001(\t\022\016\n\006remark\030\007 \001" +
-      "(\t\022\017\n\007creator\030\010 \001(\t\022\017\n\007updater\030\t \001(\t\"\320\001\n" +
-      "\034ExternalConsumableAddRequest\022\021\n\004code\030\001 " +
-      "\001(\tH\000\210\001\001\022\021\n\004name\030\002 \001(\tH\001\210\001\001\022\021\n\004type\030\003 \001(" +
-      "\tH\002\210\001\001\022\021\n\004unit\030\004 \001(\tH\003\210\001\001\022\023\n\006remark\030\005 \001(" +
-      "\tH\004\210\001\001\022\024\n\007creator\030\006 \001(\tH\005\210\001\001B\007\n\005_codeB\007\n" +
-      "\005_nameB\007\n\005_typeB\007\n\005_unitB\t\n\007_remarkB\n\n\010_" +
-      "creator\"\337\001\n\037ExternalConsumableModifyRequ" +
+      "(\t\022\017\n\007creator\030\010 \001(\t\022\017\n\007updater\030\t \001(\t\022\014\n\004" +
+      "type\030\n \001(\t\"\320\001\n\034ExternalConsumableAddRequ" +
       "est\022\021\n\004code\030\001 \001(\tH\000\210\001\001\022\021\n\004name\030\002 \001(\tH\001\210\001" +
       "\001\022\021\n\004type\030\003 \001(\tH\002\210\001\001\022\021\n\004unit\030\004 \001(\tH\003\210\001\001\022" +
-      "\023\n\006remark\030\005 \001(\tH\004\210\001\001\022\024\n\007updater\030\006 \001(\tH\005\210" +
-      "\001\001\022\n\n\002id\030\007 \001(\005B\007\n\005_codeB\007\n\005_nameB\007\n\005_typ" +
-      "eB\007\n\005_unitB\t\n\007_remarkB\n\n\010_updater\"\027\n\tIdR" +
-      "equest\022\n\n\002id\030\001 \001(\0052\360\004\n\031ExternalConsumabl" +
-      "eService\022r\n\007GetList\022\026.google.protobuf.Em" +
-      "pty\032&.thallo.ExternalConsumableListRespo" +
-      "nse\"\'\202\323\344\223\002!\022\037/v1/external_consumable/get" +
-      "List\022\210\001\n\tQueryPage\022%.thallo.ExternalCons" +
-      "umablePageRequest\032&.thallo.ExternalConsu" +
-      "mablePageResponse\",\202\323\344\223\002&\"!/v1/external_" +
-      "consumable/queryPage:\001*\022m\n\004Save\022$.thallo" +
-      ".ExternalConsumableAddRequest\032\026.google.p" +
-      "rotobuf.Empty\"\'\202\323\344\223\002!\"\034/v1/external_cons" +
-      "umable/save:\001*\022t\n\006Update\022\'.thallo.Extern" +
-      "alConsumableModifyRequest\032\026.google.proto" +
-      "buf.Empty\")\202\323\344\223\002#\032\036/v1/external_consumab" +
-      "le/update:\001*\022o\n\tGetSingle\022\021.thallo.IdReq" +
-      "uest\032$.thallo.ExternalConsumableVORespon" +
-      "se\")\202\323\344\223\002#\022!/v1/external_consumable/getS" +
-      "ingleBW\n\006thalloB\030ThalloExternalConsumabl" +
-      "eZ3gitlab.yzygs.com/physician/idl/go/tha" +
-      "llo/consumableb\006proto3"
+      "\023\n\006remark\030\005 \001(\tH\004\210\001\001\022\024\n\007creator\030\006 \001(\tH\005\210" +
+      "\001\001B\007\n\005_codeB\007\n\005_nameB\007\n\005_typeB\007\n\005_unitB\t" +
+      "\n\007_remarkB\n\n\010_creator\"\337\001\n\037ExternalConsum" +
+      "ableModifyRequest\022\021\n\004code\030\001 \001(\tH\000\210\001\001\022\021\n\004" +
+      "name\030\002 \001(\tH\001\210\001\001\022\021\n\004type\030\003 \001(\tH\002\210\001\001\022\021\n\004un" +
+      "it\030\004 \001(\tH\003\210\001\001\022\023\n\006remark\030\005 \001(\tH\004\210\001\001\022\024\n\007up" +
+      "dater\030\006 \001(\tH\005\210\001\001\022\n\n\002id\030\007 \001(\005B\007\n\005_codeB\007\n" +
+      "\005_nameB\007\n\005_typeB\007\n\005_unitB\t\n\007_remarkB\n\n\010_" +
+      "updater\"\027\n\tIdRequest\022\n\n\002id\030\001 \001(\0052\360\004\n\031Ext" +
+      "ernalConsumableService\022r\n\007GetList\022\026.goog" +
+      "le.protobuf.Empty\032&.thallo.ExternalConsu" +
+      "mableListResponse\"\'\202\323\344\223\002!\022\037/v1/external_" +
+      "consumable/getList\022\210\001\n\tQueryPage\022%.thall" +
+      "o.ExternalConsumablePageRequest\032&.thallo" +
+      ".ExternalConsumablePageResponse\",\202\323\344\223\002&\"" +
+      "!/v1/external_consumable/queryPage:\001*\022m\n" +
+      "\004Save\022$.thallo.ExternalConsumableAddRequ" +
+      "est\032\026.google.protobuf.Empty\"\'\202\323\344\223\002!\"\034/v1" +
+      "/external_consumable/save:\001*\022t\n\006Update\022\'" +
+      ".thallo.ExternalConsumableModifyRequest\032" +
+      "\026.google.protobuf.Empty\")\202\323\344\223\002#\032\036/v1/ext" +
+      "ernal_consumable/update:\001*\022o\n\tGetSingle\022" +
+      "\021.thallo.IdRequest\032$.thallo.ExternalCons" +
+      "umableVOResponse\")\202\323\344\223\002#\022!/v1/external_c" +
+      "onsumable/getSingleBW\n\006thalloB\030ThalloExt" +
+      "ernalConsumableZ3gitlab.yzygs.com/physic" +
+      "ian/idl/go/thallo/consumableb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -10082,50 +8983,44 @@ public final class ThalloExternalConsumable {
           com.google.protobuf.EmptyProto.getDescriptor(),
           com.google.api.AnnotationsProto.getDescriptor(),
         });
-    internal_static_thallo_ExternalConsumable_descriptor =
-      getDescriptor().getMessageTypes().get(0);
-    internal_static_thallo_ExternalConsumable_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_thallo_ExternalConsumable_descriptor,
-        new java.lang.String[] { "Id", "Code", "Name", "Type", "Unit", });
     internal_static_thallo_ExternalConsumableListResponse_descriptor =
-      getDescriptor().getMessageTypes().get(1);
+      getDescriptor().getMessageTypes().get(0);
     internal_static_thallo_ExternalConsumableListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_ExternalConsumableListResponse_descriptor,
         new java.lang.String[] { "Items", });
     internal_static_thallo_ExternalConsumablePageRequest_descriptor =
-      getDescriptor().getMessageTypes().get(2);
+      getDescriptor().getMessageTypes().get(1);
     internal_static_thallo_ExternalConsumablePageRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_ExternalConsumablePageRequest_descriptor,
         new java.lang.String[] { "Page", "PageSize", "Name", "Creator", "Name", "Creator", });
     internal_static_thallo_ExternalConsumablePageResponse_descriptor =
-      getDescriptor().getMessageTypes().get(3);
+      getDescriptor().getMessageTypes().get(2);
     internal_static_thallo_ExternalConsumablePageResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_ExternalConsumablePageResponse_descriptor,
         new java.lang.String[] { "Total", "Items", });
     internal_static_thallo_ExternalConsumableVOResponse_descriptor =
-      getDescriptor().getMessageTypes().get(4);
+      getDescriptor().getMessageTypes().get(3);
     internal_static_thallo_ExternalConsumableVOResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_ExternalConsumableVOResponse_descriptor,
-        new java.lang.String[] { "Id", "Code", "Name", "Unit", "CreateTime", "UpdateTime", "Remark", "Creator", "Updater", });
+        new java.lang.String[] { "Id", "Code", "Name", "Unit", "CreateTime", "UpdateTime", "Remark", "Creator", "Updater", "Type", });
     internal_static_thallo_ExternalConsumableAddRequest_descriptor =
-      getDescriptor().getMessageTypes().get(5);
+      getDescriptor().getMessageTypes().get(4);
     internal_static_thallo_ExternalConsumableAddRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_ExternalConsumableAddRequest_descriptor,
         new java.lang.String[] { "Code", "Name", "Type", "Unit", "Remark", "Creator", "Code", "Name", "Type", "Unit", "Remark", "Creator", });
     internal_static_thallo_ExternalConsumableModifyRequest_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(5);
     internal_static_thallo_ExternalConsumableModifyRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_ExternalConsumableModifyRequest_descriptor,
         new java.lang.String[] { "Code", "Name", "Type", "Unit", "Remark", "Updater", "Id", "Code", "Name", "Type", "Unit", "Remark", "Updater", });
     internal_static_thallo_IdRequest_descriptor =
-      getDescriptor().getMessageTypes().get(7);
+      getDescriptor().getMessageTypes().get(6);
     internal_static_thallo_IdRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_IdRequest_descriptor,

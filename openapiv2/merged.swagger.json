@@ -34510,33 +34510,6 @@
 			"title": "自定义操作列表",
 			"type": "object"
 		},
-		"thalloExternalConsumable": {
-			"properties": {
-				"code": {
-					"title": "编码",
-					"type": "string"
-				},
-				"id": {
-					"format": "int32",
-					"title": "数据id",
-					"type": "integer"
-				},
-				"name": {
-					"title": "名称",
-					"type": "string"
-				},
-				"type": {
-					"title": "类型",
-					"type": "string"
-				},
-				"unit": {
-					"title": "单位",
-					"type": "string"
-				}
-			},
-			"title": "外治耗材表",
-			"type": "object"
-		},
 		"thalloExternalConsumableAddRequest": {
 			"properties": {
 				"code": {
@@ -34570,7 +34543,7 @@
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/thalloExternalConsumable",
+						"$ref": "#/definitions/thalloExternalConsumableVOResponse",
 						"type": "object"
 					},
 					"title": "耗材列表",
@@ -34674,6 +34647,9 @@
 				},
 				"remark": {
 					"title": "耗材备注",
+					"type": "string"
+				},
+				"type": {
 					"type": "string"
 				},
 				"unit": {
