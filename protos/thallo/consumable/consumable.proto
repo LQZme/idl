@@ -49,25 +49,9 @@ service ExternalConsumableService {
     };
   };
 }
-
-
-// 外治耗材表
-message ExternalConsumable {
-  // 数据id
-  int32 id = 1;
-  // 编码
-  string code = 2;
-  // 名称
-  string name = 3;
-  // 类型
-  string type = 4;
-  // 单位
-  string unit = 5;
-}
-
 message ExternalConsumableListResponse {
   // 耗材列表
-  repeated ExternalConsumable items = 1;
+  repeated ExternalConsumableVOResponse items = 1;
 }
 
 message ExternalConsumablePageRequest{
@@ -101,6 +85,7 @@ message ExternalConsumableVOResponse{
   string remark = 7;
   string creator = 8;
   string updater = 9;
+  string type = 10;
 }
 
 message ExternalConsumableAddRequest{
