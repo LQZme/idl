@@ -1,0 +1,48 @@
+syntax = "proto3";
+
+package apollo.mechanism_config;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/mechanism_config";
+option java_package = "apollo.mechanism_config";
+option java_outer_classname = "MechanismConfigClass";
+import "google/protobuf/empty.proto";
+import "google/protobuf/struct.proto";
+import "google/api/annotations.proto";
+import "validate/validate.proto";
+
+service MechanismModelConfigService{
+  // 保存配置
+rpc SaveConfig(SaveConfigRequest) returns(google.protobuf.Empty){
+    option (google.api.http) = {
+      post: "/v1/save_config"
+      body: "*"
+    };
+  };
+
+// 获取配置
+rpc GetConfig(GetConfigRequest) returns(MechanismModelConfig){
+    option (google.api.http) = {
+      get: "/v1/get_config"
+    };
+  };
+
+}
+
+// 系统配置表
+message MechanismModelConfig {
+  int64 id = 1;
+  string mechanism_code = 2; // 机构code
+  string config_value = 3; // 配置项序列化
+  string  operator = 4; //操作人
+  string  operation_time = 5; //操作时间
+}
+
+// 保存配置请求
+message SaveConfigRequest {
+  MechanismModelConfig config = 1;
+}
+
+// 获取配置请求
+message GetConfigRequest {
+  string mechanism_code = 1;
+}
