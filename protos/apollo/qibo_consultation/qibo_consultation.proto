@@ -130,7 +130,7 @@ message Recommend {
   repeated string external_treatment = 10; // 外治方案
   repeated string diet_therapy = 11; // 食疗方案
   repeated DiagnosisItem prescription_info = 12; // 处方信息
-  repeated DiagnosisItem diaplay_prescription_info = 22;
+  repeated DisplayPrescriptionInfo display_prescription_info = 22;
   float score = 13; // 分数
   repeated string main_suit = 14; // 主诉
   repeated string disease_symptom = 15; // 症状
@@ -140,6 +140,11 @@ message Recommend {
   repeated int64 coding = 20;
   repeated apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19; // 外治方案列表
   string symptom_presentation = 21; // 教科医案-症状表现
+}
+
+message DisplayPrescriptionInfo {
+  string name = 1; // 名称
+  string data = 2; // 方剂
 }
 
 message DiagnosisItem {
