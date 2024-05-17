@@ -9,8 +9,8 @@ package external_treatment_plan
 import (
 	context "context"
 	external_treatment_plan "gitlab.yzygs.com/physician/idl/go/apollo/external_treatment_plan"
+	thallo "gitlab.yzygs.com/physician/idl/go/thallo"
 	external_authorize "gitlab.yzygs.com/physician/idl/go/thallo/external_authorize"
-	plan "gitlab.yzygs.com/physician/idl/go/thallo/plan"
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
@@ -27,12 +27,12 @@ const _ = grpc.SupportPackageIsVersion7
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type GlobalExternalTreatmentPlanServiceClient interface {
 	// 根据方案编码获取方案详情
-	GetByCode(ctx context.Context, in *plan.GetPlanByCodeRequest, opts ...grpc.CallOption) (*plan.ExternalTreatmentPlan, error)
-	List(ctx context.Context, in *plan.ListPlanRequest, opts ...grpc.CallOption) (*plan.ListPlanResponse, error)
+	GetByCode(ctx context.Context, in *thallo.GetPlanByCodeRequest, opts ...grpc.CallOption) (*thallo.ExternalTreatmentPlan, error)
+	List(ctx context.Context, in *thallo.ListPlanRequest, opts ...grpc.CallOption) (*thallo.ListPlanResponse, error)
 	// 启用、停用
-	ChangeStatus(ctx context.Context, in *plan.ChangePlanStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	ChangeStatus(ctx context.Context, in *thallo.ChangePlanStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 创建
-	Create(ctx context.Context, in *plan.ExternalTreatmentPlan, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	Create(ctx context.Context, in *thallo.ExternalTreatmentPlan, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 更新
 	Update(ctx context.Context, in *external_treatment_plan.ExternalTreatmentPlan, opts ...grpc.CallOption) (*external_treatment_plan.ExternalTreatmentPlan, error)
 }
@@ -45,8 +45,8 @@ func NewGlobalExternalTreatmentPlanServiceClient(cc grpc.ClientConnInterface) Gl
 	return &globalExternalTreatmentPlanServiceClient{cc}
 }
 
-func (c *globalExternalTreatmentPlanServiceClient) GetByCode(ctx context.Context, in *plan.GetPlanByCodeRequest, opts ...grpc.CallOption) (*plan.ExternalTreatmentPlan, error) {
-	out := new(plan.ExternalTreatmentPlan)
+func (c *globalExternalTreatmentPlanServiceClient) GetByCode(ctx context.Context, in *thallo.GetPlanByCodeRequest, opts ...grpc.CallOption) (*thallo.ExternalTreatmentPlan, error) {
+	out := new(thallo.ExternalTreatmentPlan)
 	err := c.cc.Invoke(ctx, "/hera.external_treatment_plan.GlobalExternalTreatmentPlanService/GetByCode", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -54,8 +54,8 @@ func (c *globalExternalTreatmentPlanServiceClient) GetByCode(ctx context.Context
 	return out, nil
 }
 
-func (c *globalExternalTreatmentPlanServiceClient) List(ctx context.Context, in *plan.ListPlanRequest, opts ...grpc.CallOption) (*plan.ListPlanResponse, error) {
-	out := new(plan.ListPlanResponse)
+func (c *globalExternalTreatmentPlanServiceClient) List(ctx context.Context, in *thallo.ListPlanRequest, opts ...grpc.CallOption) (*thallo.ListPlanResponse, error) {
+	out := new(thallo.ListPlanResponse)
 	err := c.cc.Invoke(ctx, "/hera.external_treatment_plan.GlobalExternalTreatmentPlanService/List", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -63,7 +63,7 @@ func (c *globalExternalTreatmentPlanServiceClient) List(ctx context.Context, in 
 	return out, nil
 }
 
-func (c *globalExternalTreatmentPlanServiceClient) ChangeStatus(ctx context.Context, in *plan.ChangePlanStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+func (c *globalExternalTreatmentPlanServiceClient) ChangeStatus(ctx context.Context, in *thallo.ChangePlanStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/hera.external_treatment_plan.GlobalExternalTreatmentPlanService/ChangeStatus", in, out, opts...)
 	if err != nil {
@@ -72,7 +72,7 @@ func (c *globalExternalTreatmentPlanServiceClient) ChangeStatus(ctx context.Cont
 	return out, nil
 }
 
-func (c *globalExternalTreatmentPlanServiceClient) Create(ctx context.Context, in *plan.ExternalTreatmentPlan, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+func (c *globalExternalTreatmentPlanServiceClient) Create(ctx context.Context, in *thallo.ExternalTreatmentPlan, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/hera.external_treatment_plan.GlobalExternalTreatmentPlanService/Create", in, out, opts...)
 	if err != nil {
@@ -95,12 +95,12 @@ func (c *globalExternalTreatmentPlanServiceClient) Update(ctx context.Context, i
 // for forward compatibility
 type GlobalExternalTreatmentPlanServiceServer interface {
 	// 根据方案编码获取方案详情
-	GetByCode(context.Context, *plan.GetPlanByCodeRequest) (*plan.ExternalTreatmentPlan, error)
-	List(context.Context, *plan.ListPlanRequest) (*plan.ListPlanResponse, error)
+	GetByCode(context.Context, *thallo.GetPlanByCodeRequest) (*thallo.ExternalTreatmentPlan, error)
+	List(context.Context, *thallo.ListPlanRequest) (*thallo.ListPlanResponse, error)
 	// 启用、停用
-	ChangeStatus(context.Context, *plan.ChangePlanStatusRequest) (*emptypb.Empty, error)
+	ChangeStatus(context.Context, *thallo.ChangePlanStatusRequest) (*emptypb.Empty, error)
 	// 创建
-	Create(context.Context, *plan.ExternalTreatmentPlan) (*emptypb.Empty, error)
+	Create(context.Context, *thallo.ExternalTreatmentPlan) (*emptypb.Empty, error)
 	// 更新
 	Update(context.Context, *external_treatment_plan.ExternalTreatmentPlan) (*external_treatment_plan.ExternalTreatmentPlan, error)
 	mustEmbedUnimplementedGlobalExternalTreatmentPlanServiceServer()
@@ -110,16 +110,16 @@ type GlobalExternalTreatmentPlanServiceServer interface {
 type UnimplementedGlobalExternalTreatmentPlanServiceServer struct {
 }
 
-func (UnimplementedGlobalExternalTreatmentPlanServiceServer) GetByCode(context.Context, *plan.GetPlanByCodeRequest) (*plan.ExternalTreatmentPlan, error) {
+func (UnimplementedGlobalExternalTreatmentPlanServiceServer) GetByCode(context.Context, *thallo.GetPlanByCodeRequest) (*thallo.ExternalTreatmentPlan, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetByCode not implemented")
 }
-func (UnimplementedGlobalExternalTreatmentPlanServiceServer) List(context.Context, *plan.ListPlanRequest) (*plan.ListPlanResponse, error) {
+func (UnimplementedGlobalExternalTreatmentPlanServiceServer) List(context.Context, *thallo.ListPlanRequest) (*thallo.ListPlanResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
 }
-func (UnimplementedGlobalExternalTreatmentPlanServiceServer) ChangeStatus(context.Context, *plan.ChangePlanStatusRequest) (*emptypb.Empty, error) {
+func (UnimplementedGlobalExternalTreatmentPlanServiceServer) ChangeStatus(context.Context, *thallo.ChangePlanStatusRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ChangeStatus not implemented")
 }
-func (UnimplementedGlobalExternalTreatmentPlanServiceServer) Create(context.Context, *plan.ExternalTreatmentPlan) (*emptypb.Empty, error) {
+func (UnimplementedGlobalExternalTreatmentPlanServiceServer) Create(context.Context, *thallo.ExternalTreatmentPlan) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Create not implemented")
 }
 func (UnimplementedGlobalExternalTreatmentPlanServiceServer) Update(context.Context, *external_treatment_plan.ExternalTreatmentPlan) (*external_treatment_plan.ExternalTreatmentPlan, error) {
@@ -140,7 +140,7 @@ func RegisterGlobalExternalTreatmentPlanServiceServer(s grpc.ServiceRegistrar, s
 }
 
 func _GlobalExternalTreatmentPlanService_GetByCode_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(plan.GetPlanByCodeRequest)
+	in := new(thallo.GetPlanByCodeRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -152,13 +152,13 @@ func _GlobalExternalTreatmentPlanService_GetByCode_Handler(srv interface{}, ctx 
 		FullMethod: "/hera.external_treatment_plan.GlobalExternalTreatmentPlanService/GetByCode",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(GlobalExternalTreatmentPlanServiceServer).GetByCode(ctx, req.(*plan.GetPlanByCodeRequest))
+		return srv.(GlobalExternalTreatmentPlanServiceServer).GetByCode(ctx, req.(*thallo.GetPlanByCodeRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
 func _GlobalExternalTreatmentPlanService_List_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(plan.ListPlanRequest)
+	in := new(thallo.ListPlanRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -170,13 +170,13 @@ func _GlobalExternalTreatmentPlanService_List_Handler(srv interface{}, ctx conte
 		FullMethod: "/hera.external_treatment_plan.GlobalExternalTreatmentPlanService/List",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(GlobalExternalTreatmentPlanServiceServer).List(ctx, req.(*plan.ListPlanRequest))
+		return srv.(GlobalExternalTreatmentPlanServiceServer).List(ctx, req.(*thallo.ListPlanRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
 func _GlobalExternalTreatmentPlanService_ChangeStatus_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(plan.ChangePlanStatusRequest)
+	in := new(thallo.ChangePlanStatusRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -188,13 +188,13 @@ func _GlobalExternalTreatmentPlanService_ChangeStatus_Handler(srv interface{}, c
 		FullMethod: "/hera.external_treatment_plan.GlobalExternalTreatmentPlanService/ChangeStatus",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(GlobalExternalTreatmentPlanServiceServer).ChangeStatus(ctx, req.(*plan.ChangePlanStatusRequest))
+		return srv.(GlobalExternalTreatmentPlanServiceServer).ChangeStatus(ctx, req.(*thallo.ChangePlanStatusRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
 func _GlobalExternalTreatmentPlanService_Create_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(plan.ExternalTreatmentPlan)
+	in := new(thallo.ExternalTreatmentPlan)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -206,7 +206,7 @@ func _GlobalExternalTreatmentPlanService_Create_Handler(srv interface{}, ctx con
 		FullMethod: "/hera.external_treatment_plan.GlobalExternalTreatmentPlanService/Create",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(GlobalExternalTreatmentPlanServiceServer).Create(ctx, req.(*plan.ExternalTreatmentPlan))
+		return srv.(GlobalExternalTreatmentPlanServiceServer).Create(ctx, req.(*thallo.ExternalTreatmentPlan))
 	}
 	return interceptor(ctx, in, info, handler)
 }

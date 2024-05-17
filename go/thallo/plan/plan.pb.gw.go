@@ -2,11 +2,11 @@
 // source: thallo/plan/plan.proto
 
 /*
-Package plan is a reverse proxy.
+Package thallo is a reverse proxy.
 
 It translates gRPC into RESTful JSON APIs.
 */
-package plan
+package thallo
 
 import (
 	"context"
@@ -489,7 +489,7 @@ func RegisterPlanServiceHandlerServer(ctx context.Context, mux *runtime.ServeMux
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/thallo.PlanService/BatchChangeStatus", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/batch"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/thallo.PlanService/BatchChangeStatus", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/batch/update"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -685,7 +685,7 @@ func RegisterPlanServiceHandlerClient(ctx context.Context, mux *runtime.ServeMux
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/thallo.PlanService/BatchChangeStatus", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/batch"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/thallo.PlanService/BatchChangeStatus", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/batch/update"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -717,7 +717,7 @@ var (
 
 	pattern_PlanService_ChangeStatus_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "external_treatment_plan", "code"}, ""))
 
-	pattern_PlanService_BatchChangeStatus_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "external_treatment_plan", "batch"}, ""))
+	pattern_PlanService_BatchChangeStatus_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"v1", "external_treatment_plan", "batch", "update"}, ""))
 )
 
 var (

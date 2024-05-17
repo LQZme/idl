@@ -164,7 +164,7 @@
         ]
       }
     },
-    "/v1/external_treatment_plan/batch": {
+    "/v1/external_treatment_plan/batch/update": {
       "put": {
         "summary": "批量启用、停用",
         "operationId": "PlanService_BatchChangeStatus",

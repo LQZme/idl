@@ -5796,6 +5796,40 @@
 		},
 		"/v1/external_treatment_plan/batch": {
 			"put": {
+				"operationId": "ExternalTreatmentPlanService_BatchChangeStatus",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/external_treatment_planBatchChangePlanStatusRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "批量启用、停用",
+				"tags": [
+					"ExternalTreatmentPlanService"
+				]
+			}
+		},
+		"/v1/external_treatment_plan/batch/update": {
+			"put": {
 				"operationId": "PlanService_BatchChangeStatus",
 				"parameters": [
 					{

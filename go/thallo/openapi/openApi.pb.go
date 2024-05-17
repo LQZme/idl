@@ -7,9 +7,9 @@
 package openapi
 
 import (
+	thallo "gitlab.yzygs.com/physician/idl/go/thallo"
 	medicaladvice "gitlab.yzygs.com/physician/idl/go/thallo/medicaladvice"
 	order "gitlab.yzygs.com/physician/idl/go/thallo/order"
-	plan "gitlab.yzygs.com/physician/idl/go/thallo/plan"
 	plantype "gitlab.yzygs.com/physician/idl/go/thallo/plantype"
 	_ "google.golang.org/genproto/googleapis/api/annotations"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
@@ -184,13 +184,13 @@ var file_thallo_openapi_openApi_proto_goTypes = []interface{}{
 	(*ExternalTreatmentPlanCancelReq)(nil),         // 0: thallo.ExternalTreatmentPlanCancelReq
 	(*emptypb.Empty)(nil),                          // 1: google.protobuf.Empty
 	(*medicaladvice.SearchPlanRequest)(nil),        // 2: thallo.SearchPlanRequest
-	(*plan.ListPlanRequest)(nil),                   // 3: thallo.ListPlanRequest
-	(*plan.ExternalTreatmentPlanInfoReq)(nil),      // 4: thallo.ExternalTreatmentPlanInfoReq
-	(*plan.ExternalTreatmentPlan)(nil),             // 5: thallo.ExternalTreatmentPlan
+	(*thallo.ListPlanRequest)(nil),                 // 3: thallo.ListPlanRequest
+	(*thallo.ExternalTreatmentPlanInfoReq)(nil),    // 4: thallo.ExternalTreatmentPlanInfoReq
+	(*thallo.ExternalTreatmentPlan)(nil),           // 5: thallo.ExternalTreatmentPlan
 	(*order.OrderCreateRequest)(nil),               // 6: thallo.OrderCreateRequest
 	(*plantype.ExternalTreatmentPlanTypeResp)(nil), // 7: thallo.ExternalTreatmentPlanTypeResp
 	(*medicaladvice.SearchPlanResponse)(nil),       // 8: thallo.SearchPlanResponse
-	(*plan.ListPlanResponse)(nil),                  // 9: thallo.ListPlanResponse
+	(*thallo.ListPlanResponse)(nil),                // 9: thallo.ListPlanResponse
 	(*order.ExternalTreatmentOrder)(nil),           // 10: thallo.ExternalTreatmentOrder
 }
 var file_thallo_openapi_openApi_proto_depIdxs = []int32{

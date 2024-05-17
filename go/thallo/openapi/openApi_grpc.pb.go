@@ -8,9 +8,9 @@ package openapi
 
 import (
 	context "context"
+	thallo "gitlab.yzygs.com/physician/idl/go/thallo"
 	medicaladvice "gitlab.yzygs.com/physician/idl/go/thallo/medicaladvice"
 	order "gitlab.yzygs.com/physician/idl/go/thallo/order"
-	plan "gitlab.yzygs.com/physician/idl/go/thallo/plan"
 	plantype "gitlab.yzygs.com/physician/idl/go/thallo/plantype"
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
@@ -32,11 +32,11 @@ type OpenApiServiceClient interface {
 	// 获取机构支持的外治方案列表
 	ExternalTreatmentPlanMechanism(ctx context.Context, in *medicaladvice.SearchPlanRequest, opts ...grpc.CallOption) (*medicaladvice.SearchPlanResponse, error)
 	// 搜索外治方案
-	ExternalTreatmentPlanList(ctx context.Context, in *plan.ListPlanRequest, opts ...grpc.CallOption) (*plan.ListPlanResponse, error)
+	ExternalTreatmentPlanList(ctx context.Context, in *thallo.ListPlanRequest, opts ...grpc.CallOption) (*thallo.ListPlanResponse, error)
 	// 获取机构支持的外治详情
-	ExternalTreatmentPlanInfo(ctx context.Context, in *plan.ExternalTreatmentPlanInfoReq, opts ...grpc.CallOption) (*plan.ListPlanResponse, error)
+	ExternalTreatmentPlanInfo(ctx context.Context, in *thallo.ExternalTreatmentPlanInfoReq, opts ...grpc.CallOption) (*thallo.ListPlanResponse, error)
 	// 创建外治方案
-	ExternalTreatmentPlanCreate(ctx context.Context, in *plan.ExternalTreatmentPlan, opts ...grpc.CallOption) (*plan.ExternalTreatmentPlan, error)
+	ExternalTreatmentPlanCreate(ctx context.Context, in *thallo.ExternalTreatmentPlan, opts ...grpc.CallOption) (*thallo.ExternalTreatmentPlan, error)
 	// 停用外治方案
 	ExternalTreatmentPlanCancel(ctx context.Context, in *ExternalTreatmentPlanCancelReq, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 创建外治订单
@@ -69,8 +69,8 @@ func (c *openApiServiceClient) ExternalTreatmentPlanMechanism(ctx context.Contex
 	return out, nil
 }
 
-func (c *openApiServiceClient) ExternalTreatmentPlanList(ctx context.Context, in *plan.ListPlanRequest, opts ...grpc.CallOption) (*plan.ListPlanResponse, error) {
-	out := new(plan.ListPlanResponse)
+func (c *openApiServiceClient) ExternalTreatmentPlanList(ctx context.Context, in *thallo.ListPlanRequest, opts ...grpc.CallOption) (*thallo.ListPlanResponse, error) {
+	out := new(thallo.ListPlanResponse)
 	err := c.cc.Invoke(ctx, "/thallo.OpenApiService/ExternalTreatmentPlanList", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -78,8 +78,8 @@ func (c *openApiServiceClient) ExternalTreatmentPlanList(ctx context.Context, in
 	return out, nil
 }
 
-func (c *openApiServiceClient) ExternalTreatmentPlanInfo(ctx context.Context, in *plan.ExternalTreatmentPlanInfoReq, opts ...grpc.CallOption) (*plan.ListPlanResponse, error) {
-	out := new(plan.ListPlanResponse)
+func (c *openApiServiceClient) ExternalTreatmentPlanInfo(ctx context.Context, in *thallo.ExternalTreatmentPlanInfoReq, opts ...grpc.CallOption) (*thallo.ListPlanResponse, error) {
+	out := new(thallo.ListPlanResponse)
 	err := c.cc.Invoke(ctx, "/thallo.OpenApiService/ExternalTreatmentPlanInfo", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -87,8 +87,8 @@ func (c *openApiServiceClient) ExternalTreatmentPlanInfo(ctx context.Context, in
 	return out, nil
 }
 
-func (c *openApiServiceClient) ExternalTreatmentPlanCreate(ctx context.Context, in *plan.ExternalTreatmentPlan, opts ...grpc.CallOption) (*plan.ExternalTreatmentPlan, error) {
-	out := new(plan.ExternalTreatmentPlan)
+func (c *openApiServiceClient) ExternalTreatmentPlanCreate(ctx context.Context, in *thallo.ExternalTreatmentPlan, opts ...grpc.CallOption) (*thallo.ExternalTreatmentPlan, error) {
+	out := new(thallo.ExternalTreatmentPlan)
 	err := c.cc.Invoke(ctx, "/thallo.OpenApiService/ExternalTreatmentPlanCreate", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -123,11 +123,11 @@ type OpenApiServiceServer interface {
 	// 获取机构支持的外治方案列表
 	ExternalTreatmentPlanMechanism(context.Context, *medicaladvice.SearchPlanRequest) (*medicaladvice.SearchPlanResponse, error)
 	// 搜索外治方案
-	ExternalTreatmentPlanList(context.Context, *plan.ListPlanRequest) (*plan.ListPlanResponse, error)
+	ExternalTreatmentPlanList(context.Context, *thallo.ListPlanRequest) (*thallo.ListPlanResponse, error)
 	// 获取机构支持的外治详情
-	ExternalTreatmentPlanInfo(context.Context, *plan.ExternalTreatmentPlanInfoReq) (*plan.ListPlanResponse, error)
+	ExternalTreatmentPlanInfo(context.Context, *thallo.ExternalTreatmentPlanInfoReq) (*thallo.ListPlanResponse, error)
 	// 创建外治方案
-	ExternalTreatmentPlanCreate(context.Context, *plan.ExternalTreatmentPlan) (*plan.ExternalTreatmentPlan, error)
+	ExternalTreatmentPlanCreate(context.Context, *thallo.ExternalTreatmentPlan) (*thallo.ExternalTreatmentPlan, error)
 	// 停用外治方案
 	ExternalTreatmentPlanCancel(context.Context, *ExternalTreatmentPlanCancelReq) (*emptypb.Empty, error)
 	// 创建外治订单
@@ -145,13 +145,13 @@ func (UnimplementedOpenApiServiceServer) ExternalTreatmentPlanTypeGet(context.Co
 func (UnimplementedOpenApiServiceServer) ExternalTreatmentPlanMechanism(context.Context, *medicaladvice.SearchPlanRequest) (*medicaladvice.SearchPlanResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ExternalTreatmentPlanMechanism not implemented")
 }
-func (UnimplementedOpenApiServiceServer) ExternalTreatmentPlanList(context.Context, *plan.ListPlanRequest) (*plan.ListPlanResponse, error) {
+func (UnimplementedOpenApiServiceServer) ExternalTreatmentPlanList(context.Context, *thallo.ListPlanRequest) (*thallo.ListPlanResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ExternalTreatmentPlanList not implemented")
 }
-func (UnimplementedOpenApiServiceServer) ExternalTreatmentPlanInfo(context.Context, *plan.ExternalTreatmentPlanInfoReq) (*plan.ListPlanResponse, error) {
+func (UnimplementedOpenApiServiceServer) ExternalTreatmentPlanInfo(context.Context, *thallo.ExternalTreatmentPlanInfoReq) (*thallo.ListPlanResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ExternalTreatmentPlanInfo not implemented")
 }
-func (UnimplementedOpenApiServiceServer) ExternalTreatmentPlanCreate(context.Context, *plan.ExternalTreatmentPlan) (*plan.ExternalTreatmentPlan, error) {
+func (UnimplementedOpenApiServiceServer) ExternalTreatmentPlanCreate(context.Context, *thallo.ExternalTreatmentPlan) (*thallo.ExternalTreatmentPlan, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ExternalTreatmentPlanCreate not implemented")
 }
 func (UnimplementedOpenApiServiceServer) ExternalTreatmentPlanCancel(context.Context, *ExternalTreatmentPlanCancelReq) (*emptypb.Empty, error) {
@@ -210,7 +210,7 @@ func _OpenApiService_ExternalTreatmentPlanMechanism_Handler(srv interface{}, ctx
 }
 
 func _OpenApiService_ExternalTreatmentPlanList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(plan.ListPlanRequest)
+	in := new(thallo.ListPlanRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -222,13 +222,13 @@ func _OpenApiService_ExternalTreatmentPlanList_Handler(srv interface{}, ctx cont
 		FullMethod: "/thallo.OpenApiService/ExternalTreatmentPlanList",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(OpenApiServiceServer).ExternalTreatmentPlanList(ctx, req.(*plan.ListPlanRequest))
+		return srv.(OpenApiServiceServer).ExternalTreatmentPlanList(ctx, req.(*thallo.ListPlanRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
 func _OpenApiService_ExternalTreatmentPlanInfo_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(plan.ExternalTreatmentPlanInfoReq)
+	in := new(thallo.ExternalTreatmentPlanInfoReq)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -240,13 +240,13 @@ func _OpenApiService_ExternalTreatmentPlanInfo_Handler(srv interface{}, ctx cont
 		FullMethod: "/thallo.OpenApiService/ExternalTreatmentPlanInfo",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(OpenApiServiceServer).ExternalTreatmentPlanInfo(ctx, req.(*plan.ExternalTreatmentPlanInfoReq))
+		return srv.(OpenApiServiceServer).ExternalTreatmentPlanInfo(ctx, req.(*thallo.ExternalTreatmentPlanInfoReq))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
 func _OpenApiService_ExternalTreatmentPlanCreate_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(plan.ExternalTreatmentPlan)
+	in := new(thallo.ExternalTreatmentPlan)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -258,7 +258,7 @@ func _OpenApiService_ExternalTreatmentPlanCreate_Handler(srv interface{}, ctx co
 		FullMethod: "/thallo.OpenApiService/ExternalTreatmentPlanCreate",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(OpenApiServiceServer).ExternalTreatmentPlanCreate(ctx, req.(*plan.ExternalTreatmentPlan))
+		return srv.(OpenApiServiceServer).ExternalTreatmentPlanCreate(ctx, req.(*thallo.ExternalTreatmentPlan))
 	}
 	return interceptor(ctx, in, info, handler)
 }

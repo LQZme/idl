@@ -34391,7 +34391,7 @@ public final class ThalloExternalTreatmentPlan {
       "creator\030\006 \001(\t\022\026\n\016mechanism_code\030\007 \001(\t\022\016\n" +
       "\006source\030\010 \001(\005\"O\n\020ListPlanResponse\022\r\n\005tot" +
       "al\030\001 \001(\005\022,\n\005items\030\002 \003(\0132\035.thallo.Externa" +
-      "lTreatmentPlan2\261\006\n\013PlanService\022^\n\004List\022\027" +
+      "lTreatmentPlan2\271\006\n\013PlanService\022^\n\004List\022\027" +
       ".thallo.ListPlanRequest\032\030.thallo.ListPla" +
       "nResponse\"#\202\323\344\223\002\035\022\033/v1/external_treatmen" +
       "t_plan\022y\n\tGetByCode\022\034.thallo.GetPlanByCo" +
@@ -34408,13 +34408,13 @@ public final class ThalloExternalTreatmentPlan {
       "treatment_plan/fetch/info\022v\n\014ChangeStatu" +
       "s\022\037.thallo.ChangePlanStatusRequest\032\026.goo" +
       "gle.protobuf.Empty\"-\202\323\344\223\002\'\032\"/v1/external" +
-      "_treatment_plan/{code}:\001*\022\177\n\021BatchChange" +
-      "Status\022$.thallo.BatchChangePlanStatusReq" +
-      "uest\032\026.google.protobuf.Empty\",\202\323\344\223\002&\032!/v" +
-      "1/external_treatment_plan/batch:\001*BT\n\006th" +
-      "alloB\033ThalloExternalTreatmentPlanZ-gitla" +
-      "b.yzygs.com/physician/idl/go/thallo/plan" +
-      "b\006proto3"
+      "_treatment_plan/{code}:\001*\022\206\001\n\021BatchChang" +
+      "eStatus\022$.thallo.BatchChangePlanStatusRe" +
+      "quest\032\026.google.protobuf.Empty\"3\202\323\344\223\002-\032(/" +
+      "v1/external_treatment_plan/batch/update:" +
+      "\001*BO\n\006thalloB\033ThalloExternalTreatmentPla" +
+      "nZ(gitlab.yzygs.com/physician/idl/go/tha" +
+      "llob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
