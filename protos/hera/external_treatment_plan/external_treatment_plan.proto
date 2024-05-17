@@ -13,7 +13,7 @@ import "thallo/external_authorize/external_authorize.proto";
 
 service GlobalExternalTreatmentPlanService {
   // 根据方案编码获取方案详情
-  rpc GetByCode(thallo.plan.GetPlanByCodeRequest) returns(thallo.plan.ExternalTreatmentPlan) {
+  rpc GetByCode(thallo.GetPlanByCodeRequest) returns(thallo.ExternalTreatmentPlan) {
     option (google.api.http) = {
       get: "/v1/global/external_treatment_plan/{plan_code}"
     };
@@ -22,20 +22,20 @@ service GlobalExternalTreatmentPlanService {
 
 
 
-  rpc List(thallo.plan.ListPlanRequest) returns(thallo.plan.ListPlanResponse) {
+  rpc List(thallo.ListPlanRequest) returns(thallo.ListPlanResponse) {
     option (google.api.http) = {
       get: "/v1/global/external_treatment_plan"
     };
   };
   // 启用、停用
-  rpc ChangeStatus(thallo.plan.ChangePlanStatusRequest) returns(google.protobuf.Empty) {
+  rpc ChangeStatus(thallo.ChangePlanStatusRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       put: "/v1/global/external_treatment_plan/{code}"
       body: "*"
     };
   };
   // 创建
-  rpc Create(thallo.plan.ExternalTreatmentPlan) returns(google.protobuf.Empty) {
+  rpc Create(thallo.ExternalTreatmentPlan) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       post: "/v1/global/external_treatment_plan"
       body: "*"
@@ -53,14 +53,14 @@ service GlobalExternalTreatmentPlanService {
 // 外治方案配置
 service ExternalTreatmentAllocationService {
   // 创建外治方案配置
-  rpc Create(thallo.external_authorize.AuthorizeCreate) returns(thallo.external_authorize.AuthorizeCreate) {
+  rpc Create(thallo.AuthorizeCreate) returns(thallo.AuthorizeCreate) {
     option (google.api.http) = {
       post: "/v1/global/external_treatment_plan_allocation"
       body: "*"
     };
   };
   // 获取列表
-  rpc List(thallo.external_authorize.AuthorizeListRequest) returns(thallo.external_authorize.AuthorizeListResponse) {
+  rpc List(thallo.AuthorizeListRequest) returns(thallo.AuthorizeListResponse) {
     option (google.api.http) = {
       get: "/v1/global/external_treatment_plan_allocation"
     };
@@ -73,7 +73,7 @@ service ExternalTreatmentAllocationService {
     };
   };
   // 启用、停用
-  rpc Detail(thallo.external_authorize.AuthorizeDetailRequest) returns(thallo.external_authorize.MechanismExternalAuthorize) {
+  rpc Detail(thallo.AuthorizeDetailRequest) returns(thallo.MechanismExternalAuthorize) {
     option (google.api.http) = {
       put: "/v1/global/external_treatment_plan_allocation/{id}"
       body: "*"
