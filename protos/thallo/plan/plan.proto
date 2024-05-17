@@ -2,7 +2,7 @@ syntax = "proto3";
 
 package thallo;
 
-option go_package = "gitlab.yzygs.com/physician/idl/go/thallo/plan";
+option go_package = "gitlab.yzygs.com/physician/idl/go/thallo";
 option java_package = "thallo";
 option java_outer_classname = "ThalloExternalTreatmentPlan";
 
@@ -60,7 +60,7 @@ service PlanService {
   // 批量启用、停用
   rpc BatchChangeStatus(BatchChangePlanStatusRequest) returns(google.protobuf.Empty){
     option (google.api.http) = {
-      put: "/v1/external_treatment_plan/batch"
+      put: "/v1/external_treatment_plan/batch/update"
       body: "*"
     };
   };
