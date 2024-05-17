@@ -2,11 +2,11 @@
 // source: thallo/openapi/openApi.proto
 
 /*
-Package openApi is a reverse proxy.
+Package openapi is a reverse proxy.
 
 It translates gRPC into RESTful JSON APIs.
 */
-package openApi
+package openapi
 
 import (
 	"context"
@@ -15,7 +15,7 @@ import (
 
 	"github.com/grpc-ecosystem/grpc-gateway/v2/runtime"
 	"github.com/grpc-ecosystem/grpc-gateway/v2/utilities"
-	"gitlab.yzygs.com/physician/idl/go/thallo/medicalAdvice"
+	"gitlab.yzygs.com/physician/idl/go/thallo/medicaladvice"
 	"gitlab.yzygs.com/physician/idl/go/thallo/order"
 	"gitlab.yzygs.com/physician/idl/go/thallo/plan"
 	"google.golang.org/grpc"
@@ -58,7 +58,7 @@ var (
 )
 
 func request_OpenApiService_ExternalTreatmentPlanMechanism_0(ctx context.Context, marshaler runtime.Marshaler, client OpenApiServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq medicalAdvice.SearchPlanRequest
+	var protoReq medicaladvice.SearchPlanRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
@@ -74,7 +74,7 @@ func request_OpenApiService_ExternalTreatmentPlanMechanism_0(ctx context.Context
 }
 
 func local_request_OpenApiService_ExternalTreatmentPlanMechanism_0(ctx context.Context, marshaler runtime.Marshaler, server OpenApiServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq medicalAdvice.SearchPlanRequest
+	var protoReq medicaladvice.SearchPlanRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {

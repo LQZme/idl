@@ -4,13 +4,13 @@
 // 	protoc        v4.23.4
 // source: thallo/openapi/openApi.proto
 
-package openApi
+package openapi
 
 import (
-	medicalAdvice "gitlab.yzygs.com/physician/idl/go/thallo/medicalAdvice"
+	medicaladvice "gitlab.yzygs.com/physician/idl/go/thallo/medicaladvice"
 	order "gitlab.yzygs.com/physician/idl/go/thallo/order"
 	plan "gitlab.yzygs.com/physician/idl/go/thallo/plan"
-	planType "gitlab.yzygs.com/physician/idl/go/thallo/planType"
+	plantype "gitlab.yzygs.com/physician/idl/go/thallo/plantype"
 	_ "google.golang.org/genproto/googleapis/api/annotations"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
@@ -164,7 +164,7 @@ var file_thallo_openapi_openApi_proto_rawDesc = []byte{
 	0x70, 0x65, 0x6e, 0x41, 0x70, 0x69, 0x5a, 0x30, 0x67, 0x69, 0x74, 0x6c, 0x61, 0x62, 0x2e, 0x79,
 	0x7a, 0x79, 0x67, 0x73, 0x2e, 0x63, 0x6f, 0x6d, 0x2f, 0x70, 0x68, 0x79, 0x73, 0x69, 0x63, 0x69,
 	0x61, 0x6e, 0x2f, 0x69, 0x64, 0x6c, 0x2f, 0x67, 0x6f, 0x2f, 0x74, 0x68, 0x61, 0x6c, 0x6c, 0x6f,
-	0x2f, 0x6f, 0x70, 0x65, 0x6e, 0x41, 0x70, 0x69, 0x62, 0x06, 0x70, 0x72, 0x6f, 0x74, 0x6f, 0x33,
+	0x2f, 0x6f, 0x70, 0x65, 0x6e, 0x61, 0x70, 0x69, 0x62, 0x06, 0x70, 0x72, 0x6f, 0x74, 0x6f, 0x33,
 }
 
 var (
@@ -183,13 +183,13 @@ var file_thallo_openapi_openApi_proto_msgTypes = make([]protoimpl.MessageInfo, 1
 var file_thallo_openapi_openApi_proto_goTypes = []interface{}{
 	(*ExternalTreatmentPlanCancelReq)(nil),         // 0: thallo.ExternalTreatmentPlanCancelReq
 	(*emptypb.Empty)(nil),                          // 1: google.protobuf.Empty
-	(*medicalAdvice.SearchPlanRequest)(nil),        // 2: thallo.SearchPlanRequest
+	(*medicaladvice.SearchPlanRequest)(nil),        // 2: thallo.SearchPlanRequest
 	(*plan.ListPlanRequest)(nil),                   // 3: thallo.ListPlanRequest
 	(*plan.ExternalTreatmentPlanInfoReq)(nil),      // 4: thallo.ExternalTreatmentPlanInfoReq
 	(*plan.ExternalTreatmentPlan)(nil),             // 5: thallo.ExternalTreatmentPlan
 	(*order.OrderCreateRequest)(nil),               // 6: thallo.OrderCreateRequest
-	(*planType.ExternalTreatmentPlanTypeResp)(nil), // 7: thallo.ExternalTreatmentPlanTypeResp
-	(*medicalAdvice.SearchPlanResponse)(nil),       // 8: thallo.SearchPlanResponse
+	(*plantype.ExternalTreatmentPlanTypeResp)(nil), // 7: thallo.ExternalTreatmentPlanTypeResp
+	(*medicaladvice.SearchPlanResponse)(nil),       // 8: thallo.SearchPlanResponse
 	(*plan.ListPlanResponse)(nil),                  // 9: thallo.ListPlanResponse
 	(*order.ExternalTreatmentOrder)(nil),           // 10: thallo.ExternalTreatmentOrder
 }

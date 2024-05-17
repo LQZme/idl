@@ -4,7 +4,7 @@
 // - protoc             v4.23.4
 // source: thallo/plantype/plantype.proto
 
-package planType
+package plantype
 
 import (
 	context "context"

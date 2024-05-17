@@ -8609,7 +8609,7 @@ public final class ThalloExternalTreatmentPlanType {
       "\032 /v1/external_treatment_plan/{id}:\001*B\\\n" +
       "\006thalloB\037ThalloExternalTreatmentPlanType" +
       "Z1gitlab.yzygs.com/physician/idl/go/thal" +
-      "lo/planTypeb\006proto3"
+      "lo/plantypeb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

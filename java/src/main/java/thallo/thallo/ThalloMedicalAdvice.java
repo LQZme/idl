@@ -12213,7 +12213,7 @@ public final class ThalloMedicalAdvice {
       "\323\344\223\002.\022,/v1/external_treatment_medical_ad" +
       "vice/searchBU\n\006thalloB\023ThalloMedicalAdvi" +
       "ceZ6gitlab.yzygs.com/physician/idl/go/th" +
-      "allo/medicalAdviceb\006proto3"
+      "allo/medicaladviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
