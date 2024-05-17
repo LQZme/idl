@@ -4,14 +4,14 @@
 // - protoc             v4.23.4
 // source: thallo/openapi/openApi.proto
 
-package openApi
+package openapi
 
 import (
 	context "context"
-	medicalAdvice "gitlab.yzygs.com/physician/idl/go/thallo/medicalAdvice"
+	medicaladvice "gitlab.yzygs.com/physician/idl/go/thallo/medicaladvice"
 	order "gitlab.yzygs.com/physician/idl/go/thallo/order"
 	plan "gitlab.yzygs.com/physician/idl/go/thallo/plan"
-	planType "gitlab.yzygs.com/physician/idl/go/thallo/planType"
+	plantype "gitlab.yzygs.com/physician/idl/go/thallo/plantype"
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
@@ -28,9 +28,9 @@ const _ = grpc.SupportPackageIsVersion7
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type OpenApiServiceClient interface {
 	// 获取全部外治类型
-	ExternalTreatmentPlanTypeGet(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*planType.ExternalTreatmentPlanTypeResp, error)
+	ExternalTreatmentPlanTypeGet(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*plantype.ExternalTreatmentPlanTypeResp, error)
 	// 获取机构支持的外治方案列表
-	ExternalTreatmentPlanMechanism(ctx context.Context, in *medicalAdvice.SearchPlanRequest, opts ...grpc.CallOption) (*medicalAdvice.SearchPlanResponse, error)
+	ExternalTreatmentPlanMechanism(ctx context.Context, in *medicaladvice.SearchPlanRequest, opts ...grpc.CallOption) (*medicaladvice.SearchPlanResponse, error)
 	// 搜索外治方案
 	ExternalTreatmentPlanList(ctx context.Context, in *plan.ListPlanRequest, opts ...grpc.CallOption) (*plan.ListPlanResponse, error)
 	// 获取机构支持的外治详情
@@ -51,8 +51,8 @@ func NewOpenApiServiceClient(cc grpc.ClientConnInterface) OpenApiServiceClient {
 	return &openApiServiceClient{cc}
 }
 
-func (c *openApiServiceClient) ExternalTreatmentPlanTypeGet(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*planType.ExternalTreatmentPlanTypeResp, error) {
-	out := new(planType.ExternalTreatmentPlanTypeResp)
+func (c *openApiServiceClient) ExternalTreatmentPlanTypeGet(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*plantype.ExternalTreatmentPlanTypeResp, error) {
+	out := new(plantype.ExternalTreatmentPlanTypeResp)
 	err := c.cc.Invoke(ctx, "/thallo.OpenApiService/ExternalTreatmentPlanTypeGet", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -60,8 +60,8 @@ func (c *openApiServiceClient) ExternalTreatmentPlanTypeGet(ctx context.Context,
 	return out, nil
 }
 
-func (c *openApiServiceClient) ExternalTreatmentPlanMechanism(ctx context.Context, in *medicalAdvice.SearchPlanRequest, opts ...grpc.CallOption) (*medicalAdvice.SearchPlanResponse, error) {
-	out := new(medicalAdvice.SearchPlanResponse)
+func (c *openApiServiceClient) ExternalTreatmentPlanMechanism(ctx context.Context, in *medicaladvice.SearchPlanRequest, opts ...grpc.CallOption) (*medicaladvice.SearchPlanResponse, error) {
+	out := new(medicaladvice.SearchPlanResponse)
 	err := c.cc.Invoke(ctx, "/thallo.OpenApiService/ExternalTreatmentPlanMechanism", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -119,9 +119,9 @@ func (c *openApiServiceClient) ExternalTreatmentExecPlanCreate(ctx context.Conte
 // for forward compatibility
 type OpenApiServiceServer interface {
 	// 获取全部外治类型
-	ExternalTreatmentPlanTypeGet(context.Context, *emptypb.Empty) (*planType.ExternalTreatmentPlanTypeResp, error)
+	ExternalTreatmentPlanTypeGet(context.Context, *emptypb.Empty) (*plantype.ExternalTreatmentPlanTypeResp, error)
 	// 获取机构支持的外治方案列表
-	ExternalTreatmentPlanMechanism(context.Context, *medicalAdvice.SearchPlanRequest) (*medicalAdvice.SearchPlanResponse, error)
+	ExternalTreatmentPlanMechanism(context.Context, *medicaladvice.SearchPlanRequest) (*medicaladvice.SearchPlanResponse, error)
 	// 搜索外治方案
 	ExternalTreatmentPlanList(context.Context, *plan.ListPlanRequest) (*plan.ListPlanResponse, error)
 	// 获取机构支持的外治详情
@@ -139,10 +139,10 @@ type OpenApiServiceServer interface {
 type UnimplementedOpenApiServiceServer struct {
 }
 
-func (UnimplementedOpenApiServiceServer) ExternalTreatmentPlanTypeGet(context.Context, *emptypb.Empty) (*planType.ExternalTreatmentPlanTypeResp, error) {
+func (UnimplementedOpenApiServiceServer) ExternalTreatmentPlanTypeGet(context.Context, *emptypb.Empty) (*plantype.ExternalTreatmentPlanTypeResp, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ExternalTreatmentPlanTypeGet not implemented")
 }
-func (UnimplementedOpenApiServiceServer) ExternalTreatmentPlanMechanism(context.Context, *medicalAdvice.SearchPlanRequest) (*medicalAdvice.SearchPlanResponse, error) {
+func (UnimplementedOpenApiServiceServer) ExternalTreatmentPlanMechanism(context.Context, *medicaladvice.SearchPlanRequest) (*medicaladvice.SearchPlanResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ExternalTreatmentPlanMechanism not implemented")
 }
 func (UnimplementedOpenApiServiceServer) ExternalTreatmentPlanList(context.Context, *plan.ListPlanRequest) (*plan.ListPlanResponse, error) {
@@ -192,7 +192,7 @@ func _OpenApiService_ExternalTreatmentPlanTypeGet_Handler(srv interface{}, ctx c
 }
 
 func _OpenApiService_ExternalTreatmentPlanMechanism_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(medicalAdvice.SearchPlanRequest)
+	in := new(medicaladvice.SearchPlanRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -204,7 +204,7 @@ func _OpenApiService_ExternalTreatmentPlanMechanism_Handler(srv interface{}, ctx
 		FullMethod: "/thallo.OpenApiService/ExternalTreatmentPlanMechanism",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(OpenApiServiceServer).ExternalTreatmentPlanMechanism(ctx, req.(*medicalAdvice.SearchPlanRequest))
+		return srv.(OpenApiServiceServer).ExternalTreatmentPlanMechanism(ctx, req.(*medicaladvice.SearchPlanRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }

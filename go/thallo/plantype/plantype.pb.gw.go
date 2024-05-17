@@ -2,11 +2,11 @@
 // source: thallo/plantype/plantype.proto
 
 /*
-Package planType is a reverse proxy.
+Package plantype is a reverse proxy.
 
 It translates gRPC into RESTful JSON APIs.
 */
-package planType
+package plantype
 
 import (
 	"context"

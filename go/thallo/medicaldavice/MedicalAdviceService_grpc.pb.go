@@ -4,7 +4,7 @@
 // - protoc             v4.23.4
 // source: thallo/medicaldavice/MedicalAdviceService.proto
 
-package medicalAdvice
+package medicaladvice
 
 import (
 	context "context"
