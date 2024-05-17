@@ -72,11 +72,10 @@ service ExternalTreatmentAllocationService {
       body: "*"
     };
   };
-  // 启用、停用
+  // 获取方案详情
   rpc Detail(thallo.AuthorizeDetailRequest) returns(thallo.MechanismExternalAuthorize) {
     option (google.api.http) = {
-      put: "/v1/global/external_treatment_plan_allocation/{id}"
-      body: "*"
+      get: "/v1/global/external_treatment_plan_allocation/{id}"
     };
   };
 }
