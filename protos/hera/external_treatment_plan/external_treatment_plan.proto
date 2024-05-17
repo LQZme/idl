@@ -8,10 +8,12 @@ option java_outer_classname = "ExternalTreatmentPlanOuterClass";
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
 import "apollo/external_treatment_plan/external_treatment_plan.proto";
+import "thallo/plan/plan.proto";
+import "thallo/external_authorize/external_authorize.proto";
 
 service GlobalExternalTreatmentPlanService {
   // 根据方案编码获取方案详情
-  rpc GetByCode(apollo.external_treatment_plan.GetPlanByCodeRequest) returns(apollo.external_treatment_plan.ExternalTreatmentPlan) {
+  rpc GetByCode(thallo.plan.GetPlanByCodeRequest) returns(thallo.plan.ExternalTreatmentPlan) {
     option (google.api.http) = {
       get: "/v1/global/external_treatment_plan/{plan_code}"
     };
@@ -20,20 +22,20 @@ service GlobalExternalTreatmentPlanService {
 
 
 
-  rpc List(apollo.external_treatment_plan.ListPlanRequest) returns(apollo.external_treatment_plan.ListPlanResponse) {
+  rpc List(thallo.plan.ListPlanRequest) returns(thallo.plan.ListPlanResponse) {
     option (google.api.http) = {
       get: "/v1/global/external_treatment_plan"
     };
   };
   // 启用、停用
-  rpc ChangeStatus(apollo.external_treatment_plan.ChangePlanStatusRequest) returns(google.protobuf.Empty) {
+  rpc ChangeStatus(thallo.plan.ChangePlanStatusRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       put: "/v1/global/external_treatment_plan/{code}"
       body: "*"
     };
   };
   // 创建
-  rpc Create(apollo.external_treatment_plan.ExternalTreatmentPlan) returns(apollo.external_treatment_plan.ExternalTreatmentPlan) {
+  rpc Create(thallo.plan.ExternalTreatmentPlan) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       post: "/v1/global/external_treatment_plan"
       body: "*"
@@ -51,20 +53,27 @@ service GlobalExternalTreatmentPlanService {
 // 外治方案配置
 service ExternalTreatmentAllocationService {
   // 创建外治方案配置
-  rpc Create(CreatePlanAllocationRequest) returns(apollo.external_treatment_plan.CreatePlanAllocationRequest) {
+  rpc Create(thallo.external_authorize.AuthorizeCreate) returns(thallo.external_authorize.AuthorizeCreate) {
     option (google.api.http) = {
       post: "/v1/global/external_treatment_plan_allocation"
       body: "*"
     };
   };
   // 获取列表
-  rpc List(apollo.external_treatment_plan.ListPlanAllocationRequest) returns(apollo.external_treatment_plan.ListPlanAllocationResponse) {
+  rpc List(thallo.external_authorize.AuthorizeListRequest) returns(thallo.external_authorize.AuthorizeListResponse) {
     option (google.api.http) = {
       get: "/v1/global/external_treatment_plan_allocation"
     };
   };
   // 启用、停用
   rpc ChangeStatus(apollo.external_treatment_plan.ChangeStatusRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/v1/global/external_treatment_plan_allocation/{id}"
+      body: "*"
+    };
+  };
+  // 启用、停用
+  rpc Detail(thallo.external_authorize.AuthorizeDetailRequest) returns(thallo.external_authorize.MechanismExternalAuthorize) {
     option (google.api.http) = {
       put: "/v1/global/external_treatment_plan_allocation/{id}"
       body: "*"
