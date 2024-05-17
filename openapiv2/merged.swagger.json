@@ -6472,6 +6472,37 @@
 				]
 			}
 		},
+		"/v1/get_config": {
+			"get": {
+				"operationId": "MechanismModelConfigService_GetConfig",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/mechanism_configMechanismModelConfig"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取配置",
+				"tags": [
+					"MechanismModelConfigService"
+				]
+			}
+		},
 		"/v1/global/agency_push_switch": {
 			"get": {
 				"operationId": "GlobalAgencyPushSwitchService_List",
@@ -12729,6 +12760,40 @@
 				"summary": "脑卒中风险等级对应描述及解决方案列表",
 				"tags": [
 					"RiskDictService"
+				]
+			}
+		},
+		"/v1/save_config": {
+			"post": {
+				"operationId": "MechanismModelConfigService_SaveConfig",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/mechanism_configSaveConfigRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "保存配置",
+				"tags": [
+					"MechanismModelConfigService"
 				]
 			}
 		},
@@ -19558,6 +19623,32 @@
 			},
 			"type": "object"
 		},
+		"mechanism_configMechanismModelConfig": {
+			"properties": {
+				"config_value": {
+					"title": "配置项序列化",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"operation_time": {
+					"title": "操作时间",
+					"type": "string"
+				},
+				"operator": {
+					"title": "操作人",
+					"type": "string"
+				}
+			},
+			"title": "系统配置表",
+			"type": "object"
+		},
 		"mechanism_configRelevanceReportRequest": {
 			"properties": {
 				"id": {
@@ -19595,6 +19686,15 @@
 					"type": "string"
 				}
 			},
+			"type": "object"
+		},
+		"mechanism_configSaveConfigRequest": {
+			"properties": {
+				"config": {
+					"$ref": "#/definitions/mechanism_configMechanismModelConfig"
+				}
+			},
+			"title": "保存配置请求",
 			"type": "object"
 		},
 		"medicalAlgoReceiveFinishResponse": {
