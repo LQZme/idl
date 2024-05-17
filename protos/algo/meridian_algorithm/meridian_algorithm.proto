@@ -1,10 +1,10 @@
 syntax = "proto3";
 ////舌面算法结构
-package tongue_algorithm;
+package meridian_algorithm;
 
-option go_package = "gitlab.yzygs.com/physician/idl/go/algo/tongue_algorithm";
-option java_package = "tongue_algorithm";
-option java_outer_classname = "TongueAlgorithmClass";
+option go_package = "gitlab.yzygs.com/physician/idl/go/algo/meridian_algorithm";
+option java_package = "meridian_algorithm";
+option java_outer_classname = "MeridianAlgorithmClass";
 
 
 
@@ -17,14 +17,19 @@ message Data {
   Balanced balanced = 5;//十二经智脏腑平衡数据汇总
   Analysis analysis = 6;//经络脏腑病位相关度分析
   repeated MainIssues main_issues = 7; //十二经之主要问题经络
-  map<string, string> original_data = 8; //原始数据
+  repeated StringMap original_data = 8; //原始数据
 
+}
+
+
+message StringMap {
+  map<string, string> key_value = 1;
 }
 
 message Sensorgram {
   string mid_value = 1;
-  map<string, string>  left_hand = 2;
-  map<string, string>  right_hand = 3;
+  repeated StringMap  left_hand = 2;
+  repeated StringMap right_hand = 3;
 }
 
 message Balanced {
