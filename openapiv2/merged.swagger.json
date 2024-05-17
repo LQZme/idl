@@ -13142,6 +13142,29 @@
 				]
 			}
 		},
+		"/v1/syndrome/list": {
+			"get": {
+				"operationId": "SyndromeService_GetList",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloSyndromeListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "标准证型列表",
+				"tags": [
+					"SyndromeService"
+				]
+			}
+		},
 		"/v1/syndrome/search": {
 			"get": {
 				"operationId": "SyndromeService_Search",
@@ -13857,6 +13880,19 @@
 				"survey_id": {
 					"format": "int64",
 					"title": "问卷主表ID",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"SyndromeListResponseSyndromeListItem": {
+			"properties": {
+				"code": {
+					"title": "编码",
+					"type": "string"
+				},
+				"name": {
+					"title": "名称",
 					"type": "string"
 				}
 			},
@@ -35363,6 +35399,19 @@
 				}
 			},
 			"title": "古法经络按摩操作列表",
+			"type": "object"
+		},
+		"thalloSyndromeListResponse": {
+			"properties": {
+				"list": {
+					"items": {
+						"$ref": "#/definitions/SyndromeListResponseSyndromeListItem",
+						"type": "object"
+					},
+					"title": "集合",
+					"type": "array"
+				}
+			},
 			"type": "object"
 		},
 		"thalloWrapInfo": {
