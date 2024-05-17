@@ -284,44 +284,54 @@ var _ interface {
 	ErrorName() string
 } = ExternalConsumableListResponseValidationError{}
 
-// Validate checks the field values on ExternalConsumableDeleteRequest with the
+// Validate checks the field values on ExternalConsumablePageRequest with the
 // rules defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
-func (m *ExternalConsumableDeleteRequest) Validate() error {
+func (m *ExternalConsumablePageRequest) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on ExternalConsumableDeleteRequest with
+// ValidateAll checks the field values on ExternalConsumablePageRequest with
 // the rules defined in the proto definition for this message. If any rules
 // are violated, the result is a list of violation errors wrapped in
-// ExternalConsumableDeleteRequestMultiError, or nil if none found.
-func (m *ExternalConsumableDeleteRequest) ValidateAll() error {
+// ExternalConsumablePageRequestMultiError, or nil if none found.
+func (m *ExternalConsumablePageRequest) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *ExternalConsumableDeleteRequest) validate(all bool) error {
+func (m *ExternalConsumablePageRequest) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
 
 	var errors []error
 
-	// no validation rules for Id
+	// no validation rules for Page
+
+	// no validation rules for PageSize
+
+	if m.Name != nil {
+		// no validation rules for Name
+	}
+
+	if m.Creator != nil {
+		// no validation rules for Creator
+	}
 
 	if len(errors) > 0 {
-		return ExternalConsumableDeleteRequestMultiError(errors)
+		return ExternalConsumablePageRequestMultiError(errors)
 	}
 
 	return nil
 }
 
-// ExternalConsumableDeleteRequestMultiError is an error wrapping multiple
-// validation errors returned by ExternalConsumableDeleteRequest.ValidateAll()
+// ExternalConsumablePageRequestMultiError is an error wrapping multiple
+// validation errors returned by ExternalConsumablePageRequest.ValidateAll()
 // if the designated constraints aren't met.
-type ExternalConsumableDeleteRequestMultiError []error
+type ExternalConsumablePageRequestMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m ExternalConsumableDeleteRequestMultiError) Error() string {
+func (m ExternalConsumablePageRequestMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -330,12 +340,12 @@ func (m ExternalConsumableDeleteRequestMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m ExternalConsumableDeleteRequestMultiError) AllErrors() []error { return m }
+func (m ExternalConsumablePageRequestMultiError) AllErrors() []error { return m }
 
-// ExternalConsumableDeleteRequestValidationError is the validation error
-// returned by ExternalConsumableDeleteRequest.Validate if the designated
+// ExternalConsumablePageRequestValidationError is the validation error
+// returned by ExternalConsumablePageRequest.Validate if the designated
 // constraints aren't met.
-type ExternalConsumableDeleteRequestValidationError struct {
+type ExternalConsumablePageRequestValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -343,24 +353,24 @@ type ExternalConsumableDeleteRequestValidationError struct {
 }
 
 // Field function returns field value.
-func (e ExternalConsumableDeleteRequestValidationError) Field() string { return e.field }
+func (e ExternalConsumablePageRequestValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e ExternalConsumableDeleteRequestValidationError) Reason() string { return e.reason }
+func (e ExternalConsumablePageRequestValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e ExternalConsumableDeleteRequestValidationError) Cause() error { return e.cause }
+func (e ExternalConsumablePageRequestValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e ExternalConsumableDeleteRequestValidationError) Key() bool { return e.key }
+func (e ExternalConsumablePageRequestValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e ExternalConsumableDeleteRequestValidationError) ErrorName() string {
-	return "ExternalConsumableDeleteRequestValidationError"
+func (e ExternalConsumablePageRequestValidationError) ErrorName() string {
+	return "ExternalConsumablePageRequestValidationError"
 }
 
 // Error satisfies the builtin error interface
-func (e ExternalConsumableDeleteRequestValidationError) Error() string {
+func (e ExternalConsumablePageRequestValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -372,14 +382,14 @@ func (e ExternalConsumableDeleteRequestValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sExternalConsumableDeleteRequest.%s: %s%s",
+		"invalid %sExternalConsumablePageRequest.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = ExternalConsumableDeleteRequestValidationError{}
+var _ error = ExternalConsumablePageRequestValidationError{}
 
 var _ interface {
 	Field() string
@@ -387,4 +397,620 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = ExternalConsumableDeleteRequestValidationError{}
+} = ExternalConsumablePageRequestValidationError{}
+
+// Validate checks the field values on ExternalConsumablePageResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ExternalConsumablePageResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ExternalConsumablePageResponse with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// ExternalConsumablePageResponseMultiError, or nil if none found.
+func (m *ExternalConsumablePageResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ExternalConsumablePageResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Total
+
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, ExternalConsumablePageResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, ExternalConsumablePageResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return ExternalConsumablePageResponseValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return ExternalConsumablePageResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// ExternalConsumablePageResponseMultiError is an error wrapping multiple
+// validation errors returned by ExternalConsumablePageResponse.ValidateAll()
+// if the designated constraints aren't met.
+type ExternalConsumablePageResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ExternalConsumablePageResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ExternalConsumablePageResponseMultiError) AllErrors() []error { return m }
+
+// ExternalConsumablePageResponseValidationError is the validation error
+// returned by ExternalConsumablePageResponse.Validate if the designated
+// constraints aren't met.
+type ExternalConsumablePageResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ExternalConsumablePageResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ExternalConsumablePageResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ExternalConsumablePageResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ExternalConsumablePageResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ExternalConsumablePageResponseValidationError) ErrorName() string {
+	return "ExternalConsumablePageResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ExternalConsumablePageResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sExternalConsumablePageResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ExternalConsumablePageResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ExternalConsumablePageResponseValidationError{}
+
+// Validate checks the field values on ExternalConsumableVO with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ExternalConsumableVO) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ExternalConsumableVO with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// ExternalConsumableVOMultiError, or nil if none found.
+func (m *ExternalConsumableVO) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ExternalConsumableVO) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for Code
+
+	// no validation rules for Name
+
+	// no validation rules for Unit
+
+	// no validation rules for CreateTime
+
+	// no validation rules for UpdateTime
+
+	// no validation rules for Remark
+
+	// no validation rules for Creator
+
+	// no validation rules for Updater
+
+	if len(errors) > 0 {
+		return ExternalConsumableVOMultiError(errors)
+	}
+
+	return nil
+}
+
+// ExternalConsumableVOMultiError is an error wrapping multiple validation
+// errors returned by ExternalConsumableVO.ValidateAll() if the designated
+// constraints aren't met.
+type ExternalConsumableVOMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ExternalConsumableVOMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ExternalConsumableVOMultiError) AllErrors() []error { return m }
+
+// ExternalConsumableVOValidationError is the validation error returned by
+// ExternalConsumableVO.Validate if the designated constraints aren't met.
+type ExternalConsumableVOValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ExternalConsumableVOValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ExternalConsumableVOValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ExternalConsumableVOValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ExternalConsumableVOValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ExternalConsumableVOValidationError) ErrorName() string {
+	return "ExternalConsumableVOValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ExternalConsumableVOValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sExternalConsumableVO.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ExternalConsumableVOValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ExternalConsumableVOValidationError{}
+
+// Validate checks the field values on ExternalConsumableAddRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ExternalConsumableAddRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ExternalConsumableAddRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// ExternalConsumableAddRequestMultiError, or nil if none found.
+func (m *ExternalConsumableAddRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ExternalConsumableAddRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	if m.Code != nil {
+		// no validation rules for Code
+	}
+
+	if m.Name != nil {
+		// no validation rules for Name
+	}
+
+	if m.Type != nil {
+		// no validation rules for Type
+	}
+
+	if m.Unit != nil {
+		// no validation rules for Unit
+	}
+
+	if m.Remark != nil {
+		// no validation rules for Remark
+	}
+
+	if m.Creator != nil {
+		// no validation rules for Creator
+	}
+
+	if len(errors) > 0 {
+		return ExternalConsumableAddRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// ExternalConsumableAddRequestMultiError is an error wrapping multiple
+// validation errors returned by ExternalConsumableAddRequest.ValidateAll() if
+// the designated constraints aren't met.
+type ExternalConsumableAddRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ExternalConsumableAddRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ExternalConsumableAddRequestMultiError) AllErrors() []error { return m }
+
+// ExternalConsumableAddRequestValidationError is the validation error returned
+// by ExternalConsumableAddRequest.Validate if the designated constraints
+// aren't met.
+type ExternalConsumableAddRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ExternalConsumableAddRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ExternalConsumableAddRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ExternalConsumableAddRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ExternalConsumableAddRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ExternalConsumableAddRequestValidationError) ErrorName() string {
+	return "ExternalConsumableAddRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ExternalConsumableAddRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sExternalConsumableAddRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ExternalConsumableAddRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ExternalConsumableAddRequestValidationError{}
+
+// Validate checks the field values on ExternalConsumableModifyRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ExternalConsumableModifyRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ExternalConsumableModifyRequest with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// ExternalConsumableModifyRequestMultiError, or nil if none found.
+func (m *ExternalConsumableModifyRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ExternalConsumableModifyRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	if m.Code != nil {
+		// no validation rules for Code
+	}
+
+	if m.Name != nil {
+		// no validation rules for Name
+	}
+
+	if m.Type != nil {
+		// no validation rules for Type
+	}
+
+	if m.Unit != nil {
+		// no validation rules for Unit
+	}
+
+	if m.Remark != nil {
+		// no validation rules for Remark
+	}
+
+	if m.Updater != nil {
+		// no validation rules for Updater
+	}
+
+	if len(errors) > 0 {
+		return ExternalConsumableModifyRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// ExternalConsumableModifyRequestMultiError is an error wrapping multiple
+// validation errors returned by ExternalConsumableModifyRequest.ValidateAll()
+// if the designated constraints aren't met.
+type ExternalConsumableModifyRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ExternalConsumableModifyRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ExternalConsumableModifyRequestMultiError) AllErrors() []error { return m }
+
+// ExternalConsumableModifyRequestValidationError is the validation error
+// returned by ExternalConsumableModifyRequest.Validate if the designated
+// constraints aren't met.
+type ExternalConsumableModifyRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ExternalConsumableModifyRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ExternalConsumableModifyRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ExternalConsumableModifyRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ExternalConsumableModifyRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ExternalConsumableModifyRequestValidationError) ErrorName() string {
+	return "ExternalConsumableModifyRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ExternalConsumableModifyRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sExternalConsumableModifyRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ExternalConsumableModifyRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ExternalConsumableModifyRequestValidationError{}
+
+// Validate checks the field values on IdRequest with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *IdRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on IdRequest with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in IdRequestMultiError, or nil
+// if none found.
+func (m *IdRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *IdRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	if len(errors) > 0 {
+		return IdRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// IdRequestMultiError is an error wrapping multiple validation errors returned
+// by IdRequest.ValidateAll() if the designated constraints aren't met.
+type IdRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m IdRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m IdRequestMultiError) AllErrors() []error { return m }
+
+// IdRequestValidationError is the validation error returned by
+// IdRequest.Validate if the designated constraints aren't met.
+type IdRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e IdRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e IdRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e IdRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e IdRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e IdRequestValidationError) ErrorName() string { return "IdRequestValidationError" }
+
+// Error satisfies the builtin error interface
+func (e IdRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sIdRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = IdRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = IdRequestValidationError{}

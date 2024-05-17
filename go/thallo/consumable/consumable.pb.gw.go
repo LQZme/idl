@@ -32,26 +32,26 @@ var _ = runtime.String
 var _ = utilities.NewDoubleArray
 var _ = metadata.Join
 
-func request_ExternalConsumableService_List_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalConsumableServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func request_ExternalConsumableService_GetList_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalConsumableServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq emptypb.Empty
 	var metadata runtime.ServerMetadata
 
-	msg, err := client.List(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
+	msg, err := client.GetList(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
 	return msg, metadata, err
 
 }
 
-func local_request_ExternalConsumableService_List_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalConsumableServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func local_request_ExternalConsumableService_GetList_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalConsumableServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq emptypb.Empty
 	var metadata runtime.ServerMetadata
 
-	msg, err := server.List(ctx, &protoReq)
+	msg, err := server.GetList(ctx, &protoReq)
 	return msg, metadata, err
 
 }
 
-func request_ExternalConsumableService_Create_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalConsumableServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq ExternalConsumable
+func request_ExternalConsumableService_QueryPage_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalConsumableServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq ExternalConsumablePageRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -62,13 +62,13 @@ func request_ExternalConsumableService_Create_0(ctx context.Context, marshaler r
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
-	msg, err := client.Create(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
+	msg, err := client.QueryPage(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
 	return msg, metadata, err
 
 }
 
-func local_request_ExternalConsumableService_Create_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalConsumableServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq ExternalConsumable
+func local_request_ExternalConsumableService_QueryPage_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalConsumableServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq ExternalConsumablePageRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -79,13 +79,47 @@ func local_request_ExternalConsumableService_Create_0(ctx context.Context, marsh
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
-	msg, err := server.Create(ctx, &protoReq)
+	msg, err := server.QueryPage(ctx, &protoReq)
+	return msg, metadata, err
+
+}
+
+func request_ExternalConsumableService_Save_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalConsumableServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq ExternalConsumableAddRequest
+	var metadata runtime.ServerMetadata
+
+	newReader, berr := utilities.IOReaderFactory(req.Body)
+	if berr != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", berr)
+	}
+	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	}
+
+	msg, err := client.Save(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
+	return msg, metadata, err
+
+}
+
+func local_request_ExternalConsumableService_Save_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalConsumableServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq ExternalConsumableAddRequest
+	var metadata runtime.ServerMetadata
+
+	newReader, berr := utilities.IOReaderFactory(req.Body)
+	if berr != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", berr)
+	}
+	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	}
+
+	msg, err := server.Save(ctx, &protoReq)
 	return msg, metadata, err
 
 }
 
 func request_ExternalConsumableService_Update_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalConsumableServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq ExternalConsumable
+	var protoReq ExternalConsumableModifyRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -102,7 +136,7 @@ func request_ExternalConsumableService_Update_0(ctx context.Context, marshaler r
 }
 
 func local_request_ExternalConsumableService_Update_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalConsumableServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq ExternalConsumable
+	var protoReq ExternalConsumableModifyRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -118,54 +152,38 @@ func local_request_ExternalConsumableService_Update_0(ctx context.Context, marsh
 
 }
 
-func request_ExternalConsumableService_Delete_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalConsumableServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq ExternalConsumableDeleteRequest
+var (
+	filter_ExternalConsumableService_GetSingle_0 = &utilities.DoubleArray{Encoding: map[string]int{}, Base: []int(nil), Check: []int(nil)}
+)
+
+func request_ExternalConsumableService_GetSingle_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalConsumableServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq IdRequest
 	var metadata runtime.ServerMetadata
 
-	var (
-		val string
-		ok  bool
-		err error
-		_   = err
-	)
-
-	val, ok = pathParams["id"]
-	if !ok {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "id")
+	if err := req.ParseForm(); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	}
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_ExternalConsumableService_GetSingle_0); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
-	protoReq.Id, err = runtime.Int32(val)
-	if err != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "id", err)
-	}
-
-	msg, err := client.Delete(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
+	msg, err := client.GetSingle(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
 	return msg, metadata, err
 
 }
 
-func local_request_ExternalConsumableService_Delete_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalConsumableServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq ExternalConsumableDeleteRequest
+func local_request_ExternalConsumableService_GetSingle_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalConsumableServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq IdRequest
 	var metadata runtime.ServerMetadata
 
-	var (
-		val string
-		ok  bool
-		err error
-		_   = err
-	)
-
-	val, ok = pathParams["id"]
-	if !ok {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "id")
+	if err := req.ParseForm(); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	}
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_ExternalConsumableService_GetSingle_0); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
-	protoReq.Id, err = runtime.Int32(val)
-	if err != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "id", err)
-	}
-
-	msg, err := server.Delete(ctx, &protoReq)
+	msg, err := server.GetSingle(ctx, &protoReq)
 	return msg, metadata, err
 
 }
@@ -176,7 +194,7 @@ func local_request_ExternalConsumableService_Delete_0(ctx context.Context, marsh
 // Note that using this registration option will cause many gRPC library features to stop working. Consider using RegisterExternalConsumableServiceHandlerFromEndpoint instead.
 func RegisterExternalConsumableServiceHandlerServer(ctx context.Context, mux *runtime.ServeMux, server ExternalConsumableServiceServer) error {
 
-	mux.Handle("GET", pattern_ExternalConsumableService_List_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_ExternalConsumableService_GetList_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -184,12 +202,12 @@ func RegisterExternalConsumableServiceHandlerServer(ctx context.Context, mux *ru
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/thallo.ExternalConsumableService/List", runtime.WithHTTPPathPattern("/v1/external_consumable"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/thallo.ExternalConsumableService/GetList", runtime.WithHTTPPathPattern("/v1/external_consumable/getList"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := local_request_ExternalConsumableService_List_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		resp, md, err := local_request_ExternalConsumableService_GetList_0(annotatedContext, inboundMarshaler, server, req, pathParams)
 		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
@@ -197,11 +215,11 @@ func RegisterExternalConsumableServiceHandlerServer(ctx context.Context, mux *ru
 			return
 		}
 
-		forward_ExternalConsumableService_List_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_ExternalConsumableService_GetList_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
-	mux.Handle("POST", pattern_ExternalConsumableService_Create_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("POST", pattern_ExternalConsumableService_QueryPage_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -209,12 +227,12 @@ func RegisterExternalConsumableServiceHandlerServer(ctx context.Context, mux *ru
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/thallo.ExternalConsumableService/Create", runtime.WithHTTPPathPattern("/v1/external_consumable"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/thallo.ExternalConsumableService/QueryPage", runtime.WithHTTPPathPattern("/v1/external_consumable/queryPage"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := local_request_ExternalConsumableService_Create_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		resp, md, err := local_request_ExternalConsumableService_QueryPage_0(annotatedContext, inboundMarshaler, server, req, pathParams)
 		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
@@ -222,7 +240,32 @@ func RegisterExternalConsumableServiceHandlerServer(ctx context.Context, mux *ru
 			return
 		}
 
-		forward_ExternalConsumableService_Create_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_ExternalConsumableService_QueryPage_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+
+	})
+
+	mux.Handle("POST", pattern_ExternalConsumableService_Save_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+		ctx, cancel := context.WithCancel(req.Context())
+		defer cancel()
+		var stream runtime.ServerTransportStream
+		ctx = grpc.NewContextWithServerTransportStream(ctx, &stream)
+		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
+		var err error
+		var annotatedContext context.Context
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/thallo.ExternalConsumableService/Save", runtime.WithHTTPPathPattern("/v1/external_consumable/save"))
+		if err != nil {
+			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
+			return
+		}
+		resp, md, err := local_request_ExternalConsumableService_Save_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
+		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
+		if err != nil {
+			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
+			return
+		}
+
+		forward_ExternalConsumableService_Save_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
@@ -234,7 +277,7 @@ func RegisterExternalConsumableServiceHandlerServer(ctx context.Context, mux *ru
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/thallo.ExternalConsumableService/Update", runtime.WithHTTPPathPattern("/v1/external_consumable"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/thallo.ExternalConsumableService/Update", runtime.WithHTTPPathPattern("/v1/external_consumable/update"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -251,7 +294,7 @@ func RegisterExternalConsumableServiceHandlerServer(ctx context.Context, mux *ru
 
 	})
 
-	mux.Handle("DELETE", pattern_ExternalConsumableService_Delete_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_ExternalConsumableService_GetSingle_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -259,12 +302,12 @@ func RegisterExternalConsumableServiceHandlerServer(ctx context.Context, mux *ru
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/thallo.ExternalConsumableService/Delete", runtime.WithHTTPPathPattern("/v1/external_consumable/{id}"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/thallo.ExternalConsumableService/GetSingle", runtime.WithHTTPPathPattern("/v1/external_consumable/getSingle"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := local_request_ExternalConsumableService_Delete_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		resp, md, err := local_request_ExternalConsumableService_GetSingle_0(annotatedContext, inboundMarshaler, server, req, pathParams)
 		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
@@ -272,7 +315,7 @@ func RegisterExternalConsumableServiceHandlerServer(ctx context.Context, mux *ru
 			return
 		}
 
-		forward_ExternalConsumableService_Delete_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_ExternalConsumableService_GetSingle_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
@@ -317,47 +360,69 @@ func RegisterExternalConsumableServiceHandler(ctx context.Context, mux *runtime.
 // "ExternalConsumableServiceClient" to call the correct interceptors.
 func RegisterExternalConsumableServiceHandlerClient(ctx context.Context, mux *runtime.ServeMux, client ExternalConsumableServiceClient) error {
 
-	mux.Handle("GET", pattern_ExternalConsumableService_List_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_ExternalConsumableService_GetList_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/thallo.ExternalConsumableService/List", runtime.WithHTTPPathPattern("/v1/external_consumable"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/thallo.ExternalConsumableService/GetList", runtime.WithHTTPPathPattern("/v1/external_consumable/getList"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := request_ExternalConsumableService_List_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		resp, md, err := request_ExternalConsumableService_GetList_0(annotatedContext, inboundMarshaler, client, req, pathParams)
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
 			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
 			return
 		}
 
-		forward_ExternalConsumableService_List_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_ExternalConsumableService_GetList_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
-	mux.Handle("POST", pattern_ExternalConsumableService_Create_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("POST", pattern_ExternalConsumableService_QueryPage_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/thallo.ExternalConsumableService/Create", runtime.WithHTTPPathPattern("/v1/external_consumable"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/thallo.ExternalConsumableService/QueryPage", runtime.WithHTTPPathPattern("/v1/external_consumable/queryPage"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := request_ExternalConsumableService_Create_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		resp, md, err := request_ExternalConsumableService_QueryPage_0(annotatedContext, inboundMarshaler, client, req, pathParams)
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
 			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
 			return
 		}
 
-		forward_ExternalConsumableService_Create_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_ExternalConsumableService_QueryPage_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+
+	})
+
+	mux.Handle("POST", pattern_ExternalConsumableService_Save_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+		ctx, cancel := context.WithCancel(req.Context())
+		defer cancel()
+		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
+		var err error
+		var annotatedContext context.Context
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/thallo.ExternalConsumableService/Save", runtime.WithHTTPPathPattern("/v1/external_consumable/save"))
+		if err != nil {
+			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
+			return
+		}
+		resp, md, err := request_ExternalConsumableService_Save_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
+		if err != nil {
+			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
+			return
+		}
+
+		forward_ExternalConsumableService_Save_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
@@ -367,7 +432,7 @@ func RegisterExternalConsumableServiceHandlerClient(ctx context.Context, mux *ru
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/thallo.ExternalConsumableService/Update", runtime.WithHTTPPathPattern("/v1/external_consumable"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/thallo.ExternalConsumableService/Update", runtime.WithHTTPPathPattern("/v1/external_consumable/update"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -383,25 +448,25 @@ func RegisterExternalConsumableServiceHandlerClient(ctx context.Context, mux *ru
 
 	})
 
-	mux.Handle("DELETE", pattern_ExternalConsumableService_Delete_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_ExternalConsumableService_GetSingle_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/thallo.ExternalConsumableService/Delete", runtime.WithHTTPPathPattern("/v1/external_consumable/{id}"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/thallo.ExternalConsumableService/GetSingle", runtime.WithHTTPPathPattern("/v1/external_consumable/getSingle"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := request_ExternalConsumableService_Delete_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		resp, md, err := request_ExternalConsumableService_GetSingle_0(annotatedContext, inboundMarshaler, client, req, pathParams)
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
 			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
 			return
 		}
 
-		forward_ExternalConsumableService_Delete_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_ExternalConsumableService_GetSingle_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
@@ -409,21 +474,25 @@ func RegisterExternalConsumableServiceHandlerClient(ctx context.Context, mux *ru
 }
 
 var (
-	pattern_ExternalConsumableService_List_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "external_consumable"}, ""))
+	pattern_ExternalConsumableService_GetList_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "external_consumable", "getList"}, ""))
 
-	pattern_ExternalConsumableService_Create_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "external_consumable"}, ""))
+	pattern_ExternalConsumableService_QueryPage_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "external_consumable", "queryPage"}, ""))
 
-	pattern_ExternalConsumableService_Update_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "external_consumable"}, ""))
+	pattern_ExternalConsumableService_Save_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "external_consumable", "save"}, ""))
 
-	pattern_ExternalConsumableService_Delete_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "external_consumable", "id"}, ""))
+	pattern_ExternalConsumableService_Update_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "external_consumable", "update"}, ""))
+
+	pattern_ExternalConsumableService_GetSingle_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "external_consumable", "getSingle"}, ""))
 )
 
 var (
-	forward_ExternalConsumableService_List_0 = runtime.ForwardResponseMessage
+	forward_ExternalConsumableService_GetList_0 = runtime.ForwardResponseMessage
 
-	forward_ExternalConsumableService_Create_0 = runtime.ForwardResponseMessage
+	forward_ExternalConsumableService_QueryPage_0 = runtime.ForwardResponseMessage
+
+	forward_ExternalConsumableService_Save_0 = runtime.ForwardResponseMessage
 
 	forward_ExternalConsumableService_Update_0 = runtime.ForwardResponseMessage
 
-	forward_ExternalConsumableService_Delete_0 = runtime.ForwardResponseMessage
+	forward_ExternalConsumableService_GetSingle_0 = runtime.ForwardResponseMessage
 )

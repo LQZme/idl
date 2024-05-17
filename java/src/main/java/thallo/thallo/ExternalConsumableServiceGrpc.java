@@ -16,88 +16,119 @@ public final class ExternalConsumableServiceGrpc {
 
   // Static method descriptors that strictly reflect the proto.
   private static volatile io.grpc.MethodDescriptor<com.google.protobuf.Empty,
-      thallo.ThalloExternalConsumable.ExternalConsumableListResponse> getListMethod;
+      thallo.ThalloExternalConsumable.ExternalConsumableListResponse> getGetListMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "List",
+      fullMethodName = SERVICE_NAME + '/' + "GetList",
       requestType = com.google.protobuf.Empty.class,
       responseType = thallo.ThalloExternalConsumable.ExternalConsumableListResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<com.google.protobuf.Empty,
-      thallo.ThalloExternalConsumable.ExternalConsumableListResponse> getListMethod() {
-    io.grpc.MethodDescriptor<com.google.protobuf.Empty, thallo.ThalloExternalConsumable.ExternalConsumableListResponse> getListMethod;
-    if ((getListMethod = ExternalConsumableServiceGrpc.getListMethod) == null) {
+      thallo.ThalloExternalConsumable.ExternalConsumableListResponse> getGetListMethod() {
+    io.grpc.MethodDescriptor<com.google.protobuf.Empty, thallo.ThalloExternalConsumable.ExternalConsumableListResponse> getGetListMethod;
+    if ((getGetListMethod = ExternalConsumableServiceGrpc.getGetListMethod) == null) {
       synchronized (ExternalConsumableServiceGrpc.class) {
-        if ((getListMethod = ExternalConsumableServiceGrpc.getListMethod) == null) {
-          ExternalConsumableServiceGrpc.getListMethod = getListMethod =
+        if ((getGetListMethod = ExternalConsumableServiceGrpc.getGetListMethod) == null) {
+          ExternalConsumableServiceGrpc.getGetListMethod = getGetListMethod =
               io.grpc.MethodDescriptor.<com.google.protobuf.Empty, thallo.ThalloExternalConsumable.ExternalConsumableListResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "List"))
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetList"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   com.google.protobuf.Empty.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   thallo.ThalloExternalConsumable.ExternalConsumableListResponse.getDefaultInstance()))
-              .setSchemaDescriptor(new ExternalConsumableServiceMethodDescriptorSupplier("List"))
+              .setSchemaDescriptor(new ExternalConsumableServiceMethodDescriptorSupplier("GetList"))
               .build();
         }
       }
     }
-    return getListMethod;
+    return getGetListMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<thallo.ThalloExternalConsumable.ExternalConsumable,
-      com.google.protobuf.Empty> getCreateMethod;
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloExternalConsumable.ExternalConsumablePageRequest,
+      thallo.ThalloExternalConsumable.ExternalConsumablePageResponse> getQueryPageMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "Create",
-      requestType = thallo.ThalloExternalConsumable.ExternalConsumable.class,
-      responseType = com.google.protobuf.Empty.class,
+      fullMethodName = SERVICE_NAME + '/' + "QueryPage",
+      requestType = thallo.ThalloExternalConsumable.ExternalConsumablePageRequest.class,
+      responseType = thallo.ThalloExternalConsumable.ExternalConsumablePageResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<thallo.ThalloExternalConsumable.ExternalConsumable,
-      com.google.protobuf.Empty> getCreateMethod() {
-    io.grpc.MethodDescriptor<thallo.ThalloExternalConsumable.ExternalConsumable, com.google.protobuf.Empty> getCreateMethod;
-    if ((getCreateMethod = ExternalConsumableServiceGrpc.getCreateMethod) == null) {
+  public static io.grpc.MethodDescriptor<thallo.ThalloExternalConsumable.ExternalConsumablePageRequest,
+      thallo.ThalloExternalConsumable.ExternalConsumablePageResponse> getQueryPageMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloExternalConsumable.ExternalConsumablePageRequest, thallo.ThalloExternalConsumable.ExternalConsumablePageResponse> getQueryPageMethod;
+    if ((getQueryPageMethod = ExternalConsumableServiceGrpc.getQueryPageMethod) == null) {
       synchronized (ExternalConsumableServiceGrpc.class) {
-        if ((getCreateMethod = ExternalConsumableServiceGrpc.getCreateMethod) == null) {
-          ExternalConsumableServiceGrpc.getCreateMethod = getCreateMethod =
-              io.grpc.MethodDescriptor.<thallo.ThalloExternalConsumable.ExternalConsumable, com.google.protobuf.Empty>newBuilder()
+        if ((getQueryPageMethod = ExternalConsumableServiceGrpc.getQueryPageMethod) == null) {
+          ExternalConsumableServiceGrpc.getQueryPageMethod = getQueryPageMethod =
+              io.grpc.MethodDescriptor.<thallo.ThalloExternalConsumable.ExternalConsumablePageRequest, thallo.ThalloExternalConsumable.ExternalConsumablePageResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Create"))
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "QueryPage"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  thallo.ThalloExternalConsumable.ExternalConsumable.getDefaultInstance()))
+                  thallo.ThalloExternalConsumable.ExternalConsumablePageRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  com.google.protobuf.Empty.getDefaultInstance()))
-              .setSchemaDescriptor(new ExternalConsumableServiceMethodDescriptorSupplier("Create"))
+                  thallo.ThalloExternalConsumable.ExternalConsumablePageResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new ExternalConsumableServiceMethodDescriptorSupplier("QueryPage"))
               .build();
         }
       }
     }
-    return getCreateMethod;
+    return getQueryPageMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<thallo.ThalloExternalConsumable.ExternalConsumable,
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloExternalConsumable.ExternalConsumableAddRequest,
+      com.google.protobuf.Empty> getSaveMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "Save",
+      requestType = thallo.ThalloExternalConsumable.ExternalConsumableAddRequest.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<thallo.ThalloExternalConsumable.ExternalConsumableAddRequest,
+      com.google.protobuf.Empty> getSaveMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloExternalConsumable.ExternalConsumableAddRequest, com.google.protobuf.Empty> getSaveMethod;
+    if ((getSaveMethod = ExternalConsumableServiceGrpc.getSaveMethod) == null) {
+      synchronized (ExternalConsumableServiceGrpc.class) {
+        if ((getSaveMethod = ExternalConsumableServiceGrpc.getSaveMethod) == null) {
+          ExternalConsumableServiceGrpc.getSaveMethod = getSaveMethod =
+              io.grpc.MethodDescriptor.<thallo.ThalloExternalConsumable.ExternalConsumableAddRequest, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Save"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloExternalConsumable.ExternalConsumableAddRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new ExternalConsumableServiceMethodDescriptorSupplier("Save"))
+              .build();
+        }
+      }
+    }
+    return getSaveMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloExternalConsumable.ExternalConsumableModifyRequest,
       com.google.protobuf.Empty> getUpdateMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "Update",
-      requestType = thallo.ThalloExternalConsumable.ExternalConsumable.class,
+      requestType = thallo.ThalloExternalConsumable.ExternalConsumableModifyRequest.class,
       responseType = com.google.protobuf.Empty.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<thallo.ThalloExternalConsumable.ExternalConsumable,
+  public static io.grpc.MethodDescriptor<thallo.ThalloExternalConsumable.ExternalConsumableModifyRequest,
       com.google.protobuf.Empty> getUpdateMethod() {
-    io.grpc.MethodDescriptor<thallo.ThalloExternalConsumable.ExternalConsumable, com.google.protobuf.Empty> getUpdateMethod;
+    io.grpc.MethodDescriptor<thallo.ThalloExternalConsumable.ExternalConsumableModifyRequest, com.google.protobuf.Empty> getUpdateMethod;
     if ((getUpdateMethod = ExternalConsumableServiceGrpc.getUpdateMethod) == null) {
       synchronized (ExternalConsumableServiceGrpc.class) {
         if ((getUpdateMethod = ExternalConsumableServiceGrpc.getUpdateMethod) == null) {
           ExternalConsumableServiceGrpc.getUpdateMethod = getUpdateMethod =
-              io.grpc.MethodDescriptor.<thallo.ThalloExternalConsumable.ExternalConsumable, com.google.protobuf.Empty>newBuilder()
+              io.grpc.MethodDescriptor.<thallo.ThalloExternalConsumable.ExternalConsumableModifyRequest, com.google.protobuf.Empty>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Update"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  thallo.ThalloExternalConsumable.ExternalConsumable.getDefaultInstance()))
+                  thallo.ThalloExternalConsumable.ExternalConsumableModifyRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   com.google.protobuf.Empty.getDefaultInstance()))
               .setSchemaDescriptor(new ExternalConsumableServiceMethodDescriptorSupplier("Update"))
@@ -108,35 +139,35 @@ public final class ExternalConsumableServiceGrpc {
     return getUpdateMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest,
-      com.google.protobuf.Empty> getDeleteMethod;
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloExternalConsumable.IdRequest,
+      thallo.ThalloExternalConsumable.ExternalConsumableVO> getGetSingleMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "Delete",
-      requestType = thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest.class,
-      responseType = com.google.protobuf.Empty.class,
+      fullMethodName = SERVICE_NAME + '/' + "GetSingle",
+      requestType = thallo.ThalloExternalConsumable.IdRequest.class,
+      responseType = thallo.ThalloExternalConsumable.ExternalConsumableVO.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest,
-      com.google.protobuf.Empty> getDeleteMethod() {
-    io.grpc.MethodDescriptor<thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest, com.google.protobuf.Empty> getDeleteMethod;
-    if ((getDeleteMethod = ExternalConsumableServiceGrpc.getDeleteMethod) == null) {
+  public static io.grpc.MethodDescriptor<thallo.ThalloExternalConsumable.IdRequest,
+      thallo.ThalloExternalConsumable.ExternalConsumableVO> getGetSingleMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloExternalConsumable.IdRequest, thallo.ThalloExternalConsumable.ExternalConsumableVO> getGetSingleMethod;
+    if ((getGetSingleMethod = ExternalConsumableServiceGrpc.getGetSingleMethod) == null) {
       synchronized (ExternalConsumableServiceGrpc.class) {
-        if ((getDeleteMethod = ExternalConsumableServiceGrpc.getDeleteMethod) == null) {
-          ExternalConsumableServiceGrpc.getDeleteMethod = getDeleteMethod =
-              io.grpc.MethodDescriptor.<thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest, com.google.protobuf.Empty>newBuilder()
+        if ((getGetSingleMethod = ExternalConsumableServiceGrpc.getGetSingleMethod) == null) {
+          ExternalConsumableServiceGrpc.getGetSingleMethod = getGetSingleMethod =
+              io.grpc.MethodDescriptor.<thallo.ThalloExternalConsumable.IdRequest, thallo.ThalloExternalConsumable.ExternalConsumableVO>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Delete"))
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetSingle"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest.getDefaultInstance()))
+                  thallo.ThalloExternalConsumable.IdRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  com.google.protobuf.Empty.getDefaultInstance()))
-              .setSchemaDescriptor(new ExternalConsumableServiceMethodDescriptorSupplier("Delete"))
+                  thallo.ThalloExternalConsumable.ExternalConsumableVO.getDefaultInstance()))
+              .setSchemaDescriptor(new ExternalConsumableServiceMethodDescriptorSupplier("GetSingle"))
               .build();
         }
       }
     }
-    return getDeleteMethod;
+    return getGetSingleMethod;
   }
 
   /**
@@ -192,9 +223,19 @@ public final class ExternalConsumableServiceGrpc {
      * 获取列表
      * </pre>
      */
-    public void list(com.google.protobuf.Empty request,
+    public void getList(com.google.protobuf.Empty request,
         io.grpc.stub.StreamObserver<thallo.ThalloExternalConsumable.ExternalConsumableListResponse> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getListMethod(), responseObserver);
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetListMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     *分页查询列表
+     * </pre>
+     */
+    public void queryPage(thallo.ThalloExternalConsumable.ExternalConsumablePageRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloExternalConsumable.ExternalConsumablePageResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getQueryPageMethod(), responseObserver);
     }
 
     /**
@@ -202,9 +243,9 @@ public final class ExternalConsumableServiceGrpc {
      * 创建
      * </pre>
      */
-    public void create(thallo.ThalloExternalConsumable.ExternalConsumable request,
+    public void save(thallo.ThalloExternalConsumable.ExternalConsumableAddRequest request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateMethod(), responseObserver);
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getSaveMethod(), responseObserver);
     }
 
     /**
@@ -212,51 +253,58 @@ public final class ExternalConsumableServiceGrpc {
      * 更新
      * </pre>
      */
-    public void update(thallo.ThalloExternalConsumable.ExternalConsumable request,
+    public void update(thallo.ThalloExternalConsumable.ExternalConsumableModifyRequest request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getUpdateMethod(), responseObserver);
     }
 
     /**
      * <pre>
-     * 删除
+     * 获取单个记录
      * </pre>
      */
-    public void delete(thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getDeleteMethod(), responseObserver);
+    public void getSingle(thallo.ThalloExternalConsumable.IdRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloExternalConsumable.ExternalConsumableVO> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetSingleMethod(), responseObserver);
     }
 
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
-            getListMethod(),
+            getGetListMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 com.google.protobuf.Empty,
                 thallo.ThalloExternalConsumable.ExternalConsumableListResponse>(
-                  this, METHODID_LIST)))
+                  this, METHODID_GET_LIST)))
           .addMethod(
-            getCreateMethod(),
+            getQueryPageMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                thallo.ThalloExternalConsumable.ExternalConsumable,
+                thallo.ThalloExternalConsumable.ExternalConsumablePageRequest,
+                thallo.ThalloExternalConsumable.ExternalConsumablePageResponse>(
+                  this, METHODID_QUERY_PAGE)))
+          .addMethod(
+            getSaveMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                thallo.ThalloExternalConsumable.ExternalConsumableAddRequest,
                 com.google.protobuf.Empty>(
-                  this, METHODID_CREATE)))
+                  this, METHODID_SAVE)))
           .addMethod(
             getUpdateMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                thallo.ThalloExternalConsumable.ExternalConsumable,
+                thallo.ThalloExternalConsumable.ExternalConsumableModifyRequest,
                 com.google.protobuf.Empty>(
                   this, METHODID_UPDATE)))
           .addMethod(
-            getDeleteMethod(),
+            getGetSingleMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest,
-                com.google.protobuf.Empty>(
-                  this, METHODID_DELETE)))
+                thallo.ThalloExternalConsumable.IdRequest,
+                thallo.ThalloExternalConsumable.ExternalConsumableVO>(
+                  this, METHODID_GET_SINGLE)))
           .build();
     }
   }
@@ -280,10 +328,21 @@ public final class ExternalConsumableServiceGrpc {
      * 获取列表
      * </pre>
      */
-    public void list(com.google.protobuf.Empty request,
+    public void getList(com.google.protobuf.Empty request,
         io.grpc.stub.StreamObserver<thallo.ThalloExternalConsumable.ExternalConsumableListResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getListMethod(), getCallOptions()), request, responseObserver);
+          getChannel().newCall(getGetListMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *分页查询列表
+     * </pre>
+     */
+    public void queryPage(thallo.ThalloExternalConsumable.ExternalConsumablePageRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloExternalConsumable.ExternalConsumablePageResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getQueryPageMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -291,10 +350,10 @@ public final class ExternalConsumableServiceGrpc {
      * 创建
      * </pre>
      */
-    public void create(thallo.ThalloExternalConsumable.ExternalConsumable request,
+    public void save(thallo.ThalloExternalConsumable.ExternalConsumableAddRequest request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getCreateMethod(), getCallOptions()), request, responseObserver);
+          getChannel().newCall(getSaveMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -302,7 +361,7 @@ public final class ExternalConsumableServiceGrpc {
      * 更新
      * </pre>
      */
-    public void update(thallo.ThalloExternalConsumable.ExternalConsumable request,
+    public void update(thallo.ThalloExternalConsumable.ExternalConsumableModifyRequest request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getUpdateMethod(), getCallOptions()), request, responseObserver);
@@ -310,13 +369,13 @@ public final class ExternalConsumableServiceGrpc {
 
     /**
      * <pre>
-     * 删除
+     * 获取单个记录
      * </pre>
      */
-    public void delete(thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+    public void getSingle(thallo.ThalloExternalConsumable.IdRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloExternalConsumable.ExternalConsumableVO> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getDeleteMethod(), getCallOptions()), request, responseObserver);
+          getChannel().newCall(getGetSingleMethod(), getCallOptions()), request, responseObserver);
     }
   }
 
@@ -339,9 +398,19 @@ public final class ExternalConsumableServiceGrpc {
      * 获取列表
      * </pre>
      */
-    public thallo.ThalloExternalConsumable.ExternalConsumableListResponse list(com.google.protobuf.Empty request) {
+    public thallo.ThalloExternalConsumable.ExternalConsumableListResponse getList(com.google.protobuf.Empty request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getListMethod(), getCallOptions(), request);
+          getChannel(), getGetListMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *分页查询列表
+     * </pre>
+     */
+    public thallo.ThalloExternalConsumable.ExternalConsumablePageResponse queryPage(thallo.ThalloExternalConsumable.ExternalConsumablePageRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getQueryPageMethod(), getCallOptions(), request);
     }
 
     /**
@@ -349,9 +418,9 @@ public final class ExternalConsumableServiceGrpc {
      * 创建
      * </pre>
      */
-    public com.google.protobuf.Empty create(thallo.ThalloExternalConsumable.ExternalConsumable request) {
+    public com.google.protobuf.Empty save(thallo.ThalloExternalConsumable.ExternalConsumableAddRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getCreateMethod(), getCallOptions(), request);
+          getChannel(), getSaveMethod(), getCallOptions(), request);
     }
 
     /**
@@ -359,19 +428,19 @@ public final class ExternalConsumableServiceGrpc {
      * 更新
      * </pre>
      */
-    public com.google.protobuf.Empty update(thallo.ThalloExternalConsumable.ExternalConsumable request) {
+    public com.google.protobuf.Empty update(thallo.ThalloExternalConsumable.ExternalConsumableModifyRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getUpdateMethod(), getCallOptions(), request);
     }
 
     /**
      * <pre>
-     * 删除
+     * 获取单个记录
      * </pre>
      */
-    public com.google.protobuf.Empty delete(thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest request) {
+    public thallo.ThalloExternalConsumable.ExternalConsumableVO getSingle(thallo.ThalloExternalConsumable.IdRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getDeleteMethod(), getCallOptions(), request);
+          getChannel(), getGetSingleMethod(), getCallOptions(), request);
     }
   }
 
@@ -394,10 +463,21 @@ public final class ExternalConsumableServiceGrpc {
      * 获取列表
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloExternalConsumable.ExternalConsumableListResponse> list(
+    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloExternalConsumable.ExternalConsumableListResponse> getList(
         com.google.protobuf.Empty request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getListMethod(), getCallOptions()), request);
+          getChannel().newCall(getGetListMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     *分页查询列表
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloExternalConsumable.ExternalConsumablePageResponse> queryPage(
+        thallo.ThalloExternalConsumable.ExternalConsumablePageRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getQueryPageMethod(), getCallOptions()), request);
     }
 
     /**
@@ -405,10 +485,10 @@ public final class ExternalConsumableServiceGrpc {
      * 创建
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> create(
-        thallo.ThalloExternalConsumable.ExternalConsumable request) {
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> save(
+        thallo.ThalloExternalConsumable.ExternalConsumableAddRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getCreateMethod(), getCallOptions()), request);
+          getChannel().newCall(getSaveMethod(), getCallOptions()), request);
     }
 
     /**
@@ -417,27 +497,28 @@ public final class ExternalConsumableServiceGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> update(
-        thallo.ThalloExternalConsumable.ExternalConsumable request) {
+        thallo.ThalloExternalConsumable.ExternalConsumableModifyRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getUpdateMethod(), getCallOptions()), request);
     }
 
     /**
      * <pre>
-     * 删除
+     * 获取单个记录
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> delete(
-        thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest request) {
+    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloExternalConsumable.ExternalConsumableVO> getSingle(
+        thallo.ThalloExternalConsumable.IdRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getDeleteMethod(), getCallOptions()), request);
+          getChannel().newCall(getGetSingleMethod(), getCallOptions()), request);
     }
   }
 
-  private static final int METHODID_LIST = 0;
-  private static final int METHODID_CREATE = 1;
-  private static final int METHODID_UPDATE = 2;
-  private static final int METHODID_DELETE = 3;
+  private static final int METHODID_GET_LIST = 0;
+  private static final int METHODID_QUERY_PAGE = 1;
+  private static final int METHODID_SAVE = 2;
+  private static final int METHODID_UPDATE = 3;
+  private static final int METHODID_GET_SINGLE = 4;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -456,21 +537,25 @@ public final class ExternalConsumableServiceGrpc {
     @java.lang.SuppressWarnings("unchecked")
     public void invoke(Req request, io.grpc.stub.StreamObserver<Resp> responseObserver) {
       switch (methodId) {
-        case METHODID_LIST:
-          serviceImpl.list((com.google.protobuf.Empty) request,
+        case METHODID_GET_LIST:
+          serviceImpl.getList((com.google.protobuf.Empty) request,
               (io.grpc.stub.StreamObserver<thallo.ThalloExternalConsumable.ExternalConsumableListResponse>) responseObserver);
           break;
-        case METHODID_CREATE:
-          serviceImpl.create((thallo.ThalloExternalConsumable.ExternalConsumable) request,
+        case METHODID_QUERY_PAGE:
+          serviceImpl.queryPage((thallo.ThalloExternalConsumable.ExternalConsumablePageRequest) request,
+              (io.grpc.stub.StreamObserver<thallo.ThalloExternalConsumable.ExternalConsumablePageResponse>) responseObserver);
+          break;
+        case METHODID_SAVE:
+          serviceImpl.save((thallo.ThalloExternalConsumable.ExternalConsumableAddRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_UPDATE:
-          serviceImpl.update((thallo.ThalloExternalConsumable.ExternalConsumable) request,
+          serviceImpl.update((thallo.ThalloExternalConsumable.ExternalConsumableModifyRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
-        case METHODID_DELETE:
-          serviceImpl.delete((thallo.ThalloExternalConsumable.ExternalConsumableDeleteRequest) request,
-              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+        case METHODID_GET_SINGLE:
+          serviceImpl.getSingle((thallo.ThalloExternalConsumable.IdRequest) request,
+              (io.grpc.stub.StreamObserver<thallo.ThalloExternalConsumable.ExternalConsumableVO>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -533,10 +618,11 @@ public final class ExternalConsumableServiceGrpc {
         if (result == null) {
           serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
               .setSchemaDescriptor(new ExternalConsumableServiceFileDescriptorSupplier())
-              .addMethod(getListMethod())
-              .addMethod(getCreateMethod())
+              .addMethod(getGetListMethod())
+              .addMethod(getQueryPageMethod())
+              .addMethod(getSaveMethod())
               .addMethod(getUpdateMethod())
-              .addMethod(getDeleteMethod())
+              .addMethod(getGetSingleMethod())
               .build();
         }
       }
