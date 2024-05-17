@@ -2153,6 +2153,10 @@ public final class ThalloExternalConsumable {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     *分页参数
+     * </pre>
+     *
      * <code>int32 page = 1;</code>
      * @return The page.
      */
@@ -2263,6 +2267,10 @@ public final class ThalloExternalConsumable {
     public static final int PAGE_FIELD_NUMBER = 1;
     private int page_ = 0;
     /**
+     * <pre>
+     *分页参数
+     * </pre>
+     *
      * <code>int32 page = 1;</code>
      * @return The page.
      */
@@ -2812,6 +2820,10 @@ public final class ThalloExternalConsumable {
 
       private int page_ ;
       /**
+       * <pre>
+       *分页参数
+       * </pre>
+       *
        * <code>int32 page = 1;</code>
        * @return The page.
        */
@@ -2820,6 +2832,10 @@ public final class ThalloExternalConsumable {
         return page_;
       }
       /**
+       * <pre>
+       *分页参数
+       * </pre>
+       *
        * <code>int32 page = 1;</code>
        * @param value The page to set.
        * @return This builder for chaining.
@@ -2832,6 +2848,10 @@ public final class ThalloExternalConsumable {
         return this;
       }
       /**
+       * <pre>
+       *分页参数
+       * </pre>
+       *
        * <code>int32 page = 1;</code>
        * @return This builder for chaining.
        */

@@ -34624,6 +34624,7 @@
 				},
 				"page": {
 					"format": "int32",
+					"title": "分页参数",
 					"type": "integer"
 				},
 				"pageSize": {

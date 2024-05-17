@@ -309,7 +309,8 @@
       "properties": {
         "page": {
           "type": "integer",
-          "format": "int32"
+          "format": "int32",
+          "title": "分页参数"
         },
         "pageSize": {
           "type": "integer",
