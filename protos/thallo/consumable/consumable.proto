@@ -50,6 +50,7 @@ service ExternalConsumableService {
   };
 }
 
+
 // 外治耗材表
 message ExternalConsumable {
   // 数据id
@@ -70,6 +71,7 @@ message ExternalConsumableListResponse {
 }
 
 message ExternalConsumablePageRequest{
+  //分页参数
   int32 page = 1;
   int32 pageSize = 2;
   //耗材名称
