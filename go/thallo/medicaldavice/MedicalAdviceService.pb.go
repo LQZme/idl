@@ -4,9 +4,10 @@
 // 	protoc        v4.23.4
 // source: thallo/medicaldavice/MedicalAdviceService.proto
 
-package thallo
+package medicalAdvice
 
 import (
+	plan "gitlab.yzygs.com/physician/idl/go/thallo/plan"
 	_ "google.golang.org/genproto/googleapis/api/annotations"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
@@ -83,7 +84,7 @@ type SearchPlanResponse struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	Items []*ExternalTreatmentPlan `protobuf:"bytes,1,rep,name=items,proto3" json:"items,omitempty"`
+	Items []*plan.ExternalTreatmentPlan `protobuf:"bytes,1,rep,name=items,proto3" json:"items,omitempty"`
 }
 
 func (x *SearchPlanResponse) Reset() {
@@ -118,7 +119,7 @@ func (*SearchPlanResponse) Descriptor() ([]byte, []int) {
 	return file_thallo_medicaldavice_MedicalAdviceService_proto_rawDescGZIP(), []int{1}
 }
 
-func (x *SearchPlanResponse) GetItems() []*ExternalTreatmentPlan {
+func (x *SearchPlanResponse) GetItems() []*plan.ExternalTreatmentPlan {
 	if x != nil {
 		return x.Items
 	}
@@ -194,8 +195,8 @@ type GetPlansResponse struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	Total int32                    `protobuf:"varint,1,opt,name=total,proto3" json:"total,omitempty"`
-	Items []*ExternalTreatmentPlan `protobuf:"bytes,2,rep,name=items,proto3" json:"items,omitempty"`
+	Total int32                         `protobuf:"varint,1,opt,name=total,proto3" json:"total,omitempty"`
+	Items []*plan.ExternalTreatmentPlan `protobuf:"bytes,2,rep,name=items,proto3" json:"items,omitempty"`
 }
 
 func (x *GetPlansResponse) Reset() {
@@ -237,7 +238,7 @@ func (x *GetPlansResponse) GetTotal() int32 {
 	return 0
 }
 
-func (x *GetPlansResponse) GetItems() []*ExternalTreatmentPlan {
+func (x *GetPlansResponse) GetItems() []*plan.ExternalTreatmentPlan {
 	if x != nil {
 		return x.Items
 	}
@@ -1041,12 +1042,13 @@ var file_thallo_medicaldavice_MedicalAdviceService_proto_rawDesc = []byte{
 	0x6e, 0x73, 0x65, 0x22, 0x34, 0x82, 0xd3, 0xe4, 0x93, 0x02, 0x2e, 0x12, 0x2c, 0x2f, 0x76, 0x31,
 	0x2f, 0x65, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x5f, 0x74, 0x72, 0x65, 0x61, 0x74, 0x6d,
 	0x65, 0x6e, 0x74, 0x5f, 0x6d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x5f, 0x61, 0x64, 0x76, 0x69,
-	0x63, 0x65, 0x2f, 0x73, 0x65, 0x61, 0x72, 0x63, 0x68, 0x42, 0x47, 0x0a, 0x06, 0x74, 0x68, 0x61,
+	0x63, 0x65, 0x2f, 0x73, 0x65, 0x61, 0x72, 0x63, 0x68, 0x42, 0x55, 0x0a, 0x06, 0x74, 0x68, 0x61,
 	0x6c, 0x6c, 0x6f, 0x42, 0x13, 0x54, 0x68, 0x61, 0x6c, 0x6c, 0x6f, 0x4d, 0x65, 0x64, 0x69, 0x63,
-	0x61, 0x6c, 0x41, 0x64, 0x76, 0x69, 0x63, 0x65, 0x5a, 0x28, 0x67, 0x69, 0x74, 0x6c, 0x61, 0x62,
+	0x61, 0x6c, 0x41, 0x64, 0x76, 0x69, 0x63, 0x65, 0x5a, 0x36, 0x67, 0x69, 0x74, 0x6c, 0x61, 0x62,
 	0x2e, 0x79, 0x7a, 0x79, 0x67, 0x73, 0x2e, 0x63, 0x6f, 0x6d, 0x2f, 0x70, 0x68, 0x79, 0x73, 0x69,
 	0x63, 0x69, 0x61, 0x6e, 0x2f, 0x69, 0x64, 0x6c, 0x2f, 0x67, 0x6f, 0x2f, 0x74, 0x68, 0x61, 0x6c,
-	0x6c, 0x6f, 0x62, 0x06, 0x70, 0x72, 0x6f, 0x74, 0x6f, 0x33,
+	0x6c, 0x6f, 0x2f, 0x6d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x41, 0x64, 0x76, 0x69, 0x63, 0x65,
+	0x62, 0x06, 0x70, 0x72, 0x6f, 0x74, 0x6f, 0x33,
 }
 
 var (
@@ -1075,7 +1077,7 @@ var file_thallo_medicaldavice_MedicalAdviceService_proto_goTypes = []interface{}
 	(*ProjectMaterial)(nil),                      // 9: thallo.ProjectMaterial
 	(*DeleteRequest)(nil),                        // 10: thallo.DeleteRequest
 	(*GetRequest)(nil),                           // 11: thallo.GetRequest
-	(*ExternalTreatmentPlan)(nil),                // 12: thallo.ExternalTreatmentPlan
+	(*plan.ExternalTreatmentPlan)(nil),           // 12: thallo.ExternalTreatmentPlan
 	(*emptypb.Empty)(nil),                        // 13: google.protobuf.Empty
 }
 var file_thallo_medicaldavice_MedicalAdviceService_proto_depIdxs = []int32{
@@ -1107,7 +1109,6 @@ func file_thallo_medicaldavice_MedicalAdviceService_proto_init() {
 	if File_thallo_medicaldavice_MedicalAdviceService_proto != nil {
 		return
 	}
-	file_thallo_plan_plan_proto_init()
 	if !protoimpl.UnsafeEnabled {
 		file_thallo_medicaldavice_MedicalAdviceService_proto_msgTypes[0].Exporter = func(v interface{}, i int) interface{} {
 			switch v := v.(*SearchPlanRequest); i {

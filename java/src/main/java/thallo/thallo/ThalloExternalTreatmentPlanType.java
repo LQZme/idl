@@ -8606,10 +8606,10 @@ public final class ThalloExternalTreatmentPlanType {
       "ment_plan_type:\001*\022\211\001\n\014ChangeStatus\0224.tha" +
       "llo.ChangeExternalTreatmentPlanTypeStatu" +
       "sRequest\032\026.google.protobuf.Empty\"+\202\323\344\223\002%" +
-      "\032 /v1/external_treatment_plan/{id}:\001*BS\n" +
+      "\032 /v1/external_treatment_plan/{id}:\001*B\\\n" +
       "\006thalloB\037ThalloExternalTreatmentPlanType" +
-      "Z(gitlab.yzygs.com/physician/idl/go/thal" +
-      "lob\006proto3"
+      "Z1gitlab.yzygs.com/physician/idl/go/thal" +
+      "lo/planTypeb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

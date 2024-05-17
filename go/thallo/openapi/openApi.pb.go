@@ -4,9 +4,13 @@
 // 	protoc        v4.23.4
 // source: thallo/openapi/openApi.proto
 
-package thallo
+package openApi
 
 import (
+	medicalAdvice "gitlab.yzygs.com/physician/idl/go/thallo/medicalAdvice"
+	order "gitlab.yzygs.com/physician/idl/go/thallo/order"
+	plan "gitlab.yzygs.com/physician/idl/go/thallo/plan"
+	planType "gitlab.yzygs.com/physician/idl/go/thallo/planType"
 	_ "google.golang.org/genproto/googleapis/api/annotations"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
@@ -155,12 +159,12 @@ var file_thallo_openapi_openApi_proto_rawDesc = []byte{
 	0x64, 0x65, 0x72, 0x22, 0x38, 0x82, 0xd3, 0xe4, 0x93, 0x02, 0x32, 0x22, 0x2d, 0x2f, 0x6f, 0x70,
 	0x65, 0x6e, 0x61, 0x70, 0x69, 0x2f, 0x76, 0x31, 0x2f, 0x65, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61,
 	0x6c, 0x5f, 0x74, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x5f, 0x65, 0x78, 0x65, 0x63,
-	0x75, 0x74, 0x69, 0x6f, 0x6e, 0x5f, 0x70, 0x6c, 0x61, 0x6e, 0x3a, 0x01, 0x2a, 0x42, 0x41, 0x0a,
+	0x75, 0x74, 0x69, 0x6f, 0x6e, 0x5f, 0x70, 0x6c, 0x61, 0x6e, 0x3a, 0x01, 0x2a, 0x42, 0x49, 0x0a,
 	0x06, 0x74, 0x68, 0x61, 0x6c, 0x6c, 0x6f, 0x42, 0x0d, 0x54, 0x68, 0x61, 0x6c, 0x6c, 0x6f, 0x4f,
-	0x70, 0x65, 0x6e, 0x41, 0x70, 0x69, 0x5a, 0x28, 0x67, 0x69, 0x74, 0x6c, 0x61, 0x62, 0x2e, 0x79,
+	0x70, 0x65, 0x6e, 0x41, 0x70, 0x69, 0x5a, 0x30, 0x67, 0x69, 0x74, 0x6c, 0x61, 0x62, 0x2e, 0x79,
 	0x7a, 0x79, 0x67, 0x73, 0x2e, 0x63, 0x6f, 0x6d, 0x2f, 0x70, 0x68, 0x79, 0x73, 0x69, 0x63, 0x69,
 	0x61, 0x6e, 0x2f, 0x69, 0x64, 0x6c, 0x2f, 0x67, 0x6f, 0x2f, 0x74, 0x68, 0x61, 0x6c, 0x6c, 0x6f,
-	0x62, 0x06, 0x70, 0x72, 0x6f, 0x74, 0x6f, 0x33,
+	0x2f, 0x6f, 0x70, 0x65, 0x6e, 0x41, 0x70, 0x69, 0x62, 0x06, 0x70, 0x72, 0x6f, 0x74, 0x6f, 0x33,
 }
 
 var (
@@ -177,17 +181,17 @@ func file_thallo_openapi_openApi_proto_rawDescGZIP() []byte {
 
 var file_thallo_openapi_openApi_proto_msgTypes = make([]protoimpl.MessageInfo, 1)
 var file_thallo_openapi_openApi_proto_goTypes = []interface{}{
-	(*ExternalTreatmentPlanCancelReq)(nil), // 0: thallo.ExternalTreatmentPlanCancelReq
-	(*emptypb.Empty)(nil),                  // 1: google.protobuf.Empty
-	(*SearchPlanRequest)(nil),              // 2: thallo.SearchPlanRequest
-	(*ListPlanRequest)(nil),                // 3: thallo.ListPlanRequest
-	(*ExternalTreatmentPlanInfoReq)(nil),   // 4: thallo.ExternalTreatmentPlanInfoReq
-	(*ExternalTreatmentPlan)(nil),          // 5: thallo.ExternalTreatmentPlan
-	(*OrderCreateRequest)(nil),             // 6: thallo.OrderCreateRequest
-	(*ExternalTreatmentPlanTypeResp)(nil),  // 7: thallo.ExternalTreatmentPlanTypeResp
-	(*SearchPlanResponse)(nil),             // 8: thallo.SearchPlanResponse
-	(*ListPlanResponse)(nil),               // 9: thallo.ListPlanResponse
-	(*ExternalTreatmentOrder)(nil),         // 10: thallo.ExternalTreatmentOrder
+	(*ExternalTreatmentPlanCancelReq)(nil),         // 0: thallo.ExternalTreatmentPlanCancelReq
+	(*emptypb.Empty)(nil),                          // 1: google.protobuf.Empty
+	(*medicalAdvice.SearchPlanRequest)(nil),        // 2: thallo.SearchPlanRequest
+	(*plan.ListPlanRequest)(nil),                   // 3: thallo.ListPlanRequest
+	(*plan.ExternalTreatmentPlanInfoReq)(nil),      // 4: thallo.ExternalTreatmentPlanInfoReq
+	(*plan.ExternalTreatmentPlan)(nil),             // 5: thallo.ExternalTreatmentPlan
+	(*order.OrderCreateRequest)(nil),               // 6: thallo.OrderCreateRequest
+	(*planType.ExternalTreatmentPlanTypeResp)(nil), // 7: thallo.ExternalTreatmentPlanTypeResp
+	(*medicalAdvice.SearchPlanResponse)(nil),       // 8: thallo.SearchPlanResponse
+	(*plan.ListPlanResponse)(nil),                  // 9: thallo.ListPlanResponse
+	(*order.ExternalTreatmentOrder)(nil),           // 10: thallo.ExternalTreatmentOrder
 }
 var file_thallo_openapi_openApi_proto_depIdxs = []int32{
 	1,  // 0: thallo.OpenApiService.ExternalTreatmentPlanTypeGet:input_type -> google.protobuf.Empty
@@ -216,10 +220,6 @@ func file_thallo_openapi_openApi_proto_init() {
 	if File_thallo_openapi_openApi_proto != nil {
 		return
 	}
-	file_thallo_plan_plan_proto_init()
-	file_thallo_plantype_plantype_proto_init()
-	file_thallo_medicaldavice_MedicalAdviceService_proto_init()
-	file_thallo_order_OrderService_proto_init()
 	if !protoimpl.UnsafeEnabled {
 		file_thallo_openapi_openApi_proto_msgTypes[0].Exporter = func(v interface{}, i int) interface{} {
 			switch v := v.(*ExternalTreatmentPlanCancelReq); i {

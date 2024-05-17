@@ -8681,9 +8681,10 @@ public final class ThalloMechanismExternalAuthorize {
       "rnal_treatment_plan_allocation/{id}\022g\n\006C" +
       "reate\022\027.thallo.AuthorizeCreate\032\027.thallo." +
       "AuthorizeCreate\"+\202\323\344\223\002%\" /v1/external_tr" +
-      "eatment_plan_type:\001*BT\n\006thalloB ThalloMe" +
-      "chanismExternalAuthorizeZ(gitlab.yzygs.c" +
-      "om/physician/idl/go/thallob\006proto3"
+      "eatment_plan_type:\001*Bg\n\006thalloB ThalloMe" +
+      "chanismExternalAuthorizeZ;gitlab.yzygs.c" +
+      "om/physician/idl/go/thallo/external_auth" +
+      "orizeb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

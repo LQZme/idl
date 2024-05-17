@@ -10072,9 +10072,9 @@ public final class ThalloExternalConsumable {
       "le/update:\001*\022o\n\tGetSingle\022\021.thallo.IdReq" +
       "uest\032$.thallo.ExternalConsumableVORespon" +
       "se\")\202\323\344\223\002#\022!/v1/external_consumable/getS" +
-      "ingleBL\n\006thalloB\030ThalloExternalConsumabl" +
-      "eZ(gitlab.yzygs.com/physician/idl/go/tha" +
-      "llob\006proto3"
+      "ingleBW\n\006thalloB\030ThalloExternalConsumabl" +
+      "eZ3gitlab.yzygs.com/physician/idl/go/tha" +
+      "llo/consumableb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -1707,9 +1707,9 @@ public final class ThalloSyndrome {
       "tItem\022\014\n\004code\030\001 \001(\t\022\014\n\004name\030\002 \001(\t2m\n\017Syn" +
       "dromeService\022Z\n\007GetList\022\026.google.protobu" +
       "f.Empty\032\034.thallo.SyndromeListResponse\"\031\202" +
-      "\323\344\223\002\023\022\021/v1/syndrome/listBB\n\006thalloB\016Thal" +
-      "loSyndromeZ(gitlab.yzygs.com/physician/i" +
-      "dl/go/thallob\006proto3"
+      "\323\344\223\002\023\022\021/v1/syndrome/listBK\n\006thalloB\016Thal" +
+      "loSyndromeZ1gitlab.yzygs.com/physician/i" +
+      "dl/go/thallo/syndromeb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

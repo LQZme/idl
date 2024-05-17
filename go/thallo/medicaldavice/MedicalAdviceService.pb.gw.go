@@ -2,11 +2,11 @@
 // source: thallo/medicaldavice/MedicalAdviceService.proto
 
 /*
-Package thallo is a reverse proxy.
+Package medicalAdvice is a reverse proxy.
 
 It translates gRPC into RESTful JSON APIs.
 */
-package thallo
+package medicalAdvice
 
 import (
 	"context"

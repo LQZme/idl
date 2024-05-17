@@ -4,7 +4,7 @@
 // - protoc             v4.23.4
 // source: thallo/external_authorize/external_authorize.proto
 
-package thallo
+package external_authorize
 
 import (
 	context "context"

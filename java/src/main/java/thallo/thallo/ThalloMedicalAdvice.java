@@ -12211,9 +12211,9 @@ public final class ThalloMedicalAdvice {
       "ce/plans\022y\n\nSearchPlan\022\031.thallo.SearchPl" +
       "anRequest\032\032.thallo.SearchPlanResponse\"4\202" +
       "\323\344\223\002.\022,/v1/external_treatment_medical_ad" +
-      "vice/searchBG\n\006thalloB\023ThalloMedicalAdvi" +
-      "ceZ(gitlab.yzygs.com/physician/idl/go/th" +
-      "allob\006proto3"
+      "vice/searchBU\n\006thalloB\023ThalloMedicalAdvi" +
+      "ceZ6gitlab.yzygs.com/physician/idl/go/th" +
+      "allo/medicalAdviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

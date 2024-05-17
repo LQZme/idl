@@ -2,11 +2,11 @@
 // source: thallo/syndrome/syndrome.proto
 
 /*
-Package thallo is a reverse proxy.
+Package syndrome is a reverse proxy.
 
 It translates gRPC into RESTful JSON APIs.
 */
-package thallo
+package syndrome
 
 import (
 	"context"

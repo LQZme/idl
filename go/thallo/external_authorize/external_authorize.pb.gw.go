@@ -2,11 +2,11 @@
 // source: thallo/external_authorize/external_authorize.proto
 
 /*
-Package thallo is a reverse proxy.
+Package external_authorize is a reverse proxy.
 
 It translates gRPC into RESTful JSON APIs.
 */
-package thallo
+package external_authorize
 
 import (
 	"context"

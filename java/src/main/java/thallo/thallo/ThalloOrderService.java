@@ -27455,9 +27455,9 @@ public final class ThalloOrderService {
       "tail/{id}\022z\n\007Invalid\022\026.thallo.InvalidReq" +
       "uest\032\026.google.protobuf.Empty\"?\202\323\344\223\0029\0324/v" +
       "1/external_treatment_execution_plan/reco" +
-      "rd/invalid:\001*BF\n\006thalloB\022ThalloOrderServ" +
-      "iceZ(gitlab.yzygs.com/physician/idl/go/t" +
-      "hallob\006proto3"
+      "rd/invalid:\001*BL\n\006thalloB\022ThalloOrderServ" +
+      "iceZ.gitlab.yzygs.com/physician/idl/go/t" +
+      "hallo/orderb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

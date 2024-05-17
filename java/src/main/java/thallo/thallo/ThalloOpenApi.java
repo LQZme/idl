@@ -649,8 +649,9 @@ public final class ThalloOpenApi {
       "e\022\032.thallo.OrderCreateRequest\032\036.thallo.E" +
       "xternalTreatmentOrder\"8\202\323\344\223\0022\"-/openapi/" +
       "v1/external_treatment_execution_plan:\001*B" +
-      "A\n\006thalloB\rThalloOpenApiZ(gitlab.yzygs.c" +
-      "om/physician/idl/go/thallob\006proto3"
+      "I\n\006thalloB\rThalloOpenApiZ0gitlab.yzygs.c" +
+      "om/physician/idl/go/thallo/openApib\006prot" +
+      "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -4,7 +4,7 @@
 // - protoc             v4.23.4
 // source: thallo/syndrome/syndrome.proto
 
-package thallo
+package syndrome
 
 import (
 	context "context"

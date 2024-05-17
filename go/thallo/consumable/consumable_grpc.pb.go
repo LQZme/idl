@@ -4,7 +4,7 @@
 // - protoc             v4.23.4
 // source: thallo/consumable/consumable.proto
 
-package thallo
+package consumable
 
 import (
 	context "context"

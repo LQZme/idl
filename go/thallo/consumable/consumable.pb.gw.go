@@ -2,11 +2,11 @@
 // source: thallo/consumable/consumable.proto
 
 /*
-Package thallo is a reverse proxy.
+Package consumable is a reverse proxy.
 
 It translates gRPC into RESTful JSON APIs.
 */
-package thallo
+package consumable
 
 import (
 	"context"

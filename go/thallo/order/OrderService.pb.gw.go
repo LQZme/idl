@@ -2,11 +2,11 @@
 // source: thallo/order/OrderService.proto
 
 /*
-Package thallo is a reverse proxy.
+Package order is a reverse proxy.
 
 It translates gRPC into RESTful JSON APIs.
 */
-package thallo
+package order
 
 import (
 	"context"
