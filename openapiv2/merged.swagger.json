@@ -5104,6 +5104,140 @@
 				]
 			}
 		},
+		"/v1/external_room/changeStatus": {
+			"put": {
+				"operationId": "RoomService_ChangeStatus",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/thalloChangeRoomStatusRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"tags": [
+					"RoomService"
+				]
+			}
+		},
+		"/v1/external_room/queryPage": {
+			"post": {
+				"operationId": "RoomService_QueryPage",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/thalloExternalTreatmentRoomPageRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloExternalTreatmentRoomPageResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "分页查询列表",
+				"tags": [
+					"RoomService"
+				]
+			}
+		},
+		"/v1/external_room/save": {
+			"post": {
+				"operationId": "RoomService_Save",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/thalloExternalTreatmentRoomAddRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建",
+				"tags": [
+					"RoomService"
+				]
+			}
+		},
+		"/v1/external_room/update": {
+			"put": {
+				"operationId": "RoomService_Update",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/thalloExternalTreatmentRoomModifyRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新",
+				"tags": [
+					"RoomService"
+				]
+			}
+		},
 		"/v1/external_treat_dict": {
 			"get": {
 				"operationId": "ExternalTreatDictService_Get",
@@ -34469,6 +34603,25 @@
 			},
 			"type": "object"
 		},
+		"thalloChangeRoomStatusRequest": {
+			"properties": {
+				"id": {
+					"format": "int32",
+					"title": "id",
+					"type": "integer"
+				},
+				"status": {
+					"format": "int32",
+					"title": "状态 1启用 -1停用",
+					"type": "integer"
+				},
+				"userName": {
+					"title": "修改人",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"thalloConsumable": {
 			"properties": {
 				"code": {
@@ -35320,6 +35473,137 @@
 				}
 			},
 			"title": "外治项目表",
+			"type": "object"
+		},
+		"thalloExternalTreatmentRoomAddRequest": {
+			"properties": {
+				"creator": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"mechanismCode": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"mechanismName": {
+					"title": "理疗室名称",
+					"type": "string"
+				},
+				"remark": {
+					"title": "备注",
+					"type": "string"
+				},
+				"roomCode": {
+					"title": "理疗室编码",
+					"type": "string"
+				},
+				"roomName": {
+					"title": "理疗室名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"thalloExternalTreatmentRoomModifyRequest": {
+			"properties": {
+				"id": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"mechanismCode": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"mechanismName": {
+					"title": "理疗室名称",
+					"type": "string"
+				},
+				"remark": {
+					"title": "备注",
+					"type": "string"
+				},
+				"roomCode": {
+					"title": "理疗室编码",
+					"type": "string"
+				},
+				"roomName": {
+					"title": "理疗室名称",
+					"type": "string"
+				},
+				"updater": {
+					"title": "修改人",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"thalloExternalTreatmentRoomPageRequest": {
+			"properties": {
+				"mechanismCode": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"page": {
+					"format": "int32",
+					"title": "分页参数",
+					"type": "integer"
+				},
+				"pageSize": {
+					"format": "int32",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"thalloExternalTreatmentRoomPageResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/thalloExternalTreatmentRoomVOResponse",
+						"type": "object"
+					},
+					"title": "集合列表",
+					"type": "array"
+				},
+				"total": {
+					"format": "int32",
+					"title": "总数",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"thalloExternalTreatmentRoomVOResponse": {
+			"properties": {
+				"beds": {
+					"title": "关联床位 多个用逗号分隔",
+					"type": "string"
+				},
+				"id": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"mechanismCode": {
+					"title": "机构编码",
+					"type": "string"
+				},
+				"mechanismName": {
+					"title": "机构名称",
+					"type": "string"
+				},
+				"roomCode": {
+					"type": "string"
+				},
+				"roomName": {
+					"title": "理疗室编码 名称",
+					"type": "string"
+				},
+				"status": {
+					"format": "int32",
+					"title": "状态， 1启用  -1停用",
+					"type": "integer"
+				}
+			},
 			"type": "object"
 		},
 		"thalloFiveSStep": {
