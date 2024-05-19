@@ -674,8 +674,6 @@ func (m *Analysis) validate(all bool) error {
 
 	// no validation rules for DiseaseLocation
 
-	// no validation rules for Meridian
-
 	if len(errors) > 0 {
 		return AnalysisMultiError(errors)
 	}

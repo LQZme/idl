@@ -5899,16 +5899,29 @@ public final class MeridianAlgorithmClass {
         getDiseaseLocationBytes();
 
     /**
-     * <code>string meridian = 3;</code>
-     * @return The meridian.
+     * <code>repeated string meridian = 3;</code>
+     * @return A list containing the meridian.
      */
-    java.lang.String getMeridian();
+    java.util.List<java.lang.String>
+        getMeridianList();
     /**
-     * <code>string meridian = 3;</code>
-     * @return The bytes for meridian.
+     * <code>repeated string meridian = 3;</code>
+     * @return The count of meridian.
+     */
+    int getMeridianCount();
+    /**
+     * <code>repeated string meridian = 3;</code>
+     * @param index The index of the element to return.
+     * @return The meridian at the given index.
+     */
+    java.lang.String getMeridian(int index);
+    /**
+     * <code>repeated string meridian = 3;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the meridian at the given index.
      */
     com.google.protobuf.ByteString
-        getMeridianBytes();
+        getMeridianBytes(int index);
   }
   /**
    * Protobuf type {@code meridian_algorithm.Analysis}
@@ -5925,7 +5938,8 @@ public final class MeridianAlgorithmClass {
     private Analysis() {
       describe_ = "";
       diseaseLocation_ = "";
-      meridian_ = "";
+      meridian_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
     }
 
     @java.lang.Override
@@ -6028,41 +6042,39 @@ public final class MeridianAlgorithmClass {
 
     public static final int MERIDIAN_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object meridian_ = "";
+    private com.google.protobuf.LazyStringArrayList meridian_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
-     * <code>string meridian = 3;</code>
-     * @return The meridian.
+     * <code>repeated string meridian = 3;</code>
+     * @return A list containing the meridian.
      */
-    @java.lang.Override
-    public java.lang.String getMeridian() {
-      java.lang.Object ref = meridian_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        meridian_ = s;
-        return s;
-      }
+    public com.google.protobuf.ProtocolStringList
+        getMeridianList() {
+      return meridian_;
     }
     /**
-     * <code>string meridian = 3;</code>
-     * @return The bytes for meridian.
+     * <code>repeated string meridian = 3;</code>
+     * @return The count of meridian.
      */
-    @java.lang.Override
+    public int getMeridianCount() {
+      return meridian_.size();
+    }
+    /**
+     * <code>repeated string meridian = 3;</code>
+     * @param index The index of the element to return.
+     * @return The meridian at the given index.
+     */
+    public java.lang.String getMeridian(int index) {
+      return meridian_.get(index);
+    }
+    /**
+     * <code>repeated string meridian = 3;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the meridian at the given index.
+     */
     public com.google.protobuf.ByteString
-        getMeridianBytes() {
-      java.lang.Object ref = meridian_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        meridian_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+        getMeridianBytes(int index) {
+      return meridian_.getByteString(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -6085,8 +6097,8 @@ public final class MeridianAlgorithmClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diseaseLocation_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, diseaseLocation_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(meridian_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, meridian_);
+      for (int i = 0; i < meridian_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, meridian_.getRaw(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -6103,8 +6115,13 @@ public final class MeridianAlgorithmClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diseaseLocation_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, diseaseLocation_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(meridian_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, meridian_);
+      {
+        int dataSize = 0;
+        for (int i = 0; i < meridian_.size(); i++) {
+          dataSize += computeStringSizeNoTag(meridian_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getMeridianList().size();
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -6125,8 +6142,8 @@ public final class MeridianAlgorithmClass {
           .equals(other.getDescribe())) return false;
       if (!getDiseaseLocation()
           .equals(other.getDiseaseLocation())) return false;
-      if (!getMeridian()
-          .equals(other.getMeridian())) return false;
+      if (!getMeridianList()
+          .equals(other.getMeridianList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -6142,8 +6159,10 @@ public final class MeridianAlgorithmClass {
       hash = (53 * hash) + getDescribe().hashCode();
       hash = (37 * hash) + DISEASE_LOCATION_FIELD_NUMBER;
       hash = (53 * hash) + getDiseaseLocation().hashCode();
-      hash = (37 * hash) + MERIDIAN_FIELD_NUMBER;
-      hash = (53 * hash) + getMeridian().hashCode();
+      if (getMeridianCount() > 0) {
+        hash = (37 * hash) + MERIDIAN_FIELD_NUMBER;
+        hash = (53 * hash) + getMeridianList().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -6277,7 +6296,8 @@ public final class MeridianAlgorithmClass {
         bitField0_ = 0;
         describe_ = "";
         diseaseLocation_ = "";
-        meridian_ = "";
+        meridian_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
         return this;
       }
 
@@ -6318,6 +6338,7 @@ public final class MeridianAlgorithmClass {
           result.diseaseLocation_ = diseaseLocation_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
+          meridian_.makeImmutable();
           result.meridian_ = meridian_;
         }
       }
@@ -6376,9 +6397,14 @@ public final class MeridianAlgorithmClass {
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (!other.getMeridian().isEmpty()) {
-          meridian_ = other.meridian_;
-          bitField0_ |= 0x00000004;
+        if (!other.meridian_.isEmpty()) {
+          if (meridian_.isEmpty()) {
+            meridian_ = other.meridian_;
+            bitField0_ |= 0x00000004;
+          } else {
+            ensureMeridianIsMutable();
+            meridian_.addAll(other.meridian_);
+          }
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -6418,8 +6444,9 @@ public final class MeridianAlgorithmClass {
                 break;
               } // case 18
               case 26: {
-                meridian_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000004;
+                java.lang.String s = input.readStringRequireUtf8();
+                ensureMeridianIsMutable();
+                meridian_.add(s);
                 break;
               } // case 26
               default: {
@@ -6583,73 +6610,112 @@ public final class MeridianAlgorithmClass {
         return this;
       }
 
-      private java.lang.Object meridian_ = "";
-      /**
-       * <code>string meridian = 3;</code>
-       * @return The meridian.
-       */
-      public java.lang.String getMeridian() {
-        java.lang.Object ref = meridian_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          meridian_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
+      private com.google.protobuf.LazyStringArrayList meridian_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureMeridianIsMutable() {
+        if (!meridian_.isModifiable()) {
+          meridian_ = new com.google.protobuf.LazyStringArrayList(meridian_);
         }
+        bitField0_ |= 0x00000004;
       }
       /**
-       * <code>string meridian = 3;</code>
-       * @return The bytes for meridian.
+       * <code>repeated string meridian = 3;</code>
+       * @return A list containing the meridian.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getMeridianList() {
+        meridian_.makeImmutable();
+        return meridian_;
+      }
+      /**
+       * <code>repeated string meridian = 3;</code>
+       * @return The count of meridian.
+       */
+      public int getMeridianCount() {
+        return meridian_.size();
+      }
+      /**
+       * <code>repeated string meridian = 3;</code>
+       * @param index The index of the element to return.
+       * @return The meridian at the given index.
+       */
+      public java.lang.String getMeridian(int index) {
+        return meridian_.get(index);
+      }
+      /**
+       * <code>repeated string meridian = 3;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the meridian at the given index.
        */
       public com.google.protobuf.ByteString
-          getMeridianBytes() {
-        java.lang.Object ref = meridian_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          meridian_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
+          getMeridianBytes(int index) {
+        return meridian_.getByteString(index);
       }
       /**
-       * <code>string meridian = 3;</code>
+       * <code>repeated string meridian = 3;</code>
+       * @param index The index to set the value at.
        * @param value The meridian to set.
        * @return This builder for chaining.
        */
       public Builder setMeridian(
-          java.lang.String value) {
+          int index, java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        meridian_ = value;
+        ensureMeridianIsMutable();
+        meridian_.set(index, value);
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>string meridian = 3;</code>
+       * <code>repeated string meridian = 3;</code>
+       * @param value The meridian to add.
        * @return This builder for chaining.
        */
-      public Builder clearMeridian() {
-        meridian_ = getDefaultInstance().getMeridian();
-        bitField0_ = (bitField0_ & ~0x00000004);
+      public Builder addMeridian(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureMeridianIsMutable();
+        meridian_.add(value);
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>string meridian = 3;</code>
-       * @param value The bytes for meridian to set.
+       * <code>repeated string meridian = 3;</code>
+       * @param values The meridian to add.
        * @return This builder for chaining.
        */
-      public Builder setMeridianBytes(
+      public Builder addAllMeridian(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureMeridianIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, meridian_);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string meridian = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMeridian() {
+        meridian_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000004);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string meridian = 3;</code>
+       * @param value The bytes of the meridian to add.
+       * @return This builder for chaining.
+       */
+      public Builder addMeridianBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        meridian_ = value;
+        ensureMeridianIsMutable();
+        meridian_.add(value);
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
@@ -7919,7 +7985,7 @@ public final class MeridianAlgorithmClass {
       "\t\022\026\n\016referencerange\030\003 \001(\t\022\022\n\nresult_way\030" +
       "\004 \001(\t\022\027\n\017result_analysis\030\005 \001(\t\"H\n\010Analys" +
       "is\022\020\n\010describe\030\001 \001(\t\022\030\n\020disease_location" +
-      "\030\002 \001(\t\022\020\n\010meridian\030\003 \001(\t\"u\n\nMainIssues\022\025" +
+      "\030\002 \001(\t\022\020\n\010meridian\030\003 \003(\t\"u\n\nMainIssues\022\025" +
       "\n\rmeridian_name\030\001 \001(\t\022\016\n\006nature\030\002 \001(\t\022\035\n" +
       "\025unbalanced_particular\030\003 \001(\t\022\020\n\010etiology" +
       "\030\004 \001(\t\022\017\n\007symptom\030\005 \001(\tBg\n\022meridian_algo" +
