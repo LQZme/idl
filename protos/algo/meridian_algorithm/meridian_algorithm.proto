@@ -44,7 +44,7 @@ message Balanced {
 message Analysis {
   string describe = 1;
   string disease_location = 2;
-  string meridian = 3;
+  repeated string meridian = 3;
 }
 
 message MainIssues {
