@@ -91,33 +91,38 @@ func (m *Data) validate(all bool) error {
 		}
 	}
 
-	if all {
-		switch v := interface{}(m.GetBalanced()).(type) {
-		case interface{ ValidateAll() error }:
-			if err := v.ValidateAll(); err != nil {
-				errors = append(errors, DataValidationError{
-					field:  "Balanced",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
+	for idx, item := range m.GetBalanced() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, DataValidationError{
+						field:  fmt.Sprintf("Balanced[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, DataValidationError{
+						field:  fmt.Sprintf("Balanced[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
 			}
-		case interface{ Validate() error }:
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
-				errors = append(errors, DataValidationError{
-					field:  "Balanced",
+				return DataValidationError{
+					field:  fmt.Sprintf("Balanced[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
-				})
+				}
 			}
 		}
-	} else if v, ok := interface{}(m.GetBalanced()).(interface{ Validate() error }); ok {
-		if err := v.Validate(); err != nil {
-			return DataValidationError{
-				field:  "Balanced",
-				reason: "embedded message failed validation",
-				cause:  err,
-			}
-		}
+
 	}
 
 	if all {

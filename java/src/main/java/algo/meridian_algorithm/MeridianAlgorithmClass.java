@@ -110,27 +110,44 @@ public final class MeridianAlgorithmClass {
      *十二经智脏腑平衡数据汇总
      * </pre>
      *
-     * <code>.meridian_algorithm.Balanced balanced = 5;</code>
-     * @return Whether the balanced field is set.
+     * <code>repeated .meridian_algorithm.Balanced balanced = 5;</code>
      */
-    boolean hasBalanced();
+    java.util.List<meridian_algorithm.MeridianAlgorithmClass.Balanced> 
+        getBalancedList();
     /**
      * <pre>
      *十二经智脏腑平衡数据汇总
      * </pre>
      *
-     * <code>.meridian_algorithm.Balanced balanced = 5;</code>
-     * @return The balanced.
+     * <code>repeated .meridian_algorithm.Balanced balanced = 5;</code>
      */
-    meridian_algorithm.MeridianAlgorithmClass.Balanced getBalanced();
+    meridian_algorithm.MeridianAlgorithmClass.Balanced getBalanced(int index);
     /**
      * <pre>
      *十二经智脏腑平衡数据汇总
      * </pre>
      *
-     * <code>.meridian_algorithm.Balanced balanced = 5;</code>
+     * <code>repeated .meridian_algorithm.Balanced balanced = 5;</code>
      */
-    meridian_algorithm.MeridianAlgorithmClass.BalancedOrBuilder getBalancedOrBuilder();
+    int getBalancedCount();
+    /**
+     * <pre>
+     *十二经智脏腑平衡数据汇总
+     * </pre>
+     *
+     * <code>repeated .meridian_algorithm.Balanced balanced = 5;</code>
+     */
+    java.util.List<? extends meridian_algorithm.MeridianAlgorithmClass.BalancedOrBuilder> 
+        getBalancedOrBuilderList();
+    /**
+     * <pre>
+     *十二经智脏腑平衡数据汇总
+     * </pre>
+     *
+     * <code>repeated .meridian_algorithm.Balanced balanced = 5;</code>
+     */
+    meridian_algorithm.MeridianAlgorithmClass.BalancedOrBuilder getBalancedOrBuilder(
+        int index);
 
     /**
      * <pre>
@@ -243,6 +260,7 @@ public final class MeridianAlgorithmClass {
       requestId_ = "";
       checkId_ = "";
       algoVersion_ = "";
+      balanced_ = java.util.Collections.emptyList();
       mainIssues_ = java.util.Collections.emptyList();
       originalData_ = "";
     }
@@ -447,41 +465,64 @@ public final class MeridianAlgorithmClass {
     }
 
     public static final int BALANCED_FIELD_NUMBER = 5;
-    private meridian_algorithm.MeridianAlgorithmClass.Balanced balanced_;
+    @SuppressWarnings("serial")
+    private java.util.List<meridian_algorithm.MeridianAlgorithmClass.Balanced> balanced_;
     /**
      * <pre>
      *十二经智脏腑平衡数据汇总
      * </pre>
      *
-     * <code>.meridian_algorithm.Balanced balanced = 5;</code>
-     * @return Whether the balanced field is set.
+     * <code>repeated .meridian_algorithm.Balanced balanced = 5;</code>
      */
     @java.lang.Override
-    public boolean hasBalanced() {
-      return balanced_ != null;
+    public java.util.List<meridian_algorithm.MeridianAlgorithmClass.Balanced> getBalancedList() {
+      return balanced_;
     }
     /**
      * <pre>
      *十二经智脏腑平衡数据汇总
      * </pre>
      *
-     * <code>.meridian_algorithm.Balanced balanced = 5;</code>
-     * @return The balanced.
+     * <code>repeated .meridian_algorithm.Balanced balanced = 5;</code>
      */
     @java.lang.Override
-    public meridian_algorithm.MeridianAlgorithmClass.Balanced getBalanced() {
-      return balanced_ == null ? meridian_algorithm.MeridianAlgorithmClass.Balanced.getDefaultInstance() : balanced_;
+    public java.util.List<? extends meridian_algorithm.MeridianAlgorithmClass.BalancedOrBuilder> 
+        getBalancedOrBuilderList() {
+      return balanced_;
     }
     /**
      * <pre>
      *十二经智脏腑平衡数据汇总
      * </pre>
      *
-     * <code>.meridian_algorithm.Balanced balanced = 5;</code>
+     * <code>repeated .meridian_algorithm.Balanced balanced = 5;</code>
      */
     @java.lang.Override
-    public meridian_algorithm.MeridianAlgorithmClass.BalancedOrBuilder getBalancedOrBuilder() {
-      return balanced_ == null ? meridian_algorithm.MeridianAlgorithmClass.Balanced.getDefaultInstance() : balanced_;
+    public int getBalancedCount() {
+      return balanced_.size();
+    }
+    /**
+     * <pre>
+     *十二经智脏腑平衡数据汇总
+     * </pre>
+     *
+     * <code>repeated .meridian_algorithm.Balanced balanced = 5;</code>
+     */
+    @java.lang.Override
+    public meridian_algorithm.MeridianAlgorithmClass.Balanced getBalanced(int index) {
+      return balanced_.get(index);
+    }
+    /**
+     * <pre>
+     *十二经智脏腑平衡数据汇总
+     * </pre>
+     *
+     * <code>repeated .meridian_algorithm.Balanced balanced = 5;</code>
+     */
+    @java.lang.Override
+    public meridian_algorithm.MeridianAlgorithmClass.BalancedOrBuilder getBalancedOrBuilder(
+        int index) {
+      return balanced_.get(index);
     }
 
     public static final int ANALYSIS_FIELD_NUMBER = 6;
@@ -656,8 +697,8 @@ public final class MeridianAlgorithmClass {
       if (sensorgram_ != null) {
         output.writeMessage(4, getSensorgram());
       }
-      if (balanced_ != null) {
-        output.writeMessage(5, getBalanced());
+      for (int i = 0; i < balanced_.size(); i++) {
+        output.writeMessage(5, balanced_.get(i));
       }
       if (analysis_ != null) {
         output.writeMessage(6, getAnalysis());
@@ -690,9 +731,9 @@ public final class MeridianAlgorithmClass {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(4, getSensorgram());
       }
-      if (balanced_ != null) {
+      for (int i = 0; i < balanced_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(5, getBalanced());
+          .computeMessageSize(5, balanced_.get(i));
       }
       if (analysis_ != null) {
         size += com.google.protobuf.CodedOutputStream
@@ -731,11 +772,8 @@ public final class MeridianAlgorithmClass {
         if (!getSensorgram()
             .equals(other.getSensorgram())) return false;
       }
-      if (hasBalanced() != other.hasBalanced()) return false;
-      if (hasBalanced()) {
-        if (!getBalanced()
-            .equals(other.getBalanced())) return false;
-      }
+      if (!getBalancedList()
+          .equals(other.getBalancedList())) return false;
       if (hasAnalysis() != other.hasAnalysis()) return false;
       if (hasAnalysis()) {
         if (!getAnalysis()
@@ -766,9 +804,9 @@ public final class MeridianAlgorithmClass {
         hash = (37 * hash) + SENSORGRAM_FIELD_NUMBER;
         hash = (53 * hash) + getSensorgram().hashCode();
       }
-      if (hasBalanced()) {
+      if (getBalancedCount() > 0) {
         hash = (37 * hash) + BALANCED_FIELD_NUMBER;
-        hash = (53 * hash) + getBalanced().hashCode();
+        hash = (53 * hash) + getBalancedList().hashCode();
       }
       if (hasAnalysis()) {
         hash = (37 * hash) + ANALYSIS_FIELD_NUMBER;
@@ -923,11 +961,13 @@ public final class MeridianAlgorithmClass {
           sensorgramBuilder_.dispose();
           sensorgramBuilder_ = null;
         }
-        balanced_ = null;
-        if (balancedBuilder_ != null) {
-          balancedBuilder_.dispose();
-          balancedBuilder_ = null;
+        if (balancedBuilder_ == null) {
+          balanced_ = java.util.Collections.emptyList();
+        } else {
+          balanced_ = null;
+          balancedBuilder_.clear();
         }
+        bitField0_ = (bitField0_ & ~0x00000010);
         analysis_ = null;
         if (analysisBuilder_ != null) {
           analysisBuilder_.dispose();
@@ -974,6 +1014,15 @@ public final class MeridianAlgorithmClass {
       }
 
       private void buildPartialRepeatedFields(meridian_algorithm.MeridianAlgorithmClass.Data result) {
+        if (balancedBuilder_ == null) {
+          if (((bitField0_ & 0x00000010) != 0)) {
+            balanced_ = java.util.Collections.unmodifiableList(balanced_);
+            bitField0_ = (bitField0_ & ~0x00000010);
+          }
+          result.balanced_ = balanced_;
+        } else {
+          result.balanced_ = balancedBuilder_.build();
+        }
         if (mainIssuesBuilder_ == null) {
           if (((bitField0_ & 0x00000040) != 0)) {
             mainIssues_ = java.util.Collections.unmodifiableList(mainIssues_);
@@ -1000,11 +1049,6 @@ public final class MeridianAlgorithmClass {
           result.sensorgram_ = sensorgramBuilder_ == null
               ? sensorgram_
               : sensorgramBuilder_.build();
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.balanced_ = balancedBuilder_ == null
-              ? balanced_
-              : balancedBuilder_.build();
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
           result.analysis_ = analysisBuilder_ == null
@@ -1078,8 +1122,31 @@ public final class MeridianAlgorithmClass {
         if (other.hasSensorgram()) {
           mergeSensorgram(other.getSensorgram());
         }
-        if (other.hasBalanced()) {
-          mergeBalanced(other.getBalanced());
+        if (balancedBuilder_ == null) {
+          if (!other.balanced_.isEmpty()) {
+            if (balanced_.isEmpty()) {
+              balanced_ = other.balanced_;
+              bitField0_ = (bitField0_ & ~0x00000010);
+            } else {
+              ensureBalancedIsMutable();
+              balanced_.addAll(other.balanced_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.balanced_.isEmpty()) {
+            if (balancedBuilder_.isEmpty()) {
+              balancedBuilder_.dispose();
+              balancedBuilder_ = null;
+              balanced_ = other.balanced_;
+              bitField0_ = (bitField0_ & ~0x00000010);
+              balancedBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getBalancedFieldBuilder() : null;
+            } else {
+              balancedBuilder_.addAllMessages(other.balanced_);
+            }
+          }
         }
         if (other.hasAnalysis()) {
           mergeAnalysis(other.getAnalysis());
@@ -1164,10 +1231,16 @@ public final class MeridianAlgorithmClass {
                 break;
               } // case 34
               case 42: {
-                input.readMessage(
-                    getBalancedFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000010;
+                meridian_algorithm.MeridianAlgorithmClass.Balanced m =
+                    input.readMessage(
+                        meridian_algorithm.MeridianAlgorithmClass.Balanced.parser(),
+                        extensionRegistry);
+                if (balancedBuilder_ == null) {
+                  ensureBalancedIsMutable();
+                  balanced_.add(m);
+                } else {
+                  balancedBuilder_.addMessage(m);
+                }
                 break;
               } // case 42
               case 50: {
@@ -1643,33 +1716,30 @@ public final class MeridianAlgorithmClass {
         return sensorgramBuilder_;
       }
 
-      private meridian_algorithm.MeridianAlgorithmClass.Balanced balanced_;
-      private com.google.protobuf.SingleFieldBuilderV3<
-          meridian_algorithm.MeridianAlgorithmClass.Balanced, meridian_algorithm.MeridianAlgorithmClass.Balanced.Builder, meridian_algorithm.MeridianAlgorithmClass.BalancedOrBuilder> balancedBuilder_;
-      /**
-       * <pre>
-       *十二经智脏腑平衡数据汇总
-       * </pre>
-       *
-       * <code>.meridian_algorithm.Balanced balanced = 5;</code>
-       * @return Whether the balanced field is set.
-       */
-      public boolean hasBalanced() {
-        return ((bitField0_ & 0x00000010) != 0);
+      private java.util.List<meridian_algorithm.MeridianAlgorithmClass.Balanced> balanced_ =
+        java.util.Collections.emptyList();
+      private void ensureBalancedIsMutable() {
+        if (!((bitField0_ & 0x00000010) != 0)) {
+          balanced_ = new java.util.ArrayList<meridian_algorithm.MeridianAlgorithmClass.Balanced>(balanced_);
+          bitField0_ |= 0x00000010;
+         }
       }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          meridian_algorithm.MeridianAlgorithmClass.Balanced, meridian_algorithm.MeridianAlgorithmClass.Balanced.Builder, meridian_algorithm.MeridianAlgorithmClass.BalancedOrBuilder> balancedBuilder_;
+
       /**
        * <pre>
        *十二经智脏腑平衡数据汇总
        * </pre>
        *
-       * <code>.meridian_algorithm.Balanced balanced = 5;</code>
-       * @return The balanced.
+       * <code>repeated .meridian_algorithm.Balanced balanced = 5;</code>
        */
-      public meridian_algorithm.MeridianAlgorithmClass.Balanced getBalanced() {
+      public java.util.List<meridian_algorithm.MeridianAlgorithmClass.Balanced> getBalancedList() {
         if (balancedBuilder_ == null) {
-          return balanced_ == null ? meridian_algorithm.MeridianAlgorithmClass.Balanced.getDefaultInstance() : balanced_;
+          return java.util.Collections.unmodifiableList(balanced_);
         } else {
-          return balancedBuilder_.getMessage();
+          return balancedBuilder_.getMessageList();
         }
       }
       /**
@@ -1677,19 +1747,48 @@ public final class MeridianAlgorithmClass {
        *十二经智脏腑平衡数据汇总
        * </pre>
        *
-       * <code>.meridian_algorithm.Balanced balanced = 5;</code>
+       * <code>repeated .meridian_algorithm.Balanced balanced = 5;</code>
        */
-      public Builder setBalanced(meridian_algorithm.MeridianAlgorithmClass.Balanced value) {
+      public int getBalancedCount() {
+        if (balancedBuilder_ == null) {
+          return balanced_.size();
+        } else {
+          return balancedBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       *十二经智脏腑平衡数据汇总
+       * </pre>
+       *
+       * <code>repeated .meridian_algorithm.Balanced balanced = 5;</code>
+       */
+      public meridian_algorithm.MeridianAlgorithmClass.Balanced getBalanced(int index) {
+        if (balancedBuilder_ == null) {
+          return balanced_.get(index);
+        } else {
+          return balancedBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       *十二经智脏腑平衡数据汇总
+       * </pre>
+       *
+       * <code>repeated .meridian_algorithm.Balanced balanced = 5;</code>
+       */
+      public Builder setBalanced(
+          int index, meridian_algorithm.MeridianAlgorithmClass.Balanced value) {
         if (balancedBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          balanced_ = value;
+          ensureBalancedIsMutable();
+          balanced_.set(index, value);
+          onChanged();
         } else {
-          balancedBuilder_.setMessage(value);
+          balancedBuilder_.setMessage(index, value);
         }
-        bitField0_ |= 0x00000010;
-        onChanged();
         return this;
       }
       /**
@@ -1697,17 +1796,76 @@ public final class MeridianAlgorithmClass {
        *十二经智脏腑平衡数据汇总
        * </pre>
        *
-       * <code>.meridian_algorithm.Balanced balanced = 5;</code>
+       * <code>repeated .meridian_algorithm.Balanced balanced = 5;</code>
        */
       public Builder setBalanced(
+          int index, meridian_algorithm.MeridianAlgorithmClass.Balanced.Builder builderForValue) {
+        if (balancedBuilder_ == null) {
+          ensureBalancedIsMutable();
+          balanced_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          balancedBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *十二经智脏腑平衡数据汇总
+       * </pre>
+       *
+       * <code>repeated .meridian_algorithm.Balanced balanced = 5;</code>
+       */
+      public Builder addBalanced(meridian_algorithm.MeridianAlgorithmClass.Balanced value) {
+        if (balancedBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureBalancedIsMutable();
+          balanced_.add(value);
+          onChanged();
+        } else {
+          balancedBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *十二经智脏腑平衡数据汇总
+       * </pre>
+       *
+       * <code>repeated .meridian_algorithm.Balanced balanced = 5;</code>
+       */
+      public Builder addBalanced(
+          int index, meridian_algorithm.MeridianAlgorithmClass.Balanced value) {
+        if (balancedBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureBalancedIsMutable();
+          balanced_.add(index, value);
+          onChanged();
+        } else {
+          balancedBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *十二经智脏腑平衡数据汇总
+       * </pre>
+       *
+       * <code>repeated .meridian_algorithm.Balanced balanced = 5;</code>
+       */
+      public Builder addBalanced(
           meridian_algorithm.MeridianAlgorithmClass.Balanced.Builder builderForValue) {
         if (balancedBuilder_ == null) {
-          balanced_ = builderForValue.build();
+          ensureBalancedIsMutable();
+          balanced_.add(builderForValue.build());
+          onChanged();
         } else {
-          balancedBuilder_.setMessage(builderForValue.build());
+          balancedBuilder_.addMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000010;
-        onChanged();
         return this;
       }
       /**
@@ -1715,22 +1873,17 @@ public final class MeridianAlgorithmClass {
        *十二经智脏腑平衡数据汇总
        * </pre>
        *
-       * <code>.meridian_algorithm.Balanced balanced = 5;</code>
+       * <code>repeated .meridian_algorithm.Balanced balanced = 5;</code>
        */
-      public Builder mergeBalanced(meridian_algorithm.MeridianAlgorithmClass.Balanced value) {
+      public Builder addBalanced(
+          int index, meridian_algorithm.MeridianAlgorithmClass.Balanced.Builder builderForValue) {
         if (balancedBuilder_ == null) {
-          if (((bitField0_ & 0x00000010) != 0) &&
-            balanced_ != null &&
-            balanced_ != meridian_algorithm.MeridianAlgorithmClass.Balanced.getDefaultInstance()) {
-            getBalancedBuilder().mergeFrom(value);
-          } else {
-            balanced_ = value;
-          }
+          ensureBalancedIsMutable();
+          balanced_.add(index, builderForValue.build());
+          onChanged();
         } else {
-          balancedBuilder_.mergeFrom(value);
+          balancedBuilder_.addMessage(index, builderForValue.build());
         }
-        bitField0_ |= 0x00000010;
-        onChanged();
         return this;
       }
       /**
@@ -1738,16 +1891,35 @@ public final class MeridianAlgorithmClass {
        *十二经智脏腑平衡数据汇总
        * </pre>
        *
-       * <code>.meridian_algorithm.Balanced balanced = 5;</code>
+       * <code>repeated .meridian_algorithm.Balanced balanced = 5;</code>
+       */
+      public Builder addAllBalanced(
+          java.lang.Iterable<? extends meridian_algorithm.MeridianAlgorithmClass.Balanced> values) {
+        if (balancedBuilder_ == null) {
+          ensureBalancedIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, balanced_);
+          onChanged();
+        } else {
+          balancedBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *十二经智脏腑平衡数据汇总
+       * </pre>
+       *
+       * <code>repeated .meridian_algorithm.Balanced balanced = 5;</code>
        */
       public Builder clearBalanced() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        balanced_ = null;
-        if (balancedBuilder_ != null) {
-          balancedBuilder_.dispose();
-          balancedBuilder_ = null;
+        if (balancedBuilder_ == null) {
+          balanced_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000010);
+          onChanged();
+        } else {
+          balancedBuilder_.clear();
         }
-        onChanged();
         return this;
       }
       /**
@@ -1755,26 +1927,41 @@ public final class MeridianAlgorithmClass {
        *十二经智脏腑平衡数据汇总
        * </pre>
        *
-       * <code>.meridian_algorithm.Balanced balanced = 5;</code>
+       * <code>repeated .meridian_algorithm.Balanced balanced = 5;</code>
        */
-      public meridian_algorithm.MeridianAlgorithmClass.Balanced.Builder getBalancedBuilder() {
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return getBalancedFieldBuilder().getBuilder();
+      public Builder removeBalanced(int index) {
+        if (balancedBuilder_ == null) {
+          ensureBalancedIsMutable();
+          balanced_.remove(index);
+          onChanged();
+        } else {
+          balancedBuilder_.remove(index);
+        }
+        return this;
       }
       /**
        * <pre>
        *十二经智脏腑平衡数据汇总
        * </pre>
        *
-       * <code>.meridian_algorithm.Balanced balanced = 5;</code>
+       * <code>repeated .meridian_algorithm.Balanced balanced = 5;</code>
        */
-      public meridian_algorithm.MeridianAlgorithmClass.BalancedOrBuilder getBalancedOrBuilder() {
-        if (balancedBuilder_ != null) {
-          return balancedBuilder_.getMessageOrBuilder();
-        } else {
-          return balanced_ == null ?
-              meridian_algorithm.MeridianAlgorithmClass.Balanced.getDefaultInstance() : balanced_;
+      public meridian_algorithm.MeridianAlgorithmClass.Balanced.Builder getBalancedBuilder(
+          int index) {
+        return getBalancedFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       *十二经智脏腑平衡数据汇总
+       * </pre>
+       *
+       * <code>repeated .meridian_algorithm.Balanced balanced = 5;</code>
+       */
+      public meridian_algorithm.MeridianAlgorithmClass.BalancedOrBuilder getBalancedOrBuilder(
+          int index) {
+        if (balancedBuilder_ == null) {
+          return balanced_.get(index);  } else {
+          return balancedBuilder_.getMessageOrBuilder(index);
         }
       }
       /**
@@ -1782,15 +1969,58 @@ public final class MeridianAlgorithmClass {
        *十二经智脏腑平衡数据汇总
        * </pre>
        *
-       * <code>.meridian_algorithm.Balanced balanced = 5;</code>
+       * <code>repeated .meridian_algorithm.Balanced balanced = 5;</code>
        */
-      private com.google.protobuf.SingleFieldBuilderV3<
+      public java.util.List<? extends meridian_algorithm.MeridianAlgorithmClass.BalancedOrBuilder> 
+           getBalancedOrBuilderList() {
+        if (balancedBuilder_ != null) {
+          return balancedBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(balanced_);
+        }
+      }
+      /**
+       * <pre>
+       *十二经智脏腑平衡数据汇总
+       * </pre>
+       *
+       * <code>repeated .meridian_algorithm.Balanced balanced = 5;</code>
+       */
+      public meridian_algorithm.MeridianAlgorithmClass.Balanced.Builder addBalancedBuilder() {
+        return getBalancedFieldBuilder().addBuilder(
+            meridian_algorithm.MeridianAlgorithmClass.Balanced.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *十二经智脏腑平衡数据汇总
+       * </pre>
+       *
+       * <code>repeated .meridian_algorithm.Balanced balanced = 5;</code>
+       */
+      public meridian_algorithm.MeridianAlgorithmClass.Balanced.Builder addBalancedBuilder(
+          int index) {
+        return getBalancedFieldBuilder().addBuilder(
+            index, meridian_algorithm.MeridianAlgorithmClass.Balanced.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *十二经智脏腑平衡数据汇总
+       * </pre>
+       *
+       * <code>repeated .meridian_algorithm.Balanced balanced = 5;</code>
+       */
+      public java.util.List<meridian_algorithm.MeridianAlgorithmClass.Balanced.Builder> 
+           getBalancedBuilderList() {
+        return getBalancedFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
           meridian_algorithm.MeridianAlgorithmClass.Balanced, meridian_algorithm.MeridianAlgorithmClass.Balanced.Builder, meridian_algorithm.MeridianAlgorithmClass.BalancedOrBuilder> 
           getBalancedFieldBuilder() {
         if (balancedBuilder_ == null) {
-          balancedBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+          balancedBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               meridian_algorithm.MeridianAlgorithmClass.Balanced, meridian_algorithm.MeridianAlgorithmClass.Balanced.Builder, meridian_algorithm.MeridianAlgorithmClass.BalancedOrBuilder>(
-                  getBalanced(),
+                  balanced_,
+                  ((bitField0_ & 0x00000010) != 0),
                   getParentForChildren(),
                   isClean());
           balanced_ = null;
@@ -7676,7 +7906,7 @@ public final class MeridianAlgorithmClass {
       "\022\n\nrequest_id\030\001 \001(\t\022\020\n\010check_id\030\002 \001(\t\022\024\n" +
       "\014algo_version\030\003 \001(\t\0222\n\nsensorgram\030\004 \001(\0132" +
       "\036.meridian_algorithm.Sensorgram\022.\n\010balan" +
-      "ced\030\005 \001(\0132\034.meridian_algorithm.Balanced\022" +
+      "ced\030\005 \003(\0132\034.meridian_algorithm.Balanced\022" +
       ".\n\010analysis\030\006 \001(\0132\034.meridian_algorithm.A" +
       "nalysis\0223\n\013main_issues\030\007 \003(\0132\036.meridian_" +
       "algorithm.MainIssues\022\025\n\roriginal_data\030\010 " +
