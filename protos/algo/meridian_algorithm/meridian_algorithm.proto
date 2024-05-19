@@ -14,7 +14,7 @@ message Data {
   string check_id = 2;//检查记录ID
   string algo_version = 3;//算法版本
   Sensorgram sensorgram = 4;//传感数据图
-  Balanced balanced = 5;//十二经智脏腑平衡数据汇总
+  repeated Balanced balanced = 5;//十二经智脏腑平衡数据汇总
   Analysis analysis = 6;//经络脏腑病位相关度分析
   repeated MainIssues main_issues = 7; //十二经之主要问题经络
   string original_data = 8; //原始数据
