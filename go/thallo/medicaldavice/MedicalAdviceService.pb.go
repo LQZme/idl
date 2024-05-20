@@ -7,7 +7,7 @@
 package medicaladvice
 
 import (
-	thallo "gitlab.yzygs.com/physician/idl/go/thallo"
+	plan "gitlab.yzygs.com/physician/idl/go/thallo/plan"
 	_ "google.golang.org/genproto/googleapis/api/annotations"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
@@ -84,7 +84,7 @@ type SearchPlanResponse struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	Items []*thallo.ExternalTreatmentPlan `protobuf:"bytes,1,rep,name=items,proto3" json:"items,omitempty"`
+	Items []*plan.ExternalTreatmentPlan `protobuf:"bytes,1,rep,name=items,proto3" json:"items,omitempty"`
 }
 
 func (x *SearchPlanResponse) Reset() {
@@ -119,7 +119,7 @@ func (*SearchPlanResponse) Descriptor() ([]byte, []int) {
 	return file_thallo_medicaldavice_MedicalAdviceService_proto_rawDescGZIP(), []int{1}
 }
 
-func (x *SearchPlanResponse) GetItems() []*thallo.ExternalTreatmentPlan {
+func (x *SearchPlanResponse) GetItems() []*plan.ExternalTreatmentPlan {
 	if x != nil {
 		return x.Items
 	}
@@ -195,8 +195,8 @@ type GetPlansResponse struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	Total int32                           `protobuf:"varint,1,opt,name=total,proto3" json:"total,omitempty"`
-	Items []*thallo.ExternalTreatmentPlan `protobuf:"bytes,2,rep,name=items,proto3" json:"items,omitempty"`
+	Total int32                         `protobuf:"varint,1,opt,name=total,proto3" json:"total,omitempty"`
+	Items []*plan.ExternalTreatmentPlan `protobuf:"bytes,2,rep,name=items,proto3" json:"items,omitempty"`
 }
 
 func (x *GetPlansResponse) Reset() {
@@ -238,7 +238,7 @@ func (x *GetPlansResponse) GetTotal() int32 {
 	return 0
 }
 
-func (x *GetPlansResponse) GetItems() []*thallo.ExternalTreatmentPlan {
+func (x *GetPlansResponse) GetItems() []*plan.ExternalTreatmentPlan {
 	if x != nil {
 		return x.Items
 	}
@@ -1077,7 +1077,7 @@ var file_thallo_medicaldavice_MedicalAdviceService_proto_goTypes = []interface{}
 	(*ProjectMaterial)(nil),                      // 9: thallo.ProjectMaterial
 	(*DeleteRequest)(nil),                        // 10: thallo.DeleteRequest
 	(*GetRequest)(nil),                           // 11: thallo.GetRequest
-	(*thallo.ExternalTreatmentPlan)(nil),         // 12: thallo.ExternalTreatmentPlan
+	(*plan.ExternalTreatmentPlan)(nil),           // 12: thallo.ExternalTreatmentPlan
 	(*emptypb.Empty)(nil),                        // 13: google.protobuf.Empty
 }
 var file_thallo_medicaldavice_MedicalAdviceService_proto_depIdxs = []int32{

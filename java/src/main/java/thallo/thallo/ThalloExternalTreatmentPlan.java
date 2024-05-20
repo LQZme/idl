@@ -34412,9 +34412,9 @@ public final class ThalloExternalTreatmentPlan {
       "eStatus\022$.thallo.BatchChangePlanStatusRe" +
       "quest\032\026.google.protobuf.Empty\"3\202\323\344\223\002-\032(/" +
       "v1/external_treatment_plan/batch/update:" +
-      "\001*BO\n\006thalloB\033ThalloExternalTreatmentPla" +
-      "nZ(gitlab.yzygs.com/physician/idl/go/tha" +
-      "llob\006proto3"
+      "\001*BT\n\006thalloB\033ThalloExternalTreatmentPla" +
+      "nZ-gitlab.yzygs.com/physician/idl/go/tha" +
+      "llo/planb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

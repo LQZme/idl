@@ -8,8 +8,8 @@ package external_treatment_plan
 
 import (
 	external_treatment_plan "gitlab.yzygs.com/physician/idl/go/apollo/external_treatment_plan"
-	thallo "gitlab.yzygs.com/physician/idl/go/thallo"
 	external_authorize "gitlab.yzygs.com/physician/idl/go/thallo/external_authorize"
+	plan "gitlab.yzygs.com/physician/idl/go/thallo/plan"
 	_ "google.golang.org/genproto/googleapis/api/annotations"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
@@ -215,16 +215,16 @@ var file_hera_external_treatment_plan_external_treatment_plan_proto_msgTypes = m
 var file_hera_external_treatment_plan_external_treatment_plan_proto_goTypes = []interface{}{
 	(*CreatePlanAllocationRequest)(nil),                   // 0: hera.external_treatment_plan.CreatePlanAllocationRequest
 	(*external_treatment_plan.MechanismInfo)(nil),         // 1: apollo.external_treatment_plan.MechanismInfo
-	(*thallo.GetPlanByCodeRequest)(nil),                   // 2: thallo.GetPlanByCodeRequest
-	(*thallo.ListPlanRequest)(nil),                        // 3: thallo.ListPlanRequest
-	(*thallo.ChangePlanStatusRequest)(nil),                // 4: thallo.ChangePlanStatusRequest
-	(*thallo.ExternalTreatmentPlan)(nil),                  // 5: thallo.ExternalTreatmentPlan
+	(*plan.GetPlanByCodeRequest)(nil),                     // 2: thallo.GetPlanByCodeRequest
+	(*plan.ListPlanRequest)(nil),                          // 3: thallo.ListPlanRequest
+	(*plan.ChangePlanStatusRequest)(nil),                  // 4: thallo.ChangePlanStatusRequest
+	(*plan.ExternalTreatmentPlan)(nil),                    // 5: thallo.ExternalTreatmentPlan
 	(*external_treatment_plan.ExternalTreatmentPlan)(nil), // 6: apollo.external_treatment_plan.ExternalTreatmentPlan
 	(*external_authorize.AuthorizeCreate)(nil),            // 7: thallo.AuthorizeCreate
 	(*external_authorize.AuthorizeListRequest)(nil),       // 8: thallo.AuthorizeListRequest
 	(*external_treatment_plan.ChangeStatusRequest)(nil),   // 9: apollo.external_treatment_plan.ChangeStatusRequest
 	(*external_authorize.AuthorizeDetailRequest)(nil),     // 10: thallo.AuthorizeDetailRequest
-	(*thallo.ListPlanResponse)(nil),                       // 11: thallo.ListPlanResponse
+	(*plan.ListPlanResponse)(nil),                         // 11: thallo.ListPlanResponse
 	(*emptypb.Empty)(nil),                                 // 12: google.protobuf.Empty
 	(*external_authorize.AuthorizeListResponse)(nil),      // 13: thallo.AuthorizeListResponse
 	(*external_authorize.MechanismExternalAuthorize)(nil), // 14: thallo.MechanismExternalAuthorize

@@ -15,9 +15,9 @@ import (
 
 	"github.com/grpc-ecosystem/grpc-gateway/v2/runtime"
 	"github.com/grpc-ecosystem/grpc-gateway/v2/utilities"
-	"gitlab.yzygs.com/physician/idl/go/thallo"
 	"gitlab.yzygs.com/physician/idl/go/thallo/medicaladvice"
 	"gitlab.yzygs.com/physician/idl/go/thallo/order"
+	"gitlab.yzygs.com/physician/idl/go/thallo/plan"
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/grpclog"
@@ -94,7 +94,7 @@ var (
 )
 
 func request_OpenApiService_ExternalTreatmentPlanList_0(ctx context.Context, marshaler runtime.Marshaler, client OpenApiServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq thallo.ListPlanRequest
+	var protoReq plan.ListPlanRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
@@ -110,7 +110,7 @@ func request_OpenApiService_ExternalTreatmentPlanList_0(ctx context.Context, mar
 }
 
 func local_request_OpenApiService_ExternalTreatmentPlanList_0(ctx context.Context, marshaler runtime.Marshaler, server OpenApiServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq thallo.ListPlanRequest
+	var protoReq plan.ListPlanRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
@@ -130,7 +130,7 @@ var (
 )
 
 func request_OpenApiService_ExternalTreatmentPlanInfo_0(ctx context.Context, marshaler runtime.Marshaler, client OpenApiServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq thallo.ExternalTreatmentPlanInfoReq
+	var protoReq plan.ExternalTreatmentPlanInfoReq
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
@@ -146,7 +146,7 @@ func request_OpenApiService_ExternalTreatmentPlanInfo_0(ctx context.Context, mar
 }
 
 func local_request_OpenApiService_ExternalTreatmentPlanInfo_0(ctx context.Context, marshaler runtime.Marshaler, server OpenApiServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq thallo.ExternalTreatmentPlanInfoReq
+	var protoReq plan.ExternalTreatmentPlanInfoReq
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
@@ -162,7 +162,7 @@ func local_request_OpenApiService_ExternalTreatmentPlanInfo_0(ctx context.Contex
 }
 
 func request_OpenApiService_ExternalTreatmentPlanCreate_0(ctx context.Context, marshaler runtime.Marshaler, client OpenApiServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq thallo.ExternalTreatmentPlan
+	var protoReq plan.ExternalTreatmentPlan
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -179,7 +179,7 @@ func request_OpenApiService_ExternalTreatmentPlanCreate_0(ctx context.Context, m
 }
 
 func local_request_OpenApiService_ExternalTreatmentPlanCreate_0(ctx context.Context, marshaler runtime.Marshaler, server OpenApiServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq thallo.ExternalTreatmentPlan
+	var protoReq plan.ExternalTreatmentPlan
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)

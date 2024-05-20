@@ -7,7 +7,7 @@
 package order
 
 import (
-	thallo "gitlab.yzygs.com/physician/idl/go/thallo"
+	plan "gitlab.yzygs.com/physician/idl/go/thallo/plan"
 	_ "google.golang.org/genproto/googleapis/api/annotations"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
@@ -1358,26 +1358,26 @@ type GetExecRecordResponse struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	Id              int32                         `protobuf:"varint,1,opt,name=id,proto3" json:"id,omitempty"`
-	OrderId         int32                         `protobuf:"varint,10,opt,name=order_id,json=orderId,proto3" json:"order_id,omitempty"`                  // 订单id
-	PlanCode        string                        `protobuf:"bytes,11,opt,name=plan_code,json=planCode,proto3" json:"plan_code,omitempty"`                // 项目编码
-	PlanName        string                        `protobuf:"bytes,2,opt,name=plan_name,json=planName,proto3" json:"plan_name,omitempty"`                 // 项目名称
-	TreatmentRoom   string                        `protobuf:"bytes,3,opt,name=treatment_room,json=treatmentRoom,proto3" json:"treatment_room,omitempty"`  // 治疗室
-	Doctor          string                        `protobuf:"bytes,4,opt,name=doctor,proto3" json:"doctor,omitempty"`                                     // 医生（开方医生）
-	Physiotherapist string                        `protobuf:"bytes,5,opt,name=physiotherapist,proto3" json:"physiotherapist,omitempty"`                   // 理疗师
-	Duration        int32                         `protobuf:"varint,6,opt,name=duration,proto3" json:"duration,omitempty"`                                // 时长(分钟)
-	Status          int32                         `protobuf:"varint,8,opt,name=status,proto3" json:"status,omitempty"`                                    // 状态 1未开始 2待执行 3执行中 4已完成 5已撤回
-	CreateTime      string                        `protobuf:"bytes,9,opt,name=create_time,json=createTime,proto3" json:"create_time,omitempty"`           // 创建时间
-	ExecTime        string                        `protobuf:"bytes,15,opt,name=exec_time,json=execTime,proto3" json:"exec_time,omitempty"`                // 执行时间
-	StartTime       string                        `protobuf:"bytes,12,opt,name=start_time,json=startTime,proto3" json:"start_time,omitempty"`             // 服务开始时间
-	EndTime         string                        `protobuf:"bytes,13,opt,name=end_time,json=endTime,proto3" json:"end_time,omitempty"`                   // 服务结束时间
-	MechanismCode   string                        `protobuf:"bytes,16,opt,name=mechanism_code,json=mechanismCode,proto3" json:"mechanism_code,omitempty"` // 机构code
-	PatientName     string                        `protobuf:"bytes,17,opt,name=patient_name,json=patientName,proto3" json:"patient_name,omitempty"`       // 患者姓名
-	Acupoints       []*Acupoint                   `protobuf:"bytes,39,rep,name=acupoints,proto3" json:"acupoints,omitempty"`                              // 穴位对照信息
-	Gender          int32                         `protobuf:"varint,40,opt,name=gender,proto3" json:"gender,omitempty"`                                   // 1男 2女
-	Age             int32                         `protobuf:"varint,41,opt,name=age,proto3" json:"age,omitempty"`                                         // 年龄
-	Phone           string                        `protobuf:"bytes,42,opt,name=phone,proto3" json:"phone,omitempty"`                                      // 手机号
-	PlanInfo        *thallo.ExternalTreatmentPlan `protobuf:"bytes,18,opt,name=plan_info,json=planInfo,proto3" json:"plan_info,omitempty"`                // 方案详情
+	Id              int32                       `protobuf:"varint,1,opt,name=id,proto3" json:"id,omitempty"`
+	OrderId         int32                       `protobuf:"varint,10,opt,name=order_id,json=orderId,proto3" json:"order_id,omitempty"`                  // 订单id
+	PlanCode        string                      `protobuf:"bytes,11,opt,name=plan_code,json=planCode,proto3" json:"plan_code,omitempty"`                // 项目编码
+	PlanName        string                      `protobuf:"bytes,2,opt,name=plan_name,json=planName,proto3" json:"plan_name,omitempty"`                 // 项目名称
+	TreatmentRoom   string                      `protobuf:"bytes,3,opt,name=treatment_room,json=treatmentRoom,proto3" json:"treatment_room,omitempty"`  // 治疗室
+	Doctor          string                      `protobuf:"bytes,4,opt,name=doctor,proto3" json:"doctor,omitempty"`                                     // 医生（开方医生）
+	Physiotherapist string                      `protobuf:"bytes,5,opt,name=physiotherapist,proto3" json:"physiotherapist,omitempty"`                   // 理疗师
+	Duration        int32                       `protobuf:"varint,6,opt,name=duration,proto3" json:"duration,omitempty"`                                // 时长(分钟)
+	Status          int32                       `protobuf:"varint,8,opt,name=status,proto3" json:"status,omitempty"`                                    // 状态 1未开始 2待执行 3执行中 4已完成 5已撤回
+	CreateTime      string                      `protobuf:"bytes,9,opt,name=create_time,json=createTime,proto3" json:"create_time,omitempty"`           // 创建时间
+	ExecTime        string                      `protobuf:"bytes,15,opt,name=exec_time,json=execTime,proto3" json:"exec_time,omitempty"`                // 执行时间
+	StartTime       string                      `protobuf:"bytes,12,opt,name=start_time,json=startTime,proto3" json:"start_time,omitempty"`             // 服务开始时间
+	EndTime         string                      `protobuf:"bytes,13,opt,name=end_time,json=endTime,proto3" json:"end_time,omitempty"`                   // 服务结束时间
+	MechanismCode   string                      `protobuf:"bytes,16,opt,name=mechanism_code,json=mechanismCode,proto3" json:"mechanism_code,omitempty"` // 机构code
+	PatientName     string                      `protobuf:"bytes,17,opt,name=patient_name,json=patientName,proto3" json:"patient_name,omitempty"`       // 患者姓名
+	Acupoints       []*Acupoint                 `protobuf:"bytes,39,rep,name=acupoints,proto3" json:"acupoints,omitempty"`                              // 穴位对照信息
+	Gender          int32                       `protobuf:"varint,40,opt,name=gender,proto3" json:"gender,omitempty"`                                   // 1男 2女
+	Age             int32                       `protobuf:"varint,41,opt,name=age,proto3" json:"age,omitempty"`                                         // 年龄
+	Phone           string                      `protobuf:"bytes,42,opt,name=phone,proto3" json:"phone,omitempty"`                                      // 手机号
+	PlanInfo        *plan.ExternalTreatmentPlan `protobuf:"bytes,18,opt,name=plan_info,json=planInfo,proto3" json:"plan_info,omitempty"`                // 方案详情
 }
 
 func (x *GetExecRecordResponse) Reset() {
@@ -1545,7 +1545,7 @@ func (x *GetExecRecordResponse) GetPhone() string {
 	return ""
 }
 
-func (x *GetExecRecordResponse) GetPlanInfo() *thallo.ExternalTreatmentPlan {
+func (x *GetExecRecordResponse) GetPlanInfo() *plan.ExternalTreatmentPlan {
 	if x != nil {
 		return x.PlanInfo
 	}
@@ -2142,7 +2142,7 @@ var file_thallo_order_OrderService_proto_goTypes = []interface{}{
 	(*Acupoint)(nil),                            // 16: thallo.Acupoint
 	(*OrderCompensation)(nil),                   // 17: thallo.OrderCompensation
 	(*InvalidRequest)(nil),                      // 18: thallo.InvalidRequest
-	(*thallo.ExternalTreatmentPlan)(nil),        // 19: thallo.ExternalTreatmentPlan
+	(*plan.ExternalTreatmentPlan)(nil),          // 19: thallo.ExternalTreatmentPlan
 	(*emptypb.Empty)(nil),                       // 20: google.protobuf.Empty
 }
 var file_thallo_order_OrderService_proto_depIdxs = []int32{

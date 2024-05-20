@@ -16,8 +16,8 @@ import (
 	"github.com/grpc-ecosystem/grpc-gateway/v2/runtime"
 	"github.com/grpc-ecosystem/grpc-gateway/v2/utilities"
 	"gitlab.yzygs.com/physician/idl/go/apollo/external_treatment_plan"
-	"gitlab.yzygs.com/physician/idl/go/thallo"
 	"gitlab.yzygs.com/physician/idl/go/thallo/external_authorize"
+	"gitlab.yzygs.com/physician/idl/go/thallo/plan"
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/grpclog"
@@ -35,7 +35,7 @@ var _ = utilities.NewDoubleArray
 var _ = metadata.Join
 
 func request_GlobalExternalTreatmentPlanService_GetByCode_0(ctx context.Context, marshaler runtime.Marshaler, client GlobalExternalTreatmentPlanServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq thallo.GetPlanByCodeRequest
+	var protoReq plan.GetPlanByCodeRequest
 	var metadata runtime.ServerMetadata
 
 	var (
@@ -61,7 +61,7 @@ func request_GlobalExternalTreatmentPlanService_GetByCode_0(ctx context.Context,
 }
 
 func local_request_GlobalExternalTreatmentPlanService_GetByCode_0(ctx context.Context, marshaler runtime.Marshaler, server GlobalExternalTreatmentPlanServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq thallo.GetPlanByCodeRequest
+	var protoReq plan.GetPlanByCodeRequest
 	var metadata runtime.ServerMetadata
 
 	var (
@@ -91,7 +91,7 @@ var (
 )
 
 func request_GlobalExternalTreatmentPlanService_List_0(ctx context.Context, marshaler runtime.Marshaler, client GlobalExternalTreatmentPlanServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq thallo.ListPlanRequest
+	var protoReq plan.ListPlanRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
@@ -107,7 +107,7 @@ func request_GlobalExternalTreatmentPlanService_List_0(ctx context.Context, mars
 }
 
 func local_request_GlobalExternalTreatmentPlanService_List_0(ctx context.Context, marshaler runtime.Marshaler, server GlobalExternalTreatmentPlanServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq thallo.ListPlanRequest
+	var protoReq plan.ListPlanRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
@@ -123,7 +123,7 @@ func local_request_GlobalExternalTreatmentPlanService_List_0(ctx context.Context
 }
 
 func request_GlobalExternalTreatmentPlanService_ChangeStatus_0(ctx context.Context, marshaler runtime.Marshaler, client GlobalExternalTreatmentPlanServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq thallo.ChangePlanStatusRequest
+	var protoReq plan.ChangePlanStatusRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -157,7 +157,7 @@ func request_GlobalExternalTreatmentPlanService_ChangeStatus_0(ctx context.Conte
 }
 
 func local_request_GlobalExternalTreatmentPlanService_ChangeStatus_0(ctx context.Context, marshaler runtime.Marshaler, server GlobalExternalTreatmentPlanServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq thallo.ChangePlanStatusRequest
+	var protoReq plan.ChangePlanStatusRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -191,7 +191,7 @@ func local_request_GlobalExternalTreatmentPlanService_ChangeStatus_0(ctx context
 }
 
 func request_GlobalExternalTreatmentPlanService_Create_0(ctx context.Context, marshaler runtime.Marshaler, client GlobalExternalTreatmentPlanServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq thallo.ExternalTreatmentPlan
+	var protoReq plan.ExternalTreatmentPlan
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -208,7 +208,7 @@ func request_GlobalExternalTreatmentPlanService_Create_0(ctx context.Context, ma
 }
 
 func local_request_GlobalExternalTreatmentPlanService_Create_0(ctx context.Context, marshaler runtime.Marshaler, server GlobalExternalTreatmentPlanServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq thallo.ExternalTreatmentPlan
+	var protoReq plan.ExternalTreatmentPlan
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
