@@ -24,7 +24,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/thalloOrderPageResponse"
+              "$ref": "#/definitions/external_treatment_execution_planListResponse"
             }
           },
           "default": {
@@ -39,15 +39,15 @@
             "name": "page",
             "in": "query",
             "required": false,
-            "type": "integer",
-            "format": "int32"
+            "type": "string",
+            "format": "int64"
           },
           {
             "name": "page_size",
             "in": "query",
             "required": false,
-            "type": "integer",
-            "format": "int32"
+            "type": "string",
+            "format": "int64"
           },
           {
             "name": "order_no",
@@ -90,21 +90,6 @@
             "in": "query",
             "required": false,
             "type": "string"
-          },
-          {
-            "name": "projectName",
-            "description": "项目名称",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "status",
-            "description": "状态 1：正常 2：已完成 3：全部作废",
-            "in": "query",
-            "required": false,
-            "type": "integer",
-            "format": "int32"
           }
         ],
         "tags": [
@@ -120,7 +105,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/apolloexternal_treatment_execution_planOrderDetail"
+              "$ref": "#/definitions/external_treatment_execution_planOrderDetail"
             }
           },
           "default": {
@@ -146,62 +131,7 @@
     }
   },
   "definitions": {
-    "OrderPageResponseOrderPageList": {
-      "type": "object",
-      "properties": {
-        "order_no": {
-          "type": "string",
-          "title": "订单编号（his接入）"
-        },
-        "name": {
-          "type": "string",
-          "title": "患者姓名"
-        },
-        "gender": {
-          "type": "integer",
-          "format": "int32",
-          "title": "性别"
-        },
-        "genderShow": {
-          "type": "string",
-          "title": "性别描述"
-        },
-        "age": {
-          "type": "integer",
-          "format": "int32",
-          "title": "年龄"
-        },
-        "phone": {
-          "type": "string",
-          "title": "手机号"
-        },
-        "projectNameList": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          },
-          "title": "方案名称"
-        },
-        "diagnosis": {
-          "type": "string",
-          "title": "诊断"
-        },
-        "create_time": {
-          "type": "string",
-          "title": "创建时间"
-        },
-        "status": {
-          "type": "integer",
-          "format": "int32",
-          "title": "状态"
-        },
-        "statusShow": {
-          "type": "string",
-          "title": "状态描述"
-        }
-      }
-    },
-    "apolloexternal_treatment_execution_planExternalTreatmentOrder": {
+    "external_treatment_execution_planExternalTreatmentOrder": {
       "type": "object",
       "properties": {
         "id": {
@@ -262,7 +192,7 @@
       },
       "title": "外治订单表"
     },
-    "apolloexternal_treatment_execution_planExternalTreatmentOrderProjectDetail": {
+    "external_treatment_execution_planExternalTreatmentOrderProjectDetail": {
       "type": "object",
       "properties": {
         "plan_code": {
@@ -285,18 +215,36 @@
         }
       }
     },
-    "apolloexternal_treatment_execution_planOrderDetail": {
+    "external_treatment_execution_planListResponse": {
+      "type": "object",
+      "properties": {
+        "total": {
+          "type": "string",
+          "format": "int64",
+          "title": "总数"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_execution_planOrderDetail"
+          },
+          "title": "外治订单详情列表"
+        }
+      }
+    },
+    "external_treatment_execution_planOrderDetail": {
       "type": "object",
       "properties": {
         "basic": {
-          "$ref": "#/definitions/apolloexternal_treatment_execution_planExternalTreatmentOrder",
+          "$ref": "#/definitions/external_treatment_execution_planExternalTreatmentOrder",
           "title": "基本信息"
         },
         "projects": {
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/apolloexternal_treatment_execution_planExternalTreatmentOrderProjectDetail"
+            "$ref": "#/definitions/external_treatment_execution_planExternalTreatmentOrderProjectDetail"
           },
           "title": "该订单下的项目详情"
         }
@@ -327,24 +275,6 @@
             "type": "object",
             "$ref": "#/definitions/protobufAny"
           }
-        }
-      }
-    },
-    "thalloOrderPageResponse": {
-      "type": "object",
-      "properties": {
-        "total": {
-          "type": "integer",
-          "format": "int32",
-          "title": "总数"
-        },
-        "items": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/OrderPageResponseOrderPageList"
-          },
-          "title": "外治订单详情列表"
         }
       }
     }

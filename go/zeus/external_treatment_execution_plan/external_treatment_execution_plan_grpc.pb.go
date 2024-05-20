@@ -9,6 +9,7 @@ package external_treatment_execution_plan
 import (
 	context "context"
 	external_treatment_execution_plan "gitlab.yzygs.com/physician/idl/go/apollo/external_treatment_execution_plan"
+	order "gitlab.yzygs.com/physician/idl/go/thallo/order"
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
@@ -25,7 +26,7 @@ const _ = grpc.SupportPackageIsVersion7
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type ExternalTreatmentExecutionPlanServiceClient interface {
 	// 获取列表
-	List(ctx context.Context, in *external_treatment_execution_plan.ListRequest, opts ...grpc.CallOption) (*external_treatment_execution_plan.ListResponse, error)
+	List(ctx context.Context, in *order.OrderPageRequest, opts ...grpc.CallOption) (*order.OrderPageResponse, error)
 	// 获取订单下各项目执行情况列表
 	ListExecRecord(ctx context.Context, in *ListOrderExecRecordRequest, opts ...grpc.CallOption) (*external_treatment_execution_plan.ListExecRecordResponse, error)
 	// 获取该机构所有已开始的执行列表
@@ -42,8 +43,8 @@ func NewExternalTreatmentExecutionPlanServiceClient(cc grpc.ClientConnInterface)
 	return &externalTreatmentExecutionPlanServiceClient{cc}
 }
 
-func (c *externalTreatmentExecutionPlanServiceClient) List(ctx context.Context, in *external_treatment_execution_plan.ListRequest, opts ...grpc.CallOption) (*external_treatment_execution_plan.ListResponse, error) {
-	out := new(external_treatment_execution_plan.ListResponse)
+func (c *externalTreatmentExecutionPlanServiceClient) List(ctx context.Context, in *order.OrderPageRequest, opts ...grpc.CallOption) (*order.OrderPageResponse, error) {
+	out := new(order.OrderPageResponse)
 	err := c.cc.Invoke(ctx, "/zeus.external_treatment_execution_plan.ExternalTreatmentExecutionPlanService/List", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -83,7 +84,7 @@ func (c *externalTreatmentExecutionPlanServiceClient) Exec(ctx context.Context, 
 // for forward compatibility
 type ExternalTreatmentExecutionPlanServiceServer interface {
 	// 获取列表
-	List(context.Context, *external_treatment_execution_plan.ListRequest) (*external_treatment_execution_plan.ListResponse, error)
+	List(context.Context, *order.OrderPageRequest) (*order.OrderPageResponse, error)
 	// 获取订单下各项目执行情况列表
 	ListExecRecord(context.Context, *ListOrderExecRecordRequest) (*external_treatment_execution_plan.ListExecRecordResponse, error)
 	// 获取该机构所有已开始的执行列表
@@ -97,7 +98,7 @@ type ExternalTreatmentExecutionPlanServiceServer interface {
 type UnimplementedExternalTreatmentExecutionPlanServiceServer struct {
 }
 
-func (UnimplementedExternalTreatmentExecutionPlanServiceServer) List(context.Context, *external_treatment_execution_plan.ListRequest) (*external_treatment_execution_plan.ListResponse, error) {
+func (UnimplementedExternalTreatmentExecutionPlanServiceServer) List(context.Context, *order.OrderPageRequest) (*order.OrderPageResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
 }
 func (UnimplementedExternalTreatmentExecutionPlanServiceServer) ListExecRecord(context.Context, *ListOrderExecRecordRequest) (*external_treatment_execution_plan.ListExecRecordResponse, error) {
@@ -124,7 +125,7 @@ func RegisterExternalTreatmentExecutionPlanServiceServer(s grpc.ServiceRegistrar
 }
 
 func _ExternalTreatmentExecutionPlanService_List_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(external_treatment_execution_plan.ListRequest)
+	in := new(order.OrderPageRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -136,7 +137,7 @@ func _ExternalTreatmentExecutionPlanService_List_Handler(srv interface{}, ctx co
 		FullMethod: "/zeus.external_treatment_execution_plan.ExternalTreatmentExecutionPlanService/List",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatmentExecutionPlanServiceServer).List(ctx, req.(*external_treatment_execution_plan.ListRequest))
+		return srv.(ExternalTreatmentExecutionPlanServiceServer).List(ctx, req.(*order.OrderPageRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
