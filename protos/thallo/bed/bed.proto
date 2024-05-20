@@ -1,0 +1,136 @@
+syntax = "proto3";
+
+package thallo;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/thallo/bed";
+option java_package = "thallo";
+option java_outer_classname = "ThalloExternalTreatmentBed";
+
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+service BedService {
+
+  //分页查询列表
+  rpc QueryPage(ExternalTreatmentBedPageRequest) returns(ExternalTreatmentBedPageResponse) {
+    option (google.api.http) = {
+      post: "/v1/external_bed/queryPage"
+      body: "*"
+    };
+  };
+
+  // 创建
+  rpc Save(ExternalTreatmentBedAddRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/external_bed/save"
+      body: "*"
+    };
+  };
+
+  // 更新
+  rpc Update(ExternalTreatmentBedModifyRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/v1/external_bed/update"
+      body: "*"
+    };
+  };
+
+  rpc ChangeStatus(ChangeBedStatusRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/v1/external_bed/changeStatus"
+      body: "*"
+    };
+  };
+}
+
+
+message ExternalTreatmentBedPageRequest{
+  //分页参数
+  int32 page = 1;
+  int32 pageSize = 2;
+  //机构code
+  optional int32 roomId = 3;
+  //床位编号
+  optional string code = 4;
+  //床位名称
+  optional string name = 5;
+}
+
+message ExternalTreatmentBedPageResponse{
+  // 总数
+  int32 total = 1;
+  // 集合列表
+  repeated ExternalTreatmentBedVOResponse items = 2;
+}
+
+message ExternalTreatmentBedVOResponse{
+  int32 id = 1;
+  //理疗室id
+  int32 roomId = 2;
+  //床位编号
+  string code = 3;
+  //床位名称
+  string name = 4;
+  //长
+  string chang = 5;
+  //宽
+  string wide = 6;
+  //高
+  string height = 7;
+  //备注
+  string remark = 8;
+  //创建人
+  string creator = 9;
+  //创建时间
+  string createTime = 10;
+  //状态
+  int32 status = 11;
+}
+
+message ExternalTreatmentBedAddRequest{
+  //理疗室id
+  int32 roomId = 1;
+  //床位编号
+  string code = 2;
+  //床位名称
+  string name = 3;
+  //长
+  string chang = 4;
+  //宽
+  string wide = 5;
+  //高
+  string height = 6;
+  //备注
+  string remark = 7;
+  //创建人
+  string creator = 8;
+}
+
+message ExternalTreatmentBedModifyRequest{
+  //id
+  int32 id = 1;
+  //床位编号
+  string code = 2;
+  //床位名称
+  string name = 3;
+  //长
+  string chang = 4;
+  //宽
+  string wide = 5;
+  //高
+  string height = 6;
+  //备注
+  string remark = 7;
+  //修改人
+  string updater = 8;
+}
+
+message ChangeBedStatusRequest{
+  // id
+  int32 id = 1;
+  // 状态 1启用 -1停用
+  int32 status = 2;
+  //修改人
+  string userName = 3;
+}
+
