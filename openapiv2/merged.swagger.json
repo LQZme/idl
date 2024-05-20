@@ -4830,6 +4830,140 @@
 				]
 			}
 		},
+		"/v1/external_bed/changeStatus": {
+			"put": {
+				"operationId": "BedService_ChangeStatus",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/thalloChangeBedStatusRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"tags": [
+					"BedService"
+				]
+			}
+		},
+		"/v1/external_bed/queryPage": {
+			"post": {
+				"operationId": "BedService_QueryPage",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/thalloExternalTreatmentBedPageRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloExternalTreatmentBedPageResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "分页查询列表",
+				"tags": [
+					"BedService"
+				]
+			}
+		},
+		"/v1/external_bed/save": {
+			"post": {
+				"operationId": "BedService_Save",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/thalloExternalTreatmentBedAddRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建",
+				"tags": [
+					"BedService"
+				]
+			}
+		},
+		"/v1/external_bed/update": {
+			"put": {
+				"operationId": "BedService_Update",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/thalloExternalTreatmentBedModifyRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新",
+				"tags": [
+					"BedService"
+				]
+			}
+		},
 		"/v1/external_consumable": {
 			"get": {
 				"operationId": "ExternalConsumableService_List",
@@ -34769,6 +34903,25 @@
 			},
 			"type": "object"
 		},
+		"thalloChangeBedStatusRequest": {
+			"properties": {
+				"id": {
+					"format": "int32",
+					"title": "id",
+					"type": "integer"
+				},
+				"status": {
+					"format": "int32",
+					"title": "状态 1启用 -1停用",
+					"type": "integer"
+				},
+				"userName": {
+					"title": "修改人",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"thalloChangeRoomStatusRequest": {
 			"properties": {
 				"id": {
@@ -35013,6 +35166,178 @@
 					"type": "string"
 				},
 				"updater": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"thalloExternalTreatmentBedAddRequest": {
+			"properties": {
+				"chang": {
+					"title": "长",
+					"type": "string"
+				},
+				"code": {
+					"title": "床位编号",
+					"type": "string"
+				},
+				"creator": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"height": {
+					"title": "高",
+					"type": "string"
+				},
+				"name": {
+					"title": "床位名称",
+					"type": "string"
+				},
+				"remark": {
+					"title": "备注",
+					"type": "string"
+				},
+				"roomId": {
+					"format": "int32",
+					"title": "理疗室id",
+					"type": "integer"
+				},
+				"wide": {
+					"title": "宽",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"thalloExternalTreatmentBedModifyRequest": {
+			"properties": {
+				"chang": {
+					"title": "长",
+					"type": "string"
+				},
+				"code": {
+					"title": "床位编号",
+					"type": "string"
+				},
+				"height": {
+					"title": "高",
+					"type": "string"
+				},
+				"id": {
+					"format": "int32",
+					"title": "id",
+					"type": "integer"
+				},
+				"name": {
+					"title": "床位名称",
+					"type": "string"
+				},
+				"remark": {
+					"title": "备注",
+					"type": "string"
+				},
+				"updater": {
+					"title": "修改人",
+					"type": "string"
+				},
+				"wide": {
+					"title": "宽",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"thalloExternalTreatmentBedPageRequest": {
+			"properties": {
+				"code": {
+					"title": "床位编号",
+					"type": "string"
+				},
+				"name": {
+					"title": "床位名称",
+					"type": "string"
+				},
+				"page": {
+					"format": "int32",
+					"title": "分页参数",
+					"type": "integer"
+				},
+				"pageSize": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"roomId": {
+					"format": "int32",
+					"title": "机构code",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"thalloExternalTreatmentBedPageResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/thalloExternalTreatmentBedVOResponse",
+						"type": "object"
+					},
+					"title": "集合列表",
+					"type": "array"
+				},
+				"total": {
+					"format": "int32",
+					"title": "总数",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"thalloExternalTreatmentBedVOResponse": {
+			"properties": {
+				"chang": {
+					"title": "长",
+					"type": "string"
+				},
+				"code": {
+					"title": "床位编号",
+					"type": "string"
+				},
+				"createTime": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"creator": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"height": {
+					"title": "高",
+					"type": "string"
+				},
+				"id": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"name": {
+					"title": "床位名称",
+					"type": "string"
+				},
+				"remark": {
+					"title": "备注",
+					"type": "string"
+				},
+				"roomId": {
+					"format": "int32",
+					"title": "理疗室id",
+					"type": "integer"
+				},
+				"status": {
+					"format": "int32",
+					"title": "状态",
+					"type": "integer"
+				},
+				"wide": {
+					"title": "宽",
 					"type": "string"
 				}
 			},
