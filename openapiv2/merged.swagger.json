@@ -19701,6 +19701,14 @@
 				"mechanism_code": {
 					"title": "机构code",
 					"type": "string"
+				},
+				"mechanism_name": {
+					"title": "机构名称",
+					"type": "string"
+				},
+				"operator": {
+					"title": "操作人",
+					"type": "string"
 				}
 			},
 			"title": "保存配置请求",

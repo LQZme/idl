@@ -173,7 +173,11 @@ func (m *SaveConfigRequest) validate(all bool) error {
 
 	// no validation rules for MechanismCode
 
+	// no validation rules for MechanismName
+
 	// no validation rules for ConfigValue
+
+	// no validation rules for Operator
 
 	if len(errors) > 0 {
 		return SaveConfigRequestMultiError(errors)

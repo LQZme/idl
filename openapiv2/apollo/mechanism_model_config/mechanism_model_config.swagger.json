@@ -120,9 +120,17 @@
           "type": "string",
           "title": "机构code"
         },
+        "mechanism_name": {
+          "type": "string",
+          "title": "机构名称"
+        },
         "config_value": {
           "type": "string",
           "title": "配置项序列化"
+        },
+        "operator": {
+          "type": "string",
+          "title": "操作人"
         }
       },
       "title": "保存配置请求"
