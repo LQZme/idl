@@ -20200,6 +20200,10 @@
 					"title": "病床号",
 					"type": "string"
 				},
+				"birthday": {
+					"title": "生日",
+					"type": "string"
+				},
 				"checkMark": {
 					"format": "int32",
 					"title": "特殊检查标志",
@@ -24479,6 +24483,10 @@
 					"title": "病床号",
 					"type": "string"
 				},
+				"birthday": {
+					"title": "生日",
+					"type": "string"
+				},
 				"checkMark": {
 					"format": "int32",
 					"title": "特殊检查标志",
@@ -27679,6 +27687,10 @@
 				},
 				"bedNumber": {
 					"title": "病床号",
+					"type": "string"
+				},
+				"birthday": {
+					"title": "生日",
 					"type": "string"
 				},
 				"checkMark": {
