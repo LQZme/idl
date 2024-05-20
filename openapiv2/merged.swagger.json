@@ -33052,6 +33052,19 @@
 			},
 			"type": "object"
 		},
+		"qibo_consultationDisplayPrescriptionInfo": {
+			"properties": {
+				"data": {
+					"title": "方剂",
+					"type": "string"
+				},
+				"name": {
+					"title": "名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"qibo_consultationGetLastChecksStatusResponse": {
 			"properties": {
 				"items": {
@@ -33187,13 +33200,6 @@
 					},
 					"type": "array"
 				},
-				"diaplay_prescription_info": {
-					"items": {
-						"$ref": "#/definitions/qibo_consultationDiagnosisItem",
-						"type": "object"
-					},
-					"type": "array"
-				},
 				"diet_therapy": {
 					"items": {
 						"type": "string"
@@ -33206,6 +33212,13 @@
 						"type": "string"
 					},
 					"title": "症状",
+					"type": "array"
+				},
+				"display_prescription_info": {
+					"items": {
+						"$ref": "#/definitions/qibo_consultationDisplayPrescriptionInfo",
+						"type": "object"
+					},
 					"type": "array"
 				},
 				"doctor_advice": {
@@ -33380,6 +33393,10 @@
 				},
 				"sex": {
 					"title": "性别",
+					"type": "string"
+				},
+				"single": {
+					"title": "是否单选 true是单选， false是多选",
 					"type": "string"
 				},
 				"source": {
