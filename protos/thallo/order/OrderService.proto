@@ -29,6 +29,12 @@ service OrderService{
       get: "/v1/external_treatment_execution_plan"
     };
   };
+  //外治订单打印
+  rpc orderPrint(orderPrintRequest) returns(orderPrintResponse) {
+    option (google.api.http) = {
+      get: "/v1/external_treatment_order/print/{orderNo}"
+    };
+  };
   // 获取各项目执行情况列表
   rpc ListExecRecord(ListExecRecordRequest) returns (ListExecRecordResponse) {
     option (google.api.http) = {
@@ -67,6 +73,58 @@ service OrderService{
       body: "*"
     };
   };
+}
+
+message orderPrintRequest{
+  //订单编码
+  string orderNo = 1 ;
+}
+
+message orderPrintResponse{
+  //名字
+  string name = 1;
+  //性别
+  string gender = 2;
+  //年龄
+  int32  age = 3 ;
+  //电话
+  string phone = 4;
+  // 门诊ID
+  string outpatientId = 5;
+  //住院ID
+  string inpatientId = 6;
+  //病区
+  string ward = 7;
+  //病床
+  string hospitalBed = 8;
+  //开单科室名称
+  string deptName = 9 ;
+  //主诉
+  string chiefComplaint = 10;
+  //现病史
+  string currentMedicalHistory = 11;
+  //既往史
+  string pastHistory = 12;
+  //脉象
+  string pulseCondition = 13;
+  //舌象
+  string tongueImage = 14;
+  //体格检查
+  string physicalExamination = 15;
+  //辅助检查
+  string auxiliaryExamination = 16;
+  //证型
+  string syndromeType = 17;
+  //西医诊断
+  string westernMedicineDiagnosis = 18;
+  //中医诊断
+  string chineseMedicineDiagnosis = 19;
+  //治法
+  string therapeuticMethod = 20;
+  //医嘱建议
+  string medicalAdvice = 21;
+  //治疗项目名称
+  repeated string projectNameList = 22;
 }
 
 // 外治订单表
