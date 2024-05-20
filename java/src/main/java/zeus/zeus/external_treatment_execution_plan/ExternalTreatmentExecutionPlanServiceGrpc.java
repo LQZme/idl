@@ -15,29 +15,29 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
   public static final String SERVICE_NAME = "zeus.external_treatment_execution_plan.ExternalTreatmentExecutionPlanService";
 
   // Static method descriptors that strictly reflect the proto.
-  private static volatile io.grpc.MethodDescriptor<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListRequest,
-      apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListResponse> getListMethod;
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloOrderService.OrderPageRequest,
+      thallo.ThalloOrderService.OrderPageResponse> getListMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "List",
-      requestType = apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListRequest.class,
-      responseType = apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListResponse.class,
+      requestType = thallo.ThalloOrderService.OrderPageRequest.class,
+      responseType = thallo.ThalloOrderService.OrderPageResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListRequest,
-      apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListResponse> getListMethod() {
-    io.grpc.MethodDescriptor<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListRequest, apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListResponse> getListMethod;
+  public static io.grpc.MethodDescriptor<thallo.ThalloOrderService.OrderPageRequest,
+      thallo.ThalloOrderService.OrderPageResponse> getListMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloOrderService.OrderPageRequest, thallo.ThalloOrderService.OrderPageResponse> getListMethod;
     if ((getListMethod = ExternalTreatmentExecutionPlanServiceGrpc.getListMethod) == null) {
       synchronized (ExternalTreatmentExecutionPlanServiceGrpc.class) {
         if ((getListMethod = ExternalTreatmentExecutionPlanServiceGrpc.getListMethod) == null) {
           ExternalTreatmentExecutionPlanServiceGrpc.getListMethod = getListMethod =
-              io.grpc.MethodDescriptor.<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListRequest, apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListResponse>newBuilder()
+              io.grpc.MethodDescriptor.<thallo.ThalloOrderService.OrderPageRequest, thallo.ThalloOrderService.OrderPageResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "List"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListRequest.getDefaultInstance()))
+                  thallo.ThalloOrderService.OrderPageRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListResponse.getDefaultInstance()))
+                  thallo.ThalloOrderService.OrderPageResponse.getDefaultInstance()))
               .setSchemaDescriptor(new ExternalTreatmentExecutionPlanServiceMethodDescriptorSupplier("List"))
               .build();
         }
@@ -192,8 +192,8 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
      * 获取列表
      * </pre>
      */
-    public void list(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListRequest request,
-        io.grpc.stub.StreamObserver<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListResponse> responseObserver) {
+    public void list(thallo.ThalloOrderService.OrderPageRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloOrderService.OrderPageResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getListMethod(), responseObserver);
     }
 
@@ -233,8 +233,8 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
             getListMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListRequest,
-                apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListResponse>(
+                thallo.ThalloOrderService.OrderPageRequest,
+                thallo.ThalloOrderService.OrderPageResponse>(
                   this, METHODID_LIST)))
           .addMethod(
             getListExecRecordMethod(),
@@ -280,8 +280,8 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
      * 获取列表
      * </pre>
      */
-    public void list(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListRequest request,
-        io.grpc.stub.StreamObserver<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListResponse> responseObserver) {
+    public void list(thallo.ThalloOrderService.OrderPageRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloOrderService.OrderPageResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getListMethod(), getCallOptions()), request, responseObserver);
     }
@@ -339,7 +339,7 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
      * 获取列表
      * </pre>
      */
-    public apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListResponse list(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListRequest request) {
+    public thallo.ThalloOrderService.OrderPageResponse list(thallo.ThalloOrderService.OrderPageRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getListMethod(), getCallOptions(), request);
     }
@@ -394,8 +394,8 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
      * 获取列表
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListResponse> list(
-        apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListRequest request) {
+    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloOrderService.OrderPageResponse> list(
+        thallo.ThalloOrderService.OrderPageRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getListMethod(), getCallOptions()), request);
     }
@@ -457,8 +457,8 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
     public void invoke(Req request, io.grpc.stub.StreamObserver<Resp> responseObserver) {
       switch (methodId) {
         case METHODID_LIST:
-          serviceImpl.list((apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListRequest) request,
-              (io.grpc.stub.StreamObserver<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListResponse>) responseObserver);
+          serviceImpl.list((thallo.ThalloOrderService.OrderPageRequest) request,
+              (io.grpc.stub.StreamObserver<thallo.ThalloOrderService.OrderPageResponse>) responseObserver);
           break;
         case METHODID_LIST_EXEC_RECORD:
           serviceImpl.listExecRecord((zeus.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListOrderExecRecordRequest) request,
