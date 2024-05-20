@@ -84,7 +84,7 @@ message orderPrintResponse{
   //名字
   string name = 1;
   //性别
-  string gender = 2;
+  string genderShow = 2;
   //年龄
   int32  age = 3 ;
   //电话
