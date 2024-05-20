@@ -30,7 +30,7 @@ service OrderService{
     };
   };
   //外治订单打印
-  rpc orderPrint(orderPrintRequest) returns(orderPrintResponse) {
+  rpc OrderPrint(orderPrintRequest) returns(orderPrintResponse) {
     option (google.api.http) = {
       get: "/v1/external_treatment_order/print/{orderNo}"
     };
