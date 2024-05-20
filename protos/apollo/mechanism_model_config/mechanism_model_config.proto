@@ -39,7 +39,9 @@ message MechanismModelConfig {
 
 // 保存配置请求
 message SaveConfigRequest {
-  MechanismModelConfig config = 1;
+  int64 id = 1;
+  string mechanism_code = 2; // 机构code
+  string config_value = 3; // 配置项序列化
 }
 
 // 获取配置请求
