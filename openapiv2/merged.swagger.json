@@ -14118,6 +14118,70 @@
 			},
 			"type": "object"
 		},
+		"OrderPageResponseOrderPageList": {
+			"properties": {
+				"age": {
+					"format": "int32",
+					"title": "年龄",
+					"type": "integer"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"diagnosis": {
+					"title": "诊断",
+					"type": "string"
+				},
+				"gender": {
+					"format": "int32",
+					"title": "性别",
+					"type": "integer"
+				},
+				"genderShow": {
+					"title": "性别描述",
+					"type": "string"
+				},
+				"id": {
+					"format": "int32",
+					"title": "数据id",
+					"type": "integer"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"name": {
+					"title": "患者姓名",
+					"type": "string"
+				},
+				"order_no": {
+					"title": "订单编号（his接入）",
+					"type": "string"
+				},
+				"phone": {
+					"title": "手机号",
+					"type": "string"
+				},
+				"projectNameList": {
+					"items": {
+						"type": "string"
+					},
+					"title": "方案名称",
+					"type": "array"
+				},
+				"status": {
+					"format": "int32",
+					"title": "状态",
+					"type": "integer"
+				},
+				"statusShow": {
+					"title": "状态描述",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"PageResponsePageListResponse": {
 			"properties": {
 				"code": {
@@ -36107,11 +36171,11 @@
 			},
 			"type": "object"
 		},
-		"thalloOrderListResponse": {
+		"thalloOrderPageResponse": {
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/thalloOrderDetail",
+						"$ref": "#/definitions/OrderPageResponseOrderPageList",
 						"type": "object"
 					},
 					"title": "外治订单详情列表",

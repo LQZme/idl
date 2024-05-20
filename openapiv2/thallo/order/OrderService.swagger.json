@@ -24,7 +24,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/thalloOrderListResponse"
+              "$ref": "#/definitions/thalloOrderPageResponse"
             }
           },
           "default": {
@@ -90,6 +90,21 @@
             "in": "query",
             "required": false,
             "type": "string"
+          },
+          {
+            "name": "projectName",
+            "description": "项目名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "description": "状态 1：正常 2：已完成 3：全部作废",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
           }
         ],
         "tags": [
@@ -492,6 +507,70 @@
     }
   },
   "definitions": {
+    "OrderPageResponseOrderPageList": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "format": "int32",
+          "title": "数据id"
+        },
+        "order_no": {
+          "type": "string",
+          "title": "订单编号（his接入）"
+        },
+        "name": {
+          "type": "string",
+          "title": "患者姓名"
+        },
+        "gender": {
+          "type": "integer",
+          "format": "int32",
+          "title": "性别"
+        },
+        "genderShow": {
+          "type": "string",
+          "title": "性别描述"
+        },
+        "age": {
+          "type": "integer",
+          "format": "int32",
+          "title": "年龄"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        },
+        "projectNameList": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "方案名称"
+        },
+        "diagnosis": {
+          "type": "string",
+          "title": "诊断"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "status": {
+          "type": "integer",
+          "format": "int32",
+          "title": "状态"
+        },
+        "statusShow": {
+          "type": "string",
+          "title": "状态描述"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        }
+      }
+    },
     "protobufAny": {
       "type": "object",
       "properties": {
@@ -1296,7 +1375,7 @@
         }
       }
     },
-    "thalloOrderListResponse": {
+    "thalloOrderPageResponse": {
       "type": "object",
       "properties": {
         "total": {
@@ -1308,7 +1387,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/thalloOrderDetail"
+            "$ref": "#/definitions/OrderPageResponseOrderPageList"
           },
           "title": "外治订单详情列表"
         }

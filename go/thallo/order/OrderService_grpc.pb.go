@@ -28,7 +28,7 @@ type OrderServiceClient interface {
 	// 获取详情
 	Get(ctx context.Context, in *OrderGetRequest, opts ...grpc.CallOption) (*OrderDetail, error)
 	// 获取列表
-	List(ctx context.Context, in *OrderListRequest, opts ...grpc.CallOption) (*OrderListResponse, error)
+	List(ctx context.Context, in *OrderPageRequest, opts ...grpc.CallOption) (*OrderPageResponse, error)
 	// 获取各项目执行情况列表
 	ListExecRecord(ctx context.Context, in *ListExecRecordRequest, opts ...grpc.CallOption) (*ListExecRecordResponse, error)
 	// 获取该机构所有已开始的执行列表
@@ -69,8 +69,8 @@ func (c *orderServiceClient) Get(ctx context.Context, in *OrderGetRequest, opts 
 	return out, nil
 }
 
-func (c *orderServiceClient) List(ctx context.Context, in *OrderListRequest, opts ...grpc.CallOption) (*OrderListResponse, error) {
-	out := new(OrderListResponse)
+func (c *orderServiceClient) List(ctx context.Context, in *OrderPageRequest, opts ...grpc.CallOption) (*OrderPageResponse, error) {
+	out := new(OrderPageResponse)
 	err := c.cc.Invoke(ctx, "/thallo.OrderService/List", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -141,7 +141,7 @@ type OrderServiceServer interface {
 	// 获取详情
 	Get(context.Context, *OrderGetRequest) (*OrderDetail, error)
 	// 获取列表
-	List(context.Context, *OrderListRequest) (*OrderListResponse, error)
+	List(context.Context, *OrderPageRequest) (*OrderPageResponse, error)
 	// 获取各项目执行情况列表
 	ListExecRecord(context.Context, *ListExecRecordRequest) (*ListExecRecordResponse, error)
 	// 获取该机构所有已开始的执行列表
@@ -167,7 +167,7 @@ func (UnimplementedOrderServiceServer) Create(context.Context, *OrderCreateReque
 func (UnimplementedOrderServiceServer) Get(context.Context, *OrderGetRequest) (*OrderDetail, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Get not implemented")
 }
-func (UnimplementedOrderServiceServer) List(context.Context, *OrderListRequest) (*OrderListResponse, error) {
+func (UnimplementedOrderServiceServer) List(context.Context, *OrderPageRequest) (*OrderPageResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
 }
 func (UnimplementedOrderServiceServer) ListExecRecord(context.Context, *ListExecRecordRequest) (*ListExecRecordResponse, error) {
@@ -238,7 +238,7 @@ func _OrderService_Get_Handler(srv interface{}, ctx context.Context, dec func(in
 }
 
 func _OrderService_List_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(OrderListRequest)
+	in := new(OrderPageRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -250,7 +250,7 @@ func _OrderService_List_Handler(srv interface{}, ctx context.Context, dec func(i
 		FullMethod: "/thallo.OrderService/List",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(OrderServiceServer).List(ctx, req.(*OrderListRequest))
+		return srv.(OrderServiceServer).List(ctx, req.(*OrderPageRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
