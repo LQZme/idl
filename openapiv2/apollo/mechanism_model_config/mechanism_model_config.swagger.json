@@ -112,8 +112,17 @@
     "mechanism_configSaveConfigRequest": {
       "type": "object",
       "properties": {
-        "config": {
-          "$ref": "#/definitions/mechanism_configMechanismModelConfig"
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "config_value": {
+          "type": "string",
+          "title": "配置项序列化"
         }
       },
       "title": "保存配置请求"
