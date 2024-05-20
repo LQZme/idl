@@ -214,32 +214,28 @@ message OrderPageResponse {
   repeated OrderPageList items = 2;
 
   message OrderPageList {
-    //数据id
-    int32 id = 1;
     // 订单编号（his接入）
-    string order_no = 2;
+    string order_no = 1;
     // 患者姓名
-    string name = 3;
+    string name = 2;
     // 性别
-    int32 gender = 4;
+    int32 gender = 3;
     // 性别描述
-    string genderShow = 5;
+    string genderShow = 4;
     // 年龄
-    int32 age = 6;
+    int32 age = 5;
     // 手机号
-    string phone = 7;
+    string phone = 6;
     // 方案名称
-    repeated string projectNameList = 8;
+    repeated string projectNameList = 7;
     // 诊断
-    string diagnosis = 9;
+    string diagnosis = 8;
     // 创建时间
-    string create_time = 10;
+    string create_time = 9;
     // 状态
-    int32 status = 11;
+    int32 status = 10;
     // 状态描述
-    string statusShow = 12;
-    // 机构code
-    string mechanism_code = 13;
+    string statusShow = 11;
   }
 }
 
