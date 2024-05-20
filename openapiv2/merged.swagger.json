@@ -1559,7 +1559,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/external_treatment_execution_planInvalidRequest"
+							"$ref": "#/definitions/apolloexternal_treatment_execution_planInvalidRequest"
 						}
 					}
 				],
@@ -12080,7 +12080,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/external_treatment_execution_planOrderDetail"
+							"$ref": "#/definitions/apolloexternal_treatment_execution_planOrderDetail"
 						}
 					},
 					"default": {
@@ -14467,6 +14467,78 @@
 			},
 			"type": "object"
 		},
+		"apolloexternal_treatment_execution_planAcupoint": {
+			"properties": {
+				"acupoint_code": {
+					"type": "string"
+				},
+				"acupoint_name": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"apolloexternal_treatment_execution_planExternalTreatmentOrder": {
+			"properties": {
+				"age": {
+					"format": "int64",
+					"title": "年龄",
+					"type": "string"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"diagnosis": {
+					"title": "诊断（取自问诊病历的中医诊断）",
+					"type": "string"
+				},
+				"doctor": {
+					"title": "开方医生",
+					"type": "string"
+				},
+				"gender": {
+					"format": "int64",
+					"title": "1男 2女",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"medical_advice_time": {
+					"title": "医嘱开立时间",
+					"type": "string"
+				},
+				"name": {
+					"title": "姓名",
+					"type": "string"
+				},
+				"order_no": {
+					"title": "订单编号（his接入）",
+					"type": "string"
+				},
+				"phone": {
+					"title": "手机号",
+					"type": "string"
+				},
+				"remark": {
+					"title": "备注（取自问诊病历外治医嘱）",
+					"type": "string"
+				},
+				"status": {
+					"format": "int64",
+					"title": "状态 1正常 2已完成 3全作废",
+					"type": "string"
+				}
+			},
+			"title": "外治订单表",
+			"type": "object"
+		},
 		"apolloexternal_treatment_execution_planExternalTreatmentOrderExecRecord": {
 			"properties": {
 				"create_time": {
@@ -14545,6 +14617,136 @@
 			"title": "外治订单项目执行记录表",
 			"type": "object"
 		},
+		"apolloexternal_treatment_execution_planExternalTreatmentOrderProjectDetail": {
+			"properties": {
+				"plan_code": {
+					"title": "项目编码",
+					"type": "string"
+				},
+				"plan_name": {
+					"title": "项目名称",
+					"type": "string"
+				},
+				"surplus_times": {
+					"format": "int64",
+					"title": "剩余次数",
+					"type": "string"
+				},
+				"total_times": {
+					"format": "int64",
+					"title": "总次数",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"apolloexternal_treatment_execution_planGetExecRecordResponse": {
+			"properties": {
+				"acupoints": {
+					"items": {
+						"$ref": "#/definitions/apolloexternal_treatment_execution_planAcupoint",
+						"type": "object"
+					},
+					"title": "穴位对照信息",
+					"type": "array"
+				},
+				"age": {
+					"format": "int64",
+					"title": "年龄",
+					"type": "string"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"doctor": {
+					"title": "医生（开方医生）",
+					"type": "string"
+				},
+				"duration": {
+					"format": "int64",
+					"title": "时长(分钟)",
+					"type": "string"
+				},
+				"end_time": {
+					"title": "服务结束时间",
+					"type": "string"
+				},
+				"exec_time": {
+					"title": "执行时间",
+					"type": "string"
+				},
+				"gender": {
+					"format": "int64",
+					"title": "1男 2女",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"order_id": {
+					"format": "int64",
+					"title": "订单id",
+					"type": "string"
+				},
+				"patient_name": {
+					"title": "患者姓名",
+					"type": "string"
+				},
+				"phone": {
+					"title": "手机号",
+					"type": "string"
+				},
+				"physiotherapist": {
+					"title": "理疗师",
+					"type": "string"
+				},
+				"plan_code": {
+					"title": "项目编码",
+					"type": "string"
+				},
+				"plan_info": {
+					"$ref": "#/definitions/apolloexternal_treatment_planExternalTreatmentPlan",
+					"title": "方案详情"
+				},
+				"plan_name": {
+					"title": "项目名称",
+					"type": "string"
+				},
+				"start_time": {
+					"title": "服务开始时间",
+					"type": "string"
+				},
+				"status": {
+					"format": "int64",
+					"title": "状态 1未开始 2待执行 3执行中 4已完成 5已撤回",
+					"type": "string"
+				},
+				"treatment_room": {
+					"title": "治疗室",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"apolloexternal_treatment_execution_planInvalidRequest": {
+			"properties": {
+				"ids": {
+					"items": {
+						"format": "int64",
+						"type": "string"
+					},
+					"title": "待作废的执行记录id列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"apolloexternal_treatment_execution_planListExecRecordResponse": {
 			"properties": {
 				"records": {
@@ -14559,6 +14761,79 @@
 					"format": "int64",
 					"title": "总数",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"apolloexternal_treatment_execution_planOrderCompensation": {
+			"properties": {
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"implement_ids": {
+					"title": "该订单下的项目列表",
+					"type": "string"
+				},
+				"order_no": {
+					"title": "订单编号（his）",
+					"type": "string"
+				},
+				"outpatient_no": {
+					"title": "门诊流水号",
+					"type": "string"
+				},
+				"patient_id": {
+					"title": "患者id 患者表中的patient_id字段",
+					"type": "string"
+				},
+				"result": {
+					"title": "补偿结果",
+					"type": "string"
+				},
+				"status": {
+					"format": "int64",
+					"title": "状态, 1开始 2成功 3失败",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				}
+			},
+			"title": "订单补偿表",
+			"type": "object"
+		},
+		"apolloexternal_treatment_execution_planOrderDetail": {
+			"properties": {
+				"basic": {
+					"$ref": "#/definitions/apolloexternal_treatment_execution_planExternalTreatmentOrder",
+					"title": "基本信息"
+				},
+				"projects": {
+					"items": {
+						"$ref": "#/definitions/apolloexternal_treatment_execution_planExternalTreatmentOrderProjectDetail",
+						"type": "object"
+					},
+					"title": "该订单下的项目详情",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"apolloexternal_treatment_execution_planPrintSituationResponse": {
+			"properties": {
+				"projects": {
+					"items": {
+						"$ref": "#/definitions/apolloexternal_treatment_execution_planExternalTreatmentOrderProjectDetail",
+						"type": "object"
+					},
+					"title": "各项目剩余次数详情",
+					"type": "array"
 				}
 			},
 			"type": "object"
@@ -14933,6 +15208,24 @@
 				}
 			},
 			"title": "生命能量5s疗法和九象5S特色调理",
+			"type": "object"
+		},
+		"apolloexternal_treatment_planListPlanResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/apolloexternal_treatment_planExternalTreatmentPlan",
+						"type": "object"
+					},
+					"title": "方案列表",
+					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"title": "总数",
+					"type": "string"
+				}
+			},
 			"type": "object"
 		},
 		"apolloexternal_treatment_planMassageStep": {
@@ -18031,17 +18324,6 @@
 			"title": "外治方案对照表",
 			"type": "object"
 		},
-		"external_treatment_execution_planAcupoint": {
-			"properties": {
-				"acupoint_code": {
-					"type": "string"
-				},
-				"acupoint_name": {
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
 		"external_treatment_execution_planCreateRequest": {
 			"properties": {
 				"age": {
@@ -18105,298 +18387,11 @@
 			},
 			"type": "object"
 		},
-		"external_treatment_execution_planExternalTreatmentOrder": {
-			"properties": {
-				"age": {
-					"format": "int64",
-					"title": "年龄",
-					"type": "string"
-				},
-				"create_time": {
-					"title": "创建时间",
-					"type": "string"
-				},
-				"diagnosis": {
-					"title": "诊断（取自问诊病历的中医诊断）",
-					"type": "string"
-				},
-				"doctor": {
-					"title": "开方医生",
-					"type": "string"
-				},
-				"gender": {
-					"format": "int64",
-					"title": "1男 2女",
-					"type": "string"
-				},
-				"id": {
-					"format": "int64",
-					"type": "string"
-				},
-				"mechanism_code": {
-					"title": "机构code",
-					"type": "string"
-				},
-				"medical_advice_time": {
-					"title": "医嘱开立时间",
-					"type": "string"
-				},
-				"name": {
-					"title": "姓名",
-					"type": "string"
-				},
-				"order_no": {
-					"title": "订单编号（his接入）",
-					"type": "string"
-				},
-				"phone": {
-					"title": "手机号",
-					"type": "string"
-				},
-				"remark": {
-					"title": "备注（取自问诊病历外治医嘱）",
-					"type": "string"
-				},
-				"status": {
-					"format": "int64",
-					"title": "状态 1正常 2已完成 3全作废",
-					"type": "string"
-				}
-			},
-			"title": "外治订单表",
-			"type": "object"
-		},
-		"external_treatment_execution_planExternalTreatmentOrderExecRecord": {
-			"properties": {
-				"create_time": {
-					"title": "创建时间",
-					"type": "string"
-				},
-				"doctor": {
-					"title": "医生（开方医生）",
-					"type": "string"
-				},
-				"duration": {
-					"format": "int64",
-					"title": "时长(分钟)",
-					"type": "string"
-				},
-				"end_time": {
-					"title": "服务结束时间",
-					"type": "string"
-				},
-				"exec_time": {
-					"title": "执行时间",
-					"type": "string"
-				},
-				"id": {
-					"format": "int64",
-					"type": "string"
-				},
-				"invalid_status": {
-					"format": "int64",
-					"title": "作废状态 1未作废 2已作废 3不可作废",
-					"type": "string"
-				},
-				"mechanism_code": {
-					"title": "机构code",
-					"type": "string"
-				},
-				"order_id": {
-					"format": "int64",
-					"title": "订单id",
-					"type": "string"
-				},
-				"patient_name": {
-					"title": "患者姓名",
-					"type": "string"
-				},
-				"physiotherapist": {
-					"title": "理疗师",
-					"type": "string"
-				},
-				"plan_code": {
-					"title": "项目编码",
-					"type": "string"
-				},
-				"plan_name": {
-					"title": "项目名称",
-					"type": "string"
-				},
-				"start_time": {
-					"title": "服务开始时间",
-					"type": "string"
-				},
-				"status": {
-					"format": "int64",
-					"title": "状态 1未开始 2待执行 3执行中 4已完成 5已撤回",
-					"type": "string"
-				},
-				"step": {
-					"title": "操作步骤详情",
-					"type": "string"
-				},
-				"treatment_room": {
-					"title": "治疗室",
-					"type": "string"
-				}
-			},
-			"title": "外治订单项目执行记录表",
-			"type": "object"
-		},
-		"external_treatment_execution_planExternalTreatmentOrderProjectDetail": {
-			"properties": {
-				"plan_code": {
-					"title": "项目编码",
-					"type": "string"
-				},
-				"plan_name": {
-					"title": "项目名称",
-					"type": "string"
-				},
-				"surplus_times": {
-					"format": "int64",
-					"title": "剩余次数",
-					"type": "string"
-				},
-				"total_times": {
-					"format": "int64",
-					"title": "总次数",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"external_treatment_execution_planGetExecRecordResponse": {
-			"properties": {
-				"acupoints": {
-					"items": {
-						"$ref": "#/definitions/external_treatment_execution_planAcupoint",
-						"type": "object"
-					},
-					"title": "穴位对照信息",
-					"type": "array"
-				},
-				"age": {
-					"format": "int64",
-					"title": "年龄",
-					"type": "string"
-				},
-				"create_time": {
-					"title": "创建时间",
-					"type": "string"
-				},
-				"doctor": {
-					"title": "医生（开方医生）",
-					"type": "string"
-				},
-				"duration": {
-					"format": "int64",
-					"title": "时长(分钟)",
-					"type": "string"
-				},
-				"end_time": {
-					"title": "服务结束时间",
-					"type": "string"
-				},
-				"exec_time": {
-					"title": "执行时间",
-					"type": "string"
-				},
-				"gender": {
-					"format": "int64",
-					"title": "1男 2女",
-					"type": "string"
-				},
-				"id": {
-					"format": "int64",
-					"type": "string"
-				},
-				"mechanism_code": {
-					"title": "机构code",
-					"type": "string"
-				},
-				"order_id": {
-					"format": "int64",
-					"title": "订单id",
-					"type": "string"
-				},
-				"patient_name": {
-					"title": "患者姓名",
-					"type": "string"
-				},
-				"phone": {
-					"title": "手机号",
-					"type": "string"
-				},
-				"physiotherapist": {
-					"title": "理疗师",
-					"type": "string"
-				},
-				"plan_code": {
-					"title": "项目编码",
-					"type": "string"
-				},
-				"plan_info": {
-					"$ref": "#/definitions/external_treatment_planExternalTreatmentPlan",
-					"title": "方案详情"
-				},
-				"plan_name": {
-					"title": "项目名称",
-					"type": "string"
-				},
-				"start_time": {
-					"title": "服务开始时间",
-					"type": "string"
-				},
-				"status": {
-					"format": "int64",
-					"title": "状态 1未开始 2待执行 3执行中 4已完成 5已撤回",
-					"type": "string"
-				},
-				"treatment_room": {
-					"title": "治疗室",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"external_treatment_execution_planInvalidRequest": {
-			"properties": {
-				"ids": {
-					"items": {
-						"format": "int64",
-						"type": "string"
-					},
-					"title": "待作废的执行记录id列表",
-					"type": "array"
-				}
-			},
-			"type": "object"
-		},
-		"external_treatment_execution_planListExecRecordResponse": {
-			"properties": {
-				"records": {
-					"items": {
-						"$ref": "#/definitions/external_treatment_execution_planExternalTreatmentOrderExecRecord",
-						"type": "object"
-					},
-					"title": "执行记录列表",
-					"type": "array"
-				},
-				"total": {
-					"format": "int64",
-					"title": "总数",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
 		"external_treatment_execution_planListResponse": {
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/external_treatment_execution_planOrderDetail",
+						"$ref": "#/definitions/apolloexternal_treatment_execution_planOrderDetail",
 						"type": "object"
 					},
 					"title": "外治订单详情列表",
@@ -18406,79 +18401,6 @@
 					"format": "int64",
 					"title": "总数",
 					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"external_treatment_execution_planOrderCompensation": {
-			"properties": {
-				"create_time": {
-					"title": "创建时间",
-					"type": "string"
-				},
-				"id": {
-					"format": "int64",
-					"type": "string"
-				},
-				"implement_ids": {
-					"title": "该订单下的项目列表",
-					"type": "string"
-				},
-				"order_no": {
-					"title": "订单编号（his）",
-					"type": "string"
-				},
-				"outpatient_no": {
-					"title": "门诊流水号",
-					"type": "string"
-				},
-				"patient_id": {
-					"title": "患者id 患者表中的patient_id字段",
-					"type": "string"
-				},
-				"result": {
-					"title": "补偿结果",
-					"type": "string"
-				},
-				"status": {
-					"format": "int64",
-					"title": "状态, 1开始 2成功 3失败",
-					"type": "string"
-				},
-				"update_time": {
-					"title": "更新时间",
-					"type": "string"
-				}
-			},
-			"title": "订单补偿表",
-			"type": "object"
-		},
-		"external_treatment_execution_planOrderDetail": {
-			"properties": {
-				"basic": {
-					"$ref": "#/definitions/external_treatment_execution_planExternalTreatmentOrder",
-					"title": "基本信息"
-				},
-				"projects": {
-					"items": {
-						"$ref": "#/definitions/external_treatment_execution_planExternalTreatmentOrderProjectDetail",
-						"type": "object"
-					},
-					"title": "该订单下的项目详情",
-					"type": "array"
-				}
-			},
-			"type": "object"
-		},
-		"external_treatment_execution_planPrintSituationResponse": {
-			"properties": {
-				"projects": {
-					"items": {
-						"$ref": "#/definitions/external_treatment_execution_planExternalTreatmentOrderProjectDetail",
-						"type": "object"
-					},
-					"title": "各项目剩余次数详情",
-					"type": "array"
 				}
 			},
 			"type": "object"
@@ -18659,7 +18581,7 @@
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/external_treatment_planExternalTreatmentPlan",
+						"$ref": "#/definitions/apolloexternal_treatment_planExternalTreatmentPlan",
 						"type": "object"
 					},
 					"type": "array"

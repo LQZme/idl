@@ -15,6 +15,7 @@ import (
 
 	"github.com/grpc-ecosystem/grpc-gateway/v2/runtime"
 	"github.com/grpc-ecosystem/grpc-gateway/v2/utilities"
+	"gitlab.yzygs.com/physician/idl/go/thallo/order"
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/grpclog"
@@ -122,7 +123,7 @@ var (
 )
 
 func request_ExternalTreatmentExecutionPlanService_List_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalTreatmentExecutionPlanServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq ListRequest
+	var protoReq order.OrderPageRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
@@ -138,7 +139,7 @@ func request_ExternalTreatmentExecutionPlanService_List_0(ctx context.Context, m
 }
 
 func local_request_ExternalTreatmentExecutionPlanService_List_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalTreatmentExecutionPlanServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq ListRequest
+	var protoReq order.OrderPageRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
