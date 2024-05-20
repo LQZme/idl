@@ -8,7 +8,6 @@ option java_outer_classname = "ExternalTreatmentExecutionPlanOuterClass";
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
 import "apollo/external_treatment_execution_plan/external_treatment_execution_plan.proto";
-import "thallo/order/OrderService.proto";
 
 service OverExternalTreatmentExecutionPlanService {
   // 获取详情
@@ -18,7 +17,7 @@ service OverExternalTreatmentExecutionPlanService {
     };
   };
   // 获取列表
-  rpc List(thallo.OrderPageRequest) returns(thallo.OrderPageResponse) {
+  rpc List(apollo.external_treatment_execution_plan.ListRequest) returns(apollo.external_treatment_execution_plan.ListResponse) {
     option (google.api.http) = {
       get: "/v1/over/external_treatment_execution_plan"
     };
