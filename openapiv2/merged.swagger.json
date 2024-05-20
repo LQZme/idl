@@ -15666,6 +15666,9 @@
 					"title": "年龄",
 					"type": "string"
 				},
+				"birthday": {
+					"type": "string"
+				},
 				"checkId": {
 					"title": "检查id",
 					"type": "string"
