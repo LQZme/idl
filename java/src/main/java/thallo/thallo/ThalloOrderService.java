@@ -631,20 +631,20 @@ public final class ThalloOrderService {
      *性别
      * </pre>
      *
-     * <code>string gender = 2;</code>
-     * @return The gender.
+     * <code>string genderShow = 2;</code>
+     * @return The genderShow.
      */
-    java.lang.String getGender();
+    java.lang.String getGenderShow();
     /**
      * <pre>
      *性别
      * </pre>
      *
-     * <code>string gender = 2;</code>
-     * @return The bytes for gender.
+     * <code>string genderShow = 2;</code>
+     * @return The bytes for genderShow.
      */
     com.google.protobuf.ByteString
-        getGenderBytes();
+        getGenderShowBytes();
 
     /**
      * <pre>
@@ -1071,7 +1071,7 @@ public final class ThalloOrderService {
     }
     private orderPrintResponse() {
       name_ = "";
-      gender_ = "";
+      genderShow_ = "";
       phone_ = "";
       outpatientId_ = "";
       inpatientId_ = "";
@@ -1161,27 +1161,27 @@ public final class ThalloOrderService {
       }
     }
 
-    public static final int GENDER_FIELD_NUMBER = 2;
+    public static final int GENDERSHOW_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object gender_ = "";
+    private volatile java.lang.Object genderShow_ = "";
     /**
      * <pre>
      *性别
      * </pre>
      *
-     * <code>string gender = 2;</code>
-     * @return The gender.
+     * <code>string genderShow = 2;</code>
+     * @return The genderShow.
      */
     @java.lang.Override
-    public java.lang.String getGender() {
-      java.lang.Object ref = gender_;
+    public java.lang.String getGenderShow() {
+      java.lang.Object ref = genderShow_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        gender_ = s;
+        genderShow_ = s;
         return s;
       }
     }
@@ -1190,18 +1190,18 @@ public final class ThalloOrderService {
      *性别
      * </pre>
      *
-     * <code>string gender = 2;</code>
-     * @return The bytes for gender.
+     * <code>string genderShow = 2;</code>
+     * @return The bytes for genderShow.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getGenderBytes() {
-      java.lang.Object ref = gender_;
+        getGenderShowBytes() {
+      java.lang.Object ref = genderShow_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        gender_ = b;
+        genderShow_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -2139,8 +2139,8 @@ public final class ThalloOrderService {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, name_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(gender_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, gender_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(genderShow_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, genderShow_);
       }
       if (age_ != 0) {
         output.writeInt32(3, age_);
@@ -2214,8 +2214,8 @@ public final class ThalloOrderService {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, name_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(gender_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, gender_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(genderShow_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, genderShow_);
       }
       if (age_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -2300,8 +2300,8 @@ public final class ThalloOrderService {
 
       if (!getName()
           .equals(other.getName())) return false;
-      if (!getGender()
-          .equals(other.getGender())) return false;
+      if (!getGenderShow()
+          .equals(other.getGenderShow())) return false;
       if (getAge()
           != other.getAge()) return false;
       if (!getPhone()
@@ -2355,8 +2355,8 @@ public final class ThalloOrderService {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
-      hash = (37 * hash) + GENDER_FIELD_NUMBER;
-      hash = (53 * hash) + getGender().hashCode();
+      hash = (37 * hash) + GENDERSHOW_FIELD_NUMBER;
+      hash = (53 * hash) + getGenderShow().hashCode();
       hash = (37 * hash) + AGE_FIELD_NUMBER;
       hash = (53 * hash) + getAge();
       hash = (37 * hash) + PHONE_FIELD_NUMBER;
@@ -2531,7 +2531,7 @@ public final class ThalloOrderService {
         super.clear();
         bitField0_ = 0;
         name_ = "";
-        gender_ = "";
+        genderShow_ = "";
         age_ = 0;
         phone_ = "";
         outpatientId_ = "";
@@ -2590,7 +2590,7 @@ public final class ThalloOrderService {
           result.name_ = name_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.gender_ = gender_;
+          result.genderShow_ = genderShow_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.age_ = age_;
@@ -2704,8 +2704,8 @@ public final class ThalloOrderService {
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (!other.getGender().isEmpty()) {
-          gender_ = other.gender_;
+        if (!other.getGenderShow().isEmpty()) {
+          genderShow_ = other.genderShow_;
           bitField0_ |= 0x00000002;
           onChanged();
         }
@@ -2844,7 +2844,7 @@ public final class ThalloOrderService {
                 break;
               } // case 10
               case 18: {
-                gender_ = input.readStringRequireUtf8();
+                genderShow_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
@@ -3058,22 +3058,22 @@ public final class ThalloOrderService {
         return this;
       }
 
-      private java.lang.Object gender_ = "";
+      private java.lang.Object genderShow_ = "";
       /**
        * <pre>
        *性别
        * </pre>
        *
-       * <code>string gender = 2;</code>
-       * @return The gender.
+       * <code>string genderShow = 2;</code>
+       * @return The genderShow.
        */
-      public java.lang.String getGender() {
-        java.lang.Object ref = gender_;
+      public java.lang.String getGenderShow() {
+        java.lang.Object ref = genderShow_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          gender_ = s;
+          genderShow_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -3084,17 +3084,17 @@ public final class ThalloOrderService {
        *性别
        * </pre>
        *
-       * <code>string gender = 2;</code>
-       * @return The bytes for gender.
+       * <code>string genderShow = 2;</code>
+       * @return The bytes for genderShow.
        */
       public com.google.protobuf.ByteString
-          getGenderBytes() {
-        java.lang.Object ref = gender_;
+          getGenderShowBytes() {
+        java.lang.Object ref = genderShow_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          gender_ = b;
+          genderShow_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -3105,14 +3105,14 @@ public final class ThalloOrderService {
        *性别
        * </pre>
        *
-       * <code>string gender = 2;</code>
-       * @param value The gender to set.
+       * <code>string genderShow = 2;</code>
+       * @param value The genderShow to set.
        * @return This builder for chaining.
        */
-      public Builder setGender(
+      public Builder setGenderShow(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        gender_ = value;
+        genderShow_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
@@ -3122,11 +3122,11 @@ public final class ThalloOrderService {
        *性别
        * </pre>
        *
-       * <code>string gender = 2;</code>
+       * <code>string genderShow = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearGender() {
-        gender_ = getDefaultInstance().getGender();
+      public Builder clearGenderShow() {
+        genderShow_ = getDefaultInstance().getGenderShow();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
@@ -3136,15 +3136,15 @@ public final class ThalloOrderService {
        *性别
        * </pre>
        *
-       * <code>string gender = 2;</code>
-       * @param value The bytes for gender to set.
+       * <code>string genderShow = 2;</code>
+       * @param value The bytes for genderShow to set.
        * @return This builder for chaining.
        */
-      public Builder setGenderBytes(
+      public Builder setGenderShowBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        gender_ = value;
+        genderShow_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
@@ -34943,132 +34943,132 @@ public final class ThalloOrderService {
       "o\032\033google/protobuf/empty.proto\032\034google/a" +
       "pi/annotations.proto\032\026thallo/plan/plan.p" +
       "roto\"$\n\021orderPrintRequest\022\017\n\007orderNo\030\001 \001" +
-      "(\t\"\207\004\n\022orderPrintResponse\022\014\n\004name\030\001 \001(\t\022" +
-      "\016\n\006gender\030\002 \001(\t\022\013\n\003age\030\003 \001(\005\022\r\n\005phone\030\004 " +
-      "\001(\t\022\024\n\014outpatientId\030\005 \001(\t\022\023\n\013inpatientId" +
-      "\030\006 \001(\t\022\014\n\004ward\030\007 \001(\t\022\023\n\013hospitalBed\030\010 \001(" +
-      "\t\022\020\n\010deptName\030\t \001(\t\022\026\n\016chiefComplaint\030\n " +
-      "\001(\t\022\035\n\025currentMedicalHistory\030\013 \001(\t\022\023\n\013pa" +
-      "stHistory\030\014 \001(\t\022\026\n\016pulseCondition\030\r \001(\t\022" +
-      "\023\n\013tongueImage\030\016 \001(\t\022\033\n\023physicalExaminat" +
-      "ion\030\017 \001(\t\022\034\n\024auxiliaryExamination\030\020 \001(\t\022" +
-      "\024\n\014syndromeType\030\021 \001(\t\022 \n\030westernMedicine" +
-      "Diagnosis\030\022 \001(\t\022 \n\030chineseMedicineDiagno" +
-      "sis\030\023 \001(\t\022\031\n\021therapeuticMethod\030\024 \001(\t\022\025\n\r" +
-      "medicalAdvice\030\025 \001(\t\022\027\n\017projectNameList\030\026" +
-      " \003(\t\"\375\001\n\026ExternalTreatmentOrder\022\n\n\002id\030\001 " +
-      "\001(\005\022\020\n\010order_no\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\016\n\006g" +
-      "ender\030\004 \001(\005\022\013\n\003age\030\005 \001(\005\022\r\n\005phone\030\006 \001(\t\022" +
-      "\021\n\tdiagnosis\030\007 \001(\t\022\023\n\013create_time\030\010 \001(\t\022" +
-      "\016\n\006status\030\t \001(\005\022\016\n\006doctor\030\n \001(\t\022\033\n\023medic" +
-      "al_advice_time\030\013 \001(\t\022\016\n\006remark\030\014 \001(\t\022\026\n\016" +
-      "mechanism_code\030\r \001(\t\"\353\002\n ExternalTreatme" +
-      "ntOrderExecRecord\022\n\n\002id\030\001 \001(\005\022\020\n\010order_i" +
-      "d\030\n \001(\005\022\021\n\tplan_code\030\013 \001(\t\022\021\n\tplan_name\030" +
-      "\002 \001(\t\022\026\n\016treatment_room\030\003 \001(\t\022\016\n\006doctor\030" +
-      "\004 \001(\t\022\027\n\017physiotherapist\030\005 \001(\t\022\020\n\010durati" +
-      "on\030\006 \001(\005\022\016\n\006status\030\010 \001(\005\022\023\n\013create_time\030" +
-      "\t \001(\t\022\021\n\texec_time\030\017 \001(\t\022\022\n\nstart_time\030\014" +
-      " \001(\t\022\020\n\010end_time\030\r \001(\t\022\014\n\004step\030\016 \001(\t\022\026\n\016" +
-      "mechanism_code\030\020 \001(\t\022\024\n\014patient_name\030\021 \001" +
-      "(\t\022\026\n\016invalid_status\030\022 \001(\005\"\215\002\n\022OrderCrea" +
-      "teRequest\022\022\n\npatient_id\030\001 \001(\t\022\025\n\routpati" +
-      "ent_no\030\002 \001(\t\022\025\n\rimplement_ids\030\003 \003(\005\022\020\n\010o" +
-      "rder_no\030\004 \001(\t\022\026\n\016mechanism_code\030\005 \001(\t\022\024\n" +
-      "\014patient_name\030\006 \001(\t\022\r\n\005phone\030\007 \001(\t\022\021\n\tdi" +
-      "agnosis\030\010 \001(\t\022\016\n\006doctor\030\t \001(\t\022\026\n\016diagnos" +
-      "is_time\030\n \001(\t\022\016\n\006remark\030\013 \001(\t\022\016\n\006gender\030" +
-      "\014 \001(\005\022\013\n\003age\030\r \001(\005\"\035\n\017OrderGetRequest\022\n\n" +
-      "\002id\030\001 \001(\005\"{\n\013OrderDetail\022-\n\005basic\030\001 \001(\0132" +
-      "\036.thallo.ExternalTreatmentOrder\022=\n\010proje" +
-      "cts\030\002 \003(\0132+.thallo.ExternalTreatmentOrde" +
-      "rProjectDetail\"w\n#ExternalTreatmentOrder" +
-      "ProjectDetail\022\021\n\tplan_code\030\001 \001(\t\022\021\n\tplan" +
-      "_name\030\002 \001(\t\022\023\n\013total_times\030\003 \001(\005\022\025\n\rsurp" +
-      "lus_times\030\004 \001(\005\"\305\001\n\020OrderPageRequest\022\014\n\004" +
-      "page\030\001 \001(\005\022\021\n\tpage_size\030\002 \001(\005\022\020\n\010order_n" +
-      "o\030\003 \001(\t\022\014\n\004name\030\004 \001(\t\022\r\n\005phone\030\005 \001(\t\022\022\n\n" +
-      "start_time\030\006 \001(\t\022\020\n\010end_time\030\007 \001(\t\022\026\n\016me" +
-      "chanism_code\030\010 \001(\t\022\023\n\013projectName\030\t \001(\t\022" +
-      "\016\n\006status\030\n \001(\005\"\261\002\n\021OrderPageResponse\022\r\n" +
-      "\005total\030\001 \001(\005\0226\n\005items\030\002 \003(\0132\'.thallo.Ord" +
-      "erPageResponse.OrderPageList\032\324\001\n\rOrderPa" +
-      "geList\022\020\n\010order_no\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\016" +
-      "\n\006gender\030\003 \001(\005\022\022\n\ngenderShow\030\004 \001(\t\022\013\n\003ag" +
-      "e\030\005 \001(\005\022\r\n\005phone\030\006 \001(\t\022\027\n\017projectNameLis" +
-      "t\030\007 \003(\t\022\021\n\tdiagnosis\030\010 \001(\t\022\023\n\013create_tim" +
-      "e\030\t \001(\t\022\016\n\006status\030\n \001(\005\022\022\n\nstatusShow\030\013 " +
-      "\001(\t\"\320\001\n\025ListExecRecordRequest\022\n\n\002id\030\001 \001(" +
-      "\005\022\016\n\006status\030\002 \001(\005\022\026\n\016mechanism_code\030\003 \001(" +
-      "\t\022\024\n\014patient_name\030\004 \001(\t\022\021\n\tplan_name\030\005 \001" +
-      "(\t\022\027\n\017physiotherapist\030\006 \001(\t\022\016\n\006source\030\007 " +
-      "\001(\005\022\014\n\004page\030\010 \001(\005\022\021\n\tpage_size\030\t \001(\005\022\020\n\010" +
-      "position\030\n \001(\005\"\226\001\n\024ListAllRecordRequest\022" +
-      "\016\n\006status\030\001 \001(\005\022\026\n\016mechanism_code\030\002 \001(\t\022" +
-      "\024\n\014patient_name\030\003 \001(\t\022\021\n\tplan_name\030\004 \001(\t" +
-      "\022\014\n\004mine\030\005 \001(\005\022\014\n\004page\030\006 \001(\005\022\021\n\tpage_siz" +
-      "e\030\007 \001(\005\"b\n\026ListExecRecordResponse\0229\n\007rec" +
-      "ords\030\001 \003(\0132(.thallo.ExternalTreatmentOrd" +
-      "erExecRecord\022\r\n\005total\030\002 \001(\005\"]\n\013ExecReque" +
-      "st\022\n\n\002id\030\001 \001(\005\022\021\n\toperation\030\002 \001(\005\022\027\n\017phy" +
-      "siotherapist\030\003 \001(\t\022\026\n\016treatment_room\030\004 \001" +
-      "(\t\"#\n\025PrintSituationRequest\022\n\n\002id\030\001 \001(\005\"" +
-      "W\n\026PrintSituationResponse\022=\n\010projects\030\001 " +
-      "\003(\0132+.thallo.ExternalTreatmentOrderProje" +
-      "ctDetail\"\"\n\024GetExecRecordRequest\022\n\n\002id\030\001" +
-      " \001(\005\"\275\003\n\025GetExecRecordResponse\022\n\n\002id\030\001 \001" +
-      "(\005\022\020\n\010order_id\030\n \001(\005\022\021\n\tplan_code\030\013 \001(\t\022" +
-      "\021\n\tplan_name\030\002 \001(\t\022\026\n\016treatment_room\030\003 \001" +
-      "(\t\022\016\n\006doctor\030\004 \001(\t\022\027\n\017physiotherapist\030\005 " +
-      "\001(\t\022\020\n\010duration\030\006 \001(\005\022\016\n\006status\030\010 \001(\005\022\023\n" +
-      "\013create_time\030\t \001(\t\022\021\n\texec_time\030\017 \001(\t\022\022\n" +
-      "\nstart_time\030\014 \001(\t\022\020\n\010end_time\030\r \001(\t\022\026\n\016m" +
-      "echanism_code\030\020 \001(\t\022\024\n\014patient_name\030\021 \001(" +
-      "\t\022#\n\tacupoints\030\' \003(\0132\020.thallo.Acupoint\022\016" +
-      "\n\006gender\030( \001(\005\022\013\n\003age\030) \001(\005\022\r\n\005phone\030* \001" +
-      "(\t\0220\n\tplan_info\030\022 \001(\0132\035.thallo.ExternalT" +
-      "reatmentPlan\"8\n\010Acupoint\022\025\n\racupoint_cod" +
-      "e\030\001 \001(\t\022\025\n\racupoint_name\030\002 \001(\t\"\275\001\n\021Order" +
-      "Compensation\022\n\n\002id\030\001 \001(\005\022\022\n\npatient_id\030\002" +
-      " \001(\t\022\025\n\routpatient_no\030\003 \001(\t\022\025\n\rimplement" +
-      "_ids\030\004 \001(\t\022\020\n\010order_no\030\005 \001(\t\022\016\n\006status\030\006" +
-      " \001(\005\022\016\n\006result\030\007 \001(\t\022\023\n\013create_time\030\010 \001(" +
-      "\t\022\023\n\013update_time\030\t \001(\t\"\035\n\016InvalidRequest" +
-      "\022\013\n\003ids\030\001 \003(\0052\371\t\n\014OrderService\022v\n\006Create" +
-      "\022\032.thallo.OrderCreateRequest\032\036.thallo.Ex" +
-      "ternalTreatmentOrder\"0\202\323\344\223\002*\"%/v1/extern" +
-      "al_treatment_execution_plan:\001*\022g\n\003Get\022\027." +
-      "thallo.OrderGetRequest\032\023.thallo.OrderDet" +
-      "ail\"2\202\323\344\223\002,\022*/v1/external_treatment_exec" +
-      "ution_plan/{id}\022j\n\004List\022\030.thallo.OrderPa" +
-      "geRequest\032\031.thallo.OrderPageResponse\"-\202\323" +
-      "\344\223\002\'\022%/v1/external_treatment_execution_p" +
-      "lan\022y\n\norderPrint\022\031.thallo.orderPrintReq" +
-      "uest\032\032.thallo.orderPrintResponse\"4\202\323\344\223\002." +
-      "\022,/v1/external_treatment_order/print/{or" +
-      "derNo}\022\205\001\n\016ListExecRecord\022\035.thallo.ListE" +
-      "xecRecordRequest\032\036.thallo.ListExecRecord" +
-      "Response\"4\202\323\344\223\002.\022,/v1/external_treatment" +
-      "_execution_plan/record\022\213\001\n\021ListAllExecRe" +
-      "cord\022\034.thallo.ListAllRecordRequest\032\036.tha" +
-      "llo.ListExecRecordResponse\"8\202\323\344\223\0022\0220/v1/" +
-      "external_treatment_execution_plan/all_re" +
-      "cord\022q\n\004Exec\022\023.thallo.ExecRequest\032\026.goog" +
-      "le.protobuf.Empty\"<\202\323\344\223\0026\0321/v1/external_" +
-      "treatment_execution_plan/record/{id}:\001*\022" +
-      "\212\001\n\016PrintSituation\022\035.thallo.PrintSituati" +
-      "onRequest\032\036.thallo.PrintSituationRespons" +
-      "e\"9\202\323\344\223\0023\0221/v1/external_treatment_execut" +
-      "ion_plan/record/{id}\022\216\001\n\rGetExecRecord\022\034" +
-      ".thallo.GetExecRecordRequest\032\035.thallo.Ge" +
-      "tExecRecordResponse\"@\202\323\344\223\002:\0228/v1/externa" +
-      "l_treatment_execution_plan/record/detail" +
-      "/{id}\022z\n\007Invalid\022\026.thallo.InvalidRequest" +
-      "\032\026.google.protobuf.Empty\"?\202\323\344\223\0029\0324/v1/ex" +
-      "ternal_treatment_execution_plan/record/i" +
-      "nvalid:\001*BL\n\006thalloB\022ThalloOrderServiceZ" +
-      ".gitlab.yzygs.com/physician/idl/go/thall" +
-      "o/orderb\006proto3"
+      "(\t\"\213\004\n\022orderPrintResponse\022\014\n\004name\030\001 \001(\t\022" +
+      "\022\n\ngenderShow\030\002 \001(\t\022\013\n\003age\030\003 \001(\005\022\r\n\005phon" +
+      "e\030\004 \001(\t\022\024\n\014outpatientId\030\005 \001(\t\022\023\n\013inpatie" +
+      "ntId\030\006 \001(\t\022\014\n\004ward\030\007 \001(\t\022\023\n\013hospitalBed\030" +
+      "\010 \001(\t\022\020\n\010deptName\030\t \001(\t\022\026\n\016chiefComplain" +
+      "t\030\n \001(\t\022\035\n\025currentMedicalHistory\030\013 \001(\t\022\023" +
+      "\n\013pastHistory\030\014 \001(\t\022\026\n\016pulseCondition\030\r " +
+      "\001(\t\022\023\n\013tongueImage\030\016 \001(\t\022\033\n\023physicalExam" +
+      "ination\030\017 \001(\t\022\034\n\024auxiliaryExamination\030\020 " +
+      "\001(\t\022\024\n\014syndromeType\030\021 \001(\t\022 \n\030westernMedi" +
+      "cineDiagnosis\030\022 \001(\t\022 \n\030chineseMedicineDi" +
+      "agnosis\030\023 \001(\t\022\031\n\021therapeuticMethod\030\024 \001(\t" +
+      "\022\025\n\rmedicalAdvice\030\025 \001(\t\022\027\n\017projectNameLi" +
+      "st\030\026 \003(\t\"\375\001\n\026ExternalTreatmentOrder\022\n\n\002i" +
+      "d\030\001 \001(\005\022\020\n\010order_no\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022" +
+      "\016\n\006gender\030\004 \001(\005\022\013\n\003age\030\005 \001(\005\022\r\n\005phone\030\006 " +
+      "\001(\t\022\021\n\tdiagnosis\030\007 \001(\t\022\023\n\013create_time\030\010 " +
+      "\001(\t\022\016\n\006status\030\t \001(\005\022\016\n\006doctor\030\n \001(\t\022\033\n\023m" +
+      "edical_advice_time\030\013 \001(\t\022\016\n\006remark\030\014 \001(\t" +
+      "\022\026\n\016mechanism_code\030\r \001(\t\"\353\002\n ExternalTre" +
+      "atmentOrderExecRecord\022\n\n\002id\030\001 \001(\005\022\020\n\010ord" +
+      "er_id\030\n \001(\005\022\021\n\tplan_code\030\013 \001(\t\022\021\n\tplan_n" +
+      "ame\030\002 \001(\t\022\026\n\016treatment_room\030\003 \001(\t\022\016\n\006doc" +
+      "tor\030\004 \001(\t\022\027\n\017physiotherapist\030\005 \001(\t\022\020\n\010du" +
+      "ration\030\006 \001(\005\022\016\n\006status\030\010 \001(\005\022\023\n\013create_t" +
+      "ime\030\t \001(\t\022\021\n\texec_time\030\017 \001(\t\022\022\n\nstart_ti" +
+      "me\030\014 \001(\t\022\020\n\010end_time\030\r \001(\t\022\014\n\004step\030\016 \001(\t" +
+      "\022\026\n\016mechanism_code\030\020 \001(\t\022\024\n\014patient_name" +
+      "\030\021 \001(\t\022\026\n\016invalid_status\030\022 \001(\005\"\215\002\n\022Order" +
+      "CreateRequest\022\022\n\npatient_id\030\001 \001(\t\022\025\n\rout" +
+      "patient_no\030\002 \001(\t\022\025\n\rimplement_ids\030\003 \003(\005\022" +
+      "\020\n\010order_no\030\004 \001(\t\022\026\n\016mechanism_code\030\005 \001(" +
+      "\t\022\024\n\014patient_name\030\006 \001(\t\022\r\n\005phone\030\007 \001(\t\022\021" +
+      "\n\tdiagnosis\030\010 \001(\t\022\016\n\006doctor\030\t \001(\t\022\026\n\016dia" +
+      "gnosis_time\030\n \001(\t\022\016\n\006remark\030\013 \001(\t\022\016\n\006gen" +
+      "der\030\014 \001(\005\022\013\n\003age\030\r \001(\005\"\035\n\017OrderGetReques" +
+      "t\022\n\n\002id\030\001 \001(\005\"{\n\013OrderDetail\022-\n\005basic\030\001 " +
+      "\001(\0132\036.thallo.ExternalTreatmentOrder\022=\n\010p" +
+      "rojects\030\002 \003(\0132+.thallo.ExternalTreatment" +
+      "OrderProjectDetail\"w\n#ExternalTreatmentO" +
+      "rderProjectDetail\022\021\n\tplan_code\030\001 \001(\t\022\021\n\t" +
+      "plan_name\030\002 \001(\t\022\023\n\013total_times\030\003 \001(\005\022\025\n\r" +
+      "surplus_times\030\004 \001(\005\"\305\001\n\020OrderPageRequest" +
+      "\022\014\n\004page\030\001 \001(\005\022\021\n\tpage_size\030\002 \001(\005\022\020\n\010ord" +
+      "er_no\030\003 \001(\t\022\014\n\004name\030\004 \001(\t\022\r\n\005phone\030\005 \001(\t" +
+      "\022\022\n\nstart_time\030\006 \001(\t\022\020\n\010end_time\030\007 \001(\t\022\026" +
+      "\n\016mechanism_code\030\010 \001(\t\022\023\n\013projectName\030\t " +
+      "\001(\t\022\016\n\006status\030\n \001(\005\"\261\002\n\021OrderPageRespons" +
+      "e\022\r\n\005total\030\001 \001(\005\0226\n\005items\030\002 \003(\0132\'.thallo" +
+      ".OrderPageResponse.OrderPageList\032\324\001\n\rOrd" +
+      "erPageList\022\020\n\010order_no\030\001 \001(\t\022\014\n\004name\030\002 \001" +
+      "(\t\022\016\n\006gender\030\003 \001(\005\022\022\n\ngenderShow\030\004 \001(\t\022\013" +
+      "\n\003age\030\005 \001(\005\022\r\n\005phone\030\006 \001(\t\022\027\n\017projectNam" +
+      "eList\030\007 \003(\t\022\021\n\tdiagnosis\030\010 \001(\t\022\023\n\013create" +
+      "_time\030\t \001(\t\022\016\n\006status\030\n \001(\005\022\022\n\nstatusSho" +
+      "w\030\013 \001(\t\"\320\001\n\025ListExecRecordRequest\022\n\n\002id\030" +
+      "\001 \001(\005\022\016\n\006status\030\002 \001(\005\022\026\n\016mechanism_code\030" +
+      "\003 \001(\t\022\024\n\014patient_name\030\004 \001(\t\022\021\n\tplan_name" +
+      "\030\005 \001(\t\022\027\n\017physiotherapist\030\006 \001(\t\022\016\n\006sourc" +
+      "e\030\007 \001(\005\022\014\n\004page\030\010 \001(\005\022\021\n\tpage_size\030\t \001(\005" +
+      "\022\020\n\010position\030\n \001(\005\"\226\001\n\024ListAllRecordRequ" +
+      "est\022\016\n\006status\030\001 \001(\005\022\026\n\016mechanism_code\030\002 " +
+      "\001(\t\022\024\n\014patient_name\030\003 \001(\t\022\021\n\tplan_name\030\004" +
+      " \001(\t\022\014\n\004mine\030\005 \001(\005\022\014\n\004page\030\006 \001(\005\022\021\n\tpage" +
+      "_size\030\007 \001(\005\"b\n\026ListExecRecordResponse\0229\n" +
+      "\007records\030\001 \003(\0132(.thallo.ExternalTreatmen" +
+      "tOrderExecRecord\022\r\n\005total\030\002 \001(\005\"]\n\013ExecR" +
+      "equest\022\n\n\002id\030\001 \001(\005\022\021\n\toperation\030\002 \001(\005\022\027\n" +
+      "\017physiotherapist\030\003 \001(\t\022\026\n\016treatment_room" +
+      "\030\004 \001(\t\"#\n\025PrintSituationRequest\022\n\n\002id\030\001 " +
+      "\001(\005\"W\n\026PrintSituationResponse\022=\n\010project" +
+      "s\030\001 \003(\0132+.thallo.ExternalTreatmentOrderP" +
+      "rojectDetail\"\"\n\024GetExecRecordRequest\022\n\n\002" +
+      "id\030\001 \001(\005\"\275\003\n\025GetExecRecordResponse\022\n\n\002id" +
+      "\030\001 \001(\005\022\020\n\010order_id\030\n \001(\005\022\021\n\tplan_code\030\013 " +
+      "\001(\t\022\021\n\tplan_name\030\002 \001(\t\022\026\n\016treatment_room" +
+      "\030\003 \001(\t\022\016\n\006doctor\030\004 \001(\t\022\027\n\017physiotherapis" +
+      "t\030\005 \001(\t\022\020\n\010duration\030\006 \001(\005\022\016\n\006status\030\010 \001(" +
+      "\005\022\023\n\013create_time\030\t \001(\t\022\021\n\texec_time\030\017 \001(" +
+      "\t\022\022\n\nstart_time\030\014 \001(\t\022\020\n\010end_time\030\r \001(\t\022" +
+      "\026\n\016mechanism_code\030\020 \001(\t\022\024\n\014patient_name\030" +
+      "\021 \001(\t\022#\n\tacupoints\030\' \003(\0132\020.thallo.Acupoi" +
+      "nt\022\016\n\006gender\030( \001(\005\022\013\n\003age\030) \001(\005\022\r\n\005phone" +
+      "\030* \001(\t\0220\n\tplan_info\030\022 \001(\0132\035.thallo.Exter" +
+      "nalTreatmentPlan\"8\n\010Acupoint\022\025\n\racupoint" +
+      "_code\030\001 \001(\t\022\025\n\racupoint_name\030\002 \001(\t\"\275\001\n\021O" +
+      "rderCompensation\022\n\n\002id\030\001 \001(\005\022\022\n\npatient_" +
+      "id\030\002 \001(\t\022\025\n\routpatient_no\030\003 \001(\t\022\025\n\rimple" +
+      "ment_ids\030\004 \001(\t\022\020\n\010order_no\030\005 \001(\t\022\016\n\006stat" +
+      "us\030\006 \001(\005\022\016\n\006result\030\007 \001(\t\022\023\n\013create_time\030" +
+      "\010 \001(\t\022\023\n\013update_time\030\t \001(\t\"\035\n\016InvalidReq" +
+      "uest\022\013\n\003ids\030\001 \003(\0052\371\t\n\014OrderService\022v\n\006Cr" +
+      "eate\022\032.thallo.OrderCreateRequest\032\036.thall" +
+      "o.ExternalTreatmentOrder\"0\202\323\344\223\002*\"%/v1/ex" +
+      "ternal_treatment_execution_plan:\001*\022g\n\003Ge" +
+      "t\022\027.thallo.OrderGetRequest\032\023.thallo.Orde" +
+      "rDetail\"2\202\323\344\223\002,\022*/v1/external_treatment_" +
+      "execution_plan/{id}\022j\n\004List\022\030.thallo.Ord" +
+      "erPageRequest\032\031.thallo.OrderPageResponse" +
+      "\"-\202\323\344\223\002\'\022%/v1/external_treatment_executi" +
+      "on_plan\022y\n\norderPrint\022\031.thallo.orderPrin" +
+      "tRequest\032\032.thallo.orderPrintResponse\"4\202\323" +
+      "\344\223\002.\022,/v1/external_treatment_order/print" +
+      "/{orderNo}\022\205\001\n\016ListExecRecord\022\035.thallo.L" +
+      "istExecRecordRequest\032\036.thallo.ListExecRe" +
+      "cordResponse\"4\202\323\344\223\002.\022,/v1/external_treat" +
+      "ment_execution_plan/record\022\213\001\n\021ListAllEx" +
+      "ecRecord\022\034.thallo.ListAllRecordRequest\032\036" +
+      ".thallo.ListExecRecordResponse\"8\202\323\344\223\0022\0220" +
+      "/v1/external_treatment_execution_plan/al" +
+      "l_record\022q\n\004Exec\022\023.thallo.ExecRequest\032\026." +
+      "google.protobuf.Empty\"<\202\323\344\223\0026\0321/v1/exter" +
+      "nal_treatment_execution_plan/record/{id}" +
+      ":\001*\022\212\001\n\016PrintSituation\022\035.thallo.PrintSit" +
+      "uationRequest\032\036.thallo.PrintSituationRes" +
+      "ponse\"9\202\323\344\223\0023\0221/v1/external_treatment_ex" +
+      "ecution_plan/record/{id}\022\216\001\n\rGetExecReco" +
+      "rd\022\034.thallo.GetExecRecordRequest\032\035.thall" +
+      "o.GetExecRecordResponse\"@\202\323\344\223\002:\0228/v1/ext" +
+      "ernal_treatment_execution_plan/record/de" +
+      "tail/{id}\022z\n\007Invalid\022\026.thallo.InvalidReq" +
+      "uest\032\026.google.protobuf.Empty\"?\202\323\344\223\0029\0324/v" +
+      "1/external_treatment_execution_plan/reco" +
+      "rd/invalid:\001*BL\n\006thalloB\022ThalloOrderServ" +
+      "iceZ.gitlab.yzygs.com/physician/idl/go/t" +
+      "hallo/orderb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -35088,7 +35088,7 @@ public final class ThalloOrderService {
     internal_static_thallo_orderPrintResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_orderPrintResponse_descriptor,
-        new java.lang.String[] { "Name", "Gender", "Age", "Phone", "OutpatientId", "InpatientId", "Ward", "HospitalBed", "DeptName", "ChiefComplaint", "CurrentMedicalHistory", "PastHistory", "PulseCondition", "TongueImage", "PhysicalExamination", "AuxiliaryExamination", "SyndromeType", "WesternMedicineDiagnosis", "ChineseMedicineDiagnosis", "TherapeuticMethod", "MedicalAdvice", "ProjectNameList", });
+        new java.lang.String[] { "Name", "GenderShow", "Age", "Phone", "OutpatientId", "InpatientId", "Ward", "HospitalBed", "DeptName", "ChiefComplaint", "CurrentMedicalHistory", "PastHistory", "PulseCondition", "TongueImage", "PhysicalExamination", "AuxiliaryExamination", "SyndromeType", "WesternMedicineDiagnosis", "ChineseMedicineDiagnosis", "TherapeuticMethod", "MedicalAdvice", "ProjectNameList", });
     internal_static_thallo_ExternalTreatmentOrder_descriptor =
       getDescriptor().getMessageTypes().get(2);
     internal_static_thallo_ExternalTreatmentOrder_fieldAccessorTable = new

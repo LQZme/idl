@@ -36894,7 +36894,7 @@
 					"title": "开单科室名称",
 					"type": "string"
 				},
-				"gender": {
+				"genderShow": {
 					"title": "性别",
 					"type": "string"
 				},

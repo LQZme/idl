@@ -1636,7 +1636,7 @@
           "type": "string",
           "title": "名字"
         },
-        "gender": {
+        "genderShow": {
           "type": "string",
           "title": "性别"
         },

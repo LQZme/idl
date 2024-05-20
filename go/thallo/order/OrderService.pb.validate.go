@@ -163,7 +163,7 @@ func (m *OrderPrintResponse) validate(all bool) error {
 
 	// no validation rules for Name
 
-	// no validation rules for Gender
+	// no validation rules for GenderShow
 
 	// no validation rules for Age
 
