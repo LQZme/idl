@@ -112,7 +112,7 @@ public final class OrderServiceGrpc {
       thallo.ThalloOrderService.orderPrintResponse> getOrderPrintMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "orderPrint",
+      fullMethodName = SERVICE_NAME + '/' + "OrderPrint",
       requestType = thallo.ThalloOrderService.orderPrintRequest.class,
       responseType = thallo.ThalloOrderService.orderPrintResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
@@ -125,13 +125,13 @@ public final class OrderServiceGrpc {
           OrderServiceGrpc.getOrderPrintMethod = getOrderPrintMethod =
               io.grpc.MethodDescriptor.<thallo.ThalloOrderService.orderPrintRequest, thallo.ThalloOrderService.orderPrintResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "orderPrint"))
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "OrderPrint"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   thallo.ThalloOrderService.orderPrintRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   thallo.ThalloOrderService.orderPrintResponse.getDefaultInstance()))
-              .setSchemaDescriptor(new OrderServiceMethodDescriptorSupplier("orderPrint"))
+              .setSchemaDescriptor(new OrderServiceMethodDescriptorSupplier("OrderPrint"))
               .build();
         }
       }

@@ -35043,7 +35043,7 @@ public final class ThalloOrderService {
       "execution_plan/{id}\022j\n\004List\022\030.thallo.Ord" +
       "erPageRequest\032\031.thallo.OrderPageResponse" +
       "\"-\202\323\344\223\002\'\022%/v1/external_treatment_executi" +
-      "on_plan\022y\n\norderPrint\022\031.thallo.orderPrin" +
+      "on_plan\022y\n\nOrderPrint\022\031.thallo.orderPrin" +
       "tRequest\032\032.thallo.orderPrintResponse\"4\202\323" +
       "\344\223\002.\022,/v1/external_treatment_order/print" +
       "/{orderNo}\022\205\001\n\016ListExecRecord\022\035.thallo.L" +

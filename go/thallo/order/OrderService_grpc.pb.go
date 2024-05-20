@@ -82,7 +82,7 @@ func (c *orderServiceClient) List(ctx context.Context, in *OrderPageRequest, opt
 
 func (c *orderServiceClient) OrderPrint(ctx context.Context, in *OrderPrintRequest, opts ...grpc.CallOption) (*OrderPrintResponse, error) {
 	out := new(OrderPrintResponse)
-	err := c.cc.Invoke(ctx, "/thallo.OrderService/orderPrint", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/thallo.OrderService/OrderPrint", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -281,7 +281,7 @@ func _OrderService_OrderPrint_Handler(srv interface{}, ctx context.Context, dec 
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/thallo.OrderService/orderPrint",
+		FullMethod: "/thallo.OrderService/OrderPrint",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(OrderServiceServer).OrderPrint(ctx, req.(*OrderPrintRequest))
@@ -417,7 +417,7 @@ var OrderService_ServiceDesc = grpc.ServiceDesc{
 			Handler:    _OrderService_List_Handler,
 		},
 		{
-			MethodName: "orderPrint",
+			MethodName: "OrderPrint",
 			Handler:    _OrderService_OrderPrint_Handler,
 		},
 		{

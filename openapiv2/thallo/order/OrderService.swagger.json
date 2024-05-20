@@ -508,7 +508,7 @@
     "/v1/external_treatment_order/print/{orderNo}": {
       "get": {
         "summary": "外治订单打印",
-        "operationId": "OrderService_orderPrint",
+        "operationId": "OrderService_OrderPrint",
         "responses": {
           "200": {
             "description": "A successful response.",

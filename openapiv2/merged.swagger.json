@@ -5931,7 +5931,7 @@
 		},
 		"/v1/external_treatment_order/print/{orderNo}": {
 			"get": {
-				"operationId": "OrderService_orderPrint",
+				"operationId": "OrderService_OrderPrint",
 				"parameters": [
 					{
 						"description": "订单编码",
