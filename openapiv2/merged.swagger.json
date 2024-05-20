@@ -14142,15 +14142,6 @@
 					"title": "性别描述",
 					"type": "string"
 				},
-				"id": {
-					"format": "int32",
-					"title": "数据id",
-					"type": "integer"
-				},
-				"mechanism_code": {
-					"title": "机构code",
-					"type": "string"
-				},
 				"name": {
 					"title": "患者姓名",
 					"type": "string"

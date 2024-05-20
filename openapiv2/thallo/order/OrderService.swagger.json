@@ -510,11 +510,6 @@
     "OrderPageResponseOrderPageList": {
       "type": "object",
       "properties": {
-        "id": {
-          "type": "integer",
-          "format": "int32",
-          "title": "数据id"
-        },
         "order_no": {
           "type": "string",
           "title": "订单编号（his接入）"
@@ -564,10 +559,6 @@
         "statusShow": {
           "type": "string",
           "title": "状态描述"
-        },
-        "mechanism_code": {
-          "type": "string",
-          "title": "机构code"
         }
       }
     },

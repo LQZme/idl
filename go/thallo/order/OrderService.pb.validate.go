@@ -2436,8 +2436,6 @@ func (m *OrderPageResponse_OrderPageList) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Id
-
 	// no validation rules for OrderNo
 
 	// no validation rules for Name
@@ -2457,8 +2455,6 @@ func (m *OrderPageResponse_OrderPageList) validate(all bool) error {
 	// no validation rules for Status
 
 	// no validation rules for StatusShow
-
-	// no validation rules for MechanismCode
 
 	if len(errors) > 0 {
 		return OrderPageResponse_OrderPageListMultiError(errors)
