@@ -108,6 +108,37 @@ public final class OrderServiceGrpc {
     return getListMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloOrderService.orderPrintRequest,
+      thallo.ThalloOrderService.orderPrintResponse> getOrderPrintMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "orderPrint",
+      requestType = thallo.ThalloOrderService.orderPrintRequest.class,
+      responseType = thallo.ThalloOrderService.orderPrintResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<thallo.ThalloOrderService.orderPrintRequest,
+      thallo.ThalloOrderService.orderPrintResponse> getOrderPrintMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloOrderService.orderPrintRequest, thallo.ThalloOrderService.orderPrintResponse> getOrderPrintMethod;
+    if ((getOrderPrintMethod = OrderServiceGrpc.getOrderPrintMethod) == null) {
+      synchronized (OrderServiceGrpc.class) {
+        if ((getOrderPrintMethod = OrderServiceGrpc.getOrderPrintMethod) == null) {
+          OrderServiceGrpc.getOrderPrintMethod = getOrderPrintMethod =
+              io.grpc.MethodDescriptor.<thallo.ThalloOrderService.orderPrintRequest, thallo.ThalloOrderService.orderPrintResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "orderPrint"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloOrderService.orderPrintRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloOrderService.orderPrintResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new OrderServiceMethodDescriptorSupplier("orderPrint"))
+              .build();
+        }
+      }
+    }
+    return getOrderPrintMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<thallo.ThalloOrderService.ListExecRecordRequest,
       thallo.ThalloOrderService.ListExecRecordResponse> getListExecRecordMethod;
 
@@ -374,6 +405,16 @@ public final class OrderServiceGrpc {
 
     /**
      * <pre>
+     *外治订单打印
+     * </pre>
+     */
+    public void orderPrint(thallo.ThalloOrderService.orderPrintRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloOrderService.orderPrintResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getOrderPrintMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      * 获取各项目执行情况列表
      * </pre>
      */
@@ -455,6 +496,13 @@ public final class OrderServiceGrpc {
                 thallo.ThalloOrderService.OrderPageRequest,
                 thallo.ThalloOrderService.OrderPageResponse>(
                   this, METHODID_LIST)))
+          .addMethod(
+            getOrderPrintMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                thallo.ThalloOrderService.orderPrintRequest,
+                thallo.ThalloOrderService.orderPrintResponse>(
+                  this, METHODID_ORDER_PRINT)))
           .addMethod(
             getListExecRecordMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -546,6 +594,17 @@ public final class OrderServiceGrpc {
         io.grpc.stub.StreamObserver<thallo.ThalloOrderService.OrderPageResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getListMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *外治订单打印
+     * </pre>
+     */
+    public void orderPrint(thallo.ThalloOrderService.orderPrintRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloOrderService.orderPrintResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getOrderPrintMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -661,6 +720,16 @@ public final class OrderServiceGrpc {
 
     /**
      * <pre>
+     *外治订单打印
+     * </pre>
+     */
+    public thallo.ThalloOrderService.orderPrintResponse orderPrint(thallo.ThalloOrderService.orderPrintRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getOrderPrintMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
      * 获取各项目执行情况列表
      * </pre>
      */
@@ -769,6 +838,17 @@ public final class OrderServiceGrpc {
 
     /**
      * <pre>
+     *外治订单打印
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloOrderService.orderPrintResponse> orderPrint(
+        thallo.ThalloOrderService.orderPrintRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getOrderPrintMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      * 获取各项目执行情况列表
      * </pre>
      */
@@ -837,12 +917,13 @@ public final class OrderServiceGrpc {
   private static final int METHODID_CREATE = 0;
   private static final int METHODID_GET = 1;
   private static final int METHODID_LIST = 2;
-  private static final int METHODID_LIST_EXEC_RECORD = 3;
-  private static final int METHODID_LIST_ALL_EXEC_RECORD = 4;
-  private static final int METHODID_EXEC = 5;
-  private static final int METHODID_PRINT_SITUATION = 6;
-  private static final int METHODID_GET_EXEC_RECORD = 7;
-  private static final int METHODID_INVALID = 8;
+  private static final int METHODID_ORDER_PRINT = 3;
+  private static final int METHODID_LIST_EXEC_RECORD = 4;
+  private static final int METHODID_LIST_ALL_EXEC_RECORD = 5;
+  private static final int METHODID_EXEC = 6;
+  private static final int METHODID_PRINT_SITUATION = 7;
+  private static final int METHODID_GET_EXEC_RECORD = 8;
+  private static final int METHODID_INVALID = 9;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -872,6 +953,10 @@ public final class OrderServiceGrpc {
         case METHODID_LIST:
           serviceImpl.list((thallo.ThalloOrderService.OrderPageRequest) request,
               (io.grpc.stub.StreamObserver<thallo.ThalloOrderService.OrderPageResponse>) responseObserver);
+          break;
+        case METHODID_ORDER_PRINT:
+          serviceImpl.orderPrint((thallo.ThalloOrderService.orderPrintRequest) request,
+              (io.grpc.stub.StreamObserver<thallo.ThalloOrderService.orderPrintResponse>) responseObserver);
           break;
         case METHODID_LIST_EXEC_RECORD:
           serviceImpl.listExecRecord((thallo.ThalloOrderService.ListExecRecordRequest) request,
@@ -961,6 +1046,7 @@ public final class OrderServiceGrpc {
               .addMethod(getCreateMethod())
               .addMethod(getGetMethod())
               .addMethod(getListMethod())
+              .addMethod(getOrderPrintMethod())
               .addMethod(getListExecRecordMethod())
               .addMethod(getListAllExecRecordMethod())
               .addMethod(getExecMethod())

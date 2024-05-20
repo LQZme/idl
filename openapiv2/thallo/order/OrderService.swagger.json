@@ -504,6 +504,38 @@
           "OrderService"
         ]
       }
+    },
+    "/v1/external_treatment_order/print/{orderNo}": {
+      "get": {
+        "summary": "外治订单打印",
+        "operationId": "OrderService_orderPrint",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/thalloorderPrintResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "orderNo",
+            "description": "订单编码",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "OrderService"
+        ]
+      }
     }
   },
   "definitions": {
@@ -1596,6 +1628,103 @@
         }
       },
       "title": "裹养调理"
+    },
+    "thalloorderPrintResponse": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "名字"
+        },
+        "gender": {
+          "type": "string",
+          "title": "性别"
+        },
+        "age": {
+          "type": "integer",
+          "format": "int32",
+          "title": "年龄"
+        },
+        "phone": {
+          "type": "string",
+          "title": "电话"
+        },
+        "outpatientId": {
+          "type": "string",
+          "title": "门诊ID"
+        },
+        "inpatientId": {
+          "type": "string",
+          "title": "住院ID"
+        },
+        "ward": {
+          "type": "string",
+          "title": "病区"
+        },
+        "hospitalBed": {
+          "type": "string",
+          "title": "病床"
+        },
+        "deptName": {
+          "type": "string",
+          "title": "开单科室名称"
+        },
+        "chiefComplaint": {
+          "type": "string",
+          "title": "主诉"
+        },
+        "currentMedicalHistory": {
+          "type": "string",
+          "title": "现病史"
+        },
+        "pastHistory": {
+          "type": "string",
+          "title": "既往史"
+        },
+        "pulseCondition": {
+          "type": "string",
+          "title": "脉象"
+        },
+        "tongueImage": {
+          "type": "string",
+          "title": "舌象"
+        },
+        "physicalExamination": {
+          "type": "string",
+          "title": "体格检查"
+        },
+        "auxiliaryExamination": {
+          "type": "string",
+          "title": "辅助检查"
+        },
+        "syndromeType": {
+          "type": "string",
+          "title": "证型"
+        },
+        "westernMedicineDiagnosis": {
+          "type": "string",
+          "title": "西医诊断"
+        },
+        "chineseMedicineDiagnosis": {
+          "type": "string",
+          "title": "中医诊断"
+        },
+        "therapeuticMethod": {
+          "type": "string",
+          "title": "治法"
+        },
+        "medicalAdvice": {
+          "type": "string",
+          "title": "医嘱建议"
+        },
+        "projectNameList": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "治疗项目名称"
+        }
+      }
     }
   }
 }

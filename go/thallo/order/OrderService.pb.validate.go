@@ -35,6 +35,254 @@ var (
 	_ = sort.Sort
 )
 
+// Validate checks the field values on OrderPrintRequest with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *OrderPrintRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on OrderPrintRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// OrderPrintRequestMultiError, or nil if none found.
+func (m *OrderPrintRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *OrderPrintRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for OrderNo
+
+	if len(errors) > 0 {
+		return OrderPrintRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// OrderPrintRequestMultiError is an error wrapping multiple validation errors
+// returned by OrderPrintRequest.ValidateAll() if the designated constraints
+// aren't met.
+type OrderPrintRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m OrderPrintRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m OrderPrintRequestMultiError) AllErrors() []error { return m }
+
+// OrderPrintRequestValidationError is the validation error returned by
+// OrderPrintRequest.Validate if the designated constraints aren't met.
+type OrderPrintRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e OrderPrintRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e OrderPrintRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e OrderPrintRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e OrderPrintRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e OrderPrintRequestValidationError) ErrorName() string {
+	return "OrderPrintRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e OrderPrintRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sOrderPrintRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = OrderPrintRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = OrderPrintRequestValidationError{}
+
+// Validate checks the field values on OrderPrintResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *OrderPrintResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on OrderPrintResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// OrderPrintResponseMultiError, or nil if none found.
+func (m *OrderPrintResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *OrderPrintResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Name
+
+	// no validation rules for Gender
+
+	// no validation rules for Age
+
+	// no validation rules for Phone
+
+	// no validation rules for OutpatientId
+
+	// no validation rules for InpatientId
+
+	// no validation rules for Ward
+
+	// no validation rules for HospitalBed
+
+	// no validation rules for DeptName
+
+	// no validation rules for ChiefComplaint
+
+	// no validation rules for CurrentMedicalHistory
+
+	// no validation rules for PastHistory
+
+	// no validation rules for PulseCondition
+
+	// no validation rules for TongueImage
+
+	// no validation rules for PhysicalExamination
+
+	// no validation rules for AuxiliaryExamination
+
+	// no validation rules for SyndromeType
+
+	// no validation rules for WesternMedicineDiagnosis
+
+	// no validation rules for ChineseMedicineDiagnosis
+
+	// no validation rules for TherapeuticMethod
+
+	// no validation rules for MedicalAdvice
+
+	if len(errors) > 0 {
+		return OrderPrintResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// OrderPrintResponseMultiError is an error wrapping multiple validation errors
+// returned by OrderPrintResponse.ValidateAll() if the designated constraints
+// aren't met.
+type OrderPrintResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m OrderPrintResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m OrderPrintResponseMultiError) AllErrors() []error { return m }
+
+// OrderPrintResponseValidationError is the validation error returned by
+// OrderPrintResponse.Validate if the designated constraints aren't met.
+type OrderPrintResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e OrderPrintResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e OrderPrintResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e OrderPrintResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e OrderPrintResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e OrderPrintResponseValidationError) ErrorName() string {
+	return "OrderPrintResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e OrderPrintResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sOrderPrintResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = OrderPrintResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = OrderPrintResponseValidationError{}
+
 // Validate checks the field values on ExternalTreatmentOrder with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
