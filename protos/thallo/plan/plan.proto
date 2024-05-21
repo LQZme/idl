@@ -64,6 +64,13 @@ service PlanService {
       body: "*"
     };
   };
+
+  // 分页查询机构下已启用的方案
+  rpc GetAuthorizedPlanList(ExternalTreatmentPlanInfoReq) returns(ListPlanResponse) {
+    option (google.api.http) = {
+      get: "/v1/external_treatment_plan/authorized"
+    };
+  };
 }
 
 message GetPlanByCodeRequest {
@@ -76,8 +83,10 @@ message ExternalTreatmentPlanInfoReq {
   int32 page_size = 2;
   // 机构code
   string mechanism_code = 3;
-  //外治方案code
+  // 外治方案code
   string plan_code = 4;
+  // 方案名称
+  string plan_name = 5;
 }
 
 message ChangePlanStatusRequest {
