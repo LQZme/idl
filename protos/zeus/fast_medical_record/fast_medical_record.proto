@@ -79,8 +79,10 @@ message FastCreateExternalTreatmentMedicalRequest {
   string id_card = 17; //身份证号
   string ward = 18; //病区
   string hospital_bed = 19; //病床号
-  string apply_department = 20; //申请科室
-  string apply_doctor = 21; //申请医生
+  string dept_name = 20; //申请科室
+  string doctor_name = 21; //申请医生
+  string chief_complaint = 22; //主诉
+  string syndrome_type = 23; //证型
 }
 
 message ExternalTreatmentPlanRequest {
