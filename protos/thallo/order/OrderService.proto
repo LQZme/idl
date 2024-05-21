@@ -30,9 +30,15 @@ service OrderService{
     };
   };
   //外治订单打印
-  rpc OrderPrint(orderPrintRequest) returns(orderPrintResponse) {
+  rpc OrderPrint(OrderNoRequest) returns(OrderPrintResponse) {
     option (google.api.http) = {
       get: "/v1/external_treatment_order/print/{orderNo}"
+    };
+  };
+  //外治订单统计
+  rpc OrderStatistic(OrderNoRequest) returns(OrderStatisticResponse) {
+    option (google.api.http) = {
+      get: "/v1/external_treatment_order/statistic/{orderNo}"
     };
   };
   // 获取各项目执行情况列表
@@ -75,12 +81,12 @@ service OrderService{
   };
 }
 
-message orderPrintRequest{
+message OrderNoRequest{
   //订单编码
   string orderNo = 1 ;
 }
 
-message orderPrintResponse{
+message OrderPrintResponse{
   //名字
   string name = 1;
   //性别
@@ -125,6 +131,21 @@ message orderPrintResponse{
   string medicalAdvice = 21;
   //治疗项目名称
   repeated string projectNameList = 22;
+}
+
+message OrderStatisticResponse{
+
+  repeated OrderStatisticResponse list = 1;
+
+  message OrderStatisticResponse{
+
+    string name = 1;
+
+    int32 totalNum = 2;
+
+    int32 surplusNum = 3;
+  }
+
 }
 
 // 外治订单表
@@ -282,7 +303,7 @@ message OrderPageResponse {
     string genderShow = 4;
     // 年龄
     int32 age = 5;
-    // 手机号
+    // 手机号(脱敏)
     string phone = 6;
     // 方案名称
     repeated string projectNameList = 7;
@@ -294,6 +315,8 @@ message OrderPageResponse {
     int32 status = 10;
     // 状态描述
     string statusShow = 11;
+    // 手机号
+    string desensitizationPhone = 12;
   }
 }
 
