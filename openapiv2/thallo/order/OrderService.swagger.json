@@ -829,8 +829,7 @@
           "title": "状态"
         },
         "status_show": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "状态描述"
         },
         "create_time": {

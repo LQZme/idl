@@ -9089,10 +9089,20 @@ public final class ThalloOrderService {
      * 状态描述
      * </pre>
      *
-     * <code>int32 status_show = 22;</code>
+     * <code>string status_show = 22;</code>
      * @return The statusShow.
      */
-    int getStatusShow();
+    java.lang.String getStatusShow();
+    /**
+     * <pre>
+     * 状态描述
+     * </pre>
+     *
+     * <code>string status_show = 22;</code>
+     * @return The bytes for statusShow.
+     */
+    com.google.protobuf.ByteString
+        getStatusShowBytes();
 
     /**
      * <pre>
@@ -9336,6 +9346,7 @@ public final class ThalloOrderService {
       treatmentRoom_ = "";
       doctor_ = "";
       physiotherapist_ = "";
+      statusShow_ = "";
       createTime_ = "";
       execTime_ = "";
       startTime_ = "";
@@ -9645,18 +9656,50 @@ public final class ThalloOrderService {
     }
 
     public static final int STATUS_SHOW_FIELD_NUMBER = 22;
-    private int statusShow_ = 0;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object statusShow_ = "";
     /**
      * <pre>
      * 状态描述
      * </pre>
      *
-     * <code>int32 status_show = 22;</code>
+     * <code>string status_show = 22;</code>
      * @return The statusShow.
      */
     @java.lang.Override
-    public int getStatusShow() {
-      return statusShow_;
+    public java.lang.String getStatusShow() {
+      java.lang.Object ref = statusShow_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        statusShow_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 状态描述
+     * </pre>
+     *
+     * <code>string status_show = 22;</code>
+     * @return The bytes for statusShow.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getStatusShowBytes() {
+      java.lang.Object ref = statusShow_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        statusShow_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int CREATE_TIME_FIELD_NUMBER = 9;
@@ -10227,8 +10270,8 @@ public final class ThalloOrderService {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(appointmentStatusShow_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 21, appointmentStatusShow_);
       }
-      if (statusShow_ != 0) {
-        output.writeInt32(22, statusShow_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(statusShow_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 22, statusShow_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(appointmentTime_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 23, appointmentTime_);
@@ -10304,9 +10347,8 @@ public final class ThalloOrderService {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(appointmentStatusShow_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(21, appointmentStatusShow_);
       }
-      if (statusShow_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(22, statusShow_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(statusShow_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(22, statusShow_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(appointmentTime_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(23, appointmentTime_);
@@ -10345,8 +10387,8 @@ public final class ThalloOrderService {
           != other.getDuration()) return false;
       if (getStatus()
           != other.getStatus()) return false;
-      if (getStatusShow()
-          != other.getStatusShow()) return false;
+      if (!getStatusShow()
+          .equals(other.getStatusShow())) return false;
       if (!getCreateTime()
           .equals(other.getCreateTime())) return false;
       if (!getExecTime()
@@ -10399,7 +10441,7 @@ public final class ThalloOrderService {
       hash = (37 * hash) + STATUS_FIELD_NUMBER;
       hash = (53 * hash) + getStatus();
       hash = (37 * hash) + STATUS_SHOW_FIELD_NUMBER;
-      hash = (53 * hash) + getStatusShow();
+      hash = (53 * hash) + getStatusShow().hashCode();
       hash = (37 * hash) + CREATE_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getCreateTime().hashCode();
       hash = (37 * hash) + EXEC_TIME_FIELD_NUMBER;
@@ -10567,7 +10609,7 @@ public final class ThalloOrderService {
         physiotherapist_ = "";
         duration_ = 0;
         status_ = 0;
-        statusShow_ = 0;
+        statusShow_ = "";
         createTime_ = "";
         execTime_ = "";
         startTime_ = "";
@@ -10756,8 +10798,10 @@ public final class ThalloOrderService {
         if (other.getStatus() != 0) {
           setStatus(other.getStatus());
         }
-        if (other.getStatusShow() != 0) {
-          setStatusShow(other.getStatusShow());
+        if (!other.getStatusShow().isEmpty()) {
+          statusShow_ = other.statusShow_;
+          bitField0_ |= 0x00000100;
+          onChanged();
         }
         if (!other.getCreateTime().isEmpty()) {
           createTime_ = other.createTime_;
@@ -10931,11 +10975,11 @@ public final class ThalloOrderService {
                 bitField0_ |= 0x00040000;
                 break;
               } // case 170
-              case 176: {
-                statusShow_ = input.readInt32();
+              case 178: {
+                statusShow_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000100;
                 break;
-              } // case 176
+              } // case 178
               case 186: {
                 appointmentTime_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00080000;
@@ -11543,30 +11587,60 @@ public final class ThalloOrderService {
         return this;
       }
 
-      private int statusShow_ ;
+      private java.lang.Object statusShow_ = "";
       /**
        * <pre>
        * 状态描述
        * </pre>
        *
-       * <code>int32 status_show = 22;</code>
+       * <code>string status_show = 22;</code>
        * @return The statusShow.
        */
-      @java.lang.Override
-      public int getStatusShow() {
-        return statusShow_;
+      public java.lang.String getStatusShow() {
+        java.lang.Object ref = statusShow_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          statusShow_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
        * 状态描述
        * </pre>
        *
-       * <code>int32 status_show = 22;</code>
+       * <code>string status_show = 22;</code>
+       * @return The bytes for statusShow.
+       */
+      public com.google.protobuf.ByteString
+          getStatusShowBytes() {
+        java.lang.Object ref = statusShow_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          statusShow_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 状态描述
+       * </pre>
+       *
+       * <code>string status_show = 22;</code>
        * @param value The statusShow to set.
        * @return This builder for chaining.
        */
-      public Builder setStatusShow(int value) {
-
+      public Builder setStatusShow(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         statusShow_ = value;
         bitField0_ |= 0x00000100;
         onChanged();
@@ -11577,12 +11651,30 @@ public final class ThalloOrderService {
        * 状态描述
        * </pre>
        *
-       * <code>int32 status_show = 22;</code>
+       * <code>string status_show = 22;</code>
        * @return This builder for chaining.
        */
       public Builder clearStatusShow() {
+        statusShow_ = getDefaultInstance().getStatusShow();
         bitField0_ = (bitField0_ & ~0x00000100);
-        statusShow_ = 0;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 状态描述
+       * </pre>
+       *
+       * <code>string status_show = 22;</code>
+       * @param value The bytes for statusShow to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStatusShowBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        statusShow_ = value;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -37288,7 +37380,7 @@ public final class ThalloOrderService {
       "\002 \001(\t\022\026\n\016treatment_room\030\003 \001(\t\022\016\n\006doctor\030" +
       "\004 \001(\t\022\027\n\017physiotherapist\030\005 \001(\t\022\020\n\010durati" +
       "on\030\006 \001(\005\022\016\n\006status\030\010 \001(\005\022\023\n\013status_show\030" +
-      "\026 \001(\005\022\023\n\013create_time\030\t \001(\t\022\021\n\texec_time\030" +
+      "\026 \001(\t\022\023\n\013create_time\030\t \001(\t\022\021\n\texec_time\030" +
       "\017 \001(\t\022\022\n\nstart_time\030\014 \001(\t\022\020\n\010end_time\030\r " +
       "\001(\t\022\026\n\016mechanism_code\030\020 \001(\t\022\024\n\014patient_n" +
       "ame\030\021 \001(\t\022\026\n\016invalid_status\030\022 \001(\005\022\033\n\023inv" +

@@ -35416,9 +35416,8 @@
 					"type": "integer"
 				},
 				"status_show": {
-					"format": "int32",
 					"title": "状态描述",
-					"type": "integer"
+					"type": "string"
 				},
 				"treatment_room": {
 					"title": "治疗室",
