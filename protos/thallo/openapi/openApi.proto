@@ -9,7 +9,7 @@ import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
 import "thallo/plan/plan.proto";
 import "thallo/plantype/plantype.proto";
-import "thallo/medicaldavice/MedicalAdviceService.proto";
+import "thallo/medicaladvice/MedicalAdviceService.proto";
 import "thallo/order/OrderService.proto";
 
 service OpenApiService{
