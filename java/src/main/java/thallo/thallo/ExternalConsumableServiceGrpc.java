@@ -170,6 +170,37 @@ public final class ExternalConsumableServiceGrpc {
     return getGetSingleMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloExternalConsumable.ListByProjectRequest,
+      thallo.ThalloExternalConsumable.ExternalConsumableListResponse> getGetListByProjectMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetListByProject",
+      requestType = thallo.ThalloExternalConsumable.ListByProjectRequest.class,
+      responseType = thallo.ThalloExternalConsumable.ExternalConsumableListResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<thallo.ThalloExternalConsumable.ListByProjectRequest,
+      thallo.ThalloExternalConsumable.ExternalConsumableListResponse> getGetListByProjectMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloExternalConsumable.ListByProjectRequest, thallo.ThalloExternalConsumable.ExternalConsumableListResponse> getGetListByProjectMethod;
+    if ((getGetListByProjectMethod = ExternalConsumableServiceGrpc.getGetListByProjectMethod) == null) {
+      synchronized (ExternalConsumableServiceGrpc.class) {
+        if ((getGetListByProjectMethod = ExternalConsumableServiceGrpc.getGetListByProjectMethod) == null) {
+          ExternalConsumableServiceGrpc.getGetListByProjectMethod = getGetListByProjectMethod =
+              io.grpc.MethodDescriptor.<thallo.ThalloExternalConsumable.ListByProjectRequest, thallo.ThalloExternalConsumable.ExternalConsumableListResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetListByProject"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloExternalConsumable.ListByProjectRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloExternalConsumable.ExternalConsumableListResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new ExternalConsumableServiceMethodDescriptorSupplier("GetListByProject"))
+              .build();
+        }
+      }
+    }
+    return getGetListByProjectMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -268,6 +299,16 @@ public final class ExternalConsumableServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetSingleMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     *开立外治根据方案计算耗材
+     * </pre>
+     */
+    public void getListByProject(thallo.ThalloExternalConsumable.ListByProjectRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloExternalConsumable.ExternalConsumableListResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetListByProjectMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -305,6 +346,13 @@ public final class ExternalConsumableServiceGrpc {
                 thallo.ThalloExternalConsumable.IdRequest,
                 thallo.ThalloExternalConsumable.ExternalConsumableVOResponse>(
                   this, METHODID_GET_SINGLE)))
+          .addMethod(
+            getGetListByProjectMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                thallo.ThalloExternalConsumable.ListByProjectRequest,
+                thallo.ThalloExternalConsumable.ExternalConsumableListResponse>(
+                  this, METHODID_GET_LIST_BY_PROJECT)))
           .build();
     }
   }
@@ -377,6 +425,17 @@ public final class ExternalConsumableServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetSingleMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     *开立外治根据方案计算耗材
+     * </pre>
+     */
+    public void getListByProject(thallo.ThalloExternalConsumable.ListByProjectRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloExternalConsumable.ExternalConsumableListResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetListByProjectMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -441,6 +500,16 @@ public final class ExternalConsumableServiceGrpc {
     public thallo.ThalloExternalConsumable.ExternalConsumableVOResponse getSingle(thallo.ThalloExternalConsumable.IdRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetSingleMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *开立外治根据方案计算耗材
+     * </pre>
+     */
+    public thallo.ThalloExternalConsumable.ExternalConsumableListResponse getListByProject(thallo.ThalloExternalConsumable.ListByProjectRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetListByProjectMethod(), getCallOptions(), request);
     }
   }
 
@@ -512,6 +581,17 @@ public final class ExternalConsumableServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetSingleMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     *开立外治根据方案计算耗材
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloExternalConsumable.ExternalConsumableListResponse> getListByProject(
+        thallo.ThalloExternalConsumable.ListByProjectRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetListByProjectMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_GET_LIST = 0;
@@ -519,6 +599,7 @@ public final class ExternalConsumableServiceGrpc {
   private static final int METHODID_SAVE = 2;
   private static final int METHODID_UPDATE = 3;
   private static final int METHODID_GET_SINGLE = 4;
+  private static final int METHODID_GET_LIST_BY_PROJECT = 5;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -556,6 +637,10 @@ public final class ExternalConsumableServiceGrpc {
         case METHODID_GET_SINGLE:
           serviceImpl.getSingle((thallo.ThalloExternalConsumable.IdRequest) request,
               (io.grpc.stub.StreamObserver<thallo.ThalloExternalConsumable.ExternalConsumableVOResponse>) responseObserver);
+          break;
+        case METHODID_GET_LIST_BY_PROJECT:
+          serviceImpl.getListByProject((thallo.ThalloExternalConsumable.ListByProjectRequest) request,
+              (io.grpc.stub.StreamObserver<thallo.ThalloExternalConsumable.ExternalConsumableListResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -623,6 +708,7 @@ public final class ExternalConsumableServiceGrpc {
               .addMethod(getSaveMethod())
               .addMethod(getUpdateMethod())
               .addMethod(getGetSingleMethod())
+              .addMethod(getGetListByProjectMethod())
               .build();
         }
       }

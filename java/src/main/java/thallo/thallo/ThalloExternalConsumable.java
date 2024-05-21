@@ -8887,6 +8887,772 @@ public final class ThalloExternalConsumable {
 
   }
 
+  public interface ListByProjectRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:thallo.ListByProjectRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string mechanismCode = 1;</code>
+     * @return The mechanismCode.
+     */
+    java.lang.String getMechanismCode();
+    /**
+     * <code>string mechanismCode = 1;</code>
+     * @return The bytes for mechanismCode.
+     */
+    com.google.protobuf.ByteString
+        getMechanismCodeBytes();
+
+    /**
+     * <code>repeated string projectCodes = 2;</code>
+     * @return A list containing the projectCodes.
+     */
+    java.util.List<java.lang.String>
+        getProjectCodesList();
+    /**
+     * <code>repeated string projectCodes = 2;</code>
+     * @return The count of projectCodes.
+     */
+    int getProjectCodesCount();
+    /**
+     * <code>repeated string projectCodes = 2;</code>
+     * @param index The index of the element to return.
+     * @return The projectCodes at the given index.
+     */
+    java.lang.String getProjectCodes(int index);
+    /**
+     * <code>repeated string projectCodes = 2;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the projectCodes at the given index.
+     */
+    com.google.protobuf.ByteString
+        getProjectCodesBytes(int index);
+  }
+  /**
+   * Protobuf type {@code thallo.ListByProjectRequest}
+   */
+  public static final class ListByProjectRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:thallo.ListByProjectRequest)
+      ListByProjectRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use ListByProjectRequest.newBuilder() to construct.
+    private ListByProjectRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private ListByProjectRequest() {
+      mechanismCode_ = "";
+      projectCodes_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new ListByProjectRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return thallo.ThalloExternalConsumable.internal_static_thallo_ListByProjectRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return thallo.ThalloExternalConsumable.internal_static_thallo_ListByProjectRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              thallo.ThalloExternalConsumable.ListByProjectRequest.class, thallo.ThalloExternalConsumable.ListByProjectRequest.Builder.class);
+    }
+
+    public static final int MECHANISMCODE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismCode_ = "";
+    /**
+     * <code>string mechanismCode = 1;</code>
+     * @return The mechanismCode.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismCode() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string mechanismCode = 1;</code>
+     * @return The bytes for mechanismCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismCodeBytes() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PROJECTCODES_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.LazyStringArrayList projectCodes_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
+    /**
+     * <code>repeated string projectCodes = 2;</code>
+     * @return A list containing the projectCodes.
+     */
+    public com.google.protobuf.ProtocolStringList
+        getProjectCodesList() {
+      return projectCodes_;
+    }
+    /**
+     * <code>repeated string projectCodes = 2;</code>
+     * @return The count of projectCodes.
+     */
+    public int getProjectCodesCount() {
+      return projectCodes_.size();
+    }
+    /**
+     * <code>repeated string projectCodes = 2;</code>
+     * @param index The index of the element to return.
+     * @return The projectCodes at the given index.
+     */
+    public java.lang.String getProjectCodes(int index) {
+      return projectCodes_.get(index);
+    }
+    /**
+     * <code>repeated string projectCodes = 2;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the projectCodes at the given index.
+     */
+    public com.google.protobuf.ByteString
+        getProjectCodesBytes(int index) {
+      return projectCodes_.getByteString(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, mechanismCode_);
+      }
+      for (int i = 0; i < projectCodes_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, projectCodes_.getRaw(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, mechanismCode_);
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < projectCodes_.size(); i++) {
+          dataSize += computeStringSizeNoTag(projectCodes_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getProjectCodesList().size();
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof thallo.ThalloExternalConsumable.ListByProjectRequest)) {
+        return super.equals(obj);
+      }
+      thallo.ThalloExternalConsumable.ListByProjectRequest other = (thallo.ThalloExternalConsumable.ListByProjectRequest) obj;
+
+      if (!getMechanismCode()
+          .equals(other.getMechanismCode())) return false;
+      if (!getProjectCodesList()
+          .equals(other.getProjectCodesList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + MECHANISMCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismCode().hashCode();
+      if (getProjectCodesCount() > 0) {
+        hash = (37 * hash) + PROJECTCODES_FIELD_NUMBER;
+        hash = (53 * hash) + getProjectCodesList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static thallo.ThalloExternalConsumable.ListByProjectRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static thallo.ThalloExternalConsumable.ListByProjectRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static thallo.ThalloExternalConsumable.ListByProjectRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static thallo.ThalloExternalConsumable.ListByProjectRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static thallo.ThalloExternalConsumable.ListByProjectRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static thallo.ThalloExternalConsumable.ListByProjectRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static thallo.ThalloExternalConsumable.ListByProjectRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static thallo.ThalloExternalConsumable.ListByProjectRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static thallo.ThalloExternalConsumable.ListByProjectRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static thallo.ThalloExternalConsumable.ListByProjectRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static thallo.ThalloExternalConsumable.ListByProjectRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static thallo.ThalloExternalConsumable.ListByProjectRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(thallo.ThalloExternalConsumable.ListByProjectRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code thallo.ListByProjectRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:thallo.ListByProjectRequest)
+        thallo.ThalloExternalConsumable.ListByProjectRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return thallo.ThalloExternalConsumable.internal_static_thallo_ListByProjectRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return thallo.ThalloExternalConsumable.internal_static_thallo_ListByProjectRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                thallo.ThalloExternalConsumable.ListByProjectRequest.class, thallo.ThalloExternalConsumable.ListByProjectRequest.Builder.class);
+      }
+
+      // Construct using thallo.ThalloExternalConsumable.ListByProjectRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        mechanismCode_ = "";
+        projectCodes_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return thallo.ThalloExternalConsumable.internal_static_thallo_ListByProjectRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public thallo.ThalloExternalConsumable.ListByProjectRequest getDefaultInstanceForType() {
+        return thallo.ThalloExternalConsumable.ListByProjectRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public thallo.ThalloExternalConsumable.ListByProjectRequest build() {
+        thallo.ThalloExternalConsumable.ListByProjectRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public thallo.ThalloExternalConsumable.ListByProjectRequest buildPartial() {
+        thallo.ThalloExternalConsumable.ListByProjectRequest result = new thallo.ThalloExternalConsumable.ListByProjectRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(thallo.ThalloExternalConsumable.ListByProjectRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.mechanismCode_ = mechanismCode_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          projectCodes_.makeImmutable();
+          result.projectCodes_ = projectCodes_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof thallo.ThalloExternalConsumable.ListByProjectRequest) {
+          return mergeFrom((thallo.ThalloExternalConsumable.ListByProjectRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(thallo.ThalloExternalConsumable.ListByProjectRequest other) {
+        if (other == thallo.ThalloExternalConsumable.ListByProjectRequest.getDefaultInstance()) return this;
+        if (!other.getMechanismCode().isEmpty()) {
+          mechanismCode_ = other.mechanismCode_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.projectCodes_.isEmpty()) {
+          if (projectCodes_.isEmpty()) {
+            projectCodes_ = other.projectCodes_;
+            bitField0_ |= 0x00000002;
+          } else {
+            ensureProjectCodesIsMutable();
+            projectCodes_.addAll(other.projectCodes_);
+          }
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                mechanismCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                java.lang.String s = input.readStringRequireUtf8();
+                ensureProjectCodesIsMutable();
+                projectCodes_.add(s);
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object mechanismCode_ = "";
+      /**
+       * <code>string mechanismCode = 1;</code>
+       * @return The mechanismCode.
+       */
+      public java.lang.String getMechanismCode() {
+        java.lang.Object ref = mechanismCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string mechanismCode = 1;</code>
+       * @return The bytes for mechanismCode.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismCodeBytes() {
+        java.lang.Object ref = mechanismCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string mechanismCode = 1;</code>
+       * @param value The mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string mechanismCode = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismCode() {
+        mechanismCode_ = getDefaultInstance().getMechanismCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string mechanismCode = 1;</code>
+       * @param value The bytes for mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.LazyStringArrayList projectCodes_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureProjectCodesIsMutable() {
+        if (!projectCodes_.isModifiable()) {
+          projectCodes_ = new com.google.protobuf.LazyStringArrayList(projectCodes_);
+        }
+        bitField0_ |= 0x00000002;
+      }
+      /**
+       * <code>repeated string projectCodes = 2;</code>
+       * @return A list containing the projectCodes.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getProjectCodesList() {
+        projectCodes_.makeImmutable();
+        return projectCodes_;
+      }
+      /**
+       * <code>repeated string projectCodes = 2;</code>
+       * @return The count of projectCodes.
+       */
+      public int getProjectCodesCount() {
+        return projectCodes_.size();
+      }
+      /**
+       * <code>repeated string projectCodes = 2;</code>
+       * @param index The index of the element to return.
+       * @return The projectCodes at the given index.
+       */
+      public java.lang.String getProjectCodes(int index) {
+        return projectCodes_.get(index);
+      }
+      /**
+       * <code>repeated string projectCodes = 2;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the projectCodes at the given index.
+       */
+      public com.google.protobuf.ByteString
+          getProjectCodesBytes(int index) {
+        return projectCodes_.getByteString(index);
+      }
+      /**
+       * <code>repeated string projectCodes = 2;</code>
+       * @param index The index to set the value at.
+       * @param value The projectCodes to set.
+       * @return This builder for chaining.
+       */
+      public Builder setProjectCodes(
+          int index, java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureProjectCodesIsMutable();
+        projectCodes_.set(index, value);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string projectCodes = 2;</code>
+       * @param value The projectCodes to add.
+       * @return This builder for chaining.
+       */
+      public Builder addProjectCodes(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureProjectCodesIsMutable();
+        projectCodes_.add(value);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string projectCodes = 2;</code>
+       * @param values The projectCodes to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllProjectCodes(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureProjectCodesIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, projectCodes_);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string projectCodes = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearProjectCodes() {
+        projectCodes_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000002);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string projectCodes = 2;</code>
+       * @param value The bytes of the projectCodes to add.
+       * @return This builder for chaining.
+       */
+      public Builder addProjectCodesBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        ensureProjectCodesIsMutable();
+        projectCodes_.add(value);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:thallo.ListByProjectRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:thallo.ListByProjectRequest)
+    private static final thallo.ThalloExternalConsumable.ListByProjectRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new thallo.ThalloExternalConsumable.ListByProjectRequest();
+    }
+
+    public static thallo.ThalloExternalConsumable.ListByProjectRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<ListByProjectRequest>
+        PARSER = new com.google.protobuf.AbstractParser<ListByProjectRequest>() {
+      @java.lang.Override
+      public ListByProjectRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<ListByProjectRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<ListByProjectRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public thallo.ThalloExternalConsumable.ListByProjectRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_thallo_ExternalConsumableListResponse_descriptor;
   private static final 
@@ -8922,6 +9688,11 @@ public final class ThalloExternalConsumable {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_thallo_IdRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_thallo_ListByProjectRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_thallo_ListByProjectRequest_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -8957,25 +9728,31 @@ public final class ThalloExternalConsumable {
       "nit\030\004 \001(\tH\003\210\001\001\022\023\n\006remark\030\005 \001(\tH\004\210\001\001\022\024\n\007u" +
       "pdater\030\006 \001(\tH\005\210\001\001\022\n\n\002id\030\007 \001(\005B\007\n\005_codeB\007" +
       "\n\005_nameB\007\n\005_typeB\007\n\005_unitB\t\n\007_remarkB\n\n\010" +
-      "_updater\"\027\n\tIdRequest\022\n\n\002id\030\001 \001(\0052\360\004\n\031Ex" +
-      "ternalConsumableService\022r\n\007GetList\022\026.goo" +
-      "gle.protobuf.Empty\032&.thallo.ExternalCons" +
-      "umableListResponse\"\'\202\323\344\223\002!\022\037/v1/external" +
-      "_consumable/getList\022\210\001\n\tQueryPage\022%.thal" +
-      "lo.ExternalConsumablePageRequest\032&.thall" +
-      "o.ExternalConsumablePageResponse\",\202\323\344\223\002&" +
-      "\"!/v1/external_consumable/queryPage:\001*\022m" +
-      "\n\004Save\022$.thallo.ExternalConsumableAddReq" +
-      "uest\032\026.google.protobuf.Empty\"\'\202\323\344\223\002!\"\034/v" +
-      "1/external_consumable/save:\001*\022t\n\006Update\022" +
-      "\'.thallo.ExternalConsumableModifyRequest" +
-      "\032\026.google.protobuf.Empty\")\202\323\344\223\002#\032\036/v1/ex" +
-      "ternal_consumable/update:\001*\022o\n\tGetSingle" +
-      "\022\021.thallo.IdRequest\032$.thallo.ExternalCon" +
-      "sumableVOResponse\")\202\323\344\223\002#\022!/v1/external_" +
-      "consumable/getSingleBW\n\006thalloB\030ThalloEx" +
-      "ternalConsumableZ3gitlab.yzygs.com/physi" +
-      "cian/idl/go/thallo/consumableb\006proto3"
+      "_updater\"\027\n\tIdRequest\022\n\n\002id\030\001 \001(\005\"C\n\024Lis" +
+      "tByProjectRequest\022\025\n\rmechanismCode\030\001 \001(\t" +
+      "\022\024\n\014projectCodes\030\002 \003(\t2\200\006\n\031ExternalConsu" +
+      "mableService\022r\n\007GetList\022\026.google.protobu" +
+      "f.Empty\032&.thallo.ExternalConsumableListR" +
+      "esponse\"\'\202\323\344\223\002!\022\037/v1/external_consumable" +
+      "/getList\022\210\001\n\tQueryPage\022%.thallo.External" +
+      "ConsumablePageRequest\032&.thallo.ExternalC" +
+      "onsumablePageResponse\",\202\323\344\223\002&\"!/v1/exter" +
+      "nal_consumable/queryPage:\001*\022m\n\004Save\022$.th" +
+      "allo.ExternalConsumableAddRequest\032\026.goog" +
+      "le.protobuf.Empty\"\'\202\323\344\223\002!\"\034/v1/external_" +
+      "consumable/save:\001*\022t\n\006Update\022\'.thallo.Ex" +
+      "ternalConsumableModifyRequest\032\026.google.p" +
+      "rotobuf.Empty\")\202\323\344\223\002#\032\036/v1/external_cons" +
+      "umable/update:\001*\022o\n\tGetSingle\022\021.thallo.I" +
+      "dRequest\032$.thallo.ExternalConsumableVORe" +
+      "sponse\")\202\323\344\223\002#\022!/v1/external_consumable/" +
+      "getSingle\022\215\001\n\020GetListByProject\022\034.thallo." +
+      "ListByProjectRequest\032&.thallo.ExternalCo" +
+      "nsumableListResponse\"3\202\323\344\223\002-\"(/v1/extern" +
+      "al_consumable/getListByProject:\001*BW\n\006tha" +
+      "lloB\030ThalloExternalConsumableZ3gitlab.yz" +
+      "ygs.com/physician/idl/go/thallo/consumab" +
+      "leb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -9025,6 +9802,12 @@ public final class ThalloExternalConsumable {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_IdRequest_descriptor,
         new java.lang.String[] { "Id", });
+    internal_static_thallo_ListByProjectRequest_descriptor =
+      getDescriptor().getMessageTypes().get(7);
+    internal_static_thallo_ListByProjectRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_thallo_ListByProjectRequest_descriptor,
+        new java.lang.String[] { "MechanismCode", "ProjectCodes", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

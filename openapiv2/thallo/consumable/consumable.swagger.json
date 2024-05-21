@@ -39,6 +39,39 @@
         ]
       }
     },
+    "/v1/external_consumable/getListByProject": {
+      "post": {
+        "summary": "开立外治根据方案计算耗材",
+        "operationId": "ExternalConsumableService_GetListByProject",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/thalloExternalConsumableListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/thalloListByProjectRequest"
+            }
+          }
+        ],
+        "tags": [
+          "ExternalConsumableService"
+        ]
+      }
+    },
     "/v1/external_consumable/getSingle": {
       "get": {
         "summary": "获取单个记录",
@@ -354,6 +387,20 @@
         },
         "type": {
           "type": "string"
+        }
+      }
+    },
+    "thalloListByProjectRequest": {
+      "type": "object",
+      "properties": {
+        "mechanismCode": {
+          "type": "string"
+        },
+        "projectCodes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
         }
       }
     }

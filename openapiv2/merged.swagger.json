@@ -5079,6 +5079,39 @@
 				]
 			}
 		},
+		"/v1/external_consumable/getListByProject": {
+			"post": {
+				"operationId": "ExternalConsumableService_GetListByProject",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/thalloListByProjectRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloExternalConsumableListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "开立外治根据方案计算耗材",
+				"tags": [
+					"ExternalConsumableService"
+				]
+			}
+		},
 		"/v1/external_consumable/getSingle": {
 			"get": {
 				"operationId": "ExternalConsumableService_GetSingle",
@@ -36347,6 +36380,20 @@
 						"type": "integer"
 					},
 					"title": "待作废的执行记录id列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"thalloListByProjectRequest": {
+			"properties": {
+				"mechanismCode": {
+					"type": "string"
+				},
+				"projectCodes": {
+					"items": {
+						"type": "string"
+					},
 					"type": "array"
 				}
 			},

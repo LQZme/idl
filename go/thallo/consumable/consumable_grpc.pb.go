@@ -33,6 +33,8 @@ type ExternalConsumableServiceClient interface {
 	Update(ctx context.Context, in *ExternalConsumableModifyRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 获取单个记录
 	GetSingle(ctx context.Context, in *IdRequest, opts ...grpc.CallOption) (*ExternalConsumableVOResponse, error)
+	// 开立外治根据方案计算耗材
+	GetListByProject(ctx context.Context, in *ListByProjectRequest, opts ...grpc.CallOption) (*ExternalConsumableListResponse, error)
 }
 
 type externalConsumableServiceClient struct {
@@ -88,6 +90,15 @@ func (c *externalConsumableServiceClient) GetSingle(ctx context.Context, in *IdR
 	return out, nil
 }
 
+func (c *externalConsumableServiceClient) GetListByProject(ctx context.Context, in *ListByProjectRequest, opts ...grpc.CallOption) (*ExternalConsumableListResponse, error) {
+	out := new(ExternalConsumableListResponse)
+	err := c.cc.Invoke(ctx, "/thallo.ExternalConsumableService/GetListByProject", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // ExternalConsumableServiceServer is the server API for ExternalConsumableService service.
 // All implementations must embed UnimplementedExternalConsumableServiceServer
 // for forward compatibility
@@ -102,6 +113,8 @@ type ExternalConsumableServiceServer interface {
 	Update(context.Context, *ExternalConsumableModifyRequest) (*emptypb.Empty, error)
 	// 获取单个记录
 	GetSingle(context.Context, *IdRequest) (*ExternalConsumableVOResponse, error)
+	// 开立外治根据方案计算耗材
+	GetListByProject(context.Context, *ListByProjectRequest) (*ExternalConsumableListResponse, error)
 	mustEmbedUnimplementedExternalConsumableServiceServer()
 }
 
@@ -123,6 +136,9 @@ func (UnimplementedExternalConsumableServiceServer) Update(context.Context, *Ext
 }
 func (UnimplementedExternalConsumableServiceServer) GetSingle(context.Context, *IdRequest) (*ExternalConsumableVOResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetSingle not implemented")
+}
+func (UnimplementedExternalConsumableServiceServer) GetListByProject(context.Context, *ListByProjectRequest) (*ExternalConsumableListResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetListByProject not implemented")
 }
 func (UnimplementedExternalConsumableServiceServer) mustEmbedUnimplementedExternalConsumableServiceServer() {
 }
@@ -228,6 +244,24 @@ func _ExternalConsumableService_GetSingle_Handler(srv interface{}, ctx context.C
 	return interceptor(ctx, in, info, handler)
 }
 
+func _ExternalConsumableService_GetListByProject_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ListByProjectRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ExternalConsumableServiceServer).GetListByProject(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.ExternalConsumableService/GetListByProject",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ExternalConsumableServiceServer).GetListByProject(ctx, req.(*ListByProjectRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // ExternalConsumableService_ServiceDesc is the grpc.ServiceDesc for ExternalConsumableService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -254,6 +288,10 @@ var ExternalConsumableService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetSingle",
 			Handler:    _ExternalConsumableService_GetSingle_Handler,
+		},
+		{
+			MethodName: "GetListByProject",
+			Handler:    _ExternalConsumableService_GetListByProject_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
