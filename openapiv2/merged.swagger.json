@@ -6276,6 +6276,40 @@
 				]
 			}
 		},
+		"/v1/external_treatment_plan/change/status": {
+			"post": {
+				"operationId": "PlanTypeService_ChangeStatus",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/thalloChangeExternalTreatmentPlanTypeStatusRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "启用、停用",
+				"tags": [
+					"PlanTypeService"
+				]
+			}
+		},
 		"/v1/external_treatment_plan/fetch/info": {
 			"get": {
 				"operationId": "PlanService_GetDetails",
@@ -6404,58 +6438,6 @@
 				"summary": "启用、停用",
 				"tags": [
 					"PlanService"
-				]
-			}
-		},
-		"/v1/external_treatment_plan/{id}": {
-			"put": {
-				"operationId": "PlanTypeService_ChangeStatus",
-				"parameters": [
-					{
-						"format": "int32",
-						"in": "path",
-						"name": "id",
-						"required": true,
-						"type": "integer"
-					},
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"properties": {
-								"status": {
-									"format": "int32",
-									"title": "状态 1启用 -1停用",
-									"type": "integer"
-								},
-								"userName": {
-									"title": "操作人",
-									"type": "string"
-								}
-							},
-							"type": "object"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "启用、停用",
-				"tags": [
-					"PlanTypeService"
 				]
 			}
 		},
@@ -34997,6 +34979,24 @@
 				},
 				"userName": {
 					"title": "修改人",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"thalloChangeExternalTreatmentPlanTypeStatusRequest": {
+			"properties": {
+				"id": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"status": {
+					"format": "int32",
+					"title": "状态 1启用 -1停用",
+					"type": "integer"
+				},
+				"userName": {
+					"title": "操作人",
 					"type": "string"
 				}
 			},
