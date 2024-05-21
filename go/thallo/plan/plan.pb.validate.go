@@ -169,6 +169,8 @@ func (m *ExternalTreatmentPlanInfoReq) validate(all bool) error {
 
 	// no validation rules for PlanCode
 
+	// no validation rules for PlanName
+
 	if len(errors) > 0 {
 		return ExternalTreatmentPlanInfoReqMultiError(errors)
 	}

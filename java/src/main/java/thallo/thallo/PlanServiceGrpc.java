@@ -232,6 +232,37 @@ public final class PlanServiceGrpc {
     return getBatchChangeStatusMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanInfoReq,
+      thallo.ThalloExternalTreatmentPlan.ListPlanResponse> getGetAuthorizedPlanListMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetAuthorizedPlanList",
+      requestType = thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanInfoReq.class,
+      responseType = thallo.ThalloExternalTreatmentPlan.ListPlanResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanInfoReq,
+      thallo.ThalloExternalTreatmentPlan.ListPlanResponse> getGetAuthorizedPlanListMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanInfoReq, thallo.ThalloExternalTreatmentPlan.ListPlanResponse> getGetAuthorizedPlanListMethod;
+    if ((getGetAuthorizedPlanListMethod = PlanServiceGrpc.getGetAuthorizedPlanListMethod) == null) {
+      synchronized (PlanServiceGrpc.class) {
+        if ((getGetAuthorizedPlanListMethod = PlanServiceGrpc.getGetAuthorizedPlanListMethod) == null) {
+          PlanServiceGrpc.getGetAuthorizedPlanListMethod = getGetAuthorizedPlanListMethod =
+              io.grpc.MethodDescriptor.<thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanInfoReq, thallo.ThalloExternalTreatmentPlan.ListPlanResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetAuthorizedPlanList"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanInfoReq.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloExternalTreatmentPlan.ListPlanResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new PlanServiceMethodDescriptorSupplier("GetAuthorizedPlanList"))
+              .build();
+        }
+      }
+    }
+    return getGetAuthorizedPlanListMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -350,6 +381,16 @@ public final class PlanServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getBatchChangeStatusMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 分页查询机构下已启用的方案
+     * </pre>
+     */
+    public void getAuthorizedPlanList(thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanInfoReq request,
+        io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlan.ListPlanResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetAuthorizedPlanListMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -401,6 +442,13 @@ public final class PlanServiceGrpc {
                 thallo.ThalloExternalTreatmentPlan.BatchChangePlanStatusRequest,
                 com.google.protobuf.Empty>(
                   this, METHODID_BATCH_CHANGE_STATUS)))
+          .addMethod(
+            getGetAuthorizedPlanListMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanInfoReq,
+                thallo.ThalloExternalTreatmentPlan.ListPlanResponse>(
+                  this, METHODID_GET_AUTHORIZED_PLAN_LIST)))
           .build();
     }
   }
@@ -495,6 +543,17 @@ public final class PlanServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getBatchChangeStatusMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 分页查询机构下已启用的方案
+     * </pre>
+     */
+    public void getAuthorizedPlanList(thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanInfoReq request,
+        io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlan.ListPlanResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetAuthorizedPlanListMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -579,6 +638,16 @@ public final class PlanServiceGrpc {
     public com.google.protobuf.Empty batchChangeStatus(thallo.ThalloExternalTreatmentPlan.BatchChangePlanStatusRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getBatchChangeStatusMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 分页查询机构下已启用的方案
+     * </pre>
+     */
+    public thallo.ThalloExternalTreatmentPlan.ListPlanResponse getAuthorizedPlanList(thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanInfoReq request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetAuthorizedPlanListMethod(), getCallOptions(), request);
     }
   }
 
@@ -672,6 +741,17 @@ public final class PlanServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getBatchChangeStatusMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 分页查询机构下已启用的方案
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloExternalTreatmentPlan.ListPlanResponse> getAuthorizedPlanList(
+        thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanInfoReq request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetAuthorizedPlanListMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_LIST = 0;
@@ -681,6 +761,7 @@ public final class PlanServiceGrpc {
   private static final int METHODID_GET_DETAILS = 4;
   private static final int METHODID_CHANGE_STATUS = 5;
   private static final int METHODID_BATCH_CHANGE_STATUS = 6;
+  private static final int METHODID_GET_AUTHORIZED_PLAN_LIST = 7;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -726,6 +807,10 @@ public final class PlanServiceGrpc {
         case METHODID_BATCH_CHANGE_STATUS:
           serviceImpl.batchChangeStatus((thallo.ThalloExternalTreatmentPlan.BatchChangePlanStatusRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
+        case METHODID_GET_AUTHORIZED_PLAN_LIST:
+          serviceImpl.getAuthorizedPlanList((thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanInfoReq) request,
+              (io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlan.ListPlanResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -795,6 +880,7 @@ public final class PlanServiceGrpc {
               .addMethod(getGetDetailsMethod())
               .addMethod(getChangeStatusMethod())
               .addMethod(getBatchChangeStatusMethod())
+              .addMethod(getGetAuthorizedPlanListMethod())
               .build();
         }
       }

@@ -640,7 +640,7 @@ public final class ThalloExternalTreatmentPlan {
 
     /**
      * <pre>
-     *外治方案code
+     * 外治方案code
      * </pre>
      *
      * <code>string plan_code = 4;</code>
@@ -649,7 +649,7 @@ public final class ThalloExternalTreatmentPlan {
     java.lang.String getPlanCode();
     /**
      * <pre>
-     *外治方案code
+     * 外治方案code
      * </pre>
      *
      * <code>string plan_code = 4;</code>
@@ -657,6 +657,26 @@ public final class ThalloExternalTreatmentPlan {
      */
     com.google.protobuf.ByteString
         getPlanCodeBytes();
+
+    /**
+     * <pre>
+     * 方案名称
+     * </pre>
+     *
+     * <code>string plan_name = 5;</code>
+     * @return The planName.
+     */
+    java.lang.String getPlanName();
+    /**
+     * <pre>
+     * 方案名称
+     * </pre>
+     *
+     * <code>string plan_name = 5;</code>
+     * @return The bytes for planName.
+     */
+    com.google.protobuf.ByteString
+        getPlanNameBytes();
   }
   /**
    * Protobuf type {@code thallo.ExternalTreatmentPlanInfoReq}
@@ -673,6 +693,7 @@ public final class ThalloExternalTreatmentPlan {
     private ExternalTreatmentPlanInfoReq() {
       mechanismCode_ = "";
       planCode_ = "";
+      planName_ = "";
     }
 
     @java.lang.Override
@@ -769,7 +790,7 @@ public final class ThalloExternalTreatmentPlan {
     private volatile java.lang.Object planCode_ = "";
     /**
      * <pre>
-     *外治方案code
+     * 外治方案code
      * </pre>
      *
      * <code>string plan_code = 4;</code>
@@ -790,7 +811,7 @@ public final class ThalloExternalTreatmentPlan {
     }
     /**
      * <pre>
-     *外治方案code
+     * 外治方案code
      * </pre>
      *
      * <code>string plan_code = 4;</code>
@@ -805,6 +826,53 @@ public final class ThalloExternalTreatmentPlan {
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         planCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PLAN_NAME_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object planName_ = "";
+    /**
+     * <pre>
+     * 方案名称
+     * </pre>
+     *
+     * <code>string plan_name = 5;</code>
+     * @return The planName.
+     */
+    @java.lang.Override
+    public java.lang.String getPlanName() {
+      java.lang.Object ref = planName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        planName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 方案名称
+     * </pre>
+     *
+     * <code>string plan_name = 5;</code>
+     * @return The bytes for planName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPlanNameBytes() {
+      java.lang.Object ref = planName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        planName_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -837,6 +905,9 @@ public final class ThalloExternalTreatmentPlan {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, planCode_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, planName_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -859,6 +930,9 @@ public final class ThalloExternalTreatmentPlan {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, planCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, planName_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -883,6 +957,8 @@ public final class ThalloExternalTreatmentPlan {
           .equals(other.getMechanismCode())) return false;
       if (!getPlanCode()
           .equals(other.getPlanCode())) return false;
+      if (!getPlanName()
+          .equals(other.getPlanName())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -902,6 +978,8 @@ public final class ThalloExternalTreatmentPlan {
       hash = (53 * hash) + getMechanismCode().hashCode();
       hash = (37 * hash) + PLAN_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getPlanCode().hashCode();
+      hash = (37 * hash) + PLAN_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getPlanName().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -1037,6 +1115,7 @@ public final class ThalloExternalTreatmentPlan {
         pageSize_ = 0;
         mechanismCode_ = "";
         planCode_ = "";
+        planName_ = "";
         return this;
       }
 
@@ -1081,6 +1160,9 @@ public final class ThalloExternalTreatmentPlan {
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.planCode_ = planCode_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.planName_ = planName_;
         }
       }
 
@@ -1144,6 +1226,11 @@ public final class ThalloExternalTreatmentPlan {
           bitField0_ |= 0x00000008;
           onChanged();
         }
+        if (!other.getPlanName().isEmpty()) {
+          planName_ = other.planName_;
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -1190,6 +1277,11 @@ public final class ThalloExternalTreatmentPlan {
                 bitField0_ |= 0x00000008;
                 break;
               } // case 34
+              case 42: {
+                planName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 42
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1366,7 +1458,7 @@ public final class ThalloExternalTreatmentPlan {
       private java.lang.Object planCode_ = "";
       /**
        * <pre>
-       *外治方案code
+       * 外治方案code
        * </pre>
        *
        * <code>string plan_code = 4;</code>
@@ -1386,7 +1478,7 @@ public final class ThalloExternalTreatmentPlan {
       }
       /**
        * <pre>
-       *外治方案code
+       * 外治方案code
        * </pre>
        *
        * <code>string plan_code = 4;</code>
@@ -1407,7 +1499,7 @@ public final class ThalloExternalTreatmentPlan {
       }
       /**
        * <pre>
-       *外治方案code
+       * 外治方案code
        * </pre>
        *
        * <code>string plan_code = 4;</code>
@@ -1424,7 +1516,7 @@ public final class ThalloExternalTreatmentPlan {
       }
       /**
        * <pre>
-       *外治方案code
+       * 外治方案code
        * </pre>
        *
        * <code>string plan_code = 4;</code>
@@ -1438,7 +1530,7 @@ public final class ThalloExternalTreatmentPlan {
       }
       /**
        * <pre>
-       *外治方案code
+       * 外治方案code
        * </pre>
        *
        * <code>string plan_code = 4;</code>
@@ -1451,6 +1543,98 @@ public final class ThalloExternalTreatmentPlan {
         checkByteStringIsUtf8(value);
         planCode_ = value;
         bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object planName_ = "";
+      /**
+       * <pre>
+       * 方案名称
+       * </pre>
+       *
+       * <code>string plan_name = 5;</code>
+       * @return The planName.
+       */
+      public java.lang.String getPlanName() {
+        java.lang.Object ref = planName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          planName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 方案名称
+       * </pre>
+       *
+       * <code>string plan_name = 5;</code>
+       * @return The bytes for planName.
+       */
+      public com.google.protobuf.ByteString
+          getPlanNameBytes() {
+        java.lang.Object ref = planName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          planName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 方案名称
+       * </pre>
+       *
+       * <code>string plan_name = 5;</code>
+       * @param value The planName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPlanName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        planName_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 方案名称
+       * </pre>
+       *
+       * <code>string plan_name = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPlanName() {
+        planName_ = getDefaultInstance().getPlanName();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 方案名称
+       * </pre>
+       *
+       * <code>string plan_name = 5;</code>
+       * @param value The bytes for planName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPlanNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        planName_ = value;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -34313,108 +34497,112 @@ public final class ThalloExternalTreatmentPlan {
       "\n\026thallo/plan/plan.proto\022\006thallo\032\033google" +
       "/protobuf/empty.proto\032\034google/api/annota" +
       "tions.proto\")\n\024GetPlanByCodeRequest\022\021\n\tp" +
-      "lan_code\030\001 \001(\t\"j\n\034ExternalTreatmentPlanI" +
+      "lan_code\030\001 \001(\t\"}\n\034ExternalTreatmentPlanI" +
       "nfoReq\022\014\n\004page\030\001 \001(\005\022\021\n\tpage_size\030\002 \001(\005\022" +
       "\026\n\016mechanism_code\030\003 \001(\t\022\021\n\tplan_code\030\004 \001" +
-      "(\t\"7\n\027ChangePlanStatusRequest\022\014\n\004code\030\001 " +
-      "\001(\t\022\016\n\006status\030\002 \001(\005\"\366\t\n\025ExternalTreatmen" +
-      "tPlan\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004des" +
-      "c\030\004 \001(\t\022\024\n\014disease_code\030\027 \001(\t\022\017\n\007disease" +
-      "\030\r \001(\t\022\"\n\032dialectical_classification\030\016 \001" +
-      "(\t\022\'\n\037dialectical_classification_code\030\030 " +
-      "\001(\t\022\025\n\rmain_acupoint\030\017 \001(\t\022\031\n\021matching_a" +
-      "cupoint\030\020 \001(\t\022\020\n\010physique\030\021 \001(\t\022\020\n\010syndr" +
-      "ome\030\022 \001(\t\022\026\n\016total_duration\030\006 \001(\005\022\030\n\020cla" +
-      "ssic_original\030\007 \001(\t\022\014\n\004type\030\010 \001(\005\022\017\n\007cre" +
-      "ator\030\t \001(\t\022\023\n\013create_time\030\n \001(\t\022\016\n\006statu" +
-      "s\030\013 \001(\005\022\020\n\010pictures\030\014 \001(\t\022\016\n\006remark\030\023 \001(" +
-      "\t\022\026\n\016mechanism_code\030\024 \001(\t\022\021\n\tattribute\030\025" +
-      " \001(\005\022\032\n\022therapeutic_method\030\026 \001(\t\022\017\n\007upda" +
-      "ter\030\031 \001(\t\022\023\n\013update_time\030\032 \001(\t\022\024\n\014servic" +
-      "e_name\030# \001(\t\022\024\n\014display_type\030( \001(\005\022\027\n\017re" +
-      "commend_group\030) \001(\t\022\030\n\020recommend_action\030" +
-      "* \001(\t\022\030\n\020recommend_course\030+ \001(\t\022\026\n\016recom" +
-      "mend_star\030, \001(\002\022\016\n\006source\030- \001(\t\022\022\n\nliter" +
-      "ature\030. \001(\t\022\021\n\tpinyin_mf\030/ \001(\t\022\016\n\006pinyin" +
-      "\0300 \001(\t\022\026\n\016mechanism_name\030% \001(\t\022+\n\017consum" +
-      "able_list\0301 \003(\0132\022.thallo.Consumable\022%\n\010s" +
-      "ervices\030  \003(\0132\023.thallo.ServiceInfo\022*\n\rma" +
-      "ssage_steps\030\033 \003(\0132\023.thallo.MassageStep\022\"" +
-      "\n\tpot_steps\030\034 \003(\0132\017.thallo.PotStep\0222\n\021mo" +
-      "xibustion_steps\030\035 \003(\0132\027.thallo.Moxibusti" +
-      "onStep\022,\n\016physical_steps\030\036 \003(\0132\024.thallo." +
-      "PhysicalStep\022\"\n\tpat_steps\030\037 \003(\0132\017.thallo" +
-      ".PatStep\022,\n\021life_energy_steps\030! \003(\0132\021.th" +
-      "allo.FiveSStep\022)\n\016regulate_steps\030\" \003(\0132\021" +
-      ".thallo.FiveSStep\022(\n\014custom_steps\030$ \003(\0132" +
-      "\022.thallo.CustomStep\022#\n\twrap_list\0302 \003(\0132\020" +
-      ".thallo.WrapInfo\022\"\n\010painList\0303 \003(\0132\020.tha" +
-      "llo.PainInfo\"=\n\nCustomStep\022\014\n\004name\030\001 \001(\t" +
-      "\022\017\n\007content\030\002 \001(\t\022\020\n\010pictures\030\003 \001(\t\"N\n\013S" +
-      "erviceInfo\022\014\n\004name\030\001 \001(\t\022\017\n\007details\030\002 \001(" +
-      "\t\022\020\n\010pictures\030\003 \001(\t\022\016\n\006remark\030\004 \001(\t\"\255\001\n\013" +
-      "MassageStep\022\017\n\007content\030\004 \001(\t\022\024\n\014key_acup" +
-      "oint\030\005 \001(\t\022\020\n\010position\030\006 \001(\t\022\022\n\ntechniqu" +
-      "es\030\007 \003(\t\022\033\n\023operation_direction\030\010 \001(\t\022\020\n" +
-      "\010duration\030\t \001(\005\022\020\n\010efficacy\030\n \001(\t\022\020\n\010pic" +
-      "tures\030\013 \001(\t\"\201\001\n\007PotStep\022\017\n\007content\030\004 \001(\t" +
-      "\022\033\n\023acupoint_extraction\030\005 \001(\t\022\022\n\ntechniq" +
-      "ues\030\006 \003(\t\022\020\n\010duration\030\007 \001(\005\022\020\n\010efficacy\030" +
-      "\010 \001(\t\022\020\n\010pictures\030\t \001(\t\"g\n\017MoxibustionSt" +
-      "ep\022\017\n\007content\030\004 \001(\t\022\014\n\004part\030\005 \001(\t\022\021\n\tope" +
-      "ration\030\006 \001(\t\022\020\n\010efficacy\030\007 \001(\t\022\020\n\010pictur" +
-      "es\030\010 \001(\t\"?\n\014PhysicalStep\022\014\n\004name\030\004 \001(\t\022\017" +
-      "\n\007content\030\005 \001(\t\022\020\n\010pictures\030\006 \001(\t\"\251\001\n\007Pa" +
-      "tStep\022\017\n\007content\030\004 \001(\t\022\024\n\014key_acupoint\030\005" +
-      " \001(\t\022\020\n\010position\030\006 \001(\t\022\022\n\ntechniques\030\007 \003" +
-      "(\t\022\033\n\023operation_direction\030\010 \001(\t\022\020\n\010durat" +
-      "ion\030\t \001(\005\022\020\n\010efficacy\030\n \001(\t\022\020\n\010pictures\030" +
-      "\013 \001(\t\"\225\001\n\tFiveSStep\022\017\n\007content\030\004 \001(\t\022\020\n\010" +
-      "position\030\006 \001(\t\022\022\n\ntechniques\030\007 \003(\t\022\033\n\023op" +
-      "eration_direction\030\010 \001(\t\022\020\n\010duration\030\t \001(" +
-      "\005\022\020\n\010efficacy\030\n \001(\t\022\020\n\010pictures\030\013 \001(\t\"P\n" +
-      "\nConsumable\022\n\n\002id\030\001 \001(\005\022\014\n\004code\030\002 \001(\t\022\014\n" +
-      "\004name\030\003 \001(\t\022\014\n\004type\030\004 \001(\t\022\014\n\004unit\030\005 \001(\t\"" +
-      "\320\001\n\010WrapInfo\022\014\n\004name\030\001 \001(\t\022\017\n\007content\030\002 " +
-      "\001(\t\022\022\n\ntop_energy\030\003 \001(\005\022\025\n\rbottom_energy" +
-      "\030\004 \001(\005\022\032\n\022moxibustion_energy\030\005 \001(\005\022\021\n\two" +
-      "rk_time\030\006 \001(\005\022\025\n\rinfrared_time\030\007 \001(\005\022\026\n\016" +
-      "sterilize_time\030\010 \001(\005\022\016\n\006remark\030\t \001(\t\022\014\n\004" +
-      "tips\030\n \001(\t\"C\n\010PainInfo\022\014\n\004name\030\001 \001(\t\022)\n\010" +
-      "contents\030\002 \003(\0132\027.thallo.PainInfoContent\"" +
-      "4\n\017PainInfoContent\022\017\n\007content\030\001 \001(\t\022\020\n\010p" +
-      "ictures\030\002 \001(\t\"&\n\030BatchChangeStatusReques" +
-      "t\022\n\n\002id\030\001 \003(\005\",\n\034BatchChangePlanStatusRe" +
-      "quest\022\014\n\004code\030\001 \003(\t\"\227\001\n\017ListPlanRequest\022" +
-      "\014\n\004page\030\001 \001(\005\022\021\n\tpage_size\030\002 \001(\005\022\014\n\004name" +
-      "\030\003 \001(\t\022\014\n\004type\030\004 \001(\005\022\016\n\006status\030\005 \001(\005\022\017\n\007" +
-      "creator\030\006 \001(\t\022\026\n\016mechanism_code\030\007 \001(\t\022\016\n" +
-      "\006source\030\010 \001(\005\"O\n\020ListPlanResponse\022\r\n\005tot" +
-      "al\030\001 \001(\005\022,\n\005items\030\002 \003(\0132\035.thallo.Externa" +
-      "lTreatmentPlan2\271\006\n\013PlanService\022^\n\004List\022\027" +
-      ".thallo.ListPlanRequest\032\030.thallo.ListPla" +
-      "nResponse\"#\202\323\344\223\002\035\022\033/v1/external_treatmen" +
-      "t_plan\022y\n\tGetByCode\022\034.thallo.GetPlanByCo" +
-      "deRequest\032\035.thallo.ExternalTreatmentPlan" +
-      "\"/\202\323\344\223\002)\022\'/v1/external_treatment_plan/{p" +
-      "lan_code}\022g\n\006Create\022\035.thallo.ExternalTre" +
-      "atmentPlan\032\026.google.protobuf.Empty\"&\202\323\344\223" +
-      "\002 \"\033/v1/external_treatment_plan:\001*\022g\n\006Up" +
-      "date\022\035.thallo.ExternalTreatmentPlan\032\026.go" +
-      "ogle.protobuf.Empty\"&\202\323\344\223\002 \032\033/v1/externa" +
-      "l_treatment_plan:\001*\022|\n\nGetDetails\022$.thal" +
-      "lo.ExternalTreatmentPlanInfoReq\032\030.thallo" +
-      ".ListPlanResponse\".\202\323\344\223\002(\022&/v1/external_" +
-      "treatment_plan/fetch/info\022v\n\014ChangeStatu" +
-      "s\022\037.thallo.ChangePlanStatusRequest\032\026.goo" +
-      "gle.protobuf.Empty\"-\202\323\344\223\002\'\032\"/v1/external" +
-      "_treatment_plan/{code}:\001*\022\206\001\n\021BatchChang" +
-      "eStatus\022$.thallo.BatchChangePlanStatusRe" +
-      "quest\032\026.google.protobuf.Empty\"3\202\323\344\223\002-\032(/" +
-      "v1/external_treatment_plan/batch/update:" +
-      "\001*BT\n\006thalloB\033ThalloExternalTreatmentPla" +
-      "nZ-gitlab.yzygs.com/physician/idl/go/tha" +
-      "llo/planb\006proto3"
+      "(\t\022\021\n\tplan_name\030\005 \001(\t\"7\n\027ChangePlanStatu" +
+      "sRequest\022\014\n\004code\030\001 \001(\t\022\016\n\006status\030\002 \001(\005\"\366" +
+      "\t\n\025ExternalTreatmentPlan\022\014\n\004code\030\002 \001(\t\022\014" +
+      "\n\004name\030\003 \001(\t\022\014\n\004desc\030\004 \001(\t\022\024\n\014disease_co" +
+      "de\030\027 \001(\t\022\017\n\007disease\030\r \001(\t\022\"\n\032dialectical" +
+      "_classification\030\016 \001(\t\022\'\n\037dialectical_cla" +
+      "ssification_code\030\030 \001(\t\022\025\n\rmain_acupoint\030" +
+      "\017 \001(\t\022\031\n\021matching_acupoint\030\020 \001(\t\022\020\n\010phys" +
+      "ique\030\021 \001(\t\022\020\n\010syndrome\030\022 \001(\t\022\026\n\016total_du" +
+      "ration\030\006 \001(\005\022\030\n\020classic_original\030\007 \001(\t\022\014" +
+      "\n\004type\030\010 \001(\005\022\017\n\007creator\030\t \001(\t\022\023\n\013create_" +
+      "time\030\n \001(\t\022\016\n\006status\030\013 \001(\005\022\020\n\010pictures\030\014" +
+      " \001(\t\022\016\n\006remark\030\023 \001(\t\022\026\n\016mechanism_code\030\024" +
+      " \001(\t\022\021\n\tattribute\030\025 \001(\005\022\032\n\022therapeutic_m" +
+      "ethod\030\026 \001(\t\022\017\n\007updater\030\031 \001(\t\022\023\n\013update_t" +
+      "ime\030\032 \001(\t\022\024\n\014service_name\030# \001(\t\022\024\n\014displ" +
+      "ay_type\030( \001(\005\022\027\n\017recommend_group\030) \001(\t\022\030" +
+      "\n\020recommend_action\030* \001(\t\022\030\n\020recommend_co" +
+      "urse\030+ \001(\t\022\026\n\016recommend_star\030, \001(\002\022\016\n\006so" +
+      "urce\030- \001(\t\022\022\n\nliterature\030. \001(\t\022\021\n\tpinyin" +
+      "_mf\030/ \001(\t\022\016\n\006pinyin\0300 \001(\t\022\026\n\016mechanism_n" +
+      "ame\030% \001(\t\022+\n\017consumable_list\0301 \003(\0132\022.tha" +
+      "llo.Consumable\022%\n\010services\030  \003(\0132\023.thall" +
+      "o.ServiceInfo\022*\n\rmassage_steps\030\033 \003(\0132\023.t" +
+      "hallo.MassageStep\022\"\n\tpot_steps\030\034 \003(\0132\017.t" +
+      "hallo.PotStep\0222\n\021moxibustion_steps\030\035 \003(\013" +
+      "2\027.thallo.MoxibustionStep\022,\n\016physical_st" +
+      "eps\030\036 \003(\0132\024.thallo.PhysicalStep\022\"\n\tpat_s" +
+      "teps\030\037 \003(\0132\017.thallo.PatStep\022,\n\021life_ener" +
+      "gy_steps\030! \003(\0132\021.thallo.FiveSStep\022)\n\016reg" +
+      "ulate_steps\030\" \003(\0132\021.thallo.FiveSStep\022(\n\014" +
+      "custom_steps\030$ \003(\0132\022.thallo.CustomStep\022#" +
+      "\n\twrap_list\0302 \003(\0132\020.thallo.WrapInfo\022\"\n\010p" +
+      "ainList\0303 \003(\0132\020.thallo.PainInfo\"=\n\nCusto" +
+      "mStep\022\014\n\004name\030\001 \001(\t\022\017\n\007content\030\002 \001(\t\022\020\n\010" +
+      "pictures\030\003 \001(\t\"N\n\013ServiceInfo\022\014\n\004name\030\001 " +
+      "\001(\t\022\017\n\007details\030\002 \001(\t\022\020\n\010pictures\030\003 \001(\t\022\016" +
+      "\n\006remark\030\004 \001(\t\"\255\001\n\013MassageStep\022\017\n\007conten" +
+      "t\030\004 \001(\t\022\024\n\014key_acupoint\030\005 \001(\t\022\020\n\010positio" +
+      "n\030\006 \001(\t\022\022\n\ntechniques\030\007 \003(\t\022\033\n\023operation" +
+      "_direction\030\010 \001(\t\022\020\n\010duration\030\t \001(\005\022\020\n\010ef" +
+      "ficacy\030\n \001(\t\022\020\n\010pictures\030\013 \001(\t\"\201\001\n\007PotSt" +
+      "ep\022\017\n\007content\030\004 \001(\t\022\033\n\023acupoint_extracti" +
+      "on\030\005 \001(\t\022\022\n\ntechniques\030\006 \003(\t\022\020\n\010duration" +
+      "\030\007 \001(\005\022\020\n\010efficacy\030\010 \001(\t\022\020\n\010pictures\030\t \001" +
+      "(\t\"g\n\017MoxibustionStep\022\017\n\007content\030\004 \001(\t\022\014" +
+      "\n\004part\030\005 \001(\t\022\021\n\toperation\030\006 \001(\t\022\020\n\010effic" +
+      "acy\030\007 \001(\t\022\020\n\010pictures\030\010 \001(\t\"?\n\014PhysicalS" +
+      "tep\022\014\n\004name\030\004 \001(\t\022\017\n\007content\030\005 \001(\t\022\020\n\010pi" +
+      "ctures\030\006 \001(\t\"\251\001\n\007PatStep\022\017\n\007content\030\004 \001(" +
+      "\t\022\024\n\014key_acupoint\030\005 \001(\t\022\020\n\010position\030\006 \001(" +
+      "\t\022\022\n\ntechniques\030\007 \003(\t\022\033\n\023operation_direc" +
+      "tion\030\010 \001(\t\022\020\n\010duration\030\t \001(\005\022\020\n\010efficacy" +
+      "\030\n \001(\t\022\020\n\010pictures\030\013 \001(\t\"\225\001\n\tFiveSStep\022\017" +
+      "\n\007content\030\004 \001(\t\022\020\n\010position\030\006 \001(\t\022\022\n\ntec" +
+      "hniques\030\007 \003(\t\022\033\n\023operation_direction\030\010 \001" +
+      "(\t\022\020\n\010duration\030\t \001(\005\022\020\n\010efficacy\030\n \001(\t\022\020" +
+      "\n\010pictures\030\013 \001(\t\"P\n\nConsumable\022\n\n\002id\030\001 \001" +
+      "(\005\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004" +
+      " \001(\t\022\014\n\004unit\030\005 \001(\t\"\320\001\n\010WrapInfo\022\014\n\004name\030" +
+      "\001 \001(\t\022\017\n\007content\030\002 \001(\t\022\022\n\ntop_energy\030\003 \001" +
+      "(\005\022\025\n\rbottom_energy\030\004 \001(\005\022\032\n\022moxibustion" +
+      "_energy\030\005 \001(\005\022\021\n\twork_time\030\006 \001(\005\022\025\n\rinfr" +
+      "ared_time\030\007 \001(\005\022\026\n\016sterilize_time\030\010 \001(\005\022" +
+      "\016\n\006remark\030\t \001(\t\022\014\n\004tips\030\n \001(\t\"C\n\010PainInf" +
+      "o\022\014\n\004name\030\001 \001(\t\022)\n\010contents\030\002 \003(\0132\027.thal" +
+      "lo.PainInfoContent\"4\n\017PainInfoContent\022\017\n" +
+      "\007content\030\001 \001(\t\022\020\n\010pictures\030\002 \001(\t\"&\n\030Batc" +
+      "hChangeStatusRequest\022\n\n\002id\030\001 \003(\005\",\n\034Batc" +
+      "hChangePlanStatusRequest\022\014\n\004code\030\001 \003(\t\"\227" +
+      "\001\n\017ListPlanRequest\022\014\n\004page\030\001 \001(\005\022\021\n\tpage" +
+      "_size\030\002 \001(\005\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004 \001(\005\022" +
+      "\016\n\006status\030\005 \001(\005\022\017\n\007creator\030\006 \001(\t\022\026\n\016mech" +
+      "anism_code\030\007 \001(\t\022\016\n\006source\030\010 \001(\005\"O\n\020List" +
+      "PlanResponse\022\r\n\005total\030\001 \001(\005\022,\n\005items\030\002 \003" +
+      "(\0132\035.thallo.ExternalTreatmentPlan2\303\007\n\013Pl" +
+      "anService\022^\n\004List\022\027.thallo.ListPlanReque" +
+      "st\032\030.thallo.ListPlanResponse\"#\202\323\344\223\002\035\022\033/v" +
+      "1/external_treatment_plan\022y\n\tGetByCode\022\034" +
+      ".thallo.GetPlanByCodeRequest\032\035.thallo.Ex" +
+      "ternalTreatmentPlan\"/\202\323\344\223\002)\022\'/v1/externa" +
+      "l_treatment_plan/{plan_code}\022g\n\006Create\022\035" +
+      ".thallo.ExternalTreatmentPlan\032\026.google.p" +
+      "rotobuf.Empty\"&\202\323\344\223\002 \"\033/v1/external_trea" +
+      "tment_plan:\001*\022g\n\006Update\022\035.thallo.Externa" +
+      "lTreatmentPlan\032\026.google.protobuf.Empty\"&" +
+      "\202\323\344\223\002 \032\033/v1/external_treatment_plan:\001*\022|" +
+      "\n\nGetDetails\022$.thallo.ExternalTreatmentP" +
+      "lanInfoReq\032\030.thallo.ListPlanResponse\".\202\323" +
+      "\344\223\002(\022&/v1/external_treatment_plan/fetch/" +
+      "info\022v\n\014ChangeStatus\022\037.thallo.ChangePlan" +
+      "StatusRequest\032\026.google.protobuf.Empty\"-\202" +
+      "\323\344\223\002\'\032\"/v1/external_treatment_plan/{code" +
+      "}:\001*\022\206\001\n\021BatchChangeStatus\022$.thallo.Batc" +
+      "hChangePlanStatusRequest\032\026.google.protob" +
+      "uf.Empty\"3\202\323\344\223\002-\032(/v1/external_treatment" +
+      "_plan/batch/update:\001*\022\207\001\n\025GetAuthorizedP" +
+      "lanList\022$.thallo.ExternalTreatmentPlanIn" +
+      "foReq\032\030.thallo.ListPlanResponse\".\202\323\344\223\002(\022" +
+      "&/v1/external_treatment_plan/authorizedB" +
+      "T\n\006thalloB\033ThalloExternalTreatmentPlanZ-" +
+      "gitlab.yzygs.com/physician/idl/go/thallo" +
+      "/planb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -34433,7 +34621,7 @@ public final class ThalloExternalTreatmentPlan {
     internal_static_thallo_ExternalTreatmentPlanInfoReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_ExternalTreatmentPlanInfoReq_descriptor,
-        new java.lang.String[] { "Page", "PageSize", "MechanismCode", "PlanCode", });
+        new java.lang.String[] { "Page", "PageSize", "MechanismCode", "PlanCode", "PlanName", });
     internal_static_thallo_ChangePlanStatusRequest_descriptor =
       getDescriptor().getMessageTypes().get(2);
     internal_static_thallo_ChangePlanStatusRequest_fieldAccessorTable = new

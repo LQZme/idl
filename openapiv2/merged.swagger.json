@@ -1681,6 +1681,13 @@
 						"name": "plan_code",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "方案名称",
+						"in": "query",
+						"name": "plan_name",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -6141,6 +6148,66 @@
 				]
 			}
 		},
+		"/v1/external_treatment_plan/authorized": {
+			"get": {
+				"operationId": "PlanService_GetAuthorizedPlanList",
+				"parameters": [
+					{
+						"format": "int32",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"format": "int32",
+						"in": "query",
+						"name": "page_size",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "外治方案code",
+						"in": "query",
+						"name": "plan_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "方案名称",
+						"in": "query",
+						"name": "plan_name",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloListPlanResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "分页查询机构下已启用的方案",
+				"tags": [
+					"PlanService"
+				]
+			}
+		},
 		"/v1/external_treatment_plan/batch": {
 			"put": {
 				"operationId": "ExternalTreatmentPlanService_BatchChangeStatus",
@@ -6238,6 +6305,13 @@
 						"description": "外治方案code",
 						"in": "query",
 						"name": "plan_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "方案名称",
+						"in": "query",
+						"name": "plan_name",
 						"required": false,
 						"type": "string"
 					}

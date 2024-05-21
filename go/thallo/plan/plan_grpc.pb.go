@@ -37,6 +37,8 @@ type PlanServiceClient interface {
 	ChangeStatus(ctx context.Context, in *ChangePlanStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 批量启用、停用
 	BatchChangeStatus(ctx context.Context, in *BatchChangePlanStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 分页查询机构下已启用的方案
+	GetAuthorizedPlanList(ctx context.Context, in *ExternalTreatmentPlanInfoReq, opts ...grpc.CallOption) (*ListPlanResponse, error)
 }
 
 type planServiceClient struct {
@@ -110,6 +112,15 @@ func (c *planServiceClient) BatchChangeStatus(ctx context.Context, in *BatchChan
 	return out, nil
 }
 
+func (c *planServiceClient) GetAuthorizedPlanList(ctx context.Context, in *ExternalTreatmentPlanInfoReq, opts ...grpc.CallOption) (*ListPlanResponse, error) {
+	out := new(ListPlanResponse)
+	err := c.cc.Invoke(ctx, "/thallo.PlanService/GetAuthorizedPlanList", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // PlanServiceServer is the server API for PlanService service.
 // All implementations must embed UnimplementedPlanServiceServer
 // for forward compatibility
@@ -128,6 +139,8 @@ type PlanServiceServer interface {
 	ChangeStatus(context.Context, *ChangePlanStatusRequest) (*emptypb.Empty, error)
 	// 批量启用、停用
 	BatchChangeStatus(context.Context, *BatchChangePlanStatusRequest) (*emptypb.Empty, error)
+	// 分页查询机构下已启用的方案
+	GetAuthorizedPlanList(context.Context, *ExternalTreatmentPlanInfoReq) (*ListPlanResponse, error)
 	mustEmbedUnimplementedPlanServiceServer()
 }
 
@@ -155,6 +168,9 @@ func (UnimplementedPlanServiceServer) ChangeStatus(context.Context, *ChangePlanS
 }
 func (UnimplementedPlanServiceServer) BatchChangeStatus(context.Context, *BatchChangePlanStatusRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method BatchChangeStatus not implemented")
+}
+func (UnimplementedPlanServiceServer) GetAuthorizedPlanList(context.Context, *ExternalTreatmentPlanInfoReq) (*ListPlanResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetAuthorizedPlanList not implemented")
 }
 func (UnimplementedPlanServiceServer) mustEmbedUnimplementedPlanServiceServer() {}
 
@@ -295,6 +311,24 @@ func _PlanService_BatchChangeStatus_Handler(srv interface{}, ctx context.Context
 	return interceptor(ctx, in, info, handler)
 }
 
+func _PlanService_GetAuthorizedPlanList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ExternalTreatmentPlanInfoReq)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(PlanServiceServer).GetAuthorizedPlanList(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.PlanService/GetAuthorizedPlanList",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(PlanServiceServer).GetAuthorizedPlanList(ctx, req.(*ExternalTreatmentPlanInfoReq))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // PlanService_ServiceDesc is the grpc.ServiceDesc for PlanService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -329,6 +363,10 @@ var PlanService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "BatchChangeStatus",
 			Handler:    _PlanService_BatchChangeStatus_Handler,
+		},
+		{
+			MethodName: "GetAuthorizedPlanList",
+			Handler:    _PlanService_GetAuthorizedPlanList_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

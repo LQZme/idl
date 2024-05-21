@@ -161,6 +161,13 @@
             "in": "query",
             "required": false,
             "type": "string"
+          },
+          {
+            "name": "plan_name",
+            "description": "方案名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [
