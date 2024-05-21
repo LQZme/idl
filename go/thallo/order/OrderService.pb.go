@@ -313,7 +313,7 @@ type OrderStatisticResponse struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	List []*OrderStatisticResponse_OrderStatisticResponse `protobuf:"bytes,1,rep,name=list,proto3" json:"list,omitempty"`
+	List []*OrderStatisticResponse_OrderStatisticListItem `protobuf:"bytes,1,rep,name=list,proto3" json:"list,omitempty"`
 }
 
 func (x *OrderStatisticResponse) Reset() {
@@ -348,7 +348,7 @@ func (*OrderStatisticResponse) Descriptor() ([]byte, []int) {
 	return file_thallo_order_OrderService_proto_rawDescGZIP(), []int{2}
 }
 
-func (x *OrderStatisticResponse) GetList() []*OrderStatisticResponse_OrderStatisticResponse {
+func (x *OrderStatisticResponse) GetList() []*OrderStatisticResponse_OrderStatisticListItem {
 	if x != nil {
 		return x.List
 	}
@@ -2116,7 +2116,7 @@ func (x *InvalidRequest) GetIds() []int32 {
 	return nil
 }
 
-type OrderStatisticResponse_OrderStatisticResponse struct {
+type OrderStatisticResponse_OrderStatisticListItem struct {
 	state         protoimpl.MessageState
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
@@ -2126,8 +2126,8 @@ type OrderStatisticResponse_OrderStatisticResponse struct {
 	SurplusNum int32  `protobuf:"varint,3,opt,name=surplusNum,proto3" json:"surplusNum,omitempty"`
 }
 
-func (x *OrderStatisticResponse_OrderStatisticResponse) Reset() {
-	*x = OrderStatisticResponse_OrderStatisticResponse{}
+func (x *OrderStatisticResponse_OrderStatisticListItem) Reset() {
+	*x = OrderStatisticResponse_OrderStatisticListItem{}
 	if protoimpl.UnsafeEnabled {
 		mi := &file_thallo_order_OrderService_proto_msgTypes[22]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
@@ -2135,13 +2135,13 @@ func (x *OrderStatisticResponse_OrderStatisticResponse) Reset() {
 	}
 }
 
-func (x *OrderStatisticResponse_OrderStatisticResponse) String() string {
+func (x *OrderStatisticResponse_OrderStatisticListItem) String() string {
 	return protoimpl.X.MessageStringOf(x)
 }
 
-func (*OrderStatisticResponse_OrderStatisticResponse) ProtoMessage() {}
+func (*OrderStatisticResponse_OrderStatisticListItem) ProtoMessage() {}
 
-func (x *OrderStatisticResponse_OrderStatisticResponse) ProtoReflect() protoreflect.Message {
+func (x *OrderStatisticResponse_OrderStatisticListItem) ProtoReflect() protoreflect.Message {
 	mi := &file_thallo_order_OrderService_proto_msgTypes[22]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
@@ -2153,26 +2153,26 @@ func (x *OrderStatisticResponse_OrderStatisticResponse) ProtoReflect() protorefl
 	return mi.MessageOf(x)
 }
 
-// Deprecated: Use OrderStatisticResponse_OrderStatisticResponse.ProtoReflect.Descriptor instead.
-func (*OrderStatisticResponse_OrderStatisticResponse) Descriptor() ([]byte, []int) {
+// Deprecated: Use OrderStatisticResponse_OrderStatisticListItem.ProtoReflect.Descriptor instead.
+func (*OrderStatisticResponse_OrderStatisticListItem) Descriptor() ([]byte, []int) {
 	return file_thallo_order_OrderService_proto_rawDescGZIP(), []int{2, 0}
 }
 
-func (x *OrderStatisticResponse_OrderStatisticResponse) GetName() string {
+func (x *OrderStatisticResponse_OrderStatisticListItem) GetName() string {
 	if x != nil {
 		return x.Name
 	}
 	return ""
 }
 
-func (x *OrderStatisticResponse_OrderStatisticResponse) GetTotalNum() int32 {
+func (x *OrderStatisticResponse_OrderStatisticListItem) GetTotalNum() int32 {
 	if x != nil {
 		return x.TotalNum
 	}
 	return 0
 }
 
-func (x *OrderStatisticResponse_OrderStatisticResponse) GetSurplusNum() int32 {
+func (x *OrderStatisticResponse_OrderStatisticListItem) GetSurplusNum() int32 {
 	if x != nil {
 		return x.SurplusNum
 	}
@@ -2398,9 +2398,9 @@ var file_thallo_order_OrderService_proto_rawDesc = []byte{
 	0x18, 0x01, 0x20, 0x03, 0x28, 0x0b, 0x32, 0x35, 0x2e, 0x74, 0x68, 0x61, 0x6c, 0x6c, 0x6f, 0x2e,
 	0x4f, 0x72, 0x64, 0x65, 0x72, 0x53, 0x74, 0x61, 0x74, 0x69, 0x73, 0x74, 0x69, 0x63, 0x52, 0x65,
 	0x73, 0x70, 0x6f, 0x6e, 0x73, 0x65, 0x2e, 0x4f, 0x72, 0x64, 0x65, 0x72, 0x53, 0x74, 0x61, 0x74,
-	0x69, 0x73, 0x74, 0x69, 0x63, 0x52, 0x65, 0x73, 0x70, 0x6f, 0x6e, 0x73, 0x65, 0x52, 0x04, 0x6c,
+	0x69, 0x73, 0x74, 0x69, 0x63, 0x4c, 0x69, 0x73, 0x74, 0x49, 0x74, 0x65, 0x6d, 0x52, 0x04, 0x6c,
 	0x69, 0x73, 0x74, 0x1a, 0x68, 0x0a, 0x16, 0x4f, 0x72, 0x64, 0x65, 0x72, 0x53, 0x74, 0x61, 0x74,
-	0x69, 0x73, 0x74, 0x69, 0x63, 0x52, 0x65, 0x73, 0x70, 0x6f, 0x6e, 0x73, 0x65, 0x12, 0x12, 0x0a,
+	0x69, 0x73, 0x74, 0x69, 0x63, 0x4c, 0x69, 0x73, 0x74, 0x49, 0x74, 0x65, 0x6d, 0x12, 0x12, 0x0a,
 	0x04, 0x6e, 0x61, 0x6d, 0x65, 0x18, 0x01, 0x20, 0x01, 0x28, 0x09, 0x52, 0x04, 0x6e, 0x61, 0x6d,
 	0x65, 0x12, 0x1a, 0x0a, 0x08, 0x74, 0x6f, 0x74, 0x61, 0x6c, 0x4e, 0x75, 0x6d, 0x18, 0x02, 0x20,
 	0x01, 0x28, 0x05, 0x52, 0x08, 0x74, 0x6f, 0x74, 0x61, 0x6c, 0x4e, 0x75, 0x6d, 0x12, 0x1e, 0x0a,
@@ -2818,13 +2818,13 @@ var file_thallo_order_OrderService_proto_goTypes = []interface{}{
 	(*Acupoint)(nil),                                      // 19: thallo.Acupoint
 	(*OrderCompensation)(nil),                             // 20: thallo.OrderCompensation
 	(*InvalidRequest)(nil),                                // 21: thallo.InvalidRequest
-	(*OrderStatisticResponse_OrderStatisticResponse)(nil), // 22: thallo.OrderStatisticResponse.OrderStatisticResponse
+	(*OrderStatisticResponse_OrderStatisticListItem)(nil), // 22: thallo.OrderStatisticResponse.OrderStatisticListItem
 	(*OrderPageResponse_OrderPageList)(nil),               // 23: thallo.OrderPageResponse.OrderPageList
 	(*plan.ExternalTreatmentPlan)(nil),                    // 24: thallo.ExternalTreatmentPlan
 	(*emptypb.Empty)(nil),                                 // 25: google.protobuf.Empty
 }
 var file_thallo_order_OrderService_proto_depIdxs = []int32{
-	22, // 0: thallo.OrderStatisticResponse.list:type_name -> thallo.OrderStatisticResponse.OrderStatisticResponse
+	22, // 0: thallo.OrderStatisticResponse.list:type_name -> thallo.OrderStatisticResponse.OrderStatisticListItem
 	3,  // 1: thallo.OrderDetail.basic:type_name -> thallo.ExternalTreatmentOrder
 	8,  // 2: thallo.OrderDetail.projects:type_name -> thallo.ExternalTreatmentOrderProjectDetail
 	23, // 3: thallo.OrderPageResponse.items:type_name -> thallo.OrderPageResponse.OrderPageList
@@ -3132,7 +3132,7 @@ func file_thallo_order_OrderService_proto_init() {
 			}
 		}
 		file_thallo_order_OrderService_proto_msgTypes[22].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*OrderStatisticResponse_OrderStatisticResponse); i {
+			switch v := v.(*OrderStatisticResponse_OrderStatisticListItem); i {
 			case 0:
 				return &v.state
 			case 1:

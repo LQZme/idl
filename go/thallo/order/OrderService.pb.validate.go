@@ -2797,23 +2797,23 @@ var _ interface {
 } = InvalidRequestValidationError{}
 
 // Validate checks the field values on
-// OrderStatisticResponse_OrderStatisticResponse with the rules defined in the
+// OrderStatisticResponse_OrderStatisticListItem with the rules defined in the
 // proto definition for this message. If any rules are violated, the first
 // error encountered is returned, or nil if there are no violations.
-func (m *OrderStatisticResponse_OrderStatisticResponse) Validate() error {
+func (m *OrderStatisticResponse_OrderStatisticListItem) Validate() error {
 	return m.validate(false)
 }
 
 // ValidateAll checks the field values on
-// OrderStatisticResponse_OrderStatisticResponse with the rules defined in the
+// OrderStatisticResponse_OrderStatisticListItem with the rules defined in the
 // proto definition for this message. If any rules are violated, the result is
 // a list of violation errors wrapped in
-// OrderStatisticResponse_OrderStatisticResponseMultiError, or nil if none found.
-func (m *OrderStatisticResponse_OrderStatisticResponse) ValidateAll() error {
+// OrderStatisticResponse_OrderStatisticListItemMultiError, or nil if none found.
+func (m *OrderStatisticResponse_OrderStatisticListItem) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *OrderStatisticResponse_OrderStatisticResponse) validate(all bool) error {
+func (m *OrderStatisticResponse_OrderStatisticListItem) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -2827,20 +2827,20 @@ func (m *OrderStatisticResponse_OrderStatisticResponse) validate(all bool) error
 	// no validation rules for SurplusNum
 
 	if len(errors) > 0 {
-		return OrderStatisticResponse_OrderStatisticResponseMultiError(errors)
+		return OrderStatisticResponse_OrderStatisticListItemMultiError(errors)
 	}
 
 	return nil
 }
 
-// OrderStatisticResponse_OrderStatisticResponseMultiError is an error wrapping
+// OrderStatisticResponse_OrderStatisticListItemMultiError is an error wrapping
 // multiple validation errors returned by
-// OrderStatisticResponse_OrderStatisticResponse.ValidateAll() if the
+// OrderStatisticResponse_OrderStatisticListItem.ValidateAll() if the
 // designated constraints aren't met.
-type OrderStatisticResponse_OrderStatisticResponseMultiError []error
+type OrderStatisticResponse_OrderStatisticListItemMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m OrderStatisticResponse_OrderStatisticResponseMultiError) Error() string {
+func (m OrderStatisticResponse_OrderStatisticListItemMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -2849,13 +2849,13 @@ func (m OrderStatisticResponse_OrderStatisticResponseMultiError) Error() string 
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m OrderStatisticResponse_OrderStatisticResponseMultiError) AllErrors() []error { return m }
+func (m OrderStatisticResponse_OrderStatisticListItemMultiError) AllErrors() []error { return m }
 
-// OrderStatisticResponse_OrderStatisticResponseValidationError is the
+// OrderStatisticResponse_OrderStatisticListItemValidationError is the
 // validation error returned by
-// OrderStatisticResponse_OrderStatisticResponse.Validate if the designated
+// OrderStatisticResponse_OrderStatisticListItem.Validate if the designated
 // constraints aren't met.
-type OrderStatisticResponse_OrderStatisticResponseValidationError struct {
+type OrderStatisticResponse_OrderStatisticListItemValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -2863,26 +2863,26 @@ type OrderStatisticResponse_OrderStatisticResponseValidationError struct {
 }
 
 // Field function returns field value.
-func (e OrderStatisticResponse_OrderStatisticResponseValidationError) Field() string { return e.field }
+func (e OrderStatisticResponse_OrderStatisticListItemValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e OrderStatisticResponse_OrderStatisticResponseValidationError) Reason() string {
+func (e OrderStatisticResponse_OrderStatisticListItemValidationError) Reason() string {
 	return e.reason
 }
 
 // Cause function returns cause value.
-func (e OrderStatisticResponse_OrderStatisticResponseValidationError) Cause() error { return e.cause }
+func (e OrderStatisticResponse_OrderStatisticListItemValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e OrderStatisticResponse_OrderStatisticResponseValidationError) Key() bool { return e.key }
+func (e OrderStatisticResponse_OrderStatisticListItemValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e OrderStatisticResponse_OrderStatisticResponseValidationError) ErrorName() string {
-	return "OrderStatisticResponse_OrderStatisticResponseValidationError"
+func (e OrderStatisticResponse_OrderStatisticListItemValidationError) ErrorName() string {
+	return "OrderStatisticResponse_OrderStatisticListItemValidationError"
 }
 
 // Error satisfies the builtin error interface
-func (e OrderStatisticResponse_OrderStatisticResponseValidationError) Error() string {
+func (e OrderStatisticResponse_OrderStatisticListItemValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -2894,14 +2894,14 @@ func (e OrderStatisticResponse_OrderStatisticResponseValidationError) Error() st
 	}
 
 	return fmt.Sprintf(
-		"invalid %sOrderStatisticResponse_OrderStatisticResponse.%s: %s%s",
+		"invalid %sOrderStatisticResponse_OrderStatisticListItem.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = OrderStatisticResponse_OrderStatisticResponseValidationError{}
+var _ error = OrderStatisticResponse_OrderStatisticListItemValidationError{}
 
 var _ interface {
 	Field() string
@@ -2909,7 +2909,7 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = OrderStatisticResponse_OrderStatisticResponseValidationError{}
+} = OrderStatisticResponse_OrderStatisticListItemValidationError{}
 
 // Validate checks the field values on OrderPageResponse_OrderPageList with the
 // rules defined in the proto definition for this message. If any rules are

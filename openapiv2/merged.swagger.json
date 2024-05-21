@@ -14390,6 +14390,22 @@
 			},
 			"type": "object"
 		},
+		"OrderStatisticResponseOrderStatisticListItem": {
+			"properties": {
+				"name": {
+					"type": "string"
+				},
+				"surplusNum": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"totalNum": {
+					"format": "int32",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
 		"PageResponsePageListResponse": {
 			"properties": {
 				"code": {
@@ -36749,26 +36765,10 @@
 			"properties": {
 				"list": {
 					"items": {
-						"$ref": "#/definitions/thalloOrderStatisticResponseOrderStatisticResponse",
+						"$ref": "#/definitions/OrderStatisticResponseOrderStatisticListItem",
 						"type": "object"
 					},
 					"type": "array"
-				}
-			},
-			"type": "object"
-		},
-		"thalloOrderStatisticResponseOrderStatisticResponse": {
-			"properties": {
-				"name": {
-					"type": "string"
-				},
-				"surplusNum": {
-					"format": "int32",
-					"type": "integer"
-				},
-				"totalNum": {
-					"format": "int32",
-					"type": "integer"
 				}
 			},
 			"type": "object"

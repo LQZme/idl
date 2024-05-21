@@ -5065,27 +5065,27 @@ public final class ThalloOrderService {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticResponse list = 1;</code>
+     * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticListItem list = 1;</code>
      */
-    java.util.List<thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse> 
+    java.util.List<thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem> 
         getListList();
     /**
-     * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticResponse list = 1;</code>
+     * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticListItem list = 1;</code>
      */
-    thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse getList(int index);
+    thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem getList(int index);
     /**
-     * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticResponse list = 1;</code>
+     * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticListItem list = 1;</code>
      */
     int getListCount();
     /**
-     * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticResponse list = 1;</code>
+     * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticListItem list = 1;</code>
      */
-    java.util.List<? extends thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponseOrBuilder> 
+    java.util.List<? extends thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItemOrBuilder> 
         getListOrBuilderList();
     /**
-     * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticResponse list = 1;</code>
+     * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticListItem list = 1;</code>
      */
-    thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponseOrBuilder getListOrBuilder(
+    thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItemOrBuilder getListOrBuilder(
         int index);
   }
   /**
@@ -5124,8 +5124,8 @@ public final class ThalloOrderService {
               thallo.ThalloOrderService.OrderStatisticResponse.class, thallo.ThalloOrderService.OrderStatisticResponse.Builder.class);
     }
 
-    public interface OrderStatisticResponseOrBuilder extends
-        // @@protoc_insertion_point(interface_extends:thallo.OrderStatisticResponse.OrderStatisticResponse)
+    public interface OrderStatisticListItemOrBuilder extends
+        // @@protoc_insertion_point(interface_extends:thallo.OrderStatisticResponse.OrderStatisticListItem)
         com.google.protobuf.MessageOrBuilder {
 
       /**
@@ -5153,18 +5153,18 @@ public final class ThalloOrderService {
       int getSurplusNum();
     }
     /**
-     * Protobuf type {@code thallo.OrderStatisticResponse.OrderStatisticResponse}
+     * Protobuf type {@code thallo.OrderStatisticResponse.OrderStatisticListItem}
      */
-    public static final class OrderStatisticResponse extends
+    public static final class OrderStatisticListItem extends
         com.google.protobuf.GeneratedMessageV3 implements
-        // @@protoc_insertion_point(message_implements:thallo.OrderStatisticResponse.OrderStatisticResponse)
-        OrderStatisticResponseOrBuilder {
+        // @@protoc_insertion_point(message_implements:thallo.OrderStatisticResponse.OrderStatisticListItem)
+        OrderStatisticListItemOrBuilder {
     private static final long serialVersionUID = 0L;
-      // Use OrderStatisticResponse.newBuilder() to construct.
-      private OrderStatisticResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      // Use OrderStatisticListItem.newBuilder() to construct.
+      private OrderStatisticListItem(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
         super(builder);
       }
-      private OrderStatisticResponse() {
+      private OrderStatisticListItem() {
         name_ = "";
       }
 
@@ -5172,20 +5172,20 @@ public final class ThalloOrderService {
       @SuppressWarnings({"unused"})
       protected java.lang.Object newInstance(
           UnusedPrivateParameter unused) {
-        return new OrderStatisticResponse();
+        return new OrderStatisticListItem();
       }
 
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return thallo.ThalloOrderService.internal_static_thallo_OrderStatisticResponse_OrderStatisticResponse_descriptor;
+        return thallo.ThalloOrderService.internal_static_thallo_OrderStatisticResponse_OrderStatisticListItem_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return thallo.ThalloOrderService.internal_static_thallo_OrderStatisticResponse_OrderStatisticResponse_fieldAccessorTable
+        return thallo.ThalloOrderService.internal_static_thallo_OrderStatisticResponse_OrderStatisticListItem_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse.class, thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse.Builder.class);
+                thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem.class, thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem.Builder.class);
       }
 
       public static final int NAME_FIELD_NUMBER = 1;
@@ -5302,10 +5302,10 @@ public final class ThalloOrderService {
         if (obj == this) {
          return true;
         }
-        if (!(obj instanceof thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse)) {
+        if (!(obj instanceof thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem)) {
           return super.equals(obj);
         }
-        thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse other = (thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse) obj;
+        thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem other = (thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem) obj;
 
         if (!getName()
             .equals(other.getName())) return false;
@@ -5335,44 +5335,44 @@ public final class ThalloOrderService {
         return hash;
       }
 
-      public static thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse parseFrom(
+      public static thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem parseFrom(
           java.nio.ByteBuffer data)
           throws com.google.protobuf.InvalidProtocolBufferException {
         return PARSER.parseFrom(data);
       }
-      public static thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse parseFrom(
+      public static thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem parseFrom(
           java.nio.ByteBuffer data,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
         return PARSER.parseFrom(data, extensionRegistry);
       }
-      public static thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse parseFrom(
+      public static thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem parseFrom(
           com.google.protobuf.ByteString data)
           throws com.google.protobuf.InvalidProtocolBufferException {
         return PARSER.parseFrom(data);
       }
-      public static thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse parseFrom(
+      public static thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem parseFrom(
           com.google.protobuf.ByteString data,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
         return PARSER.parseFrom(data, extensionRegistry);
       }
-      public static thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse parseFrom(byte[] data)
+      public static thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem parseFrom(byte[] data)
           throws com.google.protobuf.InvalidProtocolBufferException {
         return PARSER.parseFrom(data);
       }
-      public static thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse parseFrom(
+      public static thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem parseFrom(
           byte[] data,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
         return PARSER.parseFrom(data, extensionRegistry);
       }
-      public static thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse parseFrom(java.io.InputStream input)
+      public static thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem parseFrom(java.io.InputStream input)
           throws java.io.IOException {
         return com.google.protobuf.GeneratedMessageV3
             .parseWithIOException(PARSER, input);
       }
-      public static thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse parseFrom(
+      public static thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem parseFrom(
           java.io.InputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws java.io.IOException {
@@ -5380,26 +5380,26 @@ public final class ThalloOrderService {
             .parseWithIOException(PARSER, input, extensionRegistry);
       }
 
-      public static thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse parseDelimitedFrom(java.io.InputStream input)
+      public static thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem parseDelimitedFrom(java.io.InputStream input)
           throws java.io.IOException {
         return com.google.protobuf.GeneratedMessageV3
             .parseDelimitedWithIOException(PARSER, input);
       }
 
-      public static thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse parseDelimitedFrom(
+      public static thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem parseDelimitedFrom(
           java.io.InputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws java.io.IOException {
         return com.google.protobuf.GeneratedMessageV3
             .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
       }
-      public static thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse parseFrom(
+      public static thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem parseFrom(
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         return com.google.protobuf.GeneratedMessageV3
             .parseWithIOException(PARSER, input);
       }
-      public static thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse parseFrom(
+      public static thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem parseFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws java.io.IOException {
@@ -5412,7 +5412,7 @@ public final class ThalloOrderService {
       public static Builder newBuilder() {
         return DEFAULT_INSTANCE.toBuilder();
       }
-      public static Builder newBuilder(thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse prototype) {
+      public static Builder newBuilder(thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem prototype) {
         return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
       }
       @java.lang.Override
@@ -5428,26 +5428,26 @@ public final class ThalloOrderService {
         return builder;
       }
       /**
-       * Protobuf type {@code thallo.OrderStatisticResponse.OrderStatisticResponse}
+       * Protobuf type {@code thallo.OrderStatisticResponse.OrderStatisticListItem}
        */
       public static final class Builder extends
           com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-          // @@protoc_insertion_point(builder_implements:thallo.OrderStatisticResponse.OrderStatisticResponse)
-          thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponseOrBuilder {
+          // @@protoc_insertion_point(builder_implements:thallo.OrderStatisticResponse.OrderStatisticListItem)
+          thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItemOrBuilder {
         public static final com.google.protobuf.Descriptors.Descriptor
             getDescriptor() {
-          return thallo.ThalloOrderService.internal_static_thallo_OrderStatisticResponse_OrderStatisticResponse_descriptor;
+          return thallo.ThalloOrderService.internal_static_thallo_OrderStatisticResponse_OrderStatisticListItem_descriptor;
         }
 
         @java.lang.Override
         protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
             internalGetFieldAccessorTable() {
-          return thallo.ThalloOrderService.internal_static_thallo_OrderStatisticResponse_OrderStatisticResponse_fieldAccessorTable
+          return thallo.ThalloOrderService.internal_static_thallo_OrderStatisticResponse_OrderStatisticListItem_fieldAccessorTable
               .ensureFieldAccessorsInitialized(
-                  thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse.class, thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse.Builder.class);
+                  thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem.class, thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem.Builder.class);
         }
 
-        // Construct using thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse.newBuilder()
+        // Construct using thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem.newBuilder()
         private Builder() {
 
         }
@@ -5470,17 +5470,17 @@ public final class ThalloOrderService {
         @java.lang.Override
         public com.google.protobuf.Descriptors.Descriptor
             getDescriptorForType() {
-          return thallo.ThalloOrderService.internal_static_thallo_OrderStatisticResponse_OrderStatisticResponse_descriptor;
+          return thallo.ThalloOrderService.internal_static_thallo_OrderStatisticResponse_OrderStatisticListItem_descriptor;
         }
 
         @java.lang.Override
-        public thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse getDefaultInstanceForType() {
-          return thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse.getDefaultInstance();
+        public thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem getDefaultInstanceForType() {
+          return thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem.getDefaultInstance();
         }
 
         @java.lang.Override
-        public thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse build() {
-          thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse result = buildPartial();
+        public thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem build() {
+          thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem result = buildPartial();
           if (!result.isInitialized()) {
             throw newUninitializedMessageException(result);
           }
@@ -5488,14 +5488,14 @@ public final class ThalloOrderService {
         }
 
         @java.lang.Override
-        public thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse buildPartial() {
-          thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse result = new thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse(this);
+        public thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem buildPartial() {
+          thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem result = new thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem(this);
           if (bitField0_ != 0) { buildPartial0(result); }
           onBuilt();
           return result;
         }
 
-        private void buildPartial0(thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse result) {
+        private void buildPartial0(thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem result) {
           int from_bitField0_ = bitField0_;
           if (((from_bitField0_ & 0x00000001) != 0)) {
             result.name_ = name_;
@@ -5542,16 +5542,16 @@ public final class ThalloOrderService {
         }
         @java.lang.Override
         public Builder mergeFrom(com.google.protobuf.Message other) {
-          if (other instanceof thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse) {
-            return mergeFrom((thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse)other);
+          if (other instanceof thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem) {
+            return mergeFrom((thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem)other);
           } else {
             super.mergeFrom(other);
             return this;
           }
         }
 
-        public Builder mergeFrom(thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse other) {
-          if (other == thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse.getDefaultInstance()) return this;
+        public Builder mergeFrom(thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem other) {
+          if (other == thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem.getDefaultInstance()) return this;
           if (!other.getName().isEmpty()) {
             name_ = other.name_;
             bitField0_ |= 0x00000001;
@@ -5769,23 +5769,23 @@ public final class ThalloOrderService {
         }
 
 
-        // @@protoc_insertion_point(builder_scope:thallo.OrderStatisticResponse.OrderStatisticResponse)
+        // @@protoc_insertion_point(builder_scope:thallo.OrderStatisticResponse.OrderStatisticListItem)
       }
 
-      // @@protoc_insertion_point(class_scope:thallo.OrderStatisticResponse.OrderStatisticResponse)
-      private static final thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse DEFAULT_INSTANCE;
+      // @@protoc_insertion_point(class_scope:thallo.OrderStatisticResponse.OrderStatisticListItem)
+      private static final thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem DEFAULT_INSTANCE;
       static {
-        DEFAULT_INSTANCE = new thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse();
+        DEFAULT_INSTANCE = new thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem();
       }
 
-      public static thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse getDefaultInstance() {
+      public static thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem getDefaultInstance() {
         return DEFAULT_INSTANCE;
       }
 
-      private static final com.google.protobuf.Parser<OrderStatisticResponse>
-          PARSER = new com.google.protobuf.AbstractParser<OrderStatisticResponse>() {
+      private static final com.google.protobuf.Parser<OrderStatisticListItem>
+          PARSER = new com.google.protobuf.AbstractParser<OrderStatisticListItem>() {
         @java.lang.Override
-        public OrderStatisticResponse parsePartialFrom(
+        public OrderStatisticListItem parsePartialFrom(
             com.google.protobuf.CodedInputStream input,
             com.google.protobuf.ExtensionRegistryLite extensionRegistry)
             throws com.google.protobuf.InvalidProtocolBufferException {
@@ -5804,17 +5804,17 @@ public final class ThalloOrderService {
         }
       };
 
-      public static com.google.protobuf.Parser<OrderStatisticResponse> parser() {
+      public static com.google.protobuf.Parser<OrderStatisticListItem> parser() {
         return PARSER;
       }
 
       @java.lang.Override
-      public com.google.protobuf.Parser<OrderStatisticResponse> getParserForType() {
+      public com.google.protobuf.Parser<OrderStatisticListItem> getParserForType() {
         return PARSER;
       }
 
       @java.lang.Override
-      public thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse getDefaultInstanceForType() {
+      public thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem getDefaultInstanceForType() {
         return DEFAULT_INSTANCE;
       }
 
@@ -5822,41 +5822,41 @@ public final class ThalloOrderService {
 
     public static final int LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private java.util.List<thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse> list_;
+    private java.util.List<thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem> list_;
     /**
-     * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticResponse list = 1;</code>
+     * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticListItem list = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse> getListList() {
+    public java.util.List<thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem> getListList() {
       return list_;
     }
     /**
-     * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticResponse list = 1;</code>
+     * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticListItem list = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponseOrBuilder> 
+    public java.util.List<? extends thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItemOrBuilder> 
         getListOrBuilderList() {
       return list_;
     }
     /**
-     * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticResponse list = 1;</code>
+     * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticListItem list = 1;</code>
      */
     @java.lang.Override
     public int getListCount() {
       return list_.size();
     }
     /**
-     * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticResponse list = 1;</code>
+     * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticListItem list = 1;</code>
      */
     @java.lang.Override
-    public thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse getList(int index) {
+    public thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem getList(int index) {
       return list_.get(index);
     }
     /**
-     * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticResponse list = 1;</code>
+     * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticListItem list = 1;</code>
      */
     @java.lang.Override
-    public thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponseOrBuilder getListOrBuilder(
+    public thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItemOrBuilder getListOrBuilder(
         int index) {
       return list_.get(index);
     }
@@ -6206,9 +6206,9 @@ public final class ThalloOrderService {
                 done = true;
                 break;
               case 10: {
-                thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse m =
+                thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem m =
                     input.readMessage(
-                        thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse.parser(),
+                        thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem.parser(),
                         extensionRegistry);
                 if (listBuilder_ == null) {
                   ensureListIsMutable();
@@ -6235,22 +6235,22 @@ public final class ThalloOrderService {
       }
       private int bitField0_;
 
-      private java.util.List<thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse> list_ =
+      private java.util.List<thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem> list_ =
         java.util.Collections.emptyList();
       private void ensureListIsMutable() {
         if (!((bitField0_ & 0x00000001) != 0)) {
-          list_ = new java.util.ArrayList<thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse>(list_);
+          list_ = new java.util.ArrayList<thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem>(list_);
           bitField0_ |= 0x00000001;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse, thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse.Builder, thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponseOrBuilder> listBuilder_;
+          thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem, thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem.Builder, thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItemOrBuilder> listBuilder_;
 
       /**
-       * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticResponse list = 1;</code>
+       * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticListItem list = 1;</code>
        */
-      public java.util.List<thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse> getListList() {
+      public java.util.List<thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem> getListList() {
         if (listBuilder_ == null) {
           return java.util.Collections.unmodifiableList(list_);
         } else {
@@ -6258,7 +6258,7 @@ public final class ThalloOrderService {
         }
       }
       /**
-       * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticResponse list = 1;</code>
+       * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticListItem list = 1;</code>
        */
       public int getListCount() {
         if (listBuilder_ == null) {
@@ -6268,9 +6268,9 @@ public final class ThalloOrderService {
         }
       }
       /**
-       * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticResponse list = 1;</code>
+       * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticListItem list = 1;</code>
        */
-      public thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse getList(int index) {
+      public thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem getList(int index) {
         if (listBuilder_ == null) {
           return list_.get(index);
         } else {
@@ -6278,10 +6278,10 @@ public final class ThalloOrderService {
         }
       }
       /**
-       * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticResponse list = 1;</code>
+       * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticListItem list = 1;</code>
        */
       public Builder setList(
-          int index, thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse value) {
+          int index, thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem value) {
         if (listBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -6295,10 +6295,10 @@ public final class ThalloOrderService {
         return this;
       }
       /**
-       * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticResponse list = 1;</code>
+       * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticListItem list = 1;</code>
        */
       public Builder setList(
-          int index, thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse.Builder builderForValue) {
+          int index, thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem.Builder builderForValue) {
         if (listBuilder_ == null) {
           ensureListIsMutable();
           list_.set(index, builderForValue.build());
@@ -6309,9 +6309,9 @@ public final class ThalloOrderService {
         return this;
       }
       /**
-       * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticResponse list = 1;</code>
+       * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticListItem list = 1;</code>
        */
-      public Builder addList(thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse value) {
+      public Builder addList(thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem value) {
         if (listBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -6325,10 +6325,10 @@ public final class ThalloOrderService {
         return this;
       }
       /**
-       * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticResponse list = 1;</code>
+       * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticListItem list = 1;</code>
        */
       public Builder addList(
-          int index, thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse value) {
+          int index, thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem value) {
         if (listBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -6342,10 +6342,10 @@ public final class ThalloOrderService {
         return this;
       }
       /**
-       * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticResponse list = 1;</code>
+       * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticListItem list = 1;</code>
        */
       public Builder addList(
-          thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse.Builder builderForValue) {
+          thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem.Builder builderForValue) {
         if (listBuilder_ == null) {
           ensureListIsMutable();
           list_.add(builderForValue.build());
@@ -6356,10 +6356,10 @@ public final class ThalloOrderService {
         return this;
       }
       /**
-       * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticResponse list = 1;</code>
+       * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticListItem list = 1;</code>
        */
       public Builder addList(
-          int index, thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse.Builder builderForValue) {
+          int index, thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem.Builder builderForValue) {
         if (listBuilder_ == null) {
           ensureListIsMutable();
           list_.add(index, builderForValue.build());
@@ -6370,10 +6370,10 @@ public final class ThalloOrderService {
         return this;
       }
       /**
-       * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticResponse list = 1;</code>
+       * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticListItem list = 1;</code>
        */
       public Builder addAllList(
-          java.lang.Iterable<? extends thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse> values) {
+          java.lang.Iterable<? extends thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem> values) {
         if (listBuilder_ == null) {
           ensureListIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -6385,7 +6385,7 @@ public final class ThalloOrderService {
         return this;
       }
       /**
-       * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticResponse list = 1;</code>
+       * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticListItem list = 1;</code>
        */
       public Builder clearList() {
         if (listBuilder_ == null) {
@@ -6398,7 +6398,7 @@ public final class ThalloOrderService {
         return this;
       }
       /**
-       * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticResponse list = 1;</code>
+       * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticListItem list = 1;</code>
        */
       public Builder removeList(int index) {
         if (listBuilder_ == null) {
@@ -6411,16 +6411,16 @@ public final class ThalloOrderService {
         return this;
       }
       /**
-       * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticResponse list = 1;</code>
+       * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticListItem list = 1;</code>
        */
-      public thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse.Builder getListBuilder(
+      public thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem.Builder getListBuilder(
           int index) {
         return getListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticResponse list = 1;</code>
+       * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticListItem list = 1;</code>
        */
-      public thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponseOrBuilder getListOrBuilder(
+      public thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItemOrBuilder getListOrBuilder(
           int index) {
         if (listBuilder_ == null) {
           return list_.get(index);  } else {
@@ -6428,9 +6428,9 @@ public final class ThalloOrderService {
         }
       }
       /**
-       * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticResponse list = 1;</code>
+       * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticListItem list = 1;</code>
        */
-      public java.util.List<? extends thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponseOrBuilder> 
+      public java.util.List<? extends thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItemOrBuilder> 
            getListOrBuilderList() {
         if (listBuilder_ != null) {
           return listBuilder_.getMessageOrBuilderList();
@@ -6439,33 +6439,33 @@ public final class ThalloOrderService {
         }
       }
       /**
-       * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticResponse list = 1;</code>
+       * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticListItem list = 1;</code>
        */
-      public thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse.Builder addListBuilder() {
+      public thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem.Builder addListBuilder() {
         return getListFieldBuilder().addBuilder(
-            thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse.getDefaultInstance());
+            thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem.getDefaultInstance());
       }
       /**
-       * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticResponse list = 1;</code>
+       * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticListItem list = 1;</code>
        */
-      public thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse.Builder addListBuilder(
+      public thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem.Builder addListBuilder(
           int index) {
         return getListFieldBuilder().addBuilder(
-            index, thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse.getDefaultInstance());
+            index, thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem.getDefaultInstance());
       }
       /**
-       * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticResponse list = 1;</code>
+       * <code>repeated .thallo.OrderStatisticResponse.OrderStatisticListItem list = 1;</code>
        */
-      public java.util.List<thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse.Builder> 
+      public java.util.List<thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem.Builder> 
            getListBuilderList() {
         return getListFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse, thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse.Builder, thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponseOrBuilder> 
+          thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem, thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem.Builder, thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItemOrBuilder> 
           getListFieldBuilder() {
         if (listBuilder_ == null) {
           listBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse, thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponse.Builder, thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticResponseOrBuilder>(
+              thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem, thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItem.Builder, thallo.ThalloOrderService.OrderStatisticResponse.OrderStatisticListItemOrBuilder>(
                   list_,
                   ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
@@ -36498,10 +36498,10 @@ public final class ThalloOrderService {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_thallo_OrderStatisticResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_thallo_OrderStatisticResponse_OrderStatisticResponse_descriptor;
+    internal_static_thallo_OrderStatisticResponse_OrderStatisticListItem_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_thallo_OrderStatisticResponse_OrderStatisticResponse_fieldAccessorTable;
+      internal_static_thallo_OrderStatisticResponse_OrderStatisticListItem_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_thallo_ExternalTreatmentOrder_descriptor;
   private static final 
@@ -36630,8 +36630,8 @@ public final class ThalloOrderService {
       "\rmedicalAdvice\030\025 \001(\t\022\027\n\017projectNameList\030" +
       "\026 \003(\t\"\253\001\n\026OrderStatisticResponse\022C\n\004list" +
       "\030\001 \003(\01325.thallo.OrderStatisticResponse.O" +
-      "rderStatisticResponse\032L\n\026OrderStatisticR" +
-      "esponse\022\014\n\004name\030\001 \001(\t\022\020\n\010totalNum\030\002 \001(\005\022" +
+      "rderStatisticListItem\032L\n\026OrderStatisticL" +
+      "istItem\022\014\n\004name\030\001 \001(\t\022\020\n\010totalNum\030\002 \001(\005\022" +
       "\022\n\nsurplusNum\030\003 \001(\005\"\375\001\n\026ExternalTreatmen" +
       "tOrder\022\n\n\002id\030\001 \001(\005\022\020\n\010order_no\030\002 \001(\t\022\014\n\004" +
       "name\030\003 \001(\t\022\016\n\006gender\030\004 \001(\005\022\013\n\003age\030\005 \001(\005\022" +
@@ -36775,11 +36775,11 @@ public final class ThalloOrderService {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_OrderStatisticResponse_descriptor,
         new java.lang.String[] { "List", });
-    internal_static_thallo_OrderStatisticResponse_OrderStatisticResponse_descriptor =
+    internal_static_thallo_OrderStatisticResponse_OrderStatisticListItem_descriptor =
       internal_static_thallo_OrderStatisticResponse_descriptor.getNestedTypes().get(0);
-    internal_static_thallo_OrderStatisticResponse_OrderStatisticResponse_fieldAccessorTable = new
+    internal_static_thallo_OrderStatisticResponse_OrderStatisticListItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_thallo_OrderStatisticResponse_OrderStatisticResponse_descriptor,
+        internal_static_thallo_OrderStatisticResponse_OrderStatisticListItem_descriptor,
         new java.lang.String[] { "Name", "TotalNum", "SurplusNum", });
     internal_static_thallo_ExternalTreatmentOrder_descriptor =
       getDescriptor().getMessageTypes().get(3);
