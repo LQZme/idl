@@ -180,10 +180,8 @@ message ExternalTreatmentOrder {
 // 外治订单项目执行记录表
 message ExternalTreatmentOrderExecRecord {
   int32 id = 1;
-  // 订单id
-  int32 order_id = 10;
-  // 方案编码
-  string plan_code = 11;
+  //项目名称
+  string project_name = 11;
   // 方案名称
   string plan_name = 2;
   // 治疗室
@@ -194,8 +192,10 @@ message ExternalTreatmentOrderExecRecord {
   string physiotherapist = 5;
   // 时长(分钟)
   int32 duration = 6;
-  // 状态 1未开始 2待执行 3执行中 4已完成 5已撤回
+  // 状态
   int32 status = 8;
+  // 状态描述
+  int32 status_show = 22;
   // 创建时间
   string create_time = 9;
   // 执行时间
@@ -204,14 +204,22 @@ message ExternalTreatmentOrderExecRecord {
   string start_time = 12;
   // 服务结束时间
   string end_time = 13;
-  // 操作步骤详情
-  string step = 14;
   // 机构code
   string mechanism_code = 16;
   // 患者姓名
   string patient_name = 17;
-  // 作废状态 1未作废 2已作废 3不可作废
+  // 作废状态
   int32 invalid_status = 18;
+  //作废状态描述
+  string invalid_status_show = 19;
+  // 预约状态
+  int32 appointment_status = 20;
+  // 预约状态描述
+  string appointment_status_show = 21;
+  // 预约时间
+  string appointment_time = 23;
+  // 方案快照
+  string plan_info = 24;
 }
 
 message OrderCreateRequest {
@@ -344,7 +352,7 @@ message ListAllRecordRequest {
 }
 
 message ListExecRecordResponse {
-  repeated ExternalTreatmentOrderExecRecord records = 1; // 执行记录列表
+  repeated ExternalTreatmentOrderExecRecord items = 1; // 执行记录列表
   int32 total = 2; // 总数
 }
 
