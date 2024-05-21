@@ -620,7 +620,7 @@ public final class ThalloOpenApi {
       "google/protobuf/empty.proto\032\034google/api/" +
       "annotations.proto\032\026thallo/plan/plan.prot" +
       "o\032\036thallo/plantype/plantype.proto\032/thall" +
-      "o/medicaldavice/MedicalAdviceService.pro" +
+      "o/medicaladvice/MedicalAdviceService.pro" +
       "to\032\037thallo/order/OrderService.proto\".\n\036E" +
       "xternalTreatmentPlanCancelReq\022\014\n\004code\030\001 " +
       "\001(\t2\211\010\n\016OpenApiService\022\217\001\n\034ExternalTreat" +

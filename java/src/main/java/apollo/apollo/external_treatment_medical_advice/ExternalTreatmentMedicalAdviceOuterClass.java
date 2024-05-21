@@ -12185,7 +12185,7 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
       "vice\032\033google/protobuf/empty.proto\032\034googl" +
       "e/api/annotations.proto\032<apollo/external" +
       "_treatment_plan/external_treatment_plan." +
-      "proto\032/thallo/medicaldavice/MedicalAdvic" +
+      "proto\032/thallo/medicaladvice/MedicalAdvic" +
       "eService.proto\"@\n\021SearchPlanRequest\022\023\n\013s" +
       "earch_body\030\001 \001(\t\022\026\n\016mechanism_code\030\002 \001(\t" +
       "\"Z\n\022SearchPlanResponse\022D\n\005items\030\001 \003(\01325." +
