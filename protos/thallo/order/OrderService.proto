@@ -195,7 +195,7 @@ message ExternalTreatmentOrderExecRecord {
   // 状态
   int32 status = 8;
   // 状态描述
-  int32 status_show = 22;
+  string status_show = 22;
   // 创建时间
   string create_time = 9;
   // 执行时间
