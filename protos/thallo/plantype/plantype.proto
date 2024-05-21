@@ -19,7 +19,7 @@ service PlanTypeService {
   // 获取全部外治方案类型
   rpc GetTypeList(google.protobuf.Empty) returns(ExternalTreatmentPlanTypeResp) {
     option (google.api.http) = {
-      get: "/v1/external_treatment_plan/fetch/type"
+      get: "/v1/external_treatment_plan_type/list"
     };
   };
   // 获取启用列表
@@ -38,7 +38,7 @@ service PlanTypeService {
   // 启用、停用
   rpc ChangeStatus(ChangeExternalTreatmentPlanTypeStatusRequest) returns(google.protobuf.Empty){
     option (google.api.http) = {
-      post: "/v1/external_treatment_plan/change/status"
+      post: "/v1/external_treatment_plan_type/change/status"
       body: "*"
     };
   };
