@@ -329,16 +329,24 @@ message OrderPageResponse {
 }
 
 message ListExecRecordRequest {
-  int32 id = 1; // 订单id
-  int32 status = 2; // 执行状态，1未开始 2待执行 3执行中 4已完成 5已撤回
-  string mechanism_code = 3; // 机构code
-  string patient_name = 4; // 患者姓名
-  string plan_name = 5; // 项目名称
-  string physiotherapist = 6; // 理疗师
-  int32 source = 7; // 来源 1订单管理 2外治屏
+  // 订单id
+  int32 id = 1;
+  // 执行状态
+  int32 status = 2;
+  // 机构code
+  string mechanism_code = 3;
+  // 患者姓名
+  string patient_name = 4;
+  // 项目名称
+  string plan_name = 5;
+  // 理疗师
+  string physiotherapist = 6;
+  // 来源 1订单管理 2外治屏
+  int32 source = 7;
   int32 page = 8;
   int32 page_size = 9;
-  int32 position = 10; // 外治订单详情列表位置，1执行列表 2历史列表
+  // 外治订单详情列表位置，1执行列表 2历史列表
+  int32 type = 10;
 }
 
 message ListAllRecordRequest {
