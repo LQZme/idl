@@ -737,6 +737,22 @@ func (m *ExternalTreatmentMedicalAdviceDetail) validate(all bool) error {
 
 	}
 
+	// no validation rules for Name
+
+	// no validation rules for Phone
+
+	// no validation rules for Gender
+
+	// no validation rules for IdCard
+
+	// no validation rules for Birthday
+
+	// no validation rules for CreateTime
+
+	// no validation rules for InpatientId
+
+	// no validation rules for OutpatientId
+
 	if len(errors) > 0 {
 		return ExternalTreatmentMedicalAdviceDetailMultiError(errors)
 	}

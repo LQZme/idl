@@ -322,6 +322,39 @@
             "$ref": "#/definitions/thalloExternalTreatmentProject"
           },
           "title": "外治项目列表"
+        },
+        "name": {
+          "type": "string",
+          "title": "姓名"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        },
+        "gender": {
+          "type": "integer",
+          "format": "int32",
+          "title": "性别, 1男 2女"
+        },
+        "id_card": {
+          "type": "string",
+          "title": "身份证号"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "生日"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "inpatient_id": {
+          "type": "string",
+          "title": "住院ID"
+        },
+        "outpatient_id": {
+          "type": "string",
+          "title": "门诊号"
         }
       }
     },

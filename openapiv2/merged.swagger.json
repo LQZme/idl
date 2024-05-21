@@ -35381,12 +35381,20 @@
 		},
 		"thalloExternalTreatmentMedicalAdviceDetail": {
 			"properties": {
+				"birthday": {
+					"title": "生日",
+					"type": "string"
+				},
 				"chief_complaint": {
 					"title": "主诉",
 					"type": "string"
 				},
 				"chinese_medicine_diagnosis": {
 					"title": "中医诊断",
+					"type": "string"
+				},
+				"create_time": {
+					"title": "创建时间",
 					"type": "string"
 				},
 				"dept_name": {
@@ -35397,6 +35405,11 @@
 					"title": "申请医生名称",
 					"type": "string"
 				},
+				"gender": {
+					"format": "int32",
+					"title": "性别, 1男 2女",
+					"type": "integer"
+				},
 				"hospital_bed": {
 					"title": "病床",
 					"type": "string"
@@ -35404,6 +35417,14 @@
 				"id": {
 					"format": "int32",
 					"type": "integer"
+				},
+				"id_card": {
+					"title": "身份证号",
+					"type": "string"
+				},
+				"inpatient_id": {
+					"title": "住院ID",
+					"type": "string"
 				},
 				"medical_advice": {
 					"title": "医嘱事项",
@@ -35414,8 +35435,20 @@
 					"title": "病历id",
 					"type": "integer"
 				},
+				"name": {
+					"title": "姓名",
+					"type": "string"
+				},
+				"outpatient_id": {
+					"title": "门诊号",
+					"type": "string"
+				},
 				"patient_id": {
 					"title": "患者id",
+					"type": "string"
+				},
+				"phone": {
+					"title": "手机号",
 					"type": "string"
 				},
 				"price": {
