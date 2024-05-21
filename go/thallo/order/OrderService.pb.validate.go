@@ -1493,7 +1493,7 @@ func (m *ListExecRecordRequest) validate(all bool) error {
 
 	// no validation rules for PageSize
 
-	// no validation rules for Position
+	// no validation rules for Type
 
 	if len(errors) > 0 {
 		return ListExecRecordRequestMultiError(errors)

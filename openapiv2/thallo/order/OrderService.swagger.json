@@ -248,7 +248,7 @@
           },
           {
             "name": "status",
-            "description": "执行状态，1未开始 2待执行 3执行中 4已完成 5已撤回",
+            "description": "执行状态",
             "in": "query",
             "required": false,
             "type": "integer",
@@ -305,7 +305,7 @@
             "format": "int32"
           },
           {
-            "name": "position",
+            "name": "type",
             "description": "外治订单详情列表位置，1执行列表 2历史列表",
             "in": "query",
             "required": false,
