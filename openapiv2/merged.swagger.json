@@ -6276,40 +6276,6 @@
 				]
 			}
 		},
-		"/v1/external_treatment_plan/change/status": {
-			"post": {
-				"operationId": "PlanTypeService_ChangeStatus",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/thalloChangeExternalTreatmentPlanTypeStatusRequest"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "启用、停用",
-				"tags": [
-					"PlanTypeService"
-				]
-			}
-		},
 		"/v1/external_treatment_plan/fetch/info": {
 			"get": {
 				"operationId": "PlanService_GetDetails",
@@ -6372,12 +6338,12 @@
 		},
 		"/v1/external_treatment_plan/fetch/type": {
 			"get": {
-				"operationId": "PlanTypeService_GetTypeList",
+				"operationId": "ExternalTreatmentPlanService_GetTypeList",
 				"responses": {
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/thalloExternalTreatmentPlanTypeResp"
+							"$ref": "#/definitions/external_treatment_planExternalTreatmentPlanTypeResp"
 						}
 					},
 					"default": {
@@ -6387,9 +6353,9 @@
 						}
 					}
 				},
-				"summary": "获取全部外治方案类型",
+				"summary": "获取全部外治类型",
 				"tags": [
-					"PlanTypeService"
+					"ExternalTreatmentPlanService"
 				]
 			}
 		},
@@ -6719,6 +6685,40 @@
 				]
 			}
 		},
+		"/v1/external_treatment_plan_type/change/status": {
+			"post": {
+				"operationId": "PlanTypeService_ChangeStatus",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/thalloChangeExternalTreatmentPlanTypeStatusRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "启用、停用",
+				"tags": [
+					"PlanTypeService"
+				]
+			}
+		},
 		"/v1/external_treatment_plan_type/enable/list": {
 			"get": {
 				"operationId": "PlanTypeService_EnableList",
@@ -6737,6 +6737,29 @@
 					}
 				},
 				"summary": "获取启用列表",
+				"tags": [
+					"PlanTypeService"
+				]
+			}
+		},
+		"/v1/external_treatment_plan_type/list": {
+			"get": {
+				"operationId": "PlanTypeService_GetTypeList",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloExternalTreatmentPlanTypeResp"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取全部外治方案类型",
 				"tags": [
 					"PlanTypeService"
 				]

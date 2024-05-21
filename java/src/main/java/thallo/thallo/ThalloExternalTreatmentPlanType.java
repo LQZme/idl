@@ -8591,25 +8591,25 @@ public final class ThalloExternalTreatmentPlanType {
       "xternalTreatmentPlanType\022\n\n\002id\030\001 \001(\005\022\014\n\004" +
       "code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\016\n\006status\030\004 \001(\005" +
       "\022\017\n\007creator\030\005 \001(\t\022\023\n\013create_time\030\006 \001(\t\022\023" +
-      "\n\013update_time\030\007 \001(\t2\360\004\n\017PlanTypeService\022" +
+      "\n\013update_time\030\007 \001(\t2\364\004\n\017PlanTypeService\022" +
       "`\n\004page\022\023.thallo.PageRequest\032\024.thallo.Pa" +
       "geResponse\"-\202\323\344\223\002\'\022%/v1/external_treatme" +
-      "nt_plan_type/page\022|\n\013GetTypeList\022\026.googl" +
+      "nt_plan_type/page\022{\n\013GetTypeList\022\026.googl" +
       "e.protobuf.Empty\032%.thallo.ExternalTreatm" +
-      "entPlanTypeResp\".\202\323\344\223\002(\022&/v1/external_tr" +
-      "eatment_plan/fetch/type\022p\n\nEnableList\022\026." +
-      "google.protobuf.Empty\032\024.thallo.ListRespo" +
-      "nse\"4\202\323\344\223\002.\022,/v1/external_treatment_plan" +
-      "_type/enable/list\022v\n\006Create\022\'.thallo.Cre" +
-      "ateExternalTreatmentPlanType\032\026.google.pr" +
-      "otobuf.Empty\"+\202\323\344\223\002%\" /v1/external_treat" +
-      "ment_plan_type:\001*\022\222\001\n\014ChangeStatus\0224.tha" +
-      "llo.ChangeExternalTreatmentPlanTypeStatu" +
-      "sRequest\032\026.google.protobuf.Empty\"4\202\323\344\223\002." +
-      "\")/v1/external_treatment_plan/change/sta" +
-      "tus:\001*B\\\n\006thalloB\037ThalloExternalTreatmen" +
-      "tPlanTypeZ1gitlab.yzygs.com/physician/id" +
-      "l/go/thallo/plantypeb\006proto3"
+      "entPlanTypeResp\"-\202\323\344\223\002\'\022%/v1/external_tr" +
+      "eatment_plan_type/list\022p\n\nEnableList\022\026.g" +
+      "oogle.protobuf.Empty\032\024.thallo.ListRespon" +
+      "se\"4\202\323\344\223\002.\022,/v1/external_treatment_plan_" +
+      "type/enable/list\022v\n\006Create\022\'.thallo.Crea" +
+      "teExternalTreatmentPlanType\032\026.google.pro" +
+      "tobuf.Empty\"+\202\323\344\223\002%\" /v1/external_treatm" +
+      "ent_plan_type:\001*\022\227\001\n\014ChangeStatus\0224.thal" +
+      "lo.ChangeExternalTreatmentPlanTypeStatus" +
+      "Request\032\026.google.protobuf.Empty\"9\202\323\344\223\0023\"" +
+      "./v1/external_treatment_plan_type/change" +
+      "/status:\001*B\\\n\006thalloB\037ThalloExternalTrea" +
+      "tmentPlanTypeZ1gitlab.yzygs.com/physicia" +
+      "n/idl/go/thallo/plantypeb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

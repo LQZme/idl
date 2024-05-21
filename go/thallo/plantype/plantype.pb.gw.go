@@ -211,7 +211,7 @@ func RegisterPlanTypeServiceHandlerServer(ctx context.Context, mux *runtime.Serv
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/thallo.PlanTypeService/GetTypeList", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/fetch/type"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/thallo.PlanTypeService/GetTypeList", runtime.WithHTTPPathPattern("/v1/external_treatment_plan_type/list"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -286,7 +286,7 @@ func RegisterPlanTypeServiceHandlerServer(ctx context.Context, mux *runtime.Serv
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/thallo.PlanTypeService/ChangeStatus", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/change/status"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/thallo.PlanTypeService/ChangeStatus", runtime.WithHTTPPathPattern("/v1/external_treatment_plan_type/change/status"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -372,7 +372,7 @@ func RegisterPlanTypeServiceHandlerClient(ctx context.Context, mux *runtime.Serv
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/thallo.PlanTypeService/GetTypeList", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/fetch/type"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/thallo.PlanTypeService/GetTypeList", runtime.WithHTTPPathPattern("/v1/external_treatment_plan_type/list"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -438,7 +438,7 @@ func RegisterPlanTypeServiceHandlerClient(ctx context.Context, mux *runtime.Serv
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/thallo.PlanTypeService/ChangeStatus", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/change/status"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/thallo.PlanTypeService/ChangeStatus", runtime.WithHTTPPathPattern("/v1/external_treatment_plan_type/change/status"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -460,13 +460,13 @@ func RegisterPlanTypeServiceHandlerClient(ctx context.Context, mux *runtime.Serv
 var (
 	pattern_PlanTypeService_Page_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "external_treatment_plan_type", "page"}, ""))
 
-	pattern_PlanTypeService_GetTypeList_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"v1", "external_treatment_plan", "fetch", "type"}, ""))
+	pattern_PlanTypeService_GetTypeList_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "external_treatment_plan_type", "list"}, ""))
 
 	pattern_PlanTypeService_EnableList_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"v1", "external_treatment_plan_type", "enable", "list"}, ""))
 
 	pattern_PlanTypeService_Create_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "external_treatment_plan_type"}, ""))
 
-	pattern_PlanTypeService_ChangeStatus_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"v1", "external_treatment_plan", "change", "status"}, ""))
+	pattern_PlanTypeService_ChangeStatus_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"v1", "external_treatment_plan_type", "change", "status"}, ""))
 )
 
 var (
