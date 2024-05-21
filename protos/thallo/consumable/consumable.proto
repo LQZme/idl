@@ -48,6 +48,14 @@ service ExternalConsumableService {
       get: "/v1/external_consumable/getSingle"
     };
   };
+
+  //开立外治根据方案计算耗材
+  rpc GetListByProject(ListByProjectRequest) returns(ExternalConsumableListResponse) {
+    option (google.api.http) = {
+      post: "/v1/external_consumable/getListByProject"
+      body: "*"
+    };
+  };
 }
 message ExternalConsumableListResponse {
   // 耗材列表
@@ -122,4 +130,9 @@ message ExternalConsumableModifyRequest{
 
 message IdRequest{
   int32 id = 1;
+}
+
+message ListByProjectRequest{
+  string mechanismCode = 1;
+  repeated string projectCodes = 2;
 }
