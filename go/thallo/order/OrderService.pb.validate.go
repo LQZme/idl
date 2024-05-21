@@ -570,9 +570,7 @@ func (m *ExternalTreatmentOrderExecRecord) validate(all bool) error {
 
 	// no validation rules for Id
 
-	// no validation rules for OrderId
-
-	// no validation rules for PlanCode
+	// no validation rules for ProjectName
 
 	// no validation rules for PlanName
 
@@ -586,6 +584,8 @@ func (m *ExternalTreatmentOrderExecRecord) validate(all bool) error {
 
 	// no validation rules for Status
 
+	// no validation rules for StatusShow
+
 	// no validation rules for CreateTime
 
 	// no validation rules for ExecTime
@@ -594,13 +594,21 @@ func (m *ExternalTreatmentOrderExecRecord) validate(all bool) error {
 
 	// no validation rules for EndTime
 
-	// no validation rules for Step
-
 	// no validation rules for MechanismCode
 
 	// no validation rules for PatientName
 
 	// no validation rules for InvalidStatus
+
+	// no validation rules for InvalidStatusShow
+
+	// no validation rules for AppointmentStatus
+
+	// no validation rules for AppointmentStatusShow
+
+	// no validation rules for AppointmentTime
+
+	// no validation rules for PlanInfo
 
 	if len(errors) > 0 {
 		return ExternalTreatmentOrderExecRecordMultiError(errors)
@@ -1705,7 +1713,7 @@ func (m *ListExecRecordResponse) validate(all bool) error {
 
 	var errors []error
 
-	for idx, item := range m.GetRecords() {
+	for idx, item := range m.GetItems() {
 		_, _ = idx, item
 
 		if all {
@@ -1713,7 +1721,7 @@ func (m *ListExecRecordResponse) validate(all bool) error {
 			case interface{ ValidateAll() error }:
 				if err := v.ValidateAll(); err != nil {
 					errors = append(errors, ListExecRecordResponseValidationError{
-						field:  fmt.Sprintf("Records[%v]", idx),
+						field:  fmt.Sprintf("Items[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -1721,7 +1729,7 @@ func (m *ListExecRecordResponse) validate(all bool) error {
 			case interface{ Validate() error }:
 				if err := v.Validate(); err != nil {
 					errors = append(errors, ListExecRecordResponseValidationError{
-						field:  fmt.Sprintf("Records[%v]", idx),
+						field:  fmt.Sprintf("Items[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -1730,7 +1738,7 @@ func (m *ListExecRecordResponse) validate(all bool) error {
 		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
 				return ListExecRecordResponseValidationError{
-					field:  fmt.Sprintf("Records[%v]", idx),
+					field:  fmt.Sprintf("Items[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
 				}

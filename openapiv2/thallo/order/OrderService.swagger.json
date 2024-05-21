@@ -798,14 +798,9 @@
           "type": "integer",
           "format": "int32"
         },
-        "order_id": {
-          "type": "integer",
-          "format": "int32",
-          "title": "订单id"
-        },
-        "plan_code": {
+        "project_name": {
           "type": "string",
-          "title": "方案编码"
+          "title": "项目名称"
         },
         "plan_name": {
           "type": "string",
@@ -831,7 +826,12 @@
         "status": {
           "type": "integer",
           "format": "int32",
-          "title": "状态 1未开始 2待执行 3执行中 4已完成 5已撤回"
+          "title": "状态"
+        },
+        "status_show": {
+          "type": "integer",
+          "format": "int32",
+          "title": "状态描述"
         },
         "create_time": {
           "type": "string",
@@ -849,10 +849,6 @@
           "type": "string",
           "title": "服务结束时间"
         },
-        "step": {
-          "type": "string",
-          "title": "操作步骤详情"
-        },
         "mechanism_code": {
           "type": "string",
           "title": "机构code"
@@ -864,7 +860,28 @@
         "invalid_status": {
           "type": "integer",
           "format": "int32",
-          "title": "作废状态 1未作废 2已作废 3不可作废"
+          "title": "作废状态"
+        },
+        "invalid_status_show": {
+          "type": "string",
+          "title": "作废状态描述"
+        },
+        "appointment_status": {
+          "type": "integer",
+          "format": "int32",
+          "title": "预约状态"
+        },
+        "appointment_status_show": {
+          "type": "string",
+          "title": "预约状态描述"
+        },
+        "appointment_time": {
+          "type": "string",
+          "title": "预约时间"
+        },
+        "plan_info": {
+          "type": "string",
+          "title": "方案快照"
         }
       },
       "title": "外治订单项目执行记录表"
@@ -1287,7 +1304,7 @@
     "thalloListExecRecordResponse": {
       "type": "object",
       "properties": {
-        "records": {
+        "items": {
           "type": "array",
           "items": {
             "type": "object",

@@ -35335,6 +35335,19 @@
 		},
 		"thalloExternalTreatmentOrderExecRecord": {
 			"properties": {
+				"appointment_status": {
+					"format": "int32",
+					"title": "预约状态",
+					"type": "integer"
+				},
+				"appointment_status_show": {
+					"title": "预约状态描述",
+					"type": "string"
+				},
+				"appointment_time": {
+					"title": "预约时间",
+					"type": "string"
+				},
 				"create_time": {
 					"title": "创建时间",
 					"type": "string"
@@ -35362,17 +35375,16 @@
 				},
 				"invalid_status": {
 					"format": "int32",
-					"title": "作废状态 1未作废 2已作废 3不可作废",
+					"title": "作废状态",
 					"type": "integer"
+				},
+				"invalid_status_show": {
+					"title": "作废状态描述",
+					"type": "string"
 				},
 				"mechanism_code": {
 					"title": "机构code",
 					"type": "string"
-				},
-				"order_id": {
-					"format": "int32",
-					"title": "订单id",
-					"type": "integer"
 				},
 				"patient_name": {
 					"title": "患者姓名",
@@ -35382,12 +35394,16 @@
 					"title": "理疗师",
 					"type": "string"
 				},
-				"plan_code": {
-					"title": "方案编码",
+				"plan_info": {
+					"title": "方案快照",
 					"type": "string"
 				},
 				"plan_name": {
 					"title": "方案名称",
+					"type": "string"
+				},
+				"project_name": {
+					"title": "项目名称",
 					"type": "string"
 				},
 				"start_time": {
@@ -35396,12 +35412,13 @@
 				},
 				"status": {
 					"format": "int32",
-					"title": "状态 1未开始 2待执行 3执行中 4已完成 5已撤回",
+					"title": "状态",
 					"type": "integer"
 				},
-				"step": {
-					"title": "操作步骤详情",
-					"type": "string"
+				"status_show": {
+					"format": "int32",
+					"title": "状态描述",
+					"type": "integer"
 				},
 				"treatment_room": {
 					"title": "治疗室",
@@ -36227,7 +36244,7 @@
 		},
 		"thalloListExecRecordResponse": {
 			"properties": {
-				"records": {
+				"items": {
 					"items": {
 						"$ref": "#/definitions/thalloExternalTreatmentOrderExecRecord",
 						"type": "object"
