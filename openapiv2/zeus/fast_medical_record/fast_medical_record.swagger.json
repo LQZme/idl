@@ -131,6 +131,37 @@
         }
       }
     },
+    "apolloexternal_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "medical_record_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "病历id"
+        },
+        "medical_advice": {
+          "type": "string",
+          "title": "医嘱事项"
+        },
+        "price": {
+          "type": "string",
+          "format": "int64",
+          "title": "总价(分)"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/apolloexternal_treatment_medical_adviceExternalTreatmentPlanRequest"
+          },
+          "title": "外治项目列表"
+        }
+      }
+    },
     "apolloexternal_treatment_medical_adviceExternalTreatmentPlanRequest": {
       "type": "object",
       "properties": {
@@ -438,37 +469,6 @@
         }
       }
     },
-    "external_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail": {
-      "type": "object",
-      "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64"
-        },
-        "medical_record_id": {
-          "type": "string",
-          "format": "int64",
-          "title": "病历id"
-        },
-        "medical_advice": {
-          "type": "string",
-          "title": "医嘱事项"
-        },
-        "price": {
-          "type": "string",
-          "format": "int64",
-          "title": "总价(分)"
-        },
-        "items": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/apolloexternal_treatment_medical_adviceExternalTreatmentPlanRequest"
-          },
-          "title": "外治项目列表"
-        }
-      }
-    },
     "fast_medical_recordFastCreateCheckMedicalRequest": {
       "type": "object",
       "properties": {
@@ -656,7 +656,7 @@
           "title": "处方列表"
         },
         "external_treatment_medical_advice": {
-          "$ref": "#/definitions/external_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail",
+          "$ref": "#/definitions/apolloexternal_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail",
           "title": "外治方案"
         },
         "patient": {

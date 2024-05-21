@@ -11093,7 +11093,7 @@
 						"schema": {
 							"properties": {
 								"external_treatment_medical_advice": {
-									"$ref": "#/definitions/external_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail",
+									"$ref": "#/definitions/apolloexternal_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail",
 									"title": "外治方案"
 								},
 								"medical_record": {
@@ -14985,11 +14985,42 @@
 					"type": "string"
 				},
 				"detail": {
-					"$ref": "#/definitions/external_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail",
+					"$ref": "#/definitions/apolloexternal_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail",
 					"title": "外治医嘱详情信息"
 				},
 				"update_time": {
 					"title": "更新时间",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"apolloexternal_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail": {
+			"properties": {
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"items": {
+					"items": {
+						"$ref": "#/definitions/external_treatment_medical_adviceExternalTreatmentPlanRequest",
+						"type": "object"
+					},
+					"title": "外治项目列表",
+					"type": "array"
+				},
+				"medical_advice": {
+					"title": "医嘱事项",
+					"type": "string"
+				},
+				"medical_record_id": {
+					"format": "int64",
+					"title": "病历id",
+					"type": "string"
+				},
+				"price": {
+					"format": "int64",
+					"title": "总价(分)",
 					"type": "string"
 				}
 			},
@@ -15062,6 +15093,22 @@
 			"title": "外治项目表",
 			"type": "object"
 		},
+		"apolloexternal_treatment_medical_adviceGetPlansResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/apolloexternal_treatment_planExternalTreatmentPlan",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"apolloexternal_treatment_medical_adviceProjectMaterial": {
 			"properties": {
 				"code": {
@@ -15101,6 +15148,18 @@
 				}
 			},
 			"title": "项目材料表",
+			"type": "object"
+		},
+		"apolloexternal_treatment_medical_adviceSearchPlanResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/apolloexternal_treatment_planExternalTreatmentPlan",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
 			"type": "object"
 		},
 		"apolloexternal_treatment_planCreatePlanAllocationRequest": {
@@ -18545,185 +18604,18 @@
 			},
 			"type": "object"
 		},
-		"external_treatment_medical_adviceCreateUpdateResponse": {
-			"properties": {
-				"create_time": {
-					"title": "创建时间",
-					"type": "string"
-				},
-				"detail": {
-					"$ref": "#/definitions/external_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail",
-					"title": "外治医嘱详情信息"
-				},
-				"update_time": {
-					"title": "更新时间",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"external_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail": {
-			"properties": {
-				"id": {
-					"format": "int64",
-					"type": "string"
-				},
-				"items": {
-					"items": {
-						"$ref": "#/definitions/external_treatment_medical_adviceExternalTreatmentPlanRequest",
-						"type": "object"
-					},
-					"title": "外治项目列表",
-					"type": "array"
-				},
-				"medical_advice": {
-					"title": "医嘱事项",
-					"type": "string"
-				},
-				"medical_record_id": {
-					"format": "int64",
-					"title": "病历id",
-					"type": "string"
-				},
-				"price": {
-					"format": "int64",
-					"title": "总价(分)",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
 		"external_treatment_medical_adviceExternalTreatmentPlanRequest": {
 			"properties": {
 				"external_treatment_project": {
-					"$ref": "#/definitions/external_treatment_medical_adviceExternalTreatmentProject",
+					"$ref": "#/definitions/apolloexternal_treatment_medical_adviceExternalTreatmentProject",
 					"title": "外治项目"
 				},
 				"materials": {
 					"items": {
-						"$ref": "#/definitions/external_treatment_medical_adviceProjectMaterial",
+						"$ref": "#/definitions/apolloexternal_treatment_medical_adviceProjectMaterial",
 						"type": "object"
 					},
 					"title": "材料列表",
-					"type": "array"
-				}
-			},
-			"type": "object"
-		},
-		"external_treatment_medical_adviceExternalTreatmentProject": {
-			"properties": {
-				"days": {
-					"format": "int64",
-					"title": "天数",
-					"type": "string"
-				},
-				"external_treat_exec_plan_id": {
-					"format": "int64",
-					"title": "外治执行记录id",
-					"type": "string"
-				},
-				"external_treatment_medical_advice_id": {
-					"format": "int64",
-					"title": "外治医嘱id",
-					"type": "string"
-				},
-				"frequency": {
-					"title": "频率",
-					"type": "string"
-				},
-				"id": {
-					"format": "int64",
-					"type": "string"
-				},
-				"name": {
-					"title": "项目名称",
-					"type": "string"
-				},
-				"plan_info": {
-					"title": "方案详情",
-					"type": "string"
-				},
-				"project_id": {
-					"title": "项目id",
-					"type": "string"
-				},
-				"total": {
-					"format": "int64",
-					"title": "总数（次）",
-					"type": "string"
-				},
-				"type": {
-					"title": "项目类型",
-					"type": "string"
-				}
-			},
-			"title": "外治项目表",
-			"type": "object"
-		},
-		"external_treatment_medical_adviceGetPlansResponse": {
-			"properties": {
-				"items": {
-					"items": {
-						"$ref": "#/definitions/external_treatment_planExternalTreatmentPlan",
-						"type": "object"
-					},
-					"type": "array"
-				},
-				"total": {
-					"format": "int64",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"external_treatment_medical_adviceProjectMaterial": {
-			"properties": {
-				"code": {
-					"title": "材料编码",
-					"type": "string"
-				},
-				"dosage": {
-					"format": "int64",
-					"title": "用量",
-					"type": "string"
-				},
-				"external_treatment_project_id": {
-					"format": "int64",
-					"title": "外治项目id",
-					"type": "string"
-				},
-				"id": {
-					"format": "int64",
-					"type": "string"
-				},
-				"name": {
-					"title": "材料名称",
-					"type": "string"
-				},
-				"total": {
-					"format": "int64",
-					"title": "总数",
-					"type": "string"
-				},
-				"type": {
-					"title": "类型",
-					"type": "string"
-				},
-				"unit": {
-					"title": "单位",
-					"type": "string"
-				}
-			},
-			"title": "项目材料表",
-			"type": "object"
-		},
-		"external_treatment_medical_adviceSearchPlanResponse": {
-			"properties": {
-				"items": {
-					"items": {
-						"$ref": "#/definitions/apolloexternal_treatment_planExternalTreatmentPlan",
-						"type": "object"
-					},
 					"type": "array"
 				}
 			},
@@ -31336,7 +31228,7 @@
 					"title": "检查项目列表"
 				},
 				"external_treatment_medical_advice": {
-					"$ref": "#/definitions/external_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail",
+					"$ref": "#/definitions/apolloexternal_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail",
 					"title": "外治方案"
 				},
 				"medical_record": {
@@ -31593,7 +31485,7 @@
 		"medical_recordUpdateMedicalRecordRequest": {
 			"properties": {
 				"external_treatment_medical_advice": {
-					"$ref": "#/definitions/external_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail",
+					"$ref": "#/definitions/apolloexternal_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail",
 					"title": "外治方案"
 				},
 				"id": {

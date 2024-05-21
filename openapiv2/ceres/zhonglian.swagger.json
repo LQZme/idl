@@ -21,7 +21,7 @@
       "type": "object",
       "properties": {
         "detail": {
-          "$ref": "#/definitions/external_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail",
+          "$ref": "#/definitions/apolloexternal_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail",
           "title": "外治医嘱详情信息"
         },
         "create_time": {
@@ -34,24 +34,7 @@
         }
       }
     },
-    "apolloprescriptionCreateUpdateResponse": {
-      "type": "object",
-      "properties": {
-        "detail": {
-          "$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo",
-          "title": "处方和药材信息"
-        },
-        "create_time": {
-          "type": "string",
-          "title": "创建时间"
-        },
-        "update_time": {
-          "type": "string",
-          "title": "更新时间"
-        }
-      }
-    },
-    "external_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail": {
+    "apolloexternal_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail": {
       "type": "object",
       "properties": {
         "id": {
@@ -82,24 +65,7 @@
         }
       }
     },
-    "external_treatment_medical_adviceExternalTreatmentPlanRequest": {
-      "type": "object",
-      "properties": {
-        "external_treatment_project": {
-          "$ref": "#/definitions/external_treatment_medical_adviceExternalTreatmentProject",
-          "title": "外治项目"
-        },
-        "materials": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/external_treatment_medical_adviceProjectMaterial"
-          },
-          "title": "材料列表"
-        }
-      }
-    },
-    "external_treatment_medical_adviceExternalTreatmentProject": {
+    "apolloexternal_treatment_medical_adviceExternalTreatmentProject": {
       "type": "object",
       "properties": {
         "id": {
@@ -149,7 +115,7 @@
       },
       "title": "外治项目表"
     },
-    "external_treatment_medical_adviceProjectMaterial": {
+    "apolloexternal_treatment_medical_adviceProjectMaterial": {
       "type": "object",
       "properties": {
         "id": {
@@ -189,6 +155,40 @@
         }
       },
       "title": "项目材料表"
+    },
+    "apolloprescriptionCreateUpdateResponse": {
+      "type": "object",
+      "properties": {
+        "detail": {
+          "$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo",
+          "title": "处方和药材信息"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
+        }
+      }
+    },
+    "external_treatment_medical_adviceExternalTreatmentPlanRequest": {
+      "type": "object",
+      "properties": {
+        "external_treatment_project": {
+          "$ref": "#/definitions/apolloexternal_treatment_medical_adviceExternalTreatmentProject",
+          "title": "外治项目"
+        },
+        "materials": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/apolloexternal_treatment_medical_adviceProjectMaterial"
+          },
+          "title": "材料列表"
+        }
+      }
     },
     "medical_recordMedicalRecord": {
       "type": "object",
