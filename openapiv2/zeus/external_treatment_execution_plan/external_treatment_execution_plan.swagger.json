@@ -315,7 +315,7 @@
         },
         "phone": {
           "type": "string",
-          "title": "手机号"
+          "title": "手机号(脱敏)"
         },
         "projectNameList": {
           "type": "array",
@@ -340,6 +340,10 @@
         "statusShow": {
           "type": "string",
           "title": "状态描述"
+        },
+        "desensitizationPhone": {
+          "type": "string",
+          "title": "手机号"
         }
       }
     },

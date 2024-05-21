@@ -30,7 +30,9 @@ type OrderServiceClient interface {
 	// 获取列表
 	List(ctx context.Context, in *OrderPageRequest, opts ...grpc.CallOption) (*OrderPageResponse, error)
 	// 外治订单打印
-	OrderPrint(ctx context.Context, in *OrderPrintRequest, opts ...grpc.CallOption) (*OrderPrintResponse, error)
+	OrderPrint(ctx context.Context, in *OrderNoRequest, opts ...grpc.CallOption) (*OrderPrintResponse, error)
+	// 外治订单统计
+	OrderStatistic(ctx context.Context, in *OrderNoRequest, opts ...grpc.CallOption) (*OrderStatisticResponse, error)
 	// 获取各项目执行情况列表
 	ListExecRecord(ctx context.Context, in *ListExecRecordRequest, opts ...grpc.CallOption) (*ListExecRecordResponse, error)
 	// 获取该机构所有已开始的执行列表
@@ -80,9 +82,18 @@ func (c *orderServiceClient) List(ctx context.Context, in *OrderPageRequest, opt
 	return out, nil
 }
 
-func (c *orderServiceClient) OrderPrint(ctx context.Context, in *OrderPrintRequest, opts ...grpc.CallOption) (*OrderPrintResponse, error) {
+func (c *orderServiceClient) OrderPrint(ctx context.Context, in *OrderNoRequest, opts ...grpc.CallOption) (*OrderPrintResponse, error) {
 	out := new(OrderPrintResponse)
 	err := c.cc.Invoke(ctx, "/thallo.OrderService/OrderPrint", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *orderServiceClient) OrderStatistic(ctx context.Context, in *OrderNoRequest, opts ...grpc.CallOption) (*OrderStatisticResponse, error) {
+	out := new(OrderStatisticResponse)
+	err := c.cc.Invoke(ctx, "/thallo.OrderService/OrderStatistic", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -154,7 +165,9 @@ type OrderServiceServer interface {
 	// 获取列表
 	List(context.Context, *OrderPageRequest) (*OrderPageResponse, error)
 	// 外治订单打印
-	OrderPrint(context.Context, *OrderPrintRequest) (*OrderPrintResponse, error)
+	OrderPrint(context.Context, *OrderNoRequest) (*OrderPrintResponse, error)
+	// 外治订单统计
+	OrderStatistic(context.Context, *OrderNoRequest) (*OrderStatisticResponse, error)
 	// 获取各项目执行情况列表
 	ListExecRecord(context.Context, *ListExecRecordRequest) (*ListExecRecordResponse, error)
 	// 获取该机构所有已开始的执行列表
@@ -183,8 +196,11 @@ func (UnimplementedOrderServiceServer) Get(context.Context, *OrderGetRequest) (*
 func (UnimplementedOrderServiceServer) List(context.Context, *OrderPageRequest) (*OrderPageResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
 }
-func (UnimplementedOrderServiceServer) OrderPrint(context.Context, *OrderPrintRequest) (*OrderPrintResponse, error) {
+func (UnimplementedOrderServiceServer) OrderPrint(context.Context, *OrderNoRequest) (*OrderPrintResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method OrderPrint not implemented")
+}
+func (UnimplementedOrderServiceServer) OrderStatistic(context.Context, *OrderNoRequest) (*OrderStatisticResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method OrderStatistic not implemented")
 }
 func (UnimplementedOrderServiceServer) ListExecRecord(context.Context, *ListExecRecordRequest) (*ListExecRecordResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ListExecRecord not implemented")
@@ -272,7 +288,7 @@ func _OrderService_List_Handler(srv interface{}, ctx context.Context, dec func(i
 }
 
 func _OrderService_OrderPrint_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(OrderPrintRequest)
+	in := new(OrderNoRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -284,7 +300,25 @@ func _OrderService_OrderPrint_Handler(srv interface{}, ctx context.Context, dec 
 		FullMethod: "/thallo.OrderService/OrderPrint",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(OrderServiceServer).OrderPrint(ctx, req.(*OrderPrintRequest))
+		return srv.(OrderServiceServer).OrderPrint(ctx, req.(*OrderNoRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _OrderService_OrderStatistic_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(OrderNoRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OrderServiceServer).OrderStatistic(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.OrderService/OrderStatistic",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OrderServiceServer).OrderStatistic(ctx, req.(*OrderNoRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -419,6 +453,10 @@ var OrderService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "OrderPrint",
 			Handler:    _OrderService_OrderPrint_Handler,
+		},
+		{
+			MethodName: "OrderStatistic",
+			Handler:    _OrderService_OrderStatistic_Handler,
 		},
 		{
 			MethodName: "ListExecRecord",

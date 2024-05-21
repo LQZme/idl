@@ -35,22 +35,22 @@ var (
 	_ = sort.Sort
 )
 
-// Validate checks the field values on OrderPrintRequest with the rules defined
-// in the proto definition for this message. If any rules are violated, the
-// first error encountered is returned, or nil if there are no violations.
-func (m *OrderPrintRequest) Validate() error {
+// Validate checks the field values on OrderNoRequest with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *OrderNoRequest) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on OrderPrintRequest with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the result is a list of violation errors wrapped in
-// OrderPrintRequestMultiError, or nil if none found.
-func (m *OrderPrintRequest) ValidateAll() error {
+// ValidateAll checks the field values on OrderNoRequest with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in OrderNoRequestMultiError,
+// or nil if none found.
+func (m *OrderNoRequest) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *OrderPrintRequest) validate(all bool) error {
+func (m *OrderNoRequest) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -60,19 +60,19 @@ func (m *OrderPrintRequest) validate(all bool) error {
 	// no validation rules for OrderNo
 
 	if len(errors) > 0 {
-		return OrderPrintRequestMultiError(errors)
+		return OrderNoRequestMultiError(errors)
 	}
 
 	return nil
 }
 
-// OrderPrintRequestMultiError is an error wrapping multiple validation errors
-// returned by OrderPrintRequest.ValidateAll() if the designated constraints
+// OrderNoRequestMultiError is an error wrapping multiple validation errors
+// returned by OrderNoRequest.ValidateAll() if the designated constraints
 // aren't met.
-type OrderPrintRequestMultiError []error
+type OrderNoRequestMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m OrderPrintRequestMultiError) Error() string {
+func (m OrderNoRequestMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -81,11 +81,11 @@ func (m OrderPrintRequestMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m OrderPrintRequestMultiError) AllErrors() []error { return m }
+func (m OrderNoRequestMultiError) AllErrors() []error { return m }
 
-// OrderPrintRequestValidationError is the validation error returned by
-// OrderPrintRequest.Validate if the designated constraints aren't met.
-type OrderPrintRequestValidationError struct {
+// OrderNoRequestValidationError is the validation error returned by
+// OrderNoRequest.Validate if the designated constraints aren't met.
+type OrderNoRequestValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -93,24 +93,22 @@ type OrderPrintRequestValidationError struct {
 }
 
 // Field function returns field value.
-func (e OrderPrintRequestValidationError) Field() string { return e.field }
+func (e OrderNoRequestValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e OrderPrintRequestValidationError) Reason() string { return e.reason }
+func (e OrderNoRequestValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e OrderPrintRequestValidationError) Cause() error { return e.cause }
+func (e OrderNoRequestValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e OrderPrintRequestValidationError) Key() bool { return e.key }
+func (e OrderNoRequestValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e OrderPrintRequestValidationError) ErrorName() string {
-	return "OrderPrintRequestValidationError"
-}
+func (e OrderNoRequestValidationError) ErrorName() string { return "OrderNoRequestValidationError" }
 
 // Error satisfies the builtin error interface
-func (e OrderPrintRequestValidationError) Error() string {
+func (e OrderNoRequestValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -122,14 +120,14 @@ func (e OrderPrintRequestValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sOrderPrintRequest.%s: %s%s",
+		"invalid %sOrderNoRequest.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = OrderPrintRequestValidationError{}
+var _ error = OrderNoRequestValidationError{}
 
 var _ interface {
 	Field() string
@@ -137,7 +135,7 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = OrderPrintRequestValidationError{}
+} = OrderNoRequestValidationError{}
 
 // Validate checks the field values on OrderPrintResponse with the rules
 // defined in the proto definition for this message. If any rules are
@@ -282,6 +280,142 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = OrderPrintResponseValidationError{}
+
+// Validate checks the field values on OrderStatisticResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *OrderStatisticResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on OrderStatisticResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// OrderStatisticResponseMultiError, or nil if none found.
+func (m *OrderStatisticResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *OrderStatisticResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetList() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, OrderStatisticResponseValidationError{
+						field:  fmt.Sprintf("List[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, OrderStatisticResponseValidationError{
+						field:  fmt.Sprintf("List[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return OrderStatisticResponseValidationError{
+					field:  fmt.Sprintf("List[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return OrderStatisticResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// OrderStatisticResponseMultiError is an error wrapping multiple validation
+// errors returned by OrderStatisticResponse.ValidateAll() if the designated
+// constraints aren't met.
+type OrderStatisticResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m OrderStatisticResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m OrderStatisticResponseMultiError) AllErrors() []error { return m }
+
+// OrderStatisticResponseValidationError is the validation error returned by
+// OrderStatisticResponse.Validate if the designated constraints aren't met.
+type OrderStatisticResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e OrderStatisticResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e OrderStatisticResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e OrderStatisticResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e OrderStatisticResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e OrderStatisticResponseValidationError) ErrorName() string {
+	return "OrderStatisticResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e OrderStatisticResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sOrderStatisticResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = OrderStatisticResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = OrderStatisticResponseValidationError{}
 
 // Validate checks the field values on ExternalTreatmentOrder with the rules
 // defined in the proto definition for this message. If any rules are
@@ -2662,6 +2796,121 @@ var _ interface {
 	ErrorName() string
 } = InvalidRequestValidationError{}
 
+// Validate checks the field values on
+// OrderStatisticResponse_OrderStatisticResponse with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *OrderStatisticResponse_OrderStatisticResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on
+// OrderStatisticResponse_OrderStatisticResponse with the rules defined in the
+// proto definition for this message. If any rules are violated, the result is
+// a list of violation errors wrapped in
+// OrderStatisticResponse_OrderStatisticResponseMultiError, or nil if none found.
+func (m *OrderStatisticResponse_OrderStatisticResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *OrderStatisticResponse_OrderStatisticResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Name
+
+	// no validation rules for TotalNum
+
+	// no validation rules for SurplusNum
+
+	if len(errors) > 0 {
+		return OrderStatisticResponse_OrderStatisticResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// OrderStatisticResponse_OrderStatisticResponseMultiError is an error wrapping
+// multiple validation errors returned by
+// OrderStatisticResponse_OrderStatisticResponse.ValidateAll() if the
+// designated constraints aren't met.
+type OrderStatisticResponse_OrderStatisticResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m OrderStatisticResponse_OrderStatisticResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m OrderStatisticResponse_OrderStatisticResponseMultiError) AllErrors() []error { return m }
+
+// OrderStatisticResponse_OrderStatisticResponseValidationError is the
+// validation error returned by
+// OrderStatisticResponse_OrderStatisticResponse.Validate if the designated
+// constraints aren't met.
+type OrderStatisticResponse_OrderStatisticResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e OrderStatisticResponse_OrderStatisticResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e OrderStatisticResponse_OrderStatisticResponseValidationError) Reason() string {
+	return e.reason
+}
+
+// Cause function returns cause value.
+func (e OrderStatisticResponse_OrderStatisticResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e OrderStatisticResponse_OrderStatisticResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e OrderStatisticResponse_OrderStatisticResponseValidationError) ErrorName() string {
+	return "OrderStatisticResponse_OrderStatisticResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e OrderStatisticResponse_OrderStatisticResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sOrderStatisticResponse_OrderStatisticResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = OrderStatisticResponse_OrderStatisticResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = OrderStatisticResponse_OrderStatisticResponseValidationError{}
+
 // Validate checks the field values on OrderPageResponse_OrderPageList with the
 // rules defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
@@ -2703,6 +2952,8 @@ func (m *OrderPageResponse_OrderPageList) validate(all bool) error {
 	// no validation rules for Status
 
 	// no validation rules for StatusShow
+
+	// no validation rules for DesensitizationPhone
 
 	if len(errors) > 0 {
 		return OrderPageResponse_OrderPageListMultiError(errors)

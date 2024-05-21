@@ -108,35 +108,66 @@ public final class OrderServiceGrpc {
     return getListMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<thallo.ThalloOrderService.orderPrintRequest,
-      thallo.ThalloOrderService.orderPrintResponse> getOrderPrintMethod;
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloOrderService.OrderNoRequest,
+      thallo.ThalloOrderService.OrderPrintResponse> getOrderPrintMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "OrderPrint",
-      requestType = thallo.ThalloOrderService.orderPrintRequest.class,
-      responseType = thallo.ThalloOrderService.orderPrintResponse.class,
+      requestType = thallo.ThalloOrderService.OrderNoRequest.class,
+      responseType = thallo.ThalloOrderService.OrderPrintResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<thallo.ThalloOrderService.orderPrintRequest,
-      thallo.ThalloOrderService.orderPrintResponse> getOrderPrintMethod() {
-    io.grpc.MethodDescriptor<thallo.ThalloOrderService.orderPrintRequest, thallo.ThalloOrderService.orderPrintResponse> getOrderPrintMethod;
+  public static io.grpc.MethodDescriptor<thallo.ThalloOrderService.OrderNoRequest,
+      thallo.ThalloOrderService.OrderPrintResponse> getOrderPrintMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloOrderService.OrderNoRequest, thallo.ThalloOrderService.OrderPrintResponse> getOrderPrintMethod;
     if ((getOrderPrintMethod = OrderServiceGrpc.getOrderPrintMethod) == null) {
       synchronized (OrderServiceGrpc.class) {
         if ((getOrderPrintMethod = OrderServiceGrpc.getOrderPrintMethod) == null) {
           OrderServiceGrpc.getOrderPrintMethod = getOrderPrintMethod =
-              io.grpc.MethodDescriptor.<thallo.ThalloOrderService.orderPrintRequest, thallo.ThalloOrderService.orderPrintResponse>newBuilder()
+              io.grpc.MethodDescriptor.<thallo.ThalloOrderService.OrderNoRequest, thallo.ThalloOrderService.OrderPrintResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "OrderPrint"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  thallo.ThalloOrderService.orderPrintRequest.getDefaultInstance()))
+                  thallo.ThalloOrderService.OrderNoRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  thallo.ThalloOrderService.orderPrintResponse.getDefaultInstance()))
+                  thallo.ThalloOrderService.OrderPrintResponse.getDefaultInstance()))
               .setSchemaDescriptor(new OrderServiceMethodDescriptorSupplier("OrderPrint"))
               .build();
         }
       }
     }
     return getOrderPrintMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloOrderService.OrderNoRequest,
+      thallo.ThalloOrderService.OrderStatisticResponse> getOrderStatisticMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "OrderStatistic",
+      requestType = thallo.ThalloOrderService.OrderNoRequest.class,
+      responseType = thallo.ThalloOrderService.OrderStatisticResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<thallo.ThalloOrderService.OrderNoRequest,
+      thallo.ThalloOrderService.OrderStatisticResponse> getOrderStatisticMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloOrderService.OrderNoRequest, thallo.ThalloOrderService.OrderStatisticResponse> getOrderStatisticMethod;
+    if ((getOrderStatisticMethod = OrderServiceGrpc.getOrderStatisticMethod) == null) {
+      synchronized (OrderServiceGrpc.class) {
+        if ((getOrderStatisticMethod = OrderServiceGrpc.getOrderStatisticMethod) == null) {
+          OrderServiceGrpc.getOrderStatisticMethod = getOrderStatisticMethod =
+              io.grpc.MethodDescriptor.<thallo.ThalloOrderService.OrderNoRequest, thallo.ThalloOrderService.OrderStatisticResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "OrderStatistic"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloOrderService.OrderNoRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloOrderService.OrderStatisticResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new OrderServiceMethodDescriptorSupplier("OrderStatistic"))
+              .build();
+        }
+      }
+    }
+    return getOrderStatisticMethod;
   }
 
   private static volatile io.grpc.MethodDescriptor<thallo.ThalloOrderService.ListExecRecordRequest,
@@ -408,9 +439,19 @@ public final class OrderServiceGrpc {
      *外治订单打印
      * </pre>
      */
-    public void orderPrint(thallo.ThalloOrderService.orderPrintRequest request,
-        io.grpc.stub.StreamObserver<thallo.ThalloOrderService.orderPrintResponse> responseObserver) {
+    public void orderPrint(thallo.ThalloOrderService.OrderNoRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloOrderService.OrderPrintResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getOrderPrintMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     *外治订单统计
+     * </pre>
+     */
+    public void orderStatistic(thallo.ThalloOrderService.OrderNoRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloOrderService.OrderStatisticResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getOrderStatisticMethod(), responseObserver);
     }
 
     /**
@@ -500,9 +541,16 @@ public final class OrderServiceGrpc {
             getOrderPrintMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                thallo.ThalloOrderService.orderPrintRequest,
-                thallo.ThalloOrderService.orderPrintResponse>(
+                thallo.ThalloOrderService.OrderNoRequest,
+                thallo.ThalloOrderService.OrderPrintResponse>(
                   this, METHODID_ORDER_PRINT)))
+          .addMethod(
+            getOrderStatisticMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                thallo.ThalloOrderService.OrderNoRequest,
+                thallo.ThalloOrderService.OrderStatisticResponse>(
+                  this, METHODID_ORDER_STATISTIC)))
           .addMethod(
             getListExecRecordMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -601,10 +649,21 @@ public final class OrderServiceGrpc {
      *外治订单打印
      * </pre>
      */
-    public void orderPrint(thallo.ThalloOrderService.orderPrintRequest request,
-        io.grpc.stub.StreamObserver<thallo.ThalloOrderService.orderPrintResponse> responseObserver) {
+    public void orderPrint(thallo.ThalloOrderService.OrderNoRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloOrderService.OrderPrintResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getOrderPrintMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *外治订单统计
+     * </pre>
+     */
+    public void orderStatistic(thallo.ThalloOrderService.OrderNoRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloOrderService.OrderStatisticResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getOrderStatisticMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -723,9 +782,19 @@ public final class OrderServiceGrpc {
      *外治订单打印
      * </pre>
      */
-    public thallo.ThalloOrderService.orderPrintResponse orderPrint(thallo.ThalloOrderService.orderPrintRequest request) {
+    public thallo.ThalloOrderService.OrderPrintResponse orderPrint(thallo.ThalloOrderService.OrderNoRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getOrderPrintMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *外治订单统计
+     * </pre>
+     */
+    public thallo.ThalloOrderService.OrderStatisticResponse orderStatistic(thallo.ThalloOrderService.OrderNoRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getOrderStatisticMethod(), getCallOptions(), request);
     }
 
     /**
@@ -841,10 +910,21 @@ public final class OrderServiceGrpc {
      *外治订单打印
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloOrderService.orderPrintResponse> orderPrint(
-        thallo.ThalloOrderService.orderPrintRequest request) {
+    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloOrderService.OrderPrintResponse> orderPrint(
+        thallo.ThalloOrderService.OrderNoRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getOrderPrintMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     *外治订单统计
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloOrderService.OrderStatisticResponse> orderStatistic(
+        thallo.ThalloOrderService.OrderNoRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getOrderStatisticMethod(), getCallOptions()), request);
     }
 
     /**
@@ -918,12 +998,13 @@ public final class OrderServiceGrpc {
   private static final int METHODID_GET = 1;
   private static final int METHODID_LIST = 2;
   private static final int METHODID_ORDER_PRINT = 3;
-  private static final int METHODID_LIST_EXEC_RECORD = 4;
-  private static final int METHODID_LIST_ALL_EXEC_RECORD = 5;
-  private static final int METHODID_EXEC = 6;
-  private static final int METHODID_PRINT_SITUATION = 7;
-  private static final int METHODID_GET_EXEC_RECORD = 8;
-  private static final int METHODID_INVALID = 9;
+  private static final int METHODID_ORDER_STATISTIC = 4;
+  private static final int METHODID_LIST_EXEC_RECORD = 5;
+  private static final int METHODID_LIST_ALL_EXEC_RECORD = 6;
+  private static final int METHODID_EXEC = 7;
+  private static final int METHODID_PRINT_SITUATION = 8;
+  private static final int METHODID_GET_EXEC_RECORD = 9;
+  private static final int METHODID_INVALID = 10;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -955,8 +1036,12 @@ public final class OrderServiceGrpc {
               (io.grpc.stub.StreamObserver<thallo.ThalloOrderService.OrderPageResponse>) responseObserver);
           break;
         case METHODID_ORDER_PRINT:
-          serviceImpl.orderPrint((thallo.ThalloOrderService.orderPrintRequest) request,
-              (io.grpc.stub.StreamObserver<thallo.ThalloOrderService.orderPrintResponse>) responseObserver);
+          serviceImpl.orderPrint((thallo.ThalloOrderService.OrderNoRequest) request,
+              (io.grpc.stub.StreamObserver<thallo.ThalloOrderService.OrderPrintResponse>) responseObserver);
+          break;
+        case METHODID_ORDER_STATISTIC:
+          serviceImpl.orderStatistic((thallo.ThalloOrderService.OrderNoRequest) request,
+              (io.grpc.stub.StreamObserver<thallo.ThalloOrderService.OrderStatisticResponse>) responseObserver);
           break;
         case METHODID_LIST_EXEC_RECORD:
           serviceImpl.listExecRecord((thallo.ThalloOrderService.ListExecRecordRequest) request,
@@ -1047,6 +1132,7 @@ public final class OrderServiceGrpc {
               .addMethod(getGetMethod())
               .addMethod(getListMethod())
               .addMethod(getOrderPrintMethod())
+              .addMethod(getOrderStatisticMethod())
               .addMethod(getListExecRecordMethod())
               .addMethod(getListAllExecRecordMethod())
               .addMethod(getExecMethod())

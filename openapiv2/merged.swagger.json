@@ -5945,7 +5945,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/thalloorderPrintResponse"
+							"$ref": "#/definitions/thalloOrderPrintResponse"
 						}
 					},
 					"default": {
@@ -5956,6 +5956,38 @@
 					}
 				},
 				"summary": "外治订单打印",
+				"tags": [
+					"OrderService"
+				]
+			}
+		},
+		"/v1/external_treatment_order/statistic/{orderNo}": {
+			"get": {
+				"operationId": "OrderService_OrderStatistic",
+				"parameters": [
+					{
+						"description": "订单编码",
+						"in": "path",
+						"name": "orderNo",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloOrderStatisticResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "外治订单统计",
 				"tags": [
 					"OrderService"
 				]
@@ -14310,6 +14342,10 @@
 					"title": "创建时间",
 					"type": "string"
 				},
+				"desensitizationPhone": {
+					"title": "手机号",
+					"type": "string"
+				},
 				"diagnosis": {
 					"title": "诊断",
 					"type": "string"
@@ -14332,7 +14368,7 @@
 					"type": "string"
 				},
 				"phone": {
-					"title": "手机号",
+					"title": "手机号(脱敏)",
 					"type": "string"
 				},
 				"projectNameList": {
@@ -36612,6 +36648,131 @@
 			},
 			"type": "object"
 		},
+		"thalloOrderPrintResponse": {
+			"properties": {
+				"age": {
+					"format": "int32",
+					"title": "年龄",
+					"type": "integer"
+				},
+				"auxiliaryExamination": {
+					"title": "辅助检查",
+					"type": "string"
+				},
+				"chiefComplaint": {
+					"title": "主诉",
+					"type": "string"
+				},
+				"chineseMedicineDiagnosis": {
+					"title": "中医诊断",
+					"type": "string"
+				},
+				"currentMedicalHistory": {
+					"title": "现病史",
+					"type": "string"
+				},
+				"deptName": {
+					"title": "开单科室名称",
+					"type": "string"
+				},
+				"genderShow": {
+					"title": "性别",
+					"type": "string"
+				},
+				"hospitalBed": {
+					"title": "病床",
+					"type": "string"
+				},
+				"inpatientId": {
+					"title": "住院ID",
+					"type": "string"
+				},
+				"medicalAdvice": {
+					"title": "医嘱建议",
+					"type": "string"
+				},
+				"name": {
+					"title": "名字",
+					"type": "string"
+				},
+				"outpatientId": {
+					"title": "门诊ID",
+					"type": "string"
+				},
+				"pastHistory": {
+					"title": "既往史",
+					"type": "string"
+				},
+				"phone": {
+					"title": "电话",
+					"type": "string"
+				},
+				"physicalExamination": {
+					"title": "体格检查",
+					"type": "string"
+				},
+				"projectNameList": {
+					"items": {
+						"type": "string"
+					},
+					"title": "治疗项目名称",
+					"type": "array"
+				},
+				"pulseCondition": {
+					"title": "脉象",
+					"type": "string"
+				},
+				"syndromeType": {
+					"title": "证型",
+					"type": "string"
+				},
+				"therapeuticMethod": {
+					"title": "治法",
+					"type": "string"
+				},
+				"tongueImage": {
+					"title": "舌象",
+					"type": "string"
+				},
+				"ward": {
+					"title": "病区",
+					"type": "string"
+				},
+				"westernMedicineDiagnosis": {
+					"title": "西医诊断",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"thalloOrderStatisticResponse": {
+			"properties": {
+				"list": {
+					"items": {
+						"$ref": "#/definitions/thalloOrderStatisticResponseOrderStatisticResponse",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"thalloOrderStatisticResponseOrderStatisticResponse": {
+			"properties": {
+				"name": {
+					"type": "string"
+				},
+				"surplusNum": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"totalNum": {
+					"format": "int32",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
 		"thalloPageResponse": {
 			"properties": {
 				"items": {
@@ -36907,103 +37068,6 @@
 				}
 			},
 			"title": "裹养调理",
-			"type": "object"
-		},
-		"thalloorderPrintResponse": {
-			"properties": {
-				"age": {
-					"format": "int32",
-					"title": "年龄",
-					"type": "integer"
-				},
-				"auxiliaryExamination": {
-					"title": "辅助检查",
-					"type": "string"
-				},
-				"chiefComplaint": {
-					"title": "主诉",
-					"type": "string"
-				},
-				"chineseMedicineDiagnosis": {
-					"title": "中医诊断",
-					"type": "string"
-				},
-				"currentMedicalHistory": {
-					"title": "现病史",
-					"type": "string"
-				},
-				"deptName": {
-					"title": "开单科室名称",
-					"type": "string"
-				},
-				"genderShow": {
-					"title": "性别",
-					"type": "string"
-				},
-				"hospitalBed": {
-					"title": "病床",
-					"type": "string"
-				},
-				"inpatientId": {
-					"title": "住院ID",
-					"type": "string"
-				},
-				"medicalAdvice": {
-					"title": "医嘱建议",
-					"type": "string"
-				},
-				"name": {
-					"title": "名字",
-					"type": "string"
-				},
-				"outpatientId": {
-					"title": "门诊ID",
-					"type": "string"
-				},
-				"pastHistory": {
-					"title": "既往史",
-					"type": "string"
-				},
-				"phone": {
-					"title": "电话",
-					"type": "string"
-				},
-				"physicalExamination": {
-					"title": "体格检查",
-					"type": "string"
-				},
-				"projectNameList": {
-					"items": {
-						"type": "string"
-					},
-					"title": "治疗项目名称",
-					"type": "array"
-				},
-				"pulseCondition": {
-					"title": "脉象",
-					"type": "string"
-				},
-				"syndromeType": {
-					"title": "证型",
-					"type": "string"
-				},
-				"therapeuticMethod": {
-					"title": "治法",
-					"type": "string"
-				},
-				"tongueImage": {
-					"title": "舌象",
-					"type": "string"
-				},
-				"ward": {
-					"title": "病区",
-					"type": "string"
-				},
-				"westernMedicineDiagnosis": {
-					"title": "西医诊断",
-					"type": "string"
-				}
-			},
 			"type": "object"
 		},
 		"therapeutic_methodListResponse": {
