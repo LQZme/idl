@@ -8,6 +8,7 @@ option java_outer_classname = "FastMedicalRecordOuterClass";
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
 import "zeus/medical_record/medical_record.proto";
+import "thallo/medicaladvice/MedicalAdviceService.proto";
 
 service FastMedicalRecordService {
   // 快速新开检查病历
@@ -19,7 +20,7 @@ service FastMedicalRecordService {
   };
 
   // 快速新开外治病历
-  rpc FastCreateExternalTreatmentMedical(FastCreateExternalTreatmentMedicalRequest) returns (google.protobuf.Empty) {
+  rpc FastCreateExternalTreatmentMedical(thallo.ExternalTreatmentMedicalAdviceDetail) returns (thallo.CreateUpdateResponse) {
     option (google.api.http) = {
       post: "/v1/fast_external_treatment_medical"
       body: "*"
