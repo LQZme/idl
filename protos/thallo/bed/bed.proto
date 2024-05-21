@@ -47,7 +47,7 @@ service BedService {
 message ExternalTreatmentBedPageRequest{
   //分页参数
   int32 page = 1;
-  int32 pageSize = 2;
+  int32 page_size = 2;
   //机构code
   optional int32 roomId = 3;
   //床位编号

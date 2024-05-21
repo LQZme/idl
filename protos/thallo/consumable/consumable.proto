@@ -57,7 +57,7 @@ message ExternalConsumableListResponse {
 message ExternalConsumablePageRequest{
   //分页参数
   int32 page = 1;
-  int32 pageSize = 2;
+  int32 page_size = 2;
   //耗材名称
   optional string name = 3;
   //创建人
