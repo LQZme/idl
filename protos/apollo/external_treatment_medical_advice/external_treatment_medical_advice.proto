@@ -8,7 +8,7 @@ option java_outer_classname = "ExternalTreatmentMedicalAdviceOuterClass";
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
 import "apollo/external_treatment_plan/external_treatment_plan.proto";
-import "thallo/medicaldavice/MedicalAdviceService.proto";
+import "thallo/medicaladvice/MedicalAdviceService.proto";
 
 service ExternalTreatmentMedicalAdviceService {
   // 创建/更新外治方案
