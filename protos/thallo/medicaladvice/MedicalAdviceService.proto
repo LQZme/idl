@@ -103,7 +103,16 @@ message ExternalTreatmentMedicalAdviceDetail {
   // 总价(分)
   int32 price = 14;
   // 外治项目列表
-  repeated ExternalTreatmentProject projects = 15;
+  repeated ExternalTreatmentProject projects = 27;
+
+  string name = 15;  // 姓名
+  string phone = 18; // 手机号
+  int32  gender = 16; // 性别, 1男 2女
+  string id_card = 26; //身份证号
+  string birthday = 17; // 生日
+  string create_time =26; // 创建时间
+  string inpatient_id = 25; //住院ID
+  string outpatient_id = 22; //门诊号
 }
 
 
