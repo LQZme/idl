@@ -681,11 +681,29 @@ func (m *ExternalTreatmentMedicalAdviceDetail) validate(all bool) error {
 
 	// no validation rules for MedicalRecordId
 
+	// no validation rules for PatientId
+
+	// no validation rules for DeptName
+
+	// no validation rules for DoctorName
+
+	// no validation rules for ChiefComplaint
+
+	// no validation rules for SyndromeType
+
+	// no validation rules for WesternMedicineDiagnosis
+
+	// no validation rules for ChineseMedicineDiagnosis
+
+	// no validation rules for Ward
+
+	// no validation rules for HospitalBed
+
 	// no validation rules for MedicalAdvice
 
 	// no validation rules for Price
 
-	for idx, item := range m.GetItems() {
+	for idx, item := range m.GetProjects() {
 		_, _ = idx, item
 
 		if all {
@@ -693,7 +711,7 @@ func (m *ExternalTreatmentMedicalAdviceDetail) validate(all bool) error {
 			case interface{ ValidateAll() error }:
 				if err := v.ValidateAll(); err != nil {
 					errors = append(errors, ExternalTreatmentMedicalAdviceDetailValidationError{
-						field:  fmt.Sprintf("Items[%v]", idx),
+						field:  fmt.Sprintf("Projects[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -701,7 +719,7 @@ func (m *ExternalTreatmentMedicalAdviceDetail) validate(all bool) error {
 			case interface{ Validate() error }:
 				if err := v.Validate(); err != nil {
 					errors = append(errors, ExternalTreatmentMedicalAdviceDetailValidationError{
-						field:  fmt.Sprintf("Items[%v]", idx),
+						field:  fmt.Sprintf("Projects[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -710,7 +728,7 @@ func (m *ExternalTreatmentMedicalAdviceDetail) validate(all bool) error {
 		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
 				return ExternalTreatmentMedicalAdviceDetailValidationError{
-					field:  fmt.Sprintf("Items[%v]", idx),
+					field:  fmt.Sprintf("Projects[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
 				}
@@ -800,172 +818,6 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = ExternalTreatmentMedicalAdviceDetailValidationError{}
-
-// Validate checks the field values on ExternalTreatmentPlanRequest with the
-// rules defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *ExternalTreatmentPlanRequest) Validate() error {
-	return m.validate(false)
-}
-
-// ValidateAll checks the field values on ExternalTreatmentPlanRequest with the
-// rules defined in the proto definition for this message. If any rules are
-// violated, the result is a list of violation errors wrapped in
-// ExternalTreatmentPlanRequestMultiError, or nil if none found.
-func (m *ExternalTreatmentPlanRequest) ValidateAll() error {
-	return m.validate(true)
-}
-
-func (m *ExternalTreatmentPlanRequest) validate(all bool) error {
-	if m == nil {
-		return nil
-	}
-
-	var errors []error
-
-	if all {
-		switch v := interface{}(m.GetExternalTreatmentProject()).(type) {
-		case interface{ ValidateAll() error }:
-			if err := v.ValidateAll(); err != nil {
-				errors = append(errors, ExternalTreatmentPlanRequestValidationError{
-					field:  "ExternalTreatmentProject",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
-			}
-		case interface{ Validate() error }:
-			if err := v.Validate(); err != nil {
-				errors = append(errors, ExternalTreatmentPlanRequestValidationError{
-					field:  "ExternalTreatmentProject",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
-			}
-		}
-	} else if v, ok := interface{}(m.GetExternalTreatmentProject()).(interface{ Validate() error }); ok {
-		if err := v.Validate(); err != nil {
-			return ExternalTreatmentPlanRequestValidationError{
-				field:  "ExternalTreatmentProject",
-				reason: "embedded message failed validation",
-				cause:  err,
-			}
-		}
-	}
-
-	for idx, item := range m.GetMaterials() {
-		_, _ = idx, item
-
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, ExternalTreatmentPlanRequestValidationError{
-						field:  fmt.Sprintf("Materials[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, ExternalTreatmentPlanRequestValidationError{
-						field:  fmt.Sprintf("Materials[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
-			if err := v.Validate(); err != nil {
-				return ExternalTreatmentPlanRequestValidationError{
-					field:  fmt.Sprintf("Materials[%v]", idx),
-					reason: "embedded message failed validation",
-					cause:  err,
-				}
-			}
-		}
-
-	}
-
-	if len(errors) > 0 {
-		return ExternalTreatmentPlanRequestMultiError(errors)
-	}
-
-	return nil
-}
-
-// ExternalTreatmentPlanRequestMultiError is an error wrapping multiple
-// validation errors returned by ExternalTreatmentPlanRequest.ValidateAll() if
-// the designated constraints aren't met.
-type ExternalTreatmentPlanRequestMultiError []error
-
-// Error returns a concatenation of all the error messages it wraps.
-func (m ExternalTreatmentPlanRequestMultiError) Error() string {
-	var msgs []string
-	for _, err := range m {
-		msgs = append(msgs, err.Error())
-	}
-	return strings.Join(msgs, "; ")
-}
-
-// AllErrors returns a list of validation violation errors.
-func (m ExternalTreatmentPlanRequestMultiError) AllErrors() []error { return m }
-
-// ExternalTreatmentPlanRequestValidationError is the validation error returned
-// by ExternalTreatmentPlanRequest.Validate if the designated constraints
-// aren't met.
-type ExternalTreatmentPlanRequestValidationError struct {
-	field  string
-	reason string
-	cause  error
-	key    bool
-}
-
-// Field function returns field value.
-func (e ExternalTreatmentPlanRequestValidationError) Field() string { return e.field }
-
-// Reason function returns reason value.
-func (e ExternalTreatmentPlanRequestValidationError) Reason() string { return e.reason }
-
-// Cause function returns cause value.
-func (e ExternalTreatmentPlanRequestValidationError) Cause() error { return e.cause }
-
-// Key function returns key value.
-func (e ExternalTreatmentPlanRequestValidationError) Key() bool { return e.key }
-
-// ErrorName returns error name.
-func (e ExternalTreatmentPlanRequestValidationError) ErrorName() string {
-	return "ExternalTreatmentPlanRequestValidationError"
-}
-
-// Error satisfies the builtin error interface
-func (e ExternalTreatmentPlanRequestValidationError) Error() string {
-	cause := ""
-	if e.cause != nil {
-		cause = fmt.Sprintf(" | caused by: %v", e.cause)
-	}
-
-	key := ""
-	if e.key {
-		key = "key for "
-	}
-
-	return fmt.Sprintf(
-		"invalid %sExternalTreatmentPlanRequest.%s: %s%s",
-		key,
-		e.field,
-		e.reason,
-		cause)
-}
-
-var _ error = ExternalTreatmentPlanRequestValidationError{}
-
-var _ interface {
-	Field() string
-	Reason() string
-	Key() bool
-	Cause() error
-	ErrorName() string
-} = ExternalTreatmentPlanRequestValidationError{}
 
 // Validate checks the field values on ExternalTreatmentMedicalAdvice with the
 // rules defined in the proto definition for this message. If any rules are
@@ -1108,11 +960,7 @@ func (m *ExternalTreatmentProject) validate(all bool) error {
 
 	// no validation rules for ExternalTreatmentMedicalAdviceId
 
-	// no validation rules for ProjectId
-
-	// no validation rules for Name
-
-	// no validation rules for Type
+	// no validation rules for ProjectName
 
 	// no validation rules for Frequency
 
@@ -1120,9 +968,73 @@ func (m *ExternalTreatmentProject) validate(all bool) error {
 
 	// no validation rules for Total
 
-	// no validation rules for ExternalTreatExecPlanId
+	for idx, item := range m.GetDetails() {
+		_, _ = idx, item
 
-	// no validation rules for PlanInfo
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, ExternalTreatmentProjectValidationError{
+						field:  fmt.Sprintf("Details[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, ExternalTreatmentProjectValidationError{
+						field:  fmt.Sprintf("Details[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return ExternalTreatmentProjectValidationError{
+					field:  fmt.Sprintf("Details[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	for idx, item := range m.GetMaterials() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, ExternalTreatmentProjectValidationError{
+						field:  fmt.Sprintf("Materials[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, ExternalTreatmentProjectValidationError{
+						field:  fmt.Sprintf("Materials[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return ExternalTreatmentProjectValidationError{
+					field:  fmt.Sprintf("Materials[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
 
 	if len(errors) > 0 {
 		return ExternalTreatmentProjectMultiError(errors)
@@ -1203,6 +1115,119 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = ExternalTreatmentProjectValidationError{}
+
+// Validate checks the field values on ExternalTreatmentProjectDetail with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ExternalTreatmentProjectDetail) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ExternalTreatmentProjectDetail with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// ExternalTreatmentProjectDetailMultiError, or nil if none found.
+func (m *ExternalTreatmentProjectDetail) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ExternalTreatmentProjectDetail) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for ProjectId
+
+	// no validation rules for ProjectName
+
+	// no validation rules for HosCode
+
+	// no validation rules for PlanInfo
+
+	if len(errors) > 0 {
+		return ExternalTreatmentProjectDetailMultiError(errors)
+	}
+
+	return nil
+}
+
+// ExternalTreatmentProjectDetailMultiError is an error wrapping multiple
+// validation errors returned by ExternalTreatmentProjectDetail.ValidateAll()
+// if the designated constraints aren't met.
+type ExternalTreatmentProjectDetailMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ExternalTreatmentProjectDetailMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ExternalTreatmentProjectDetailMultiError) AllErrors() []error { return m }
+
+// ExternalTreatmentProjectDetailValidationError is the validation error
+// returned by ExternalTreatmentProjectDetail.Validate if the designated
+// constraints aren't met.
+type ExternalTreatmentProjectDetailValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ExternalTreatmentProjectDetailValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ExternalTreatmentProjectDetailValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ExternalTreatmentProjectDetailValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ExternalTreatmentProjectDetailValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ExternalTreatmentProjectDetailValidationError) ErrorName() string {
+	return "ExternalTreatmentProjectDetailValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ExternalTreatmentProjectDetailValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sExternalTreatmentProjectDetail.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ExternalTreatmentProjectDetailValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ExternalTreatmentProjectDetailValidationError{}
 
 // Validate checks the field values on ProjectMaterial with the rules defined
 // in the proto definition for this message. If any rules are violated, the

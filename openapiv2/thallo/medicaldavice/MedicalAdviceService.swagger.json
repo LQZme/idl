@@ -270,6 +270,42 @@
           "format": "int32",
           "title": "病历id"
         },
+        "patient_id": {
+          "type": "string",
+          "title": "患者id"
+        },
+        "dept_name": {
+          "type": "string",
+          "title": "开单科室名称"
+        },
+        "doctor_name": {
+          "type": "string",
+          "title": "申请医生名称"
+        },
+        "chief_complaint": {
+          "type": "string",
+          "title": "主诉"
+        },
+        "syndrome_type": {
+          "type": "string",
+          "title": "证型"
+        },
+        "western_medicine_diagnosis": {
+          "type": "string",
+          "title": "西医诊断"
+        },
+        "chinese_medicine_diagnosis": {
+          "type": "string",
+          "title": "中医诊断"
+        },
+        "ward": {
+          "type": "string",
+          "title": "病区"
+        },
+        "hospital_bed": {
+          "type": "string",
+          "title": "病床"
+        },
         "medical_advice": {
           "type": "string",
           "title": "医嘱事项"
@@ -279,11 +315,11 @@
           "format": "int32",
           "title": "总价(分)"
         },
-        "items": {
+        "projects": {
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/thalloExternalTreatmentPlanRequest"
+            "$ref": "#/definitions/thalloExternalTreatmentProject"
           },
           "title": "外治项目列表"
         }
@@ -536,23 +572,6 @@
         }
       }
     },
-    "thalloExternalTreatmentPlanRequest": {
-      "type": "object",
-      "properties": {
-        "external_treatment_project": {
-          "$ref": "#/definitions/thalloExternalTreatmentProject",
-          "title": "外治项目"
-        },
-        "materials": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/thalloProjectMaterial"
-          },
-          "title": "材料列表"
-        }
-      }
-    },
     "thalloExternalTreatmentProject": {
       "type": "object",
       "properties": {
@@ -565,17 +584,9 @@
           "format": "int32",
           "title": "外治医嘱id"
         },
-        "project_id": {
-          "type": "string",
-          "title": "项目id"
-        },
-        "name": {
+        "project_name": {
           "type": "string",
           "title": "项目名称"
-        },
-        "type": {
-          "type": "string",
-          "title": "项目类型"
         },
         "frequency": {
           "type": "string",
@@ -591,17 +602,48 @@
           "format": "int32",
           "title": "总数（次）"
         },
-        "external_treat_exec_plan_id": {
-          "type": "integer",
-          "format": "int32",
-          "title": "外治执行记录id"
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloExternalTreatmentProjectDetail"
+          }
         },
-        "plan_info": {
-          "type": "string",
-          "title": "方案详情"
+        "materials": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloProjectMaterial"
+          }
         }
       },
       "title": "外治项目表"
+    },
+    "thalloExternalTreatmentProjectDetail": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "project_id": {
+          "type": "string",
+          "title": "项目id"
+        },
+        "project_name": {
+          "type": "string",
+          "title": "项目名称"
+        },
+        "hos_code": {
+          "type": "string",
+          "title": "his信息"
+        },
+        "plan_info": {
+          "type": "string",
+          "title": "方案信息"
+        }
+      },
+      "title": "外治项目明细"
     },
     "thalloFiveSStep": {
       "type": "object",
