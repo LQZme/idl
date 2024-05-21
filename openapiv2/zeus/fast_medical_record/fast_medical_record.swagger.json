@@ -630,13 +630,21 @@
           "type": "string",
           "title": "病床号"
         },
-        "apply_department": {
+        "dept_name": {
           "type": "string",
           "title": "申请科室"
         },
-        "apply_doctor": {
+        "doctor_name": {
           "type": "string",
           "title": "申请医生"
+        },
+        "chief_complaint": {
+          "type": "string",
+          "title": "主诉"
+        },
+        "syndrome_type": {
+          "type": "string",
+          "title": "证型"
         }
       }
     },
