@@ -256,6 +256,8 @@ func (m *CreateTInfraredCheckRequest) validate(all bool) error {
 
 	// no validation rules for WarmWidth
 
+	// no validation rules for CheckId
+
 	if m.TemMax != nil {
 		// no validation rules for TemMax
 	}

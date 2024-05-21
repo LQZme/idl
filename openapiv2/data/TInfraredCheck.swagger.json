@@ -410,6 +410,9 @@
         "warmWidth": {
           "type": "string",
           "title": "温宽"
+        },
+        "checkId": {
+          "type": "string"
         }
       }
     },
