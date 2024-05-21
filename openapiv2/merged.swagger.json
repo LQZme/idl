@@ -6886,7 +6886,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/fast_medical_recordFastCreateExternalTreatmentMedicalRequest"
+							"$ref": "#/definitions/thalloExternalTreatmentMedicalAdviceDetail"
 						}
 					}
 				],
@@ -6894,8 +6894,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"properties": {},
-							"type": "object"
+							"$ref": "#/definitions/thalloCreateUpdateResponse"
 						}
 					},
 					"default": {
@@ -15663,108 +15662,6 @@
 			},
 			"type": "object"
 		},
-		"apollofast_medical_recordExternalTreatmentPlanRequest": {
-			"properties": {
-				"external_treatment_project": {
-					"$ref": "#/definitions/apollofast_medical_recordExternalTreatmentProject",
-					"title": "外治项目"
-				},
-				"materials": {
-					"items": {
-						"$ref": "#/definitions/apollofast_medical_recordProjectMaterial",
-						"type": "object"
-					},
-					"title": "材料列表",
-					"type": "array"
-				}
-			},
-			"type": "object"
-		},
-		"apollofast_medical_recordExternalTreatmentProject": {
-			"properties": {
-				"days": {
-					"format": "int64",
-					"title": "天数",
-					"type": "string"
-				},
-				"external_treat_exec_plan_id": {
-					"format": "int64",
-					"title": "外治执行记录id",
-					"type": "string"
-				},
-				"external_treatment_medical_advice_id": {
-					"format": "int64",
-					"title": "外治医嘱id",
-					"type": "string"
-				},
-				"frequency": {
-					"title": "频率",
-					"type": "string"
-				},
-				"name": {
-					"title": "项目名称",
-					"type": "string"
-				},
-				"plan_info": {
-					"title": "方案详情",
-					"type": "string"
-				},
-				"project_id": {
-					"title": "项目id",
-					"type": "string"
-				},
-				"total": {
-					"format": "int64",
-					"title": "总数（次）",
-					"type": "string"
-				},
-				"type": {
-					"title": "项目类型",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"apollofast_medical_recordProjectMaterial": {
-			"properties": {
-				"code": {
-					"title": "材料编码",
-					"type": "string"
-				},
-				"dosage": {
-					"format": "int64",
-					"title": "用量",
-					"type": "string"
-				},
-				"external_treatment_project_id": {
-					"format": "int64",
-					"title": "外治项目id",
-					"type": "string"
-				},
-				"id": {
-					"format": "int64",
-					"type": "string"
-				},
-				"name": {
-					"title": "材料名称",
-					"type": "string"
-				},
-				"total": {
-					"format": "int64",
-					"title": "总数",
-					"type": "string"
-				},
-				"type": {
-					"title": "类型",
-					"type": "string"
-				},
-				"unit": {
-					"title": "单位",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
 		"apolloprescriptionCreateUpdateResponse": {
 			"properties": {
 				"create_time": {
@@ -19436,110 +19333,6 @@
 				},
 				"western_medicine_diagnosis": {
 					"title": "西医诊断",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"fast_medical_recordFastCreateExternalTreatmentMedicalRequest": {
-			"properties": {
-				"birthday": {
-					"title": "生日",
-					"type": "string"
-				},
-				"chief_complaint": {
-					"title": "主诉",
-					"type": "string"
-				},
-				"chinese_medicine_diagnosis": {
-					"title": "中医诊断",
-					"type": "string"
-				},
-				"dept_name": {
-					"title": "申请科室",
-					"type": "string"
-				},
-				"doctor_name": {
-					"title": "申请医生",
-					"type": "string"
-				},
-				"gender": {
-					"format": "int64",
-					"title": "性别, 1男 2女",
-					"type": "string"
-				},
-				"hospital_bed": {
-					"title": "病床号",
-					"type": "string"
-				},
-				"id": {
-					"format": "int64",
-					"type": "string"
-				},
-				"id_card": {
-					"title": "身份证号",
-					"type": "string"
-				},
-				"inpatient_id": {
-					"title": "住院ID",
-					"type": "string"
-				},
-				"items": {
-					"items": {
-						"$ref": "#/definitions/apollofast_medical_recordExternalTreatmentPlanRequest",
-						"type": "object"
-					},
-					"title": "外治项目",
-					"type": "array"
-				},
-				"mechanism_code": {
-					"title": "机构code",
-					"type": "string"
-				},
-				"mechanism_name": {
-					"title": "机构名称",
-					"type": "string"
-				},
-				"medical_advice": {
-					"title": "医嘱事项",
-					"type": "string"
-				},
-				"medical_record_id": {
-					"format": "int64",
-					"title": "病历ids",
-					"type": "string"
-				},
-				"name": {
-					"title": "姓名",
-					"type": "string"
-				},
-				"outpatient_id": {
-					"title": "门诊号",
-					"type": "string"
-				},
-				"patient_id": {
-					"title": "患者id",
-					"type": "string"
-				},
-				"phone": {
-					"title": "手机号",
-					"type": "string"
-				},
-				"price": {
-					"format": "int64",
-					"title": "总价(分)",
-					"type": "string"
-				},
-				"syndrome_type": {
-					"title": "证型",
-					"type": "string"
-				},
-				"ward": {
-					"title": "病区",
-					"type": "string"
-				},
-				"western_medicine_diagnosis": {
-					"title": "西医主要诊断",
 					"type": "string"
 				}
 			},

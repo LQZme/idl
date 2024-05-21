@@ -14578,65 +14578,66 @@ public final class FastMedicalRecordOuterClass {
       "record.proto\022\032apollo.fast_medical_record" +
       "\032\033google/protobuf/empty.proto\032\034google/ap" +
       "i/annotations.proto\032(zeus/medical_record" +
-      "/medical_record.proto\"\232\005\n\035FastCreateChec" +
-      "kMedicalRequest\022\014\n\004name\030\001 \001(\t\022\016\n\006gender\030" +
-      "\002 \001(\003\022\020\n\010birthday\030\003 \001(\t\022\r\n\005phone\030\004 \001(\t\022\022" +
-      "\n\npatient_id\030\005 \001(\t\022\"\n\032western_medicine_d" +
-      "iagnosis\030\n \001(\t\022\"\n\032chinese_medicine_diagn" +
-      "osis\030\013 \001(\t\022N\n\005items\030\006 \003(\0132?.apollo.fast_" +
-      "medical_record.FastCreateCheckMedicalReq" +
-      "uest.Items\022\031\n\021medical_record_id\030\007 \001(\003\022\025\n" +
-      "\routpatient_id\030\010 \001(\t\022\024\n\014inpatient_id\030\r \001" +
-      "(\t\022\017\n\007id_card\030\014 \001(\t\022\014\n\004ward\030\016 \001(\t\022\024\n\014hos" +
-      "pital_bed\030\017 \001(\t\022\030\n\020apply_department\030\020 \001(" +
-      "\t\022\024\n\014apply_doctor\030\021 \001(\t\032\340\001\n\005Items\022\022\n\ndep" +
-      "artment\030\001 \001(\t\022\027\n\017department_code\030\002 \001(\t\022!" +
-      "\n\031disease_condition_summary\030\003 \001(\t\022\030\n\020exa" +
-      "mination_code\030\004 \001(\t\022\030\n\020examination_name\030" +
-      "\005 \001(\t\022\014\n\004part\030\006 \001(\t\022\017\n\007purpose\030\007 \001(\t\022\r\n\005" +
-      "total\030\010 \001(\003\022\014\n\004unit\030\t \001(\t\022\027\n\017exec_depart" +
-      "ment\030\n \001(\t\"\307\004\n)FastCreateExternalTreatme" +
-      "ntMedicalRequest\022\014\n\004name\030\001 \001(\t\022\016\n\006gender" +
-      "\030\002 \001(\003\022\020\n\010birthday\030\003 \001(\t\022\r\n\005phone\030\004 \001(\t\022" +
-      "\022\n\npatient_id\030\005 \001(\t\022G\n\005items\030\006 \003(\01328.apo" +
+      "/medical_record.proto\032/thallo/medicaladv" +
+      "ice/MedicalAdviceService.proto\"\232\005\n\035FastC" +
+      "reateCheckMedicalRequest\022\014\n\004name\030\001 \001(\t\022\016" +
+      "\n\006gender\030\002 \001(\003\022\020\n\010birthday\030\003 \001(\t\022\r\n\005phon" +
+      "e\030\004 \001(\t\022\022\n\npatient_id\030\005 \001(\t\022\"\n\032western_m" +
+      "edicine_diagnosis\030\n \001(\t\022\"\n\032chinese_medic" +
+      "ine_diagnosis\030\013 \001(\t\022N\n\005items\030\006 \003(\0132?.apo" +
+      "llo.fast_medical_record.FastCreateCheckM" +
+      "edicalRequest.Items\022\031\n\021medical_record_id" +
+      "\030\007 \001(\003\022\025\n\routpatient_id\030\010 \001(\t\022\024\n\014inpatie" +
+      "nt_id\030\r \001(\t\022\017\n\007id_card\030\014 \001(\t\022\014\n\004ward\030\016 \001" +
+      "(\t\022\024\n\014hospital_bed\030\017 \001(\t\022\030\n\020apply_depart" +
+      "ment\030\020 \001(\t\022\024\n\014apply_doctor\030\021 \001(\t\032\340\001\n\005Ite" +
+      "ms\022\022\n\ndepartment\030\001 \001(\t\022\027\n\017department_cod" +
+      "e\030\002 \001(\t\022!\n\031disease_condition_summary\030\003 \001" +
+      "(\t\022\030\n\020examination_code\030\004 \001(\t\022\030\n\020examinat" +
+      "ion_name\030\005 \001(\t\022\014\n\004part\030\006 \001(\t\022\017\n\007purpose\030" +
+      "\007 \001(\t\022\r\n\005total\030\010 \001(\003\022\014\n\004unit\030\t \001(\t\022\027\n\017ex" +
+      "ec_department\030\n \001(\t\"\307\004\n)FastCreateExtern" +
+      "alTreatmentMedicalRequest\022\014\n\004name\030\001 \001(\t\022" +
+      "\016\n\006gender\030\002 \001(\003\022\020\n\010birthday\030\003 \001(\t\022\r\n\005pho" +
+      "ne\030\004 \001(\t\022\022\n\npatient_id\030\005 \001(\t\022G\n\005items\030\006 " +
+      "\003(\01328.apollo.fast_medical_record.Externa" +
+      "lTreatmentPlanRequest\022\031\n\021medical_record_" +
+      "id\030\007 \001(\003\022\026\n\016medical_advice\030\014 \001(\t\022\r\n\005pric" +
+      "e\030\r \001(\003\022\n\n\002id\030\010 \001(\003\022\025\n\routpatient_id\030\t \001" +
+      "(\t\022\026\n\016mechanism_code\030\n \001(\t\022\026\n\016mechanism_" +
+      "name\030\013 \001(\t\022\"\n\032western_medicine_diagnosis" +
+      "\030\016 \001(\t\022\"\n\032chinese_medicine_diagnosis\030\017 \001" +
+      "(\t\022\024\n\014inpatient_id\030\020 \001(\t\022\017\n\007id_card\030\021 \001(" +
+      "\t\022\014\n\004ward\030\022 \001(\t\022\024\n\014hospital_bed\030\023 \001(\t\022\021\n" +
+      "\tdept_name\030\024 \001(\t\022\023\n\013doctor_name\030\025 \001(\t\022\027\n" +
+      "\017chief_complaint\030\026 \001(\t\022\025\n\rsyndrome_type\030" +
+      "\027 \001(\t\"\270\001\n\034ExternalTreatmentPlanRequest\022X" +
+      "\n\032external_treatment_project\030\001 \001(\01324.apo" +
       "llo.fast_medical_record.ExternalTreatmen" +
-      "tPlanRequest\022\031\n\021medical_record_id\030\007 \001(\003\022" +
-      "\026\n\016medical_advice\030\014 \001(\t\022\r\n\005price\030\r \001(\003\022\n" +
-      "\n\002id\030\010 \001(\003\022\025\n\routpatient_id\030\t \001(\t\022\026\n\016mec" +
-      "hanism_code\030\n \001(\t\022\026\n\016mechanism_name\030\013 \001(" +
-      "\t\022\"\n\032western_medicine_diagnosis\030\016 \001(\t\022\"\n" +
-      "\032chinese_medicine_diagnosis\030\017 \001(\t\022\024\n\014inp" +
-      "atient_id\030\020 \001(\t\022\017\n\007id_card\030\021 \001(\t\022\014\n\004ward" +
-      "\030\022 \001(\t\022\024\n\014hospital_bed\030\023 \001(\t\022\021\n\tdept_nam" +
-      "e\030\024 \001(\t\022\023\n\013doctor_name\030\025 \001(\t\022\027\n\017chief_co" +
-      "mplaint\030\026 \001(\t\022\025\n\rsyndrome_type\030\027 \001(\t\"\270\001\n" +
-      "\034ExternalTreatmentPlanRequest\022X\n\032externa" +
-      "l_treatment_project\030\001 \001(\01324.apollo.fast_" +
-      "medical_record.ExternalTreatmentProject\022" +
-      ">\n\tmaterials\030\002 \003(\0132+.apollo.fast_medical" +
-      "_record.ProjectMaterial\"\340\001\n\030ExternalTrea" +
-      "tmentProject\022,\n$external_treatment_medic" +
-      "al_advice_id\030\002 \001(\003\022\022\n\nproject_id\030\003 \001(\t\022\014" +
-      "\n\004name\030\004 \001(\t\022\014\n\004type\030\005 \001(\t\022\021\n\tfrequency\030" +
-      "\006 \001(\t\022\014\n\004days\030\007 \001(\003\022\r\n\005total\030\010 \001(\003\022#\n\033ex" +
-      "ternal_treat_exec_plan_id\030\t \001(\003\022\021\n\tplan_" +
-      "info\030\n \001(\t\"\233\001\n\017ProjectMaterial\022\n\n\002id\030\001 \001" +
-      "(\003\022%\n\035external_treatment_project_id\030\002 \001(" +
-      "\003\022\014\n\004code\030\010 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004 " +
-      "\001(\t\022\016\n\006dosage\030\005 \001(\003\022\r\n\005total\030\006 \001(\003\022\014\n\004un" +
-      "it\030\007 \001(\t2\370\002\n\030FastMedicalRecordService\022\245\001" +
-      "\n\026FastCreateCheckMedical\0229.apollo.fast_m" +
-      "edical_record.FastCreateCheckMedicalRequ" +
-      "est\032-.zeus.medical_record.GetMedicalReco" +
-      "rdResponse\"!\202\323\344\223\002\033\"\026/v1/fast_check_medic" +
-      "al:\001*\022\263\001\n\"FastCreateExternalTreatmentMed" +
-      "ical\022E.apollo.fast_medical_record.FastCr" +
-      "eateExternalTreatmentMedicalRequest\032\026.go" +
-      "ogle.protobuf.Empty\".\202\323\344\223\002(\"#/v1/fast_ex" +
-      "ternal_treatment_medical:\001*Bu\n\032apollo.fa" +
-      "st_medical_recordB\033FastMedicalRecordOute" +
-      "rClassZ:gitlab.yzygs.com/physician/idl/g" +
-      "o/zeus/fast_medical_recordb\006proto3"
+      "tProject\022>\n\tmaterials\030\002 \003(\0132+.apollo.fas" +
+      "t_medical_record.ProjectMaterial\"\340\001\n\030Ext" +
+      "ernalTreatmentProject\022,\n$external_treatm" +
+      "ent_medical_advice_id\030\002 \001(\003\022\022\n\nproject_i" +
+      "d\030\003 \001(\t\022\014\n\004name\030\004 \001(\t\022\014\n\004type\030\005 \001(\t\022\021\n\tf" +
+      "requency\030\006 \001(\t\022\014\n\004days\030\007 \001(\003\022\r\n\005total\030\010 " +
+      "\001(\003\022#\n\033external_treat_exec_plan_id\030\t \001(\003" +
+      "\022\021\n\tplan_info\030\n \001(\t\"\233\001\n\017ProjectMaterial\022" +
+      "\n\n\002id\030\001 \001(\003\022%\n\035external_treatment_projec" +
+      "t_id\030\002 \001(\003\022\014\n\004code\030\010 \001(\t\022\014\n\004name\030\003 \001(\t\022\014" +
+      "\n\004type\030\004 \001(\t\022\016\n\006dosage\030\005 \001(\003\022\r\n\005total\030\006 " +
+      "\001(\003\022\014\n\004unit\030\007 \001(\t2\345\002\n\030FastMedicalRecordS" +
+      "ervice\022\245\001\n\026FastCreateCheckMedical\0229.apol" +
+      "lo.fast_medical_record.FastCreateCheckMe" +
+      "dicalRequest\032-.zeus.medical_record.GetMe" +
+      "dicalRecordResponse\"!\202\323\344\223\002\033\"\026/v1/fast_ch" +
+      "eck_medical:\001*\022\240\001\n\"FastCreateExternalTre" +
+      "atmentMedical\022,.thallo.ExternalTreatment" +
+      "MedicalAdviceDetail\032\034.thallo.CreateUpdat" +
+      "eResponse\".\202\323\344\223\002(\"#/v1/fast_external_tre" +
+      "atment_medical:\001*Bu\n\032apollo.fast_medical" +
+      "_recordB\033FastMedicalRecordOuterClassZ:gi" +
+      "tlab.yzygs.com/physician/idl/go/zeus/fas" +
+      "t_medical_recordb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -14644,6 +14645,7 @@ public final class FastMedicalRecordOuterClass {
           com.google.protobuf.EmptyProto.getDescriptor(),
           com.google.api.AnnotationsProto.getDescriptor(),
           zeus.medical_record.MedicalRecordOuterClass.getDescriptor(),
+          thallo.ThalloMedicalAdvice.getDescriptor(),
         });
     internal_static_apollo_fast_medical_record_FastCreateCheckMedicalRequest_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -14689,6 +14691,7 @@ public final class FastMedicalRecordOuterClass {
     com.google.protobuf.EmptyProto.getDescriptor();
     com.google.api.AnnotationsProto.getDescriptor();
     zeus.medical_record.MedicalRecordOuterClass.getDescriptor();
+    thallo.ThalloMedicalAdvice.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)
