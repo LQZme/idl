@@ -97,13 +97,13 @@ message ExternalTreatmentMedicalAdviceDetail {
   // 病区
   string ward = 10;
   // 病床
-  string hospital_bed = 11;
+  string hospital_bed = 12;
   // 医嘱事项
-  string medical_advice = 132;
+  string medical_advice = 13;
   // 总价(分)
-  int32 price = 13;
+  int32 price = 14;
   // 外治项目列表
-  repeated ExternalTreatmentProject projects = 5;
+  repeated ExternalTreatmentProject projects = 15;
 }
 
 
