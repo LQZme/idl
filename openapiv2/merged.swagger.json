@@ -35186,7 +35186,7 @@
 					"title": "分页参数",
 					"type": "integer"
 				},
-				"pageSize": {
+				"page_size": {
 					"format": "int32",
 					"type": "integer"
 				}
@@ -35342,7 +35342,7 @@
 					"title": "分页参数",
 					"type": "integer"
 				},
-				"pageSize": {
+				"page_size": {
 					"format": "int32",
 					"type": "integer"
 				},
@@ -36161,7 +36161,7 @@
 					"title": "分页参数",
 					"type": "integer"
 				},
-				"pageSize": {
+				"page_size": {
 					"format": "int32",
 					"type": "integer"
 				}

@@ -269,7 +269,7 @@
           "format": "int32",
           "title": "分页参数"
         },
-        "pageSize": {
+        "page_size": {
           "type": "integer",
           "format": "int32"
         },

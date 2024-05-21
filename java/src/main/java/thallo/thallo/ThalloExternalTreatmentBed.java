@@ -29,7 +29,7 @@ public final class ThalloExternalTreatmentBed {
     int getPage();
 
     /**
-     * <code>int32 pageSize = 2;</code>
+     * <code>int32 page_size = 2;</code>
      * @return The pageSize.
      */
     int getPageSize();
@@ -164,10 +164,10 @@ public final class ThalloExternalTreatmentBed {
       return page_;
     }
 
-    public static final int PAGESIZE_FIELD_NUMBER = 2;
+    public static final int PAGE_SIZE_FIELD_NUMBER = 2;
     private int pageSize_ = 0;
     /**
-     * <code>int32 pageSize = 2;</code>
+     * <code>int32 page_size = 2;</code>
      * @return The pageSize.
      */
     @java.lang.Override
@@ -423,7 +423,7 @@ public final class ThalloExternalTreatmentBed {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + PAGE_FIELD_NUMBER;
       hash = (53 * hash) + getPage();
-      hash = (37 * hash) + PAGESIZE_FIELD_NUMBER;
+      hash = (37 * hash) + PAGE_SIZE_FIELD_NUMBER;
       hash = (53 * hash) + getPageSize();
       if (hasRoomId()) {
         hash = (37 * hash) + ROOMID_FIELD_NUMBER;
@@ -805,7 +805,7 @@ public final class ThalloExternalTreatmentBed {
 
       private int pageSize_ ;
       /**
-       * <code>int32 pageSize = 2;</code>
+       * <code>int32 page_size = 2;</code>
        * @return The pageSize.
        */
       @java.lang.Override
@@ -813,7 +813,7 @@ public final class ThalloExternalTreatmentBed {
         return pageSize_;
       }
       /**
-       * <code>int32 pageSize = 2;</code>
+       * <code>int32 page_size = 2;</code>
        * @param value The pageSize to set.
        * @return This builder for chaining.
        */
@@ -825,7 +825,7 @@ public final class ThalloExternalTreatmentBed {
         return this;
       }
       /**
-       * <code>int32 pageSize = 2;</code>
+       * <code>int32 page_size = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearPageSize() {
@@ -8659,42 +8659,42 @@ public final class ThalloExternalTreatmentBed {
     java.lang.String[] descriptorData = {
       "\n\024thallo/bed/bed.proto\022\006thallo\032\033google/p" +
       "rotobuf/empty.proto\032\034google/api/annotati" +
-      "ons.proto\"\231\001\n\037ExternalTreatmentBedPageRe" +
-      "quest\022\014\n\004page\030\001 \001(\005\022\020\n\010pageSize\030\002 \001(\005\022\023\n" +
-      "\006roomId\030\003 \001(\005H\000\210\001\001\022\021\n\004code\030\004 \001(\tH\001\210\001\001\022\021\n" +
-      "\004name\030\005 \001(\tH\002\210\001\001B\t\n\007_roomIdB\007\n\005_codeB\007\n\005" +
-      "_name\"h\n ExternalTreatmentBedPageRespons" +
-      "e\022\r\n\005total\030\001 \001(\005\0225\n\005items\030\002 \003(\0132&.thallo" +
-      ".ExternalTreatmentBedVOResponse\"\312\001\n\036Exte" +
-      "rnalTreatmentBedVOResponse\022\n\n\002id\030\001 \001(\005\022\016" +
-      "\n\006roomId\030\002 \001(\005\022\014\n\004code\030\003 \001(\t\022\014\n\004name\030\004 \001" +
-      "(\t\022\r\n\005chang\030\005 \001(\t\022\014\n\004wide\030\006 \001(\t\022\016\n\006heigh" +
-      "t\030\007 \001(\t\022\016\n\006remark\030\010 \001(\t\022\017\n\007creator\030\t \001(\t" +
-      "\022\022\n\ncreateTime\030\n \001(\t\022\016\n\006status\030\013 \001(\005\"\232\001\n" +
-      "\036ExternalTreatmentBedAddRequest\022\016\n\006roomI" +
-      "d\030\001 \001(\005\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\r\n\005c" +
-      "hang\030\004 \001(\t\022\014\n\004wide\030\005 \001(\t\022\016\n\006height\030\006 \001(\t" +
-      "\022\016\n\006remark\030\007 \001(\t\022\017\n\007creator\030\010 \001(\t\"\231\001\n!Ex" +
-      "ternalTreatmentBedModifyRequest\022\n\n\002id\030\001 " +
-      "\001(\005\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\r\n\005chang" +
-      "\030\004 \001(\t\022\014\n\004wide\030\005 \001(\t\022\016\n\006height\030\006 \001(\t\022\016\n\006" +
-      "remark\030\007 \001(\t\022\017\n\007updater\030\010 \001(\t\"F\n\026ChangeB" +
-      "edStatusRequest\022\n\n\002id\030\001 \001(\005\022\016\n\006status\030\002 " +
-      "\001(\005\022\020\n\010userName\030\003 \001(\t2\341\003\n\nBedService\022\205\001\n" +
-      "\tQueryPage\022\'.thallo.ExternalTreatmentBed" +
-      "PageRequest\032(.thallo.ExternalTreatmentBe" +
-      "dPageResponse\"%\202\323\344\223\002\037\"\032/v1/external_bed/" +
-      "queryPage:\001*\022h\n\004Save\022&.thallo.ExternalTr" +
-      "eatmentBedAddRequest\032\026.google.protobuf.E" +
-      "mpty\" \202\323\344\223\002\032\"\025/v1/external_bed/save:\001*\022o" +
-      "\n\006Update\022).thallo.ExternalTreatmentBedMo" +
-      "difyRequest\032\026.google.protobuf.Empty\"\"\202\323\344" +
-      "\223\002\034\032\027/v1/external_bed/update:\001*\022p\n\014Chang" +
-      "eStatus\022\036.thallo.ChangeBedStatusRequest\032" +
-      "\026.google.protobuf.Empty\"(\202\323\344\223\002\"\032\035/v1/ext" +
-      "ernal_bed/changeStatus:\001*BR\n\006thalloB\032Tha" +
-      "lloExternalTreatmentBedZ,gitlab.yzygs.co" +
-      "m/physician/idl/go/thallo/bedb\006proto3"
+      "ons.proto\"\232\001\n\037ExternalTreatmentBedPageRe" +
+      "quest\022\014\n\004page\030\001 \001(\005\022\021\n\tpage_size\030\002 \001(\005\022\023" +
+      "\n\006roomId\030\003 \001(\005H\000\210\001\001\022\021\n\004code\030\004 \001(\tH\001\210\001\001\022\021" +
+      "\n\004name\030\005 \001(\tH\002\210\001\001B\t\n\007_roomIdB\007\n\005_codeB\007\n" +
+      "\005_name\"h\n ExternalTreatmentBedPageRespon" +
+      "se\022\r\n\005total\030\001 \001(\005\0225\n\005items\030\002 \003(\0132&.thall" +
+      "o.ExternalTreatmentBedVOResponse\"\312\001\n\036Ext" +
+      "ernalTreatmentBedVOResponse\022\n\n\002id\030\001 \001(\005\022" +
+      "\016\n\006roomId\030\002 \001(\005\022\014\n\004code\030\003 \001(\t\022\014\n\004name\030\004 " +
+      "\001(\t\022\r\n\005chang\030\005 \001(\t\022\014\n\004wide\030\006 \001(\t\022\016\n\006heig" +
+      "ht\030\007 \001(\t\022\016\n\006remark\030\010 \001(\t\022\017\n\007creator\030\t \001(" +
+      "\t\022\022\n\ncreateTime\030\n \001(\t\022\016\n\006status\030\013 \001(\005\"\232\001" +
+      "\n\036ExternalTreatmentBedAddRequest\022\016\n\006room" +
+      "Id\030\001 \001(\005\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\r\n\005" +
+      "chang\030\004 \001(\t\022\014\n\004wide\030\005 \001(\t\022\016\n\006height\030\006 \001(" +
+      "\t\022\016\n\006remark\030\007 \001(\t\022\017\n\007creator\030\010 \001(\t\"\231\001\n!E" +
+      "xternalTreatmentBedModifyRequest\022\n\n\002id\030\001" +
+      " \001(\005\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\r\n\005chan" +
+      "g\030\004 \001(\t\022\014\n\004wide\030\005 \001(\t\022\016\n\006height\030\006 \001(\t\022\016\n" +
+      "\006remark\030\007 \001(\t\022\017\n\007updater\030\010 \001(\t\"F\n\026Change" +
+      "BedStatusRequest\022\n\n\002id\030\001 \001(\005\022\016\n\006status\030\002" +
+      " \001(\005\022\020\n\010userName\030\003 \001(\t2\341\003\n\nBedService\022\205\001" +
+      "\n\tQueryPage\022\'.thallo.ExternalTreatmentBe" +
+      "dPageRequest\032(.thallo.ExternalTreatmentB" +
+      "edPageResponse\"%\202\323\344\223\002\037\"\032/v1/external_bed" +
+      "/queryPage:\001*\022h\n\004Save\022&.thallo.ExternalT" +
+      "reatmentBedAddRequest\032\026.google.protobuf." +
+      "Empty\" \202\323\344\223\002\032\"\025/v1/external_bed/save:\001*\022" +
+      "o\n\006Update\022).thallo.ExternalTreatmentBedM" +
+      "odifyRequest\032\026.google.protobuf.Empty\"\"\202\323" +
+      "\344\223\002\034\032\027/v1/external_bed/update:\001*\022p\n\014Chan" +
+      "geStatus\022\036.thallo.ChangeBedStatusRequest" +
+      "\032\026.google.protobuf.Empty\"(\202\323\344\223\002\"\032\035/v1/ex" +
+      "ternal_bed/changeStatus:\001*BR\n\006thalloB\032Th" +
+      "alloExternalTreatmentBedZ,gitlab.yzygs.c" +
+      "om/physician/idl/go/thallo/bedb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

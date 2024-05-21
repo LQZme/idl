@@ -29,7 +29,7 @@ public final class ThalloExternalTreatmentRoom {
     int getPage();
 
     /**
-     * <code>int32 pageSize = 2;</code>
+     * <code>int32 page_size = 2;</code>
      * @return The pageSize.
      */
     int getPageSize();
@@ -115,10 +115,10 @@ public final class ThalloExternalTreatmentRoom {
       return page_;
     }
 
-    public static final int PAGESIZE_FIELD_NUMBER = 2;
+    public static final int PAGE_SIZE_FIELD_NUMBER = 2;
     private int pageSize_ = 0;
     /**
-     * <code>int32 pageSize = 2;</code>
+     * <code>int32 page_size = 2;</code>
      * @return The pageSize.
      */
     @java.lang.Override
@@ -265,7 +265,7 @@ public final class ThalloExternalTreatmentRoom {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + PAGE_FIELD_NUMBER;
       hash = (53 * hash) + getPage();
-      hash = (37 * hash) + PAGESIZE_FIELD_NUMBER;
+      hash = (37 * hash) + PAGE_SIZE_FIELD_NUMBER;
       hash = (53 * hash) + getPageSize();
       if (hasMechanismCode()) {
         hash = (37 * hash) + MECHANISMCODE_FIELD_NUMBER;
@@ -611,7 +611,7 @@ public final class ThalloExternalTreatmentRoom {
 
       private int pageSize_ ;
       /**
-       * <code>int32 pageSize = 2;</code>
+       * <code>int32 page_size = 2;</code>
        * @return The pageSize.
        */
       @java.lang.Override
@@ -619,7 +619,7 @@ public final class ThalloExternalTreatmentRoom {
         return pageSize_;
       }
       /**
-       * <code>int32 pageSize = 2;</code>
+       * <code>int32 page_size = 2;</code>
        * @param value The pageSize to set.
        * @return This builder for chaining.
        */
@@ -631,7 +631,7 @@ public final class ThalloExternalTreatmentRoom {
         return this;
       }
       /**
-       * <code>int32 pageSize = 2;</code>
+       * <code>int32 page_size = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearPageSize() {
@@ -7608,47 +7608,47 @@ public final class ThalloExternalTreatmentRoom {
     java.lang.String[] descriptorData = {
       "\n\026thallo/room/room.proto\022\006thallo\032\033google" +
       "/protobuf/empty.proto\032\034google/api/annota" +
-      "tions.proto\"p\n ExternalTreatmentRoomPage" +
-      "Request\022\014\n\004page\030\001 \001(\005\022\020\n\010pageSize\030\002 \001(\005\022" +
-      "\032\n\rmechanismCode\030\003 \001(\tH\000\210\001\001B\020\n\016_mechanis" +
-      "mCode\"j\n!ExternalTreatmentRoomPageRespon" +
-      "se\022\r\n\005total\030\001 \001(\005\0226\n\005items\030\002 \003(\0132\'.thall" +
-      "o.ExternalTreatmentRoomVOResponse\"\235\001\n\037Ex" +
-      "ternalTreatmentRoomVOResponse\022\n\n\002id\030\001 \001(" +
-      "\005\022\025\n\rmechanismCode\030\002 \001(\t\022\025\n\rmechanismNam" +
-      "e\030\003 \001(\t\022\020\n\010roomName\030\004 \001(\t\022\020\n\010roomCode\030\005 " +
-      "\001(\t\022\016\n\006status\030\006 \001(\005\022\014\n\004beds\030\007 \001(\t\"\207\002\n\037Ex" +
-      "ternalTreatmentRoomAddRequest\022\032\n\rmechani" +
-      "smCode\030\001 \001(\tH\000\210\001\001\022\032\n\rmechanismName\030\002 \001(\t" +
-      "H\001\210\001\001\022\025\n\010roomCode\030\003 \001(\tH\002\210\001\001\022\025\n\010roomName" +
-      "\030\004 \001(\tH\003\210\001\001\022\023\n\006remark\030\005 \001(\tH\004\210\001\001\022\024\n\007crea" +
-      "tor\030\006 \001(\tH\005\210\001\001B\020\n\016_mechanismCodeB\020\n\016_mec" +
-      "hanismNameB\013\n\t_roomCodeB\013\n\t_roomNameB\t\n\007" +
-      "_remarkB\n\n\010_creator\"\226\002\n\"ExternalTreatmen" +
-      "tRoomModifyRequest\022\032\n\rmechanismCode\030\001 \001(" +
-      "\tH\000\210\001\001\022\032\n\rmechanismName\030\002 \001(\tH\001\210\001\001\022\025\n\010ro" +
-      "omCode\030\003 \001(\tH\002\210\001\001\022\025\n\010roomName\030\004 \001(\tH\003\210\001\001" +
-      "\022\023\n\006remark\030\005 \001(\tH\004\210\001\001\022\024\n\007updater\030\006 \001(\tH\005" +
-      "\210\001\001\022\n\n\002id\030\007 \001(\005B\020\n\016_mechanismCodeB\020\n\016_me" +
+      "tions.proto\"q\n ExternalTreatmentRoomPage" +
+      "Request\022\014\n\004page\030\001 \001(\005\022\021\n\tpage_size\030\002 \001(\005" +
+      "\022\032\n\rmechanismCode\030\003 \001(\tH\000\210\001\001B\020\n\016_mechani" +
+      "smCode\"j\n!ExternalTreatmentRoomPageRespo" +
+      "nse\022\r\n\005total\030\001 \001(\005\0226\n\005items\030\002 \003(\0132\'.thal" +
+      "lo.ExternalTreatmentRoomVOResponse\"\235\001\n\037E" +
+      "xternalTreatmentRoomVOResponse\022\n\n\002id\030\001 \001" +
+      "(\005\022\025\n\rmechanismCode\030\002 \001(\t\022\025\n\rmechanismNa" +
+      "me\030\003 \001(\t\022\020\n\010roomName\030\004 \001(\t\022\020\n\010roomCode\030\005" +
+      " \001(\t\022\016\n\006status\030\006 \001(\005\022\014\n\004beds\030\007 \001(\t\"\207\002\n\037E" +
+      "xternalTreatmentRoomAddRequest\022\032\n\rmechan" +
+      "ismCode\030\001 \001(\tH\000\210\001\001\022\032\n\rmechanismName\030\002 \001(" +
+      "\tH\001\210\001\001\022\025\n\010roomCode\030\003 \001(\tH\002\210\001\001\022\025\n\010roomNam" +
+      "e\030\004 \001(\tH\003\210\001\001\022\023\n\006remark\030\005 \001(\tH\004\210\001\001\022\024\n\007cre" +
+      "ator\030\006 \001(\tH\005\210\001\001B\020\n\016_mechanismCodeB\020\n\016_me" +
       "chanismNameB\013\n\t_roomCodeB\013\n\t_roomNameB\t\n" +
-      "\007_remarkB\n\n\010_updater\"G\n\027ChangeRoomStatus" +
-      "Request\022\n\n\002id\030\001 \001(\005\022\016\n\006status\030\002 \001(\005\022\020\n\010u" +
-      "serName\030\003 \001(\t2\353\003\n\013RoomService\022\210\001\n\tQueryP" +
-      "age\022(.thallo.ExternalTreatmentRoomPageRe" +
-      "quest\032).thallo.ExternalTreatmentRoomPage" +
-      "Response\"&\202\323\344\223\002 \"\033/v1/external_room/quer" +
-      "yPage:\001*\022j\n\004Save\022\'.thallo.ExternalTreatm" +
-      "entRoomAddRequest\032\026.google.protobuf.Empt" +
-      "y\"!\202\323\344\223\002\033\"\026/v1/external_room/save:\001*\022q\n\006" +
-      "Update\022*.thallo.ExternalTreatmentRoomMod" +
-      "ifyRequest\032\026.google.protobuf.Empty\"#\202\323\344\223" +
-      "\002\035\032\030/v1/external_room/update:\001*\022r\n\014Chang" +
-      "eStatus\022\037.thallo.ChangeRoomStatusRequest" +
-      "\032\026.google.protobuf.Empty\")\202\323\344\223\002#\032\036/v1/ex" +
-      "ternal_room/changeStatus:\001*BT\n\006thalloB\033T" +
-      "halloExternalTreatmentRoomZ-gitlab.yzygs" +
-      ".com/physician/idl/go/thallo/roomb\006proto" +
-      "3"
+      "\007_remarkB\n\n\010_creator\"\226\002\n\"ExternalTreatme" +
+      "ntRoomModifyRequest\022\032\n\rmechanismCode\030\001 \001" +
+      "(\tH\000\210\001\001\022\032\n\rmechanismName\030\002 \001(\tH\001\210\001\001\022\025\n\010r" +
+      "oomCode\030\003 \001(\tH\002\210\001\001\022\025\n\010roomName\030\004 \001(\tH\003\210\001" +
+      "\001\022\023\n\006remark\030\005 \001(\tH\004\210\001\001\022\024\n\007updater\030\006 \001(\tH" +
+      "\005\210\001\001\022\n\n\002id\030\007 \001(\005B\020\n\016_mechanismCodeB\020\n\016_m" +
+      "echanismNameB\013\n\t_roomCodeB\013\n\t_roomNameB\t" +
+      "\n\007_remarkB\n\n\010_updater\"G\n\027ChangeRoomStatu" +
+      "sRequest\022\n\n\002id\030\001 \001(\005\022\016\n\006status\030\002 \001(\005\022\020\n\010" +
+      "userName\030\003 \001(\t2\353\003\n\013RoomService\022\210\001\n\tQuery" +
+      "Page\022(.thallo.ExternalTreatmentRoomPageR" +
+      "equest\032).thallo.ExternalTreatmentRoomPag" +
+      "eResponse\"&\202\323\344\223\002 \"\033/v1/external_room/que" +
+      "ryPage:\001*\022j\n\004Save\022\'.thallo.ExternalTreat" +
+      "mentRoomAddRequest\032\026.google.protobuf.Emp" +
+      "ty\"!\202\323\344\223\002\033\"\026/v1/external_room/save:\001*\022q\n" +
+      "\006Update\022*.thallo.ExternalTreatmentRoomMo" +
+      "difyRequest\032\026.google.protobuf.Empty\"#\202\323\344" +
+      "\223\002\035\032\030/v1/external_room/update:\001*\022r\n\014Chan" +
+      "geStatus\022\037.thallo.ChangeRoomStatusReques" +
+      "t\032\026.google.protobuf.Empty\")\202\323\344\223\002#\032\036/v1/e" +
+      "xternal_room/changeStatus:\001*BT\n\006thalloB\033" +
+      "ThalloExternalTreatmentRoomZ-gitlab.yzyg" +
+      "s.com/physician/idl/go/thallo/roomb\006prot" +
+      "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
