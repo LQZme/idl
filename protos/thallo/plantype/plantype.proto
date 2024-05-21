@@ -38,7 +38,7 @@ service PlanTypeService {
   // 启用、停用
   rpc ChangeStatus(ChangeExternalTreatmentPlanTypeStatusRequest) returns(google.protobuf.Empty){
     option (google.api.http) = {
-      put: "/v1/external_treatment_plan/{id}"
+      post: "/v1/external_treatment_plan/change/status"
       body: "*"
     };
   };
