@@ -135,9 +135,9 @@ message OrderPrintResponse{
 
 message OrderStatisticResponse{
 
-  repeated OrderStatisticResponse list = 1;
+  repeated OrderStatisticListItem list = 1;
 
-  message OrderStatisticResponse{
+  message OrderStatisticListItem{
 
     string name = 1;
 
