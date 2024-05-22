@@ -5661,6 +5661,13 @@
 						"name": "status",
 						"required": false,
 						"type": "integer"
+					},
+					{
+						"description": "机构",
+						"in": "query",
+						"name": "mechanismCode",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {

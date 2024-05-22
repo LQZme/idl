@@ -37191,6 +37191,26 @@ public final class ThalloOrderService {
      * @return The status.
      */
     int getStatus();
+
+    /**
+     * <pre>
+     *机构
+     * </pre>
+     *
+     * <code>string mechanismCode = 6;</code>
+     * @return The mechanismCode.
+     */
+    java.lang.String getMechanismCode();
+    /**
+     * <pre>
+     *机构
+     * </pre>
+     *
+     * <code>string mechanismCode = 6;</code>
+     * @return The bytes for mechanismCode.
+     */
+    com.google.protobuf.ByteString
+        getMechanismCodeBytes();
   }
   /**
    * Protobuf type {@code thallo.AppointmentExecPageRequest}
@@ -37207,6 +37227,7 @@ public final class ThalloOrderService {
     private AppointmentExecPageRequest() {
       planName_ = "";
       patientName_ = "";
+      mechanismCode_ = "";
     }
 
     @java.lang.Override
@@ -37360,6 +37381,53 @@ public final class ThalloOrderService {
       return status_;
     }
 
+    public static final int MECHANISMCODE_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismCode_ = "";
+    /**
+     * <pre>
+     *机构
+     * </pre>
+     *
+     * <code>string mechanismCode = 6;</code>
+     * @return The mechanismCode.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismCode() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *机构
+     * </pre>
+     *
+     * <code>string mechanismCode = 6;</code>
+     * @return The bytes for mechanismCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismCodeBytes() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -37389,6 +37457,9 @@ public final class ThalloOrderService {
       if (status_ != 0) {
         output.writeInt32(5, status_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, mechanismCode_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -37416,6 +37487,9 @@ public final class ThalloOrderService {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(5, status_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, mechanismCode_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -37441,6 +37515,8 @@ public final class ThalloOrderService {
           .equals(other.getPatientName())) return false;
       if (getStatus()
           != other.getStatus()) return false;
+      if (!getMechanismCode()
+          .equals(other.getMechanismCode())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -37462,6 +37538,8 @@ public final class ThalloOrderService {
       hash = (53 * hash) + getPatientName().hashCode();
       hash = (37 * hash) + STATUS_FIELD_NUMBER;
       hash = (53 * hash) + getStatus();
+      hash = (37 * hash) + MECHANISMCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismCode().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -37598,6 +37676,7 @@ public final class ThalloOrderService {
         planName_ = "";
         patientName_ = "";
         status_ = 0;
+        mechanismCode_ = "";
         return this;
       }
 
@@ -37645,6 +37724,9 @@ public final class ThalloOrderService {
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.status_ = status_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.mechanismCode_ = mechanismCode_;
         }
       }
 
@@ -37711,6 +37793,11 @@ public final class ThalloOrderService {
         if (other.getStatus() != 0) {
           setStatus(other.getStatus());
         }
+        if (!other.getMechanismCode().isEmpty()) {
+          mechanismCode_ = other.mechanismCode_;
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -37762,6 +37849,11 @@ public final class ThalloOrderService {
                 bitField0_ |= 0x00000010;
                 break;
               } // case 40
+              case 50: {
+                mechanismCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 50
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -38067,6 +38159,98 @@ public final class ThalloOrderService {
       public Builder clearStatus() {
         bitField0_ = (bitField0_ & ~0x00000010);
         status_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object mechanismCode_ = "";
+      /**
+       * <pre>
+       *机构
+       * </pre>
+       *
+       * <code>string mechanismCode = 6;</code>
+       * @return The mechanismCode.
+       */
+      public java.lang.String getMechanismCode() {
+        java.lang.Object ref = mechanismCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *机构
+       * </pre>
+       *
+       * <code>string mechanismCode = 6;</code>
+       * @return The bytes for mechanismCode.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismCodeBytes() {
+        java.lang.Object ref = mechanismCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *机构
+       * </pre>
+       *
+       * <code>string mechanismCode = 6;</code>
+       * @param value The mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构
+       * </pre>
+       *
+       * <code>string mechanismCode = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismCode() {
+        mechanismCode_ = getDefaultInstance().getMechanismCode();
+        bitField0_ = (bitField0_ & ~0x00000020);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构
+       * </pre>
+       *
+       * <code>string mechanismCode = 6;</code>
+       * @param value The bytes for mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -41784,63 +41968,64 @@ public final class ThalloOrderService {
       "(\t\022\020\n\010order_no\030\005 \001(\t\022\016\n\006status\030\006 \001(\005\022\016\n\006" +
       "result\030\007 \001(\t\022\023\n\013create_time\030\010 \001(\t\022\023\n\013upd" +
       "ate_time\030\t \001(\t\"\035\n\016InvalidRequest\022\013\n\003ids\030" +
-      "\001 \003(\005\"t\n\032AppointmentExecPageRequest\022\014\n\004p" +
-      "age\030\001 \001(\005\022\021\n\tpage_size\030\002 \001(\005\022\020\n\010planName" +
-      "\030\003 \001(\t\022\023\n\013patientName\030\004 \001(\t\022\016\n\006status\030\005 " +
-      "\001(\005\">\n\023BatchAppointRequest\022\016\n\006idList\030\001 \003" +
-      "(\005\022\027\n\017appointmentTime\030\002 \001(\t\"\252\002\n\033Appointm" +
-      "entExecPageResponse\022\r\n\005total\030\001 \001(\005\022J\n\005it" +
-      "ems\030\002 \003(\0132;.thallo.AppointmentExecPageRe" +
-      "sponse.AppointmentExecPageList\032\257\001\n\027Appoi" +
-      "ntmentExecPageList\022\n\n\002id\030\001 \001(\005\022\017\n\007orderN" +
-      "o\030\002 \001(\t\022\023\n\013projectName\030\003 \001(\t\022\023\n\013patientN" +
-      "ame\030\004 \001(\t\022\020\n\010planName\030\005 \001(\t\022\027\n\017appointme" +
-      "ntTime\030\006 \001(\t\022\016\n\006status\030\007 \001(\005\022\022\n\nstatusSh" +
-      "ow\030\010 \001(\0052\244\r\n\014OrderService\022v\n\006Create\022\032.th" +
-      "allo.OrderCreateRequest\032\036.thallo.Externa" +
-      "lTreatmentOrder\"0\202\323\344\223\002*\"%/v1/external_tr" +
-      "eatment_execution_plan:\001*\022g\n\003Get\022\027.thall" +
-      "o.OrderGetRequest\032\023.thallo.OrderDetail\"2" +
-      "\202\323\344\223\002,\022*/v1/external_treatment_execution" +
-      "_plan/{id}\022j\n\004List\022\030.thallo.OrderPageReq" +
-      "uest\032\031.thallo.OrderPageResponse\"-\202\323\344\223\002\'\022" +
-      "%/v1/external_treatment_execution_plan\022v" +
-      "\n\nOrderPrint\022\026.thallo.OrderNoRequest\032\032.t" +
-      "hallo.OrderPrintResponse\"4\202\323\344\223\002.\022,/v1/ex" +
-      "ternal_treatment_order/print/{orderNo}\022\202" +
-      "\001\n\016OrderStatistic\022\026.thallo.OrderNoReques" +
-      "t\032\036.thallo.OrderStatisticResponse\"8\202\323\344\223\002" +
-      "2\0220/v1/external_treatment_order/statisti" +
-      "c/{orderNo}\022\205\001\n\016ListExecRecord\022\035.thallo." +
-      "ListExecRecordRequest\032\036.thallo.ListExecR" +
-      "ecordResponse\"4\202\323\344\223\002.\022,/v1/external_trea" +
-      "tment_execution_plan/record\022\234\001\n\023Appointm" +
-      "entExecPage\022\".thallo.AppointmentExecPage" +
-      "Request\032#.thallo.AppointmentExecPageResp" +
-      "onse\"<\202\323\344\223\0026\0224/v1/external_treatment_exe" +
-      "cution_plan/appoint/record\022\207\001\n\020BatchAppo" +
-      "intment\022\033.thallo.BatchAppointRequest\032\026.g" +
-      "oogle.protobuf.Empty\">\202\323\344\223\0028\"3/v1/extern" +
-      "al_treatment_execution_plan/batch/appoin" +
-      "t:\001*\022\213\001\n\021ListAllExecRecord\022\034.thallo.List" +
-      "AllRecordRequest\032\036.thallo.ListExecRecord" +
-      "Response\"8\202\323\344\223\0022\0220/v1/external_treatment" +
-      "_execution_plan/all_record\022q\n\004Exec\022\023.tha" +
-      "llo.ExecRequest\032\026.google.protobuf.Empty\"" +
-      "<\202\323\344\223\0026\0321/v1/external_treatment_executio" +
-      "n_plan/record/{id}:\001*\022\212\001\n\016PrintSituation" +
-      "\022\035.thallo.PrintSituationRequest\032\036.thallo" +
-      ".PrintSituationResponse\"9\202\323\344\223\0023\0221/v1/ext" +
+      "\001 \003(\005\"\213\001\n\032AppointmentExecPageRequest\022\014\n\004" +
+      "page\030\001 \001(\005\022\021\n\tpage_size\030\002 \001(\005\022\020\n\010planNam" +
+      "e\030\003 \001(\t\022\023\n\013patientName\030\004 \001(\t\022\016\n\006status\030\005" +
+      " \001(\005\022\025\n\rmechanismCode\030\006 \001(\t\">\n\023BatchAppo" +
+      "intRequest\022\016\n\006idList\030\001 \003(\005\022\027\n\017appointmen" +
+      "tTime\030\002 \001(\t\"\252\002\n\033AppointmentExecPageRespo" +
+      "nse\022\r\n\005total\030\001 \001(\005\022J\n\005items\030\002 \003(\0132;.thal" +
+      "lo.AppointmentExecPageResponse.Appointme" +
+      "ntExecPageList\032\257\001\n\027AppointmentExecPageLi" +
+      "st\022\n\n\002id\030\001 \001(\005\022\017\n\007orderNo\030\002 \001(\t\022\023\n\013proje" +
+      "ctName\030\003 \001(\t\022\023\n\013patientName\030\004 \001(\t\022\020\n\010pla" +
+      "nName\030\005 \001(\t\022\027\n\017appointmentTime\030\006 \001(\t\022\016\n\006" +
+      "status\030\007 \001(\005\022\022\n\nstatusShow\030\010 \001(\0052\244\r\n\014Ord" +
+      "erService\022v\n\006Create\022\032.thallo.OrderCreate" +
+      "Request\032\036.thallo.ExternalTreatmentOrder\"" +
+      "0\202\323\344\223\002*\"%/v1/external_treatment_executio" +
+      "n_plan:\001*\022g\n\003Get\022\027.thallo.OrderGetReques" +
+      "t\032\023.thallo.OrderDetail\"2\202\323\344\223\002,\022*/v1/exte" +
+      "rnal_treatment_execution_plan/{id}\022j\n\004Li" +
+      "st\022\030.thallo.OrderPageRequest\032\031.thallo.Or" +
+      "derPageResponse\"-\202\323\344\223\002\'\022%/v1/external_tr" +
+      "eatment_execution_plan\022v\n\nOrderPrint\022\026.t" +
+      "hallo.OrderNoRequest\032\032.thallo.OrderPrint" +
+      "Response\"4\202\323\344\223\002.\022,/v1/external_treatment" +
+      "_order/print/{orderNo}\022\202\001\n\016OrderStatisti" +
+      "c\022\026.thallo.OrderNoRequest\032\036.thallo.Order" +
+      "StatisticResponse\"8\202\323\344\223\0022\0220/v1/external_" +
+      "treatment_order/statistic/{orderNo}\022\205\001\n\016" +
+      "ListExecRecord\022\035.thallo.ListExecRecordRe" +
+      "quest\032\036.thallo.ListExecRecordResponse\"4\202" +
+      "\323\344\223\002.\022,/v1/external_treatment_execution_" +
+      "plan/record\022\234\001\n\023AppointmentExecPage\022\".th" +
+      "allo.AppointmentExecPageRequest\032#.thallo" +
+      ".AppointmentExecPageResponse\"<\202\323\344\223\0026\0224/v" +
+      "1/external_treatment_execution_plan/appo" +
+      "int/record\022\207\001\n\020BatchAppointment\022\033.thallo" +
+      ".BatchAppointRequest\032\026.google.protobuf.E" +
+      "mpty\">\202\323\344\223\0028\"3/v1/external_treatment_exe" +
+      "cution_plan/batch/appoint:\001*\022\213\001\n\021ListAll" +
+      "ExecRecord\022\034.thallo.ListAllRecordRequest" +
+      "\032\036.thallo.ListExecRecordResponse\"8\202\323\344\223\0022" +
+      "\0220/v1/external_treatment_execution_plan/" +
+      "all_record\022q\n\004Exec\022\023.thallo.ExecRequest\032" +
+      "\026.google.protobuf.Empty\"<\202\323\344\223\0026\0321/v1/ext" +
       "ernal_treatment_execution_plan/record/{i" +
-      "d}\022\216\001\n\rGetExecRecord\022\034.thallo.GetExecRec" +
-      "ordRequest\032\035.thallo.GetExecRecordRespons" +
-      "e\"@\202\323\344\223\002:\0228/v1/external_treatment_execut" +
-      "ion_plan/record/detail/{id}\022z\n\007Invalid\022\026" +
-      ".thallo.InvalidRequest\032\026.google.protobuf" +
-      ".Empty\"?\202\323\344\223\0029\0324/v1/external_treatment_e" +
-      "xecution_plan/record/invalid:\001*BL\n\006thall" +
-      "oB\022ThalloOrderServiceZ.gitlab.yzygs.com/" +
-      "physician/idl/go/thallo/orderb\006proto3"
+      "d}:\001*\022\212\001\n\016PrintSituation\022\035.thallo.PrintS" +
+      "ituationRequest\032\036.thallo.PrintSituationR" +
+      "esponse\"9\202\323\344\223\0023\0221/v1/external_treatment_" +
+      "execution_plan/record/{id}\022\216\001\n\rGetExecRe" +
+      "cord\022\034.thallo.GetExecRecordRequest\032\035.tha" +
+      "llo.GetExecRecordResponse\"@\202\323\344\223\002:\0228/v1/e" +
+      "xternal_treatment_execution_plan/record/" +
+      "detail/{id}\022z\n\007Invalid\022\026.thallo.InvalidR" +
+      "equest\032\026.google.protobuf.Empty\"?\202\323\344\223\0029\0324" +
+      "/v1/external_treatment_execution_plan/re" +
+      "cord/invalid:\001*BL\n\006thalloB\022ThalloOrderSe" +
+      "rviceZ.gitlab.yzygs.com/physician/idl/go" +
+      "/thallo/orderb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -41998,7 +42183,7 @@ public final class ThalloOrderService {
     internal_static_thallo_AppointmentExecPageRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_AppointmentExecPageRequest_descriptor,
-        new java.lang.String[] { "Page", "PageSize", "PlanName", "PatientName", "Status", });
+        new java.lang.String[] { "Page", "PageSize", "PlanName", "PatientName", "Status", "MechanismCode", });
     internal_static_thallo_BatchAppointRequest_descriptor =
       getDescriptor().getMessageTypes().get(23);
     internal_static_thallo_BatchAppointRequest_fieldAccessorTable = new
