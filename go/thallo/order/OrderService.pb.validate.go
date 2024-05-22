@@ -1475,15 +1475,13 @@ func (m *ListExecRecordRequest) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Id
+	// no validation rules for OrderNo
 
 	// no validation rules for Status
 
 	// no validation rules for MechanismCode
 
 	// no validation rules for PatientName
-
-	// no validation rules for PlanName
 
 	// no validation rules for Physiotherapist
 

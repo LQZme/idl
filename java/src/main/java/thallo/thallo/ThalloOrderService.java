@@ -23358,13 +23358,23 @@ public final class ThalloOrderService {
 
     /**
      * <pre>
-     * 订单id
+     * 订单编号
      * </pre>
      *
-     * <code>int32 id = 1;</code>
-     * @return The id.
+     * <code>string orderNo = 1;</code>
+     * @return The orderNo.
      */
-    int getId();
+    java.lang.String getOrderNo();
+    /**
+     * <pre>
+     * 订单编号
+     * </pre>
+     *
+     * <code>string orderNo = 1;</code>
+     * @return The bytes for orderNo.
+     */
+    com.google.protobuf.ByteString
+        getOrderNoBytes();
 
     /**
      * <pre>
@@ -23415,26 +23425,6 @@ public final class ThalloOrderService {
      */
     com.google.protobuf.ByteString
         getPatientNameBytes();
-
-    /**
-     * <pre>
-     * 项目名称
-     * </pre>
-     *
-     * <code>string plan_name = 5;</code>
-     * @return The planName.
-     */
-    java.lang.String getPlanName();
-    /**
-     * <pre>
-     * 项目名称
-     * </pre>
-     *
-     * <code>string plan_name = 5;</code>
-     * @return The bytes for planName.
-     */
-    com.google.protobuf.ByteString
-        getPlanNameBytes();
 
     /**
      * <pre>
@@ -23501,9 +23491,9 @@ public final class ThalloOrderService {
       super(builder);
     }
     private ListExecRecordRequest() {
+      orderNo_ = "";
       mechanismCode_ = "";
       patientName_ = "";
-      planName_ = "";
       physiotherapist_ = "";
     }
 
@@ -23527,19 +23517,51 @@ public final class ThalloOrderService {
               thallo.ThalloOrderService.ListExecRecordRequest.class, thallo.ThalloOrderService.ListExecRecordRequest.Builder.class);
     }
 
-    public static final int ID_FIELD_NUMBER = 1;
-    private int id_ = 0;
+    public static final int ORDERNO_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object orderNo_ = "";
     /**
      * <pre>
-     * 订单id
+     * 订单编号
      * </pre>
      *
-     * <code>int32 id = 1;</code>
-     * @return The id.
+     * <code>string orderNo = 1;</code>
+     * @return The orderNo.
      */
     @java.lang.Override
-    public int getId() {
-      return id_;
+    public java.lang.String getOrderNo() {
+      java.lang.Object ref = orderNo_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        orderNo_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 订单编号
+     * </pre>
+     *
+     * <code>string orderNo = 1;</code>
+     * @return The bytes for orderNo.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getOrderNoBytes() {
+      java.lang.Object ref = orderNo_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        orderNo_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int STATUS_FIELD_NUMBER = 2;
@@ -23645,53 +23667,6 @@ public final class ThalloOrderService {
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         patientName_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int PLAN_NAME_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object planName_ = "";
-    /**
-     * <pre>
-     * 项目名称
-     * </pre>
-     *
-     * <code>string plan_name = 5;</code>
-     * @return The planName.
-     */
-    @java.lang.Override
-    public java.lang.String getPlanName() {
-      java.lang.Object ref = planName_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        planName_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 项目名称
-     * </pre>
-     *
-     * <code>string plan_name = 5;</code>
-     * @return The bytes for planName.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getPlanNameBytes() {
-      java.lang.Object ref = planName_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        planName_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -23811,8 +23786,8 @@ public final class ThalloOrderService {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (id_ != 0) {
-        output.writeInt32(1, id_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(orderNo_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, orderNo_);
       }
       if (status_ != 0) {
         output.writeInt32(2, status_);
@@ -23822,9 +23797,6 @@ public final class ThalloOrderService {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, patientName_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planName_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, planName_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(physiotherapist_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 6, physiotherapist_);
@@ -23850,9 +23822,8 @@ public final class ThalloOrderService {
       if (size != -1) return size;
 
       size = 0;
-      if (id_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1, id_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(orderNo_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, orderNo_);
       }
       if (status_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -23863,9 +23834,6 @@ public final class ThalloOrderService {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, patientName_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planName_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, planName_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(physiotherapist_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, physiotherapist_);
@@ -23901,16 +23869,14 @@ public final class ThalloOrderService {
       }
       thallo.ThalloOrderService.ListExecRecordRequest other = (thallo.ThalloOrderService.ListExecRecordRequest) obj;
 
-      if (getId()
-          != other.getId()) return false;
+      if (!getOrderNo()
+          .equals(other.getOrderNo())) return false;
       if (getStatus()
           != other.getStatus()) return false;
       if (!getMechanismCode()
           .equals(other.getMechanismCode())) return false;
       if (!getPatientName()
           .equals(other.getPatientName())) return false;
-      if (!getPlanName()
-          .equals(other.getPlanName())) return false;
       if (!getPhysiotherapist()
           .equals(other.getPhysiotherapist())) return false;
       if (getSource()
@@ -23932,16 +23898,14 @@ public final class ThalloOrderService {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + ID_FIELD_NUMBER;
-      hash = (53 * hash) + getId();
+      hash = (37 * hash) + ORDERNO_FIELD_NUMBER;
+      hash = (53 * hash) + getOrderNo().hashCode();
       hash = (37 * hash) + STATUS_FIELD_NUMBER;
       hash = (53 * hash) + getStatus();
       hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getMechanismCode().hashCode();
       hash = (37 * hash) + PATIENT_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getPatientName().hashCode();
-      hash = (37 * hash) + PLAN_NAME_FIELD_NUMBER;
-      hash = (53 * hash) + getPlanName().hashCode();
       hash = (37 * hash) + PHYSIOTHERAPIST_FIELD_NUMBER;
       hash = (53 * hash) + getPhysiotherapist().hashCode();
       hash = (37 * hash) + SOURCE_FIELD_NUMBER;
@@ -24083,11 +24047,10 @@ public final class ThalloOrderService {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        id_ = 0;
+        orderNo_ = "";
         status_ = 0;
         mechanismCode_ = "";
         patientName_ = "";
-        planName_ = "";
         physiotherapist_ = "";
         source_ = 0;
         page_ = 0;
@@ -24127,7 +24090,7 @@ public final class ThalloOrderService {
       private void buildPartial0(thallo.ThalloOrderService.ListExecRecordRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.id_ = id_;
+          result.orderNo_ = orderNo_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.status_ = status_;
@@ -24139,21 +24102,18 @@ public final class ThalloOrderService {
           result.patientName_ = patientName_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.planName_ = planName_;
-        }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
           result.physiotherapist_ = physiotherapist_;
         }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
+        if (((from_bitField0_ & 0x00000020) != 0)) {
           result.source_ = source_;
         }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
+        if (((from_bitField0_ & 0x00000040) != 0)) {
           result.page_ = page_;
         }
-        if (((from_bitField0_ & 0x00000100) != 0)) {
+        if (((from_bitField0_ & 0x00000080) != 0)) {
           result.pageSize_ = pageSize_;
         }
-        if (((from_bitField0_ & 0x00000200) != 0)) {
+        if (((from_bitField0_ & 0x00000100) != 0)) {
           result.type_ = type_;
         }
       }
@@ -24202,8 +24162,10 @@ public final class ThalloOrderService {
 
       public Builder mergeFrom(thallo.ThalloOrderService.ListExecRecordRequest other) {
         if (other == thallo.ThalloOrderService.ListExecRecordRequest.getDefaultInstance()) return this;
-        if (other.getId() != 0) {
-          setId(other.getId());
+        if (!other.getOrderNo().isEmpty()) {
+          orderNo_ = other.orderNo_;
+          bitField0_ |= 0x00000001;
+          onChanged();
         }
         if (other.getStatus() != 0) {
           setStatus(other.getStatus());
@@ -24218,14 +24180,9 @@ public final class ThalloOrderService {
           bitField0_ |= 0x00000008;
           onChanged();
         }
-        if (!other.getPlanName().isEmpty()) {
-          planName_ = other.planName_;
-          bitField0_ |= 0x00000010;
-          onChanged();
-        }
         if (!other.getPhysiotherapist().isEmpty()) {
           physiotherapist_ = other.physiotherapist_;
-          bitField0_ |= 0x00000020;
+          bitField0_ |= 0x00000010;
           onChanged();
         }
         if (other.getSource() != 0) {
@@ -24266,11 +24223,11 @@ public final class ThalloOrderService {
               case 0:
                 done = true;
                 break;
-              case 8: {
-                id_ = input.readInt32();
+              case 10: {
+                orderNo_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
+              } // case 10
               case 16: {
                 status_ = input.readInt32();
                 bitField0_ |= 0x00000002;
@@ -24286,34 +24243,29 @@ public final class ThalloOrderService {
                 bitField0_ |= 0x00000008;
                 break;
               } // case 34
-              case 42: {
-                planName_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 42
               case 50: {
                 physiotherapist_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 50
               case 56: {
                 source_ = input.readInt32();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 56
               case 64: {
                 page_ = input.readInt32();
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00000040;
                 break;
               } // case 64
               case 72: {
                 pageSize_ = input.readInt32();
-                bitField0_ |= 0x00000100;
+                bitField0_ |= 0x00000080;
                 break;
               } // case 72
               case 80: {
                 type_ = input.readInt32();
-                bitField0_ |= 0x00000200;
+                bitField0_ |= 0x00000100;
                 break;
               } // case 80
               default: {
@@ -24333,46 +24285,94 @@ public final class ThalloOrderService {
       }
       private int bitField0_;
 
-      private int id_ ;
+      private java.lang.Object orderNo_ = "";
       /**
        * <pre>
-       * 订单id
+       * 订单编号
        * </pre>
        *
-       * <code>int32 id = 1;</code>
-       * @return The id.
+       * <code>string orderNo = 1;</code>
+       * @return The orderNo.
        */
-      @java.lang.Override
-      public int getId() {
-        return id_;
+      public java.lang.String getOrderNo() {
+        java.lang.Object ref = orderNo_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          orderNo_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
-       * 订单id
+       * 订单编号
        * </pre>
        *
-       * <code>int32 id = 1;</code>
-       * @param value The id to set.
+       * <code>string orderNo = 1;</code>
+       * @return The bytes for orderNo.
+       */
+      public com.google.protobuf.ByteString
+          getOrderNoBytes() {
+        java.lang.Object ref = orderNo_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          orderNo_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 订单编号
+       * </pre>
+       *
+       * <code>string orderNo = 1;</code>
+       * @param value The orderNo to set.
        * @return This builder for chaining.
        */
-      public Builder setId(int value) {
-
-        id_ = value;
+      public Builder setOrderNo(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        orderNo_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 订单id
+       * 订单编号
        * </pre>
        *
-       * <code>int32 id = 1;</code>
+       * <code>string orderNo = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearId() {
+      public Builder clearOrderNo() {
+        orderNo_ = getDefaultInstance().getOrderNo();
         bitField0_ = (bitField0_ & ~0x00000001);
-        id_ = 0;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 订单编号
+       * </pre>
+       *
+       * <code>string orderNo = 1;</code>
+       * @param value The bytes for orderNo to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOrderNoBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        orderNo_ = value;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -24605,98 +24605,6 @@ public final class ThalloOrderService {
         return this;
       }
 
-      private java.lang.Object planName_ = "";
-      /**
-       * <pre>
-       * 项目名称
-       * </pre>
-       *
-       * <code>string plan_name = 5;</code>
-       * @return The planName.
-       */
-      public java.lang.String getPlanName() {
-        java.lang.Object ref = planName_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          planName_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 项目名称
-       * </pre>
-       *
-       * <code>string plan_name = 5;</code>
-       * @return The bytes for planName.
-       */
-      public com.google.protobuf.ByteString
-          getPlanNameBytes() {
-        java.lang.Object ref = planName_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          planName_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 项目名称
-       * </pre>
-       *
-       * <code>string plan_name = 5;</code>
-       * @param value The planName to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPlanName(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        planName_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 项目名称
-       * </pre>
-       *
-       * <code>string plan_name = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPlanName() {
-        planName_ = getDefaultInstance().getPlanName();
-        bitField0_ = (bitField0_ & ~0x00000010);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 项目名称
-       * </pre>
-       *
-       * <code>string plan_name = 5;</code>
-       * @param value The bytes for planName to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPlanNameBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        planName_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-
       private java.lang.Object physiotherapist_ = "";
       /**
        * <pre>
@@ -24752,7 +24660,7 @@ public final class ThalloOrderService {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         physiotherapist_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -24766,7 +24674,7 @@ public final class ThalloOrderService {
        */
       public Builder clearPhysiotherapist() {
         physiotherapist_ = getDefaultInstance().getPhysiotherapist();
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
       }
@@ -24784,7 +24692,7 @@ public final class ThalloOrderService {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         physiotherapist_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -24814,7 +24722,7 @@ public final class ThalloOrderService {
       public Builder setSource(int value) {
 
         source_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -24827,7 +24735,7 @@ public final class ThalloOrderService {
        * @return This builder for chaining.
        */
       public Builder clearSource() {
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000020);
         source_ = 0;
         onChanged();
         return this;
@@ -24850,7 +24758,7 @@ public final class ThalloOrderService {
       public Builder setPage(int value) {
 
         page_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -24859,7 +24767,7 @@ public final class ThalloOrderService {
        * @return This builder for chaining.
        */
       public Builder clearPage() {
-        bitField0_ = (bitField0_ & ~0x00000080);
+        bitField0_ = (bitField0_ & ~0x00000040);
         page_ = 0;
         onChanged();
         return this;
@@ -24882,7 +24790,7 @@ public final class ThalloOrderService {
       public Builder setPageSize(int value) {
 
         pageSize_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -24891,7 +24799,7 @@ public final class ThalloOrderService {
        * @return This builder for chaining.
        */
       public Builder clearPageSize() {
-        bitField0_ = (bitField0_ & ~0x00000100);
+        bitField0_ = (bitField0_ & ~0x00000080);
         pageSize_ = 0;
         onChanged();
         return this;
@@ -24922,7 +24830,7 @@ public final class ThalloOrderService {
       public Builder setType(int value) {
 
         type_ = value;
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -24935,7 +24843,7 @@ public final class ThalloOrderService {
        * @return This builder for chaining.
        */
       public Builder clearType() {
-        bitField0_ = (bitField0_ & ~0x00000200);
+        bitField0_ = (bitField0_ & ~0x00000100);
         type_ = 0;
         onChanged();
         return this;
@@ -37414,80 +37322,80 @@ public final class ThalloOrderService {
       " \001(\t\022\027\n\017projectNameList\030\007 \003(\t\022\021\n\tdiagnos" +
       "is\030\010 \001(\t\022\023\n\013create_time\030\t \001(\t\022\016\n\006status\030" +
       "\n \001(\005\022\022\n\nstatusShow\030\013 \001(\t\022\034\n\024desensitiza" +
-      "tionPhone\030\014 \001(\t\"\314\001\n\025ListExecRecordReques" +
-      "t\022\n\n\002id\030\001 \001(\005\022\016\n\006status\030\002 \001(\005\022\026\n\016mechani" +
-      "sm_code\030\003 \001(\t\022\024\n\014patient_name\030\004 \001(\t\022\021\n\tp" +
-      "lan_name\030\005 \001(\t\022\027\n\017physiotherapist\030\006 \001(\t\022" +
-      "\016\n\006source\030\007 \001(\005\022\014\n\004page\030\010 \001(\005\022\021\n\tpage_si" +
-      "ze\030\t \001(\005\022\014\n\004type\030\n \001(\005\"\226\001\n\024ListAllRecord" +
-      "Request\022\016\n\006status\030\001 \001(\005\022\026\n\016mechanism_cod" +
-      "e\030\002 \001(\t\022\024\n\014patient_name\030\003 \001(\t\022\021\n\tplan_na" +
-      "me\030\004 \001(\t\022\014\n\004mine\030\005 \001(\005\022\014\n\004page\030\006 \001(\005\022\021\n\t" +
-      "page_size\030\007 \001(\005\"`\n\026ListExecRecordRespons" +
-      "e\0227\n\005items\030\001 \003(\0132(.thallo.ExternalTreatm" +
-      "entOrderExecRecord\022\r\n\005total\030\002 \001(\005\"]\n\013Exe" +
-      "cRequest\022\n\n\002id\030\001 \001(\005\022\021\n\toperation\030\002 \001(\005\022" +
-      "\027\n\017physiotherapist\030\003 \001(\t\022\026\n\016treatment_ro" +
-      "om\030\004 \001(\t\"#\n\025PrintSituationRequest\022\n\n\002id\030" +
-      "\001 \001(\005\"W\n\026PrintSituationResponse\022=\n\010proje" +
-      "cts\030\001 \003(\0132+.thallo.ExternalTreatmentOrde" +
-      "rProjectDetail\"\"\n\024GetExecRecordRequest\022\n" +
-      "\n\002id\030\001 \001(\005\"\275\003\n\025GetExecRecordResponse\022\n\n\002" +
-      "id\030\001 \001(\005\022\020\n\010order_id\030\n \001(\005\022\021\n\tplan_code\030" +
-      "\013 \001(\t\022\021\n\tplan_name\030\002 \001(\t\022\026\n\016treatment_ro" +
-      "om\030\003 \001(\t\022\016\n\006doctor\030\004 \001(\t\022\027\n\017physiotherap" +
-      "ist\030\005 \001(\t\022\020\n\010duration\030\006 \001(\005\022\016\n\006status\030\010 " +
-      "\001(\005\022\023\n\013create_time\030\t \001(\t\022\021\n\texec_time\030\017 " +
-      "\001(\t\022\022\n\nstart_time\030\014 \001(\t\022\020\n\010end_time\030\r \001(" +
-      "\t\022\026\n\016mechanism_code\030\020 \001(\t\022\024\n\014patient_nam" +
-      "e\030\021 \001(\t\022#\n\tacupoints\030\' \003(\0132\020.thallo.Acup" +
-      "oint\022\016\n\006gender\030( \001(\005\022\013\n\003age\030) \001(\005\022\r\n\005pho" +
-      "ne\030* \001(\t\0220\n\tplan_info\030\022 \001(\0132\035.thallo.Ext" +
-      "ernalTreatmentPlan\"8\n\010Acupoint\022\025\n\racupoi" +
-      "nt_code\030\001 \001(\t\022\025\n\racupoint_name\030\002 \001(\t\"\275\001\n" +
-      "\021OrderCompensation\022\n\n\002id\030\001 \001(\005\022\022\n\npatien" +
-      "t_id\030\002 \001(\t\022\025\n\routpatient_no\030\003 \001(\t\022\025\n\rimp" +
-      "lement_ids\030\004 \001(\t\022\020\n\010order_no\030\005 \001(\t\022\016\n\006st" +
-      "atus\030\006 \001(\005\022\016\n\006result\030\007 \001(\t\022\023\n\013create_tim" +
-      "e\030\010 \001(\t\022\023\n\013update_time\030\t \001(\t\"\035\n\016InvalidR" +
-      "equest\022\013\n\003ids\030\001 \003(\0052\373\n\n\014OrderService\022v\n\006" +
-      "Create\022\032.thallo.OrderCreateRequest\032\036.tha" +
-      "llo.ExternalTreatmentOrder\"0\202\323\344\223\002*\"%/v1/" +
-      "external_treatment_execution_plan:\001*\022g\n\003" +
-      "Get\022\027.thallo.OrderGetRequest\032\023.thallo.Or" +
-      "derDetail\"2\202\323\344\223\002,\022*/v1/external_treatmen" +
-      "t_execution_plan/{id}\022j\n\004List\022\030.thallo.O" +
-      "rderPageRequest\032\031.thallo.OrderPageRespon" +
-      "se\"-\202\323\344\223\002\'\022%/v1/external_treatment_execu" +
-      "tion_plan\022v\n\nOrderPrint\022\026.thallo.OrderNo" +
-      "Request\032\032.thallo.OrderPrintResponse\"4\202\323\344" +
-      "\223\002.\022,/v1/external_treatment_order/print/" +
-      "{orderNo}\022\202\001\n\016OrderStatistic\022\026.thallo.Or" +
-      "derNoRequest\032\036.thallo.OrderStatisticResp" +
-      "onse\"8\202\323\344\223\0022\0220/v1/external_treatment_ord" +
-      "er/statistic/{orderNo}\022\205\001\n\016ListExecRecor" +
-      "d\022\035.thallo.ListExecRecordRequest\032\036.thall" +
-      "o.ListExecRecordResponse\"4\202\323\344\223\002.\022,/v1/ex" +
-      "ternal_treatment_execution_plan/record\022\213" +
-      "\001\n\021ListAllExecRecord\022\034.thallo.ListAllRec" +
-      "ordRequest\032\036.thallo.ListExecRecordRespon" +
-      "se\"8\202\323\344\223\0022\0220/v1/external_treatment_execu" +
-      "tion_plan/all_record\022q\n\004Exec\022\023.thallo.Ex" +
-      "ecRequest\032\026.google.protobuf.Empty\"<\202\323\344\223\002" +
-      "6\0321/v1/external_treatment_execution_plan" +
-      "/record/{id}:\001*\022\212\001\n\016PrintSituation\022\035.tha" +
-      "llo.PrintSituationRequest\032\036.thallo.Print" +
-      "SituationResponse\"9\202\323\344\223\0023\0221/v1/external_" +
-      "treatment_execution_plan/record/{id}\022\216\001\n" +
-      "\rGetExecRecord\022\034.thallo.GetExecRecordReq" +
-      "uest\032\035.thallo.GetExecRecordResponse\"@\202\323\344" +
-      "\223\002:\0228/v1/external_treatment_execution_pl" +
-      "an/record/detail/{id}\022z\n\007Invalid\022\026.thall" +
-      "o.InvalidRequest\032\026.google.protobuf.Empty" +
-      "\"?\202\323\344\223\0029\0324/v1/external_treatment_executi" +
-      "on_plan/record/invalid:\001*BL\n\006thalloB\022Tha" +
-      "lloOrderServiceZ.gitlab.yzygs.com/physic" +
-      "ian/idl/go/thallo/orderb\006proto3"
+      "tionPhone\030\014 \001(\t\"\276\001\n\025ListExecRecordReques" +
+      "t\022\017\n\007orderNo\030\001 \001(\t\022\016\n\006status\030\002 \001(\005\022\026\n\016me" +
+      "chanism_code\030\003 \001(\t\022\024\n\014patient_name\030\004 \001(\t" +
+      "\022\027\n\017physiotherapist\030\006 \001(\t\022\016\n\006source\030\007 \001(" +
+      "\005\022\014\n\004page\030\010 \001(\005\022\021\n\tpage_size\030\t \001(\005\022\014\n\004ty" +
+      "pe\030\n \001(\005\"\226\001\n\024ListAllRecordRequest\022\016\n\006sta" +
+      "tus\030\001 \001(\005\022\026\n\016mechanism_code\030\002 \001(\t\022\024\n\014pat" +
+      "ient_name\030\003 \001(\t\022\021\n\tplan_name\030\004 \001(\t\022\014\n\004mi" +
+      "ne\030\005 \001(\005\022\014\n\004page\030\006 \001(\005\022\021\n\tpage_size\030\007 \001(" +
+      "\005\"`\n\026ListExecRecordResponse\0227\n\005items\030\001 \003" +
+      "(\0132(.thallo.ExternalTreatmentOrderExecRe" +
+      "cord\022\r\n\005total\030\002 \001(\005\"]\n\013ExecRequest\022\n\n\002id" +
+      "\030\001 \001(\005\022\021\n\toperation\030\002 \001(\005\022\027\n\017physiothera" +
+      "pist\030\003 \001(\t\022\026\n\016treatment_room\030\004 \001(\t\"#\n\025Pr" +
+      "intSituationRequest\022\n\n\002id\030\001 \001(\005\"W\n\026Print" +
+      "SituationResponse\022=\n\010projects\030\001 \003(\0132+.th" +
+      "allo.ExternalTreatmentOrderProjectDetail" +
+      "\"\"\n\024GetExecRecordRequest\022\n\n\002id\030\001 \001(\005\"\275\003\n" +
+      "\025GetExecRecordResponse\022\n\n\002id\030\001 \001(\005\022\020\n\010or" +
+      "der_id\030\n \001(\005\022\021\n\tplan_code\030\013 \001(\t\022\021\n\tplan_" +
+      "name\030\002 \001(\t\022\026\n\016treatment_room\030\003 \001(\t\022\016\n\006do" +
+      "ctor\030\004 \001(\t\022\027\n\017physiotherapist\030\005 \001(\t\022\020\n\010d" +
+      "uration\030\006 \001(\005\022\016\n\006status\030\010 \001(\005\022\023\n\013create_" +
+      "time\030\t \001(\t\022\021\n\texec_time\030\017 \001(\t\022\022\n\nstart_t" +
+      "ime\030\014 \001(\t\022\020\n\010end_time\030\r \001(\t\022\026\n\016mechanism" +
+      "_code\030\020 \001(\t\022\024\n\014patient_name\030\021 \001(\t\022#\n\tacu" +
+      "points\030\' \003(\0132\020.thallo.Acupoint\022\016\n\006gender" +
+      "\030( \001(\005\022\013\n\003age\030) \001(\005\022\r\n\005phone\030* \001(\t\0220\n\tpl" +
+      "an_info\030\022 \001(\0132\035.thallo.ExternalTreatment" +
+      "Plan\"8\n\010Acupoint\022\025\n\racupoint_code\030\001 \001(\t\022" +
+      "\025\n\racupoint_name\030\002 \001(\t\"\275\001\n\021OrderCompensa" +
+      "tion\022\n\n\002id\030\001 \001(\005\022\022\n\npatient_id\030\002 \001(\t\022\025\n\r" +
+      "outpatient_no\030\003 \001(\t\022\025\n\rimplement_ids\030\004 \001" +
+      "(\t\022\020\n\010order_no\030\005 \001(\t\022\016\n\006status\030\006 \001(\005\022\016\n\006" +
+      "result\030\007 \001(\t\022\023\n\013create_time\030\010 \001(\t\022\023\n\013upd" +
+      "ate_time\030\t \001(\t\"\035\n\016InvalidRequest\022\013\n\003ids\030" +
+      "\001 \003(\0052\373\n\n\014OrderService\022v\n\006Create\022\032.thall" +
+      "o.OrderCreateRequest\032\036.thallo.ExternalTr" +
+      "eatmentOrder\"0\202\323\344\223\002*\"%/v1/external_treat" +
+      "ment_execution_plan:\001*\022g\n\003Get\022\027.thallo.O" +
+      "rderGetRequest\032\023.thallo.OrderDetail\"2\202\323\344" +
+      "\223\002,\022*/v1/external_treatment_execution_pl" +
+      "an/{id}\022j\n\004List\022\030.thallo.OrderPageReques" +
+      "t\032\031.thallo.OrderPageResponse\"-\202\323\344\223\002\'\022%/v" +
+      "1/external_treatment_execution_plan\022v\n\nO" +
+      "rderPrint\022\026.thallo.OrderNoRequest\032\032.thal" +
+      "lo.OrderPrintResponse\"4\202\323\344\223\002.\022,/v1/exter" +
+      "nal_treatment_order/print/{orderNo}\022\202\001\n\016" +
+      "OrderStatistic\022\026.thallo.OrderNoRequest\032\036" +
+      ".thallo.OrderStatisticResponse\"8\202\323\344\223\0022\0220" +
+      "/v1/external_treatment_order/statistic/{" +
+      "orderNo}\022\205\001\n\016ListExecRecord\022\035.thallo.Lis" +
+      "tExecRecordRequest\032\036.thallo.ListExecReco" +
+      "rdResponse\"4\202\323\344\223\002.\022,/v1/external_treatme" +
+      "nt_execution_plan/record\022\213\001\n\021ListAllExec" +
+      "Record\022\034.thallo.ListAllRecordRequest\032\036.t" +
+      "hallo.ListExecRecordResponse\"8\202\323\344\223\0022\0220/v" +
+      "1/external_treatment_execution_plan/all_" +
+      "record\022q\n\004Exec\022\023.thallo.ExecRequest\032\026.go" +
+      "ogle.protobuf.Empty\"<\202\323\344\223\0026\0321/v1/externa" +
+      "l_treatment_execution_plan/record/{id}:\001" +
+      "*\022\212\001\n\016PrintSituation\022\035.thallo.PrintSitua" +
+      "tionRequest\032\036.thallo.PrintSituationRespo" +
+      "nse\"9\202\323\344\223\0023\0221/v1/external_treatment_exec" +
+      "ution_plan/record/{id}\022\216\001\n\rGetExecRecord" +
+      "\022\034.thallo.GetExecRecordRequest\032\035.thallo." +
+      "GetExecRecordResponse\"@\202\323\344\223\002:\0228/v1/exter" +
+      "nal_treatment_execution_plan/record/deta" +
+      "il/{id}\022z\n\007Invalid\022\026.thallo.InvalidReque" +
+      "st\032\026.google.protobuf.Empty\"?\202\323\344\223\0029\0324/v1/" +
+      "external_treatment_execution_plan/record" +
+      "/invalid:\001*BL\n\006thalloB\022ThalloOrderServic" +
+      "eZ.gitlab.yzygs.com/physician/idl/go/tha" +
+      "llo/orderb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -37579,7 +37487,7 @@ public final class ThalloOrderService {
     internal_static_thallo_ListExecRecordRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_ListExecRecordRequest_descriptor,
-        new java.lang.String[] { "Id", "Status", "MechanismCode", "PatientName", "PlanName", "Physiotherapist", "Source", "Page", "PageSize", "Type", });
+        new java.lang.String[] { "OrderNo", "Status", "MechanismCode", "PatientName", "Physiotherapist", "Source", "Page", "PageSize", "Type", });
     internal_static_thallo_ListAllRecordRequest_descriptor =
       getDescriptor().getMessageTypes().get(12);
     internal_static_thallo_ListAllRecordRequest_fieldAccessorTable = new
