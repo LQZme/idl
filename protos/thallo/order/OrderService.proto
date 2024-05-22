@@ -47,15 +47,23 @@ service OrderService{
       get: "/v1/external_treatment_execution_plan/record"
     };
   };
-  // 获取各项目执行情况列表
+  // 预约列表
   rpc AppointmentExecPage(AppointmentExecPageRequest) returns (AppointmentExecPageResponse) {
     option (google.api.http) = {
       get: "/v1/external_treatment_execution_plan/appoint/record"
     };
   };
+  //预约
   rpc BatchAppointment(BatchAppointRequest) returns (google.protobuf.Empty) {
     option (google.api.http) = {
       post: "/v1/external_treatment_execution_plan/batch/appoint"
+      body: "*"
+    };
+  };
+  //取消预约
+  rpc AppointmentCancel(AppointmentCancelRequest) returns (google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/external_treatment_execution_plan/appoint/cancel"
       body: "*"
     };
   };
@@ -460,6 +468,12 @@ message BatchAppointRequest{
 
   //预约时间(yyyy-MM-dd HH:mm:ss)
   string appointmentTime = 2 ;
+}
+
+message AppointmentCancelRequest{
+
+  //执行记录id
+  int32 id = 1;
 }
 
 message AppointmentExecPageResponse{
