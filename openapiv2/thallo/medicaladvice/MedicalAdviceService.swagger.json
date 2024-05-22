@@ -237,6 +237,13 @@
         "update_time": {
           "type": "string",
           "title": "更新时间"
+        },
+        "exec_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "执行id列表(project detail id)"
         }
       }
     },

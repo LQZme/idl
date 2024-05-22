@@ -3188,6 +3188,47 @@ public final class ThalloMedicalAdvice {
      */
     com.google.protobuf.ByteString
         getUpdateTimeBytes();
+
+    /**
+     * <pre>
+     * 执行id列表(project detail id)
+     * </pre>
+     *
+     * <code>repeated string exec_ids = 4;</code>
+     * @return A list containing the execIds.
+     */
+    java.util.List<java.lang.String>
+        getExecIdsList();
+    /**
+     * <pre>
+     * 执行id列表(project detail id)
+     * </pre>
+     *
+     * <code>repeated string exec_ids = 4;</code>
+     * @return The count of execIds.
+     */
+    int getExecIdsCount();
+    /**
+     * <pre>
+     * 执行id列表(project detail id)
+     * </pre>
+     *
+     * <code>repeated string exec_ids = 4;</code>
+     * @param index The index of the element to return.
+     * @return The execIds at the given index.
+     */
+    java.lang.String getExecIds(int index);
+    /**
+     * <pre>
+     * 执行id列表(project detail id)
+     * </pre>
+     *
+     * <code>repeated string exec_ids = 4;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the execIds at the given index.
+     */
+    com.google.protobuf.ByteString
+        getExecIdsBytes(int index);
   }
   /**
    * Protobuf type {@code thallo.CreateUpdateResponse}
@@ -3204,6 +3245,8 @@ public final class ThalloMedicalAdvice {
     private CreateUpdateResponse() {
       createTime_ = "";
       updateTime_ = "";
+      execIds_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
     }
 
     @java.lang.Override
@@ -3358,6 +3401,59 @@ public final class ThalloMedicalAdvice {
       }
     }
 
+    public static final int EXEC_IDS_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.LazyStringArrayList execIds_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
+    /**
+     * <pre>
+     * 执行id列表(project detail id)
+     * </pre>
+     *
+     * <code>repeated string exec_ids = 4;</code>
+     * @return A list containing the execIds.
+     */
+    public com.google.protobuf.ProtocolStringList
+        getExecIdsList() {
+      return execIds_;
+    }
+    /**
+     * <pre>
+     * 执行id列表(project detail id)
+     * </pre>
+     *
+     * <code>repeated string exec_ids = 4;</code>
+     * @return The count of execIds.
+     */
+    public int getExecIdsCount() {
+      return execIds_.size();
+    }
+    /**
+     * <pre>
+     * 执行id列表(project detail id)
+     * </pre>
+     *
+     * <code>repeated string exec_ids = 4;</code>
+     * @param index The index of the element to return.
+     * @return The execIds at the given index.
+     */
+    public java.lang.String getExecIds(int index) {
+      return execIds_.get(index);
+    }
+    /**
+     * <pre>
+     * 执行id列表(project detail id)
+     * </pre>
+     *
+     * <code>repeated string exec_ids = 4;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the execIds at the given index.
+     */
+    public com.google.protobuf.ByteString
+        getExecIdsBytes(int index) {
+      return execIds_.getByteString(index);
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -3381,6 +3477,9 @@ public final class ThalloMedicalAdvice {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, updateTime_);
       }
+      for (int i = 0; i < execIds_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, execIds_.getRaw(i));
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -3399,6 +3498,14 @@ public final class ThalloMedicalAdvice {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, updateTime_);
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < execIds_.size(); i++) {
+          dataSize += computeStringSizeNoTag(execIds_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getExecIdsList().size();
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -3424,6 +3531,8 @@ public final class ThalloMedicalAdvice {
           .equals(other.getCreateTime())) return false;
       if (!getUpdateTime()
           .equals(other.getUpdateTime())) return false;
+      if (!getExecIdsList()
+          .equals(other.getExecIdsList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -3443,6 +3552,10 @@ public final class ThalloMedicalAdvice {
       hash = (53 * hash) + getCreateTime().hashCode();
       hash = (37 * hash) + UPDATE_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getUpdateTime().hashCode();
+      if (getExecIdsCount() > 0) {
+        hash = (37 * hash) + EXEC_IDS_FIELD_NUMBER;
+        hash = (53 * hash) + getExecIdsList().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -3581,6 +3694,8 @@ public final class ThalloMedicalAdvice {
         }
         createTime_ = "";
         updateTime_ = "";
+        execIds_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
         return this;
       }
 
@@ -3624,6 +3739,10 @@ public final class ThalloMedicalAdvice {
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.updateTime_ = updateTime_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          execIds_.makeImmutable();
+          result.execIds_ = execIds_;
         }
       }
 
@@ -3684,6 +3803,16 @@ public final class ThalloMedicalAdvice {
           bitField0_ |= 0x00000004;
           onChanged();
         }
+        if (!other.execIds_.isEmpty()) {
+          if (execIds_.isEmpty()) {
+            execIds_ = other.execIds_;
+            bitField0_ |= 0x00000008;
+          } else {
+            ensureExecIdsIsMutable();
+            execIds_.addAll(other.execIds_);
+          }
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -3727,6 +3856,12 @@ public final class ThalloMedicalAdvice {
                 bitField0_ |= 0x00000004;
                 break;
               } // case 26
+              case 34: {
+                java.lang.String s = input.readStringRequireUtf8();
+                ensureExecIdsIsMutable();
+                execIds_.add(s);
+                break;
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -4079,6 +4214,153 @@ public final class ThalloMedicalAdvice {
         checkByteStringIsUtf8(value);
         updateTime_ = value;
         bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.LazyStringArrayList execIds_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureExecIdsIsMutable() {
+        if (!execIds_.isModifiable()) {
+          execIds_ = new com.google.protobuf.LazyStringArrayList(execIds_);
+        }
+        bitField0_ |= 0x00000008;
+      }
+      /**
+       * <pre>
+       * 执行id列表(project detail id)
+       * </pre>
+       *
+       * <code>repeated string exec_ids = 4;</code>
+       * @return A list containing the execIds.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getExecIdsList() {
+        execIds_.makeImmutable();
+        return execIds_;
+      }
+      /**
+       * <pre>
+       * 执行id列表(project detail id)
+       * </pre>
+       *
+       * <code>repeated string exec_ids = 4;</code>
+       * @return The count of execIds.
+       */
+      public int getExecIdsCount() {
+        return execIds_.size();
+      }
+      /**
+       * <pre>
+       * 执行id列表(project detail id)
+       * </pre>
+       *
+       * <code>repeated string exec_ids = 4;</code>
+       * @param index The index of the element to return.
+       * @return The execIds at the given index.
+       */
+      public java.lang.String getExecIds(int index) {
+        return execIds_.get(index);
+      }
+      /**
+       * <pre>
+       * 执行id列表(project detail id)
+       * </pre>
+       *
+       * <code>repeated string exec_ids = 4;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the execIds at the given index.
+       */
+      public com.google.protobuf.ByteString
+          getExecIdsBytes(int index) {
+        return execIds_.getByteString(index);
+      }
+      /**
+       * <pre>
+       * 执行id列表(project detail id)
+       * </pre>
+       *
+       * <code>repeated string exec_ids = 4;</code>
+       * @param index The index to set the value at.
+       * @param value The execIds to set.
+       * @return This builder for chaining.
+       */
+      public Builder setExecIds(
+          int index, java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureExecIdsIsMutable();
+        execIds_.set(index, value);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 执行id列表(project detail id)
+       * </pre>
+       *
+       * <code>repeated string exec_ids = 4;</code>
+       * @param value The execIds to add.
+       * @return This builder for chaining.
+       */
+      public Builder addExecIds(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureExecIdsIsMutable();
+        execIds_.add(value);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 执行id列表(project detail id)
+       * </pre>
+       *
+       * <code>repeated string exec_ids = 4;</code>
+       * @param values The execIds to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllExecIds(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureExecIdsIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, execIds_);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 执行id列表(project detail id)
+       * </pre>
+       *
+       * <code>repeated string exec_ids = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearExecIds() {
+        execIds_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000008);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 执行id列表(project detail id)
+       * </pre>
+       *
+       * <code>repeated string exec_ids = 4;</code>
+       * @param value The bytes of the execIds to add.
+       * @return This builder for chaining.
+       */
+      public Builder addExecIdsBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        ensureExecIdsIsMutable();
+        execIds_.add(value);
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -15383,60 +15665,61 @@ public final class ThalloMedicalAdvice {
       "tPlansRequest\022\014\n\004page\030\001 \001(\005\022\021\n\tpage_size" +
       "\030\002 \001(\005\022\026\n\016mechanism_code\030\003 \001(\t\"O\n\020GetPla" +
       "nsResponse\022\r\n\005total\030\001 \001(\005\022,\n\005items\030\002 \003(\013" +
-      "2\035.thallo.ExternalTreatmentPlan\"~\n\024Creat" +
-      "eUpdateResponse\022<\n\006detail\030\001 \001(\0132,.thallo" +
-      ".ExternalTreatmentMedicalAdviceDetail\022\023\n" +
-      "\013create_time\030\002 \001(\t\022\023\n\013update_time\030\003 \001(\t\"" +
-      "\222\004\n$ExternalTreatmentMedicalAdviceDetail" +
-      "\022\n\n\002id\030\001 \001(\005\022\031\n\021medical_record_id\030\002 \001(\005\022" +
-      "\022\n\npatient_id\030\003 \001(\t\022\021\n\tdept_name\030\004 \001(\t\022\023" +
-      "\n\013doctor_name\030\005 \001(\t\022\027\n\017chief_complaint\030\006" +
-      " \001(\t\022\025\n\rsyndrome_type\030\007 \001(\t\022\"\n\032western_m" +
-      "edicine_diagnosis\030\010 \001(\t\022\"\n\032chinese_medic" +
-      "ine_diagnosis\030\t \001(\t\022\014\n\004ward\030\n \001(\t\022\024\n\014hos" +
-      "pital_bed\030\014 \001(\t\022\026\n\016medical_advice\030\r \001(\t\022" +
-      "\r\n\005price\030\016 \001(\005\0222\n\010projects\030\033 \003(\0132 .thall" +
-      "o.ExternalTreatmentProject\022\014\n\004name\030\017 \001(\t" +
-      "\022\r\n\005phone\030\022 \001(\t\022\016\n\006gender\030\020 \001(\005\022\017\n\007id_ca" +
-      "rd\030\032 \001(\t\022\020\n\010birthday\030\021 \001(\t\022\023\n\013create_tim" +
-      "e\030\034 \001(\t\022\024\n\014inpatient_id\030\031 \001(\t\022\025\n\routpati" +
-      "ent_id\030\026 \001(\t\"\230\001\n\036ExternalTreatmentMedica" +
-      "lAdvice\022\n\n\002id\030\001 \001(\005\022\031\n\021medical_record_id" +
-      "\030\002 \001(\005\022\026\n\016medical_advice\030\003 \001(\t\022\r\n\005price\030" +
-      "\004 \001(\005\022\023\n\013create_time\030\005 \001(\t\022\023\n\013update_tim" +
-      "e\030\006 \001(\t\"\377\001\n\030ExternalTreatmentProject\022\n\n\002" +
-      "id\030\001 \001(\005\022,\n$external_treatment_medical_a" +
-      "dvice_id\030\002 \001(\005\022\024\n\014project_name\030\003 \001(\t\022\021\n\t" +
-      "frequency\030\004 \001(\t\022\014\n\004days\030\005 \001(\005\022\r\n\005total\030\006" +
-      " \001(\005\0227\n\007details\030\007 \003(\0132&.thallo.ExternalT" +
-      "reatmentProjectDetail\022*\n\tmaterials\030\010 \003(\013" +
-      "2\027.thallo.ProjectMaterial\"{\n\036ExternalTre" +
-      "atmentProjectDetail\022\n\n\002id\030\001 \001(\005\022\022\n\nproje" +
-      "ct_id\030\002 \001(\t\022\024\n\014project_name\030\003 \001(\t\022\020\n\010hos" +
-      "_code\030\006 \001(\t\022\021\n\tplan_info\030\007 \001(\t\"\233\001\n\017Proje" +
-      "ctMaterial\022\n\n\002id\030\001 \001(\005\022%\n\035external_treat" +
-      "ment_project_id\030\002 \001(\005\022\014\n\004code\030\003 \001(\t\022\014\n\004n" +
-      "ame\030\004 \001(\t\022\014\n\004type\030\005 \001(\t\022\016\n\006dosage\030\006 \001(\005\022" +
-      "\r\n\005total\030\007 \001(\005\022\014\n\004unit\030\010 \001(\t\"\033\n\rDeleteRe" +
-      "quest\022\n\n\002id\030\001 \001(\005\"\'\n\nGetRequest\022\031\n\021medic" +
-      "al_record_id\030\001 \001(\0052\314\004\n\024MedicalAdviceServ" +
-      "ice\022\214\001\n\014CreateUpdate\022,.thallo.ExternalTr" +
-      "eatmentMedicalAdviceDetail\032\034.thallo.Crea" +
-      "teUpdateResponse\"0\202\323\344\223\002*\"%/v1/external_t" +
-      "reatment_medical_advice:\001*\022k\n\006Delete\022\025.t" +
-      "hallo.DeleteRequest\032\026.google.protobuf.Em" +
-      "pty\"2\202\323\344\223\002,**/v1/external_treatment_medi" +
-      "cal_advice/{id}\022I\n\003Get\022\022.thallo.GetReque" +
-      "st\032,.thallo.ExternalTreatmentMedicalAdvi" +
-      "ceDetail\"\000\022r\n\010GetPlans\022\027.thallo.GetPlans" +
-      "Request\032\030.thallo.GetPlansResponse\"3\202\323\344\223\002" +
-      "-\022+/v1/external_treatment_medical_advice" +
-      "/plans\022y\n\nSearchPlan\022\031.thallo.SearchPlan" +
-      "Request\032\032.thallo.SearchPlanResponse\"4\202\323\344" +
-      "\223\002.\022,/v1/external_treatment_medical_advi" +
-      "ce/searchBU\n\006thalloB\023ThalloMedicalAdvice" +
-      "Z6gitlab.yzygs.com/physician/idl/go/thal" +
-      "lo/medicaladviceb\006proto3"
+      "2\035.thallo.ExternalTreatmentPlan\"\220\001\n\024Crea" +
+      "teUpdateResponse\022<\n\006detail\030\001 \001(\0132,.thall" +
+      "o.ExternalTreatmentMedicalAdviceDetail\022\023" +
+      "\n\013create_time\030\002 \001(\t\022\023\n\013update_time\030\003 \001(\t" +
+      "\022\020\n\010exec_ids\030\004 \003(\t\"\222\004\n$ExternalTreatment" +
+      "MedicalAdviceDetail\022\n\n\002id\030\001 \001(\005\022\031\n\021medic" +
+      "al_record_id\030\002 \001(\005\022\022\n\npatient_id\030\003 \001(\t\022\021" +
+      "\n\tdept_name\030\004 \001(\t\022\023\n\013doctor_name\030\005 \001(\t\022\027" +
+      "\n\017chief_complaint\030\006 \001(\t\022\025\n\rsyndrome_type" +
+      "\030\007 \001(\t\022\"\n\032western_medicine_diagnosis\030\010 \001" +
+      "(\t\022\"\n\032chinese_medicine_diagnosis\030\t \001(\t\022\014" +
+      "\n\004ward\030\n \001(\t\022\024\n\014hospital_bed\030\014 \001(\t\022\026\n\016me" +
+      "dical_advice\030\r \001(\t\022\r\n\005price\030\016 \001(\005\0222\n\010pro" +
+      "jects\030\033 \003(\0132 .thallo.ExternalTreatmentPr" +
+      "oject\022\014\n\004name\030\017 \001(\t\022\r\n\005phone\030\022 \001(\t\022\016\n\006ge" +
+      "nder\030\020 \001(\005\022\017\n\007id_card\030\032 \001(\t\022\020\n\010birthday\030" +
+      "\021 \001(\t\022\023\n\013create_time\030\034 \001(\t\022\024\n\014inpatient_" +
+      "id\030\031 \001(\t\022\025\n\routpatient_id\030\026 \001(\t\"\230\001\n\036Exte" +
+      "rnalTreatmentMedicalAdvice\022\n\n\002id\030\001 \001(\005\022\031" +
+      "\n\021medical_record_id\030\002 \001(\005\022\026\n\016medical_adv" +
+      "ice\030\003 \001(\t\022\r\n\005price\030\004 \001(\005\022\023\n\013create_time\030" +
+      "\005 \001(\t\022\023\n\013update_time\030\006 \001(\t\"\377\001\n\030ExternalT" +
+      "reatmentProject\022\n\n\002id\030\001 \001(\005\022,\n$external_" +
+      "treatment_medical_advice_id\030\002 \001(\005\022\024\n\014pro" +
+      "ject_name\030\003 \001(\t\022\021\n\tfrequency\030\004 \001(\t\022\014\n\004da" +
+      "ys\030\005 \001(\005\022\r\n\005total\030\006 \001(\005\0227\n\007details\030\007 \003(\013" +
+      "2&.thallo.ExternalTreatmentProjectDetail" +
+      "\022*\n\tmaterials\030\010 \003(\0132\027.thallo.ProjectMate" +
+      "rial\"{\n\036ExternalTreatmentProjectDetail\022\n" +
+      "\n\002id\030\001 \001(\005\022\022\n\nproject_id\030\002 \001(\t\022\024\n\014projec" +
+      "t_name\030\003 \001(\t\022\020\n\010hos_code\030\006 \001(\t\022\021\n\tplan_i" +
+      "nfo\030\007 \001(\t\"\233\001\n\017ProjectMaterial\022\n\n\002id\030\001 \001(" +
+      "\005\022%\n\035external_treatment_project_id\030\002 \001(\005" +
+      "\022\014\n\004code\030\003 \001(\t\022\014\n\004name\030\004 \001(\t\022\014\n\004type\030\005 \001" +
+      "(\t\022\016\n\006dosage\030\006 \001(\005\022\r\n\005total\030\007 \001(\005\022\014\n\004uni" +
+      "t\030\010 \001(\t\"\033\n\rDeleteRequest\022\n\n\002id\030\001 \001(\005\"\'\n\n" +
+      "GetRequest\022\031\n\021medical_record_id\030\001 \001(\0052\314\004" +
+      "\n\024MedicalAdviceService\022\214\001\n\014CreateUpdate\022" +
+      ",.thallo.ExternalTreatmentMedicalAdviceD" +
+      "etail\032\034.thallo.CreateUpdateResponse\"0\202\323\344" +
+      "\223\002*\"%/v1/external_treatment_medical_advi" +
+      "ce:\001*\022k\n\006Delete\022\025.thallo.DeleteRequest\032\026" +
+      ".google.protobuf.Empty\"2\202\323\344\223\002,**/v1/exte" +
+      "rnal_treatment_medical_advice/{id}\022I\n\003Ge" +
+      "t\022\022.thallo.GetRequest\032,.thallo.ExternalT" +
+      "reatmentMedicalAdviceDetail\"\000\022r\n\010GetPlan" +
+      "s\022\027.thallo.GetPlansRequest\032\030.thallo.GetP" +
+      "lansResponse\"3\202\323\344\223\002-\022+/v1/external_treat" +
+      "ment_medical_advice/plans\022y\n\nSearchPlan\022" +
+      "\031.thallo.SearchPlanRequest\032\032.thallo.Sear" +
+      "chPlanResponse\"4\202\323\344\223\002.\022,/v1/external_tre" +
+      "atment_medical_advice/searchBU\n\006thalloB\023" +
+      "ThalloMedicalAdviceZ6gitlab.yzygs.com/ph" +
+      "ysician/idl/go/thallo/medicaladviceb\006pro" +
+      "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -15474,7 +15757,7 @@ public final class ThalloMedicalAdvice {
     internal_static_thallo_CreateUpdateResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_CreateUpdateResponse_descriptor,
-        new java.lang.String[] { "Detail", "CreateTime", "UpdateTime", });
+        new java.lang.String[] { "Detail", "CreateTime", "UpdateTime", "ExecIds", });
     internal_static_thallo_ExternalTreatmentMedicalAdviceDetail_descriptor =
       getDescriptor().getMessageTypes().get(5);
     internal_static_thallo_ExternalTreatmentMedicalAdviceDetail_fieldAccessorTable = new

@@ -34820,6 +34820,13 @@
 					"$ref": "#/definitions/thalloExternalTreatmentMedicalAdviceDetail",
 					"title": "外治医嘱详情信息"
 				},
+				"exec_ids": {
+					"items": {
+						"type": "string"
+					},
+					"title": "执行id列表(project detail id)",
+					"type": "array"
+				},
 				"update_time": {
 					"title": "更新时间",
 					"type": "string"
