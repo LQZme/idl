@@ -239,12 +239,11 @@
         },
         "parameters": [
           {
-            "name": "id",
-            "description": "订单id",
+            "name": "orderNo",
+            "description": "订单编号",
             "in": "query",
             "required": false,
-            "type": "integer",
-            "format": "int32"
+            "type": "string"
           },
           {
             "name": "status",
@@ -264,13 +263,6 @@
           {
             "name": "patient_name",
             "description": "患者姓名",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "plan_name",
-            "description": "项目名称",
             "in": "query",
             "required": false,
             "type": "string"
