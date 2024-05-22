@@ -483,7 +483,7 @@ message AppointmentExecPageResponse{
     //执行状态
     int32 status = 7;
     //执行状态描述
-    int32 statusShow = 8;
+    string statusShow = 8;
   }
 }
 
