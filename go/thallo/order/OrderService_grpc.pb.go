@@ -35,6 +35,9 @@ type OrderServiceClient interface {
 	OrderStatistic(ctx context.Context, in *OrderNoRequest, opts ...grpc.CallOption) (*OrderStatisticResponse, error)
 	// 获取各项目执行情况列表
 	ListExecRecord(ctx context.Context, in *ListExecRecordRequest, opts ...grpc.CallOption) (*ListExecRecordResponse, error)
+	// 获取各项目执行情况列表
+	AppointmentExecPage(ctx context.Context, in *AppointmentExecPageRequest, opts ...grpc.CallOption) (*AppointmentExecPageResponse, error)
+	BatchAppointment(ctx context.Context, in *BatchAppointRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 获取该机构所有已开始的执行列表
 	ListAllExecRecord(ctx context.Context, in *ListAllRecordRequest, opts ...grpc.CallOption) (*ListExecRecordResponse, error)
 	// 执行某项目
@@ -109,6 +112,24 @@ func (c *orderServiceClient) ListExecRecord(ctx context.Context, in *ListExecRec
 	return out, nil
 }
 
+func (c *orderServiceClient) AppointmentExecPage(ctx context.Context, in *AppointmentExecPageRequest, opts ...grpc.CallOption) (*AppointmentExecPageResponse, error) {
+	out := new(AppointmentExecPageResponse)
+	err := c.cc.Invoke(ctx, "/thallo.OrderService/AppointmentExecPage", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *orderServiceClient) BatchAppointment(ctx context.Context, in *BatchAppointRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/thallo.OrderService/BatchAppointment", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *orderServiceClient) ListAllExecRecord(ctx context.Context, in *ListAllRecordRequest, opts ...grpc.CallOption) (*ListExecRecordResponse, error) {
 	out := new(ListExecRecordResponse)
 	err := c.cc.Invoke(ctx, "/thallo.OrderService/ListAllExecRecord", in, out, opts...)
@@ -170,6 +191,9 @@ type OrderServiceServer interface {
 	OrderStatistic(context.Context, *OrderNoRequest) (*OrderStatisticResponse, error)
 	// 获取各项目执行情况列表
 	ListExecRecord(context.Context, *ListExecRecordRequest) (*ListExecRecordResponse, error)
+	// 获取各项目执行情况列表
+	AppointmentExecPage(context.Context, *AppointmentExecPageRequest) (*AppointmentExecPageResponse, error)
+	BatchAppointment(context.Context, *BatchAppointRequest) (*emptypb.Empty, error)
 	// 获取该机构所有已开始的执行列表
 	ListAllExecRecord(context.Context, *ListAllRecordRequest) (*ListExecRecordResponse, error)
 	// 执行某项目
@@ -204,6 +228,12 @@ func (UnimplementedOrderServiceServer) OrderStatistic(context.Context, *OrderNoR
 }
 func (UnimplementedOrderServiceServer) ListExecRecord(context.Context, *ListExecRecordRequest) (*ListExecRecordResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ListExecRecord not implemented")
+}
+func (UnimplementedOrderServiceServer) AppointmentExecPage(context.Context, *AppointmentExecPageRequest) (*AppointmentExecPageResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method AppointmentExecPage not implemented")
+}
+func (UnimplementedOrderServiceServer) BatchAppointment(context.Context, *BatchAppointRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method BatchAppointment not implemented")
 }
 func (UnimplementedOrderServiceServer) ListAllExecRecord(context.Context, *ListAllRecordRequest) (*ListExecRecordResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ListAllExecRecord not implemented")
@@ -341,6 +371,42 @@ func _OrderService_ListExecRecord_Handler(srv interface{}, ctx context.Context, 
 	return interceptor(ctx, in, info, handler)
 }
 
+func _OrderService_AppointmentExecPage_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(AppointmentExecPageRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OrderServiceServer).AppointmentExecPage(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.OrderService/AppointmentExecPage",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OrderServiceServer).AppointmentExecPage(ctx, req.(*AppointmentExecPageRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _OrderService_BatchAppointment_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(BatchAppointRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OrderServiceServer).BatchAppointment(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.OrderService/BatchAppointment",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OrderServiceServer).BatchAppointment(ctx, req.(*BatchAppointRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _OrderService_ListAllExecRecord_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(ListAllRecordRequest)
 	if err := dec(in); err != nil {
@@ -461,6 +527,14 @@ var OrderService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "ListExecRecord",
 			Handler:    _OrderService_ListExecRecord_Handler,
+		},
+		{
+			MethodName: "AppointmentExecPage",
+			Handler:    _OrderService_AppointmentExecPage_Handler,
+		},
+		{
+			MethodName: "BatchAppointment",
+			Handler:    _OrderService_BatchAppointment_Handler,
 		},
 		{
 			MethodName: "ListAllExecRecord",

@@ -201,6 +201,68 @@ public final class OrderServiceGrpc {
     return getListExecRecordMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloOrderService.AppointmentExecPageRequest,
+      thallo.ThalloOrderService.AppointmentExecPageResponse> getAppointmentExecPageMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "AppointmentExecPage",
+      requestType = thallo.ThalloOrderService.AppointmentExecPageRequest.class,
+      responseType = thallo.ThalloOrderService.AppointmentExecPageResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<thallo.ThalloOrderService.AppointmentExecPageRequest,
+      thallo.ThalloOrderService.AppointmentExecPageResponse> getAppointmentExecPageMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloOrderService.AppointmentExecPageRequest, thallo.ThalloOrderService.AppointmentExecPageResponse> getAppointmentExecPageMethod;
+    if ((getAppointmentExecPageMethod = OrderServiceGrpc.getAppointmentExecPageMethod) == null) {
+      synchronized (OrderServiceGrpc.class) {
+        if ((getAppointmentExecPageMethod = OrderServiceGrpc.getAppointmentExecPageMethod) == null) {
+          OrderServiceGrpc.getAppointmentExecPageMethod = getAppointmentExecPageMethod =
+              io.grpc.MethodDescriptor.<thallo.ThalloOrderService.AppointmentExecPageRequest, thallo.ThalloOrderService.AppointmentExecPageResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "AppointmentExecPage"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloOrderService.AppointmentExecPageRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloOrderService.AppointmentExecPageResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new OrderServiceMethodDescriptorSupplier("AppointmentExecPage"))
+              .build();
+        }
+      }
+    }
+    return getAppointmentExecPageMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloOrderService.BatchAppointRequest,
+      com.google.protobuf.Empty> getBatchAppointmentMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "BatchAppointment",
+      requestType = thallo.ThalloOrderService.BatchAppointRequest.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<thallo.ThalloOrderService.BatchAppointRequest,
+      com.google.protobuf.Empty> getBatchAppointmentMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloOrderService.BatchAppointRequest, com.google.protobuf.Empty> getBatchAppointmentMethod;
+    if ((getBatchAppointmentMethod = OrderServiceGrpc.getBatchAppointmentMethod) == null) {
+      synchronized (OrderServiceGrpc.class) {
+        if ((getBatchAppointmentMethod = OrderServiceGrpc.getBatchAppointmentMethod) == null) {
+          OrderServiceGrpc.getBatchAppointmentMethod = getBatchAppointmentMethod =
+              io.grpc.MethodDescriptor.<thallo.ThalloOrderService.BatchAppointRequest, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "BatchAppointment"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloOrderService.BatchAppointRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new OrderServiceMethodDescriptorSupplier("BatchAppointment"))
+              .build();
+        }
+      }
+    }
+    return getBatchAppointmentMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<thallo.ThalloOrderService.ListAllRecordRequest,
       thallo.ThalloOrderService.ListExecRecordResponse> getListAllExecRecordMethod;
 
@@ -466,6 +528,23 @@ public final class OrderServiceGrpc {
 
     /**
      * <pre>
+     * 获取各项目执行情况列表
+     * </pre>
+     */
+    public void appointmentExecPage(thallo.ThalloOrderService.AppointmentExecPageRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloOrderService.AppointmentExecPageResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getAppointmentExecPageMethod(), responseObserver);
+    }
+
+    /**
+     */
+    public void batchAppointment(thallo.ThalloOrderService.BatchAppointRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getBatchAppointmentMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      * 获取该机构所有已开始的执行列表
      * </pre>
      */
@@ -558,6 +637,20 @@ public final class OrderServiceGrpc {
                 thallo.ThalloOrderService.ListExecRecordRequest,
                 thallo.ThalloOrderService.ListExecRecordResponse>(
                   this, METHODID_LIST_EXEC_RECORD)))
+          .addMethod(
+            getAppointmentExecPageMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                thallo.ThalloOrderService.AppointmentExecPageRequest,
+                thallo.ThalloOrderService.AppointmentExecPageResponse>(
+                  this, METHODID_APPOINTMENT_EXEC_PAGE)))
+          .addMethod(
+            getBatchAppointmentMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                thallo.ThalloOrderService.BatchAppointRequest,
+                com.google.protobuf.Empty>(
+                  this, METHODID_BATCH_APPOINTMENT)))
           .addMethod(
             getListAllExecRecordMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -675,6 +768,25 @@ public final class OrderServiceGrpc {
         io.grpc.stub.StreamObserver<thallo.ThalloOrderService.ListExecRecordResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getListExecRecordMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 获取各项目执行情况列表
+     * </pre>
+     */
+    public void appointmentExecPage(thallo.ThalloOrderService.AppointmentExecPageRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloOrderService.AppointmentExecPageResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getAppointmentExecPageMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     */
+    public void batchAppointment(thallo.ThalloOrderService.BatchAppointRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getBatchAppointmentMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -805,6 +917,23 @@ public final class OrderServiceGrpc {
     public thallo.ThalloOrderService.ListExecRecordResponse listExecRecord(thallo.ThalloOrderService.ListExecRecordRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getListExecRecordMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 获取各项目执行情况列表
+     * </pre>
+     */
+    public thallo.ThalloOrderService.AppointmentExecPageResponse appointmentExecPage(thallo.ThalloOrderService.AppointmentExecPageRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getAppointmentExecPageMethod(), getCallOptions(), request);
+    }
+
+    /**
+     */
+    public com.google.protobuf.Empty batchAppointment(thallo.ThalloOrderService.BatchAppointRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getBatchAppointmentMethod(), getCallOptions(), request);
     }
 
     /**
@@ -940,6 +1069,25 @@ public final class OrderServiceGrpc {
 
     /**
      * <pre>
+     * 获取各项目执行情况列表
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloOrderService.AppointmentExecPageResponse> appointmentExecPage(
+        thallo.ThalloOrderService.AppointmentExecPageRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getAppointmentExecPageMethod(), getCallOptions()), request);
+    }
+
+    /**
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> batchAppointment(
+        thallo.ThalloOrderService.BatchAppointRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getBatchAppointmentMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      * 获取该机构所有已开始的执行列表
      * </pre>
      */
@@ -1000,11 +1148,13 @@ public final class OrderServiceGrpc {
   private static final int METHODID_ORDER_PRINT = 3;
   private static final int METHODID_ORDER_STATISTIC = 4;
   private static final int METHODID_LIST_EXEC_RECORD = 5;
-  private static final int METHODID_LIST_ALL_EXEC_RECORD = 6;
-  private static final int METHODID_EXEC = 7;
-  private static final int METHODID_PRINT_SITUATION = 8;
-  private static final int METHODID_GET_EXEC_RECORD = 9;
-  private static final int METHODID_INVALID = 10;
+  private static final int METHODID_APPOINTMENT_EXEC_PAGE = 6;
+  private static final int METHODID_BATCH_APPOINTMENT = 7;
+  private static final int METHODID_LIST_ALL_EXEC_RECORD = 8;
+  private static final int METHODID_EXEC = 9;
+  private static final int METHODID_PRINT_SITUATION = 10;
+  private static final int METHODID_GET_EXEC_RECORD = 11;
+  private static final int METHODID_INVALID = 12;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -1046,6 +1196,14 @@ public final class OrderServiceGrpc {
         case METHODID_LIST_EXEC_RECORD:
           serviceImpl.listExecRecord((thallo.ThalloOrderService.ListExecRecordRequest) request,
               (io.grpc.stub.StreamObserver<thallo.ThalloOrderService.ListExecRecordResponse>) responseObserver);
+          break;
+        case METHODID_APPOINTMENT_EXEC_PAGE:
+          serviceImpl.appointmentExecPage((thallo.ThalloOrderService.AppointmentExecPageRequest) request,
+              (io.grpc.stub.StreamObserver<thallo.ThalloOrderService.AppointmentExecPageResponse>) responseObserver);
+          break;
+        case METHODID_BATCH_APPOINTMENT:
+          serviceImpl.batchAppointment((thallo.ThalloOrderService.BatchAppointRequest) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_LIST_ALL_EXEC_RECORD:
           serviceImpl.listAllExecRecord((thallo.ThalloOrderService.ListAllRecordRequest) request,
@@ -1134,6 +1292,8 @@ public final class OrderServiceGrpc {
               .addMethod(getOrderPrintMethod())
               .addMethod(getOrderStatisticMethod())
               .addMethod(getListExecRecordMethod())
+              .addMethod(getAppointmentExecPageMethod())
+              .addMethod(getBatchAppointmentMethod())
               .addMethod(getListAllExecRecordMethod())
               .addMethod(getExecMethod())
               .addMethod(getPrintSituationMethod())

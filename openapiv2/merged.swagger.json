@@ -5622,6 +5622,100 @@
 				]
 			}
 		},
+		"/v1/external_treatment_execution_plan/appoint/record": {
+			"get": {
+				"operationId": "OrderService_AppointmentExecPage",
+				"parameters": [
+					{
+						"format": "int32",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"format": "int32",
+						"in": "query",
+						"name": "page_size",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "方案名称",
+						"in": "query",
+						"name": "planName",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "患者姓名",
+						"in": "query",
+						"name": "patientName",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "执行状态",
+						"format": "int32",
+						"in": "query",
+						"name": "status",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloAppointmentExecPageResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取各项目执行情况列表",
+				"tags": [
+					"OrderService"
+				]
+			}
+		},
+		"/v1/external_treatment_execution_plan/batch/appoint": {
+			"post": {
+				"operationId": "OrderService_BatchAppointment",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/thalloBatchAppointRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"tags": [
+					"OrderService"
+				]
+			}
+		},
 		"/v1/external_treatment_execution_plan/record": {
 			"get": {
 				"operationId": "ExternalTreatmentExecutionPlanService_ListExecRecord",
@@ -14424,6 +14518,45 @@
 				"name": {
 					"title": "穴位名称",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"AppointmentExecPageResponseAppointmentExecPageList": {
+			"properties": {
+				"appointmentTime": {
+					"title": "预约时间",
+					"type": "string"
+				},
+				"id": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"orderNo": {
+					"title": "外治订单编号",
+					"type": "string"
+				},
+				"patientName": {
+					"title": "患者姓名",
+					"type": "string"
+				},
+				"planName": {
+					"title": "服务名称",
+					"type": "string"
+				},
+				"projectName": {
+					"title": "方案名称",
+					"type": "string"
+				},
+				"status": {
+					"format": "int32",
+					"title": "执行状态",
+					"type": "integer"
+				},
+				"statusShow": {
+					"format": "int32",
+					"title": "执行状态描述",
+					"type": "integer"
 				}
 			},
 			"type": "object"
@@ -34687,6 +34820,24 @@
 			},
 			"type": "object"
 		},
+		"thalloAppointmentExecPageResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/AppointmentExecPageResponseAppointmentExecPageList",
+						"type": "object"
+					},
+					"title": "内容",
+					"type": "array"
+				},
+				"total": {
+					"format": "int32",
+					"title": "总数",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
 		"thalloAuthorizeCreate": {
 			"properties": {
 				"consumable_list": {
@@ -34748,6 +34899,22 @@
 				"total": {
 					"format": "int32",
 					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"thalloBatchAppointRequest": {
+			"properties": {
+				"appointmentTime": {
+					"title": "预约时间(yyyy-MM-dd HH:mm:ss)",
+					"type": "string"
+				},
+				"idList": {
+					"items": {
+						"type": "string"
+					},
+					"title": "执行记录id集合",
+					"type": "array"
 				}
 			},
 			"type": "object"

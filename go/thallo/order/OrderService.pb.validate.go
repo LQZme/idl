@@ -2802,6 +2802,361 @@ var _ interface {
 	ErrorName() string
 } = InvalidRequestValidationError{}
 
+// Validate checks the field values on AppointmentExecPageRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *AppointmentExecPageRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on AppointmentExecPageRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// AppointmentExecPageRequestMultiError, or nil if none found.
+func (m *AppointmentExecPageRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *AppointmentExecPageRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Page
+
+	// no validation rules for PageSize
+
+	// no validation rules for PlanName
+
+	// no validation rules for PatientName
+
+	// no validation rules for Status
+
+	if len(errors) > 0 {
+		return AppointmentExecPageRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// AppointmentExecPageRequestMultiError is an error wrapping multiple
+// validation errors returned by AppointmentExecPageRequest.ValidateAll() if
+// the designated constraints aren't met.
+type AppointmentExecPageRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m AppointmentExecPageRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m AppointmentExecPageRequestMultiError) AllErrors() []error { return m }
+
+// AppointmentExecPageRequestValidationError is the validation error returned
+// by AppointmentExecPageRequest.Validate if the designated constraints aren't met.
+type AppointmentExecPageRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e AppointmentExecPageRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e AppointmentExecPageRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e AppointmentExecPageRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e AppointmentExecPageRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e AppointmentExecPageRequestValidationError) ErrorName() string {
+	return "AppointmentExecPageRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e AppointmentExecPageRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sAppointmentExecPageRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = AppointmentExecPageRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = AppointmentExecPageRequestValidationError{}
+
+// Validate checks the field values on BatchAppointRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *BatchAppointRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on BatchAppointRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// BatchAppointRequestMultiError, or nil if none found.
+func (m *BatchAppointRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *BatchAppointRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for AppointmentTime
+
+	if len(errors) > 0 {
+		return BatchAppointRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// BatchAppointRequestMultiError is an error wrapping multiple validation
+// errors returned by BatchAppointRequest.ValidateAll() if the designated
+// constraints aren't met.
+type BatchAppointRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m BatchAppointRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m BatchAppointRequestMultiError) AllErrors() []error { return m }
+
+// BatchAppointRequestValidationError is the validation error returned by
+// BatchAppointRequest.Validate if the designated constraints aren't met.
+type BatchAppointRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e BatchAppointRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e BatchAppointRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e BatchAppointRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e BatchAppointRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e BatchAppointRequestValidationError) ErrorName() string {
+	return "BatchAppointRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e BatchAppointRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sBatchAppointRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = BatchAppointRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = BatchAppointRequestValidationError{}
+
+// Validate checks the field values on AppointmentExecPageResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *AppointmentExecPageResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on AppointmentExecPageResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// AppointmentExecPageResponseMultiError, or nil if none found.
+func (m *AppointmentExecPageResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *AppointmentExecPageResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Total
+
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, AppointmentExecPageResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, AppointmentExecPageResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return AppointmentExecPageResponseValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return AppointmentExecPageResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// AppointmentExecPageResponseMultiError is an error wrapping multiple
+// validation errors returned by AppointmentExecPageResponse.ValidateAll() if
+// the designated constraints aren't met.
+type AppointmentExecPageResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m AppointmentExecPageResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m AppointmentExecPageResponseMultiError) AllErrors() []error { return m }
+
+// AppointmentExecPageResponseValidationError is the validation error returned
+// by AppointmentExecPageResponse.Validate if the designated constraints
+// aren't met.
+type AppointmentExecPageResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e AppointmentExecPageResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e AppointmentExecPageResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e AppointmentExecPageResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e AppointmentExecPageResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e AppointmentExecPageResponseValidationError) ErrorName() string {
+	return "AppointmentExecPageResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e AppointmentExecPageResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sAppointmentExecPageResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = AppointmentExecPageResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = AppointmentExecPageResponseValidationError{}
+
 // Validate checks the field values on
 // OrderStatisticResponse_OrderStatisticListItem with the rules defined in the
 // proto definition for this message. If any rules are violated, the first
@@ -3041,3 +3396,133 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = OrderPageResponse_OrderPageListValidationError{}
+
+// Validate checks the field values on
+// AppointmentExecPageResponse_AppointmentExecPageList with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *AppointmentExecPageResponse_AppointmentExecPageList) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on
+// AppointmentExecPageResponse_AppointmentExecPageList with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in
+// AppointmentExecPageResponse_AppointmentExecPageListMultiError, or nil if
+// none found.
+func (m *AppointmentExecPageResponse_AppointmentExecPageList) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *AppointmentExecPageResponse_AppointmentExecPageList) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for OrderNo
+
+	// no validation rules for ProjectName
+
+	// no validation rules for PatientName
+
+	// no validation rules for PlanName
+
+	// no validation rules for AppointmentTime
+
+	// no validation rules for Status
+
+	// no validation rules for StatusShow
+
+	if len(errors) > 0 {
+		return AppointmentExecPageResponse_AppointmentExecPageListMultiError(errors)
+	}
+
+	return nil
+}
+
+// AppointmentExecPageResponse_AppointmentExecPageListMultiError is an error
+// wrapping multiple validation errors returned by
+// AppointmentExecPageResponse_AppointmentExecPageList.ValidateAll() if the
+// designated constraints aren't met.
+type AppointmentExecPageResponse_AppointmentExecPageListMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m AppointmentExecPageResponse_AppointmentExecPageListMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m AppointmentExecPageResponse_AppointmentExecPageListMultiError) AllErrors() []error { return m }
+
+// AppointmentExecPageResponse_AppointmentExecPageListValidationError is the
+// validation error returned by
+// AppointmentExecPageResponse_AppointmentExecPageList.Validate if the
+// designated constraints aren't met.
+type AppointmentExecPageResponse_AppointmentExecPageListValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e AppointmentExecPageResponse_AppointmentExecPageListValidationError) Field() string {
+	return e.field
+}
+
+// Reason function returns reason value.
+func (e AppointmentExecPageResponse_AppointmentExecPageListValidationError) Reason() string {
+	return e.reason
+}
+
+// Cause function returns cause value.
+func (e AppointmentExecPageResponse_AppointmentExecPageListValidationError) Cause() error {
+	return e.cause
+}
+
+// Key function returns key value.
+func (e AppointmentExecPageResponse_AppointmentExecPageListValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e AppointmentExecPageResponse_AppointmentExecPageListValidationError) ErrorName() string {
+	return "AppointmentExecPageResponse_AppointmentExecPageListValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e AppointmentExecPageResponse_AppointmentExecPageListValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sAppointmentExecPageResponse_AppointmentExecPageList.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = AppointmentExecPageResponse_AppointmentExecPageListValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = AppointmentExecPageResponse_AppointmentExecPageListValidationError{}
