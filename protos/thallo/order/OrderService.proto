@@ -80,6 +80,13 @@ service OrderService{
       body: "*"
     };
   };
+  // 批量执行
+  rpc BatchExec(BatchExecRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/v1/external_treatment_execution_plan/record/batch_exec"
+      body: "*"
+    };
+  }
   // 获取打印时项目执行情况
   rpc PrintSituation(PrintSituationRequest) returns(PrintSituationResponse) {
     option (google.api.http) = {
@@ -387,7 +394,15 @@ message ExecRequest {
   int32 operation = 2; // 操作选项， 1执行 -1取消 -2撤回 3开始 4结束
   string physiotherapist = 3; // 理疗师
   string treatment_room = 4; // 治疗室
+  string bed_code = 5; // 床号
 }
+
+message BatchExecRequest {
+  repeated int32 ids = 1; // 外治订单项目执行记录id
+  string physiotherapist = 2; // 理疗师
+  string treatment_room = 3; // 治疗室
+  string bed_code = 4; // 床号
+} 
 
 message PrintSituationRequest {
   int32 id = 1; // 外治订单项目执行记录id
