@@ -328,6 +328,37 @@ public final class CheckServiceGrpc {
     return getGetLastCheckAllStatusMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<device.Check.CheckIdContentRequest,
+      device.Check.CheckIdStatusResponse> getUpdateContentByCheckIdMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "UpdateContentByCheckId",
+      requestType = device.Check.CheckIdContentRequest.class,
+      responseType = device.Check.CheckIdStatusResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<device.Check.CheckIdContentRequest,
+      device.Check.CheckIdStatusResponse> getUpdateContentByCheckIdMethod() {
+    io.grpc.MethodDescriptor<device.Check.CheckIdContentRequest, device.Check.CheckIdStatusResponse> getUpdateContentByCheckIdMethod;
+    if ((getUpdateContentByCheckIdMethod = CheckServiceGrpc.getUpdateContentByCheckIdMethod) == null) {
+      synchronized (CheckServiceGrpc.class) {
+        if ((getUpdateContentByCheckIdMethod = CheckServiceGrpc.getUpdateContentByCheckIdMethod) == null) {
+          CheckServiceGrpc.getUpdateContentByCheckIdMethod = getUpdateContentByCheckIdMethod =
+              io.grpc.MethodDescriptor.<device.Check.CheckIdContentRequest, device.Check.CheckIdStatusResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "UpdateContentByCheckId"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Check.CheckIdContentRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Check.CheckIdStatusResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new CheckServiceMethodDescriptorSupplier("UpdateContentByCheckId"))
+              .build();
+        }
+      }
+    }
+    return getUpdateContentByCheckIdMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -479,6 +510,13 @@ public final class CheckServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetLastCheckAllStatusMethod(), responseObserver);
     }
 
+    /**
+     */
+    public void updateContentByCheckId(device.Check.CheckIdContentRequest request,
+        io.grpc.stub.StreamObserver<device.Check.CheckIdStatusResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getUpdateContentByCheckIdMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -551,6 +589,13 @@ public final class CheckServiceGrpc {
                 device.Check.CheckLastRequest,
                 device.Check.CheckRecordVo>(
                   this, METHODID_GET_LAST_CHECK_ALL_STATUS)))
+          .addMethod(
+            getUpdateContentByCheckIdMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                device.Check.CheckIdContentRequest,
+                device.Check.CheckIdStatusResponse>(
+                  this, METHODID_UPDATE_CONTENT_BY_CHECK_ID)))
           .build();
     }
   }
@@ -681,6 +726,14 @@ public final class CheckServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetLastCheckAllStatusMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     */
+    public void updateContentByCheckId(device.Check.CheckIdContentRequest request,
+        io.grpc.stub.StreamObserver<device.Check.CheckIdStatusResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getUpdateContentByCheckIdMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -798,6 +851,13 @@ public final class CheckServiceGrpc {
     public device.Check.CheckRecordVo getLastCheckAllStatus(device.Check.CheckLastRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetLastCheckAllStatusMethod(), getCallOptions(), request);
+    }
+
+    /**
+     */
+    public device.Check.CheckIdStatusResponse updateContentByCheckId(device.Check.CheckIdContentRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getUpdateContentByCheckIdMethod(), getCallOptions(), request);
     }
   }
 
@@ -927,6 +987,14 @@ public final class CheckServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetLastCheckAllStatusMethod(), getCallOptions()), request);
     }
+
+    /**
+     */
+    public com.google.common.util.concurrent.ListenableFuture<device.Check.CheckIdStatusResponse> updateContentByCheckId(
+        device.Check.CheckIdContentRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getUpdateContentByCheckIdMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_UPLOAD_INFRARED = 0;
@@ -939,6 +1007,7 @@ public final class CheckServiceGrpc {
   private static final int METHODID_UPDATE_STATUS_BY_CHECK_ID = 7;
   private static final int METHODID_GET_LAST_CHECK = 8;
   private static final int METHODID_GET_LAST_CHECK_ALL_STATUS = 9;
+  private static final int METHODID_UPDATE_CONTENT_BY_CHECK_ID = 10;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -996,6 +1065,10 @@ public final class CheckServiceGrpc {
         case METHODID_GET_LAST_CHECK_ALL_STATUS:
           serviceImpl.getLastCheckAllStatus((device.Check.CheckLastRequest) request,
               (io.grpc.stub.StreamObserver<device.Check.CheckRecordVo>) responseObserver);
+          break;
+        case METHODID_UPDATE_CONTENT_BY_CHECK_ID:
+          serviceImpl.updateContentByCheckId((device.Check.CheckIdContentRequest) request,
+              (io.grpc.stub.StreamObserver<device.Check.CheckIdStatusResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -1068,6 +1141,7 @@ public final class CheckServiceGrpc {
               .addMethod(getUpdateStatusByCheckIdMethod())
               .addMethod(getGetLastCheckMethod())
               .addMethod(getGetLastCheckAllStatusMethod())
+              .addMethod(getUpdateContentByCheckIdMethod())
               .build();
         }
       }

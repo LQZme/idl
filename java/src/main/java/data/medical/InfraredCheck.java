@@ -7577,6 +7577,35 @@ public final class InfraredCheck {
      */
     com.google.protobuf.ByteString
         getRemarkBytes();
+
+    /**
+     * <pre>
+     *content 脑卒中/乳腺初始化结构数据
+     * </pre>
+     *
+     * <code>optional string content = 34;</code>
+     * @return Whether the content field is set.
+     */
+    boolean hasContent();
+    /**
+     * <pre>
+     *content 脑卒中/乳腺初始化结构数据
+     * </pre>
+     *
+     * <code>optional string content = 34;</code>
+     * @return The content.
+     */
+    java.lang.String getContent();
+    /**
+     * <pre>
+     *content 脑卒中/乳腺初始化结构数据
+     * </pre>
+     *
+     * <code>optional string content = 34;</code>
+     * @return The bytes for content.
+     */
+    com.google.protobuf.ByteString
+        getContentBytes();
   }
   /**
    * <pre>
@@ -7624,6 +7653,7 @@ public final class InfraredCheck {
       westernMedicineName_ = "";
       diseaseAbstract_ = "";
       remark_ = "";
+      content_ = "";
     }
 
     @java.lang.Override
@@ -9467,6 +9497,65 @@ public final class InfraredCheck {
       }
     }
 
+    public static final int CONTENT_FIELD_NUMBER = 34;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object content_ = "";
+    /**
+     * <pre>
+     *content 脑卒中/乳腺初始化结构数据
+     * </pre>
+     *
+     * <code>optional string content = 34;</code>
+     * @return Whether the content field is set.
+     */
+    @java.lang.Override
+    public boolean hasContent() {
+      return ((bitField1_ & 0x00000002) != 0);
+    }
+    /**
+     * <pre>
+     *content 脑卒中/乳腺初始化结构数据
+     * </pre>
+     *
+     * <code>optional string content = 34;</code>
+     * @return The content.
+     */
+    @java.lang.Override
+    public java.lang.String getContent() {
+      java.lang.Object ref = content_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        content_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *content 脑卒中/乳腺初始化结构数据
+     * </pre>
+     *
+     * <code>optional string content = 34;</code>
+     * @return The bytes for content.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getContentBytes() {
+      java.lang.Object ref = content_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        content_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -9580,6 +9669,9 @@ public final class InfraredCheck {
       if (((bitField0_ & 0x00100000) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 33, outpatientNumber_);
       }
+      if (((bitField1_ & 0x00000002) != 0)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 34, content_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -9691,6 +9783,9 @@ public final class InfraredCheck {
       }
       if (((bitField0_ & 0x00100000) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(33, outpatientNumber_);
+      }
+      if (((bitField1_ & 0x00000002) != 0)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(34, content_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -9872,6 +9967,11 @@ public final class InfraredCheck {
         if (!getRemark()
             .equals(other.getRemark())) return false;
       }
+      if (hasContent() != other.hasContent()) return false;
+      if (hasContent()) {
+        if (!getContent()
+            .equals(other.getContent())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -10018,6 +10118,10 @@ public final class InfraredCheck {
       if (hasRemark()) {
         hash = (37 * hash) + REMARK_FIELD_NUMBER;
         hash = (53 * hash) + getRemark().hashCode();
+      }
+      if (hasContent()) {
+        hash = (37 * hash) + CONTENT_FIELD_NUMBER;
+        hash = (53 * hash) + getContent().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -10188,6 +10292,7 @@ public final class InfraredCheck {
         westernMedicineName_ = "";
         diseaseAbstract_ = "";
         remark_ = "";
+        content_ = "";
         return this;
       }
 
@@ -10360,6 +10465,10 @@ public final class InfraredCheck {
         if (((from_bitField1_ & 0x00000001) != 0)) {
           result.remark_ = remark_;
           to_bitField1_ |= 0x00000001;
+        }
+        if (((from_bitField1_ & 0x00000002) != 0)) {
+          result.content_ = content_;
+          to_bitField1_ |= 0x00000002;
         }
         result.bitField1_ |= to_bitField1_;
       }
@@ -10565,6 +10674,11 @@ public final class InfraredCheck {
           bitField1_ |= 0x00000001;
           onChanged();
         }
+        if (other.hasContent()) {
+          content_ = other.content_;
+          bitField1_ |= 0x00000002;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -10756,6 +10870,11 @@ public final class InfraredCheck {
                 bitField0_ |= 0x00100000;
                 break;
               } // case 266
+              case 274: {
+                content_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000002;
+                break;
+              } // case 274
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -13981,6 +14100,109 @@ public final class InfraredCheck {
         checkByteStringIsUtf8(value);
         remark_ = value;
         bitField1_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object content_ = "";
+      /**
+       * <pre>
+       *content 脑卒中/乳腺初始化结构数据
+       * </pre>
+       *
+       * <code>optional string content = 34;</code>
+       * @return Whether the content field is set.
+       */
+      public boolean hasContent() {
+        return ((bitField1_ & 0x00000002) != 0);
+      }
+      /**
+       * <pre>
+       *content 脑卒中/乳腺初始化结构数据
+       * </pre>
+       *
+       * <code>optional string content = 34;</code>
+       * @return The content.
+       */
+      public java.lang.String getContent() {
+        java.lang.Object ref = content_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          content_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *content 脑卒中/乳腺初始化结构数据
+       * </pre>
+       *
+       * <code>optional string content = 34;</code>
+       * @return The bytes for content.
+       */
+      public com.google.protobuf.ByteString
+          getContentBytes() {
+        java.lang.Object ref = content_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          content_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *content 脑卒中/乳腺初始化结构数据
+       * </pre>
+       *
+       * <code>optional string content = 34;</code>
+       * @param value The content to set.
+       * @return This builder for chaining.
+       */
+      public Builder setContent(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        content_ = value;
+        bitField1_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *content 脑卒中/乳腺初始化结构数据
+       * </pre>
+       *
+       * <code>optional string content = 34;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearContent() {
+        content_ = getDefaultInstance().getContent();
+        bitField1_ = (bitField1_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *content 脑卒中/乳腺初始化结构数据
+       * </pre>
+       *
+       * <code>optional string content = 34;</code>
+       * @param value The bytes for content to set.
+       * @return This builder for chaining.
+       */
+      public Builder setContentBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        content_ = value;
+        bitField1_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -21924,7 +22146,7 @@ public final class InfraredCheck {
       "gB\014\n\n_temPosDevB\014\n\n_temNegDevB\013\n\t_temRan" +
       "ge\"o\n\023EnvironParamRequest\022\014\n\004type\030\001 \001(\003\022" +
       "\020\n\010typeText\030\002 \001(\t\022\021\n\tparamName\030\003 \001(\t\022\022\n\n" +
-      "paramValue\030\004 \001(\t\022\021\n\tasDefault\030\005 \001(\010\"\321\013\n\r" +
+      "paramValue\030\004 \001(\t\022\021\n\tasDefault\030\005 \001(\010\"\363\013\n\r" +
       "CheckRecordVo\022\017\n\002id\030\001 \001(\003H\000\210\001\001\022\027\n\nclinic" +
       "Code\030\002 \001(\tH\001\210\001\001\022\026\n\tpatientId\030\003 \001(\tH\002\210\001\001\022" +
       "\024\n\007checkId\030\004 \001(\tH\003\210\001\001\022\024\n\007visitNo\030\005 \001(\tH\004" +
@@ -21947,65 +22169,66 @@ public final class InfraredCheck {
       "orName\030\033 \001(\tH\033\210\001\001\022\026\n\tobjective\030\034 \001(\tH\034\210\001" +
       "\001\022\033\n\016tmcDiseaseName\030\035 \001(\tH\035\210\001\001\022 \n\023wester" +
       "nMedicineName\030\036 \001(\tH\036\210\001\001\022\034\n\017diseaseAbstr" +
-      "act\030\037 \001(\tH\037\210\001\001\022\023\n\006remark\030  \001(\tH \210\001\001B\005\n\003_" +
-      "idB\r\n\013_clinicCodeB\014\n\n_patientIdB\n\n\010_chec" +
-      "kIdB\n\n\010_visitNoB\013\n\t_usernameB\010\n\006_phoneB\t" +
-      "\n\007_genderB\006\n\004_ageB\022\n\020_inspectTypeCodeB\025\n" +
-      "\023_inspectProjectCodeB\025\n\023_inspectProjectN" +
-      "ameB\016\n\014_checkStatusB\022\n\020_applicationTimeB" +
-      "\014\n\n_checkTimeB\014\n\n_aliasCodeB\014\n\n_aliasNam" +
-      "eB\017\n\r_errorMessageB\r\n\013_clinicNameB\022\n\020_in" +
-      "spectTypeNameB\023\n\021_outpatientNumberB\022\n\020_i" +
-      "npatientNumberB\023\n\021_hospitalAreaNameB\014\n\n_" +
-      "bedNumberB\037\n\035_inspectMedicalDepartmentNa" +
-      "meB\033\n\031_inspectMedicalDoctorNameB\030\n\026_medi" +
-      "calDepartmentNameB\024\n\022_medicalDoctorNameB" +
-      "\014\n\n_objectiveB\021\n\017_tmcDiseaseNameB\026\n\024_wes" +
-      "ternMedicineNameB\022\n\020_diseaseAbstractB\t\n\007" +
-      "_remark\".\n\034CreateTInfraredCheckResponse\022" +
-      "\016\n\006result\030\001 \001(\t\"\260\005\n\025InfraredCheckRespons" +
-      "e\022\n\n\002id\030\001 \001(\003\022\r\n\005msgId\030\002 \001(\t\022\027\n\017temperat" +
-      "uresUrl\030\003 \001(\t\022\024\n\014grayscaleUrl\030\004 \001(\t\022\020\n\010i" +
-      "mageUrl\030\005 \001(\t\022\022\n\nimageWidth\030\006 \001(\003\022\023\n\013ima" +
-      "geHeight\030\007 \001(\003\022\024\n\014positionType\030\010 \001(\t\022\024\n\014" +
-      "positionName\030\t \001(\t\022\022\n\ncreateTime\030\n \001(\t\022\036" +
-      "\n\026temperatureCoefficient\030\013 \001(\003\022\020\n\010unique" +
-      "Id\030\014 \001(\t\022\027\n\017acquisitionTime\030\r \001(\t\0228\n\renv" +
-      "ironParams\030\016 \003(\0132!.data.medical.EnvironP" +
-      "aramRequest\022\023\n\006temMax\030\017 \001(\001H\000\210\001\001\022\023\n\006temM" +
-      "in\030\020 \001(\001H\001\210\001\001\022\024\n\007grayMax\030\021 \001(\005H\002\210\001\001\022\024\n\007g" +
-      "rayMin\030\022 \001(\005H\003\210\001\001\022\023\n\006temAvg\030\023 \001(\001H\004\210\001\001\022\026" +
-      "\n\ttemPosDev\030\024 \001(\001H\005\210\001\001\022\026\n\ttemNegDev\030\025 \001(" +
-      "\001H\006\210\001\001\022\025\n\010temRange\030\026 \001(\001H\007\210\001\001\022\022\n\ndeviceN" +
-      "ame\030\027 \001(\t\022\022\n\nwarmWindow\030\030 \001(\t\022\021\n\twarmWid" +
-      "th\030\031 \001(\tB\t\n\007_temMaxB\t\n\007_temMinB\n\n\010_grayM" +
-      "axB\n\n\010_grayMinB\t\n\007_temAvgB\014\n\n_temPosDevB" +
-      "\014\n\n_temNegDevB\013\n\t_temRange\"`\n\031ListInfrar" +
-      "edCheckResponse\022C\n\026infraredCheckResponse" +
-      "s\030\001 \003(\0132#.data.medical.InfraredCheckResp" +
-      "onse\"W\n\037ListInfraredCheckRecordResponse\022" +
-      "4\n\017checkRecordList\030\001 \003(\0132\033.data.medical." +
-      "CheckRecordVo\"-\n\032InfraredCheckFinishRequ" +
-      "est\022\017\n\007checkId\030\001 \001(\t\"-\n\033InfraredCheckFin" +
-      "ishResponse\022\016\n\006result\030\001 \001(\t2\362\004\n\024Infrared" +
-      "CheckService\022\212\001\n\021GetTInfraredCheck\022&.dat" +
-      "a.medical.GetTInfraredCheckRequest\032\'.dat" +
-      "a.medical.ListInfraredCheckResponse\"$\202\323\344" +
-      "\223\002\036\022\034/v1/infrared/check/{checkId}\022\214\001\n\024Cr" +
-      "eateTInfraredCheck\022).data.medical.Create" +
-      "TInfraredCheckRequest\032*.data.medical.Cre" +
-      "ateTInfraredCheckResponse\"\035\202\323\344\223\002\027\"\022/v1/i" +
-      "nfrared/check:\001*\022\235\001\n\031NotifyInfraredCheck" +
-      "Finish\022(.data.medical.InfraredCheckFinis" +
-      "hRequest\032).data.medical.InfraredCheckFin" +
-      "ishResponse\"+\202\323\344\223\002%\" /v1/infrared/check/" +
-      "notify/finish:\001*\022\235\001\n\027GetTInfraredCheckRe" +
-      "cord\022&.data.medical.GetTInfraredCheckReq" +
-      "uest\032-.data.medical.ListInfraredCheckRec" +
-      "ordResponse\"+\202\323\344\223\002%\022#/v1/infrared/check/" +
-      "record/{checkId}BE\n\014data.medicalB\rInfrar" +
-      "edCheckZ&gitlab.yzygs.com/physician/idl/" +
-      "go/datab\006proto3"
+      "act\030\037 \001(\tH\037\210\001\001\022\023\n\006remark\030  \001(\tH \210\001\001\022\024\n\007c" +
+      "ontent\030\" \001(\tH!\210\001\001B\005\n\003_idB\r\n\013_clinicCodeB" +
+      "\014\n\n_patientIdB\n\n\010_checkIdB\n\n\010_visitNoB\013\n" +
+      "\t_usernameB\010\n\006_phoneB\t\n\007_genderB\006\n\004_ageB" +
+      "\022\n\020_inspectTypeCodeB\025\n\023_inspectProjectCo" +
+      "deB\025\n\023_inspectProjectNameB\016\n\014_checkStatu" +
+      "sB\022\n\020_applicationTimeB\014\n\n_checkTimeB\014\n\n_" +
+      "aliasCodeB\014\n\n_aliasNameB\017\n\r_errorMessage" +
+      "B\r\n\013_clinicNameB\022\n\020_inspectTypeNameB\023\n\021_" +
+      "outpatientNumberB\022\n\020_inpatientNumberB\023\n\021" +
+      "_hospitalAreaNameB\014\n\n_bedNumberB\037\n\035_insp" +
+      "ectMedicalDepartmentNameB\033\n\031_inspectMedi" +
+      "calDoctorNameB\030\n\026_medicalDepartmentNameB" +
+      "\024\n\022_medicalDoctorNameB\014\n\n_objectiveB\021\n\017_" +
+      "tmcDiseaseNameB\026\n\024_westernMedicineNameB\022" +
+      "\n\020_diseaseAbstractB\t\n\007_remarkB\n\n\010_conten" +
+      "t\".\n\034CreateTInfraredCheckResponse\022\016\n\006res" +
+      "ult\030\001 \001(\t\"\260\005\n\025InfraredCheckResponse\022\n\n\002i" +
+      "d\030\001 \001(\003\022\r\n\005msgId\030\002 \001(\t\022\027\n\017temperaturesUr" +
+      "l\030\003 \001(\t\022\024\n\014grayscaleUrl\030\004 \001(\t\022\020\n\010imageUr" +
+      "l\030\005 \001(\t\022\022\n\nimageWidth\030\006 \001(\003\022\023\n\013imageHeig" +
+      "ht\030\007 \001(\003\022\024\n\014positionType\030\010 \001(\t\022\024\n\014positi" +
+      "onName\030\t \001(\t\022\022\n\ncreateTime\030\n \001(\t\022\036\n\026temp" +
+      "eratureCoefficient\030\013 \001(\003\022\020\n\010uniqueId\030\014 \001" +
+      "(\t\022\027\n\017acquisitionTime\030\r \001(\t\0228\n\renvironPa" +
+      "rams\030\016 \003(\0132!.data.medical.EnvironParamRe" +
+      "quest\022\023\n\006temMax\030\017 \001(\001H\000\210\001\001\022\023\n\006temMin\030\020 \001" +
+      "(\001H\001\210\001\001\022\024\n\007grayMax\030\021 \001(\005H\002\210\001\001\022\024\n\007grayMin" +
+      "\030\022 \001(\005H\003\210\001\001\022\023\n\006temAvg\030\023 \001(\001H\004\210\001\001\022\026\n\ttemP" +
+      "osDev\030\024 \001(\001H\005\210\001\001\022\026\n\ttemNegDev\030\025 \001(\001H\006\210\001\001" +
+      "\022\025\n\010temRange\030\026 \001(\001H\007\210\001\001\022\022\n\ndeviceName\030\027 " +
+      "\001(\t\022\022\n\nwarmWindow\030\030 \001(\t\022\021\n\twarmWidth\030\031 \001" +
+      "(\tB\t\n\007_temMaxB\t\n\007_temMinB\n\n\010_grayMaxB\n\n\010" +
+      "_grayMinB\t\n\007_temAvgB\014\n\n_temPosDevB\014\n\n_te" +
+      "mNegDevB\013\n\t_temRange\"`\n\031ListInfraredChec" +
+      "kResponse\022C\n\026infraredCheckResponses\030\001 \003(" +
+      "\0132#.data.medical.InfraredCheckResponse\"W" +
+      "\n\037ListInfraredCheckRecordResponse\0224\n\017che" +
+      "ckRecordList\030\001 \003(\0132\033.data.medical.CheckR" +
+      "ecordVo\"-\n\032InfraredCheckFinishRequest\022\017\n" +
+      "\007checkId\030\001 \001(\t\"-\n\033InfraredCheckFinishRes" +
+      "ponse\022\016\n\006result\030\001 \001(\t2\362\004\n\024InfraredCheckS" +
+      "ervice\022\212\001\n\021GetTInfraredCheck\022&.data.medi" +
+      "cal.GetTInfraredCheckRequest\032\'.data.medi" +
+      "cal.ListInfraredCheckResponse\"$\202\323\344\223\002\036\022\034/" +
+      "v1/infrared/check/{checkId}\022\214\001\n\024CreateTI" +
+      "nfraredCheck\022).data.medical.CreateTInfra" +
+      "redCheckRequest\032*.data.medical.CreateTIn" +
+      "fraredCheckResponse\"\035\202\323\344\223\002\027\"\022/v1/infrare" +
+      "d/check:\001*\022\235\001\n\031NotifyInfraredCheckFinish" +
+      "\022(.data.medical.InfraredCheckFinishReque" +
+      "st\032).data.medical.InfraredCheckFinishRes" +
+      "ponse\"+\202\323\344\223\002%\" /v1/infrared/check/notify" +
+      "/finish:\001*\022\235\001\n\027GetTInfraredCheckRecord\022&" +
+      ".data.medical.GetTInfraredCheckRequest\032-" +
+      ".data.medical.ListInfraredCheckRecordRes" +
+      "ponse\"+\202\323\344\223\002%\022#/v1/infrared/check/record" +
+      "/{checkId}BE\n\014data.medicalB\rInfraredChec" +
+      "kZ&gitlab.yzygs.com/physician/idl/go/dat" +
+      "ab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -22035,7 +22258,7 @@ public final class InfraredCheck {
     internal_static_data_medical_CheckRecordVo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_CheckRecordVo_descriptor,
-        new java.lang.String[] { "Id", "ClinicCode", "PatientId", "CheckId", "VisitNo", "Username", "Phone", "Gender", "Age", "InspectTypeCode", "InspectProjectCode", "InspectProjectName", "CheckStatus", "ApplicationTime", "CheckTime", "AliasCode", "AliasName", "ErrorMessage", "ClinicName", "InspectTypeName", "OutpatientNumber", "InpatientNumber", "HospitalAreaName", "BedNumber", "InspectMedicalDepartmentName", "InspectMedicalDoctorName", "MedicalDepartmentName", "MedicalDoctorName", "Objective", "TmcDiseaseName", "WesternMedicineName", "DiseaseAbstract", "Remark", "Id", "ClinicCode", "PatientId", "CheckId", "VisitNo", "Username", "Phone", "Gender", "Age", "InspectTypeCode", "InspectProjectCode", "InspectProjectName", "CheckStatus", "ApplicationTime", "CheckTime", "AliasCode", "AliasName", "ErrorMessage", "ClinicName", "InspectTypeName", "OutpatientNumber", "InpatientNumber", "HospitalAreaName", "BedNumber", "InspectMedicalDepartmentName", "InspectMedicalDoctorName", "MedicalDepartmentName", "MedicalDoctorName", "Objective", "TmcDiseaseName", "WesternMedicineName", "DiseaseAbstract", "Remark", });
+        new java.lang.String[] { "Id", "ClinicCode", "PatientId", "CheckId", "VisitNo", "Username", "Phone", "Gender", "Age", "InspectTypeCode", "InspectProjectCode", "InspectProjectName", "CheckStatus", "ApplicationTime", "CheckTime", "AliasCode", "AliasName", "ErrorMessage", "ClinicName", "InspectTypeName", "OutpatientNumber", "InpatientNumber", "HospitalAreaName", "BedNumber", "InspectMedicalDepartmentName", "InspectMedicalDoctorName", "MedicalDepartmentName", "MedicalDoctorName", "Objective", "TmcDiseaseName", "WesternMedicineName", "DiseaseAbstract", "Remark", "Content", "Id", "ClinicCode", "PatientId", "CheckId", "VisitNo", "Username", "Phone", "Gender", "Age", "InspectTypeCode", "InspectProjectCode", "InspectProjectName", "CheckStatus", "ApplicationTime", "CheckTime", "AliasCode", "AliasName", "ErrorMessage", "ClinicName", "InspectTypeName", "OutpatientNumber", "InpatientNumber", "HospitalAreaName", "BedNumber", "InspectMedicalDepartmentName", "InspectMedicalDoctorName", "MedicalDepartmentName", "MedicalDoctorName", "Objective", "TmcDiseaseName", "WesternMedicineName", "DiseaseAbstract", "Remark", "Content", });
     internal_static_data_medical_CreateTInfraredCheckResponse_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_data_medical_CreateTInfraredCheckResponse_fieldAccessorTable = new

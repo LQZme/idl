@@ -484,6 +484,38 @@
 				]
 			}
 		},
+		"/infrared-check/UpdateContentByCheckId": {
+			"post": {
+				"operationId": "CheckService_UpdateContentByCheckId",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/deviceCheckIdContentRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceCheckIdStatusResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"tags": [
+					"CheckService"
+				]
+			}
+		},
 		"/infrared-check/clinicCheck/createRecord": {
 			"post": {
 				"operationId": "CheckService_CreateClinicCheckRecord",
@@ -15359,6 +15391,10 @@
 					"title": "机构名称",
 					"type": "string"
 				},
+				"content": {
+					"title": "content 脑卒中/乳腺初始化结构数据",
+					"type": "string"
+				},
 				"diseaseAbstract": {
 					"title": "病情摘要",
 					"type": "string"
@@ -15607,6 +15643,19 @@
 			},
 			"type": "object"
 		},
+		"deviceCheckIdContentRequest": {
+			"properties": {
+				"checkId": {
+					"title": "检查id",
+					"type": "string"
+				},
+				"content": {
+					"title": "content内容",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"deviceCheckIdStatusRequest": {
 			"properties": {
 				"checkId": {
@@ -15785,6 +15834,10 @@
 				},
 				"clinicName": {
 					"title": "机构名称",
+					"type": "string"
+				},
+				"content": {
+					"title": "content 脑卒中/乳腺初始化结构数据",
 					"type": "string"
 				},
 				"diseaseAbstract": {
@@ -19653,6 +19706,10 @@
 				},
 				"clinicName": {
 					"title": "机构名称",
+					"type": "string"
+				},
+				"content": {
+					"title": "content 脑卒中/乳腺初始化结构数据",
 					"type": "string"
 				},
 				"diseaseAbstract": {
