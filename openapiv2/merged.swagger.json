@@ -11334,7 +11334,7 @@
 						"schema": {
 							"properties": {
 								"external_treatment_medical_advice": {
-									"$ref": "#/definitions/apolloexternal_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail",
+									"$ref": "#/definitions/thalloExternalTreatmentMedicalAdviceDetail",
 									"title": "外治方案"
 								},
 								"medical_record": {
@@ -31566,7 +31566,7 @@
 		"medical_recordUpdateMedicalRecordRequest": {
 			"properties": {
 				"external_treatment_medical_advice": {
-					"$ref": "#/definitions/apolloexternal_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail",
+					"$ref": "#/definitions/thalloExternalTreatmentMedicalAdviceDetail",
 					"title": "外治方案"
 				},
 				"id": {
