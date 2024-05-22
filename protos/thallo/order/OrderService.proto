@@ -449,6 +449,8 @@ message AppointmentExecPageRequest{
   string patientName = 4;
   //执行状态
   int32 status = 5;
+  //机构
+  string mechanismCode = 6;
 }
 
 message BatchAppointRequest{
