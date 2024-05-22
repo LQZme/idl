@@ -241,7 +241,8 @@
         "exec_ids": {
           "type": "array",
           "items": {
-            "type": "string"
+            "type": "integer",
+            "format": "int32"
           },
           "title": "执行id列表(project detail id)"
         }

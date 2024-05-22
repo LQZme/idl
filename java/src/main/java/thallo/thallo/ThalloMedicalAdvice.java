@@ -3194,17 +3194,16 @@ public final class ThalloMedicalAdvice {
      * 执行id列表(project detail id)
      * </pre>
      *
-     * <code>repeated string exec_ids = 4;</code>
+     * <code>repeated int32 exec_ids = 4;</code>
      * @return A list containing the execIds.
      */
-    java.util.List<java.lang.String>
-        getExecIdsList();
+    java.util.List<java.lang.Integer> getExecIdsList();
     /**
      * <pre>
      * 执行id列表(project detail id)
      * </pre>
      *
-     * <code>repeated string exec_ids = 4;</code>
+     * <code>repeated int32 exec_ids = 4;</code>
      * @return The count of execIds.
      */
     int getExecIdsCount();
@@ -3213,22 +3212,11 @@ public final class ThalloMedicalAdvice {
      * 执行id列表(project detail id)
      * </pre>
      *
-     * <code>repeated string exec_ids = 4;</code>
+     * <code>repeated int32 exec_ids = 4;</code>
      * @param index The index of the element to return.
      * @return The execIds at the given index.
      */
-    java.lang.String getExecIds(int index);
-    /**
-     * <pre>
-     * 执行id列表(project detail id)
-     * </pre>
-     *
-     * <code>repeated string exec_ids = 4;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the execIds at the given index.
-     */
-    com.google.protobuf.ByteString
-        getExecIdsBytes(int index);
+    int getExecIds(int index);
   }
   /**
    * Protobuf type {@code thallo.CreateUpdateResponse}
@@ -3245,8 +3233,7 @@ public final class ThalloMedicalAdvice {
     private CreateUpdateResponse() {
       createTime_ = "";
       updateTime_ = "";
-      execIds_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+      execIds_ = emptyIntList();
     }
 
     @java.lang.Override
@@ -3403,17 +3390,17 @@ public final class ThalloMedicalAdvice {
 
     public static final int EXEC_IDS_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
-    private com.google.protobuf.LazyStringArrayList execIds_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
+    private com.google.protobuf.Internal.IntList execIds_;
     /**
      * <pre>
      * 执行id列表(project detail id)
      * </pre>
      *
-     * <code>repeated string exec_ids = 4;</code>
+     * <code>repeated int32 exec_ids = 4;</code>
      * @return A list containing the execIds.
      */
-    public com.google.protobuf.ProtocolStringList
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
         getExecIdsList() {
       return execIds_;
     }
@@ -3422,7 +3409,7 @@ public final class ThalloMedicalAdvice {
      * 执行id列表(project detail id)
      * </pre>
      *
-     * <code>repeated string exec_ids = 4;</code>
+     * <code>repeated int32 exec_ids = 4;</code>
      * @return The count of execIds.
      */
     public int getExecIdsCount() {
@@ -3433,26 +3420,14 @@ public final class ThalloMedicalAdvice {
      * 执行id列表(project detail id)
      * </pre>
      *
-     * <code>repeated string exec_ids = 4;</code>
+     * <code>repeated int32 exec_ids = 4;</code>
      * @param index The index of the element to return.
      * @return The execIds at the given index.
      */
-    public java.lang.String getExecIds(int index) {
-      return execIds_.get(index);
+    public int getExecIds(int index) {
+      return execIds_.getInt(index);
     }
-    /**
-     * <pre>
-     * 执行id列表(project detail id)
-     * </pre>
-     *
-     * <code>repeated string exec_ids = 4;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the execIds at the given index.
-     */
-    public com.google.protobuf.ByteString
-        getExecIdsBytes(int index) {
-      return execIds_.getByteString(index);
-    }
+    private int execIdsMemoizedSerializedSize = -1;
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -3468,6 +3443,7 @@ public final class ThalloMedicalAdvice {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      getSerializedSize();
       if (detail_ != null) {
         output.writeMessage(1, getDetail());
       }
@@ -3477,8 +3453,12 @@ public final class ThalloMedicalAdvice {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, updateTime_);
       }
+      if (getExecIdsList().size() > 0) {
+        output.writeUInt32NoTag(34);
+        output.writeUInt32NoTag(execIdsMemoizedSerializedSize);
+      }
       for (int i = 0; i < execIds_.size(); i++) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, execIds_.getRaw(i));
+        output.writeInt32NoTag(execIds_.getInt(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -3502,10 +3482,16 @@ public final class ThalloMedicalAdvice {
       {
         int dataSize = 0;
         for (int i = 0; i < execIds_.size(); i++) {
-          dataSize += computeStringSizeNoTag(execIds_.getRaw(i));
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeInt32SizeNoTag(execIds_.getInt(i));
         }
         size += dataSize;
-        size += 1 * getExecIdsList().size();
+        if (!getExecIdsList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        execIdsMemoizedSerializedSize = dataSize;
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -3694,8 +3680,7 @@ public final class ThalloMedicalAdvice {
         }
         createTime_ = "";
         updateTime_ = "";
-        execIds_ =
-            com.google.protobuf.LazyStringArrayList.emptyList();
+        execIds_ = emptyIntList();
         return this;
       }
 
@@ -3722,9 +3707,18 @@ public final class ThalloMedicalAdvice {
       @java.lang.Override
       public thallo.ThalloMedicalAdvice.CreateUpdateResponse buildPartial() {
         thallo.ThalloMedicalAdvice.CreateUpdateResponse result = new thallo.ThalloMedicalAdvice.CreateUpdateResponse(this);
+        buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
+      }
+
+      private void buildPartialRepeatedFields(thallo.ThalloMedicalAdvice.CreateUpdateResponse result) {
+        if (((bitField0_ & 0x00000008) != 0)) {
+          execIds_.makeImmutable();
+          bitField0_ = (bitField0_ & ~0x00000008);
+        }
+        result.execIds_ = execIds_;
       }
 
       private void buildPartial0(thallo.ThalloMedicalAdvice.CreateUpdateResponse result) {
@@ -3739,10 +3733,6 @@ public final class ThalloMedicalAdvice {
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.updateTime_ = updateTime_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          execIds_.makeImmutable();
-          result.execIds_ = execIds_;
         }
       }
 
@@ -3806,7 +3796,7 @@ public final class ThalloMedicalAdvice {
         if (!other.execIds_.isEmpty()) {
           if (execIds_.isEmpty()) {
             execIds_ = other.execIds_;
-            bitField0_ |= 0x00000008;
+            bitField0_ = (bitField0_ & ~0x00000008);
           } else {
             ensureExecIdsIsMutable();
             execIds_.addAll(other.execIds_);
@@ -3856,10 +3846,20 @@ public final class ThalloMedicalAdvice {
                 bitField0_ |= 0x00000004;
                 break;
               } // case 26
-              case 34: {
-                java.lang.String s = input.readStringRequireUtf8();
+              case 32: {
+                int v = input.readInt32();
                 ensureExecIdsIsMutable();
-                execIds_.add(s);
+                execIds_.addInt(v);
+                break;
+              } // case 32
+              case 34: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureExecIdsIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  execIds_.addInt(input.readInt32());
+                }
+                input.popLimit(limit);
                 break;
               } // case 34
               default: {
@@ -4218,33 +4218,32 @@ public final class ThalloMedicalAdvice {
         return this;
       }
 
-      private com.google.protobuf.LazyStringArrayList execIds_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+      private com.google.protobuf.Internal.IntList execIds_ = emptyIntList();
       private void ensureExecIdsIsMutable() {
-        if (!execIds_.isModifiable()) {
-          execIds_ = new com.google.protobuf.LazyStringArrayList(execIds_);
+        if (!((bitField0_ & 0x00000008) != 0)) {
+          execIds_ = mutableCopy(execIds_);
+          bitField0_ |= 0x00000008;
         }
-        bitField0_ |= 0x00000008;
       }
       /**
        * <pre>
        * 执行id列表(project detail id)
        * </pre>
        *
-       * <code>repeated string exec_ids = 4;</code>
+       * <code>repeated int32 exec_ids = 4;</code>
        * @return A list containing the execIds.
        */
-      public com.google.protobuf.ProtocolStringList
+      public java.util.List<java.lang.Integer>
           getExecIdsList() {
-        execIds_.makeImmutable();
-        return execIds_;
+        return ((bitField0_ & 0x00000008) != 0) ?
+                 java.util.Collections.unmodifiableList(execIds_) : execIds_;
       }
       /**
        * <pre>
        * 执行id列表(project detail id)
        * </pre>
        *
-       * <code>repeated string exec_ids = 4;</code>
+       * <code>repeated int32 exec_ids = 4;</code>
        * @return The count of execIds.
        */
       public int getExecIdsCount() {
@@ -4255,42 +4254,28 @@ public final class ThalloMedicalAdvice {
        * 执行id列表(project detail id)
        * </pre>
        *
-       * <code>repeated string exec_ids = 4;</code>
+       * <code>repeated int32 exec_ids = 4;</code>
        * @param index The index of the element to return.
        * @return The execIds at the given index.
        */
-      public java.lang.String getExecIds(int index) {
-        return execIds_.get(index);
+      public int getExecIds(int index) {
+        return execIds_.getInt(index);
       }
       /**
        * <pre>
        * 执行id列表(project detail id)
        * </pre>
        *
-       * <code>repeated string exec_ids = 4;</code>
-       * @param index The index of the value to return.
-       * @return The bytes of the execIds at the given index.
-       */
-      public com.google.protobuf.ByteString
-          getExecIdsBytes(int index) {
-        return execIds_.getByteString(index);
-      }
-      /**
-       * <pre>
-       * 执行id列表(project detail id)
-       * </pre>
-       *
-       * <code>repeated string exec_ids = 4;</code>
+       * <code>repeated int32 exec_ids = 4;</code>
        * @param index The index to set the value at.
        * @param value The execIds to set.
        * @return This builder for chaining.
        */
       public Builder setExecIds(
-          int index, java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+          int index, int value) {
+
         ensureExecIdsIsMutable();
-        execIds_.set(index, value);
-        bitField0_ |= 0x00000008;
+        execIds_.setInt(index, value);
         onChanged();
         return this;
       }
@@ -4299,16 +4284,14 @@ public final class ThalloMedicalAdvice {
        * 执行id列表(project detail id)
        * </pre>
        *
-       * <code>repeated string exec_ids = 4;</code>
+       * <code>repeated int32 exec_ids = 4;</code>
        * @param value The execIds to add.
        * @return This builder for chaining.
        */
-      public Builder addExecIds(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder addExecIds(int value) {
+
         ensureExecIdsIsMutable();
-        execIds_.add(value);
-        bitField0_ |= 0x00000008;
+        execIds_.addInt(value);
         onChanged();
         return this;
       }
@@ -4317,16 +4300,15 @@ public final class ThalloMedicalAdvice {
        * 执行id列表(project detail id)
        * </pre>
        *
-       * <code>repeated string exec_ids = 4;</code>
+       * <code>repeated int32 exec_ids = 4;</code>
        * @param values The execIds to add.
        * @return This builder for chaining.
        */
       public Builder addAllExecIds(
-          java.lang.Iterable<java.lang.String> values) {
+          java.lang.Iterable<? extends java.lang.Integer> values) {
         ensureExecIdsIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, execIds_);
-        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -4335,32 +4317,12 @@ public final class ThalloMedicalAdvice {
        * 执行id列表(project detail id)
        * </pre>
        *
-       * <code>repeated string exec_ids = 4;</code>
+       * <code>repeated int32 exec_ids = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearExecIds() {
-        execIds_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000008);;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 执行id列表(project detail id)
-       * </pre>
-       *
-       * <code>repeated string exec_ids = 4;</code>
-       * @param value The bytes of the execIds to add.
-       * @return This builder for chaining.
-       */
-      public Builder addExecIdsBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        ensureExecIdsIsMutable();
-        execIds_.add(value);
-        bitField0_ |= 0x00000008;
+        execIds_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
@@ -15669,7 +15631,7 @@ public final class ThalloMedicalAdvice {
       "teUpdateResponse\022<\n\006detail\030\001 \001(\0132,.thall" +
       "o.ExternalTreatmentMedicalAdviceDetail\022\023" +
       "\n\013create_time\030\002 \001(\t\022\023\n\013update_time\030\003 \001(\t" +
-      "\022\020\n\010exec_ids\030\004 \003(\t\"\222\004\n$ExternalTreatment" +
+      "\022\020\n\010exec_ids\030\004 \003(\005\"\222\004\n$ExternalTreatment" +
       "MedicalAdviceDetail\022\n\n\002id\030\001 \001(\005\022\031\n\021medic" +
       "al_record_id\030\002 \001(\005\022\022\n\npatient_id\030\003 \001(\t\022\021" +
       "\n\tdept_name\030\004 \001(\t\022\023\n\013doctor_name\030\005 \001(\t\022\027" +

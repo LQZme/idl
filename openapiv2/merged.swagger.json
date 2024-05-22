@@ -34822,7 +34822,8 @@
 				},
 				"exec_ids": {
 					"items": {
-						"type": "string"
+						"format": "int32",
+						"type": "integer"
 					},
 					"title": "执行id列表(project detail id)",
 					"type": "array"
