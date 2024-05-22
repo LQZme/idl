@@ -5849,6 +5849,40 @@
 				]
 			}
 		},
+		"/v1/external_treatment_execution_plan/record/batch_exec": {
+			"put": {
+				"operationId": "OrderService_BatchExec",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/thalloBatchExecRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "批量执行",
+				"tags": [
+					"OrderService"
+				]
+			}
+		},
 		"/v1/external_treatment_execution_plan/record/detail/{id}": {
 			"get": {
 				"operationId": "OrderService_GetExecRecord",
@@ -34962,6 +34996,31 @@
 					},
 					"title": "方案编码",
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"thalloBatchExecRequest": {
+			"properties": {
+				"bed_code": {
+					"title": "床号",
+					"type": "string"
+				},
+				"ids": {
+					"items": {
+						"format": "int32",
+						"type": "integer"
+					},
+					"title": "外治订单项目执行记录id",
+					"type": "array"
+				},
+				"physiotherapist": {
+					"title": "理疗师",
+					"type": "string"
+				},
+				"treatment_room": {
+					"title": "治疗室",
+					"type": "string"
 				}
 			},
 			"type": "object"

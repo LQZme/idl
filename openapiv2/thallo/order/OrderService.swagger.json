@@ -446,6 +446,40 @@
         ]
       }
     },
+    "/v1/external_treatment_execution_plan/record/batch_exec": {
+      "put": {
+        "summary": "批量执行",
+        "operationId": "OrderService_BatchExec",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/thalloBatchExecRequest"
+            }
+          }
+        ],
+        "tags": [
+          "OrderService"
+        ]
+      }
+    },
     "/v1/external_treatment_execution_plan/record/detail/{id}": {
       "get": {
         "summary": "获取执行详情",
@@ -591,6 +625,10 @@
                 "treatment_room": {
                   "type": "string",
                   "title": "治疗室"
+                },
+                "bed_code": {
+                  "type": "string",
+                  "title": "床号"
                 }
               }
             }
@@ -893,6 +931,31 @@
         "appointmentTime": {
           "type": "string",
           "title": "预约时间(yyyy-MM-dd HH:mm:ss)"
+        }
+      }
+    },
+    "thalloBatchExecRequest": {
+      "type": "object",
+      "properties": {
+        "ids": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "title": "外治订单项目执行记录id"
+        },
+        "physiotherapist": {
+          "type": "string",
+          "title": "理疗师"
+        },
+        "treatment_room": {
+          "type": "string",
+          "title": "治疗室"
+        },
+        "bed_code": {
+          "type": "string",
+          "title": "床号"
         }
       }
     },
