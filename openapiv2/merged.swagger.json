@@ -15257,23 +15257,6 @@
 			},
 			"type": "object"
 		},
-		"apolloexternal_treatment_medical_adviceCreateUpdateResponse": {
-			"properties": {
-				"create_time": {
-					"title": "创建时间",
-					"type": "string"
-				},
-				"detail": {
-					"$ref": "#/definitions/apolloexternal_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail",
-					"title": "外治医嘱详情信息"
-				},
-				"update_time": {
-					"title": "更新时间",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
 		"apolloexternal_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail": {
 			"properties": {
 				"id": {
@@ -31596,7 +31579,7 @@
 		"medical_recordUpdateMedicalRecordResponse": {
 			"properties": {
 				"external_treatment_medical_advice": {
-					"$ref": "#/definitions/apolloexternal_treatment_medical_adviceCreateUpdateResponse",
+					"$ref": "#/definitions/thalloCreateUpdateResponse",
 					"title": "外治方案"
 				},
 				"medical_record": {

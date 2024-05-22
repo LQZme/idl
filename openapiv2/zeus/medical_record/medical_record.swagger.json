@@ -256,23 +256,6 @@
     }
   },
   "definitions": {
-    "apolloexternal_treatment_medical_adviceCreateUpdateResponse": {
-      "type": "object",
-      "properties": {
-        "detail": {
-          "$ref": "#/definitions/apolloexternal_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail",
-          "title": "外治医嘱详情信息"
-        },
-        "create_time": {
-          "type": "string",
-          "title": "创建时间"
-        },
-        "update_time": {
-          "type": "string",
-          "title": "更新时间"
-        }
-      }
-    },
     "apolloexternal_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail": {
       "type": "object",
       "properties": {
@@ -821,7 +804,7 @@
           "title": "处理后的处方列表(展示用)"
         },
         "external_treatment_medical_advice": {
-          "$ref": "#/definitions/apolloexternal_treatment_medical_adviceCreateUpdateResponse",
+          "$ref": "#/definitions/thalloCreateUpdateResponse",
           "title": "外治方案"
         },
         "patient": {
@@ -1048,6 +1031,31 @@
             "type": "object",
             "$ref": "#/definitions/protobufAny"
           }
+        }
+      }
+    },
+    "thalloCreateUpdateResponse": {
+      "type": "object",
+      "properties": {
+        "detail": {
+          "$ref": "#/definitions/thalloExternalTreatmentMedicalAdviceDetail",
+          "title": "外治医嘱详情信息"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
+        },
+        "exec_ids": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "title": "执行id列表(project detail id)"
         }
       }
     },
