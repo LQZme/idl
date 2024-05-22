@@ -697,8 +697,7 @@
           "title": "执行状态"
         },
         "statusShow": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "执行状态描述"
         }
       }

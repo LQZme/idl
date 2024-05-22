@@ -14561,9 +14561,8 @@
 					"type": "integer"
 				},
 				"statusShow": {
-					"format": "int32",
 					"title": "执行状态描述",
-					"type": "integer"
+					"type": "string"
 				}
 			},
 			"type": "object"
