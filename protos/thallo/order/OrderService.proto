@@ -55,7 +55,7 @@ service OrderService{
   };
   rpc BatchAppointment(BatchAppointRequest) returns (google.protobuf.Empty) {
     option (google.api.http) = {
-      post: "/v1/external_treatment_execution_plan/batch/appoint/"
+      post: "/v1/external_treatment_execution_plan/batch/appoint"
       body: "*"
     };
   };
