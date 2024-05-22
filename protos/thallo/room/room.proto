@@ -72,6 +72,8 @@ message ExternalTreatmentRoomVOResponse{
   int32 status = 6;
   //关联床位 多个用逗号分隔
   string beds = 7;
+  //备注
+  string remark = 8;
 }
 
 message ExternalTreatmentRoomAddRequest{
