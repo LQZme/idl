@@ -38143,17 +38143,16 @@ public final class ThalloOrderService {
      *执行记录id集合
      * </pre>
      *
-     * <code>repeated string idList = 1;</code>
+     * <code>repeated int32 idList = 1;</code>
      * @return A list containing the idList.
      */
-    java.util.List<java.lang.String>
-        getIdListList();
+    java.util.List<java.lang.Integer> getIdListList();
     /**
      * <pre>
      *执行记录id集合
      * </pre>
      *
-     * <code>repeated string idList = 1;</code>
+     * <code>repeated int32 idList = 1;</code>
      * @return The count of idList.
      */
     int getIdListCount();
@@ -38162,22 +38161,11 @@ public final class ThalloOrderService {
      *执行记录id集合
      * </pre>
      *
-     * <code>repeated string idList = 1;</code>
+     * <code>repeated int32 idList = 1;</code>
      * @param index The index of the element to return.
      * @return The idList at the given index.
      */
-    java.lang.String getIdList(int index);
-    /**
-     * <pre>
-     *执行记录id集合
-     * </pre>
-     *
-     * <code>repeated string idList = 1;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the idList at the given index.
-     */
-    com.google.protobuf.ByteString
-        getIdListBytes(int index);
+    int getIdList(int index);
 
     /**
      * <pre>
@@ -38212,8 +38200,7 @@ public final class ThalloOrderService {
       super(builder);
     }
     private BatchAppointRequest() {
-      idList_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+      idList_ = emptyIntList();
       appointmentTime_ = "";
     }
 
@@ -38239,17 +38226,17 @@ public final class ThalloOrderService {
 
     public static final int IDLIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private com.google.protobuf.LazyStringArrayList idList_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
+    private com.google.protobuf.Internal.IntList idList_;
     /**
      * <pre>
      *执行记录id集合
      * </pre>
      *
-     * <code>repeated string idList = 1;</code>
+     * <code>repeated int32 idList = 1;</code>
      * @return A list containing the idList.
      */
-    public com.google.protobuf.ProtocolStringList
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
         getIdListList() {
       return idList_;
     }
@@ -38258,7 +38245,7 @@ public final class ThalloOrderService {
      *执行记录id集合
      * </pre>
      *
-     * <code>repeated string idList = 1;</code>
+     * <code>repeated int32 idList = 1;</code>
      * @return The count of idList.
      */
     public int getIdListCount() {
@@ -38269,26 +38256,14 @@ public final class ThalloOrderService {
      *执行记录id集合
      * </pre>
      *
-     * <code>repeated string idList = 1;</code>
+     * <code>repeated int32 idList = 1;</code>
      * @param index The index of the element to return.
      * @return The idList at the given index.
      */
-    public java.lang.String getIdList(int index) {
-      return idList_.get(index);
+    public int getIdList(int index) {
+      return idList_.getInt(index);
     }
-    /**
-     * <pre>
-     *执行记录id集合
-     * </pre>
-     *
-     * <code>repeated string idList = 1;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the idList at the given index.
-     */
-    public com.google.protobuf.ByteString
-        getIdListBytes(int index) {
-      return idList_.getByteString(index);
-    }
+    private int idListMemoizedSerializedSize = -1;
 
     public static final int APPOINTMENTTIME_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
@@ -38351,8 +38326,13 @@ public final class ThalloOrderService {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      getSerializedSize();
+      if (getIdListList().size() > 0) {
+        output.writeUInt32NoTag(10);
+        output.writeUInt32NoTag(idListMemoizedSerializedSize);
+      }
       for (int i = 0; i < idList_.size(); i++) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, idList_.getRaw(i));
+        output.writeInt32NoTag(idList_.getInt(i));
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(appointmentTime_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, appointmentTime_);
@@ -38369,10 +38349,16 @@ public final class ThalloOrderService {
       {
         int dataSize = 0;
         for (int i = 0; i < idList_.size(); i++) {
-          dataSize += computeStringSizeNoTag(idList_.getRaw(i));
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeInt32SizeNoTag(idList_.getInt(i));
         }
         size += dataSize;
-        size += 1 * getIdListList().size();
+        if (!getIdListList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        idListMemoizedSerializedSize = dataSize;
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(appointmentTime_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, appointmentTime_);
@@ -38544,8 +38530,7 @@ public final class ThalloOrderService {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        idList_ =
-            com.google.protobuf.LazyStringArrayList.emptyList();
+        idList_ = emptyIntList();
         appointmentTime_ = "";
         return this;
       }
@@ -38573,17 +38558,22 @@ public final class ThalloOrderService {
       @java.lang.Override
       public thallo.ThalloOrderService.BatchAppointRequest buildPartial() {
         thallo.ThalloOrderService.BatchAppointRequest result = new thallo.ThalloOrderService.BatchAppointRequest(this);
+        buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
+      private void buildPartialRepeatedFields(thallo.ThalloOrderService.BatchAppointRequest result) {
+        if (((bitField0_ & 0x00000001) != 0)) {
+          idList_.makeImmutable();
+          bitField0_ = (bitField0_ & ~0x00000001);
+        }
+        result.idList_ = idList_;
+      }
+
       private void buildPartial0(thallo.ThalloOrderService.BatchAppointRequest result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          idList_.makeImmutable();
-          result.idList_ = idList_;
-        }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.appointmentTime_ = appointmentTime_;
         }
@@ -38636,7 +38626,7 @@ public final class ThalloOrderService {
         if (!other.idList_.isEmpty()) {
           if (idList_.isEmpty()) {
             idList_ = other.idList_;
-            bitField0_ |= 0x00000001;
+            bitField0_ = (bitField0_ & ~0x00000001);
           } else {
             ensureIdListIsMutable();
             idList_.addAll(other.idList_);
@@ -38674,10 +38664,20 @@ public final class ThalloOrderService {
               case 0:
                 done = true;
                 break;
-              case 10: {
-                java.lang.String s = input.readStringRequireUtf8();
+              case 8: {
+                int v = input.readInt32();
                 ensureIdListIsMutable();
-                idList_.add(s);
+                idList_.addInt(v);
+                break;
+              } // case 8
+              case 10: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureIdListIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  idList_.addInt(input.readInt32());
+                }
+                input.popLimit(limit);
                 break;
               } // case 10
               case 18: {
@@ -38702,33 +38702,32 @@ public final class ThalloOrderService {
       }
       private int bitField0_;
 
-      private com.google.protobuf.LazyStringArrayList idList_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+      private com.google.protobuf.Internal.IntList idList_ = emptyIntList();
       private void ensureIdListIsMutable() {
-        if (!idList_.isModifiable()) {
-          idList_ = new com.google.protobuf.LazyStringArrayList(idList_);
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          idList_ = mutableCopy(idList_);
+          bitField0_ |= 0x00000001;
         }
-        bitField0_ |= 0x00000001;
       }
       /**
        * <pre>
        *执行记录id集合
        * </pre>
        *
-       * <code>repeated string idList = 1;</code>
+       * <code>repeated int32 idList = 1;</code>
        * @return A list containing the idList.
        */
-      public com.google.protobuf.ProtocolStringList
+      public java.util.List<java.lang.Integer>
           getIdListList() {
-        idList_.makeImmutable();
-        return idList_;
+        return ((bitField0_ & 0x00000001) != 0) ?
+                 java.util.Collections.unmodifiableList(idList_) : idList_;
       }
       /**
        * <pre>
        *执行记录id集合
        * </pre>
        *
-       * <code>repeated string idList = 1;</code>
+       * <code>repeated int32 idList = 1;</code>
        * @return The count of idList.
        */
       public int getIdListCount() {
@@ -38739,42 +38738,28 @@ public final class ThalloOrderService {
        *执行记录id集合
        * </pre>
        *
-       * <code>repeated string idList = 1;</code>
+       * <code>repeated int32 idList = 1;</code>
        * @param index The index of the element to return.
        * @return The idList at the given index.
        */
-      public java.lang.String getIdList(int index) {
-        return idList_.get(index);
+      public int getIdList(int index) {
+        return idList_.getInt(index);
       }
       /**
        * <pre>
        *执行记录id集合
        * </pre>
        *
-       * <code>repeated string idList = 1;</code>
-       * @param index The index of the value to return.
-       * @return The bytes of the idList at the given index.
-       */
-      public com.google.protobuf.ByteString
-          getIdListBytes(int index) {
-        return idList_.getByteString(index);
-      }
-      /**
-       * <pre>
-       *执行记录id集合
-       * </pre>
-       *
-       * <code>repeated string idList = 1;</code>
+       * <code>repeated int32 idList = 1;</code>
        * @param index The index to set the value at.
        * @param value The idList to set.
        * @return This builder for chaining.
        */
       public Builder setIdList(
-          int index, java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+          int index, int value) {
+
         ensureIdListIsMutable();
-        idList_.set(index, value);
-        bitField0_ |= 0x00000001;
+        idList_.setInt(index, value);
         onChanged();
         return this;
       }
@@ -38783,16 +38768,14 @@ public final class ThalloOrderService {
        *执行记录id集合
        * </pre>
        *
-       * <code>repeated string idList = 1;</code>
+       * <code>repeated int32 idList = 1;</code>
        * @param value The idList to add.
        * @return This builder for chaining.
        */
-      public Builder addIdList(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder addIdList(int value) {
+
         ensureIdListIsMutable();
-        idList_.add(value);
-        bitField0_ |= 0x00000001;
+        idList_.addInt(value);
         onChanged();
         return this;
       }
@@ -38801,16 +38784,15 @@ public final class ThalloOrderService {
        *执行记录id集合
        * </pre>
        *
-       * <code>repeated string idList = 1;</code>
+       * <code>repeated int32 idList = 1;</code>
        * @param values The idList to add.
        * @return This builder for chaining.
        */
       public Builder addAllIdList(
-          java.lang.Iterable<java.lang.String> values) {
+          java.lang.Iterable<? extends java.lang.Integer> values) {
         ensureIdListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, idList_);
-        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -38819,32 +38801,12 @@ public final class ThalloOrderService {
        *执行记录id集合
        * </pre>
        *
-       * <code>repeated string idList = 1;</code>
+       * <code>repeated int32 idList = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearIdList() {
-        idList_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000001);;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *执行记录id集合
-       * </pre>
-       *
-       * <code>repeated string idList = 1;</code>
-       * @param value The bytes of the idList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addIdListBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        ensureIdListIsMutable();
-        idList_.add(value);
-        bitField0_ |= 0x00000001;
+        idList_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
@@ -41826,7 +41788,7 @@ public final class ThalloOrderService {
       "age\030\001 \001(\005\022\021\n\tpage_size\030\002 \001(\005\022\020\n\010planName" +
       "\030\003 \001(\t\022\023\n\013patientName\030\004 \001(\t\022\016\n\006status\030\005 " +
       "\001(\005\">\n\023BatchAppointRequest\022\016\n\006idList\030\001 \003" +
-      "(\t\022\027\n\017appointmentTime\030\002 \001(\t\"\252\002\n\033Appointm" +
+      "(\005\022\027\n\017appointmentTime\030\002 \001(\t\"\252\002\n\033Appointm" +
       "entExecPageResponse\022\r\n\005total\030\001 \001(\005\022J\n\005it" +
       "ems\030\002 \003(\0132;.thallo.AppointmentExecPageRe" +
       "sponse.AppointmentExecPageList\032\257\001\n\027Appoi" +

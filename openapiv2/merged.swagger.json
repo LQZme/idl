@@ -34911,7 +34911,8 @@
 				},
 				"idList": {
 					"items": {
-						"type": "string"
+						"format": "int32",
+						"type": "integer"
 					},
 					"title": "执行记录id集合",
 					"type": "array"

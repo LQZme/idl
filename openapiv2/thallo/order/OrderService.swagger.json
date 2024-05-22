@@ -834,7 +834,8 @@
         "idList": {
           "type": "array",
           "items": {
-            "type": "string"
+            "type": "integer",
+            "format": "int32"
           },
           "title": "执行记录id集合"
         },
