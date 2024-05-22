@@ -87,6 +87,7 @@ service CheckService {
         };
     };
 
+    // 根据检查id修改检查内容
     rpc UpdateContentByCheckId(CheckIdContentRequest) returns (CheckIdStatusResponse) {
         option (google.api.http) = {
             post: "/infrared-check/UpdateContentByCheckId"
