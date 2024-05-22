@@ -36262,6 +36262,10 @@
 					"title": "机构名称",
 					"type": "string"
 				},
+				"remark": {
+					"title": "备注",
+					"type": "string"
+				},
 				"roomCode": {
 					"type": "string"
 				},

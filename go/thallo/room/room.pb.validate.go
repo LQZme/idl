@@ -325,6 +325,8 @@ func (m *ExternalTreatmentRoomVOResponse) validate(all bool) error {
 
 	// no validation rules for Beds
 
+	// no validation rules for Remark
+
 	if len(errors) > 0 {
 		return ExternalTreatmentRoomVOResponseMultiError(errors)
 	}

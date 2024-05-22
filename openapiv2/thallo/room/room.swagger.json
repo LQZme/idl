@@ -327,6 +327,10 @@
         "beds": {
           "type": "string",
           "title": "关联床位 多个用逗号分隔"
+        },
+        "remark": {
+          "type": "string",
+          "title": "备注"
         }
       }
     }

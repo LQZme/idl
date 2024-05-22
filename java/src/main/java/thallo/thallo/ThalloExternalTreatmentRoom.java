@@ -1904,6 +1904,26 @@ public final class ThalloExternalTreatmentRoom {
      */
     com.google.protobuf.ByteString
         getBedsBytes();
+
+    /**
+     * <pre>
+     *备注
+     * </pre>
+     *
+     * <code>string remark = 8;</code>
+     * @return The remark.
+     */
+    java.lang.String getRemark();
+    /**
+     * <pre>
+     *备注
+     * </pre>
+     *
+     * <code>string remark = 8;</code>
+     * @return The bytes for remark.
+     */
+    com.google.protobuf.ByteString
+        getRemarkBytes();
   }
   /**
    * Protobuf type {@code thallo.ExternalTreatmentRoomVOResponse}
@@ -1923,6 +1943,7 @@ public final class ThalloExternalTreatmentRoom {
       roomName_ = "";
       roomCode_ = "";
       beds_ = "";
+      remark_ = "";
     }
 
     @java.lang.Override
@@ -2198,6 +2219,53 @@ public final class ThalloExternalTreatmentRoom {
       }
     }
 
+    public static final int REMARK_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object remark_ = "";
+    /**
+     * <pre>
+     *备注
+     * </pre>
+     *
+     * <code>string remark = 8;</code>
+     * @return The remark.
+     */
+    @java.lang.Override
+    public java.lang.String getRemark() {
+      java.lang.Object ref = remark_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        remark_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *备注
+     * </pre>
+     *
+     * <code>string remark = 8;</code>
+     * @return The bytes for remark.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRemarkBytes() {
+      java.lang.Object ref = remark_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        remark_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -2233,6 +2301,9 @@ public final class ThalloExternalTreatmentRoom {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(beds_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 7, beds_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(remark_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, remark_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -2265,6 +2336,9 @@ public final class ThalloExternalTreatmentRoom {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(beds_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, beds_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(remark_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, remark_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -2294,6 +2368,8 @@ public final class ThalloExternalTreatmentRoom {
           != other.getStatus()) return false;
       if (!getBeds()
           .equals(other.getBeds())) return false;
+      if (!getRemark()
+          .equals(other.getRemark())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -2319,6 +2395,8 @@ public final class ThalloExternalTreatmentRoom {
       hash = (53 * hash) + getStatus();
       hash = (37 * hash) + BEDS_FIELD_NUMBER;
       hash = (53 * hash) + getBeds().hashCode();
+      hash = (37 * hash) + REMARK_FIELD_NUMBER;
+      hash = (53 * hash) + getRemark().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -2457,6 +2535,7 @@ public final class ThalloExternalTreatmentRoom {
         roomCode_ = "";
         status_ = 0;
         beds_ = "";
+        remark_ = "";
         return this;
       }
 
@@ -2510,6 +2589,9 @@ public final class ThalloExternalTreatmentRoom {
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
           result.beds_ = beds_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.remark_ = remark_;
         }
       }
 
@@ -2588,6 +2670,11 @@ public final class ThalloExternalTreatmentRoom {
           bitField0_ |= 0x00000040;
           onChanged();
         }
+        if (!other.getRemark().isEmpty()) {
+          remark_ = other.remark_;
+          bitField0_ |= 0x00000080;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -2649,6 +2736,11 @@ public final class ThalloExternalTreatmentRoom {
                 bitField0_ |= 0x00000040;
                 break;
               } // case 58
+              case 66: {
+                remark_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 66
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -3178,6 +3270,98 @@ public final class ThalloExternalTreatmentRoom {
         checkByteStringIsUtf8(value);
         beds_ = value;
         bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object remark_ = "";
+      /**
+       * <pre>
+       *备注
+       * </pre>
+       *
+       * <code>string remark = 8;</code>
+       * @return The remark.
+       */
+      public java.lang.String getRemark() {
+        java.lang.Object ref = remark_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          remark_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *备注
+       * </pre>
+       *
+       * <code>string remark = 8;</code>
+       * @return The bytes for remark.
+       */
+      public com.google.protobuf.ByteString
+          getRemarkBytes() {
+        java.lang.Object ref = remark_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          remark_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *备注
+       * </pre>
+       *
+       * <code>string remark = 8;</code>
+       * @param value The remark to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRemark(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        remark_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *备注
+       * </pre>
+       *
+       * <code>string remark = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRemark() {
+        remark_ = getDefaultInstance().getRemark();
+        bitField0_ = (bitField0_ & ~0x00000080);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *备注
+       * </pre>
+       *
+       * <code>string remark = 8;</code>
+       * @param value The bytes for remark to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRemarkBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        remark_ = value;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -7613,42 +7797,42 @@ public final class ThalloExternalTreatmentRoom {
       "\022\032\n\rmechanismCode\030\003 \001(\tH\000\210\001\001B\020\n\016_mechani" +
       "smCode\"j\n!ExternalTreatmentRoomPageRespo" +
       "nse\022\r\n\005total\030\001 \001(\005\0226\n\005items\030\002 \003(\0132\'.thal" +
-      "lo.ExternalTreatmentRoomVOResponse\"\235\001\n\037E" +
+      "lo.ExternalTreatmentRoomVOResponse\"\255\001\n\037E" +
       "xternalTreatmentRoomVOResponse\022\n\n\002id\030\001 \001" +
       "(\005\022\025\n\rmechanismCode\030\002 \001(\t\022\025\n\rmechanismNa" +
       "me\030\003 \001(\t\022\020\n\010roomName\030\004 \001(\t\022\020\n\010roomCode\030\005" +
-      " \001(\t\022\016\n\006status\030\006 \001(\005\022\014\n\004beds\030\007 \001(\t\"\207\002\n\037E" +
-      "xternalTreatmentRoomAddRequest\022\032\n\rmechan" +
-      "ismCode\030\001 \001(\tH\000\210\001\001\022\032\n\rmechanismName\030\002 \001(" +
-      "\tH\001\210\001\001\022\025\n\010roomCode\030\003 \001(\tH\002\210\001\001\022\025\n\010roomNam" +
-      "e\030\004 \001(\tH\003\210\001\001\022\023\n\006remark\030\005 \001(\tH\004\210\001\001\022\024\n\007cre" +
-      "ator\030\006 \001(\tH\005\210\001\001B\020\n\016_mechanismCodeB\020\n\016_me" +
-      "chanismNameB\013\n\t_roomCodeB\013\n\t_roomNameB\t\n" +
-      "\007_remarkB\n\n\010_creator\"\226\002\n\"ExternalTreatme" +
-      "ntRoomModifyRequest\022\032\n\rmechanismCode\030\001 \001" +
-      "(\tH\000\210\001\001\022\032\n\rmechanismName\030\002 \001(\tH\001\210\001\001\022\025\n\010r" +
-      "oomCode\030\003 \001(\tH\002\210\001\001\022\025\n\010roomName\030\004 \001(\tH\003\210\001" +
-      "\001\022\023\n\006remark\030\005 \001(\tH\004\210\001\001\022\024\n\007updater\030\006 \001(\tH" +
-      "\005\210\001\001\022\n\n\002id\030\007 \001(\005B\020\n\016_mechanismCodeB\020\n\016_m" +
-      "echanismNameB\013\n\t_roomCodeB\013\n\t_roomNameB\t" +
-      "\n\007_remarkB\n\n\010_updater\"G\n\027ChangeRoomStatu" +
-      "sRequest\022\n\n\002id\030\001 \001(\005\022\016\n\006status\030\002 \001(\005\022\020\n\010" +
-      "userName\030\003 \001(\t2\353\003\n\013RoomService\022\210\001\n\tQuery" +
-      "Page\022(.thallo.ExternalTreatmentRoomPageR" +
-      "equest\032).thallo.ExternalTreatmentRoomPag" +
-      "eResponse\"&\202\323\344\223\002 \"\033/v1/external_room/que" +
-      "ryPage:\001*\022j\n\004Save\022\'.thallo.ExternalTreat" +
-      "mentRoomAddRequest\032\026.google.protobuf.Emp" +
-      "ty\"!\202\323\344\223\002\033\"\026/v1/external_room/save:\001*\022q\n" +
-      "\006Update\022*.thallo.ExternalTreatmentRoomMo" +
-      "difyRequest\032\026.google.protobuf.Empty\"#\202\323\344" +
-      "\223\002\035\032\030/v1/external_room/update:\001*\022r\n\014Chan" +
-      "geStatus\022\037.thallo.ChangeRoomStatusReques" +
-      "t\032\026.google.protobuf.Empty\")\202\323\344\223\002#\032\036/v1/e" +
-      "xternal_room/changeStatus:\001*BT\n\006thalloB\033" +
-      "ThalloExternalTreatmentRoomZ-gitlab.yzyg" +
-      "s.com/physician/idl/go/thallo/roomb\006prot" +
-      "o3"
+      " \001(\t\022\016\n\006status\030\006 \001(\005\022\014\n\004beds\030\007 \001(\t\022\016\n\006re" +
+      "mark\030\010 \001(\t\"\207\002\n\037ExternalTreatmentRoomAddR" +
+      "equest\022\032\n\rmechanismCode\030\001 \001(\tH\000\210\001\001\022\032\n\rme" +
+      "chanismName\030\002 \001(\tH\001\210\001\001\022\025\n\010roomCode\030\003 \001(\t" +
+      "H\002\210\001\001\022\025\n\010roomName\030\004 \001(\tH\003\210\001\001\022\023\n\006remark\030\005" +
+      " \001(\tH\004\210\001\001\022\024\n\007creator\030\006 \001(\tH\005\210\001\001B\020\n\016_mech" +
+      "anismCodeB\020\n\016_mechanismNameB\013\n\t_roomCode" +
+      "B\013\n\t_roomNameB\t\n\007_remarkB\n\n\010_creator\"\226\002\n" +
+      "\"ExternalTreatmentRoomModifyRequest\022\032\n\rm" +
+      "echanismCode\030\001 \001(\tH\000\210\001\001\022\032\n\rmechanismName" +
+      "\030\002 \001(\tH\001\210\001\001\022\025\n\010roomCode\030\003 \001(\tH\002\210\001\001\022\025\n\010ro" +
+      "omName\030\004 \001(\tH\003\210\001\001\022\023\n\006remark\030\005 \001(\tH\004\210\001\001\022\024" +
+      "\n\007updater\030\006 \001(\tH\005\210\001\001\022\n\n\002id\030\007 \001(\005B\020\n\016_mec" +
+      "hanismCodeB\020\n\016_mechanismNameB\013\n\t_roomCod" +
+      "eB\013\n\t_roomNameB\t\n\007_remarkB\n\n\010_updater\"G\n" +
+      "\027ChangeRoomStatusRequest\022\n\n\002id\030\001 \001(\005\022\016\n\006" +
+      "status\030\002 \001(\005\022\020\n\010userName\030\003 \001(\t2\353\003\n\013RoomS" +
+      "ervice\022\210\001\n\tQueryPage\022(.thallo.ExternalTr" +
+      "eatmentRoomPageRequest\032).thallo.External" +
+      "TreatmentRoomPageResponse\"&\202\323\344\223\002 \"\033/v1/e" +
+      "xternal_room/queryPage:\001*\022j\n\004Save\022\'.thal" +
+      "lo.ExternalTreatmentRoomAddRequest\032\026.goo" +
+      "gle.protobuf.Empty\"!\202\323\344\223\002\033\"\026/v1/external" +
+      "_room/save:\001*\022q\n\006Update\022*.thallo.Externa" +
+      "lTreatmentRoomModifyRequest\032\026.google.pro" +
+      "tobuf.Empty\"#\202\323\344\223\002\035\032\030/v1/external_room/u" +
+      "pdate:\001*\022r\n\014ChangeStatus\022\037.thallo.Change" +
+      "RoomStatusRequest\032\026.google.protobuf.Empt" +
+      "y\")\202\323\344\223\002#\032\036/v1/external_room/changeStatu" +
+      "s:\001*BT\n\006thalloB\033ThalloExternalTreatmentR" +
+      "oomZ-gitlab.yzygs.com/physician/idl/go/t" +
+      "hallo/roomb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -7673,7 +7857,7 @@ public final class ThalloExternalTreatmentRoom {
     internal_static_thallo_ExternalTreatmentRoomVOResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_ExternalTreatmentRoomVOResponse_descriptor,
-        new java.lang.String[] { "Id", "MechanismCode", "MechanismName", "RoomName", "RoomCode", "Status", "Beds", });
+        new java.lang.String[] { "Id", "MechanismCode", "MechanismName", "RoomName", "RoomCode", "Status", "Beds", "Remark", });
     internal_static_thallo_ExternalTreatmentRoomAddRequest_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_thallo_ExternalTreatmentRoomAddRequest_fieldAccessorTable = new
