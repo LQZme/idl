@@ -454,7 +454,7 @@ message AppointmentExecPageRequest{
 message BatchAppointRequest{
 
   //执行记录id集合
-  repeated string idList = 1;
+  repeated int32 idList = 1;
 
   //预约时间(yyyy-MM-dd HH:mm:ss)
   string appointmentTime = 2 ;
