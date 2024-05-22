@@ -42,6 +42,7 @@ type CheckServiceClient interface {
 	GetLastCheck(ctx context.Context, in *CheckLastRequest, opts ...grpc.CallOption) (*CheckRecordVo, error)
 	// 根据条件查询所有状态下最近一次检查的接口
 	GetLastCheckAllStatus(ctx context.Context, in *CheckLastRequest, opts ...grpc.CallOption) (*CheckRecordVo, error)
+	// 根据检查id修改检查内容
 	UpdateContentByCheckId(ctx context.Context, in *CheckIdContentRequest, opts ...grpc.CallOption) (*CheckIdStatusResponse, error)
 }
 
@@ -176,6 +177,7 @@ type CheckServiceServer interface {
 	GetLastCheck(context.Context, *CheckLastRequest) (*CheckRecordVo, error)
 	// 根据条件查询所有状态下最近一次检查的接口
 	GetLastCheckAllStatus(context.Context, *CheckLastRequest) (*CheckRecordVo, error)
+	// 根据检查id修改检查内容
 	UpdateContentByCheckId(context.Context, *CheckIdContentRequest) (*CheckIdStatusResponse, error)
 	mustEmbedUnimplementedCheckServiceServer()
 }

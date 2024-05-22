@@ -511,6 +511,7 @@
 						}
 					}
 				},
+				"summary": "根据检查id修改检查内容",
 				"tags": [
 					"CheckService"
 				]

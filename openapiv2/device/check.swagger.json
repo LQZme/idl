@@ -18,6 +18,7 @@
   "paths": {
     "/infrared-check/UpdateContentByCheckId": {
       "post": {
+        "summary": "根据检查id修改检查内容",
         "operationId": "CheckService_UpdateContentByCheckId",
         "responses": {
           "200": {

@@ -511,6 +511,9 @@ public final class CheckServiceGrpc {
     }
 
     /**
+     * <pre>
+     * 根据检查id修改检查内容
+     * </pre>
      */
     public void updateContentByCheckId(device.Check.CheckIdContentRequest request,
         io.grpc.stub.StreamObserver<device.Check.CheckIdStatusResponse> responseObserver) {
@@ -728,6 +731,9 @@ public final class CheckServiceGrpc {
     }
 
     /**
+     * <pre>
+     * 根据检查id修改检查内容
+     * </pre>
      */
     public void updateContentByCheckId(device.Check.CheckIdContentRequest request,
         io.grpc.stub.StreamObserver<device.Check.CheckIdStatusResponse> responseObserver) {
@@ -854,6 +860,9 @@ public final class CheckServiceGrpc {
     }
 
     /**
+     * <pre>
+     * 根据检查id修改检查内容
+     * </pre>
      */
     public device.Check.CheckIdStatusResponse updateContentByCheckId(device.Check.CheckIdContentRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
@@ -989,6 +998,9 @@ public final class CheckServiceGrpc {
     }
 
     /**
+     * <pre>
+     * 根据检查id修改检查内容
+     * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<device.Check.CheckIdStatusResponse> updateContentByCheckId(
         device.Check.CheckIdContentRequest request) {
