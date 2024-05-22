@@ -39150,6 +39150,502 @@ public final class ThalloOrderService {
 
   }
 
+  public interface AppointmentCancelRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:thallo.AppointmentCancelRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     *执行记录id
+     * </pre>
+     *
+     * <code>int32 id = 1;</code>
+     * @return The id.
+     */
+    int getId();
+  }
+  /**
+   * Protobuf type {@code thallo.AppointmentCancelRequest}
+   */
+  public static final class AppointmentCancelRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:thallo.AppointmentCancelRequest)
+      AppointmentCancelRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use AppointmentCancelRequest.newBuilder() to construct.
+    private AppointmentCancelRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private AppointmentCancelRequest() {
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new AppointmentCancelRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return thallo.ThalloOrderService.internal_static_thallo_AppointmentCancelRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return thallo.ThalloOrderService.internal_static_thallo_AppointmentCancelRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              thallo.ThalloOrderService.AppointmentCancelRequest.class, thallo.ThalloOrderService.AppointmentCancelRequest.Builder.class);
+    }
+
+    public static final int ID_FIELD_NUMBER = 1;
+    private int id_ = 0;
+    /**
+     * <pre>
+     *执行记录id
+     * </pre>
+     *
+     * <code>int32 id = 1;</code>
+     * @return The id.
+     */
+    @java.lang.Override
+    public int getId() {
+      return id_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (id_ != 0) {
+        output.writeInt32(1, id_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (id_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(1, id_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof thallo.ThalloOrderService.AppointmentCancelRequest)) {
+        return super.equals(obj);
+      }
+      thallo.ThalloOrderService.AppointmentCancelRequest other = (thallo.ThalloOrderService.AppointmentCancelRequest) obj;
+
+      if (getId()
+          != other.getId()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + getId();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static thallo.ThalloOrderService.AppointmentCancelRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static thallo.ThalloOrderService.AppointmentCancelRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static thallo.ThalloOrderService.AppointmentCancelRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static thallo.ThalloOrderService.AppointmentCancelRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static thallo.ThalloOrderService.AppointmentCancelRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static thallo.ThalloOrderService.AppointmentCancelRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static thallo.ThalloOrderService.AppointmentCancelRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static thallo.ThalloOrderService.AppointmentCancelRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static thallo.ThalloOrderService.AppointmentCancelRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static thallo.ThalloOrderService.AppointmentCancelRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static thallo.ThalloOrderService.AppointmentCancelRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static thallo.ThalloOrderService.AppointmentCancelRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(thallo.ThalloOrderService.AppointmentCancelRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code thallo.AppointmentCancelRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:thallo.AppointmentCancelRequest)
+        thallo.ThalloOrderService.AppointmentCancelRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return thallo.ThalloOrderService.internal_static_thallo_AppointmentCancelRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return thallo.ThalloOrderService.internal_static_thallo_AppointmentCancelRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                thallo.ThalloOrderService.AppointmentCancelRequest.class, thallo.ThalloOrderService.AppointmentCancelRequest.Builder.class);
+      }
+
+      // Construct using thallo.ThalloOrderService.AppointmentCancelRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        id_ = 0;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return thallo.ThalloOrderService.internal_static_thallo_AppointmentCancelRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public thallo.ThalloOrderService.AppointmentCancelRequest getDefaultInstanceForType() {
+        return thallo.ThalloOrderService.AppointmentCancelRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public thallo.ThalloOrderService.AppointmentCancelRequest build() {
+        thallo.ThalloOrderService.AppointmentCancelRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public thallo.ThalloOrderService.AppointmentCancelRequest buildPartial() {
+        thallo.ThalloOrderService.AppointmentCancelRequest result = new thallo.ThalloOrderService.AppointmentCancelRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(thallo.ThalloOrderService.AppointmentCancelRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.id_ = id_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof thallo.ThalloOrderService.AppointmentCancelRequest) {
+          return mergeFrom((thallo.ThalloOrderService.AppointmentCancelRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(thallo.ThalloOrderService.AppointmentCancelRequest other) {
+        if (other == thallo.ThalloOrderService.AppointmentCancelRequest.getDefaultInstance()) return this;
+        if (other.getId() != 0) {
+          setId(other.getId());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                id_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private int id_ ;
+      /**
+       * <pre>
+       *执行记录id
+       * </pre>
+       *
+       * <code>int32 id = 1;</code>
+       * @return The id.
+       */
+      @java.lang.Override
+      public int getId() {
+        return id_;
+      }
+      /**
+       * <pre>
+       *执行记录id
+       * </pre>
+       *
+       * <code>int32 id = 1;</code>
+       * @param value The id to set.
+       * @return This builder for chaining.
+       */
+      public Builder setId(int value) {
+
+        id_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *执行记录id
+       * </pre>
+       *
+       * <code>int32 id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        id_ = 0;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:thallo.AppointmentCancelRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:thallo.AppointmentCancelRequest)
+    private static final thallo.ThalloOrderService.AppointmentCancelRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new thallo.ThalloOrderService.AppointmentCancelRequest();
+    }
+
+    public static thallo.ThalloOrderService.AppointmentCancelRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<AppointmentCancelRequest>
+        PARSER = new com.google.protobuf.AbstractParser<AppointmentCancelRequest>() {
+      @java.lang.Override
+      public AppointmentCancelRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<AppointmentCancelRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<AppointmentCancelRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public thallo.ThalloOrderService.AppointmentCancelRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface AppointmentExecPageResponseOrBuilder extends
       // @@protoc_insertion_point(interface_extends:thallo.AppointmentExecPageResponse)
       com.google.protobuf.MessageOrBuilder {
@@ -41939,6 +42435,11 @@ public final class ThalloOrderService {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_thallo_BatchAppointRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_thallo_AppointmentCancelRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_thallo_AppointmentCancelRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_thallo_AppointmentExecPageResponse_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -42065,14 +42566,15 @@ public final class ThalloOrderService {
       "e\030\003 \001(\t\022\023\n\013patientName\030\004 \001(\t\022\016\n\006status\030\005" +
       " \001(\005\022\025\n\rmechanismCode\030\006 \001(\t\">\n\023BatchAppo" +
       "intRequest\022\016\n\006idList\030\001 \003(\005\022\027\n\017appointmen" +
-      "tTime\030\002 \001(\t\"\252\002\n\033AppointmentExecPageRespo" +
+      "tTime\030\002 \001(\t\"&\n\030AppointmentCancelRequest\022" +
+      "\n\n\002id\030\001 \001(\005\"\252\002\n\033AppointmentExecPageRespo" +
       "nse\022\r\n\005total\030\001 \001(\005\022J\n\005items\030\002 \003(\0132;.thal" +
       "lo.AppointmentExecPageResponse.Appointme" +
       "ntExecPageList\032\257\001\n\027AppointmentExecPageLi" +
       "st\022\n\n\002id\030\001 \001(\005\022\017\n\007orderNo\030\002 \001(\t\022\023\n\013proje" +
       "ctName\030\003 \001(\t\022\023\n\013patientName\030\004 \001(\t\022\020\n\010pla" +
       "nName\030\005 \001(\t\022\027\n\017appointmentTime\030\006 \001(\t\022\016\n\006" +
-      "status\030\007 \001(\005\022\022\n\nstatusShow\030\010 \001(\t2\244\r\n\014Ord" +
+      "status\030\007 \001(\005\022\022\n\nstatusShow\030\010 \001(\t2\265\016\n\014Ord" +
       "erService\022v\n\006Create\022\032.thallo.OrderCreate" +
       "Request\032\036.thallo.ExternalTreatmentOrder\"" +
       "0\202\323\344\223\002*\"%/v1/external_treatment_executio" +
@@ -42098,26 +42600,30 @@ public final class ThalloOrderService {
       "int/record\022\207\001\n\020BatchAppointment\022\033.thallo" +
       ".BatchAppointRequest\032\026.google.protobuf.E" +
       "mpty\">\202\323\344\223\0028\"3/v1/external_treatment_exe" +
-      "cution_plan/batch/appoint:\001*\022\213\001\n\021ListAll" +
-      "ExecRecord\022\034.thallo.ListAllRecordRequest" +
-      "\032\036.thallo.ListExecRecordResponse\"8\202\323\344\223\0022" +
-      "\0220/v1/external_treatment_execution_plan/" +
-      "all_record\022q\n\004Exec\022\023.thallo.ExecRequest\032" +
-      "\026.google.protobuf.Empty\"<\202\323\344\223\0026\0321/v1/ext" +
-      "ernal_treatment_execution_plan/record/{i" +
-      "d}:\001*\022\212\001\n\016PrintSituation\022\035.thallo.PrintS" +
-      "ituationRequest\032\036.thallo.PrintSituationR" +
-      "esponse\"9\202\323\344\223\0023\0221/v1/external_treatment_" +
-      "execution_plan/record/{id}\022\216\001\n\rGetExecRe" +
-      "cord\022\034.thallo.GetExecRecordRequest\032\035.tha" +
-      "llo.GetExecRecordResponse\"@\202\323\344\223\002:\0228/v1/e" +
-      "xternal_treatment_execution_plan/record/" +
-      "detail/{id}\022z\n\007Invalid\022\026.thallo.InvalidR" +
-      "equest\032\026.google.protobuf.Empty\"?\202\323\344\223\0029\0324" +
-      "/v1/external_treatment_execution_plan/re" +
-      "cord/invalid:\001*BL\n\006thalloB\022ThalloOrderSe" +
-      "rviceZ.gitlab.yzygs.com/physician/idl/go" +
-      "/thallo/orderb\006proto3"
+      "cution_plan/batch/appoint:\001*\022\216\001\n\021Appoint" +
+      "mentCancel\022 .thallo.AppointmentCancelReq" +
+      "uest\032\026.google.protobuf.Empty\"?\202\323\344\223\0029\"4/v" +
+      "1/external_treatment_execution_plan/appo" +
+      "int/cancel:\001*\022\213\001\n\021ListAllExecRecord\022\034.th" +
+      "allo.ListAllRecordRequest\032\036.thallo.ListE" +
+      "xecRecordResponse\"8\202\323\344\223\0022\0220/v1/external_" +
+      "treatment_execution_plan/all_record\022q\n\004E" +
+      "xec\022\023.thallo.ExecRequest\032\026.google.protob" +
+      "uf.Empty\"<\202\323\344\223\0026\0321/v1/external_treatment" +
+      "_execution_plan/record/{id}:\001*\022\212\001\n\016Print" +
+      "Situation\022\035.thallo.PrintSituationRequest" +
+      "\032\036.thallo.PrintSituationResponse\"9\202\323\344\223\0023" +
+      "\0221/v1/external_treatment_execution_plan/" +
+      "record/{id}\022\216\001\n\rGetExecRecord\022\034.thallo.G" +
+      "etExecRecordRequest\032\035.thallo.GetExecReco" +
+      "rdResponse\"@\202\323\344\223\002:\0228/v1/external_treatme" +
+      "nt_execution_plan/record/detail/{id}\022z\n\007" +
+      "Invalid\022\026.thallo.InvalidRequest\032\026.google" +
+      ".protobuf.Empty\"?\202\323\344\223\0029\0324/v1/external_tr" +
+      "eatment_execution_plan/record/invalid:\001*" +
+      "BL\n\006thalloB\022ThalloOrderServiceZ.gitlab.y" +
+      "zygs.com/physician/idl/go/thallo/orderb\006" +
+      "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -42282,8 +42788,14 @@ public final class ThalloOrderService {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_BatchAppointRequest_descriptor,
         new java.lang.String[] { "IdList", "AppointmentTime", });
-    internal_static_thallo_AppointmentExecPageResponse_descriptor =
+    internal_static_thallo_AppointmentCancelRequest_descriptor =
       getDescriptor().getMessageTypes().get(24);
+    internal_static_thallo_AppointmentCancelRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_thallo_AppointmentCancelRequest_descriptor,
+        new java.lang.String[] { "Id", });
+    internal_static_thallo_AppointmentExecPageResponse_descriptor =
+      getDescriptor().getMessageTypes().get(25);
     internal_static_thallo_AppointmentExecPageResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_AppointmentExecPageResponse_descriptor,

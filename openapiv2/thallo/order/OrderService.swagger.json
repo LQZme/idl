@@ -219,9 +219,43 @@
         ]
       }
     },
+    "/v1/external_treatment_execution_plan/appoint/cancel": {
+      "post": {
+        "summary": "取消预约",
+        "operationId": "OrderService_AppointmentCancel",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/thalloAppointmentCancelRequest"
+            }
+          }
+        ],
+        "tags": [
+          "OrderService"
+        ]
+      }
+    },
     "/v1/external_treatment_execution_plan/appoint/record": {
       "get": {
-        "summary": "获取各项目执行情况列表",
+        "summary": "预约列表",
         "operationId": "OrderService_AppointmentExecPage",
         "responses": {
           "200": {
@@ -289,6 +323,7 @@
     },
     "/v1/external_treatment_execution_plan/batch/appoint": {
       "post": {
+        "summary": "预约",
         "operationId": "OrderService_BatchAppointment",
         "responses": {
           "200": {
@@ -813,6 +848,16 @@
         },
         "acupoint_name": {
           "type": "string"
+        }
+      }
+    },
+    "thalloAppointmentCancelRequest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "format": "int32",
+          "title": "执行记录id"
         }
       }
     },

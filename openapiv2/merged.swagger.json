@@ -5622,6 +5622,40 @@
 				]
 			}
 		},
+		"/v1/external_treatment_execution_plan/appoint/cancel": {
+			"post": {
+				"operationId": "OrderService_AppointmentCancel",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/thalloAppointmentCancelRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "取消预约",
+				"tags": [
+					"OrderService"
+				]
+			}
+		},
 		"/v1/external_treatment_execution_plan/appoint/record": {
 			"get": {
 				"operationId": "OrderService_AppointmentExecPage",
@@ -5684,7 +5718,7 @@
 						}
 					}
 				},
-				"summary": "获取各项目执行情况列表",
+				"summary": "预约列表",
 				"tags": [
 					"OrderService"
 				]
@@ -5718,6 +5752,7 @@
 						}
 					}
 				},
+				"summary": "预约",
 				"tags": [
 					"OrderService"
 				]
@@ -34822,6 +34857,16 @@
 						"type": "integer"
 					},
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"thalloAppointmentCancelRequest": {
+			"properties": {
+				"id": {
+					"format": "int32",
+					"title": "执行记录id",
+					"type": "integer"
 				}
 			},
 			"type": "object"
