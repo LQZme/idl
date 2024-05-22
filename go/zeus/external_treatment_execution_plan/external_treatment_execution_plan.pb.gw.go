@@ -74,7 +74,7 @@ var (
 )
 
 func request_ExternalTreatmentExecutionPlanService_ListExecRecord_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalTreatmentExecutionPlanServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq ListOrderExecRecordRequest
+	var protoReq order.ListExecRecordRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
@@ -90,7 +90,7 @@ func request_ExternalTreatmentExecutionPlanService_ListExecRecord_0(ctx context.
 }
 
 func local_request_ExternalTreatmentExecutionPlanService_ListExecRecord_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalTreatmentExecutionPlanServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq ListOrderExecRecordRequest
+	var protoReq order.ListExecRecordRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {

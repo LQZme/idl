@@ -5627,27 +5627,77 @@
 				"operationId": "ExternalTreatmentExecutionPlanService_ListExecRecord",
 				"parameters": [
 					{
-						"description": "订单id",
-						"format": "int64",
+						"description": "订单编号",
 						"in": "query",
-						"name": "id",
+						"name": "orderNo",
 						"required": false,
 						"type": "string"
 					},
 					{
-						"description": "外治订单详情列表位置，1执行列表 2历史列表",
-						"format": "int64",
+						"description": "执行状态",
+						"format": "int32",
 						"in": "query",
-						"name": "position",
+						"name": "status",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "mechanism_code",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "患者姓名",
+						"in": "query",
+						"name": "patient_name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "理疗师",
+						"in": "query",
+						"name": "physiotherapist",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "来源 1订单管理 2外治屏",
+						"format": "int32",
+						"in": "query",
+						"name": "source",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"format": "int32",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"format": "int32",
+						"in": "query",
+						"name": "page_size",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "外治订单详情列表位置，1执行列表 2历史列表",
+						"format": "int32",
+						"in": "query",
+						"name": "type",
+						"required": false,
+						"type": "integer"
 					}
 				],
 				"responses": {
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/apolloexternal_treatment_execution_planListExecRecordResponse"
+							"$ref": "#/definitions/thalloListExecRecordResponse"
 						}
 					},
 					"default": {

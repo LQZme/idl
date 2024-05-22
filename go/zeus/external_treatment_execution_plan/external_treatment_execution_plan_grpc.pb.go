@@ -28,7 +28,7 @@ type ExternalTreatmentExecutionPlanServiceClient interface {
 	// 获取列表
 	List(ctx context.Context, in *order.OrderPageRequest, opts ...grpc.CallOption) (*order.OrderPageResponse, error)
 	// 获取订单下各项目执行情况列表
-	ListExecRecord(ctx context.Context, in *ListOrderExecRecordRequest, opts ...grpc.CallOption) (*external_treatment_execution_plan.ListExecRecordResponse, error)
+	ListExecRecord(ctx context.Context, in *order.ListExecRecordRequest, opts ...grpc.CallOption) (*order.ListExecRecordResponse, error)
 	// 获取该机构所有已开始的执行列表
 	ListAllExecRecord(ctx context.Context, in *ListAllRecordRequest, opts ...grpc.CallOption) (*external_treatment_execution_plan.ListExecRecordResponse, error)
 	// 执行某项目
@@ -52,8 +52,8 @@ func (c *externalTreatmentExecutionPlanServiceClient) List(ctx context.Context, 
 	return out, nil
 }
 
-func (c *externalTreatmentExecutionPlanServiceClient) ListExecRecord(ctx context.Context, in *ListOrderExecRecordRequest, opts ...grpc.CallOption) (*external_treatment_execution_plan.ListExecRecordResponse, error) {
-	out := new(external_treatment_execution_plan.ListExecRecordResponse)
+func (c *externalTreatmentExecutionPlanServiceClient) ListExecRecord(ctx context.Context, in *order.ListExecRecordRequest, opts ...grpc.CallOption) (*order.ListExecRecordResponse, error) {
+	out := new(order.ListExecRecordResponse)
 	err := c.cc.Invoke(ctx, "/zeus.external_treatment_execution_plan.ExternalTreatmentExecutionPlanService/ListExecRecord", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -86,7 +86,7 @@ type ExternalTreatmentExecutionPlanServiceServer interface {
 	// 获取列表
 	List(context.Context, *order.OrderPageRequest) (*order.OrderPageResponse, error)
 	// 获取订单下各项目执行情况列表
-	ListExecRecord(context.Context, *ListOrderExecRecordRequest) (*external_treatment_execution_plan.ListExecRecordResponse, error)
+	ListExecRecord(context.Context, *order.ListExecRecordRequest) (*order.ListExecRecordResponse, error)
 	// 获取该机构所有已开始的执行列表
 	ListAllExecRecord(context.Context, *ListAllRecordRequest) (*external_treatment_execution_plan.ListExecRecordResponse, error)
 	// 执行某项目
@@ -101,7 +101,7 @@ type UnimplementedExternalTreatmentExecutionPlanServiceServer struct {
 func (UnimplementedExternalTreatmentExecutionPlanServiceServer) List(context.Context, *order.OrderPageRequest) (*order.OrderPageResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
 }
-func (UnimplementedExternalTreatmentExecutionPlanServiceServer) ListExecRecord(context.Context, *ListOrderExecRecordRequest) (*external_treatment_execution_plan.ListExecRecordResponse, error) {
+func (UnimplementedExternalTreatmentExecutionPlanServiceServer) ListExecRecord(context.Context, *order.ListExecRecordRequest) (*order.ListExecRecordResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ListExecRecord not implemented")
 }
 func (UnimplementedExternalTreatmentExecutionPlanServiceServer) ListAllExecRecord(context.Context, *ListAllRecordRequest) (*external_treatment_execution_plan.ListExecRecordResponse, error) {
@@ -143,7 +143,7 @@ func _ExternalTreatmentExecutionPlanService_List_Handler(srv interface{}, ctx co
 }
 
 func _ExternalTreatmentExecutionPlanService_ListExecRecord_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(ListOrderExecRecordRequest)
+	in := new(order.ListExecRecordRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -155,7 +155,7 @@ func _ExternalTreatmentExecutionPlanService_ListExecRecord_Handler(srv interface
 		FullMethod: "/zeus.external_treatment_execution_plan.ExternalTreatmentExecutionPlanService/ListExecRecord",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatmentExecutionPlanServiceServer).ListExecRecord(ctx, req.(*ListOrderExecRecordRequest))
+		return srv.(ExternalTreatmentExecutionPlanServiceServer).ListExecRecord(ctx, req.(*order.ListExecRecordRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
