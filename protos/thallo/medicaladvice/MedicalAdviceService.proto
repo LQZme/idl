@@ -74,6 +74,8 @@ message CreateUpdateResponse {
   string create_time = 2;
   // 更新时间
   string update_time = 3;
+  // 执行id列表(project detail id)
+  repeated string exec_ids = 4;
 }
 
 message ExternalTreatmentMedicalAdviceDetail {
