@@ -18,7 +18,7 @@ service ExternalTreatmentExecutionPlanService {
     };
   };
   // 获取订单下各项目执行情况列表
-  rpc ListExecRecord(ListOrderExecRecordRequest) returns (apollo.external_treatment_execution_plan.ListExecRecordResponse) {
+  rpc ListExecRecord(thallo.ListExecRecordRequest) returns (thallo.ListExecRecordResponse) {
     option (google.api.http) = {
       get: "/v1/external_treatment_execution_plan/record"
     };
