@@ -197,6 +197,9 @@ message CheckRecordVo {
 
   //检查部位备注
   optional string remark = 32;
+
+  //content 脑卒中/乳腺初始化结构数据
+  optional string content = 34;
 }
 
 message CreateTInfraredCheckResponse {
