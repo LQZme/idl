@@ -87,6 +87,8 @@ message ExternalTreatmentPlanInfoReq {
   string plan_code = 4;
   // 方案名称
   string plan_name = 5;
+  // 方案类型
+  int32  type = 6;
 }
 
 message ChangePlanStatusRequest {
