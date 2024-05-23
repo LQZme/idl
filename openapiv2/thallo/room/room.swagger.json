@@ -158,8 +158,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "type": "object",
-              "properties": {}
+              "$ref": "#/definitions/thalloEnableRoomVOListResponse"
             }
           },
           "default": {
@@ -228,6 +227,52 @@
         "userName": {
           "type": "string",
           "title": "修改人"
+        }
+      }
+    },
+    "thalloEnableBedVOResponse": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        }
+      }
+    },
+    "thalloEnableRoomVOListResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloEnableRoomVOResponse"
+          }
+        }
+      }
+    },
+    "thalloEnableRoomVOResponse": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "roomName": {
+          "type": "string",
+          "title": "理疗室编码 名称"
+        },
+        "roomCode": {
+          "type": "string"
+        },
+        "enableBedVOS": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloEnableBedVOResponse"
+          }
         }
       }
     },

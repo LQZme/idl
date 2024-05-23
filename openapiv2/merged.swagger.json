@@ -5427,8 +5427,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"properties": {},
-							"type": "object"
+							"$ref": "#/definitions/thalloEnableRoomVOListResponse"
 						}
 					},
 					"default": {
@@ -35242,6 +35241,52 @@
 				}
 			},
 			"title": "自定义操作列表",
+			"type": "object"
+		},
+		"thalloEnableBedVOResponse": {
+			"properties": {
+				"code": {
+					"type": "string"
+				},
+				"name": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"thalloEnableRoomVOListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/thalloEnableRoomVOResponse",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"thalloEnableRoomVOResponse": {
+			"properties": {
+				"enableBedVOS": {
+					"items": {
+						"$ref": "#/definitions/thalloEnableBedVOResponse",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"id": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"roomCode": {
+					"type": "string"
+				},
+				"roomName": {
+					"title": "理疗室编码 名称",
+					"type": "string"
+				}
+			},
 			"type": "object"
 		},
 		"thalloExternalConsumableAddRequest": {

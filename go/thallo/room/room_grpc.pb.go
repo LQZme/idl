@@ -31,7 +31,7 @@ type RoomServiceClient interface {
 	Update(ctx context.Context, in *ExternalTreatmentRoomModifyRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	ChangeStatus(ctx context.Context, in *ChangeRoomStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 根据机构code查询机构下所有启用的理疗室和所对应的床位
-	QueryEnableListByMechanismCode(ctx context.Context, in *MechanismCodeRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	QueryEnableListByMechanismCode(ctx context.Context, in *MechanismCodeRequest, opts ...grpc.CallOption) (*EnableRoomVOListResponse, error)
 }
 
 type roomServiceClient struct {
@@ -78,8 +78,8 @@ func (c *roomServiceClient) ChangeStatus(ctx context.Context, in *ChangeRoomStat
 	return out, nil
 }
 
-func (c *roomServiceClient) QueryEnableListByMechanismCode(ctx context.Context, in *MechanismCodeRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
-	out := new(emptypb.Empty)
+func (c *roomServiceClient) QueryEnableListByMechanismCode(ctx context.Context, in *MechanismCodeRequest, opts ...grpc.CallOption) (*EnableRoomVOListResponse, error) {
+	out := new(EnableRoomVOListResponse)
 	err := c.cc.Invoke(ctx, "/thallo.RoomService/QueryEnableListByMechanismCode", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -99,7 +99,7 @@ type RoomServiceServer interface {
 	Update(context.Context, *ExternalTreatmentRoomModifyRequest) (*emptypb.Empty, error)
 	ChangeStatus(context.Context, *ChangeRoomStatusRequest) (*emptypb.Empty, error)
 	// 根据机构code查询机构下所有启用的理疗室和所对应的床位
-	QueryEnableListByMechanismCode(context.Context, *MechanismCodeRequest) (*emptypb.Empty, error)
+	QueryEnableListByMechanismCode(context.Context, *MechanismCodeRequest) (*EnableRoomVOListResponse, error)
 	mustEmbedUnimplementedRoomServiceServer()
 }
 
@@ -119,7 +119,7 @@ func (UnimplementedRoomServiceServer) Update(context.Context, *ExternalTreatment
 func (UnimplementedRoomServiceServer) ChangeStatus(context.Context, *ChangeRoomStatusRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ChangeStatus not implemented")
 }
-func (UnimplementedRoomServiceServer) QueryEnableListByMechanismCode(context.Context, *MechanismCodeRequest) (*emptypb.Empty, error) {
+func (UnimplementedRoomServiceServer) QueryEnableListByMechanismCode(context.Context, *MechanismCodeRequest) (*EnableRoomVOListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method QueryEnableListByMechanismCode not implemented")
 }
 func (UnimplementedRoomServiceServer) mustEmbedUnimplementedRoomServiceServer() {}

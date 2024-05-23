@@ -408,6 +408,390 @@ var _ interface {
 	ErrorName() string
 } = ExternalTreatmentRoomVOResponseValidationError{}
 
+// Validate checks the field values on EnableRoomVOListResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *EnableRoomVOListResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on EnableRoomVOListResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// EnableRoomVOListResponseMultiError, or nil if none found.
+func (m *EnableRoomVOListResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *EnableRoomVOListResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, EnableRoomVOListResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, EnableRoomVOListResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return EnableRoomVOListResponseValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return EnableRoomVOListResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// EnableRoomVOListResponseMultiError is an error wrapping multiple validation
+// errors returned by EnableRoomVOListResponse.ValidateAll() if the designated
+// constraints aren't met.
+type EnableRoomVOListResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m EnableRoomVOListResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m EnableRoomVOListResponseMultiError) AllErrors() []error { return m }
+
+// EnableRoomVOListResponseValidationError is the validation error returned by
+// EnableRoomVOListResponse.Validate if the designated constraints aren't met.
+type EnableRoomVOListResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e EnableRoomVOListResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e EnableRoomVOListResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e EnableRoomVOListResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e EnableRoomVOListResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e EnableRoomVOListResponseValidationError) ErrorName() string {
+	return "EnableRoomVOListResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e EnableRoomVOListResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sEnableRoomVOListResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = EnableRoomVOListResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = EnableRoomVOListResponseValidationError{}
+
+// Validate checks the field values on EnableRoomVOResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *EnableRoomVOResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on EnableRoomVOResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// EnableRoomVOResponseMultiError, or nil if none found.
+func (m *EnableRoomVOResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *EnableRoomVOResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for RoomName
+
+	// no validation rules for RoomCode
+
+	for idx, item := range m.GetEnableBedVOS() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, EnableRoomVOResponseValidationError{
+						field:  fmt.Sprintf("EnableBedVOS[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, EnableRoomVOResponseValidationError{
+						field:  fmt.Sprintf("EnableBedVOS[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return EnableRoomVOResponseValidationError{
+					field:  fmt.Sprintf("EnableBedVOS[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return EnableRoomVOResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// EnableRoomVOResponseMultiError is an error wrapping multiple validation
+// errors returned by EnableRoomVOResponse.ValidateAll() if the designated
+// constraints aren't met.
+type EnableRoomVOResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m EnableRoomVOResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m EnableRoomVOResponseMultiError) AllErrors() []error { return m }
+
+// EnableRoomVOResponseValidationError is the validation error returned by
+// EnableRoomVOResponse.Validate if the designated constraints aren't met.
+type EnableRoomVOResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e EnableRoomVOResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e EnableRoomVOResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e EnableRoomVOResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e EnableRoomVOResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e EnableRoomVOResponseValidationError) ErrorName() string {
+	return "EnableRoomVOResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e EnableRoomVOResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sEnableRoomVOResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = EnableRoomVOResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = EnableRoomVOResponseValidationError{}
+
+// Validate checks the field values on EnableBedVOResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *EnableBedVOResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on EnableBedVOResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// EnableBedVOResponseMultiError, or nil if none found.
+func (m *EnableBedVOResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *EnableBedVOResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Code
+
+	// no validation rules for Name
+
+	if len(errors) > 0 {
+		return EnableBedVOResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// EnableBedVOResponseMultiError is an error wrapping multiple validation
+// errors returned by EnableBedVOResponse.ValidateAll() if the designated
+// constraints aren't met.
+type EnableBedVOResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m EnableBedVOResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m EnableBedVOResponseMultiError) AllErrors() []error { return m }
+
+// EnableBedVOResponseValidationError is the validation error returned by
+// EnableBedVOResponse.Validate if the designated constraints aren't met.
+type EnableBedVOResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e EnableBedVOResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e EnableBedVOResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e EnableBedVOResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e EnableBedVOResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e EnableBedVOResponseValidationError) ErrorName() string {
+	return "EnableBedVOResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e EnableBedVOResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sEnableBedVOResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = EnableBedVOResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = EnableBedVOResponseValidationError{}
+
 // Validate checks the field values on ExternalTreatmentRoomAddRequest with the
 // rules defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.

@@ -3429,6 +3429,2674 @@ public final class ThalloExternalTreatmentRoom {
 
   }
 
+  public interface EnableRoomVOListResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:thallo.EnableRoomVOListResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>repeated .thallo.EnableRoomVOResponse items = 1;</code>
+     */
+    java.util.List<thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse> 
+        getItemsList();
+    /**
+     * <code>repeated .thallo.EnableRoomVOResponse items = 1;</code>
+     */
+    thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse getItems(int index);
+    /**
+     * <code>repeated .thallo.EnableRoomVOResponse items = 1;</code>
+     */
+    int getItemsCount();
+    /**
+     * <code>repeated .thallo.EnableRoomVOResponse items = 1;</code>
+     */
+    java.util.List<? extends thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponseOrBuilder> 
+        getItemsOrBuilderList();
+    /**
+     * <code>repeated .thallo.EnableRoomVOResponse items = 1;</code>
+     */
+    thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponseOrBuilder getItemsOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code thallo.EnableRoomVOListResponse}
+   */
+  public static final class EnableRoomVOListResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:thallo.EnableRoomVOListResponse)
+      EnableRoomVOListResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use EnableRoomVOListResponse.newBuilder() to construct.
+    private EnableRoomVOListResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private EnableRoomVOListResponse() {
+      items_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new EnableRoomVOListResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return thallo.ThalloExternalTreatmentRoom.internal_static_thallo_EnableRoomVOListResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return thallo.ThalloExternalTreatmentRoom.internal_static_thallo_EnableRoomVOListResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse.class, thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse.Builder.class);
+    }
+
+    public static final int ITEMS_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private java.util.List<thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse> items_;
+    /**
+     * <code>repeated .thallo.EnableRoomVOResponse items = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse> getItemsList() {
+      return items_;
+    }
+    /**
+     * <code>repeated .thallo.EnableRoomVOResponse items = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponseOrBuilder> 
+        getItemsOrBuilderList() {
+      return items_;
+    }
+    /**
+     * <code>repeated .thallo.EnableRoomVOResponse items = 1;</code>
+     */
+    @java.lang.Override
+    public int getItemsCount() {
+      return items_.size();
+    }
+    /**
+     * <code>repeated .thallo.EnableRoomVOResponse items = 1;</code>
+     */
+    @java.lang.Override
+    public thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse getItems(int index) {
+      return items_.get(index);
+    }
+    /**
+     * <code>repeated .thallo.EnableRoomVOResponse items = 1;</code>
+     */
+    @java.lang.Override
+    public thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponseOrBuilder getItemsOrBuilder(
+        int index) {
+      return items_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      for (int i = 0; i < items_.size(); i++) {
+        output.writeMessage(1, items_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      for (int i = 0; i < items_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, items_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse)) {
+        return super.equals(obj);
+      }
+      thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse other = (thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse) obj;
+
+      if (!getItemsList()
+          .equals(other.getItemsList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (getItemsCount() > 0) {
+        hash = (37 * hash) + ITEMS_FIELD_NUMBER;
+        hash = (53 * hash) + getItemsList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code thallo.EnableRoomVOListResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:thallo.EnableRoomVOListResponse)
+        thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return thallo.ThalloExternalTreatmentRoom.internal_static_thallo_EnableRoomVOListResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return thallo.ThalloExternalTreatmentRoom.internal_static_thallo_EnableRoomVOListResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse.class, thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse.Builder.class);
+      }
+
+      // Construct using thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        if (itemsBuilder_ == null) {
+          items_ = java.util.Collections.emptyList();
+        } else {
+          items_ = null;
+          itemsBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000001);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return thallo.ThalloExternalTreatmentRoom.internal_static_thallo_EnableRoomVOListResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse getDefaultInstanceForType() {
+        return thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse build() {
+        thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse buildPartial() {
+        thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse result = new thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse result) {
+        if (itemsBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0)) {
+            items_ = java.util.Collections.unmodifiableList(items_);
+            bitField0_ = (bitField0_ & ~0x00000001);
+          }
+          result.items_ = items_;
+        } else {
+          result.items_ = itemsBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse result) {
+        int from_bitField0_ = bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse) {
+          return mergeFrom((thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse other) {
+        if (other == thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse.getDefaultInstance()) return this;
+        if (itemsBuilder_ == null) {
+          if (!other.items_.isEmpty()) {
+            if (items_.isEmpty()) {
+              items_ = other.items_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+            } else {
+              ensureItemsIsMutable();
+              items_.addAll(other.items_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.items_.isEmpty()) {
+            if (itemsBuilder_.isEmpty()) {
+              itemsBuilder_.dispose();
+              itemsBuilder_ = null;
+              items_ = other.items_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              itemsBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getItemsFieldBuilder() : null;
+            } else {
+              itemsBuilder_.addAllMessages(other.items_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse m =
+                    input.readMessage(
+                        thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse.parser(),
+                        extensionRegistry);
+                if (itemsBuilder_ == null) {
+                  ensureItemsIsMutable();
+                  items_.add(m);
+                } else {
+                  itemsBuilder_.addMessage(m);
+                }
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.util.List<thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse> items_ =
+        java.util.Collections.emptyList();
+      private void ensureItemsIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          items_ = new java.util.ArrayList<thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse>(items_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse, thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse.Builder, thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponseOrBuilder> itemsBuilder_;
+
+      /**
+       * <code>repeated .thallo.EnableRoomVOResponse items = 1;</code>
+       */
+      public java.util.List<thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse> getItemsList() {
+        if (itemsBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(items_);
+        } else {
+          return itemsBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .thallo.EnableRoomVOResponse items = 1;</code>
+       */
+      public int getItemsCount() {
+        if (itemsBuilder_ == null) {
+          return items_.size();
+        } else {
+          return itemsBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .thallo.EnableRoomVOResponse items = 1;</code>
+       */
+      public thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse getItems(int index) {
+        if (itemsBuilder_ == null) {
+          return items_.get(index);
+        } else {
+          return itemsBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .thallo.EnableRoomVOResponse items = 1;</code>
+       */
+      public Builder setItems(
+          int index, thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse value) {
+        if (itemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureItemsIsMutable();
+          items_.set(index, value);
+          onChanged();
+        } else {
+          itemsBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .thallo.EnableRoomVOResponse items = 1;</code>
+       */
+      public Builder setItems(
+          int index, thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse.Builder builderForValue) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          itemsBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .thallo.EnableRoomVOResponse items = 1;</code>
+       */
+      public Builder addItems(thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse value) {
+        if (itemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureItemsIsMutable();
+          items_.add(value);
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .thallo.EnableRoomVOResponse items = 1;</code>
+       */
+      public Builder addItems(
+          int index, thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse value) {
+        if (itemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureItemsIsMutable();
+          items_.add(index, value);
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .thallo.EnableRoomVOResponse items = 1;</code>
+       */
+      public Builder addItems(
+          thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse.Builder builderForValue) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.add(builderForValue.build());
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .thallo.EnableRoomVOResponse items = 1;</code>
+       */
+      public Builder addItems(
+          int index, thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse.Builder builderForValue) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .thallo.EnableRoomVOResponse items = 1;</code>
+       */
+      public Builder addAllItems(
+          java.lang.Iterable<? extends thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse> values) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, items_);
+          onChanged();
+        } else {
+          itemsBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .thallo.EnableRoomVOResponse items = 1;</code>
+       */
+      public Builder clearItems() {
+        if (itemsBuilder_ == null) {
+          items_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          itemsBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .thallo.EnableRoomVOResponse items = 1;</code>
+       */
+      public Builder removeItems(int index) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.remove(index);
+          onChanged();
+        } else {
+          itemsBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .thallo.EnableRoomVOResponse items = 1;</code>
+       */
+      public thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse.Builder getItemsBuilder(
+          int index) {
+        return getItemsFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .thallo.EnableRoomVOResponse items = 1;</code>
+       */
+      public thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponseOrBuilder getItemsOrBuilder(
+          int index) {
+        if (itemsBuilder_ == null) {
+          return items_.get(index);  } else {
+          return itemsBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .thallo.EnableRoomVOResponse items = 1;</code>
+       */
+      public java.util.List<? extends thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponseOrBuilder> 
+           getItemsOrBuilderList() {
+        if (itemsBuilder_ != null) {
+          return itemsBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(items_);
+        }
+      }
+      /**
+       * <code>repeated .thallo.EnableRoomVOResponse items = 1;</code>
+       */
+      public thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse.Builder addItemsBuilder() {
+        return getItemsFieldBuilder().addBuilder(
+            thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .thallo.EnableRoomVOResponse items = 1;</code>
+       */
+      public thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse.Builder addItemsBuilder(
+          int index) {
+        return getItemsFieldBuilder().addBuilder(
+            index, thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .thallo.EnableRoomVOResponse items = 1;</code>
+       */
+      public java.util.List<thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse.Builder> 
+           getItemsBuilderList() {
+        return getItemsFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse, thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse.Builder, thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponseOrBuilder> 
+          getItemsFieldBuilder() {
+        if (itemsBuilder_ == null) {
+          itemsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse, thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse.Builder, thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponseOrBuilder>(
+                  items_,
+                  ((bitField0_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          items_ = null;
+        }
+        return itemsBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:thallo.EnableRoomVOListResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:thallo.EnableRoomVOListResponse)
+    private static final thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse();
+    }
+
+    public static thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<EnableRoomVOListResponse>
+        PARSER = new com.google.protobuf.AbstractParser<EnableRoomVOListResponse>() {
+      @java.lang.Override
+      public EnableRoomVOListResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<EnableRoomVOListResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<EnableRoomVOListResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface EnableRoomVOResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:thallo.EnableRoomVOResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>int32 id = 1;</code>
+     * @return The id.
+     */
+    int getId();
+
+    /**
+     * <pre>
+     *理疗室编码 名称
+     * </pre>
+     *
+     * <code>string roomName = 2;</code>
+     * @return The roomName.
+     */
+    java.lang.String getRoomName();
+    /**
+     * <pre>
+     *理疗室编码 名称
+     * </pre>
+     *
+     * <code>string roomName = 2;</code>
+     * @return The bytes for roomName.
+     */
+    com.google.protobuf.ByteString
+        getRoomNameBytes();
+
+    /**
+     * <code>string roomCode = 3;</code>
+     * @return The roomCode.
+     */
+    java.lang.String getRoomCode();
+    /**
+     * <code>string roomCode = 3;</code>
+     * @return The bytes for roomCode.
+     */
+    com.google.protobuf.ByteString
+        getRoomCodeBytes();
+
+    /**
+     * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+     */
+    java.util.List<thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse> 
+        getEnableBedVOSList();
+    /**
+     * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+     */
+    thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse getEnableBedVOS(int index);
+    /**
+     * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+     */
+    int getEnableBedVOSCount();
+    /**
+     * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+     */
+    java.util.List<? extends thallo.ThalloExternalTreatmentRoom.EnableBedVOResponseOrBuilder> 
+        getEnableBedVOSOrBuilderList();
+    /**
+     * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+     */
+    thallo.ThalloExternalTreatmentRoom.EnableBedVOResponseOrBuilder getEnableBedVOSOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code thallo.EnableRoomVOResponse}
+   */
+  public static final class EnableRoomVOResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:thallo.EnableRoomVOResponse)
+      EnableRoomVOResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use EnableRoomVOResponse.newBuilder() to construct.
+    private EnableRoomVOResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private EnableRoomVOResponse() {
+      roomName_ = "";
+      roomCode_ = "";
+      enableBedVOS_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new EnableRoomVOResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return thallo.ThalloExternalTreatmentRoom.internal_static_thallo_EnableRoomVOResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return thallo.ThalloExternalTreatmentRoom.internal_static_thallo_EnableRoomVOResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse.class, thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse.Builder.class);
+    }
+
+    public static final int ID_FIELD_NUMBER = 1;
+    private int id_ = 0;
+    /**
+     * <code>int32 id = 1;</code>
+     * @return The id.
+     */
+    @java.lang.Override
+    public int getId() {
+      return id_;
+    }
+
+    public static final int ROOMNAME_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object roomName_ = "";
+    /**
+     * <pre>
+     *理疗室编码 名称
+     * </pre>
+     *
+     * <code>string roomName = 2;</code>
+     * @return The roomName.
+     */
+    @java.lang.Override
+    public java.lang.String getRoomName() {
+      java.lang.Object ref = roomName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        roomName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *理疗室编码 名称
+     * </pre>
+     *
+     * <code>string roomName = 2;</code>
+     * @return The bytes for roomName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRoomNameBytes() {
+      java.lang.Object ref = roomName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        roomName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int ROOMCODE_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object roomCode_ = "";
+    /**
+     * <code>string roomCode = 3;</code>
+     * @return The roomCode.
+     */
+    @java.lang.Override
+    public java.lang.String getRoomCode() {
+      java.lang.Object ref = roomCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        roomCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string roomCode = 3;</code>
+     * @return The bytes for roomCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRoomCodeBytes() {
+      java.lang.Object ref = roomCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        roomCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int ENABLEBEDVOS_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private java.util.List<thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse> enableBedVOS_;
+    /**
+     * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+     */
+    @java.lang.Override
+    public java.util.List<thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse> getEnableBedVOSList() {
+      return enableBedVOS_;
+    }
+    /**
+     * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends thallo.ThalloExternalTreatmentRoom.EnableBedVOResponseOrBuilder> 
+        getEnableBedVOSOrBuilderList() {
+      return enableBedVOS_;
+    }
+    /**
+     * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+     */
+    @java.lang.Override
+    public int getEnableBedVOSCount() {
+      return enableBedVOS_.size();
+    }
+    /**
+     * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+     */
+    @java.lang.Override
+    public thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse getEnableBedVOS(int index) {
+      return enableBedVOS_.get(index);
+    }
+    /**
+     * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+     */
+    @java.lang.Override
+    public thallo.ThalloExternalTreatmentRoom.EnableBedVOResponseOrBuilder getEnableBedVOSOrBuilder(
+        int index) {
+      return enableBedVOS_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (id_ != 0) {
+        output.writeInt32(1, id_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(roomName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, roomName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(roomCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, roomCode_);
+      }
+      for (int i = 0; i < enableBedVOS_.size(); i++) {
+        output.writeMessage(4, enableBedVOS_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (id_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(1, id_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(roomName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, roomName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(roomCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, roomCode_);
+      }
+      for (int i = 0; i < enableBedVOS_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(4, enableBedVOS_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse)) {
+        return super.equals(obj);
+      }
+      thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse other = (thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse) obj;
+
+      if (getId()
+          != other.getId()) return false;
+      if (!getRoomName()
+          .equals(other.getRoomName())) return false;
+      if (!getRoomCode()
+          .equals(other.getRoomCode())) return false;
+      if (!getEnableBedVOSList()
+          .equals(other.getEnableBedVOSList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + getId();
+      hash = (37 * hash) + ROOMNAME_FIELD_NUMBER;
+      hash = (53 * hash) + getRoomName().hashCode();
+      hash = (37 * hash) + ROOMCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRoomCode().hashCode();
+      if (getEnableBedVOSCount() > 0) {
+        hash = (37 * hash) + ENABLEBEDVOS_FIELD_NUMBER;
+        hash = (53 * hash) + getEnableBedVOSList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code thallo.EnableRoomVOResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:thallo.EnableRoomVOResponse)
+        thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return thallo.ThalloExternalTreatmentRoom.internal_static_thallo_EnableRoomVOResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return thallo.ThalloExternalTreatmentRoom.internal_static_thallo_EnableRoomVOResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse.class, thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse.Builder.class);
+      }
+
+      // Construct using thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        id_ = 0;
+        roomName_ = "";
+        roomCode_ = "";
+        if (enableBedVOSBuilder_ == null) {
+          enableBedVOS_ = java.util.Collections.emptyList();
+        } else {
+          enableBedVOS_ = null;
+          enableBedVOSBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000008);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return thallo.ThalloExternalTreatmentRoom.internal_static_thallo_EnableRoomVOResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse getDefaultInstanceForType() {
+        return thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse build() {
+        thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse buildPartial() {
+        thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse result = new thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse result) {
+        if (enableBedVOSBuilder_ == null) {
+          if (((bitField0_ & 0x00000008) != 0)) {
+            enableBedVOS_ = java.util.Collections.unmodifiableList(enableBedVOS_);
+            bitField0_ = (bitField0_ & ~0x00000008);
+          }
+          result.enableBedVOS_ = enableBedVOS_;
+        } else {
+          result.enableBedVOS_ = enableBedVOSBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.id_ = id_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.roomName_ = roomName_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.roomCode_ = roomCode_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse) {
+          return mergeFrom((thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse other) {
+        if (other == thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse.getDefaultInstance()) return this;
+        if (other.getId() != 0) {
+          setId(other.getId());
+        }
+        if (!other.getRoomName().isEmpty()) {
+          roomName_ = other.roomName_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getRoomCode().isEmpty()) {
+          roomCode_ = other.roomCode_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (enableBedVOSBuilder_ == null) {
+          if (!other.enableBedVOS_.isEmpty()) {
+            if (enableBedVOS_.isEmpty()) {
+              enableBedVOS_ = other.enableBedVOS_;
+              bitField0_ = (bitField0_ & ~0x00000008);
+            } else {
+              ensureEnableBedVOSIsMutable();
+              enableBedVOS_.addAll(other.enableBedVOS_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.enableBedVOS_.isEmpty()) {
+            if (enableBedVOSBuilder_.isEmpty()) {
+              enableBedVOSBuilder_.dispose();
+              enableBedVOSBuilder_ = null;
+              enableBedVOS_ = other.enableBedVOS_;
+              bitField0_ = (bitField0_ & ~0x00000008);
+              enableBedVOSBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getEnableBedVOSFieldBuilder() : null;
+            } else {
+              enableBedVOSBuilder_.addAllMessages(other.enableBedVOS_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                id_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 18: {
+                roomName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                roomCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 34: {
+                thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse m =
+                    input.readMessage(
+                        thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse.parser(),
+                        extensionRegistry);
+                if (enableBedVOSBuilder_ == null) {
+                  ensureEnableBedVOSIsMutable();
+                  enableBedVOS_.add(m);
+                } else {
+                  enableBedVOSBuilder_.addMessage(m);
+                }
+                break;
+              } // case 34
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private int id_ ;
+      /**
+       * <code>int32 id = 1;</code>
+       * @return The id.
+       */
+      @java.lang.Override
+      public int getId() {
+        return id_;
+      }
+      /**
+       * <code>int32 id = 1;</code>
+       * @param value The id to set.
+       * @return This builder for chaining.
+       */
+      public Builder setId(int value) {
+
+        id_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        id_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object roomName_ = "";
+      /**
+       * <pre>
+       *理疗室编码 名称
+       * </pre>
+       *
+       * <code>string roomName = 2;</code>
+       * @return The roomName.
+       */
+      public java.lang.String getRoomName() {
+        java.lang.Object ref = roomName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          roomName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *理疗室编码 名称
+       * </pre>
+       *
+       * <code>string roomName = 2;</code>
+       * @return The bytes for roomName.
+       */
+      public com.google.protobuf.ByteString
+          getRoomNameBytes() {
+        java.lang.Object ref = roomName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          roomName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *理疗室编码 名称
+       * </pre>
+       *
+       * <code>string roomName = 2;</code>
+       * @param value The roomName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRoomName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        roomName_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *理疗室编码 名称
+       * </pre>
+       *
+       * <code>string roomName = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRoomName() {
+        roomName_ = getDefaultInstance().getRoomName();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *理疗室编码 名称
+       * </pre>
+       *
+       * <code>string roomName = 2;</code>
+       * @param value The bytes for roomName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRoomNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        roomName_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object roomCode_ = "";
+      /**
+       * <code>string roomCode = 3;</code>
+       * @return The roomCode.
+       */
+      public java.lang.String getRoomCode() {
+        java.lang.Object ref = roomCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          roomCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string roomCode = 3;</code>
+       * @return The bytes for roomCode.
+       */
+      public com.google.protobuf.ByteString
+          getRoomCodeBytes() {
+        java.lang.Object ref = roomCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          roomCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string roomCode = 3;</code>
+       * @param value The roomCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRoomCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        roomCode_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string roomCode = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRoomCode() {
+        roomCode_ = getDefaultInstance().getRoomCode();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string roomCode = 3;</code>
+       * @param value The bytes for roomCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRoomCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        roomCode_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.util.List<thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse> enableBedVOS_ =
+        java.util.Collections.emptyList();
+      private void ensureEnableBedVOSIsMutable() {
+        if (!((bitField0_ & 0x00000008) != 0)) {
+          enableBedVOS_ = new java.util.ArrayList<thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse>(enableBedVOS_);
+          bitField0_ |= 0x00000008;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse, thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse.Builder, thallo.ThalloExternalTreatmentRoom.EnableBedVOResponseOrBuilder> enableBedVOSBuilder_;
+
+      /**
+       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+       */
+      public java.util.List<thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse> getEnableBedVOSList() {
+        if (enableBedVOSBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(enableBedVOS_);
+        } else {
+          return enableBedVOSBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+       */
+      public int getEnableBedVOSCount() {
+        if (enableBedVOSBuilder_ == null) {
+          return enableBedVOS_.size();
+        } else {
+          return enableBedVOSBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+       */
+      public thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse getEnableBedVOS(int index) {
+        if (enableBedVOSBuilder_ == null) {
+          return enableBedVOS_.get(index);
+        } else {
+          return enableBedVOSBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+       */
+      public Builder setEnableBedVOS(
+          int index, thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse value) {
+        if (enableBedVOSBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureEnableBedVOSIsMutable();
+          enableBedVOS_.set(index, value);
+          onChanged();
+        } else {
+          enableBedVOSBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+       */
+      public Builder setEnableBedVOS(
+          int index, thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse.Builder builderForValue) {
+        if (enableBedVOSBuilder_ == null) {
+          ensureEnableBedVOSIsMutable();
+          enableBedVOS_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          enableBedVOSBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+       */
+      public Builder addEnableBedVOS(thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse value) {
+        if (enableBedVOSBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureEnableBedVOSIsMutable();
+          enableBedVOS_.add(value);
+          onChanged();
+        } else {
+          enableBedVOSBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+       */
+      public Builder addEnableBedVOS(
+          int index, thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse value) {
+        if (enableBedVOSBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureEnableBedVOSIsMutable();
+          enableBedVOS_.add(index, value);
+          onChanged();
+        } else {
+          enableBedVOSBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+       */
+      public Builder addEnableBedVOS(
+          thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse.Builder builderForValue) {
+        if (enableBedVOSBuilder_ == null) {
+          ensureEnableBedVOSIsMutable();
+          enableBedVOS_.add(builderForValue.build());
+          onChanged();
+        } else {
+          enableBedVOSBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+       */
+      public Builder addEnableBedVOS(
+          int index, thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse.Builder builderForValue) {
+        if (enableBedVOSBuilder_ == null) {
+          ensureEnableBedVOSIsMutable();
+          enableBedVOS_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          enableBedVOSBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+       */
+      public Builder addAllEnableBedVOS(
+          java.lang.Iterable<? extends thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse> values) {
+        if (enableBedVOSBuilder_ == null) {
+          ensureEnableBedVOSIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, enableBedVOS_);
+          onChanged();
+        } else {
+          enableBedVOSBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+       */
+      public Builder clearEnableBedVOS() {
+        if (enableBedVOSBuilder_ == null) {
+          enableBedVOS_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000008);
+          onChanged();
+        } else {
+          enableBedVOSBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+       */
+      public Builder removeEnableBedVOS(int index) {
+        if (enableBedVOSBuilder_ == null) {
+          ensureEnableBedVOSIsMutable();
+          enableBedVOS_.remove(index);
+          onChanged();
+        } else {
+          enableBedVOSBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+       */
+      public thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse.Builder getEnableBedVOSBuilder(
+          int index) {
+        return getEnableBedVOSFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+       */
+      public thallo.ThalloExternalTreatmentRoom.EnableBedVOResponseOrBuilder getEnableBedVOSOrBuilder(
+          int index) {
+        if (enableBedVOSBuilder_ == null) {
+          return enableBedVOS_.get(index);  } else {
+          return enableBedVOSBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+       */
+      public java.util.List<? extends thallo.ThalloExternalTreatmentRoom.EnableBedVOResponseOrBuilder> 
+           getEnableBedVOSOrBuilderList() {
+        if (enableBedVOSBuilder_ != null) {
+          return enableBedVOSBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(enableBedVOS_);
+        }
+      }
+      /**
+       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+       */
+      public thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse.Builder addEnableBedVOSBuilder() {
+        return getEnableBedVOSFieldBuilder().addBuilder(
+            thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+       */
+      public thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse.Builder addEnableBedVOSBuilder(
+          int index) {
+        return getEnableBedVOSFieldBuilder().addBuilder(
+            index, thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+       */
+      public java.util.List<thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse.Builder> 
+           getEnableBedVOSBuilderList() {
+        return getEnableBedVOSFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse, thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse.Builder, thallo.ThalloExternalTreatmentRoom.EnableBedVOResponseOrBuilder> 
+          getEnableBedVOSFieldBuilder() {
+        if (enableBedVOSBuilder_ == null) {
+          enableBedVOSBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse, thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse.Builder, thallo.ThalloExternalTreatmentRoom.EnableBedVOResponseOrBuilder>(
+                  enableBedVOS_,
+                  ((bitField0_ & 0x00000008) != 0),
+                  getParentForChildren(),
+                  isClean());
+          enableBedVOS_ = null;
+        }
+        return enableBedVOSBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:thallo.EnableRoomVOResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:thallo.EnableRoomVOResponse)
+    private static final thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse();
+    }
+
+    public static thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<EnableRoomVOResponse>
+        PARSER = new com.google.protobuf.AbstractParser<EnableRoomVOResponse>() {
+      @java.lang.Override
+      public EnableRoomVOResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<EnableRoomVOResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<EnableRoomVOResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface EnableBedVOResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:thallo.EnableBedVOResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string code = 1;</code>
+     * @return The code.
+     */
+    java.lang.String getCode();
+    /**
+     * <code>string code = 1;</code>
+     * @return The bytes for code.
+     */
+    com.google.protobuf.ByteString
+        getCodeBytes();
+
+    /**
+     * <code>string name = 2;</code>
+     * @return The name.
+     */
+    java.lang.String getName();
+    /**
+     * <code>string name = 2;</code>
+     * @return The bytes for name.
+     */
+    com.google.protobuf.ByteString
+        getNameBytes();
+  }
+  /**
+   * Protobuf type {@code thallo.EnableBedVOResponse}
+   */
+  public static final class EnableBedVOResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:thallo.EnableBedVOResponse)
+      EnableBedVOResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use EnableBedVOResponse.newBuilder() to construct.
+    private EnableBedVOResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private EnableBedVOResponse() {
+      code_ = "";
+      name_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new EnableBedVOResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return thallo.ThalloExternalTreatmentRoom.internal_static_thallo_EnableBedVOResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return thallo.ThalloExternalTreatmentRoom.internal_static_thallo_EnableBedVOResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse.class, thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse.Builder.class);
+    }
+
+    public static final int CODE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object code_ = "";
+    /**
+     * <code>string code = 1;</code>
+     * @return The code.
+     */
+    @java.lang.Override
+    public java.lang.String getCode() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        code_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string code = 1;</code>
+     * @return The bytes for code.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCodeBytes() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        code_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int NAME_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object name_ = "";
+    /**
+     * <code>string name = 2;</code>
+     * @return The name.
+     */
+    @java.lang.Override
+    public java.lang.String getName() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        name_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string name = 2;</code>
+     * @return The bytes for name.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getNameBytes() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        name_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, code_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, name_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, code_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, name_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse)) {
+        return super.equals(obj);
+      }
+      thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse other = (thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse) obj;
+
+      if (!getCode()
+          .equals(other.getCode())) return false;
+      if (!getName()
+          .equals(other.getName())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getCode().hashCode();
+      hash = (37 * hash) + NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getName().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code thallo.EnableBedVOResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:thallo.EnableBedVOResponse)
+        thallo.ThalloExternalTreatmentRoom.EnableBedVOResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return thallo.ThalloExternalTreatmentRoom.internal_static_thallo_EnableBedVOResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return thallo.ThalloExternalTreatmentRoom.internal_static_thallo_EnableBedVOResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse.class, thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse.Builder.class);
+      }
+
+      // Construct using thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        code_ = "";
+        name_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return thallo.ThalloExternalTreatmentRoom.internal_static_thallo_EnableBedVOResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse getDefaultInstanceForType() {
+        return thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse build() {
+        thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse buildPartial() {
+        thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse result = new thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.code_ = code_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.name_ = name_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse) {
+          return mergeFrom((thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse other) {
+        if (other == thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse.getDefaultInstance()) return this;
+        if (!other.getCode().isEmpty()) {
+          code_ = other.code_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getName().isEmpty()) {
+          name_ = other.name_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                code_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                name_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object code_ = "";
+      /**
+       * <code>string code = 1;</code>
+       * @return The code.
+       */
+      public java.lang.String getCode() {
+        java.lang.Object ref = code_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          code_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string code = 1;</code>
+       * @return The bytes for code.
+       */
+      public com.google.protobuf.ByteString
+          getCodeBytes() {
+        java.lang.Object ref = code_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          code_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string code = 1;</code>
+       * @param value The code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        code_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string code = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCode() {
+        code_ = getDefaultInstance().getCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string code = 1;</code>
+       * @param value The bytes for code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        code_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object name_ = "";
+      /**
+       * <code>string name = 2;</code>
+       * @return The name.
+       */
+      public java.lang.String getName() {
+        java.lang.Object ref = name_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          name_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string name = 2;</code>
+       * @return The bytes for name.
+       */
+      public com.google.protobuf.ByteString
+          getNameBytes() {
+        java.lang.Object ref = name_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          name_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string name = 2;</code>
+       * @param value The name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        name_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string name = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearName() {
+        name_ = getDefaultInstance().getName();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string name = 2;</code>
+       * @param value The bytes for name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        name_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:thallo.EnableBedVOResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:thallo.EnableBedVOResponse)
+    private static final thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse();
+    }
+
+    public static thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<EnableBedVOResponse>
+        PARSER = new com.google.protobuf.AbstractParser<EnableBedVOResponse>() {
+      @java.lang.Override
+      public EnableBedVOResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<EnableBedVOResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<EnableBedVOResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface ExternalTreatmentRoomAddRequestOrBuilder extends
       // @@protoc_insertion_point(interface_extends:thallo.ExternalTreatmentRoomAddRequest)
       com.google.protobuf.MessageOrBuilder {
@@ -8319,6 +10987,21 @@ public final class ThalloExternalTreatmentRoom {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_thallo_ExternalTreatmentRoomVOResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_thallo_EnableRoomVOListResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_thallo_EnableRoomVOListResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_thallo_EnableRoomVOResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_thallo_EnableRoomVOResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_thallo_EnableBedVOResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_thallo_EnableBedVOResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_thallo_ExternalTreatmentRoomAddRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -8359,41 +11042,48 @@ public final class ThalloExternalTreatmentRoom {
       "(\005\022\025\n\rmechanismCode\030\002 \001(\t\022\025\n\rmechanismNa" +
       "me\030\003 \001(\t\022\020\n\010roomName\030\004 \001(\t\022\020\n\010roomCode\030\005" +
       " \001(\t\022\016\n\006status\030\006 \001(\005\022\014\n\004beds\030\007 \001(\t\022\016\n\006re" +
-      "mark\030\010 \001(\t\"\207\002\n\037ExternalTreatmentRoomAddR" +
-      "equest\022\032\n\rmechanismCode\030\001 \001(\tH\000\210\001\001\022\032\n\rme" +
-      "chanismName\030\002 \001(\tH\001\210\001\001\022\025\n\010roomCode\030\003 \001(\t" +
-      "H\002\210\001\001\022\025\n\010roomName\030\004 \001(\tH\003\210\001\001\022\023\n\006remark\030\005" +
-      " \001(\tH\004\210\001\001\022\024\n\007creator\030\006 \001(\tH\005\210\001\001B\020\n\016_mech" +
-      "anismCodeB\020\n\016_mechanismNameB\013\n\t_roomCode" +
-      "B\013\n\t_roomNameB\t\n\007_remarkB\n\n\010_creator\"\226\002\n" +
-      "\"ExternalTreatmentRoomModifyRequest\022\032\n\rm" +
-      "echanismCode\030\001 \001(\tH\000\210\001\001\022\032\n\rmechanismName" +
-      "\030\002 \001(\tH\001\210\001\001\022\025\n\010roomCode\030\003 \001(\tH\002\210\001\001\022\025\n\010ro" +
-      "omName\030\004 \001(\tH\003\210\001\001\022\023\n\006remark\030\005 \001(\tH\004\210\001\001\022\024" +
-      "\n\007updater\030\006 \001(\tH\005\210\001\001\022\n\n\002id\030\007 \001(\005B\020\n\016_mec" +
-      "hanismCodeB\020\n\016_mechanismNameB\013\n\t_roomCod" +
-      "eB\013\n\t_roomNameB\t\n\007_remarkB\n\n\010_updater\"G\n" +
-      "\027ChangeRoomStatusRequest\022\n\n\002id\030\001 \001(\005\022\016\n\006" +
-      "status\030\002 \001(\005\022\020\n\010userName\030\003 \001(\t\".\n\024Mechan" +
-      "ismCodeRequest\022\026\n\016mechanism_code\030\001 \001(\t2\360" +
-      "\004\n\013RoomService\022\210\001\n\tQueryPage\022(.thallo.Ex" +
-      "ternalTreatmentRoomPageRequest\032).thallo." +
-      "ExternalTreatmentRoomPageResponse\"&\202\323\344\223\002" +
-      " \"\033/v1/external_room/queryPage:\001*\022j\n\004Sav" +
-      "e\022\'.thallo.ExternalTreatmentRoomAddReque" +
-      "st\032\026.google.protobuf.Empty\"!\202\323\344\223\002\033\"\026/v1/" +
-      "external_room/save:\001*\022q\n\006Update\022*.thallo" +
-      ".ExternalTreatmentRoomModifyRequest\032\026.go" +
-      "ogle.protobuf.Empty\"#\202\323\344\223\002\035\032\030/v1/externa" +
-      "l_room/update:\001*\022r\n\014ChangeStatus\022\037.thall" +
-      "o.ChangeRoomStatusRequest\032\026.google.proto" +
-      "buf.Empty\")\202\323\344\223\002#\032\036/v1/external_room/cha" +
-      "ngeStatus:\001*\022\202\001\n\036QueryEnableListByMechan" +
-      "ismCode\022\034.thallo.MechanismCodeRequest\032\026." +
-      "google.protobuf.Empty\"*\202\323\344\223\002$\022\"/v1/exter" +
-      "nal_room/{mechanism_code}BT\n\006thalloB\033Tha" +
-      "lloExternalTreatmentRoomZ-gitlab.yzygs.c" +
-      "om/physician/idl/go/thallo/roomb\006proto3"
+      "mark\030\010 \001(\t\"G\n\030EnableRoomVOListResponse\022+" +
+      "\n\005items\030\001 \003(\0132\034.thallo.EnableRoomVORespo" +
+      "nse\"y\n\024EnableRoomVOResponse\022\n\n\002id\030\001 \001(\005\022" +
+      "\020\n\010roomName\030\002 \001(\t\022\020\n\010roomCode\030\003 \001(\t\0221\n\014e" +
+      "nableBedVOS\030\004 \003(\0132\033.thallo.EnableBedVORe" +
+      "sponse\"1\n\023EnableBedVOResponse\022\014\n\004code\030\001 " +
+      "\001(\t\022\014\n\004name\030\002 \001(\t\"\207\002\n\037ExternalTreatmentR" +
+      "oomAddRequest\022\032\n\rmechanismCode\030\001 \001(\tH\000\210\001" +
+      "\001\022\032\n\rmechanismName\030\002 \001(\tH\001\210\001\001\022\025\n\010roomCod" +
+      "e\030\003 \001(\tH\002\210\001\001\022\025\n\010roomName\030\004 \001(\tH\003\210\001\001\022\023\n\006r" +
+      "emark\030\005 \001(\tH\004\210\001\001\022\024\n\007creator\030\006 \001(\tH\005\210\001\001B\020" +
+      "\n\016_mechanismCodeB\020\n\016_mechanismNameB\013\n\t_r" +
+      "oomCodeB\013\n\t_roomNameB\t\n\007_remarkB\n\n\010_crea" +
+      "tor\"\226\002\n\"ExternalTreatmentRoomModifyReque" +
+      "st\022\032\n\rmechanismCode\030\001 \001(\tH\000\210\001\001\022\032\n\rmechan" +
+      "ismName\030\002 \001(\tH\001\210\001\001\022\025\n\010roomCode\030\003 \001(\tH\002\210\001" +
+      "\001\022\025\n\010roomName\030\004 \001(\tH\003\210\001\001\022\023\n\006remark\030\005 \001(\t" +
+      "H\004\210\001\001\022\024\n\007updater\030\006 \001(\tH\005\210\001\001\022\n\n\002id\030\007 \001(\005B" +
+      "\020\n\016_mechanismCodeB\020\n\016_mechanismNameB\013\n\t_" +
+      "roomCodeB\013\n\t_roomNameB\t\n\007_remarkB\n\n\010_upd" +
+      "ater\"G\n\027ChangeRoomStatusRequest\022\n\n\002id\030\001 " +
+      "\001(\005\022\016\n\006status\030\002 \001(\005\022\020\n\010userName\030\003 \001(\t\".\n" +
+      "\024MechanismCodeRequest\022\026\n\016mechanism_code\030" +
+      "\001 \001(\t2\372\004\n\013RoomService\022\210\001\n\tQueryPage\022(.th" +
+      "allo.ExternalTreatmentRoomPageRequest\032)." +
+      "thallo.ExternalTreatmentRoomPageResponse" +
+      "\"&\202\323\344\223\002 \"\033/v1/external_room/queryPage:\001*" +
+      "\022j\n\004Save\022\'.thallo.ExternalTreatmentRoomA" +
+      "ddRequest\032\026.google.protobuf.Empty\"!\202\323\344\223\002" +
+      "\033\"\026/v1/external_room/save:\001*\022q\n\006Update\022*" +
+      ".thallo.ExternalTreatmentRoomModifyReque" +
+      "st\032\026.google.protobuf.Empty\"#\202\323\344\223\002\035\032\030/v1/" +
+      "external_room/update:\001*\022r\n\014ChangeStatus\022" +
+      "\037.thallo.ChangeRoomStatusRequest\032\026.googl" +
+      "e.protobuf.Empty\")\202\323\344\223\002#\032\036/v1/external_r" +
+      "oom/changeStatus:\001*\022\214\001\n\036QueryEnableListB" +
+      "yMechanismCode\022\034.thallo.MechanismCodeReq" +
+      "uest\032 .thallo.EnableRoomVOListResponse\"*" +
+      "\202\323\344\223\002$\022\"/v1/external_room/{mechanism_cod" +
+      "e}BT\n\006thalloB\033ThalloExternalTreatmentRoo" +
+      "mZ-gitlab.yzygs.com/physician/idl/go/tha" +
+      "llo/roomb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -8419,26 +11109,44 @@ public final class ThalloExternalTreatmentRoom {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_ExternalTreatmentRoomVOResponse_descriptor,
         new java.lang.String[] { "Id", "MechanismCode", "MechanismName", "RoomName", "RoomCode", "Status", "Beds", "Remark", });
-    internal_static_thallo_ExternalTreatmentRoomAddRequest_descriptor =
+    internal_static_thallo_EnableRoomVOListResponse_descriptor =
       getDescriptor().getMessageTypes().get(3);
+    internal_static_thallo_EnableRoomVOListResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_thallo_EnableRoomVOListResponse_descriptor,
+        new java.lang.String[] { "Items", });
+    internal_static_thallo_EnableRoomVOResponse_descriptor =
+      getDescriptor().getMessageTypes().get(4);
+    internal_static_thallo_EnableRoomVOResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_thallo_EnableRoomVOResponse_descriptor,
+        new java.lang.String[] { "Id", "RoomName", "RoomCode", "EnableBedVOS", });
+    internal_static_thallo_EnableBedVOResponse_descriptor =
+      getDescriptor().getMessageTypes().get(5);
+    internal_static_thallo_EnableBedVOResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_thallo_EnableBedVOResponse_descriptor,
+        new java.lang.String[] { "Code", "Name", });
+    internal_static_thallo_ExternalTreatmentRoomAddRequest_descriptor =
+      getDescriptor().getMessageTypes().get(6);
     internal_static_thallo_ExternalTreatmentRoomAddRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_ExternalTreatmentRoomAddRequest_descriptor,
         new java.lang.String[] { "MechanismCode", "MechanismName", "RoomCode", "RoomName", "Remark", "Creator", "MechanismCode", "MechanismName", "RoomCode", "RoomName", "Remark", "Creator", });
     internal_static_thallo_ExternalTreatmentRoomModifyRequest_descriptor =
-      getDescriptor().getMessageTypes().get(4);
+      getDescriptor().getMessageTypes().get(7);
     internal_static_thallo_ExternalTreatmentRoomModifyRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_ExternalTreatmentRoomModifyRequest_descriptor,
         new java.lang.String[] { "MechanismCode", "MechanismName", "RoomCode", "RoomName", "Remark", "Updater", "Id", "MechanismCode", "MechanismName", "RoomCode", "RoomName", "Remark", "Updater", });
     internal_static_thallo_ChangeRoomStatusRequest_descriptor =
-      getDescriptor().getMessageTypes().get(5);
+      getDescriptor().getMessageTypes().get(8);
     internal_static_thallo_ChangeRoomStatusRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_ChangeRoomStatusRequest_descriptor,
         new java.lang.String[] { "Id", "Status", "UserName", });
     internal_static_thallo_MechanismCodeRequest_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(9);
     internal_static_thallo_MechanismCodeRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_MechanismCodeRequest_descriptor,

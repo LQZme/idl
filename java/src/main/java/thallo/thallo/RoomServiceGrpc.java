@@ -140,28 +140,28 @@ public final class RoomServiceGrpc {
   }
 
   private static volatile io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentRoom.MechanismCodeRequest,
-      com.google.protobuf.Empty> getQueryEnableListByMechanismCodeMethod;
+      thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse> getQueryEnableListByMechanismCodeMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "QueryEnableListByMechanismCode",
       requestType = thallo.ThalloExternalTreatmentRoom.MechanismCodeRequest.class,
-      responseType = com.google.protobuf.Empty.class,
+      responseType = thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentRoom.MechanismCodeRequest,
-      com.google.protobuf.Empty> getQueryEnableListByMechanismCodeMethod() {
-    io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentRoom.MechanismCodeRequest, com.google.protobuf.Empty> getQueryEnableListByMechanismCodeMethod;
+      thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse> getQueryEnableListByMechanismCodeMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentRoom.MechanismCodeRequest, thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse> getQueryEnableListByMechanismCodeMethod;
     if ((getQueryEnableListByMechanismCodeMethod = RoomServiceGrpc.getQueryEnableListByMechanismCodeMethod) == null) {
       synchronized (RoomServiceGrpc.class) {
         if ((getQueryEnableListByMechanismCodeMethod = RoomServiceGrpc.getQueryEnableListByMechanismCodeMethod) == null) {
           RoomServiceGrpc.getQueryEnableListByMechanismCodeMethod = getQueryEnableListByMechanismCodeMethod =
-              io.grpc.MethodDescriptor.<thallo.ThalloExternalTreatmentRoom.MechanismCodeRequest, com.google.protobuf.Empty>newBuilder()
+              io.grpc.MethodDescriptor.<thallo.ThalloExternalTreatmentRoom.MechanismCodeRequest, thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "QueryEnableListByMechanismCode"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   thallo.ThalloExternalTreatmentRoom.MechanismCodeRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  com.google.protobuf.Empty.getDefaultInstance()))
+                  thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse.getDefaultInstance()))
               .setSchemaDescriptor(new RoomServiceMethodDescriptorSupplier("QueryEnableListByMechanismCode"))
               .build();
         }
@@ -261,7 +261,7 @@ public final class RoomServiceGrpc {
      * </pre>
      */
     public void queryEnableListByMechanismCode(thallo.ThalloExternalTreatmentRoom.MechanismCodeRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+        io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getQueryEnableListByMechanismCodeMethod(), responseObserver);
     }
 
@@ -300,7 +300,7 @@ public final class RoomServiceGrpc {
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 thallo.ThalloExternalTreatmentRoom.MechanismCodeRequest,
-                com.google.protobuf.Empty>(
+                thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse>(
                   this, METHODID_QUERY_ENABLE_LIST_BY_MECHANISM_CODE)))
           .build();
     }
@@ -367,7 +367,7 @@ public final class RoomServiceGrpc {
      * </pre>
      */
     public void queryEnableListByMechanismCode(thallo.ThalloExternalTreatmentRoom.MechanismCodeRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+        io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getQueryEnableListByMechanismCodeMethod(), getCallOptions()), request, responseObserver);
     }
@@ -429,7 +429,7 @@ public final class RoomServiceGrpc {
      *根据机构code查询机构下所有启用的理疗室和所对应的床位
      * </pre>
      */
-    public com.google.protobuf.Empty queryEnableListByMechanismCode(thallo.ThalloExternalTreatmentRoom.MechanismCodeRequest request) {
+    public thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse queryEnableListByMechanismCode(thallo.ThalloExternalTreatmentRoom.MechanismCodeRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getQueryEnableListByMechanismCodeMethod(), getCallOptions(), request);
     }
@@ -495,7 +495,7 @@ public final class RoomServiceGrpc {
      *根据机构code查询机构下所有启用的理疗室和所对应的床位
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> queryEnableListByMechanismCode(
+    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse> queryEnableListByMechanismCode(
         thallo.ThalloExternalTreatmentRoom.MechanismCodeRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getQueryEnableListByMechanismCodeMethod(), getCallOptions()), request);
@@ -543,7 +543,7 @@ public final class RoomServiceGrpc {
           break;
         case METHODID_QUERY_ENABLE_LIST_BY_MECHANISM_CODE:
           serviceImpl.queryEnableListByMechanismCode((thallo.ThalloExternalTreatmentRoom.MechanismCodeRequest) request,
-              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+              (io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentRoom.EnableRoomVOListResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
