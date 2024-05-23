@@ -43,7 +43,7 @@ service RoomService {
   };
 
   //根据机构code查询机构下所有启用的理疗室和所对应的床位
-  rpc QueryEnableListByMechanismCode(MechanismCodeRequest) returns(google.protobuf.Empty) {
+  rpc QueryEnableListByMechanismCode(MechanismCodeRequest) returns(EnableRoomVOListResponse) {
     option (google.api.http) = {
       get: "/v1/external_room/{mechanism_code}"
     };
@@ -81,6 +81,23 @@ message ExternalTreatmentRoomVOResponse{
   string beds = 7;
   //备注
   string remark = 8;
+}
+
+message EnableRoomVOListResponse{
+  repeated EnableRoomVOResponse items = 1;
+}
+
+message EnableRoomVOResponse{
+  int32 id =1;
+  //理疗室编码 名称
+  string roomName = 2;
+  string roomCode = 3;
+  repeated EnableBedVOResponse enableBedVOS =4;
+}
+
+message EnableBedVOResponse{
+  string code = 1;
+  string name = 2;
 }
 
 message ExternalTreatmentRoomAddRequest{
