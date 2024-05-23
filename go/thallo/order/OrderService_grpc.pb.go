@@ -45,6 +45,8 @@ type OrderServiceClient interface {
 	ListAllExecRecord(ctx context.Context, in *ListAllRecordRequest, opts ...grpc.CallOption) (*ListExecRecordResponse, error)
 	// 执行某项目
 	Exec(ctx context.Context, in *ExecRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 批量执行
+	BatchExec(ctx context.Context, in *BatchExecRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 获取打印时项目执行情况
 	PrintSituation(ctx context.Context, in *PrintSituationRequest, opts ...grpc.CallOption) (*PrintSituationResponse, error)
 	// 获取执行详情
@@ -160,6 +162,15 @@ func (c *orderServiceClient) Exec(ctx context.Context, in *ExecRequest, opts ...
 	return out, nil
 }
 
+func (c *orderServiceClient) BatchExec(ctx context.Context, in *BatchExecRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/thallo.OrderService/BatchExec", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *orderServiceClient) PrintSituation(ctx context.Context, in *PrintSituationRequest, opts ...grpc.CallOption) (*PrintSituationResponse, error) {
 	out := new(PrintSituationResponse)
 	err := c.cc.Invoke(ctx, "/thallo.OrderService/PrintSituation", in, out, opts...)
@@ -213,6 +224,8 @@ type OrderServiceServer interface {
 	ListAllExecRecord(context.Context, *ListAllRecordRequest) (*ListExecRecordResponse, error)
 	// 执行某项目
 	Exec(context.Context, *ExecRequest) (*emptypb.Empty, error)
+	// 批量执行
+	BatchExec(context.Context, *BatchExecRequest) (*emptypb.Empty, error)
 	// 获取打印时项目执行情况
 	PrintSituation(context.Context, *PrintSituationRequest) (*PrintSituationResponse, error)
 	// 获取执行详情
@@ -258,6 +271,9 @@ func (UnimplementedOrderServiceServer) ListAllExecRecord(context.Context, *ListA
 }
 func (UnimplementedOrderServiceServer) Exec(context.Context, *ExecRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Exec not implemented")
+}
+func (UnimplementedOrderServiceServer) BatchExec(context.Context, *BatchExecRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method BatchExec not implemented")
 }
 func (UnimplementedOrderServiceServer) PrintSituation(context.Context, *PrintSituationRequest) (*PrintSituationResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method PrintSituation not implemented")
@@ -479,6 +495,24 @@ func _OrderService_Exec_Handler(srv interface{}, ctx context.Context, dec func(i
 	return interceptor(ctx, in, info, handler)
 }
 
+func _OrderService_BatchExec_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(BatchExecRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OrderServiceServer).BatchExec(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.OrderService/BatchExec",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OrderServiceServer).BatchExec(ctx, req.(*BatchExecRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _OrderService_PrintSituation_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(PrintSituationRequest)
 	if err := dec(in); err != nil {
@@ -583,6 +617,10 @@ var OrderService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "Exec",
 			Handler:    _OrderService_Exec_Handler,
+		},
+		{
+			MethodName: "BatchExec",
+			Handler:    _OrderService_BatchExec_Handler,
 		},
 		{
 			MethodName: "PrintSituation",

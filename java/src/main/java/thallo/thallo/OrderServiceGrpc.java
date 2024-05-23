@@ -356,6 +356,37 @@ public final class OrderServiceGrpc {
     return getExecMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloOrderService.BatchExecRequest,
+      com.google.protobuf.Empty> getBatchExecMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "BatchExec",
+      requestType = thallo.ThalloOrderService.BatchExecRequest.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<thallo.ThalloOrderService.BatchExecRequest,
+      com.google.protobuf.Empty> getBatchExecMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloOrderService.BatchExecRequest, com.google.protobuf.Empty> getBatchExecMethod;
+    if ((getBatchExecMethod = OrderServiceGrpc.getBatchExecMethod) == null) {
+      synchronized (OrderServiceGrpc.class) {
+        if ((getBatchExecMethod = OrderServiceGrpc.getBatchExecMethod) == null) {
+          OrderServiceGrpc.getBatchExecMethod = getBatchExecMethod =
+              io.grpc.MethodDescriptor.<thallo.ThalloOrderService.BatchExecRequest, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "BatchExec"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloOrderService.BatchExecRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new OrderServiceMethodDescriptorSupplier("BatchExec"))
+              .build();
+        }
+      }
+    }
+    return getBatchExecMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<thallo.ThalloOrderService.PrintSituationRequest,
       thallo.ThalloOrderService.PrintSituationResponse> getPrintSituationMethod;
 
@@ -609,6 +640,16 @@ public final class OrderServiceGrpc {
 
     /**
      * <pre>
+     * 批量执行
+     * </pre>
+     */
+    public void batchExec(thallo.ThalloOrderService.BatchExecRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getBatchExecMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      * 获取打印时项目执行情况
      * </pre>
      */
@@ -716,6 +757,13 @@ public final class OrderServiceGrpc {
                 thallo.ThalloOrderService.ExecRequest,
                 com.google.protobuf.Empty>(
                   this, METHODID_EXEC)))
+          .addMethod(
+            getBatchExecMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                thallo.ThalloOrderService.BatchExecRequest,
+                com.google.protobuf.Empty>(
+                  this, METHODID_BATCH_EXEC)))
           .addMethod(
             getPrintSituationMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -878,6 +926,17 @@ public final class OrderServiceGrpc {
 
     /**
      * <pre>
+     * 批量执行
+     * </pre>
+     */
+    public void batchExec(thallo.ThalloOrderService.BatchExecRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getBatchExecMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
      * 获取打印时项目执行情况
      * </pre>
      */
@@ -1032,6 +1091,16 @@ public final class OrderServiceGrpc {
     public com.google.protobuf.Empty exec(thallo.ThalloOrderService.ExecRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getExecMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 批量执行
+     * </pre>
+     */
+    public com.google.protobuf.Empty batchExec(thallo.ThalloOrderService.BatchExecRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getBatchExecMethod(), getCallOptions(), request);
     }
 
     /**
@@ -1202,6 +1271,17 @@ public final class OrderServiceGrpc {
 
     /**
      * <pre>
+     * 批量执行
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> batchExec(
+        thallo.ThalloOrderService.BatchExecRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getBatchExecMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      * 获取打印时项目执行情况
      * </pre>
      */
@@ -1245,9 +1325,10 @@ public final class OrderServiceGrpc {
   private static final int METHODID_APPOINTMENT_CANCEL = 8;
   private static final int METHODID_LIST_ALL_EXEC_RECORD = 9;
   private static final int METHODID_EXEC = 10;
-  private static final int METHODID_PRINT_SITUATION = 11;
-  private static final int METHODID_GET_EXEC_RECORD = 12;
-  private static final int METHODID_INVALID = 13;
+  private static final int METHODID_BATCH_EXEC = 11;
+  private static final int METHODID_PRINT_SITUATION = 12;
+  private static final int METHODID_GET_EXEC_RECORD = 13;
+  private static final int METHODID_INVALID = 14;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -1308,6 +1389,10 @@ public final class OrderServiceGrpc {
           break;
         case METHODID_EXEC:
           serviceImpl.exec((thallo.ThalloOrderService.ExecRequest) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
+        case METHODID_BATCH_EXEC:
+          serviceImpl.batchExec((thallo.ThalloOrderService.BatchExecRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_PRINT_SITUATION:
@@ -1394,6 +1479,7 @@ public final class OrderServiceGrpc {
               .addMethod(getAppointmentCancelMethod())
               .addMethod(getListAllExecRecordMethod())
               .addMethod(getExecMethod())
+              .addMethod(getBatchExecMethod())
               .addMethod(getPrintSituationMethod())
               .addMethod(getGetExecRecordMethod())
               .addMethod(getInvalidMethod())
