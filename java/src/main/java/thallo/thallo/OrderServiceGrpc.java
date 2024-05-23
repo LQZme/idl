@@ -480,6 +480,37 @@ public final class OrderServiceGrpc {
     return getInvalidMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloOrderService.UpdateTreatmentStateRequest,
+      com.google.protobuf.Empty> getUpdateTreatmentStateMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "UpdateTreatmentState",
+      requestType = thallo.ThalloOrderService.UpdateTreatmentStateRequest.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<thallo.ThalloOrderService.UpdateTreatmentStateRequest,
+      com.google.protobuf.Empty> getUpdateTreatmentStateMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloOrderService.UpdateTreatmentStateRequest, com.google.protobuf.Empty> getUpdateTreatmentStateMethod;
+    if ((getUpdateTreatmentStateMethod = OrderServiceGrpc.getUpdateTreatmentStateMethod) == null) {
+      synchronized (OrderServiceGrpc.class) {
+        if ((getUpdateTreatmentStateMethod = OrderServiceGrpc.getUpdateTreatmentStateMethod) == null) {
+          OrderServiceGrpc.getUpdateTreatmentStateMethod = getUpdateTreatmentStateMethod =
+              io.grpc.MethodDescriptor.<thallo.ThalloOrderService.UpdateTreatmentStateRequest, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "UpdateTreatmentState"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloOrderService.UpdateTreatmentStateRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new OrderServiceMethodDescriptorSupplier("UpdateTreatmentState"))
+              .build();
+        }
+      }
+    }
+    return getUpdateTreatmentStateMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -678,6 +709,16 @@ public final class OrderServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getInvalidMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 更新治疗状态
+     * </pre>
+     */
+    public void updateTreatmentState(thallo.ThalloOrderService.UpdateTreatmentStateRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getUpdateTreatmentStateMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -785,6 +826,13 @@ public final class OrderServiceGrpc {
                 thallo.ThalloOrderService.InvalidRequest,
                 com.google.protobuf.Empty>(
                   this, METHODID_INVALID)))
+          .addMethod(
+            getUpdateTreatmentStateMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                thallo.ThalloOrderService.UpdateTreatmentStateRequest,
+                com.google.protobuf.Empty>(
+                  this, METHODID_UPDATE_TREATMENT_STATE)))
           .build();
     }
   }
@@ -967,6 +1015,17 @@ public final class OrderServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getInvalidMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 更新治疗状态
+     * </pre>
+     */
+    public void updateTreatmentState(thallo.ThalloOrderService.UpdateTreatmentStateRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getUpdateTreatmentStateMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -1131,6 +1190,16 @@ public final class OrderServiceGrpc {
     public com.google.protobuf.Empty invalid(thallo.ThalloOrderService.InvalidRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getInvalidMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 更新治疗状态
+     * </pre>
+     */
+    public com.google.protobuf.Empty updateTreatmentState(thallo.ThalloOrderService.UpdateTreatmentStateRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getUpdateTreatmentStateMethod(), getCallOptions(), request);
     }
   }
 
@@ -1312,6 +1381,17 @@ public final class OrderServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getInvalidMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 更新治疗状态
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> updateTreatmentState(
+        thallo.ThalloOrderService.UpdateTreatmentStateRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getUpdateTreatmentStateMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_CREATE = 0;
@@ -1329,6 +1409,7 @@ public final class OrderServiceGrpc {
   private static final int METHODID_PRINT_SITUATION = 12;
   private static final int METHODID_GET_EXEC_RECORD = 13;
   private static final int METHODID_INVALID = 14;
+  private static final int METHODID_UPDATE_TREATMENT_STATE = 15;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -1407,6 +1488,10 @@ public final class OrderServiceGrpc {
           serviceImpl.invalid((thallo.ThalloOrderService.InvalidRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
+        case METHODID_UPDATE_TREATMENT_STATE:
+          serviceImpl.updateTreatmentState((thallo.ThalloOrderService.UpdateTreatmentStateRequest) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
         default:
           throw new AssertionError();
       }
@@ -1483,6 +1568,7 @@ public final class OrderServiceGrpc {
               .addMethod(getPrintSituationMethod())
               .addMethod(getGetExecRecordMethod())
               .addMethod(getInvalidMethod())
+              .addMethod(getUpdateTreatmentStateMethod())
               .build();
         }
       }

@@ -53,6 +53,8 @@ type OrderServiceClient interface {
 	GetExecRecord(ctx context.Context, in *GetExecRecordRequest, opts ...grpc.CallOption) (*GetExecRecordResponse, error)
 	// 作废
 	Invalid(ctx context.Context, in *InvalidRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 更新治疗状态
+	UpdateTreatmentState(ctx context.Context, in *UpdateTreatmentStateRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
 type orderServiceClient struct {
@@ -198,6 +200,15 @@ func (c *orderServiceClient) Invalid(ctx context.Context, in *InvalidRequest, op
 	return out, nil
 }
 
+func (c *orderServiceClient) UpdateTreatmentState(ctx context.Context, in *UpdateTreatmentStateRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/thallo.OrderService/UpdateTreatmentState", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // OrderServiceServer is the server API for OrderService service.
 // All implementations must embed UnimplementedOrderServiceServer
 // for forward compatibility
@@ -232,6 +243,8 @@ type OrderServiceServer interface {
 	GetExecRecord(context.Context, *GetExecRecordRequest) (*GetExecRecordResponse, error)
 	// 作废
 	Invalid(context.Context, *InvalidRequest) (*emptypb.Empty, error)
+	// 更新治疗状态
+	UpdateTreatmentState(context.Context, *UpdateTreatmentStateRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedOrderServiceServer()
 }
 
@@ -283,6 +296,9 @@ func (UnimplementedOrderServiceServer) GetExecRecord(context.Context, *GetExecRe
 }
 func (UnimplementedOrderServiceServer) Invalid(context.Context, *InvalidRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Invalid not implemented")
+}
+func (UnimplementedOrderServiceServer) UpdateTreatmentState(context.Context, *UpdateTreatmentStateRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method UpdateTreatmentState not implemented")
 }
 func (UnimplementedOrderServiceServer) mustEmbedUnimplementedOrderServiceServer() {}
 
@@ -567,6 +583,24 @@ func _OrderService_Invalid_Handler(srv interface{}, ctx context.Context, dec fun
 	return interceptor(ctx, in, info, handler)
 }
 
+func _OrderService_UpdateTreatmentState_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(UpdateTreatmentStateRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OrderServiceServer).UpdateTreatmentState(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.OrderService/UpdateTreatmentState",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OrderServiceServer).UpdateTreatmentState(ctx, req.(*UpdateTreatmentStateRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // OrderService_ServiceDesc is the grpc.ServiceDesc for OrderService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -633,6 +667,10 @@ var OrderService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "Invalid",
 			Handler:    _OrderService_Invalid_Handler,
+		},
+		{
+			MethodName: "UpdateTreatmentState",
+			Handler:    _OrderService_UpdateTreatmentState_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

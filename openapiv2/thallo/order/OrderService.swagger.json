@@ -561,6 +561,40 @@
         ]
       }
     },
+    "/v1/external_treatment_execution_plan/record/treatment_status": {
+      "put": {
+        "summary": "更新治疗状态",
+        "operationId": "OrderService_UpdateTreatmentState",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/thalloUpdateTreatmentStateRequest"
+            }
+          }
+        ],
+        "tags": [
+          "OrderService"
+        ]
+      }
+    },
     "/v1/external_treatment_execution_plan/record/{id}": {
       "get": {
         "summary": "获取打印时项目执行情况",
@@ -2041,6 +2075,21 @@
         }
       },
       "title": "古法经络按摩操作列表"
+    },
+    "thalloUpdateTreatmentStateRequest": {
+      "type": "object",
+      "properties": {
+        "exec_record_detail_id": {
+          "type": "integer",
+          "format": "int32",
+          "title": "exec_record_detail表的id"
+        },
+        "treatment_state": {
+          "type": "integer",
+          "format": "int32",
+          "title": "治疗状态 1 执行中(开始治疗) 2 治疗完成(结束治疗)"
+        }
+      }
     },
     "thalloWrapInfo": {
       "type": "object",

@@ -5996,6 +5996,40 @@
 				]
 			}
 		},
+		"/v1/external_treatment_execution_plan/record/treatment_status": {
+			"put": {
+				"operationId": "OrderService_UpdateTreatmentState",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/thalloUpdateTreatmentStateRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新治疗状态",
+				"tags": [
+					"OrderService"
+				]
+			}
+		},
 		"/v1/external_treatment_execution_plan/record/{id}": {
 			"put": {
 				"operationId": "ExternalTreatmentExecutionPlanService_Exec",
@@ -37269,6 +37303,21 @@
 					},
 					"title": "集合",
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"thalloUpdateTreatmentStateRequest": {
+			"properties": {
+				"exec_record_detail_id": {
+					"format": "int32",
+					"title": "exec_record_detail表的id",
+					"type": "integer"
+				},
+				"treatment_state": {
+					"format": "int32",
+					"title": "治疗状态 1 执行中(开始治疗) 2 治疗完成(结束治疗)",
+					"type": "integer"
 				}
 			},
 			"type": "object"
