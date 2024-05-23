@@ -41,6 +41,13 @@ service RoomService {
       body: "*"
     };
   };
+
+  //根据机构code查询机构下所有启用的理疗室和所对应的床位
+  rpc QueryEnableListByMechanismCode(MechanismCodeRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      get: "/v1/external_room/{mechanism_code}"
+    };
+  };
 }
 
 
@@ -115,5 +122,9 @@ message ChangeRoomStatusRequest{
   int32 status = 2;
   //修改人
   string userName = 3;
+}
+
+message MechanismCodeRequest{
+  string mechanismCode = 1;
 }
 
