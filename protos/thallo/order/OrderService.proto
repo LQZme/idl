@@ -106,6 +106,13 @@ service OrderService{
       body: "*"
     };
   };
+  // 更新治疗状态
+  rpc UpdateTreatmentState(UpdateTreatmentStateRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/v1/external_treatment_execution_plan/record/treatment_status"
+      body: "*"
+    };
+  };
 }
 
 message OrderNoRequest{
@@ -520,3 +527,10 @@ message AppointmentExecPageResponse{
   }
 }
 
+
+message UpdateTreatmentStateRequest {
+  // exec_record_detail表的id
+  int32 exec_record_detail_id = 1;
+  // 治疗状态 1 执行中(开始治疗) 2 治疗完成(结束治疗)
+  int32 treatment_state = 2;
+}
