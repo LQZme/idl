@@ -11065,7 +11065,7 @@ public final class ThalloExternalTreatmentRoom {
       "ater\"G\n\027ChangeRoomStatusRequest\022\n\n\002id\030\001 " +
       "\001(\005\022\016\n\006status\030\002 \001(\005\022\020\n\010userName\030\003 \001(\t\".\n" +
       "\024MechanismCodeRequest\022\026\n\016mechanism_code\030" +
-      "\001 \001(\t2\372\004\n\013RoomService\022\210\001\n\tQueryPage\022(.th" +
+      "\001 \001(\t2\210\005\n\013RoomService\022\210\001\n\tQueryPage\022(.th" +
       "allo.ExternalTreatmentRoomPageRequest\032)." +
       "thallo.ExternalTreatmentRoomPageResponse" +
       "\"&\202\323\344\223\002 \"\033/v1/external_room/queryPage:\001*" +
@@ -11077,13 +11077,13 @@ public final class ThalloExternalTreatmentRoom {
       "external_room/update:\001*\022r\n\014ChangeStatus\022" +
       "\037.thallo.ChangeRoomStatusRequest\032\026.googl" +
       "e.protobuf.Empty\")\202\323\344\223\002#\032\036/v1/external_r" +
-      "oom/changeStatus:\001*\022\214\001\n\036QueryEnableListB" +
+      "oom/changeStatus:\001*\022\232\001\n\036QueryEnableListB" +
       "yMechanismCode\022\034.thallo.MechanismCodeReq" +
-      "uest\032 .thallo.EnableRoomVOListResponse\"*" +
-      "\202\323\344\223\002$\022\"/v1/external_room/{mechanism_cod" +
-      "e}BT\n\006thalloB\033ThalloExternalTreatmentRoo" +
-      "mZ-gitlab.yzygs.com/physician/idl/go/tha" +
-      "llo/roomb\006proto3"
+      "uest\032 .thallo.EnableRoomVOListResponse\"8" +
+      "\202\323\344\223\0022\0220/v1/external_room/queryEnableLis" +
+      "tByMechanismCodeBT\n\006thalloB\033ThalloExtern" +
+      "alTreatmentRoomZ-gitlab.yzygs.com/physic" +
+      "ian/idl/go/thallo/roomb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

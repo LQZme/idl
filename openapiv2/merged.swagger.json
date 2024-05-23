@@ -5311,6 +5311,37 @@
 				]
 			}
 		},
+		"/v1/external_room/queryEnableListByMechanismCode": {
+			"get": {
+				"operationId": "RoomService_QueryEnableListByMechanismCode",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloEnableRoomVOListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据机构code查询机构下所有启用的理疗室和所对应的床位",
+				"tags": [
+					"RoomService"
+				]
+			}
+		},
 		"/v1/external_room/queryPage": {
 			"post": {
 				"operationId": "RoomService_QueryPage",
@@ -5407,37 +5438,6 @@
 					}
 				},
 				"summary": "更新",
-				"tags": [
-					"RoomService"
-				]
-			}
-		},
-		"/v1/external_room/{mechanism_code}": {
-			"get": {
-				"operationId": "RoomService_QueryEnableListByMechanismCode",
-				"parameters": [
-					{
-						"in": "path",
-						"name": "mechanism_code",
-						"required": true,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/thalloEnableRoomVOListResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "根据机构code查询机构下所有启用的理疗室和所对应的床位",
 				"tags": [
 					"RoomService"
 				]
