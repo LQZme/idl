@@ -33413,6 +33413,10 @@
 					"title": "性别",
 					"type": "string"
 				},
+				"single": {
+					"title": "单选还是多选项：true是单选，false是多选",
+					"type": "boolean"
+				},
 				"source": {
 					"format": "int64",
 					"title": "0点选 1自由输入",
