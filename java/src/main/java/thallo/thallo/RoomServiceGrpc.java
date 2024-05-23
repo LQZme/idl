@@ -139,6 +139,37 @@ public final class RoomServiceGrpc {
     return getChangeStatusMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentRoom.MechanismCodeRequest,
+      com.google.protobuf.Empty> getQueryEnableListByMechanismCodeMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "QueryEnableListByMechanismCode",
+      requestType = thallo.ThalloExternalTreatmentRoom.MechanismCodeRequest.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentRoom.MechanismCodeRequest,
+      com.google.protobuf.Empty> getQueryEnableListByMechanismCodeMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentRoom.MechanismCodeRequest, com.google.protobuf.Empty> getQueryEnableListByMechanismCodeMethod;
+    if ((getQueryEnableListByMechanismCodeMethod = RoomServiceGrpc.getQueryEnableListByMechanismCodeMethod) == null) {
+      synchronized (RoomServiceGrpc.class) {
+        if ((getQueryEnableListByMechanismCodeMethod = RoomServiceGrpc.getQueryEnableListByMechanismCodeMethod) == null) {
+          RoomServiceGrpc.getQueryEnableListByMechanismCodeMethod = getQueryEnableListByMechanismCodeMethod =
+              io.grpc.MethodDescriptor.<thallo.ThalloExternalTreatmentRoom.MechanismCodeRequest, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "QueryEnableListByMechanismCode"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloExternalTreatmentRoom.MechanismCodeRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new RoomServiceMethodDescriptorSupplier("QueryEnableListByMechanismCode"))
+              .build();
+        }
+      }
+    }
+    return getQueryEnableListByMechanismCodeMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -224,6 +255,16 @@ public final class RoomServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getChangeStatusMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     *根据机构code查询机构下所有启用的理疗室和所对应的床位
+     * </pre>
+     */
+    public void queryEnableListByMechanismCode(thallo.ThalloExternalTreatmentRoom.MechanismCodeRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getQueryEnableListByMechanismCodeMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -254,6 +295,13 @@ public final class RoomServiceGrpc {
                 thallo.ThalloExternalTreatmentRoom.ChangeRoomStatusRequest,
                 com.google.protobuf.Empty>(
                   this, METHODID_CHANGE_STATUS)))
+          .addMethod(
+            getQueryEnableListByMechanismCodeMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                thallo.ThalloExternalTreatmentRoom.MechanismCodeRequest,
+                com.google.protobuf.Empty>(
+                  this, METHODID_QUERY_ENABLE_LIST_BY_MECHANISM_CODE)))
           .build();
     }
   }
@@ -312,6 +360,17 @@ public final class RoomServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getChangeStatusMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     *根据机构code查询机构下所有启用的理疗室和所对应的床位
+     * </pre>
+     */
+    public void queryEnableListByMechanismCode(thallo.ThalloExternalTreatmentRoom.MechanismCodeRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getQueryEnableListByMechanismCodeMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -363,6 +422,16 @@ public final class RoomServiceGrpc {
     public com.google.protobuf.Empty changeStatus(thallo.ThalloExternalTreatmentRoom.ChangeRoomStatusRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getChangeStatusMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *根据机构code查询机构下所有启用的理疗室和所对应的床位
+     * </pre>
+     */
+    public com.google.protobuf.Empty queryEnableListByMechanismCode(thallo.ThalloExternalTreatmentRoom.MechanismCodeRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getQueryEnableListByMechanismCodeMethod(), getCallOptions(), request);
     }
   }
 
@@ -420,12 +489,24 @@ public final class RoomServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getChangeStatusMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     *根据机构code查询机构下所有启用的理疗室和所对应的床位
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> queryEnableListByMechanismCode(
+        thallo.ThalloExternalTreatmentRoom.MechanismCodeRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getQueryEnableListByMechanismCodeMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_QUERY_PAGE = 0;
   private static final int METHODID_SAVE = 1;
   private static final int METHODID_UPDATE = 2;
   private static final int METHODID_CHANGE_STATUS = 3;
+  private static final int METHODID_QUERY_ENABLE_LIST_BY_MECHANISM_CODE = 4;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -458,6 +539,10 @@ public final class RoomServiceGrpc {
           break;
         case METHODID_CHANGE_STATUS:
           serviceImpl.changeStatus((thallo.ThalloExternalTreatmentRoom.ChangeRoomStatusRequest) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
+        case METHODID_QUERY_ENABLE_LIST_BY_MECHANISM_CODE:
+          serviceImpl.queryEnableListByMechanismCode((thallo.ThalloExternalTreatmentRoom.MechanismCodeRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         default:
@@ -525,6 +610,7 @@ public final class RoomServiceGrpc {
               .addMethod(getSaveMethod())
               .addMethod(getUpdateMethod())
               .addMethod(getChangeStatusMethod())
+              .addMethod(getQueryEnableListByMechanismCodeMethod())
               .build();
         }
       }

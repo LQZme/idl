@@ -30,6 +30,8 @@ type RoomServiceClient interface {
 	// 更新
 	Update(ctx context.Context, in *ExternalTreatmentRoomModifyRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	ChangeStatus(ctx context.Context, in *ChangeRoomStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 根据机构code查询机构下所有启用的理疗室和所对应的床位
+	QueryEnableListByMechanismCode(ctx context.Context, in *MechanismCodeRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
 type roomServiceClient struct {
@@ -76,6 +78,15 @@ func (c *roomServiceClient) ChangeStatus(ctx context.Context, in *ChangeRoomStat
 	return out, nil
 }
 
+func (c *roomServiceClient) QueryEnableListByMechanismCode(ctx context.Context, in *MechanismCodeRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/thallo.RoomService/QueryEnableListByMechanismCode", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // RoomServiceServer is the server API for RoomService service.
 // All implementations must embed UnimplementedRoomServiceServer
 // for forward compatibility
@@ -87,6 +98,8 @@ type RoomServiceServer interface {
 	// 更新
 	Update(context.Context, *ExternalTreatmentRoomModifyRequest) (*emptypb.Empty, error)
 	ChangeStatus(context.Context, *ChangeRoomStatusRequest) (*emptypb.Empty, error)
+	// 根据机构code查询机构下所有启用的理疗室和所对应的床位
+	QueryEnableListByMechanismCode(context.Context, *MechanismCodeRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedRoomServiceServer()
 }
 
@@ -105,6 +118,9 @@ func (UnimplementedRoomServiceServer) Update(context.Context, *ExternalTreatment
 }
 func (UnimplementedRoomServiceServer) ChangeStatus(context.Context, *ChangeRoomStatusRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ChangeStatus not implemented")
+}
+func (UnimplementedRoomServiceServer) QueryEnableListByMechanismCode(context.Context, *MechanismCodeRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method QueryEnableListByMechanismCode not implemented")
 }
 func (UnimplementedRoomServiceServer) mustEmbedUnimplementedRoomServiceServer() {}
 
@@ -191,6 +207,24 @@ func _RoomService_ChangeStatus_Handler(srv interface{}, ctx context.Context, dec
 	return interceptor(ctx, in, info, handler)
 }
 
+func _RoomService_QueryEnableListByMechanismCode_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(MechanismCodeRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(RoomServiceServer).QueryEnableListByMechanismCode(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.RoomService/QueryEnableListByMechanismCode",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(RoomServiceServer).QueryEnableListByMechanismCode(ctx, req.(*MechanismCodeRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // RoomService_ServiceDesc is the grpc.ServiceDesc for RoomService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -213,6 +247,10 @@ var RoomService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "ChangeStatus",
 			Handler:    _RoomService_ChangeStatus_Handler,
+		},
+		{
+			MethodName: "QueryEnableListByMechanismCode",
+			Handler:    _RoomService_QueryEnableListByMechanismCode_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
