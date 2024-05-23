@@ -1688,6 +1688,14 @@
 						"name": "plan_name",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "方案类型",
+						"format": "int32",
+						"in": "query",
+						"name": "type",
+						"required": false,
+						"type": "integer"
 					}
 				],
 				"responses": {
@@ -6518,6 +6526,14 @@
 						"name": "plan_name",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "方案类型",
+						"format": "int32",
+						"in": "query",
+						"name": "type",
+						"required": false,
+						"type": "integer"
 					}
 				],
 				"responses": {
@@ -6646,6 +6662,14 @@
 						"name": "plan_name",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "方案类型",
+						"format": "int32",
+						"in": "query",
+						"name": "type",
+						"required": false,
+						"type": "integer"
 					}
 				],
 				"responses": {
