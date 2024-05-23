@@ -125,6 +125,6 @@ message ChangeRoomStatusRequest{
 }
 
 message MechanismCodeRequest{
-  string mechanismCode = 1;
+  string mechanism_code = 1;
 }
 
