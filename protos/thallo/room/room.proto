@@ -45,7 +45,7 @@ service RoomService {
   //根据机构code查询机构下所有启用的理疗室和所对应的床位
   rpc QueryEnableListByMechanismCode(MechanismCodeRequest) returns(EnableRoomVOListResponse) {
     option (google.api.http) = {
-      get: "/v1/external_room/{mechanism_code}"
+      get: "/v1/external_room/queryEnableListByMechanismCode"
     };
   };
 }
