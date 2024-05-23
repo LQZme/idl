@@ -1,0 +1,57 @@
+syntax = "proto3";
+////经络算法结构
+package meridian_algorithm;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/algo/meridian_algorithm";
+option java_package = "meridian_algorithm";
+option java_outer_classname = "MeridianAlgorithmClass";
+
+
+
+//经络算法data
+message Data {
+  string request_id = 1; // 请求id
+  string check_id = 2;//检查记录ID
+  string algo_version = 3;//算法版本
+  Sensorgram sensorgram = 4;//传感数据图
+  repeated Balanced balanced = 5;//十二经智脏腑平衡数据汇总
+  Analysis analysis = 6;//经络脏腑病位相关度分析
+  repeated MainIssues main_issues = 7; //十二经之主要问题经络
+  string original_data = 8; //原始数据
+}
+
+
+message Sensorgram {
+  string mid_value = 1;
+  repeated SensorData  left_hand = 2;
+  repeated SensorData right_hand = 3;
+}
+
+message SensorData{
+  string source = 1;// 数据来月--经络位置
+  string value = 2; // 传感数值
+}
+
+
+message Balanced {
+  string project_name = 1;
+  string result_value = 2;
+  string referencerange = 3;
+  string result_way = 4;
+  string result_analysis = 5;
+}
+
+message Analysis {
+  string describe = 1;
+  string disease_location = 2;
+  repeated string meridian = 3;
+}
+
+message MainIssues {
+  string meridian_name = 1;
+  string nature = 2;
+  string unbalanced_particular = 3;
+  string etiology = 4;
+  string symptom = 5;
+}
+
