@@ -143,89 +143,6 @@
         ]
       }
     },
-    "/v1/external_treatment_execution_plan/all_record": {
-      "get": {
-        "summary": "获取该机构所有已开始的执行列表",
-        "operationId": "OrderService_ListAllExecRecord",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/thalloOrderAndroidPageResponse"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "status",
-            "description": "执行状态，1未开始 2待执行 3执行中 4已完成 5已撤回",
-            "in": "query",
-            "required": false,
-            "type": "integer",
-            "format": "int32"
-          },
-          {
-            "name": "mechanism_code",
-            "description": "机构code",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "patient_name",
-            "description": "患者姓名",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "plan_name",
-            "description": "项目名称",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "mine",
-            "description": "是否仅看我的，1是 2否",
-            "in": "query",
-            "required": false,
-            "type": "integer",
-            "format": "int32"
-          },
-          {
-            "name": "page",
-            "in": "query",
-            "required": false,
-            "type": "integer",
-            "format": "int32"
-          },
-          {
-            "name": "page_size",
-            "in": "query",
-            "required": false,
-            "type": "integer",
-            "format": "int32"
-          },
-          {
-            "name": "physiotherapist",
-            "description": "go处理专用字段 当mine是1时  go将当前登录人的name用该字段传到Java端  0时 不用处理",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          }
-        ],
-        "tags": [
-          "OrderService"
-        ]
-      }
-    },
     "/v1/external_treatment_execution_plan/appoint/cancel": {
       "post": {
         "summary": "取消预约",
@@ -368,6 +285,39 @@
             "required": true,
             "schema": {
               "$ref": "#/definitions/thalloBatchAppointRequest"
+            }
+          }
+        ],
+        "tags": [
+          "OrderService"
+        ]
+      }
+    },
+    "/v1/external_treatment_execution_plan/queryAllExecRecordPage": {
+      "post": {
+        "summary": "获取该机构所有已开始的执行列表",
+        "operationId": "OrderService_QueryAllExecRecordPage",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/thalloOrderAndroidPageResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/thalloOrderAndroidPageRequest"
             }
           }
         ],
@@ -1779,6 +1729,45 @@
             "$ref": "#/definitions/thalloOrderExecRecordDetailResponse"
           },
           "title": "子项数据"
+        }
+      }
+    },
+    "thalloOrderAndroidPageRequest": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "integer",
+          "format": "int32",
+          "title": "执行状态，1未开始 2待执行 3执行中 4已完成 5已撤回"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "patient_name": {
+          "type": "string",
+          "title": "患者姓名"
+        },
+        "plan_name": {
+          "type": "string",
+          "title": "项目名称"
+        },
+        "mine": {
+          "type": "integer",
+          "format": "int32",
+          "title": "是否仅看我的，1是 2否"
+        },
+        "page": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "page_size": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "physiotherapist": {
+          "type": "string",
+          "title": "go处理专用字段 当mine是1时  go将当前登录人的name用该字段传到Java端  0时 不用处理"
         }
       }
     },

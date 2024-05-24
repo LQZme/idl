@@ -50334,7 +50334,7 @@ public final class ThalloOrderService {
       "pointmentTime\030\006 \001(\t\022\016\n\006status\030\007 \001(\005\022\022\n\ns" +
       "tatusShow\030\010 \001(\t\"U\n\033UpdateTreatmentStateR" +
       "equest\022\035\n\025exec_record_detail_id\030\001 \001(\005\022\027\n" +
-      "\017treatment_state\030\002 \001(\0052\336\020\n\014OrderService\022" +
+      "\017treatment_state\030\002 \001(\0052\362\020\n\014OrderService\022" +
       "v\n\006Create\022\032.thallo.OrderCreateRequest\032\036." +
       "thallo.ExternalTreatmentOrder\"0\202\323\344\223\002*\"%/" +
       "v1/external_treatment_execution_plan:\001*\022" +
@@ -50364,33 +50364,33 @@ public final class ThalloOrderService {
       "\022 .thallo.AppointmentCancelRequest\032\026.goo" +
       "gle.protobuf.Empty\"?\202\323\344\223\0029\"4/v1/external" +
       "_treatment_execution_plan/appoint/cancel" +
-      ":\001*\022\220\001\n\021ListAllExecRecord\022\037.thallo.Order" +
-      "AndroidPageRequest\032 .thallo.OrderAndroid" +
-      "PageResponse\"8\202\323\344\223\0022\0220/v1/external_treat" +
-      "ment_execution_plan/all_record\022q\n\004Exec\022\023" +
-      ".thallo.ExecRequest\032\026.google.protobuf.Em" +
-      "pty\"<\202\323\344\223\0026\0321/v1/external_treatment_exec" +
-      "ution_plan/record/{id}:\001*\022\201\001\n\tBatchExec\022" +
-      "\030.thallo.BatchExecRequest\032\026.google.proto" +
-      "buf.Empty\"B\202\323\344\223\002<\0327/v1/external_treatmen" +
-      "t_execution_plan/record/batch_exec:\001*\022\212\001" +
-      "\n\016PrintSituation\022\035.thallo.PrintSituation" +
-      "Request\032\036.thallo.PrintSituationResponse\"" +
-      "9\202\323\344\223\0023\0221/v1/external_treatment_executio" +
-      "n_plan/record/{id}\022\216\001\n\rGetExecRecord\022\034.t" +
-      "hallo.GetExecRecordRequest\032\035.thallo.GetE" +
-      "xecRecordResponse\"@\202\323\344\223\002:\0228/v1/external_" +
-      "treatment_execution_plan/record/detail/{" +
-      "id}\022z\n\007Invalid\022\026.thallo.InvalidRequest\032\026" +
-      ".google.protobuf.Empty\"?\202\323\344\223\0029\0324/v1/exte" +
-      "rnal_treatment_execution_plan/record/inv" +
-      "alid:\001*\022\235\001\n\024UpdateTreatmentState\022#.thall" +
-      "o.UpdateTreatmentStateRequest\032\026.google.p" +
-      "rotobuf.Empty\"H\202\323\344\223\002B\032=/v1/external_trea" +
-      "tment_execution_plan/record/treatment_st" +
-      "atus:\001*BL\n\006thalloB\022ThalloOrderServiceZ.g" +
-      "itlab.yzygs.com/physician/idl/go/thallo/" +
-      "orderb\006proto3"
+      ":\001*\022\244\001\n\026QueryAllExecRecordPage\022\037.thallo." +
+      "OrderAndroidPageRequest\032 .thallo.OrderAn" +
+      "droidPageResponse\"G\202\323\344\223\002A\"</v1/external_" +
+      "treatment_execution_plan/queryAllExecRec" +
+      "ordPage:\001*\022q\n\004Exec\022\023.thallo.ExecRequest\032" +
+      "\026.google.protobuf.Empty\"<\202\323\344\223\0026\0321/v1/ext" +
+      "ernal_treatment_execution_plan/record/{i" +
+      "d}:\001*\022\201\001\n\tBatchExec\022\030.thallo.BatchExecRe" +
+      "quest\032\026.google.protobuf.Empty\"B\202\323\344\223\002<\0327/" +
+      "v1/external_treatment_execution_plan/rec" +
+      "ord/batch_exec:\001*\022\212\001\n\016PrintSituation\022\035.t" +
+      "hallo.PrintSituationRequest\032\036.thallo.Pri" +
+      "ntSituationResponse\"9\202\323\344\223\0023\0221/v1/externa" +
+      "l_treatment_execution_plan/record/{id}\022\216" +
+      "\001\n\rGetExecRecord\022\034.thallo.GetExecRecordR" +
+      "equest\032\035.thallo.GetExecRecordResponse\"@\202" +
+      "\323\344\223\002:\0228/v1/external_treatment_execution_" +
+      "plan/record/detail/{id}\022z\n\007Invalid\022\026.tha" +
+      "llo.InvalidRequest\032\026.google.protobuf.Emp" +
+      "ty\"?\202\323\344\223\0029\0324/v1/external_treatment_execu" +
+      "tion_plan/record/invalid:\001*\022\235\001\n\024UpdateTr" +
+      "eatmentState\022#.thallo.UpdateTreatmentSta" +
+      "teRequest\032\026.google.protobuf.Empty\"H\202\323\344\223\002" +
+      "B\032=/v1/external_treatment_execution_plan" +
+      "/record/treatment_status:\001*BL\n\006thalloB\022T" +
+      "halloOrderServiceZ.gitlab.yzygs.com/phys" +
+      "ician/idl/go/thallo/orderb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
