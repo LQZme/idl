@@ -6127,6 +6127,40 @@
 				]
 			}
 		},
+		"/v1/external_treatment_execution_plan/updatePhysiotherapists": {
+			"put": {
+				"operationId": "OrderService_UpdatePhysiotherapists",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/thalloBatchUpdateTreatmentListRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "外治屏批量保存理疗师",
+				"tags": [
+					"OrderService"
+				]
+			}
+		},
 		"/v1/external_treatment_execution_plan/{id}": {
 			"get": {
 				"operationId": "OrderService_Get",
@@ -35156,6 +35190,32 @@
 				},
 				"treatment_room": {
 					"title": "治疗室",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"thalloBatchUpdateTreatmentListRequest": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/thalloBatchUpdateTreatmentRequest",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"thalloBatchUpdateTreatmentRequest": {
+			"properties": {
+				"id": {
+					"format": "int32",
+					"title": "订单子项的id",
+					"type": "integer"
+				},
+				"physiotherapist": {
+					"title": "理疗师名称",
 					"type": "string"
 				}
 			},

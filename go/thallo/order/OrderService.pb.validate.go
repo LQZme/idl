@@ -3901,6 +3901,250 @@ var _ interface {
 	ErrorName() string
 } = UpdateTreatmentStateRequestValidationError{}
 
+// Validate checks the field values on BatchUpdateTreatmentListRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *BatchUpdateTreatmentListRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on BatchUpdateTreatmentListRequest with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// BatchUpdateTreatmentListRequestMultiError, or nil if none found.
+func (m *BatchUpdateTreatmentListRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *BatchUpdateTreatmentListRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, BatchUpdateTreatmentListRequestValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, BatchUpdateTreatmentListRequestValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return BatchUpdateTreatmentListRequestValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return BatchUpdateTreatmentListRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// BatchUpdateTreatmentListRequestMultiError is an error wrapping multiple
+// validation errors returned by BatchUpdateTreatmentListRequest.ValidateAll()
+// if the designated constraints aren't met.
+type BatchUpdateTreatmentListRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m BatchUpdateTreatmentListRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m BatchUpdateTreatmentListRequestMultiError) AllErrors() []error { return m }
+
+// BatchUpdateTreatmentListRequestValidationError is the validation error
+// returned by BatchUpdateTreatmentListRequest.Validate if the designated
+// constraints aren't met.
+type BatchUpdateTreatmentListRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e BatchUpdateTreatmentListRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e BatchUpdateTreatmentListRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e BatchUpdateTreatmentListRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e BatchUpdateTreatmentListRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e BatchUpdateTreatmentListRequestValidationError) ErrorName() string {
+	return "BatchUpdateTreatmentListRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e BatchUpdateTreatmentListRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sBatchUpdateTreatmentListRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = BatchUpdateTreatmentListRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = BatchUpdateTreatmentListRequestValidationError{}
+
+// Validate checks the field values on BatchUpdateTreatmentRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *BatchUpdateTreatmentRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on BatchUpdateTreatmentRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// BatchUpdateTreatmentRequestMultiError, or nil if none found.
+func (m *BatchUpdateTreatmentRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *BatchUpdateTreatmentRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for Physiotherapist
+
+	if len(errors) > 0 {
+		return BatchUpdateTreatmentRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// BatchUpdateTreatmentRequestMultiError is an error wrapping multiple
+// validation errors returned by BatchUpdateTreatmentRequest.ValidateAll() if
+// the designated constraints aren't met.
+type BatchUpdateTreatmentRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m BatchUpdateTreatmentRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m BatchUpdateTreatmentRequestMultiError) AllErrors() []error { return m }
+
+// BatchUpdateTreatmentRequestValidationError is the validation error returned
+// by BatchUpdateTreatmentRequest.Validate if the designated constraints
+// aren't met.
+type BatchUpdateTreatmentRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e BatchUpdateTreatmentRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e BatchUpdateTreatmentRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e BatchUpdateTreatmentRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e BatchUpdateTreatmentRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e BatchUpdateTreatmentRequestValidationError) ErrorName() string {
+	return "BatchUpdateTreatmentRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e BatchUpdateTreatmentRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sBatchUpdateTreatmentRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = BatchUpdateTreatmentRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = BatchUpdateTreatmentRequestValidationError{}
+
 // Validate checks the field values on
 // OrderStatisticResponse_OrderStatisticListItem with the rules defined in the
 // proto definition for this message. If any rules are violated, the first
