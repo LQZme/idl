@@ -68,7 +68,7 @@ service OrderService{
     };
   };
   // 获取该机构所有已开始的执行列表
-  rpc ListAllExecRecord(ListAllRecordRequest) returns (ListExecRecordResponse) {
+  rpc ListAllExecRecord(OrderAndroidPageRequest) returns (OrderAndroidPageResponse) {
     option (google.api.http) = {
       get: "/v1/external_treatment_execution_plan/all_record"
     };
@@ -381,7 +381,7 @@ message ListExecRecordRequest {
   int32 type = 10;
 }
 
-message ListAllRecordRequest {
+message OrderAndroidPageRequest {
   int32 status = 1; // 执行状态，1未开始 2待执行 3执行中 4已完成 5已撤回
   string mechanism_code = 2; // 机构code
   string patient_name = 3; // 患者姓名
@@ -389,6 +389,58 @@ message ListAllRecordRequest {
   int32 mine = 5; // 是否仅看我的，1是 2否
   int32 page = 6;
   int32 page_size = 7;
+  string physiotherapist = 8;//go处理专用字段 当mine是1时  go将当前登录人的name用该字段传到Java端  0时 不用处理
+}
+
+message OrderAndroidPageResponse{
+  repeated OrderAndroidExecRecord items = 1; // 执行记录列表
+  int32 total = 2; // 总数
+}
+
+message OrderAndroidExecRecord{
+  int32 id = 1;
+  // 方案名称
+  string plan_name = 2;
+  // 患者姓名
+  string patient_name = 3;
+  // 理疗师
+  string physiotherapist = 4;
+  // 时长(分钟)
+  int32 duration = 5;
+  // 状态
+  int32 status = 6;
+  // 状态描述
+  string status_show = 7;
+  // 执行时间
+  string exec_time = 8;
+  // 服务开始时间
+  string start_time = 9;
+  // 服务结束时间
+  string end_time = 10;
+  // 机构code
+  string mechanism_code = 11;
+  // 方案快照
+  string plan_info = 12;
+  //是否包含子项目  true包含  false不包含
+  bool is_contain_sub_plan = 13;
+  //子项数据
+  repeated OrderExecRecordDetailResponse detailList = 14;
+}
+
+message OrderExecRecordDetailResponse{
+  int32 id =1;
+  //机构code
+  string mechanism_code=2;
+  //外治订单id
+  int32 orderId = 3;
+  //订单执行记录id
+  int32 execRecordId = 4;
+  //明细名称
+  string name = 5;
+  //状态 -1 待执行 1 已执行
+  int32 state = 6;
+  //理疗师
+  string physiotherapist=7;
 }
 
 message ListExecRecordResponse {
