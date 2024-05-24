@@ -68,9 +68,10 @@ service OrderService{
     };
   };
   // 获取该机构所有已开始的执行列表
-  rpc ListAllExecRecord(OrderAndroidPageRequest) returns (OrderAndroidPageResponse) {
+  rpc QueryAllExecRecordPage(OrderAndroidPageRequest) returns (OrderAndroidPageResponse) {
     option (google.api.http) = {
-      get: "/v1/external_treatment_execution_plan/all_record"
+      post: "/v1/external_treatment_execution_plan/queryAllExecRecordPage"
+      body: "*"
     };
   };
   // 执行某项目
