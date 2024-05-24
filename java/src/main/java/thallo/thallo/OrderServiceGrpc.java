@@ -294,29 +294,29 @@ public final class OrderServiceGrpc {
     return getAppointmentCancelMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<thallo.ThalloOrderService.ListAllRecordRequest,
-      thallo.ThalloOrderService.ListExecRecordResponse> getListAllExecRecordMethod;
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloOrderService.OrderAndroidPageRequest,
+      thallo.ThalloOrderService.OrderAndroidPageResponse> getListAllExecRecordMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "ListAllExecRecord",
-      requestType = thallo.ThalloOrderService.ListAllRecordRequest.class,
-      responseType = thallo.ThalloOrderService.ListExecRecordResponse.class,
+      requestType = thallo.ThalloOrderService.OrderAndroidPageRequest.class,
+      responseType = thallo.ThalloOrderService.OrderAndroidPageResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<thallo.ThalloOrderService.ListAllRecordRequest,
-      thallo.ThalloOrderService.ListExecRecordResponse> getListAllExecRecordMethod() {
-    io.grpc.MethodDescriptor<thallo.ThalloOrderService.ListAllRecordRequest, thallo.ThalloOrderService.ListExecRecordResponse> getListAllExecRecordMethod;
+  public static io.grpc.MethodDescriptor<thallo.ThalloOrderService.OrderAndroidPageRequest,
+      thallo.ThalloOrderService.OrderAndroidPageResponse> getListAllExecRecordMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloOrderService.OrderAndroidPageRequest, thallo.ThalloOrderService.OrderAndroidPageResponse> getListAllExecRecordMethod;
     if ((getListAllExecRecordMethod = OrderServiceGrpc.getListAllExecRecordMethod) == null) {
       synchronized (OrderServiceGrpc.class) {
         if ((getListAllExecRecordMethod = OrderServiceGrpc.getListAllExecRecordMethod) == null) {
           OrderServiceGrpc.getListAllExecRecordMethod = getListAllExecRecordMethod =
-              io.grpc.MethodDescriptor.<thallo.ThalloOrderService.ListAllRecordRequest, thallo.ThalloOrderService.ListExecRecordResponse>newBuilder()
+              io.grpc.MethodDescriptor.<thallo.ThalloOrderService.OrderAndroidPageRequest, thallo.ThalloOrderService.OrderAndroidPageResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ListAllExecRecord"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  thallo.ThalloOrderService.ListAllRecordRequest.getDefaultInstance()))
+                  thallo.ThalloOrderService.OrderAndroidPageRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  thallo.ThalloOrderService.ListExecRecordResponse.getDefaultInstance()))
+                  thallo.ThalloOrderService.OrderAndroidPageResponse.getDefaultInstance()))
               .setSchemaDescriptor(new OrderServiceMethodDescriptorSupplier("ListAllExecRecord"))
               .build();
         }
@@ -654,8 +654,8 @@ public final class OrderServiceGrpc {
      * 获取该机构所有已开始的执行列表
      * </pre>
      */
-    public void listAllExecRecord(thallo.ThalloOrderService.ListAllRecordRequest request,
-        io.grpc.stub.StreamObserver<thallo.ThalloOrderService.ListExecRecordResponse> responseObserver) {
+    public void listAllExecRecord(thallo.ThalloOrderService.OrderAndroidPageRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloOrderService.OrderAndroidPageResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getListAllExecRecordMethod(), responseObserver);
     }
 
@@ -788,8 +788,8 @@ public final class OrderServiceGrpc {
             getListAllExecRecordMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                thallo.ThalloOrderService.ListAllRecordRequest,
-                thallo.ThalloOrderService.ListExecRecordResponse>(
+                thallo.ThalloOrderService.OrderAndroidPageRequest,
+                thallo.ThalloOrderService.OrderAndroidPageResponse>(
                   this, METHODID_LIST_ALL_EXEC_RECORD)))
           .addMethod(
             getExecMethod(),
@@ -955,8 +955,8 @@ public final class OrderServiceGrpc {
      * 获取该机构所有已开始的执行列表
      * </pre>
      */
-    public void listAllExecRecord(thallo.ThalloOrderService.ListAllRecordRequest request,
-        io.grpc.stub.StreamObserver<thallo.ThalloOrderService.ListExecRecordResponse> responseObserver) {
+    public void listAllExecRecord(thallo.ThalloOrderService.OrderAndroidPageRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloOrderService.OrderAndroidPageResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getListAllExecRecordMethod(), getCallOptions()), request, responseObserver);
     }
@@ -1137,7 +1137,7 @@ public final class OrderServiceGrpc {
      * 获取该机构所有已开始的执行列表
      * </pre>
      */
-    public thallo.ThalloOrderService.ListExecRecordResponse listAllExecRecord(thallo.ThalloOrderService.ListAllRecordRequest request) {
+    public thallo.ThalloOrderService.OrderAndroidPageResponse listAllExecRecord(thallo.ThalloOrderService.OrderAndroidPageRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getListAllExecRecordMethod(), getCallOptions(), request);
     }
@@ -1321,8 +1321,8 @@ public final class OrderServiceGrpc {
      * 获取该机构所有已开始的执行列表
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloOrderService.ListExecRecordResponse> listAllExecRecord(
-        thallo.ThalloOrderService.ListAllRecordRequest request) {
+    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloOrderService.OrderAndroidPageResponse> listAllExecRecord(
+        thallo.ThalloOrderService.OrderAndroidPageRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getListAllExecRecordMethod(), getCallOptions()), request);
     }
@@ -1465,8 +1465,8 @@ public final class OrderServiceGrpc {
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_LIST_ALL_EXEC_RECORD:
-          serviceImpl.listAllExecRecord((thallo.ThalloOrderService.ListAllRecordRequest) request,
-              (io.grpc.stub.StreamObserver<thallo.ThalloOrderService.ListExecRecordResponse>) responseObserver);
+          serviceImpl.listAllExecRecord((thallo.ThalloOrderService.OrderAndroidPageRequest) request,
+              (io.grpc.stub.StreamObserver<thallo.ThalloOrderService.OrderAndroidPageResponse>) responseObserver);
           break;
         case METHODID_EXEC:
           serviceImpl.exec((thallo.ThalloOrderService.ExecRequest) request,

@@ -42,7 +42,7 @@ type OrderServiceClient interface {
 	// 取消预约
 	AppointmentCancel(ctx context.Context, in *AppointmentCancelRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 获取该机构所有已开始的执行列表
-	ListAllExecRecord(ctx context.Context, in *ListAllRecordRequest, opts ...grpc.CallOption) (*ListExecRecordResponse, error)
+	ListAllExecRecord(ctx context.Context, in *OrderAndroidPageRequest, opts ...grpc.CallOption) (*OrderAndroidPageResponse, error)
 	// 执行某项目
 	Exec(ctx context.Context, in *ExecRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 批量执行
@@ -146,8 +146,8 @@ func (c *orderServiceClient) AppointmentCancel(ctx context.Context, in *Appointm
 	return out, nil
 }
 
-func (c *orderServiceClient) ListAllExecRecord(ctx context.Context, in *ListAllRecordRequest, opts ...grpc.CallOption) (*ListExecRecordResponse, error) {
-	out := new(ListExecRecordResponse)
+func (c *orderServiceClient) ListAllExecRecord(ctx context.Context, in *OrderAndroidPageRequest, opts ...grpc.CallOption) (*OrderAndroidPageResponse, error) {
+	out := new(OrderAndroidPageResponse)
 	err := c.cc.Invoke(ctx, "/thallo.OrderService/ListAllExecRecord", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -232,7 +232,7 @@ type OrderServiceServer interface {
 	// 取消预约
 	AppointmentCancel(context.Context, *AppointmentCancelRequest) (*emptypb.Empty, error)
 	// 获取该机构所有已开始的执行列表
-	ListAllExecRecord(context.Context, *ListAllRecordRequest) (*ListExecRecordResponse, error)
+	ListAllExecRecord(context.Context, *OrderAndroidPageRequest) (*OrderAndroidPageResponse, error)
 	// 执行某项目
 	Exec(context.Context, *ExecRequest) (*emptypb.Empty, error)
 	// 批量执行
@@ -279,7 +279,7 @@ func (UnimplementedOrderServiceServer) BatchAppointment(context.Context, *BatchA
 func (UnimplementedOrderServiceServer) AppointmentCancel(context.Context, *AppointmentCancelRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method AppointmentCancel not implemented")
 }
-func (UnimplementedOrderServiceServer) ListAllExecRecord(context.Context, *ListAllRecordRequest) (*ListExecRecordResponse, error) {
+func (UnimplementedOrderServiceServer) ListAllExecRecord(context.Context, *OrderAndroidPageRequest) (*OrderAndroidPageResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ListAllExecRecord not implemented")
 }
 func (UnimplementedOrderServiceServer) Exec(context.Context, *ExecRequest) (*emptypb.Empty, error) {
@@ -476,7 +476,7 @@ func _OrderService_AppointmentCancel_Handler(srv interface{}, ctx context.Contex
 }
 
 func _OrderService_ListAllExecRecord_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(ListAllRecordRequest)
+	in := new(OrderAndroidPageRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -488,7 +488,7 @@ func _OrderService_ListAllExecRecord_Handler(srv interface{}, ctx context.Contex
 		FullMethod: "/thallo.OrderService/ListAllExecRecord",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(OrderServiceServer).ListAllExecRecord(ctx, req.(*ListAllRecordRequest))
+		return srv.(OrderServiceServer).ListAllExecRecord(ctx, req.(*OrderAndroidPageRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }

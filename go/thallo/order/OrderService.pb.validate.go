@@ -1573,22 +1573,22 @@ var _ interface {
 	ErrorName() string
 } = ListExecRecordRequestValidationError{}
 
-// Validate checks the field values on ListAllRecordRequest with the rules
+// Validate checks the field values on OrderAndroidPageRequest with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
-func (m *ListAllRecordRequest) Validate() error {
+func (m *OrderAndroidPageRequest) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on ListAllRecordRequest with the rules
-// defined in the proto definition for this message. If any rules are
+// ValidateAll checks the field values on OrderAndroidPageRequest with the
+// rules defined in the proto definition for this message. If any rules are
 // violated, the result is a list of violation errors wrapped in
-// ListAllRecordRequestMultiError, or nil if none found.
-func (m *ListAllRecordRequest) ValidateAll() error {
+// OrderAndroidPageRequestMultiError, or nil if none found.
+func (m *OrderAndroidPageRequest) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *ListAllRecordRequest) validate(all bool) error {
+func (m *OrderAndroidPageRequest) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -1609,20 +1609,22 @@ func (m *ListAllRecordRequest) validate(all bool) error {
 
 	// no validation rules for PageSize
 
+	// no validation rules for Physiotherapist
+
 	if len(errors) > 0 {
-		return ListAllRecordRequestMultiError(errors)
+		return OrderAndroidPageRequestMultiError(errors)
 	}
 
 	return nil
 }
 
-// ListAllRecordRequestMultiError is an error wrapping multiple validation
-// errors returned by ListAllRecordRequest.ValidateAll() if the designated
+// OrderAndroidPageRequestMultiError is an error wrapping multiple validation
+// errors returned by OrderAndroidPageRequest.ValidateAll() if the designated
 // constraints aren't met.
-type ListAllRecordRequestMultiError []error
+type OrderAndroidPageRequestMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m ListAllRecordRequestMultiError) Error() string {
+func (m OrderAndroidPageRequestMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -1631,11 +1633,11 @@ func (m ListAllRecordRequestMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m ListAllRecordRequestMultiError) AllErrors() []error { return m }
+func (m OrderAndroidPageRequestMultiError) AllErrors() []error { return m }
 
-// ListAllRecordRequestValidationError is the validation error returned by
-// ListAllRecordRequest.Validate if the designated constraints aren't met.
-type ListAllRecordRequestValidationError struct {
+// OrderAndroidPageRequestValidationError is the validation error returned by
+// OrderAndroidPageRequest.Validate if the designated constraints aren't met.
+type OrderAndroidPageRequestValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -1643,24 +1645,24 @@ type ListAllRecordRequestValidationError struct {
 }
 
 // Field function returns field value.
-func (e ListAllRecordRequestValidationError) Field() string { return e.field }
+func (e OrderAndroidPageRequestValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e ListAllRecordRequestValidationError) Reason() string { return e.reason }
+func (e OrderAndroidPageRequestValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e ListAllRecordRequestValidationError) Cause() error { return e.cause }
+func (e OrderAndroidPageRequestValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e ListAllRecordRequestValidationError) Key() bool { return e.key }
+func (e OrderAndroidPageRequestValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e ListAllRecordRequestValidationError) ErrorName() string {
-	return "ListAllRecordRequestValidationError"
+func (e OrderAndroidPageRequestValidationError) ErrorName() string {
+	return "OrderAndroidPageRequestValidationError"
 }
 
 // Error satisfies the builtin error interface
-func (e ListAllRecordRequestValidationError) Error() string {
+func (e OrderAndroidPageRequestValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -1672,14 +1674,14 @@ func (e ListAllRecordRequestValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sListAllRecordRequest.%s: %s%s",
+		"invalid %sOrderAndroidPageRequest.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = ListAllRecordRequestValidationError{}
+var _ error = OrderAndroidPageRequestValidationError{}
 
 var _ interface {
 	Field() string
@@ -1687,7 +1689,424 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = ListAllRecordRequestValidationError{}
+} = OrderAndroidPageRequestValidationError{}
+
+// Validate checks the field values on OrderAndroidPageResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *OrderAndroidPageResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on OrderAndroidPageResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// OrderAndroidPageResponseMultiError, or nil if none found.
+func (m *OrderAndroidPageResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *OrderAndroidPageResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, OrderAndroidPageResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, OrderAndroidPageResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return OrderAndroidPageResponseValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	// no validation rules for Total
+
+	if len(errors) > 0 {
+		return OrderAndroidPageResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// OrderAndroidPageResponseMultiError is an error wrapping multiple validation
+// errors returned by OrderAndroidPageResponse.ValidateAll() if the designated
+// constraints aren't met.
+type OrderAndroidPageResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m OrderAndroidPageResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m OrderAndroidPageResponseMultiError) AllErrors() []error { return m }
+
+// OrderAndroidPageResponseValidationError is the validation error returned by
+// OrderAndroidPageResponse.Validate if the designated constraints aren't met.
+type OrderAndroidPageResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e OrderAndroidPageResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e OrderAndroidPageResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e OrderAndroidPageResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e OrderAndroidPageResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e OrderAndroidPageResponseValidationError) ErrorName() string {
+	return "OrderAndroidPageResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e OrderAndroidPageResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sOrderAndroidPageResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = OrderAndroidPageResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = OrderAndroidPageResponseValidationError{}
+
+// Validate checks the field values on OrderAndroidExecRecord with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *OrderAndroidExecRecord) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on OrderAndroidExecRecord with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// OrderAndroidExecRecordMultiError, or nil if none found.
+func (m *OrderAndroidExecRecord) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *OrderAndroidExecRecord) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for PlanName
+
+	// no validation rules for PatientName
+
+	// no validation rules for Physiotherapist
+
+	// no validation rules for Duration
+
+	// no validation rules for Status
+
+	// no validation rules for StatusShow
+
+	// no validation rules for ExecTime
+
+	// no validation rules for StartTime
+
+	// no validation rules for EndTime
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for PlanInfo
+
+	// no validation rules for IsContainSubPlan
+
+	for idx, item := range m.GetDetailList() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, OrderAndroidExecRecordValidationError{
+						field:  fmt.Sprintf("DetailList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, OrderAndroidExecRecordValidationError{
+						field:  fmt.Sprintf("DetailList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return OrderAndroidExecRecordValidationError{
+					field:  fmt.Sprintf("DetailList[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return OrderAndroidExecRecordMultiError(errors)
+	}
+
+	return nil
+}
+
+// OrderAndroidExecRecordMultiError is an error wrapping multiple validation
+// errors returned by OrderAndroidExecRecord.ValidateAll() if the designated
+// constraints aren't met.
+type OrderAndroidExecRecordMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m OrderAndroidExecRecordMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m OrderAndroidExecRecordMultiError) AllErrors() []error { return m }
+
+// OrderAndroidExecRecordValidationError is the validation error returned by
+// OrderAndroidExecRecord.Validate if the designated constraints aren't met.
+type OrderAndroidExecRecordValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e OrderAndroidExecRecordValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e OrderAndroidExecRecordValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e OrderAndroidExecRecordValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e OrderAndroidExecRecordValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e OrderAndroidExecRecordValidationError) ErrorName() string {
+	return "OrderAndroidExecRecordValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e OrderAndroidExecRecordValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sOrderAndroidExecRecord.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = OrderAndroidExecRecordValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = OrderAndroidExecRecordValidationError{}
+
+// Validate checks the field values on OrderExecRecordDetailResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *OrderExecRecordDetailResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on OrderExecRecordDetailResponse with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// OrderExecRecordDetailResponseMultiError, or nil if none found.
+func (m *OrderExecRecordDetailResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *OrderExecRecordDetailResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for OrderId
+
+	// no validation rules for ExecRecordId
+
+	// no validation rules for Name
+
+	// no validation rules for State
+
+	// no validation rules for Physiotherapist
+
+	if len(errors) > 0 {
+		return OrderExecRecordDetailResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// OrderExecRecordDetailResponseMultiError is an error wrapping multiple
+// validation errors returned by OrderExecRecordDetailResponse.ValidateAll()
+// if the designated constraints aren't met.
+type OrderExecRecordDetailResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m OrderExecRecordDetailResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m OrderExecRecordDetailResponseMultiError) AllErrors() []error { return m }
+
+// OrderExecRecordDetailResponseValidationError is the validation error
+// returned by OrderExecRecordDetailResponse.Validate if the designated
+// constraints aren't met.
+type OrderExecRecordDetailResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e OrderExecRecordDetailResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e OrderExecRecordDetailResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e OrderExecRecordDetailResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e OrderExecRecordDetailResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e OrderExecRecordDetailResponseValidationError) ErrorName() string {
+	return "OrderExecRecordDetailResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e OrderExecRecordDetailResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sOrderExecRecordDetailResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = OrderExecRecordDetailResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = OrderExecRecordDetailResponseValidationError{}
 
 // Validate checks the field values on ListExecRecordResponse with the rules
 // defined in the proto definition for this message. If any rules are
