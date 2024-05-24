@@ -114,6 +114,13 @@ service OrderService{
       body: "*"
     };
   };
+  //外治屏批量保存理疗师
+  rpc UpdatePhysiotherapists(BatchUpdateTreatmentListRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/v1/external_treatment_execution_plan/updatePhysiotherapists"
+      body: "*"
+    };
+  };
 }
 
 message OrderNoRequest{
@@ -586,4 +593,15 @@ message UpdateTreatmentStateRequest {
   int32 exec_record_detail_id = 1;
   // 治疗状态 1 执行中(开始治疗) 2 治疗完成(结束治疗)
   int32 treatment_state = 2;
+}
+
+message BatchUpdateTreatmentListRequest{
+  repeated BatchUpdateTreatmentRequest items = 1;
+}
+
+message BatchUpdateTreatmentRequest{
+  //订单子项的id
+  int32 id = 1;
+  //理疗师名称
+  string physiotherapist = 2;
 }
