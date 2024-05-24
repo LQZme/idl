@@ -95,9 +95,39 @@ service CheckService {
         };
     };
 
+    // 根据checkIds批量获取检查列表信息
+    rpc GetCheckListByCheckIds(CheckIdsRequest) returns (CheckInfoListVoResponse) {
+        option (google.api.http) = {
+            post: "/infrared-check/clinicCheck/getCheckListByCheckIds"
+            body: "*"
+        };
+    };
+
+    // 保存红外图像温窗温宽
+    rpc SaveInfraredTemp(SaveInfraredTempRequest) returns (SaveInfraredTempResponse) {
+        option (google.api.http) = {
+            post: "/infrared-check/infrared/saveInfraredTemp"
+            body: "*"
+        };
+    };
 }
 
+message SaveInfraredTempRequest {
+    // 检查ID
+    // @gotags: binding:"required"
+    string checkId = 1;
+    // 温宽
+    // @gotags: binding:"required"
+    string warmWidth = 2;
+    // 温窗
+    // @gotags: binding:"required"
+    string warmWindow = 3;
+}
 
+message SaveInfraredTempResponse {
+    // 创建成功与否
+    bool flag = 1;
+}
 // 素问前台红外舌面检查请求参数
 message ClinicCheckQueryDtoRequest {
     //搜索条件 姓名，手机号或就诊号
@@ -122,6 +152,10 @@ message ClinicCheckQueryDtoRequest {
     // @gotags: binding:"required"
     // 每页显示条数  必填
     int32 size = 10;
+    // 排序字段 年龄：age 申请时间：applicationTime
+    optional string orderBy = 11;
+    // 排序规则 默认降序 false
+    optional bool ascFlag = 12;
 }
 
 // 设备端红外舌面检查请求参数
@@ -163,6 +197,14 @@ message CheckInfoListVoPageResponse {
     repeated CheckRecordVo items = 4;
 }
 
+message CheckIdsRequest {
+    repeated string checkIds = 1;
+}
+
+message CheckInfoListVoResponse {
+    // 数组
+    repeated CheckRecordVo items = 1;
+}
 // 红外图像上传参数
 message InfraredDataRequest {
     // 消息id，不能为空
