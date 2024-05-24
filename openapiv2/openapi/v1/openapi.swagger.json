@@ -396,6 +396,20 @@
             "required": false,
             "type": "integer",
             "format": "int32"
+          },
+          {
+            "name": "orderBy",
+            "description": "排序字段 年龄：age 申请时间：applicationTime",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "ascFlag",
+            "description": "排序规则 默认降序 false",
+            "in": "query",
+            "required": false,
+            "type": "boolean"
           }
         ],
         "tags": [

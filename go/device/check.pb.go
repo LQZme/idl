@@ -89,6 +89,123 @@ func (Check_Status) EnumDescriptor() ([]byte, []int) {
 	return file_device_check_proto_rawDescGZIP(), []int{0}
 }
 
+type SaveInfraredTempRequest struct {
+	state         protoimpl.MessageState
+	sizeCache     protoimpl.SizeCache
+	unknownFields protoimpl.UnknownFields
+
+	// 检查ID
+	 
+	CheckId string `protobuf:"bytes,1,opt,name=checkId,proto3" json:"checkId,omitempty" binding:"required"`
+	// 温宽
+	 
+	WarmWidth string `protobuf:"bytes,2,opt,name=warmWidth,proto3" json:"warmWidth,omitempty" binding:"required"`
+	// 温窗
+	 
+	WarmWindow string `protobuf:"bytes,3,opt,name=warmWindow,proto3" json:"warmWindow,omitempty" binding:"required"`
+}
+
+func (x *SaveInfraredTempRequest) Reset() {
+	*x = SaveInfraredTempRequest{}
+	if protoimpl.UnsafeEnabled {
+		mi := &file_device_check_proto_msgTypes[0]
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		ms.StoreMessageInfo(mi)
+	}
+}
+
+func (x *SaveInfraredTempRequest) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*SaveInfraredTempRequest) ProtoMessage() {}
+
+func (x *SaveInfraredTempRequest) ProtoReflect() protoreflect.Message {
+	mi := &file_device_check_proto_msgTypes[0]
+	if protoimpl.UnsafeEnabled && x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use SaveInfraredTempRequest.ProtoReflect.Descriptor instead.
+func (*SaveInfraredTempRequest) Descriptor() ([]byte, []int) {
+	return file_device_check_proto_rawDescGZIP(), []int{0}
+}
+
+func (x *SaveInfraredTempRequest) GetCheckId() string {
+	if x != nil {
+		return x.CheckId
+	}
+	return ""
+}
+
+func (x *SaveInfraredTempRequest) GetWarmWidth() string {
+	if x != nil {
+		return x.WarmWidth
+	}
+	return ""
+}
+
+func (x *SaveInfraredTempRequest) GetWarmWindow() string {
+	if x != nil {
+		return x.WarmWindow
+	}
+	return ""
+}
+
+type SaveInfraredTempResponse struct {
+	state         protoimpl.MessageState
+	sizeCache     protoimpl.SizeCache
+	unknownFields protoimpl.UnknownFields
+
+	// 创建成功与否
+	Flag bool `protobuf:"varint,1,opt,name=flag,proto3" json:"flag,omitempty"`
+}
+
+func (x *SaveInfraredTempResponse) Reset() {
+	*x = SaveInfraredTempResponse{}
+	if protoimpl.UnsafeEnabled {
+		mi := &file_device_check_proto_msgTypes[1]
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		ms.StoreMessageInfo(mi)
+	}
+}
+
+func (x *SaveInfraredTempResponse) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*SaveInfraredTempResponse) ProtoMessage() {}
+
+func (x *SaveInfraredTempResponse) ProtoReflect() protoreflect.Message {
+	mi := &file_device_check_proto_msgTypes[1]
+	if protoimpl.UnsafeEnabled && x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use SaveInfraredTempResponse.ProtoReflect.Descriptor instead.
+func (*SaveInfraredTempResponse) Descriptor() ([]byte, []int) {
+	return file_device_check_proto_rawDescGZIP(), []int{1}
+}
+
+func (x *SaveInfraredTempResponse) GetFlag() bool {
+	if x != nil {
+		return x.Flag
+	}
+	return false
+}
+
 // 素问前台红外舌面检查请求参数
 type ClinicCheckQueryDtoRequest struct {
 	state         protoimpl.MessageState
@@ -117,12 +234,16 @@ type ClinicCheckQueryDtoRequest struct {
 	 
 	// 每页显示条数  必填
 	Size int32 `protobuf:"varint,10,opt,name=size,proto3" json:"size,omitempty" binding:"required"`
+	// 排序字段 年龄：age 申请时间：applicationTime
+	OrderBy *string `protobuf:"bytes,11,opt,name=orderBy,proto3,oneof" json:"orderBy,omitempty"`
+	// 排序规则 默认降序 false
+	AscFlag *bool `protobuf:"varint,12,opt,name=ascFlag,proto3,oneof" json:"ascFlag,omitempty"`
 }
 
 func (x *ClinicCheckQueryDtoRequest) Reset() {
 	*x = ClinicCheckQueryDtoRequest{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_device_check_proto_msgTypes[0]
+		mi := &file_device_check_proto_msgTypes[2]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -135,7 +256,7 @@ func (x *ClinicCheckQueryDtoRequest) String() string {
 func (*ClinicCheckQueryDtoRequest) ProtoMessage() {}
 
 func (x *ClinicCheckQueryDtoRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_device_check_proto_msgTypes[0]
+	mi := &file_device_check_proto_msgTypes[2]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -148,7 +269,7 @@ func (x *ClinicCheckQueryDtoRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ClinicCheckQueryDtoRequest.ProtoReflect.Descriptor instead.
 func (*ClinicCheckQueryDtoRequest) Descriptor() ([]byte, []int) {
-	return file_device_check_proto_rawDescGZIP(), []int{0}
+	return file_device_check_proto_rawDescGZIP(), []int{2}
 }
 
 func (x *ClinicCheckQueryDtoRequest) GetSearch() string {
@@ -221,6 +342,20 @@ func (x *ClinicCheckQueryDtoRequest) GetSize() int32 {
 	return 0
 }
 
+func (x *ClinicCheckQueryDtoRequest) GetOrderBy() string {
+	if x != nil && x.OrderBy != nil {
+		return *x.OrderBy
+	}
+	return ""
+}
+
+func (x *ClinicCheckQueryDtoRequest) GetAscFlag() bool {
+	if x != nil && x.AscFlag != nil {
+		return *x.AscFlag
+	}
+	return false
+}
+
 // 设备端红外舌面检查请求参数
 type DeviceCheckQueryDtoRequest struct {
 	state         protoimpl.MessageState
@@ -254,7 +389,7 @@ type DeviceCheckQueryDtoRequest struct {
 func (x *DeviceCheckQueryDtoRequest) Reset() {
 	*x = DeviceCheckQueryDtoRequest{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_device_check_proto_msgTypes[1]
+		mi := &file_device_check_proto_msgTypes[3]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -267,7 +402,7 @@ func (x *DeviceCheckQueryDtoRequest) String() string {
 func (*DeviceCheckQueryDtoRequest) ProtoMessage() {}
 
 func (x *DeviceCheckQueryDtoRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_device_check_proto_msgTypes[1]
+	mi := &file_device_check_proto_msgTypes[3]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -280,7 +415,7 @@ func (x *DeviceCheckQueryDtoRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use DeviceCheckQueryDtoRequest.ProtoReflect.Descriptor instead.
 func (*DeviceCheckQueryDtoRequest) Descriptor() ([]byte, []int) {
-	return file_device_check_proto_rawDescGZIP(), []int{1}
+	return file_device_check_proto_rawDescGZIP(), []int{3}
 }
 
 func (x *DeviceCheckQueryDtoRequest) GetSn() string {
@@ -372,7 +507,7 @@ type CheckInfoListVoPageResponse struct {
 func (x *CheckInfoListVoPageResponse) Reset() {
 	*x = CheckInfoListVoPageResponse{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_device_check_proto_msgTypes[2]
+		mi := &file_device_check_proto_msgTypes[4]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -385,7 +520,7 @@ func (x *CheckInfoListVoPageResponse) String() string {
 func (*CheckInfoListVoPageResponse) ProtoMessage() {}
 
 func (x *CheckInfoListVoPageResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_device_check_proto_msgTypes[2]
+	mi := &file_device_check_proto_msgTypes[4]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -398,7 +533,7 @@ func (x *CheckInfoListVoPageResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use CheckInfoListVoPageResponse.ProtoReflect.Descriptor instead.
 func (*CheckInfoListVoPageResponse) Descriptor() ([]byte, []int) {
-	return file_device_check_proto_rawDescGZIP(), []int{2}
+	return file_device_check_proto_rawDescGZIP(), []int{4}
 }
 
 func (x *CheckInfoListVoPageResponse) GetCurrent() int64 {
@@ -423,6 +558,101 @@ func (x *CheckInfoListVoPageResponse) GetTotal() int64 {
 }
 
 func (x *CheckInfoListVoPageResponse) GetItems() []*CheckRecordVo {
+	if x != nil {
+		return x.Items
+	}
+	return nil
+}
+
+type CheckIdsRequest struct {
+	state         protoimpl.MessageState
+	sizeCache     protoimpl.SizeCache
+	unknownFields protoimpl.UnknownFields
+
+	CheckIds []string `protobuf:"bytes,1,rep,name=checkIds,proto3" json:"checkIds,omitempty"`
+}
+
+func (x *CheckIdsRequest) Reset() {
+	*x = CheckIdsRequest{}
+	if protoimpl.UnsafeEnabled {
+		mi := &file_device_check_proto_msgTypes[5]
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		ms.StoreMessageInfo(mi)
+	}
+}
+
+func (x *CheckIdsRequest) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*CheckIdsRequest) ProtoMessage() {}
+
+func (x *CheckIdsRequest) ProtoReflect() protoreflect.Message {
+	mi := &file_device_check_proto_msgTypes[5]
+	if protoimpl.UnsafeEnabled && x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use CheckIdsRequest.ProtoReflect.Descriptor instead.
+func (*CheckIdsRequest) Descriptor() ([]byte, []int) {
+	return file_device_check_proto_rawDescGZIP(), []int{5}
+}
+
+func (x *CheckIdsRequest) GetCheckIds() []string {
+	if x != nil {
+		return x.CheckIds
+	}
+	return nil
+}
+
+type CheckInfoListVoResponse struct {
+	state         protoimpl.MessageState
+	sizeCache     protoimpl.SizeCache
+	unknownFields protoimpl.UnknownFields
+
+	// 数组
+	Items []*CheckRecordVo `protobuf:"bytes,1,rep,name=items,proto3" json:"items,omitempty"`
+}
+
+func (x *CheckInfoListVoResponse) Reset() {
+	*x = CheckInfoListVoResponse{}
+	if protoimpl.UnsafeEnabled {
+		mi := &file_device_check_proto_msgTypes[6]
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		ms.StoreMessageInfo(mi)
+	}
+}
+
+func (x *CheckInfoListVoResponse) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*CheckInfoListVoResponse) ProtoMessage() {}
+
+func (x *CheckInfoListVoResponse) ProtoReflect() protoreflect.Message {
+	mi := &file_device_check_proto_msgTypes[6]
+	if protoimpl.UnsafeEnabled && x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use CheckInfoListVoResponse.ProtoReflect.Descriptor instead.
+func (*CheckInfoListVoResponse) Descriptor() ([]byte, []int) {
+	return file_device_check_proto_rawDescGZIP(), []int{6}
+}
+
+func (x *CheckInfoListVoResponse) GetItems() []*CheckRecordVo {
 	if x != nil {
 		return x.Items
 	}
@@ -467,7 +697,7 @@ type InfraredDataRequest struct {
 func (x *InfraredDataRequest) Reset() {
 	*x = InfraredDataRequest{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_device_check_proto_msgTypes[3]
+		mi := &file_device_check_proto_msgTypes[7]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -480,7 +710,7 @@ func (x *InfraredDataRequest) String() string {
 func (*InfraredDataRequest) ProtoMessage() {}
 
 func (x *InfraredDataRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_device_check_proto_msgTypes[3]
+	mi := &file_device_check_proto_msgTypes[7]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -493,7 +723,7 @@ func (x *InfraredDataRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use InfraredDataRequest.ProtoReflect.Descriptor instead.
 func (*InfraredDataRequest) Descriptor() ([]byte, []int) {
-	return file_device_check_proto_rawDescGZIP(), []int{3}
+	return file_device_check_proto_rawDescGZIP(), []int{7}
 }
 
 func (x *InfraredDataRequest) GetMsgId() string {
@@ -594,7 +824,7 @@ type EnvironParamRequest struct {
 func (x *EnvironParamRequest) Reset() {
 	*x = EnvironParamRequest{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_device_check_proto_msgTypes[4]
+		mi := &file_device_check_proto_msgTypes[8]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -607,7 +837,7 @@ func (x *EnvironParamRequest) String() string {
 func (*EnvironParamRequest) ProtoMessage() {}
 
 func (x *EnvironParamRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_device_check_proto_msgTypes[4]
+	mi := &file_device_check_proto_msgTypes[8]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -620,7 +850,7 @@ func (x *EnvironParamRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use EnvironParamRequest.ProtoReflect.Descriptor instead.
 func (*EnvironParamRequest) Descriptor() ([]byte, []int) {
-	return file_device_check_proto_rawDescGZIP(), []int{4}
+	return file_device_check_proto_rawDescGZIP(), []int{8}
 }
 
 func (x *EnvironParamRequest) GetType() int32 {
@@ -715,7 +945,7 @@ type InfraredVoResponse struct {
 func (x *InfraredVoResponse) Reset() {
 	*x = InfraredVoResponse{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_device_check_proto_msgTypes[5]
+		mi := &file_device_check_proto_msgTypes[9]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -728,7 +958,7 @@ func (x *InfraredVoResponse) String() string {
 func (*InfraredVoResponse) ProtoMessage() {}
 
 func (x *InfraredVoResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_device_check_proto_msgTypes[5]
+	mi := &file_device_check_proto_msgTypes[9]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -741,7 +971,7 @@ func (x *InfraredVoResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use InfraredVoResponse.ProtoReflect.Descriptor instead.
 func (*InfraredVoResponse) Descriptor() ([]byte, []int) {
-	return file_device_check_proto_rawDescGZIP(), []int{5}
+	return file_device_check_proto_rawDescGZIP(), []int{9}
 }
 
 func (x *InfraredVoResponse) GetId() int64 {
@@ -990,7 +1220,7 @@ type CheckRecordVo struct {
 func (x *CheckRecordVo) Reset() {
 	*x = CheckRecordVo{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_device_check_proto_msgTypes[6]
+		mi := &file_device_check_proto_msgTypes[10]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -1003,7 +1233,7 @@ func (x *CheckRecordVo) String() string {
 func (*CheckRecordVo) ProtoMessage() {}
 
 func (x *CheckRecordVo) ProtoReflect() protoreflect.Message {
-	mi := &file_device_check_proto_msgTypes[6]
+	mi := &file_device_check_proto_msgTypes[10]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1016,7 +1246,7 @@ func (x *CheckRecordVo) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use CheckRecordVo.ProtoReflect.Descriptor instead.
 func (*CheckRecordVo) Descriptor() ([]byte, []int) {
-	return file_device_check_proto_rawDescGZIP(), []int{6}
+	return file_device_check_proto_rawDescGZIP(), []int{10}
 }
 
 func (x *CheckRecordVo) GetId() int64 {
@@ -1294,7 +1524,7 @@ type CreateCheckRecordInsertDtoRequest struct {
 func (x *CreateCheckRecordInsertDtoRequest) Reset() {
 	*x = CreateCheckRecordInsertDtoRequest{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_device_check_proto_msgTypes[7]
+		mi := &file_device_check_proto_msgTypes[11]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -1307,7 +1537,7 @@ func (x *CreateCheckRecordInsertDtoRequest) String() string {
 func (*CreateCheckRecordInsertDtoRequest) ProtoMessage() {}
 
 func (x *CreateCheckRecordInsertDtoRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_device_check_proto_msgTypes[7]
+	mi := &file_device_check_proto_msgTypes[11]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1320,7 +1550,7 @@ func (x *CreateCheckRecordInsertDtoRequest) ProtoReflect() protoreflect.Message 
 
 // Deprecated: Use CreateCheckRecordInsertDtoRequest.ProtoReflect.Descriptor instead.
 func (*CreateCheckRecordInsertDtoRequest) Descriptor() ([]byte, []int) {
-	return file_device_check_proto_rawDescGZIP(), []int{7}
+	return file_device_check_proto_rawDescGZIP(), []int{11}
 }
 
 func (x *CreateCheckRecordInsertDtoRequest) GetSn() string {
@@ -1381,7 +1611,7 @@ type CheckRecord struct {
 func (x *CheckRecord) Reset() {
 	*x = CheckRecord{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_device_check_proto_msgTypes[8]
+		mi := &file_device_check_proto_msgTypes[12]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -1394,7 +1624,7 @@ func (x *CheckRecord) String() string {
 func (*CheckRecord) ProtoMessage() {}
 
 func (x *CheckRecord) ProtoReflect() protoreflect.Message {
-	mi := &file_device_check_proto_msgTypes[8]
+	mi := &file_device_check_proto_msgTypes[12]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1407,7 +1637,7 @@ func (x *CheckRecord) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use CheckRecord.ProtoReflect.Descriptor instead.
 func (*CheckRecord) Descriptor() ([]byte, []int) {
-	return file_device_check_proto_rawDescGZIP(), []int{8}
+	return file_device_check_proto_rawDescGZIP(), []int{12}
 }
 
 func (x *CheckRecord) GetId() int64 {
@@ -1541,7 +1771,7 @@ type CreateCheckResponse struct {
 func (x *CreateCheckResponse) Reset() {
 	*x = CreateCheckResponse{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_device_check_proto_msgTypes[9]
+		mi := &file_device_check_proto_msgTypes[13]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -1554,7 +1784,7 @@ func (x *CreateCheckResponse) String() string {
 func (*CreateCheckResponse) ProtoMessage() {}
 
 func (x *CreateCheckResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_device_check_proto_msgTypes[9]
+	mi := &file_device_check_proto_msgTypes[13]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1567,7 +1797,7 @@ func (x *CreateCheckResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use CreateCheckResponse.ProtoReflect.Descriptor instead.
 func (*CreateCheckResponse) Descriptor() ([]byte, []int) {
-	return file_device_check_proto_rawDescGZIP(), []int{9}
+	return file_device_check_proto_rawDescGZIP(), []int{13}
 }
 
 func (x *CreateCheckResponse) GetFlag() bool {
@@ -1590,7 +1820,7 @@ type DeviceSnRequest struct {
 func (x *DeviceSnRequest) Reset() {
 	*x = DeviceSnRequest{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_device_check_proto_msgTypes[10]
+		mi := &file_device_check_proto_msgTypes[14]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -1603,7 +1833,7 @@ func (x *DeviceSnRequest) String() string {
 func (*DeviceSnRequest) ProtoMessage() {}
 
 func (x *DeviceSnRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_device_check_proto_msgTypes[10]
+	mi := &file_device_check_proto_msgTypes[14]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1616,7 +1846,7 @@ func (x *DeviceSnRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use DeviceSnRequest.ProtoReflect.Descriptor instead.
 func (*DeviceSnRequest) Descriptor() ([]byte, []int) {
-	return file_device_check_proto_rawDescGZIP(), []int{10}
+	return file_device_check_proto_rawDescGZIP(), []int{14}
 }
 
 func (x *DeviceSnRequest) GetSn() string {
@@ -1638,7 +1868,7 @@ type CheckAliasVoResponse struct {
 func (x *CheckAliasVoResponse) Reset() {
 	*x = CheckAliasVoResponse{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_device_check_proto_msgTypes[11]
+		mi := &file_device_check_proto_msgTypes[15]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -1651,7 +1881,7 @@ func (x *CheckAliasVoResponse) String() string {
 func (*CheckAliasVoResponse) ProtoMessage() {}
 
 func (x *CheckAliasVoResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_device_check_proto_msgTypes[11]
+	mi := &file_device_check_proto_msgTypes[15]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1664,7 +1894,7 @@ func (x *CheckAliasVoResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use CheckAliasVoResponse.ProtoReflect.Descriptor instead.
 func (*CheckAliasVoResponse) Descriptor() ([]byte, []int) {
-	return file_device_check_proto_rawDescGZIP(), []int{11}
+	return file_device_check_proto_rawDescGZIP(), []int{15}
 }
 
 func (x *CheckAliasVoResponse) GetCheckAliasVo() []*CheckAliasVo {
@@ -1700,7 +1930,7 @@ type CheckAliasVo struct {
 func (x *CheckAliasVo) Reset() {
 	*x = CheckAliasVo{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_device_check_proto_msgTypes[12]
+		mi := &file_device_check_proto_msgTypes[16]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -1713,7 +1943,7 @@ func (x *CheckAliasVo) String() string {
 func (*CheckAliasVo) ProtoMessage() {}
 
 func (x *CheckAliasVo) ProtoReflect() protoreflect.Message {
-	mi := &file_device_check_proto_msgTypes[12]
+	mi := &file_device_check_proto_msgTypes[16]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1726,7 +1956,7 @@ func (x *CheckAliasVo) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use CheckAliasVo.ProtoReflect.Descriptor instead.
 func (*CheckAliasVo) Descriptor() ([]byte, []int) {
-	return file_device_check_proto_rawDescGZIP(), []int{12}
+	return file_device_check_proto_rawDescGZIP(), []int{16}
 }
 
 func (x *CheckAliasVo) GetId() int32 {
@@ -1801,7 +2031,7 @@ type CheckIdStatusRequest struct {
 func (x *CheckIdStatusRequest) Reset() {
 	*x = CheckIdStatusRequest{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_device_check_proto_msgTypes[13]
+		mi := &file_device_check_proto_msgTypes[17]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -1814,7 +2044,7 @@ func (x *CheckIdStatusRequest) String() string {
 func (*CheckIdStatusRequest) ProtoMessage() {}
 
 func (x *CheckIdStatusRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_device_check_proto_msgTypes[13]
+	mi := &file_device_check_proto_msgTypes[17]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1827,7 +2057,7 @@ func (x *CheckIdStatusRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use CheckIdStatusRequest.ProtoReflect.Descriptor instead.
 func (*CheckIdStatusRequest) Descriptor() ([]byte, []int) {
-	return file_device_check_proto_rawDescGZIP(), []int{13}
+	return file_device_check_proto_rawDescGZIP(), []int{17}
 }
 
 func (x *CheckIdStatusRequest) GetCheckId() string {
@@ -1865,7 +2095,7 @@ type CheckLastRequest struct {
 func (x *CheckLastRequest) Reset() {
 	*x = CheckLastRequest{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_device_check_proto_msgTypes[14]
+		mi := &file_device_check_proto_msgTypes[18]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -1878,7 +2108,7 @@ func (x *CheckLastRequest) String() string {
 func (*CheckLastRequest) ProtoMessage() {}
 
 func (x *CheckLastRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_device_check_proto_msgTypes[14]
+	mi := &file_device_check_proto_msgTypes[18]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1891,7 +2121,7 @@ func (x *CheckLastRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use CheckLastRequest.ProtoReflect.Descriptor instead.
 func (*CheckLastRequest) Descriptor() ([]byte, []int) {
-	return file_device_check_proto_rawDescGZIP(), []int{14}
+	return file_device_check_proto_rawDescGZIP(), []int{18}
 }
 
 func (x *CheckLastRequest) GetPatientId() string {
@@ -1941,7 +2171,7 @@ type CheckIdStatusResponse struct {
 func (x *CheckIdStatusResponse) Reset() {
 	*x = CheckIdStatusResponse{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_device_check_proto_msgTypes[15]
+		mi := &file_device_check_proto_msgTypes[19]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -1954,7 +2184,7 @@ func (x *CheckIdStatusResponse) String() string {
 func (*CheckIdStatusResponse) ProtoMessage() {}
 
 func (x *CheckIdStatusResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_device_check_proto_msgTypes[15]
+	mi := &file_device_check_proto_msgTypes[19]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1967,7 +2197,7 @@ func (x *CheckIdStatusResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use CheckIdStatusResponse.ProtoReflect.Descriptor instead.
 func (*CheckIdStatusResponse) Descriptor() ([]byte, []int) {
-	return file_device_check_proto_rawDescGZIP(), []int{15}
+	return file_device_check_proto_rawDescGZIP(), []int{19}
 }
 
 func (x *CheckIdStatusResponse) GetFlag() bool {
@@ -1990,7 +2220,7 @@ type CheckIdRequest struct {
 func (x *CheckIdRequest) Reset() {
 	*x = CheckIdRequest{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_device_check_proto_msgTypes[16]
+		mi := &file_device_check_proto_msgTypes[20]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -2003,7 +2233,7 @@ func (x *CheckIdRequest) String() string {
 func (*CheckIdRequest) ProtoMessage() {}
 
 func (x *CheckIdRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_device_check_proto_msgTypes[16]
+	mi := &file_device_check_proto_msgTypes[20]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2016,7 +2246,7 @@ func (x *CheckIdRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use CheckIdRequest.ProtoReflect.Descriptor instead.
 func (*CheckIdRequest) Descriptor() ([]byte, []int) {
-	return file_device_check_proto_rawDescGZIP(), []int{16}
+	return file_device_check_proto_rawDescGZIP(), []int{20}
 }
 
 func (x *CheckIdRequest) GetCheckId() string {
@@ -2040,7 +2270,7 @@ type CheckIdContentRequest struct {
 func (x *CheckIdContentRequest) Reset() {
 	*x = CheckIdContentRequest{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_device_check_proto_msgTypes[17]
+		mi := &file_device_check_proto_msgTypes[21]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -2053,7 +2283,7 @@ func (x *CheckIdContentRequest) String() string {
 func (*CheckIdContentRequest) ProtoMessage() {}
 
 func (x *CheckIdContentRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_device_check_proto_msgTypes[17]
+	mi := &file_device_check_proto_msgTypes[21]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2066,7 +2296,7 @@ func (x *CheckIdContentRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use CheckIdContentRequest.ProtoReflect.Descriptor instead.
 func (*CheckIdContentRequest) Descriptor() ([]byte, []int) {
-	return file_device_check_proto_rawDescGZIP(), []int{17}
+	return file_device_check_proto_rawDescGZIP(), []int{21}
 }
 
 func (x *CheckIdContentRequest) GetCheckId() string {
@@ -2089,71 +2319,94 @@ var file_device_check_proto_rawDesc = []byte{
 	0x0a, 0x12, 0x64, 0x65, 0x76, 0x69, 0x63, 0x65, 0x2f, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x2e, 0x70,
 	0x72, 0x6f, 0x74, 0x6f, 0x12, 0x06, 0x64, 0x65, 0x76, 0x69, 0x63, 0x65, 0x1a, 0x1c, 0x67, 0x6f,
 	0x6f, 0x67, 0x6c, 0x65, 0x2f, 0x61, 0x70, 0x69, 0x2f, 0x61, 0x6e, 0x6e, 0x6f, 0x74, 0x61, 0x74,
-	0x69, 0x6f, 0x6e, 0x73, 0x2e, 0x70, 0x72, 0x6f, 0x74, 0x6f, 0x22, 0xd8, 0x03, 0x0a, 0x1a, 0x43,
-	0x6c, 0x69, 0x6e, 0x69, 0x63, 0x43, 0x68, 0x65, 0x63, 0x6b, 0x51, 0x75, 0x65, 0x72, 0x79, 0x44,
-	0x74, 0x6f, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74, 0x12, 0x1b, 0x0a, 0x06, 0x73, 0x65, 0x61,
-	0x72, 0x63, 0x68, 0x18, 0x01, 0x20, 0x01, 0x28, 0x09, 0x48, 0x00, 0x52, 0x06, 0x73, 0x65, 0x61,
-	0x72, 0x63, 0x68, 0x88, 0x01, 0x01, 0x12, 0x1d, 0x0a, 0x07, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x49,
-	0x64, 0x18, 0x02, 0x20, 0x01, 0x28, 0x09, 0x48, 0x01, 0x52, 0x07, 0x63, 0x68, 0x65, 0x63, 0x6b,
-	0x49, 0x64, 0x88, 0x01, 0x01, 0x12, 0x21, 0x0a, 0x09, 0x70, 0x61, 0x74, 0x69, 0x65, 0x6e, 0x74,
-	0x49, 0x64, 0x18, 0x03, 0x20, 0x01, 0x28, 0x09, 0x48, 0x02, 0x52, 0x09, 0x70, 0x61, 0x74, 0x69,
-	0x65, 0x6e, 0x74, 0x49, 0x64, 0x88, 0x01, 0x01, 0x12, 0x25, 0x0a, 0x0b, 0x63, 0x68, 0x65, 0x63,
-	0x6b, 0x53, 0x74, 0x61, 0x74, 0x75, 0x73, 0x18, 0x04, 0x20, 0x01, 0x28, 0x03, 0x48, 0x03, 0x52,
-	0x0b, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x53, 0x74, 0x61, 0x74, 0x75, 0x73, 0x88, 0x01, 0x01, 0x12,
-	0x23, 0x0a, 0x0a, 0x63, 0x6c, 0x69, 0x6e, 0x69, 0x63, 0x43, 0x6f, 0x64, 0x65, 0x18, 0x05, 0x20,
-	0x01, 0x28, 0x09, 0x48, 0x04, 0x52, 0x0a, 0x63, 0x6c, 0x69, 0x6e, 0x69, 0x63, 0x43, 0x6f, 0x64,
-	0x65, 0x88, 0x01, 0x01, 0x12, 0x2d, 0x0a, 0x0f, 0x69, 0x6e, 0x73, 0x70, 0x65, 0x63, 0x74, 0x54,
-	0x79, 0x70, 0x65, 0x43, 0x6f, 0x64, 0x65, 0x18, 0x06, 0x20, 0x01, 0x28, 0x09, 0x48, 0x05, 0x52,
-	0x0f, 0x69, 0x6e, 0x73, 0x70, 0x65, 0x63, 0x74, 0x54, 0x79, 0x70, 0x65, 0x43, 0x6f, 0x64, 0x65,
-	0x88, 0x01, 0x01, 0x12, 0x21, 0x0a, 0x09, 0x73, 0x74, 0x61, 0x72, 0x74, 0x54, 0x69, 0x6d, 0x65,
-	0x18, 0x07, 0x20, 0x01, 0x28, 0x09, 0x48, 0x06, 0x52, 0x09, 0x73, 0x74, 0x61, 0x72, 0x74, 0x54,
-	0x69, 0x6d, 0x65, 0x88, 0x01, 0x01, 0x12, 0x1d, 0x0a, 0x07, 0x65, 0x6e, 0x64, 0x54, 0x69, 0x6d,
-	0x65, 0x18, 0x08, 0x20, 0x01, 0x28, 0x09, 0x48, 0x07, 0x52, 0x07, 0x65, 0x6e, 0x64, 0x54, 0x69,
-	0x6d, 0x65, 0x88, 0x01, 0x01, 0x12, 0x18, 0x0a, 0x07, 0x63, 0x75, 0x72, 0x72, 0x65, 0x6e, 0x74,
-	0x18, 0x09, 0x20, 0x01, 0x28, 0x05, 0x52, 0x07, 0x63, 0x75, 0x72, 0x72, 0x65, 0x6e, 0x74, 0x12,
-	0x12, 0x0a, 0x04, 0x73, 0x69, 0x7a, 0x65, 0x18, 0x0a, 0x20, 0x01, 0x28, 0x05, 0x52, 0x04, 0x73,
-	0x69, 0x7a, 0x65, 0x42, 0x09, 0x0a, 0x07, 0x5f, 0x73, 0x65, 0x61, 0x72, 0x63, 0x68, 0x42, 0x0a,
-	0x0a, 0x08, 0x5f, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x49, 0x64, 0x42, 0x0c, 0x0a, 0x0a, 0x5f, 0x70,
-	0x61, 0x74, 0x69, 0x65, 0x6e, 0x74, 0x49, 0x64, 0x42, 0x0e, 0x0a, 0x0c, 0x5f, 0x63, 0x68, 0x65,
-	0x63, 0x6b, 0x53, 0x74, 0x61, 0x74, 0x75, 0x73, 0x42, 0x0d, 0x0a, 0x0b, 0x5f, 0x63, 0x6c, 0x69,
-	0x6e, 0x69, 0x63, 0x43, 0x6f, 0x64, 0x65, 0x42, 0x12, 0x0a, 0x10, 0x5f, 0x69, 0x6e, 0x73, 0x70,
-	0x65, 0x63, 0x74, 0x54, 0x79, 0x70, 0x65, 0x43, 0x6f, 0x64, 0x65, 0x42, 0x0c, 0x0a, 0x0a, 0x5f,
-	0x73, 0x74, 0x61, 0x72, 0x74, 0x54, 0x69, 0x6d, 0x65, 0x42, 0x0a, 0x0a, 0x08, 0x5f, 0x65, 0x6e,
-	0x64, 0x54, 0x69, 0x6d, 0x65, 0x22, 0xb4, 0x03, 0x0a, 0x1a, 0x44, 0x65, 0x76, 0x69, 0x63, 0x65,
-	0x43, 0x68, 0x65, 0x63, 0x6b, 0x51, 0x75, 0x65, 0x72, 0x79, 0x44, 0x74, 0x6f, 0x52, 0x65, 0x71,
-	0x75, 0x65, 0x73, 0x74, 0x12, 0x0e, 0x0a, 0x02, 0x73, 0x6e, 0x18, 0x01, 0x20, 0x01, 0x28, 0x09,
-	0x52, 0x02, 0x73, 0x6e, 0x12, 0x1f, 0x0a, 0x08, 0x75, 0x73, 0x65, 0x72, 0x6e, 0x61, 0x6d, 0x65,
-	0x18, 0x02, 0x20, 0x01, 0x28, 0x09, 0x48, 0x00, 0x52, 0x08, 0x75, 0x73, 0x65, 0x72, 0x6e, 0x61,
-	0x6d, 0x65, 0x88, 0x01, 0x01, 0x12, 0x19, 0x0a, 0x05, 0x70, 0x68, 0x6f, 0x6e, 0x65, 0x18, 0x03,
-	0x20, 0x01, 0x28, 0x09, 0x48, 0x01, 0x52, 0x05, 0x70, 0x68, 0x6f, 0x6e, 0x65, 0x88, 0x01, 0x01,
-	0x12, 0x2d, 0x0a, 0x0f, 0x69, 0x6e, 0x73, 0x70, 0x65, 0x63, 0x74, 0x54, 0x79, 0x70, 0x65, 0x43,
-	0x6f, 0x64, 0x65, 0x18, 0x04, 0x20, 0x01, 0x28, 0x09, 0x48, 0x02, 0x52, 0x0f, 0x69, 0x6e, 0x73,
-	0x70, 0x65, 0x63, 0x74, 0x54, 0x79, 0x70, 0x65, 0x43, 0x6f, 0x64, 0x65, 0x88, 0x01, 0x01, 0x12,
-	0x25, 0x0a, 0x0b, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x53, 0x74, 0x61, 0x74, 0x75, 0x73, 0x18, 0x05,
-	0x20, 0x01, 0x28, 0x03, 0x48, 0x03, 0x52, 0x0b, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x53, 0x74, 0x61,
-	0x74, 0x75, 0x73, 0x88, 0x01, 0x01, 0x12, 0x21, 0x0a, 0x09, 0x73, 0x74, 0x61, 0x72, 0x74, 0x54,
-	0x69, 0x6d, 0x65, 0x18, 0x06, 0x20, 0x01, 0x28, 0x09, 0x48, 0x04, 0x52, 0x09, 0x73, 0x74, 0x61,
+	0x69, 0x6f, 0x6e, 0x73, 0x2e, 0x70, 0x72, 0x6f, 0x74, 0x6f, 0x22, 0x71, 0x0a, 0x17, 0x53, 0x61,
+	0x76, 0x65, 0x49, 0x6e, 0x66, 0x72, 0x61, 0x72, 0x65, 0x64, 0x54, 0x65, 0x6d, 0x70, 0x52, 0x65,
+	0x71, 0x75, 0x65, 0x73, 0x74, 0x12, 0x18, 0x0a, 0x07, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x49, 0x64,
+	0x18, 0x01, 0x20, 0x01, 0x28, 0x09, 0x52, 0x07, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x49, 0x64, 0x12,
+	0x1c, 0x0a, 0x09, 0x77, 0x61, 0x72, 0x6d, 0x57, 0x69, 0x64, 0x74, 0x68, 0x18, 0x02, 0x20, 0x01,
+	0x28, 0x09, 0x52, 0x09, 0x77, 0x61, 0x72, 0x6d, 0x57, 0x69, 0x64, 0x74, 0x68, 0x12, 0x1e, 0x0a,
+	0x0a, 0x77, 0x61, 0x72, 0x6d, 0x57, 0x69, 0x6e, 0x64, 0x6f, 0x77, 0x18, 0x03, 0x20, 0x01, 0x28,
+	0x09, 0x52, 0x0a, 0x77, 0x61, 0x72, 0x6d, 0x57, 0x69, 0x6e, 0x64, 0x6f, 0x77, 0x22, 0x2e, 0x0a,
+	0x18, 0x53, 0x61, 0x76, 0x65, 0x49, 0x6e, 0x66, 0x72, 0x61, 0x72, 0x65, 0x64, 0x54, 0x65, 0x6d,
+	0x70, 0x52, 0x65, 0x73, 0x70, 0x6f, 0x6e, 0x73, 0x65, 0x12, 0x12, 0x0a, 0x04, 0x66, 0x6c, 0x61,
+	0x67, 0x18, 0x01, 0x20, 0x01, 0x28, 0x08, 0x52, 0x04, 0x66, 0x6c, 0x61, 0x67, 0x22, 0xae, 0x04,
+	0x0a, 0x1a, 0x43, 0x6c, 0x69, 0x6e, 0x69, 0x63, 0x43, 0x68, 0x65, 0x63, 0x6b, 0x51, 0x75, 0x65,
+	0x72, 0x79, 0x44, 0x74, 0x6f, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74, 0x12, 0x1b, 0x0a, 0x06,
+	0x73, 0x65, 0x61, 0x72, 0x63, 0x68, 0x18, 0x01, 0x20, 0x01, 0x28, 0x09, 0x48, 0x00, 0x52, 0x06,
+	0x73, 0x65, 0x61, 0x72, 0x63, 0x68, 0x88, 0x01, 0x01, 0x12, 0x1d, 0x0a, 0x07, 0x63, 0x68, 0x65,
+	0x63, 0x6b, 0x49, 0x64, 0x18, 0x02, 0x20, 0x01, 0x28, 0x09, 0x48, 0x01, 0x52, 0x07, 0x63, 0x68,
+	0x65, 0x63, 0x6b, 0x49, 0x64, 0x88, 0x01, 0x01, 0x12, 0x21, 0x0a, 0x09, 0x70, 0x61, 0x74, 0x69,
+	0x65, 0x6e, 0x74, 0x49, 0x64, 0x18, 0x03, 0x20, 0x01, 0x28, 0x09, 0x48, 0x02, 0x52, 0x09, 0x70,
+	0x61, 0x74, 0x69, 0x65, 0x6e, 0x74, 0x49, 0x64, 0x88, 0x01, 0x01, 0x12, 0x25, 0x0a, 0x0b, 0x63,
+	0x68, 0x65, 0x63, 0x6b, 0x53, 0x74, 0x61, 0x74, 0x75, 0x73, 0x18, 0x04, 0x20, 0x01, 0x28, 0x03,
+	0x48, 0x03, 0x52, 0x0b, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x53, 0x74, 0x61, 0x74, 0x75, 0x73, 0x88,
+	0x01, 0x01, 0x12, 0x23, 0x0a, 0x0a, 0x63, 0x6c, 0x69, 0x6e, 0x69, 0x63, 0x43, 0x6f, 0x64, 0x65,
+	0x18, 0x05, 0x20, 0x01, 0x28, 0x09, 0x48, 0x04, 0x52, 0x0a, 0x63, 0x6c, 0x69, 0x6e, 0x69, 0x63,
+	0x43, 0x6f, 0x64, 0x65, 0x88, 0x01, 0x01, 0x12, 0x2d, 0x0a, 0x0f, 0x69, 0x6e, 0x73, 0x70, 0x65,
+	0x63, 0x74, 0x54, 0x79, 0x70, 0x65, 0x43, 0x6f, 0x64, 0x65, 0x18, 0x06, 0x20, 0x01, 0x28, 0x09,
+	0x48, 0x05, 0x52, 0x0f, 0x69, 0x6e, 0x73, 0x70, 0x65, 0x63, 0x74, 0x54, 0x79, 0x70, 0x65, 0x43,
+	0x6f, 0x64, 0x65, 0x88, 0x01, 0x01, 0x12, 0x21, 0x0a, 0x09, 0x73, 0x74, 0x61, 0x72, 0x74, 0x54,
+	0x69, 0x6d, 0x65, 0x18, 0x07, 0x20, 0x01, 0x28, 0x09, 0x48, 0x06, 0x52, 0x09, 0x73, 0x74, 0x61,
 	0x72, 0x74, 0x54, 0x69, 0x6d, 0x65, 0x88, 0x01, 0x01, 0x12, 0x1d, 0x0a, 0x07, 0x65, 0x6e, 0x64,
-	0x54, 0x69, 0x6d, 0x65, 0x18, 0x07, 0x20, 0x01, 0x28, 0x09, 0x48, 0x05, 0x52, 0x07, 0x65, 0x6e,
+	0x54, 0x69, 0x6d, 0x65, 0x18, 0x08, 0x20, 0x01, 0x28, 0x09, 0x48, 0x07, 0x52, 0x07, 0x65, 0x6e,
 	0x64, 0x54, 0x69, 0x6d, 0x65, 0x88, 0x01, 0x01, 0x12, 0x18, 0x0a, 0x07, 0x63, 0x75, 0x72, 0x72,
-	0x65, 0x6e, 0x74, 0x18, 0x08, 0x20, 0x01, 0x28, 0x05, 0x52, 0x07, 0x63, 0x75, 0x72, 0x72, 0x65,
-	0x6e, 0x74, 0x12, 0x12, 0x0a, 0x04, 0x73, 0x69, 0x7a, 0x65, 0x18, 0x09, 0x20, 0x01, 0x28, 0x05,
-	0x52, 0x04, 0x73, 0x69, 0x7a, 0x65, 0x12, 0x21, 0x0a, 0x09, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x54,
-	0x79, 0x70, 0x65, 0x18, 0x0a, 0x20, 0x01, 0x28, 0x03, 0x48, 0x06, 0x52, 0x09, 0x63, 0x68, 0x65,
-	0x63, 0x6b, 0x54, 0x79, 0x70, 0x65, 0x88, 0x01, 0x01, 0x42, 0x0b, 0x0a, 0x09, 0x5f, 0x75, 0x73,
-	0x65, 0x72, 0x6e, 0x61, 0x6d, 0x65, 0x42, 0x08, 0x0a, 0x06, 0x5f, 0x70, 0x68, 0x6f, 0x6e, 0x65,
-	0x42, 0x12, 0x0a, 0x10, 0x5f, 0x69, 0x6e, 0x73, 0x70, 0x65, 0x63, 0x74, 0x54, 0x79, 0x70, 0x65,
-	0x43, 0x6f, 0x64, 0x65, 0x42, 0x0e, 0x0a, 0x0c, 0x5f, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x53, 0x74,
-	0x61, 0x74, 0x75, 0x73, 0x42, 0x0c, 0x0a, 0x0a, 0x5f, 0x73, 0x74, 0x61, 0x72, 0x74, 0x54, 0x69,
-	0x6d, 0x65, 0x42, 0x0a, 0x0a, 0x08, 0x5f, 0x65, 0x6e, 0x64, 0x54, 0x69, 0x6d, 0x65, 0x42, 0x0c,
-	0x0a, 0x0a, 0x5f, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x54, 0x79, 0x70, 0x65, 0x22, 0x8e, 0x01, 0x0a,
-	0x1b, 0x43, 0x68, 0x65, 0x63, 0x6b, 0x49, 0x6e, 0x66, 0x6f, 0x4c, 0x69, 0x73, 0x74, 0x56, 0x6f,
-	0x50, 0x61, 0x67, 0x65, 0x52, 0x65, 0x73, 0x70, 0x6f, 0x6e, 0x73, 0x65, 0x12, 0x18, 0x0a, 0x07,
-	0x63, 0x75, 0x72, 0x72, 0x65, 0x6e, 0x74, 0x18, 0x01, 0x20, 0x01, 0x28, 0x03, 0x52, 0x07, 0x63,
-	0x75, 0x72, 0x72, 0x65, 0x6e, 0x74, 0x12, 0x12, 0x0a, 0x04, 0x73, 0x69, 0x7a, 0x65, 0x18, 0x02,
-	0x20, 0x01, 0x28, 0x03, 0x52, 0x04, 0x73, 0x69, 0x7a, 0x65, 0x12, 0x14, 0x0a, 0x05, 0x74, 0x6f,
-	0x74, 0x61, 0x6c, 0x18, 0x03, 0x20, 0x01, 0x28, 0x03, 0x52, 0x05, 0x74, 0x6f, 0x74, 0x61, 0x6c,
-	0x12, 0x2b, 0x0a, 0x05, 0x69, 0x74, 0x65, 0x6d, 0x73, 0x18, 0x04, 0x20, 0x03, 0x28, 0x0b, 0x32,
+	0x65, 0x6e, 0x74, 0x18, 0x09, 0x20, 0x01, 0x28, 0x05, 0x52, 0x07, 0x63, 0x75, 0x72, 0x72, 0x65,
+	0x6e, 0x74, 0x12, 0x12, 0x0a, 0x04, 0x73, 0x69, 0x7a, 0x65, 0x18, 0x0a, 0x20, 0x01, 0x28, 0x05,
+	0x52, 0x04, 0x73, 0x69, 0x7a, 0x65, 0x12, 0x1d, 0x0a, 0x07, 0x6f, 0x72, 0x64, 0x65, 0x72, 0x42,
+	0x79, 0x18, 0x0b, 0x20, 0x01, 0x28, 0x09, 0x48, 0x08, 0x52, 0x07, 0x6f, 0x72, 0x64, 0x65, 0x72,
+	0x42, 0x79, 0x88, 0x01, 0x01, 0x12, 0x1d, 0x0a, 0x07, 0x61, 0x73, 0x63, 0x46, 0x6c, 0x61, 0x67,
+	0x18, 0x0c, 0x20, 0x01, 0x28, 0x08, 0x48, 0x09, 0x52, 0x07, 0x61, 0x73, 0x63, 0x46, 0x6c, 0x61,
+	0x67, 0x88, 0x01, 0x01, 0x42, 0x09, 0x0a, 0x07, 0x5f, 0x73, 0x65, 0x61, 0x72, 0x63, 0x68, 0x42,
+	0x0a, 0x0a, 0x08, 0x5f, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x49, 0x64, 0x42, 0x0c, 0x0a, 0x0a, 0x5f,
+	0x70, 0x61, 0x74, 0x69, 0x65, 0x6e, 0x74, 0x49, 0x64, 0x42, 0x0e, 0x0a, 0x0c, 0x5f, 0x63, 0x68,
+	0x65, 0x63, 0x6b, 0x53, 0x74, 0x61, 0x74, 0x75, 0x73, 0x42, 0x0d, 0x0a, 0x0b, 0x5f, 0x63, 0x6c,
+	0x69, 0x6e, 0x69, 0x63, 0x43, 0x6f, 0x64, 0x65, 0x42, 0x12, 0x0a, 0x10, 0x5f, 0x69, 0x6e, 0x73,
+	0x70, 0x65, 0x63, 0x74, 0x54, 0x79, 0x70, 0x65, 0x43, 0x6f, 0x64, 0x65, 0x42, 0x0c, 0x0a, 0x0a,
+	0x5f, 0x73, 0x74, 0x61, 0x72, 0x74, 0x54, 0x69, 0x6d, 0x65, 0x42, 0x0a, 0x0a, 0x08, 0x5f, 0x65,
+	0x6e, 0x64, 0x54, 0x69, 0x6d, 0x65, 0x42, 0x0a, 0x0a, 0x08, 0x5f, 0x6f, 0x72, 0x64, 0x65, 0x72,
+	0x42, 0x79, 0x42, 0x0a, 0x0a, 0x08, 0x5f, 0x61, 0x73, 0x63, 0x46, 0x6c, 0x61, 0x67, 0x22, 0xb4,
+	0x03, 0x0a, 0x1a, 0x44, 0x65, 0x76, 0x69, 0x63, 0x65, 0x43, 0x68, 0x65, 0x63, 0x6b, 0x51, 0x75,
+	0x65, 0x72, 0x79, 0x44, 0x74, 0x6f, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74, 0x12, 0x0e, 0x0a,
+	0x02, 0x73, 0x6e, 0x18, 0x01, 0x20, 0x01, 0x28, 0x09, 0x52, 0x02, 0x73, 0x6e, 0x12, 0x1f, 0x0a,
+	0x08, 0x75, 0x73, 0x65, 0x72, 0x6e, 0x61, 0x6d, 0x65, 0x18, 0x02, 0x20, 0x01, 0x28, 0x09, 0x48,
+	0x00, 0x52, 0x08, 0x75, 0x73, 0x65, 0x72, 0x6e, 0x61, 0x6d, 0x65, 0x88, 0x01, 0x01, 0x12, 0x19,
+	0x0a, 0x05, 0x70, 0x68, 0x6f, 0x6e, 0x65, 0x18, 0x03, 0x20, 0x01, 0x28, 0x09, 0x48, 0x01, 0x52,
+	0x05, 0x70, 0x68, 0x6f, 0x6e, 0x65, 0x88, 0x01, 0x01, 0x12, 0x2d, 0x0a, 0x0f, 0x69, 0x6e, 0x73,
+	0x70, 0x65, 0x63, 0x74, 0x54, 0x79, 0x70, 0x65, 0x43, 0x6f, 0x64, 0x65, 0x18, 0x04, 0x20, 0x01,
+	0x28, 0x09, 0x48, 0x02, 0x52, 0x0f, 0x69, 0x6e, 0x73, 0x70, 0x65, 0x63, 0x74, 0x54, 0x79, 0x70,
+	0x65, 0x43, 0x6f, 0x64, 0x65, 0x88, 0x01, 0x01, 0x12, 0x25, 0x0a, 0x0b, 0x63, 0x68, 0x65, 0x63,
+	0x6b, 0x53, 0x74, 0x61, 0x74, 0x75, 0x73, 0x18, 0x05, 0x20, 0x01, 0x28, 0x03, 0x48, 0x03, 0x52,
+	0x0b, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x53, 0x74, 0x61, 0x74, 0x75, 0x73, 0x88, 0x01, 0x01, 0x12,
+	0x21, 0x0a, 0x09, 0x73, 0x74, 0x61, 0x72, 0x74, 0x54, 0x69, 0x6d, 0x65, 0x18, 0x06, 0x20, 0x01,
+	0x28, 0x09, 0x48, 0x04, 0x52, 0x09, 0x73, 0x74, 0x61, 0x72, 0x74, 0x54, 0x69, 0x6d, 0x65, 0x88,
+	0x01, 0x01, 0x12, 0x1d, 0x0a, 0x07, 0x65, 0x6e, 0x64, 0x54, 0x69, 0x6d, 0x65, 0x18, 0x07, 0x20,
+	0x01, 0x28, 0x09, 0x48, 0x05, 0x52, 0x07, 0x65, 0x6e, 0x64, 0x54, 0x69, 0x6d, 0x65, 0x88, 0x01,
+	0x01, 0x12, 0x18, 0x0a, 0x07, 0x63, 0x75, 0x72, 0x72, 0x65, 0x6e, 0x74, 0x18, 0x08, 0x20, 0x01,
+	0x28, 0x05, 0x52, 0x07, 0x63, 0x75, 0x72, 0x72, 0x65, 0x6e, 0x74, 0x12, 0x12, 0x0a, 0x04, 0x73,
+	0x69, 0x7a, 0x65, 0x18, 0x09, 0x20, 0x01, 0x28, 0x05, 0x52, 0x04, 0x73, 0x69, 0x7a, 0x65, 0x12,
+	0x21, 0x0a, 0x09, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x54, 0x79, 0x70, 0x65, 0x18, 0x0a, 0x20, 0x01,
+	0x28, 0x03, 0x48, 0x06, 0x52, 0x09, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x54, 0x79, 0x70, 0x65, 0x88,
+	0x01, 0x01, 0x42, 0x0b, 0x0a, 0x09, 0x5f, 0x75, 0x73, 0x65, 0x72, 0x6e, 0x61, 0x6d, 0x65, 0x42,
+	0x08, 0x0a, 0x06, 0x5f, 0x70, 0x68, 0x6f, 0x6e, 0x65, 0x42, 0x12, 0x0a, 0x10, 0x5f, 0x69, 0x6e,
+	0x73, 0x70, 0x65, 0x63, 0x74, 0x54, 0x79, 0x70, 0x65, 0x43, 0x6f, 0x64, 0x65, 0x42, 0x0e, 0x0a,
+	0x0c, 0x5f, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x53, 0x74, 0x61, 0x74, 0x75, 0x73, 0x42, 0x0c, 0x0a,
+	0x0a, 0x5f, 0x73, 0x74, 0x61, 0x72, 0x74, 0x54, 0x69, 0x6d, 0x65, 0x42, 0x0a, 0x0a, 0x08, 0x5f,
+	0x65, 0x6e, 0x64, 0x54, 0x69, 0x6d, 0x65, 0x42, 0x0c, 0x0a, 0x0a, 0x5f, 0x63, 0x68, 0x65, 0x63,
+	0x6b, 0x54, 0x79, 0x70, 0x65, 0x22, 0x8e, 0x01, 0x0a, 0x1b, 0x43, 0x68, 0x65, 0x63, 0x6b, 0x49,
+	0x6e, 0x66, 0x6f, 0x4c, 0x69, 0x73, 0x74, 0x56, 0x6f, 0x50, 0x61, 0x67, 0x65, 0x52, 0x65, 0x73,
+	0x70, 0x6f, 0x6e, 0x73, 0x65, 0x12, 0x18, 0x0a, 0x07, 0x63, 0x75, 0x72, 0x72, 0x65, 0x6e, 0x74,
+	0x18, 0x01, 0x20, 0x01, 0x28, 0x03, 0x52, 0x07, 0x63, 0x75, 0x72, 0x72, 0x65, 0x6e, 0x74, 0x12,
+	0x12, 0x0a, 0x04, 0x73, 0x69, 0x7a, 0x65, 0x18, 0x02, 0x20, 0x01, 0x28, 0x03, 0x52, 0x04, 0x73,
+	0x69, 0x7a, 0x65, 0x12, 0x14, 0x0a, 0x05, 0x74, 0x6f, 0x74, 0x61, 0x6c, 0x18, 0x03, 0x20, 0x01,
+	0x28, 0x03, 0x52, 0x05, 0x74, 0x6f, 0x74, 0x61, 0x6c, 0x12, 0x2b, 0x0a, 0x05, 0x69, 0x74, 0x65,
+	0x6d, 0x73, 0x18, 0x04, 0x20, 0x03, 0x28, 0x0b, 0x32, 0x15, 0x2e, 0x64, 0x65, 0x76, 0x69, 0x63,
+	0x65, 0x2e, 0x43, 0x68, 0x65, 0x63, 0x6b, 0x52, 0x65, 0x63, 0x6f, 0x72, 0x64, 0x56, 0x6f, 0x52,
+	0x05, 0x69, 0x74, 0x65, 0x6d, 0x73, 0x22, 0x2d, 0x0a, 0x0f, 0x43, 0x68, 0x65, 0x63, 0x6b, 0x49,
+	0x64, 0x73, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74, 0x12, 0x1a, 0x0a, 0x08, 0x63, 0x68, 0x65,
+	0x63, 0x6b, 0x49, 0x64, 0x73, 0x18, 0x01, 0x20, 0x03, 0x28, 0x09, 0x52, 0x08, 0x63, 0x68, 0x65,
+	0x63, 0x6b, 0x49, 0x64, 0x73, 0x22, 0x46, 0x0a, 0x17, 0x43, 0x68, 0x65, 0x63, 0x6b, 0x49, 0x6e,
+	0x66, 0x6f, 0x4c, 0x69, 0x73, 0x74, 0x56, 0x6f, 0x52, 0x65, 0x73, 0x70, 0x6f, 0x6e, 0x73, 0x65,
+	0x12, 0x2b, 0x0a, 0x05, 0x69, 0x74, 0x65, 0x6d, 0x73, 0x18, 0x01, 0x20, 0x03, 0x28, 0x0b, 0x32,
 	0x15, 0x2e, 0x64, 0x65, 0x76, 0x69, 0x63, 0x65, 0x2e, 0x43, 0x68, 0x65, 0x63, 0x6b, 0x52, 0x65,
 	0x63, 0x6f, 0x72, 0x64, 0x56, 0x6f, 0x52, 0x05, 0x69, 0x74, 0x65, 0x6d, 0x73, 0x22, 0xd6, 0x03,
 	0x0a, 0x13, 0x49, 0x6e, 0x66, 0x72, 0x61, 0x72, 0x65, 0x64, 0x44, 0x61, 0x74, 0x61, 0x52, 0x65,
@@ -2538,7 +2791,7 @@ var file_device_check_proto_rawDesc = []byte{
 	0x18, 0x0a, 0x14, 0x52, 0x45, 0x50, 0x4f, 0x52, 0x54, 0x5f, 0x57, 0x41, 0x49, 0x54, 0x49, 0x4e,
 	0x47, 0x5f, 0x45, 0x44, 0x49, 0x54, 0x45, 0x10, 0x32, 0x12, 0x14, 0x0a, 0x10, 0x52, 0x45, 0x50,
 	0x4f, 0x52, 0x54, 0x5f, 0x50, 0x55, 0x42, 0x4c, 0x49, 0x53, 0x48, 0x45, 0x44, 0x10, 0x3c, 0x32,
-	0xbb, 0x0b, 0x0a, 0x0c, 0x43, 0x68, 0x65, 0x63, 0x6b, 0x53, 0x65, 0x72, 0x76, 0x69, 0x63, 0x65,
+	0xdd, 0x0d, 0x0a, 0x0c, 0x43, 0x68, 0x65, 0x63, 0x6b, 0x53, 0x65, 0x72, 0x76, 0x69, 0x63, 0x65,
 	0x12, 0x75, 0x0a, 0x0e, 0x55, 0x70, 0x6c, 0x6f, 0x61, 0x64, 0x49, 0x6e, 0x66, 0x72, 0x61, 0x72,
 	0x65, 0x64, 0x12, 0x1b, 0x2e, 0x64, 0x65, 0x76, 0x69, 0x63, 0x65, 0x2e, 0x49, 0x6e, 0x66, 0x72,
 	0x61, 0x72, 0x65, 0x64, 0x44, 0x61, 0x74, 0x61, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74, 0x1a,
@@ -2629,11 +2882,30 @@ var file_device_check_proto_rawDesc = []byte{
 	0x75, 0x73, 0x52, 0x65, 0x73, 0x70, 0x6f, 0x6e, 0x73, 0x65, 0x22, 0x31, 0x82, 0xd3, 0xe4, 0x93,
 	0x02, 0x2b, 0x22, 0x26, 0x2f, 0x69, 0x6e, 0x66, 0x72, 0x61, 0x72, 0x65, 0x64, 0x2d, 0x63, 0x68,
 	0x65, 0x63, 0x6b, 0x2f, 0x55, 0x70, 0x64, 0x61, 0x74, 0x65, 0x43, 0x6f, 0x6e, 0x74, 0x65, 0x6e,
-	0x74, 0x42, 0x79, 0x43, 0x68, 0x65, 0x63, 0x6b, 0x49, 0x64, 0x3a, 0x01, 0x2a, 0x42, 0x39, 0x0a,
-	0x06, 0x64, 0x65, 0x76, 0x69, 0x63, 0x65, 0x42, 0x05, 0x43, 0x68, 0x65, 0x63, 0x6b, 0x5a, 0x28,
-	0x67, 0x69, 0x74, 0x6c, 0x61, 0x62, 0x2e, 0x79, 0x7a, 0x79, 0x67, 0x73, 0x2e, 0x63, 0x6f, 0x6d,
-	0x2f, 0x70, 0x68, 0x79, 0x73, 0x69, 0x63, 0x69, 0x61, 0x6e, 0x2f, 0x69, 0x64, 0x6c, 0x2f, 0x67,
-	0x6f, 0x2f, 0x64, 0x65, 0x76, 0x69, 0x63, 0x65, 0x62, 0x06, 0x70, 0x72, 0x6f, 0x74, 0x6f, 0x33,
+	0x74, 0x42, 0x79, 0x43, 0x68, 0x65, 0x63, 0x6b, 0x49, 0x64, 0x3a, 0x01, 0x2a, 0x12, 0x91, 0x01,
+	0x0a, 0x16, 0x47, 0x65, 0x74, 0x43, 0x68, 0x65, 0x63, 0x6b, 0x4c, 0x69, 0x73, 0x74, 0x42, 0x79,
+	0x43, 0x68, 0x65, 0x63, 0x6b, 0x49, 0x64, 0x73, 0x12, 0x17, 0x2e, 0x64, 0x65, 0x76, 0x69, 0x63,
+	0x65, 0x2e, 0x43, 0x68, 0x65, 0x63, 0x6b, 0x49, 0x64, 0x73, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73,
+	0x74, 0x1a, 0x1f, 0x2e, 0x64, 0x65, 0x76, 0x69, 0x63, 0x65, 0x2e, 0x43, 0x68, 0x65, 0x63, 0x6b,
+	0x49, 0x6e, 0x66, 0x6f, 0x4c, 0x69, 0x73, 0x74, 0x56, 0x6f, 0x52, 0x65, 0x73, 0x70, 0x6f, 0x6e,
+	0x73, 0x65, 0x22, 0x3d, 0x82, 0xd3, 0xe4, 0x93, 0x02, 0x37, 0x22, 0x32, 0x2f, 0x69, 0x6e, 0x66,
+	0x72, 0x61, 0x72, 0x65, 0x64, 0x2d, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x2f, 0x63, 0x6c, 0x69, 0x6e,
+	0x69, 0x63, 0x43, 0x68, 0x65, 0x63, 0x6b, 0x2f, 0x67, 0x65, 0x74, 0x43, 0x68, 0x65, 0x63, 0x6b,
+	0x4c, 0x69, 0x73, 0x74, 0x42, 0x79, 0x43, 0x68, 0x65, 0x63, 0x6b, 0x49, 0x64, 0x73, 0x3a, 0x01,
+	0x2a, 0x12, 0x8b, 0x01, 0x0a, 0x10, 0x53, 0x61, 0x76, 0x65, 0x49, 0x6e, 0x66, 0x72, 0x61, 0x72,
+	0x65, 0x64, 0x54, 0x65, 0x6d, 0x70, 0x12, 0x1f, 0x2e, 0x64, 0x65, 0x76, 0x69, 0x63, 0x65, 0x2e,
+	0x53, 0x61, 0x76, 0x65, 0x49, 0x6e, 0x66, 0x72, 0x61, 0x72, 0x65, 0x64, 0x54, 0x65, 0x6d, 0x70,
+	0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74, 0x1a, 0x20, 0x2e, 0x64, 0x65, 0x76, 0x69, 0x63, 0x65,
+	0x2e, 0x53, 0x61, 0x76, 0x65, 0x49, 0x6e, 0x66, 0x72, 0x61, 0x72, 0x65, 0x64, 0x54, 0x65, 0x6d,
+	0x70, 0x52, 0x65, 0x73, 0x70, 0x6f, 0x6e, 0x73, 0x65, 0x22, 0x34, 0x82, 0xd3, 0xe4, 0x93, 0x02,
+	0x2e, 0x22, 0x29, 0x2f, 0x69, 0x6e, 0x66, 0x72, 0x61, 0x72, 0x65, 0x64, 0x2d, 0x63, 0x68, 0x65,
+	0x63, 0x6b, 0x2f, 0x69, 0x6e, 0x66, 0x72, 0x61, 0x72, 0x65, 0x64, 0x2f, 0x73, 0x61, 0x76, 0x65,
+	0x49, 0x6e, 0x66, 0x72, 0x61, 0x72, 0x65, 0x64, 0x54, 0x65, 0x6d, 0x70, 0x3a, 0x01, 0x2a, 0x42,
+	0x39, 0x0a, 0x06, 0x64, 0x65, 0x76, 0x69, 0x63, 0x65, 0x42, 0x05, 0x43, 0x68, 0x65, 0x63, 0x6b,
+	0x5a, 0x28, 0x67, 0x69, 0x74, 0x6c, 0x61, 0x62, 0x2e, 0x79, 0x7a, 0x79, 0x67, 0x73, 0x2e, 0x63,
+	0x6f, 0x6d, 0x2f, 0x70, 0x68, 0x79, 0x73, 0x69, 0x63, 0x69, 0x61, 0x6e, 0x2f, 0x69, 0x64, 0x6c,
+	0x2f, 0x67, 0x6f, 0x2f, 0x64, 0x65, 0x76, 0x69, 0x63, 0x65, 0x62, 0x06, 0x70, 0x72, 0x6f, 0x74,
+	0x6f, 0x33,
 }
 
 var (
@@ -2649,62 +2921,71 @@ func file_device_check_proto_rawDescGZIP() []byte {
 }
 
 var file_device_check_proto_enumTypes = make([]protoimpl.EnumInfo, 1)
-var file_device_check_proto_msgTypes = make([]protoimpl.MessageInfo, 18)
+var file_device_check_proto_msgTypes = make([]protoimpl.MessageInfo, 22)
 var file_device_check_proto_goTypes = []interface{}{
 	(Check_Status)(0),                         // 0: device.Check_Status
-	(*ClinicCheckQueryDtoRequest)(nil),        // 1: device.ClinicCheckQueryDtoRequest
-	(*DeviceCheckQueryDtoRequest)(nil),        // 2: device.DeviceCheckQueryDtoRequest
-	(*CheckInfoListVoPageResponse)(nil),       // 3: device.CheckInfoListVoPageResponse
-	(*InfraredDataRequest)(nil),               // 4: device.InfraredDataRequest
-	(*EnvironParamRequest)(nil),               // 5: device.EnvironParamRequest
-	(*InfraredVoResponse)(nil),                // 6: device.InfraredVoResponse
-	(*CheckRecordVo)(nil),                     // 7: device.CheckRecordVo
-	(*CreateCheckRecordInsertDtoRequest)(nil), // 8: device.CreateCheckRecordInsertDtoRequest
-	(*CheckRecord)(nil),                       // 9: device.CheckRecord
-	(*CreateCheckResponse)(nil),               // 10: device.CreateCheckResponse
-	(*DeviceSnRequest)(nil),                   // 11: device.DeviceSnRequest
-	(*CheckAliasVoResponse)(nil),              // 12: device.CheckAliasVoResponse
-	(*CheckAliasVo)(nil),                      // 13: device.CheckAliasVo
-	(*CheckIdStatusRequest)(nil),              // 14: device.CheckIdStatusRequest
-	(*CheckLastRequest)(nil),                  // 15: device.CheckLastRequest
-	(*CheckIdStatusResponse)(nil),             // 16: device.CheckIdStatusResponse
-	(*CheckIdRequest)(nil),                    // 17: device.CheckIdRequest
-	(*CheckIdContentRequest)(nil),             // 18: device.CheckIdContentRequest
+	(*SaveInfraredTempRequest)(nil),           // 1: device.SaveInfraredTempRequest
+	(*SaveInfraredTempResponse)(nil),          // 2: device.SaveInfraredTempResponse
+	(*ClinicCheckQueryDtoRequest)(nil),        // 3: device.ClinicCheckQueryDtoRequest
+	(*DeviceCheckQueryDtoRequest)(nil),        // 4: device.DeviceCheckQueryDtoRequest
+	(*CheckInfoListVoPageResponse)(nil),       // 5: device.CheckInfoListVoPageResponse
+	(*CheckIdsRequest)(nil),                   // 6: device.CheckIdsRequest
+	(*CheckInfoListVoResponse)(nil),           // 7: device.CheckInfoListVoResponse
+	(*InfraredDataRequest)(nil),               // 8: device.InfraredDataRequest
+	(*EnvironParamRequest)(nil),               // 9: device.EnvironParamRequest
+	(*InfraredVoResponse)(nil),                // 10: device.InfraredVoResponse
+	(*CheckRecordVo)(nil),                     // 11: device.CheckRecordVo
+	(*CreateCheckRecordInsertDtoRequest)(nil), // 12: device.CreateCheckRecordInsertDtoRequest
+	(*CheckRecord)(nil),                       // 13: device.CheckRecord
+	(*CreateCheckResponse)(nil),               // 14: device.CreateCheckResponse
+	(*DeviceSnRequest)(nil),                   // 15: device.DeviceSnRequest
+	(*CheckAliasVoResponse)(nil),              // 16: device.CheckAliasVoResponse
+	(*CheckAliasVo)(nil),                      // 17: device.CheckAliasVo
+	(*CheckIdStatusRequest)(nil),              // 18: device.CheckIdStatusRequest
+	(*CheckLastRequest)(nil),                  // 19: device.CheckLastRequest
+	(*CheckIdStatusResponse)(nil),             // 20: device.CheckIdStatusResponse
+	(*CheckIdRequest)(nil),                    // 21: device.CheckIdRequest
+	(*CheckIdContentRequest)(nil),             // 22: device.CheckIdContentRequest
 }
 var file_device_check_proto_depIdxs = []int32{
-	7,  // 0: device.CheckInfoListVoPageResponse.items:type_name -> device.CheckRecordVo
-	5,  // 1: device.InfraredDataRequest.environParams:type_name -> device.EnvironParamRequest
-	5,  // 2: device.InfraredVoResponse.environParams:type_name -> device.EnvironParamRequest
-	7,  // 3: device.InfraredVoResponse.checkRecordVo:type_name -> device.CheckRecordVo
-	9,  // 4: device.CreateCheckRecordInsertDtoRequest.checkRecord:type_name -> device.CheckRecord
-	13, // 5: device.CheckAliasVoResponse.checkAliasVo:type_name -> device.CheckAliasVo
-	4,  // 6: device.CheckService.UploadInfrared:input_type -> device.InfraredDataRequest
-	1,  // 7: device.CheckService.QueryClinicCheckList:input_type -> device.ClinicCheckQueryDtoRequest
-	2,  // 8: device.CheckService.QueryDeviceCheckList:input_type -> device.DeviceCheckQueryDtoRequest
-	9,  // 9: device.CheckService.CreateClinicCheckRecord:input_type -> device.CheckRecord
-	8,  // 10: device.CheckService.CreateDeviceCheckRecord:input_type -> device.CreateCheckRecordInsertDtoRequest
-	11, // 11: device.CheckService.GetDeviceCheckAlias:input_type -> device.DeviceSnRequest
-	17, // 12: device.CheckService.GetRecordById:input_type -> device.CheckIdRequest
-	14, // 13: device.CheckService.UpdateStatusByCheckId:input_type -> device.CheckIdStatusRequest
-	15, // 14: device.CheckService.GetLastCheck:input_type -> device.CheckLastRequest
-	15, // 15: device.CheckService.GetLastCheckAllStatus:input_type -> device.CheckLastRequest
-	18, // 16: device.CheckService.UpdateContentByCheckId:input_type -> device.CheckIdContentRequest
-	6,  // 17: device.CheckService.UploadInfrared:output_type -> device.InfraredVoResponse
-	3,  // 18: device.CheckService.QueryClinicCheckList:output_type -> device.CheckInfoListVoPageResponse
-	3,  // 19: device.CheckService.QueryDeviceCheckList:output_type -> device.CheckInfoListVoPageResponse
-	10, // 20: device.CheckService.CreateClinicCheckRecord:output_type -> device.CreateCheckResponse
-	7,  // 21: device.CheckService.CreateDeviceCheckRecord:output_type -> device.CheckRecordVo
-	12, // 22: device.CheckService.GetDeviceCheckAlias:output_type -> device.CheckAliasVoResponse
-	7,  // 23: device.CheckService.GetRecordById:output_type -> device.CheckRecordVo
-	16, // 24: device.CheckService.UpdateStatusByCheckId:output_type -> device.CheckIdStatusResponse
-	7,  // 25: device.CheckService.GetLastCheck:output_type -> device.CheckRecordVo
-	7,  // 26: device.CheckService.GetLastCheckAllStatus:output_type -> device.CheckRecordVo
-	16, // 27: device.CheckService.UpdateContentByCheckId:output_type -> device.CheckIdStatusResponse
-	17, // [17:28] is the sub-list for method output_type
-	6,  // [6:17] is the sub-list for method input_type
-	6,  // [6:6] is the sub-list for extension type_name
-	6,  // [6:6] is the sub-list for extension extendee
-	0,  // [0:6] is the sub-list for field type_name
+	11, // 0: device.CheckInfoListVoPageResponse.items:type_name -> device.CheckRecordVo
+	11, // 1: device.CheckInfoListVoResponse.items:type_name -> device.CheckRecordVo
+	9,  // 2: device.InfraredDataRequest.environParams:type_name -> device.EnvironParamRequest
+	9,  // 3: device.InfraredVoResponse.environParams:type_name -> device.EnvironParamRequest
+	11, // 4: device.InfraredVoResponse.checkRecordVo:type_name -> device.CheckRecordVo
+	13, // 5: device.CreateCheckRecordInsertDtoRequest.checkRecord:type_name -> device.CheckRecord
+	17, // 6: device.CheckAliasVoResponse.checkAliasVo:type_name -> device.CheckAliasVo
+	8,  // 7: device.CheckService.UploadInfrared:input_type -> device.InfraredDataRequest
+	3,  // 8: device.CheckService.QueryClinicCheckList:input_type -> device.ClinicCheckQueryDtoRequest
+	4,  // 9: device.CheckService.QueryDeviceCheckList:input_type -> device.DeviceCheckQueryDtoRequest
+	13, // 10: device.CheckService.CreateClinicCheckRecord:input_type -> device.CheckRecord
+	12, // 11: device.CheckService.CreateDeviceCheckRecord:input_type -> device.CreateCheckRecordInsertDtoRequest
+	15, // 12: device.CheckService.GetDeviceCheckAlias:input_type -> device.DeviceSnRequest
+	21, // 13: device.CheckService.GetRecordById:input_type -> device.CheckIdRequest
+	18, // 14: device.CheckService.UpdateStatusByCheckId:input_type -> device.CheckIdStatusRequest
+	19, // 15: device.CheckService.GetLastCheck:input_type -> device.CheckLastRequest
+	19, // 16: device.CheckService.GetLastCheckAllStatus:input_type -> device.CheckLastRequest
+	22, // 17: device.CheckService.UpdateContentByCheckId:input_type -> device.CheckIdContentRequest
+	6,  // 18: device.CheckService.GetCheckListByCheckIds:input_type -> device.CheckIdsRequest
+	1,  // 19: device.CheckService.SaveInfraredTemp:input_type -> device.SaveInfraredTempRequest
+	10, // 20: device.CheckService.UploadInfrared:output_type -> device.InfraredVoResponse
+	5,  // 21: device.CheckService.QueryClinicCheckList:output_type -> device.CheckInfoListVoPageResponse
+	5,  // 22: device.CheckService.QueryDeviceCheckList:output_type -> device.CheckInfoListVoPageResponse
+	14, // 23: device.CheckService.CreateClinicCheckRecord:output_type -> device.CreateCheckResponse
+	11, // 24: device.CheckService.CreateDeviceCheckRecord:output_type -> device.CheckRecordVo
+	16, // 25: device.CheckService.GetDeviceCheckAlias:output_type -> device.CheckAliasVoResponse
+	11, // 26: device.CheckService.GetRecordById:output_type -> device.CheckRecordVo
+	20, // 27: device.CheckService.UpdateStatusByCheckId:output_type -> device.CheckIdStatusResponse
+	11, // 28: device.CheckService.GetLastCheck:output_type -> device.CheckRecordVo
+	11, // 29: device.CheckService.GetLastCheckAllStatus:output_type -> device.CheckRecordVo
+	20, // 30: device.CheckService.UpdateContentByCheckId:output_type -> device.CheckIdStatusResponse
+	7,  // 31: device.CheckService.GetCheckListByCheckIds:output_type -> device.CheckInfoListVoResponse
+	2,  // 32: device.CheckService.SaveInfraredTemp:output_type -> device.SaveInfraredTempResponse
+	20, // [20:33] is the sub-list for method output_type
+	7,  // [7:20] is the sub-list for method input_type
+	7,  // [7:7] is the sub-list for extension type_name
+	7,  // [7:7] is the sub-list for extension extendee
+	0,  // [0:7] is the sub-list for field type_name
 }
 
 func init() { file_device_check_proto_init() }
@@ -2714,7 +2995,7 @@ func file_device_check_proto_init() {
 	}
 	if !protoimpl.UnsafeEnabled {
 		file_device_check_proto_msgTypes[0].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*ClinicCheckQueryDtoRequest); i {
+			switch v := v.(*SaveInfraredTempRequest); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -2726,7 +3007,7 @@ func file_device_check_proto_init() {
 			}
 		}
 		file_device_check_proto_msgTypes[1].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*DeviceCheckQueryDtoRequest); i {
+			switch v := v.(*SaveInfraredTempResponse); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -2738,7 +3019,7 @@ func file_device_check_proto_init() {
 			}
 		}
 		file_device_check_proto_msgTypes[2].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*CheckInfoListVoPageResponse); i {
+			switch v := v.(*ClinicCheckQueryDtoRequest); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -2750,7 +3031,7 @@ func file_device_check_proto_init() {
 			}
 		}
 		file_device_check_proto_msgTypes[3].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*InfraredDataRequest); i {
+			switch v := v.(*DeviceCheckQueryDtoRequest); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -2762,7 +3043,7 @@ func file_device_check_proto_init() {
 			}
 		}
 		file_device_check_proto_msgTypes[4].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*EnvironParamRequest); i {
+			switch v := v.(*CheckInfoListVoPageResponse); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -2774,7 +3055,7 @@ func file_device_check_proto_init() {
 			}
 		}
 		file_device_check_proto_msgTypes[5].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*InfraredVoResponse); i {
+			switch v := v.(*CheckIdsRequest); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -2786,7 +3067,7 @@ func file_device_check_proto_init() {
 			}
 		}
 		file_device_check_proto_msgTypes[6].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*CheckRecordVo); i {
+			switch v := v.(*CheckInfoListVoResponse); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -2798,7 +3079,7 @@ func file_device_check_proto_init() {
 			}
 		}
 		file_device_check_proto_msgTypes[7].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*CreateCheckRecordInsertDtoRequest); i {
+			switch v := v.(*InfraredDataRequest); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -2810,7 +3091,7 @@ func file_device_check_proto_init() {
 			}
 		}
 		file_device_check_proto_msgTypes[8].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*CheckRecord); i {
+			switch v := v.(*EnvironParamRequest); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -2822,7 +3103,7 @@ func file_device_check_proto_init() {
 			}
 		}
 		file_device_check_proto_msgTypes[9].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*CreateCheckResponse); i {
+			switch v := v.(*InfraredVoResponse); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -2834,7 +3115,7 @@ func file_device_check_proto_init() {
 			}
 		}
 		file_device_check_proto_msgTypes[10].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*DeviceSnRequest); i {
+			switch v := v.(*CheckRecordVo); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -2846,7 +3127,7 @@ func file_device_check_proto_init() {
 			}
 		}
 		file_device_check_proto_msgTypes[11].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*CheckAliasVoResponse); i {
+			switch v := v.(*CreateCheckRecordInsertDtoRequest); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -2858,7 +3139,7 @@ func file_device_check_proto_init() {
 			}
 		}
 		file_device_check_proto_msgTypes[12].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*CheckAliasVo); i {
+			switch v := v.(*CheckRecord); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -2870,7 +3151,7 @@ func file_device_check_proto_init() {
 			}
 		}
 		file_device_check_proto_msgTypes[13].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*CheckIdStatusRequest); i {
+			switch v := v.(*CreateCheckResponse); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -2882,7 +3163,7 @@ func file_device_check_proto_init() {
 			}
 		}
 		file_device_check_proto_msgTypes[14].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*CheckLastRequest); i {
+			switch v := v.(*DeviceSnRequest); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -2894,7 +3175,7 @@ func file_device_check_proto_init() {
 			}
 		}
 		file_device_check_proto_msgTypes[15].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*CheckIdStatusResponse); i {
+			switch v := v.(*CheckAliasVoResponse); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -2906,7 +3187,7 @@ func file_device_check_proto_init() {
 			}
 		}
 		file_device_check_proto_msgTypes[16].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*CheckIdRequest); i {
+			switch v := v.(*CheckAliasVo); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -2918,6 +3199,54 @@ func file_device_check_proto_init() {
 			}
 		}
 		file_device_check_proto_msgTypes[17].Exporter = func(v interface{}, i int) interface{} {
+			switch v := v.(*CheckIdStatusRequest); i {
+			case 0:
+				return &v.state
+			case 1:
+				return &v.sizeCache
+			case 2:
+				return &v.unknownFields
+			default:
+				return nil
+			}
+		}
+		file_device_check_proto_msgTypes[18].Exporter = func(v interface{}, i int) interface{} {
+			switch v := v.(*CheckLastRequest); i {
+			case 0:
+				return &v.state
+			case 1:
+				return &v.sizeCache
+			case 2:
+				return &v.unknownFields
+			default:
+				return nil
+			}
+		}
+		file_device_check_proto_msgTypes[19].Exporter = func(v interface{}, i int) interface{} {
+			switch v := v.(*CheckIdStatusResponse); i {
+			case 0:
+				return &v.state
+			case 1:
+				return &v.sizeCache
+			case 2:
+				return &v.unknownFields
+			default:
+				return nil
+			}
+		}
+		file_device_check_proto_msgTypes[20].Exporter = func(v interface{}, i int) interface{} {
+			switch v := v.(*CheckIdRequest); i {
+			case 0:
+				return &v.state
+			case 1:
+				return &v.sizeCache
+			case 2:
+				return &v.unknownFields
+			default:
+				return nil
+			}
+		}
+		file_device_check_proto_msgTypes[21].Exporter = func(v interface{}, i int) interface{} {
 			switch v := v.(*CheckIdContentRequest); i {
 			case 0:
 				return &v.state
@@ -2930,20 +3259,20 @@ func file_device_check_proto_init() {
 			}
 		}
 	}
-	file_device_check_proto_msgTypes[0].OneofWrappers = []interface{}{}
-	file_device_check_proto_msgTypes[1].OneofWrappers = []interface{}{}
+	file_device_check_proto_msgTypes[2].OneofWrappers = []interface{}{}
 	file_device_check_proto_msgTypes[3].OneofWrappers = []interface{}{}
-	file_device_check_proto_msgTypes[5].OneofWrappers = []interface{}{}
-	file_device_check_proto_msgTypes[6].OneofWrappers = []interface{}{}
-	file_device_check_proto_msgTypes[8].OneofWrappers = []interface{}{}
-	file_device_check_proto_msgTypes[14].OneofWrappers = []interface{}{}
+	file_device_check_proto_msgTypes[7].OneofWrappers = []interface{}{}
+	file_device_check_proto_msgTypes[9].OneofWrappers = []interface{}{}
+	file_device_check_proto_msgTypes[10].OneofWrappers = []interface{}{}
+	file_device_check_proto_msgTypes[12].OneofWrappers = []interface{}{}
+	file_device_check_proto_msgTypes[18].OneofWrappers = []interface{}{}
 	type x struct{}
 	out := protoimpl.TypeBuilder{
 		File: protoimpl.DescBuilder{
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
 			RawDescriptor: file_device_check_proto_rawDesc,
 			NumEnums:      1,
-			NumMessages:   18,
+			NumMessages:   22,
 			NumExtensions: 0,
 			NumServices:   1,
 		},

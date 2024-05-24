@@ -550,6 +550,39 @@
 				]
 			}
 		},
+		"/infrared-check/clinicCheck/getCheckListByCheckIds": {
+			"post": {
+				"operationId": "CheckService_GetCheckListByCheckIds",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/deviceCheckIdsRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceCheckInfoListVoResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据checkIds批量获取检查列表信息",
+				"tags": [
+					"CheckService"
+				]
+			}
+		},
 		"/infrared-check/clinicCheck/getLastCheck": {
 			"get": {
 				"operationId": "CheckService_GetLastCheck",
@@ -828,6 +861,39 @@
 					}
 				},
 				"summary": "设备端红外舌面检查列表",
+				"tags": [
+					"CheckService"
+				]
+			}
+		},
+		"/infrared-check/infrared/saveInfraredTemp": {
+			"post": {
+				"operationId": "CheckService_SaveInfraredTemp",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/deviceSaveInfraredTempRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceSaveInfraredTempResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "保存红外图像温窗温宽",
 				"tags": [
 					"CheckService"
 				]
@@ -1528,6 +1594,20 @@
 						"name": "size",
 						"required": false,
 						"type": "integer"
+					},
+					{
+						"description": "排序字段 年龄：age 申请时间：applicationTime",
+						"in": "query",
+						"name": "orderBy",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "排序规则 默认降序 false",
+						"in": "query",
+						"name": "ascFlag",
+						"required": false,
+						"type": "boolean"
 					}
 				],
 				"responses": {
@@ -15680,6 +15760,17 @@
 			},
 			"type": "object"
 		},
+		"deviceCheckIdsRequest": {
+			"properties": {
+				"checkIds": {
+					"items": {
+						"type": "string"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"deviceCheckInfoListVoPageResponse": {
 			"properties": {
 				"current": {
@@ -15707,6 +15798,19 @@
 				}
 			},
 			"title": "红外舌面检查列表返回vo",
+			"type": "object"
+		},
+		"deviceCheckInfoListVoResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/deviceCheckRecordVo",
+						"type": "object"
+					},
+					"title": "数组",
+					"type": "array"
+				}
+			},
 			"type": "object"
 		},
 		"deviceCheckRecord": {
@@ -15950,6 +16054,10 @@
 		},
 		"deviceClinicCheckQueryDtoRequest": {
 			"properties": {
+				"ascFlag": {
+					"title": "排序规则 默认降序 false",
+					"type": "boolean"
+				},
 				"checkId": {
 					"title": "检查id",
 					"type": "string"
@@ -15974,6 +16082,10 @@
 				},
 				"inspectTypeCode": {
 					"title": "检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】",
+					"type": "string"
+				},
+				"orderBy": {
+					"title": "排序字段 年龄：age 申请时间：applicationTime",
 					"type": "string"
 				},
 				"patientId": {
@@ -16761,6 +16873,32 @@
 				}
 			},
 			"title": "红外图像上传返回参数",
+			"type": "object"
+		},
+		"deviceSaveInfraredTempRequest": {
+			"properties": {
+				"checkId": {
+					"title": "检查ID\n@gotags: binding:\"required\"",
+					"type": "string"
+				},
+				"warmWidth": {
+					"title": "温宽\n@gotags: binding:\"required\"",
+					"type": "string"
+				},
+				"warmWindow": {
+					"title": "温窗\n@gotags: binding:\"required\"",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"deviceSaveInfraredTempResponse": {
+			"properties": {
+				"flag": {
+					"title": "创建成功与否",
+					"type": "boolean"
+				}
+			},
 			"type": "object"
 		},
 		"deviceSnCodesQueryRequest": {
