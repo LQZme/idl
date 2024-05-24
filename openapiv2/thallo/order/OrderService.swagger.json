@@ -151,7 +151,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/thalloListExecRecordResponse"
+              "$ref": "#/definitions/thalloOrderAndroidPageResponse"
             }
           },
           "default": {
@@ -212,6 +212,13 @@
             "required": false,
             "type": "integer",
             "format": "int32"
+          },
+          {
+            "name": "physiotherapist",
+            "description": "go处理专用字段 当mine是1时  go将当前登录人的name用该字段传到Java端  0时 不用处理",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [
@@ -1708,6 +1715,91 @@
       },
       "title": "智能红外光灸步骤表"
     },
+    "thalloOrderAndroidExecRecord": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "plan_name": {
+          "type": "string",
+          "title": "方案名称"
+        },
+        "patient_name": {
+          "type": "string",
+          "title": "患者姓名"
+        },
+        "physiotherapist": {
+          "type": "string",
+          "title": "理疗师"
+        },
+        "duration": {
+          "type": "integer",
+          "format": "int32",
+          "title": "时长(分钟)"
+        },
+        "status": {
+          "type": "integer",
+          "format": "int32",
+          "title": "状态"
+        },
+        "status_show": {
+          "type": "string",
+          "title": "状态描述"
+        },
+        "exec_time": {
+          "type": "string",
+          "title": "执行时间"
+        },
+        "start_time": {
+          "type": "string",
+          "title": "服务开始时间"
+        },
+        "end_time": {
+          "type": "string",
+          "title": "服务结束时间"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "plan_info": {
+          "type": "string",
+          "title": "方案快照"
+        },
+        "is_contain_sub_plan": {
+          "type": "boolean",
+          "title": "是否包含子项目  true包含  false不包含"
+        },
+        "detailList": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloOrderExecRecordDetailResponse"
+          },
+          "title": "子项数据"
+        }
+      }
+    },
+    "thalloOrderAndroidPageResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloOrderAndroidExecRecord"
+          },
+          "title": "执行记录列表"
+        },
+        "total": {
+          "type": "integer",
+          "format": "int32",
+          "title": "总数"
+        }
+      }
+    },
     "thalloOrderCreateRequest": {
       "type": "object",
       "properties": {
@@ -1785,6 +1877,42 @@
             "$ref": "#/definitions/thalloExternalTreatmentOrderProjectDetail"
           },
           "title": "该订单下的项目详情"
+        }
+      }
+    },
+    "thalloOrderExecRecordDetailResponse": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "orderId": {
+          "type": "integer",
+          "format": "int32",
+          "title": "外治订单id"
+        },
+        "execRecordId": {
+          "type": "integer",
+          "format": "int32",
+          "title": "订单执行记录id"
+        },
+        "name": {
+          "type": "string",
+          "title": "明细名称"
+        },
+        "state": {
+          "type": "integer",
+          "format": "int32",
+          "title": "状态 -1 待执行 1 已执行"
+        },
+        "physiotherapist": {
+          "type": "string",
+          "title": "理疗师"
         }
       }
     },

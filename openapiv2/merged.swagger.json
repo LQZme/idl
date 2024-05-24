@@ -36924,6 +36924,91 @@
 			"title": "智能红外光灸步骤表",
 			"type": "object"
 		},
+		"thalloOrderAndroidExecRecord": {
+			"properties": {
+				"detailList": {
+					"items": {
+						"$ref": "#/definitions/thalloOrderExecRecordDetailResponse",
+						"type": "object"
+					},
+					"title": "子项数据",
+					"type": "array"
+				},
+				"duration": {
+					"format": "int32",
+					"title": "时长(分钟)",
+					"type": "integer"
+				},
+				"end_time": {
+					"title": "服务结束时间",
+					"type": "string"
+				},
+				"exec_time": {
+					"title": "执行时间",
+					"type": "string"
+				},
+				"id": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"is_contain_sub_plan": {
+					"title": "是否包含子项目  true包含  false不包含",
+					"type": "boolean"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"patient_name": {
+					"title": "患者姓名",
+					"type": "string"
+				},
+				"physiotherapist": {
+					"title": "理疗师",
+					"type": "string"
+				},
+				"plan_info": {
+					"title": "方案快照",
+					"type": "string"
+				},
+				"plan_name": {
+					"title": "方案名称",
+					"type": "string"
+				},
+				"start_time": {
+					"title": "服务开始时间",
+					"type": "string"
+				},
+				"status": {
+					"format": "int32",
+					"title": "状态",
+					"type": "integer"
+				},
+				"status_show": {
+					"title": "状态描述",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"thalloOrderAndroidPageResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/thalloOrderAndroidExecRecord",
+						"type": "object"
+					},
+					"title": "执行记录列表",
+					"type": "array"
+				},
+				"total": {
+					"format": "int32",
+					"title": "总数",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
 		"thalloOrderCreateRequest": {
 			"properties": {
 				"age": {
@@ -37000,6 +37085,42 @@
 					},
 					"title": "该订单下的项目详情",
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"thalloOrderExecRecordDetailResponse": {
+			"properties": {
+				"execRecordId": {
+					"format": "int32",
+					"title": "订单执行记录id",
+					"type": "integer"
+				},
+				"id": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"name": {
+					"title": "明细名称",
+					"type": "string"
+				},
+				"orderId": {
+					"format": "int32",
+					"title": "外治订单id",
+					"type": "integer"
+				},
+				"physiotherapist": {
+					"title": "理疗师",
+					"type": "string"
+				},
+				"state": {
+					"format": "int32",
+					"title": "状态 -1 待执行 1 已执行",
+					"type": "integer"
 				}
 			},
 			"type": "object"
