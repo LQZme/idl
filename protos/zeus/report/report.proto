@@ -31,6 +31,13 @@ service ReportService {
     };
   };
 
+  // 批量编辑报告数据后更新pdf
+  rpc GeneBatchReleaseReport(GeneBatchReleaseReportRequest) returns (google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/report/release/batch_report"
+      body: "*"
+    };
+  };
 }
 
 message GetPlatformReportAddressResp{
@@ -49,4 +56,12 @@ message GetReportListRequest{
 
 message GeneReleaseReportRequest {
   string reportId = 1; // 报告ID
+}
+
+message BatchReleaseReportItem {
+  string reportId = 1; // 报告ID
+  string check_id = 2;  //检查id
+}
+message GeneBatchReleaseReportRequest {
+  repeated BatchReleaseReportItem item = 1; // 修改的报告列表
 }
