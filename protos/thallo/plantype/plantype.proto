@@ -22,6 +22,12 @@ service PlanTypeService {
       get: "/v1/external_treatment_plan_type/list"
     };
   };
+  // 获取机构下授权外治方案类型
+  rpc GetAuthTypeList(GetAuthTypeRequest) returns(GetAuthTypeResponse) {
+    option (google.api.http) = {
+      get: "/v1/external_treatment_plan_type/auth/list"
+    };
+  };
   // 获取启用列表
   rpc EnableList(google.protobuf.Empty) returns(ListResponse) {
     option (google.api.http) = {
@@ -123,4 +129,16 @@ message ExternalTreatmentPlanType {
   string create_time = 6;
   // 更新时间
   string update_time = 7;
+}
+
+message GetAuthTypeRequest{
+
+  string  mechanismCode = 1 ;
+}
+
+message GetAuthTypeResponse{
+
+  int32  type = 1;
+
+  string name = 2;
 }
