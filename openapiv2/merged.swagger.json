@@ -7108,6 +7108,37 @@
 				]
 			}
 		},
+		"/v1/external_treatment_plan_type/auth/list": {
+			"get": {
+				"operationId": "PlanTypeService_GetAuthTypeList",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "mechanismCode",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloGetAuthTypeResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取机构下授权外治方案类型",
+				"tags": [
+					"PlanTypeService"
+				]
+			}
+		},
 		"/v1/external_treatment_plan_type/change/status": {
 			"post": {
 				"operationId": "PlanTypeService_ChangeStatus",
@@ -36665,6 +36696,18 @@
 					},
 					"title": "频次列表",
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"thalloGetAuthTypeResponse": {
+			"properties": {
+				"name": {
+					"type": "string"
+				},
+				"type": {
+					"format": "int32",
+					"type": "integer"
 				}
 			},
 			"type": "object"

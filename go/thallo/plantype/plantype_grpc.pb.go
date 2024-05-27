@@ -27,6 +27,8 @@ type PlanTypeServiceClient interface {
 	Page(ctx context.Context, in *PageRequest, opts ...grpc.CallOption) (*PageResponse, error)
 	// 获取全部外治方案类型
 	GetTypeList(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*ExternalTreatmentPlanTypeResp, error)
+	// 获取机构下授权外治方案类型
+	GetAuthTypeList(ctx context.Context, in *GetAuthTypeRequest, opts ...grpc.CallOption) (*GetAuthTypeResponse, error)
 	// 获取启用列表
 	EnableList(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*ListResponse, error)
 	// 创建
@@ -55,6 +57,15 @@ func (c *planTypeServiceClient) Page(ctx context.Context, in *PageRequest, opts 
 func (c *planTypeServiceClient) GetTypeList(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*ExternalTreatmentPlanTypeResp, error) {
 	out := new(ExternalTreatmentPlanTypeResp)
 	err := c.cc.Invoke(ctx, "/thallo.PlanTypeService/GetTypeList", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *planTypeServiceClient) GetAuthTypeList(ctx context.Context, in *GetAuthTypeRequest, opts ...grpc.CallOption) (*GetAuthTypeResponse, error) {
+	out := new(GetAuthTypeResponse)
+	err := c.cc.Invoke(ctx, "/thallo.PlanTypeService/GetAuthTypeList", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -96,6 +107,8 @@ type PlanTypeServiceServer interface {
 	Page(context.Context, *PageRequest) (*PageResponse, error)
 	// 获取全部外治方案类型
 	GetTypeList(context.Context, *emptypb.Empty) (*ExternalTreatmentPlanTypeResp, error)
+	// 获取机构下授权外治方案类型
+	GetAuthTypeList(context.Context, *GetAuthTypeRequest) (*GetAuthTypeResponse, error)
 	// 获取启用列表
 	EnableList(context.Context, *emptypb.Empty) (*ListResponse, error)
 	// 创建
@@ -114,6 +127,9 @@ func (UnimplementedPlanTypeServiceServer) Page(context.Context, *PageRequest) (*
 }
 func (UnimplementedPlanTypeServiceServer) GetTypeList(context.Context, *emptypb.Empty) (*ExternalTreatmentPlanTypeResp, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetTypeList not implemented")
+}
+func (UnimplementedPlanTypeServiceServer) GetAuthTypeList(context.Context, *GetAuthTypeRequest) (*GetAuthTypeResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetAuthTypeList not implemented")
 }
 func (UnimplementedPlanTypeServiceServer) EnableList(context.Context, *emptypb.Empty) (*ListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method EnableList not implemented")
@@ -169,6 +185,24 @@ func _PlanTypeService_GetTypeList_Handler(srv interface{}, ctx context.Context, 
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(PlanTypeServiceServer).GetTypeList(ctx, req.(*emptypb.Empty))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _PlanTypeService_GetAuthTypeList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetAuthTypeRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(PlanTypeServiceServer).GetAuthTypeList(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.PlanTypeService/GetAuthTypeList",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(PlanTypeServiceServer).GetAuthTypeList(ctx, req.(*GetAuthTypeRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -241,6 +275,10 @@ var PlanTypeService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetTypeList",
 			Handler:    _PlanTypeService_GetTypeList_Handler,
+		},
+		{
+			MethodName: "GetAuthTypeList",
+			Handler:    _PlanTypeService_GetAuthTypeList_Handler,
 		},
 		{
 			MethodName: "EnableList",
