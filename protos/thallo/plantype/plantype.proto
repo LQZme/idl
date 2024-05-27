@@ -133,12 +133,17 @@ message ExternalTreatmentPlanType {
 
 message GetAuthTypeRequest{
 
-  string  mechanismCode = 1 ;
+  string mechanismCode = 1 ;
 }
 
 message GetAuthTypeResponse{
 
-  int32  type = 1;
+  repeated GetAuthTypeList list = 1;
 
-  string name = 2;
+  message GetAuthTypeList{
+
+    int32  type = 1;
+
+    string name = 2;
+  }
 }
