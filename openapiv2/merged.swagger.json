@@ -14883,6 +14883,18 @@
 			},
 			"type": "object"
 		},
+		"GetAuthTypeResponseGetAuthTypeList": {
+			"properties": {
+				"name": {
+					"type": "string"
+				},
+				"type": {
+					"format": "int32",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
 		"ListResponseListItem": {
 			"properties": {
 				"code": {
@@ -36702,12 +36714,12 @@
 		},
 		"thalloGetAuthTypeResponse": {
 			"properties": {
-				"name": {
-					"type": "string"
-				},
-				"type": {
-					"format": "int32",
-					"type": "integer"
+				"list": {
+					"items": {
+						"$ref": "#/definitions/GetAuthTypeResponseGetAuthTypeList",
+						"type": "object"
+					},
+					"type": "array"
 				}
 			},
 			"type": "object"
