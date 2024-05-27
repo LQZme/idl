@@ -33415,7 +33415,7 @@
 				},
 				"single": {
 					"title": "单选还是多选项：true是单选，false是多选",
-					"type": "boolean"
+					"type": "string"
 				},
 				"source": {
 					"format": "int64",

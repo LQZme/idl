@@ -6648,10 +6648,20 @@ public final class QiboConsultationClass {
      * 单选还是多选项：true是单选，false是多选
      * </pre>
      *
-     * <code>bool single = 10;</code>
+     * <code>string single = 10;</code>
      * @return The single.
      */
-    boolean getSingle();
+    java.lang.String getSingle();
+    /**
+     * <pre>
+     * 单选还是多选项：true是单选，false是多选
+     * </pre>
+     *
+     * <code>string single = 10;</code>
+     * @return The bytes for single.
+     */
+    com.google.protobuf.ByteString
+        getSingleBytes();
   }
   /**
    * Protobuf type {@code apollo.qibo_consultation.item}
@@ -6672,6 +6682,7 @@ public final class QiboConsultationClass {
       subjectTo_ = java.util.Collections.emptyList();
       content_ = java.util.Collections.emptyList();
       sex_ = "";
+      single_ = "";
     }
 
     @java.lang.Override
@@ -7014,18 +7025,50 @@ public final class QiboConsultationClass {
     }
 
     public static final int SINGLE_FIELD_NUMBER = 10;
-    private boolean single_ = false;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object single_ = "";
     /**
      * <pre>
      * 单选还是多选项：true是单选，false是多选
      * </pre>
      *
-     * <code>bool single = 10;</code>
+     * <code>string single = 10;</code>
      * @return The single.
      */
     @java.lang.Override
-    public boolean getSingle() {
-      return single_;
+    public java.lang.String getSingle() {
+      java.lang.Object ref = single_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        single_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 单选还是多选项：true是单选，false是多选
+     * </pre>
+     *
+     * <code>string single = 10;</code>
+     * @return The bytes for single.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getSingleBytes() {
+      java.lang.Object ref = single_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        single_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     private byte memoizedIsInitialized = -1;
@@ -7069,8 +7112,8 @@ public final class QiboConsultationClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(sex_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 9, sex_);
       }
-      if (single_ != false) {
-        output.writeBool(10, single_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(single_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, single_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -7114,9 +7157,8 @@ public final class QiboConsultationClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(sex_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, sex_);
       }
-      if (single_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(10, single_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(single_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, single_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -7151,8 +7193,8 @@ public final class QiboConsultationClass {
           != other.getSource()) return false;
       if (!getSex()
           .equals(other.getSex())) return false;
-      if (getSingle()
-          != other.getSingle()) return false;
+      if (!getSingle()
+          .equals(other.getSingle())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -7192,8 +7234,7 @@ public final class QiboConsultationClass {
       hash = (37 * hash) + SEX_FIELD_NUMBER;
       hash = (53 * hash) + getSex().hashCode();
       hash = (37 * hash) + SINGLE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getSingle());
+      hash = (53 * hash) + getSingle().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -7352,7 +7393,7 @@ public final class QiboConsultationClass {
         bitField0_ = (bitField0_ & ~0x00000040);
         source_ = 0L;
         sex_ = "";
-        single_ = false;
+        single_ = "";
         return this;
       }
 
@@ -7586,8 +7627,10 @@ public final class QiboConsultationClass {
           bitField0_ |= 0x00000100;
           onChanged();
         }
-        if (other.getSingle() != false) {
-          setSingle(other.getSingle());
+        if (!other.getSingle().isEmpty()) {
+          single_ = other.single_;
+          bitField0_ |= 0x00000200;
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -7684,11 +7727,11 @@ public final class QiboConsultationClass {
                 bitField0_ |= 0x00000100;
                 break;
               } // case 74
-              case 80: {
-                single_ = input.readBool();
+              case 82: {
+                single_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000200;
                 break;
-              } // case 80
+              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -8884,30 +8927,60 @@ public final class QiboConsultationClass {
         return this;
       }
 
-      private boolean single_ ;
+      private java.lang.Object single_ = "";
       /**
        * <pre>
        * 单选还是多选项：true是单选，false是多选
        * </pre>
        *
-       * <code>bool single = 10;</code>
+       * <code>string single = 10;</code>
        * @return The single.
        */
-      @java.lang.Override
-      public boolean getSingle() {
-        return single_;
+      public java.lang.String getSingle() {
+        java.lang.Object ref = single_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          single_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
        * 单选还是多选项：true是单选，false是多选
        * </pre>
        *
-       * <code>bool single = 10;</code>
+       * <code>string single = 10;</code>
+       * @return The bytes for single.
+       */
+      public com.google.protobuf.ByteString
+          getSingleBytes() {
+        java.lang.Object ref = single_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          single_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 单选还是多选项：true是单选，false是多选
+       * </pre>
+       *
+       * <code>string single = 10;</code>
        * @param value The single to set.
        * @return This builder for chaining.
        */
-      public Builder setSingle(boolean value) {
-
+      public Builder setSingle(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         single_ = value;
         bitField0_ |= 0x00000200;
         onChanged();
@@ -8918,12 +8991,30 @@ public final class QiboConsultationClass {
        * 单选还是多选项：true是单选，false是多选
        * </pre>
        *
-       * <code>bool single = 10;</code>
+       * <code>string single = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearSingle() {
+        single_ = getDefaultInstance().getSingle();
         bitField0_ = (bitField0_ & ~0x00000200);
-        single_ = false;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 单选还是多选项：true是单选，false是多选
+       * </pre>
+       *
+       * <code>string single = 10;</code>
+       * @param value The bytes for single to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSingleBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        single_ = value;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -27133,7 +27224,7 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
       "\003(\0132\036.apollo.qibo_consultation.item\022/\n\007c" +
       "ontent\030\007 \003(\0132\036.apollo.qibo_consultation." +
       "item\022\016\n\006source\030\010 \001(\003\022\013\n\003sex\030\t \001(\t\022\016\n\006sin" +
-      "gle\030\n \001(\010\"\360\001\n\032TreatmentRecommendResponse" +
+      "gle\030\n \001(\t\"\360\001\n\032TreatmentRecommendResponse" +
       "\022F\n\031similar_medical_recommend\030\001 \003(\0132#.ap" +
       "ollo.qibo_consultation.Recommend\0229\n\014ai_r" +
       "ecommend\030\002 \003(\0132#.apollo.qibo_consultatio" +
