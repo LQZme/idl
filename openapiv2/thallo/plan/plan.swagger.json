@@ -650,6 +650,10 @@
           "type": "string",
           "title": "机构名称"
         },
+        "wrap_info": {
+          "$ref": "#/definitions/thalloWrapInfo",
+          "title": "裹养调理"
+        },
         "consumable_list": {
           "type": "array",
           "items": {
@@ -729,14 +733,6 @@
             "$ref": "#/definitions/thalloCustomStep"
           },
           "title": "自定义操作列表"
-        },
-        "wrap_list": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/thalloWrapInfo"
-          },
-          "title": "裹养调理"
         },
         "painList": {
           "type": "array",

@@ -36290,13 +36290,9 @@
 					"title": "更新人",
 					"type": "string"
 				},
-				"wrap_list": {
-					"items": {
-						"$ref": "#/definitions/thalloWrapInfo",
-						"type": "object"
-					},
-					"title": "裹养调理",
-					"type": "array"
+				"wrap_info": {
+					"$ref": "#/definitions/thalloWrapInfo",
+					"title": "裹养调理"
 				}
 			},
 			"type": "object"
