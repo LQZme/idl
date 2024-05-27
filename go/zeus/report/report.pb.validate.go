@@ -353,3 +353,246 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = GeneReleaseReportRequestValidationError{}
+
+// Validate checks the field values on BatchReleaseReportItem with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *BatchReleaseReportItem) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on BatchReleaseReportItem with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// BatchReleaseReportItemMultiError, or nil if none found.
+func (m *BatchReleaseReportItem) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *BatchReleaseReportItem) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for ReportId
+
+	// no validation rules for CheckId
+
+	if len(errors) > 0 {
+		return BatchReleaseReportItemMultiError(errors)
+	}
+
+	return nil
+}
+
+// BatchReleaseReportItemMultiError is an error wrapping multiple validation
+// errors returned by BatchReleaseReportItem.ValidateAll() if the designated
+// constraints aren't met.
+type BatchReleaseReportItemMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m BatchReleaseReportItemMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m BatchReleaseReportItemMultiError) AllErrors() []error { return m }
+
+// BatchReleaseReportItemValidationError is the validation error returned by
+// BatchReleaseReportItem.Validate if the designated constraints aren't met.
+type BatchReleaseReportItemValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e BatchReleaseReportItemValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e BatchReleaseReportItemValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e BatchReleaseReportItemValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e BatchReleaseReportItemValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e BatchReleaseReportItemValidationError) ErrorName() string {
+	return "BatchReleaseReportItemValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e BatchReleaseReportItemValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sBatchReleaseReportItem.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = BatchReleaseReportItemValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = BatchReleaseReportItemValidationError{}
+
+// Validate checks the field values on GeneBatchReleaseReportRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GeneBatchReleaseReportRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GeneBatchReleaseReportRequest with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// GeneBatchReleaseReportRequestMultiError, or nil if none found.
+func (m *GeneBatchReleaseReportRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GeneBatchReleaseReportRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetItem() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, GeneBatchReleaseReportRequestValidationError{
+						field:  fmt.Sprintf("Item[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, GeneBatchReleaseReportRequestValidationError{
+						field:  fmt.Sprintf("Item[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return GeneBatchReleaseReportRequestValidationError{
+					field:  fmt.Sprintf("Item[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return GeneBatchReleaseReportRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// GeneBatchReleaseReportRequestMultiError is an error wrapping multiple
+// validation errors returned by GeneBatchReleaseReportRequest.ValidateAll()
+// if the designated constraints aren't met.
+type GeneBatchReleaseReportRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GeneBatchReleaseReportRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GeneBatchReleaseReportRequestMultiError) AllErrors() []error { return m }
+
+// GeneBatchReleaseReportRequestValidationError is the validation error
+// returned by GeneBatchReleaseReportRequest.Validate if the designated
+// constraints aren't met.
+type GeneBatchReleaseReportRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GeneBatchReleaseReportRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GeneBatchReleaseReportRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GeneBatchReleaseReportRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GeneBatchReleaseReportRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GeneBatchReleaseReportRequestValidationError) ErrorName() string {
+	return "GeneBatchReleaseReportRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GeneBatchReleaseReportRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGeneBatchReleaseReportRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GeneBatchReleaseReportRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GeneBatchReleaseReportRequestValidationError{}

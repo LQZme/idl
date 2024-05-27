@@ -12461,6 +12461,40 @@
 				]
 			}
 		},
+		"/v1/report/release/batch_report": {
+			"post": {
+				"operationId": "ReportService_GeneBatchReleaseReport",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/reportGeneBatchReleaseReportRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "批量编辑报告数据后更新pdf",
+				"tags": [
+					"ReportService"
+				]
+			}
+		},
 		"/v1/report/release/report": {
 			"get": {
 				"operationId": "ReportService_GeneReleaseReport",
@@ -33656,6 +33690,32 @@
 				}
 			},
 			"title": "地区item表",
+			"type": "object"
+		},
+		"reportBatchReleaseReportItem": {
+			"properties": {
+				"check_id": {
+					"title": "检查id",
+					"type": "string"
+				},
+				"reportId": {
+					"title": "报告ID",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"reportGeneBatchReleaseReportRequest": {
+			"properties": {
+				"item": {
+					"items": {
+						"$ref": "#/definitions/reportBatchReleaseReportItem",
+						"type": "object"
+					},
+					"title": "修改的报告列表",
+					"type": "array"
+				}
+			},
 			"type": "object"
 		},
 		"reportGetPlatformReportAddressResp": {

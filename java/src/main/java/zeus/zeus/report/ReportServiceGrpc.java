@@ -108,6 +108,37 @@ public final class ReportServiceGrpc {
     return getGeneReleaseReportMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<zeus.report.ReportOuterClass.GeneBatchReleaseReportRequest,
+      com.google.protobuf.Empty> getGeneBatchReleaseReportMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GeneBatchReleaseReport",
+      requestType = zeus.report.ReportOuterClass.GeneBatchReleaseReportRequest.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<zeus.report.ReportOuterClass.GeneBatchReleaseReportRequest,
+      com.google.protobuf.Empty> getGeneBatchReleaseReportMethod() {
+    io.grpc.MethodDescriptor<zeus.report.ReportOuterClass.GeneBatchReleaseReportRequest, com.google.protobuf.Empty> getGeneBatchReleaseReportMethod;
+    if ((getGeneBatchReleaseReportMethod = ReportServiceGrpc.getGeneBatchReleaseReportMethod) == null) {
+      synchronized (ReportServiceGrpc.class) {
+        if ((getGeneBatchReleaseReportMethod = ReportServiceGrpc.getGeneBatchReleaseReportMethod) == null) {
+          ReportServiceGrpc.getGeneBatchReleaseReportMethod = getGeneBatchReleaseReportMethod =
+              io.grpc.MethodDescriptor.<zeus.report.ReportOuterClass.GeneBatchReleaseReportRequest, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GeneBatchReleaseReport"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  zeus.report.ReportOuterClass.GeneBatchReleaseReportRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new ReportServiceMethodDescriptorSupplier("GeneBatchReleaseReport"))
+              .build();
+        }
+      }
+    }
+    return getGeneBatchReleaseReportMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -186,6 +217,16 @@ public final class ReportServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGeneReleaseReportMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 批量编辑报告数据后更新pdf
+     * </pre>
+     */
+    public void geneBatchReleaseReport(zeus.report.ReportOuterClass.GeneBatchReleaseReportRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGeneBatchReleaseReportMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -209,6 +250,13 @@ public final class ReportServiceGrpc {
                 zeus.report.ReportOuterClass.GeneReleaseReportRequest,
                 com.google.protobuf.Empty>(
                   this, METHODID_GENE_RELEASE_REPORT)))
+          .addMethod(
+            getGeneBatchReleaseReportMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                zeus.report.ReportOuterClass.GeneBatchReleaseReportRequest,
+                com.google.protobuf.Empty>(
+                  this, METHODID_GENE_BATCH_RELEASE_REPORT)))
           .build();
     }
   }
@@ -259,6 +307,17 @@ public final class ReportServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGeneReleaseReportMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 批量编辑报告数据后更新pdf
+     * </pre>
+     */
+    public void geneBatchReleaseReport(zeus.report.ReportOuterClass.GeneBatchReleaseReportRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGeneBatchReleaseReportMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -303,6 +362,16 @@ public final class ReportServiceGrpc {
     public com.google.protobuf.Empty geneReleaseReport(zeus.report.ReportOuterClass.GeneReleaseReportRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGeneReleaseReportMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 批量编辑报告数据后更新pdf
+     * </pre>
+     */
+    public com.google.protobuf.Empty geneBatchReleaseReport(zeus.report.ReportOuterClass.GeneBatchReleaseReportRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGeneBatchReleaseReportMethod(), getCallOptions(), request);
     }
   }
 
@@ -352,11 +421,23 @@ public final class ReportServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGeneReleaseReportMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 批量编辑报告数据后更新pdf
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> geneBatchReleaseReport(
+        zeus.report.ReportOuterClass.GeneBatchReleaseReportRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGeneBatchReleaseReportMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_GET_PLATFORM_REPORT_ADDRESS = 0;
   private static final int METHODID_GET_REPORT_LIST = 1;
   private static final int METHODID_GENE_RELEASE_REPORT = 2;
+  private static final int METHODID_GENE_BATCH_RELEASE_REPORT = 3;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -385,6 +466,10 @@ public final class ReportServiceGrpc {
           break;
         case METHODID_GENE_RELEASE_REPORT:
           serviceImpl.geneReleaseReport((zeus.report.ReportOuterClass.GeneReleaseReportRequest) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
+        case METHODID_GENE_BATCH_RELEASE_REPORT:
+          serviceImpl.geneBatchReleaseReport((zeus.report.ReportOuterClass.GeneBatchReleaseReportRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         default:
@@ -451,6 +536,7 @@ public final class ReportServiceGrpc {
               .addMethod(getGetPlatformReportAddressMethod())
               .addMethod(getGetReportListMethod())
               .addMethod(getGeneReleaseReportMethod())
+              .addMethod(getGeneBatchReleaseReportMethod())
               .build();
         }
       }
