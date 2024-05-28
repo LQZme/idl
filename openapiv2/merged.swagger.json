@@ -6600,7 +6600,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/mechanism_configMechanismModelConfig"
+							"$ref": "#/definitions/mechanism_model_configMechanismModelConfig"
 						}
 					},
 					"default": {
@@ -12952,7 +12952,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/mechanism_configSaveConfigRequest"
+							"$ref": "#/definitions/mechanism_model_configSaveConfigRequest"
 						}
 					}
 				],
@@ -19899,32 +19899,6 @@
 			},
 			"type": "object"
 		},
-		"mechanism_configMechanismModelConfig": {
-			"properties": {
-				"config_value": {
-					"title": "配置项序列化",
-					"type": "string"
-				},
-				"id": {
-					"format": "int64",
-					"type": "string"
-				},
-				"mechanism_code": {
-					"title": "机构code",
-					"type": "string"
-				},
-				"operation_time": {
-					"title": "操作时间",
-					"type": "string"
-				},
-				"operator": {
-					"title": "操作人",
-					"type": "string"
-				}
-			},
-			"title": "系统配置表",
-			"type": "object"
-		},
 		"mechanism_configRelevanceReportRequest": {
 			"properties": {
 				"id": {
@@ -19964,7 +19938,33 @@
 			},
 			"type": "object"
 		},
-		"mechanism_configSaveConfigRequest": {
+		"mechanism_model_configMechanismModelConfig": {
+			"properties": {
+				"config_value": {
+					"title": "配置项序列化",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"operation_time": {
+					"title": "操作时间",
+					"type": "string"
+				},
+				"operator": {
+					"title": "操作人",
+					"type": "string"
+				}
+			},
+			"title": "系统配置表",
+			"type": "object"
+		},
+		"mechanism_model_configSaveConfigRequest": {
 			"properties": {
 				"config_value": {
 					"title": "配置项序列化",

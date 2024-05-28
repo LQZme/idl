@@ -24,7 +24,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/mechanism_configMechanismModelConfig"
+              "$ref": "#/definitions/mechanism_model_configMechanismModelConfig"
             }
           },
           "default": {
@@ -72,7 +72,7 @@
             "in": "body",
             "required": true,
             "schema": {
-              "$ref": "#/definitions/mechanism_configSaveConfigRequest"
+              "$ref": "#/definitions/mechanism_model_configSaveConfigRequest"
             }
           }
         ],
@@ -83,7 +83,7 @@
     }
   },
   "definitions": {
-    "mechanism_configMechanismModelConfig": {
+    "mechanism_model_configMechanismModelConfig": {
       "type": "object",
       "properties": {
         "id": {
@@ -109,7 +109,7 @@
       },
       "title": "系统配置表"
     },
-    "mechanism_configSaveConfigRequest": {
+    "mechanism_model_configSaveConfigRequest": {
       "type": "object",
       "properties": {
         "id": {

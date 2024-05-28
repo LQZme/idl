@@ -2,11 +2,11 @@
 // source: apollo/mechanism_model_config/mechanism_model_config.proto
 
 /*
-Package mechanism_config is a reverse proxy.
+Package mechanism_model_config is a reverse proxy.
 
 It translates gRPC into RESTful JSON APIs.
 */
-package mechanism_config
+package mechanism_model_config
 
 import (
 	"context"
@@ -115,7 +115,7 @@ func RegisterMechanismModelConfigServiceHandlerServer(ctx context.Context, mux *
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.mechanism_config.MechanismModelConfigService/SaveConfig", runtime.WithHTTPPathPattern("/v1/save_config"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.mechanism_model_config.MechanismModelConfigService/SaveConfig", runtime.WithHTTPPathPattern("/v1/save_config"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -140,7 +140,7 @@ func RegisterMechanismModelConfigServiceHandlerServer(ctx context.Context, mux *
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.mechanism_config.MechanismModelConfigService/GetConfig", runtime.WithHTTPPathPattern("/v1/get_config"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.mechanism_model_config.MechanismModelConfigService/GetConfig", runtime.WithHTTPPathPattern("/v1/get_config"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -204,7 +204,7 @@ func RegisterMechanismModelConfigServiceHandlerClient(ctx context.Context, mux *
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.mechanism_config.MechanismModelConfigService/SaveConfig", runtime.WithHTTPPathPattern("/v1/save_config"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.mechanism_model_config.MechanismModelConfigService/SaveConfig", runtime.WithHTTPPathPattern("/v1/save_config"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -226,7 +226,7 @@ func RegisterMechanismModelConfigServiceHandlerClient(ctx context.Context, mux *
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.mechanism_config.MechanismModelConfigService/GetConfig", runtime.WithHTTPPathPattern("/v1/get_config"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.mechanism_model_config.MechanismModelConfigService/GetConfig", runtime.WithHTTPPathPattern("/v1/get_config"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return

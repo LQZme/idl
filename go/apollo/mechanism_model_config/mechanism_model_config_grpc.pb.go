@@ -4,7 +4,7 @@
 // - protoc             v4.23.4
 // source: apollo/mechanism_model_config/mechanism_model_config.proto
 
-package mechanism_config
+package mechanism_model_config
 
 import (
 	context "context"
@@ -39,7 +39,7 @@ func NewMechanismModelConfigServiceClient(cc grpc.ClientConnInterface) Mechanism
 
 func (c *mechanismModelConfigServiceClient) SaveConfig(ctx context.Context, in *SaveConfigRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
-	err := c.cc.Invoke(ctx, "/apollo.mechanism_config.MechanismModelConfigService/SaveConfig", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/apollo.mechanism_model_config.MechanismModelConfigService/SaveConfig", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -48,7 +48,7 @@ func (c *mechanismModelConfigServiceClient) SaveConfig(ctx context.Context, in *
 
 func (c *mechanismModelConfigServiceClient) GetConfig(ctx context.Context, in *GetConfigRequest, opts ...grpc.CallOption) (*MechanismModelConfig, error) {
 	out := new(MechanismModelConfig)
-	err := c.cc.Invoke(ctx, "/apollo.mechanism_config.MechanismModelConfigService/GetConfig", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/apollo.mechanism_model_config.MechanismModelConfigService/GetConfig", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -100,7 +100,7 @@ func _MechanismModelConfigService_SaveConfig_Handler(srv interface{}, ctx contex
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/apollo.mechanism_config.MechanismModelConfigService/SaveConfig",
+		FullMethod: "/apollo.mechanism_model_config.MechanismModelConfigService/SaveConfig",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(MechanismModelConfigServiceServer).SaveConfig(ctx, req.(*SaveConfigRequest))
@@ -118,7 +118,7 @@ func _MechanismModelConfigService_GetConfig_Handler(srv interface{}, ctx context
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/apollo.mechanism_config.MechanismModelConfigService/GetConfig",
+		FullMethod: "/apollo.mechanism_model_config.MechanismModelConfigService/GetConfig",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(MechanismModelConfigServiceServer).GetConfig(ctx, req.(*GetConfigRequest))
@@ -130,7 +130,7 @@ func _MechanismModelConfigService_GetConfig_Handler(srv interface{}, ctx context
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
 var MechanismModelConfigService_ServiceDesc = grpc.ServiceDesc{
-	ServiceName: "apollo.mechanism_config.MechanismModelConfigService",
+	ServiceName: "apollo.mechanism_model_config.MechanismModelConfigService",
 	HandlerType: (*MechanismModelConfigServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
