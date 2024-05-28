@@ -42,7 +42,7 @@ service GlobalExternalTreatmentPlanService {
     };
   };
   // 更新
-  rpc Update(apollo.external_treatment_plan.ExternalTreatmentPlan) returns(apollo.external_treatment_plan.ExternalTreatmentPlan) {
+  rpc Update(thallo.ExternalTreatmentPlan) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       put: "/v1/global/external_treatment_plan"
       body: "*"
