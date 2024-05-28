@@ -23,7 +23,7 @@ service InfraredCheckService {
   }
 
   // 更新红外检查数据
-  rpc UpdateTInfraredCheckRequest(UpdateTInfraredCheckRequest) returns (UpdateTInfraredCheckResponse) {
+  rpc UpdateTInfraredCheck(UpdateTInfraredCheckRequest) returns (UpdateTInfraredCheckResponse) {
     option (google.api.http) = {
       post: "/v1/infrared/check/update"
       body: "*"
