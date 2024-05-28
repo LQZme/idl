@@ -51846,7 +51846,7 @@ public final class ThalloOrderService {
       "ment_execution_plan/queryAllExecRecordPa" +
       "ge:\001*\022q\n\004Exec\022\023.thallo.ExecRequest\032\026.goo" +
       "gle.protobuf.Empty\"<\202\323\344\223\0026\0321/v1/external" +
-      "_treatment_execution_plan/record/{id}:\001*" +
+      "_treatment_execution_plan/record/exec:\001*" +
       "\022\201\001\n\tBatchExec\022\030.thallo.BatchExecRequest" +
       "\032\026.google.protobuf.Empty\"B\202\323\344\223\002<\0327/v1/ex" +
       "ternal_treatment_execution_plan/record/b" +

@@ -6002,6 +6002,40 @@
 				]
 			}
 		},
+		"/v1/external_treatment_execution_plan/record/exec": {
+			"put": {
+				"operationId": "OrderService_Exec",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/thalloExecRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "执行某项目",
+				"tags": [
+					"OrderService"
+				]
+			}
+		},
 		"/v1/external_treatment_execution_plan/record/invalid": {
 			"put": {
 				"operationId": "OrderService_Invalid",
@@ -35445,6 +35479,33 @@
 				},
 				"roomName": {
 					"title": "理疗室编码 名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"thalloExecRequest": {
+			"properties": {
+				"bed_code": {
+					"title": "床号",
+					"type": "string"
+				},
+				"id": {
+					"format": "int32",
+					"title": "外治订单项目执行记录id",
+					"type": "integer"
+				},
+				"operation": {
+					"format": "int32",
+					"title": "操作选项， 1执行 -1取消 -2撤回 3开始 4结束",
+					"type": "integer"
+				},
+				"physiotherapist": {
+					"title": "理疗师",
+					"type": "string"
+				},
+				"treatment_room": {
+					"title": "治疗室",
 					"type": "string"
 				}
 			},
