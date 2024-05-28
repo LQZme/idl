@@ -908,6 +908,110 @@ var _ interface {
 	ErrorName() string
 } = CheckInfoListVoResponseValidationError{}
 
+// Validate checks the field values on CheckAssociationReport with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *CheckAssociationReport) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CheckAssociationReport with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// CheckAssociationReportMultiError, or nil if none found.
+func (m *CheckAssociationReport) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CheckAssociationReport) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for CheckId
+
+	if len(errors) > 0 {
+		return CheckAssociationReportMultiError(errors)
+	}
+
+	return nil
+}
+
+// CheckAssociationReportMultiError is an error wrapping multiple validation
+// errors returned by CheckAssociationReport.ValidateAll() if the designated
+// constraints aren't met.
+type CheckAssociationReportMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CheckAssociationReportMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CheckAssociationReportMultiError) AllErrors() []error { return m }
+
+// CheckAssociationReportValidationError is the validation error returned by
+// CheckAssociationReport.Validate if the designated constraints aren't met.
+type CheckAssociationReportValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CheckAssociationReportValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CheckAssociationReportValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CheckAssociationReportValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CheckAssociationReportValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CheckAssociationReportValidationError) ErrorName() string {
+	return "CheckAssociationReportValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e CheckAssociationReportValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCheckAssociationReport.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CheckAssociationReportValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CheckAssociationReportValidationError{}
+
 // Validate checks the field values on InfraredDataRequest with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.

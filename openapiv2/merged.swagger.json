@@ -15856,6 +15856,20 @@
 			},
 			"type": "object"
 		},
+		"deviceCheckAssociationReport": {
+			"properties": {
+				"checkId": {
+					"type": "string"
+				},
+				"reportId": {
+					"items": {
+						"type": "string"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"deviceCheckIdContentRequest": {
 			"properties": {
 				"checkId": {
@@ -15936,7 +15950,7 @@
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/deviceCheckRecordVo",
+						"$ref": "#/definitions/deviceCheckAssociationReport",
 						"type": "object"
 					},
 					"title": "数组",

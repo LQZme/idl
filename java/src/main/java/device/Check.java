@@ -8331,24 +8331,24 @@ public final class Check {
      * 数组
      * </pre>
      *
-     * <code>repeated .device.CheckRecordVo items = 1;</code>
+     * <code>repeated .device.CheckAssociationReport items = 1;</code>
      */
-    java.util.List<device.Check.CheckRecordVo> 
+    java.util.List<device.Check.CheckAssociationReport> 
         getItemsList();
     /**
      * <pre>
      * 数组
      * </pre>
      *
-     * <code>repeated .device.CheckRecordVo items = 1;</code>
+     * <code>repeated .device.CheckAssociationReport items = 1;</code>
      */
-    device.Check.CheckRecordVo getItems(int index);
+    device.Check.CheckAssociationReport getItems(int index);
     /**
      * <pre>
      * 数组
      * </pre>
      *
-     * <code>repeated .device.CheckRecordVo items = 1;</code>
+     * <code>repeated .device.CheckAssociationReport items = 1;</code>
      */
     int getItemsCount();
     /**
@@ -8356,18 +8356,18 @@ public final class Check {
      * 数组
      * </pre>
      *
-     * <code>repeated .device.CheckRecordVo items = 1;</code>
+     * <code>repeated .device.CheckAssociationReport items = 1;</code>
      */
-    java.util.List<? extends device.Check.CheckRecordVoOrBuilder> 
+    java.util.List<? extends device.Check.CheckAssociationReportOrBuilder> 
         getItemsOrBuilderList();
     /**
      * <pre>
      * 数组
      * </pre>
      *
-     * <code>repeated .device.CheckRecordVo items = 1;</code>
+     * <code>repeated .device.CheckAssociationReport items = 1;</code>
      */
-    device.Check.CheckRecordVoOrBuilder getItemsOrBuilder(
+    device.Check.CheckAssociationReportOrBuilder getItemsOrBuilder(
         int index);
   }
   /**
@@ -8408,16 +8408,16 @@ public final class Check {
 
     public static final int ITEMS_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private java.util.List<device.Check.CheckRecordVo> items_;
+    private java.util.List<device.Check.CheckAssociationReport> items_;
     /**
      * <pre>
      * 数组
      * </pre>
      *
-     * <code>repeated .device.CheckRecordVo items = 1;</code>
+     * <code>repeated .device.CheckAssociationReport items = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<device.Check.CheckRecordVo> getItemsList() {
+    public java.util.List<device.Check.CheckAssociationReport> getItemsList() {
       return items_;
     }
     /**
@@ -8425,10 +8425,10 @@ public final class Check {
      * 数组
      * </pre>
      *
-     * <code>repeated .device.CheckRecordVo items = 1;</code>
+     * <code>repeated .device.CheckAssociationReport items = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends device.Check.CheckRecordVoOrBuilder> 
+    public java.util.List<? extends device.Check.CheckAssociationReportOrBuilder> 
         getItemsOrBuilderList() {
       return items_;
     }
@@ -8437,7 +8437,7 @@ public final class Check {
      * 数组
      * </pre>
      *
-     * <code>repeated .device.CheckRecordVo items = 1;</code>
+     * <code>repeated .device.CheckAssociationReport items = 1;</code>
      */
     @java.lang.Override
     public int getItemsCount() {
@@ -8448,10 +8448,10 @@ public final class Check {
      * 数组
      * </pre>
      *
-     * <code>repeated .device.CheckRecordVo items = 1;</code>
+     * <code>repeated .device.CheckAssociationReport items = 1;</code>
      */
     @java.lang.Override
-    public device.Check.CheckRecordVo getItems(int index) {
+    public device.Check.CheckAssociationReport getItems(int index) {
       return items_.get(index);
     }
     /**
@@ -8459,10 +8459,10 @@ public final class Check {
      * 数组
      * </pre>
      *
-     * <code>repeated .device.CheckRecordVo items = 1;</code>
+     * <code>repeated .device.CheckAssociationReport items = 1;</code>
      */
     @java.lang.Override
-    public device.Check.CheckRecordVoOrBuilder getItemsOrBuilder(
+    public device.Check.CheckAssociationReportOrBuilder getItemsOrBuilder(
         int index) {
       return items_.get(index);
     }
@@ -8812,9 +8812,9 @@ public final class Check {
                 done = true;
                 break;
               case 10: {
-                device.Check.CheckRecordVo m =
+                device.Check.CheckAssociationReport m =
                     input.readMessage(
-                        device.Check.CheckRecordVo.parser(),
+                        device.Check.CheckAssociationReport.parser(),
                         extensionRegistry);
                 if (itemsBuilder_ == null) {
                   ensureItemsIsMutable();
@@ -8841,26 +8841,26 @@ public final class Check {
       }
       private int bitField0_;
 
-      private java.util.List<device.Check.CheckRecordVo> items_ =
+      private java.util.List<device.Check.CheckAssociationReport> items_ =
         java.util.Collections.emptyList();
       private void ensureItemsIsMutable() {
         if (!((bitField0_ & 0x00000001) != 0)) {
-          items_ = new java.util.ArrayList<device.Check.CheckRecordVo>(items_);
+          items_ = new java.util.ArrayList<device.Check.CheckAssociationReport>(items_);
           bitField0_ |= 0x00000001;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          device.Check.CheckRecordVo, device.Check.CheckRecordVo.Builder, device.Check.CheckRecordVoOrBuilder> itemsBuilder_;
+          device.Check.CheckAssociationReport, device.Check.CheckAssociationReport.Builder, device.Check.CheckAssociationReportOrBuilder> itemsBuilder_;
 
       /**
        * <pre>
        * 数组
        * </pre>
        *
-       * <code>repeated .device.CheckRecordVo items = 1;</code>
+       * <code>repeated .device.CheckAssociationReport items = 1;</code>
        */
-      public java.util.List<device.Check.CheckRecordVo> getItemsList() {
+      public java.util.List<device.Check.CheckAssociationReport> getItemsList() {
         if (itemsBuilder_ == null) {
           return java.util.Collections.unmodifiableList(items_);
         } else {
@@ -8872,7 +8872,7 @@ public final class Check {
        * 数组
        * </pre>
        *
-       * <code>repeated .device.CheckRecordVo items = 1;</code>
+       * <code>repeated .device.CheckAssociationReport items = 1;</code>
        */
       public int getItemsCount() {
         if (itemsBuilder_ == null) {
@@ -8886,9 +8886,9 @@ public final class Check {
        * 数组
        * </pre>
        *
-       * <code>repeated .device.CheckRecordVo items = 1;</code>
+       * <code>repeated .device.CheckAssociationReport items = 1;</code>
        */
-      public device.Check.CheckRecordVo getItems(int index) {
+      public device.Check.CheckAssociationReport getItems(int index) {
         if (itemsBuilder_ == null) {
           return items_.get(index);
         } else {
@@ -8900,10 +8900,10 @@ public final class Check {
        * 数组
        * </pre>
        *
-       * <code>repeated .device.CheckRecordVo items = 1;</code>
+       * <code>repeated .device.CheckAssociationReport items = 1;</code>
        */
       public Builder setItems(
-          int index, device.Check.CheckRecordVo value) {
+          int index, device.Check.CheckAssociationReport value) {
         if (itemsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -8921,10 +8921,10 @@ public final class Check {
        * 数组
        * </pre>
        *
-       * <code>repeated .device.CheckRecordVo items = 1;</code>
+       * <code>repeated .device.CheckAssociationReport items = 1;</code>
        */
       public Builder setItems(
-          int index, device.Check.CheckRecordVo.Builder builderForValue) {
+          int index, device.Check.CheckAssociationReport.Builder builderForValue) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           items_.set(index, builderForValue.build());
@@ -8939,9 +8939,9 @@ public final class Check {
        * 数组
        * </pre>
        *
-       * <code>repeated .device.CheckRecordVo items = 1;</code>
+       * <code>repeated .device.CheckAssociationReport items = 1;</code>
        */
-      public Builder addItems(device.Check.CheckRecordVo value) {
+      public Builder addItems(device.Check.CheckAssociationReport value) {
         if (itemsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -8959,10 +8959,10 @@ public final class Check {
        * 数组
        * </pre>
        *
-       * <code>repeated .device.CheckRecordVo items = 1;</code>
+       * <code>repeated .device.CheckAssociationReport items = 1;</code>
        */
       public Builder addItems(
-          int index, device.Check.CheckRecordVo value) {
+          int index, device.Check.CheckAssociationReport value) {
         if (itemsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -8980,10 +8980,10 @@ public final class Check {
        * 数组
        * </pre>
        *
-       * <code>repeated .device.CheckRecordVo items = 1;</code>
+       * <code>repeated .device.CheckAssociationReport items = 1;</code>
        */
       public Builder addItems(
-          device.Check.CheckRecordVo.Builder builderForValue) {
+          device.Check.CheckAssociationReport.Builder builderForValue) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           items_.add(builderForValue.build());
@@ -8998,10 +8998,10 @@ public final class Check {
        * 数组
        * </pre>
        *
-       * <code>repeated .device.CheckRecordVo items = 1;</code>
+       * <code>repeated .device.CheckAssociationReport items = 1;</code>
        */
       public Builder addItems(
-          int index, device.Check.CheckRecordVo.Builder builderForValue) {
+          int index, device.Check.CheckAssociationReport.Builder builderForValue) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           items_.add(index, builderForValue.build());
@@ -9016,10 +9016,10 @@ public final class Check {
        * 数组
        * </pre>
        *
-       * <code>repeated .device.CheckRecordVo items = 1;</code>
+       * <code>repeated .device.CheckAssociationReport items = 1;</code>
        */
       public Builder addAllItems(
-          java.lang.Iterable<? extends device.Check.CheckRecordVo> values) {
+          java.lang.Iterable<? extends device.Check.CheckAssociationReport> values) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -9035,7 +9035,7 @@ public final class Check {
        * 数组
        * </pre>
        *
-       * <code>repeated .device.CheckRecordVo items = 1;</code>
+       * <code>repeated .device.CheckAssociationReport items = 1;</code>
        */
       public Builder clearItems() {
         if (itemsBuilder_ == null) {
@@ -9052,7 +9052,7 @@ public final class Check {
        * 数组
        * </pre>
        *
-       * <code>repeated .device.CheckRecordVo items = 1;</code>
+       * <code>repeated .device.CheckAssociationReport items = 1;</code>
        */
       public Builder removeItems(int index) {
         if (itemsBuilder_ == null) {
@@ -9069,9 +9069,9 @@ public final class Check {
        * 数组
        * </pre>
        *
-       * <code>repeated .device.CheckRecordVo items = 1;</code>
+       * <code>repeated .device.CheckAssociationReport items = 1;</code>
        */
-      public device.Check.CheckRecordVo.Builder getItemsBuilder(
+      public device.Check.CheckAssociationReport.Builder getItemsBuilder(
           int index) {
         return getItemsFieldBuilder().getBuilder(index);
       }
@@ -9080,9 +9080,9 @@ public final class Check {
        * 数组
        * </pre>
        *
-       * <code>repeated .device.CheckRecordVo items = 1;</code>
+       * <code>repeated .device.CheckAssociationReport items = 1;</code>
        */
-      public device.Check.CheckRecordVoOrBuilder getItemsOrBuilder(
+      public device.Check.CheckAssociationReportOrBuilder getItemsOrBuilder(
           int index) {
         if (itemsBuilder_ == null) {
           return items_.get(index);  } else {
@@ -9094,9 +9094,9 @@ public final class Check {
        * 数组
        * </pre>
        *
-       * <code>repeated .device.CheckRecordVo items = 1;</code>
+       * <code>repeated .device.CheckAssociationReport items = 1;</code>
        */
-      public java.util.List<? extends device.Check.CheckRecordVoOrBuilder> 
+      public java.util.List<? extends device.Check.CheckAssociationReportOrBuilder> 
            getItemsOrBuilderList() {
         if (itemsBuilder_ != null) {
           return itemsBuilder_.getMessageOrBuilderList();
@@ -9109,41 +9109,41 @@ public final class Check {
        * 数组
        * </pre>
        *
-       * <code>repeated .device.CheckRecordVo items = 1;</code>
+       * <code>repeated .device.CheckAssociationReport items = 1;</code>
        */
-      public device.Check.CheckRecordVo.Builder addItemsBuilder() {
+      public device.Check.CheckAssociationReport.Builder addItemsBuilder() {
         return getItemsFieldBuilder().addBuilder(
-            device.Check.CheckRecordVo.getDefaultInstance());
+            device.Check.CheckAssociationReport.getDefaultInstance());
       }
       /**
        * <pre>
        * 数组
        * </pre>
        *
-       * <code>repeated .device.CheckRecordVo items = 1;</code>
+       * <code>repeated .device.CheckAssociationReport items = 1;</code>
        */
-      public device.Check.CheckRecordVo.Builder addItemsBuilder(
+      public device.Check.CheckAssociationReport.Builder addItemsBuilder(
           int index) {
         return getItemsFieldBuilder().addBuilder(
-            index, device.Check.CheckRecordVo.getDefaultInstance());
+            index, device.Check.CheckAssociationReport.getDefaultInstance());
       }
       /**
        * <pre>
        * 数组
        * </pre>
        *
-       * <code>repeated .device.CheckRecordVo items = 1;</code>
+       * <code>repeated .device.CheckAssociationReport items = 1;</code>
        */
-      public java.util.List<device.Check.CheckRecordVo.Builder> 
+      public java.util.List<device.Check.CheckAssociationReport.Builder> 
            getItemsBuilderList() {
         return getItemsFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          device.Check.CheckRecordVo, device.Check.CheckRecordVo.Builder, device.Check.CheckRecordVoOrBuilder> 
+          device.Check.CheckAssociationReport, device.Check.CheckAssociationReport.Builder, device.Check.CheckAssociationReportOrBuilder> 
           getItemsFieldBuilder() {
         if (itemsBuilder_ == null) {
           itemsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              device.Check.CheckRecordVo, device.Check.CheckRecordVo.Builder, device.Check.CheckRecordVoOrBuilder>(
+              device.Check.CheckAssociationReport, device.Check.CheckAssociationReport.Builder, device.Check.CheckAssociationReportOrBuilder>(
                   items_,
                   ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
@@ -9211,6 +9211,772 @@ public final class Check {
 
     @java.lang.Override
     public device.Check.CheckInfoListVoResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface CheckAssociationReportOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:device.CheckAssociationReport)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string checkId = 1;</code>
+     * @return The checkId.
+     */
+    java.lang.String getCheckId();
+    /**
+     * <code>string checkId = 1;</code>
+     * @return The bytes for checkId.
+     */
+    com.google.protobuf.ByteString
+        getCheckIdBytes();
+
+    /**
+     * <code>repeated string reportId = 2;</code>
+     * @return A list containing the reportId.
+     */
+    java.util.List<java.lang.String>
+        getReportIdList();
+    /**
+     * <code>repeated string reportId = 2;</code>
+     * @return The count of reportId.
+     */
+    int getReportIdCount();
+    /**
+     * <code>repeated string reportId = 2;</code>
+     * @param index The index of the element to return.
+     * @return The reportId at the given index.
+     */
+    java.lang.String getReportId(int index);
+    /**
+     * <code>repeated string reportId = 2;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the reportId at the given index.
+     */
+    com.google.protobuf.ByteString
+        getReportIdBytes(int index);
+  }
+  /**
+   * Protobuf type {@code device.CheckAssociationReport}
+   */
+  public static final class CheckAssociationReport extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:device.CheckAssociationReport)
+      CheckAssociationReportOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use CheckAssociationReport.newBuilder() to construct.
+    private CheckAssociationReport(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private CheckAssociationReport() {
+      checkId_ = "";
+      reportId_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new CheckAssociationReport();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return device.Check.internal_static_device_CheckAssociationReport_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return device.Check.internal_static_device_CheckAssociationReport_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              device.Check.CheckAssociationReport.class, device.Check.CheckAssociationReport.Builder.class);
+    }
+
+    public static final int CHECKID_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object checkId_ = "";
+    /**
+     * <code>string checkId = 1;</code>
+     * @return The checkId.
+     */
+    @java.lang.Override
+    public java.lang.String getCheckId() {
+      java.lang.Object ref = checkId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        checkId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string checkId = 1;</code>
+     * @return The bytes for checkId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCheckIdBytes() {
+      java.lang.Object ref = checkId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        checkId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int REPORTID_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.LazyStringArrayList reportId_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
+    /**
+     * <code>repeated string reportId = 2;</code>
+     * @return A list containing the reportId.
+     */
+    public com.google.protobuf.ProtocolStringList
+        getReportIdList() {
+      return reportId_;
+    }
+    /**
+     * <code>repeated string reportId = 2;</code>
+     * @return The count of reportId.
+     */
+    public int getReportIdCount() {
+      return reportId_.size();
+    }
+    /**
+     * <code>repeated string reportId = 2;</code>
+     * @param index The index of the element to return.
+     * @return The reportId at the given index.
+     */
+    public java.lang.String getReportId(int index) {
+      return reportId_.get(index);
+    }
+    /**
+     * <code>repeated string reportId = 2;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the reportId at the given index.
+     */
+    public com.google.protobuf.ByteString
+        getReportIdBytes(int index) {
+      return reportId_.getByteString(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, checkId_);
+      }
+      for (int i = 0; i < reportId_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, reportId_.getRaw(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, checkId_);
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < reportId_.size(); i++) {
+          dataSize += computeStringSizeNoTag(reportId_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getReportIdList().size();
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof device.Check.CheckAssociationReport)) {
+        return super.equals(obj);
+      }
+      device.Check.CheckAssociationReport other = (device.Check.CheckAssociationReport) obj;
+
+      if (!getCheckId()
+          .equals(other.getCheckId())) return false;
+      if (!getReportIdList()
+          .equals(other.getReportIdList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + CHECKID_FIELD_NUMBER;
+      hash = (53 * hash) + getCheckId().hashCode();
+      if (getReportIdCount() > 0) {
+        hash = (37 * hash) + REPORTID_FIELD_NUMBER;
+        hash = (53 * hash) + getReportIdList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static device.Check.CheckAssociationReport parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static device.Check.CheckAssociationReport parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static device.Check.CheckAssociationReport parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static device.Check.CheckAssociationReport parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static device.Check.CheckAssociationReport parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static device.Check.CheckAssociationReport parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static device.Check.CheckAssociationReport parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static device.Check.CheckAssociationReport parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static device.Check.CheckAssociationReport parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static device.Check.CheckAssociationReport parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static device.Check.CheckAssociationReport parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static device.Check.CheckAssociationReport parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(device.Check.CheckAssociationReport prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code device.CheckAssociationReport}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:device.CheckAssociationReport)
+        device.Check.CheckAssociationReportOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return device.Check.internal_static_device_CheckAssociationReport_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return device.Check.internal_static_device_CheckAssociationReport_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                device.Check.CheckAssociationReport.class, device.Check.CheckAssociationReport.Builder.class);
+      }
+
+      // Construct using device.Check.CheckAssociationReport.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        checkId_ = "";
+        reportId_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return device.Check.internal_static_device_CheckAssociationReport_descriptor;
+      }
+
+      @java.lang.Override
+      public device.Check.CheckAssociationReport getDefaultInstanceForType() {
+        return device.Check.CheckAssociationReport.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public device.Check.CheckAssociationReport build() {
+        device.Check.CheckAssociationReport result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public device.Check.CheckAssociationReport buildPartial() {
+        device.Check.CheckAssociationReport result = new device.Check.CheckAssociationReport(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(device.Check.CheckAssociationReport result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.checkId_ = checkId_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          reportId_.makeImmutable();
+          result.reportId_ = reportId_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof device.Check.CheckAssociationReport) {
+          return mergeFrom((device.Check.CheckAssociationReport)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(device.Check.CheckAssociationReport other) {
+        if (other == device.Check.CheckAssociationReport.getDefaultInstance()) return this;
+        if (!other.getCheckId().isEmpty()) {
+          checkId_ = other.checkId_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.reportId_.isEmpty()) {
+          if (reportId_.isEmpty()) {
+            reportId_ = other.reportId_;
+            bitField0_ |= 0x00000002;
+          } else {
+            ensureReportIdIsMutable();
+            reportId_.addAll(other.reportId_);
+          }
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                checkId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                java.lang.String s = input.readStringRequireUtf8();
+                ensureReportIdIsMutable();
+                reportId_.add(s);
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object checkId_ = "";
+      /**
+       * <code>string checkId = 1;</code>
+       * @return The checkId.
+       */
+      public java.lang.String getCheckId() {
+        java.lang.Object ref = checkId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          checkId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string checkId = 1;</code>
+       * @return The bytes for checkId.
+       */
+      public com.google.protobuf.ByteString
+          getCheckIdBytes() {
+        java.lang.Object ref = checkId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          checkId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string checkId = 1;</code>
+       * @param value The checkId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string checkId = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCheckId() {
+        checkId_ = getDefaultInstance().getCheckId();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string checkId = 1;</code>
+       * @param value The bytes for checkId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        checkId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.LazyStringArrayList reportId_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureReportIdIsMutable() {
+        if (!reportId_.isModifiable()) {
+          reportId_ = new com.google.protobuf.LazyStringArrayList(reportId_);
+        }
+        bitField0_ |= 0x00000002;
+      }
+      /**
+       * <code>repeated string reportId = 2;</code>
+       * @return A list containing the reportId.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getReportIdList() {
+        reportId_.makeImmutable();
+        return reportId_;
+      }
+      /**
+       * <code>repeated string reportId = 2;</code>
+       * @return The count of reportId.
+       */
+      public int getReportIdCount() {
+        return reportId_.size();
+      }
+      /**
+       * <code>repeated string reportId = 2;</code>
+       * @param index The index of the element to return.
+       * @return The reportId at the given index.
+       */
+      public java.lang.String getReportId(int index) {
+        return reportId_.get(index);
+      }
+      /**
+       * <code>repeated string reportId = 2;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the reportId at the given index.
+       */
+      public com.google.protobuf.ByteString
+          getReportIdBytes(int index) {
+        return reportId_.getByteString(index);
+      }
+      /**
+       * <code>repeated string reportId = 2;</code>
+       * @param index The index to set the value at.
+       * @param value The reportId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setReportId(
+          int index, java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureReportIdIsMutable();
+        reportId_.set(index, value);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string reportId = 2;</code>
+       * @param value The reportId to add.
+       * @return This builder for chaining.
+       */
+      public Builder addReportId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureReportIdIsMutable();
+        reportId_.add(value);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string reportId = 2;</code>
+       * @param values The reportId to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllReportId(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureReportIdIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, reportId_);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string reportId = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearReportId() {
+        reportId_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000002);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string reportId = 2;</code>
+       * @param value The bytes of the reportId to add.
+       * @return This builder for chaining.
+       */
+      public Builder addReportIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        ensureReportIdIsMutable();
+        reportId_.add(value);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:device.CheckAssociationReport)
+    }
+
+    // @@protoc_insertion_point(class_scope:device.CheckAssociationReport)
+    private static final device.Check.CheckAssociationReport DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new device.Check.CheckAssociationReport();
+    }
+
+    public static device.Check.CheckAssociationReport getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<CheckAssociationReport>
+        PARSER = new com.google.protobuf.AbstractParser<CheckAssociationReport>() {
+      @java.lang.Override
+      public CheckAssociationReport parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<CheckAssociationReport> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<CheckAssociationReport> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public device.Check.CheckAssociationReport getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -38042,6 +38808,11 @@ public final class Check {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_device_CheckInfoListVoResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_device_CheckAssociationReport_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_device_CheckAssociationReport_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_device_InfraredDataRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -38152,171 +38923,173 @@ public final class Check {
       "ype\"q\n\033CheckInfoListVoPageResponse\022\017\n\007cu" +
       "rrent\030\001 \001(\003\022\014\n\004size\030\002 \001(\003\022\r\n\005total\030\003 \001(\003" +
       "\022$\n\005items\030\004 \003(\0132\025.device.CheckRecordVo\"#" +
-      "\n\017CheckIdsRequest\022\020\n\010checkIds\030\001 \003(\t\"?\n\027C" +
-      "heckInfoListVoResponse\022$\n\005items\030\001 \003(\0132\025." +
-      "device.CheckRecordVo\"\304\002\n\023InfraredDataReq" +
-      "uest\022\022\n\005msgId\030\001 \001(\tH\000\210\001\001\022\024\n\014temperatures" +
-      "\030\002 \003(\005\022\036\n\026temperatureCoefficient\030\003 \001(\005\022\022" +
-      "\n\nimageWidth\030\004 \001(\005\022\023\n\013imageHeight\030\005 \001(\005\022" +
-      "\024\n\014positionType\030\006 \001(\t\022\034\n\017acquisitionTime" +
-      "\030\007 \001(\tH\001\210\001\001\0222\n\renvironParams\030\010 \003(\0132\033.dev" +
-      "ice.EnvironParamRequest\022\n\n\002sn\030\t \001(\t\022\017\n\007c" +
-      "heckId\030\n \001(\t\022\027\n\017temperaturesRaw\030\013 \001(\tB\010\n" +
-      "\006_msgIdB\022\n\020_acquisitionTime\"o\n\023EnvironPa" +
-      "ramRequest\022\014\n\004type\030\001 \001(\005\022\020\n\010typeText\030\002 \001" +
-      "(\t\022\021\n\tparamName\030\003 \001(\t\022\022\n\nparamValue\030\004 \001(" +
-      "\t\022\021\n\tasDefault\030\005 \001(\010\"\301\007\n\022InfraredVoRespo" +
-      "nse\022\017\n\002id\030\001 \001(\003H\000\210\001\001\022\022\n\005msgId\030\002 \001(\tH\001\210\001\001" +
-      "\022\034\n\017temperaturesUrl\030\003 \001(\tH\002\210\001\001\022\031\n\014graysc" +
-      "aleUrl\030\004 \001(\tH\003\210\001\001\022\025\n\010imageUrl\030\005 \001(\tH\004\210\001\001" +
-      "\022\027\n\nimageWidth\030\006 \001(\003H\005\210\001\001\022\030\n\013imageHeight" +
-      "\030\007 \001(\003H\006\210\001\001\022\031\n\014positionType\030\010 \001(\tH\007\210\001\001\022\031" +
-      "\n\014positionName\030\t \001(\tH\010\210\001\001\022\027\n\ncreateTime\030" +
-      "\n \001(\tH\t\210\001\001\022#\n\026temperatureCoefficient\030\013 \001" +
-      "(\003H\n\210\001\001\022\025\n\010uniqueId\030\014 \001(\tH\013\210\001\001\022\034\n\017acquis" +
-      "itionTime\030\r \001(\tH\014\210\001\001\0222\n\renvironParams\030\016 " +
-      "\003(\0132\033.device.EnvironParamRequest\0221\n\rchec" +
-      "kRecordVo\030\017 \001(\0132\025.device.CheckRecordVoH\r" +
-      "\210\001\001\022\023\n\006temMax\030\020 \001(\001H\016\210\001\001\022\023\n\006temMin\030\021 \001(\001" +
-      "H\017\210\001\001\022\024\n\007grayMax\030\022 \001(\005H\020\210\001\001\022\024\n\007grayMin\030\023" +
-      " \001(\005H\021\210\001\001\022\023\n\006temAvg\030\024 \001(\001H\022\210\001\001\022\026\n\ttemPos" +
-      "Dev\030\025 \001(\001H\023\210\001\001\022\026\n\ttemNegDev\030\026 \001(\001H\024\210\001\001\022\025" +
-      "\n\010temRange\030\027 \001(\001H\025\210\001\001B\005\n\003_idB\010\n\006_msgIdB\022" +
-      "\n\020_temperaturesUrlB\017\n\r_grayscaleUrlB\013\n\t_" +
-      "imageUrlB\r\n\013_imageWidthB\016\n\014_imageHeightB" +
-      "\017\n\r_positionTypeB\017\n\r_positionNameB\r\n\013_cr" +
-      "eateTimeB\031\n\027_temperatureCoefficientB\013\n\t_" +
-      "uniqueIdB\022\n\020_acquisitionTimeB\020\n\016_checkRe" +
-      "cordVoB\t\n\007_temMaxB\t\n\007_temMinB\n\n\010_grayMax" +
-      "B\n\n\010_grayMinB\t\n\007_temAvgB\014\n\n_temPosDevB\014\n" +
-      "\n_temNegDevB\013\n\t_temRange\"\345\014\n\rCheckRecord" +
-      "Vo\022\017\n\002id\030\001 \001(\003H\000\210\001\001\022\027\n\nclinicCode\030\002 \001(\tH" +
-      "\001\210\001\001\022\026\n\tpatientId\030\003 \001(\tH\002\210\001\001\022\024\n\007checkId\030" +
-      "\004 \001(\tH\003\210\001\001\022\024\n\007visitNo\030\005 \001(\tH\004\210\001\001\022\025\n\010user" +
-      "name\030\006 \001(\tH\005\210\001\001\022\022\n\005phone\030\007 \001(\tH\006\210\001\001\022\023\n\006g" +
-      "ender\030\010 \001(\003H\007\210\001\001\022\020\n\003age\030\t \001(\003H\010\210\001\001\022\034\n\017in" +
-      "spectTypeCode\030\n \001(\tH\t\210\001\001\022\037\n\022inspectProje" +
-      "ctCode\030\013 \001(\tH\n\210\001\001\022\037\n\022inspectProjectName\030" +
-      "\014 \001(\tH\013\210\001\001\022\030\n\013checkStatus\030\r \001(\003H\014\210\001\001\022\034\n\017" +
-      "applicationTime\030\016 \001(\tH\r\210\001\001\022\026\n\tcheckTime\030" +
-      "\017 \001(\tH\016\210\001\001\022\026\n\taliasCode\030\020 \001(\tH\017\210\001\001\022\026\n\tal" +
-      "iasName\030\021 \001(\tH\020\210\001\001\022\031\n\014errorMessage\030\022 \001(\t" +
-      "H\021\210\001\001\022\027\n\nclinicName\030\023 \001(\tH\022\210\001\001\022\034\n\017inspec" +
-      "tTypeName\030\024 \001(\tH\023\210\001\001\022\035\n\020outpatientNumber" +
-      "\030! \001(\tH\024\210\001\001\022\034\n\017inpatientNumber\030\025 \001(\tH\025\210\001" +
-      "\001\022\035\n\020hospitalAreaName\030\026 \001(\tH\026\210\001\001\022\026\n\tbedN" +
-      "umber\030\027 \001(\tH\027\210\001\001\022)\n\034inspectMedicalDepart" +
-      "mentName\030\030 \001(\tH\030\210\001\001\022%\n\030inspectMedicalDoc" +
-      "torName\030\031 \001(\tH\031\210\001\001\022\"\n\025medicalDepartmentN" +
-      "ame\030\032 \001(\tH\032\210\001\001\022\036\n\021medicalDoctorName\030\033 \001(" +
-      "\tH\033\210\001\001\022\026\n\tobjective\030\034 \001(\tH\034\210\001\001\022\033\n\016tmcDis" +
-      "easeName\030\035 \001(\tH\035\210\001\001\022 \n\023westernMedicineNa" +
-      "me\030\036 \001(\tH\036\210\001\001\022\034\n\017diseaseAbstract\030\037 \001(\tH\037" +
-      "\210\001\001\022\023\n\006remark\030  \001(\tH \210\001\001\022\026\n\tcheckType\030\" " +
-      "\001(\003H!\210\001\001\022\024\n\007project\030# \001(\003H\"\210\001\001\022\030\n\013projec" +
-      "tName\030$ \001(\tH#\210\001\001\022\024\n\007content\030% \001(\tH$\210\001\001B\005" +
-      "\n\003_idB\r\n\013_clinicCodeB\014\n\n_patientIdB\n\n\010_c" +
-      "heckIdB\n\n\010_visitNoB\013\n\t_usernameB\010\n\006_phon" +
-      "eB\t\n\007_genderB\006\n\004_ageB\022\n\020_inspectTypeCode" +
-      "B\025\n\023_inspectProjectCodeB\025\n\023_inspectProje" +
-      "ctNameB\016\n\014_checkStatusB\022\n\020_applicationTi" +
-      "meB\014\n\n_checkTimeB\014\n\n_aliasCodeB\014\n\n_alias" +
-      "NameB\017\n\r_errorMessageB\r\n\013_clinicNameB\022\n\020" +
-      "_inspectTypeNameB\023\n\021_outpatientNumberB\022\n" +
-      "\020_inpatientNumberB\023\n\021_hospitalAreaNameB\014" +
-      "\n\n_bedNumberB\037\n\035_inspectMedicalDepartmen" +
-      "tNameB\033\n\031_inspectMedicalDoctorNameB\030\n\026_m" +
-      "edicalDepartmentNameB\024\n\022_medicalDoctorNa" +
-      "meB\014\n\n_objectiveB\021\n\017_tmcDiseaseNameB\026\n\024_" +
-      "westernMedicineNameB\022\n\020_diseaseAbstractB" +
-      "\t\n\007_remarkB\014\n\n_checkTypeB\n\n\010_projectB\016\n\014" +
-      "_projectNameB\n\n\010_content\"Y\n!CreateCheckR" +
-      "ecordInsertDtoRequest\022\n\n\002sn\030\001 \001(\t\022(\n\013che" +
-      "ckRecord\030\002 \001(\0132\023.device.CheckRecord\"\366\004\n\013" +
-      "CheckRecord\022\017\n\002id\030\001 \001(\003H\000\210\001\001\022\022\n\nclinicCo" +
-      "de\030\002 \001(\t\022\021\n\tpatientId\030\003 \001(\t\022\024\n\007checkId\030\004" +
-      " \001(\tH\001\210\001\001\022\024\n\007visitNo\030\005 \001(\tH\002\210\001\001\022\025\n\010usern" +
-      "ame\030\006 \001(\tH\003\210\001\001\022\022\n\005phone\030\007 \001(\tH\004\210\001\001\022\023\n\006ge" +
-      "nder\030\010 \001(\003H\005\210\001\001\022\020\n\003age\030\t \001(\003H\006\210\001\001\022\034\n\017ins" +
-      "pectTypeCode\030\n \001(\tH\007\210\001\001\022\034\n\017inspectTypeNa" +
-      "me\030\013 \001(\tH\010\210\001\001\022\030\n\013checkStatus\030\014 \001(\003H\t\210\001\001\022" +
-      "\037\n\022inspectProjectCode\030\r \001(\tH\n\210\001\001\022\037\n\022insp" +
-      "ectProjectName\030\016 \001(\tH\013\210\001\001\022\026\n\tcheckType\030\017" +
-      " \001(\003H\014\210\001\001\022\024\n\007project\030\020 \001(\003H\r\210\001\001\022\025\n\010birth" +
-      "day\030\021 \001(\tH\016\210\001\001B\005\n\003_idB\n\n\010_checkIdB\n\n\010_vi" +
-      "sitNoB\013\n\t_usernameB\010\n\006_phoneB\t\n\007_genderB" +
-      "\006\n\004_ageB\022\n\020_inspectTypeCodeB\022\n\020_inspectT" +
-      "ypeNameB\016\n\014_checkStatusB\025\n\023_inspectProje" +
-      "ctCodeB\025\n\023_inspectProjectNameB\014\n\n_checkT" +
-      "ypeB\n\n\010_projectB\013\n\t_birthday\"#\n\023CreateCh" +
-      "eckResponse\022\014\n\004flag\030\001 \001(\010\"\035\n\017DeviceSnReq" +
-      "uest\022\n\n\002sn\030\001 \001(\t\"B\n\024CheckAliasVoResponse" +
-      "\022*\n\014checkAliasVo\030\001 \003(\0132\024.device.CheckAli" +
-      "asVo\"\262\001\n\014CheckAliasVo\022\n\n\002id\030\001 \001(\005\022\022\n\ncli" +
-      "nicCode\030\002 \001(\t\022\032\n\022inspectProjectCode\030\003 \001(" +
-      "\t\022\032\n\022inspectProjectName\030\004 \001(\t\022\021\n\taliasCo" +
-      "de\030\005 \001(\t\022\021\n\taliasName\030\006 \001(\t\022\017\n\007project\030\007" +
-      " \001(\003\022\023\n\013projectName\030\010 \001(\t\"<\n\024CheckIdStat" +
-      "usRequest\022\017\n\007checkId\030\001 \001(\t\022\023\n\013checkStatu" +
-      "s\030\002 \001(\003\"\354\001\n\020CheckLastRequest\022\026\n\tpatientI" +
-      "d\030\001 \001(\tH\000\210\001\001\022\027\n\nclinicCode\030\002 \001(\tH\001\210\001\001\022\024\n" +
-      "\007visitNo\030\003 \001(\tH\002\210\001\001\022\034\n\017inspectTypeCode\030\004" +
-      " \001(\tH\003\210\001\001\022\037\n\022inspectProjectCode\030\005 \001(\tH\004\210" +
-      "\001\001B\014\n\n_patientIdB\r\n\013_clinicCodeB\n\n\010_visi" +
-      "tNoB\022\n\020_inspectTypeCodeB\025\n\023_inspectProje" +
-      "ctCode\"%\n\025CheckIdStatusResponse\022\014\n\004flag\030" +
-      "\001 \001(\010\"!\n\016CheckIdRequest\022\017\n\007checkId\030\001 \001(\t" +
-      "\"9\n\025CheckIdContentRequest\022\017\n\007checkId\030\001 \001" +
-      "(\t\022\017\n\007content\030\002 \001(\t*\227\001\n\014Check_Status\022\013\n\007" +
-      "WAITING\020\000\022\010\n\004DONE\020\n\022\r\n\tCANCELLED\020\024\022\025\n\021RE" +
-      "PORT_GENERATING\020\036\022\032\n\026REPORT_GENERATE_FAI" +
-      "LED\020(\022\030\n\024REPORT_WAITING_EDITE\0202\022\024\n\020REPOR" +
-      "T_PUBLISHED\020<2\335\r\n\014CheckService\022u\n\016Upload" +
-      "Infrared\022\033.device.InfraredDataRequest\032\032." +
-      "device.InfraredVoResponse\"*\202\323\344\223\002$\"\037/infr" +
-      "ared-check/infrared/upload:\001*\022\214\001\n\024QueryC" +
-      "linicCheckList\022\".device.ClinicCheckQuery" +
-      "DtoRequest\032#.device.CheckInfoListVoPageR" +
-      "esponse\"+\202\323\344\223\002%\" /infrared-check/clinicC" +
-      "heck/list:\001*\022\214\001\n\024QueryDeviceCheckList\022\"." +
-      "device.DeviceCheckQueryDtoRequest\032#.devi" +
-      "ce.CheckInfoListVoPageResponse\"+\202\323\344\223\002%\" " +
-      "/infrared-check/deviceCheck/list:\001*\022\200\001\n\027" +
-      "CreateClinicCheckRecord\022\023.device.CheckRe" +
-      "cord\032\033.device.CreateCheckResponse\"3\202\323\344\223\002" +
-      "-\"(/infrared-check/clinicCheck/createRec" +
-      "ord:\001*\022\220\001\n\027CreateDeviceCheckRecord\022).dev" +
-      "ice.CreateCheckRecordInsertDtoRequest\032\025." +
-      "device.CheckRecordVo\"3\202\323\344\223\002-\"(/infrared-" +
-      "check/deviceCheck/createRecord:\001*\022\177\n\023Get" +
-      "DeviceCheckAlias\022\027.device.DeviceSnReques" +
-      "t\032\034.device.CheckAliasVoResponse\"1\202\323\344\223\002+\022" +
-      ")/infrared-check/deviceCheck/getCheckAli" +
-      "as\022q\n\rGetRecordById\022\026.device.CheckIdRequ" +
-      "est\032\025.device.CheckRecordVo\"1\202\323\344\223\002+\022)/inf" +
-      "rared-check/clinicCheck/getRecordById\022\206\001" +
-      "\n\025UpdateStatusByCheckId\022\034.device.CheckId" +
-      "StatusRequest\032\035.device.CheckIdStatusResp" +
-      "onse\"0\202\323\344\223\002*\"%/infrared-check/updateStat" +
-      "usByCheckId:\001*\022q\n\014GetLastCheck\022\030.device." +
-      "CheckLastRequest\032\025.device.CheckRecordVo\"" +
-      "0\202\323\344\223\002*\022(/infrared-check/clinicCheck/get" +
-      "LastCheck\022\203\001\n\025GetLastCheckAllStatus\022\030.de" +
-      "vice.CheckLastRequest\032\025.device.CheckReco" +
-      "rdVo\"9\202\323\344\223\0023\0221/infrared-check/clinicChec" +
-      "k/getLastCheckAllStatus\022\211\001\n\026UpdateConten" +
-      "tByCheckId\022\035.device.CheckIdContentReques" +
-      "t\032\035.device.CheckIdStatusResponse\"1\202\323\344\223\002+" +
-      "\"&/infrared-check/UpdateContentByCheckId" +
-      ":\001*\022\221\001\n\026GetCheckListByCheckIds\022\027.device." +
-      "CheckIdsRequest\032\037.device.CheckInfoListVo" +
-      "Response\"=\202\323\344\223\0027\"2/infrared-check/clinic" +
-      "Check/getCheckListByCheckIds:\001*\022\213\001\n\020Save" +
-      "InfraredTemp\022\037.device.SaveInfraredTempRe" +
-      "quest\032 .device.SaveInfraredTempResponse\"" +
-      "4\202\323\344\223\002.\")/infrared-check/infrared/saveIn" +
-      "fraredTemp:\001*B9\n\006deviceB\005CheckZ(gitlab.y" +
-      "zygs.com/physician/idl/go/deviceb\006proto3"
+      "\n\017CheckIdsRequest\022\020\n\010checkIds\030\001 \003(\t\"H\n\027C" +
+      "heckInfoListVoResponse\022-\n\005items\030\001 \003(\0132\036." +
+      "device.CheckAssociationReport\";\n\026CheckAs" +
+      "sociationReport\022\017\n\007checkId\030\001 \001(\t\022\020\n\010repo" +
+      "rtId\030\002 \003(\t\"\304\002\n\023InfraredDataRequest\022\022\n\005ms" +
+      "gId\030\001 \001(\tH\000\210\001\001\022\024\n\014temperatures\030\002 \003(\005\022\036\n\026" +
+      "temperatureCoefficient\030\003 \001(\005\022\022\n\nimageWid" +
+      "th\030\004 \001(\005\022\023\n\013imageHeight\030\005 \001(\005\022\024\n\014positio" +
+      "nType\030\006 \001(\t\022\034\n\017acquisitionTime\030\007 \001(\tH\001\210\001" +
+      "\001\0222\n\renvironParams\030\010 \003(\0132\033.device.Enviro" +
+      "nParamRequest\022\n\n\002sn\030\t \001(\t\022\017\n\007checkId\030\n \001" +
+      "(\t\022\027\n\017temperaturesRaw\030\013 \001(\tB\010\n\006_msgIdB\022\n" +
+      "\020_acquisitionTime\"o\n\023EnvironParamRequest" +
+      "\022\014\n\004type\030\001 \001(\005\022\020\n\010typeText\030\002 \001(\t\022\021\n\tpara" +
+      "mName\030\003 \001(\t\022\022\n\nparamValue\030\004 \001(\t\022\021\n\tasDef" +
+      "ault\030\005 \001(\010\"\301\007\n\022InfraredVoResponse\022\017\n\002id\030" +
+      "\001 \001(\003H\000\210\001\001\022\022\n\005msgId\030\002 \001(\tH\001\210\001\001\022\034\n\017temper" +
+      "aturesUrl\030\003 \001(\tH\002\210\001\001\022\031\n\014grayscaleUrl\030\004 \001" +
+      "(\tH\003\210\001\001\022\025\n\010imageUrl\030\005 \001(\tH\004\210\001\001\022\027\n\nimageW" +
+      "idth\030\006 \001(\003H\005\210\001\001\022\030\n\013imageHeight\030\007 \001(\003H\006\210\001" +
+      "\001\022\031\n\014positionType\030\010 \001(\tH\007\210\001\001\022\031\n\014position" +
+      "Name\030\t \001(\tH\010\210\001\001\022\027\n\ncreateTime\030\n \001(\tH\t\210\001\001" +
+      "\022#\n\026temperatureCoefficient\030\013 \001(\003H\n\210\001\001\022\025\n" +
+      "\010uniqueId\030\014 \001(\tH\013\210\001\001\022\034\n\017acquisitionTime\030" +
+      "\r \001(\tH\014\210\001\001\0222\n\renvironParams\030\016 \003(\0132\033.devi" +
+      "ce.EnvironParamRequest\0221\n\rcheckRecordVo\030" +
+      "\017 \001(\0132\025.device.CheckRecordVoH\r\210\001\001\022\023\n\006tem" +
+      "Max\030\020 \001(\001H\016\210\001\001\022\023\n\006temMin\030\021 \001(\001H\017\210\001\001\022\024\n\007g" +
+      "rayMax\030\022 \001(\005H\020\210\001\001\022\024\n\007grayMin\030\023 \001(\005H\021\210\001\001\022" +
+      "\023\n\006temAvg\030\024 \001(\001H\022\210\001\001\022\026\n\ttemPosDev\030\025 \001(\001H" +
+      "\023\210\001\001\022\026\n\ttemNegDev\030\026 \001(\001H\024\210\001\001\022\025\n\010temRange" +
+      "\030\027 \001(\001H\025\210\001\001B\005\n\003_idB\010\n\006_msgIdB\022\n\020_tempera" +
+      "turesUrlB\017\n\r_grayscaleUrlB\013\n\t_imageUrlB\r" +
+      "\n\013_imageWidthB\016\n\014_imageHeightB\017\n\r_positi" +
+      "onTypeB\017\n\r_positionNameB\r\n\013_createTimeB\031" +
+      "\n\027_temperatureCoefficientB\013\n\t_uniqueIdB\022" +
+      "\n\020_acquisitionTimeB\020\n\016_checkRecordVoB\t\n\007" +
+      "_temMaxB\t\n\007_temMinB\n\n\010_grayMaxB\n\n\010_grayM" +
+      "inB\t\n\007_temAvgB\014\n\n_temPosDevB\014\n\n_temNegDe" +
+      "vB\013\n\t_temRange\"\345\014\n\rCheckRecordVo\022\017\n\002id\030\001" +
+      " \001(\003H\000\210\001\001\022\027\n\nclinicCode\030\002 \001(\tH\001\210\001\001\022\026\n\tpa" +
+      "tientId\030\003 \001(\tH\002\210\001\001\022\024\n\007checkId\030\004 \001(\tH\003\210\001\001" +
+      "\022\024\n\007visitNo\030\005 \001(\tH\004\210\001\001\022\025\n\010username\030\006 \001(\t" +
+      "H\005\210\001\001\022\022\n\005phone\030\007 \001(\tH\006\210\001\001\022\023\n\006gender\030\010 \001(" +
+      "\003H\007\210\001\001\022\020\n\003age\030\t \001(\003H\010\210\001\001\022\034\n\017inspectTypeC" +
+      "ode\030\n \001(\tH\t\210\001\001\022\037\n\022inspectProjectCode\030\013 \001" +
+      "(\tH\n\210\001\001\022\037\n\022inspectProjectName\030\014 \001(\tH\013\210\001\001" +
+      "\022\030\n\013checkStatus\030\r \001(\003H\014\210\001\001\022\034\n\017applicatio" +
+      "nTime\030\016 \001(\tH\r\210\001\001\022\026\n\tcheckTime\030\017 \001(\tH\016\210\001\001" +
+      "\022\026\n\taliasCode\030\020 \001(\tH\017\210\001\001\022\026\n\taliasName\030\021 " +
+      "\001(\tH\020\210\001\001\022\031\n\014errorMessage\030\022 \001(\tH\021\210\001\001\022\027\n\nc" +
+      "linicName\030\023 \001(\tH\022\210\001\001\022\034\n\017inspectTypeName\030" +
+      "\024 \001(\tH\023\210\001\001\022\035\n\020outpatientNumber\030! \001(\tH\024\210\001" +
+      "\001\022\034\n\017inpatientNumber\030\025 \001(\tH\025\210\001\001\022\035\n\020hospi" +
+      "talAreaName\030\026 \001(\tH\026\210\001\001\022\026\n\tbedNumber\030\027 \001(" +
+      "\tH\027\210\001\001\022)\n\034inspectMedicalDepartmentName\030\030" +
+      " \001(\tH\030\210\001\001\022%\n\030inspectMedicalDoctorName\030\031 " +
+      "\001(\tH\031\210\001\001\022\"\n\025medicalDepartmentName\030\032 \001(\tH" +
+      "\032\210\001\001\022\036\n\021medicalDoctorName\030\033 \001(\tH\033\210\001\001\022\026\n\t" +
+      "objective\030\034 \001(\tH\034\210\001\001\022\033\n\016tmcDiseaseName\030\035" +
+      " \001(\tH\035\210\001\001\022 \n\023westernMedicineName\030\036 \001(\tH\036" +
+      "\210\001\001\022\034\n\017diseaseAbstract\030\037 \001(\tH\037\210\001\001\022\023\n\006rem" +
+      "ark\030  \001(\tH \210\001\001\022\026\n\tcheckType\030\" \001(\003H!\210\001\001\022\024" +
+      "\n\007project\030# \001(\003H\"\210\001\001\022\030\n\013projectName\030$ \001(" +
+      "\tH#\210\001\001\022\024\n\007content\030% \001(\tH$\210\001\001B\005\n\003_idB\r\n\013_" +
+      "clinicCodeB\014\n\n_patientIdB\n\n\010_checkIdB\n\n\010" +
+      "_visitNoB\013\n\t_usernameB\010\n\006_phoneB\t\n\007_gend" +
+      "erB\006\n\004_ageB\022\n\020_inspectTypeCodeB\025\n\023_inspe" +
+      "ctProjectCodeB\025\n\023_inspectProjectNameB\016\n\014" +
+      "_checkStatusB\022\n\020_applicationTimeB\014\n\n_che" +
+      "ckTimeB\014\n\n_aliasCodeB\014\n\n_aliasNameB\017\n\r_e" +
+      "rrorMessageB\r\n\013_clinicNameB\022\n\020_inspectTy" +
+      "peNameB\023\n\021_outpatientNumberB\022\n\020_inpatien" +
+      "tNumberB\023\n\021_hospitalAreaNameB\014\n\n_bedNumb" +
+      "erB\037\n\035_inspectMedicalDepartmentNameB\033\n\031_" +
+      "inspectMedicalDoctorNameB\030\n\026_medicalDepa" +
+      "rtmentNameB\024\n\022_medicalDoctorNameB\014\n\n_obj" +
+      "ectiveB\021\n\017_tmcDiseaseNameB\026\n\024_westernMed" +
+      "icineNameB\022\n\020_diseaseAbstractB\t\n\007_remark" +
+      "B\014\n\n_checkTypeB\n\n\010_projectB\016\n\014_projectNa" +
+      "meB\n\n\010_content\"Y\n!CreateCheckRecordInser" +
+      "tDtoRequest\022\n\n\002sn\030\001 \001(\t\022(\n\013checkRecord\030\002" +
+      " \001(\0132\023.device.CheckRecord\"\366\004\n\013CheckRecor" +
+      "d\022\017\n\002id\030\001 \001(\003H\000\210\001\001\022\022\n\nclinicCode\030\002 \001(\t\022\021" +
+      "\n\tpatientId\030\003 \001(\t\022\024\n\007checkId\030\004 \001(\tH\001\210\001\001\022" +
+      "\024\n\007visitNo\030\005 \001(\tH\002\210\001\001\022\025\n\010username\030\006 \001(\tH" +
+      "\003\210\001\001\022\022\n\005phone\030\007 \001(\tH\004\210\001\001\022\023\n\006gender\030\010 \001(\003" +
+      "H\005\210\001\001\022\020\n\003age\030\t \001(\003H\006\210\001\001\022\034\n\017inspectTypeCo" +
+      "de\030\n \001(\tH\007\210\001\001\022\034\n\017inspectTypeName\030\013 \001(\tH\010" +
+      "\210\001\001\022\030\n\013checkStatus\030\014 \001(\003H\t\210\001\001\022\037\n\022inspect" +
+      "ProjectCode\030\r \001(\tH\n\210\001\001\022\037\n\022inspectProject" +
+      "Name\030\016 \001(\tH\013\210\001\001\022\026\n\tcheckType\030\017 \001(\003H\014\210\001\001\022" +
+      "\024\n\007project\030\020 \001(\003H\r\210\001\001\022\025\n\010birthday\030\021 \001(\tH" +
+      "\016\210\001\001B\005\n\003_idB\n\n\010_checkIdB\n\n\010_visitNoB\013\n\t_" +
+      "usernameB\010\n\006_phoneB\t\n\007_genderB\006\n\004_ageB\022\n" +
+      "\020_inspectTypeCodeB\022\n\020_inspectTypeNameB\016\n" +
+      "\014_checkStatusB\025\n\023_inspectProjectCodeB\025\n\023" +
+      "_inspectProjectNameB\014\n\n_checkTypeB\n\n\010_pr" +
+      "ojectB\013\n\t_birthday\"#\n\023CreateCheckRespons" +
+      "e\022\014\n\004flag\030\001 \001(\010\"\035\n\017DeviceSnRequest\022\n\n\002sn" +
+      "\030\001 \001(\t\"B\n\024CheckAliasVoResponse\022*\n\014checkA" +
+      "liasVo\030\001 \003(\0132\024.device.CheckAliasVo\"\262\001\n\014C" +
+      "heckAliasVo\022\n\n\002id\030\001 \001(\005\022\022\n\nclinicCode\030\002 " +
+      "\001(\t\022\032\n\022inspectProjectCode\030\003 \001(\t\022\032\n\022inspe" +
+      "ctProjectName\030\004 \001(\t\022\021\n\taliasCode\030\005 \001(\t\022\021" +
+      "\n\taliasName\030\006 \001(\t\022\017\n\007project\030\007 \001(\003\022\023\n\013pr" +
+      "ojectName\030\010 \001(\t\"<\n\024CheckIdStatusRequest\022" +
+      "\017\n\007checkId\030\001 \001(\t\022\023\n\013checkStatus\030\002 \001(\003\"\354\001" +
+      "\n\020CheckLastRequest\022\026\n\tpatientId\030\001 \001(\tH\000\210" +
+      "\001\001\022\027\n\nclinicCode\030\002 \001(\tH\001\210\001\001\022\024\n\007visitNo\030\003" +
+      " \001(\tH\002\210\001\001\022\034\n\017inspectTypeCode\030\004 \001(\tH\003\210\001\001\022" +
+      "\037\n\022inspectProjectCode\030\005 \001(\tH\004\210\001\001B\014\n\n_pat" +
+      "ientIdB\r\n\013_clinicCodeB\n\n\010_visitNoB\022\n\020_in" +
+      "spectTypeCodeB\025\n\023_inspectProjectCode\"%\n\025" +
+      "CheckIdStatusResponse\022\014\n\004flag\030\001 \001(\010\"!\n\016C" +
+      "heckIdRequest\022\017\n\007checkId\030\001 \001(\t\"9\n\025CheckI" +
+      "dContentRequest\022\017\n\007checkId\030\001 \001(\t\022\017\n\007cont" +
+      "ent\030\002 \001(\t*\227\001\n\014Check_Status\022\013\n\007WAITING\020\000\022" +
+      "\010\n\004DONE\020\n\022\r\n\tCANCELLED\020\024\022\025\n\021REPORT_GENER" +
+      "ATING\020\036\022\032\n\026REPORT_GENERATE_FAILED\020(\022\030\n\024R" +
+      "EPORT_WAITING_EDITE\0202\022\024\n\020REPORT_PUBLISHE" +
+      "D\020<2\335\r\n\014CheckService\022u\n\016UploadInfrared\022\033" +
+      ".device.InfraredDataRequest\032\032.device.Inf" +
+      "raredVoResponse\"*\202\323\344\223\002$\"\037/infrared-check" +
+      "/infrared/upload:\001*\022\214\001\n\024QueryClinicCheck" +
+      "List\022\".device.ClinicCheckQueryDtoRequest" +
+      "\032#.device.CheckInfoListVoPageResponse\"+\202" +
+      "\323\344\223\002%\" /infrared-check/clinicCheck/list:" +
+      "\001*\022\214\001\n\024QueryDeviceCheckList\022\".device.Dev" +
+      "iceCheckQueryDtoRequest\032#.device.CheckIn" +
+      "foListVoPageResponse\"+\202\323\344\223\002%\" /infrared-" +
+      "check/deviceCheck/list:\001*\022\200\001\n\027CreateClin" +
+      "icCheckRecord\022\023.device.CheckRecord\032\033.dev" +
+      "ice.CreateCheckResponse\"3\202\323\344\223\002-\"(/infrar" +
+      "ed-check/clinicCheck/createRecord:\001*\022\220\001\n" +
+      "\027CreateDeviceCheckRecord\022).device.Create" +
+      "CheckRecordInsertDtoRequest\032\025.device.Che" +
+      "ckRecordVo\"3\202\323\344\223\002-\"(/infrared-check/devi" +
+      "ceCheck/createRecord:\001*\022\177\n\023GetDeviceChec" +
+      "kAlias\022\027.device.DeviceSnRequest\032\034.device" +
+      ".CheckAliasVoResponse\"1\202\323\344\223\002+\022)/infrared" +
+      "-check/deviceCheck/getCheckAlias\022q\n\rGetR" +
+      "ecordById\022\026.device.CheckIdRequest\032\025.devi" +
+      "ce.CheckRecordVo\"1\202\323\344\223\002+\022)/infrared-chec" +
+      "k/clinicCheck/getRecordById\022\206\001\n\025UpdateSt" +
+      "atusByCheckId\022\034.device.CheckIdStatusRequ" +
+      "est\032\035.device.CheckIdStatusResponse\"0\202\323\344\223" +
+      "\002*\"%/infrared-check/updateStatusByCheckI" +
+      "d:\001*\022q\n\014GetLastCheck\022\030.device.CheckLastR" +
+      "equest\032\025.device.CheckRecordVo\"0\202\323\344\223\002*\022(/" +
+      "infrared-check/clinicCheck/getLastCheck\022" +
+      "\203\001\n\025GetLastCheckAllStatus\022\030.device.Check" +
+      "LastRequest\032\025.device.CheckRecordVo\"9\202\323\344\223" +
+      "\0023\0221/infrared-check/clinicCheck/getLastC" +
+      "heckAllStatus\022\211\001\n\026UpdateContentByCheckId" +
+      "\022\035.device.CheckIdContentRequest\032\035.device" +
+      ".CheckIdStatusResponse\"1\202\323\344\223\002+\"&/infrare" +
+      "d-check/UpdateContentByCheckId:\001*\022\221\001\n\026Ge" +
+      "tCheckListByCheckIds\022\027.device.CheckIdsRe" +
+      "quest\032\037.device.CheckInfoListVoResponse\"=" +
+      "\202\323\344\223\0027\"2/infrared-check/clinicCheck/getC" +
+      "heckListByCheckIds:\001*\022\213\001\n\020SaveInfraredTe" +
+      "mp\022\037.device.SaveInfraredTempRequest\032 .de" +
+      "vice.SaveInfraredTempResponse\"4\202\323\344\223\002.\")/" +
+      "infrared-check/infrared/saveInfraredTemp" +
+      ":\001*B9\n\006deviceB\005CheckZ(gitlab.yzygs.com/p" +
+      "hysician/idl/go/deviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -38365,92 +39138,98 @@ public final class Check {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_CheckInfoListVoResponse_descriptor,
         new java.lang.String[] { "Items", });
-    internal_static_device_InfraredDataRequest_descriptor =
+    internal_static_device_CheckAssociationReport_descriptor =
       getDescriptor().getMessageTypes().get(7);
+    internal_static_device_CheckAssociationReport_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_device_CheckAssociationReport_descriptor,
+        new java.lang.String[] { "CheckId", "ReportId", });
+    internal_static_device_InfraredDataRequest_descriptor =
+      getDescriptor().getMessageTypes().get(8);
     internal_static_device_InfraredDataRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_InfraredDataRequest_descriptor,
         new java.lang.String[] { "MsgId", "Temperatures", "TemperatureCoefficient", "ImageWidth", "ImageHeight", "PositionType", "AcquisitionTime", "EnvironParams", "Sn", "CheckId", "TemperaturesRaw", "MsgId", "AcquisitionTime", });
     internal_static_device_EnvironParamRequest_descriptor =
-      getDescriptor().getMessageTypes().get(8);
+      getDescriptor().getMessageTypes().get(9);
     internal_static_device_EnvironParamRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_EnvironParamRequest_descriptor,
         new java.lang.String[] { "Type", "TypeText", "ParamName", "ParamValue", "AsDefault", });
     internal_static_device_InfraredVoResponse_descriptor =
-      getDescriptor().getMessageTypes().get(9);
+      getDescriptor().getMessageTypes().get(10);
     internal_static_device_InfraredVoResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_InfraredVoResponse_descriptor,
         new java.lang.String[] { "Id", "MsgId", "TemperaturesUrl", "GrayscaleUrl", "ImageUrl", "ImageWidth", "ImageHeight", "PositionType", "PositionName", "CreateTime", "TemperatureCoefficient", "UniqueId", "AcquisitionTime", "EnvironParams", "CheckRecordVo", "TemMax", "TemMin", "GrayMax", "GrayMin", "TemAvg", "TemPosDev", "TemNegDev", "TemRange", "Id", "MsgId", "TemperaturesUrl", "GrayscaleUrl", "ImageUrl", "ImageWidth", "ImageHeight", "PositionType", "PositionName", "CreateTime", "TemperatureCoefficient", "UniqueId", "AcquisitionTime", "CheckRecordVo", "TemMax", "TemMin", "GrayMax", "GrayMin", "TemAvg", "TemPosDev", "TemNegDev", "TemRange", });
     internal_static_device_CheckRecordVo_descriptor =
-      getDescriptor().getMessageTypes().get(10);
+      getDescriptor().getMessageTypes().get(11);
     internal_static_device_CheckRecordVo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_CheckRecordVo_descriptor,
         new java.lang.String[] { "Id", "ClinicCode", "PatientId", "CheckId", "VisitNo", "Username", "Phone", "Gender", "Age", "InspectTypeCode", "InspectProjectCode", "InspectProjectName", "CheckStatus", "ApplicationTime", "CheckTime", "AliasCode", "AliasName", "ErrorMessage", "ClinicName", "InspectTypeName", "OutpatientNumber", "InpatientNumber", "HospitalAreaName", "BedNumber", "InspectMedicalDepartmentName", "InspectMedicalDoctorName", "MedicalDepartmentName", "MedicalDoctorName", "Objective", "TmcDiseaseName", "WesternMedicineName", "DiseaseAbstract", "Remark", "CheckType", "Project", "ProjectName", "Content", "Id", "ClinicCode", "PatientId", "CheckId", "VisitNo", "Username", "Phone", "Gender", "Age", "InspectTypeCode", "InspectProjectCode", "InspectProjectName", "CheckStatus", "ApplicationTime", "CheckTime", "AliasCode", "AliasName", "ErrorMessage", "ClinicName", "InspectTypeName", "OutpatientNumber", "InpatientNumber", "HospitalAreaName", "BedNumber", "InspectMedicalDepartmentName", "InspectMedicalDoctorName", "MedicalDepartmentName", "MedicalDoctorName", "Objective", "TmcDiseaseName", "WesternMedicineName", "DiseaseAbstract", "Remark", "CheckType", "Project", "ProjectName", "Content", });
     internal_static_device_CreateCheckRecordInsertDtoRequest_descriptor =
-      getDescriptor().getMessageTypes().get(11);
+      getDescriptor().getMessageTypes().get(12);
     internal_static_device_CreateCheckRecordInsertDtoRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_CreateCheckRecordInsertDtoRequest_descriptor,
         new java.lang.String[] { "Sn", "CheckRecord", });
     internal_static_device_CheckRecord_descriptor =
-      getDescriptor().getMessageTypes().get(12);
+      getDescriptor().getMessageTypes().get(13);
     internal_static_device_CheckRecord_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_CheckRecord_descriptor,
         new java.lang.String[] { "Id", "ClinicCode", "PatientId", "CheckId", "VisitNo", "Username", "Phone", "Gender", "Age", "InspectTypeCode", "InspectTypeName", "CheckStatus", "InspectProjectCode", "InspectProjectName", "CheckType", "Project", "Birthday", "Id", "CheckId", "VisitNo", "Username", "Phone", "Gender", "Age", "InspectTypeCode", "InspectTypeName", "CheckStatus", "InspectProjectCode", "InspectProjectName", "CheckType", "Project", "Birthday", });
     internal_static_device_CreateCheckResponse_descriptor =
-      getDescriptor().getMessageTypes().get(13);
+      getDescriptor().getMessageTypes().get(14);
     internal_static_device_CreateCheckResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_CreateCheckResponse_descriptor,
         new java.lang.String[] { "Flag", });
     internal_static_device_DeviceSnRequest_descriptor =
-      getDescriptor().getMessageTypes().get(14);
+      getDescriptor().getMessageTypes().get(15);
     internal_static_device_DeviceSnRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_DeviceSnRequest_descriptor,
         new java.lang.String[] { "Sn", });
     internal_static_device_CheckAliasVoResponse_descriptor =
-      getDescriptor().getMessageTypes().get(15);
+      getDescriptor().getMessageTypes().get(16);
     internal_static_device_CheckAliasVoResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_CheckAliasVoResponse_descriptor,
         new java.lang.String[] { "CheckAliasVo", });
     internal_static_device_CheckAliasVo_descriptor =
-      getDescriptor().getMessageTypes().get(16);
+      getDescriptor().getMessageTypes().get(17);
     internal_static_device_CheckAliasVo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_CheckAliasVo_descriptor,
         new java.lang.String[] { "Id", "ClinicCode", "InspectProjectCode", "InspectProjectName", "AliasCode", "AliasName", "Project", "ProjectName", });
     internal_static_device_CheckIdStatusRequest_descriptor =
-      getDescriptor().getMessageTypes().get(17);
+      getDescriptor().getMessageTypes().get(18);
     internal_static_device_CheckIdStatusRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_CheckIdStatusRequest_descriptor,
         new java.lang.String[] { "CheckId", "CheckStatus", });
     internal_static_device_CheckLastRequest_descriptor =
-      getDescriptor().getMessageTypes().get(18);
+      getDescriptor().getMessageTypes().get(19);
     internal_static_device_CheckLastRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_CheckLastRequest_descriptor,
         new java.lang.String[] { "PatientId", "ClinicCode", "VisitNo", "InspectTypeCode", "InspectProjectCode", "PatientId", "ClinicCode", "VisitNo", "InspectTypeCode", "InspectProjectCode", });
     internal_static_device_CheckIdStatusResponse_descriptor =
-      getDescriptor().getMessageTypes().get(19);
+      getDescriptor().getMessageTypes().get(20);
     internal_static_device_CheckIdStatusResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_CheckIdStatusResponse_descriptor,
         new java.lang.String[] { "Flag", });
     internal_static_device_CheckIdRequest_descriptor =
-      getDescriptor().getMessageTypes().get(20);
+      getDescriptor().getMessageTypes().get(21);
     internal_static_device_CheckIdRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_CheckIdRequest_descriptor,
         new java.lang.String[] { "CheckId", });
     internal_static_device_CheckIdContentRequest_descriptor =
-      getDescriptor().getMessageTypes().get(21);
+      getDescriptor().getMessageTypes().get(22);
     internal_static_device_CheckIdContentRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_CheckIdContentRequest_descriptor,
