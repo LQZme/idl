@@ -225,7 +225,7 @@ func local_request_GlobalExternalTreatmentPlanService_Create_0(ctx context.Conte
 }
 
 func request_GlobalExternalTreatmentPlanService_Update_0(ctx context.Context, marshaler runtime.Marshaler, client GlobalExternalTreatmentPlanServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq external_treatment_plan.ExternalTreatmentPlan
+	var protoReq plan.ExternalTreatmentPlan
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -242,7 +242,7 @@ func request_GlobalExternalTreatmentPlanService_Update_0(ctx context.Context, ma
 }
 
 func local_request_GlobalExternalTreatmentPlanService_Update_0(ctx context.Context, marshaler runtime.Marshaler, server GlobalExternalTreatmentPlanServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq external_treatment_plan.ExternalTreatmentPlan
+	var protoReq plan.ExternalTreatmentPlan
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)

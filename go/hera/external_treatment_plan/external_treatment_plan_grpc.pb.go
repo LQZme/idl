@@ -34,7 +34,7 @@ type GlobalExternalTreatmentPlanServiceClient interface {
 	// 创建
 	Create(ctx context.Context, in *plan.ExternalTreatmentPlan, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 更新
-	Update(ctx context.Context, in *external_treatment_plan.ExternalTreatmentPlan, opts ...grpc.CallOption) (*external_treatment_plan.ExternalTreatmentPlan, error)
+	Update(ctx context.Context, in *plan.ExternalTreatmentPlan, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
 type globalExternalTreatmentPlanServiceClient struct {
@@ -81,8 +81,8 @@ func (c *globalExternalTreatmentPlanServiceClient) Create(ctx context.Context, i
 	return out, nil
 }
 
-func (c *globalExternalTreatmentPlanServiceClient) Update(ctx context.Context, in *external_treatment_plan.ExternalTreatmentPlan, opts ...grpc.CallOption) (*external_treatment_plan.ExternalTreatmentPlan, error) {
-	out := new(external_treatment_plan.ExternalTreatmentPlan)
+func (c *globalExternalTreatmentPlanServiceClient) Update(ctx context.Context, in *plan.ExternalTreatmentPlan, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/hera.external_treatment_plan.GlobalExternalTreatmentPlanService/Update", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -102,7 +102,7 @@ type GlobalExternalTreatmentPlanServiceServer interface {
 	// 创建
 	Create(context.Context, *plan.ExternalTreatmentPlan) (*emptypb.Empty, error)
 	// 更新
-	Update(context.Context, *external_treatment_plan.ExternalTreatmentPlan) (*external_treatment_plan.ExternalTreatmentPlan, error)
+	Update(context.Context, *plan.ExternalTreatmentPlan) (*emptypb.Empty, error)
 	mustEmbedUnimplementedGlobalExternalTreatmentPlanServiceServer()
 }
 
@@ -122,7 +122,7 @@ func (UnimplementedGlobalExternalTreatmentPlanServiceServer) ChangeStatus(contex
 func (UnimplementedGlobalExternalTreatmentPlanServiceServer) Create(context.Context, *plan.ExternalTreatmentPlan) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Create not implemented")
 }
-func (UnimplementedGlobalExternalTreatmentPlanServiceServer) Update(context.Context, *external_treatment_plan.ExternalTreatmentPlan) (*external_treatment_plan.ExternalTreatmentPlan, error) {
+func (UnimplementedGlobalExternalTreatmentPlanServiceServer) Update(context.Context, *plan.ExternalTreatmentPlan) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Update not implemented")
 }
 func (UnimplementedGlobalExternalTreatmentPlanServiceServer) mustEmbedUnimplementedGlobalExternalTreatmentPlanServiceServer() {
@@ -212,7 +212,7 @@ func _GlobalExternalTreatmentPlanService_Create_Handler(srv interface{}, ctx con
 }
 
 func _GlobalExternalTreatmentPlanService_Update_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(external_treatment_plan.ExternalTreatmentPlan)
+	in := new(plan.ExternalTreatmentPlan)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -224,7 +224,7 @@ func _GlobalExternalTreatmentPlanService_Update_Handler(srv interface{}, ctx con
 		FullMethod: "/hera.external_treatment_plan.GlobalExternalTreatmentPlanService/Update",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(GlobalExternalTreatmentPlanServiceServer).Update(ctx, req.(*external_treatment_plan.ExternalTreatmentPlan))
+		return srv.(GlobalExternalTreatmentPlanServiceServer).Update(ctx, req.(*plan.ExternalTreatmentPlan))
 	}
 	return interceptor(ctx, in, info, handler)
 }

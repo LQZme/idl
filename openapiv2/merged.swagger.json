@@ -7784,7 +7784,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/apolloexternal_treatment_planExternalTreatmentPlan"
+							"$ref": "#/definitions/thalloExternalTreatmentPlan"
 						}
 					}
 				],
@@ -7792,7 +7792,8 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/apolloexternal_treatment_planExternalTreatmentPlan"
+							"properties": {},
+							"type": "object"
 						}
 					},
 					"default": {
