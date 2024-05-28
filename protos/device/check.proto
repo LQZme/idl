@@ -203,8 +203,14 @@ message CheckIdsRequest {
 
 message CheckInfoListVoResponse {
     // 数组
-    repeated CheckRecordVo items = 1;
+    repeated CheckAssociationReport items = 1;
 }
+
+message CheckAssociationReport {
+    string checkId = 1;
+    repeated string reportId = 2;
+}
+
 // 红外图像上传参数
 message InfraredDataRequest {
     // 消息id，不能为空
