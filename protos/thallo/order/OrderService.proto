@@ -77,7 +77,7 @@ service OrderService{
   // 执行某项目
   rpc Exec(ExecRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
-      put: "/v1/external_treatment_execution_plan/record/{id}"
+      put: "/v1/external_treatment_execution_plan/record/exec"
       body: "*"
     };
   };
