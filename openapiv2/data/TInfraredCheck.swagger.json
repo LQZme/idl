@@ -113,6 +113,39 @@
         ]
       }
     },
+    "/v1/infrared/check/update": {
+      "post": {
+        "summary": "更新红外检查数据",
+        "operationId": "InfraredCheckService_UpdateTInfraredCheck",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalUpdateTInfraredCheckResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalUpdateTInfraredCheckRequest"
+            }
+          }
+        ],
+        "tags": [
+          "InfraredCheckService"
+        ]
+      }
+    },
     "/v1/infrared/check/{checkId}": {
       "get": {
         "summary": "查询红外检查影像数据",
@@ -614,6 +647,43 @@
             "type": "object",
             "$ref": "#/definitions/medicalInfraredCheckResponse"
           }
+        }
+      }
+    },
+    "medicalUpdateTInfraredCheckRequest": {
+      "type": "object",
+      "properties": {
+        "checkId": {
+          "type": "string"
+        },
+        "positionType": {
+          "type": "string",
+          "title": "体位类型"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "id"
+        },
+        "imageUrl": {
+          "type": "string",
+          "title": "图像地址"
+        },
+        "warmWindow": {
+          "type": "string",
+          "title": "温窗"
+        },
+        "warmWidth": {
+          "type": "string",
+          "title": "温宽"
+        }
+      }
+    },
+    "medicalUpdateTInfraredCheckResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "string"
         }
       }
     },
