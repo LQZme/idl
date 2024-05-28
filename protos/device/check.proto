@@ -209,6 +209,7 @@ message CheckInfoListVoResponse {
 message CheckAssociationReport {
     string checkId = 1;
     repeated string reportId = 2;
+    string checkStatus = 3;
 }
 
 // 红外图像上传参数
