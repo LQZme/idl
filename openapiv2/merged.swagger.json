@@ -15862,6 +15862,7 @@
 					"type": "string"
 				},
 				"checkStatus": {
+					"format": "int64",
 					"type": "string"
 				},
 				"reportId": {

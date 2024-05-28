@@ -564,7 +564,8 @@
           }
         },
         "checkStatus": {
-          "type": "string"
+          "type": "string",
+          "format": "int64"
         }
       }
     },

@@ -9258,16 +9258,10 @@ public final class Check {
         getReportIdBytes(int index);
 
     /**
-     * <code>string checkStatus = 3;</code>
+     * <code>int64 checkStatus = 3;</code>
      * @return The checkStatus.
      */
-    java.lang.String getCheckStatus();
-    /**
-     * <code>string checkStatus = 3;</code>
-     * @return The bytes for checkStatus.
-     */
-    com.google.protobuf.ByteString
-        getCheckStatusBytes();
+    long getCheckStatus();
   }
   /**
    * Protobuf type {@code device.CheckAssociationReport}
@@ -9285,7 +9279,6 @@ public final class Check {
       checkId_ = "";
       reportId_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-      checkStatus_ = "";
     }
 
     @java.lang.Override
@@ -9385,42 +9378,14 @@ public final class Check {
     }
 
     public static final int CHECKSTATUS_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object checkStatus_ = "";
+    private long checkStatus_ = 0L;
     /**
-     * <code>string checkStatus = 3;</code>
+     * <code>int64 checkStatus = 3;</code>
      * @return The checkStatus.
      */
     @java.lang.Override
-    public java.lang.String getCheckStatus() {
-      java.lang.Object ref = checkStatus_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        checkStatus_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string checkStatus = 3;</code>
-     * @return The bytes for checkStatus.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getCheckStatusBytes() {
-      java.lang.Object ref = checkStatus_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        checkStatus_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public long getCheckStatus() {
+      return checkStatus_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -9443,8 +9408,8 @@ public final class Check {
       for (int i = 0; i < reportId_.size(); i++) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, reportId_.getRaw(i));
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkStatus_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, checkStatus_);
+      if (checkStatus_ != 0L) {
+        output.writeInt64(3, checkStatus_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -9466,8 +9431,9 @@ public final class Check {
         size += dataSize;
         size += 1 * getReportIdList().size();
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkStatus_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, checkStatus_);
+      if (checkStatus_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(3, checkStatus_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -9488,8 +9454,8 @@ public final class Check {
           .equals(other.getCheckId())) return false;
       if (!getReportIdList()
           .equals(other.getReportIdList())) return false;
-      if (!getCheckStatus()
-          .equals(other.getCheckStatus())) return false;
+      if (getCheckStatus()
+          != other.getCheckStatus()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -9508,7 +9474,8 @@ public final class Check {
         hash = (53 * hash) + getReportIdList().hashCode();
       }
       hash = (37 * hash) + CHECKSTATUS_FIELD_NUMBER;
-      hash = (53 * hash) + getCheckStatus().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getCheckStatus());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -9643,7 +9610,7 @@ public final class Check {
         checkId_ = "";
         reportId_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
-        checkStatus_ = "";
+        checkStatus_ = 0L;
         return this;
       }
 
@@ -9748,10 +9715,8 @@ public final class Check {
           }
           onChanged();
         }
-        if (!other.getCheckStatus().isEmpty()) {
-          checkStatus_ = other.checkStatus_;
-          bitField0_ |= 0x00000004;
-          onChanged();
+        if (other.getCheckStatus() != 0L) {
+          setCheckStatus(other.getCheckStatus());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -9790,11 +9755,11 @@ public final class Check {
                 reportId_.add(s);
                 break;
               } // case 18
-              case 26: {
-                checkStatus_ = input.readStringRequireUtf8();
+              case 24: {
+                checkStatus_ = input.readInt64();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 26
+              } // case 24
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -9995,74 +9960,34 @@ public final class Check {
         return this;
       }
 
-      private java.lang.Object checkStatus_ = "";
+      private long checkStatus_ ;
       /**
-       * <code>string checkStatus = 3;</code>
+       * <code>int64 checkStatus = 3;</code>
        * @return The checkStatus.
        */
-      public java.lang.String getCheckStatus() {
-        java.lang.Object ref = checkStatus_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          checkStatus_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public long getCheckStatus() {
+        return checkStatus_;
       }
       /**
-       * <code>string checkStatus = 3;</code>
-       * @return The bytes for checkStatus.
-       */
-      public com.google.protobuf.ByteString
-          getCheckStatusBytes() {
-        java.lang.Object ref = checkStatus_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          checkStatus_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string checkStatus = 3;</code>
+       * <code>int64 checkStatus = 3;</code>
        * @param value The checkStatus to set.
        * @return This builder for chaining.
        */
-      public Builder setCheckStatus(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setCheckStatus(long value) {
+
         checkStatus_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>string checkStatus = 3;</code>
+       * <code>int64 checkStatus = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearCheckStatus() {
-        checkStatus_ = getDefaultInstance().getCheckStatus();
         bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string checkStatus = 3;</code>
-       * @param value The bytes for checkStatus to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCheckStatusBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        checkStatus_ = value;
-        bitField0_ |= 0x00000004;
+        checkStatus_ = 0L;
         onChanged();
         return this;
       }
@@ -39075,7 +39000,7 @@ public final class Check {
       "heckInfoListVoResponse\022-\n\005items\030\001 \003(\0132\036." +
       "device.CheckAssociationReport\"P\n\026CheckAs" +
       "sociationReport\022\017\n\007checkId\030\001 \001(\t\022\020\n\010repo" +
-      "rtId\030\002 \003(\t\022\023\n\013checkStatus\030\003 \001(\t\"\304\002\n\023Infr" +
+      "rtId\030\002 \003(\t\022\023\n\013checkStatus\030\003 \001(\003\"\304\002\n\023Infr" +
       "aredDataRequest\022\022\n\005msgId\030\001 \001(\tH\000\210\001\001\022\024\n\014t" +
       "emperatures\030\002 \003(\005\022\036\n\026temperatureCoeffici" +
       "ent\030\003 \001(\005\022\022\n\nimageWidth\030\004 \001(\005\022\023\n\013imageHe" +
