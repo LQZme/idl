@@ -33902,10 +33902,6 @@
 				"check_id": {
 					"title": "检查id",
 					"type": "string"
-				},
-				"reportId": {
-					"title": "报告ID",
-					"type": "string"
 				}
 			},
 			"type": "object"

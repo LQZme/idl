@@ -376,8 +376,6 @@ func (m *BatchReleaseReportItem) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for ReportId
-
 	// no validation rules for CheckId
 
 	if len(errors) > 0 {

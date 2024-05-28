@@ -209,10 +209,6 @@
     "reportBatchReleaseReportItem": {
       "type": "object",
       "properties": {
-        "reportId": {
-          "type": "string",
-          "title": "报告ID"
-        },
         "check_id": {
           "type": "string",
           "title": "检查id"
