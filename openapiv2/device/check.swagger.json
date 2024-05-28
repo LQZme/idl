@@ -562,6 +562,9 @@
           "items": {
             "type": "string"
           }
+        },
+        "checkStatus": {
+          "type": "string"
         }
       }
     },

@@ -932,6 +932,8 @@ func (m *CheckAssociationReport) validate(all bool) error {
 
 	// no validation rules for CheckId
 
+	// no validation rules for CheckStatus
+
 	if len(errors) > 0 {
 		return CheckAssociationReportMultiError(errors)
 	}

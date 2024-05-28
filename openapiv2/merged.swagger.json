@@ -15861,6 +15861,9 @@
 				"checkId": {
 					"type": "string"
 				},
+				"checkStatus": {
+					"type": "string"
+				},
 				"reportId": {
 					"items": {
 						"type": "string"
