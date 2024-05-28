@@ -59,7 +59,6 @@ message GeneReleaseReportRequest {
 }
 
 message BatchReleaseReportItem {
-  string reportId = 1; // 报告ID
   string check_id = 2;  //检查id
 }
 message GeneBatchReleaseReportRequest {
