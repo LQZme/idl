@@ -256,10 +256,6 @@
     "thalloEnableRoomVOResponse": {
       "type": "object",
       "properties": {
-        "id": {
-          "type": "integer",
-          "format": "int32"
-        },
         "roomName": {
           "type": "string",
           "title": "理疗室编码 名称"

@@ -4216,17 +4216,11 @@ public final class ThalloExternalTreatmentRoom {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 id = 1;</code>
-     * @return The id.
-     */
-    int getId();
-
-    /**
      * <pre>
      *理疗室编码 名称
      * </pre>
      *
-     * <code>string roomName = 2;</code>
+     * <code>string roomName = 1;</code>
      * @return The roomName.
      */
     java.lang.String getRoomName();
@@ -4235,44 +4229,44 @@ public final class ThalloExternalTreatmentRoom {
      *理疗室编码 名称
      * </pre>
      *
-     * <code>string roomName = 2;</code>
+     * <code>string roomName = 1;</code>
      * @return The bytes for roomName.
      */
     com.google.protobuf.ByteString
         getRoomNameBytes();
 
     /**
-     * <code>string roomCode = 3;</code>
+     * <code>string roomCode = 2;</code>
      * @return The roomCode.
      */
     java.lang.String getRoomCode();
     /**
-     * <code>string roomCode = 3;</code>
+     * <code>string roomCode = 2;</code>
      * @return The bytes for roomCode.
      */
     com.google.protobuf.ByteString
         getRoomCodeBytes();
 
     /**
-     * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+     * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 3;</code>
      */
     java.util.List<thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse> 
         getEnableBedVOSList();
     /**
-     * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+     * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 3;</code>
      */
     thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse getEnableBedVOS(int index);
     /**
-     * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+     * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 3;</code>
      */
     int getEnableBedVOSCount();
     /**
-     * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+     * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 3;</code>
      */
     java.util.List<? extends thallo.ThalloExternalTreatmentRoom.EnableBedVOResponseOrBuilder> 
         getEnableBedVOSOrBuilderList();
     /**
-     * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+     * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 3;</code>
      */
     thallo.ThalloExternalTreatmentRoom.EnableBedVOResponseOrBuilder getEnableBedVOSOrBuilder(
         int index);
@@ -4315,18 +4309,7 @@ public final class ThalloExternalTreatmentRoom {
               thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse.class, thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse.Builder.class);
     }
 
-    public static final int ID_FIELD_NUMBER = 1;
-    private int id_ = 0;
-    /**
-     * <code>int32 id = 1;</code>
-     * @return The id.
-     */
-    @java.lang.Override
-    public int getId() {
-      return id_;
-    }
-
-    public static final int ROOMNAME_FIELD_NUMBER = 2;
+    public static final int ROOMNAME_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private volatile java.lang.Object roomName_ = "";
     /**
@@ -4334,7 +4317,7 @@ public final class ThalloExternalTreatmentRoom {
      *理疗室编码 名称
      * </pre>
      *
-     * <code>string roomName = 2;</code>
+     * <code>string roomName = 1;</code>
      * @return The roomName.
      */
     @java.lang.Override
@@ -4355,7 +4338,7 @@ public final class ThalloExternalTreatmentRoom {
      *理疗室编码 名称
      * </pre>
      *
-     * <code>string roomName = 2;</code>
+     * <code>string roomName = 1;</code>
      * @return The bytes for roomName.
      */
     @java.lang.Override
@@ -4373,11 +4356,11 @@ public final class ThalloExternalTreatmentRoom {
       }
     }
 
-    public static final int ROOMCODE_FIELD_NUMBER = 3;
+    public static final int ROOMCODE_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private volatile java.lang.Object roomCode_ = "";
     /**
-     * <code>string roomCode = 3;</code>
+     * <code>string roomCode = 2;</code>
      * @return The roomCode.
      */
     @java.lang.Override
@@ -4394,7 +4377,7 @@ public final class ThalloExternalTreatmentRoom {
       }
     }
     /**
-     * <code>string roomCode = 3;</code>
+     * <code>string roomCode = 2;</code>
      * @return The bytes for roomCode.
      */
     @java.lang.Override
@@ -4412,18 +4395,18 @@ public final class ThalloExternalTreatmentRoom {
       }
     }
 
-    public static final int ENABLEBEDVOS_FIELD_NUMBER = 4;
+    public static final int ENABLEBEDVOS_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private java.util.List<thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse> enableBedVOS_;
     /**
-     * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+     * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 3;</code>
      */
     @java.lang.Override
     public java.util.List<thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse> getEnableBedVOSList() {
       return enableBedVOS_;
     }
     /**
-     * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+     * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 3;</code>
      */
     @java.lang.Override
     public java.util.List<? extends thallo.ThalloExternalTreatmentRoom.EnableBedVOResponseOrBuilder> 
@@ -4431,21 +4414,21 @@ public final class ThalloExternalTreatmentRoom {
       return enableBedVOS_;
     }
     /**
-     * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+     * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 3;</code>
      */
     @java.lang.Override
     public int getEnableBedVOSCount() {
       return enableBedVOS_.size();
     }
     /**
-     * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+     * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 3;</code>
      */
     @java.lang.Override
     public thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse getEnableBedVOS(int index) {
       return enableBedVOS_.get(index);
     }
     /**
-     * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+     * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 3;</code>
      */
     @java.lang.Override
     public thallo.ThalloExternalTreatmentRoom.EnableBedVOResponseOrBuilder getEnableBedVOSOrBuilder(
@@ -4467,17 +4450,14 @@ public final class ThalloExternalTreatmentRoom {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (id_ != 0) {
-        output.writeInt32(1, id_);
-      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(roomName_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, roomName_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, roomName_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(roomCode_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, roomCode_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, roomCode_);
       }
       for (int i = 0; i < enableBedVOS_.size(); i++) {
-        output.writeMessage(4, enableBedVOS_.get(i));
+        output.writeMessage(3, enableBedVOS_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -4488,19 +4468,15 @@ public final class ThalloExternalTreatmentRoom {
       if (size != -1) return size;
 
       size = 0;
-      if (id_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1, id_);
-      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(roomName_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, roomName_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, roomName_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(roomCode_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, roomCode_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, roomCode_);
       }
       for (int i = 0; i < enableBedVOS_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(4, enableBedVOS_.get(i));
+          .computeMessageSize(3, enableBedVOS_.get(i));
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -4517,8 +4493,6 @@ public final class ThalloExternalTreatmentRoom {
       }
       thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse other = (thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse) obj;
 
-      if (getId()
-          != other.getId()) return false;
       if (!getRoomName()
           .equals(other.getRoomName())) return false;
       if (!getRoomCode()
@@ -4536,8 +4510,6 @@ public final class ThalloExternalTreatmentRoom {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + ID_FIELD_NUMBER;
-      hash = (53 * hash) + getId();
       hash = (37 * hash) + ROOMNAME_FIELD_NUMBER;
       hash = (53 * hash) + getRoomName().hashCode();
       hash = (37 * hash) + ROOMCODE_FIELD_NUMBER;
@@ -4677,7 +4649,6 @@ public final class ThalloExternalTreatmentRoom {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        id_ = 0;
         roomName_ = "";
         roomCode_ = "";
         if (enableBedVOSBuilder_ == null) {
@@ -4686,7 +4657,7 @@ public final class ThalloExternalTreatmentRoom {
           enableBedVOS_ = null;
           enableBedVOSBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000004);
         return this;
       }
 
@@ -4721,9 +4692,9 @@ public final class ThalloExternalTreatmentRoom {
 
       private void buildPartialRepeatedFields(thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse result) {
         if (enableBedVOSBuilder_ == null) {
-          if (((bitField0_ & 0x00000008) != 0)) {
+          if (((bitField0_ & 0x00000004) != 0)) {
             enableBedVOS_ = java.util.Collections.unmodifiableList(enableBedVOS_);
-            bitField0_ = (bitField0_ & ~0x00000008);
+            bitField0_ = (bitField0_ & ~0x00000004);
           }
           result.enableBedVOS_ = enableBedVOS_;
         } else {
@@ -4734,12 +4705,9 @@ public final class ThalloExternalTreatmentRoom {
       private void buildPartial0(thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.id_ = id_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.roomName_ = roomName_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.roomCode_ = roomCode_;
         }
       }
@@ -4788,24 +4756,21 @@ public final class ThalloExternalTreatmentRoom {
 
       public Builder mergeFrom(thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse other) {
         if (other == thallo.ThalloExternalTreatmentRoom.EnableRoomVOResponse.getDefaultInstance()) return this;
-        if (other.getId() != 0) {
-          setId(other.getId());
-        }
         if (!other.getRoomName().isEmpty()) {
           roomName_ = other.roomName_;
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000001;
           onChanged();
         }
         if (!other.getRoomCode().isEmpty()) {
           roomCode_ = other.roomCode_;
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         if (enableBedVOSBuilder_ == null) {
           if (!other.enableBedVOS_.isEmpty()) {
             if (enableBedVOS_.isEmpty()) {
               enableBedVOS_ = other.enableBedVOS_;
-              bitField0_ = (bitField0_ & ~0x00000008);
+              bitField0_ = (bitField0_ & ~0x00000004);
             } else {
               ensureEnableBedVOSIsMutable();
               enableBedVOS_.addAll(other.enableBedVOS_);
@@ -4818,7 +4783,7 @@ public final class ThalloExternalTreatmentRoom {
               enableBedVOSBuilder_.dispose();
               enableBedVOSBuilder_ = null;
               enableBedVOS_ = other.enableBedVOS_;
-              bitField0_ = (bitField0_ & ~0x00000008);
+              bitField0_ = (bitField0_ & ~0x00000004);
               enableBedVOSBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getEnableBedVOSFieldBuilder() : null;
@@ -4853,22 +4818,17 @@ public final class ThalloExternalTreatmentRoom {
               case 0:
                 done = true;
                 break;
-              case 8: {
-                id_ = input.readInt32();
+              case 10: {
+                roomName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
+              } // case 10
               case 18: {
-                roomName_ = input.readStringRequireUtf8();
+                roomCode_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
               case 26: {
-                roomCode_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 26
-              case 34: {
                 thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse m =
                     input.readMessage(
                         thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse.parser(),
@@ -4880,7 +4840,7 @@ public final class ThalloExternalTreatmentRoom {
                   enableBedVOSBuilder_.addMessage(m);
                 }
                 break;
-              } // case 34
+              } // case 26
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -4898,45 +4858,13 @@ public final class ThalloExternalTreatmentRoom {
       }
       private int bitField0_;
 
-      private int id_ ;
-      /**
-       * <code>int32 id = 1;</code>
-       * @return The id.
-       */
-      @java.lang.Override
-      public int getId() {
-        return id_;
-      }
-      /**
-       * <code>int32 id = 1;</code>
-       * @param value The id to set.
-       * @return This builder for chaining.
-       */
-      public Builder setId(int value) {
-
-        id_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        id_ = 0;
-        onChanged();
-        return this;
-      }
-
       private java.lang.Object roomName_ = "";
       /**
        * <pre>
        *理疗室编码 名称
        * </pre>
        *
-       * <code>string roomName = 2;</code>
+       * <code>string roomName = 1;</code>
        * @return The roomName.
        */
       public java.lang.String getRoomName() {
@@ -4956,7 +4884,7 @@ public final class ThalloExternalTreatmentRoom {
        *理疗室编码 名称
        * </pre>
        *
-       * <code>string roomName = 2;</code>
+       * <code>string roomName = 1;</code>
        * @return The bytes for roomName.
        */
       public com.google.protobuf.ByteString
@@ -4977,7 +4905,7 @@ public final class ThalloExternalTreatmentRoom {
        *理疗室编码 名称
        * </pre>
        *
-       * <code>string roomName = 2;</code>
+       * <code>string roomName = 1;</code>
        * @param value The roomName to set.
        * @return This builder for chaining.
        */
@@ -4985,7 +4913,7 @@ public final class ThalloExternalTreatmentRoom {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         roomName_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -4994,12 +4922,12 @@ public final class ThalloExternalTreatmentRoom {
        *理疗室编码 名称
        * </pre>
        *
-       * <code>string roomName = 2;</code>
+       * <code>string roomName = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearRoomName() {
         roomName_ = getDefaultInstance().getRoomName();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
@@ -5008,7 +4936,7 @@ public final class ThalloExternalTreatmentRoom {
        *理疗室编码 名称
        * </pre>
        *
-       * <code>string roomName = 2;</code>
+       * <code>string roomName = 1;</code>
        * @param value The bytes for roomName to set.
        * @return This builder for chaining.
        */
@@ -5017,14 +4945,14 @@ public final class ThalloExternalTreatmentRoom {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         roomName_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
 
       private java.lang.Object roomCode_ = "";
       /**
-       * <code>string roomCode = 3;</code>
+       * <code>string roomCode = 2;</code>
        * @return The roomCode.
        */
       public java.lang.String getRoomCode() {
@@ -5040,7 +4968,7 @@ public final class ThalloExternalTreatmentRoom {
         }
       }
       /**
-       * <code>string roomCode = 3;</code>
+       * <code>string roomCode = 2;</code>
        * @return The bytes for roomCode.
        */
       public com.google.protobuf.ByteString
@@ -5057,7 +4985,7 @@ public final class ThalloExternalTreatmentRoom {
         }
       }
       /**
-       * <code>string roomCode = 3;</code>
+       * <code>string roomCode = 2;</code>
        * @param value The roomCode to set.
        * @return This builder for chaining.
        */
@@ -5065,22 +4993,22 @@ public final class ThalloExternalTreatmentRoom {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         roomCode_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>string roomCode = 3;</code>
+       * <code>string roomCode = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearRoomCode() {
         roomCode_ = getDefaultInstance().getRoomCode();
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
       /**
-       * <code>string roomCode = 3;</code>
+       * <code>string roomCode = 2;</code>
        * @param value The bytes for roomCode to set.
        * @return This builder for chaining.
        */
@@ -5089,7 +5017,7 @@ public final class ThalloExternalTreatmentRoom {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         roomCode_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -5097,9 +5025,9 @@ public final class ThalloExternalTreatmentRoom {
       private java.util.List<thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse> enableBedVOS_ =
         java.util.Collections.emptyList();
       private void ensureEnableBedVOSIsMutable() {
-        if (!((bitField0_ & 0x00000008) != 0)) {
+        if (!((bitField0_ & 0x00000004) != 0)) {
           enableBedVOS_ = new java.util.ArrayList<thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse>(enableBedVOS_);
-          bitField0_ |= 0x00000008;
+          bitField0_ |= 0x00000004;
          }
       }
 
@@ -5107,7 +5035,7 @@ public final class ThalloExternalTreatmentRoom {
           thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse, thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse.Builder, thallo.ThalloExternalTreatmentRoom.EnableBedVOResponseOrBuilder> enableBedVOSBuilder_;
 
       /**
-       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 3;</code>
        */
       public java.util.List<thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse> getEnableBedVOSList() {
         if (enableBedVOSBuilder_ == null) {
@@ -5117,7 +5045,7 @@ public final class ThalloExternalTreatmentRoom {
         }
       }
       /**
-       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 3;</code>
        */
       public int getEnableBedVOSCount() {
         if (enableBedVOSBuilder_ == null) {
@@ -5127,7 +5055,7 @@ public final class ThalloExternalTreatmentRoom {
         }
       }
       /**
-       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 3;</code>
        */
       public thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse getEnableBedVOS(int index) {
         if (enableBedVOSBuilder_ == null) {
@@ -5137,7 +5065,7 @@ public final class ThalloExternalTreatmentRoom {
         }
       }
       /**
-       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 3;</code>
        */
       public Builder setEnableBedVOS(
           int index, thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse value) {
@@ -5154,7 +5082,7 @@ public final class ThalloExternalTreatmentRoom {
         return this;
       }
       /**
-       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 3;</code>
        */
       public Builder setEnableBedVOS(
           int index, thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse.Builder builderForValue) {
@@ -5168,7 +5096,7 @@ public final class ThalloExternalTreatmentRoom {
         return this;
       }
       /**
-       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 3;</code>
        */
       public Builder addEnableBedVOS(thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse value) {
         if (enableBedVOSBuilder_ == null) {
@@ -5184,7 +5112,7 @@ public final class ThalloExternalTreatmentRoom {
         return this;
       }
       /**
-       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 3;</code>
        */
       public Builder addEnableBedVOS(
           int index, thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse value) {
@@ -5201,7 +5129,7 @@ public final class ThalloExternalTreatmentRoom {
         return this;
       }
       /**
-       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 3;</code>
        */
       public Builder addEnableBedVOS(
           thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse.Builder builderForValue) {
@@ -5215,7 +5143,7 @@ public final class ThalloExternalTreatmentRoom {
         return this;
       }
       /**
-       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 3;</code>
        */
       public Builder addEnableBedVOS(
           int index, thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse.Builder builderForValue) {
@@ -5229,7 +5157,7 @@ public final class ThalloExternalTreatmentRoom {
         return this;
       }
       /**
-       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 3;</code>
        */
       public Builder addAllEnableBedVOS(
           java.lang.Iterable<? extends thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse> values) {
@@ -5244,12 +5172,12 @@ public final class ThalloExternalTreatmentRoom {
         return this;
       }
       /**
-       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 3;</code>
        */
       public Builder clearEnableBedVOS() {
         if (enableBedVOSBuilder_ == null) {
           enableBedVOS_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000008);
+          bitField0_ = (bitField0_ & ~0x00000004);
           onChanged();
         } else {
           enableBedVOSBuilder_.clear();
@@ -5257,7 +5185,7 @@ public final class ThalloExternalTreatmentRoom {
         return this;
       }
       /**
-       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 3;</code>
        */
       public Builder removeEnableBedVOS(int index) {
         if (enableBedVOSBuilder_ == null) {
@@ -5270,14 +5198,14 @@ public final class ThalloExternalTreatmentRoom {
         return this;
       }
       /**
-       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 3;</code>
        */
       public thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse.Builder getEnableBedVOSBuilder(
           int index) {
         return getEnableBedVOSFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 3;</code>
        */
       public thallo.ThalloExternalTreatmentRoom.EnableBedVOResponseOrBuilder getEnableBedVOSOrBuilder(
           int index) {
@@ -5287,7 +5215,7 @@ public final class ThalloExternalTreatmentRoom {
         }
       }
       /**
-       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 3;</code>
        */
       public java.util.List<? extends thallo.ThalloExternalTreatmentRoom.EnableBedVOResponseOrBuilder> 
            getEnableBedVOSOrBuilderList() {
@@ -5298,14 +5226,14 @@ public final class ThalloExternalTreatmentRoom {
         }
       }
       /**
-       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 3;</code>
        */
       public thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse.Builder addEnableBedVOSBuilder() {
         return getEnableBedVOSFieldBuilder().addBuilder(
             thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse.getDefaultInstance());
       }
       /**
-       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 3;</code>
        */
       public thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse.Builder addEnableBedVOSBuilder(
           int index) {
@@ -5313,7 +5241,7 @@ public final class ThalloExternalTreatmentRoom {
             index, thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse.getDefaultInstance());
       }
       /**
-       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 4;</code>
+       * <code>repeated .thallo.EnableBedVOResponse enableBedVOS = 3;</code>
        */
       public java.util.List<thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse.Builder> 
            getEnableBedVOSBuilderList() {
@@ -5326,7 +5254,7 @@ public final class ThalloExternalTreatmentRoom {
           enableBedVOSBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse, thallo.ThalloExternalTreatmentRoom.EnableBedVOResponse.Builder, thallo.ThalloExternalTreatmentRoom.EnableBedVOResponseOrBuilder>(
                   enableBedVOS_,
-                  ((bitField0_ & 0x00000008) != 0),
+                  ((bitField0_ & 0x00000004) != 0),
                   getParentForChildren(),
                   isClean());
           enableBedVOS_ = null;
@@ -11044,46 +10972,46 @@ public final class ThalloExternalTreatmentRoom {
       " \001(\t\022\016\n\006status\030\006 \001(\005\022\014\n\004beds\030\007 \001(\t\022\016\n\006re" +
       "mark\030\010 \001(\t\"G\n\030EnableRoomVOListResponse\022+" +
       "\n\005items\030\001 \003(\0132\034.thallo.EnableRoomVORespo" +
-      "nse\"y\n\024EnableRoomVOResponse\022\n\n\002id\030\001 \001(\005\022" +
-      "\020\n\010roomName\030\002 \001(\t\022\020\n\010roomCode\030\003 \001(\t\0221\n\014e" +
-      "nableBedVOS\030\004 \003(\0132\033.thallo.EnableBedVORe" +
-      "sponse\"1\n\023EnableBedVOResponse\022\014\n\004code\030\001 " +
-      "\001(\t\022\014\n\004name\030\002 \001(\t\"\207\002\n\037ExternalTreatmentR" +
-      "oomAddRequest\022\032\n\rmechanismCode\030\001 \001(\tH\000\210\001" +
-      "\001\022\032\n\rmechanismName\030\002 \001(\tH\001\210\001\001\022\025\n\010roomCod" +
-      "e\030\003 \001(\tH\002\210\001\001\022\025\n\010roomName\030\004 \001(\tH\003\210\001\001\022\023\n\006r" +
-      "emark\030\005 \001(\tH\004\210\001\001\022\024\n\007creator\030\006 \001(\tH\005\210\001\001B\020" +
-      "\n\016_mechanismCodeB\020\n\016_mechanismNameB\013\n\t_r" +
-      "oomCodeB\013\n\t_roomNameB\t\n\007_remarkB\n\n\010_crea" +
-      "tor\"\226\002\n\"ExternalTreatmentRoomModifyReque" +
-      "st\022\032\n\rmechanismCode\030\001 \001(\tH\000\210\001\001\022\032\n\rmechan" +
-      "ismName\030\002 \001(\tH\001\210\001\001\022\025\n\010roomCode\030\003 \001(\tH\002\210\001" +
-      "\001\022\025\n\010roomName\030\004 \001(\tH\003\210\001\001\022\023\n\006remark\030\005 \001(\t" +
-      "H\004\210\001\001\022\024\n\007updater\030\006 \001(\tH\005\210\001\001\022\n\n\002id\030\007 \001(\005B" +
-      "\020\n\016_mechanismCodeB\020\n\016_mechanismNameB\013\n\t_" +
-      "roomCodeB\013\n\t_roomNameB\t\n\007_remarkB\n\n\010_upd" +
-      "ater\"G\n\027ChangeRoomStatusRequest\022\n\n\002id\030\001 " +
-      "\001(\005\022\016\n\006status\030\002 \001(\005\022\020\n\010userName\030\003 \001(\t\".\n" +
-      "\024MechanismCodeRequest\022\026\n\016mechanism_code\030" +
-      "\001 \001(\t2\210\005\n\013RoomService\022\210\001\n\tQueryPage\022(.th" +
-      "allo.ExternalTreatmentRoomPageRequest\032)." +
-      "thallo.ExternalTreatmentRoomPageResponse" +
-      "\"&\202\323\344\223\002 \"\033/v1/external_room/queryPage:\001*" +
-      "\022j\n\004Save\022\'.thallo.ExternalTreatmentRoomA" +
-      "ddRequest\032\026.google.protobuf.Empty\"!\202\323\344\223\002" +
-      "\033\"\026/v1/external_room/save:\001*\022q\n\006Update\022*" +
-      ".thallo.ExternalTreatmentRoomModifyReque" +
-      "st\032\026.google.protobuf.Empty\"#\202\323\344\223\002\035\032\030/v1/" +
-      "external_room/update:\001*\022r\n\014ChangeStatus\022" +
-      "\037.thallo.ChangeRoomStatusRequest\032\026.googl" +
-      "e.protobuf.Empty\")\202\323\344\223\002#\032\036/v1/external_r" +
-      "oom/changeStatus:\001*\022\232\001\n\036QueryEnableListB" +
-      "yMechanismCode\022\034.thallo.MechanismCodeReq" +
-      "uest\032 .thallo.EnableRoomVOListResponse\"8" +
-      "\202\323\344\223\0022\0220/v1/external_room/queryEnableLis" +
-      "tByMechanismCodeBT\n\006thalloB\033ThalloExtern" +
-      "alTreatmentRoomZ-gitlab.yzygs.com/physic" +
-      "ian/idl/go/thallo/roomb\006proto3"
+      "nse\"m\n\024EnableRoomVOResponse\022\020\n\010roomName\030" +
+      "\001 \001(\t\022\020\n\010roomCode\030\002 \001(\t\0221\n\014enableBedVOS\030" +
+      "\003 \003(\0132\033.thallo.EnableBedVOResponse\"1\n\023En" +
+      "ableBedVOResponse\022\014\n\004code\030\001 \001(\t\022\014\n\004name\030" +
+      "\002 \001(\t\"\207\002\n\037ExternalTreatmentRoomAddReques" +
+      "t\022\032\n\rmechanismCode\030\001 \001(\tH\000\210\001\001\022\032\n\rmechani" +
+      "smName\030\002 \001(\tH\001\210\001\001\022\025\n\010roomCode\030\003 \001(\tH\002\210\001\001" +
+      "\022\025\n\010roomName\030\004 \001(\tH\003\210\001\001\022\023\n\006remark\030\005 \001(\tH" +
+      "\004\210\001\001\022\024\n\007creator\030\006 \001(\tH\005\210\001\001B\020\n\016_mechanism" +
+      "CodeB\020\n\016_mechanismNameB\013\n\t_roomCodeB\013\n\t_" +
+      "roomNameB\t\n\007_remarkB\n\n\010_creator\"\226\002\n\"Exte" +
+      "rnalTreatmentRoomModifyRequest\022\032\n\rmechan" +
+      "ismCode\030\001 \001(\tH\000\210\001\001\022\032\n\rmechanismName\030\002 \001(" +
+      "\tH\001\210\001\001\022\025\n\010roomCode\030\003 \001(\tH\002\210\001\001\022\025\n\010roomNam" +
+      "e\030\004 \001(\tH\003\210\001\001\022\023\n\006remark\030\005 \001(\tH\004\210\001\001\022\024\n\007upd" +
+      "ater\030\006 \001(\tH\005\210\001\001\022\n\n\002id\030\007 \001(\005B\020\n\016_mechanis" +
+      "mCodeB\020\n\016_mechanismNameB\013\n\t_roomCodeB\013\n\t" +
+      "_roomNameB\t\n\007_remarkB\n\n\010_updater\"G\n\027Chan" +
+      "geRoomStatusRequest\022\n\n\002id\030\001 \001(\005\022\016\n\006statu" +
+      "s\030\002 \001(\005\022\020\n\010userName\030\003 \001(\t\".\n\024MechanismCo" +
+      "deRequest\022\026\n\016mechanism_code\030\001 \001(\t2\210\005\n\013Ro" +
+      "omService\022\210\001\n\tQueryPage\022(.thallo.Externa" +
+      "lTreatmentRoomPageRequest\032).thallo.Exter" +
+      "nalTreatmentRoomPageResponse\"&\202\323\344\223\002 \"\033/v" +
+      "1/external_room/queryPage:\001*\022j\n\004Save\022\'.t" +
+      "hallo.ExternalTreatmentRoomAddRequest\032\026." +
+      "google.protobuf.Empty\"!\202\323\344\223\002\033\"\026/v1/exter" +
+      "nal_room/save:\001*\022q\n\006Update\022*.thallo.Exte" +
+      "rnalTreatmentRoomModifyRequest\032\026.google." +
+      "protobuf.Empty\"#\202\323\344\223\002\035\032\030/v1/external_roo" +
+      "m/update:\001*\022r\n\014ChangeStatus\022\037.thallo.Cha" +
+      "ngeRoomStatusRequest\032\026.google.protobuf.E" +
+      "mpty\")\202\323\344\223\002#\032\036/v1/external_room/changeSt" +
+      "atus:\001*\022\232\001\n\036QueryEnableListByMechanismCo" +
+      "de\022\034.thallo.MechanismCodeRequest\032 .thall" +
+      "o.EnableRoomVOListResponse\"8\202\323\344\223\0022\0220/v1/" +
+      "external_room/queryEnableListByMechanism" +
+      "CodeBT\n\006thalloB\033ThalloExternalTreatmentR" +
+      "oomZ-gitlab.yzygs.com/physician/idl/go/t" +
+      "hallo/roomb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -11120,7 +11048,7 @@ public final class ThalloExternalTreatmentRoom {
     internal_static_thallo_EnableRoomVOResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_EnableRoomVOResponse_descriptor,
-        new java.lang.String[] { "Id", "RoomName", "RoomCode", "EnableBedVOS", });
+        new java.lang.String[] { "RoomName", "RoomCode", "EnableBedVOS", });
     internal_static_thallo_EnableBedVOResponse_descriptor =
       getDescriptor().getMessageTypes().get(5);
     internal_static_thallo_EnableBedVOResponse_fieldAccessorTable = new

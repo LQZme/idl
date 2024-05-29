@@ -35470,10 +35470,6 @@
 					},
 					"type": "array"
 				},
-				"id": {
-					"format": "int32",
-					"type": "integer"
-				},
 				"roomCode": {
 					"type": "string"
 				},

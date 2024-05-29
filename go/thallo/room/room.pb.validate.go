@@ -566,8 +566,6 @@ func (m *EnableRoomVOResponse) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Id
-
 	// no validation rules for RoomName
 
 	// no validation rules for RoomCode
