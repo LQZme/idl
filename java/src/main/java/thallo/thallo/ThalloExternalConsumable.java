@@ -2346,10 +2346,20 @@ public final class ThalloExternalConsumable {
 
     /**
      * <pre>
+     *true 标识弹窗 false 不弹窗
+     * </pre>
+     *
+     * <code>bool flag = 1;</code>
+     * @return The flag.
+     */
+    boolean getFlag();
+
+    /**
+     * <pre>
      * 耗材列表
      * </pre>
      *
-     * <code>repeated .thallo.LackConsumable items = 1;</code>
+     * <code>repeated .thallo.LackConsumable items = 2;</code>
      */
     java.util.List<thallo.ThalloExternalConsumable.LackConsumable> 
         getItemsList();
@@ -2358,7 +2368,7 @@ public final class ThalloExternalConsumable {
      * 耗材列表
      * </pre>
      *
-     * <code>repeated .thallo.LackConsumable items = 1;</code>
+     * <code>repeated .thallo.LackConsumable items = 2;</code>
      */
     thallo.ThalloExternalConsumable.LackConsumable getItems(int index);
     /**
@@ -2366,7 +2376,7 @@ public final class ThalloExternalConsumable {
      * 耗材列表
      * </pre>
      *
-     * <code>repeated .thallo.LackConsumable items = 1;</code>
+     * <code>repeated .thallo.LackConsumable items = 2;</code>
      */
     int getItemsCount();
     /**
@@ -2374,7 +2384,7 @@ public final class ThalloExternalConsumable {
      * 耗材列表
      * </pre>
      *
-     * <code>repeated .thallo.LackConsumable items = 1;</code>
+     * <code>repeated .thallo.LackConsumable items = 2;</code>
      */
     java.util.List<? extends thallo.ThalloExternalConsumable.LackConsumableOrBuilder> 
         getItemsOrBuilderList();
@@ -2383,7 +2393,7 @@ public final class ThalloExternalConsumable {
      * 耗材列表
      * </pre>
      *
-     * <code>repeated .thallo.LackConsumable items = 1;</code>
+     * <code>repeated .thallo.LackConsumable items = 2;</code>
      */
     thallo.ThalloExternalConsumable.LackConsumableOrBuilder getItemsOrBuilder(
         int index);
@@ -2424,7 +2434,22 @@ public final class ThalloExternalConsumable {
               thallo.ThalloExternalConsumable.LackConsumableAllResponse.class, thallo.ThalloExternalConsumable.LackConsumableAllResponse.Builder.class);
     }
 
-    public static final int ITEMS_FIELD_NUMBER = 1;
+    public static final int FLAG_FIELD_NUMBER = 1;
+    private boolean flag_ = false;
+    /**
+     * <pre>
+     *true 标识弹窗 false 不弹窗
+     * </pre>
+     *
+     * <code>bool flag = 1;</code>
+     * @return The flag.
+     */
+    @java.lang.Override
+    public boolean getFlag() {
+      return flag_;
+    }
+
+    public static final int ITEMS_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private java.util.List<thallo.ThalloExternalConsumable.LackConsumable> items_;
     /**
@@ -2432,7 +2457,7 @@ public final class ThalloExternalConsumable {
      * 耗材列表
      * </pre>
      *
-     * <code>repeated .thallo.LackConsumable items = 1;</code>
+     * <code>repeated .thallo.LackConsumable items = 2;</code>
      */
     @java.lang.Override
     public java.util.List<thallo.ThalloExternalConsumable.LackConsumable> getItemsList() {
@@ -2443,7 +2468,7 @@ public final class ThalloExternalConsumable {
      * 耗材列表
      * </pre>
      *
-     * <code>repeated .thallo.LackConsumable items = 1;</code>
+     * <code>repeated .thallo.LackConsumable items = 2;</code>
      */
     @java.lang.Override
     public java.util.List<? extends thallo.ThalloExternalConsumable.LackConsumableOrBuilder> 
@@ -2455,7 +2480,7 @@ public final class ThalloExternalConsumable {
      * 耗材列表
      * </pre>
      *
-     * <code>repeated .thallo.LackConsumable items = 1;</code>
+     * <code>repeated .thallo.LackConsumable items = 2;</code>
      */
     @java.lang.Override
     public int getItemsCount() {
@@ -2466,7 +2491,7 @@ public final class ThalloExternalConsumable {
      * 耗材列表
      * </pre>
      *
-     * <code>repeated .thallo.LackConsumable items = 1;</code>
+     * <code>repeated .thallo.LackConsumable items = 2;</code>
      */
     @java.lang.Override
     public thallo.ThalloExternalConsumable.LackConsumable getItems(int index) {
@@ -2477,7 +2502,7 @@ public final class ThalloExternalConsumable {
      * 耗材列表
      * </pre>
      *
-     * <code>repeated .thallo.LackConsumable items = 1;</code>
+     * <code>repeated .thallo.LackConsumable items = 2;</code>
      */
     @java.lang.Override
     public thallo.ThalloExternalConsumable.LackConsumableOrBuilder getItemsOrBuilder(
@@ -2499,8 +2524,11 @@ public final class ThalloExternalConsumable {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (flag_ != false) {
+        output.writeBool(1, flag_);
+      }
       for (int i = 0; i < items_.size(); i++) {
-        output.writeMessage(1, items_.get(i));
+        output.writeMessage(2, items_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -2511,9 +2539,13 @@ public final class ThalloExternalConsumable {
       if (size != -1) return size;
 
       size = 0;
+      if (flag_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(1, flag_);
+      }
       for (int i = 0; i < items_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, items_.get(i));
+          .computeMessageSize(2, items_.get(i));
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -2530,6 +2562,8 @@ public final class ThalloExternalConsumable {
       }
       thallo.ThalloExternalConsumable.LackConsumableAllResponse other = (thallo.ThalloExternalConsumable.LackConsumableAllResponse) obj;
 
+      if (getFlag()
+          != other.getFlag()) return false;
       if (!getItemsList()
           .equals(other.getItemsList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -2543,6 +2577,9 @@ public final class ThalloExternalConsumable {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + FLAG_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getFlag());
       if (getItemsCount() > 0) {
         hash = (37 * hash) + ITEMS_FIELD_NUMBER;
         hash = (53 * hash) + getItemsList().hashCode();
@@ -2678,13 +2715,14 @@ public final class ThalloExternalConsumable {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        flag_ = false;
         if (itemsBuilder_ == null) {
           items_ = java.util.Collections.emptyList();
         } else {
           items_ = null;
           itemsBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         return this;
       }
 
@@ -2719,9 +2757,9 @@ public final class ThalloExternalConsumable {
 
       private void buildPartialRepeatedFields(thallo.ThalloExternalConsumable.LackConsumableAllResponse result) {
         if (itemsBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
+          if (((bitField0_ & 0x00000002) != 0)) {
             items_ = java.util.Collections.unmodifiableList(items_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000002);
           }
           result.items_ = items_;
         } else {
@@ -2731,6 +2769,9 @@ public final class ThalloExternalConsumable {
 
       private void buildPartial0(thallo.ThalloExternalConsumable.LackConsumableAllResponse result) {
         int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.flag_ = flag_;
+        }
       }
 
       @java.lang.Override
@@ -2777,11 +2818,14 @@ public final class ThalloExternalConsumable {
 
       public Builder mergeFrom(thallo.ThalloExternalConsumable.LackConsumableAllResponse other) {
         if (other == thallo.ThalloExternalConsumable.LackConsumableAllResponse.getDefaultInstance()) return this;
+        if (other.getFlag() != false) {
+          setFlag(other.getFlag());
+        }
         if (itemsBuilder_ == null) {
           if (!other.items_.isEmpty()) {
             if (items_.isEmpty()) {
               items_ = other.items_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
             } else {
               ensureItemsIsMutable();
               items_.addAll(other.items_);
@@ -2794,7 +2838,7 @@ public final class ThalloExternalConsumable {
               itemsBuilder_.dispose();
               itemsBuilder_ = null;
               items_ = other.items_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
               itemsBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getItemsFieldBuilder() : null;
@@ -2829,7 +2873,12 @@ public final class ThalloExternalConsumable {
               case 0:
                 done = true;
                 break;
-              case 10: {
+              case 8: {
+                flag_ = input.readBool();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 18: {
                 thallo.ThalloExternalConsumable.LackConsumable m =
                     input.readMessage(
                         thallo.ThalloExternalConsumable.LackConsumable.parser(),
@@ -2841,7 +2890,7 @@ public final class ThalloExternalConsumable {
                   itemsBuilder_.addMessage(m);
                 }
                 break;
-              } // case 10
+              } // case 18
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2859,12 +2908,56 @@ public final class ThalloExternalConsumable {
       }
       private int bitField0_;
 
+      private boolean flag_ ;
+      /**
+       * <pre>
+       *true 标识弹窗 false 不弹窗
+       * </pre>
+       *
+       * <code>bool flag = 1;</code>
+       * @return The flag.
+       */
+      @java.lang.Override
+      public boolean getFlag() {
+        return flag_;
+      }
+      /**
+       * <pre>
+       *true 标识弹窗 false 不弹窗
+       * </pre>
+       *
+       * <code>bool flag = 1;</code>
+       * @param value The flag to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFlag(boolean value) {
+
+        flag_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *true 标识弹窗 false 不弹窗
+       * </pre>
+       *
+       * <code>bool flag = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFlag() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        flag_ = false;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<thallo.ThalloExternalConsumable.LackConsumable> items_ =
         java.util.Collections.emptyList();
       private void ensureItemsIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
+        if (!((bitField0_ & 0x00000002) != 0)) {
           items_ = new java.util.ArrayList<thallo.ThalloExternalConsumable.LackConsumable>(items_);
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
          }
       }
 
@@ -2876,7 +2969,7 @@ public final class ThalloExternalConsumable {
        * 耗材列表
        * </pre>
        *
-       * <code>repeated .thallo.LackConsumable items = 1;</code>
+       * <code>repeated .thallo.LackConsumable items = 2;</code>
        */
       public java.util.List<thallo.ThalloExternalConsumable.LackConsumable> getItemsList() {
         if (itemsBuilder_ == null) {
@@ -2890,7 +2983,7 @@ public final class ThalloExternalConsumable {
        * 耗材列表
        * </pre>
        *
-       * <code>repeated .thallo.LackConsumable items = 1;</code>
+       * <code>repeated .thallo.LackConsumable items = 2;</code>
        */
       public int getItemsCount() {
         if (itemsBuilder_ == null) {
@@ -2904,7 +2997,7 @@ public final class ThalloExternalConsumable {
        * 耗材列表
        * </pre>
        *
-       * <code>repeated .thallo.LackConsumable items = 1;</code>
+       * <code>repeated .thallo.LackConsumable items = 2;</code>
        */
       public thallo.ThalloExternalConsumable.LackConsumable getItems(int index) {
         if (itemsBuilder_ == null) {
@@ -2918,7 +3011,7 @@ public final class ThalloExternalConsumable {
        * 耗材列表
        * </pre>
        *
-       * <code>repeated .thallo.LackConsumable items = 1;</code>
+       * <code>repeated .thallo.LackConsumable items = 2;</code>
        */
       public Builder setItems(
           int index, thallo.ThalloExternalConsumable.LackConsumable value) {
@@ -2939,7 +3032,7 @@ public final class ThalloExternalConsumable {
        * 耗材列表
        * </pre>
        *
-       * <code>repeated .thallo.LackConsumable items = 1;</code>
+       * <code>repeated .thallo.LackConsumable items = 2;</code>
        */
       public Builder setItems(
           int index, thallo.ThalloExternalConsumable.LackConsumable.Builder builderForValue) {
@@ -2957,7 +3050,7 @@ public final class ThalloExternalConsumable {
        * 耗材列表
        * </pre>
        *
-       * <code>repeated .thallo.LackConsumable items = 1;</code>
+       * <code>repeated .thallo.LackConsumable items = 2;</code>
        */
       public Builder addItems(thallo.ThalloExternalConsumable.LackConsumable value) {
         if (itemsBuilder_ == null) {
@@ -2977,7 +3070,7 @@ public final class ThalloExternalConsumable {
        * 耗材列表
        * </pre>
        *
-       * <code>repeated .thallo.LackConsumable items = 1;</code>
+       * <code>repeated .thallo.LackConsumable items = 2;</code>
        */
       public Builder addItems(
           int index, thallo.ThalloExternalConsumable.LackConsumable value) {
@@ -2998,7 +3091,7 @@ public final class ThalloExternalConsumable {
        * 耗材列表
        * </pre>
        *
-       * <code>repeated .thallo.LackConsumable items = 1;</code>
+       * <code>repeated .thallo.LackConsumable items = 2;</code>
        */
       public Builder addItems(
           thallo.ThalloExternalConsumable.LackConsumable.Builder builderForValue) {
@@ -3016,7 +3109,7 @@ public final class ThalloExternalConsumable {
        * 耗材列表
        * </pre>
        *
-       * <code>repeated .thallo.LackConsumable items = 1;</code>
+       * <code>repeated .thallo.LackConsumable items = 2;</code>
        */
       public Builder addItems(
           int index, thallo.ThalloExternalConsumable.LackConsumable.Builder builderForValue) {
@@ -3034,7 +3127,7 @@ public final class ThalloExternalConsumable {
        * 耗材列表
        * </pre>
        *
-       * <code>repeated .thallo.LackConsumable items = 1;</code>
+       * <code>repeated .thallo.LackConsumable items = 2;</code>
        */
       public Builder addAllItems(
           java.lang.Iterable<? extends thallo.ThalloExternalConsumable.LackConsumable> values) {
@@ -3053,12 +3146,12 @@ public final class ThalloExternalConsumable {
        * 耗材列表
        * </pre>
        *
-       * <code>repeated .thallo.LackConsumable items = 1;</code>
+       * <code>repeated .thallo.LackConsumable items = 2;</code>
        */
       public Builder clearItems() {
         if (itemsBuilder_ == null) {
           items_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000002);
           onChanged();
         } else {
           itemsBuilder_.clear();
@@ -3070,7 +3163,7 @@ public final class ThalloExternalConsumable {
        * 耗材列表
        * </pre>
        *
-       * <code>repeated .thallo.LackConsumable items = 1;</code>
+       * <code>repeated .thallo.LackConsumable items = 2;</code>
        */
       public Builder removeItems(int index) {
         if (itemsBuilder_ == null) {
@@ -3087,7 +3180,7 @@ public final class ThalloExternalConsumable {
        * 耗材列表
        * </pre>
        *
-       * <code>repeated .thallo.LackConsumable items = 1;</code>
+       * <code>repeated .thallo.LackConsumable items = 2;</code>
        */
       public thallo.ThalloExternalConsumable.LackConsumable.Builder getItemsBuilder(
           int index) {
@@ -3098,7 +3191,7 @@ public final class ThalloExternalConsumable {
        * 耗材列表
        * </pre>
        *
-       * <code>repeated .thallo.LackConsumable items = 1;</code>
+       * <code>repeated .thallo.LackConsumable items = 2;</code>
        */
       public thallo.ThalloExternalConsumable.LackConsumableOrBuilder getItemsOrBuilder(
           int index) {
@@ -3112,7 +3205,7 @@ public final class ThalloExternalConsumable {
        * 耗材列表
        * </pre>
        *
-       * <code>repeated .thallo.LackConsumable items = 1;</code>
+       * <code>repeated .thallo.LackConsumable items = 2;</code>
        */
       public java.util.List<? extends thallo.ThalloExternalConsumable.LackConsumableOrBuilder> 
            getItemsOrBuilderList() {
@@ -3127,7 +3220,7 @@ public final class ThalloExternalConsumable {
        * 耗材列表
        * </pre>
        *
-       * <code>repeated .thallo.LackConsumable items = 1;</code>
+       * <code>repeated .thallo.LackConsumable items = 2;</code>
        */
       public thallo.ThalloExternalConsumable.LackConsumable.Builder addItemsBuilder() {
         return getItemsFieldBuilder().addBuilder(
@@ -3138,7 +3231,7 @@ public final class ThalloExternalConsumable {
        * 耗材列表
        * </pre>
        *
-       * <code>repeated .thallo.LackConsumable items = 1;</code>
+       * <code>repeated .thallo.LackConsumable items = 2;</code>
        */
       public thallo.ThalloExternalConsumable.LackConsumable.Builder addItemsBuilder(
           int index) {
@@ -3150,7 +3243,7 @@ public final class ThalloExternalConsumable {
        * 耗材列表
        * </pre>
        *
-       * <code>repeated .thallo.LackConsumable items = 1;</code>
+       * <code>repeated .thallo.LackConsumable items = 2;</code>
        */
       public java.util.List<thallo.ThalloExternalConsumable.LackConsumable.Builder> 
            getItemsBuilderList() {
@@ -3163,7 +3256,7 @@ public final class ThalloExternalConsumable {
           itemsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               thallo.ThalloExternalConsumable.LackConsumable, thallo.ThalloExternalConsumable.LackConsumable.Builder, thallo.ThalloExternalConsumable.LackConsumableOrBuilder>(
                   items_,
-                  ((bitField0_ & 0x00000001) != 0),
+                  ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
                   isClean());
           items_ = null;
@@ -14094,65 +14187,65 @@ public final class ThalloExternalConsumable {
       "hListResponse\022=\n\010itemList\030\001 \003(\0132+.thallo" +
       ".GetAuthListResponse.GetAuthListItem\032;\n\017" +
       "GetAuthListItem\022\014\n\004name\030\001 \001(\t\022\014\n\004type\030\002 " +
-      "\001(\t\022\014\n\004unit\030\003 \001(\t\"B\n\031LackConsumableAllRe" +
-      "sponse\022%\n\005items\030\001 \003(\0132\026.thallo.LackConsu" +
-      "mable\"H\n\016LackConsumable\022\014\n\004name\030\001 \001(\t\022\014\n" +
-      "\004type\030\002 \001(\t\022\014\n\004unit\030\003 \001(\t\022\014\n\004code\030\004 \001(\t\"" +
-      "U\n\036ExternalConsumableListResponse\0223\n\005ite" +
-      "ms\030\001 \003(\0132$.thallo.ExternalConsumableVORe" +
-      "sponse\"~\n\035ExternalConsumablePageRequest\022" +
-      "\014\n\004page\030\001 \001(\005\022\021\n\tpage_size\030\002 \001(\005\022\021\n\004name" +
-      "\030\003 \001(\tH\000\210\001\001\022\024\n\007creator\030\004 \001(\tH\001\210\001\001B\007\n\005_na" +
-      "meB\n\n\010_creator\"d\n\036ExternalConsumablePage" +
-      "Response\022\r\n\005total\030\001 \001(\005\0223\n\005items\030\002 \003(\0132$" +
-      ".thallo.ExternalConsumableVOResponse\"\274\001\n" +
-      "\034ExternalConsumableVOResponse\022\n\n\002id\030\001 \001(" +
-      "\005\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004unit\030\004 " +
-      "\001(\t\022\022\n\ncreateTime\030\005 \001(\t\022\022\n\nupdateTime\030\006 " +
-      "\001(\t\022\016\n\006remark\030\007 \001(\t\022\017\n\007creator\030\010 \001(\t\022\017\n\007" +
-      "updater\030\t \001(\t\022\014\n\004type\030\n \001(\t\"\320\001\n\034External" +
-      "ConsumableAddRequest\022\021\n\004code\030\001 \001(\tH\000\210\001\001\022" +
-      "\021\n\004name\030\002 \001(\tH\001\210\001\001\022\021\n\004type\030\003 \001(\tH\002\210\001\001\022\021\n" +
-      "\004unit\030\004 \001(\tH\003\210\001\001\022\023\n\006remark\030\005 \001(\tH\004\210\001\001\022\024\n" +
-      "\007creator\030\006 \001(\tH\005\210\001\001B\007\n\005_codeB\007\n\005_nameB\007\n" +
-      "\005_typeB\007\n\005_unitB\t\n\007_remarkB\n\n\010_creator\"\337" +
-      "\001\n\037ExternalConsumableModifyRequest\022\021\n\004co" +
+      "\001(\t\022\014\n\004unit\030\003 \001(\t\"P\n\031LackConsumableAllRe" +
+      "sponse\022\014\n\004flag\030\001 \001(\010\022%\n\005items\030\002 \003(\0132\026.th" +
+      "allo.LackConsumable\"H\n\016LackConsumable\022\014\n" +
+      "\004name\030\001 \001(\t\022\014\n\004type\030\002 \001(\t\022\014\n\004unit\030\003 \001(\t\022" +
+      "\014\n\004code\030\004 \001(\t\"U\n\036ExternalConsumableListR" +
+      "esponse\0223\n\005items\030\001 \003(\0132$.thallo.External" +
+      "ConsumableVOResponse\"~\n\035ExternalConsumab" +
+      "lePageRequest\022\014\n\004page\030\001 \001(\005\022\021\n\tpage_size" +
+      "\030\002 \001(\005\022\021\n\004name\030\003 \001(\tH\000\210\001\001\022\024\n\007creator\030\004 \001" +
+      "(\tH\001\210\001\001B\007\n\005_nameB\n\n\010_creator\"d\n\036External" +
+      "ConsumablePageResponse\022\r\n\005total\030\001 \001(\005\0223\n" +
+      "\005items\030\002 \003(\0132$.thallo.ExternalConsumable" +
+      "VOResponse\"\274\001\n\034ExternalConsumableVORespo" +
+      "nse\022\n\n\002id\030\001 \001(\005\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003 " +
+      "\001(\t\022\014\n\004unit\030\004 \001(\t\022\022\n\ncreateTime\030\005 \001(\t\022\022\n" +
+      "\nupdateTime\030\006 \001(\t\022\016\n\006remark\030\007 \001(\t\022\017\n\007cre" +
+      "ator\030\010 \001(\t\022\017\n\007updater\030\t \001(\t\022\014\n\004type\030\n \001(" +
+      "\t\"\320\001\n\034ExternalConsumableAddRequest\022\021\n\004co" +
       "de\030\001 \001(\tH\000\210\001\001\022\021\n\004name\030\002 \001(\tH\001\210\001\001\022\021\n\004type" +
       "\030\003 \001(\tH\002\210\001\001\022\021\n\004unit\030\004 \001(\tH\003\210\001\001\022\023\n\006remark" +
-      "\030\005 \001(\tH\004\210\001\001\022\024\n\007updater\030\006 \001(\tH\005\210\001\001\022\n\n\002id\030" +
-      "\007 \001(\005B\007\n\005_codeB\007\n\005_nameB\007\n\005_typeB\007\n\005_uni" +
-      "tB\t\n\007_remarkB\n\n\010_updater\"\027\n\tIdRequest\022\n\n" +
-      "\002id\030\001 \001(\005\"C\n\024ListByProjectRequest\022\025\n\rmec" +
-      "hanismCode\030\001 \001(\t\022\024\n\014projectCodes\030\002 \003(\t2\210" +
-      "\010\n\031ExternalConsumableService\022r\n\007GetList\022" +
-      "\026.google.protobuf.Empty\032&.thallo.Externa" +
-      "lConsumableListResponse\"\'\202\323\344\223\002!\022\037/v1/ext" +
-      "ernal_consumable/getList\022\210\001\n\tQueryPage\022%" +
-      ".thallo.ExternalConsumablePageRequest\032&." +
-      "thallo.ExternalConsumablePageResponse\",\202" +
-      "\323\344\223\002&\"!/v1/external_consumable/queryPage" +
-      ":\001*\022m\n\004Save\022$.thallo.ExternalConsumableA" +
-      "ddRequest\032\026.google.protobuf.Empty\"\'\202\323\344\223\002" +
-      "!\"\034/v1/external_consumable/save:\001*\022t\n\006Up" +
-      "date\022\'.thallo.ExternalConsumableModifyRe" +
-      "quest\032\026.google.protobuf.Empty\")\202\323\344\223\002#\032\036/" +
-      "v1/external_consumable/update:\001*\022o\n\tGetS" +
-      "ingle\022\021.thallo.IdRequest\032$.thallo.Extern" +
-      "alConsumableVOResponse\")\202\323\344\223\002#\022!/v1/exte" +
-      "rnal_consumable/getSingle\022\222\001\n\025GetLackCon" +
-      "sumableList\022\034.thallo.ListByProjectReques" +
-      "t\032!.thallo.LackConsumableAllResponse\"8\202\323" +
-      "\344\223\0022\"-/v1/external_consumable/getLackCon" +
-      "sumableList:\001*\022\215\001\n\020GetListByProject\022\034.th" +
-      "allo.ListByProjectRequest\032&.thallo.Exter" +
-      "nalConsumableListResponse\"3\202\323\344\223\002-\"(/v1/e" +
-      "xternal_consumable/getListByProject:\001*\022q" +
-      "\n\013GetAuthList\022\032.thallo.GetAuthListReques" +
-      "t\032\033.thallo.GetAuthListResponse\")\202\323\344\223\002#\022!" +
-      "/v1/external_consumable/auth/listBW\n\006tha" +
-      "lloB\030ThalloExternalConsumableZ3gitlab.yz" +
-      "ygs.com/physician/idl/go/thallo/consumab" +
-      "leb\006proto3"
+      "\030\005 \001(\tH\004\210\001\001\022\024\n\007creator\030\006 \001(\tH\005\210\001\001B\007\n\005_co" +
+      "deB\007\n\005_nameB\007\n\005_typeB\007\n\005_unitB\t\n\007_remark" +
+      "B\n\n\010_creator\"\337\001\n\037ExternalConsumableModif" +
+      "yRequest\022\021\n\004code\030\001 \001(\tH\000\210\001\001\022\021\n\004name\030\002 \001(" +
+      "\tH\001\210\001\001\022\021\n\004type\030\003 \001(\tH\002\210\001\001\022\021\n\004unit\030\004 \001(\tH" +
+      "\003\210\001\001\022\023\n\006remark\030\005 \001(\tH\004\210\001\001\022\024\n\007updater\030\006 \001" +
+      "(\tH\005\210\001\001\022\n\n\002id\030\007 \001(\005B\007\n\005_codeB\007\n\005_nameB\007\n" +
+      "\005_typeB\007\n\005_unitB\t\n\007_remarkB\n\n\010_updater\"\027" +
+      "\n\tIdRequest\022\n\n\002id\030\001 \001(\005\"C\n\024ListByProject" +
+      "Request\022\025\n\rmechanismCode\030\001 \001(\t\022\024\n\014projec" +
+      "tCodes\030\002 \003(\t2\210\010\n\031ExternalConsumableServi" +
+      "ce\022r\n\007GetList\022\026.google.protobuf.Empty\032&." +
+      "thallo.ExternalConsumableListResponse\"\'\202" +
+      "\323\344\223\002!\022\037/v1/external_consumable/getList\022\210" +
+      "\001\n\tQueryPage\022%.thallo.ExternalConsumable" +
+      "PageRequest\032&.thallo.ExternalConsumableP" +
+      "ageResponse\",\202\323\344\223\002&\"!/v1/external_consum" +
+      "able/queryPage:\001*\022m\n\004Save\022$.thallo.Exter" +
+      "nalConsumableAddRequest\032\026.google.protobu" +
+      "f.Empty\"\'\202\323\344\223\002!\"\034/v1/external_consumable" +
+      "/save:\001*\022t\n\006Update\022\'.thallo.ExternalCons" +
+      "umableModifyRequest\032\026.google.protobuf.Em" +
+      "pty\")\202\323\344\223\002#\032\036/v1/external_consumable/upd" +
+      "ate:\001*\022o\n\tGetSingle\022\021.thallo.IdRequest\032$" +
+      ".thallo.ExternalConsumableVOResponse\")\202\323" +
+      "\344\223\002#\022!/v1/external_consumable/getSingle\022" +
+      "\222\001\n\025GetLackConsumableList\022\034.thallo.ListB" +
+      "yProjectRequest\032!.thallo.LackConsumableA" +
+      "llResponse\"8\202\323\344\223\0022\"-/v1/external_consuma" +
+      "ble/getLackConsumableList:\001*\022\215\001\n\020GetList" +
+      "ByProject\022\034.thallo.ListByProjectRequest\032" +
+      "&.thallo.ExternalConsumableListResponse\"" +
+      "3\202\323\344\223\002-\"(/v1/external_consumable/getList" +
+      "ByProject:\001*\022q\n\013GetAuthList\022\032.thallo.Get" +
+      "AuthListRequest\032\033.thallo.GetAuthListResp" +
+      "onse\")\202\323\344\223\002#\022!/v1/external_consumable/au" +
+      "th/listBW\n\006thalloB\030ThalloExternalConsuma" +
+      "bleZ3gitlab.yzygs.com/physician/idl/go/t" +
+      "hallo/consumableb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -14183,7 +14276,7 @@ public final class ThalloExternalConsumable {
     internal_static_thallo_LackConsumableAllResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_LackConsumableAllResponse_descriptor,
-        new java.lang.String[] { "Items", });
+        new java.lang.String[] { "Flag", "Items", });
     internal_static_thallo_LackConsumable_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_thallo_LackConsumable_fieldAccessorTable = new

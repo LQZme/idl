@@ -508,6 +508,10 @@
     "thalloLackConsumableAllResponse": {
       "type": "object",
       "properties": {
+        "flag": {
+          "type": "boolean",
+          "title": "true 标识弹窗 false 不弹窗"
+        },
         "items": {
           "type": "array",
           "items": {

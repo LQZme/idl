@@ -37041,6 +37041,10 @@
 		},
 		"thalloLackConsumableAllResponse": {
 			"properties": {
+				"flag": {
+					"title": "true 标识弹窗 false 不弹窗",
+					"type": "boolean"
+				},
 				"items": {
 					"items": {
 						"$ref": "#/definitions/thalloLackConsumable",

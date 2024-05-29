@@ -297,6 +297,8 @@ func (m *LackConsumableAllResponse) validate(all bool) error {
 
 	var errors []error
 
+	// no validation rules for Flag
+
 	for idx, item := range m.GetItems() {
 		_, _ = idx, item
 
