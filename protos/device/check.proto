@@ -136,7 +136,7 @@ message ClinicCheckQueryDtoRequest {
     optional string checkId = 2;
     //患者id
     optional string patientId = 3;
-    //检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+    //检查状态 0 待检查 10 已检查 11 待评估 20 已取消 30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
     optional int64 checkStatus = 4;
     //机构code
     optional string clinicCode = 5;
@@ -169,7 +169,7 @@ message DeviceCheckQueryDtoRequest {
     optional string phone = 3;
     //检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
     optional string inspectTypeCode = 4;
-    //检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+    //检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
     optional  int64 checkStatus = 5;
     //开始时间  2023-09-11 15:33
     optional string startTime = 6;
@@ -209,6 +209,7 @@ message CheckInfoListVoResponse {
 message CheckAssociationReport {
     string checkId = 1;
     repeated string reportId = 2;
+    //检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
     int64 checkStatus = 3;
 }
 
@@ -334,7 +335,7 @@ message CheckRecordVo {
     optional string inspectProjectCode = 11;
     //检查项目名称  【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】
     optional  string inspectProjectName = 12;
-    //检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+    //检查状态 0 待检查 10 已检查  11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
     optional  int64 checkStatus = 13;
     //申请时间
     optional string applicationTime = 14;
@@ -434,7 +435,7 @@ message CheckRecord {
     optional string inspectTypeCode = 10;
     //检查类型名称 【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
     optional string inspectTypeName = 11;
-    //检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+    //检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
     optional int64 checkStatus = 12;
     //检查项目编码   【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】
     optional string inspectProjectCode = 13;
@@ -487,7 +488,7 @@ message CheckIdStatusRequest{
     //检查id
     string checkId = 1;
     // @gotags: binding:"required"
-    //检查状态  检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+    //检查状态  检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
     int64 checkStatus = 2;
 }
 
