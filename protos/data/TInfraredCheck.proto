@@ -29,6 +29,14 @@ service InfraredCheckService {
       body: "*"
     };
   }
+
+  // 更新红外检查数据
+  rpc UpdateBatchTInfraredCheck(UpdateBatchTInfraredCheckRequest) returns (UpdateTInfraredCheckResponse) {
+    option (google.api.http) = {
+      post: "/v1/infrared/check/update/batch"
+      body: "*"
+    };
+  }
   // 接收红外检查完成通知
   rpc NotifyInfraredCheckFinish(InfraredCheckFinishRequest) returns (InfraredCheckFinishResponse) {
     option (google.api.http) = {
@@ -311,4 +319,30 @@ message UpdateTInfraredCheckRequest {
 
 message UpdateTInfraredCheckResponse {
   string result = 1;
+}
+
+
+
+
+message ImageInfo {
+
+
+  //体位类型
+  string positionType = 1;
+
+  //图像地址
+  string imageUrl = 2;
+
+  //温窗
+  string warmWindow = 3;
+  //温宽
+  string warmWidth = 4;
+
+
+
+}
+
+message UpdateBatchTInfraredCheckRequest {
+  string checkId = 1;
+  repeated ImageInfo imageList = 2;
 }
