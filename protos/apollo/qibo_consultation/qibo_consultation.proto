@@ -60,6 +60,7 @@ service QiboConsultationService {
   rpc ChiefComplaintSplitWord(ChiefComplaintSplitWordRequest) returns(ChiefComplaintSplitWordResponse) {
     option (google.api.http) = {
       post: "/v1/qibo/chief_complaint/split_word"
+      body: "*"
     };
   }
 }
