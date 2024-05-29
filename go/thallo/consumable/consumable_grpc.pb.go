@@ -33,6 +33,8 @@ type ExternalConsumableServiceClient interface {
 	Update(ctx context.Context, in *ExternalConsumableModifyRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 获取单个记录
 	GetSingle(ctx context.Context, in *IdRequest, opts ...grpc.CallOption) (*ExternalConsumableVOResponse, error)
+	// 处方引用缺失耗材弹窗标识和明细
+	GetLackConsumableList(ctx context.Context, in *ListByProjectRequest, opts ...grpc.CallOption) (*LackConsumableAllResponse, error)
 	// 开立外治根据方案计算耗材
 	GetListByProject(ctx context.Context, in *ListByProjectRequest, opts ...grpc.CallOption) (*ExternalConsumableListResponse, error)
 	// 获取机构下授权耗材列表
@@ -92,6 +94,15 @@ func (c *externalConsumableServiceClient) GetSingle(ctx context.Context, in *IdR
 	return out, nil
 }
 
+func (c *externalConsumableServiceClient) GetLackConsumableList(ctx context.Context, in *ListByProjectRequest, opts ...grpc.CallOption) (*LackConsumableAllResponse, error) {
+	out := new(LackConsumableAllResponse)
+	err := c.cc.Invoke(ctx, "/thallo.ExternalConsumableService/GetLackConsumableList", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *externalConsumableServiceClient) GetListByProject(ctx context.Context, in *ListByProjectRequest, opts ...grpc.CallOption) (*ExternalConsumableListResponse, error) {
 	out := new(ExternalConsumableListResponse)
 	err := c.cc.Invoke(ctx, "/thallo.ExternalConsumableService/GetListByProject", in, out, opts...)
@@ -124,6 +135,8 @@ type ExternalConsumableServiceServer interface {
 	Update(context.Context, *ExternalConsumableModifyRequest) (*emptypb.Empty, error)
 	// 获取单个记录
 	GetSingle(context.Context, *IdRequest) (*ExternalConsumableVOResponse, error)
+	// 处方引用缺失耗材弹窗标识和明细
+	GetLackConsumableList(context.Context, *ListByProjectRequest) (*LackConsumableAllResponse, error)
 	// 开立外治根据方案计算耗材
 	GetListByProject(context.Context, *ListByProjectRequest) (*ExternalConsumableListResponse, error)
 	// 获取机构下授权耗材列表
@@ -149,6 +162,9 @@ func (UnimplementedExternalConsumableServiceServer) Update(context.Context, *Ext
 }
 func (UnimplementedExternalConsumableServiceServer) GetSingle(context.Context, *IdRequest) (*ExternalConsumableVOResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetSingle not implemented")
+}
+func (UnimplementedExternalConsumableServiceServer) GetLackConsumableList(context.Context, *ListByProjectRequest) (*LackConsumableAllResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetLackConsumableList not implemented")
 }
 func (UnimplementedExternalConsumableServiceServer) GetListByProject(context.Context, *ListByProjectRequest) (*ExternalConsumableListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetListByProject not implemented")
@@ -260,6 +276,24 @@ func _ExternalConsumableService_GetSingle_Handler(srv interface{}, ctx context.C
 	return interceptor(ctx, in, info, handler)
 }
 
+func _ExternalConsumableService_GetLackConsumableList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ListByProjectRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ExternalConsumableServiceServer).GetLackConsumableList(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.ExternalConsumableService/GetLackConsumableList",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ExternalConsumableServiceServer).GetLackConsumableList(ctx, req.(*ListByProjectRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _ExternalConsumableService_GetListByProject_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(ListByProjectRequest)
 	if err := dec(in); err != nil {
@@ -322,6 +356,10 @@ var ExternalConsumableService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetSingle",
 			Handler:    _ExternalConsumableService_GetSingle_Handler,
+		},
+		{
+			MethodName: "GetLackConsumableList",
+			Handler:    _ExternalConsumableService_GetLackConsumableList_Handler,
 		},
 		{
 			MethodName: "GetListByProject",

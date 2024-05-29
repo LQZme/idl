@@ -171,6 +171,37 @@ public final class ExternalConsumableServiceGrpc {
   }
 
   private static volatile io.grpc.MethodDescriptor<thallo.ThalloExternalConsumable.ListByProjectRequest,
+      thallo.ThalloExternalConsumable.LackConsumableAllResponse> getGetLackConsumableListMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetLackConsumableList",
+      requestType = thallo.ThalloExternalConsumable.ListByProjectRequest.class,
+      responseType = thallo.ThalloExternalConsumable.LackConsumableAllResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<thallo.ThalloExternalConsumable.ListByProjectRequest,
+      thallo.ThalloExternalConsumable.LackConsumableAllResponse> getGetLackConsumableListMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloExternalConsumable.ListByProjectRequest, thallo.ThalloExternalConsumable.LackConsumableAllResponse> getGetLackConsumableListMethod;
+    if ((getGetLackConsumableListMethod = ExternalConsumableServiceGrpc.getGetLackConsumableListMethod) == null) {
+      synchronized (ExternalConsumableServiceGrpc.class) {
+        if ((getGetLackConsumableListMethod = ExternalConsumableServiceGrpc.getGetLackConsumableListMethod) == null) {
+          ExternalConsumableServiceGrpc.getGetLackConsumableListMethod = getGetLackConsumableListMethod =
+              io.grpc.MethodDescriptor.<thallo.ThalloExternalConsumable.ListByProjectRequest, thallo.ThalloExternalConsumable.LackConsumableAllResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetLackConsumableList"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloExternalConsumable.ListByProjectRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloExternalConsumable.LackConsumableAllResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new ExternalConsumableServiceMethodDescriptorSupplier("GetLackConsumableList"))
+              .build();
+        }
+      }
+    }
+    return getGetLackConsumableListMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloExternalConsumable.ListByProjectRequest,
       thallo.ThalloExternalConsumable.ExternalConsumableListResponse> getGetListByProjectMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
@@ -332,6 +363,16 @@ public final class ExternalConsumableServiceGrpc {
 
     /**
      * <pre>
+     *处方引用缺失耗材弹窗标识和明细
+     * </pre>
+     */
+    public void getLackConsumableList(thallo.ThalloExternalConsumable.ListByProjectRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloExternalConsumable.LackConsumableAllResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetLackConsumableListMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      *开立外治根据方案计算耗材
      * </pre>
      */
@@ -387,6 +428,13 @@ public final class ExternalConsumableServiceGrpc {
                 thallo.ThalloExternalConsumable.IdRequest,
                 thallo.ThalloExternalConsumable.ExternalConsumableVOResponse>(
                   this, METHODID_GET_SINGLE)))
+          .addMethod(
+            getGetLackConsumableListMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                thallo.ThalloExternalConsumable.ListByProjectRequest,
+                thallo.ThalloExternalConsumable.LackConsumableAllResponse>(
+                  this, METHODID_GET_LACK_CONSUMABLE_LIST)))
           .addMethod(
             getGetListByProjectMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -476,6 +524,17 @@ public final class ExternalConsumableServiceGrpc {
 
     /**
      * <pre>
+     *处方引用缺失耗材弹窗标识和明细
+     * </pre>
+     */
+    public void getLackConsumableList(thallo.ThalloExternalConsumable.ListByProjectRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloExternalConsumable.LackConsumableAllResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetLackConsumableListMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
      *开立外治根据方案计算耗材
      * </pre>
      */
@@ -559,6 +618,16 @@ public final class ExternalConsumableServiceGrpc {
     public thallo.ThalloExternalConsumable.ExternalConsumableVOResponse getSingle(thallo.ThalloExternalConsumable.IdRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetSingleMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *处方引用缺失耗材弹窗标识和明细
+     * </pre>
+     */
+    public thallo.ThalloExternalConsumable.LackConsumableAllResponse getLackConsumableList(thallo.ThalloExternalConsumable.ListByProjectRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetLackConsumableListMethod(), getCallOptions(), request);
     }
 
     /**
@@ -653,6 +722,17 @@ public final class ExternalConsumableServiceGrpc {
 
     /**
      * <pre>
+     *处方引用缺失耗材弹窗标识和明细
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloExternalConsumable.LackConsumableAllResponse> getLackConsumableList(
+        thallo.ThalloExternalConsumable.ListByProjectRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetLackConsumableListMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      *开立外治根据方案计算耗材
      * </pre>
      */
@@ -679,8 +759,9 @@ public final class ExternalConsumableServiceGrpc {
   private static final int METHODID_SAVE = 2;
   private static final int METHODID_UPDATE = 3;
   private static final int METHODID_GET_SINGLE = 4;
-  private static final int METHODID_GET_LIST_BY_PROJECT = 5;
-  private static final int METHODID_GET_AUTH_LIST = 6;
+  private static final int METHODID_GET_LACK_CONSUMABLE_LIST = 5;
+  private static final int METHODID_GET_LIST_BY_PROJECT = 6;
+  private static final int METHODID_GET_AUTH_LIST = 7;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -718,6 +799,10 @@ public final class ExternalConsumableServiceGrpc {
         case METHODID_GET_SINGLE:
           serviceImpl.getSingle((thallo.ThalloExternalConsumable.IdRequest) request,
               (io.grpc.stub.StreamObserver<thallo.ThalloExternalConsumable.ExternalConsumableVOResponse>) responseObserver);
+          break;
+        case METHODID_GET_LACK_CONSUMABLE_LIST:
+          serviceImpl.getLackConsumableList((thallo.ThalloExternalConsumable.ListByProjectRequest) request,
+              (io.grpc.stub.StreamObserver<thallo.ThalloExternalConsumable.LackConsumableAllResponse>) responseObserver);
           break;
         case METHODID_GET_LIST_BY_PROJECT:
           serviceImpl.getListByProject((thallo.ThalloExternalConsumable.ListByProjectRequest) request,
@@ -793,6 +878,7 @@ public final class ExternalConsumableServiceGrpc {
               .addMethod(getSaveMethod())
               .addMethod(getUpdateMethod())
               .addMethod(getGetSingleMethod())
+              .addMethod(getGetLackConsumableListMethod())
               .addMethod(getGetListByProjectMethod())
               .addMethod(getGetAuthListMethod())
               .build();
