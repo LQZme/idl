@@ -28,6 +28,12 @@ service UserService {
       get: "/v1/user/info"
     };
   };
+  //获取当前命名空间和机构下的用户列表
+  rpc ListOrganizationUsers(google.protobuf.Empty)returns(UserList){
+    option (google.api.http) = {
+      get: "/v1/user/info"
+    };
+  };
 }
 //账号密码登录请求
 message PasswordLoginRequest{
@@ -64,4 +70,18 @@ message Role{
 message Department{
   string name = 2;//部门名称
   string code = 3;//部门编码
+}
+
+//用户列表
+message UserList{
+  repeated Users users = 1;
+}
+
+//用户信息
+message Users{
+  int64 Uid = 1; // 用户id
+  string Username = 2; // 用户username
+  string Name = 3; // 用户昵称
+  string Email = 4; // 用户邮箱
+  string Phone = 5; // 用户手机号
 }
