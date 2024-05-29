@@ -324,7 +324,7 @@ message UpdateTInfraredCheckResponse {
 
 
 
-message ImageInfo {
+message InfraredCheckImageInfo {
 
 
   //体位类型
@@ -344,5 +344,5 @@ message ImageInfo {
 
 message UpdateBatchTInfraredCheckRequest {
   string checkId = 1;
-  repeated ImageInfo imageList = 2;
+  repeated InfraredCheckImageInfo imageList = 2;
 }
