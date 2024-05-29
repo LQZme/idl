@@ -715,10 +715,20 @@ public final class ThalloExternalConsumable {
        *单位
        * </pre>
        *
-       * <code>int32 unit = 3;</code>
+       * <code>string unit = 3;</code>
        * @return The unit.
        */
-      int getUnit();
+      java.lang.String getUnit();
+      /**
+       * <pre>
+       *单位
+       * </pre>
+       *
+       * <code>string unit = 3;</code>
+       * @return The bytes for unit.
+       */
+      com.google.protobuf.ByteString
+          getUnitBytes();
     }
     /**
      * Protobuf type {@code thallo.GetAuthListResponse.GetAuthListItem}
@@ -735,6 +745,7 @@ public final class ThalloExternalConsumable {
       private GetAuthListItem() {
         name_ = "";
         type_ = "";
+        unit_ = "";
       }
 
       @java.lang.Override
@@ -852,18 +863,50 @@ public final class ThalloExternalConsumable {
       }
 
       public static final int UNIT_FIELD_NUMBER = 3;
-      private int unit_ = 0;
+      @SuppressWarnings("serial")
+      private volatile java.lang.Object unit_ = "";
       /**
        * <pre>
        *单位
        * </pre>
        *
-       * <code>int32 unit = 3;</code>
+       * <code>string unit = 3;</code>
        * @return The unit.
        */
       @java.lang.Override
-      public int getUnit() {
-        return unit_;
+      public java.lang.String getUnit() {
+        java.lang.Object ref = unit_;
+        if (ref instanceof java.lang.String) {
+          return (java.lang.String) ref;
+        } else {
+          com.google.protobuf.ByteString bs = 
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          unit_ = s;
+          return s;
+        }
+      }
+      /**
+       * <pre>
+       *单位
+       * </pre>
+       *
+       * <code>string unit = 3;</code>
+       * @return The bytes for unit.
+       */
+      @java.lang.Override
+      public com.google.protobuf.ByteString
+          getUnitBytes() {
+        java.lang.Object ref = unit_;
+        if (ref instanceof java.lang.String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          unit_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
       }
 
       private byte memoizedIsInitialized = -1;
@@ -886,8 +929,8 @@ public final class ThalloExternalConsumable {
         if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(type_)) {
           com.google.protobuf.GeneratedMessageV3.writeString(output, 2, type_);
         }
-        if (unit_ != 0) {
-          output.writeInt32(3, unit_);
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(unit_)) {
+          com.google.protobuf.GeneratedMessageV3.writeString(output, 3, unit_);
         }
         getUnknownFields().writeTo(output);
       }
@@ -904,9 +947,8 @@ public final class ThalloExternalConsumable {
         if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(type_)) {
           size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, type_);
         }
-        if (unit_ != 0) {
-          size += com.google.protobuf.CodedOutputStream
-            .computeInt32Size(3, unit_);
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(unit_)) {
+          size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, unit_);
         }
         size += getUnknownFields().getSerializedSize();
         memoizedSize = size;
@@ -927,8 +969,8 @@ public final class ThalloExternalConsumable {
             .equals(other.getName())) return false;
         if (!getType()
             .equals(other.getType())) return false;
-        if (getUnit()
-            != other.getUnit()) return false;
+        if (!getUnit()
+            .equals(other.getUnit())) return false;
         if (!getUnknownFields().equals(other.getUnknownFields())) return false;
         return true;
       }
@@ -945,7 +987,7 @@ public final class ThalloExternalConsumable {
         hash = (37 * hash) + TYPE_FIELD_NUMBER;
         hash = (53 * hash) + getType().hashCode();
         hash = (37 * hash) + UNIT_FIELD_NUMBER;
-        hash = (53 * hash) + getUnit();
+        hash = (53 * hash) + getUnit().hashCode();
         hash = (29 * hash) + getUnknownFields().hashCode();
         memoizedHashCode = hash;
         return hash;
@@ -1079,7 +1121,7 @@ public final class ThalloExternalConsumable {
           bitField0_ = 0;
           name_ = "";
           type_ = "";
-          unit_ = 0;
+          unit_ = "";
           return this;
         }
 
@@ -1178,8 +1220,10 @@ public final class ThalloExternalConsumable {
             bitField0_ |= 0x00000002;
             onChanged();
           }
-          if (other.getUnit() != 0) {
-            setUnit(other.getUnit());
+          if (!other.getUnit().isEmpty()) {
+            unit_ = other.unit_;
+            bitField0_ |= 0x00000004;
+            onChanged();
           }
           this.mergeUnknownFields(other.getUnknownFields());
           onChanged();
@@ -1217,11 +1261,11 @@ public final class ThalloExternalConsumable {
                   bitField0_ |= 0x00000002;
                   break;
                 } // case 18
-                case 24: {
-                  unit_ = input.readInt32();
+                case 26: {
+                  unit_ = input.readStringRequireUtf8();
                   bitField0_ |= 0x00000004;
                   break;
-                } // case 24
+                } // case 26
                 default: {
                   if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                     done = true; // was an endgroup tag
@@ -1423,30 +1467,60 @@ public final class ThalloExternalConsumable {
           return this;
         }
 
-        private int unit_ ;
+        private java.lang.Object unit_ = "";
         /**
          * <pre>
          *单位
          * </pre>
          *
-         * <code>int32 unit = 3;</code>
+         * <code>string unit = 3;</code>
          * @return The unit.
          */
-        @java.lang.Override
-        public int getUnit() {
-          return unit_;
+        public java.lang.String getUnit() {
+          java.lang.Object ref = unit_;
+          if (!(ref instanceof java.lang.String)) {
+            com.google.protobuf.ByteString bs =
+                (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            unit_ = s;
+            return s;
+          } else {
+            return (java.lang.String) ref;
+          }
         }
         /**
          * <pre>
          *单位
          * </pre>
          *
-         * <code>int32 unit = 3;</code>
+         * <code>string unit = 3;</code>
+         * @return The bytes for unit.
+         */
+        public com.google.protobuf.ByteString
+            getUnitBytes() {
+          java.lang.Object ref = unit_;
+          if (ref instanceof String) {
+            com.google.protobuf.ByteString b = 
+                com.google.protobuf.ByteString.copyFromUtf8(
+                    (java.lang.String) ref);
+            unit_ = b;
+            return b;
+          } else {
+            return (com.google.protobuf.ByteString) ref;
+          }
+        }
+        /**
+         * <pre>
+         *单位
+         * </pre>
+         *
+         * <code>string unit = 3;</code>
          * @param value The unit to set.
          * @return This builder for chaining.
          */
-        public Builder setUnit(int value) {
-
+        public Builder setUnit(
+            java.lang.String value) {
+          if (value == null) { throw new NullPointerException(); }
           unit_ = value;
           bitField0_ |= 0x00000004;
           onChanged();
@@ -1457,12 +1531,30 @@ public final class ThalloExternalConsumable {
          *单位
          * </pre>
          *
-         * <code>int32 unit = 3;</code>
+         * <code>string unit = 3;</code>
          * @return This builder for chaining.
          */
         public Builder clearUnit() {
+          unit_ = getDefaultInstance().getUnit();
           bitField0_ = (bitField0_ & ~0x00000004);
-          unit_ = 0;
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         *单位
+         * </pre>
+         *
+         * <code>string unit = 3;</code>
+         * @param value The bytes for unit to set.
+         * @return This builder for chaining.
+         */
+        public Builder setUnitBytes(
+            com.google.protobuf.ByteString value) {
+          if (value == null) { throw new NullPointerException(); }
+          checkByteStringIsUtf8(value);
+          unit_ = value;
+          bitField0_ |= 0x00000004;
           onChanged();
           return this;
         }
@@ -11958,7 +12050,7 @@ public final class ThalloExternalConsumable {
       "hListResponse\022=\n\010itemList\030\001 \003(\0132+.thallo" +
       ".GetAuthListResponse.GetAuthListItem\032;\n\017" +
       "GetAuthListItem\022\014\n\004name\030\001 \001(\t\022\014\n\004type\030\002 " +
-      "\001(\t\022\014\n\004unit\030\003 \001(\005\"U\n\036ExternalConsumableL" +
+      "\001(\t\022\014\n\004unit\030\003 \001(\t\"U\n\036ExternalConsumableL" +
       "istResponse\0223\n\005items\030\001 \003(\0132$.thallo.Exte" +
       "rnalConsumableVOResponse\"~\n\035ExternalCons" +
       "umablePageRequest\022\014\n\004page\030\001 \001(\005\022\021\n\tpage_" +

@@ -251,8 +251,7 @@
           "title": "类型"
         },
         "unit": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "单位"
         }
       }

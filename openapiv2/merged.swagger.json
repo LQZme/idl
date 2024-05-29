@@ -14961,9 +14961,8 @@
 					"type": "string"
 				},
 				"unit": {
-					"format": "int32",
 					"title": "单位",
-					"type": "integer"
+					"type": "string"
 				}
 			},
 			"type": "object"
