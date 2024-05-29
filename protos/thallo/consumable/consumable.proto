@@ -79,7 +79,7 @@ message GetAuthListResponse{
     //类型
     string type = 2;
     //单位
-    int32 unit = 3;
+    string unit = 3;
   }
 }
 
