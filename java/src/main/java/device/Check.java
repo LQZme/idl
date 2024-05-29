@@ -1796,7 +1796,7 @@ public final class Check {
 
     /**
      * <pre>
-     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+     *检查状态 0 待检查 10 已检查 11 待评估 20 已取消 30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
      * <code>optional int64 checkStatus = 4;</code>
@@ -1805,7 +1805,7 @@ public final class Check {
     boolean hasCheckStatus();
     /**
      * <pre>
-     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+     *检查状态 0 待检查 10 已检查 11 待评估 20 已取消 30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
      * <code>optional int64 checkStatus = 4;</code>
@@ -2228,7 +2228,7 @@ public final class Check {
     private long checkStatus_ = 0L;
     /**
      * <pre>
-     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+     *检查状态 0 待检查 10 已检查 11 待评估 20 已取消 30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
      * <code>optional int64 checkStatus = 4;</code>
@@ -2240,7 +2240,7 @@ public final class Check {
     }
     /**
      * <pre>
-     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+     *检查状态 0 待检查 10 已检查 11 待评估 20 已取消 30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
      * <code>optional int64 checkStatus = 4;</code>
@@ -3571,7 +3571,7 @@ public final class Check {
       private long checkStatus_ ;
       /**
        * <pre>
-       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+       *检查状态 0 待检查 10 已检查 11 待评估 20 已取消 30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
        * <code>optional int64 checkStatus = 4;</code>
@@ -3583,7 +3583,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+       *检查状态 0 待检查 10 已检查 11 待评估 20 已取消 30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
        * <code>optional int64 checkStatus = 4;</code>
@@ -3595,7 +3595,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+       *检查状态 0 待检查 10 已检查 11 待评估 20 已取消 30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
        * <code>optional int64 checkStatus = 4;</code>
@@ -3611,7 +3611,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+       *检查状态 0 待检查 10 已检查 11 待评估 20 已取消 30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
        * <code>optional int64 checkStatus = 4;</code>
@@ -4467,7 +4467,7 @@ public final class Check {
 
     /**
      * <pre>
-     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+     *检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
      * <code>optional int64 checkStatus = 5;</code>
@@ -4476,7 +4476,7 @@ public final class Check {
     boolean hasCheckStatus();
     /**
      * <pre>
-     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+     *检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
      * <code>optional int64 checkStatus = 5;</code>
@@ -4858,7 +4858,7 @@ public final class Check {
     private long checkStatus_ = 0L;
     /**
      * <pre>
-     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+     *检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
      * <code>optional int64 checkStatus = 5;</code>
@@ -4870,7 +4870,7 @@ public final class Check {
     }
     /**
      * <pre>
-     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+     *检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
      * <code>optional int64 checkStatus = 5;</code>
@@ -6054,7 +6054,7 @@ public final class Check {
       private long checkStatus_ ;
       /**
        * <pre>
-       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+       *检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
        * <code>optional int64 checkStatus = 5;</code>
@@ -6066,7 +6066,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+       *检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
        * <code>optional int64 checkStatus = 5;</code>
@@ -6078,7 +6078,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+       *检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
        * <code>optional int64 checkStatus = 5;</code>
@@ -6094,7 +6094,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+       *检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
        * <code>optional int64 checkStatus = 5;</code>
@@ -9258,6 +9258,10 @@ public final class Check {
         getReportIdBytes(int index);
 
     /**
+     * <pre>
+     *检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+     * </pre>
+     *
      * <code>int64 checkStatus = 3;</code>
      * @return The checkStatus.
      */
@@ -9380,6 +9384,10 @@ public final class Check {
     public static final int CHECKSTATUS_FIELD_NUMBER = 3;
     private long checkStatus_ = 0L;
     /**
+     * <pre>
+     *检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+     * </pre>
+     *
      * <code>int64 checkStatus = 3;</code>
      * @return The checkStatus.
      */
@@ -9962,6 +9970,10 @@ public final class Check {
 
       private long checkStatus_ ;
       /**
+       * <pre>
+       *检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+       * </pre>
+       *
        * <code>int64 checkStatus = 3;</code>
        * @return The checkStatus.
        */
@@ -9970,6 +9982,10 @@ public final class Check {
         return checkStatus_;
       }
       /**
+       * <pre>
+       *检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+       * </pre>
+       *
        * <code>int64 checkStatus = 3;</code>
        * @param value The checkStatus to set.
        * @return This builder for chaining.
@@ -9982,6 +9998,10 @@ public final class Check {
         return this;
       }
       /**
+       * <pre>
+       *检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+       * </pre>
+       *
        * <code>int64 checkStatus = 3;</code>
        * @return This builder for chaining.
        */
@@ -18917,7 +18937,7 @@ public final class Check {
 
     /**
      * <pre>
-     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+     *检查状态 0 待检查 10 已检查  11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
      * <code>optional int64 checkStatus = 13;</code>
@@ -18926,7 +18946,7 @@ public final class Check {
     boolean hasCheckStatus();
     /**
      * <pre>
-     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+     *检查状态 0 待检查 10 已检查  11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
      * <code>optional int64 checkStatus = 13;</code>
@@ -20298,7 +20318,7 @@ public final class Check {
     private long checkStatus_ = 0L;
     /**
      * <pre>
-     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+     *检查状态 0 待检查 10 已检查  11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
      * <code>optional int64 checkStatus = 13;</code>
@@ -20310,7 +20330,7 @@ public final class Check {
     }
     /**
      * <pre>
-     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+     *检查状态 0 待检查 10 已检查  11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
      * <code>optional int64 checkStatus = 13;</code>
@@ -24198,7 +24218,7 @@ public final class Check {
       private long checkStatus_ ;
       /**
        * <pre>
-       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+       *检查状态 0 待检查 10 已检查  11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
        * <code>optional int64 checkStatus = 13;</code>
@@ -24210,7 +24230,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+       *检查状态 0 待检查 10 已检查  11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
        * <code>optional int64 checkStatus = 13;</code>
@@ -24222,7 +24242,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+       *检查状态 0 待检查 10 已检查  11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
        * <code>optional int64 checkStatus = 13;</code>
@@ -24238,7 +24258,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+       *检查状态 0 待检查 10 已检查  11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
        * <code>optional int64 checkStatus = 13;</code>
@@ -27830,7 +27850,7 @@ public final class Check {
 
     /**
      * <pre>
-     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+     *检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
      * <code>optional int64 checkStatus = 12;</code>
@@ -27839,7 +27859,7 @@ public final class Check {
     boolean hasCheckStatus();
     /**
      * <pre>
-     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+     *检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
      * <code>optional int64 checkStatus = 12;</code>
@@ -28544,7 +28564,7 @@ public final class Check {
     private long checkStatus_ = 0L;
     /**
      * <pre>
-     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+     *检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
      * <code>optional int64 checkStatus = 12;</code>
@@ -28556,7 +28576,7 @@ public final class Check {
     }
     /**
      * <pre>
-     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+     *检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
      * <code>optional int64 checkStatus = 12;</code>
@@ -30565,7 +30585,7 @@ public final class Check {
       private long checkStatus_ ;
       /**
        * <pre>
-       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+       *检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
        * <code>optional int64 checkStatus = 12;</code>
@@ -30577,7 +30597,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+       *检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
        * <code>optional int64 checkStatus = 12;</code>
@@ -30589,7 +30609,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+       *检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
        * <code>optional int64 checkStatus = 12;</code>
@@ -30605,7 +30625,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+       *检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
        * <code>optional int64 checkStatus = 12;</code>
@@ -34788,7 +34808,7 @@ public final class Check {
     /**
      * <pre>
      * &#64;gotags: binding:"required"
-     *检查状态  检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+     *检查状态  检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
      * <code>int64 checkStatus = 2;</code>
@@ -34886,7 +34906,7 @@ public final class Check {
     /**
      * <pre>
      * &#64;gotags: binding:"required"
-     *检查状态  检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+     *检查状态  检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
      * <code>int64 checkStatus = 2;</code>
@@ -35348,7 +35368,7 @@ public final class Check {
       /**
        * <pre>
        * &#64;gotags: binding:"required"
-       *检查状态  检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+       *检查状态  检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
        * <code>int64 checkStatus = 2;</code>
@@ -35361,7 +35381,7 @@ public final class Check {
       /**
        * <pre>
        * &#64;gotags: binding:"required"
-       *检查状态  检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+       *检查状态  检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
        * <code>int64 checkStatus = 2;</code>
@@ -35378,7 +35398,7 @@ public final class Check {
       /**
        * <pre>
        * &#64;gotags: binding:"required"
-       *检查状态  检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+       *检查状态  检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
        * <code>int64 checkStatus = 2;</code>

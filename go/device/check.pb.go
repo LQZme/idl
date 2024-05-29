@@ -218,7 +218,7 @@ type ClinicCheckQueryDtoRequest struct {
 	CheckId *string `protobuf:"bytes,2,opt,name=checkId,proto3,oneof" json:"checkId,omitempty"`
 	// 患者id
 	PatientId *string `protobuf:"bytes,3,opt,name=patientId,proto3,oneof" json:"patientId,omitempty"`
-	// 检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+	// 检查状态 0 待检查 10 已检查 11 待评估 20 已取消 30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
 	CheckStatus *int64 `protobuf:"varint,4,opt,name=checkStatus,proto3,oneof" json:"checkStatus,omitempty"`
 	// 机构code
 	ClinicCode *string `protobuf:"bytes,5,opt,name=clinicCode,proto3,oneof" json:"clinicCode,omitempty"`
@@ -371,7 +371,7 @@ type DeviceCheckQueryDtoRequest struct {
 	Phone *string `protobuf:"bytes,3,opt,name=phone,proto3,oneof" json:"phone,omitempty"`
 	// 检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
 	InspectTypeCode *string `protobuf:"bytes,4,opt,name=inspectTypeCode,proto3,oneof" json:"inspectTypeCode,omitempty"`
-	// 检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+	// 检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
 	CheckStatus *int64 `protobuf:"varint,5,opt,name=checkStatus,proto3,oneof" json:"checkStatus,omitempty"`
 	// 开始时间  2023-09-11 15:33
 	StartTime *string `protobuf:"bytes,6,opt,name=startTime,proto3,oneof" json:"startTime,omitempty"`
@@ -664,9 +664,10 @@ type CheckAssociationReport struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	CheckId     string   `protobuf:"bytes,1,opt,name=checkId,proto3" json:"checkId,omitempty"`
-	ReportId    []string `protobuf:"bytes,2,rep,name=reportId,proto3" json:"reportId,omitempty"`
-	CheckStatus int64    `protobuf:"varint,3,opt,name=checkStatus,proto3" json:"checkStatus,omitempty"`
+	CheckId  string   `protobuf:"bytes,1,opt,name=checkId,proto3" json:"checkId,omitempty"`
+	ReportId []string `protobuf:"bytes,2,rep,name=reportId,proto3" json:"reportId,omitempty"`
+	// 检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+	CheckStatus int64 `protobuf:"varint,3,opt,name=checkStatus,proto3" json:"checkStatus,omitempty"`
 }
 
 func (x *CheckAssociationReport) Reset() {
@@ -1228,7 +1229,7 @@ type CheckRecordVo struct {
 	InspectProjectCode *string `protobuf:"bytes,11,opt,name=inspectProjectCode,proto3,oneof" json:"inspectProjectCode,omitempty"`
 	// 检查项目名称  【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】
 	InspectProjectName *string `protobuf:"bytes,12,opt,name=inspectProjectName,proto3,oneof" json:"inspectProjectName,omitempty"`
-	// 检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+	// 检查状态 0 待检查 10 已检查  11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
 	CheckStatus *int64 `protobuf:"varint,13,opt,name=checkStatus,proto3,oneof" json:"checkStatus,omitempty"`
 	// 申请时间
 	ApplicationTime *string `protobuf:"bytes,14,opt,name=applicationTime,proto3,oneof" json:"applicationTime,omitempty"`
@@ -1658,7 +1659,7 @@ type CheckRecord struct {
 	InspectTypeCode *string `protobuf:"bytes,10,opt,name=inspectTypeCode,proto3,oneof" json:"inspectTypeCode,omitempty"`
 	// 检查类型名称 【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
 	InspectTypeName *string `protobuf:"bytes,11,opt,name=inspectTypeName,proto3,oneof" json:"inspectTypeName,omitempty"`
-	// 检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+	// 检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
 	CheckStatus *int64 `protobuf:"varint,12,opt,name=checkStatus,proto3,oneof" json:"checkStatus,omitempty"`
 	// 检查项目编码   【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】
 	InspectProjectCode *string `protobuf:"bytes,13,opt,name=inspectProjectCode,proto3,oneof" json:"inspectProjectCode,omitempty"`
@@ -2087,7 +2088,7 @@ type CheckIdStatusRequest struct {
 	// 检查id
 	CheckId string `protobuf:"bytes,1,opt,name=checkId,proto3" json:"checkId,omitempty" binding:"required"`
 	 
-	// 检查状态  检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+	// 检查状态  检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
 	CheckStatus int64 `protobuf:"varint,2,opt,name=checkStatus,proto3" json:"checkStatus,omitempty" binding:"required"`
 }
 
