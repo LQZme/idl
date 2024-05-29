@@ -59,7 +59,7 @@ service QiboConsultationService {
   // 主诉拆词，算法分的
   rpc ChiefComplaintSplitWord(ChiefComplaintSplitWordRequest) returns(ChiefComplaintSplitWordResponse) {
     option (google.api.http) = {
-      get: "/v1/qibo/chief_complaint/split_word"
+      post: "/v1/qibo/chief_complaint/split_word"
     };
   }
 }
