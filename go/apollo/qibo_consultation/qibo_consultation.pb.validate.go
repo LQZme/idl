@@ -857,6 +857,8 @@ func (m *Item) validate(all bool) error {
 
 	// no validation rules for Sex
 
+	// no validation rules for Single
+
 	if len(errors) > 0 {
 		return ItemMultiError(errors)
 	}

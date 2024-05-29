@@ -1413,6 +1413,10 @@
         "sex": {
           "type": "string",
           "title": "性别"
+        },
+        "single": {
+          "type": "string",
+          "title": "单选还是多选项：true是单选，false是多选"
         }
       }
     },

@@ -6642,6 +6642,26 @@ public final class QiboConsultationClass {
      */
     com.google.protobuf.ByteString
         getSexBytes();
+
+    /**
+     * <pre>
+     * 单选还是多选项：true是单选，false是多选
+     * </pre>
+     *
+     * <code>string single = 10;</code>
+     * @return The single.
+     */
+    java.lang.String getSingle();
+    /**
+     * <pre>
+     * 单选还是多选项：true是单选，false是多选
+     * </pre>
+     *
+     * <code>string single = 10;</code>
+     * @return The bytes for single.
+     */
+    com.google.protobuf.ByteString
+        getSingleBytes();
   }
   /**
    * Protobuf type {@code apollo.qibo_consultation.item}
@@ -6662,6 +6682,7 @@ public final class QiboConsultationClass {
       subjectTo_ = java.util.Collections.emptyList();
       content_ = java.util.Collections.emptyList();
       sex_ = "";
+      single_ = "";
     }
 
     @java.lang.Override
@@ -7003,6 +7024,53 @@ public final class QiboConsultationClass {
       }
     }
 
+    public static final int SINGLE_FIELD_NUMBER = 10;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object single_ = "";
+    /**
+     * <pre>
+     * 单选还是多选项：true是单选，false是多选
+     * </pre>
+     *
+     * <code>string single = 10;</code>
+     * @return The single.
+     */
+    @java.lang.Override
+    public java.lang.String getSingle() {
+      java.lang.Object ref = single_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        single_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 单选还是多选项：true是单选，false是多选
+     * </pre>
+     *
+     * <code>string single = 10;</code>
+     * @return The bytes for single.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getSingleBytes() {
+      java.lang.Object ref = single_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        single_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -7043,6 +7111,9 @@ public final class QiboConsultationClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(sex_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 9, sex_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(single_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, single_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -7086,6 +7157,9 @@ public final class QiboConsultationClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(sex_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, sex_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(single_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, single_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -7119,6 +7193,8 @@ public final class QiboConsultationClass {
           != other.getSource()) return false;
       if (!getSex()
           .equals(other.getSex())) return false;
+      if (!getSingle()
+          .equals(other.getSingle())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -7157,6 +7233,8 @@ public final class QiboConsultationClass {
           getSource());
       hash = (37 * hash) + SEX_FIELD_NUMBER;
       hash = (53 * hash) + getSex().hashCode();
+      hash = (37 * hash) + SINGLE_FIELD_NUMBER;
+      hash = (53 * hash) + getSingle().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -7315,6 +7393,7 @@ public final class QiboConsultationClass {
         bitField0_ = (bitField0_ & ~0x00000040);
         source_ = 0L;
         sex_ = "";
+        single_ = "";
         return this;
       }
 
@@ -7396,6 +7475,9 @@ public final class QiboConsultationClass {
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
           result.sex_ = sex_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.single_ = single_;
         }
       }
 
@@ -7545,6 +7627,11 @@ public final class QiboConsultationClass {
           bitField0_ |= 0x00000100;
           onChanged();
         }
+        if (!other.getSingle().isEmpty()) {
+          single_ = other.single_;
+          bitField0_ |= 0x00000200;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -7640,6 +7727,11 @@ public final class QiboConsultationClass {
                 bitField0_ |= 0x00000100;
                 break;
               } // case 74
+              case 82: {
+                single_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -8831,6 +8923,98 @@ public final class QiboConsultationClass {
         checkByteStringIsUtf8(value);
         sex_ = value;
         bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object single_ = "";
+      /**
+       * <pre>
+       * 单选还是多选项：true是单选，false是多选
+       * </pre>
+       *
+       * <code>string single = 10;</code>
+       * @return The single.
+       */
+      public java.lang.String getSingle() {
+        java.lang.Object ref = single_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          single_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 单选还是多选项：true是单选，false是多选
+       * </pre>
+       *
+       * <code>string single = 10;</code>
+       * @return The bytes for single.
+       */
+      public com.google.protobuf.ByteString
+          getSingleBytes() {
+        java.lang.Object ref = single_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          single_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 单选还是多选项：true是单选，false是多选
+       * </pre>
+       *
+       * <code>string single = 10;</code>
+       * @param value The single to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSingle(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        single_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 单选还是多选项：true是单选，false是多选
+       * </pre>
+       *
+       * <code>string single = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSingle() {
+        single_ = getDefaultInstance().getSingle();
+        bitField0_ = (bitField0_ & ~0x00000200);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 单选还是多选项：true是单选，false是多选
+       * </pre>
+       *
+       * <code>string single = 10;</code>
+       * @param value The bytes for single to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSingleBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        single_ = value;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -27033,95 +27217,95 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
       "ord\030\013 \003(\t\022%\n\035present_history_input_keywo" +
       "rd\030\014 \003(\t\"S\n\024ConsultationResponse\022-\n\005item" +
       "s\030\001 \003(\0132\036.apollo.qibo_consultation.item\022" +
-      "\014\n\004mark\030\002 \001(\t\"\201\002\n\004item\022\n\n\002id\030\001 \001(\t\022\014\n\004na" +
+      "\014\n\004mark\030\002 \001(\t\"\221\002\n\004item\022\n\n\002id\030\001 \001(\t\022\014\n\004na" +
       "me\030\002 \001(\t\0228\n\020attribute_select\030\003 \003(\0132\036.apo" +
       "llo.qibo_consultation.item\022\020\n\010position\030\004" +
       " \001(\003\022\021\n\toperation\030\005 \001(\003\0222\n\nsubject_to\030\006 " +
       "\003(\0132\036.apollo.qibo_consultation.item\022/\n\007c" +
       "ontent\030\007 \003(\0132\036.apollo.qibo_consultation." +
-      "item\022\016\n\006source\030\010 \001(\003\022\013\n\003sex\030\t \001(\t\"\360\001\n\032Tr" +
-      "eatmentRecommendResponse\022F\n\031similar_medi" +
-      "cal_recommend\030\001 \003(\0132#.apollo.qibo_consul" +
-      "tation.Recommend\0229\n\014ai_recommend\030\002 \003(\0132#" +
-      ".apollo.qibo_consultation.Recommend\022\017\n\007s" +
-      "ummary\030\003 \003(\t\022>\n\021teaching_material\030\004 \003(\0132" +
-      "#.apollo.qibo_consultation.Recommend\"\246\006\n" +
-      "\tRecommend\022\027\n\017medical_records\030\001 \001(\t\0228\n\007s" +
-      "ymptom\030\002 \003(\0132\'.apollo.qibo_consultation." +
-      "DiagnosisItem\022E\n\024chinese_disease_name\030\003 " +
-      "\003(\0132\'.apollo.qibo_consultation.Diagnosis" +
-      "Item\022E\n\024western_disease_name\030\004 \003(\0132\'.apo" +
-      "llo.qibo_consultation.DiagnosisItem\022\021\n\tt" +
-      "reatment\030\005 \003(\t\022\016\n\006report\030\006 \003(\t\022\022\n\nproven" +
-      "ance\030\007 \003(\t\022\025\n\rdoctor_advice\030\010 \003(\t\022\037\n\027chi" +
-      "nese_patent_medicine\030\t \003(\t\022\032\n\022external_t" +
-      "reatment\030\n \003(\t\022\024\n\014diet_therapy\030\013 \003(\t\022B\n\021" +
-      "prescription_info\030\014 \003(\0132\'.apollo.qibo_co" +
-      "nsultation.DiagnosisItem\022T\n\031display_pres" +
-      "cription_info\030\026 \003(\01321.apollo.qibo_consul" +
-      "tation.DisplayPrescriptionInfo\022\r\n\005score\030" +
-      "\r \001(\002\022\021\n\tmain_suit\030\016 \003(\t\022\027\n\017disease_symp" +
-      "tom\030\017 \003(\t\022\025\n\rcoated_tongue\030\020 \003(\t\022\026\n\016tong" +
-      "ue_quality\030\021 \003(\t\022\025\n\rpulse_pattern\030\022 \003(\t\022" +
-      "\016\n\006coding\030\024 \003(\003\022N\n\017external_treats\030\023 \003(\013" +
-      "25.apollo.external_treatment_plan.Extern" +
-      "alTreatmentPlan\022\034\n\024symptom_presentation\030" +
-      "\025 \001(\t\"5\n\027DisplayPrescriptionInfo\022\014\n\004name" +
-      "\030\001 \001(\t\022\014\n\004data\030\002 \001(\t\"\320\001\n\rDiagnosisItem\022\n" +
-      "\n\002id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\r\n\005value\030\003 \001(\002\022" +
-      "\r\n\005units\030\004 \001(\t\022\r\n\005usage\030\005 \003(\t\0225\n\004data\030\006 " +
-      "\003(\0132\'.apollo.qibo_consultation.Diagnosis" +
-      "Item\022A\n\020decocting_method\030\007 \003(\0132\'.apollo." +
-      "qibo_consultation.DiagnosisItem\"\211\002\n\022Qibo" +
-      "FeedbackRecord\022\n\n\002id\030\001 \001(\003\022\017\n\007content\030\002 " +
-      "\001(\t\022\033\n\023medical_record_info\030\003 \001(\t\022\016\n\006stat" +
-      "us\030\010 \001(\003\022\020\n\010username\030\004 \001(\t\022\026\n\016mechanism_" +
-      "code\030\005 \001(\t\022\026\n\016mechanism_name\030\006 \001(\t\022\023\n\013cr" +
-      "eate_time\030\007 \001(\t\022\023\n\013update_time\030\t \001(\t\022\022\n\n" +
-      "patient_id\030\n \001(\t\022\024\n\014patient_name\030\013 \001(\t\022\023" +
-      "\n\013patient_age\030\014 \001(\003\"0\n\032GetLastChecksStat" +
-      "usRequest\022\022\n\npatient_id\030\001 \001(\t\"Q\n\033GetLast" +
-      "ChecksStatusResponse\0222\n\005items\030\001 \003(\0132#.ap" +
-      "ollo.qibo_consultation.CheckInfo\"f\n\tChec" +
-      "kInfo\022\020\n\010check_id\030\001 \001(\t\022\016\n\006status\030\002 \001(\003\022" +
-      "\031\n\021inspect_type_code\030\003 \001(\t\022\034\n\024inspect_pr" +
-      "oject_code\030\004 \001(\t\"5\n\021ParticipleRequest\022\020\n" +
-      "\010contents\030\001 \003(\t\022\016\n\006source\030\002 \001(\003\"\271\001\n\022Part" +
-      "icipleResponse\022H\n\006result\030\001 \003(\01328.apollo." +
-      "qibo_consultation.ParticipleResponse.Res" +
-      "ultEntry\032Y\n\013ResultEntry\022\013\n\003key\030\001 \001(\t\0229\n\005" +
-      "value\030\002 \001(\0132*.apollo.qibo_consultation.M" +
-      "ainSuitResponse:\0028\0012\252\010\n\027QiboConsultation" +
-      "Service\022\217\001\n\014Consultation\022-.apollo.qibo_c" +
-      "onsultation.ConsultationRequest\032..apollo" +
-      ".qibo_consultation.ConsultationResponse\"" +
-      " \202\323\344\223\002\032\"\025/v1/qibo/consultation:\001*\022\212\001\n\010Ma" +
-      "inSuit\022).apollo.qibo_consultation.MainSu" +
-      "itRequest\032*.apollo.qibo_consultation.Mai" +
-      "nSuitResponse\"\'\202\323\344\223\002!\022\037/v1/qibo/consulta" +
-      "tion/main_suit\022\237\001\n\tDiagnosis\022-.apollo.qi" +
-      "bo_consultation.ConsultationRequest\032D.ap" +
-      "ollo.assisted_consultation.GetDiseaseInf" +
-      "oAndTreatmentPlanResponse\"\035\202\323\344\223\002\027\"\022/v1/q" +
-      "ibo/diagnosis:\001*\022\242\001\n\022TreatmentRecommend\022" +
-      "-.apollo.qibo_consultation.ConsultationR" +
-      "equest\0324.apollo.qibo_consultation.Treatm" +
-      "entRecommendResponse\"\'\202\323\344\223\002!\"\034/v1/qibo/t" +
-      "reatment_recommend:\001*\022\204\001\n\010Feedback\022,.apo" +
-      "llo.qibo_consultation.QiboFeedbackRecord" +
-      "\032,.apollo.qibo_consultation.QiboFeedback" +
-      "Record\"\034\202\323\344\223\002\026\"\021/v1/qibo/feedback:\001*\022\232\001\n" +
-      "\rGetLastChecks\0224.apollo.qibo_consultatio" +
-      "n.GetLastChecksStatusRequest\0325.apollo.qi" +
-      "bo_consultation.GetLastChecksStatusRespo" +
-      "nse\"\034\202\323\344\223\002\026\022\024/v1/qibo/last_checks\022\204\001\n\nPa" +
-      "rticiple\022+.apollo.qibo_consultation.Part" +
-      "icipleRequest\032,.apollo.qibo_consultation" +
-      ".ParticipleResponse\"\033\202\323\344\223\002\025\022\023/v1/qibo/pa" +
-      "rticipleBm\n\030apollo.qibo_consultationB\025Qi" +
-      "boConsultationClassZ:gitlab.yzygs.com/ph" +
-      "ysician/idl/go/apollo/qibo_consultationb" +
-      "\006proto3"
+      "item\022\016\n\006source\030\010 \001(\003\022\013\n\003sex\030\t \001(\t\022\016\n\006sin" +
+      "gle\030\n \001(\t\"\360\001\n\032TreatmentRecommendResponse" +
+      "\022F\n\031similar_medical_recommend\030\001 \003(\0132#.ap" +
+      "ollo.qibo_consultation.Recommend\0229\n\014ai_r" +
+      "ecommend\030\002 \003(\0132#.apollo.qibo_consultatio" +
+      "n.Recommend\022\017\n\007summary\030\003 \003(\t\022>\n\021teaching" +
+      "_material\030\004 \003(\0132#.apollo.qibo_consultati" +
+      "on.Recommend\"\246\006\n\tRecommend\022\027\n\017medical_re" +
+      "cords\030\001 \001(\t\0228\n\007symptom\030\002 \003(\0132\'.apollo.qi" +
+      "bo_consultation.DiagnosisItem\022E\n\024chinese" +
+      "_disease_name\030\003 \003(\0132\'.apollo.qibo_consul" +
+      "tation.DiagnosisItem\022E\n\024western_disease_" +
+      "name\030\004 \003(\0132\'.apollo.qibo_consultation.Di" +
+      "agnosisItem\022\021\n\ttreatment\030\005 \003(\t\022\016\n\006report" +
+      "\030\006 \003(\t\022\022\n\nprovenance\030\007 \003(\t\022\025\n\rdoctor_adv" +
+      "ice\030\010 \003(\t\022\037\n\027chinese_patent_medicine\030\t \003" +
+      "(\t\022\032\n\022external_treatment\030\n \003(\t\022\024\n\014diet_t" +
+      "herapy\030\013 \003(\t\022B\n\021prescription_info\030\014 \003(\0132" +
+      "\'.apollo.qibo_consultation.DiagnosisItem" +
+      "\022T\n\031display_prescription_info\030\026 \003(\01321.ap" +
+      "ollo.qibo_consultation.DisplayPrescripti" +
+      "onInfo\022\r\n\005score\030\r \001(\002\022\021\n\tmain_suit\030\016 \003(\t" +
+      "\022\027\n\017disease_symptom\030\017 \003(\t\022\025\n\rcoated_tong" +
+      "ue\030\020 \003(\t\022\026\n\016tongue_quality\030\021 \003(\t\022\025\n\rpuls" +
+      "e_pattern\030\022 \003(\t\022\016\n\006coding\030\024 \003(\003\022N\n\017exter" +
+      "nal_treats\030\023 \003(\01325.apollo.external_treat" +
+      "ment_plan.ExternalTreatmentPlan\022\034\n\024sympt" +
+      "om_presentation\030\025 \001(\t\"5\n\027DisplayPrescrip" +
+      "tionInfo\022\014\n\004name\030\001 \001(\t\022\014\n\004data\030\002 \001(\t\"\320\001\n" +
+      "\rDiagnosisItem\022\n\n\002id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t" +
+      "\022\r\n\005value\030\003 \001(\002\022\r\n\005units\030\004 \001(\t\022\r\n\005usage\030" +
+      "\005 \003(\t\0225\n\004data\030\006 \003(\0132\'.apollo.qibo_consul" +
+      "tation.DiagnosisItem\022A\n\020decocting_method" +
+      "\030\007 \003(\0132\'.apollo.qibo_consultation.Diagno" +
+      "sisItem\"\211\002\n\022QiboFeedbackRecord\022\n\n\002id\030\001 \001" +
+      "(\003\022\017\n\007content\030\002 \001(\t\022\033\n\023medical_record_in" +
+      "fo\030\003 \001(\t\022\016\n\006status\030\010 \001(\003\022\020\n\010username\030\004 \001" +
+      "(\t\022\026\n\016mechanism_code\030\005 \001(\t\022\026\n\016mechanism_" +
+      "name\030\006 \001(\t\022\023\n\013create_time\030\007 \001(\t\022\023\n\013updat" +
+      "e_time\030\t \001(\t\022\022\n\npatient_id\030\n \001(\t\022\024\n\014pati" +
+      "ent_name\030\013 \001(\t\022\023\n\013patient_age\030\014 \001(\003\"0\n\032G" +
+      "etLastChecksStatusRequest\022\022\n\npatient_id\030" +
+      "\001 \001(\t\"Q\n\033GetLastChecksStatusResponse\0222\n\005" +
+      "items\030\001 \003(\0132#.apollo.qibo_consultation.C" +
+      "heckInfo\"f\n\tCheckInfo\022\020\n\010check_id\030\001 \001(\t\022" +
+      "\016\n\006status\030\002 \001(\003\022\031\n\021inspect_type_code\030\003 \001" +
+      "(\t\022\034\n\024inspect_project_code\030\004 \001(\t\"5\n\021Part" +
+      "icipleRequest\022\020\n\010contents\030\001 \003(\t\022\016\n\006sourc" +
+      "e\030\002 \001(\003\"\271\001\n\022ParticipleResponse\022H\n\006result" +
+      "\030\001 \003(\01328.apollo.qibo_consultation.Partic" +
+      "ipleResponse.ResultEntry\032Y\n\013ResultEntry\022" +
+      "\013\n\003key\030\001 \001(\t\0229\n\005value\030\002 \001(\0132*.apollo.qib" +
+      "o_consultation.MainSuitResponse:\0028\0012\252\010\n\027" +
+      "QiboConsultationService\022\217\001\n\014Consultation" +
+      "\022-.apollo.qibo_consultation.Consultation" +
+      "Request\032..apollo.qibo_consultation.Consu" +
+      "ltationResponse\" \202\323\344\223\002\032\"\025/v1/qibo/consul" +
+      "tation:\001*\022\212\001\n\010MainSuit\022).apollo.qibo_con" +
+      "sultation.MainSuitRequest\032*.apollo.qibo_" +
+      "consultation.MainSuitResponse\"\'\202\323\344\223\002!\022\037/" +
+      "v1/qibo/consultation/main_suit\022\237\001\n\tDiagn" +
+      "osis\022-.apollo.qibo_consultation.Consulta" +
+      "tionRequest\032D.apollo.assisted_consultati" +
+      "on.GetDiseaseInfoAndTreatmentPlanRespons" +
+      "e\"\035\202\323\344\223\002\027\"\022/v1/qibo/diagnosis:\001*\022\242\001\n\022Tre" +
+      "atmentRecommend\022-.apollo.qibo_consultati" +
+      "on.ConsultationRequest\0324.apollo.qibo_con" +
+      "sultation.TreatmentRecommendResponse\"\'\202\323" +
+      "\344\223\002!\"\034/v1/qibo/treatment_recommend:\001*\022\204\001" +
+      "\n\010Feedback\022,.apollo.qibo_consultation.Qi" +
+      "boFeedbackRecord\032,.apollo.qibo_consultat" +
+      "ion.QiboFeedbackRecord\"\034\202\323\344\223\002\026\"\021/v1/qibo" +
+      "/feedback:\001*\022\232\001\n\rGetLastChecks\0224.apollo." +
+      "qibo_consultation.GetLastChecksStatusReq" +
+      "uest\0325.apollo.qibo_consultation.GetLastC" +
+      "hecksStatusResponse\"\034\202\323\344\223\002\026\022\024/v1/qibo/la" +
+      "st_checks\022\204\001\n\nParticiple\022+.apollo.qibo_c" +
+      "onsultation.ParticipleRequest\032,.apollo.q" +
+      "ibo_consultation.ParticipleResponse\"\033\202\323\344" +
+      "\223\002\025\022\023/v1/qibo/participleBm\n\030apollo.qibo_" +
+      "consultationB\025QiboConsultationClassZ:git" +
+      "lab.yzygs.com/physician/idl/go/apollo/qi" +
+      "bo_consultationb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -27165,7 +27349,7 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
     internal_static_apollo_qibo_consultation_item_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_qibo_consultation_item_descriptor,
-        new java.lang.String[] { "Id", "Name", "AttributeSelect", "Position", "Operation", "SubjectTo", "Content", "Source", "Sex", });
+        new java.lang.String[] { "Id", "Name", "AttributeSelect", "Position", "Operation", "SubjectTo", "Content", "Source", "Sex", "Single", });
     internal_static_apollo_qibo_consultation_TreatmentRecommendResponse_descriptor =
       getDescriptor().getMessageTypes().get(6);
     internal_static_apollo_qibo_consultation_TreatmentRecommendResponse_fieldAccessorTable = new
