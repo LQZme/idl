@@ -48,6 +48,39 @@
         ]
       }
     },
+    "/v1/external_consumable/getLackConsumableList": {
+      "post": {
+        "summary": "处方引用缺失耗材弹窗标识和明细",
+        "operationId": "ExternalConsumableService_GetLackConsumableList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/thalloLackConsumableAllResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/thalloListByProjectRequest"
+            }
+          }
+        ],
+        "tags": [
+          "ExternalConsumableService"
+        ]
+      }
+    },
     "/v1/external_consumable/getList": {
       "get": {
         "summary": "获取列表",
@@ -448,6 +481,40 @@
             "type": "object",
             "$ref": "#/definitions/GetAuthListResponseGetAuthListItem"
           }
+        }
+      }
+    },
+    "thalloLackConsumable": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "耗材名称"
+        },
+        "type": {
+          "type": "string",
+          "title": "耗材类型"
+        },
+        "unit": {
+          "type": "string",
+          "title": "耗材单位"
+        },
+        "code": {
+          "type": "string",
+          "title": "编码"
+        }
+      }
+    },
+    "thalloLackConsumableAllResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloLackConsumable"
+          },
+          "title": "耗材列表"
         }
       }
     },

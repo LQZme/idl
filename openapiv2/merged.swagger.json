@@ -5096,6 +5096,39 @@
 				]
 			}
 		},
+		"/v1/external_consumable/getLackConsumableList": {
+			"post": {
+				"operationId": "ExternalConsumableService_GetLackConsumableList",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/thalloListByProjectRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloLackConsumableAllResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "处方引用缺失耗材弹窗标识和明细",
+				"tags": [
+					"ExternalConsumableService"
+				]
+			}
+		},
 		"/v1/external_consumable/getList": {
 			"get": {
 				"operationId": "ExternalConsumableService_GetList",
@@ -36980,6 +37013,40 @@
 						"type": "integer"
 					},
 					"title": "待作废的执行记录id列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"thalloLackConsumable": {
+			"properties": {
+				"code": {
+					"title": "编码",
+					"type": "string"
+				},
+				"name": {
+					"title": "耗材名称",
+					"type": "string"
+				},
+				"type": {
+					"title": "耗材类型",
+					"type": "string"
+				},
+				"unit": {
+					"title": "耗材单位",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"thalloLackConsumableAllResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/thalloLackConsumable",
+						"type": "object"
+					},
+					"title": "耗材列表",
 					"type": "array"
 				}
 			},

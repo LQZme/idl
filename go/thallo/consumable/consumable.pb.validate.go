@@ -275,6 +275,250 @@ var _ interface {
 	ErrorName() string
 } = GetAuthListResponseValidationError{}
 
+// Validate checks the field values on LackConsumableAllResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *LackConsumableAllResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on LackConsumableAllResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// LackConsumableAllResponseMultiError, or nil if none found.
+func (m *LackConsumableAllResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *LackConsumableAllResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, LackConsumableAllResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, LackConsumableAllResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return LackConsumableAllResponseValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return LackConsumableAllResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// LackConsumableAllResponseMultiError is an error wrapping multiple validation
+// errors returned by LackConsumableAllResponse.ValidateAll() if the
+// designated constraints aren't met.
+type LackConsumableAllResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m LackConsumableAllResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m LackConsumableAllResponseMultiError) AllErrors() []error { return m }
+
+// LackConsumableAllResponseValidationError is the validation error returned by
+// LackConsumableAllResponse.Validate if the designated constraints aren't met.
+type LackConsumableAllResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e LackConsumableAllResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e LackConsumableAllResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e LackConsumableAllResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e LackConsumableAllResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e LackConsumableAllResponseValidationError) ErrorName() string {
+	return "LackConsumableAllResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e LackConsumableAllResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sLackConsumableAllResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = LackConsumableAllResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = LackConsumableAllResponseValidationError{}
+
+// Validate checks the field values on LackConsumable with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *LackConsumable) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on LackConsumable with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in LackConsumableMultiError,
+// or nil if none found.
+func (m *LackConsumable) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *LackConsumable) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Name
+
+	// no validation rules for Type
+
+	// no validation rules for Unit
+
+	// no validation rules for Code
+
+	if len(errors) > 0 {
+		return LackConsumableMultiError(errors)
+	}
+
+	return nil
+}
+
+// LackConsumableMultiError is an error wrapping multiple validation errors
+// returned by LackConsumable.ValidateAll() if the designated constraints
+// aren't met.
+type LackConsumableMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m LackConsumableMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m LackConsumableMultiError) AllErrors() []error { return m }
+
+// LackConsumableValidationError is the validation error returned by
+// LackConsumable.Validate if the designated constraints aren't met.
+type LackConsumableValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e LackConsumableValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e LackConsumableValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e LackConsumableValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e LackConsumableValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e LackConsumableValidationError) ErrorName() string { return "LackConsumableValidationError" }
+
+// Error satisfies the builtin error interface
+func (e LackConsumableValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sLackConsumable.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = LackConsumableValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = LackConsumableValidationError{}
+
 // Validate checks the field values on ExternalConsumableListResponse with the
 // rules defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
