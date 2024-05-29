@@ -108,6 +108,37 @@ public final class UserServiceGrpc {
     return getUserInfoMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<com.google.protobuf.Empty,
+      zeus_user.ZeusUserOuterClass.UserList> getListOrganizationUsersMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "ListOrganizationUsers",
+      requestType = com.google.protobuf.Empty.class,
+      responseType = zeus_user.ZeusUserOuterClass.UserList.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<com.google.protobuf.Empty,
+      zeus_user.ZeusUserOuterClass.UserList> getListOrganizationUsersMethod() {
+    io.grpc.MethodDescriptor<com.google.protobuf.Empty, zeus_user.ZeusUserOuterClass.UserList> getListOrganizationUsersMethod;
+    if ((getListOrganizationUsersMethod = UserServiceGrpc.getListOrganizationUsersMethod) == null) {
+      synchronized (UserServiceGrpc.class) {
+        if ((getListOrganizationUsersMethod = UserServiceGrpc.getListOrganizationUsersMethod) == null) {
+          UserServiceGrpc.getListOrganizationUsersMethod = getListOrganizationUsersMethod =
+              io.grpc.MethodDescriptor.<com.google.protobuf.Empty, zeus_user.ZeusUserOuterClass.UserList>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ListOrganizationUsers"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  zeus_user.ZeusUserOuterClass.UserList.getDefaultInstance()))
+              .setSchemaDescriptor(new UserServiceMethodDescriptorSupplier("ListOrganizationUsers"))
+              .build();
+        }
+      }
+    }
+    return getListOrganizationUsersMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -186,6 +217,16 @@ public final class UserServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getUserInfoMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     *获取当前命名空间和机构下的用户列表
+     * </pre>
+     */
+    public void listOrganizationUsers(com.google.protobuf.Empty request,
+        io.grpc.stub.StreamObserver<zeus_user.ZeusUserOuterClass.UserList> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getListOrganizationUsersMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -209,6 +250,13 @@ public final class UserServiceGrpc {
                 com.google.protobuf.Empty,
                 zeus_user.ZeusUserOuterClass.Info>(
                   this, METHODID_USER_INFO)))
+          .addMethod(
+            getListOrganizationUsersMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                com.google.protobuf.Empty,
+                zeus_user.ZeusUserOuterClass.UserList>(
+                  this, METHODID_LIST_ORGANIZATION_USERS)))
           .build();
     }
   }
@@ -259,6 +307,17 @@ public final class UserServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getUserInfoMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     *获取当前命名空间和机构下的用户列表
+     * </pre>
+     */
+    public void listOrganizationUsers(com.google.protobuf.Empty request,
+        io.grpc.stub.StreamObserver<zeus_user.ZeusUserOuterClass.UserList> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getListOrganizationUsersMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -303,6 +362,16 @@ public final class UserServiceGrpc {
     public zeus_user.ZeusUserOuterClass.Info userInfo(com.google.protobuf.Empty request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getUserInfoMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *获取当前命名空间和机构下的用户列表
+     * </pre>
+     */
+    public zeus_user.ZeusUserOuterClass.UserList listOrganizationUsers(com.google.protobuf.Empty request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getListOrganizationUsersMethod(), getCallOptions(), request);
     }
   }
 
@@ -352,11 +421,23 @@ public final class UserServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getUserInfoMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     *获取当前命名空间和机构下的用户列表
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<zeus_user.ZeusUserOuterClass.UserList> listOrganizationUsers(
+        com.google.protobuf.Empty request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getListOrganizationUsersMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_PASSWORD_LOGIN = 0;
   private static final int METHODID_OIDC_CALLBACK = 1;
   private static final int METHODID_USER_INFO = 2;
+  private static final int METHODID_LIST_ORGANIZATION_USERS = 3;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -386,6 +467,10 @@ public final class UserServiceGrpc {
         case METHODID_USER_INFO:
           serviceImpl.userInfo((com.google.protobuf.Empty) request,
               (io.grpc.stub.StreamObserver<zeus_user.ZeusUserOuterClass.Info>) responseObserver);
+          break;
+        case METHODID_LIST_ORGANIZATION_USERS:
+          serviceImpl.listOrganizationUsers((com.google.protobuf.Empty) request,
+              (io.grpc.stub.StreamObserver<zeus_user.ZeusUserOuterClass.UserList>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -451,6 +536,7 @@ public final class UserServiceGrpc {
               .addMethod(getPasswordLoginMethod())
               .addMethod(getOidcCallbackMethod())
               .addMethod(getUserInfoMethod())
+              .addMethod(getListOrganizationUsersMethod())
               .build();
         }
       }
