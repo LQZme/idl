@@ -963,7 +963,7 @@
     "qibo_consultationChiefComplaintSplitWordResponse": {
       "type": "object",
       "properties": {
-        "item": {
+        "result": {
           "type": "array",
           "items": {
             "type": "object",

@@ -2586,7 +2586,7 @@ func (m *ChiefComplaintSplitWordResponse) validate(all bool) error {
 
 	var errors []error
 
-	for idx, item := range m.GetItem() {
+	for idx, item := range m.GetResult() {
 		_, _ = idx, item
 
 		if all {
@@ -2594,7 +2594,7 @@ func (m *ChiefComplaintSplitWordResponse) validate(all bool) error {
 			case interface{ ValidateAll() error }:
 				if err := v.ValidateAll(); err != nil {
 					errors = append(errors, ChiefComplaintSplitWordResponseValidationError{
-						field:  fmt.Sprintf("Item[%v]", idx),
+						field:  fmt.Sprintf("Result[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -2602,7 +2602,7 @@ func (m *ChiefComplaintSplitWordResponse) validate(all bool) error {
 			case interface{ Validate() error }:
 				if err := v.Validate(); err != nil {
 					errors = append(errors, ChiefComplaintSplitWordResponseValidationError{
-						field:  fmt.Sprintf("Item[%v]", idx),
+						field:  fmt.Sprintf("Result[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -2611,7 +2611,7 @@ func (m *ChiefComplaintSplitWordResponse) validate(all bool) error {
 		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
 				return ChiefComplaintSplitWordResponseValidationError{
-					field:  fmt.Sprintf("Item[%v]", idx),
+					field:  fmt.Sprintf("Result[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
 				}

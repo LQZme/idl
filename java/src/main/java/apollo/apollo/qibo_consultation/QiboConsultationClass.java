@@ -27807,27 +27807,27 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .apollo.qibo_consultation.SplitWord item = 1;</code>
+     * <code>repeated .apollo.qibo_consultation.SplitWord result = 1;</code>
      */
     java.util.List<apollo.qibo_consultation.QiboConsultationClass.SplitWord> 
-        getItemList();
+        getResultList();
     /**
-     * <code>repeated .apollo.qibo_consultation.SplitWord item = 1;</code>
+     * <code>repeated .apollo.qibo_consultation.SplitWord result = 1;</code>
      */
-    apollo.qibo_consultation.QiboConsultationClass.SplitWord getItem(int index);
+    apollo.qibo_consultation.QiboConsultationClass.SplitWord getResult(int index);
     /**
-     * <code>repeated .apollo.qibo_consultation.SplitWord item = 1;</code>
+     * <code>repeated .apollo.qibo_consultation.SplitWord result = 1;</code>
      */
-    int getItemCount();
+    int getResultCount();
     /**
-     * <code>repeated .apollo.qibo_consultation.SplitWord item = 1;</code>
+     * <code>repeated .apollo.qibo_consultation.SplitWord result = 1;</code>
      */
     java.util.List<? extends apollo.qibo_consultation.QiboConsultationClass.SplitWordOrBuilder> 
-        getItemOrBuilderList();
+        getResultOrBuilderList();
     /**
-     * <code>repeated .apollo.qibo_consultation.SplitWord item = 1;</code>
+     * <code>repeated .apollo.qibo_consultation.SplitWord result = 1;</code>
      */
-    apollo.qibo_consultation.QiboConsultationClass.SplitWordOrBuilder getItemOrBuilder(
+    apollo.qibo_consultation.QiboConsultationClass.SplitWordOrBuilder getResultOrBuilder(
         int index);
   }
   /**
@@ -27843,7 +27843,7 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
       super(builder);
     }
     private ChiefComplaintSplitWordResponse() {
-      item_ = java.util.Collections.emptyList();
+      result_ = java.util.Collections.emptyList();
     }
 
     @java.lang.Override
@@ -27866,45 +27866,45 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
               apollo.qibo_consultation.QiboConsultationClass.ChiefComplaintSplitWordResponse.class, apollo.qibo_consultation.QiboConsultationClass.ChiefComplaintSplitWordResponse.Builder.class);
     }
 
-    public static final int ITEM_FIELD_NUMBER = 1;
+    public static final int RESULT_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private java.util.List<apollo.qibo_consultation.QiboConsultationClass.SplitWord> item_;
+    private java.util.List<apollo.qibo_consultation.QiboConsultationClass.SplitWord> result_;
     /**
-     * <code>repeated .apollo.qibo_consultation.SplitWord item = 1;</code>
+     * <code>repeated .apollo.qibo_consultation.SplitWord result = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<apollo.qibo_consultation.QiboConsultationClass.SplitWord> getItemList() {
-      return item_;
+    public java.util.List<apollo.qibo_consultation.QiboConsultationClass.SplitWord> getResultList() {
+      return result_;
     }
     /**
-     * <code>repeated .apollo.qibo_consultation.SplitWord item = 1;</code>
+     * <code>repeated .apollo.qibo_consultation.SplitWord result = 1;</code>
      */
     @java.lang.Override
     public java.util.List<? extends apollo.qibo_consultation.QiboConsultationClass.SplitWordOrBuilder> 
-        getItemOrBuilderList() {
-      return item_;
+        getResultOrBuilderList() {
+      return result_;
     }
     /**
-     * <code>repeated .apollo.qibo_consultation.SplitWord item = 1;</code>
+     * <code>repeated .apollo.qibo_consultation.SplitWord result = 1;</code>
      */
     @java.lang.Override
-    public int getItemCount() {
-      return item_.size();
+    public int getResultCount() {
+      return result_.size();
     }
     /**
-     * <code>repeated .apollo.qibo_consultation.SplitWord item = 1;</code>
+     * <code>repeated .apollo.qibo_consultation.SplitWord result = 1;</code>
      */
     @java.lang.Override
-    public apollo.qibo_consultation.QiboConsultationClass.SplitWord getItem(int index) {
-      return item_.get(index);
+    public apollo.qibo_consultation.QiboConsultationClass.SplitWord getResult(int index) {
+      return result_.get(index);
     }
     /**
-     * <code>repeated .apollo.qibo_consultation.SplitWord item = 1;</code>
+     * <code>repeated .apollo.qibo_consultation.SplitWord result = 1;</code>
      */
     @java.lang.Override
-    public apollo.qibo_consultation.QiboConsultationClass.SplitWordOrBuilder getItemOrBuilder(
+    public apollo.qibo_consultation.QiboConsultationClass.SplitWordOrBuilder getResultOrBuilder(
         int index) {
-      return item_.get(index);
+      return result_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -27921,8 +27921,8 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < item_.size(); i++) {
-        output.writeMessage(1, item_.get(i));
+      for (int i = 0; i < result_.size(); i++) {
+        output.writeMessage(1, result_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -27933,9 +27933,9 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
       if (size != -1) return size;
 
       size = 0;
-      for (int i = 0; i < item_.size(); i++) {
+      for (int i = 0; i < result_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, item_.get(i));
+          .computeMessageSize(1, result_.get(i));
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -27952,8 +27952,8 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
       }
       apollo.qibo_consultation.QiboConsultationClass.ChiefComplaintSplitWordResponse other = (apollo.qibo_consultation.QiboConsultationClass.ChiefComplaintSplitWordResponse) obj;
 
-      if (!getItemList()
-          .equals(other.getItemList())) return false;
+      if (!getResultList()
+          .equals(other.getResultList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -27965,9 +27965,9 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getItemCount() > 0) {
-        hash = (37 * hash) + ITEM_FIELD_NUMBER;
-        hash = (53 * hash) + getItemList().hashCode();
+      if (getResultCount() > 0) {
+        hash = (37 * hash) + RESULT_FIELD_NUMBER;
+        hash = (53 * hash) + getResultList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -28100,11 +28100,11 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        if (itemBuilder_ == null) {
-          item_ = java.util.Collections.emptyList();
+        if (resultBuilder_ == null) {
+          result_ = java.util.Collections.emptyList();
         } else {
-          item_ = null;
-          itemBuilder_.clear();
+          result_ = null;
+          resultBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);
         return this;
@@ -28140,14 +28140,14 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
       }
 
       private void buildPartialRepeatedFields(apollo.qibo_consultation.QiboConsultationClass.ChiefComplaintSplitWordResponse result) {
-        if (itemBuilder_ == null) {
+        if (resultBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0)) {
-            item_ = java.util.Collections.unmodifiableList(item_);
+            result_ = java.util.Collections.unmodifiableList(result_);
             bitField0_ = (bitField0_ & ~0x00000001);
           }
-          result.item_ = item_;
+          result.result_ = result_;
         } else {
-          result.item_ = itemBuilder_.build();
+          result.result_ = resultBuilder_.build();
         }
       }
 
@@ -28199,29 +28199,29 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
 
       public Builder mergeFrom(apollo.qibo_consultation.QiboConsultationClass.ChiefComplaintSplitWordResponse other) {
         if (other == apollo.qibo_consultation.QiboConsultationClass.ChiefComplaintSplitWordResponse.getDefaultInstance()) return this;
-        if (itemBuilder_ == null) {
-          if (!other.item_.isEmpty()) {
-            if (item_.isEmpty()) {
-              item_ = other.item_;
+        if (resultBuilder_ == null) {
+          if (!other.result_.isEmpty()) {
+            if (result_.isEmpty()) {
+              result_ = other.result_;
               bitField0_ = (bitField0_ & ~0x00000001);
             } else {
-              ensureItemIsMutable();
-              item_.addAll(other.item_);
+              ensureResultIsMutable();
+              result_.addAll(other.result_);
             }
             onChanged();
           }
         } else {
-          if (!other.item_.isEmpty()) {
-            if (itemBuilder_.isEmpty()) {
-              itemBuilder_.dispose();
-              itemBuilder_ = null;
-              item_ = other.item_;
+          if (!other.result_.isEmpty()) {
+            if (resultBuilder_.isEmpty()) {
+              resultBuilder_.dispose();
+              resultBuilder_ = null;
+              result_ = other.result_;
               bitField0_ = (bitField0_ & ~0x00000001);
-              itemBuilder_ = 
+              resultBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
-                   getItemFieldBuilder() : null;
+                   getResultFieldBuilder() : null;
             } else {
-              itemBuilder_.addAllMessages(other.item_);
+              resultBuilder_.addAllMessages(other.result_);
             }
           }
         }
@@ -28256,11 +28256,11 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
                     input.readMessage(
                         apollo.qibo_consultation.QiboConsultationClass.SplitWord.parser(),
                         extensionRegistry);
-                if (itemBuilder_ == null) {
-                  ensureItemIsMutable();
-                  item_.add(m);
+                if (resultBuilder_ == null) {
+                  ensureResultIsMutable();
+                  result_.add(m);
                 } else {
-                  itemBuilder_.addMessage(m);
+                  resultBuilder_.addMessage(m);
                 }
                 break;
               } // case 10
@@ -28281,244 +28281,244 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
       }
       private int bitField0_;
 
-      private java.util.List<apollo.qibo_consultation.QiboConsultationClass.SplitWord> item_ =
+      private java.util.List<apollo.qibo_consultation.QiboConsultationClass.SplitWord> result_ =
         java.util.Collections.emptyList();
-      private void ensureItemIsMutable() {
+      private void ensureResultIsMutable() {
         if (!((bitField0_ & 0x00000001) != 0)) {
-          item_ = new java.util.ArrayList<apollo.qibo_consultation.QiboConsultationClass.SplitWord>(item_);
+          result_ = new java.util.ArrayList<apollo.qibo_consultation.QiboConsultationClass.SplitWord>(result_);
           bitField0_ |= 0x00000001;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.qibo_consultation.QiboConsultationClass.SplitWord, apollo.qibo_consultation.QiboConsultationClass.SplitWord.Builder, apollo.qibo_consultation.QiboConsultationClass.SplitWordOrBuilder> itemBuilder_;
+          apollo.qibo_consultation.QiboConsultationClass.SplitWord, apollo.qibo_consultation.QiboConsultationClass.SplitWord.Builder, apollo.qibo_consultation.QiboConsultationClass.SplitWordOrBuilder> resultBuilder_;
 
       /**
-       * <code>repeated .apollo.qibo_consultation.SplitWord item = 1;</code>
+       * <code>repeated .apollo.qibo_consultation.SplitWord result = 1;</code>
        */
-      public java.util.List<apollo.qibo_consultation.QiboConsultationClass.SplitWord> getItemList() {
-        if (itemBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(item_);
+      public java.util.List<apollo.qibo_consultation.QiboConsultationClass.SplitWord> getResultList() {
+        if (resultBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(result_);
         } else {
-          return itemBuilder_.getMessageList();
+          return resultBuilder_.getMessageList();
         }
       }
       /**
-       * <code>repeated .apollo.qibo_consultation.SplitWord item = 1;</code>
+       * <code>repeated .apollo.qibo_consultation.SplitWord result = 1;</code>
        */
-      public int getItemCount() {
-        if (itemBuilder_ == null) {
-          return item_.size();
+      public int getResultCount() {
+        if (resultBuilder_ == null) {
+          return result_.size();
         } else {
-          return itemBuilder_.getCount();
+          return resultBuilder_.getCount();
         }
       }
       /**
-       * <code>repeated .apollo.qibo_consultation.SplitWord item = 1;</code>
+       * <code>repeated .apollo.qibo_consultation.SplitWord result = 1;</code>
        */
-      public apollo.qibo_consultation.QiboConsultationClass.SplitWord getItem(int index) {
-        if (itemBuilder_ == null) {
-          return item_.get(index);
+      public apollo.qibo_consultation.QiboConsultationClass.SplitWord getResult(int index) {
+        if (resultBuilder_ == null) {
+          return result_.get(index);
         } else {
-          return itemBuilder_.getMessage(index);
+          return resultBuilder_.getMessage(index);
         }
       }
       /**
-       * <code>repeated .apollo.qibo_consultation.SplitWord item = 1;</code>
+       * <code>repeated .apollo.qibo_consultation.SplitWord result = 1;</code>
        */
-      public Builder setItem(
+      public Builder setResult(
           int index, apollo.qibo_consultation.QiboConsultationClass.SplitWord value) {
-        if (itemBuilder_ == null) {
+        if (resultBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensureItemIsMutable();
-          item_.set(index, value);
+          ensureResultIsMutable();
+          result_.set(index, value);
           onChanged();
         } else {
-          itemBuilder_.setMessage(index, value);
+          resultBuilder_.setMessage(index, value);
         }
         return this;
       }
       /**
-       * <code>repeated .apollo.qibo_consultation.SplitWord item = 1;</code>
+       * <code>repeated .apollo.qibo_consultation.SplitWord result = 1;</code>
        */
-      public Builder setItem(
+      public Builder setResult(
           int index, apollo.qibo_consultation.QiboConsultationClass.SplitWord.Builder builderForValue) {
-        if (itemBuilder_ == null) {
-          ensureItemIsMutable();
-          item_.set(index, builderForValue.build());
+        if (resultBuilder_ == null) {
+          ensureResultIsMutable();
+          result_.set(index, builderForValue.build());
           onChanged();
         } else {
-          itemBuilder_.setMessage(index, builderForValue.build());
+          resultBuilder_.setMessage(index, builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated .apollo.qibo_consultation.SplitWord item = 1;</code>
+       * <code>repeated .apollo.qibo_consultation.SplitWord result = 1;</code>
        */
-      public Builder addItem(apollo.qibo_consultation.QiboConsultationClass.SplitWord value) {
-        if (itemBuilder_ == null) {
+      public Builder addResult(apollo.qibo_consultation.QiboConsultationClass.SplitWord value) {
+        if (resultBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensureItemIsMutable();
-          item_.add(value);
+          ensureResultIsMutable();
+          result_.add(value);
           onChanged();
         } else {
-          itemBuilder_.addMessage(value);
+          resultBuilder_.addMessage(value);
         }
         return this;
       }
       /**
-       * <code>repeated .apollo.qibo_consultation.SplitWord item = 1;</code>
+       * <code>repeated .apollo.qibo_consultation.SplitWord result = 1;</code>
        */
-      public Builder addItem(
+      public Builder addResult(
           int index, apollo.qibo_consultation.QiboConsultationClass.SplitWord value) {
-        if (itemBuilder_ == null) {
+        if (resultBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensureItemIsMutable();
-          item_.add(index, value);
+          ensureResultIsMutable();
+          result_.add(index, value);
           onChanged();
         } else {
-          itemBuilder_.addMessage(index, value);
+          resultBuilder_.addMessage(index, value);
         }
         return this;
       }
       /**
-       * <code>repeated .apollo.qibo_consultation.SplitWord item = 1;</code>
+       * <code>repeated .apollo.qibo_consultation.SplitWord result = 1;</code>
        */
-      public Builder addItem(
+      public Builder addResult(
           apollo.qibo_consultation.QiboConsultationClass.SplitWord.Builder builderForValue) {
-        if (itemBuilder_ == null) {
-          ensureItemIsMutable();
-          item_.add(builderForValue.build());
+        if (resultBuilder_ == null) {
+          ensureResultIsMutable();
+          result_.add(builderForValue.build());
           onChanged();
         } else {
-          itemBuilder_.addMessage(builderForValue.build());
+          resultBuilder_.addMessage(builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated .apollo.qibo_consultation.SplitWord item = 1;</code>
+       * <code>repeated .apollo.qibo_consultation.SplitWord result = 1;</code>
        */
-      public Builder addItem(
+      public Builder addResult(
           int index, apollo.qibo_consultation.QiboConsultationClass.SplitWord.Builder builderForValue) {
-        if (itemBuilder_ == null) {
-          ensureItemIsMutable();
-          item_.add(index, builderForValue.build());
+        if (resultBuilder_ == null) {
+          ensureResultIsMutable();
+          result_.add(index, builderForValue.build());
           onChanged();
         } else {
-          itemBuilder_.addMessage(index, builderForValue.build());
+          resultBuilder_.addMessage(index, builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated .apollo.qibo_consultation.SplitWord item = 1;</code>
+       * <code>repeated .apollo.qibo_consultation.SplitWord result = 1;</code>
        */
-      public Builder addAllItem(
+      public Builder addAllResult(
           java.lang.Iterable<? extends apollo.qibo_consultation.QiboConsultationClass.SplitWord> values) {
-        if (itemBuilder_ == null) {
-          ensureItemIsMutable();
+        if (resultBuilder_ == null) {
+          ensureResultIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, item_);
+              values, result_);
           onChanged();
         } else {
-          itemBuilder_.addAllMessages(values);
+          resultBuilder_.addAllMessages(values);
         }
         return this;
       }
       /**
-       * <code>repeated .apollo.qibo_consultation.SplitWord item = 1;</code>
+       * <code>repeated .apollo.qibo_consultation.SplitWord result = 1;</code>
        */
-      public Builder clearItem() {
-        if (itemBuilder_ == null) {
-          item_ = java.util.Collections.emptyList();
+      public Builder clearResult() {
+        if (resultBuilder_ == null) {
+          result_ = java.util.Collections.emptyList();
           bitField0_ = (bitField0_ & ~0x00000001);
           onChanged();
         } else {
-          itemBuilder_.clear();
+          resultBuilder_.clear();
         }
         return this;
       }
       /**
-       * <code>repeated .apollo.qibo_consultation.SplitWord item = 1;</code>
+       * <code>repeated .apollo.qibo_consultation.SplitWord result = 1;</code>
        */
-      public Builder removeItem(int index) {
-        if (itemBuilder_ == null) {
-          ensureItemIsMutable();
-          item_.remove(index);
+      public Builder removeResult(int index) {
+        if (resultBuilder_ == null) {
+          ensureResultIsMutable();
+          result_.remove(index);
           onChanged();
         } else {
-          itemBuilder_.remove(index);
+          resultBuilder_.remove(index);
         }
         return this;
       }
       /**
-       * <code>repeated .apollo.qibo_consultation.SplitWord item = 1;</code>
+       * <code>repeated .apollo.qibo_consultation.SplitWord result = 1;</code>
        */
-      public apollo.qibo_consultation.QiboConsultationClass.SplitWord.Builder getItemBuilder(
+      public apollo.qibo_consultation.QiboConsultationClass.SplitWord.Builder getResultBuilder(
           int index) {
-        return getItemFieldBuilder().getBuilder(index);
+        return getResultFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .apollo.qibo_consultation.SplitWord item = 1;</code>
+       * <code>repeated .apollo.qibo_consultation.SplitWord result = 1;</code>
        */
-      public apollo.qibo_consultation.QiboConsultationClass.SplitWordOrBuilder getItemOrBuilder(
+      public apollo.qibo_consultation.QiboConsultationClass.SplitWordOrBuilder getResultOrBuilder(
           int index) {
-        if (itemBuilder_ == null) {
-          return item_.get(index);  } else {
-          return itemBuilder_.getMessageOrBuilder(index);
+        if (resultBuilder_ == null) {
+          return result_.get(index);  } else {
+          return resultBuilder_.getMessageOrBuilder(index);
         }
       }
       /**
-       * <code>repeated .apollo.qibo_consultation.SplitWord item = 1;</code>
+       * <code>repeated .apollo.qibo_consultation.SplitWord result = 1;</code>
        */
       public java.util.List<? extends apollo.qibo_consultation.QiboConsultationClass.SplitWordOrBuilder> 
-           getItemOrBuilderList() {
-        if (itemBuilder_ != null) {
-          return itemBuilder_.getMessageOrBuilderList();
+           getResultOrBuilderList() {
+        if (resultBuilder_ != null) {
+          return resultBuilder_.getMessageOrBuilderList();
         } else {
-          return java.util.Collections.unmodifiableList(item_);
+          return java.util.Collections.unmodifiableList(result_);
         }
       }
       /**
-       * <code>repeated .apollo.qibo_consultation.SplitWord item = 1;</code>
+       * <code>repeated .apollo.qibo_consultation.SplitWord result = 1;</code>
        */
-      public apollo.qibo_consultation.QiboConsultationClass.SplitWord.Builder addItemBuilder() {
-        return getItemFieldBuilder().addBuilder(
+      public apollo.qibo_consultation.QiboConsultationClass.SplitWord.Builder addResultBuilder() {
+        return getResultFieldBuilder().addBuilder(
             apollo.qibo_consultation.QiboConsultationClass.SplitWord.getDefaultInstance());
       }
       /**
-       * <code>repeated .apollo.qibo_consultation.SplitWord item = 1;</code>
+       * <code>repeated .apollo.qibo_consultation.SplitWord result = 1;</code>
        */
-      public apollo.qibo_consultation.QiboConsultationClass.SplitWord.Builder addItemBuilder(
+      public apollo.qibo_consultation.QiboConsultationClass.SplitWord.Builder addResultBuilder(
           int index) {
-        return getItemFieldBuilder().addBuilder(
+        return getResultFieldBuilder().addBuilder(
             index, apollo.qibo_consultation.QiboConsultationClass.SplitWord.getDefaultInstance());
       }
       /**
-       * <code>repeated .apollo.qibo_consultation.SplitWord item = 1;</code>
+       * <code>repeated .apollo.qibo_consultation.SplitWord result = 1;</code>
        */
       public java.util.List<apollo.qibo_consultation.QiboConsultationClass.SplitWord.Builder> 
-           getItemBuilderList() {
-        return getItemFieldBuilder().getBuilderList();
+           getResultBuilderList() {
+        return getResultFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
           apollo.qibo_consultation.QiboConsultationClass.SplitWord, apollo.qibo_consultation.QiboConsultationClass.SplitWord.Builder, apollo.qibo_consultation.QiboConsultationClass.SplitWordOrBuilder> 
-          getItemFieldBuilder() {
-        if (itemBuilder_ == null) {
-          itemBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+          getResultFieldBuilder() {
+        if (resultBuilder_ == null) {
+          resultBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               apollo.qibo_consultation.QiboConsultationClass.SplitWord, apollo.qibo_consultation.QiboConsultationClass.SplitWord.Builder, apollo.qibo_consultation.QiboConsultationClass.SplitWordOrBuilder>(
-                  item_,
+                  result_,
                   ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
                   isClean());
-          item_ = null;
+          result_ = null;
         }
-        return itemBuilder_;
+        return resultBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -30557,47 +30557,47 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
       "\013\n\003key\030\001 \001(\t\0229\n\005value\030\002 \001(\0132*.apollo.qib" +
       "o_consultation.MainSuitResponse:\0028\001\"<\n\036C" +
       "hiefComplaintSplitWordRequest\022\014\n\004name\030\001 " +
-      "\001(\t\022\014\n\004code\030\002 \001(\t\"T\n\037ChiefComplaintSplit" +
-      "WordResponse\0221\n\004item\030\001 \003(\0132#.apollo.qibo" +
-      "_consultation.SplitWord\"U\n\tSplitWord\022\014\n\004" +
-      "name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022,\n\004word\030\003 \003(\0132\036" +
-      ".apollo.qibo_consultation.word\"\"\n\004word\022\014" +
-      "\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t2\350\t\n\027QiboConsu" +
-      "ltationService\022\217\001\n\014Consultation\022-.apollo" +
-      ".qibo_consultation.ConsultationRequest\032." +
-      ".apollo.qibo_consultation.ConsultationRe" +
-      "sponse\" \202\323\344\223\002\032\"\025/v1/qibo/consultation:\001*" +
-      "\022\212\001\n\010MainSuit\022).apollo.qibo_consultation" +
-      ".MainSuitRequest\032*.apollo.qibo_consultat" +
-      "ion.MainSuitResponse\"\'\202\323\344\223\002!\022\037/v1/qibo/c" +
-      "onsultation/main_suit\022\237\001\n\tDiagnosis\022-.ap" +
-      "ollo.qibo_consultation.ConsultationReque" +
-      "st\032D.apollo.assisted_consultation.GetDis" +
-      "easeInfoAndTreatmentPlanResponse\"\035\202\323\344\223\002\027" +
-      "\"\022/v1/qibo/diagnosis:\001*\022\242\001\n\022TreatmentRec" +
-      "ommend\022-.apollo.qibo_consultation.Consul" +
-      "tationRequest\0324.apollo.qibo_consultation" +
-      ".TreatmentRecommendResponse\"\'\202\323\344\223\002!\"\034/v1" +
-      "/qibo/treatment_recommend:\001*\022\204\001\n\010Feedbac" +
-      "k\022,.apollo.qibo_consultation.QiboFeedbac" +
-      "kRecord\032,.apollo.qibo_consultation.QiboF" +
-      "eedbackRecord\"\034\202\323\344\223\002\026\"\021/v1/qibo/feedback" +
-      ":\001*\022\232\001\n\rGetLastChecks\0224.apollo.qibo_cons" +
-      "ultation.GetLastChecksStatusRequest\0325.ap" +
-      "ollo.qibo_consultation.GetLastChecksStat" +
-      "usResponse\"\034\202\323\344\223\002\026\022\024/v1/qibo/last_checks" +
-      "\022\204\001\n\nParticiple\022+.apollo.qibo_consultati" +
-      "on.ParticipleRequest\032,.apollo.qibo_consu" +
-      "ltation.ParticipleResponse\"\033\202\323\344\223\002\025\022\023/v1/" +
-      "qibo/participle\022\273\001\n\027ChiefComplaintSplitW" +
-      "ord\0228.apollo.qibo_consultation.ChiefComp" +
-      "laintSplitWordRequest\0329.apollo.qibo_cons" +
-      "ultation.ChiefComplaintSplitWordResponse" +
-      "\"+\202\323\344\223\002%\022#/v1/qibo/chief_complaint/split" +
-      "_wordBm\n\030apollo.qibo_consultationB\025QiboC" +
-      "onsultationClassZ:gitlab.yzygs.com/physi" +
-      "cian/idl/go/apollo/qibo_consultationb\006pr" +
-      "oto3"
+      "\001(\t\022\014\n\004code\030\002 \001(\t\"V\n\037ChiefComplaintSplit" +
+      "WordResponse\0223\n\006result\030\001 \003(\0132#.apollo.qi" +
+      "bo_consultation.SplitWord\"U\n\tSplitWord\022\014" +
+      "\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022,\n\004word\030\003 \003(\013" +
+      "2\036.apollo.qibo_consultation.word\"\"\n\004word" +
+      "\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t2\350\t\n\027QiboCon" +
+      "sultationService\022\217\001\n\014Consultation\022-.apol" +
+      "lo.qibo_consultation.ConsultationRequest" +
+      "\032..apollo.qibo_consultation.Consultation" +
+      "Response\" \202\323\344\223\002\032\"\025/v1/qibo/consultation:" +
+      "\001*\022\212\001\n\010MainSuit\022).apollo.qibo_consultati" +
+      "on.MainSuitRequest\032*.apollo.qibo_consult" +
+      "ation.MainSuitResponse\"\'\202\323\344\223\002!\022\037/v1/qibo" +
+      "/consultation/main_suit\022\237\001\n\tDiagnosis\022-." +
+      "apollo.qibo_consultation.ConsultationReq" +
+      "uest\032D.apollo.assisted_consultation.GetD" +
+      "iseaseInfoAndTreatmentPlanResponse\"\035\202\323\344\223" +
+      "\002\027\"\022/v1/qibo/diagnosis:\001*\022\242\001\n\022TreatmentR" +
+      "ecommend\022-.apollo.qibo_consultation.Cons" +
+      "ultationRequest\0324.apollo.qibo_consultati" +
+      "on.TreatmentRecommendResponse\"\'\202\323\344\223\002!\"\034/" +
+      "v1/qibo/treatment_recommend:\001*\022\204\001\n\010Feedb" +
+      "ack\022,.apollo.qibo_consultation.QiboFeedb" +
+      "ackRecord\032,.apollo.qibo_consultation.Qib" +
+      "oFeedbackRecord\"\034\202\323\344\223\002\026\"\021/v1/qibo/feedba" +
+      "ck:\001*\022\232\001\n\rGetLastChecks\0224.apollo.qibo_co" +
+      "nsultation.GetLastChecksStatusRequest\0325." +
+      "apollo.qibo_consultation.GetLastChecksSt" +
+      "atusResponse\"\034\202\323\344\223\002\026\022\024/v1/qibo/last_chec" +
+      "ks\022\204\001\n\nParticiple\022+.apollo.qibo_consulta" +
+      "tion.ParticipleRequest\032,.apollo.qibo_con" +
+      "sultation.ParticipleResponse\"\033\202\323\344\223\002\025\022\023/v" +
+      "1/qibo/participle\022\273\001\n\027ChiefComplaintSpli" +
+      "tWord\0228.apollo.qibo_consultation.ChiefCo" +
+      "mplaintSplitWordRequest\0329.apollo.qibo_co" +
+      "nsultation.ChiefComplaintSplitWordRespon" +
+      "se\"+\202\323\344\223\002%\022#/v1/qibo/chief_complaint/spl" +
+      "it_wordBm\n\030apollo.qibo_consultationB\025Qib" +
+      "oConsultationClassZ:gitlab.yzygs.com/phy" +
+      "sician/idl/go/apollo/qibo_consultationb\006" +
+      "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -30719,7 +30719,7 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
     internal_static_apollo_qibo_consultation_ChiefComplaintSplitWordResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_qibo_consultation_ChiefComplaintSplitWordResponse_descriptor,
-        new java.lang.String[] { "Item", });
+        new java.lang.String[] { "Result", });
     internal_static_apollo_qibo_consultation_SplitWord_descriptor =
       getDescriptor().getMessageTypes().get(18);
     internal_static_apollo_qibo_consultation_SplitWord_fieldAccessorTable = new

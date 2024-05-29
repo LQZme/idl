@@ -32974,7 +32974,7 @@
 		},
 		"qibo_consultationChiefComplaintSplitWordResponse": {
 			"properties": {
-				"item": {
+				"result": {
 					"items": {
 						"$ref": "#/definitions/qibo_consultationSplitWord",
 						"type": "object"
