@@ -65,7 +65,7 @@ service ExternalTreatmentExecutionPlanService {
   // 生成补偿记录
   rpc SaveOrderCompensation(OrderCompensation) returns(OrderCompensation) {};
   // 作废
-  rpc Invalid(InvalidRequest) returns(google.protobuf.Empty) {
+  rpc Invalid(thallo.InvalidRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       put: "/v1/external_treatment_execution_plan/record/invalid"
       body: "*"
