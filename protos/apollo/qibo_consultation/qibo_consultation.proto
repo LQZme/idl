@@ -50,10 +50,16 @@ service QiboConsultationService {
       get: "/v1/qibo/last_checks"
     };
   }
-  // 主诉、现病史分词
+  // 主诉、现病史分词，自己分的
   rpc Participle(ParticipleRequest) returns(ParticipleResponse) {
     option (google.api.http) = {
       get: "/v1/qibo/participle"
+    };
+  }
+  // 主诉拆词，算法分的
+  rpc ChiefComplaintSplitWord(ChiefComplaintSplitWordRequest) returns(ChiefComplaintSplitWordResponse) {
+    option (google.api.http) = {
+      get: "/v1/qibo/chief_complaint/split_word"
     };
   }
 }
@@ -196,4 +202,24 @@ message ParticipleRequest {
 
 message ParticipleResponse {
   map<string, MainSuitResponse> result = 1;
+}
+
+message ChiefComplaintSplitWordRequest {
+    string name =1;
+    string code = 2;
+}
+
+message ChiefComplaintSplitWordResponse {
+  repeated SplitWord item = 1;
+}
+
+message SplitWord {
+  string name =1;
+  string code = 2;
+  repeated word word = 3;
+}
+
+message word {
+  string name =1;
+  string code = 2;
 }
