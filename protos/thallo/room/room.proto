@@ -88,11 +88,10 @@ message EnableRoomVOListResponse{
 }
 
 message EnableRoomVOResponse{
-  int32 id =1;
   //理疗室编码 名称
-  string roomName = 2;
-  string roomCode = 3;
-  repeated EnableBedVOResponse enableBedVOS =4;
+  string roomName = 1;
+  string roomCode = 2;
+  repeated EnableBedVOResponse enableBedVOS = 3;
 }
 
 message EnableBedVOResponse{
