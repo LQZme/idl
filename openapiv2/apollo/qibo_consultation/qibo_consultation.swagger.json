@@ -16,6 +16,43 @@
     "application/json"
   ],
   "paths": {
+    "/v1/qibo/chief_complaint/split_word": {
+      "get": {
+        "summary": "主诉拆词，算法分的",
+        "operationId": "QiboConsultationService_ChiefComplaintSplitWord",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/qibo_consultationChiefComplaintSplitWordResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "name",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "QiboConsultationService"
+        ]
+      }
+    },
     "/v1/qibo/consultation": {
       "post": {
         "summary": "问诊",
@@ -180,7 +217,7 @@
     },
     "/v1/qibo/participle": {
       "get": {
-        "summary": "主诉、现病史分词",
+        "summary": "主诉、现病史分词，自己分的",
         "operationId": "QiboConsultationService_Participle",
         "responses": {
           "200": {
@@ -923,6 +960,18 @@
         }
       }
     },
+    "qibo_consultationChiefComplaintSplitWordResponse": {
+      "type": "object",
+      "properties": {
+        "item": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationSplitWord"
+          }
+        }
+      }
+    },
     "qibo_consultationConsultationRequest": {
       "type": "object",
       "properties": {
@@ -1331,6 +1380,24 @@
         }
       }
     },
+    "qibo_consultationSplitWord": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "code": {
+          "type": "string"
+        },
+        "word": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationword"
+          }
+        }
+      }
+    },
     "qibo_consultationTreatmentRecommendResponse": {
       "type": "object",
       "properties": {
@@ -1417,6 +1484,17 @@
         "single": {
           "type": "string",
           "title": "单选还是多选项：true是单选，false是多选"
+        }
+      }
+    },
+    "qibo_consultationword": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "code": {
+          "type": "string"
         }
       }
     },

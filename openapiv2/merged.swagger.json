@@ -12019,6 +12019,43 @@
 				]
 			}
 		},
+		"/v1/qibo/chief_complaint/split_word": {
+			"get": {
+				"operationId": "QiboConsultationService_ChiefComplaintSplitWord",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"in": "query",
+						"name": "code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/qibo_consultationChiefComplaintSplitWordResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "主诉拆词，算法分的",
+				"tags": [
+					"QiboConsultationService"
+				]
+			}
+		},
 		"/v1/qibo/consultation": {
 			"post": {
 				"operationId": "QiboConsultationService_Consultation",
@@ -12219,7 +12256,7 @@
 						}
 					}
 				},
-				"summary": "主诉、现病史分词",
+				"summary": "主诉、现病史分词，自己分的",
 				"tags": [
 					"QiboConsultationService"
 				]
@@ -32935,6 +32972,18 @@
 			},
 			"type": "object"
 		},
+		"qibo_consultationChiefComplaintSplitWordResponse": {
+			"properties": {
+				"item": {
+					"items": {
+						"$ref": "#/definitions/qibo_consultationSplitWord",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"qibo_consultationConsultationRequest": {
 			"properties": {
 				"age": {
@@ -33343,6 +33392,24 @@
 			},
 			"type": "object"
 		},
+		"qibo_consultationSplitWord": {
+			"properties": {
+				"code": {
+					"type": "string"
+				},
+				"name": {
+					"type": "string"
+				},
+				"word": {
+					"items": {
+						"$ref": "#/definitions/qibo_consultationword",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"qibo_consultationTreatmentRecommendResponse": {
 			"properties": {
 				"ai_recommend": {
@@ -33428,6 +33495,17 @@
 						"type": "object"
 					},
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"qibo_consultationword": {
+			"properties": {
+				"code": {
+					"type": "string"
+				},
+				"name": {
+					"type": "string"
 				}
 			},
 			"type": "object"

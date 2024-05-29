@@ -34,8 +34,10 @@ type QiboConsultationServiceClient interface {
 	Feedback(ctx context.Context, in *QiboFeedbackRecord, opts ...grpc.CallOption) (*QiboFeedbackRecord, error)
 	// 获取最近一次各检查结果
 	GetLastChecks(ctx context.Context, in *GetLastChecksStatusRequest, opts ...grpc.CallOption) (*GetLastChecksStatusResponse, error)
-	// 主诉、现病史分词
+	// 主诉、现病史分词，自己分的
 	Participle(ctx context.Context, in *ParticipleRequest, opts ...grpc.CallOption) (*ParticipleResponse, error)
+	// 主诉拆词，算法分的
+	ChiefComplaintSplitWord(ctx context.Context, in *ChiefComplaintSplitWordRequest, opts ...grpc.CallOption) (*ChiefComplaintSplitWordResponse, error)
 }
 
 type qiboConsultationServiceClient struct {
@@ -109,6 +111,15 @@ func (c *qiboConsultationServiceClient) Participle(ctx context.Context, in *Part
 	return out, nil
 }
 
+func (c *qiboConsultationServiceClient) ChiefComplaintSplitWord(ctx context.Context, in *ChiefComplaintSplitWordRequest, opts ...grpc.CallOption) (*ChiefComplaintSplitWordResponse, error) {
+	out := new(ChiefComplaintSplitWordResponse)
+	err := c.cc.Invoke(ctx, "/apollo.qibo_consultation.QiboConsultationService/ChiefComplaintSplitWord", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // QiboConsultationServiceServer is the server API for QiboConsultationService service.
 // All implementations must embed UnimplementedQiboConsultationServiceServer
 // for forward compatibility
@@ -124,8 +135,10 @@ type QiboConsultationServiceServer interface {
 	Feedback(context.Context, *QiboFeedbackRecord) (*QiboFeedbackRecord, error)
 	// 获取最近一次各检查结果
 	GetLastChecks(context.Context, *GetLastChecksStatusRequest) (*GetLastChecksStatusResponse, error)
-	// 主诉、现病史分词
+	// 主诉、现病史分词，自己分的
 	Participle(context.Context, *ParticipleRequest) (*ParticipleResponse, error)
+	// 主诉拆词，算法分的
+	ChiefComplaintSplitWord(context.Context, *ChiefComplaintSplitWordRequest) (*ChiefComplaintSplitWordResponse, error)
 	mustEmbedUnimplementedQiboConsultationServiceServer()
 }
 
@@ -153,6 +166,9 @@ func (UnimplementedQiboConsultationServiceServer) GetLastChecks(context.Context,
 }
 func (UnimplementedQiboConsultationServiceServer) Participle(context.Context, *ParticipleRequest) (*ParticipleResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Participle not implemented")
+}
+func (UnimplementedQiboConsultationServiceServer) ChiefComplaintSplitWord(context.Context, *ChiefComplaintSplitWordRequest) (*ChiefComplaintSplitWordResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method ChiefComplaintSplitWord not implemented")
 }
 func (UnimplementedQiboConsultationServiceServer) mustEmbedUnimplementedQiboConsultationServiceServer() {
 }
@@ -294,6 +310,24 @@ func _QiboConsultationService_Participle_Handler(srv interface{}, ctx context.Co
 	return interceptor(ctx, in, info, handler)
 }
 
+func _QiboConsultationService_ChiefComplaintSplitWord_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ChiefComplaintSplitWordRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(QiboConsultationServiceServer).ChiefComplaintSplitWord(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.qibo_consultation.QiboConsultationService/ChiefComplaintSplitWord",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(QiboConsultationServiceServer).ChiefComplaintSplitWord(ctx, req.(*ChiefComplaintSplitWordRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // QiboConsultationService_ServiceDesc is the grpc.ServiceDesc for QiboConsultationService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -328,6 +362,10 @@ var QiboConsultationService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "Participle",
 			Handler:    _QiboConsultationService_Participle_Handler,
+		},
+		{
+			MethodName: "ChiefComplaintSplitWord",
+			Handler:    _QiboConsultationService_ChiefComplaintSplitWord_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
