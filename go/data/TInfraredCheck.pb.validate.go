@@ -1726,22 +1726,22 @@ var _ interface {
 	ErrorName() string
 } = UpdateTInfraredCheckResponseValidationError{}
 
-// Validate checks the field values on ImageInfo with the rules defined in the
-// proto definition for this message. If any rules are violated, the first
-// error encountered is returned, or nil if there are no violations.
-func (m *ImageInfo) Validate() error {
+// Validate checks the field values on InfraredCheckImageInfo with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *InfraredCheckImageInfo) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on ImageInfo with the rules defined in
-// the proto definition for this message. If any rules are violated, the
-// result is a list of violation errors wrapped in ImageInfoMultiError, or nil
-// if none found.
-func (m *ImageInfo) ValidateAll() error {
+// ValidateAll checks the field values on InfraredCheckImageInfo with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// InfraredCheckImageInfoMultiError, or nil if none found.
+func (m *InfraredCheckImageInfo) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *ImageInfo) validate(all bool) error {
+func (m *InfraredCheckImageInfo) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -1757,18 +1757,19 @@ func (m *ImageInfo) validate(all bool) error {
 	// no validation rules for WarmWidth
 
 	if len(errors) > 0 {
-		return ImageInfoMultiError(errors)
+		return InfraredCheckImageInfoMultiError(errors)
 	}
 
 	return nil
 }
 
-// ImageInfoMultiError is an error wrapping multiple validation errors returned
-// by ImageInfo.ValidateAll() if the designated constraints aren't met.
-type ImageInfoMultiError []error
+// InfraredCheckImageInfoMultiError is an error wrapping multiple validation
+// errors returned by InfraredCheckImageInfo.ValidateAll() if the designated
+// constraints aren't met.
+type InfraredCheckImageInfoMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m ImageInfoMultiError) Error() string {
+func (m InfraredCheckImageInfoMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -1777,11 +1778,11 @@ func (m ImageInfoMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m ImageInfoMultiError) AllErrors() []error { return m }
+func (m InfraredCheckImageInfoMultiError) AllErrors() []error { return m }
 
-// ImageInfoValidationError is the validation error returned by
-// ImageInfo.Validate if the designated constraints aren't met.
-type ImageInfoValidationError struct {
+// InfraredCheckImageInfoValidationError is the validation error returned by
+// InfraredCheckImageInfo.Validate if the designated constraints aren't met.
+type InfraredCheckImageInfoValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -1789,22 +1790,24 @@ type ImageInfoValidationError struct {
 }
 
 // Field function returns field value.
-func (e ImageInfoValidationError) Field() string { return e.field }
+func (e InfraredCheckImageInfoValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e ImageInfoValidationError) Reason() string { return e.reason }
+func (e InfraredCheckImageInfoValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e ImageInfoValidationError) Cause() error { return e.cause }
+func (e InfraredCheckImageInfoValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e ImageInfoValidationError) Key() bool { return e.key }
+func (e InfraredCheckImageInfoValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e ImageInfoValidationError) ErrorName() string { return "ImageInfoValidationError" }
+func (e InfraredCheckImageInfoValidationError) ErrorName() string {
+	return "InfraredCheckImageInfoValidationError"
+}
 
 // Error satisfies the builtin error interface
-func (e ImageInfoValidationError) Error() string {
+func (e InfraredCheckImageInfoValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -1816,14 +1819,14 @@ func (e ImageInfoValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sImageInfo.%s: %s%s",
+		"invalid %sInfraredCheckImageInfo.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = ImageInfoValidationError{}
+var _ error = InfraredCheckImageInfoValidationError{}
 
 var _ interface {
 	Field() string
@@ -1831,7 +1834,7 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = ImageInfoValidationError{}
+} = InfraredCheckImageInfoValidationError{}
 
 // Validate checks the field values on UpdateBatchTInfraredCheckRequest with
 // the rules defined in the proto definition for this message. If any rules

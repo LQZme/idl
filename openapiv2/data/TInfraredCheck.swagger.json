@@ -522,7 +522,23 @@
       },
       "title": "环境信息"
     },
-    "medicalImageInfo": {
+    "medicalInfraredCheckFinishRequest": {
+      "type": "object",
+      "properties": {
+        "checkId": {
+          "type": "string"
+        }
+      }
+    },
+    "medicalInfraredCheckFinishResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "string"
+        }
+      }
+    },
+    "medicalInfraredCheckImageInfo": {
       "type": "object",
       "properties": {
         "positionType": {
@@ -540,22 +556,6 @@
         "warmWidth": {
           "type": "string",
           "title": "温宽"
-        }
-      }
-    },
-    "medicalInfraredCheckFinishRequest": {
-      "type": "object",
-      "properties": {
-        "checkId": {
-          "type": "string"
-        }
-      }
-    },
-    "medicalInfraredCheckFinishResponse": {
-      "type": "object",
-      "properties": {
-        "result": {
-          "type": "string"
         }
       }
     },
@@ -714,7 +714,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/medicalImageInfo"
+            "$ref": "#/definitions/medicalInfraredCheckImageInfo"
           }
         }
       }

@@ -23996,8 +23996,8 @@ public final class InfraredCheck {
 
   }
 
-  public interface ImageInfoOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:data.medical.ImageInfo)
+  public interface InfraredCheckImageInfoOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:data.medical.InfraredCheckImageInfo)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -24081,18 +24081,18 @@ public final class InfraredCheck {
         getWarmWidthBytes();
   }
   /**
-   * Protobuf type {@code data.medical.ImageInfo}
+   * Protobuf type {@code data.medical.InfraredCheckImageInfo}
    */
-  public static final class ImageInfo extends
+  public static final class InfraredCheckImageInfo extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:data.medical.ImageInfo)
-      ImageInfoOrBuilder {
+      // @@protoc_insertion_point(message_implements:data.medical.InfraredCheckImageInfo)
+      InfraredCheckImageInfoOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use ImageInfo.newBuilder() to construct.
-    private ImageInfo(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use InfraredCheckImageInfo.newBuilder() to construct.
+    private InfraredCheckImageInfo(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private ImageInfo() {
+    private InfraredCheckImageInfo() {
       positionType_ = "";
       imageUrl_ = "";
       warmWindow_ = "";
@@ -24103,20 +24103,20 @@ public final class InfraredCheck {
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new ImageInfo();
+      return new InfraredCheckImageInfo();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return data.medical.InfraredCheck.internal_static_data_medical_ImageInfo_descriptor;
+      return data.medical.InfraredCheck.internal_static_data_medical_InfraredCheckImageInfo_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return data.medical.InfraredCheck.internal_static_data_medical_ImageInfo_fieldAccessorTable
+      return data.medical.InfraredCheck.internal_static_data_medical_InfraredCheckImageInfo_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              data.medical.InfraredCheck.ImageInfo.class, data.medical.InfraredCheck.ImageInfo.Builder.class);
+              data.medical.InfraredCheck.InfraredCheckImageInfo.class, data.medical.InfraredCheck.InfraredCheckImageInfo.Builder.class);
     }
 
     public static final int POSITIONTYPE_FIELD_NUMBER = 1;
@@ -24364,10 +24364,10 @@ public final class InfraredCheck {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof data.medical.InfraredCheck.ImageInfo)) {
+      if (!(obj instanceof data.medical.InfraredCheck.InfraredCheckImageInfo)) {
         return super.equals(obj);
       }
-      data.medical.InfraredCheck.ImageInfo other = (data.medical.InfraredCheck.ImageInfo) obj;
+      data.medical.InfraredCheck.InfraredCheckImageInfo other = (data.medical.InfraredCheck.InfraredCheckImageInfo) obj;
 
       if (!getPositionType()
           .equals(other.getPositionType())) return false;
@@ -24401,44 +24401,44 @@ public final class InfraredCheck {
       return hash;
     }
 
-    public static data.medical.InfraredCheck.ImageInfo parseFrom(
+    public static data.medical.InfraredCheck.InfraredCheckImageInfo parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static data.medical.InfraredCheck.ImageInfo parseFrom(
+    public static data.medical.InfraredCheck.InfraredCheckImageInfo parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static data.medical.InfraredCheck.ImageInfo parseFrom(
+    public static data.medical.InfraredCheck.InfraredCheckImageInfo parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static data.medical.InfraredCheck.ImageInfo parseFrom(
+    public static data.medical.InfraredCheck.InfraredCheckImageInfo parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static data.medical.InfraredCheck.ImageInfo parseFrom(byte[] data)
+    public static data.medical.InfraredCheck.InfraredCheckImageInfo parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static data.medical.InfraredCheck.ImageInfo parseFrom(
+    public static data.medical.InfraredCheck.InfraredCheckImageInfo parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static data.medical.InfraredCheck.ImageInfo parseFrom(java.io.InputStream input)
+    public static data.medical.InfraredCheck.InfraredCheckImageInfo parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static data.medical.InfraredCheck.ImageInfo parseFrom(
+    public static data.medical.InfraredCheck.InfraredCheckImageInfo parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -24446,26 +24446,26 @@ public final class InfraredCheck {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static data.medical.InfraredCheck.ImageInfo parseDelimitedFrom(java.io.InputStream input)
+    public static data.medical.InfraredCheck.InfraredCheckImageInfo parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static data.medical.InfraredCheck.ImageInfo parseDelimitedFrom(
+    public static data.medical.InfraredCheck.InfraredCheckImageInfo parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static data.medical.InfraredCheck.ImageInfo parseFrom(
+    public static data.medical.InfraredCheck.InfraredCheckImageInfo parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static data.medical.InfraredCheck.ImageInfo parseFrom(
+    public static data.medical.InfraredCheck.InfraredCheckImageInfo parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -24478,7 +24478,7 @@ public final class InfraredCheck {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(data.medical.InfraredCheck.ImageInfo prototype) {
+    public static Builder newBuilder(data.medical.InfraredCheck.InfraredCheckImageInfo prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -24494,26 +24494,26 @@ public final class InfraredCheck {
       return builder;
     }
     /**
-     * Protobuf type {@code data.medical.ImageInfo}
+     * Protobuf type {@code data.medical.InfraredCheckImageInfo}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:data.medical.ImageInfo)
-        data.medical.InfraredCheck.ImageInfoOrBuilder {
+        // @@protoc_insertion_point(builder_implements:data.medical.InfraredCheckImageInfo)
+        data.medical.InfraredCheck.InfraredCheckImageInfoOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return data.medical.InfraredCheck.internal_static_data_medical_ImageInfo_descriptor;
+        return data.medical.InfraredCheck.internal_static_data_medical_InfraredCheckImageInfo_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return data.medical.InfraredCheck.internal_static_data_medical_ImageInfo_fieldAccessorTable
+        return data.medical.InfraredCheck.internal_static_data_medical_InfraredCheckImageInfo_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                data.medical.InfraredCheck.ImageInfo.class, data.medical.InfraredCheck.ImageInfo.Builder.class);
+                data.medical.InfraredCheck.InfraredCheckImageInfo.class, data.medical.InfraredCheck.InfraredCheckImageInfo.Builder.class);
       }
 
-      // Construct using data.medical.InfraredCheck.ImageInfo.newBuilder()
+      // Construct using data.medical.InfraredCheck.InfraredCheckImageInfo.newBuilder()
       private Builder() {
 
       }
@@ -24537,17 +24537,17 @@ public final class InfraredCheck {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return data.medical.InfraredCheck.internal_static_data_medical_ImageInfo_descriptor;
+        return data.medical.InfraredCheck.internal_static_data_medical_InfraredCheckImageInfo_descriptor;
       }
 
       @java.lang.Override
-      public data.medical.InfraredCheck.ImageInfo getDefaultInstanceForType() {
-        return data.medical.InfraredCheck.ImageInfo.getDefaultInstance();
+      public data.medical.InfraredCheck.InfraredCheckImageInfo getDefaultInstanceForType() {
+        return data.medical.InfraredCheck.InfraredCheckImageInfo.getDefaultInstance();
       }
 
       @java.lang.Override
-      public data.medical.InfraredCheck.ImageInfo build() {
-        data.medical.InfraredCheck.ImageInfo result = buildPartial();
+      public data.medical.InfraredCheck.InfraredCheckImageInfo build() {
+        data.medical.InfraredCheck.InfraredCheckImageInfo result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -24555,14 +24555,14 @@ public final class InfraredCheck {
       }
 
       @java.lang.Override
-      public data.medical.InfraredCheck.ImageInfo buildPartial() {
-        data.medical.InfraredCheck.ImageInfo result = new data.medical.InfraredCheck.ImageInfo(this);
+      public data.medical.InfraredCheck.InfraredCheckImageInfo buildPartial() {
+        data.medical.InfraredCheck.InfraredCheckImageInfo result = new data.medical.InfraredCheck.InfraredCheckImageInfo(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(data.medical.InfraredCheck.ImageInfo result) {
+      private void buildPartial0(data.medical.InfraredCheck.InfraredCheckImageInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.positionType_ = positionType_;
@@ -24612,16 +24612,16 @@ public final class InfraredCheck {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof data.medical.InfraredCheck.ImageInfo) {
-          return mergeFrom((data.medical.InfraredCheck.ImageInfo)other);
+        if (other instanceof data.medical.InfraredCheck.InfraredCheckImageInfo) {
+          return mergeFrom((data.medical.InfraredCheck.InfraredCheckImageInfo)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(data.medical.InfraredCheck.ImageInfo other) {
-        if (other == data.medical.InfraredCheck.ImageInfo.getDefaultInstance()) return this;
+      public Builder mergeFrom(data.medical.InfraredCheck.InfraredCheckImageInfo other) {
+        if (other == data.medical.InfraredCheck.InfraredCheckImageInfo.getDefaultInstance()) return this;
         if (!other.getPositionType().isEmpty()) {
           positionType_ = other.positionType_;
           bitField0_ |= 0x00000001;
@@ -25085,23 +25085,23 @@ public final class InfraredCheck {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:data.medical.ImageInfo)
+      // @@protoc_insertion_point(builder_scope:data.medical.InfraredCheckImageInfo)
     }
 
-    // @@protoc_insertion_point(class_scope:data.medical.ImageInfo)
-    private static final data.medical.InfraredCheck.ImageInfo DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:data.medical.InfraredCheckImageInfo)
+    private static final data.medical.InfraredCheck.InfraredCheckImageInfo DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new data.medical.InfraredCheck.ImageInfo();
+      DEFAULT_INSTANCE = new data.medical.InfraredCheck.InfraredCheckImageInfo();
     }
 
-    public static data.medical.InfraredCheck.ImageInfo getDefaultInstance() {
+    public static data.medical.InfraredCheck.InfraredCheckImageInfo getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<ImageInfo>
-        PARSER = new com.google.protobuf.AbstractParser<ImageInfo>() {
+    private static final com.google.protobuf.Parser<InfraredCheckImageInfo>
+        PARSER = new com.google.protobuf.AbstractParser<InfraredCheckImageInfo>() {
       @java.lang.Override
-      public ImageInfo parsePartialFrom(
+      public InfraredCheckImageInfo parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -25120,17 +25120,17 @@ public final class InfraredCheck {
       }
     };
 
-    public static com.google.protobuf.Parser<ImageInfo> parser() {
+    public static com.google.protobuf.Parser<InfraredCheckImageInfo> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<ImageInfo> getParserForType() {
+    public com.google.protobuf.Parser<InfraredCheckImageInfo> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public data.medical.InfraredCheck.ImageInfo getDefaultInstanceForType() {
+    public data.medical.InfraredCheck.InfraredCheckImageInfo getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -25153,27 +25153,27 @@ public final class InfraredCheck {
         getCheckIdBytes();
 
     /**
-     * <code>repeated .data.medical.ImageInfo imageList = 2;</code>
+     * <code>repeated .data.medical.InfraredCheckImageInfo imageList = 2;</code>
      */
-    java.util.List<data.medical.InfraredCheck.ImageInfo> 
+    java.util.List<data.medical.InfraredCheck.InfraredCheckImageInfo> 
         getImageListList();
     /**
-     * <code>repeated .data.medical.ImageInfo imageList = 2;</code>
+     * <code>repeated .data.medical.InfraredCheckImageInfo imageList = 2;</code>
      */
-    data.medical.InfraredCheck.ImageInfo getImageList(int index);
+    data.medical.InfraredCheck.InfraredCheckImageInfo getImageList(int index);
     /**
-     * <code>repeated .data.medical.ImageInfo imageList = 2;</code>
+     * <code>repeated .data.medical.InfraredCheckImageInfo imageList = 2;</code>
      */
     int getImageListCount();
     /**
-     * <code>repeated .data.medical.ImageInfo imageList = 2;</code>
+     * <code>repeated .data.medical.InfraredCheckImageInfo imageList = 2;</code>
      */
-    java.util.List<? extends data.medical.InfraredCheck.ImageInfoOrBuilder> 
+    java.util.List<? extends data.medical.InfraredCheck.InfraredCheckImageInfoOrBuilder> 
         getImageListOrBuilderList();
     /**
-     * <code>repeated .data.medical.ImageInfo imageList = 2;</code>
+     * <code>repeated .data.medical.InfraredCheckImageInfo imageList = 2;</code>
      */
-    data.medical.InfraredCheck.ImageInfoOrBuilder getImageListOrBuilder(
+    data.medical.InfraredCheck.InfraredCheckImageInfoOrBuilder getImageListOrBuilder(
         int index);
   }
   /**
@@ -25254,41 +25254,41 @@ public final class InfraredCheck {
 
     public static final int IMAGELIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private java.util.List<data.medical.InfraredCheck.ImageInfo> imageList_;
+    private java.util.List<data.medical.InfraredCheck.InfraredCheckImageInfo> imageList_;
     /**
-     * <code>repeated .data.medical.ImageInfo imageList = 2;</code>
+     * <code>repeated .data.medical.InfraredCheckImageInfo imageList = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<data.medical.InfraredCheck.ImageInfo> getImageListList() {
+    public java.util.List<data.medical.InfraredCheck.InfraredCheckImageInfo> getImageListList() {
       return imageList_;
     }
     /**
-     * <code>repeated .data.medical.ImageInfo imageList = 2;</code>
+     * <code>repeated .data.medical.InfraredCheckImageInfo imageList = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends data.medical.InfraredCheck.ImageInfoOrBuilder> 
+    public java.util.List<? extends data.medical.InfraredCheck.InfraredCheckImageInfoOrBuilder> 
         getImageListOrBuilderList() {
       return imageList_;
     }
     /**
-     * <code>repeated .data.medical.ImageInfo imageList = 2;</code>
+     * <code>repeated .data.medical.InfraredCheckImageInfo imageList = 2;</code>
      */
     @java.lang.Override
     public int getImageListCount() {
       return imageList_.size();
     }
     /**
-     * <code>repeated .data.medical.ImageInfo imageList = 2;</code>
+     * <code>repeated .data.medical.InfraredCheckImageInfo imageList = 2;</code>
      */
     @java.lang.Override
-    public data.medical.InfraredCheck.ImageInfo getImageList(int index) {
+    public data.medical.InfraredCheck.InfraredCheckImageInfo getImageList(int index) {
       return imageList_.get(index);
     }
     /**
-     * <code>repeated .data.medical.ImageInfo imageList = 2;</code>
+     * <code>repeated .data.medical.InfraredCheckImageInfo imageList = 2;</code>
      */
     @java.lang.Override
-    public data.medical.InfraredCheck.ImageInfoOrBuilder getImageListOrBuilder(
+    public data.medical.InfraredCheck.InfraredCheckImageInfoOrBuilder getImageListOrBuilder(
         int index) {
       return imageList_.get(index);
     }
@@ -25662,9 +25662,9 @@ public final class InfraredCheck {
                 break;
               } // case 10
               case 18: {
-                data.medical.InfraredCheck.ImageInfo m =
+                data.medical.InfraredCheck.InfraredCheckImageInfo m =
                     input.readMessage(
-                        data.medical.InfraredCheck.ImageInfo.parser(),
+                        data.medical.InfraredCheck.InfraredCheckImageInfo.parser(),
                         extensionRegistry);
                 if (imageListBuilder_ == null) {
                   ensureImageListIsMutable();
@@ -25763,22 +25763,22 @@ public final class InfraredCheck {
         return this;
       }
 
-      private java.util.List<data.medical.InfraredCheck.ImageInfo> imageList_ =
+      private java.util.List<data.medical.InfraredCheck.InfraredCheckImageInfo> imageList_ =
         java.util.Collections.emptyList();
       private void ensureImageListIsMutable() {
         if (!((bitField0_ & 0x00000002) != 0)) {
-          imageList_ = new java.util.ArrayList<data.medical.InfraredCheck.ImageInfo>(imageList_);
+          imageList_ = new java.util.ArrayList<data.medical.InfraredCheck.InfraredCheckImageInfo>(imageList_);
           bitField0_ |= 0x00000002;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          data.medical.InfraredCheck.ImageInfo, data.medical.InfraredCheck.ImageInfo.Builder, data.medical.InfraredCheck.ImageInfoOrBuilder> imageListBuilder_;
+          data.medical.InfraredCheck.InfraredCheckImageInfo, data.medical.InfraredCheck.InfraredCheckImageInfo.Builder, data.medical.InfraredCheck.InfraredCheckImageInfoOrBuilder> imageListBuilder_;
 
       /**
-       * <code>repeated .data.medical.ImageInfo imageList = 2;</code>
+       * <code>repeated .data.medical.InfraredCheckImageInfo imageList = 2;</code>
        */
-      public java.util.List<data.medical.InfraredCheck.ImageInfo> getImageListList() {
+      public java.util.List<data.medical.InfraredCheck.InfraredCheckImageInfo> getImageListList() {
         if (imageListBuilder_ == null) {
           return java.util.Collections.unmodifiableList(imageList_);
         } else {
@@ -25786,7 +25786,7 @@ public final class InfraredCheck {
         }
       }
       /**
-       * <code>repeated .data.medical.ImageInfo imageList = 2;</code>
+       * <code>repeated .data.medical.InfraredCheckImageInfo imageList = 2;</code>
        */
       public int getImageListCount() {
         if (imageListBuilder_ == null) {
@@ -25796,9 +25796,9 @@ public final class InfraredCheck {
         }
       }
       /**
-       * <code>repeated .data.medical.ImageInfo imageList = 2;</code>
+       * <code>repeated .data.medical.InfraredCheckImageInfo imageList = 2;</code>
        */
-      public data.medical.InfraredCheck.ImageInfo getImageList(int index) {
+      public data.medical.InfraredCheck.InfraredCheckImageInfo getImageList(int index) {
         if (imageListBuilder_ == null) {
           return imageList_.get(index);
         } else {
@@ -25806,10 +25806,10 @@ public final class InfraredCheck {
         }
       }
       /**
-       * <code>repeated .data.medical.ImageInfo imageList = 2;</code>
+       * <code>repeated .data.medical.InfraredCheckImageInfo imageList = 2;</code>
        */
       public Builder setImageList(
-          int index, data.medical.InfraredCheck.ImageInfo value) {
+          int index, data.medical.InfraredCheck.InfraredCheckImageInfo value) {
         if (imageListBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -25823,10 +25823,10 @@ public final class InfraredCheck {
         return this;
       }
       /**
-       * <code>repeated .data.medical.ImageInfo imageList = 2;</code>
+       * <code>repeated .data.medical.InfraredCheckImageInfo imageList = 2;</code>
        */
       public Builder setImageList(
-          int index, data.medical.InfraredCheck.ImageInfo.Builder builderForValue) {
+          int index, data.medical.InfraredCheck.InfraredCheckImageInfo.Builder builderForValue) {
         if (imageListBuilder_ == null) {
           ensureImageListIsMutable();
           imageList_.set(index, builderForValue.build());
@@ -25837,9 +25837,9 @@ public final class InfraredCheck {
         return this;
       }
       /**
-       * <code>repeated .data.medical.ImageInfo imageList = 2;</code>
+       * <code>repeated .data.medical.InfraredCheckImageInfo imageList = 2;</code>
        */
-      public Builder addImageList(data.medical.InfraredCheck.ImageInfo value) {
+      public Builder addImageList(data.medical.InfraredCheck.InfraredCheckImageInfo value) {
         if (imageListBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -25853,10 +25853,10 @@ public final class InfraredCheck {
         return this;
       }
       /**
-       * <code>repeated .data.medical.ImageInfo imageList = 2;</code>
+       * <code>repeated .data.medical.InfraredCheckImageInfo imageList = 2;</code>
        */
       public Builder addImageList(
-          int index, data.medical.InfraredCheck.ImageInfo value) {
+          int index, data.medical.InfraredCheck.InfraredCheckImageInfo value) {
         if (imageListBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -25870,10 +25870,10 @@ public final class InfraredCheck {
         return this;
       }
       /**
-       * <code>repeated .data.medical.ImageInfo imageList = 2;</code>
+       * <code>repeated .data.medical.InfraredCheckImageInfo imageList = 2;</code>
        */
       public Builder addImageList(
-          data.medical.InfraredCheck.ImageInfo.Builder builderForValue) {
+          data.medical.InfraredCheck.InfraredCheckImageInfo.Builder builderForValue) {
         if (imageListBuilder_ == null) {
           ensureImageListIsMutable();
           imageList_.add(builderForValue.build());
@@ -25884,10 +25884,10 @@ public final class InfraredCheck {
         return this;
       }
       /**
-       * <code>repeated .data.medical.ImageInfo imageList = 2;</code>
+       * <code>repeated .data.medical.InfraredCheckImageInfo imageList = 2;</code>
        */
       public Builder addImageList(
-          int index, data.medical.InfraredCheck.ImageInfo.Builder builderForValue) {
+          int index, data.medical.InfraredCheck.InfraredCheckImageInfo.Builder builderForValue) {
         if (imageListBuilder_ == null) {
           ensureImageListIsMutable();
           imageList_.add(index, builderForValue.build());
@@ -25898,10 +25898,10 @@ public final class InfraredCheck {
         return this;
       }
       /**
-       * <code>repeated .data.medical.ImageInfo imageList = 2;</code>
+       * <code>repeated .data.medical.InfraredCheckImageInfo imageList = 2;</code>
        */
       public Builder addAllImageList(
-          java.lang.Iterable<? extends data.medical.InfraredCheck.ImageInfo> values) {
+          java.lang.Iterable<? extends data.medical.InfraredCheck.InfraredCheckImageInfo> values) {
         if (imageListBuilder_ == null) {
           ensureImageListIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -25913,7 +25913,7 @@ public final class InfraredCheck {
         return this;
       }
       /**
-       * <code>repeated .data.medical.ImageInfo imageList = 2;</code>
+       * <code>repeated .data.medical.InfraredCheckImageInfo imageList = 2;</code>
        */
       public Builder clearImageList() {
         if (imageListBuilder_ == null) {
@@ -25926,7 +25926,7 @@ public final class InfraredCheck {
         return this;
       }
       /**
-       * <code>repeated .data.medical.ImageInfo imageList = 2;</code>
+       * <code>repeated .data.medical.InfraredCheckImageInfo imageList = 2;</code>
        */
       public Builder removeImageList(int index) {
         if (imageListBuilder_ == null) {
@@ -25939,16 +25939,16 @@ public final class InfraredCheck {
         return this;
       }
       /**
-       * <code>repeated .data.medical.ImageInfo imageList = 2;</code>
+       * <code>repeated .data.medical.InfraredCheckImageInfo imageList = 2;</code>
        */
-      public data.medical.InfraredCheck.ImageInfo.Builder getImageListBuilder(
+      public data.medical.InfraredCheck.InfraredCheckImageInfo.Builder getImageListBuilder(
           int index) {
         return getImageListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .data.medical.ImageInfo imageList = 2;</code>
+       * <code>repeated .data.medical.InfraredCheckImageInfo imageList = 2;</code>
        */
-      public data.medical.InfraredCheck.ImageInfoOrBuilder getImageListOrBuilder(
+      public data.medical.InfraredCheck.InfraredCheckImageInfoOrBuilder getImageListOrBuilder(
           int index) {
         if (imageListBuilder_ == null) {
           return imageList_.get(index);  } else {
@@ -25956,9 +25956,9 @@ public final class InfraredCheck {
         }
       }
       /**
-       * <code>repeated .data.medical.ImageInfo imageList = 2;</code>
+       * <code>repeated .data.medical.InfraredCheckImageInfo imageList = 2;</code>
        */
-      public java.util.List<? extends data.medical.InfraredCheck.ImageInfoOrBuilder> 
+      public java.util.List<? extends data.medical.InfraredCheck.InfraredCheckImageInfoOrBuilder> 
            getImageListOrBuilderList() {
         if (imageListBuilder_ != null) {
           return imageListBuilder_.getMessageOrBuilderList();
@@ -25967,33 +25967,33 @@ public final class InfraredCheck {
         }
       }
       /**
-       * <code>repeated .data.medical.ImageInfo imageList = 2;</code>
+       * <code>repeated .data.medical.InfraredCheckImageInfo imageList = 2;</code>
        */
-      public data.medical.InfraredCheck.ImageInfo.Builder addImageListBuilder() {
+      public data.medical.InfraredCheck.InfraredCheckImageInfo.Builder addImageListBuilder() {
         return getImageListFieldBuilder().addBuilder(
-            data.medical.InfraredCheck.ImageInfo.getDefaultInstance());
+            data.medical.InfraredCheck.InfraredCheckImageInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .data.medical.ImageInfo imageList = 2;</code>
+       * <code>repeated .data.medical.InfraredCheckImageInfo imageList = 2;</code>
        */
-      public data.medical.InfraredCheck.ImageInfo.Builder addImageListBuilder(
+      public data.medical.InfraredCheck.InfraredCheckImageInfo.Builder addImageListBuilder(
           int index) {
         return getImageListFieldBuilder().addBuilder(
-            index, data.medical.InfraredCheck.ImageInfo.getDefaultInstance());
+            index, data.medical.InfraredCheck.InfraredCheckImageInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .data.medical.ImageInfo imageList = 2;</code>
+       * <code>repeated .data.medical.InfraredCheckImageInfo imageList = 2;</code>
        */
-      public java.util.List<data.medical.InfraredCheck.ImageInfo.Builder> 
+      public java.util.List<data.medical.InfraredCheck.InfraredCheckImageInfo.Builder> 
            getImageListBuilderList() {
         return getImageListFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          data.medical.InfraredCheck.ImageInfo, data.medical.InfraredCheck.ImageInfo.Builder, data.medical.InfraredCheck.ImageInfoOrBuilder> 
+          data.medical.InfraredCheck.InfraredCheckImageInfo, data.medical.InfraredCheck.InfraredCheckImageInfo.Builder, data.medical.InfraredCheck.InfraredCheckImageInfoOrBuilder> 
           getImageListFieldBuilder() {
         if (imageListBuilder_ == null) {
           imageListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              data.medical.InfraredCheck.ImageInfo, data.medical.InfraredCheck.ImageInfo.Builder, data.medical.InfraredCheck.ImageInfoOrBuilder>(
+              data.medical.InfraredCheck.InfraredCheckImageInfo, data.medical.InfraredCheck.InfraredCheckImageInfo.Builder, data.medical.InfraredCheck.InfraredCheckImageInfoOrBuilder>(
                   imageList_,
                   ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
@@ -26127,10 +26127,10 @@ public final class InfraredCheck {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_data_medical_UpdateTInfraredCheckResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_data_medical_ImageInfo_descriptor;
+    internal_static_data_medical_InfraredCheckImageInfo_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_data_medical_ImageInfo_fieldAccessorTable;
+      internal_static_data_medical_InfraredCheckImageInfo_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_data_medical_UpdateBatchTInfraredCheckRequest_descriptor;
   private static final 
@@ -26238,37 +26238,38 @@ public final class InfraredCheck {
       "onType\030\002 \001(\t\022\n\n\002id\030\003 \001(\003\022\020\n\010imageUrl\030\004 \001" +
       "(\t\022\022\n\nwarmWindow\030\005 \001(\t\022\021\n\twarmWidth\030\006 \001(" +
       "\t\".\n\034UpdateTInfraredCheckResponse\022\016\n\006res" +
-      "ult\030\001 \001(\t\"Z\n\tImageInfo\022\024\n\014positionType\030\001" +
-      " \001(\t\022\020\n\010imageUrl\030\002 \001(\t\022\022\n\nwarmWindow\030\003 \001" +
-      "(\t\022\021\n\twarmWidth\030\004 \001(\t\"_\n UpdateBatchTInf" +
-      "raredCheckRequest\022\017\n\007checkId\030\001 \001(\t\022*\n\tim" +
-      "ageList\030\002 \003(\0132\027.data.medical.ImageInfo2\256" +
-      "\007\n\024InfraredCheckService\022\212\001\n\021GetTInfrared" +
-      "Check\022&.data.medical.GetTInfraredCheckRe" +
-      "quest\032\'.data.medical.ListInfraredCheckRe" +
-      "sponse\"$\202\323\344\223\002\036\022\034/v1/infrared/check/{chec" +
-      "kId}\022\214\001\n\024CreateTInfraredCheck\022).data.med" +
-      "ical.CreateTInfraredCheckRequest\032*.data." +
-      "medical.CreateTInfraredCheckResponse\"\035\202\323" +
-      "\344\223\002\027\"\022/v1/infrared/check:\001*\022\223\001\n\024UpdateTI" +
-      "nfraredCheck\022).data.medical.UpdateTInfra" +
-      "redCheckRequest\032*.data.medical.UpdateTIn" +
-      "fraredCheckResponse\"$\202\323\344\223\002\036\"\031/v1/infrare" +
-      "d/check/update:\001*\022\243\001\n\031UpdateBatchTInfrar" +
-      "edCheck\022..data.medical.UpdateBatchTInfra" +
-      "redCheckRequest\032*.data.medical.UpdateTIn" +
-      "fraredCheckResponse\"*\202\323\344\223\002$\"\037/v1/infrare" +
-      "d/check/update/batch:\001*\022\235\001\n\031NotifyInfrar" +
-      "edCheckFinish\022(.data.medical.InfraredChe" +
-      "ckFinishRequest\032).data.medical.InfraredC" +
-      "heckFinishResponse\"+\202\323\344\223\002%\" /v1/infrared" +
-      "/check/notify/finish:\001*\022\235\001\n\027GetTInfrared" +
-      "CheckRecord\022&.data.medical.GetTInfraredC" +
-      "heckRequest\032-.data.medical.ListInfraredC" +
-      "heckRecordResponse\"+\202\323\344\223\002%\022#/v1/infrared" +
-      "/check/record/{checkId}BE\n\014data.medicalB" +
-      "\rInfraredCheckZ&gitlab.yzygs.com/physici" +
-      "an/idl/go/datab\006proto3"
+      "ult\030\001 \001(\t\"g\n\026InfraredCheckImageInfo\022\024\n\014p" +
+      "ositionType\030\001 \001(\t\022\020\n\010imageUrl\030\002 \001(\t\022\022\n\nw" +
+      "armWindow\030\003 \001(\t\022\021\n\twarmWidth\030\004 \001(\t\"l\n Up" +
+      "dateBatchTInfraredCheckRequest\022\017\n\007checkI" +
+      "d\030\001 \001(\t\0227\n\timageList\030\002 \003(\0132$.data.medica" +
+      "l.InfraredCheckImageInfo2\256\007\n\024InfraredChe" +
+      "ckService\022\212\001\n\021GetTInfraredCheck\022&.data.m" +
+      "edical.GetTInfraredCheckRequest\032\'.data.m" +
+      "edical.ListInfraredCheckResponse\"$\202\323\344\223\002\036" +
+      "\022\034/v1/infrared/check/{checkId}\022\214\001\n\024Creat" +
+      "eTInfraredCheck\022).data.medical.CreateTIn" +
+      "fraredCheckRequest\032*.data.medical.Create" +
+      "TInfraredCheckResponse\"\035\202\323\344\223\002\027\"\022/v1/infr" +
+      "ared/check:\001*\022\223\001\n\024UpdateTInfraredCheck\022)" +
+      ".data.medical.UpdateTInfraredCheckReques" +
+      "t\032*.data.medical.UpdateTInfraredCheckRes" +
+      "ponse\"$\202\323\344\223\002\036\"\031/v1/infrared/check/update" +
+      ":\001*\022\243\001\n\031UpdateBatchTInfraredCheck\022..data" +
+      ".medical.UpdateBatchTInfraredCheckReques" +
+      "t\032*.data.medical.UpdateTInfraredCheckRes" +
+      "ponse\"*\202\323\344\223\002$\"\037/v1/infrared/check/update" +
+      "/batch:\001*\022\235\001\n\031NotifyInfraredCheckFinish\022" +
+      "(.data.medical.InfraredCheckFinishReques" +
+      "t\032).data.medical.InfraredCheckFinishResp" +
+      "onse\"+\202\323\344\223\002%\" /v1/infrared/check/notify/" +
+      "finish:\001*\022\235\001\n\027GetTInfraredCheckRecord\022&." +
+      "data.medical.GetTInfraredCheckRequest\032-." +
+      "data.medical.ListInfraredCheckRecordResp" +
+      "onse\"+\202\323\344\223\002%\022#/v1/infrared/check/record/" +
+      "{checkId}BE\n\014data.medicalB\rInfraredCheck" +
+      "Z&gitlab.yzygs.com/physician/idl/go/data" +
+      "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -26347,11 +26348,11 @@ public final class InfraredCheck {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_UpdateTInfraredCheckResponse_descriptor,
         new java.lang.String[] { "Result", });
-    internal_static_data_medical_ImageInfo_descriptor =
+    internal_static_data_medical_InfraredCheckImageInfo_descriptor =
       getDescriptor().getMessageTypes().get(12);
-    internal_static_data_medical_ImageInfo_fieldAccessorTable = new
+    internal_static_data_medical_InfraredCheckImageInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_data_medical_ImageInfo_descriptor,
+        internal_static_data_medical_InfraredCheckImageInfo_descriptor,
         new java.lang.String[] { "PositionType", "ImageUrl", "WarmWindow", "WarmWidth", });
     internal_static_data_medical_UpdateBatchTInfraredCheckRequest_descriptor =
       getDescriptor().getMessageTypes().get(13);

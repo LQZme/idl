@@ -23272,7 +23272,23 @@
 			},
 			"type": "object"
 		},
-		"medicalImageInfo": {
+		"medicalInfraredCheckFinishRequest": {
+			"properties": {
+				"checkId": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"medicalInfraredCheckFinishResponse": {
+			"properties": {
+				"result": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"medicalInfraredCheckImageInfo": {
 			"properties": {
 				"imageUrl": {
 					"title": "图像地址",
@@ -23288,22 +23304,6 @@
 				},
 				"warmWindow": {
 					"title": "温窗",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"medicalInfraredCheckFinishRequest": {
-			"properties": {
-				"checkId": {
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"medicalInfraredCheckFinishResponse": {
-			"properties": {
-				"result": {
 					"type": "string"
 				}
 			},
@@ -27816,7 +27816,7 @@
 				},
 				"imageList": {
 					"items": {
-						"$ref": "#/definitions/medicalImageInfo",
+						"$ref": "#/definitions/medicalInfraredCheckImageInfo",
 						"type": "object"
 					},
 					"type": "array"
