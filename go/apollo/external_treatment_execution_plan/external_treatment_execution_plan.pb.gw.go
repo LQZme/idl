@@ -433,7 +433,7 @@ func local_request_ExternalTreatmentExecutionPlanService_SaveOrderCompensation_0
 }
 
 func request_ExternalTreatmentExecutionPlanService_Invalid_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalTreatmentExecutionPlanServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq InvalidRequest
+	var protoReq order.InvalidRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -450,7 +450,7 @@ func request_ExternalTreatmentExecutionPlanService_Invalid_0(ctx context.Context
 }
 
 func local_request_ExternalTreatmentExecutionPlanService_Invalid_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalTreatmentExecutionPlanServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq InvalidRequest
+	var protoReq order.InvalidRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)

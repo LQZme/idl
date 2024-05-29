@@ -294,27 +294,27 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
     return getSaveOrderCompensationMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.InvalidRequest,
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloOrderService.InvalidRequest,
       com.google.protobuf.Empty> getInvalidMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "Invalid",
-      requestType = apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.InvalidRequest.class,
+      requestType = thallo.ThalloOrderService.InvalidRequest.class,
       responseType = com.google.protobuf.Empty.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.InvalidRequest,
+  public static io.grpc.MethodDescriptor<thallo.ThalloOrderService.InvalidRequest,
       com.google.protobuf.Empty> getInvalidMethod() {
-    io.grpc.MethodDescriptor<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.InvalidRequest, com.google.protobuf.Empty> getInvalidMethod;
+    io.grpc.MethodDescriptor<thallo.ThalloOrderService.InvalidRequest, com.google.protobuf.Empty> getInvalidMethod;
     if ((getInvalidMethod = ExternalTreatmentExecutionPlanServiceGrpc.getInvalidMethod) == null) {
       synchronized (ExternalTreatmentExecutionPlanServiceGrpc.class) {
         if ((getInvalidMethod = ExternalTreatmentExecutionPlanServiceGrpc.getInvalidMethod) == null) {
           ExternalTreatmentExecutionPlanServiceGrpc.getInvalidMethod = getInvalidMethod =
-              io.grpc.MethodDescriptor.<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.InvalidRequest, com.google.protobuf.Empty>newBuilder()
+              io.grpc.MethodDescriptor.<thallo.ThalloOrderService.InvalidRequest, com.google.protobuf.Empty>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Invalid"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.InvalidRequest.getDefaultInstance()))
+                  thallo.ThalloOrderService.InvalidRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   com.google.protobuf.Empty.getDefaultInstance()))
               .setSchemaDescriptor(new ExternalTreatmentExecutionPlanServiceMethodDescriptorSupplier("Invalid"))
@@ -468,7 +468,7 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
      * 作废
      * </pre>
      */
-    public void invalid(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.InvalidRequest request,
+    public void invalid(thallo.ThalloOrderService.InvalidRequest request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getInvalidMethod(), responseObserver);
     }
@@ -542,7 +542,7 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
             getInvalidMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.InvalidRequest,
+                thallo.ThalloOrderService.InvalidRequest,
                 com.google.protobuf.Empty>(
                   this, METHODID_INVALID)))
           .build();
@@ -667,7 +667,7 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
      * 作废
      * </pre>
      */
-    public void invalid(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.InvalidRequest request,
+    public void invalid(thallo.ThalloOrderService.InvalidRequest request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getInvalidMethod(), getCallOptions()), request, responseObserver);
@@ -783,7 +783,7 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
      * 作废
      * </pre>
      */
-    public com.google.protobuf.Empty invalid(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.InvalidRequest request) {
+    public com.google.protobuf.Empty invalid(thallo.ThalloOrderService.InvalidRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getInvalidMethod(), getCallOptions(), request);
     }
@@ -908,7 +908,7 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> invalid(
-        apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.InvalidRequest request) {
+        thallo.ThalloOrderService.InvalidRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getInvalidMethod(), getCallOptions()), request);
     }
@@ -979,7 +979,7 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
               (io.grpc.stub.StreamObserver<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.OrderCompensation>) responseObserver);
           break;
         case METHODID_INVALID:
-          serviceImpl.invalid((apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.InvalidRequest) request,
+          serviceImpl.invalid((thallo.ThalloOrderService.InvalidRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         default:

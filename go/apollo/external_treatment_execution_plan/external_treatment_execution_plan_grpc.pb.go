@@ -43,7 +43,7 @@ type ExternalTreatmentExecutionPlanServiceClient interface {
 	// 生成补偿记录
 	SaveOrderCompensation(ctx context.Context, in *OrderCompensation, opts ...grpc.CallOption) (*OrderCompensation, error)
 	// 作废
-	Invalid(ctx context.Context, in *InvalidRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	Invalid(ctx context.Context, in *order.InvalidRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
 type externalTreatmentExecutionPlanServiceClient struct {
@@ -135,7 +135,7 @@ func (c *externalTreatmentExecutionPlanServiceClient) SaveOrderCompensation(ctx 
 	return out, nil
 }
 
-func (c *externalTreatmentExecutionPlanServiceClient) Invalid(ctx context.Context, in *InvalidRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+func (c *externalTreatmentExecutionPlanServiceClient) Invalid(ctx context.Context, in *order.InvalidRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanService/Invalid", in, out, opts...)
 	if err != nil {
@@ -167,7 +167,7 @@ type ExternalTreatmentExecutionPlanServiceServer interface {
 	// 生成补偿记录
 	SaveOrderCompensation(context.Context, *OrderCompensation) (*OrderCompensation, error)
 	// 作废
-	Invalid(context.Context, *InvalidRequest) (*emptypb.Empty, error)
+	Invalid(context.Context, *order.InvalidRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedExternalTreatmentExecutionPlanServiceServer()
 }
 
@@ -202,7 +202,7 @@ func (UnimplementedExternalTreatmentExecutionPlanServiceServer) GetExecRecord(co
 func (UnimplementedExternalTreatmentExecutionPlanServiceServer) SaveOrderCompensation(context.Context, *OrderCompensation) (*OrderCompensation, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method SaveOrderCompensation not implemented")
 }
-func (UnimplementedExternalTreatmentExecutionPlanServiceServer) Invalid(context.Context, *InvalidRequest) (*emptypb.Empty, error) {
+func (UnimplementedExternalTreatmentExecutionPlanServiceServer) Invalid(context.Context, *order.InvalidRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Invalid not implemented")
 }
 func (UnimplementedExternalTreatmentExecutionPlanServiceServer) mustEmbedUnimplementedExternalTreatmentExecutionPlanServiceServer() {
@@ -382,7 +382,7 @@ func _ExternalTreatmentExecutionPlanService_SaveOrderCompensation_Handler(srv in
 }
 
 func _ExternalTreatmentExecutionPlanService_Invalid_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(InvalidRequest)
+	in := new(order.InvalidRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -394,7 +394,7 @@ func _ExternalTreatmentExecutionPlanService_Invalid_Handler(srv interface{}, ctx
 		FullMethod: "/apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanService/Invalid",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatmentExecutionPlanServiceServer).Invalid(ctx, req.(*InvalidRequest))
+		return srv.(ExternalTreatmentExecutionPlanServiceServer).Invalid(ctx, req.(*order.InvalidRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }

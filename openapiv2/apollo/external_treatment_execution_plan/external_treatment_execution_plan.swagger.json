@@ -376,7 +376,7 @@
             "in": "body",
             "required": true,
             "schema": {
-              "$ref": "#/definitions/apolloexternal_treatment_execution_planInvalidRequest"
+              "$ref": "#/definitions/thalloInvalidRequest"
             }
           }
         ],
@@ -830,19 +830,6 @@
         "plan_info": {
           "$ref": "#/definitions/apolloexternal_treatment_planExternalTreatmentPlan",
           "title": "方案详情"
-        }
-      }
-    },
-    "apolloexternal_treatment_execution_planInvalidRequest": {
-      "type": "object",
-      "properties": {
-        "ids": {
-          "type": "array",
-          "items": {
-            "type": "string",
-            "format": "int64"
-          },
-          "title": "待作废的执行记录id列表"
         }
       }
     },
@@ -1440,6 +1427,19 @@
             "type": "object",
             "$ref": "#/definitions/protobufAny"
           }
+        }
+      }
+    },
+    "thalloInvalidRequest": {
+      "type": "object",
+      "properties": {
+        "ids": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "title": "待作废的执行记录id列表"
         }
       }
     },

@@ -27475,7 +27475,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       "\n\rimplement_ids\030\004 \001(\t\022\020\n\010order_no\030\005 \001(\t\022" +
       "\016\n\006status\030\006 \001(\003\022\016\n\006result\030\007 \001(\t\022\023\n\013creat" +
       "e_time\030\010 \001(\t\022\023\n\013update_time\030\t \001(\t\"\035\n\016Inv" +
-      "alidRequest\022\013\n\003ids\030\001 \003(\0032\203\016\n%ExternalTre" +
+      "alidRequest\022\013\n\003ids\030\001 \003(\0032\340\r\n%ExternalTre" +
       "atmentExecutionPlanService\022\265\001\n\006Create\0227." +
       "apollo.external_treatment_execution_plan" +
       ".CreateRequest\032@.apollo.external_treatme" +
@@ -27516,15 +27516,14 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       "veOrderCompensation\022;.apollo.external_tr" +
       "eatment_execution_plan.OrderCompensation" +
       "\032;.apollo.external_treatment_execution_p" +
-      "lan.OrderCompensation\"\000\022\234\001\n\007Invalid\0228.ap" +
-      "ollo.external_treatment_execution_plan.I" +
-      "nvalidRequest\032\026.google.protobuf.Empty\"?\202" +
-      "\323\344\223\0029\0324/v1/external_treatment_execution_" +
-      "plan/record/invalid:\001*B\240\001\n(apollo.extern" +
-      "al_treatment_execution_planB(ExternalTre" +
-      "atmentExecutionPlanOuterClassZJgitlab.yz" +
-      "ygs.com/physician/idl/go/apollo/external" +
-      "_treatment_execution_planb\006proto3"
+      "lan.OrderCompensation\"\000\022z\n\007Invalid\022\026.tha" +
+      "llo.InvalidRequest\032\026.google.protobuf.Emp" +
+      "ty\"?\202\323\344\223\0029\0324/v1/external_treatment_execu" +
+      "tion_plan/record/invalid:\001*B\240\001\n(apollo.e" +
+      "xternal_treatment_execution_planB(Extern" +
+      "alTreatmentExecutionPlanOuterClassZJgitl" +
+      "ab.yzygs.com/physician/idl/go/apollo/ext" +
+      "ernal_treatment_execution_planb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
