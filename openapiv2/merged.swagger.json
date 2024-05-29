@@ -12020,7 +12020,7 @@
 			}
 		},
 		"/v1/qibo/chief_complaint/split_word": {
-			"get": {
+			"post": {
 				"operationId": "QiboConsultationService_ChiefComplaintSplitWord",
 				"parameters": [
 					{

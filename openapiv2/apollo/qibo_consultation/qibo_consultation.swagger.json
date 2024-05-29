@@ -17,7 +17,7 @@
   ],
   "paths": {
     "/v1/qibo/chief_complaint/split_word": {
-      "get": {
+      "post": {
         "summary": "主诉拆词，算法分的",
         "operationId": "QiboConsultationService_ChiefComplaintSplitWord",
         "responses": {

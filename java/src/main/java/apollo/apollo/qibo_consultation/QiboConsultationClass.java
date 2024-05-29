@@ -30593,7 +30593,7 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
       "tWord\0228.apollo.qibo_consultation.ChiefCo" +
       "mplaintSplitWordRequest\0329.apollo.qibo_co" +
       "nsultation.ChiefComplaintSplitWordRespon" +
-      "se\"+\202\323\344\223\002%\022#/v1/qibo/chief_complaint/spl" +
+      "se\"+\202\323\344\223\002%\"#/v1/qibo/chief_complaint/spl" +
       "it_wordBm\n\030apollo.qibo_consultationB\025Qib" +
       "oConsultationClassZ:gitlab.yzygs.com/phy" +
       "sician/idl/go/apollo/qibo_consultationb\006" +
