@@ -201,6 +201,37 @@ public final class ExternalConsumableServiceGrpc {
     return getGetListByProjectMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloExternalConsumable.GetAuthListRequest,
+      thallo.ThalloExternalConsumable.GetAuthListResponse> getGetAuthListMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetAuthList",
+      requestType = thallo.ThalloExternalConsumable.GetAuthListRequest.class,
+      responseType = thallo.ThalloExternalConsumable.GetAuthListResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<thallo.ThalloExternalConsumable.GetAuthListRequest,
+      thallo.ThalloExternalConsumable.GetAuthListResponse> getGetAuthListMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloExternalConsumable.GetAuthListRequest, thallo.ThalloExternalConsumable.GetAuthListResponse> getGetAuthListMethod;
+    if ((getGetAuthListMethod = ExternalConsumableServiceGrpc.getGetAuthListMethod) == null) {
+      synchronized (ExternalConsumableServiceGrpc.class) {
+        if ((getGetAuthListMethod = ExternalConsumableServiceGrpc.getGetAuthListMethod) == null) {
+          ExternalConsumableServiceGrpc.getGetAuthListMethod = getGetAuthListMethod =
+              io.grpc.MethodDescriptor.<thallo.ThalloExternalConsumable.GetAuthListRequest, thallo.ThalloExternalConsumable.GetAuthListResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetAuthList"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloExternalConsumable.GetAuthListRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloExternalConsumable.GetAuthListResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new ExternalConsumableServiceMethodDescriptorSupplier("GetAuthList"))
+              .build();
+        }
+      }
+    }
+    return getGetAuthListMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -309,6 +340,16 @@ public final class ExternalConsumableServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetListByProjectMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 获取机构下授权耗材列表
+     * </pre>
+     */
+    public void getAuthList(thallo.ThalloExternalConsumable.GetAuthListRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloExternalConsumable.GetAuthListResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetAuthListMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -353,6 +394,13 @@ public final class ExternalConsumableServiceGrpc {
                 thallo.ThalloExternalConsumable.ListByProjectRequest,
                 thallo.ThalloExternalConsumable.ExternalConsumableListResponse>(
                   this, METHODID_GET_LIST_BY_PROJECT)))
+          .addMethod(
+            getGetAuthListMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                thallo.ThalloExternalConsumable.GetAuthListRequest,
+                thallo.ThalloExternalConsumable.GetAuthListResponse>(
+                  this, METHODID_GET_AUTH_LIST)))
           .build();
     }
   }
@@ -436,6 +484,17 @@ public final class ExternalConsumableServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetListByProjectMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 获取机构下授权耗材列表
+     * </pre>
+     */
+    public void getAuthList(thallo.ThalloExternalConsumable.GetAuthListRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloExternalConsumable.GetAuthListResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetAuthListMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -510,6 +569,16 @@ public final class ExternalConsumableServiceGrpc {
     public thallo.ThalloExternalConsumable.ExternalConsumableListResponse getListByProject(thallo.ThalloExternalConsumable.ListByProjectRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetListByProjectMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 获取机构下授权耗材列表
+     * </pre>
+     */
+    public thallo.ThalloExternalConsumable.GetAuthListResponse getAuthList(thallo.ThalloExternalConsumable.GetAuthListRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetAuthListMethod(), getCallOptions(), request);
     }
   }
 
@@ -592,6 +661,17 @@ public final class ExternalConsumableServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetListByProjectMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 获取机构下授权耗材列表
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloExternalConsumable.GetAuthListResponse> getAuthList(
+        thallo.ThalloExternalConsumable.GetAuthListRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetAuthListMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_GET_LIST = 0;
@@ -600,6 +680,7 @@ public final class ExternalConsumableServiceGrpc {
   private static final int METHODID_UPDATE = 3;
   private static final int METHODID_GET_SINGLE = 4;
   private static final int METHODID_GET_LIST_BY_PROJECT = 5;
+  private static final int METHODID_GET_AUTH_LIST = 6;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -641,6 +722,10 @@ public final class ExternalConsumableServiceGrpc {
         case METHODID_GET_LIST_BY_PROJECT:
           serviceImpl.getListByProject((thallo.ThalloExternalConsumable.ListByProjectRequest) request,
               (io.grpc.stub.StreamObserver<thallo.ThalloExternalConsumable.ExternalConsumableListResponse>) responseObserver);
+          break;
+        case METHODID_GET_AUTH_LIST:
+          serviceImpl.getAuthList((thallo.ThalloExternalConsumable.GetAuthListRequest) request,
+              (io.grpc.stub.StreamObserver<thallo.ThalloExternalConsumable.GetAuthListResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -709,6 +794,7 @@ public final class ExternalConsumableServiceGrpc {
               .addMethod(getUpdateMethod())
               .addMethod(getGetSingleMethod())
               .addMethod(getGetListByProjectMethod())
+              .addMethod(getGetAuthListMethod())
               .build();
         }
       }

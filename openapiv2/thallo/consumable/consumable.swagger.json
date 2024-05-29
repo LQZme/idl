@@ -16,6 +16,38 @@
     "application/json"
   ],
   "paths": {
+    "/v1/external_consumable/auth/list": {
+      "get": {
+        "summary": "获取机构下授权耗材列表",
+        "operationId": "ExternalConsumableService_GetAuthList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/thalloGetAuthListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "mechanism_code",
+            "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "ExternalConsumableService"
+        ]
+      }
+    },
     "/v1/external_consumable/getList": {
       "get": {
         "summary": "获取列表",
@@ -207,6 +239,24 @@
     }
   },
   "definitions": {
+    "GetAuthListResponseGetAuthListItem": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "名称"
+        },
+        "type": {
+          "type": "string",
+          "title": "类型"
+        },
+        "unit": {
+          "type": "integer",
+          "format": "int32",
+          "title": "单位"
+        }
+      }
+    },
     "protobufAny": {
       "type": "object",
       "properties": {
@@ -387,6 +437,18 @@
         },
         "type": {
           "type": "string"
+        }
+      }
+    },
+    "thalloGetAuthListResponse": {
+      "type": "object",
+      "properties": {
+        "itemList": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/GetAuthListResponseGetAuthListItem"
+          }
         }
       }
     },

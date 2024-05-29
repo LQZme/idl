@@ -5064,6 +5064,38 @@
 				]
 			}
 		},
+		"/v1/external_consumable/auth/list": {
+			"get": {
+				"operationId": "ExternalConsumableService_GetAuthList",
+				"parameters": [
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloGetAuthListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取机构下授权耗材列表",
+				"tags": [
+					"ExternalConsumableService"
+				]
+			}
+		},
 		"/v1/external_consumable/getList": {
 			"get": {
 				"operationId": "ExternalConsumableService_GetList",
@@ -14914,6 +14946,24 @@
 				"unit": {
 					"title": "单位",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"GetAuthListResponseGetAuthListItem": {
+			"properties": {
+				"name": {
+					"title": "名称",
+					"type": "string"
+				},
+				"type": {
+					"title": "类型",
+					"type": "string"
+				},
+				"unit": {
+					"format": "int32",
+					"title": "单位",
+					"type": "integer"
 				}
 			},
 			"type": "object"
@@ -36761,6 +36811,18 @@
 						"type": "object"
 					},
 					"title": "频次列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"thalloGetAuthListResponse": {
+			"properties": {
+				"itemList": {
+					"items": {
+						"$ref": "#/definitions/GetAuthListResponseGetAuthListItem",
+						"type": "object"
+					},
 					"type": "array"
 				}
 			},

@@ -35,6 +35,246 @@ var (
 	_ = sort.Sort
 )
 
+// Validate checks the field values on GetAuthListRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GetAuthListRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetAuthListRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetAuthListRequestMultiError, or nil if none found.
+func (m *GetAuthListRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetAuthListRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for MechanismCode
+
+	if len(errors) > 0 {
+		return GetAuthListRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetAuthListRequestMultiError is an error wrapping multiple validation errors
+// returned by GetAuthListRequest.ValidateAll() if the designated constraints
+// aren't met.
+type GetAuthListRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetAuthListRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetAuthListRequestMultiError) AllErrors() []error { return m }
+
+// GetAuthListRequestValidationError is the validation error returned by
+// GetAuthListRequest.Validate if the designated constraints aren't met.
+type GetAuthListRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetAuthListRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetAuthListRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetAuthListRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetAuthListRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetAuthListRequestValidationError) ErrorName() string {
+	return "GetAuthListRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetAuthListRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetAuthListRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetAuthListRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetAuthListRequestValidationError{}
+
+// Validate checks the field values on GetAuthListResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GetAuthListResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetAuthListResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetAuthListResponseMultiError, or nil if none found.
+func (m *GetAuthListResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetAuthListResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetItemList() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, GetAuthListResponseValidationError{
+						field:  fmt.Sprintf("ItemList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, GetAuthListResponseValidationError{
+						field:  fmt.Sprintf("ItemList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return GetAuthListResponseValidationError{
+					field:  fmt.Sprintf("ItemList[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return GetAuthListResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetAuthListResponseMultiError is an error wrapping multiple validation
+// errors returned by GetAuthListResponse.ValidateAll() if the designated
+// constraints aren't met.
+type GetAuthListResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetAuthListResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetAuthListResponseMultiError) AllErrors() []error { return m }
+
+// GetAuthListResponseValidationError is the validation error returned by
+// GetAuthListResponse.Validate if the designated constraints aren't met.
+type GetAuthListResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetAuthListResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetAuthListResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetAuthListResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetAuthListResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetAuthListResponseValidationError) ErrorName() string {
+	return "GetAuthListResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetAuthListResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetAuthListResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetAuthListResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetAuthListResponseValidationError{}
+
 // Validate checks the field values on ExternalConsumableListResponse with the
 // rules defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
@@ -1009,3 +1249,114 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = ListByProjectRequestValidationError{}
+
+// Validate checks the field values on GetAuthListResponse_GetAuthListItem with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the first error encountered is returned, or nil if there are
+// no violations.
+func (m *GetAuthListResponse_GetAuthListItem) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetAuthListResponse_GetAuthListItem
+// with the rules defined in the proto definition for this message. If any
+// rules are violated, the result is a list of violation errors wrapped in
+// GetAuthListResponse_GetAuthListItemMultiError, or nil if none found.
+func (m *GetAuthListResponse_GetAuthListItem) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetAuthListResponse_GetAuthListItem) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Name
+
+	// no validation rules for Type
+
+	// no validation rules for Unit
+
+	if len(errors) > 0 {
+		return GetAuthListResponse_GetAuthListItemMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetAuthListResponse_GetAuthListItemMultiError is an error wrapping multiple
+// validation errors returned by
+// GetAuthListResponse_GetAuthListItem.ValidateAll() if the designated
+// constraints aren't met.
+type GetAuthListResponse_GetAuthListItemMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetAuthListResponse_GetAuthListItemMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetAuthListResponse_GetAuthListItemMultiError) AllErrors() []error { return m }
+
+// GetAuthListResponse_GetAuthListItemValidationError is the validation error
+// returned by GetAuthListResponse_GetAuthListItem.Validate if the designated
+// constraints aren't met.
+type GetAuthListResponse_GetAuthListItemValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetAuthListResponse_GetAuthListItemValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetAuthListResponse_GetAuthListItemValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetAuthListResponse_GetAuthListItemValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetAuthListResponse_GetAuthListItemValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetAuthListResponse_GetAuthListItemValidationError) ErrorName() string {
+	return "GetAuthListResponse_GetAuthListItemValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetAuthListResponse_GetAuthListItemValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetAuthListResponse_GetAuthListItem.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetAuthListResponse_GetAuthListItemValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetAuthListResponse_GetAuthListItemValidationError{}
