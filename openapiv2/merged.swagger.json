@@ -7607,6 +7607,39 @@
 				]
 			}
 		},
+		"/v1/infrared/check/update/batch": {
+			"post": {
+				"operationId": "InfraredCheckService_UpdateBatchTInfraredCheck",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalUpdateBatchTInfraredCheckRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalUpdateTInfraredCheckResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新红外检查数据",
+				"tags": [
+					"InfraredCheckService"
+				]
+			}
+		},
 		"/v1/infrared/check/{checkId}": {
 			"get": {
 				"operationId": "InfraredCheckService_GetTInfraredCheck",
@@ -23239,6 +23272,27 @@
 			},
 			"type": "object"
 		},
+		"medicalImageInfo": {
+			"properties": {
+				"imageUrl": {
+					"title": "图像地址",
+					"type": "string"
+				},
+				"positionType": {
+					"title": "体位类型",
+					"type": "string"
+				},
+				"warmWidth": {
+					"title": "温宽",
+					"type": "string"
+				},
+				"warmWindow": {
+					"title": "温窗",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"medicalInfraredCheckFinishRequest": {
 			"properties": {
 				"checkId": {
@@ -27751,6 +27805,21 @@
 				"user_name": {
 					"title": "用户名",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"medicalUpdateBatchTInfraredCheckRequest": {
+			"properties": {
+				"checkId": {
+					"type": "string"
+				},
+				"imageList": {
+					"items": {
+						"$ref": "#/definitions/medicalImageInfo",
+						"type": "object"
+					},
+					"type": "array"
 				}
 			},
 			"type": "object"

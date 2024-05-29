@@ -146,6 +146,39 @@
         ]
       }
     },
+    "/v1/infrared/check/update/batch": {
+      "post": {
+        "summary": "更新红外检查数据",
+        "operationId": "InfraredCheckService_UpdateBatchTInfraredCheck",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalUpdateTInfraredCheckResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalUpdateBatchTInfraredCheckRequest"
+            }
+          }
+        ],
+        "tags": [
+          "InfraredCheckService"
+        ]
+      }
+    },
     "/v1/infrared/check/{checkId}": {
       "get": {
         "summary": "查询红外检查影像数据",
@@ -489,6 +522,27 @@
       },
       "title": "环境信息"
     },
+    "medicalImageInfo": {
+      "type": "object",
+      "properties": {
+        "positionType": {
+          "type": "string",
+          "title": "体位类型"
+        },
+        "imageUrl": {
+          "type": "string",
+          "title": "图像地址"
+        },
+        "warmWindow": {
+          "type": "string",
+          "title": "温窗"
+        },
+        "warmWidth": {
+          "type": "string",
+          "title": "温宽"
+        }
+      }
+    },
     "medicalInfraredCheckFinishRequest": {
       "type": "object",
       "properties": {
@@ -646,6 +700,21 @@
           "items": {
             "type": "object",
             "$ref": "#/definitions/medicalInfraredCheckResponse"
+          }
+        }
+      }
+    },
+    "medicalUpdateBatchTInfraredCheckRequest": {
+      "type": "object",
+      "properties": {
+        "checkId": {
+          "type": "string"
+        },
+        "imageList": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalImageInfo"
           }
         }
       }
