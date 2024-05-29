@@ -210,7 +210,7 @@ message ChiefComplaintSplitWordRequest {
 }
 
 message ChiefComplaintSplitWordResponse {
-  repeated SplitWord item = 1;
+  repeated SplitWord result = 1;
 }
 
 message SplitWord {
