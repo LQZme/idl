@@ -36,16 +36,12 @@
         },
         "parameters": [
           {
-            "name": "name",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "code",
-            "in": "query",
-            "required": false,
-            "type": "string"
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/qibo_consultationChiefComplaintSplitWordRequest"
+            }
           }
         ],
         "tags": [
@@ -957,6 +953,17 @@
         "inspect_project_code": {
           "type": "string",
           "title": "检查项目编码"
+        }
+      }
+    },
+    "qibo_consultationChiefComplaintSplitWordRequest": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "code": {
+          "type": "string"
         }
       }
     },

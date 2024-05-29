@@ -30562,7 +30562,7 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
       "bo_consultation.SplitWord\"U\n\tSplitWord\022\014" +
       "\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022,\n\004word\030\003 \003(\013" +
       "2\036.apollo.qibo_consultation.word\"\"\n\004word" +
-      "\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t2\350\t\n\027QiboCon" +
+      "\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t2\353\t\n\027QiboCon" +
       "sultationService\022\217\001\n\014Consultation\022-.apol" +
       "lo.qibo_consultation.ConsultationRequest" +
       "\032..apollo.qibo_consultation.Consultation" +
@@ -30589,15 +30589,15 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
       "ks\022\204\001\n\nParticiple\022+.apollo.qibo_consulta" +
       "tion.ParticipleRequest\032,.apollo.qibo_con" +
       "sultation.ParticipleResponse\"\033\202\323\344\223\002\025\022\023/v" +
-      "1/qibo/participle\022\273\001\n\027ChiefComplaintSpli" +
+      "1/qibo/participle\022\276\001\n\027ChiefComplaintSpli" +
       "tWord\0228.apollo.qibo_consultation.ChiefCo" +
       "mplaintSplitWordRequest\0329.apollo.qibo_co" +
       "nsultation.ChiefComplaintSplitWordRespon" +
-      "se\"+\202\323\344\223\002%\"#/v1/qibo/chief_complaint/spl" +
-      "it_wordBm\n\030apollo.qibo_consultationB\025Qib" +
-      "oConsultationClassZ:gitlab.yzygs.com/phy" +
-      "sician/idl/go/apollo/qibo_consultationb\006" +
-      "proto3"
+      "se\".\202\323\344\223\002(\"#/v1/qibo/chief_complaint/spl" +
+      "it_word:\001*Bm\n\030apollo.qibo_consultationB\025" +
+      "QiboConsultationClassZ:gitlab.yzygs.com/" +
+      "physician/idl/go/apollo/qibo_consultatio" +
+      "nb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
