@@ -92,8 +92,10 @@ message GetAuthListResponse{
 }
 
 message LackConsumableAllResponse {
+  //true 标识弹窗 false 不弹窗
+  bool flag = 1;
   // 耗材列表
-  repeated LackConsumable items = 1;
+  repeated LackConsumable items = 2;
 }
 
 message LackConsumable {
