@@ -28,7 +28,11 @@ service MedicalAdviceService {
   };
   
   // 获取外治方案
-  rpc Get(GetRequest) returns(ExternalTreatmentMedicalAdviceDetail) {};
+  rpc Get(GetRequest) returns(ExternalTreatmentMedicalAdviceDetail) {
+    option (google.api.http) = {
+      get: "/v1/external_treatment_medical_advice/{id}"
+    }
+  };
   
   // 获取可执行的方案列表
   rpc GetPlans(GetPlansRequest) returns (GetPlansResponse) {

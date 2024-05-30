@@ -25,7 +25,7 @@ service AuthorizeService {
     };
 
     // 创建方案
-    rpc Create(AuthorizeCreate) returns(AuthorizeCreate) {
+    rpc Create(AuthorizeCreate) returns(google.protobuf.Empty) {
         option (google.api.http) = {
             post: "/v1/external_treatment_plan_type"
             body: "*"
