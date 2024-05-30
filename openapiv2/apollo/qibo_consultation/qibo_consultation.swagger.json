@@ -1,0 +1,1529 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "apollo/qibo_consultation/qibo_consultation.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "QiboConsultationService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/qibo/chief_complaint/split_word": {
+      "post": {
+        "summary": "主诉拆词，算法分的",
+        "operationId": "QiboConsultationService_ChiefComplaintSplitWord",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/qibo_consultationChiefComplaintSplitWordResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/qibo_consultationChiefComplaintSplitWordRequest"
+            }
+          }
+        ],
+        "tags": [
+          "QiboConsultationService"
+        ]
+      }
+    },
+    "/v1/qibo/consultation": {
+      "post": {
+        "summary": "问诊",
+        "operationId": "QiboConsultationService_Consultation",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/qibo_consultationConsultationResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/qibo_consultationConsultationRequest"
+            }
+          }
+        ],
+        "tags": [
+          "QiboConsultationService"
+        ]
+      }
+    },
+    "/v1/qibo/consultation/main_suit": {
+      "get": {
+        "operationId": "QiboConsultationService_MainSuit",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/qibo_consultationMainSuitResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "keyword",
+            "description": "关键词，不传返回全部",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "QiboConsultationService"
+        ]
+      }
+    },
+    "/v1/qibo/diagnosis": {
+      "post": {
+        "summary": "诊断",
+        "operationId": "QiboConsultationService_Diagnosis",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/assisted_consultationGetDiseaseInfoAndTreatmentPlanResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/qibo_consultationConsultationRequest"
+            }
+          }
+        ],
+        "tags": [
+          "QiboConsultationService"
+        ]
+      }
+    },
+    "/v1/qibo/feedback": {
+      "post": {
+        "summary": "点赞/点踩",
+        "operationId": "QiboConsultationService_Feedback",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/qibo_consultationQiboFeedbackRecord"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/qibo_consultationQiboFeedbackRecord"
+            }
+          }
+        ],
+        "tags": [
+          "QiboConsultationService"
+        ]
+      }
+    },
+    "/v1/qibo/last_checks": {
+      "get": {
+        "summary": "获取最近一次各检查结果",
+        "operationId": "QiboConsultationService_GetLastChecks",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/qibo_consultationGetLastChecksStatusResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "patient_id",
+            "description": "患者id",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "QiboConsultationService"
+        ]
+      }
+    },
+    "/v1/qibo/participle": {
+      "get": {
+        "summary": "主诉、现病史分词，自己分的",
+        "operationId": "QiboConsultationService_Participle",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/qibo_consultationParticipleResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "contents",
+            "description": "分词内容",
+            "in": "query",
+            "required": false,
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "collectionFormat": "multi"
+          },
+          {
+            "name": "source",
+            "description": "分词来源，1主诉 2现病史",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "QiboConsultationService"
+        ]
+      }
+    },
+    "/v1/qibo/treatment_recommend": {
+      "post": {
+        "summary": "治疗推荐",
+        "operationId": "QiboConsultationService_TreatmentRecommend",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/qibo_consultationTreatmentRecommendResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/qibo_consultationConsultationRequest"
+            }
+          }
+        ],
+        "tags": [
+          "QiboConsultationService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "assisted_consultationData": {
+      "type": "object",
+      "properties": {
+        "drug_id": {
+          "type": "string",
+          "title": "药材id"
+        },
+        "code": {
+          "type": "string",
+          "title": "药材编码"
+        },
+        "name": {
+          "type": "string",
+          "title": "药材名称"
+        },
+        "unit": {
+          "type": "string",
+          "title": "单位"
+        },
+        "quantity": {
+          "type": "number",
+          "format": "float",
+          "title": "数量"
+        }
+      }
+    },
+    "assisted_consultationDiseaseInfoAndTreatmentPlan": {
+      "type": "object",
+      "properties": {
+        "disease_name": {
+          "type": "string",
+          "title": "病/症名称"
+        },
+        "syndrome": {
+          "type": "string",
+          "title": "证候"
+        },
+        "result_score": {
+          "type": "number",
+          "format": "float",
+          "title": "分值"
+        },
+        "disease_code": {
+          "type": "string",
+          "title": "病症编码"
+        },
+        "syndrome_code": {
+          "type": "string",
+          "title": "证候编码"
+        },
+        "symptoms_explanation": {
+          "type": "string",
+          "title": "病症解释"
+        },
+        "etiology_and_pathogenesis": {
+          "type": "string",
+          "title": "病因病机"
+        },
+        "clinical_manifestation": {
+          "type": "string",
+          "title": "临床表现"
+        },
+        "therapeutic_principle": {
+          "type": "string",
+          "title": "治则"
+        },
+        "reference_files": {
+          "type": "string",
+          "title": "参考文献"
+        },
+        "treatment_plans": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/assisted_consultationTreatmentPlan"
+          },
+          "title": "治疗方案列表"
+        },
+        "external_treats": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
+          },
+          "title": "外治方案列表"
+        }
+      }
+    },
+    "assisted_consultationGetDiseaseInfoAndTreatmentPlanResponse": {
+      "type": "object",
+      "properties": {
+        "data": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/assisted_consultationDiseaseInfoAndTreatmentPlan"
+          }
+        },
+        "single": {
+          "type": "string",
+          "format": "int64",
+          "title": "1:合参结果；2:单纯问诊结果"
+        },
+        "single_consultation_data": {
+          "$ref": "#/definitions/assisted_consultationSingleConsultationResp"
+        }
+      }
+    },
+    "assisted_consultationGranularPrescriptionInfo": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "title": "方剂id"
+        },
+        "name": {
+          "type": "string",
+          "title": "方剂名称"
+        },
+        "add_or_subtract": {
+          "type": "string",
+          "title": "随证加减"
+        },
+        "data": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/assisted_consultationData"
+          },
+          "title": "药材信息"
+        }
+      }
+    },
+    "assisted_consultationSingleConsultationDiseaseInfo": {
+      "type": "object",
+      "properties": {
+        "symptom_code": {
+          "type": "string"
+        },
+        "symptom_name": {
+          "type": "string"
+        },
+        "treatment_plan": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/assisted_consultationTreatmentPlan"
+          }
+        }
+      }
+    },
+    "assisted_consultationSingleConsultationResp": {
+      "type": "object",
+      "properties": {
+        "disease_info": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/assisted_consultationSingleConsultationDiseaseInfo"
+          }
+        },
+        "external_treatment": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
+          },
+          "title": "方案列表"
+        }
+      }
+    },
+    "assisted_consultationTreatmentPlan": {
+      "type": "object",
+      "properties": {
+        "granular_prescription_info": {
+          "$ref": "#/definitions/assisted_consultationGranularPrescriptionInfo",
+          "title": "颗粒处方信息"
+        },
+        "tea_substitute": {
+          "type": "string",
+          "title": "代茶饮"
+        },
+        "medicated_food": {
+          "type": "string",
+          "title": "药膳"
+        },
+        "ointment": {
+          "type": "string",
+          "title": "膏方"
+        },
+        "electroacupuncture": {
+          "type": "string",
+          "title": "电针"
+        },
+        "cupping_and_scraping": {
+          "type": "string",
+          "title": "拔罐刮痧"
+        },
+        "moxibustion": {
+          "type": "string",
+          "title": "灸疗"
+        },
+        "acupoint_sticking": {
+          "type": "string",
+          "title": "穴位贴"
+        },
+        "energy_chamber": {
+          "type": "string",
+          "title": "能量舱"
+        },
+        "manual_massage": {
+          "type": "string",
+          "title": "人工按摩"
+        },
+        "reference_files": {
+          "type": "string",
+          "title": "参考文献"
+        }
+      }
+    },
+    "external_treatment_planCustomStep": {
+      "type": "object",
+      "properties": {
+        "content": {
+          "type": "string",
+          "title": "项目介绍内容"
+        },
+        "picture_or_video": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "图片或视频"
+        }
+      }
+    },
+    "external_treatment_planExternalTreatmentPlan": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "title": "编码"
+        },
+        "name": {
+          "type": "string",
+          "title": "项目名称"
+        },
+        "desc": {
+          "type": "string",
+          "title": "项目介绍(方法、服务介绍)"
+        },
+        "disease_code": {
+          "type": "string",
+          "title": "病症编码"
+        },
+        "disease": {
+          "type": "string",
+          "title": "病名"
+        },
+        "dialectical_classification": {
+          "type": "string",
+          "title": "辩证分型"
+        },
+        "dialectical_classification_code": {
+          "type": "string",
+          "title": "辩证分型编码"
+        },
+        "main_acupoint": {
+          "type": "string",
+          "title": "主穴"
+        },
+        "matching_acupoint": {
+          "type": "string",
+          "title": "配穴"
+        },
+        "physique": {
+          "type": "string",
+          "title": "体质"
+        },
+        "syndrome": {
+          "type": "string",
+          "title": "证候"
+        },
+        "total_duration": {
+          "type": "string",
+          "format": "int64",
+          "title": "总时长（分钟）"
+        },
+        "classic_original": {
+          "type": "string",
+          "title": "经典原文"
+        },
+        "type": {
+          "type": "string",
+          "format": "int64",
+          "title": "项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义"
+        },
+        "creator": {
+          "type": "string",
+          "title": "创建人"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "status": {
+          "type": "string",
+          "format": "int64",
+          "title": "状态， 1启用 -1停用"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        },
+        "remark": {
+          "type": "string",
+          "title": "备注"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "attribute": {
+          "type": "string",
+          "format": "int64",
+          "title": "项目属性， 1官方 2机构自定义 3知识库"
+        },
+        "therapeutic_method": {
+          "type": "string",
+          "title": "治法"
+        },
+        "updater": {
+          "type": "string",
+          "title": "更新人"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
+        },
+        "service_name": {
+          "type": "string",
+          "title": "服务名称"
+        },
+        "services": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planServiceInfo"
+          },
+          "title": "服务列表"
+        },
+        "massage_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planMassageStep"
+          },
+          "title": "古法经络按摩操作列表"
+        },
+        "pot_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planPotStep"
+          },
+          "title": "纳米国瓷能量罐操作列表"
+        },
+        "moxibustion_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planMoxibustionStep"
+          },
+          "title": "智能红外光灸操作列表"
+        },
+        "physical_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planPhysicalStep"
+          },
+          "title": "九象特色体质调理操作列表"
+        },
+        "pat_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planPatStep"
+          },
+          "title": "自然拍打法操作列表"
+        },
+        "life_energy_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planFiveSStep"
+          },
+          "title": "生命能量5S疗法操作列表"
+        },
+        "regulate_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planFiveSStep"
+          },
+          "title": "九象5S特色调理操作列表"
+        },
+        "custom_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planCustomStep"
+          },
+          "title": "自定义操作列表"
+        }
+      }
+    },
+    "external_treatment_planFiveSStep": {
+      "type": "object",
+      "properties": {
+        "content": {
+          "type": "string",
+          "title": "步骤内容"
+        },
+        "position": {
+          "type": "string",
+          "title": "体位"
+        },
+        "techniques": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "手法"
+        },
+        "operation_direction": {
+          "type": "string",
+          "title": "操作方向"
+        },
+        "duration": {
+          "type": "string",
+          "format": "int64",
+          "title": "时长（分钟）"
+        },
+        "efficacy": {
+          "type": "string",
+          "title": "功效"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        }
+      },
+      "title": "生命能量5s疗法和九象5S特色调理"
+    },
+    "external_treatment_planMassageStep": {
+      "type": "object",
+      "properties": {
+        "content": {
+          "type": "string",
+          "title": "步骤内容"
+        },
+        "key_acupoint": {
+          "type": "string",
+          "title": "重点穴位"
+        },
+        "position": {
+          "type": "string",
+          "title": "体位"
+        },
+        "techniques": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "手法"
+        },
+        "operation_direction": {
+          "type": "string",
+          "title": "操作方向"
+        },
+        "duration": {
+          "type": "string",
+          "format": "int64",
+          "title": "时长（分钟）"
+        },
+        "efficacy": {
+          "type": "string",
+          "title": "功效"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        }
+      }
+    },
+    "external_treatment_planMoxibustionStep": {
+      "type": "object",
+      "properties": {
+        "content": {
+          "type": "string",
+          "title": "步骤内容"
+        },
+        "part": {
+          "type": "string",
+          "title": "部位"
+        },
+        "operation": {
+          "type": "string",
+          "title": "操作"
+        },
+        "efficacy": {
+          "type": "string",
+          "title": "功效"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        }
+      },
+      "title": "智能红外光灸步骤表"
+    },
+    "external_treatment_planPatStep": {
+      "type": "object",
+      "properties": {
+        "content": {
+          "type": "string",
+          "title": "步骤内容"
+        },
+        "key_acupoint": {
+          "type": "string",
+          "title": "重点穴位"
+        },
+        "position": {
+          "type": "string",
+          "title": "体位"
+        },
+        "techniques": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "手法"
+        },
+        "operation_direction": {
+          "type": "string",
+          "title": "操作方向"
+        },
+        "duration": {
+          "type": "string",
+          "format": "int64",
+          "title": "时长（分钟）"
+        },
+        "efficacy": {
+          "type": "string",
+          "title": "功效"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        }
+      }
+    },
+    "external_treatment_planPhysicalStep": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "步骤名称"
+        },
+        "content": {
+          "type": "string",
+          "title": "步骤内容"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        }
+      },
+      "title": "九象特色体质调理步骤表"
+    },
+    "external_treatment_planPotStep": {
+      "type": "object",
+      "properties": {
+        "content": {
+          "type": "string",
+          "title": "步骤内容"
+        },
+        "acupoint_extraction": {
+          "type": "string",
+          "title": "取穴"
+        },
+        "techniques": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "手法"
+        },
+        "duration": {
+          "type": "string",
+          "format": "int64",
+          "title": "时长（分钟）"
+        },
+        "efficacy": {
+          "type": "string",
+          "title": "功效"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        }
+      }
+    },
+    "external_treatment_planServiceInfo": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "服务详情"
+        },
+        "details": {
+          "type": "string",
+          "title": "详情"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        },
+        "remark": {
+          "type": "string",
+          "title": "备注"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "qibo_consultationCheckInfo": {
+      "type": "object",
+      "properties": {
+        "check_id": {
+          "type": "string",
+          "title": "检查号"
+        },
+        "status": {
+          "type": "string",
+          "format": "int64",
+          "title": "状态 -1未做检查，1报告生成中，2报告已发布 3 待检查"
+        },
+        "inspect_type_code": {
+          "type": "string",
+          "title": "检查类型编码"
+        },
+        "inspect_project_code": {
+          "type": "string",
+          "title": "检查项目编码"
+        }
+      }
+    },
+    "qibo_consultationChiefComplaintSplitWordRequest": {
+      "type": "object",
+      "properties": {
+        "word": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationword"
+          }
+        }
+      }
+    },
+    "qibo_consultationChiefComplaintSplitWordResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationSplitWord"
+          }
+        }
+      }
+    },
+    "qibo_consultationConsultationRequest": {
+      "type": "object",
+      "properties": {
+        "main_suit": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationitem"
+          }
+        },
+        "status": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationitem"
+          },
+          "title": "首次发送时为空数组"
+        },
+        "operation_status": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationitem"
+          },
+          "title": "首次发送时为空数组"
+        },
+        "sex": {
+          "type": "string",
+          "format": "int64",
+          "title": "0男1女"
+        },
+        "age": {
+          "type": "string",
+          "format": "int64"
+        },
+        "content": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "tongue": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "pulse": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "ai_recommend": {
+          "type": "boolean"
+        },
+        "main_suit_free_input_content": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "用户自定义输入的主诉"
+        },
+        "main_suit_input_keyword": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "present_history_input_keyword": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "qibo_consultationConsultationResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationitem"
+          }
+        },
+        "mark": {
+          "type": "string",
+          "title": "问诊结束标记"
+        }
+      }
+    },
+    "qibo_consultationDiagnosisItem": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "title": "编码"
+        },
+        "name": {
+          "type": "string",
+          "title": "名称"
+        },
+        "value": {
+          "type": "number",
+          "format": "float",
+          "title": "药品数值"
+        },
+        "units": {
+          "type": "string",
+          "title": "单位"
+        },
+        "usage": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "data": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationDiagnosisItem"
+          }
+        },
+        "decocting_method": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationDiagnosisItem"
+          }
+        }
+      }
+    },
+    "qibo_consultationDisplayPrescriptionInfo": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "名称"
+        },
+        "data": {
+          "type": "string",
+          "title": "方剂"
+        }
+      }
+    },
+    "qibo_consultationGetLastChecksStatusResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationCheckInfo"
+          }
+        }
+      }
+    },
+    "qibo_consultationMainSuitItem": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "展示名"
+        },
+        "code": {
+          "type": "string",
+          "title": "编码"
+        }
+      }
+    },
+    "qibo_consultationMainSuitResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationMainSuitItem"
+          }
+        }
+      }
+    },
+    "qibo_consultationParticipleResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/definitions/qibo_consultationMainSuitResponse"
+          }
+        }
+      }
+    },
+    "qibo_consultationQiboFeedbackRecord": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "content": {
+          "type": "string",
+          "title": "点赞/点踩的内容"
+        },
+        "medical_record_info": {
+          "type": "string",
+          "title": "病历内容"
+        },
+        "status": {
+          "type": "string",
+          "format": "int64",
+          "title": "状态, 1无 2赞 3踩"
+        },
+        "username": {
+          "type": "string",
+          "title": "操作人"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "mechanism_name": {
+          "type": "string",
+          "title": "机构名称"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
+        },
+        "patient_id": {
+          "type": "string",
+          "title": "患者id"
+        },
+        "patient_name": {
+          "type": "string",
+          "title": "患者姓名"
+        },
+        "patient_age": {
+          "type": "string",
+          "format": "int64",
+          "title": "患者年龄"
+        }
+      },
+      "title": "岐伯推荐内容点赞/点踩记录表"
+    },
+    "qibo_consultationRecommend": {
+      "type": "object",
+      "properties": {
+        "medical_records": {
+          "type": "string",
+          "title": "医案原文"
+        },
+        "symptom": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationDiagnosisItem"
+          },
+          "title": "证型"
+        },
+        "chinese_disease_name": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationDiagnosisItem"
+          },
+          "title": "中医病名"
+        },
+        "western_disease_name": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationDiagnosisItem"
+          },
+          "title": "西医病名"
+        },
+        "treatment": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "治法治则"
+        },
+        "report": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "报告"
+        },
+        "provenance": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "医案出处"
+        },
+        "doctor_advice": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "医嘱"
+        },
+        "chinese_patent_medicine": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "中成药"
+        },
+        "external_treatment": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "外治方案"
+        },
+        "diet_therapy": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "食疗方案"
+        },
+        "prescription_info": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationDiagnosisItem"
+          },
+          "title": "处方信息"
+        },
+        "display_prescription_info": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationDisplayPrescriptionInfo"
+          }
+        },
+        "score": {
+          "type": "number",
+          "format": "float",
+          "title": "分数"
+        },
+        "main_suit": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "主诉"
+        },
+        "disease_symptom": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "症状"
+        },
+        "coated_tongue": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "舌苔"
+        },
+        "tongue_quality": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "舌质"
+        },
+        "pulse_pattern": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "脉象"
+        },
+        "coding": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "int64"
+          }
+        },
+        "external_treats": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
+          },
+          "title": "外治方案列表"
+        },
+        "symptom_presentation": {
+          "type": "string",
+          "title": "教科医案-症状表现"
+        }
+      }
+    },
+    "qibo_consultationSplitWord": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "code": {
+          "type": "string"
+        },
+        "word": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationword"
+          }
+        }
+      }
+    },
+    "qibo_consultationTreatmentRecommendResponse": {
+      "type": "object",
+      "properties": {
+        "similar_medical_recommend": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationRecommend"
+          }
+        },
+        "ai_recommend": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationRecommend"
+          }
+        },
+        "summary": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "teaching_material": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationRecommend"
+          }
+        }
+      }
+    },
+    "qibo_consultationitem": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "attribute_select": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationitem"
+          },
+          "title": "首次发送时为空数组"
+        },
+        "position": {
+          "type": "string",
+          "format": "int64",
+          "description": "位置编号[-1:跟着所属主诉的位置|1:主诉|2:现病史|3:体格检查]",
+          "title": "enum enum_position{\n   default = 0;\n   follow_main_suit = -1;//跟着所属主诉的位置\n   MainSuit = 1;//主诉\n   current_medical_history = 2;//现病史\n   physical_examination = 3;//体格检查\n }"
+        },
+        "operation": {
+          "type": "string",
+          "format": "int64",
+          "title": "操作状态，1代表正在进行，0代表已经完成"
+        },
+        "subject_to": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationitem"
+          }
+        },
+        "content": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationitem"
+          }
+        },
+        "source": {
+          "type": "string",
+          "format": "int64",
+          "title": "0点选 1自由输入"
+        },
+        "sex": {
+          "type": "string",
+          "title": "性别"
+        },
+        "single": {
+          "type": "string",
+          "title": "单选还是多选项：true是单选，false是多选"
+        }
+      }
+    },
+    "qibo_consultationword": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "code": {
+          "type": "string"
+        }
+      }
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}
