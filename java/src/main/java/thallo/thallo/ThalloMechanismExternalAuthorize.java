@@ -8672,20 +8672,20 @@ public final class ThalloMechanismExternalAuthorize {
       "ode\030\007 \001(\t\022\016\n\006source\030\010 \001(\005\"Y\n\025AuthorizeLi" +
       "stResponse\022\r\n\005total\030\001 \001(\005\0221\n\005items\030\002 \003(\013" +
       "2\".thallo.MechanismExternalAuthorize\"$\n\026" +
-      "AuthorizeDetailRequest\022\n\n\002id\030\001 \001(\0052\363\002\n\020A" +
+      "AuthorizeDetailRequest\022\n\n\002id\030\001 \001(\0052\371\002\n\020A" +
       "uthorizeService\022s\n\004List\022\034.thallo.Authori" +
       "zeListRequest\032\035.thallo.AuthorizeListResp" +
       "onse\".\202\323\344\223\002(\022&/v1/external_treatment_pla" +
       "n_allocation\022\201\001\n\006Detail\022\036.thallo.Authori" +
       "zeDetailRequest\032\".thallo.MechanismExtern" +
       "alAuthorize\"3\202\323\344\223\002-\022+/v1/external_treatm" +
-      "ent_plan_allocation/{id}\022f\n\006Create\022\027.tha" +
+      "ent_plan_allocation/{id}\022l\n\006Create\022\027.tha" +
       "llo.AuthorizeCreate\032\026.google.protobuf.Em" +
-      "pty\"+\202\323\344\223\002%\" /v1/external_treatment_plan" +
-      "_type:\001*Bg\n\006thalloB ThalloMechanismExter" +
-      "nalAuthorizeZ;gitlab.yzygs.com/physician" +
-      "/idl/go/thallo/external_authorizeb\006proto" +
-      "3"
+      "pty\"1\202\323\344\223\002+\"&/v1/external_treatment_plan" +
+      "_allocation:\001*Bg\n\006thalloB ThalloMechanis" +
+      "mExternalAuthorizeZ;gitlab.yzygs.com/phy" +
+      "sician/idl/go/thallo/external_authorizeb" +
+      "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

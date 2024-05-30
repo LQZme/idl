@@ -217,7 +217,7 @@ func RegisterAuthorizeServiceHandlerServer(ctx context.Context, mux *runtime.Ser
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/thallo.AuthorizeService/Create", runtime.WithHTTPPathPattern("/v1/external_treatment_plan_type"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/thallo.AuthorizeService/Create", runtime.WithHTTPPathPattern("/v1/external_treatment_plan_allocation"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -325,7 +325,7 @@ func RegisterAuthorizeServiceHandlerClient(ctx context.Context, mux *runtime.Ser
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/thallo.AuthorizeService/Create", runtime.WithHTTPPathPattern("/v1/external_treatment_plan_type"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/thallo.AuthorizeService/Create", runtime.WithHTTPPathPattern("/v1/external_treatment_plan_allocation"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -349,7 +349,7 @@ var (
 
 	pattern_AuthorizeService_Detail_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "external_treatment_plan_allocation", "id"}, ""))
 
-	pattern_AuthorizeService_Create_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "external_treatment_plan_type"}, ""))
+	pattern_AuthorizeService_Create_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "external_treatment_plan_allocation"}, ""))
 )
 
 var (
