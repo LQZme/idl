@@ -142,6 +142,52 @@
         ]
       }
     },
+    "/v1/infrared/medical/report/update_status/{report_id}": {
+      "post": {
+        "summary": "更新报告状态，仅供脑卒中，乳腺报告使用，待评估状态值为：11",
+        "operationId": "InfraredMedicalReportService_UpdateReportStatus",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalUpdateReportStatusResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "report_id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "type": "object",
+              "properties": {
+                "status": {
+                  "type": "string",
+                  "title": "报告状态"
+                }
+              },
+              "title": "报告状态请求"
+            }
+          }
+        ],
+        "tags": [
+          "InfraredMedicalReportService"
+        ]
+      }
+    },
     "/v1/infrared/medical/report/{check_id}": {
       "get": {
         "summary": "根据check id获取红外医疗报告",
@@ -1608,6 +1654,15 @@
           "title": "生日"
         }
       }
+    },
+    "medicalUpdateReportStatusResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "string"
+        }
+      },
+      "title": "报告状态响应"
     },
     "protobufAny": {
       "type": "object",

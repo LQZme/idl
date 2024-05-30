@@ -7797,6 +7797,52 @@
 				]
 			}
 		},
+		"/v1/infrared/medical/report/update_status/{report_id}": {
+			"post": {
+				"operationId": "InfraredMedicalReportService_UpdateReportStatus",
+				"parameters": [
+					{
+						"in": "path",
+						"name": "report_id",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"properties": {
+								"status": {
+									"title": "报告状态",
+									"type": "string"
+								}
+							},
+							"title": "报告状态请求",
+							"type": "object"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalUpdateReportStatusResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新报告状态，仅供脑卒中，乳腺报告使用，待评估状态值为：11",
+				"tags": [
+					"InfraredMedicalReportService"
+				]
+			}
+		},
 		"/v1/infrared/medical/report/{check_id}": {
 			"get": {
 				"operationId": "InfraredMedicalReportService_Get",
@@ -27863,6 +27909,15 @@
 					"type": "array"
 				}
 			},
+			"type": "object"
+		},
+		"medicalUpdateReportStatusResponse": {
+			"properties": {
+				"result": {
+					"type": "string"
+				}
+			},
+			"title": "报告状态响应",
 			"type": "object"
 		},
 		"medicalUpdateTAlgoRecordRequest": {
