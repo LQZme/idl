@@ -65,11 +65,8 @@ message GeneReleaseReportRequest {
   string reportId = 1; // 报告ID
 }
 
-message BatchReleaseReportItem {
-  string check_id = 2;  //检查id
-}
 message GeneBatchReleaseReportRequest {
-  repeated BatchReleaseReportItem item = 1; // 修改的报告列表
+  repeated string check_id = 1; // 修改的报告列表
 }
 
 message ResetAssessReportRequest {
