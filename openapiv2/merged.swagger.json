@@ -30365,6 +30365,9 @@
 					"title": "主诉",
 					"type": "string"
 				},
+				"chief_complaint_keyword": {
+					"type": "string"
+				},
 				"chinese_medicine_diagnosis": {
 					"title": "中医诊断",
 					"type": "string"

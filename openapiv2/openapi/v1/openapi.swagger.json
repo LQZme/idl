@@ -5239,6 +5239,9 @@
         "department": {
           "type": "string",
           "title": "科室"
+        },
+        "chief_complaint_keyword": {
+          "type": "string"
         }
       },
       "title": "病历"
