@@ -76,7 +76,7 @@ service InfraredMedicalReportService {
 // 报告状态请求
 message UpdateReportStatusRequest {
   string report_id = 1;
-  string status = 2; // 报告状态
+  int32 status = 2; // 报告状态
 }
 
 // 报告状态响应
