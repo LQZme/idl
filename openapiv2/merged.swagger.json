@@ -17754,6 +17754,9 @@
 					"title": "年龄",
 					"type": "string"
 				},
+				"birthday": {
+					"type": "string"
+				},
 				"checkId": {
 					"title": "检查id",
 					"type": "string"
@@ -21228,6 +21231,9 @@
 					"title": "采集时间 非必传，如果不传值默认为请求时间",
 					"type": "string"
 				},
+				"checkId": {
+					"type": "string"
+				},
 				"checkRecordVo": {
 					"$ref": "#/definitions/medicalCheckRecordVo",
 					"title": "检查记录信息"
@@ -21631,6 +21637,10 @@
 				},
 				"bedNumber": {
 					"title": "病床号",
+					"type": "string"
+				},
+				"birthday": {
+					"title": "生日",
 					"type": "string"
 				},
 				"checkMark": {
@@ -25912,6 +25922,10 @@
 					"title": "病床号",
 					"type": "string"
 				},
+				"birthday": {
+					"title": "生日",
+					"type": "string"
+				},
 				"checkMark": {
 					"format": "int32",
 					"title": "特殊检查标志",
@@ -29112,6 +29126,10 @@
 				},
 				"bedNumber": {
 					"title": "病床号",
+					"type": "string"
+				},
+				"birthday": {
+					"title": "生日",
 					"type": "string"
 				},
 				"checkMark": {

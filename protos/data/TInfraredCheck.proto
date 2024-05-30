@@ -97,6 +97,8 @@ message CreateTInfraredCheckRequest {
   //温宽
   string warmWidth = 26;
 
+  string checkId = 27;
+
 }
 
 // 环境信息
