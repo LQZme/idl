@@ -16,6 +16,39 @@
     "application/json"
   ],
   "paths": {
+    "/v1/report/reassess": {
+      "get": {
+        "summary": "重新评估报告 (脑卒中，乳腺)",
+        "operationId": "ReportService_ResetAssessReport",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "check_id",
+            "description": "检查id",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "ReportService"
+        ]
+      }
+    },
     "/v1/report/release/batch_report": {
       "post": {
         "summary": "批量编辑报告数据后更新pdf",

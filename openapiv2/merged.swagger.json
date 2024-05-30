@@ -12558,6 +12558,39 @@
 				]
 			}
 		},
+		"/v1/report/reassess": {
+			"get": {
+				"operationId": "ReportService_ResetAssessReport",
+				"parameters": [
+					{
+						"description": "检查id",
+						"in": "query",
+						"name": "check_id",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "重新评估报告 (脑卒中，乳腺)",
+				"tags": [
+					"ReportService"
+				]
+			}
+		},
 		"/v1/report/release/batch_report": {
 			"post": {
 				"operationId": "ReportService_GeneBatchReleaseReport",

@@ -32,6 +32,8 @@ type ReportServiceClient interface {
 	GeneReleaseReport(ctx context.Context, in *GeneReleaseReportRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 批量编辑报告数据后更新pdf
 	GeneBatchReleaseReport(ctx context.Context, in *GeneBatchReleaseReportRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 重新评估报告 (脑卒中，乳腺)
+	ResetAssessReport(ctx context.Context, in *ResetAssessReportRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
 type reportServiceClient struct {
@@ -78,6 +80,15 @@ func (c *reportServiceClient) GeneBatchReleaseReport(ctx context.Context, in *Ge
 	return out, nil
 }
 
+func (c *reportServiceClient) ResetAssessReport(ctx context.Context, in *ResetAssessReportRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/zeus.report.ReportService/ResetAssessReport", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // ReportServiceServer is the server API for ReportService service.
 // All implementations must embed UnimplementedReportServiceServer
 // for forward compatibility
@@ -90,6 +101,8 @@ type ReportServiceServer interface {
 	GeneReleaseReport(context.Context, *GeneReleaseReportRequest) (*emptypb.Empty, error)
 	// 批量编辑报告数据后更新pdf
 	GeneBatchReleaseReport(context.Context, *GeneBatchReleaseReportRequest) (*emptypb.Empty, error)
+	// 重新评估报告 (脑卒中，乳腺)
+	ResetAssessReport(context.Context, *ResetAssessReportRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedReportServiceServer()
 }
 
@@ -108,6 +121,9 @@ func (UnimplementedReportServiceServer) GeneReleaseReport(context.Context, *Gene
 }
 func (UnimplementedReportServiceServer) GeneBatchReleaseReport(context.Context, *GeneBatchReleaseReportRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GeneBatchReleaseReport not implemented")
+}
+func (UnimplementedReportServiceServer) ResetAssessReport(context.Context, *ResetAssessReportRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method ResetAssessReport not implemented")
 }
 func (UnimplementedReportServiceServer) mustEmbedUnimplementedReportServiceServer() {}
 
@@ -194,6 +210,24 @@ func _ReportService_GeneBatchReleaseReport_Handler(srv interface{}, ctx context.
 	return interceptor(ctx, in, info, handler)
 }
 
+func _ReportService_ResetAssessReport_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ResetAssessReportRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ReportServiceServer).ResetAssessReport(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/zeus.report.ReportService/ResetAssessReport",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ReportServiceServer).ResetAssessReport(ctx, req.(*ResetAssessReportRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // ReportService_ServiceDesc is the grpc.ServiceDesc for ReportService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -216,6 +250,10 @@ var ReportService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GeneBatchReleaseReport",
 			Handler:    _ReportService_GeneBatchReleaseReport_Handler,
+		},
+		{
+			MethodName: "ResetAssessReport",
+			Handler:    _ReportService_ResetAssessReport_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
