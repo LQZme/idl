@@ -38,6 +38,13 @@ service ReportService {
       body: "*"
     };
   };
+
+  // 重新评估报告 (脑卒中，乳腺)
+  rpc ResetAssessReport(ResetAssessReportRequest) returns (google.protobuf.Empty) {
+    option (google.api.http) = {
+      get: "/v1/report/reassess"
+    };
+  };
 }
 
 message GetPlatformReportAddressResp{
@@ -63,4 +70,8 @@ message BatchReleaseReportItem {
 }
 message GeneBatchReleaseReportRequest {
   repeated BatchReleaseReportItem item = 1; // 修改的报告列表
+}
+
+message ResetAssessReportRequest {
+  string check_id = 1;  //检查id
 }
