@@ -15663,25 +15663,26 @@ public final class ThalloMedicalAdvice {
       "\022\014\n\004code\030\003 \001(\t\022\014\n\004name\030\004 \001(\t\022\014\n\004type\030\005 \001" +
       "(\t\022\016\n\006dosage\030\006 \001(\005\022\r\n\005total\030\007 \001(\005\022\014\n\004uni" +
       "t\030\010 \001(\t\"\033\n\rDeleteRequest\022\n\n\002id\030\001 \001(\005\"\'\n\n" +
-      "GetRequest\022\031\n\021medical_record_id\030\001 \001(\0052\314\004" +
+      "GetRequest\022\031\n\021medical_record_id\030\001 \001(\0052\216\005" +
       "\n\024MedicalAdviceService\022\214\001\n\014CreateUpdate\022" +
       ",.thallo.ExternalTreatmentMedicalAdviceD" +
       "etail\032\034.thallo.CreateUpdateResponse\"0\202\323\344" +
       "\223\002*\"%/v1/external_treatment_medical_advi" +
       "ce:\001*\022k\n\006Delete\022\025.thallo.DeleteRequest\032\026" +
       ".google.protobuf.Empty\"2\202\323\344\223\002,**/v1/exte" +
-      "rnal_treatment_medical_advice/{id}\022I\n\003Ge" +
-      "t\022\022.thallo.GetRequest\032,.thallo.ExternalT" +
-      "reatmentMedicalAdviceDetail\"\000\022r\n\010GetPlan" +
-      "s\022\027.thallo.GetPlansRequest\032\030.thallo.GetP" +
-      "lansResponse\"3\202\323\344\223\002-\022+/v1/external_treat" +
-      "ment_medical_advice/plans\022y\n\nSearchPlan\022" +
-      "\031.thallo.SearchPlanRequest\032\032.thallo.Sear" +
-      "chPlanResponse\"4\202\323\344\223\002.\022,/v1/external_tre" +
-      "atment_medical_advice/searchBU\n\006thalloB\023" +
-      "ThalloMedicalAdviceZ6gitlab.yzygs.com/ph" +
-      "ysician/idl/go/thallo/medicaladviceb\006pro" +
-      "to3"
+      "rnal_treatment_medical_advice/{id}\022\212\001\n\003G" +
+      "et\022\022.thallo.GetRequest\032,.thallo.External" +
+      "TreatmentMedicalAdviceDetail\"A\202\323\344\223\002;\0229/v" +
+      "1/external_treatment_medical_advice/{med" +
+      "ical_record_id}\022r\n\010GetPlans\022\027.thallo.Get" +
+      "PlansRequest\032\030.thallo.GetPlansResponse\"3" +
+      "\202\323\344\223\002-\022+/v1/external_treatment_medical_a" +
+      "dvice/plans\022y\n\nSearchPlan\022\031.thallo.Searc" +
+      "hPlanRequest\032\032.thallo.SearchPlanResponse" +
+      "\"4\202\323\344\223\002.\022,/v1/external_treatment_medical" +
+      "_advice/searchBU\n\006thalloB\023ThalloMedicalA" +
+      "dviceZ6gitlab.yzygs.com/physician/idl/go" +
+      "/thallo/medicaladviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

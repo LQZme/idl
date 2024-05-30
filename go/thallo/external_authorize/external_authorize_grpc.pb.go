@@ -11,6 +11,7 @@ import (
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
+	emptypb "google.golang.org/protobuf/types/known/emptypb"
 )
 
 // This is a compile-time assertion to ensure that this generated file
@@ -27,7 +28,7 @@ type AuthorizeServiceClient interface {
 	// 获取方案详情
 	Detail(ctx context.Context, in *AuthorizeDetailRequest, opts ...grpc.CallOption) (*MechanismExternalAuthorize, error)
 	// 创建方案
-	Create(ctx context.Context, in *AuthorizeCreate, opts ...grpc.CallOption) (*AuthorizeCreate, error)
+	Create(ctx context.Context, in *AuthorizeCreate, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
 type authorizeServiceClient struct {
@@ -56,8 +57,8 @@ func (c *authorizeServiceClient) Detail(ctx context.Context, in *AuthorizeDetail
 	return out, nil
 }
 
-func (c *authorizeServiceClient) Create(ctx context.Context, in *AuthorizeCreate, opts ...grpc.CallOption) (*AuthorizeCreate, error) {
-	out := new(AuthorizeCreate)
+func (c *authorizeServiceClient) Create(ctx context.Context, in *AuthorizeCreate, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/thallo.AuthorizeService/Create", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -74,7 +75,7 @@ type AuthorizeServiceServer interface {
 	// 获取方案详情
 	Detail(context.Context, *AuthorizeDetailRequest) (*MechanismExternalAuthorize, error)
 	// 创建方案
-	Create(context.Context, *AuthorizeCreate) (*AuthorizeCreate, error)
+	Create(context.Context, *AuthorizeCreate) (*emptypb.Empty, error)
 	mustEmbedUnimplementedAuthorizeServiceServer()
 }
 
@@ -88,7 +89,7 @@ func (UnimplementedAuthorizeServiceServer) List(context.Context, *AuthorizeListR
 func (UnimplementedAuthorizeServiceServer) Detail(context.Context, *AuthorizeDetailRequest) (*MechanismExternalAuthorize, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Detail not implemented")
 }
-func (UnimplementedAuthorizeServiceServer) Create(context.Context, *AuthorizeCreate) (*AuthorizeCreate, error) {
+func (UnimplementedAuthorizeServiceServer) Create(context.Context, *AuthorizeCreate) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Create not implemented")
 }
 func (UnimplementedAuthorizeServiceServer) mustEmbedUnimplementedAuthorizeServiceServer() {}

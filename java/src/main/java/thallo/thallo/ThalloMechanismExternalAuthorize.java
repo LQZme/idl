@@ -8650,46 +8650,48 @@ public final class ThalloMechanismExternalAuthorize {
     java.lang.String[] descriptorData = {
       "\n2thallo/external_authorize/external_aut" +
       "horize.proto\022\006thallo\032\034google/api/annotat" +
-      "ions.proto\"\371\001\n\017AuthorizeCreate\022\n\n\002id\030\001 \001" +
-      "(\005\022\026\n\016mechanism_code\030\002 \001(\t\022\026\n\016mechanism_" +
-      "name\030\003 \001(\t\022\017\n\007creator\030\004 \001(\t\022\023\n\013create_ti" +
-      "me\030\005 \001(\t\022\017\n\007updater\030\006 \001(\t\022\023\n\013update_time" +
-      "\030\007 \001(\t\022(\n\ttype_list\030\010 \003(\0132\025.thallo.Mecha" +
-      "nismType\0224\n\017consumable_list\030\t \003(\0132\033.thal" +
-      "lo.MechanismConsumable\"\204\002\n\032MechanismExte" +
-      "rnalAuthorize\022\n\n\002id\030\001 \001(\005\022\026\n\016mechanism_c" +
-      "ode\030\002 \001(\t\022\026\n\016mechanism_name\030\003 \001(\t\022\017\n\007cre" +
-      "ator\030\004 \001(\t\022\023\n\013create_time\030\005 \001(\t\022\017\n\007updat" +
-      "er\030\006 \001(\t\022\023\n\013update_time\030\007 \001(\t\022(\n\ttype_li" +
-      "st\030\010 \003(\0132\025.thallo.MechanismType\0224\n\017consu" +
-      "mable_list\030\t \003(\0132\033.thallo.MechanismConsu" +
-      "mable\"=\n\rMechanismType\022\024\n\014plan_type_id\030\002" +
-      " \001(\005\022\026\n\016plan_type_name\030\003 \001(\t\"E\n\023Mechanis" +
-      "mConsumable\022\025\n\rconsumable_id\030\002 \001(\005\022\027\n\017co" +
-      "nsumable_name\030\003 \001(\t\"_\n\024AuthorizeListRequ" +
-      "est\022\014\n\004page\030\001 \001(\005\022\021\n\tpage_size\030\002 \001(\005\022\026\n\016" +
-      "mechanism_code\030\007 \001(\t\022\016\n\006source\030\010 \001(\005\"Y\n\025" +
-      "AuthorizeListResponse\022\r\n\005total\030\001 \001(\005\0221\n\005" +
-      "items\030\002 \003(\0132\".thallo.MechanismExternalAu" +
-      "thorize\"$\n\026AuthorizeDetailRequest\022\n\n\002id\030" +
-      "\001 \001(\0052\364\002\n\020AuthorizeService\022s\n\004List\022\034.tha" +
-      "llo.AuthorizeListRequest\032\035.thallo.Author" +
-      "izeListResponse\".\202\323\344\223\002(\022&/v1/external_tr" +
-      "eatment_plan_allocation\022\201\001\n\006Detail\022\036.tha" +
-      "llo.AuthorizeDetailRequest\032\".thallo.Mech" +
-      "anismExternalAuthorize\"3\202\323\344\223\002-\022+/v1/exte" +
-      "rnal_treatment_plan_allocation/{id}\022g\n\006C" +
-      "reate\022\027.thallo.AuthorizeCreate\032\027.thallo." +
-      "AuthorizeCreate\"+\202\323\344\223\002%\" /v1/external_tr" +
-      "eatment_plan_type:\001*Bg\n\006thalloB ThalloMe" +
-      "chanismExternalAuthorizeZ;gitlab.yzygs.c" +
-      "om/physician/idl/go/thallo/external_auth" +
-      "orizeb\006proto3"
+      "ions.proto\032\033google/protobuf/empty.proto\"" +
+      "\371\001\n\017AuthorizeCreate\022\n\n\002id\030\001 \001(\005\022\026\n\016mecha" +
+      "nism_code\030\002 \001(\t\022\026\n\016mechanism_name\030\003 \001(\t\022" +
+      "\017\n\007creator\030\004 \001(\t\022\023\n\013create_time\030\005 \001(\t\022\017\n" +
+      "\007updater\030\006 \001(\t\022\023\n\013update_time\030\007 \001(\t\022(\n\tt" +
+      "ype_list\030\010 \003(\0132\025.thallo.MechanismType\0224\n" +
+      "\017consumable_list\030\t \003(\0132\033.thallo.Mechanis" +
+      "mConsumable\"\204\002\n\032MechanismExternalAuthori" +
+      "ze\022\n\n\002id\030\001 \001(\005\022\026\n\016mechanism_code\030\002 \001(\t\022\026" +
+      "\n\016mechanism_name\030\003 \001(\t\022\017\n\007creator\030\004 \001(\t\022" +
+      "\023\n\013create_time\030\005 \001(\t\022\017\n\007updater\030\006 \001(\t\022\023\n" +
+      "\013update_time\030\007 \001(\t\022(\n\ttype_list\030\010 \003(\0132\025." +
+      "thallo.MechanismType\0224\n\017consumable_list\030" +
+      "\t \003(\0132\033.thallo.MechanismConsumable\"=\n\rMe" +
+      "chanismType\022\024\n\014plan_type_id\030\002 \001(\005\022\026\n\016pla" +
+      "n_type_name\030\003 \001(\t\"E\n\023MechanismConsumable" +
+      "\022\025\n\rconsumable_id\030\002 \001(\005\022\027\n\017consumable_na" +
+      "me\030\003 \001(\t\"_\n\024AuthorizeListRequest\022\014\n\004page" +
+      "\030\001 \001(\005\022\021\n\tpage_size\030\002 \001(\005\022\026\n\016mechanism_c" +
+      "ode\030\007 \001(\t\022\016\n\006source\030\010 \001(\005\"Y\n\025AuthorizeLi" +
+      "stResponse\022\r\n\005total\030\001 \001(\005\0221\n\005items\030\002 \003(\013" +
+      "2\".thallo.MechanismExternalAuthorize\"$\n\026" +
+      "AuthorizeDetailRequest\022\n\n\002id\030\001 \001(\0052\363\002\n\020A" +
+      "uthorizeService\022s\n\004List\022\034.thallo.Authori" +
+      "zeListRequest\032\035.thallo.AuthorizeListResp" +
+      "onse\".\202\323\344\223\002(\022&/v1/external_treatment_pla" +
+      "n_allocation\022\201\001\n\006Detail\022\036.thallo.Authori" +
+      "zeDetailRequest\032\".thallo.MechanismExtern" +
+      "alAuthorize\"3\202\323\344\223\002-\022+/v1/external_treatm" +
+      "ent_plan_allocation/{id}\022f\n\006Create\022\027.tha" +
+      "llo.AuthorizeCreate\032\026.google.protobuf.Em" +
+      "pty\"+\202\323\344\223\002%\" /v1/external_treatment_plan" +
+      "_type:\001*Bg\n\006thalloB ThalloMechanismExter" +
+      "nalAuthorizeZ;gitlab.yzygs.com/physician" +
+      "/idl/go/thallo/external_authorizeb\006proto" +
+      "3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           com.google.api.AnnotationsProto.getDescriptor(),
+          com.google.protobuf.EmptyProto.getDescriptor(),
         });
     internal_static_thallo_AuthorizeCreate_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -8739,6 +8741,7 @@ public final class ThalloMechanismExternalAuthorize {
     com.google.protobuf.Descriptors.FileDescriptor
         .internalUpdateFileDescriptor(descriptor, registry);
     com.google.api.AnnotationsProto.getDescriptor();
+    com.google.protobuf.EmptyProto.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

@@ -6442,6 +6442,39 @@
 				]
 			}
 		},
+		"/v1/external_treatment_medical_advice/{medical_record_id}": {
+			"get": {
+				"operationId": "MedicalAdviceService_Get",
+				"parameters": [
+					{
+						"description": "病历id",
+						"format": "int32",
+						"in": "path",
+						"name": "medical_record_id",
+						"required": true,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloExternalTreatmentMedicalAdviceDetail"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取外治方案",
+				"tags": [
+					"MedicalAdviceService"
+				]
+			}
+		},
 		"/v1/external_treatment_order/print/{orderNo}": {
 			"get": {
 				"operationId": "OrderService_OrderPrint",

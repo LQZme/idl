@@ -78,28 +78,28 @@ public final class AuthorizeServiceGrpc {
   }
 
   private static volatile io.grpc.MethodDescriptor<thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate,
-      thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate> getCreateMethod;
+      com.google.protobuf.Empty> getCreateMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "Create",
       requestType = thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate.class,
-      responseType = thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate.class,
+      responseType = com.google.protobuf.Empty.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate,
-      thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate> getCreateMethod() {
-    io.grpc.MethodDescriptor<thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate, thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate> getCreateMethod;
+      com.google.protobuf.Empty> getCreateMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate, com.google.protobuf.Empty> getCreateMethod;
     if ((getCreateMethod = AuthorizeServiceGrpc.getCreateMethod) == null) {
       synchronized (AuthorizeServiceGrpc.class) {
         if ((getCreateMethod = AuthorizeServiceGrpc.getCreateMethod) == null) {
           AuthorizeServiceGrpc.getCreateMethod = getCreateMethod =
-              io.grpc.MethodDescriptor.<thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate, thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate>newBuilder()
+              io.grpc.MethodDescriptor.<thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate, com.google.protobuf.Empty>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Create"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate.getDefaultInstance()))
+                  com.google.protobuf.Empty.getDefaultInstance()))
               .setSchemaDescriptor(new AuthorizeServiceMethodDescriptorSupplier("Create"))
               .build();
         }
@@ -182,7 +182,7 @@ public final class AuthorizeServiceGrpc {
      * </pre>
      */
     public void create(thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate request,
-        io.grpc.stub.StreamObserver<thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate> responseObserver) {
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateMethod(), responseObserver);
     }
 
@@ -207,7 +207,7 @@ public final class AuthorizeServiceGrpc {
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate,
-                thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate>(
+                com.google.protobuf.Empty>(
                   this, METHODID_CREATE)))
           .build();
     }
@@ -255,7 +255,7 @@ public final class AuthorizeServiceGrpc {
      * </pre>
      */
     public void create(thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate request,
-        io.grpc.stub.StreamObserver<thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate> responseObserver) {
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getCreateMethod(), getCallOptions()), request, responseObserver);
     }
@@ -300,7 +300,7 @@ public final class AuthorizeServiceGrpc {
      * 创建方案
      * </pre>
      */
-    public thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate create(thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate request) {
+    public com.google.protobuf.Empty create(thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getCreateMethod(), getCallOptions(), request);
     }
@@ -347,7 +347,7 @@ public final class AuthorizeServiceGrpc {
      * 创建方案
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate> create(
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> create(
         thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getCreateMethod(), getCallOptions()), request);
@@ -385,7 +385,7 @@ public final class AuthorizeServiceGrpc {
           break;
         case METHODID_CREATE:
           serviceImpl.create((thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate) request,
-              (io.grpc.stub.StreamObserver<thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate>) responseObserver);
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         default:
           throw new AssertionError();

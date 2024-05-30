@@ -109,7 +109,8 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/thalloAuthorizeCreate"
+              "type": "object",
+              "properties": {}
             }
           },
           "default": {
