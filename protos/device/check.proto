@@ -529,6 +529,8 @@ enum Check_Status{
     WAITING = 0;
     //已检查
     DONE = 10;
+    //待评估
+    PENDING_EVALUATION = 11;
     //已取消
     CANCELLED = 20;
     //报告生成中
