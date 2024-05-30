@@ -67,7 +67,8 @@ message CreateMedicalRecordRequest {
 message GetMedicalRecordResponse {
   apollo.medical_record.MedicalRecord medical_record = 1; // 病历基础信息
   repeated apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2; // 处方列表
-  apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3; // 外治方案
+//  apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3; // 外治方案
+  thallo.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3; // 外治方案
   apollo.patient.Patient patient = 4; // 患者信息
   apollo.examination_medical_advice.GetResponse examinations = 5; // 检查项目列表
 }
