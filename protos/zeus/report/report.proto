@@ -74,4 +74,5 @@ message GeneBatchReleaseReportRequest {
 
 message ResetAssessReportRequest {
   string check_id = 1;  //检查id
+  string reportId = 2; // 报告ID
 }
