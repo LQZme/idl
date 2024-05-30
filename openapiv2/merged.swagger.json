@@ -15675,23 +15675,6 @@
 			},
 			"type": "object"
 		},
-		"apolloexternal_treatment_medical_adviceExternalTreatmentPlanRequest": {
-			"properties": {
-				"external_treatment_project": {
-					"$ref": "#/definitions/apolloexternal_treatment_medical_adviceExternalTreatmentProject",
-					"title": "外治项目"
-				},
-				"materials": {
-					"items": {
-						"$ref": "#/definitions/apolloexternal_treatment_medical_adviceProjectMaterial",
-						"type": "object"
-					},
-					"title": "材料列表",
-					"type": "array"
-				}
-			},
-			"type": "object"
-		},
 		"apolloexternal_treatment_medical_adviceExternalTreatmentProject": {
 			"properties": {
 				"days": {
@@ -31679,8 +31662,9 @@
 					"title": "检查项目列表"
 				},
 				"external_treatment_medical_advice": {
-					"$ref": "#/definitions/apolloexternal_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail",
-					"title": "外治方案"
+					"$ref": "#/definitions/thalloExternalTreatmentMedicalAdviceDetail",
+					"description": "外治方案",
+					"title": "apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3; // 外治方案"
 				},
 				"medical_record": {
 					"$ref": "#/definitions/medical_recordMedicalRecord",
