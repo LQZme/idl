@@ -8,6 +8,7 @@ option java_outer_classname = "ThalloOrderService";
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
 import "thallo/plan/plan.proto";
+import "google/protobuf/wrappers.proto";
 
 service OrderService{
   // 创建外治订单
@@ -185,7 +186,7 @@ message OrderStatisticResponse{
 
     int32 totalNum = 2;
 
-    int32 surplusNum = 3;
+    google.protobuf.Int32Value surplusNum = 3;
   }
 
 }
