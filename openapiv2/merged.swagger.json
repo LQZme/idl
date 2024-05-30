@@ -12019,6 +12019,39 @@
 				]
 			}
 		},
+		"/v1/qibo/chief_complaint/split_word": {
+			"post": {
+				"operationId": "QiboConsultationService_ChiefComplaintSplitWord",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/qibo_consultationChiefComplaintSplitWordRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/qibo_consultationChiefComplaintSplitWordResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "主诉拆词，算法分的",
+				"tags": [
+					"QiboConsultationService"
+				]
+			}
+		},
 		"/v1/qibo/consultation": {
 			"post": {
 				"operationId": "QiboConsultationService_Consultation",
@@ -12219,7 +12252,7 @@
 						}
 					}
 				},
-				"summary": "主诉、现病史分词",
+				"summary": "主诉、现病史分词，自己分的",
 				"tags": [
 					"QiboConsultationService"
 				]
@@ -15664,6 +15697,9 @@
 				"age": {
 					"format": "int64",
 					"title": "年龄",
+					"type": "string"
+				},
+				"birthday": {
 					"type": "string"
 				},
 				"checkId": {
@@ -19792,6 +19828,9 @@
 					"title": "采集时间 非必传，如果不传值默认为请求时间",
 					"type": "string"
 				},
+				"checkId": {
+					"type": "string"
+				},
 				"checkRecordVo": {
 					"$ref": "#/definitions/medicalCheckRecordVo",
 					"title": "检查记录信息"
@@ -20195,6 +20234,10 @@
 				},
 				"bedNumber": {
 					"title": "病床号",
+					"type": "string"
+				},
+				"birthday": {
+					"title": "生日",
 					"type": "string"
 				},
 				"checkMark": {
@@ -24476,6 +24519,10 @@
 					"title": "病床号",
 					"type": "string"
 				},
+				"birthday": {
+					"title": "生日",
+					"type": "string"
+				},
 				"checkMark": {
 					"format": "int32",
 					"title": "特殊检查标志",
@@ -27676,6 +27723,10 @@
 				},
 				"bedNumber": {
 					"title": "病床号",
+					"type": "string"
+				},
+				"birthday": {
+					"title": "生日",
 					"type": "string"
 				},
 				"checkMark": {
@@ -32917,6 +32968,30 @@
 			},
 			"type": "object"
 		},
+		"qibo_consultationChiefComplaintSplitWordRequest": {
+			"properties": {
+				"word": {
+					"items": {
+						"$ref": "#/definitions/qibo_consultationword",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"qibo_consultationChiefComplaintSplitWordResponse": {
+			"properties": {
+				"result": {
+					"items": {
+						"$ref": "#/definitions/qibo_consultationSplitWord",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"qibo_consultationConsultationRequest": {
 			"properties": {
 				"age": {
@@ -33048,6 +33123,19 @@
 					"format": "float",
 					"title": "药品数值",
 					"type": "number"
+				}
+			},
+			"type": "object"
+		},
+		"qibo_consultationDisplayPrescriptionInfo": {
+			"properties": {
+				"data": {
+					"title": "方剂",
+					"type": "string"
+				},
+				"name": {
+					"title": "名称",
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -33187,13 +33275,6 @@
 					},
 					"type": "array"
 				},
-				"diaplay_prescription_info": {
-					"items": {
-						"$ref": "#/definitions/qibo_consultationDiagnosisItem",
-						"type": "object"
-					},
-					"type": "array"
-				},
 				"diet_therapy": {
 					"items": {
 						"type": "string"
@@ -33206,6 +33287,13 @@
 						"type": "string"
 					},
 					"title": "症状",
+					"type": "array"
+				},
+				"display_prescription_info": {
+					"items": {
+						"$ref": "#/definitions/qibo_consultationDisplayPrescriptionInfo",
+						"type": "object"
+					},
 					"type": "array"
 				},
 				"doctor_advice": {
@@ -33312,6 +33400,24 @@
 			},
 			"type": "object"
 		},
+		"qibo_consultationSplitWord": {
+			"properties": {
+				"code": {
+					"type": "string"
+				},
+				"name": {
+					"type": "string"
+				},
+				"word": {
+					"items": {
+						"$ref": "#/definitions/qibo_consultationword",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"qibo_consultationTreatmentRecommendResponse": {
 			"properties": {
 				"ai_recommend": {
@@ -33382,6 +33488,10 @@
 					"title": "性别",
 					"type": "string"
 				},
+				"single": {
+					"title": "单选还是多选项：true是单选，false是多选",
+					"type": "string"
+				},
 				"source": {
 					"format": "int64",
 					"title": "0点选 1自由输入",
@@ -33393,6 +33503,17 @@
 						"type": "object"
 					},
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"qibo_consultationword": {
+			"properties": {
+				"code": {
+					"type": "string"
+				},
+				"name": {
+					"type": "string"
 				}
 			},
 			"type": "object"

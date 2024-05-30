@@ -3293,6 +3293,10 @@
           "type": "integer",
           "format": "int32",
           "title": "检查状态0待检查 10已检查"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "生日"
         }
       }
     },
@@ -4548,6 +4552,10 @@
           "type": "integer",
           "format": "int32",
           "title": "检查状态0待检查 10已检查"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "生日"
         }
       }
     },
