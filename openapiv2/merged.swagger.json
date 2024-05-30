@@ -32970,11 +32970,12 @@
 		},
 		"qibo_consultationChiefComplaintSplitWordRequest": {
 			"properties": {
-				"code": {
-					"type": "string"
-				},
-				"name": {
-					"type": "string"
+				"word": {
+					"items": {
+						"$ref": "#/definitions/qibo_consultationword",
+						"type": "object"
+					},
+					"type": "array"
 				}
 			},
 			"type": "object"

@@ -959,11 +959,12 @@
     "qibo_consultationChiefComplaintSplitWordRequest": {
       "type": "object",
       "properties": {
-        "name": {
-          "type": "string"
-        },
-        "code": {
-          "type": "string"
+        "word": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationword"
+          }
         }
       }
     },
