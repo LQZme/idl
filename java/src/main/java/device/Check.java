@@ -37,6 +37,14 @@ public final class Check {
     DONE(10),
     /**
      * <pre>
+     *待评估
+     * </pre>
+     *
+     * <code>PENDING_EVALUATION = 11;</code>
+     */
+    PENDING_EVALUATION(11),
+    /**
+     * <pre>
      *已取消
      * </pre>
      *
@@ -94,6 +102,14 @@ public final class Check {
      * <code>DONE = 10;</code>
      */
     public static final int DONE_VALUE = 10;
+    /**
+     * <pre>
+     *待评估
+     * </pre>
+     *
+     * <code>PENDING_EVALUATION = 11;</code>
+     */
+    public static final int PENDING_EVALUATION_VALUE = 11;
     /**
      * <pre>
      *已取消
@@ -162,6 +178,7 @@ public final class Check {
       switch (value) {
         case 0: return WAITING;
         case 10: return DONE;
+        case 11: return PENDING_EVALUATION;
         case 20: return CANCELLED;
         case 30: return REPORT_GENERATING;
         case 40: return REPORT_GENERATE_FAILED;
@@ -39133,57 +39150,57 @@ public final class Check {
       "nspectProjectCode\"%\n\025CheckIdStatusRespon" +
       "se\022\014\n\004flag\030\001 \001(\010\"!\n\016CheckIdRequest\022\017\n\007ch" +
       "eckId\030\001 \001(\t\"9\n\025CheckIdContentRequest\022\017\n\007" +
-      "checkId\030\001 \001(\t\022\017\n\007content\030\002 \001(\t*\227\001\n\014Check" +
-      "_Status\022\013\n\007WAITING\020\000\022\010\n\004DONE\020\n\022\r\n\tCANCEL" +
-      "LED\020\024\022\025\n\021REPORT_GENERATING\020\036\022\032\n\026REPORT_G" +
-      "ENERATE_FAILED\020(\022\030\n\024REPORT_WAITING_EDITE" +
-      "\0202\022\024\n\020REPORT_PUBLISHED\020<2\335\r\n\014CheckServic" +
-      "e\022u\n\016UploadInfrared\022\033.device.InfraredDat" +
-      "aRequest\032\032.device.InfraredVoResponse\"*\202\323" +
-      "\344\223\002$\"\037/infrared-check/infrared/upload:\001*" +
-      "\022\214\001\n\024QueryClinicCheckList\022\".device.Clini" +
-      "cCheckQueryDtoRequest\032#.device.CheckInfo" +
-      "ListVoPageResponse\"+\202\323\344\223\002%\" /infrared-ch" +
-      "eck/clinicCheck/list:\001*\022\214\001\n\024QueryDeviceC" +
-      "heckList\022\".device.DeviceCheckQueryDtoReq" +
-      "uest\032#.device.CheckInfoListVoPageRespons" +
-      "e\"+\202\323\344\223\002%\" /infrared-check/deviceCheck/l" +
-      "ist:\001*\022\200\001\n\027CreateClinicCheckRecord\022\023.dev" +
-      "ice.CheckRecord\032\033.device.CreateCheckResp" +
-      "onse\"3\202\323\344\223\002-\"(/infrared-check/clinicChec" +
-      "k/createRecord:\001*\022\220\001\n\027CreateDeviceCheckR" +
-      "ecord\022).device.CreateCheckRecordInsertDt" +
-      "oRequest\032\025.device.CheckRecordVo\"3\202\323\344\223\002-\"" +
-      "(/infrared-check/deviceCheck/createRecor" +
-      "d:\001*\022\177\n\023GetDeviceCheckAlias\022\027.device.Dev" +
-      "iceSnRequest\032\034.device.CheckAliasVoRespon" +
-      "se\"1\202\323\344\223\002+\022)/infrared-check/deviceCheck/" +
-      "getCheckAlias\022q\n\rGetRecordById\022\026.device." +
-      "CheckIdRequest\032\025.device.CheckRecordVo\"1\202" +
-      "\323\344\223\002+\022)/infrared-check/clinicCheck/getRe" +
-      "cordById\022\206\001\n\025UpdateStatusByCheckId\022\034.dev" +
-      "ice.CheckIdStatusRequest\032\035.device.CheckI" +
-      "dStatusResponse\"0\202\323\344\223\002*\"%/infrared-check" +
-      "/updateStatusByCheckId:\001*\022q\n\014GetLastChec" +
-      "k\022\030.device.CheckLastRequest\032\025.device.Che" +
-      "ckRecordVo\"0\202\323\344\223\002*\022(/infrared-check/clin" +
-      "icCheck/getLastCheck\022\203\001\n\025GetLastCheckAll" +
-      "Status\022\030.device.CheckLastRequest\032\025.devic" +
-      "e.CheckRecordVo\"9\202\323\344\223\0023\0221/infrared-check" +
-      "/clinicCheck/getLastCheckAllStatus\022\211\001\n\026U" +
-      "pdateContentByCheckId\022\035.device.CheckIdCo" +
-      "ntentRequest\032\035.device.CheckIdStatusRespo" +
-      "nse\"1\202\323\344\223\002+\"&/infrared-check/UpdateConte" +
-      "ntByCheckId:\001*\022\221\001\n\026GetCheckListByCheckId" +
-      "s\022\027.device.CheckIdsRequest\032\037.device.Chec" +
-      "kInfoListVoResponse\"=\202\323\344\223\0027\"2/infrared-c" +
-      "heck/clinicCheck/getCheckListByCheckIds:" +
-      "\001*\022\213\001\n\020SaveInfraredTemp\022\037.device.SaveInf" +
-      "raredTempRequest\032 .device.SaveInfraredTe" +
-      "mpResponse\"4\202\323\344\223\002.\")/infrared-check/infr" +
-      "ared/saveInfraredTemp:\001*B9\n\006deviceB\005Chec" +
-      "kZ(gitlab.yzygs.com/physician/idl/go/dev" +
-      "iceb\006proto3"
+      "checkId\030\001 \001(\t\022\017\n\007content\030\002 \001(\t*\257\001\n\014Check" +
+      "_Status\022\013\n\007WAITING\020\000\022\010\n\004DONE\020\n\022\026\n\022PENDIN" +
+      "G_EVALUATION\020\013\022\r\n\tCANCELLED\020\024\022\025\n\021REPORT_" +
+      "GENERATING\020\036\022\032\n\026REPORT_GENERATE_FAILED\020(" +
+      "\022\030\n\024REPORT_WAITING_EDITE\0202\022\024\n\020REPORT_PUB" +
+      "LISHED\020<2\335\r\n\014CheckService\022u\n\016UploadInfra" +
+      "red\022\033.device.InfraredDataRequest\032\032.devic" +
+      "e.InfraredVoResponse\"*\202\323\344\223\002$\"\037/infrared-" +
+      "check/infrared/upload:\001*\022\214\001\n\024QueryClinic" +
+      "CheckList\022\".device.ClinicCheckQueryDtoRe" +
+      "quest\032#.device.CheckInfoListVoPageRespon" +
+      "se\"+\202\323\344\223\002%\" /infrared-check/clinicCheck/" +
+      "list:\001*\022\214\001\n\024QueryDeviceCheckList\022\".devic" +
+      "e.DeviceCheckQueryDtoRequest\032#.device.Ch" +
+      "eckInfoListVoPageResponse\"+\202\323\344\223\002%\" /infr" +
+      "ared-check/deviceCheck/list:\001*\022\200\001\n\027Creat" +
+      "eClinicCheckRecord\022\023.device.CheckRecord\032" +
+      "\033.device.CreateCheckResponse\"3\202\323\344\223\002-\"(/i" +
+      "nfrared-check/clinicCheck/createRecord:\001" +
+      "*\022\220\001\n\027CreateDeviceCheckRecord\022).device.C" +
+      "reateCheckRecordInsertDtoRequest\032\025.devic" +
+      "e.CheckRecordVo\"3\202\323\344\223\002-\"(/infrared-check" +
+      "/deviceCheck/createRecord:\001*\022\177\n\023GetDevic" +
+      "eCheckAlias\022\027.device.DeviceSnRequest\032\034.d" +
+      "evice.CheckAliasVoResponse\"1\202\323\344\223\002+\022)/inf" +
+      "rared-check/deviceCheck/getCheckAlias\022q\n" +
+      "\rGetRecordById\022\026.device.CheckIdRequest\032\025" +
+      ".device.CheckRecordVo\"1\202\323\344\223\002+\022)/infrared" +
+      "-check/clinicCheck/getRecordById\022\206\001\n\025Upd" +
+      "ateStatusByCheckId\022\034.device.CheckIdStatu" +
+      "sRequest\032\035.device.CheckIdStatusResponse\"" +
+      "0\202\323\344\223\002*\"%/infrared-check/updateStatusByC" +
+      "heckId:\001*\022q\n\014GetLastCheck\022\030.device.Check" +
+      "LastRequest\032\025.device.CheckRecordVo\"0\202\323\344\223" +
+      "\002*\022(/infrared-check/clinicCheck/getLastC" +
+      "heck\022\203\001\n\025GetLastCheckAllStatus\022\030.device." +
+      "CheckLastRequest\032\025.device.CheckRecordVo\"" +
+      "9\202\323\344\223\0023\0221/infrared-check/clinicCheck/get" +
+      "LastCheckAllStatus\022\211\001\n\026UpdateContentByCh" +
+      "eckId\022\035.device.CheckIdContentRequest\032\035.d" +
+      "evice.CheckIdStatusResponse\"1\202\323\344\223\002+\"&/in" +
+      "frared-check/UpdateContentByCheckId:\001*\022\221" +
+      "\001\n\026GetCheckListByCheckIds\022\027.device.Check" +
+      "IdsRequest\032\037.device.CheckInfoListVoRespo" +
+      "nse\"=\202\323\344\223\0027\"2/infrared-check/clinicCheck" +
+      "/getCheckListByCheckIds:\001*\022\213\001\n\020SaveInfra" +
+      "redTemp\022\037.device.SaveInfraredTempRequest" +
+      "\032 .device.SaveInfraredTempResponse\"4\202\323\344\223" +
+      "\002.\")/infrared-check/infrared/saveInfrare" +
+      "dTemp:\001*B9\n\006deviceB\005CheckZ(gitlab.yzygs." +
+      "com/physician/idl/go/deviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
