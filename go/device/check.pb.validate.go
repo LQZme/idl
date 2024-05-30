@@ -1437,6 +1437,10 @@ func (m *CheckRecord) validate(all bool) error {
 		// no validation rules for Project
 	}
 
+	if m.Birthday != nil {
+		// no validation rules for Birthday
+	}
+
 	if len(errors) > 0 {
 		return CheckRecordMultiError(errors)
 	}

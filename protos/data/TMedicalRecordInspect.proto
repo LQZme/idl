@@ -222,6 +222,8 @@ message TMedicalRecordInspect {
   //检查状态0待检查 10已检查
   int32 inspectStatus = 79;
 
+  // 生日
+  string birthday = 80;
 }
 
 
@@ -396,6 +398,9 @@ message CreateTMedicalRecordInspectRequest {
 
   //检查状态0待检查 10已检查
   int32 inspectStatus = 77;
+
+  // 生日
+  string birthday = 78;
 }
 
 message CreateTMedicalRecordInspectResponse {
@@ -569,6 +574,9 @@ message UpdateTMedicalRecordInspectRequest {
 
   //检查状态0待检查 10已检查
   int32 inspectStatus = 78;
+
+  // 生日
+  string birthday = 79;
 
 }
 
