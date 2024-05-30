@@ -61,6 +61,26 @@ service InfraredMedicalReportService {
       body: "*"
     };
   }
+
+
+
+
+  // 更新报告状态，仅供脑卒中，乳腺报告使用，待评估状态值为：11
+  rpc UpdateReportStatus(UpdateReportStatusRequest) returns (UpdateReportStatusResponse) {
+    option (google.api.http) = {
+      post: "/v1/infrared/medical/report/update_status{report_id}"
+      body: "*"
+    };
+  }
+}
+// 报告状态请求
+message UpdateReportStatusRequest {
+  string status = 1; // 报告状态
+}
+
+// 报告状态响应
+message UpdateReportStatusResponse {
+  string result = 1;
 }
 
 //脑卒中报告初始化结构
