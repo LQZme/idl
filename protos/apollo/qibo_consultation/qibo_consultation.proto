@@ -206,8 +206,7 @@ message ParticipleResponse {
 }
 
 message ChiefComplaintSplitWordRequest {
-    string name =1;
-    string code = 2;
+   repeated word word = 1;
 }
 
 message ChiefComplaintSplitWordResponse {
