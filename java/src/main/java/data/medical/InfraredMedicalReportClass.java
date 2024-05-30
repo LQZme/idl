@@ -35,20 +35,10 @@ public final class InfraredMedicalReportClass {
      * 报告状态
      * </pre>
      *
-     * <code>string status = 2;</code>
+     * <code>int32 status = 2;</code>
      * @return The status.
      */
-    java.lang.String getStatus();
-    /**
-     * <pre>
-     * 报告状态
-     * </pre>
-     *
-     * <code>string status = 2;</code>
-     * @return The bytes for status.
-     */
-    com.google.protobuf.ByteString
-        getStatusBytes();
+    int getStatus();
   }
   /**
    * <pre>
@@ -68,7 +58,6 @@ public final class InfraredMedicalReportClass {
     }
     private UpdateReportStatusRequest() {
       reportId_ = "";
-      status_ = "";
     }
 
     @java.lang.Override
@@ -131,50 +120,18 @@ public final class InfraredMedicalReportClass {
     }
 
     public static final int STATUS_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object status_ = "";
+    private int status_ = 0;
     /**
      * <pre>
      * 报告状态
      * </pre>
      *
-     * <code>string status = 2;</code>
+     * <code>int32 status = 2;</code>
      * @return The status.
      */
     @java.lang.Override
-    public java.lang.String getStatus() {
-      java.lang.Object ref = status_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        status_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 报告状态
-     * </pre>
-     *
-     * <code>string status = 2;</code>
-     * @return The bytes for status.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getStatusBytes() {
-      java.lang.Object ref = status_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        status_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public int getStatus() {
+      return status_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -194,8 +151,8 @@ public final class InfraredMedicalReportClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, reportId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(status_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, status_);
+      if (status_ != 0) {
+        output.writeInt32(2, status_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -209,8 +166,9 @@ public final class InfraredMedicalReportClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, reportId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(status_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, status_);
+      if (status_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(2, status_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -229,8 +187,8 @@ public final class InfraredMedicalReportClass {
 
       if (!getReportId()
           .equals(other.getReportId())) return false;
-      if (!getStatus()
-          .equals(other.getStatus())) return false;
+      if (getStatus()
+          != other.getStatus()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -245,7 +203,7 @@ public final class InfraredMedicalReportClass {
       hash = (37 * hash) + REPORT_ID_FIELD_NUMBER;
       hash = (53 * hash) + getReportId().hashCode();
       hash = (37 * hash) + STATUS_FIELD_NUMBER;
-      hash = (53 * hash) + getStatus().hashCode();
+      hash = (53 * hash) + getStatus();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -382,7 +340,7 @@ public final class InfraredMedicalReportClass {
         super.clear();
         bitField0_ = 0;
         reportId_ = "";
-        status_ = "";
+        status_ = 0;
         return this;
       }
 
@@ -473,10 +431,8 @@ public final class InfraredMedicalReportClass {
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (!other.getStatus().isEmpty()) {
-          status_ = other.status_;
-          bitField0_ |= 0x00000002;
-          onChanged();
+        if (other.getStatus() != 0) {
+          setStatus(other.getStatus());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -509,11 +465,11 @@ public final class InfraredMedicalReportClass {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
-              case 18: {
-                status_ = input.readStringRequireUtf8();
+              case 16: {
+                status_ = input.readInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 18
+              } // case 16
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -603,60 +559,30 @@ public final class InfraredMedicalReportClass {
         return this;
       }
 
-      private java.lang.Object status_ = "";
+      private int status_ ;
       /**
        * <pre>
        * 报告状态
        * </pre>
        *
-       * <code>string status = 2;</code>
+       * <code>int32 status = 2;</code>
        * @return The status.
        */
-      public java.lang.String getStatus() {
-        java.lang.Object ref = status_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          status_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public int getStatus() {
+        return status_;
       }
       /**
        * <pre>
        * 报告状态
        * </pre>
        *
-       * <code>string status = 2;</code>
-       * @return The bytes for status.
-       */
-      public com.google.protobuf.ByteString
-          getStatusBytes() {
-        java.lang.Object ref = status_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          status_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 报告状态
-       * </pre>
-       *
-       * <code>string status = 2;</code>
+       * <code>int32 status = 2;</code>
        * @param value The status to set.
        * @return This builder for chaining.
        */
-      public Builder setStatus(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setStatus(int value) {
+
         status_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
@@ -667,30 +593,12 @@ public final class InfraredMedicalReportClass {
        * 报告状态
        * </pre>
        *
-       * <code>string status = 2;</code>
+       * <code>int32 status = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearStatus() {
-        status_ = getDefaultInstance().getStatus();
         bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 报告状态
-       * </pre>
-       *
-       * <code>string status = 2;</code>
-       * @param value The bytes for status to set.
-       * @return This builder for chaining.
-       */
-      public Builder setStatusBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        status_ = value;
-        bitField0_ |= 0x00000002;
+        status_ = 0;
         onChanged();
         return this;
       }
@@ -37611,7 +37519,7 @@ public final class InfraredMedicalReportClass {
       "/infrared_v2_algorithm/infrared_v2_algor" +
       "ithm.proto\032 data/TMedicalRecordInspect.p" +
       "roto\">\n\031UpdateReportStatusRequest\022\021\n\trep" +
-      "ort_id\030\001 \001(\t\022\016\n\006status\030\002 \001(\t\",\n\032UpdateRe" +
+      "ort_id\030\001 \001(\t\022\016\n\006status\030\002 \001(\005\",\n\032UpdateRe" +
       "portStatusResponse\022\016\n\006result\030\001 \001(\t\"[\n\005Br" +
       "ain\022\022\n\nrisk_level\030\001 \001(\t\022\031\n\021check_descrip" +
       "tion\030\002 \001(\t\022\014\n\004heat\030\003 \001(\t\022\025\n\rischemic_sit" +

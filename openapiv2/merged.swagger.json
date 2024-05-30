@@ -7814,8 +7814,9 @@
 						"schema": {
 							"properties": {
 								"status": {
+									"format": "int32",
 									"title": "报告状态",
-									"type": "string"
+									"type": "integer"
 								}
 							},
 							"title": "报告状态请求",
