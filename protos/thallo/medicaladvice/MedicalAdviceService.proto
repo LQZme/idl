@@ -31,7 +31,7 @@ service MedicalAdviceService {
   rpc Get(GetRequest) returns(ExternalTreatmentMedicalAdviceDetail) {
     option (google.api.http) = {
       get: "/v1/external_treatment_medical_advice/{id}"
-    }
+    };
   };
   
   // 获取可执行的方案列表
