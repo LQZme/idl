@@ -34063,21 +34063,11 @@
 			"title": "地区item表",
 			"type": "object"
 		},
-		"reportBatchReleaseReportItem": {
-			"properties": {
-				"check_id": {
-					"title": "检查id",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
 		"reportGeneBatchReleaseReportRequest": {
 			"properties": {
-				"item": {
+				"check_id": {
 					"items": {
-						"$ref": "#/definitions/reportBatchReleaseReportItem",
-						"type": "object"
+						"type": "string"
 					},
 					"title": "修改的报告列表",
 					"type": "array"

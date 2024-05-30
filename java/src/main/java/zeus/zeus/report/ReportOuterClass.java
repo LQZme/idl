@@ -2239,594 +2239,6 @@ public final class ReportOuterClass {
 
   }
 
-  public interface BatchReleaseReportItemOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:zeus.report.BatchReleaseReportItem)
-      com.google.protobuf.MessageOrBuilder {
-
-    /**
-     * <pre>
-     *检查id
-     * </pre>
-     *
-     * <code>string check_id = 2;</code>
-     * @return The checkId.
-     */
-    java.lang.String getCheckId();
-    /**
-     * <pre>
-     *检查id
-     * </pre>
-     *
-     * <code>string check_id = 2;</code>
-     * @return The bytes for checkId.
-     */
-    com.google.protobuf.ByteString
-        getCheckIdBytes();
-  }
-  /**
-   * Protobuf type {@code zeus.report.BatchReleaseReportItem}
-   */
-  public static final class BatchReleaseReportItem extends
-      com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:zeus.report.BatchReleaseReportItem)
-      BatchReleaseReportItemOrBuilder {
-  private static final long serialVersionUID = 0L;
-    // Use BatchReleaseReportItem.newBuilder() to construct.
-    private BatchReleaseReportItem(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
-      super(builder);
-    }
-    private BatchReleaseReportItem() {
-      checkId_ = "";
-    }
-
-    @java.lang.Override
-    @SuppressWarnings({"unused"})
-    protected java.lang.Object newInstance(
-        UnusedPrivateParameter unused) {
-      return new BatchReleaseReportItem();
-    }
-
-    public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return zeus.report.ReportOuterClass.internal_static_zeus_report_BatchReleaseReportItem_descriptor;
-    }
-
-    @java.lang.Override
-    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return zeus.report.ReportOuterClass.internal_static_zeus_report_BatchReleaseReportItem_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              zeus.report.ReportOuterClass.BatchReleaseReportItem.class, zeus.report.ReportOuterClass.BatchReleaseReportItem.Builder.class);
-    }
-
-    public static final int CHECK_ID_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object checkId_ = "";
-    /**
-     * <pre>
-     *检查id
-     * </pre>
-     *
-     * <code>string check_id = 2;</code>
-     * @return The checkId.
-     */
-    @java.lang.Override
-    public java.lang.String getCheckId() {
-      java.lang.Object ref = checkId_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        checkId_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *检查id
-     * </pre>
-     *
-     * <code>string check_id = 2;</code>
-     * @return The bytes for checkId.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getCheckIdBytes() {
-      java.lang.Object ref = checkId_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        checkId_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    private byte memoizedIsInitialized = -1;
-    @java.lang.Override
-    public final boolean isInitialized() {
-      byte isInitialized = memoizedIsInitialized;
-      if (isInitialized == 1) return true;
-      if (isInitialized == 0) return false;
-
-      memoizedIsInitialized = 1;
-      return true;
-    }
-
-    @java.lang.Override
-    public void writeTo(com.google.protobuf.CodedOutputStream output)
-                        throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, checkId_);
-      }
-      getUnknownFields().writeTo(output);
-    }
-
-    @java.lang.Override
-    public int getSerializedSize() {
-      int size = memoizedSize;
-      if (size != -1) return size;
-
-      size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, checkId_);
-      }
-      size += getUnknownFields().getSerializedSize();
-      memoizedSize = size;
-      return size;
-    }
-
-    @java.lang.Override
-    public boolean equals(final java.lang.Object obj) {
-      if (obj == this) {
-       return true;
-      }
-      if (!(obj instanceof zeus.report.ReportOuterClass.BatchReleaseReportItem)) {
-        return super.equals(obj);
-      }
-      zeus.report.ReportOuterClass.BatchReleaseReportItem other = (zeus.report.ReportOuterClass.BatchReleaseReportItem) obj;
-
-      if (!getCheckId()
-          .equals(other.getCheckId())) return false;
-      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-      return true;
-    }
-
-    @java.lang.Override
-    public int hashCode() {
-      if (memoizedHashCode != 0) {
-        return memoizedHashCode;
-      }
-      int hash = 41;
-      hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + CHECK_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getCheckId().hashCode();
-      hash = (29 * hash) + getUnknownFields().hashCode();
-      memoizedHashCode = hash;
-      return hash;
-    }
-
-    public static zeus.report.ReportOuterClass.BatchReleaseReportItem parseFrom(
-        java.nio.ByteBuffer data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static zeus.report.ReportOuterClass.BatchReleaseReportItem parseFrom(
-        java.nio.ByteBuffer data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static zeus.report.ReportOuterClass.BatchReleaseReportItem parseFrom(
-        com.google.protobuf.ByteString data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static zeus.report.ReportOuterClass.BatchReleaseReportItem parseFrom(
-        com.google.protobuf.ByteString data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static zeus.report.ReportOuterClass.BatchReleaseReportItem parseFrom(byte[] data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static zeus.report.ReportOuterClass.BatchReleaseReportItem parseFrom(
-        byte[] data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static zeus.report.ReportOuterClass.BatchReleaseReportItem parseFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input);
-    }
-    public static zeus.report.ReportOuterClass.BatchReleaseReportItem parseFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    public static zeus.report.ReportOuterClass.BatchReleaseReportItem parseDelimitedFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseDelimitedWithIOException(PARSER, input);
-    }
-
-    public static zeus.report.ReportOuterClass.BatchReleaseReportItem parseDelimitedFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-    }
-    public static zeus.report.ReportOuterClass.BatchReleaseReportItem parseFrom(
-        com.google.protobuf.CodedInputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input);
-    }
-    public static zeus.report.ReportOuterClass.BatchReleaseReportItem parseFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    @java.lang.Override
-    public Builder newBuilderForType() { return newBuilder(); }
-    public static Builder newBuilder() {
-      return DEFAULT_INSTANCE.toBuilder();
-    }
-    public static Builder newBuilder(zeus.report.ReportOuterClass.BatchReleaseReportItem prototype) {
-      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-    }
-    @java.lang.Override
-    public Builder toBuilder() {
-      return this == DEFAULT_INSTANCE
-          ? new Builder() : new Builder().mergeFrom(this);
-    }
-
-    @java.lang.Override
-    protected Builder newBuilderForType(
-        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-      Builder builder = new Builder(parent);
-      return builder;
-    }
-    /**
-     * Protobuf type {@code zeus.report.BatchReleaseReportItem}
-     */
-    public static final class Builder extends
-        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:zeus.report.BatchReleaseReportItem)
-        zeus.report.ReportOuterClass.BatchReleaseReportItemOrBuilder {
-      public static final com.google.protobuf.Descriptors.Descriptor
-          getDescriptor() {
-        return zeus.report.ReportOuterClass.internal_static_zeus_report_BatchReleaseReportItem_descriptor;
-      }
-
-      @java.lang.Override
-      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-          internalGetFieldAccessorTable() {
-        return zeus.report.ReportOuterClass.internal_static_zeus_report_BatchReleaseReportItem_fieldAccessorTable
-            .ensureFieldAccessorsInitialized(
-                zeus.report.ReportOuterClass.BatchReleaseReportItem.class, zeus.report.ReportOuterClass.BatchReleaseReportItem.Builder.class);
-      }
-
-      // Construct using zeus.report.ReportOuterClass.BatchReleaseReportItem.newBuilder()
-      private Builder() {
-
-      }
-
-      private Builder(
-          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-        super(parent);
-
-      }
-      @java.lang.Override
-      public Builder clear() {
-        super.clear();
-        bitField0_ = 0;
-        checkId_ = "";
-        return this;
-      }
-
-      @java.lang.Override
-      public com.google.protobuf.Descriptors.Descriptor
-          getDescriptorForType() {
-        return zeus.report.ReportOuterClass.internal_static_zeus_report_BatchReleaseReportItem_descriptor;
-      }
-
-      @java.lang.Override
-      public zeus.report.ReportOuterClass.BatchReleaseReportItem getDefaultInstanceForType() {
-        return zeus.report.ReportOuterClass.BatchReleaseReportItem.getDefaultInstance();
-      }
-
-      @java.lang.Override
-      public zeus.report.ReportOuterClass.BatchReleaseReportItem build() {
-        zeus.report.ReportOuterClass.BatchReleaseReportItem result = buildPartial();
-        if (!result.isInitialized()) {
-          throw newUninitializedMessageException(result);
-        }
-        return result;
-      }
-
-      @java.lang.Override
-      public zeus.report.ReportOuterClass.BatchReleaseReportItem buildPartial() {
-        zeus.report.ReportOuterClass.BatchReleaseReportItem result = new zeus.report.ReportOuterClass.BatchReleaseReportItem(this);
-        if (bitField0_ != 0) { buildPartial0(result); }
-        onBuilt();
-        return result;
-      }
-
-      private void buildPartial0(zeus.report.ReportOuterClass.BatchReleaseReportItem result) {
-        int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.checkId_ = checkId_;
-        }
-      }
-
-      @java.lang.Override
-      public Builder clone() {
-        return super.clone();
-      }
-      @java.lang.Override
-      public Builder setField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          java.lang.Object value) {
-        return super.setField(field, value);
-      }
-      @java.lang.Override
-      public Builder clearField(
-          com.google.protobuf.Descriptors.FieldDescriptor field) {
-        return super.clearField(field);
-      }
-      @java.lang.Override
-      public Builder clearOneof(
-          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-        return super.clearOneof(oneof);
-      }
-      @java.lang.Override
-      public Builder setRepeatedField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          int index, java.lang.Object value) {
-        return super.setRepeatedField(field, index, value);
-      }
-      @java.lang.Override
-      public Builder addRepeatedField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          java.lang.Object value) {
-        return super.addRepeatedField(field, value);
-      }
-      @java.lang.Override
-      public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof zeus.report.ReportOuterClass.BatchReleaseReportItem) {
-          return mergeFrom((zeus.report.ReportOuterClass.BatchReleaseReportItem)other);
-        } else {
-          super.mergeFrom(other);
-          return this;
-        }
-      }
-
-      public Builder mergeFrom(zeus.report.ReportOuterClass.BatchReleaseReportItem other) {
-        if (other == zeus.report.ReportOuterClass.BatchReleaseReportItem.getDefaultInstance()) return this;
-        if (!other.getCheckId().isEmpty()) {
-          checkId_ = other.checkId_;
-          bitField0_ |= 0x00000001;
-          onChanged();
-        }
-        this.mergeUnknownFields(other.getUnknownFields());
-        onChanged();
-        return this;
-      }
-
-      @java.lang.Override
-      public final boolean isInitialized() {
-        return true;
-      }
-
-      @java.lang.Override
-      public Builder mergeFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws java.io.IOException {
-        if (extensionRegistry == null) {
-          throw new java.lang.NullPointerException();
-        }
-        try {
-          boolean done = false;
-          while (!done) {
-            int tag = input.readTag();
-            switch (tag) {
-              case 0:
-                done = true;
-                break;
-              case 18: {
-                checkId_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 18
-              default: {
-                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                  done = true; // was an endgroup tag
-                }
-                break;
-              } // default:
-            } // switch (tag)
-          } // while (!done)
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.unwrapIOException();
-        } finally {
-          onChanged();
-        } // finally
-        return this;
-      }
-      private int bitField0_;
-
-      private java.lang.Object checkId_ = "";
-      /**
-       * <pre>
-       *检查id
-       * </pre>
-       *
-       * <code>string check_id = 2;</code>
-       * @return The checkId.
-       */
-      public java.lang.String getCheckId() {
-        java.lang.Object ref = checkId_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          checkId_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       *检查id
-       * </pre>
-       *
-       * <code>string check_id = 2;</code>
-       * @return The bytes for checkId.
-       */
-      public com.google.protobuf.ByteString
-          getCheckIdBytes() {
-        java.lang.Object ref = checkId_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          checkId_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *检查id
-       * </pre>
-       *
-       * <code>string check_id = 2;</code>
-       * @param value The checkId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCheckId(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkId_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *检查id
-       * </pre>
-       *
-       * <code>string check_id = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCheckId() {
-        checkId_ = getDefaultInstance().getCheckId();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *检查id
-       * </pre>
-       *
-       * <code>string check_id = 2;</code>
-       * @param value The bytes for checkId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCheckIdBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        checkId_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      @java.lang.Override
-      public final Builder setUnknownFields(
-          final com.google.protobuf.UnknownFieldSet unknownFields) {
-        return super.setUnknownFields(unknownFields);
-      }
-
-      @java.lang.Override
-      public final Builder mergeUnknownFields(
-          final com.google.protobuf.UnknownFieldSet unknownFields) {
-        return super.mergeUnknownFields(unknownFields);
-      }
-
-
-      // @@protoc_insertion_point(builder_scope:zeus.report.BatchReleaseReportItem)
-    }
-
-    // @@protoc_insertion_point(class_scope:zeus.report.BatchReleaseReportItem)
-    private static final zeus.report.ReportOuterClass.BatchReleaseReportItem DEFAULT_INSTANCE;
-    static {
-      DEFAULT_INSTANCE = new zeus.report.ReportOuterClass.BatchReleaseReportItem();
-    }
-
-    public static zeus.report.ReportOuterClass.BatchReleaseReportItem getDefaultInstance() {
-      return DEFAULT_INSTANCE;
-    }
-
-    private static final com.google.protobuf.Parser<BatchReleaseReportItem>
-        PARSER = new com.google.protobuf.AbstractParser<BatchReleaseReportItem>() {
-      @java.lang.Override
-      public BatchReleaseReportItem parsePartialFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.setUnfinishedMessage(builder.buildPartial());
-        } catch (com.google.protobuf.UninitializedMessageException e) {
-          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-        } catch (java.io.IOException e) {
-          throw new com.google.protobuf.InvalidProtocolBufferException(e)
-              .setUnfinishedMessage(builder.buildPartial());
-        }
-        return builder.buildPartial();
-      }
-    };
-
-    public static com.google.protobuf.Parser<BatchReleaseReportItem> parser() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public com.google.protobuf.Parser<BatchReleaseReportItem> getParserForType() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public zeus.report.ReportOuterClass.BatchReleaseReportItem getDefaultInstanceForType() {
-      return DEFAULT_INSTANCE;
-    }
-
-  }
-
   public interface GeneBatchReleaseReportRequestOrBuilder extends
       // @@protoc_insertion_point(interface_extends:zeus.report.GeneBatchReleaseReportRequest)
       com.google.protobuf.MessageOrBuilder {
@@ -2836,44 +2248,41 @@ public final class ReportOuterClass {
      * 修改的报告列表
      * </pre>
      *
-     * <code>repeated .zeus.report.BatchReleaseReportItem item = 1;</code>
+     * <code>repeated string check_id = 1;</code>
+     * @return A list containing the checkId.
      */
-    java.util.List<zeus.report.ReportOuterClass.BatchReleaseReportItem> 
-        getItemList();
+    java.util.List<java.lang.String>
+        getCheckIdList();
     /**
      * <pre>
      * 修改的报告列表
      * </pre>
      *
-     * <code>repeated .zeus.report.BatchReleaseReportItem item = 1;</code>
+     * <code>repeated string check_id = 1;</code>
+     * @return The count of checkId.
      */
-    zeus.report.ReportOuterClass.BatchReleaseReportItem getItem(int index);
+    int getCheckIdCount();
     /**
      * <pre>
      * 修改的报告列表
      * </pre>
      *
-     * <code>repeated .zeus.report.BatchReleaseReportItem item = 1;</code>
+     * <code>repeated string check_id = 1;</code>
+     * @param index The index of the element to return.
+     * @return The checkId at the given index.
      */
-    int getItemCount();
+    java.lang.String getCheckId(int index);
     /**
      * <pre>
      * 修改的报告列表
      * </pre>
      *
-     * <code>repeated .zeus.report.BatchReleaseReportItem item = 1;</code>
+     * <code>repeated string check_id = 1;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the checkId at the given index.
      */
-    java.util.List<? extends zeus.report.ReportOuterClass.BatchReleaseReportItemOrBuilder> 
-        getItemOrBuilderList();
-    /**
-     * <pre>
-     * 修改的报告列表
-     * </pre>
-     *
-     * <code>repeated .zeus.report.BatchReleaseReportItem item = 1;</code>
-     */
-    zeus.report.ReportOuterClass.BatchReleaseReportItemOrBuilder getItemOrBuilder(
-        int index);
+    com.google.protobuf.ByteString
+        getCheckIdBytes(int index);
   }
   /**
    * Protobuf type {@code zeus.report.GeneBatchReleaseReportRequest}
@@ -2888,7 +2297,8 @@ public final class ReportOuterClass {
       super(builder);
     }
     private GeneBatchReleaseReportRequest() {
-      item_ = java.util.Collections.emptyList();
+      checkId_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
     }
 
     @java.lang.Override
@@ -2911,65 +2321,57 @@ public final class ReportOuterClass {
               zeus.report.ReportOuterClass.GeneBatchReleaseReportRequest.class, zeus.report.ReportOuterClass.GeneBatchReleaseReportRequest.Builder.class);
     }
 
-    public static final int ITEM_FIELD_NUMBER = 1;
+    public static final int CHECK_ID_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private java.util.List<zeus.report.ReportOuterClass.BatchReleaseReportItem> item_;
+    private com.google.protobuf.LazyStringArrayList checkId_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <pre>
      * 修改的报告列表
      * </pre>
      *
-     * <code>repeated .zeus.report.BatchReleaseReportItem item = 1;</code>
+     * <code>repeated string check_id = 1;</code>
+     * @return A list containing the checkId.
      */
-    @java.lang.Override
-    public java.util.List<zeus.report.ReportOuterClass.BatchReleaseReportItem> getItemList() {
-      return item_;
+    public com.google.protobuf.ProtocolStringList
+        getCheckIdList() {
+      return checkId_;
     }
     /**
      * <pre>
      * 修改的报告列表
      * </pre>
      *
-     * <code>repeated .zeus.report.BatchReleaseReportItem item = 1;</code>
+     * <code>repeated string check_id = 1;</code>
+     * @return The count of checkId.
      */
-    @java.lang.Override
-    public java.util.List<? extends zeus.report.ReportOuterClass.BatchReleaseReportItemOrBuilder> 
-        getItemOrBuilderList() {
-      return item_;
+    public int getCheckIdCount() {
+      return checkId_.size();
     }
     /**
      * <pre>
      * 修改的报告列表
      * </pre>
      *
-     * <code>repeated .zeus.report.BatchReleaseReportItem item = 1;</code>
+     * <code>repeated string check_id = 1;</code>
+     * @param index The index of the element to return.
+     * @return The checkId at the given index.
      */
-    @java.lang.Override
-    public int getItemCount() {
-      return item_.size();
+    public java.lang.String getCheckId(int index) {
+      return checkId_.get(index);
     }
     /**
      * <pre>
      * 修改的报告列表
      * </pre>
      *
-     * <code>repeated .zeus.report.BatchReleaseReportItem item = 1;</code>
+     * <code>repeated string check_id = 1;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the checkId at the given index.
      */
-    @java.lang.Override
-    public zeus.report.ReportOuterClass.BatchReleaseReportItem getItem(int index) {
-      return item_.get(index);
-    }
-    /**
-     * <pre>
-     * 修改的报告列表
-     * </pre>
-     *
-     * <code>repeated .zeus.report.BatchReleaseReportItem item = 1;</code>
-     */
-    @java.lang.Override
-    public zeus.report.ReportOuterClass.BatchReleaseReportItemOrBuilder getItemOrBuilder(
-        int index) {
-      return item_.get(index);
+    public com.google.protobuf.ByteString
+        getCheckIdBytes(int index) {
+      return checkId_.getByteString(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -2986,8 +2388,8 @@ public final class ReportOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < item_.size(); i++) {
-        output.writeMessage(1, item_.get(i));
+      for (int i = 0; i < checkId_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, checkId_.getRaw(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -2998,9 +2400,13 @@ public final class ReportOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      for (int i = 0; i < item_.size(); i++) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, item_.get(i));
+      {
+        int dataSize = 0;
+        for (int i = 0; i < checkId_.size(); i++) {
+          dataSize += computeStringSizeNoTag(checkId_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getCheckIdList().size();
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -3017,8 +2423,8 @@ public final class ReportOuterClass {
       }
       zeus.report.ReportOuterClass.GeneBatchReleaseReportRequest other = (zeus.report.ReportOuterClass.GeneBatchReleaseReportRequest) obj;
 
-      if (!getItemList()
-          .equals(other.getItemList())) return false;
+      if (!getCheckIdList()
+          .equals(other.getCheckIdList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -3030,9 +2436,9 @@ public final class ReportOuterClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getItemCount() > 0) {
-        hash = (37 * hash) + ITEM_FIELD_NUMBER;
-        hash = (53 * hash) + getItemList().hashCode();
+      if (getCheckIdCount() > 0) {
+        hash = (37 * hash) + CHECK_ID_FIELD_NUMBER;
+        hash = (53 * hash) + getCheckIdList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -3165,13 +2571,8 @@ public final class ReportOuterClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        if (itemBuilder_ == null) {
-          item_ = java.util.Collections.emptyList();
-        } else {
-          item_ = null;
-          itemBuilder_.clear();
-        }
-        bitField0_ = (bitField0_ & ~0x00000001);
+        checkId_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
         return this;
       }
 
@@ -3198,26 +2599,17 @@ public final class ReportOuterClass {
       @java.lang.Override
       public zeus.report.ReportOuterClass.GeneBatchReleaseReportRequest buildPartial() {
         zeus.report.ReportOuterClass.GeneBatchReleaseReportRequest result = new zeus.report.ReportOuterClass.GeneBatchReleaseReportRequest(this);
-        buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartialRepeatedFields(zeus.report.ReportOuterClass.GeneBatchReleaseReportRequest result) {
-        if (itemBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
-            item_ = java.util.Collections.unmodifiableList(item_);
-            bitField0_ = (bitField0_ & ~0x00000001);
-          }
-          result.item_ = item_;
-        } else {
-          result.item_ = itemBuilder_.build();
-        }
-      }
-
       private void buildPartial0(zeus.report.ReportOuterClass.GeneBatchReleaseReportRequest result) {
         int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          checkId_.makeImmutable();
+          result.checkId_ = checkId_;
+        }
       }
 
       @java.lang.Override
@@ -3264,31 +2656,15 @@ public final class ReportOuterClass {
 
       public Builder mergeFrom(zeus.report.ReportOuterClass.GeneBatchReleaseReportRequest other) {
         if (other == zeus.report.ReportOuterClass.GeneBatchReleaseReportRequest.getDefaultInstance()) return this;
-        if (itemBuilder_ == null) {
-          if (!other.item_.isEmpty()) {
-            if (item_.isEmpty()) {
-              item_ = other.item_;
-              bitField0_ = (bitField0_ & ~0x00000001);
-            } else {
-              ensureItemIsMutable();
-              item_.addAll(other.item_);
-            }
-            onChanged();
+        if (!other.checkId_.isEmpty()) {
+          if (checkId_.isEmpty()) {
+            checkId_ = other.checkId_;
+            bitField0_ |= 0x00000001;
+          } else {
+            ensureCheckIdIsMutable();
+            checkId_.addAll(other.checkId_);
           }
-        } else {
-          if (!other.item_.isEmpty()) {
-            if (itemBuilder_.isEmpty()) {
-              itemBuilder_.dispose();
-              itemBuilder_ = null;
-              item_ = other.item_;
-              bitField0_ = (bitField0_ & ~0x00000001);
-              itemBuilder_ = 
-                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
-                   getItemFieldBuilder() : null;
-            } else {
-              itemBuilder_.addAllMessages(other.item_);
-            }
-          }
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -3317,16 +2693,9 @@ public final class ReportOuterClass {
                 done = true;
                 break;
               case 10: {
-                zeus.report.ReportOuterClass.BatchReleaseReportItem m =
-                    input.readMessage(
-                        zeus.report.ReportOuterClass.BatchReleaseReportItem.parser(),
-                        extensionRegistry);
-                if (itemBuilder_ == null) {
-                  ensureItemIsMutable();
-                  item_.add(m);
-                } else {
-                  itemBuilder_.addMessage(m);
-                }
+                java.lang.String s = input.readStringRequireUtf8();
+                ensureCheckIdIsMutable();
+                checkId_.add(s);
                 break;
               } // case 10
               default: {
@@ -3346,79 +2715,80 @@ public final class ReportOuterClass {
       }
       private int bitField0_;
 
-      private java.util.List<zeus.report.ReportOuterClass.BatchReleaseReportItem> item_ =
-        java.util.Collections.emptyList();
-      private void ensureItemIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
-          item_ = new java.util.ArrayList<zeus.report.ReportOuterClass.BatchReleaseReportItem>(item_);
-          bitField0_ |= 0x00000001;
-         }
-      }
-
-      private com.google.protobuf.RepeatedFieldBuilderV3<
-          zeus.report.ReportOuterClass.BatchReleaseReportItem, zeus.report.ReportOuterClass.BatchReleaseReportItem.Builder, zeus.report.ReportOuterClass.BatchReleaseReportItemOrBuilder> itemBuilder_;
-
-      /**
-       * <pre>
-       * 修改的报告列表
-       * </pre>
-       *
-       * <code>repeated .zeus.report.BatchReleaseReportItem item = 1;</code>
-       */
-      public java.util.List<zeus.report.ReportOuterClass.BatchReleaseReportItem> getItemList() {
-        if (itemBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(item_);
-        } else {
-          return itemBuilder_.getMessageList();
+      private com.google.protobuf.LazyStringArrayList checkId_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureCheckIdIsMutable() {
+        if (!checkId_.isModifiable()) {
+          checkId_ = new com.google.protobuf.LazyStringArrayList(checkId_);
         }
+        bitField0_ |= 0x00000001;
       }
       /**
        * <pre>
        * 修改的报告列表
        * </pre>
        *
-       * <code>repeated .zeus.report.BatchReleaseReportItem item = 1;</code>
+       * <code>repeated string check_id = 1;</code>
+       * @return A list containing the checkId.
        */
-      public int getItemCount() {
-        if (itemBuilder_ == null) {
-          return item_.size();
-        } else {
-          return itemBuilder_.getCount();
-        }
+      public com.google.protobuf.ProtocolStringList
+          getCheckIdList() {
+        checkId_.makeImmutable();
+        return checkId_;
       }
       /**
        * <pre>
        * 修改的报告列表
        * </pre>
        *
-       * <code>repeated .zeus.report.BatchReleaseReportItem item = 1;</code>
+       * <code>repeated string check_id = 1;</code>
+       * @return The count of checkId.
        */
-      public zeus.report.ReportOuterClass.BatchReleaseReportItem getItem(int index) {
-        if (itemBuilder_ == null) {
-          return item_.get(index);
-        } else {
-          return itemBuilder_.getMessage(index);
-        }
+      public int getCheckIdCount() {
+        return checkId_.size();
       }
       /**
        * <pre>
        * 修改的报告列表
        * </pre>
        *
-       * <code>repeated .zeus.report.BatchReleaseReportItem item = 1;</code>
+       * <code>repeated string check_id = 1;</code>
+       * @param index The index of the element to return.
+       * @return The checkId at the given index.
        */
-      public Builder setItem(
-          int index, zeus.report.ReportOuterClass.BatchReleaseReportItem value) {
-        if (itemBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          ensureItemIsMutable();
-          item_.set(index, value);
-          onChanged();
-        } else {
-          itemBuilder_.setMessage(index, value);
-        }
+      public java.lang.String getCheckId(int index) {
+        return checkId_.get(index);
+      }
+      /**
+       * <pre>
+       * 修改的报告列表
+       * </pre>
+       *
+       * <code>repeated string check_id = 1;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the checkId at the given index.
+       */
+      public com.google.protobuf.ByteString
+          getCheckIdBytes(int index) {
+        return checkId_.getByteString(index);
+      }
+      /**
+       * <pre>
+       * 修改的报告列表
+       * </pre>
+       *
+       * <code>repeated string check_id = 1;</code>
+       * @param index The index to set the value at.
+       * @param value The checkId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckId(
+          int index, java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureCheckIdIsMutable();
+        checkId_.set(index, value);
+        bitField0_ |= 0x00000001;
+        onChanged();
         return this;
       }
       /**
@@ -3426,17 +2796,17 @@ public final class ReportOuterClass {
        * 修改的报告列表
        * </pre>
        *
-       * <code>repeated .zeus.report.BatchReleaseReportItem item = 1;</code>
+       * <code>repeated string check_id = 1;</code>
+       * @param value The checkId to add.
+       * @return This builder for chaining.
        */
-      public Builder setItem(
-          int index, zeus.report.ReportOuterClass.BatchReleaseReportItem.Builder builderForValue) {
-        if (itemBuilder_ == null) {
-          ensureItemIsMutable();
-          item_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          itemBuilder_.setMessage(index, builderForValue.build());
-        }
+      public Builder addCheckId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureCheckIdIsMutable();
+        checkId_.add(value);
+        bitField0_ |= 0x00000001;
+        onChanged();
         return this;
       }
       /**
@@ -3444,19 +2814,17 @@ public final class ReportOuterClass {
        * 修改的报告列表
        * </pre>
        *
-       * <code>repeated .zeus.report.BatchReleaseReportItem item = 1;</code>
+       * <code>repeated string check_id = 1;</code>
+       * @param values The checkId to add.
+       * @return This builder for chaining.
        */
-      public Builder addItem(zeus.report.ReportOuterClass.BatchReleaseReportItem value) {
-        if (itemBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          ensureItemIsMutable();
-          item_.add(value);
-          onChanged();
-        } else {
-          itemBuilder_.addMessage(value);
-        }
+      public Builder addAllCheckId(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureCheckIdIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, checkId_);
+        bitField0_ |= 0x00000001;
+        onChanged();
         return this;
       }
       /**
@@ -3464,20 +2832,14 @@ public final class ReportOuterClass {
        * 修改的报告列表
        * </pre>
        *
-       * <code>repeated .zeus.report.BatchReleaseReportItem item = 1;</code>
+       * <code>repeated string check_id = 1;</code>
+       * @return This builder for chaining.
        */
-      public Builder addItem(
-          int index, zeus.report.ReportOuterClass.BatchReleaseReportItem value) {
-        if (itemBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          ensureItemIsMutable();
-          item_.add(index, value);
-          onChanged();
-        } else {
-          itemBuilder_.addMessage(index, value);
-        }
+      public Builder clearCheckId() {
+        checkId_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000001);;
+        onChanged();
         return this;
       }
       /**
@@ -3485,177 +2847,19 @@ public final class ReportOuterClass {
        * 修改的报告列表
        * </pre>
        *
-       * <code>repeated .zeus.report.BatchReleaseReportItem item = 1;</code>
+       * <code>repeated string check_id = 1;</code>
+       * @param value The bytes of the checkId to add.
+       * @return This builder for chaining.
        */
-      public Builder addItem(
-          zeus.report.ReportOuterClass.BatchReleaseReportItem.Builder builderForValue) {
-        if (itemBuilder_ == null) {
-          ensureItemIsMutable();
-          item_.add(builderForValue.build());
-          onChanged();
-        } else {
-          itemBuilder_.addMessage(builderForValue.build());
-        }
+      public Builder addCheckIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        ensureCheckIdIsMutable();
+        checkId_.add(value);
+        bitField0_ |= 0x00000001;
+        onChanged();
         return this;
-      }
-      /**
-       * <pre>
-       * 修改的报告列表
-       * </pre>
-       *
-       * <code>repeated .zeus.report.BatchReleaseReportItem item = 1;</code>
-       */
-      public Builder addItem(
-          int index, zeus.report.ReportOuterClass.BatchReleaseReportItem.Builder builderForValue) {
-        if (itemBuilder_ == null) {
-          ensureItemIsMutable();
-          item_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          itemBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 修改的报告列表
-       * </pre>
-       *
-       * <code>repeated .zeus.report.BatchReleaseReportItem item = 1;</code>
-       */
-      public Builder addAllItem(
-          java.lang.Iterable<? extends zeus.report.ReportOuterClass.BatchReleaseReportItem> values) {
-        if (itemBuilder_ == null) {
-          ensureItemIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, item_);
-          onChanged();
-        } else {
-          itemBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 修改的报告列表
-       * </pre>
-       *
-       * <code>repeated .zeus.report.BatchReleaseReportItem item = 1;</code>
-       */
-      public Builder clearItem() {
-        if (itemBuilder_ == null) {
-          item_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
-          onChanged();
-        } else {
-          itemBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 修改的报告列表
-       * </pre>
-       *
-       * <code>repeated .zeus.report.BatchReleaseReportItem item = 1;</code>
-       */
-      public Builder removeItem(int index) {
-        if (itemBuilder_ == null) {
-          ensureItemIsMutable();
-          item_.remove(index);
-          onChanged();
-        } else {
-          itemBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 修改的报告列表
-       * </pre>
-       *
-       * <code>repeated .zeus.report.BatchReleaseReportItem item = 1;</code>
-       */
-      public zeus.report.ReportOuterClass.BatchReleaseReportItem.Builder getItemBuilder(
-          int index) {
-        return getItemFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <pre>
-       * 修改的报告列表
-       * </pre>
-       *
-       * <code>repeated .zeus.report.BatchReleaseReportItem item = 1;</code>
-       */
-      public zeus.report.ReportOuterClass.BatchReleaseReportItemOrBuilder getItemOrBuilder(
-          int index) {
-        if (itemBuilder_ == null) {
-          return item_.get(index);  } else {
-          return itemBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <pre>
-       * 修改的报告列表
-       * </pre>
-       *
-       * <code>repeated .zeus.report.BatchReleaseReportItem item = 1;</code>
-       */
-      public java.util.List<? extends zeus.report.ReportOuterClass.BatchReleaseReportItemOrBuilder> 
-           getItemOrBuilderList() {
-        if (itemBuilder_ != null) {
-          return itemBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(item_);
-        }
-      }
-      /**
-       * <pre>
-       * 修改的报告列表
-       * </pre>
-       *
-       * <code>repeated .zeus.report.BatchReleaseReportItem item = 1;</code>
-       */
-      public zeus.report.ReportOuterClass.BatchReleaseReportItem.Builder addItemBuilder() {
-        return getItemFieldBuilder().addBuilder(
-            zeus.report.ReportOuterClass.BatchReleaseReportItem.getDefaultInstance());
-      }
-      /**
-       * <pre>
-       * 修改的报告列表
-       * </pre>
-       *
-       * <code>repeated .zeus.report.BatchReleaseReportItem item = 1;</code>
-       */
-      public zeus.report.ReportOuterClass.BatchReleaseReportItem.Builder addItemBuilder(
-          int index) {
-        return getItemFieldBuilder().addBuilder(
-            index, zeus.report.ReportOuterClass.BatchReleaseReportItem.getDefaultInstance());
-      }
-      /**
-       * <pre>
-       * 修改的报告列表
-       * </pre>
-       *
-       * <code>repeated .zeus.report.BatchReleaseReportItem item = 1;</code>
-       */
-      public java.util.List<zeus.report.ReportOuterClass.BatchReleaseReportItem.Builder> 
-           getItemBuilderList() {
-        return getItemFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilderV3<
-          zeus.report.ReportOuterClass.BatchReleaseReportItem, zeus.report.ReportOuterClass.BatchReleaseReportItem.Builder, zeus.report.ReportOuterClass.BatchReleaseReportItemOrBuilder> 
-          getItemFieldBuilder() {
-        if (itemBuilder_ == null) {
-          itemBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              zeus.report.ReportOuterClass.BatchReleaseReportItem, zeus.report.ReportOuterClass.BatchReleaseReportItem.Builder, zeus.report.ReportOuterClass.BatchReleaseReportItemOrBuilder>(
-                  item_,
-                  ((bitField0_ & 0x00000001) != 0),
-                  getParentForChildren(),
-                  isClean());
-          item_ = null;
-        }
-        return itemBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -4509,11 +3713,6 @@ public final class ReportOuterClass {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_zeus_report_GeneReleaseReportRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_zeus_report_BatchReleaseReportItem_descriptor;
-  private static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_zeus_report_BatchReleaseReportItem_fieldAccessorTable;
-  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_zeus_report_GeneBatchReleaseReportRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -4540,30 +3739,28 @@ public final class ReportOuterClass {
       "\001(\t\022\022\n\nexpireTime\030\003 \001(\003\"F\n\024GetReportList" +
       "Request\022\020\n\010check_id\030\001 \001(\t\022\034\n\024inspect_pro" +
       "ject_code\030\002 \001(\t\",\n\030GeneReleaseReportRequ" +
-      "est\022\020\n\010reportId\030\001 \001(\t\"*\n\026BatchReleaseRep" +
-      "ortItem\022\020\n\010check_id\030\002 \001(\t\"R\n\035GeneBatchRe" +
-      "leaseReportRequest\0221\n\004item\030\001 \003(\0132#.zeus." +
-      "report.BatchReleaseReportItem\">\n\030ResetAs" +
-      "sessReportRequest\022\020\n\010check_id\030\001 \001(\t\022\020\n\010r" +
-      "eportId\030\002 \001(\t2\376\004\n\rReportService\022\200\001\n\030GetP" +
-      "latformReportAddress\022\026.google.protobuf.E" +
-      "mpty\032).zeus.report.GetPlatformReportAddr" +
-      "essResp\"!\202\323\344\223\002\033\022\031/v1/report/report_addre" +
-      "ss\022w\n\rGetReportList\022!.zeus.report.GetRep" +
-      "ortListRequest\032#.data.medical.GetSimpleL" +
-      "istResponse\"\036\202\323\344\223\002\030\022\026/v1/report/report_l" +
-      "ist\022u\n\021GeneReleaseReport\022%.zeus.report.G" +
-      "eneReleaseReportRequest\032\026.google.protobu" +
-      "f.Empty\"!\202\323\344\223\002\033\022\031/v1/report/release/repo" +
-      "rt\022\210\001\n\026GeneBatchReleaseReport\022*.zeus.rep" +
-      "ort.GeneBatchReleaseReportRequest\032\026.goog" +
-      "le.protobuf.Empty\"*\202\323\344\223\002$\"\037/v1/report/re" +
-      "lease/batch_report:\001*\022o\n\021ResetAssessRepo" +
-      "rt\022%.zeus.report.ResetAssessReportReques" +
-      "t\032\026.google.protobuf.Empty\"\033\202\323\344\223\002\025\022\023/v1/r" +
-      "eport/reassessBN\n\013zeus.reportB\020ReportOut" +
-      "erClassZ-gitlab.yzygs.com/physician/idl/" +
-      "go/zeus/reportb\006proto3"
+      "est\022\020\n\010reportId\030\001 \001(\t\"1\n\035GeneBatchReleas" +
+      "eReportRequest\022\020\n\010check_id\030\001 \003(\t\">\n\030Rese" +
+      "tAssessReportRequest\022\020\n\010check_id\030\001 \001(\t\022\020" +
+      "\n\010reportId\030\002 \001(\t2\376\004\n\rReportService\022\200\001\n\030G" +
+      "etPlatformReportAddress\022\026.google.protobu" +
+      "f.Empty\032).zeus.report.GetPlatformReportA" +
+      "ddressResp\"!\202\323\344\223\002\033\022\031/v1/report/report_ad" +
+      "dress\022w\n\rGetReportList\022!.zeus.report.Get" +
+      "ReportListRequest\032#.data.medical.GetSimp" +
+      "leListResponse\"\036\202\323\344\223\002\030\022\026/v1/report/repor" +
+      "t_list\022u\n\021GeneReleaseReport\022%.zeus.repor" +
+      "t.GeneReleaseReportRequest\032\026.google.prot" +
+      "obuf.Empty\"!\202\323\344\223\002\033\022\031/v1/report/release/r" +
+      "eport\022\210\001\n\026GeneBatchReleaseReport\022*.zeus." +
+      "report.GeneBatchReleaseReportRequest\032\026.g" +
+      "oogle.protobuf.Empty\"*\202\323\344\223\002$\"\037/v1/report" +
+      "/release/batch_report:\001*\022o\n\021ResetAssessR" +
+      "eport\022%.zeus.report.ResetAssessReportReq" +
+      "uest\032\026.google.protobuf.Empty\"\033\202\323\344\223\002\025\022\023/v" +
+      "1/report/reassessBN\n\013zeus.reportB\020Report" +
+      "OuterClassZ-gitlab.yzygs.com/physician/i" +
+      "dl/go/zeus/reportb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -4590,20 +3787,14 @@ public final class ReportOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_report_GeneReleaseReportRequest_descriptor,
         new java.lang.String[] { "ReportId", });
-    internal_static_zeus_report_BatchReleaseReportItem_descriptor =
-      getDescriptor().getMessageTypes().get(3);
-    internal_static_zeus_report_BatchReleaseReportItem_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_zeus_report_BatchReleaseReportItem_descriptor,
-        new java.lang.String[] { "CheckId", });
     internal_static_zeus_report_GeneBatchReleaseReportRequest_descriptor =
-      getDescriptor().getMessageTypes().get(4);
+      getDescriptor().getMessageTypes().get(3);
     internal_static_zeus_report_GeneBatchReleaseReportRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_report_GeneBatchReleaseReportRequest_descriptor,
-        new java.lang.String[] { "Item", });
+        new java.lang.String[] { "CheckId", });
     internal_static_zeus_report_ResetAssessReportRequest_descriptor =
-      getDescriptor().getMessageTypes().get(5);
+      getDescriptor().getMessageTypes().get(4);
     internal_static_zeus_report_ResetAssessReportRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_report_ResetAssessReportRequest_descriptor,

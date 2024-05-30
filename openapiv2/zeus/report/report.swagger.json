@@ -246,23 +246,13 @@
       },
       "additionalProperties": {}
     },
-    "reportBatchReleaseReportItem": {
-      "type": "object",
-      "properties": {
-        "check_id": {
-          "type": "string",
-          "title": "检查id"
-        }
-      }
-    },
     "reportGeneBatchReleaseReportRequest": {
       "type": "object",
       "properties": {
-        "item": {
+        "check_id": {
           "type": "array",
           "items": {
-            "type": "object",
-            "$ref": "#/definitions/reportBatchReleaseReportItem"
+            "type": "string"
           },
           "title": "修改的报告列表"
         }
