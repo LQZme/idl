@@ -42,6 +42,13 @@
             "in": "query",
             "required": false,
             "type": "string"
+          },
+          {
+            "name": "reportId",
+            "description": "报告ID",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [

@@ -3744,6 +3744,26 @@ public final class ReportOuterClass {
      */
     com.google.protobuf.ByteString
         getCheckIdBytes();
+
+    /**
+     * <pre>
+     * 报告ID
+     * </pre>
+     *
+     * <code>string reportId = 2;</code>
+     * @return The reportId.
+     */
+    java.lang.String getReportId();
+    /**
+     * <pre>
+     * 报告ID
+     * </pre>
+     *
+     * <code>string reportId = 2;</code>
+     * @return The bytes for reportId.
+     */
+    com.google.protobuf.ByteString
+        getReportIdBytes();
   }
   /**
    * Protobuf type {@code zeus.report.ResetAssessReportRequest}
@@ -3759,6 +3779,7 @@ public final class ReportOuterClass {
     }
     private ResetAssessReportRequest() {
       checkId_ = "";
+      reportId_ = "";
     }
 
     @java.lang.Override
@@ -3828,6 +3849,53 @@ public final class ReportOuterClass {
       }
     }
 
+    public static final int REPORTID_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object reportId_ = "";
+    /**
+     * <pre>
+     * 报告ID
+     * </pre>
+     *
+     * <code>string reportId = 2;</code>
+     * @return The reportId.
+     */
+    @java.lang.Override
+    public java.lang.String getReportId() {
+      java.lang.Object ref = reportId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        reportId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 报告ID
+     * </pre>
+     *
+     * <code>string reportId = 2;</code>
+     * @return The bytes for reportId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getReportIdBytes() {
+      java.lang.Object ref = reportId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        reportId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -3845,6 +3913,9 @@ public final class ReportOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, checkId_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, reportId_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -3856,6 +3927,9 @@ public final class ReportOuterClass {
       size = 0;
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, checkId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, reportId_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -3874,6 +3948,8 @@ public final class ReportOuterClass {
 
       if (!getCheckId()
           .equals(other.getCheckId())) return false;
+      if (!getReportId()
+          .equals(other.getReportId())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -3887,6 +3963,8 @@ public final class ReportOuterClass {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + CHECK_ID_FIELD_NUMBER;
       hash = (53 * hash) + getCheckId().hashCode();
+      hash = (37 * hash) + REPORTID_FIELD_NUMBER;
+      hash = (53 * hash) + getReportId().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -4019,6 +4097,7 @@ public final class ReportOuterClass {
         super.clear();
         bitField0_ = 0;
         checkId_ = "";
+        reportId_ = "";
         return this;
       }
 
@@ -4054,6 +4133,9 @@ public final class ReportOuterClass {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.checkId_ = checkId_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.reportId_ = reportId_;
         }
       }
 
@@ -4106,6 +4188,11 @@ public final class ReportOuterClass {
           bitField0_ |= 0x00000001;
           onChanged();
         }
+        if (!other.getReportId().isEmpty()) {
+          reportId_ = other.reportId_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -4137,6 +4224,11 @@ public final class ReportOuterClass {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
+              case 18: {
+                reportId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -4242,6 +4334,98 @@ public final class ReportOuterClass {
         checkByteStringIsUtf8(value);
         checkId_ = value;
         bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object reportId_ = "";
+      /**
+       * <pre>
+       * 报告ID
+       * </pre>
+       *
+       * <code>string reportId = 2;</code>
+       * @return The reportId.
+       */
+      public java.lang.String getReportId() {
+        java.lang.Object ref = reportId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          reportId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 报告ID
+       * </pre>
+       *
+       * <code>string reportId = 2;</code>
+       * @return The bytes for reportId.
+       */
+      public com.google.protobuf.ByteString
+          getReportIdBytes() {
+        java.lang.Object ref = reportId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          reportId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 报告ID
+       * </pre>
+       *
+       * <code>string reportId = 2;</code>
+       * @param value The reportId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setReportId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        reportId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 报告ID
+       * </pre>
+       *
+       * <code>string reportId = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearReportId() {
+        reportId_ = getDefaultInstance().getReportId();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 报告ID
+       * </pre>
+       *
+       * <code>string reportId = 2;</code>
+       * @param value The bytes for reportId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setReportIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        reportId_ = value;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -4359,27 +4543,27 @@ public final class ReportOuterClass {
       "est\022\020\n\010reportId\030\001 \001(\t\"*\n\026BatchReleaseRep" +
       "ortItem\022\020\n\010check_id\030\002 \001(\t\"R\n\035GeneBatchRe" +
       "leaseReportRequest\0221\n\004item\030\001 \003(\0132#.zeus." +
-      "report.BatchReleaseReportItem\",\n\030ResetAs" +
-      "sessReportRequest\022\020\n\010check_id\030\001 \001(\t2\376\004\n\r" +
-      "ReportService\022\200\001\n\030GetPlatformReportAddre" +
-      "ss\022\026.google.protobuf.Empty\032).zeus.report" +
-      ".GetPlatformReportAddressResp\"!\202\323\344\223\002\033\022\031/" +
-      "v1/report/report_address\022w\n\rGetReportLis" +
-      "t\022!.zeus.report.GetReportListRequest\032#.d" +
-      "ata.medical.GetSimpleListResponse\"\036\202\323\344\223\002" +
-      "\030\022\026/v1/report/report_list\022u\n\021GeneRelease" +
-      "Report\022%.zeus.report.GeneReleaseReportRe" +
-      "quest\032\026.google.protobuf.Empty\"!\202\323\344\223\002\033\022\031/" +
-      "v1/report/release/report\022\210\001\n\026GeneBatchRe" +
-      "leaseReport\022*.zeus.report.GeneBatchRelea" +
-      "seReportRequest\032\026.google.protobuf.Empty\"" +
-      "*\202\323\344\223\002$\"\037/v1/report/release/batch_report" +
-      ":\001*\022o\n\021ResetAssessReport\022%.zeus.report.R" +
-      "esetAssessReportRequest\032\026.google.protobu" +
-      "f.Empty\"\033\202\323\344\223\002\025\022\023/v1/report/reassessBN\n\013" +
-      "zeus.reportB\020ReportOuterClassZ-gitlab.yz" +
-      "ygs.com/physician/idl/go/zeus/reportb\006pr" +
-      "oto3"
+      "report.BatchReleaseReportItem\">\n\030ResetAs" +
+      "sessReportRequest\022\020\n\010check_id\030\001 \001(\t\022\020\n\010r" +
+      "eportId\030\002 \001(\t2\376\004\n\rReportService\022\200\001\n\030GetP" +
+      "latformReportAddress\022\026.google.protobuf.E" +
+      "mpty\032).zeus.report.GetPlatformReportAddr" +
+      "essResp\"!\202\323\344\223\002\033\022\031/v1/report/report_addre" +
+      "ss\022w\n\rGetReportList\022!.zeus.report.GetRep" +
+      "ortListRequest\032#.data.medical.GetSimpleL" +
+      "istResponse\"\036\202\323\344\223\002\030\022\026/v1/report/report_l" +
+      "ist\022u\n\021GeneReleaseReport\022%.zeus.report.G" +
+      "eneReleaseReportRequest\032\026.google.protobu" +
+      "f.Empty\"!\202\323\344\223\002\033\022\031/v1/report/release/repo" +
+      "rt\022\210\001\n\026GeneBatchReleaseReport\022*.zeus.rep" +
+      "ort.GeneBatchReleaseReportRequest\032\026.goog" +
+      "le.protobuf.Empty\"*\202\323\344\223\002$\"\037/v1/report/re" +
+      "lease/batch_report:\001*\022o\n\021ResetAssessRepo" +
+      "rt\022%.zeus.report.ResetAssessReportReques" +
+      "t\032\026.google.protobuf.Empty\"\033\202\323\344\223\002\025\022\023/v1/r" +
+      "eport/reassessBN\n\013zeus.reportB\020ReportOut" +
+      "erClassZ-gitlab.yzygs.com/physician/idl/" +
+      "go/zeus/reportb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -4423,7 +4607,7 @@ public final class ReportOuterClass {
     internal_static_zeus_report_ResetAssessReportRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_report_ResetAssessReportRequest_descriptor,
-        new java.lang.String[] { "CheckId", });
+        new java.lang.String[] { "CheckId", "ReportId", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);
