@@ -1519,6 +1519,8 @@ func (m *GetAuthListResponse_GetAuthListItem) validate(all bool) error {
 
 	var errors []error
 
+	// no validation rules for Code
+
 	// no validation rules for Name
 
 	// no validation rules for Type

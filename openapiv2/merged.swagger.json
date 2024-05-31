@@ -15041,6 +15041,10 @@
 		},
 		"GetAuthListResponseGetAuthListItem": {
 			"properties": {
+				"code": {
+					"title": "code(唯一)",
+					"type": "string"
+				},
 				"name": {
 					"title": "名称",
 					"type": "string"

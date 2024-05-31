@@ -275,6 +275,10 @@
     "GetAuthListResponseGetAuthListItem": {
       "type": "object",
       "properties": {
+        "code": {
+          "type": "string",
+          "title": "code(唯一)"
+        },
         "name": {
           "type": "string",
           "title": "名称"
