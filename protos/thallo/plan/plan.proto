@@ -147,7 +147,7 @@ message ExternalTreatmentPlan {
   repeated FiveSStep life_energy_steps = 33; // 生命能量5S疗法操作列表
   repeated FiveSStep regulate_steps = 34; // 九象5S特色调理操作列表
   repeated CustomStep custom_steps = 36; // 自定义操作列表
-  repeated PainInfo painList = 51; // 九象疼痛调理方案（新增）
+  repeated PainInfo pain_list = 51; // 九象疼痛调理方案（新增）
 }
 
 // 自定义操作列表
