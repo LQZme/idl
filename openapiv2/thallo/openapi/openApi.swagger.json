@@ -542,6 +542,10 @@
           "type": "string",
           "title": "配图"
         },
+        "videos": {
+          "type": "string",
+          "title": "视频"
+        },
         "remark": {
           "type": "string",
           "title": "备注"

@@ -36492,6 +36492,10 @@
 					"title": "更新人",
 					"type": "string"
 				},
+				"videos": {
+					"title": "视频",
+					"type": "string"
+				},
 				"wrap_info": {
 					"$ref": "#/definitions/thalloWrapInfo",
 					"title": "裹养调理"

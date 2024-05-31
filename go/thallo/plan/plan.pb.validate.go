@@ -418,6 +418,8 @@ func (m *ExternalTreatmentPlan) validate(all bool) error {
 
 	// no validation rules for Pictures
 
+	// no validation rules for Videos
+
 	// no validation rules for Remark
 
 	// no validation rules for MechanismCode

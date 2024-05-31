@@ -2810,6 +2810,26 @@ public final class ThalloExternalTreatmentPlan {
 
     /**
      * <pre>
+     * 视频
+     * </pre>
+     *
+     * <code>string videos = 52;</code>
+     * @return The videos.
+     */
+    java.lang.String getVideos();
+    /**
+     * <pre>
+     * 视频
+     * </pre>
+     *
+     * <code>string videos = 52;</code>
+     * @return The bytes for videos.
+     */
+    com.google.protobuf.ByteString
+        getVideosBytes();
+
+    /**
+     * <pre>
      * 备注
      * </pre>
      *
@@ -3657,6 +3677,7 @@ public final class ThalloExternalTreatmentPlan {
       creator_ = "";
       createTime_ = "";
       pictures_ = "";
+      videos_ = "";
       remark_ = "";
       mechanismCode_ = "";
       therapeuticMethod_ = "";
@@ -4448,6 +4469,53 @@ public final class ThalloExternalTreatmentPlan {
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         pictures_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int VIDEOS_FIELD_NUMBER = 52;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object videos_ = "";
+    /**
+     * <pre>
+     * 视频
+     * </pre>
+     *
+     * <code>string videos = 52;</code>
+     * @return The videos.
+     */
+    @java.lang.Override
+    public java.lang.String getVideos() {
+      java.lang.Object ref = videos_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        videos_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 视频
+     * </pre>
+     *
+     * <code>string videos = 52;</code>
+     * @return The bytes for videos.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getVideosBytes() {
+      java.lang.Object ref = videos_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        videos_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -6021,6 +6089,9 @@ public final class ThalloExternalTreatmentPlan {
       for (int i = 0; i < painList_.size(); i++) {
         output.writeMessage(51, painList_.get(i));
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(videos_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 52, videos_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -6189,6 +6260,9 @@ public final class ThalloExternalTreatmentPlan {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(51, painList_.get(i));
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(videos_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(52, videos_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -6240,6 +6314,8 @@ public final class ThalloExternalTreatmentPlan {
           != other.getStatus()) return false;
       if (!getPictures()
           .equals(other.getPictures())) return false;
+      if (!getVideos()
+          .equals(other.getVideos())) return false;
       if (!getRemark()
           .equals(other.getRemark())) return false;
       if (!getMechanismCode()
@@ -6349,6 +6425,8 @@ public final class ThalloExternalTreatmentPlan {
       hash = (53 * hash) + getStatus();
       hash = (37 * hash) + PICTURES_FIELD_NUMBER;
       hash = (53 * hash) + getPictures().hashCode();
+      hash = (37 * hash) + VIDEOS_FIELD_NUMBER;
+      hash = (53 * hash) + getVideos().hashCode();
       hash = (37 * hash) + REMARK_FIELD_NUMBER;
       hash = (53 * hash) + getRemark().hashCode();
       hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
@@ -6582,6 +6660,7 @@ public final class ThalloExternalTreatmentPlan {
         createTime_ = "";
         status_ = 0;
         pictures_ = "";
+        videos_ = "";
         remark_ = "";
         mechanismCode_ = "";
         attribute_ = 0;
@@ -6610,77 +6689,77 @@ public final class ThalloExternalTreatmentPlan {
           consumableList_ = null;
           consumableListBuilder_.clear();
         }
-        bitField1_ = (bitField1_ & ~0x00000010);
+        bitField1_ = (bitField1_ & ~0x00000020);
         if (servicesBuilder_ == null) {
           services_ = java.util.Collections.emptyList();
         } else {
           services_ = null;
           servicesBuilder_.clear();
         }
-        bitField1_ = (bitField1_ & ~0x00000020);
+        bitField1_ = (bitField1_ & ~0x00000040);
         if (massageStepsBuilder_ == null) {
           massageSteps_ = java.util.Collections.emptyList();
         } else {
           massageSteps_ = null;
           massageStepsBuilder_.clear();
         }
-        bitField1_ = (bitField1_ & ~0x00000040);
+        bitField1_ = (bitField1_ & ~0x00000080);
         if (potStepsBuilder_ == null) {
           potSteps_ = java.util.Collections.emptyList();
         } else {
           potSteps_ = null;
           potStepsBuilder_.clear();
         }
-        bitField1_ = (bitField1_ & ~0x00000080);
+        bitField1_ = (bitField1_ & ~0x00000100);
         if (moxibustionStepsBuilder_ == null) {
           moxibustionSteps_ = java.util.Collections.emptyList();
         } else {
           moxibustionSteps_ = null;
           moxibustionStepsBuilder_.clear();
         }
-        bitField1_ = (bitField1_ & ~0x00000100);
+        bitField1_ = (bitField1_ & ~0x00000200);
         if (physicalStepsBuilder_ == null) {
           physicalSteps_ = java.util.Collections.emptyList();
         } else {
           physicalSteps_ = null;
           physicalStepsBuilder_.clear();
         }
-        bitField1_ = (bitField1_ & ~0x00000200);
+        bitField1_ = (bitField1_ & ~0x00000400);
         if (patStepsBuilder_ == null) {
           patSteps_ = java.util.Collections.emptyList();
         } else {
           patSteps_ = null;
           patStepsBuilder_.clear();
         }
-        bitField1_ = (bitField1_ & ~0x00000400);
+        bitField1_ = (bitField1_ & ~0x00000800);
         if (lifeEnergyStepsBuilder_ == null) {
           lifeEnergySteps_ = java.util.Collections.emptyList();
         } else {
           lifeEnergySteps_ = null;
           lifeEnergyStepsBuilder_.clear();
         }
-        bitField1_ = (bitField1_ & ~0x00000800);
+        bitField1_ = (bitField1_ & ~0x00001000);
         if (regulateStepsBuilder_ == null) {
           regulateSteps_ = java.util.Collections.emptyList();
         } else {
           regulateSteps_ = null;
           regulateStepsBuilder_.clear();
         }
-        bitField1_ = (bitField1_ & ~0x00001000);
+        bitField1_ = (bitField1_ & ~0x00002000);
         if (customStepsBuilder_ == null) {
           customSteps_ = java.util.Collections.emptyList();
         } else {
           customSteps_ = null;
           customStepsBuilder_.clear();
         }
-        bitField1_ = (bitField1_ & ~0x00002000);
+        bitField1_ = (bitField1_ & ~0x00004000);
         if (painListBuilder_ == null) {
           painList_ = java.util.Collections.emptyList();
         } else {
           painList_ = null;
           painListBuilder_.clear();
         }
-        bitField1_ = (bitField1_ & ~0x00004000);
+        bitField1_ = (bitField1_ & ~0x00008000);
         return this;
       }
 
@@ -6716,99 +6795,99 @@ public final class ThalloExternalTreatmentPlan {
 
       private void buildPartialRepeatedFields(thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan result) {
         if (consumableListBuilder_ == null) {
-          if (((bitField1_ & 0x00000010) != 0)) {
+          if (((bitField1_ & 0x00000020) != 0)) {
             consumableList_ = java.util.Collections.unmodifiableList(consumableList_);
-            bitField1_ = (bitField1_ & ~0x00000010);
+            bitField1_ = (bitField1_ & ~0x00000020);
           }
           result.consumableList_ = consumableList_;
         } else {
           result.consumableList_ = consumableListBuilder_.build();
         }
         if (servicesBuilder_ == null) {
-          if (((bitField1_ & 0x00000020) != 0)) {
+          if (((bitField1_ & 0x00000040) != 0)) {
             services_ = java.util.Collections.unmodifiableList(services_);
-            bitField1_ = (bitField1_ & ~0x00000020);
+            bitField1_ = (bitField1_ & ~0x00000040);
           }
           result.services_ = services_;
         } else {
           result.services_ = servicesBuilder_.build();
         }
         if (massageStepsBuilder_ == null) {
-          if (((bitField1_ & 0x00000040) != 0)) {
+          if (((bitField1_ & 0x00000080) != 0)) {
             massageSteps_ = java.util.Collections.unmodifiableList(massageSteps_);
-            bitField1_ = (bitField1_ & ~0x00000040);
+            bitField1_ = (bitField1_ & ~0x00000080);
           }
           result.massageSteps_ = massageSteps_;
         } else {
           result.massageSteps_ = massageStepsBuilder_.build();
         }
         if (potStepsBuilder_ == null) {
-          if (((bitField1_ & 0x00000080) != 0)) {
+          if (((bitField1_ & 0x00000100) != 0)) {
             potSteps_ = java.util.Collections.unmodifiableList(potSteps_);
-            bitField1_ = (bitField1_ & ~0x00000080);
+            bitField1_ = (bitField1_ & ~0x00000100);
           }
           result.potSteps_ = potSteps_;
         } else {
           result.potSteps_ = potStepsBuilder_.build();
         }
         if (moxibustionStepsBuilder_ == null) {
-          if (((bitField1_ & 0x00000100) != 0)) {
+          if (((bitField1_ & 0x00000200) != 0)) {
             moxibustionSteps_ = java.util.Collections.unmodifiableList(moxibustionSteps_);
-            bitField1_ = (bitField1_ & ~0x00000100);
+            bitField1_ = (bitField1_ & ~0x00000200);
           }
           result.moxibustionSteps_ = moxibustionSteps_;
         } else {
           result.moxibustionSteps_ = moxibustionStepsBuilder_.build();
         }
         if (physicalStepsBuilder_ == null) {
-          if (((bitField1_ & 0x00000200) != 0)) {
+          if (((bitField1_ & 0x00000400) != 0)) {
             physicalSteps_ = java.util.Collections.unmodifiableList(physicalSteps_);
-            bitField1_ = (bitField1_ & ~0x00000200);
+            bitField1_ = (bitField1_ & ~0x00000400);
           }
           result.physicalSteps_ = physicalSteps_;
         } else {
           result.physicalSteps_ = physicalStepsBuilder_.build();
         }
         if (patStepsBuilder_ == null) {
-          if (((bitField1_ & 0x00000400) != 0)) {
+          if (((bitField1_ & 0x00000800) != 0)) {
             patSteps_ = java.util.Collections.unmodifiableList(patSteps_);
-            bitField1_ = (bitField1_ & ~0x00000400);
+            bitField1_ = (bitField1_ & ~0x00000800);
           }
           result.patSteps_ = patSteps_;
         } else {
           result.patSteps_ = patStepsBuilder_.build();
         }
         if (lifeEnergyStepsBuilder_ == null) {
-          if (((bitField1_ & 0x00000800) != 0)) {
+          if (((bitField1_ & 0x00001000) != 0)) {
             lifeEnergySteps_ = java.util.Collections.unmodifiableList(lifeEnergySteps_);
-            bitField1_ = (bitField1_ & ~0x00000800);
+            bitField1_ = (bitField1_ & ~0x00001000);
           }
           result.lifeEnergySteps_ = lifeEnergySteps_;
         } else {
           result.lifeEnergySteps_ = lifeEnergyStepsBuilder_.build();
         }
         if (regulateStepsBuilder_ == null) {
-          if (((bitField1_ & 0x00001000) != 0)) {
+          if (((bitField1_ & 0x00002000) != 0)) {
             regulateSteps_ = java.util.Collections.unmodifiableList(regulateSteps_);
-            bitField1_ = (bitField1_ & ~0x00001000);
+            bitField1_ = (bitField1_ & ~0x00002000);
           }
           result.regulateSteps_ = regulateSteps_;
         } else {
           result.regulateSteps_ = regulateStepsBuilder_.build();
         }
         if (customStepsBuilder_ == null) {
-          if (((bitField1_ & 0x00002000) != 0)) {
+          if (((bitField1_ & 0x00004000) != 0)) {
             customSteps_ = java.util.Collections.unmodifiableList(customSteps_);
-            bitField1_ = (bitField1_ & ~0x00002000);
+            bitField1_ = (bitField1_ & ~0x00004000);
           }
           result.customSteps_ = customSteps_;
         } else {
           result.customSteps_ = customStepsBuilder_.build();
         }
         if (painListBuilder_ == null) {
-          if (((bitField1_ & 0x00004000) != 0)) {
+          if (((bitField1_ & 0x00008000) != 0)) {
             painList_ = java.util.Collections.unmodifiableList(painList_);
-            bitField1_ = (bitField1_ & ~0x00004000);
+            bitField1_ = (bitField1_ & ~0x00008000);
           }
           result.painList_ = painList_;
         } else {
@@ -6873,61 +6952,64 @@ public final class ThalloExternalTreatmentPlan {
           result.pictures_ = pictures_;
         }
         if (((from_bitField0_ & 0x00040000) != 0)) {
-          result.remark_ = remark_;
+          result.videos_ = videos_;
         }
         if (((from_bitField0_ & 0x00080000) != 0)) {
-          result.mechanismCode_ = mechanismCode_;
+          result.remark_ = remark_;
         }
         if (((from_bitField0_ & 0x00100000) != 0)) {
-          result.attribute_ = attribute_;
+          result.mechanismCode_ = mechanismCode_;
         }
         if (((from_bitField0_ & 0x00200000) != 0)) {
-          result.therapeuticMethod_ = therapeuticMethod_;
+          result.attribute_ = attribute_;
         }
         if (((from_bitField0_ & 0x00400000) != 0)) {
-          result.updater_ = updater_;
+          result.therapeuticMethod_ = therapeuticMethod_;
         }
         if (((from_bitField0_ & 0x00800000) != 0)) {
-          result.updateTime_ = updateTime_;
+          result.updater_ = updater_;
         }
         if (((from_bitField0_ & 0x01000000) != 0)) {
-          result.serviceName_ = serviceName_;
+          result.updateTime_ = updateTime_;
         }
         if (((from_bitField0_ & 0x02000000) != 0)) {
-          result.displayType_ = displayType_;
+          result.serviceName_ = serviceName_;
         }
         if (((from_bitField0_ & 0x04000000) != 0)) {
-          result.recommendGroup_ = recommendGroup_;
+          result.displayType_ = displayType_;
         }
         if (((from_bitField0_ & 0x08000000) != 0)) {
-          result.recommendAction_ = recommendAction_;
+          result.recommendGroup_ = recommendGroup_;
         }
         if (((from_bitField0_ & 0x10000000) != 0)) {
-          result.recommendCourse_ = recommendCourse_;
+          result.recommendAction_ = recommendAction_;
         }
         if (((from_bitField0_ & 0x20000000) != 0)) {
-          result.recommendStar_ = recommendStar_;
+          result.recommendCourse_ = recommendCourse_;
         }
         if (((from_bitField0_ & 0x40000000) != 0)) {
-          result.source_ = source_;
+          result.recommendStar_ = recommendStar_;
         }
         if (((from_bitField0_ & 0x80000000) != 0)) {
-          result.literature_ = literature_;
+          result.source_ = source_;
         }
       }
 
       private void buildPartial1(thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan result) {
         int from_bitField1_ = bitField1_;
         if (((from_bitField1_ & 0x00000001) != 0)) {
-          result.pinyinMf_ = pinyinMf_;
+          result.literature_ = literature_;
         }
         if (((from_bitField1_ & 0x00000002) != 0)) {
-          result.pinyin_ = pinyin_;
+          result.pinyinMf_ = pinyinMf_;
         }
         if (((from_bitField1_ & 0x00000004) != 0)) {
-          result.mechanismName_ = mechanismName_;
+          result.pinyin_ = pinyin_;
         }
         if (((from_bitField1_ & 0x00000008) != 0)) {
+          result.mechanismName_ = mechanismName_;
+        }
+        if (((from_bitField1_ & 0x00000010) != 0)) {
           result.wrapInfo_ = wrapInfoBuilder_ == null
               ? wrapInfo_
               : wrapInfoBuilder_.build();
@@ -7062,14 +7144,19 @@ public final class ThalloExternalTreatmentPlan {
           bitField0_ |= 0x00020000;
           onChanged();
         }
+        if (!other.getVideos().isEmpty()) {
+          videos_ = other.videos_;
+          bitField0_ |= 0x00040000;
+          onChanged();
+        }
         if (!other.getRemark().isEmpty()) {
           remark_ = other.remark_;
-          bitField0_ |= 0x00040000;
+          bitField0_ |= 0x00080000;
           onChanged();
         }
         if (!other.getMechanismCode().isEmpty()) {
           mechanismCode_ = other.mechanismCode_;
-          bitField0_ |= 0x00080000;
+          bitField0_ |= 0x00100000;
           onChanged();
         }
         if (other.getAttribute() != 0) {
@@ -7077,22 +7164,22 @@ public final class ThalloExternalTreatmentPlan {
         }
         if (!other.getTherapeuticMethod().isEmpty()) {
           therapeuticMethod_ = other.therapeuticMethod_;
-          bitField0_ |= 0x00200000;
+          bitField0_ |= 0x00400000;
           onChanged();
         }
         if (!other.getUpdater().isEmpty()) {
           updater_ = other.updater_;
-          bitField0_ |= 0x00400000;
+          bitField0_ |= 0x00800000;
           onChanged();
         }
         if (!other.getUpdateTime().isEmpty()) {
           updateTime_ = other.updateTime_;
-          bitField0_ |= 0x00800000;
+          bitField0_ |= 0x01000000;
           onChanged();
         }
         if (!other.getServiceName().isEmpty()) {
           serviceName_ = other.serviceName_;
-          bitField0_ |= 0x01000000;
+          bitField0_ |= 0x02000000;
           onChanged();
         }
         if (other.getDisplayType() != 0) {
@@ -7100,17 +7187,17 @@ public final class ThalloExternalTreatmentPlan {
         }
         if (!other.getRecommendGroup().isEmpty()) {
           recommendGroup_ = other.recommendGroup_;
-          bitField0_ |= 0x04000000;
+          bitField0_ |= 0x08000000;
           onChanged();
         }
         if (!other.getRecommendAction().isEmpty()) {
           recommendAction_ = other.recommendAction_;
-          bitField0_ |= 0x08000000;
+          bitField0_ |= 0x10000000;
           onChanged();
         }
         if (!other.getRecommendCourse().isEmpty()) {
           recommendCourse_ = other.recommendCourse_;
-          bitField0_ |= 0x10000000;
+          bitField0_ |= 0x20000000;
           onChanged();
         }
         if (other.getRecommendStar() != 0F) {
@@ -7118,27 +7205,27 @@ public final class ThalloExternalTreatmentPlan {
         }
         if (!other.getSource().isEmpty()) {
           source_ = other.source_;
-          bitField0_ |= 0x40000000;
+          bitField0_ |= 0x80000000;
           onChanged();
         }
         if (!other.getLiterature().isEmpty()) {
           literature_ = other.literature_;
-          bitField0_ |= 0x80000000;
+          bitField1_ |= 0x00000001;
           onChanged();
         }
         if (!other.getPinyinMf().isEmpty()) {
           pinyinMf_ = other.pinyinMf_;
-          bitField1_ |= 0x00000001;
+          bitField1_ |= 0x00000002;
           onChanged();
         }
         if (!other.getPinyin().isEmpty()) {
           pinyin_ = other.pinyin_;
-          bitField1_ |= 0x00000002;
+          bitField1_ |= 0x00000004;
           onChanged();
         }
         if (!other.getMechanismName().isEmpty()) {
           mechanismName_ = other.mechanismName_;
-          bitField1_ |= 0x00000004;
+          bitField1_ |= 0x00000008;
           onChanged();
         }
         if (other.hasWrapInfo()) {
@@ -7148,7 +7235,7 @@ public final class ThalloExternalTreatmentPlan {
           if (!other.consumableList_.isEmpty()) {
             if (consumableList_.isEmpty()) {
               consumableList_ = other.consumableList_;
-              bitField1_ = (bitField1_ & ~0x00000010);
+              bitField1_ = (bitField1_ & ~0x00000020);
             } else {
               ensureConsumableListIsMutable();
               consumableList_.addAll(other.consumableList_);
@@ -7161,7 +7248,7 @@ public final class ThalloExternalTreatmentPlan {
               consumableListBuilder_.dispose();
               consumableListBuilder_ = null;
               consumableList_ = other.consumableList_;
-              bitField1_ = (bitField1_ & ~0x00000010);
+              bitField1_ = (bitField1_ & ~0x00000020);
               consumableListBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getConsumableListFieldBuilder() : null;
@@ -7174,7 +7261,7 @@ public final class ThalloExternalTreatmentPlan {
           if (!other.services_.isEmpty()) {
             if (services_.isEmpty()) {
               services_ = other.services_;
-              bitField1_ = (bitField1_ & ~0x00000020);
+              bitField1_ = (bitField1_ & ~0x00000040);
             } else {
               ensureServicesIsMutable();
               services_.addAll(other.services_);
@@ -7187,7 +7274,7 @@ public final class ThalloExternalTreatmentPlan {
               servicesBuilder_.dispose();
               servicesBuilder_ = null;
               services_ = other.services_;
-              bitField1_ = (bitField1_ & ~0x00000020);
+              bitField1_ = (bitField1_ & ~0x00000040);
               servicesBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getServicesFieldBuilder() : null;
@@ -7200,7 +7287,7 @@ public final class ThalloExternalTreatmentPlan {
           if (!other.massageSteps_.isEmpty()) {
             if (massageSteps_.isEmpty()) {
               massageSteps_ = other.massageSteps_;
-              bitField1_ = (bitField1_ & ~0x00000040);
+              bitField1_ = (bitField1_ & ~0x00000080);
             } else {
               ensureMassageStepsIsMutable();
               massageSteps_.addAll(other.massageSteps_);
@@ -7213,7 +7300,7 @@ public final class ThalloExternalTreatmentPlan {
               massageStepsBuilder_.dispose();
               massageStepsBuilder_ = null;
               massageSteps_ = other.massageSteps_;
-              bitField1_ = (bitField1_ & ~0x00000040);
+              bitField1_ = (bitField1_ & ~0x00000080);
               massageStepsBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getMassageStepsFieldBuilder() : null;
@@ -7226,7 +7313,7 @@ public final class ThalloExternalTreatmentPlan {
           if (!other.potSteps_.isEmpty()) {
             if (potSteps_.isEmpty()) {
               potSteps_ = other.potSteps_;
-              bitField1_ = (bitField1_ & ~0x00000080);
+              bitField1_ = (bitField1_ & ~0x00000100);
             } else {
               ensurePotStepsIsMutable();
               potSteps_.addAll(other.potSteps_);
@@ -7239,7 +7326,7 @@ public final class ThalloExternalTreatmentPlan {
               potStepsBuilder_.dispose();
               potStepsBuilder_ = null;
               potSteps_ = other.potSteps_;
-              bitField1_ = (bitField1_ & ~0x00000080);
+              bitField1_ = (bitField1_ & ~0x00000100);
               potStepsBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getPotStepsFieldBuilder() : null;
@@ -7252,7 +7339,7 @@ public final class ThalloExternalTreatmentPlan {
           if (!other.moxibustionSteps_.isEmpty()) {
             if (moxibustionSteps_.isEmpty()) {
               moxibustionSteps_ = other.moxibustionSteps_;
-              bitField1_ = (bitField1_ & ~0x00000100);
+              bitField1_ = (bitField1_ & ~0x00000200);
             } else {
               ensureMoxibustionStepsIsMutable();
               moxibustionSteps_.addAll(other.moxibustionSteps_);
@@ -7265,7 +7352,7 @@ public final class ThalloExternalTreatmentPlan {
               moxibustionStepsBuilder_.dispose();
               moxibustionStepsBuilder_ = null;
               moxibustionSteps_ = other.moxibustionSteps_;
-              bitField1_ = (bitField1_ & ~0x00000100);
+              bitField1_ = (bitField1_ & ~0x00000200);
               moxibustionStepsBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getMoxibustionStepsFieldBuilder() : null;
@@ -7278,7 +7365,7 @@ public final class ThalloExternalTreatmentPlan {
           if (!other.physicalSteps_.isEmpty()) {
             if (physicalSteps_.isEmpty()) {
               physicalSteps_ = other.physicalSteps_;
-              bitField1_ = (bitField1_ & ~0x00000200);
+              bitField1_ = (bitField1_ & ~0x00000400);
             } else {
               ensurePhysicalStepsIsMutable();
               physicalSteps_.addAll(other.physicalSteps_);
@@ -7291,7 +7378,7 @@ public final class ThalloExternalTreatmentPlan {
               physicalStepsBuilder_.dispose();
               physicalStepsBuilder_ = null;
               physicalSteps_ = other.physicalSteps_;
-              bitField1_ = (bitField1_ & ~0x00000200);
+              bitField1_ = (bitField1_ & ~0x00000400);
               physicalStepsBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getPhysicalStepsFieldBuilder() : null;
@@ -7304,7 +7391,7 @@ public final class ThalloExternalTreatmentPlan {
           if (!other.patSteps_.isEmpty()) {
             if (patSteps_.isEmpty()) {
               patSteps_ = other.patSteps_;
-              bitField1_ = (bitField1_ & ~0x00000400);
+              bitField1_ = (bitField1_ & ~0x00000800);
             } else {
               ensurePatStepsIsMutable();
               patSteps_.addAll(other.patSteps_);
@@ -7317,7 +7404,7 @@ public final class ThalloExternalTreatmentPlan {
               patStepsBuilder_.dispose();
               patStepsBuilder_ = null;
               patSteps_ = other.patSteps_;
-              bitField1_ = (bitField1_ & ~0x00000400);
+              bitField1_ = (bitField1_ & ~0x00000800);
               patStepsBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getPatStepsFieldBuilder() : null;
@@ -7330,7 +7417,7 @@ public final class ThalloExternalTreatmentPlan {
           if (!other.lifeEnergySteps_.isEmpty()) {
             if (lifeEnergySteps_.isEmpty()) {
               lifeEnergySteps_ = other.lifeEnergySteps_;
-              bitField1_ = (bitField1_ & ~0x00000800);
+              bitField1_ = (bitField1_ & ~0x00001000);
             } else {
               ensureLifeEnergyStepsIsMutable();
               lifeEnergySteps_.addAll(other.lifeEnergySteps_);
@@ -7343,7 +7430,7 @@ public final class ThalloExternalTreatmentPlan {
               lifeEnergyStepsBuilder_.dispose();
               lifeEnergyStepsBuilder_ = null;
               lifeEnergySteps_ = other.lifeEnergySteps_;
-              bitField1_ = (bitField1_ & ~0x00000800);
+              bitField1_ = (bitField1_ & ~0x00001000);
               lifeEnergyStepsBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getLifeEnergyStepsFieldBuilder() : null;
@@ -7356,7 +7443,7 @@ public final class ThalloExternalTreatmentPlan {
           if (!other.regulateSteps_.isEmpty()) {
             if (regulateSteps_.isEmpty()) {
               regulateSteps_ = other.regulateSteps_;
-              bitField1_ = (bitField1_ & ~0x00001000);
+              bitField1_ = (bitField1_ & ~0x00002000);
             } else {
               ensureRegulateStepsIsMutable();
               regulateSteps_.addAll(other.regulateSteps_);
@@ -7369,7 +7456,7 @@ public final class ThalloExternalTreatmentPlan {
               regulateStepsBuilder_.dispose();
               regulateStepsBuilder_ = null;
               regulateSteps_ = other.regulateSteps_;
-              bitField1_ = (bitField1_ & ~0x00001000);
+              bitField1_ = (bitField1_ & ~0x00002000);
               regulateStepsBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getRegulateStepsFieldBuilder() : null;
@@ -7382,7 +7469,7 @@ public final class ThalloExternalTreatmentPlan {
           if (!other.customSteps_.isEmpty()) {
             if (customSteps_.isEmpty()) {
               customSteps_ = other.customSteps_;
-              bitField1_ = (bitField1_ & ~0x00002000);
+              bitField1_ = (bitField1_ & ~0x00004000);
             } else {
               ensureCustomStepsIsMutable();
               customSteps_.addAll(other.customSteps_);
@@ -7395,7 +7482,7 @@ public final class ThalloExternalTreatmentPlan {
               customStepsBuilder_.dispose();
               customStepsBuilder_ = null;
               customSteps_ = other.customSteps_;
-              bitField1_ = (bitField1_ & ~0x00002000);
+              bitField1_ = (bitField1_ & ~0x00004000);
               customStepsBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getCustomStepsFieldBuilder() : null;
@@ -7408,7 +7495,7 @@ public final class ThalloExternalTreatmentPlan {
           if (!other.painList_.isEmpty()) {
             if (painList_.isEmpty()) {
               painList_ = other.painList_;
-              bitField1_ = (bitField1_ & ~0x00004000);
+              bitField1_ = (bitField1_ & ~0x00008000);
             } else {
               ensurePainListIsMutable();
               painList_.addAll(other.painList_);
@@ -7421,7 +7508,7 @@ public final class ThalloExternalTreatmentPlan {
               painListBuilder_.dispose();
               painListBuilder_ = null;
               painList_ = other.painList_;
-              bitField1_ = (bitField1_ & ~0x00004000);
+              bitField1_ = (bitField1_ & ~0x00008000);
               painListBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getPainListFieldBuilder() : null;
@@ -7538,22 +7625,22 @@ public final class ThalloExternalTreatmentPlan {
               } // case 146
               case 154: {
                 remark_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00040000;
+                bitField0_ |= 0x00080000;
                 break;
               } // case 154
               case 162: {
                 mechanismCode_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00080000;
+                bitField0_ |= 0x00100000;
                 break;
               } // case 162
               case 168: {
                 attribute_ = input.readInt32();
-                bitField0_ |= 0x00100000;
+                bitField0_ |= 0x00200000;
                 break;
               } // case 168
               case 178: {
                 therapeuticMethod_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00200000;
+                bitField0_ |= 0x00400000;
                 break;
               } // case 178
               case 186: {
@@ -7568,12 +7655,12 @@ public final class ThalloExternalTreatmentPlan {
               } // case 194
               case 202: {
                 updater_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00400000;
+                bitField0_ |= 0x00800000;
                 break;
               } // case 202
               case 210: {
                 updateTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00800000;
+                bitField0_ |= 0x01000000;
                 break;
               } // case 210
               case 218: {
@@ -7682,7 +7769,7 @@ public final class ThalloExternalTreatmentPlan {
               } // case 274
               case 282: {
                 serviceName_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x01000000;
+                bitField0_ |= 0x02000000;
                 break;
               } // case 282
               case 290: {
@@ -7700,52 +7787,52 @@ public final class ThalloExternalTreatmentPlan {
               } // case 290
               case 298: {
                 mechanismName_ = input.readStringRequireUtf8();
-                bitField1_ |= 0x00000004;
+                bitField1_ |= 0x00000008;
                 break;
               } // case 298
               case 320: {
                 displayType_ = input.readInt32();
-                bitField0_ |= 0x02000000;
+                bitField0_ |= 0x04000000;
                 break;
               } // case 320
               case 330: {
                 recommendGroup_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x04000000;
+                bitField0_ |= 0x08000000;
                 break;
               } // case 330
               case 338: {
                 recommendAction_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x08000000;
+                bitField0_ |= 0x10000000;
                 break;
               } // case 338
               case 346: {
                 recommendCourse_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x10000000;
+                bitField0_ |= 0x20000000;
                 break;
               } // case 346
               case 357: {
                 recommendStar_ = input.readFloat();
-                bitField0_ |= 0x20000000;
+                bitField0_ |= 0x40000000;
                 break;
               } // case 357
               case 362: {
                 source_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x40000000;
+                bitField0_ |= 0x80000000;
                 break;
               } // case 362
               case 370: {
                 literature_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x80000000;
+                bitField1_ |= 0x00000001;
                 break;
               } // case 370
               case 378: {
                 pinyinMf_ = input.readStringRequireUtf8();
-                bitField1_ |= 0x00000001;
+                bitField1_ |= 0x00000002;
                 break;
               } // case 378
               case 386: {
                 pinyin_ = input.readStringRequireUtf8();
-                bitField1_ |= 0x00000002;
+                bitField1_ |= 0x00000004;
                 break;
               } // case 386
               case 394: {
@@ -7765,7 +7852,7 @@ public final class ThalloExternalTreatmentPlan {
                 input.readMessage(
                     getWrapInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField1_ |= 0x00000008;
+                bitField1_ |= 0x00000010;
                 break;
               } // case 402
               case 410: {
@@ -7781,6 +7868,11 @@ public final class ThalloExternalTreatmentPlan {
                 }
                 break;
               } // case 410
+              case 418: {
+                videos_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00040000;
+                break;
+              } // case 418
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -9311,6 +9403,98 @@ public final class ThalloExternalTreatmentPlan {
         return this;
       }
 
+      private java.lang.Object videos_ = "";
+      /**
+       * <pre>
+       * 视频
+       * </pre>
+       *
+       * <code>string videos = 52;</code>
+       * @return The videos.
+       */
+      public java.lang.String getVideos() {
+        java.lang.Object ref = videos_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          videos_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 视频
+       * </pre>
+       *
+       * <code>string videos = 52;</code>
+       * @return The bytes for videos.
+       */
+      public com.google.protobuf.ByteString
+          getVideosBytes() {
+        java.lang.Object ref = videos_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          videos_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 视频
+       * </pre>
+       *
+       * <code>string videos = 52;</code>
+       * @param value The videos to set.
+       * @return This builder for chaining.
+       */
+      public Builder setVideos(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        videos_ = value;
+        bitField0_ |= 0x00040000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 视频
+       * </pre>
+       *
+       * <code>string videos = 52;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearVideos() {
+        videos_ = getDefaultInstance().getVideos();
+        bitField0_ = (bitField0_ & ~0x00040000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 视频
+       * </pre>
+       *
+       * <code>string videos = 52;</code>
+       * @param value The bytes for videos to set.
+       * @return This builder for chaining.
+       */
+      public Builder setVideosBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        videos_ = value;
+        bitField0_ |= 0x00040000;
+        onChanged();
+        return this;
+      }
+
       private java.lang.Object remark_ = "";
       /**
        * <pre>
@@ -9366,7 +9550,7 @@ public final class ThalloExternalTreatmentPlan {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         remark_ = value;
-        bitField0_ |= 0x00040000;
+        bitField0_ |= 0x00080000;
         onChanged();
         return this;
       }
@@ -9380,7 +9564,7 @@ public final class ThalloExternalTreatmentPlan {
        */
       public Builder clearRemark() {
         remark_ = getDefaultInstance().getRemark();
-        bitField0_ = (bitField0_ & ~0x00040000);
+        bitField0_ = (bitField0_ & ~0x00080000);
         onChanged();
         return this;
       }
@@ -9398,7 +9582,7 @@ public final class ThalloExternalTreatmentPlan {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         remark_ = value;
-        bitField0_ |= 0x00040000;
+        bitField0_ |= 0x00080000;
         onChanged();
         return this;
       }
@@ -9458,7 +9642,7 @@ public final class ThalloExternalTreatmentPlan {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         mechanismCode_ = value;
-        bitField0_ |= 0x00080000;
+        bitField0_ |= 0x00100000;
         onChanged();
         return this;
       }
@@ -9472,7 +9656,7 @@ public final class ThalloExternalTreatmentPlan {
        */
       public Builder clearMechanismCode() {
         mechanismCode_ = getDefaultInstance().getMechanismCode();
-        bitField0_ = (bitField0_ & ~0x00080000);
+        bitField0_ = (bitField0_ & ~0x00100000);
         onChanged();
         return this;
       }
@@ -9490,7 +9674,7 @@ public final class ThalloExternalTreatmentPlan {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         mechanismCode_ = value;
-        bitField0_ |= 0x00080000;
+        bitField0_ |= 0x00100000;
         onChanged();
         return this;
       }
@@ -9520,7 +9704,7 @@ public final class ThalloExternalTreatmentPlan {
       public Builder setAttribute(int value) {
 
         attribute_ = value;
-        bitField0_ |= 0x00100000;
+        bitField0_ |= 0x00200000;
         onChanged();
         return this;
       }
@@ -9533,7 +9717,7 @@ public final class ThalloExternalTreatmentPlan {
        * @return This builder for chaining.
        */
       public Builder clearAttribute() {
-        bitField0_ = (bitField0_ & ~0x00100000);
+        bitField0_ = (bitField0_ & ~0x00200000);
         attribute_ = 0;
         onChanged();
         return this;
@@ -9594,7 +9778,7 @@ public final class ThalloExternalTreatmentPlan {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         therapeuticMethod_ = value;
-        bitField0_ |= 0x00200000;
+        bitField0_ |= 0x00400000;
         onChanged();
         return this;
       }
@@ -9608,7 +9792,7 @@ public final class ThalloExternalTreatmentPlan {
        */
       public Builder clearTherapeuticMethod() {
         therapeuticMethod_ = getDefaultInstance().getTherapeuticMethod();
-        bitField0_ = (bitField0_ & ~0x00200000);
+        bitField0_ = (bitField0_ & ~0x00400000);
         onChanged();
         return this;
       }
@@ -9626,7 +9810,7 @@ public final class ThalloExternalTreatmentPlan {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         therapeuticMethod_ = value;
-        bitField0_ |= 0x00200000;
+        bitField0_ |= 0x00400000;
         onChanged();
         return this;
       }
@@ -9686,7 +9870,7 @@ public final class ThalloExternalTreatmentPlan {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         updater_ = value;
-        bitField0_ |= 0x00400000;
+        bitField0_ |= 0x00800000;
         onChanged();
         return this;
       }
@@ -9700,7 +9884,7 @@ public final class ThalloExternalTreatmentPlan {
        */
       public Builder clearUpdater() {
         updater_ = getDefaultInstance().getUpdater();
-        bitField0_ = (bitField0_ & ~0x00400000);
+        bitField0_ = (bitField0_ & ~0x00800000);
         onChanged();
         return this;
       }
@@ -9718,7 +9902,7 @@ public final class ThalloExternalTreatmentPlan {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         updater_ = value;
-        bitField0_ |= 0x00400000;
+        bitField0_ |= 0x00800000;
         onChanged();
         return this;
       }
@@ -9778,7 +9962,7 @@ public final class ThalloExternalTreatmentPlan {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         updateTime_ = value;
-        bitField0_ |= 0x00800000;
+        bitField0_ |= 0x01000000;
         onChanged();
         return this;
       }
@@ -9792,7 +9976,7 @@ public final class ThalloExternalTreatmentPlan {
        */
       public Builder clearUpdateTime() {
         updateTime_ = getDefaultInstance().getUpdateTime();
-        bitField0_ = (bitField0_ & ~0x00800000);
+        bitField0_ = (bitField0_ & ~0x01000000);
         onChanged();
         return this;
       }
@@ -9810,7 +9994,7 @@ public final class ThalloExternalTreatmentPlan {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         updateTime_ = value;
-        bitField0_ |= 0x00800000;
+        bitField0_ |= 0x01000000;
         onChanged();
         return this;
       }
@@ -9870,7 +10054,7 @@ public final class ThalloExternalTreatmentPlan {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         serviceName_ = value;
-        bitField0_ |= 0x01000000;
+        bitField0_ |= 0x02000000;
         onChanged();
         return this;
       }
@@ -9884,7 +10068,7 @@ public final class ThalloExternalTreatmentPlan {
        */
       public Builder clearServiceName() {
         serviceName_ = getDefaultInstance().getServiceName();
-        bitField0_ = (bitField0_ & ~0x01000000);
+        bitField0_ = (bitField0_ & ~0x02000000);
         onChanged();
         return this;
       }
@@ -9902,7 +10086,7 @@ public final class ThalloExternalTreatmentPlan {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         serviceName_ = value;
-        bitField0_ |= 0x01000000;
+        bitField0_ |= 0x02000000;
         onChanged();
         return this;
       }
@@ -9932,7 +10116,7 @@ public final class ThalloExternalTreatmentPlan {
       public Builder setDisplayType(int value) {
 
         displayType_ = value;
-        bitField0_ |= 0x02000000;
+        bitField0_ |= 0x04000000;
         onChanged();
         return this;
       }
@@ -9945,7 +10129,7 @@ public final class ThalloExternalTreatmentPlan {
        * @return This builder for chaining.
        */
       public Builder clearDisplayType() {
-        bitField0_ = (bitField0_ & ~0x02000000);
+        bitField0_ = (bitField0_ & ~0x04000000);
         displayType_ = 0;
         onChanged();
         return this;
@@ -10006,7 +10190,7 @@ public final class ThalloExternalTreatmentPlan {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         recommendGroup_ = value;
-        bitField0_ |= 0x04000000;
+        bitField0_ |= 0x08000000;
         onChanged();
         return this;
       }
@@ -10020,7 +10204,7 @@ public final class ThalloExternalTreatmentPlan {
        */
       public Builder clearRecommendGroup() {
         recommendGroup_ = getDefaultInstance().getRecommendGroup();
-        bitField0_ = (bitField0_ & ~0x04000000);
+        bitField0_ = (bitField0_ & ~0x08000000);
         onChanged();
         return this;
       }
@@ -10038,7 +10222,7 @@ public final class ThalloExternalTreatmentPlan {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         recommendGroup_ = value;
-        bitField0_ |= 0x04000000;
+        bitField0_ |= 0x08000000;
         onChanged();
         return this;
       }
@@ -10098,7 +10282,7 @@ public final class ThalloExternalTreatmentPlan {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         recommendAction_ = value;
-        bitField0_ |= 0x08000000;
+        bitField0_ |= 0x10000000;
         onChanged();
         return this;
       }
@@ -10112,7 +10296,7 @@ public final class ThalloExternalTreatmentPlan {
        */
       public Builder clearRecommendAction() {
         recommendAction_ = getDefaultInstance().getRecommendAction();
-        bitField0_ = (bitField0_ & ~0x08000000);
+        bitField0_ = (bitField0_ & ~0x10000000);
         onChanged();
         return this;
       }
@@ -10130,7 +10314,7 @@ public final class ThalloExternalTreatmentPlan {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         recommendAction_ = value;
-        bitField0_ |= 0x08000000;
+        bitField0_ |= 0x10000000;
         onChanged();
         return this;
       }
@@ -10190,7 +10374,7 @@ public final class ThalloExternalTreatmentPlan {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         recommendCourse_ = value;
-        bitField0_ |= 0x10000000;
+        bitField0_ |= 0x20000000;
         onChanged();
         return this;
       }
@@ -10204,7 +10388,7 @@ public final class ThalloExternalTreatmentPlan {
        */
       public Builder clearRecommendCourse() {
         recommendCourse_ = getDefaultInstance().getRecommendCourse();
-        bitField0_ = (bitField0_ & ~0x10000000);
+        bitField0_ = (bitField0_ & ~0x20000000);
         onChanged();
         return this;
       }
@@ -10222,7 +10406,7 @@ public final class ThalloExternalTreatmentPlan {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         recommendCourse_ = value;
-        bitField0_ |= 0x10000000;
+        bitField0_ |= 0x20000000;
         onChanged();
         return this;
       }
@@ -10252,7 +10436,7 @@ public final class ThalloExternalTreatmentPlan {
       public Builder setRecommendStar(float value) {
 
         recommendStar_ = value;
-        bitField0_ |= 0x20000000;
+        bitField0_ |= 0x40000000;
         onChanged();
         return this;
       }
@@ -10265,7 +10449,7 @@ public final class ThalloExternalTreatmentPlan {
        * @return This builder for chaining.
        */
       public Builder clearRecommendStar() {
-        bitField0_ = (bitField0_ & ~0x20000000);
+        bitField0_ = (bitField0_ & ~0x40000000);
         recommendStar_ = 0F;
         onChanged();
         return this;
@@ -10326,7 +10510,7 @@ public final class ThalloExternalTreatmentPlan {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         source_ = value;
-        bitField0_ |= 0x40000000;
+        bitField0_ |= 0x80000000;
         onChanged();
         return this;
       }
@@ -10340,7 +10524,7 @@ public final class ThalloExternalTreatmentPlan {
        */
       public Builder clearSource() {
         source_ = getDefaultInstance().getSource();
-        bitField0_ = (bitField0_ & ~0x40000000);
+        bitField0_ = (bitField0_ & ~0x80000000);
         onChanged();
         return this;
       }
@@ -10358,7 +10542,7 @@ public final class ThalloExternalTreatmentPlan {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         source_ = value;
-        bitField0_ |= 0x40000000;
+        bitField0_ |= 0x80000000;
         onChanged();
         return this;
       }
@@ -10418,7 +10602,7 @@ public final class ThalloExternalTreatmentPlan {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         literature_ = value;
-        bitField0_ |= 0x80000000;
+        bitField1_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -10432,7 +10616,7 @@ public final class ThalloExternalTreatmentPlan {
        */
       public Builder clearLiterature() {
         literature_ = getDefaultInstance().getLiterature();
-        bitField0_ = (bitField0_ & ~0x80000000);
+        bitField1_ = (bitField1_ & ~0x00000001);
         onChanged();
         return this;
       }
@@ -10450,7 +10634,7 @@ public final class ThalloExternalTreatmentPlan {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         literature_ = value;
-        bitField0_ |= 0x80000000;
+        bitField1_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -10510,7 +10694,7 @@ public final class ThalloExternalTreatmentPlan {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         pinyinMf_ = value;
-        bitField1_ |= 0x00000001;
+        bitField1_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -10524,7 +10708,7 @@ public final class ThalloExternalTreatmentPlan {
        */
       public Builder clearPinyinMf() {
         pinyinMf_ = getDefaultInstance().getPinyinMf();
-        bitField1_ = (bitField1_ & ~0x00000001);
+        bitField1_ = (bitField1_ & ~0x00000002);
         onChanged();
         return this;
       }
@@ -10542,7 +10726,7 @@ public final class ThalloExternalTreatmentPlan {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         pinyinMf_ = value;
-        bitField1_ |= 0x00000001;
+        bitField1_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -10602,7 +10786,7 @@ public final class ThalloExternalTreatmentPlan {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         pinyin_ = value;
-        bitField1_ |= 0x00000002;
+        bitField1_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -10616,7 +10800,7 @@ public final class ThalloExternalTreatmentPlan {
        */
       public Builder clearPinyin() {
         pinyin_ = getDefaultInstance().getPinyin();
-        bitField1_ = (bitField1_ & ~0x00000002);
+        bitField1_ = (bitField1_ & ~0x00000004);
         onChanged();
         return this;
       }
@@ -10634,7 +10818,7 @@ public final class ThalloExternalTreatmentPlan {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         pinyin_ = value;
-        bitField1_ |= 0x00000002;
+        bitField1_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -10694,7 +10878,7 @@ public final class ThalloExternalTreatmentPlan {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         mechanismName_ = value;
-        bitField1_ |= 0x00000004;
+        bitField1_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -10708,7 +10892,7 @@ public final class ThalloExternalTreatmentPlan {
        */
       public Builder clearMechanismName() {
         mechanismName_ = getDefaultInstance().getMechanismName();
-        bitField1_ = (bitField1_ & ~0x00000004);
+        bitField1_ = (bitField1_ & ~0x00000008);
         onChanged();
         return this;
       }
@@ -10726,7 +10910,7 @@ public final class ThalloExternalTreatmentPlan {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         mechanismName_ = value;
-        bitField1_ |= 0x00000004;
+        bitField1_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -10743,7 +10927,7 @@ public final class ThalloExternalTreatmentPlan {
        * @return Whether the wrapInfo field is set.
        */
       public boolean hasWrapInfo() {
-        return ((bitField1_ & 0x00000008) != 0);
+        return ((bitField1_ & 0x00000010) != 0);
       }
       /**
        * <pre>
@@ -10776,7 +10960,7 @@ public final class ThalloExternalTreatmentPlan {
         } else {
           wrapInfoBuilder_.setMessage(value);
         }
-        bitField1_ |= 0x00000008;
+        bitField1_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -10794,7 +10978,7 @@ public final class ThalloExternalTreatmentPlan {
         } else {
           wrapInfoBuilder_.setMessage(builderForValue.build());
         }
-        bitField1_ |= 0x00000008;
+        bitField1_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -10807,7 +10991,7 @@ public final class ThalloExternalTreatmentPlan {
        */
       public Builder mergeWrapInfo(thallo.ThalloExternalTreatmentPlan.WrapInfo value) {
         if (wrapInfoBuilder_ == null) {
-          if (((bitField1_ & 0x00000008) != 0) &&
+          if (((bitField1_ & 0x00000010) != 0) &&
             wrapInfo_ != null &&
             wrapInfo_ != thallo.ThalloExternalTreatmentPlan.WrapInfo.getDefaultInstance()) {
             getWrapInfoBuilder().mergeFrom(value);
@@ -10817,7 +11001,7 @@ public final class ThalloExternalTreatmentPlan {
         } else {
           wrapInfoBuilder_.mergeFrom(value);
         }
-        bitField1_ |= 0x00000008;
+        bitField1_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -10829,7 +11013,7 @@ public final class ThalloExternalTreatmentPlan {
        * <code>.thallo.WrapInfo wrap_info = 50;</code>
        */
       public Builder clearWrapInfo() {
-        bitField1_ = (bitField1_ & ~0x00000008);
+        bitField1_ = (bitField1_ & ~0x00000010);
         wrapInfo_ = null;
         if (wrapInfoBuilder_ != null) {
           wrapInfoBuilder_.dispose();
@@ -10846,7 +11030,7 @@ public final class ThalloExternalTreatmentPlan {
        * <code>.thallo.WrapInfo wrap_info = 50;</code>
        */
       public thallo.ThalloExternalTreatmentPlan.WrapInfo.Builder getWrapInfoBuilder() {
-        bitField1_ |= 0x00000008;
+        bitField1_ |= 0x00000010;
         onChanged();
         return getWrapInfoFieldBuilder().getBuilder();
       }
@@ -10889,9 +11073,9 @@ public final class ThalloExternalTreatmentPlan {
       private java.util.List<thallo.ThalloExternalTreatmentPlan.Consumable> consumableList_ =
         java.util.Collections.emptyList();
       private void ensureConsumableListIsMutable() {
-        if (!((bitField1_ & 0x00000010) != 0)) {
+        if (!((bitField1_ & 0x00000020) != 0)) {
           consumableList_ = new java.util.ArrayList<thallo.ThalloExternalTreatmentPlan.Consumable>(consumableList_);
-          bitField1_ |= 0x00000010;
+          bitField1_ |= 0x00000020;
          }
       }
 
@@ -11085,7 +11269,7 @@ public final class ThalloExternalTreatmentPlan {
       public Builder clearConsumableList() {
         if (consumableListBuilder_ == null) {
           consumableList_ = java.util.Collections.emptyList();
-          bitField1_ = (bitField1_ & ~0x00000010);
+          bitField1_ = (bitField1_ & ~0x00000020);
           onChanged();
         } else {
           consumableListBuilder_.clear();
@@ -11190,7 +11374,7 @@ public final class ThalloExternalTreatmentPlan {
           consumableListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               thallo.ThalloExternalTreatmentPlan.Consumable, thallo.ThalloExternalTreatmentPlan.Consumable.Builder, thallo.ThalloExternalTreatmentPlan.ConsumableOrBuilder>(
                   consumableList_,
-                  ((bitField1_ & 0x00000010) != 0),
+                  ((bitField1_ & 0x00000020) != 0),
                   getParentForChildren(),
                   isClean());
           consumableList_ = null;
@@ -11201,9 +11385,9 @@ public final class ThalloExternalTreatmentPlan {
       private java.util.List<thallo.ThalloExternalTreatmentPlan.ServiceInfo> services_ =
         java.util.Collections.emptyList();
       private void ensureServicesIsMutable() {
-        if (!((bitField1_ & 0x00000020) != 0)) {
+        if (!((bitField1_ & 0x00000040) != 0)) {
           services_ = new java.util.ArrayList<thallo.ThalloExternalTreatmentPlan.ServiceInfo>(services_);
-          bitField1_ |= 0x00000020;
+          bitField1_ |= 0x00000040;
          }
       }
 
@@ -11397,7 +11581,7 @@ public final class ThalloExternalTreatmentPlan {
       public Builder clearServices() {
         if (servicesBuilder_ == null) {
           services_ = java.util.Collections.emptyList();
-          bitField1_ = (bitField1_ & ~0x00000020);
+          bitField1_ = (bitField1_ & ~0x00000040);
           onChanged();
         } else {
           servicesBuilder_.clear();
@@ -11502,7 +11686,7 @@ public final class ThalloExternalTreatmentPlan {
           servicesBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               thallo.ThalloExternalTreatmentPlan.ServiceInfo, thallo.ThalloExternalTreatmentPlan.ServiceInfo.Builder, thallo.ThalloExternalTreatmentPlan.ServiceInfoOrBuilder>(
                   services_,
-                  ((bitField1_ & 0x00000020) != 0),
+                  ((bitField1_ & 0x00000040) != 0),
                   getParentForChildren(),
                   isClean());
           services_ = null;
@@ -11513,9 +11697,9 @@ public final class ThalloExternalTreatmentPlan {
       private java.util.List<thallo.ThalloExternalTreatmentPlan.MassageStep> massageSteps_ =
         java.util.Collections.emptyList();
       private void ensureMassageStepsIsMutable() {
-        if (!((bitField1_ & 0x00000040) != 0)) {
+        if (!((bitField1_ & 0x00000080) != 0)) {
           massageSteps_ = new java.util.ArrayList<thallo.ThalloExternalTreatmentPlan.MassageStep>(massageSteps_);
-          bitField1_ |= 0x00000040;
+          bitField1_ |= 0x00000080;
          }
       }
 
@@ -11709,7 +11893,7 @@ public final class ThalloExternalTreatmentPlan {
       public Builder clearMassageSteps() {
         if (massageStepsBuilder_ == null) {
           massageSteps_ = java.util.Collections.emptyList();
-          bitField1_ = (bitField1_ & ~0x00000040);
+          bitField1_ = (bitField1_ & ~0x00000080);
           onChanged();
         } else {
           massageStepsBuilder_.clear();
@@ -11814,7 +11998,7 @@ public final class ThalloExternalTreatmentPlan {
           massageStepsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               thallo.ThalloExternalTreatmentPlan.MassageStep, thallo.ThalloExternalTreatmentPlan.MassageStep.Builder, thallo.ThalloExternalTreatmentPlan.MassageStepOrBuilder>(
                   massageSteps_,
-                  ((bitField1_ & 0x00000040) != 0),
+                  ((bitField1_ & 0x00000080) != 0),
                   getParentForChildren(),
                   isClean());
           massageSteps_ = null;
@@ -11825,9 +12009,9 @@ public final class ThalloExternalTreatmentPlan {
       private java.util.List<thallo.ThalloExternalTreatmentPlan.PotStep> potSteps_ =
         java.util.Collections.emptyList();
       private void ensurePotStepsIsMutable() {
-        if (!((bitField1_ & 0x00000080) != 0)) {
+        if (!((bitField1_ & 0x00000100) != 0)) {
           potSteps_ = new java.util.ArrayList<thallo.ThalloExternalTreatmentPlan.PotStep>(potSteps_);
-          bitField1_ |= 0x00000080;
+          bitField1_ |= 0x00000100;
          }
       }
 
@@ -12021,7 +12205,7 @@ public final class ThalloExternalTreatmentPlan {
       public Builder clearPotSteps() {
         if (potStepsBuilder_ == null) {
           potSteps_ = java.util.Collections.emptyList();
-          bitField1_ = (bitField1_ & ~0x00000080);
+          bitField1_ = (bitField1_ & ~0x00000100);
           onChanged();
         } else {
           potStepsBuilder_.clear();
@@ -12126,7 +12310,7 @@ public final class ThalloExternalTreatmentPlan {
           potStepsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               thallo.ThalloExternalTreatmentPlan.PotStep, thallo.ThalloExternalTreatmentPlan.PotStep.Builder, thallo.ThalloExternalTreatmentPlan.PotStepOrBuilder>(
                   potSteps_,
-                  ((bitField1_ & 0x00000080) != 0),
+                  ((bitField1_ & 0x00000100) != 0),
                   getParentForChildren(),
                   isClean());
           potSteps_ = null;
@@ -12137,9 +12321,9 @@ public final class ThalloExternalTreatmentPlan {
       private java.util.List<thallo.ThalloExternalTreatmentPlan.MoxibustionStep> moxibustionSteps_ =
         java.util.Collections.emptyList();
       private void ensureMoxibustionStepsIsMutable() {
-        if (!((bitField1_ & 0x00000100) != 0)) {
+        if (!((bitField1_ & 0x00000200) != 0)) {
           moxibustionSteps_ = new java.util.ArrayList<thallo.ThalloExternalTreatmentPlan.MoxibustionStep>(moxibustionSteps_);
-          bitField1_ |= 0x00000100;
+          bitField1_ |= 0x00000200;
          }
       }
 
@@ -12333,7 +12517,7 @@ public final class ThalloExternalTreatmentPlan {
       public Builder clearMoxibustionSteps() {
         if (moxibustionStepsBuilder_ == null) {
           moxibustionSteps_ = java.util.Collections.emptyList();
-          bitField1_ = (bitField1_ & ~0x00000100);
+          bitField1_ = (bitField1_ & ~0x00000200);
           onChanged();
         } else {
           moxibustionStepsBuilder_.clear();
@@ -12438,7 +12622,7 @@ public final class ThalloExternalTreatmentPlan {
           moxibustionStepsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               thallo.ThalloExternalTreatmentPlan.MoxibustionStep, thallo.ThalloExternalTreatmentPlan.MoxibustionStep.Builder, thallo.ThalloExternalTreatmentPlan.MoxibustionStepOrBuilder>(
                   moxibustionSteps_,
-                  ((bitField1_ & 0x00000100) != 0),
+                  ((bitField1_ & 0x00000200) != 0),
                   getParentForChildren(),
                   isClean());
           moxibustionSteps_ = null;
@@ -12449,9 +12633,9 @@ public final class ThalloExternalTreatmentPlan {
       private java.util.List<thallo.ThalloExternalTreatmentPlan.PhysicalStep> physicalSteps_ =
         java.util.Collections.emptyList();
       private void ensurePhysicalStepsIsMutable() {
-        if (!((bitField1_ & 0x00000200) != 0)) {
+        if (!((bitField1_ & 0x00000400) != 0)) {
           physicalSteps_ = new java.util.ArrayList<thallo.ThalloExternalTreatmentPlan.PhysicalStep>(physicalSteps_);
-          bitField1_ |= 0x00000200;
+          bitField1_ |= 0x00000400;
          }
       }
 
@@ -12645,7 +12829,7 @@ public final class ThalloExternalTreatmentPlan {
       public Builder clearPhysicalSteps() {
         if (physicalStepsBuilder_ == null) {
           physicalSteps_ = java.util.Collections.emptyList();
-          bitField1_ = (bitField1_ & ~0x00000200);
+          bitField1_ = (bitField1_ & ~0x00000400);
           onChanged();
         } else {
           physicalStepsBuilder_.clear();
@@ -12750,7 +12934,7 @@ public final class ThalloExternalTreatmentPlan {
           physicalStepsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               thallo.ThalloExternalTreatmentPlan.PhysicalStep, thallo.ThalloExternalTreatmentPlan.PhysicalStep.Builder, thallo.ThalloExternalTreatmentPlan.PhysicalStepOrBuilder>(
                   physicalSteps_,
-                  ((bitField1_ & 0x00000200) != 0),
+                  ((bitField1_ & 0x00000400) != 0),
                   getParentForChildren(),
                   isClean());
           physicalSteps_ = null;
@@ -12761,9 +12945,9 @@ public final class ThalloExternalTreatmentPlan {
       private java.util.List<thallo.ThalloExternalTreatmentPlan.PatStep> patSteps_ =
         java.util.Collections.emptyList();
       private void ensurePatStepsIsMutable() {
-        if (!((bitField1_ & 0x00000400) != 0)) {
+        if (!((bitField1_ & 0x00000800) != 0)) {
           patSteps_ = new java.util.ArrayList<thallo.ThalloExternalTreatmentPlan.PatStep>(patSteps_);
-          bitField1_ |= 0x00000400;
+          bitField1_ |= 0x00000800;
          }
       }
 
@@ -12957,7 +13141,7 @@ public final class ThalloExternalTreatmentPlan {
       public Builder clearPatSteps() {
         if (patStepsBuilder_ == null) {
           patSteps_ = java.util.Collections.emptyList();
-          bitField1_ = (bitField1_ & ~0x00000400);
+          bitField1_ = (bitField1_ & ~0x00000800);
           onChanged();
         } else {
           patStepsBuilder_.clear();
@@ -13062,7 +13246,7 @@ public final class ThalloExternalTreatmentPlan {
           patStepsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               thallo.ThalloExternalTreatmentPlan.PatStep, thallo.ThalloExternalTreatmentPlan.PatStep.Builder, thallo.ThalloExternalTreatmentPlan.PatStepOrBuilder>(
                   patSteps_,
-                  ((bitField1_ & 0x00000400) != 0),
+                  ((bitField1_ & 0x00000800) != 0),
                   getParentForChildren(),
                   isClean());
           patSteps_ = null;
@@ -13073,9 +13257,9 @@ public final class ThalloExternalTreatmentPlan {
       private java.util.List<thallo.ThalloExternalTreatmentPlan.FiveSStep> lifeEnergySteps_ =
         java.util.Collections.emptyList();
       private void ensureLifeEnergyStepsIsMutable() {
-        if (!((bitField1_ & 0x00000800) != 0)) {
+        if (!((bitField1_ & 0x00001000) != 0)) {
           lifeEnergySteps_ = new java.util.ArrayList<thallo.ThalloExternalTreatmentPlan.FiveSStep>(lifeEnergySteps_);
-          bitField1_ |= 0x00000800;
+          bitField1_ |= 0x00001000;
          }
       }
 
@@ -13269,7 +13453,7 @@ public final class ThalloExternalTreatmentPlan {
       public Builder clearLifeEnergySteps() {
         if (lifeEnergyStepsBuilder_ == null) {
           lifeEnergySteps_ = java.util.Collections.emptyList();
-          bitField1_ = (bitField1_ & ~0x00000800);
+          bitField1_ = (bitField1_ & ~0x00001000);
           onChanged();
         } else {
           lifeEnergyStepsBuilder_.clear();
@@ -13374,7 +13558,7 @@ public final class ThalloExternalTreatmentPlan {
           lifeEnergyStepsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               thallo.ThalloExternalTreatmentPlan.FiveSStep, thallo.ThalloExternalTreatmentPlan.FiveSStep.Builder, thallo.ThalloExternalTreatmentPlan.FiveSStepOrBuilder>(
                   lifeEnergySteps_,
-                  ((bitField1_ & 0x00000800) != 0),
+                  ((bitField1_ & 0x00001000) != 0),
                   getParentForChildren(),
                   isClean());
           lifeEnergySteps_ = null;
@@ -13385,9 +13569,9 @@ public final class ThalloExternalTreatmentPlan {
       private java.util.List<thallo.ThalloExternalTreatmentPlan.FiveSStep> regulateSteps_ =
         java.util.Collections.emptyList();
       private void ensureRegulateStepsIsMutable() {
-        if (!((bitField1_ & 0x00001000) != 0)) {
+        if (!((bitField1_ & 0x00002000) != 0)) {
           regulateSteps_ = new java.util.ArrayList<thallo.ThalloExternalTreatmentPlan.FiveSStep>(regulateSteps_);
-          bitField1_ |= 0x00001000;
+          bitField1_ |= 0x00002000;
          }
       }
 
@@ -13581,7 +13765,7 @@ public final class ThalloExternalTreatmentPlan {
       public Builder clearRegulateSteps() {
         if (regulateStepsBuilder_ == null) {
           regulateSteps_ = java.util.Collections.emptyList();
-          bitField1_ = (bitField1_ & ~0x00001000);
+          bitField1_ = (bitField1_ & ~0x00002000);
           onChanged();
         } else {
           regulateStepsBuilder_.clear();
@@ -13686,7 +13870,7 @@ public final class ThalloExternalTreatmentPlan {
           regulateStepsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               thallo.ThalloExternalTreatmentPlan.FiveSStep, thallo.ThalloExternalTreatmentPlan.FiveSStep.Builder, thallo.ThalloExternalTreatmentPlan.FiveSStepOrBuilder>(
                   regulateSteps_,
-                  ((bitField1_ & 0x00001000) != 0),
+                  ((bitField1_ & 0x00002000) != 0),
                   getParentForChildren(),
                   isClean());
           regulateSteps_ = null;
@@ -13697,9 +13881,9 @@ public final class ThalloExternalTreatmentPlan {
       private java.util.List<thallo.ThalloExternalTreatmentPlan.CustomStep> customSteps_ =
         java.util.Collections.emptyList();
       private void ensureCustomStepsIsMutable() {
-        if (!((bitField1_ & 0x00002000) != 0)) {
+        if (!((bitField1_ & 0x00004000) != 0)) {
           customSteps_ = new java.util.ArrayList<thallo.ThalloExternalTreatmentPlan.CustomStep>(customSteps_);
-          bitField1_ |= 0x00002000;
+          bitField1_ |= 0x00004000;
          }
       }
 
@@ -13893,7 +14077,7 @@ public final class ThalloExternalTreatmentPlan {
       public Builder clearCustomSteps() {
         if (customStepsBuilder_ == null) {
           customSteps_ = java.util.Collections.emptyList();
-          bitField1_ = (bitField1_ & ~0x00002000);
+          bitField1_ = (bitField1_ & ~0x00004000);
           onChanged();
         } else {
           customStepsBuilder_.clear();
@@ -13998,7 +14182,7 @@ public final class ThalloExternalTreatmentPlan {
           customStepsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               thallo.ThalloExternalTreatmentPlan.CustomStep, thallo.ThalloExternalTreatmentPlan.CustomStep.Builder, thallo.ThalloExternalTreatmentPlan.CustomStepOrBuilder>(
                   customSteps_,
-                  ((bitField1_ & 0x00002000) != 0),
+                  ((bitField1_ & 0x00004000) != 0),
                   getParentForChildren(),
                   isClean());
           customSteps_ = null;
@@ -14009,9 +14193,9 @@ public final class ThalloExternalTreatmentPlan {
       private java.util.List<thallo.ThalloExternalTreatmentPlan.PainInfo> painList_ =
         java.util.Collections.emptyList();
       private void ensurePainListIsMutable() {
-        if (!((bitField1_ & 0x00004000) != 0)) {
+        if (!((bitField1_ & 0x00008000) != 0)) {
           painList_ = new java.util.ArrayList<thallo.ThalloExternalTreatmentPlan.PainInfo>(painList_);
-          bitField1_ |= 0x00004000;
+          bitField1_ |= 0x00008000;
          }
       }
 
@@ -14205,7 +14389,7 @@ public final class ThalloExternalTreatmentPlan {
       public Builder clearPainList() {
         if (painListBuilder_ == null) {
           painList_ = java.util.Collections.emptyList();
-          bitField1_ = (bitField1_ & ~0x00004000);
+          bitField1_ = (bitField1_ & ~0x00008000);
           onChanged();
         } else {
           painListBuilder_.clear();
@@ -14310,7 +14494,7 @@ public final class ThalloExternalTreatmentPlan {
           painListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               thallo.ThalloExternalTreatmentPlan.PainInfo, thallo.ThalloExternalTreatmentPlan.PainInfo.Builder, thallo.ThalloExternalTreatmentPlan.PainInfoOrBuilder>(
                   painList_,
-                  ((bitField1_ & 0x00004000) != 0),
+                  ((bitField1_ & 0x00008000) != 0),
                   getParentForChildren(),
                   isClean());
           painList_ = null;
@@ -34364,7 +34548,7 @@ public final class ThalloExternalTreatmentPlan {
       "\022\026\n\016mechanism_code\030\003 \001(\t\022\021\n\tplan_code\030\004 " +
       "\001(\t\022\021\n\tplan_name\030\005 \001(\t\022\014\n\004type\030\006 \001(\005\"7\n\027" +
       "ChangePlanStatusRequest\022\014\n\004code\030\001 \001(\t\022\016\n" +
-      "\006status\030\002 \001(\005\"\366\t\n\025ExternalTreatmentPlan\022" +
+      "\006status\030\002 \001(\005\"\206\n\n\025ExternalTreatmentPlan\022" +
       "\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004desc\030\004 \001(" +
       "\t\022\024\n\014disease_code\030\027 \001(\t\022\017\n\007disease\030\r \001(\t" +
       "\022\"\n\032dialectical_classification\030\016 \001(\t\022\'\n\037" +
@@ -34374,97 +34558,98 @@ public final class ThalloExternalTreatmentPlan {
       "\001(\t\022\026\n\016total_duration\030\006 \001(\005\022\030\n\020classic_o" +
       "riginal\030\007 \001(\t\022\014\n\004type\030\010 \001(\005\022\017\n\007creator\030\t" +
       " \001(\t\022\023\n\013create_time\030\n \001(\t\022\016\n\006status\030\013 \001(" +
-      "\005\022\020\n\010pictures\030\014 \001(\t\022\016\n\006remark\030\023 \001(\t\022\026\n\016m" +
-      "echanism_code\030\024 \001(\t\022\021\n\tattribute\030\025 \001(\005\022\032" +
-      "\n\022therapeutic_method\030\026 \001(\t\022\017\n\007updater\030\031 " +
-      "\001(\t\022\023\n\013update_time\030\032 \001(\t\022\024\n\014service_name" +
-      "\030# \001(\t\022\024\n\014display_type\030( \001(\005\022\027\n\017recommen" +
-      "d_group\030) \001(\t\022\030\n\020recommend_action\030* \001(\t\022" +
-      "\030\n\020recommend_course\030+ \001(\t\022\026\n\016recommend_s" +
-      "tar\030, \001(\002\022\016\n\006source\030- \001(\t\022\022\n\nliterature\030" +
-      ". \001(\t\022\021\n\tpinyin_mf\030/ \001(\t\022\016\n\006pinyin\0300 \001(\t" +
-      "\022\026\n\016mechanism_name\030% \001(\t\022#\n\twrap_info\0302 " +
-      "\001(\0132\020.thallo.WrapInfo\022+\n\017consumable_list" +
-      "\0301 \003(\0132\022.thallo.Consumable\022%\n\010services\030 " +
-      " \003(\0132\023.thallo.ServiceInfo\022*\n\rmassage_ste" +
-      "ps\030\033 \003(\0132\023.thallo.MassageStep\022\"\n\tpot_ste" +
-      "ps\030\034 \003(\0132\017.thallo.PotStep\0222\n\021moxibustion" +
-      "_steps\030\035 \003(\0132\027.thallo.MoxibustionStep\022,\n" +
-      "\016physical_steps\030\036 \003(\0132\024.thallo.PhysicalS" +
-      "tep\022\"\n\tpat_steps\030\037 \003(\0132\017.thallo.PatStep\022" +
-      ",\n\021life_energy_steps\030! \003(\0132\021.thallo.Five" +
-      "SStep\022)\n\016regulate_steps\030\" \003(\0132\021.thallo.F" +
-      "iveSStep\022(\n\014custom_steps\030$ \003(\0132\022.thallo." +
-      "CustomStep\022\"\n\010painList\0303 \003(\0132\020.thallo.Pa" +
-      "inInfo\"=\n\nCustomStep\022\014\n\004name\030\001 \001(\t\022\017\n\007co" +
-      "ntent\030\002 \001(\t\022\020\n\010pictures\030\003 \001(\t\"N\n\013Service" +
-      "Info\022\014\n\004name\030\001 \001(\t\022\017\n\007details\030\002 \001(\t\022\020\n\010p" +
-      "ictures\030\003 \001(\t\022\016\n\006remark\030\004 \001(\t\"\255\001\n\013Massag" +
-      "eStep\022\017\n\007content\030\004 \001(\t\022\024\n\014key_acupoint\030\005" +
-      " \001(\t\022\020\n\010position\030\006 \001(\t\022\022\n\ntechniques\030\007 \003" +
-      "(\t\022\033\n\023operation_direction\030\010 \001(\t\022\020\n\010durat" +
-      "ion\030\t \001(\005\022\020\n\010efficacy\030\n \001(\t\022\020\n\010pictures\030" +
-      "\013 \001(\t\"\201\001\n\007PotStep\022\017\n\007content\030\004 \001(\t\022\033\n\023ac" +
-      "upoint_extraction\030\005 \001(\t\022\022\n\ntechniques\030\006 " +
-      "\003(\t\022\020\n\010duration\030\007 \001(\005\022\020\n\010efficacy\030\010 \001(\t\022" +
-      "\020\n\010pictures\030\t \001(\t\"g\n\017MoxibustionStep\022\017\n\007" +
-      "content\030\004 \001(\t\022\014\n\004part\030\005 \001(\t\022\021\n\toperation" +
-      "\030\006 \001(\t\022\020\n\010efficacy\030\007 \001(\t\022\020\n\010pictures\030\010 \001" +
-      "(\t\"?\n\014PhysicalStep\022\014\n\004name\030\004 \001(\t\022\017\n\007cont" +
-      "ent\030\005 \001(\t\022\020\n\010pictures\030\006 \001(\t\"\251\001\n\007PatStep\022" +
-      "\017\n\007content\030\004 \001(\t\022\024\n\014key_acupoint\030\005 \001(\t\022\020" +
-      "\n\010position\030\006 \001(\t\022\022\n\ntechniques\030\007 \003(\t\022\033\n\023" +
-      "operation_direction\030\010 \001(\t\022\020\n\010duration\030\t " +
-      "\001(\005\022\020\n\010efficacy\030\n \001(\t\022\020\n\010pictures\030\013 \001(\t\"" +
-      "\225\001\n\tFiveSStep\022\017\n\007content\030\004 \001(\t\022\020\n\010positi" +
-      "on\030\006 \001(\t\022\022\n\ntechniques\030\007 \003(\t\022\033\n\023operatio" +
-      "n_direction\030\010 \001(\t\022\020\n\010duration\030\t \001(\005\022\020\n\010e" +
-      "fficacy\030\n \001(\t\022\020\n\010pictures\030\013 \001(\t\"P\n\nConsu" +
-      "mable\022\n\n\002id\030\001 \001(\005\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030" +
-      "\003 \001(\t\022\014\n\004type\030\004 \001(\t\022\014\n\004unit\030\005 \001(\t\"\320\001\n\010Wr" +
-      "apInfo\022\014\n\004name\030\001 \001(\t\022\017\n\007content\030\002 \001(\t\022\022\n" +
-      "\ntop_energy\030\003 \001(\005\022\025\n\rbottom_energy\030\004 \001(\005" +
-      "\022\032\n\022moxibustion_energy\030\005 \001(\005\022\021\n\twork_tim" +
-      "e\030\006 \001(\005\022\025\n\rinfrared_time\030\007 \001(\005\022\026\n\016steril" +
-      "ize_time\030\010 \001(\005\022\016\n\006remark\030\t \001(\t\022\014\n\004tips\030\n" +
-      " \001(\t\"C\n\010PainInfo\022\014\n\004name\030\001 \001(\t\022)\n\010conten" +
-      "ts\030\002 \003(\0132\027.thallo.PainInfoContent\"4\n\017Pai" +
-      "nInfoContent\022\017\n\007content\030\001 \001(\t\022\020\n\010picture" +
-      "s\030\002 \001(\t\"&\n\030BatchChangeStatusRequest\022\n\n\002i" +
-      "d\030\001 \003(\005\",\n\034BatchChangePlanStatusRequest\022" +
-      "\014\n\004code\030\001 \003(\t\"\227\001\n\017ListPlanRequest\022\014\n\004pag" +
-      "e\030\001 \001(\005\022\021\n\tpage_size\030\002 \001(\005\022\014\n\004name\030\003 \001(\t" +
-      "\022\014\n\004type\030\004 \001(\005\022\016\n\006status\030\005 \001(\005\022\017\n\007creato" +
-      "r\030\006 \001(\t\022\026\n\016mechanism_code\030\007 \001(\t\022\016\n\006sourc" +
-      "e\030\010 \001(\005\"O\n\020ListPlanResponse\022\r\n\005total\030\001 \001" +
-      "(\005\022,\n\005items\030\002 \003(\0132\035.thallo.ExternalTreat" +
-      "mentPlan2\303\007\n\013PlanService\022^\n\004List\022\027.thall" +
-      "o.ListPlanRequest\032\030.thallo.ListPlanRespo" +
-      "nse\"#\202\323\344\223\002\035\022\033/v1/external_treatment_plan" +
-      "\022y\n\tGetByCode\022\034.thallo.GetPlanByCodeRequ" +
-      "est\032\035.thallo.ExternalTreatmentPlan\"/\202\323\344\223" +
-      "\002)\022\'/v1/external_treatment_plan/{plan_co" +
-      "de}\022g\n\006Create\022\035.thallo.ExternalTreatment" +
-      "Plan\032\026.google.protobuf.Empty\"&\202\323\344\223\002 \"\033/v" +
-      "1/external_treatment_plan:\001*\022g\n\006Update\022\035" +
-      ".thallo.ExternalTreatmentPlan\032\026.google.p" +
-      "rotobuf.Empty\"&\202\323\344\223\002 \032\033/v1/external_trea" +
-      "tment_plan:\001*\022|\n\nGetDetails\022$.thallo.Ext" +
-      "ernalTreatmentPlanInfoReq\032\030.thallo.ListP" +
-      "lanResponse\".\202\323\344\223\002(\022&/v1/external_treatm" +
-      "ent_plan/fetch/info\022v\n\014ChangeStatus\022\037.th" +
-      "allo.ChangePlanStatusRequest\032\026.google.pr" +
-      "otobuf.Empty\"-\202\323\344\223\002\'\032\"/v1/external_treat" +
-      "ment_plan/{code}:\001*\022\206\001\n\021BatchChangeStatu" +
-      "s\022$.thallo.BatchChangePlanStatusRequest\032" +
-      "\026.google.protobuf.Empty\"3\202\323\344\223\002-\032(/v1/ext" +
-      "ernal_treatment_plan/batch/update:\001*\022\207\001\n" +
-      "\025GetAuthorizedPlanList\022$.thallo.External" +
-      "TreatmentPlanInfoReq\032\030.thallo.ListPlanRe" +
-      "sponse\".\202\323\344\223\002(\022&/v1/external_treatment_p" +
-      "lan/authorizedBT\n\006thalloB\033ThalloExternal" +
-      "TreatmentPlanZ-gitlab.yzygs.com/physicia" +
-      "n/idl/go/thallo/planb\006proto3"
+      "\005\022\020\n\010pictures\030\014 \001(\t\022\016\n\006videos\0304 \001(\t\022\016\n\006r" +
+      "emark\030\023 \001(\t\022\026\n\016mechanism_code\030\024 \001(\t\022\021\n\ta" +
+      "ttribute\030\025 \001(\005\022\032\n\022therapeutic_method\030\026 \001" +
+      "(\t\022\017\n\007updater\030\031 \001(\t\022\023\n\013update_time\030\032 \001(\t" +
+      "\022\024\n\014service_name\030# \001(\t\022\024\n\014display_type\030(" +
+      " \001(\005\022\027\n\017recommend_group\030) \001(\t\022\030\n\020recomme" +
+      "nd_action\030* \001(\t\022\030\n\020recommend_course\030+ \001(" +
+      "\t\022\026\n\016recommend_star\030, \001(\002\022\016\n\006source\030- \001(" +
+      "\t\022\022\n\nliterature\030. \001(\t\022\021\n\tpinyin_mf\030/ \001(\t" +
+      "\022\016\n\006pinyin\0300 \001(\t\022\026\n\016mechanism_name\030% \001(\t" +
+      "\022#\n\twrap_info\0302 \001(\0132\020.thallo.WrapInfo\022+\n" +
+      "\017consumable_list\0301 \003(\0132\022.thallo.Consumab" +
+      "le\022%\n\010services\030  \003(\0132\023.thallo.ServiceInf" +
+      "o\022*\n\rmassage_steps\030\033 \003(\0132\023.thallo.Massag" +
+      "eStep\022\"\n\tpot_steps\030\034 \003(\0132\017.thallo.PotSte" +
+      "p\0222\n\021moxibustion_steps\030\035 \003(\0132\027.thallo.Mo" +
+      "xibustionStep\022,\n\016physical_steps\030\036 \003(\0132\024." +
+      "thallo.PhysicalStep\022\"\n\tpat_steps\030\037 \003(\0132\017" +
+      ".thallo.PatStep\022,\n\021life_energy_steps\030! \003" +
+      "(\0132\021.thallo.FiveSStep\022)\n\016regulate_steps\030" +
+      "\" \003(\0132\021.thallo.FiveSStep\022(\n\014custom_steps" +
+      "\030$ \003(\0132\022.thallo.CustomStep\022\"\n\010painList\0303" +
+      " \003(\0132\020.thallo.PainInfo\"=\n\nCustomStep\022\014\n\004" +
+      "name\030\001 \001(\t\022\017\n\007content\030\002 \001(\t\022\020\n\010pictures\030" +
+      "\003 \001(\t\"N\n\013ServiceInfo\022\014\n\004name\030\001 \001(\t\022\017\n\007de" +
+      "tails\030\002 \001(\t\022\020\n\010pictures\030\003 \001(\t\022\016\n\006remark\030" +
+      "\004 \001(\t\"\255\001\n\013MassageStep\022\017\n\007content\030\004 \001(\t\022\024" +
+      "\n\014key_acupoint\030\005 \001(\t\022\020\n\010position\030\006 \001(\t\022\022" +
+      "\n\ntechniques\030\007 \003(\t\022\033\n\023operation_directio" +
+      "n\030\010 \001(\t\022\020\n\010duration\030\t \001(\005\022\020\n\010efficacy\030\n " +
+      "\001(\t\022\020\n\010pictures\030\013 \001(\t\"\201\001\n\007PotStep\022\017\n\007con" +
+      "tent\030\004 \001(\t\022\033\n\023acupoint_extraction\030\005 \001(\t\022" +
+      "\022\n\ntechniques\030\006 \003(\t\022\020\n\010duration\030\007 \001(\005\022\020\n" +
+      "\010efficacy\030\010 \001(\t\022\020\n\010pictures\030\t \001(\t\"g\n\017Mox" +
+      "ibustionStep\022\017\n\007content\030\004 \001(\t\022\014\n\004part\030\005 " +
+      "\001(\t\022\021\n\toperation\030\006 \001(\t\022\020\n\010efficacy\030\007 \001(\t" +
+      "\022\020\n\010pictures\030\010 \001(\t\"?\n\014PhysicalStep\022\014\n\004na" +
+      "me\030\004 \001(\t\022\017\n\007content\030\005 \001(\t\022\020\n\010pictures\030\006 " +
+      "\001(\t\"\251\001\n\007PatStep\022\017\n\007content\030\004 \001(\t\022\024\n\014key_" +
+      "acupoint\030\005 \001(\t\022\020\n\010position\030\006 \001(\t\022\022\n\ntech" +
+      "niques\030\007 \003(\t\022\033\n\023operation_direction\030\010 \001(" +
+      "\t\022\020\n\010duration\030\t \001(\005\022\020\n\010efficacy\030\n \001(\t\022\020\n" +
+      "\010pictures\030\013 \001(\t\"\225\001\n\tFiveSStep\022\017\n\007content" +
+      "\030\004 \001(\t\022\020\n\010position\030\006 \001(\t\022\022\n\ntechniques\030\007" +
+      " \003(\t\022\033\n\023operation_direction\030\010 \001(\t\022\020\n\010dur" +
+      "ation\030\t \001(\005\022\020\n\010efficacy\030\n \001(\t\022\020\n\010picture" +
+      "s\030\013 \001(\t\"P\n\nConsumable\022\n\n\002id\030\001 \001(\005\022\014\n\004cod" +
+      "e\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004 \001(\t\022\014\n\004u" +
+      "nit\030\005 \001(\t\"\320\001\n\010WrapInfo\022\014\n\004name\030\001 \001(\t\022\017\n\007" +
+      "content\030\002 \001(\t\022\022\n\ntop_energy\030\003 \001(\005\022\025\n\rbot" +
+      "tom_energy\030\004 \001(\005\022\032\n\022moxibustion_energy\030\005" +
+      " \001(\005\022\021\n\twork_time\030\006 \001(\005\022\025\n\rinfrared_time" +
+      "\030\007 \001(\005\022\026\n\016sterilize_time\030\010 \001(\005\022\016\n\006remark" +
+      "\030\t \001(\t\022\014\n\004tips\030\n \001(\t\"C\n\010PainInfo\022\014\n\004name" +
+      "\030\001 \001(\t\022)\n\010contents\030\002 \003(\0132\027.thallo.PainIn" +
+      "foContent\"4\n\017PainInfoContent\022\017\n\007content\030" +
+      "\001 \001(\t\022\020\n\010pictures\030\002 \001(\t\"&\n\030BatchChangeSt" +
+      "atusRequest\022\n\n\002id\030\001 \003(\005\",\n\034BatchChangePl" +
+      "anStatusRequest\022\014\n\004code\030\001 \003(\t\"\227\001\n\017ListPl" +
+      "anRequest\022\014\n\004page\030\001 \001(\005\022\021\n\tpage_size\030\002 \001" +
+      "(\005\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004 \001(\005\022\016\n\006status" +
+      "\030\005 \001(\005\022\017\n\007creator\030\006 \001(\t\022\026\n\016mechanism_cod" +
+      "e\030\007 \001(\t\022\016\n\006source\030\010 \001(\005\"O\n\020ListPlanRespo" +
+      "nse\022\r\n\005total\030\001 \001(\005\022,\n\005items\030\002 \003(\0132\035.thal" +
+      "lo.ExternalTreatmentPlan2\303\007\n\013PlanService" +
+      "\022^\n\004List\022\027.thallo.ListPlanRequest\032\030.thal" +
+      "lo.ListPlanResponse\"#\202\323\344\223\002\035\022\033/v1/externa" +
+      "l_treatment_plan\022y\n\tGetByCode\022\034.thallo.G" +
+      "etPlanByCodeRequest\032\035.thallo.ExternalTre" +
+      "atmentPlan\"/\202\323\344\223\002)\022\'/v1/external_treatme" +
+      "nt_plan/{plan_code}\022g\n\006Create\022\035.thallo.E" +
+      "xternalTreatmentPlan\032\026.google.protobuf.E" +
+      "mpty\"&\202\323\344\223\002 \"\033/v1/external_treatment_pla" +
+      "n:\001*\022g\n\006Update\022\035.thallo.ExternalTreatmen" +
+      "tPlan\032\026.google.protobuf.Empty\"&\202\323\344\223\002 \032\033/" +
+      "v1/external_treatment_plan:\001*\022|\n\nGetDeta" +
+      "ils\022$.thallo.ExternalTreatmentPlanInfoRe" +
+      "q\032\030.thallo.ListPlanResponse\".\202\323\344\223\002(\022&/v1" +
+      "/external_treatment_plan/fetch/info\022v\n\014C" +
+      "hangeStatus\022\037.thallo.ChangePlanStatusReq" +
+      "uest\032\026.google.protobuf.Empty\"-\202\323\344\223\002\'\032\"/v" +
+      "1/external_treatment_plan/{code}:\001*\022\206\001\n\021" +
+      "BatchChangeStatus\022$.thallo.BatchChangePl" +
+      "anStatusRequest\032\026.google.protobuf.Empty\"" +
+      "3\202\323\344\223\002-\032(/v1/external_treatment_plan/bat" +
+      "ch/update:\001*\022\207\001\n\025GetAuthorizedPlanList\022$" +
+      ".thallo.ExternalTreatmentPlanInfoReq\032\030.t" +
+      "hallo.ListPlanResponse\".\202\323\344\223\002(\022&/v1/exte" +
+      "rnal_treatment_plan/authorizedBT\n\006thallo" +
+      "B\033ThalloExternalTreatmentPlanZ-gitlab.yz" +
+      "ygs.com/physician/idl/go/thallo/planb\006pr" +
+      "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -34495,7 +34680,7 @@ public final class ThalloExternalTreatmentPlan {
     internal_static_thallo_ExternalTreatmentPlan_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_ExternalTreatmentPlan_descriptor,
-        new java.lang.String[] { "Code", "Name", "Desc", "DiseaseCode", "Disease", "DialecticalClassification", "DialecticalClassificationCode", "MainAcupoint", "MatchingAcupoint", "Physique", "Syndrome", "TotalDuration", "ClassicOriginal", "Type", "Creator", "CreateTime", "Status", "Pictures", "Remark", "MechanismCode", "Attribute", "TherapeuticMethod", "Updater", "UpdateTime", "ServiceName", "DisplayType", "RecommendGroup", "RecommendAction", "RecommendCourse", "RecommendStar", "Source", "Literature", "PinyinMf", "Pinyin", "MechanismName", "WrapInfo", "ConsumableList", "Services", "MassageSteps", "PotSteps", "MoxibustionSteps", "PhysicalSteps", "PatSteps", "LifeEnergySteps", "RegulateSteps", "CustomSteps", "PainList", });
+        new java.lang.String[] { "Code", "Name", "Desc", "DiseaseCode", "Disease", "DialecticalClassification", "DialecticalClassificationCode", "MainAcupoint", "MatchingAcupoint", "Physique", "Syndrome", "TotalDuration", "ClassicOriginal", "Type", "Creator", "CreateTime", "Status", "Pictures", "Videos", "Remark", "MechanismCode", "Attribute", "TherapeuticMethod", "Updater", "UpdateTime", "ServiceName", "DisplayType", "RecommendGroup", "RecommendAction", "RecommendCourse", "RecommendStar", "Source", "Literature", "PinyinMf", "Pinyin", "MechanismName", "WrapInfo", "ConsumableList", "Services", "MassageSteps", "PotSteps", "MoxibustionSteps", "PhysicalSteps", "PatSteps", "LifeEnergySteps", "RegulateSteps", "CustomSteps", "PainList", });
     internal_static_thallo_CustomStep_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_thallo_CustomStep_fieldAccessorTable = new
