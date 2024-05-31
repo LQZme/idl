@@ -3610,7 +3610,7 @@ public final class ThalloExternalTreatmentPlan {
      * 九象疼痛调理方案（新增）
      * </pre>
      *
-     * <code>repeated .thallo.PainInfo painList = 51;</code>
+     * <code>repeated .thallo.PainInfo pain_list = 51;</code>
      */
     java.util.List<thallo.ThalloExternalTreatmentPlan.PainInfo> 
         getPainListList();
@@ -3619,7 +3619,7 @@ public final class ThalloExternalTreatmentPlan {
      * 九象疼痛调理方案（新增）
      * </pre>
      *
-     * <code>repeated .thallo.PainInfo painList = 51;</code>
+     * <code>repeated .thallo.PainInfo pain_list = 51;</code>
      */
     thallo.ThalloExternalTreatmentPlan.PainInfo getPainList(int index);
     /**
@@ -3627,7 +3627,7 @@ public final class ThalloExternalTreatmentPlan {
      * 九象疼痛调理方案（新增）
      * </pre>
      *
-     * <code>repeated .thallo.PainInfo painList = 51;</code>
+     * <code>repeated .thallo.PainInfo pain_list = 51;</code>
      */
     int getPainListCount();
     /**
@@ -3635,7 +3635,7 @@ public final class ThalloExternalTreatmentPlan {
      * 九象疼痛调理方案（新增）
      * </pre>
      *
-     * <code>repeated .thallo.PainInfo painList = 51;</code>
+     * <code>repeated .thallo.PainInfo pain_list = 51;</code>
      */
     java.util.List<? extends thallo.ThalloExternalTreatmentPlan.PainInfoOrBuilder> 
         getPainListOrBuilderList();
@@ -3644,7 +3644,7 @@ public final class ThalloExternalTreatmentPlan {
      * 九象疼痛调理方案（新增）
      * </pre>
      *
-     * <code>repeated .thallo.PainInfo painList = 51;</code>
+     * <code>repeated .thallo.PainInfo pain_list = 51;</code>
      */
     thallo.ThalloExternalTreatmentPlan.PainInfoOrBuilder getPainListOrBuilder(
         int index);
@@ -5873,7 +5873,7 @@ public final class ThalloExternalTreatmentPlan {
       return customSteps_.get(index);
     }
 
-    public static final int PAINLIST_FIELD_NUMBER = 51;
+    public static final int PAIN_LIST_FIELD_NUMBER = 51;
     @SuppressWarnings("serial")
     private java.util.List<thallo.ThalloExternalTreatmentPlan.PainInfo> painList_;
     /**
@@ -5881,7 +5881,7 @@ public final class ThalloExternalTreatmentPlan {
      * 九象疼痛调理方案（新增）
      * </pre>
      *
-     * <code>repeated .thallo.PainInfo painList = 51;</code>
+     * <code>repeated .thallo.PainInfo pain_list = 51;</code>
      */
     @java.lang.Override
     public java.util.List<thallo.ThalloExternalTreatmentPlan.PainInfo> getPainListList() {
@@ -5892,7 +5892,7 @@ public final class ThalloExternalTreatmentPlan {
      * 九象疼痛调理方案（新增）
      * </pre>
      *
-     * <code>repeated .thallo.PainInfo painList = 51;</code>
+     * <code>repeated .thallo.PainInfo pain_list = 51;</code>
      */
     @java.lang.Override
     public java.util.List<? extends thallo.ThalloExternalTreatmentPlan.PainInfoOrBuilder> 
@@ -5904,7 +5904,7 @@ public final class ThalloExternalTreatmentPlan {
      * 九象疼痛调理方案（新增）
      * </pre>
      *
-     * <code>repeated .thallo.PainInfo painList = 51;</code>
+     * <code>repeated .thallo.PainInfo pain_list = 51;</code>
      */
     @java.lang.Override
     public int getPainListCount() {
@@ -5915,7 +5915,7 @@ public final class ThalloExternalTreatmentPlan {
      * 九象疼痛调理方案（新增）
      * </pre>
      *
-     * <code>repeated .thallo.PainInfo painList = 51;</code>
+     * <code>repeated .thallo.PainInfo pain_list = 51;</code>
      */
     @java.lang.Override
     public thallo.ThalloExternalTreatmentPlan.PainInfo getPainList(int index) {
@@ -5926,7 +5926,7 @@ public final class ThalloExternalTreatmentPlan {
      * 九象疼痛调理方案（新增）
      * </pre>
      *
-     * <code>repeated .thallo.PainInfo painList = 51;</code>
+     * <code>repeated .thallo.PainInfo pain_list = 51;</code>
      */
     @java.lang.Override
     public thallo.ThalloExternalTreatmentPlan.PainInfoOrBuilder getPainListOrBuilder(
@@ -6507,7 +6507,7 @@ public final class ThalloExternalTreatmentPlan {
         hash = (53 * hash) + getCustomStepsList().hashCode();
       }
       if (getPainListCount() > 0) {
-        hash = (37 * hash) + PAINLIST_FIELD_NUMBER;
+        hash = (37 * hash) + PAIN_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getPainListList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -14207,7 +14207,7 @@ public final class ThalloExternalTreatmentPlan {
        * 九象疼痛调理方案（新增）
        * </pre>
        *
-       * <code>repeated .thallo.PainInfo painList = 51;</code>
+       * <code>repeated .thallo.PainInfo pain_list = 51;</code>
        */
       public java.util.List<thallo.ThalloExternalTreatmentPlan.PainInfo> getPainListList() {
         if (painListBuilder_ == null) {
@@ -14221,7 +14221,7 @@ public final class ThalloExternalTreatmentPlan {
        * 九象疼痛调理方案（新增）
        * </pre>
        *
-       * <code>repeated .thallo.PainInfo painList = 51;</code>
+       * <code>repeated .thallo.PainInfo pain_list = 51;</code>
        */
       public int getPainListCount() {
         if (painListBuilder_ == null) {
@@ -14235,7 +14235,7 @@ public final class ThalloExternalTreatmentPlan {
        * 九象疼痛调理方案（新增）
        * </pre>
        *
-       * <code>repeated .thallo.PainInfo painList = 51;</code>
+       * <code>repeated .thallo.PainInfo pain_list = 51;</code>
        */
       public thallo.ThalloExternalTreatmentPlan.PainInfo getPainList(int index) {
         if (painListBuilder_ == null) {
@@ -14249,7 +14249,7 @@ public final class ThalloExternalTreatmentPlan {
        * 九象疼痛调理方案（新增）
        * </pre>
        *
-       * <code>repeated .thallo.PainInfo painList = 51;</code>
+       * <code>repeated .thallo.PainInfo pain_list = 51;</code>
        */
       public Builder setPainList(
           int index, thallo.ThalloExternalTreatmentPlan.PainInfo value) {
@@ -14270,7 +14270,7 @@ public final class ThalloExternalTreatmentPlan {
        * 九象疼痛调理方案（新增）
        * </pre>
        *
-       * <code>repeated .thallo.PainInfo painList = 51;</code>
+       * <code>repeated .thallo.PainInfo pain_list = 51;</code>
        */
       public Builder setPainList(
           int index, thallo.ThalloExternalTreatmentPlan.PainInfo.Builder builderForValue) {
@@ -14288,7 +14288,7 @@ public final class ThalloExternalTreatmentPlan {
        * 九象疼痛调理方案（新增）
        * </pre>
        *
-       * <code>repeated .thallo.PainInfo painList = 51;</code>
+       * <code>repeated .thallo.PainInfo pain_list = 51;</code>
        */
       public Builder addPainList(thallo.ThalloExternalTreatmentPlan.PainInfo value) {
         if (painListBuilder_ == null) {
@@ -14308,7 +14308,7 @@ public final class ThalloExternalTreatmentPlan {
        * 九象疼痛调理方案（新增）
        * </pre>
        *
-       * <code>repeated .thallo.PainInfo painList = 51;</code>
+       * <code>repeated .thallo.PainInfo pain_list = 51;</code>
        */
       public Builder addPainList(
           int index, thallo.ThalloExternalTreatmentPlan.PainInfo value) {
@@ -14329,7 +14329,7 @@ public final class ThalloExternalTreatmentPlan {
        * 九象疼痛调理方案（新增）
        * </pre>
        *
-       * <code>repeated .thallo.PainInfo painList = 51;</code>
+       * <code>repeated .thallo.PainInfo pain_list = 51;</code>
        */
       public Builder addPainList(
           thallo.ThalloExternalTreatmentPlan.PainInfo.Builder builderForValue) {
@@ -14347,7 +14347,7 @@ public final class ThalloExternalTreatmentPlan {
        * 九象疼痛调理方案（新增）
        * </pre>
        *
-       * <code>repeated .thallo.PainInfo painList = 51;</code>
+       * <code>repeated .thallo.PainInfo pain_list = 51;</code>
        */
       public Builder addPainList(
           int index, thallo.ThalloExternalTreatmentPlan.PainInfo.Builder builderForValue) {
@@ -14365,7 +14365,7 @@ public final class ThalloExternalTreatmentPlan {
        * 九象疼痛调理方案（新增）
        * </pre>
        *
-       * <code>repeated .thallo.PainInfo painList = 51;</code>
+       * <code>repeated .thallo.PainInfo pain_list = 51;</code>
        */
       public Builder addAllPainList(
           java.lang.Iterable<? extends thallo.ThalloExternalTreatmentPlan.PainInfo> values) {
@@ -14384,7 +14384,7 @@ public final class ThalloExternalTreatmentPlan {
        * 九象疼痛调理方案（新增）
        * </pre>
        *
-       * <code>repeated .thallo.PainInfo painList = 51;</code>
+       * <code>repeated .thallo.PainInfo pain_list = 51;</code>
        */
       public Builder clearPainList() {
         if (painListBuilder_ == null) {
@@ -14401,7 +14401,7 @@ public final class ThalloExternalTreatmentPlan {
        * 九象疼痛调理方案（新增）
        * </pre>
        *
-       * <code>repeated .thallo.PainInfo painList = 51;</code>
+       * <code>repeated .thallo.PainInfo pain_list = 51;</code>
        */
       public Builder removePainList(int index) {
         if (painListBuilder_ == null) {
@@ -14418,7 +14418,7 @@ public final class ThalloExternalTreatmentPlan {
        * 九象疼痛调理方案（新增）
        * </pre>
        *
-       * <code>repeated .thallo.PainInfo painList = 51;</code>
+       * <code>repeated .thallo.PainInfo pain_list = 51;</code>
        */
       public thallo.ThalloExternalTreatmentPlan.PainInfo.Builder getPainListBuilder(
           int index) {
@@ -14429,7 +14429,7 @@ public final class ThalloExternalTreatmentPlan {
        * 九象疼痛调理方案（新增）
        * </pre>
        *
-       * <code>repeated .thallo.PainInfo painList = 51;</code>
+       * <code>repeated .thallo.PainInfo pain_list = 51;</code>
        */
       public thallo.ThalloExternalTreatmentPlan.PainInfoOrBuilder getPainListOrBuilder(
           int index) {
@@ -14443,7 +14443,7 @@ public final class ThalloExternalTreatmentPlan {
        * 九象疼痛调理方案（新增）
        * </pre>
        *
-       * <code>repeated .thallo.PainInfo painList = 51;</code>
+       * <code>repeated .thallo.PainInfo pain_list = 51;</code>
        */
       public java.util.List<? extends thallo.ThalloExternalTreatmentPlan.PainInfoOrBuilder> 
            getPainListOrBuilderList() {
@@ -14458,7 +14458,7 @@ public final class ThalloExternalTreatmentPlan {
        * 九象疼痛调理方案（新增）
        * </pre>
        *
-       * <code>repeated .thallo.PainInfo painList = 51;</code>
+       * <code>repeated .thallo.PainInfo pain_list = 51;</code>
        */
       public thallo.ThalloExternalTreatmentPlan.PainInfo.Builder addPainListBuilder() {
         return getPainListFieldBuilder().addBuilder(
@@ -14469,7 +14469,7 @@ public final class ThalloExternalTreatmentPlan {
        * 九象疼痛调理方案（新增）
        * </pre>
        *
-       * <code>repeated .thallo.PainInfo painList = 51;</code>
+       * <code>repeated .thallo.PainInfo pain_list = 51;</code>
        */
       public thallo.ThalloExternalTreatmentPlan.PainInfo.Builder addPainListBuilder(
           int index) {
@@ -14481,7 +14481,7 @@ public final class ThalloExternalTreatmentPlan {
        * 九象疼痛调理方案（新增）
        * </pre>
        *
-       * <code>repeated .thallo.PainInfo painList = 51;</code>
+       * <code>repeated .thallo.PainInfo pain_list = 51;</code>
        */
       public java.util.List<thallo.ThalloExternalTreatmentPlan.PainInfo.Builder> 
            getPainListBuilderList() {
@@ -34548,7 +34548,7 @@ public final class ThalloExternalTreatmentPlan {
       "\022\026\n\016mechanism_code\030\003 \001(\t\022\021\n\tplan_code\030\004 " +
       "\001(\t\022\021\n\tplan_name\030\005 \001(\t\022\014\n\004type\030\006 \001(\005\"7\n\027" +
       "ChangePlanStatusRequest\022\014\n\004code\030\001 \001(\t\022\016\n" +
-      "\006status\030\002 \001(\005\"\206\n\n\025ExternalTreatmentPlan\022" +
+      "\006status\030\002 \001(\005\"\207\n\n\025ExternalTreatmentPlan\022" +
       "\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004desc\030\004 \001(" +
       "\t\022\024\n\014disease_code\030\027 \001(\t\022\017\n\007disease\030\r \001(\t" +
       "\022\"\n\032dialectical_classification\030\016 \001(\t\022\'\n\037" +
@@ -34579,77 +34579,77 @@ public final class ThalloExternalTreatmentPlan {
       ".thallo.PatStep\022,\n\021life_energy_steps\030! \003" +
       "(\0132\021.thallo.FiveSStep\022)\n\016regulate_steps\030" +
       "\" \003(\0132\021.thallo.FiveSStep\022(\n\014custom_steps" +
-      "\030$ \003(\0132\022.thallo.CustomStep\022\"\n\010painList\0303" +
-      " \003(\0132\020.thallo.PainInfo\"=\n\nCustomStep\022\014\n\004" +
-      "name\030\001 \001(\t\022\017\n\007content\030\002 \001(\t\022\020\n\010pictures\030" +
-      "\003 \001(\t\"N\n\013ServiceInfo\022\014\n\004name\030\001 \001(\t\022\017\n\007de" +
-      "tails\030\002 \001(\t\022\020\n\010pictures\030\003 \001(\t\022\016\n\006remark\030" +
-      "\004 \001(\t\"\255\001\n\013MassageStep\022\017\n\007content\030\004 \001(\t\022\024" +
-      "\n\014key_acupoint\030\005 \001(\t\022\020\n\010position\030\006 \001(\t\022\022" +
-      "\n\ntechniques\030\007 \003(\t\022\033\n\023operation_directio" +
-      "n\030\010 \001(\t\022\020\n\010duration\030\t \001(\005\022\020\n\010efficacy\030\n " +
-      "\001(\t\022\020\n\010pictures\030\013 \001(\t\"\201\001\n\007PotStep\022\017\n\007con" +
-      "tent\030\004 \001(\t\022\033\n\023acupoint_extraction\030\005 \001(\t\022" +
-      "\022\n\ntechniques\030\006 \003(\t\022\020\n\010duration\030\007 \001(\005\022\020\n" +
-      "\010efficacy\030\010 \001(\t\022\020\n\010pictures\030\t \001(\t\"g\n\017Mox" +
-      "ibustionStep\022\017\n\007content\030\004 \001(\t\022\014\n\004part\030\005 " +
-      "\001(\t\022\021\n\toperation\030\006 \001(\t\022\020\n\010efficacy\030\007 \001(\t" +
-      "\022\020\n\010pictures\030\010 \001(\t\"?\n\014PhysicalStep\022\014\n\004na" +
-      "me\030\004 \001(\t\022\017\n\007content\030\005 \001(\t\022\020\n\010pictures\030\006 " +
-      "\001(\t\"\251\001\n\007PatStep\022\017\n\007content\030\004 \001(\t\022\024\n\014key_" +
-      "acupoint\030\005 \001(\t\022\020\n\010position\030\006 \001(\t\022\022\n\ntech" +
-      "niques\030\007 \003(\t\022\033\n\023operation_direction\030\010 \001(" +
-      "\t\022\020\n\010duration\030\t \001(\005\022\020\n\010efficacy\030\n \001(\t\022\020\n" +
-      "\010pictures\030\013 \001(\t\"\225\001\n\tFiveSStep\022\017\n\007content" +
-      "\030\004 \001(\t\022\020\n\010position\030\006 \001(\t\022\022\n\ntechniques\030\007" +
-      " \003(\t\022\033\n\023operation_direction\030\010 \001(\t\022\020\n\010dur" +
-      "ation\030\t \001(\005\022\020\n\010efficacy\030\n \001(\t\022\020\n\010picture" +
-      "s\030\013 \001(\t\"P\n\nConsumable\022\n\n\002id\030\001 \001(\005\022\014\n\004cod" +
-      "e\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004 \001(\t\022\014\n\004u" +
-      "nit\030\005 \001(\t\"\320\001\n\010WrapInfo\022\014\n\004name\030\001 \001(\t\022\017\n\007" +
-      "content\030\002 \001(\t\022\022\n\ntop_energy\030\003 \001(\005\022\025\n\rbot" +
-      "tom_energy\030\004 \001(\005\022\032\n\022moxibustion_energy\030\005" +
-      " \001(\005\022\021\n\twork_time\030\006 \001(\005\022\025\n\rinfrared_time" +
-      "\030\007 \001(\005\022\026\n\016sterilize_time\030\010 \001(\005\022\016\n\006remark" +
-      "\030\t \001(\t\022\014\n\004tips\030\n \001(\t\"C\n\010PainInfo\022\014\n\004name" +
-      "\030\001 \001(\t\022)\n\010contents\030\002 \003(\0132\027.thallo.PainIn" +
-      "foContent\"4\n\017PainInfoContent\022\017\n\007content\030" +
-      "\001 \001(\t\022\020\n\010pictures\030\002 \001(\t\"&\n\030BatchChangeSt" +
-      "atusRequest\022\n\n\002id\030\001 \003(\005\",\n\034BatchChangePl" +
-      "anStatusRequest\022\014\n\004code\030\001 \003(\t\"\227\001\n\017ListPl" +
-      "anRequest\022\014\n\004page\030\001 \001(\005\022\021\n\tpage_size\030\002 \001" +
-      "(\005\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004 \001(\005\022\016\n\006status" +
-      "\030\005 \001(\005\022\017\n\007creator\030\006 \001(\t\022\026\n\016mechanism_cod" +
-      "e\030\007 \001(\t\022\016\n\006source\030\010 \001(\005\"O\n\020ListPlanRespo" +
-      "nse\022\r\n\005total\030\001 \001(\005\022,\n\005items\030\002 \003(\0132\035.thal" +
-      "lo.ExternalTreatmentPlan2\303\007\n\013PlanService" +
-      "\022^\n\004List\022\027.thallo.ListPlanRequest\032\030.thal" +
-      "lo.ListPlanResponse\"#\202\323\344\223\002\035\022\033/v1/externa" +
-      "l_treatment_plan\022y\n\tGetByCode\022\034.thallo.G" +
-      "etPlanByCodeRequest\032\035.thallo.ExternalTre" +
-      "atmentPlan\"/\202\323\344\223\002)\022\'/v1/external_treatme" +
-      "nt_plan/{plan_code}\022g\n\006Create\022\035.thallo.E" +
-      "xternalTreatmentPlan\032\026.google.protobuf.E" +
-      "mpty\"&\202\323\344\223\002 \"\033/v1/external_treatment_pla" +
-      "n:\001*\022g\n\006Update\022\035.thallo.ExternalTreatmen" +
-      "tPlan\032\026.google.protobuf.Empty\"&\202\323\344\223\002 \032\033/" +
-      "v1/external_treatment_plan:\001*\022|\n\nGetDeta" +
-      "ils\022$.thallo.ExternalTreatmentPlanInfoRe" +
-      "q\032\030.thallo.ListPlanResponse\".\202\323\344\223\002(\022&/v1" +
-      "/external_treatment_plan/fetch/info\022v\n\014C" +
-      "hangeStatus\022\037.thallo.ChangePlanStatusReq" +
-      "uest\032\026.google.protobuf.Empty\"-\202\323\344\223\002\'\032\"/v" +
-      "1/external_treatment_plan/{code}:\001*\022\206\001\n\021" +
-      "BatchChangeStatus\022$.thallo.BatchChangePl" +
-      "anStatusRequest\032\026.google.protobuf.Empty\"" +
-      "3\202\323\344\223\002-\032(/v1/external_treatment_plan/bat" +
-      "ch/update:\001*\022\207\001\n\025GetAuthorizedPlanList\022$" +
-      ".thallo.ExternalTreatmentPlanInfoReq\032\030.t" +
-      "hallo.ListPlanResponse\".\202\323\344\223\002(\022&/v1/exte" +
-      "rnal_treatment_plan/authorizedBT\n\006thallo" +
-      "B\033ThalloExternalTreatmentPlanZ-gitlab.yz" +
-      "ygs.com/physician/idl/go/thallo/planb\006pr" +
-      "oto3"
+      "\030$ \003(\0132\022.thallo.CustomStep\022#\n\tpain_list\030" +
+      "3 \003(\0132\020.thallo.PainInfo\"=\n\nCustomStep\022\014\n" +
+      "\004name\030\001 \001(\t\022\017\n\007content\030\002 \001(\t\022\020\n\010pictures" +
+      "\030\003 \001(\t\"N\n\013ServiceInfo\022\014\n\004name\030\001 \001(\t\022\017\n\007d" +
+      "etails\030\002 \001(\t\022\020\n\010pictures\030\003 \001(\t\022\016\n\006remark" +
+      "\030\004 \001(\t\"\255\001\n\013MassageStep\022\017\n\007content\030\004 \001(\t\022" +
+      "\024\n\014key_acupoint\030\005 \001(\t\022\020\n\010position\030\006 \001(\t\022" +
+      "\022\n\ntechniques\030\007 \003(\t\022\033\n\023operation_directi" +
+      "on\030\010 \001(\t\022\020\n\010duration\030\t \001(\005\022\020\n\010efficacy\030\n" +
+      " \001(\t\022\020\n\010pictures\030\013 \001(\t\"\201\001\n\007PotStep\022\017\n\007co" +
+      "ntent\030\004 \001(\t\022\033\n\023acupoint_extraction\030\005 \001(\t" +
+      "\022\022\n\ntechniques\030\006 \003(\t\022\020\n\010duration\030\007 \001(\005\022\020" +
+      "\n\010efficacy\030\010 \001(\t\022\020\n\010pictures\030\t \001(\t\"g\n\017Mo" +
+      "xibustionStep\022\017\n\007content\030\004 \001(\t\022\014\n\004part\030\005" +
+      " \001(\t\022\021\n\toperation\030\006 \001(\t\022\020\n\010efficacy\030\007 \001(" +
+      "\t\022\020\n\010pictures\030\010 \001(\t\"?\n\014PhysicalStep\022\014\n\004n" +
+      "ame\030\004 \001(\t\022\017\n\007content\030\005 \001(\t\022\020\n\010pictures\030\006" +
+      " \001(\t\"\251\001\n\007PatStep\022\017\n\007content\030\004 \001(\t\022\024\n\014key" +
+      "_acupoint\030\005 \001(\t\022\020\n\010position\030\006 \001(\t\022\022\n\ntec" +
+      "hniques\030\007 \003(\t\022\033\n\023operation_direction\030\010 \001" +
+      "(\t\022\020\n\010duration\030\t \001(\005\022\020\n\010efficacy\030\n \001(\t\022\020" +
+      "\n\010pictures\030\013 \001(\t\"\225\001\n\tFiveSStep\022\017\n\007conten" +
+      "t\030\004 \001(\t\022\020\n\010position\030\006 \001(\t\022\022\n\ntechniques\030" +
+      "\007 \003(\t\022\033\n\023operation_direction\030\010 \001(\t\022\020\n\010du" +
+      "ration\030\t \001(\005\022\020\n\010efficacy\030\n \001(\t\022\020\n\010pictur" +
+      "es\030\013 \001(\t\"P\n\nConsumable\022\n\n\002id\030\001 \001(\005\022\014\n\004co" +
+      "de\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004 \001(\t\022\014\n\004" +
+      "unit\030\005 \001(\t\"\320\001\n\010WrapInfo\022\014\n\004name\030\001 \001(\t\022\017\n" +
+      "\007content\030\002 \001(\t\022\022\n\ntop_energy\030\003 \001(\005\022\025\n\rbo" +
+      "ttom_energy\030\004 \001(\005\022\032\n\022moxibustion_energy\030" +
+      "\005 \001(\005\022\021\n\twork_time\030\006 \001(\005\022\025\n\rinfrared_tim" +
+      "e\030\007 \001(\005\022\026\n\016sterilize_time\030\010 \001(\005\022\016\n\006remar" +
+      "k\030\t \001(\t\022\014\n\004tips\030\n \001(\t\"C\n\010PainInfo\022\014\n\004nam" +
+      "e\030\001 \001(\t\022)\n\010contents\030\002 \003(\0132\027.thallo.PainI" +
+      "nfoContent\"4\n\017PainInfoContent\022\017\n\007content" +
+      "\030\001 \001(\t\022\020\n\010pictures\030\002 \001(\t\"&\n\030BatchChangeS" +
+      "tatusRequest\022\n\n\002id\030\001 \003(\005\",\n\034BatchChangeP" +
+      "lanStatusRequest\022\014\n\004code\030\001 \003(\t\"\227\001\n\017ListP" +
+      "lanRequest\022\014\n\004page\030\001 \001(\005\022\021\n\tpage_size\030\002 " +
+      "\001(\005\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004 \001(\005\022\016\n\006statu" +
+      "s\030\005 \001(\005\022\017\n\007creator\030\006 \001(\t\022\026\n\016mechanism_co" +
+      "de\030\007 \001(\t\022\016\n\006source\030\010 \001(\005\"O\n\020ListPlanResp" +
+      "onse\022\r\n\005total\030\001 \001(\005\022,\n\005items\030\002 \003(\0132\035.tha" +
+      "llo.ExternalTreatmentPlan2\303\007\n\013PlanServic" +
+      "e\022^\n\004List\022\027.thallo.ListPlanRequest\032\030.tha" +
+      "llo.ListPlanResponse\"#\202\323\344\223\002\035\022\033/v1/extern" +
+      "al_treatment_plan\022y\n\tGetByCode\022\034.thallo." +
+      "GetPlanByCodeRequest\032\035.thallo.ExternalTr" +
+      "eatmentPlan\"/\202\323\344\223\002)\022\'/v1/external_treatm" +
+      "ent_plan/{plan_code}\022g\n\006Create\022\035.thallo." +
+      "ExternalTreatmentPlan\032\026.google.protobuf." +
+      "Empty\"&\202\323\344\223\002 \"\033/v1/external_treatment_pl" +
+      "an:\001*\022g\n\006Update\022\035.thallo.ExternalTreatme" +
+      "ntPlan\032\026.google.protobuf.Empty\"&\202\323\344\223\002 \032\033" +
+      "/v1/external_treatment_plan:\001*\022|\n\nGetDet" +
+      "ails\022$.thallo.ExternalTreatmentPlanInfoR" +
+      "eq\032\030.thallo.ListPlanResponse\".\202\323\344\223\002(\022&/v" +
+      "1/external_treatment_plan/fetch/info\022v\n\014" +
+      "ChangeStatus\022\037.thallo.ChangePlanStatusRe" +
+      "quest\032\026.google.protobuf.Empty\"-\202\323\344\223\002\'\032\"/" +
+      "v1/external_treatment_plan/{code}:\001*\022\206\001\n" +
+      "\021BatchChangeStatus\022$.thallo.BatchChangeP" +
+      "lanStatusRequest\032\026.google.protobuf.Empty" +
+      "\"3\202\323\344\223\002-\032(/v1/external_treatment_plan/ba" +
+      "tch/update:\001*\022\207\001\n\025GetAuthorizedPlanList\022" +
+      "$.thallo.ExternalTreatmentPlanInfoReq\032\030." +
+      "thallo.ListPlanResponse\".\202\323\344\223\002(\022&/v1/ext" +
+      "ernal_treatment_plan/authorizedBT\n\006thall" +
+      "oB\033ThalloExternalTreatmentPlanZ-gitlab.y" +
+      "zygs.com/physician/idl/go/thallo/planb\006p" +
+      "roto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

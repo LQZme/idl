@@ -785,7 +785,7 @@
           },
           "title": "自定义操作列表"
         },
-        "painList": {
+        "pain_list": {
           "type": "array",
           "items": {
             "type": "object",
