@@ -117,6 +117,7 @@ message ExternalTreatmentPlan {
   string create_time = 10; // 创建时间
   int32 status = 11; // 状态， 1启用 -1停用
   string pictures = 12; // 配图
+  string videos = 52; // 视频
   string remark = 19; // 备注
   string mechanism_code = 20; // 机构code
   int32 attribute = 21; // 项目属性， 1官方 2机构自定义 3知识库
