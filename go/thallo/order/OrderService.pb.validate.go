@@ -171,6 +171,8 @@ func (m *OrderPrintResponse) validate(all bool) error {
 
 	// no validation rules for InpatientId
 
+	// no validation rules for OutpatientNo
+
 	// no validation rules for Ward
 
 	// no validation rules for HospitalBed

@@ -2013,6 +2013,10 @@
           "type": "string",
           "title": "住院ID"
         },
+        "outpatientNo": {
+          "type": "string",
+          "title": "门诊流水号"
+        },
         "ward": {
           "type": "string",
           "title": "病区"

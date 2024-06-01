@@ -37633,6 +37633,10 @@
 					"title": "门诊ID",
 					"type": "string"
 				},
+				"outpatientNo": {
+					"title": "门诊流水号",
+					"type": "string"
+				},
 				"pastHistory": {
 					"title": "既往史",
 					"type": "string"
