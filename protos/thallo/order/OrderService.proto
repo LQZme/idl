@@ -142,6 +142,8 @@ message OrderPrintResponse{
   string outpatientId = 5;
   //住院ID
   string inpatientId = 6;
+  // 门诊流水号
+  string outpatientNo = 23;
   //病区
   string ward = 7;
   //病床
@@ -437,9 +439,9 @@ message OrderAndroidExecRecord{
 }
 
 message OrderExecRecordDetailResponse{
-  int32 id =1;
+  int32 id = 1;
   //机构code
-  string mechanism_code=2;
+  string mechanism_code = 2;
   //外治订单id
   int32 orderId = 3;
   //订单执行记录id
@@ -449,7 +451,7 @@ message OrderExecRecordDetailResponse{
   //状态 -1 待执行 1 已执行
   int32 state = 6;
   //理疗师
-  string physiotherapist=7;
+  string physiotherapist = 7;
 }
 
 message ListExecRecordResponse {
@@ -470,7 +472,7 @@ message BatchExecRequest {
   string physiotherapist = 2; // 理疗师
   string treatment_room = 3; // 治疗室
   string bed_code = 4; // 床号
-} 
+}
 
 message PrintSituationRequest {
   int32 id = 1; // 外治订单项目执行记录id
