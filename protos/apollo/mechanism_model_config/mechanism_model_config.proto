@@ -26,6 +26,15 @@ rpc GetConfig(GetConfigRequest) returns(MechanismModelConfig){
     };
   };
 
+//获取检查配置
+rpc GetCheckConfig(GetConfigRequest) returns(MechanismModelConfig){
+    option (google.api.http) = {
+      get: "/v1/get_check_config"
+    };
+};
+
+
+
 }
 
 // 系统配置表
