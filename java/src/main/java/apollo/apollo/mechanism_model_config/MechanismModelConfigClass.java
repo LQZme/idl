@@ -3052,17 +3052,21 @@ public final class MechanismModelConfigClass {
       "(\003\022\026\n\016mechanism_code\030\002 \001(\t\022\026\n\016mechanism_" +
       "name\030\003 \001(\t\022\024\n\014config_value\030\004 \001(\t\022\020\n\010oper" +
       "ator\030\005 \001(\t\"*\n\020GetConfigRequest\022\026\n\016mechan" +
-      "ism_code\030\001 \001(\t2\235\002\n\033MechanismModelConfigS" +
+      "ism_code\030\001 \001(\t2\264\003\n\033MechanismModelConfigS" +
       "ervice\022r\n\nSaveConfig\0220.apollo.mechanism_" +
       "model_config.SaveConfigRequest\032\026.google." +
       "protobuf.Empty\"\032\202\323\344\223\002\024\"\017/v1/save_config:" +
       "\001*\022\211\001\n\tGetConfig\022/.apollo.mechanism_mode" +
       "l_config.GetConfigRequest\0323.apollo.mecha" +
       "nism_model_config.MechanismModelConfig\"\026" +
-      "\202\323\344\223\002\020\022\016/v1/get_configB{\n\035apollo.mechani" +
-      "sm_model_configB\031MechanismModelConfigCla" +
-      "ssZ?gitlab.yzygs.com/physician/idl/go/ap" +
-      "ollo/mechanism_model_configb\006proto3"
+      "\202\323\344\223\002\020\022\016/v1/get_config\022\224\001\n\016GetCheckConfi" +
+      "g\022/.apollo.mechanism_model_config.GetCon" +
+      "figRequest\0323.apollo.mechanism_model_conf" +
+      "ig.MechanismModelConfig\"\034\202\323\344\223\002\026\022\024/v1/get" +
+      "_check_configB{\n\035apollo.mechanism_model_" +
+      "configB\031MechanismModelConfigClassZ?gitla" +
+      "b.yzygs.com/physician/idl/go/apollo/mech" +
+      "anism_model_configb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -16,6 +16,37 @@
     "application/json"
   ],
   "paths": {
+    "/v1/get_check_config": {
+      "get": {
+        "summary": "获取检查配置",
+        "operationId": "MechanismModelConfigService_GetCheckConfig",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/mechanism_model_configMechanismModelConfig"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "mechanism_code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "MechanismModelConfigService"
+        ]
+      }
+    },
     "/v1/get_config": {
       "get": {
         "summary": "获取配置",

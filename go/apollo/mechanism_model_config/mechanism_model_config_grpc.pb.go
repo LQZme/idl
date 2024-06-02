@@ -27,6 +27,8 @@ type MechanismModelConfigServiceClient interface {
 	SaveConfig(ctx context.Context, in *SaveConfigRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 获取配置
 	GetConfig(ctx context.Context, in *GetConfigRequest, opts ...grpc.CallOption) (*MechanismModelConfig, error)
+	// 获取检查配置
+	GetCheckConfig(ctx context.Context, in *GetConfigRequest, opts ...grpc.CallOption) (*MechanismModelConfig, error)
 }
 
 type mechanismModelConfigServiceClient struct {
@@ -55,6 +57,15 @@ func (c *mechanismModelConfigServiceClient) GetConfig(ctx context.Context, in *G
 	return out, nil
 }
 
+func (c *mechanismModelConfigServiceClient) GetCheckConfig(ctx context.Context, in *GetConfigRequest, opts ...grpc.CallOption) (*MechanismModelConfig, error) {
+	out := new(MechanismModelConfig)
+	err := c.cc.Invoke(ctx, "/apollo.mechanism_model_config.MechanismModelConfigService/GetCheckConfig", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // MechanismModelConfigServiceServer is the server API for MechanismModelConfigService service.
 // All implementations must embed UnimplementedMechanismModelConfigServiceServer
 // for forward compatibility
@@ -63,6 +74,8 @@ type MechanismModelConfigServiceServer interface {
 	SaveConfig(context.Context, *SaveConfigRequest) (*emptypb.Empty, error)
 	// 获取配置
 	GetConfig(context.Context, *GetConfigRequest) (*MechanismModelConfig, error)
+	// 获取检查配置
+	GetCheckConfig(context.Context, *GetConfigRequest) (*MechanismModelConfig, error)
 	mustEmbedUnimplementedMechanismModelConfigServiceServer()
 }
 
@@ -75,6 +88,9 @@ func (UnimplementedMechanismModelConfigServiceServer) SaveConfig(context.Context
 }
 func (UnimplementedMechanismModelConfigServiceServer) GetConfig(context.Context, *GetConfigRequest) (*MechanismModelConfig, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetConfig not implemented")
+}
+func (UnimplementedMechanismModelConfigServiceServer) GetCheckConfig(context.Context, *GetConfigRequest) (*MechanismModelConfig, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetCheckConfig not implemented")
 }
 func (UnimplementedMechanismModelConfigServiceServer) mustEmbedUnimplementedMechanismModelConfigServiceServer() {
 }
@@ -126,6 +142,24 @@ func _MechanismModelConfigService_GetConfig_Handler(srv interface{}, ctx context
 	return interceptor(ctx, in, info, handler)
 }
 
+func _MechanismModelConfigService_GetCheckConfig_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetConfigRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MechanismModelConfigServiceServer).GetCheckConfig(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.mechanism_model_config.MechanismModelConfigService/GetCheckConfig",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MechanismModelConfigServiceServer).GetCheckConfig(ctx, req.(*GetConfigRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // MechanismModelConfigService_ServiceDesc is the grpc.ServiceDesc for MechanismModelConfigService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -140,6 +174,10 @@ var MechanismModelConfigService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetConfig",
 			Handler:    _MechanismModelConfigService_GetConfig_Handler,
+		},
+		{
+			MethodName: "GetCheckConfig",
+			Handler:    _MechanismModelConfigService_GetCheckConfig_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
