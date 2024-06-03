@@ -28,7 +28,7 @@ type MechanismModelConfigServiceClient interface {
 	// 获取配置
 	GetConfig(ctx context.Context, in *GetConfigRequest, opts ...grpc.CallOption) (*MechanismModelConfig, error)
 	// 获取检查配置
-	GetCheckConfig(ctx context.Context, in *GetConfigRequest, opts ...grpc.CallOption) (*MechanismModelConfig, error)
+	GetCheckConfig(ctx context.Context, in *GetConfigRequest, opts ...grpc.CallOption) (*GetCheckConfigResponse, error)
 }
 
 type mechanismModelConfigServiceClient struct {
@@ -57,8 +57,8 @@ func (c *mechanismModelConfigServiceClient) GetConfig(ctx context.Context, in *G
 	return out, nil
 }
 
-func (c *mechanismModelConfigServiceClient) GetCheckConfig(ctx context.Context, in *GetConfigRequest, opts ...grpc.CallOption) (*MechanismModelConfig, error) {
-	out := new(MechanismModelConfig)
+func (c *mechanismModelConfigServiceClient) GetCheckConfig(ctx context.Context, in *GetConfigRequest, opts ...grpc.CallOption) (*GetCheckConfigResponse, error) {
+	out := new(GetCheckConfigResponse)
 	err := c.cc.Invoke(ctx, "/apollo.mechanism_model_config.MechanismModelConfigService/GetCheckConfig", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -75,7 +75,7 @@ type MechanismModelConfigServiceServer interface {
 	// 获取配置
 	GetConfig(context.Context, *GetConfigRequest) (*MechanismModelConfig, error)
 	// 获取检查配置
-	GetCheckConfig(context.Context, *GetConfigRequest) (*MechanismModelConfig, error)
+	GetCheckConfig(context.Context, *GetConfigRequest) (*GetCheckConfigResponse, error)
 	mustEmbedUnimplementedMechanismModelConfigServiceServer()
 }
 
@@ -89,7 +89,7 @@ func (UnimplementedMechanismModelConfigServiceServer) SaveConfig(context.Context
 func (UnimplementedMechanismModelConfigServiceServer) GetConfig(context.Context, *GetConfigRequest) (*MechanismModelConfig, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetConfig not implemented")
 }
-func (UnimplementedMechanismModelConfigServiceServer) GetCheckConfig(context.Context, *GetConfigRequest) (*MechanismModelConfig, error) {
+func (UnimplementedMechanismModelConfigServiceServer) GetCheckConfig(context.Context, *GetConfigRequest) (*GetCheckConfigResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetCheckConfig not implemented")
 }
 func (UnimplementedMechanismModelConfigServiceServer) mustEmbedUnimplementedMechanismModelConfigServiceServer() {

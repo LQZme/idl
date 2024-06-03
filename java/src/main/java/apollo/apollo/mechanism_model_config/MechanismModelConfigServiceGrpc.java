@@ -78,28 +78,28 @@ public final class MechanismModelConfigServiceGrpc {
   }
 
   private static volatile io.grpc.MethodDescriptor<apollo.mechanism_model_config.MechanismModelConfigClass.GetConfigRequest,
-      apollo.mechanism_model_config.MechanismModelConfigClass.MechanismModelConfig> getGetCheckConfigMethod;
+      apollo.mechanism_model_config.MechanismModelConfigClass.GetCheckConfigResponse> getGetCheckConfigMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "GetCheckConfig",
       requestType = apollo.mechanism_model_config.MechanismModelConfigClass.GetConfigRequest.class,
-      responseType = apollo.mechanism_model_config.MechanismModelConfigClass.MechanismModelConfig.class,
+      responseType = apollo.mechanism_model_config.MechanismModelConfigClass.GetCheckConfigResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<apollo.mechanism_model_config.MechanismModelConfigClass.GetConfigRequest,
-      apollo.mechanism_model_config.MechanismModelConfigClass.MechanismModelConfig> getGetCheckConfigMethod() {
-    io.grpc.MethodDescriptor<apollo.mechanism_model_config.MechanismModelConfigClass.GetConfigRequest, apollo.mechanism_model_config.MechanismModelConfigClass.MechanismModelConfig> getGetCheckConfigMethod;
+      apollo.mechanism_model_config.MechanismModelConfigClass.GetCheckConfigResponse> getGetCheckConfigMethod() {
+    io.grpc.MethodDescriptor<apollo.mechanism_model_config.MechanismModelConfigClass.GetConfigRequest, apollo.mechanism_model_config.MechanismModelConfigClass.GetCheckConfigResponse> getGetCheckConfigMethod;
     if ((getGetCheckConfigMethod = MechanismModelConfigServiceGrpc.getGetCheckConfigMethod) == null) {
       synchronized (MechanismModelConfigServiceGrpc.class) {
         if ((getGetCheckConfigMethod = MechanismModelConfigServiceGrpc.getGetCheckConfigMethod) == null) {
           MechanismModelConfigServiceGrpc.getGetCheckConfigMethod = getGetCheckConfigMethod =
-              io.grpc.MethodDescriptor.<apollo.mechanism_model_config.MechanismModelConfigClass.GetConfigRequest, apollo.mechanism_model_config.MechanismModelConfigClass.MechanismModelConfig>newBuilder()
+              io.grpc.MethodDescriptor.<apollo.mechanism_model_config.MechanismModelConfigClass.GetConfigRequest, apollo.mechanism_model_config.MechanismModelConfigClass.GetCheckConfigResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetCheckConfig"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   apollo.mechanism_model_config.MechanismModelConfigClass.GetConfigRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.mechanism_model_config.MechanismModelConfigClass.MechanismModelConfig.getDefaultInstance()))
+                  apollo.mechanism_model_config.MechanismModelConfigClass.GetCheckConfigResponse.getDefaultInstance()))
               .setSchemaDescriptor(new MechanismModelConfigServiceMethodDescriptorSupplier("GetCheckConfig"))
               .build();
         }
@@ -182,7 +182,7 @@ public final class MechanismModelConfigServiceGrpc {
      * </pre>
      */
     public void getCheckConfig(apollo.mechanism_model_config.MechanismModelConfigClass.GetConfigRequest request,
-        io.grpc.stub.StreamObserver<apollo.mechanism_model_config.MechanismModelConfigClass.MechanismModelConfig> responseObserver) {
+        io.grpc.stub.StreamObserver<apollo.mechanism_model_config.MechanismModelConfigClass.GetCheckConfigResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetCheckConfigMethod(), responseObserver);
     }
 
@@ -207,7 +207,7 @@ public final class MechanismModelConfigServiceGrpc {
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 apollo.mechanism_model_config.MechanismModelConfigClass.GetConfigRequest,
-                apollo.mechanism_model_config.MechanismModelConfigClass.MechanismModelConfig>(
+                apollo.mechanism_model_config.MechanismModelConfigClass.GetCheckConfigResponse>(
                   this, METHODID_GET_CHECK_CONFIG)))
           .build();
     }
@@ -255,7 +255,7 @@ public final class MechanismModelConfigServiceGrpc {
      * </pre>
      */
     public void getCheckConfig(apollo.mechanism_model_config.MechanismModelConfigClass.GetConfigRequest request,
-        io.grpc.stub.StreamObserver<apollo.mechanism_model_config.MechanismModelConfigClass.MechanismModelConfig> responseObserver) {
+        io.grpc.stub.StreamObserver<apollo.mechanism_model_config.MechanismModelConfigClass.GetCheckConfigResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetCheckConfigMethod(), getCallOptions()), request, responseObserver);
     }
@@ -300,7 +300,7 @@ public final class MechanismModelConfigServiceGrpc {
      *获取检查配置
      * </pre>
      */
-    public apollo.mechanism_model_config.MechanismModelConfigClass.MechanismModelConfig getCheckConfig(apollo.mechanism_model_config.MechanismModelConfigClass.GetConfigRequest request) {
+    public apollo.mechanism_model_config.MechanismModelConfigClass.GetCheckConfigResponse getCheckConfig(apollo.mechanism_model_config.MechanismModelConfigClass.GetConfigRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetCheckConfigMethod(), getCallOptions(), request);
     }
@@ -347,7 +347,7 @@ public final class MechanismModelConfigServiceGrpc {
      *获取检查配置
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<apollo.mechanism_model_config.MechanismModelConfigClass.MechanismModelConfig> getCheckConfig(
+    public com.google.common.util.concurrent.ListenableFuture<apollo.mechanism_model_config.MechanismModelConfigClass.GetCheckConfigResponse> getCheckConfig(
         apollo.mechanism_model_config.MechanismModelConfigClass.GetConfigRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetCheckConfigMethod(), getCallOptions()), request);
@@ -385,7 +385,7 @@ public final class MechanismModelConfigServiceGrpc {
           break;
         case METHODID_GET_CHECK_CONFIG:
           serviceImpl.getCheckConfig((apollo.mechanism_model_config.MechanismModelConfigClass.GetConfigRequest) request,
-              (io.grpc.stub.StreamObserver<apollo.mechanism_model_config.MechanismModelConfigClass.MechanismModelConfig>) responseObserver);
+              (io.grpc.stub.StreamObserver<apollo.mechanism_model_config.MechanismModelConfigClass.GetCheckConfigResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();

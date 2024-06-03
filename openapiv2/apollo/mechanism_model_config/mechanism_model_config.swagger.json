@@ -24,7 +24,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/mechanism_model_configMechanismModelConfig"
+              "$ref": "#/definitions/mechanism_model_configGetCheckConfigResponse"
             }
           },
           "default": {
@@ -114,6 +114,73 @@
     }
   },
   "definitions": {
+    "mechanism_model_configConfigItems": {
+      "type": "object",
+      "properties": {
+        "config_code": {
+          "type": "string",
+          "title": "配置唯一标识"
+        },
+        "config_type": {
+          "type": "string",
+          "title": "配置类型 'switch','select','text'"
+        },
+        "config_name": {
+          "type": "string",
+          "title": "配置名称"
+        },
+        "config_value": {
+          "type": "string",
+          "title": "配置值"
+        },
+        "dict_type": {
+          "type": "string",
+          "title": "字典类型  'check' 检查"
+        },
+        "dict_name": {
+          "type": "string",
+          "title": "字典名称"
+        },
+        "report_versions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/mechanism_model_configReportVersion"
+          },
+          "title": "关联报告 = 4;"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "id"
+        },
+        "operator": {
+          "type": "string",
+          "title": "操作人"
+        },
+        "operation_time": {
+          "type": "string",
+          "title": "操作时间"
+        }
+      }
+    },
+    "mechanism_model_configGetCheckConfigResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/mechanism_model_configConfigItems"
+          }
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        }
+      },
+      "title": "获取检查配置响应"
+    },
     "mechanism_model_configMechanismModelConfig": {
       "type": "object",
       "properties": {
@@ -139,6 +206,24 @@
         }
       },
       "title": "系统配置表"
+    },
+    "mechanism_model_configReportVersion": {
+      "type": "object",
+      "properties": {
+        "report_version_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "报告id"
+        },
+        "report_version": {
+          "type": "string",
+          "title": "报告版本"
+        },
+        "report_name": {
+          "type": "string",
+          "title": "报告名称"
+        }
+      }
     },
     "mechanism_model_configSaveConfigRequest": {
       "type": "object",
