@@ -22,7 +22,7 @@ service InnerService {
   // 方案拼音补充
   rpc ModifyPlanPinyin(ModifyRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
-      get: "/inner/modify/plan/acupuncture/point"
+      get: "/inner/modify/plan/pinyin"
     };
   };
 }
