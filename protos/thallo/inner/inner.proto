@@ -13,21 +13,21 @@ import "google/api/annotations.proto";
 service InnerService {
 
   // 方案穴位清洗
-  rpc ModifyAcupuncturePoint(ModifyRequest) returns(google.protobuf.Empty) {
+  rpc ModifyAcupuncturePoint(InnerModifyRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       get: "/inner/modify/plan/acupuncture/point"
     };
   };
 
   // 方案拼音补充
-  rpc ModifyPlanPinyin(ModifyRequest) returns(google.protobuf.Empty) {
+  rpc ModifyPlanPinyin(InnerModifyRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       get: "/inner/modify/plan/pinyin"
     };
   };
 }
 
-message ModifyRequest {
+message InnerModifyRequest {
   // 配置方案编码
   string code = 1;
 }
