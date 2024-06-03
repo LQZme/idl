@@ -15,27 +15,27 @@ public final class InnerServiceGrpc {
   public static final String SERVICE_NAME = "thallo.InnerService";
 
   // Static method descriptors that strictly reflect the proto.
-  private static volatile io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.ModifyRequest,
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.InnerModifyRequest,
       com.google.protobuf.Empty> getModifyAcupuncturePointMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "ModifyAcupuncturePoint",
-      requestType = thallo.ThalloExternalTreatmentPlan.ModifyRequest.class,
+      requestType = thallo.ThalloExternalTreatmentPlan.InnerModifyRequest.class,
       responseType = com.google.protobuf.Empty.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.ModifyRequest,
+  public static io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.InnerModifyRequest,
       com.google.protobuf.Empty> getModifyAcupuncturePointMethod() {
-    io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.ModifyRequest, com.google.protobuf.Empty> getModifyAcupuncturePointMethod;
+    io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.InnerModifyRequest, com.google.protobuf.Empty> getModifyAcupuncturePointMethod;
     if ((getModifyAcupuncturePointMethod = InnerServiceGrpc.getModifyAcupuncturePointMethod) == null) {
       synchronized (InnerServiceGrpc.class) {
         if ((getModifyAcupuncturePointMethod = InnerServiceGrpc.getModifyAcupuncturePointMethod) == null) {
           InnerServiceGrpc.getModifyAcupuncturePointMethod = getModifyAcupuncturePointMethod =
-              io.grpc.MethodDescriptor.<thallo.ThalloExternalTreatmentPlan.ModifyRequest, com.google.protobuf.Empty>newBuilder()
+              io.grpc.MethodDescriptor.<thallo.ThalloExternalTreatmentPlan.InnerModifyRequest, com.google.protobuf.Empty>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ModifyAcupuncturePoint"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  thallo.ThalloExternalTreatmentPlan.ModifyRequest.getDefaultInstance()))
+                  thallo.ThalloExternalTreatmentPlan.InnerModifyRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   com.google.protobuf.Empty.getDefaultInstance()))
               .setSchemaDescriptor(new InnerServiceMethodDescriptorSupplier("ModifyAcupuncturePoint"))
@@ -46,27 +46,27 @@ public final class InnerServiceGrpc {
     return getModifyAcupuncturePointMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.ModifyRequest,
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.InnerModifyRequest,
       com.google.protobuf.Empty> getModifyPlanPinyinMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "ModifyPlanPinyin",
-      requestType = thallo.ThalloExternalTreatmentPlan.ModifyRequest.class,
+      requestType = thallo.ThalloExternalTreatmentPlan.InnerModifyRequest.class,
       responseType = com.google.protobuf.Empty.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.ModifyRequest,
+  public static io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.InnerModifyRequest,
       com.google.protobuf.Empty> getModifyPlanPinyinMethod() {
-    io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.ModifyRequest, com.google.protobuf.Empty> getModifyPlanPinyinMethod;
+    io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.InnerModifyRequest, com.google.protobuf.Empty> getModifyPlanPinyinMethod;
     if ((getModifyPlanPinyinMethod = InnerServiceGrpc.getModifyPlanPinyinMethod) == null) {
       synchronized (InnerServiceGrpc.class) {
         if ((getModifyPlanPinyinMethod = InnerServiceGrpc.getModifyPlanPinyinMethod) == null) {
           InnerServiceGrpc.getModifyPlanPinyinMethod = getModifyPlanPinyinMethod =
-              io.grpc.MethodDescriptor.<thallo.ThalloExternalTreatmentPlan.ModifyRequest, com.google.protobuf.Empty>newBuilder()
+              io.grpc.MethodDescriptor.<thallo.ThalloExternalTreatmentPlan.InnerModifyRequest, com.google.protobuf.Empty>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ModifyPlanPinyin"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  thallo.ThalloExternalTreatmentPlan.ModifyRequest.getDefaultInstance()))
+                  thallo.ThalloExternalTreatmentPlan.InnerModifyRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   com.google.protobuf.Empty.getDefaultInstance()))
               .setSchemaDescriptor(new InnerServiceMethodDescriptorSupplier("ModifyPlanPinyin"))
@@ -130,7 +130,7 @@ public final class InnerServiceGrpc {
      * 方案穴位清洗
      * </pre>
      */
-    public void modifyAcupuncturePoint(thallo.ThalloExternalTreatmentPlan.ModifyRequest request,
+    public void modifyAcupuncturePoint(thallo.ThalloExternalTreatmentPlan.InnerModifyRequest request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getModifyAcupuncturePointMethod(), responseObserver);
     }
@@ -140,7 +140,7 @@ public final class InnerServiceGrpc {
      * 方案拼音补充
      * </pre>
      */
-    public void modifyPlanPinyin(thallo.ThalloExternalTreatmentPlan.ModifyRequest request,
+    public void modifyPlanPinyin(thallo.ThalloExternalTreatmentPlan.InnerModifyRequest request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getModifyPlanPinyinMethod(), responseObserver);
     }
@@ -151,14 +151,14 @@ public final class InnerServiceGrpc {
             getModifyAcupuncturePointMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                thallo.ThalloExternalTreatmentPlan.ModifyRequest,
+                thallo.ThalloExternalTreatmentPlan.InnerModifyRequest,
                 com.google.protobuf.Empty>(
                   this, METHODID_MODIFY_ACUPUNCTURE_POINT)))
           .addMethod(
             getModifyPlanPinyinMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                thallo.ThalloExternalTreatmentPlan.ModifyRequest,
+                thallo.ThalloExternalTreatmentPlan.InnerModifyRequest,
                 com.google.protobuf.Empty>(
                   this, METHODID_MODIFY_PLAN_PINYIN)))
           .build();
@@ -184,7 +184,7 @@ public final class InnerServiceGrpc {
      * 方案穴位清洗
      * </pre>
      */
-    public void modifyAcupuncturePoint(thallo.ThalloExternalTreatmentPlan.ModifyRequest request,
+    public void modifyAcupuncturePoint(thallo.ThalloExternalTreatmentPlan.InnerModifyRequest request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getModifyAcupuncturePointMethod(), getCallOptions()), request, responseObserver);
@@ -195,7 +195,7 @@ public final class InnerServiceGrpc {
      * 方案拼音补充
      * </pre>
      */
-    public void modifyPlanPinyin(thallo.ThalloExternalTreatmentPlan.ModifyRequest request,
+    public void modifyPlanPinyin(thallo.ThalloExternalTreatmentPlan.InnerModifyRequest request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getModifyPlanPinyinMethod(), getCallOptions()), request, responseObserver);
@@ -221,7 +221,7 @@ public final class InnerServiceGrpc {
      * 方案穴位清洗
      * </pre>
      */
-    public com.google.protobuf.Empty modifyAcupuncturePoint(thallo.ThalloExternalTreatmentPlan.ModifyRequest request) {
+    public com.google.protobuf.Empty modifyAcupuncturePoint(thallo.ThalloExternalTreatmentPlan.InnerModifyRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getModifyAcupuncturePointMethod(), getCallOptions(), request);
     }
@@ -231,7 +231,7 @@ public final class InnerServiceGrpc {
      * 方案拼音补充
      * </pre>
      */
-    public com.google.protobuf.Empty modifyPlanPinyin(thallo.ThalloExternalTreatmentPlan.ModifyRequest request) {
+    public com.google.protobuf.Empty modifyPlanPinyin(thallo.ThalloExternalTreatmentPlan.InnerModifyRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getModifyPlanPinyinMethod(), getCallOptions(), request);
     }
@@ -257,7 +257,7 @@ public final class InnerServiceGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> modifyAcupuncturePoint(
-        thallo.ThalloExternalTreatmentPlan.ModifyRequest request) {
+        thallo.ThalloExternalTreatmentPlan.InnerModifyRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getModifyAcupuncturePointMethod(), getCallOptions()), request);
     }
@@ -268,7 +268,7 @@ public final class InnerServiceGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> modifyPlanPinyin(
-        thallo.ThalloExternalTreatmentPlan.ModifyRequest request) {
+        thallo.ThalloExternalTreatmentPlan.InnerModifyRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getModifyPlanPinyinMethod(), getCallOptions()), request);
     }
@@ -295,11 +295,11 @@ public final class InnerServiceGrpc {
     public void invoke(Req request, io.grpc.stub.StreamObserver<Resp> responseObserver) {
       switch (methodId) {
         case METHODID_MODIFY_ACUPUNCTURE_POINT:
-          serviceImpl.modifyAcupuncturePoint((thallo.ThalloExternalTreatmentPlan.ModifyRequest) request,
+          serviceImpl.modifyAcupuncturePoint((thallo.ThalloExternalTreatmentPlan.InnerModifyRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_MODIFY_PLAN_PINYIN:
-          serviceImpl.modifyPlanPinyin((thallo.ThalloExternalTreatmentPlan.ModifyRequest) request,
+          serviceImpl.modifyPlanPinyin((thallo.ThalloExternalTreatmentPlan.InnerModifyRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         default:

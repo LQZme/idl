@@ -36,7 +36,7 @@ var (
 )
 
 func request_InnerService_ModifyAcupuncturePoint_0(ctx context.Context, marshaler runtime.Marshaler, client InnerServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq ModifyRequest
+	var protoReq InnerModifyRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
@@ -52,7 +52,7 @@ func request_InnerService_ModifyAcupuncturePoint_0(ctx context.Context, marshale
 }
 
 func local_request_InnerService_ModifyAcupuncturePoint_0(ctx context.Context, marshaler runtime.Marshaler, server InnerServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq ModifyRequest
+	var protoReq InnerModifyRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
@@ -72,7 +72,7 @@ var (
 )
 
 func request_InnerService_ModifyPlanPinyin_0(ctx context.Context, marshaler runtime.Marshaler, client InnerServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq ModifyRequest
+	var protoReq InnerModifyRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
@@ -88,7 +88,7 @@ func request_InnerService_ModifyPlanPinyin_0(ctx context.Context, marshaler runt
 }
 
 func local_request_InnerService_ModifyPlanPinyin_0(ctx context.Context, marshaler runtime.Marshaler, server InnerServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq ModifyRequest
+	var protoReq InnerModifyRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {

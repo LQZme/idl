@@ -35,22 +35,22 @@ var (
 	_ = sort.Sort
 )
 
-// Validate checks the field values on ModifyRequest with the rules defined in
-// the proto definition for this message. If any rules are violated, the first
-// error encountered is returned, or nil if there are no violations.
-func (m *ModifyRequest) Validate() error {
+// Validate checks the field values on InnerModifyRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *InnerModifyRequest) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on ModifyRequest with the rules defined
-// in the proto definition for this message. If any rules are violated, the
-// result is a list of violation errors wrapped in ModifyRequestMultiError, or
-// nil if none found.
-func (m *ModifyRequest) ValidateAll() error {
+// ValidateAll checks the field values on InnerModifyRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// InnerModifyRequestMultiError, or nil if none found.
+func (m *InnerModifyRequest) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *ModifyRequest) validate(all bool) error {
+func (m *InnerModifyRequest) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -60,19 +60,19 @@ func (m *ModifyRequest) validate(all bool) error {
 	// no validation rules for Code
 
 	if len(errors) > 0 {
-		return ModifyRequestMultiError(errors)
+		return InnerModifyRequestMultiError(errors)
 	}
 
 	return nil
 }
 
-// ModifyRequestMultiError is an error wrapping multiple validation errors
-// returned by ModifyRequest.ValidateAll() if the designated constraints
+// InnerModifyRequestMultiError is an error wrapping multiple validation errors
+// returned by InnerModifyRequest.ValidateAll() if the designated constraints
 // aren't met.
-type ModifyRequestMultiError []error
+type InnerModifyRequestMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m ModifyRequestMultiError) Error() string {
+func (m InnerModifyRequestMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -81,11 +81,11 @@ func (m ModifyRequestMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m ModifyRequestMultiError) AllErrors() []error { return m }
+func (m InnerModifyRequestMultiError) AllErrors() []error { return m }
 
-// ModifyRequestValidationError is the validation error returned by
-// ModifyRequest.Validate if the designated constraints aren't met.
-type ModifyRequestValidationError struct {
+// InnerModifyRequestValidationError is the validation error returned by
+// InnerModifyRequest.Validate if the designated constraints aren't met.
+type InnerModifyRequestValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -93,22 +93,24 @@ type ModifyRequestValidationError struct {
 }
 
 // Field function returns field value.
-func (e ModifyRequestValidationError) Field() string { return e.field }
+func (e InnerModifyRequestValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e ModifyRequestValidationError) Reason() string { return e.reason }
+func (e InnerModifyRequestValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e ModifyRequestValidationError) Cause() error { return e.cause }
+func (e InnerModifyRequestValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e ModifyRequestValidationError) Key() bool { return e.key }
+func (e InnerModifyRequestValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e ModifyRequestValidationError) ErrorName() string { return "ModifyRequestValidationError" }
+func (e InnerModifyRequestValidationError) ErrorName() string {
+	return "InnerModifyRequestValidationError"
+}
 
 // Error satisfies the builtin error interface
-func (e ModifyRequestValidationError) Error() string {
+func (e InnerModifyRequestValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -120,14 +122,14 @@ func (e ModifyRequestValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sModifyRequest.%s: %s%s",
+		"invalid %sInnerModifyRequest.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = ModifyRequestValidationError{}
+var _ error = InnerModifyRequestValidationError{}
 
 var _ interface {
 	Field() string
@@ -135,4 +137,4 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = ModifyRequestValidationError{}
+} = InnerModifyRequestValidationError{}

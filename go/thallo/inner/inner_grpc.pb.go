@@ -24,9 +24,9 @@ const _ = grpc.SupportPackageIsVersion7
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type InnerServiceClient interface {
 	// 方案穴位清洗
-	ModifyAcupuncturePoint(ctx context.Context, in *ModifyRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	ModifyAcupuncturePoint(ctx context.Context, in *InnerModifyRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 方案拼音补充
-	ModifyPlanPinyin(ctx context.Context, in *ModifyRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	ModifyPlanPinyin(ctx context.Context, in *InnerModifyRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
 type innerServiceClient struct {
@@ -37,7 +37,7 @@ func NewInnerServiceClient(cc grpc.ClientConnInterface) InnerServiceClient {
 	return &innerServiceClient{cc}
 }
 
-func (c *innerServiceClient) ModifyAcupuncturePoint(ctx context.Context, in *ModifyRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+func (c *innerServiceClient) ModifyAcupuncturePoint(ctx context.Context, in *InnerModifyRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/thallo.InnerService/ModifyAcupuncturePoint", in, out, opts...)
 	if err != nil {
@@ -46,7 +46,7 @@ func (c *innerServiceClient) ModifyAcupuncturePoint(ctx context.Context, in *Mod
 	return out, nil
 }
 
-func (c *innerServiceClient) ModifyPlanPinyin(ctx context.Context, in *ModifyRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+func (c *innerServiceClient) ModifyPlanPinyin(ctx context.Context, in *InnerModifyRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/thallo.InnerService/ModifyPlanPinyin", in, out, opts...)
 	if err != nil {
@@ -60,9 +60,9 @@ func (c *innerServiceClient) ModifyPlanPinyin(ctx context.Context, in *ModifyReq
 // for forward compatibility
 type InnerServiceServer interface {
 	// 方案穴位清洗
-	ModifyAcupuncturePoint(context.Context, *ModifyRequest) (*emptypb.Empty, error)
+	ModifyAcupuncturePoint(context.Context, *InnerModifyRequest) (*emptypb.Empty, error)
 	// 方案拼音补充
-	ModifyPlanPinyin(context.Context, *ModifyRequest) (*emptypb.Empty, error)
+	ModifyPlanPinyin(context.Context, *InnerModifyRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedInnerServiceServer()
 }
 
@@ -70,10 +70,10 @@ type InnerServiceServer interface {
 type UnimplementedInnerServiceServer struct {
 }
 
-func (UnimplementedInnerServiceServer) ModifyAcupuncturePoint(context.Context, *ModifyRequest) (*emptypb.Empty, error) {
+func (UnimplementedInnerServiceServer) ModifyAcupuncturePoint(context.Context, *InnerModifyRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ModifyAcupuncturePoint not implemented")
 }
-func (UnimplementedInnerServiceServer) ModifyPlanPinyin(context.Context, *ModifyRequest) (*emptypb.Empty, error) {
+func (UnimplementedInnerServiceServer) ModifyPlanPinyin(context.Context, *InnerModifyRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ModifyPlanPinyin not implemented")
 }
 func (UnimplementedInnerServiceServer) mustEmbedUnimplementedInnerServiceServer() {}
@@ -90,7 +90,7 @@ func RegisterInnerServiceServer(s grpc.ServiceRegistrar, srv InnerServiceServer)
 }
 
 func _InnerService_ModifyAcupuncturePoint_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(ModifyRequest)
+	in := new(InnerModifyRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -102,13 +102,13 @@ func _InnerService_ModifyAcupuncturePoint_Handler(srv interface{}, ctx context.C
 		FullMethod: "/thallo.InnerService/ModifyAcupuncturePoint",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(InnerServiceServer).ModifyAcupuncturePoint(ctx, req.(*ModifyRequest))
+		return srv.(InnerServiceServer).ModifyAcupuncturePoint(ctx, req.(*InnerModifyRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
 func _InnerService_ModifyPlanPinyin_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(ModifyRequest)
+	in := new(InnerModifyRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -120,7 +120,7 @@ func _InnerService_ModifyPlanPinyin_Handler(srv interface{}, ctx context.Context
 		FullMethod: "/thallo.InnerService/ModifyPlanPinyin",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(InnerServiceServer).ModifyPlanPinyin(ctx, req.(*ModifyRequest))
+		return srv.(InnerServiceServer).ModifyPlanPinyin(ctx, req.(*InnerModifyRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
