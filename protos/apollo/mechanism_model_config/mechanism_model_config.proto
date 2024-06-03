@@ -27,13 +27,11 @@ rpc GetConfig(GetConfigRequest) returns(MechanismModelConfig){
   };
 
 //获取检查配置
-rpc GetCheckConfig(GetConfigRequest) returns(MechanismModelConfig){
+rpc GetCheckConfig(GetConfigRequest) returns(GetCheckConfigResponse){
     option (google.api.http) = {
       get: "/v1/get_check_config"
     };
 };
-
-
 
 }
 
@@ -58,4 +56,29 @@ message SaveConfigRequest {
 // 获取配置请求
 message GetConfigRequest {
   string mechanism_code = 1;
+}
+
+// 获取检查配置响应
+message GetCheckConfigResponse {
+  repeated ConfigItems items = 1;
+  string mechanism_code = 2; //机构code
+}
+
+message ReportVersion {
+  int64  report_version_id = 1; //报告id
+  string  report_version = 2; //报告版本
+  string  report_name = 3; //报告名称
+}
+
+message ConfigItems {
+  string  config_code = 1; // 配置唯一标识
+  string  config_type  = 2; //配置类型 'switch','select','text'
+  string  config_name = 3; //配置名称
+  string  config_value = 4; // 配置值
+  string dict_type    = 9; //字典类型  'check' 检查
+  string dict_name    = 10; //字典名称
+  repeated ReportVersion  report_versions = 5; //关联报告 = 4;
+  int64 id  = 7; //id
+  string  operator = 12; //操作人
+  string  operation_time = 13; //操作时间
 }
