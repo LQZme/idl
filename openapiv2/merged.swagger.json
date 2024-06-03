@@ -866,6 +866,72 @@
 				]
 			}
 		},
+		"/inner/modify/plan/acupuncture/point": {
+			"get": {
+				"operationId": "InnerService_ModifyAcupuncturePoint",
+				"parameters": [
+					{
+						"description": "配置方案编码",
+						"in": "query",
+						"name": "code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "方案穴位清洗",
+				"tags": [
+					"InnerService"
+				]
+			}
+		},
+		"/inner/modify/plan/pinyin": {
+			"get": {
+				"operationId": "InnerService_ModifyPlanPinyin",
+				"parameters": [
+					{
+						"description": "配置方案编码",
+						"in": "query",
+						"name": "code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "方案拼音补充",
+				"tags": [
+					"InnerService"
+				]
+			}
+		},
 		"/inquiry/delete/all": {
 			"get": {
 				"operationId": "ShoulderService_DeleteByMedicalRecordId",
