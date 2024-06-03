@@ -4,7 +4,7 @@ package thallo;
 
 option go_package = "gitlab.yzygs.com/physician/idl/go/thallo/inner";
 option java_package = "thallo";
-option java_outer_classname = "ThalloExternalTreatmentPlan";
+option java_outer_classname = "ThalloInner";
 
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
