@@ -30,7 +30,7 @@ service MedicalAdviceService {
   // 获取外治方案
   rpc Get(GetRequest) returns(ExternalTreatmentMedicalAdviceDetail) {
     option (google.api.http) = {
-      get: "/v1/external_treatment_medical_advice"
+      get: "/v1/external_treatment_medical_advice/{medical_record_id}"
     };
   };
   
@@ -199,6 +199,5 @@ message DeleteRequest {
 }
 
 message GetRequest {
-  // 门诊流水号
-  string outpatient_no = 1;
+  int32 medical_record_id = 1;
 }
