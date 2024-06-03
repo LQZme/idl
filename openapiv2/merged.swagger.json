@@ -6359,36 +6359,6 @@
 			}
 		},
 		"/v1/external_treatment_medical_advice": {
-			"get": {
-				"operationId": "MedicalAdviceService_Get",
-				"parameters": [
-					{
-						"description": "门诊流水号",
-						"in": "query",
-						"name": "outpatient_no",
-						"required": false,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/thalloExternalTreatmentMedicalAdviceDetail"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "获取外治方案",
-				"tags": [
-					"MedicalAdviceService"
-				]
-			},
 			"post": {
 				"operationId": "MedicalAdviceService_CreateUpdate",
 				"parameters": [
@@ -6533,6 +6503,38 @@
 					}
 				},
 				"summary": "删除外治方案",
+				"tags": [
+					"MedicalAdviceService"
+				]
+			}
+		},
+		"/v1/external_treatment_medical_advice/{medical_record_id}": {
+			"get": {
+				"operationId": "MedicalAdviceService_Get",
+				"parameters": [
+					{
+						"format": "int32",
+						"in": "path",
+						"name": "medical_record_id",
+						"required": true,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloExternalTreatmentMedicalAdviceDetail"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取外治方案",
 				"tags": [
 					"MedicalAdviceService"
 				]

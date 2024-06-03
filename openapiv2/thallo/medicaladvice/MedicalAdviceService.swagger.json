@@ -17,36 +17,6 @@
   ],
   "paths": {
     "/v1/external_treatment_medical_advice": {
-      "get": {
-        "summary": "获取外治方案",
-        "operationId": "MedicalAdviceService_Get",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/thalloExternalTreatmentMedicalAdviceDetail"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "outpatient_no",
-            "description": "门诊流水号",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          }
-        ],
-        "tags": [
-          "MedicalAdviceService"
-        ]
-      },
       "post": {
         "summary": "保存外治方案",
         "operationId": "MedicalAdviceService_CreateUpdate",
@@ -185,6 +155,38 @@
         "parameters": [
           {
             "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "tags": [
+          "MedicalAdviceService"
+        ]
+      }
+    },
+    "/v1/external_treatment_medical_advice/{medical_record_id}": {
+      "get": {
+        "summary": "获取外治方案",
+        "operationId": "MedicalAdviceService_Get",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/thalloExternalTreatmentMedicalAdviceDetail"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "medical_record_id",
             "in": "path",
             "required": true,
             "type": "integer",

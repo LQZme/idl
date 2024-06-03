@@ -15057,24 +15057,10 @@ public final class ThalloMedicalAdvice {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <pre>
-     * 门诊流水号
-     * </pre>
-     *
-     * <code>string outpatient_no = 1;</code>
-     * @return The outpatientNo.
+     * <code>int32 medical_record_id = 1;</code>
+     * @return The medicalRecordId.
      */
-    java.lang.String getOutpatientNo();
-    /**
-     * <pre>
-     * 门诊流水号
-     * </pre>
-     *
-     * <code>string outpatient_no = 1;</code>
-     * @return The bytes for outpatientNo.
-     */
-    com.google.protobuf.ByteString
-        getOutpatientNoBytes();
+    int getMedicalRecordId();
   }
   /**
    * Protobuf type {@code thallo.GetRequest}
@@ -15089,7 +15075,6 @@ public final class ThalloMedicalAdvice {
       super(builder);
     }
     private GetRequest() {
-      outpatientNo_ = "";
     }
 
     @java.lang.Override
@@ -15112,51 +15097,15 @@ public final class ThalloMedicalAdvice {
               thallo.ThalloMedicalAdvice.GetRequest.class, thallo.ThalloMedicalAdvice.GetRequest.Builder.class);
     }
 
-    public static final int OUTPATIENT_NO_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object outpatientNo_ = "";
+    public static final int MEDICAL_RECORD_ID_FIELD_NUMBER = 1;
+    private int medicalRecordId_ = 0;
     /**
-     * <pre>
-     * 门诊流水号
-     * </pre>
-     *
-     * <code>string outpatient_no = 1;</code>
-     * @return The outpatientNo.
+     * <code>int32 medical_record_id = 1;</code>
+     * @return The medicalRecordId.
      */
     @java.lang.Override
-    public java.lang.String getOutpatientNo() {
-      java.lang.Object ref = outpatientNo_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        outpatientNo_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 门诊流水号
-     * </pre>
-     *
-     * <code>string outpatient_no = 1;</code>
-     * @return The bytes for outpatientNo.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getOutpatientNoBytes() {
-      java.lang.Object ref = outpatientNo_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        outpatientNo_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public int getMedicalRecordId() {
+      return medicalRecordId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -15173,8 +15122,8 @@ public final class ThalloMedicalAdvice {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNo_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, outpatientNo_);
+      if (medicalRecordId_ != 0) {
+        output.writeInt32(1, medicalRecordId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -15185,8 +15134,9 @@ public final class ThalloMedicalAdvice {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNo_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, outpatientNo_);
+      if (medicalRecordId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(1, medicalRecordId_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -15203,8 +15153,8 @@ public final class ThalloMedicalAdvice {
       }
       thallo.ThalloMedicalAdvice.GetRequest other = (thallo.ThalloMedicalAdvice.GetRequest) obj;
 
-      if (!getOutpatientNo()
-          .equals(other.getOutpatientNo())) return false;
+      if (getMedicalRecordId()
+          != other.getMedicalRecordId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -15216,8 +15166,8 @@ public final class ThalloMedicalAdvice {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + OUTPATIENT_NO_FIELD_NUMBER;
-      hash = (53 * hash) + getOutpatientNo().hashCode();
+      hash = (37 * hash) + MEDICAL_RECORD_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getMedicalRecordId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -15349,7 +15299,7 @@ public final class ThalloMedicalAdvice {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        outpatientNo_ = "";
+        medicalRecordId_ = 0;
         return this;
       }
 
@@ -15384,7 +15334,7 @@ public final class ThalloMedicalAdvice {
       private void buildPartial0(thallo.ThalloMedicalAdvice.GetRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.outpatientNo_ = outpatientNo_;
+          result.medicalRecordId_ = medicalRecordId_;
         }
       }
 
@@ -15432,10 +15382,8 @@ public final class ThalloMedicalAdvice {
 
       public Builder mergeFrom(thallo.ThalloMedicalAdvice.GetRequest other) {
         if (other == thallo.ThalloMedicalAdvice.GetRequest.getDefaultInstance()) return this;
-        if (!other.getOutpatientNo().isEmpty()) {
-          outpatientNo_ = other.outpatientNo_;
-          bitField0_ |= 0x00000001;
-          onChanged();
+        if (other.getMedicalRecordId() != 0) {
+          setMedicalRecordId(other.getMedicalRecordId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -15463,11 +15411,11 @@ public final class ThalloMedicalAdvice {
               case 0:
                 done = true;
                 break;
-              case 10: {
-                outpatientNo_ = input.readStringRequireUtf8();
+              case 8: {
+                medicalRecordId_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 10
+              } // case 8
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -15485,94 +15433,34 @@ public final class ThalloMedicalAdvice {
       }
       private int bitField0_;
 
-      private java.lang.Object outpatientNo_ = "";
+      private int medicalRecordId_ ;
       /**
-       * <pre>
-       * 门诊流水号
-       * </pre>
-       *
-       * <code>string outpatient_no = 1;</code>
-       * @return The outpatientNo.
+       * <code>int32 medical_record_id = 1;</code>
+       * @return The medicalRecordId.
        */
-      public java.lang.String getOutpatientNo() {
-        java.lang.Object ref = outpatientNo_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          outpatientNo_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public int getMedicalRecordId() {
+        return medicalRecordId_;
       }
       /**
-       * <pre>
-       * 门诊流水号
-       * </pre>
-       *
-       * <code>string outpatient_no = 1;</code>
-       * @return The bytes for outpatientNo.
-       */
-      public com.google.protobuf.ByteString
-          getOutpatientNoBytes() {
-        java.lang.Object ref = outpatientNo_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          outpatientNo_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 门诊流水号
-       * </pre>
-       *
-       * <code>string outpatient_no = 1;</code>
-       * @param value The outpatientNo to set.
+       * <code>int32 medical_record_id = 1;</code>
+       * @param value The medicalRecordId to set.
        * @return This builder for chaining.
        */
-      public Builder setOutpatientNo(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        outpatientNo_ = value;
+      public Builder setMedicalRecordId(int value) {
+
+        medicalRecordId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <pre>
-       * 门诊流水号
-       * </pre>
-       *
-       * <code>string outpatient_no = 1;</code>
+       * <code>int32 medical_record_id = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearOutpatientNo() {
-        outpatientNo_ = getDefaultInstance().getOutpatientNo();
+      public Builder clearMedicalRecordId() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 门诊流水号
-       * </pre>
-       *
-       * <code>string outpatient_no = 1;</code>
-       * @param value The bytes for outpatientNo to set.
-       * @return This builder for chaining.
-       */
-      public Builder setOutpatientNoBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        outpatientNo_ = value;
-        bitField0_ |= 0x00000001;
+        medicalRecordId_ = 0;
         onChanged();
         return this;
       }
@@ -15754,27 +15642,27 @@ public final class ThalloMedicalAdvice {
       "\005\022%\n\035external_treatment_project_id\030\002 \001(\005" +
       "\022\014\n\004code\030\003 \001(\t\022\014\n\004name\030\004 \001(\t\022\014\n\004type\030\005 \001" +
       "(\t\022\016\n\006dosage\030\006 \001(\005\022\r\n\005total\030\007 \001(\005\022\014\n\004uni" +
-      "t\030\010 \001(\t\"\033\n\rDeleteRequest\022\n\n\002id\030\001 \001(\005\"#\n\n" +
-      "GetRequest\022\025\n\routpatient_no\030\001 \001(\t2\371\004\n\024Me" +
-      "dicalAdviceService\022\214\001\n\014CreateUpdate\022,.th" +
-      "allo.ExternalTreatmentMedicalAdviceDetai" +
-      "l\032\034.thallo.CreateUpdateResponse\"0\202\323\344\223\002*\"" +
-      "%/v1/external_treatment_medical_advice:\001" +
-      "*\022k\n\006Delete\022\025.thallo.DeleteRequest\032\026.goo" +
-      "gle.protobuf.Empty\"2\202\323\344\223\002,**/v1/external" +
-      "_treatment_medical_advice/{id}\022v\n\003Get\022\022." +
-      "thallo.GetRequest\032,.thallo.ExternalTreat" +
-      "mentMedicalAdviceDetail\"-\202\323\344\223\002\'\022%/v1/ext" +
-      "ernal_treatment_medical_advice\022r\n\010GetPla" +
-      "ns\022\027.thallo.GetPlansRequest\032\030.thallo.Get" +
-      "PlansResponse\"3\202\323\344\223\002-\022+/v1/external_trea" +
-      "tment_medical_advice/plans\022y\n\nSearchPlan" +
-      "\022\031.thallo.SearchPlanRequest\032\032.thallo.Sea" +
-      "rchPlanResponse\"4\202\323\344\223\002.\022,/v1/external_tr" +
-      "eatment_medical_advice/searchBU\n\006thalloB" +
-      "\023ThalloMedicalAdviceZ6gitlab.yzygs.com/p" +
-      "hysician/idl/go/thallo/medicaladviceb\006pr" +
-      "oto3"
+      "t\030\010 \001(\t\"\033\n\rDeleteRequest\022\n\n\002id\030\001 \001(\005\"\'\n\n" +
+      "GetRequest\022\031\n\021medical_record_id\030\001 \001(\0052\216\005" +
+      "\n\024MedicalAdviceService\022\214\001\n\014CreateUpdate\022" +
+      ",.thallo.ExternalTreatmentMedicalAdviceD" +
+      "etail\032\034.thallo.CreateUpdateResponse\"0\202\323\344" +
+      "\223\002*\"%/v1/external_treatment_medical_advi" +
+      "ce:\001*\022k\n\006Delete\022\025.thallo.DeleteRequest\032\026" +
+      ".google.protobuf.Empty\"2\202\323\344\223\002,**/v1/exte" +
+      "rnal_treatment_medical_advice/{id}\022\212\001\n\003G" +
+      "et\022\022.thallo.GetRequest\032,.thallo.External" +
+      "TreatmentMedicalAdviceDetail\"A\202\323\344\223\002;\0229/v" +
+      "1/external_treatment_medical_advice/{med" +
+      "ical_record_id}\022r\n\010GetPlans\022\027.thallo.Get" +
+      "PlansRequest\032\030.thallo.GetPlansResponse\"3" +
+      "\202\323\344\223\002-\022+/v1/external_treatment_medical_a" +
+      "dvice/plans\022y\n\nSearchPlan\022\031.thallo.Searc" +
+      "hPlanRequest\032\032.thallo.SearchPlanResponse" +
+      "\"4\202\323\344\223\002.\022,/v1/external_treatment_medical" +
+      "_advice/searchBU\n\006thalloB\023ThalloMedicalA" +
+      "dviceZ6gitlab.yzygs.com/physician/idl/go" +
+      "/thallo/medicaladviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -15854,7 +15742,7 @@ public final class ThalloMedicalAdvice {
     internal_static_thallo_GetRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_GetRequest_descriptor,
-        new java.lang.String[] { "OutpatientNo", });
+        new java.lang.String[] { "MedicalRecordId", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);
