@@ -6647,6 +6647,37 @@
 				]
 			}
 		},
+		"/v1/get_system_config": {
+			"get": {
+				"operationId": "MechanismModelConfigService_GetSystemConfig",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/mechanism_model_configGetSystemConfigResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取机构和全局配置",
+				"tags": [
+					"MechanismModelConfigService"
+				]
+			}
+		},
 		"/v1/global/agency_push_switch": {
 			"get": {
 				"operationId": "GlobalAgencyPushSwitchService_List",
@@ -20159,6 +20190,19 @@
 				}
 			},
 			"title": "获取检查配置响应",
+			"type": "object"
+		},
+		"mechanism_model_configGetSystemConfigResponse": {
+			"properties": {
+				"config": {
+					"title": "配置json",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				}
+			},
 			"type": "object"
 		},
 		"mechanism_model_configMechanismModelConfig": {

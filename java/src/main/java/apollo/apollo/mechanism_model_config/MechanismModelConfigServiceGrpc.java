@@ -108,6 +108,37 @@ public final class MechanismModelConfigServiceGrpc {
     return getGetCheckConfigMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.mechanism_model_config.MechanismModelConfigClass.GetConfigRequest,
+      apollo.mechanism_model_config.MechanismModelConfigClass.GetSystemConfigResponse> getGetSystemConfigMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetSystemConfig",
+      requestType = apollo.mechanism_model_config.MechanismModelConfigClass.GetConfigRequest.class,
+      responseType = apollo.mechanism_model_config.MechanismModelConfigClass.GetSystemConfigResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.mechanism_model_config.MechanismModelConfigClass.GetConfigRequest,
+      apollo.mechanism_model_config.MechanismModelConfigClass.GetSystemConfigResponse> getGetSystemConfigMethod() {
+    io.grpc.MethodDescriptor<apollo.mechanism_model_config.MechanismModelConfigClass.GetConfigRequest, apollo.mechanism_model_config.MechanismModelConfigClass.GetSystemConfigResponse> getGetSystemConfigMethod;
+    if ((getGetSystemConfigMethod = MechanismModelConfigServiceGrpc.getGetSystemConfigMethod) == null) {
+      synchronized (MechanismModelConfigServiceGrpc.class) {
+        if ((getGetSystemConfigMethod = MechanismModelConfigServiceGrpc.getGetSystemConfigMethod) == null) {
+          MechanismModelConfigServiceGrpc.getGetSystemConfigMethod = getGetSystemConfigMethod =
+              io.grpc.MethodDescriptor.<apollo.mechanism_model_config.MechanismModelConfigClass.GetConfigRequest, apollo.mechanism_model_config.MechanismModelConfigClass.GetSystemConfigResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetSystemConfig"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.mechanism_model_config.MechanismModelConfigClass.GetConfigRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.mechanism_model_config.MechanismModelConfigClass.GetSystemConfigResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new MechanismModelConfigServiceMethodDescriptorSupplier("GetSystemConfig"))
+              .build();
+        }
+      }
+    }
+    return getGetSystemConfigMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -186,6 +217,16 @@ public final class MechanismModelConfigServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetCheckConfigMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     *获取机构和全局配置
+     * </pre>
+     */
+    public void getSystemConfig(apollo.mechanism_model_config.MechanismModelConfigClass.GetConfigRequest request,
+        io.grpc.stub.StreamObserver<apollo.mechanism_model_config.MechanismModelConfigClass.GetSystemConfigResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetSystemConfigMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -209,6 +250,13 @@ public final class MechanismModelConfigServiceGrpc {
                 apollo.mechanism_model_config.MechanismModelConfigClass.GetConfigRequest,
                 apollo.mechanism_model_config.MechanismModelConfigClass.GetCheckConfigResponse>(
                   this, METHODID_GET_CHECK_CONFIG)))
+          .addMethod(
+            getGetSystemConfigMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.mechanism_model_config.MechanismModelConfigClass.GetConfigRequest,
+                apollo.mechanism_model_config.MechanismModelConfigClass.GetSystemConfigResponse>(
+                  this, METHODID_GET_SYSTEM_CONFIG)))
           .build();
     }
   }
@@ -259,6 +307,17 @@ public final class MechanismModelConfigServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetCheckConfigMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     *获取机构和全局配置
+     * </pre>
+     */
+    public void getSystemConfig(apollo.mechanism_model_config.MechanismModelConfigClass.GetConfigRequest request,
+        io.grpc.stub.StreamObserver<apollo.mechanism_model_config.MechanismModelConfigClass.GetSystemConfigResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetSystemConfigMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -303,6 +362,16 @@ public final class MechanismModelConfigServiceGrpc {
     public apollo.mechanism_model_config.MechanismModelConfigClass.GetCheckConfigResponse getCheckConfig(apollo.mechanism_model_config.MechanismModelConfigClass.GetConfigRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetCheckConfigMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *获取机构和全局配置
+     * </pre>
+     */
+    public apollo.mechanism_model_config.MechanismModelConfigClass.GetSystemConfigResponse getSystemConfig(apollo.mechanism_model_config.MechanismModelConfigClass.GetConfigRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetSystemConfigMethod(), getCallOptions(), request);
     }
   }
 
@@ -352,11 +421,23 @@ public final class MechanismModelConfigServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetCheckConfigMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     *获取机构和全局配置
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.mechanism_model_config.MechanismModelConfigClass.GetSystemConfigResponse> getSystemConfig(
+        apollo.mechanism_model_config.MechanismModelConfigClass.GetConfigRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetSystemConfigMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_SAVE_CONFIG = 0;
   private static final int METHODID_GET_CONFIG = 1;
   private static final int METHODID_GET_CHECK_CONFIG = 2;
+  private static final int METHODID_GET_SYSTEM_CONFIG = 3;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -386,6 +467,10 @@ public final class MechanismModelConfigServiceGrpc {
         case METHODID_GET_CHECK_CONFIG:
           serviceImpl.getCheckConfig((apollo.mechanism_model_config.MechanismModelConfigClass.GetConfigRequest) request,
               (io.grpc.stub.StreamObserver<apollo.mechanism_model_config.MechanismModelConfigClass.GetCheckConfigResponse>) responseObserver);
+          break;
+        case METHODID_GET_SYSTEM_CONFIG:
+          serviceImpl.getSystemConfig((apollo.mechanism_model_config.MechanismModelConfigClass.GetConfigRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.mechanism_model_config.MechanismModelConfigClass.GetSystemConfigResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -451,6 +536,7 @@ public final class MechanismModelConfigServiceGrpc {
               .addMethod(getSaveConfigMethod())
               .addMethod(getGetConfigMethod())
               .addMethod(getGetCheckConfigMethod())
+              .addMethod(getGetSystemConfigMethod())
               .build();
         }
       }
