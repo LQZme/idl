@@ -31,7 +31,14 @@ rpc GetCheckConfig(GetConfigRequest) returns(GetCheckConfigResponse){
     option (google.api.http) = {
       get: "/v1/get_check_config"
     };
-};
+  };
+
+  //获取机构和全局配置
+  rpc GetSystemConfig(GetConfigRequest) returns(GetSystemConfigResponse){
+    option (google.api.http) = {
+      get: "/v1/get_system_config"
+    };
+  };
 
 }
 
@@ -81,4 +88,9 @@ message ConfigItems {
   int64 id  = 7; //id
   string  operator = 12; //操作人
   string  operation_time = 13; //操作时间
+}
+
+message GetSystemConfigResponse {
+  string config = 1; //配置json
+  string mechanism_code = 2; //机构code
 }
