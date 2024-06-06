@@ -503,16 +503,28 @@ message GetExecRecordResponse {
   string mechanism_code = 16; // 机构code
   string patient_name = 17; // 患者姓名
   repeated Acupoint acupoints = 39; // 穴位对照信息
+  message Acupoint {
+    string acupoint_code = 1;
+    string acupoint_name = 2;
+    knowledge knowledge = 3;
+  }
+  message knowledge{
+    //定位
+    string position = 1;
+    //主治
+    string  attending = 2 ;
+    // 操作
+    string  operation = 3 ;
+    //禁忌
+    string  taboo = 4;
+  }
   int32 gender = 40; // 1男 2女
   int32 age = 41; // 年龄
   string phone = 42; // 手机号
   thallo.ExternalTreatmentPlan plan_info = 18; // 方案详情
 }
 
-message Acupoint {
-  string acupoint_code = 1;
-  string acupoint_name = 2;
-}
+
 
 // 订单补偿表
 message OrderCompensation {
