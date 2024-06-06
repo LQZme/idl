@@ -67,25 +67,19 @@ func local_request_AuthorizeService_List_0(ctx context.Context, marshaler runtim
 
 }
 
+var (
+	filter_AuthorizeService_Detail_0 = &utilities.DoubleArray{Encoding: map[string]int{}, Base: []int(nil), Check: []int(nil)}
+)
+
 func request_AuthorizeService_Detail_0(ctx context.Context, marshaler runtime.Marshaler, client AuthorizeServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq AuthorizeDetailRequest
 	var metadata runtime.ServerMetadata
 
-	var (
-		val string
-		ok  bool
-		err error
-		_   = err
-	)
-
-	val, ok = pathParams["id"]
-	if !ok {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "id")
+	if err := req.ParseForm(); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
-
-	protoReq.Id, err = runtime.Int32(val)
-	if err != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "id", err)
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_AuthorizeService_Detail_0); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
 	msg, err := client.Detail(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
@@ -97,21 +91,11 @@ func local_request_AuthorizeService_Detail_0(ctx context.Context, marshaler runt
 	var protoReq AuthorizeDetailRequest
 	var metadata runtime.ServerMetadata
 
-	var (
-		val string
-		ok  bool
-		err error
-		_   = err
-	)
-
-	val, ok = pathParams["id"]
-	if !ok {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "id")
+	if err := req.ParseForm(); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
-
-	protoReq.Id, err = runtime.Int32(val)
-	if err != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "id", err)
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_AuthorizeService_Detail_0); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
 	msg, err := server.Detail(ctx, &protoReq)
@@ -203,7 +187,7 @@ func RegisterAuthorizeServiceHandlerServer(ctx context.Context, mux *runtime.Ser
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/thallo.AuthorizeService/List", runtime.WithHTTPPathPattern("/v1/external_treatment_plan_allocation"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/thallo.AuthorizeService/List", runtime.WithHTTPPathPattern("/v1/external_treatment_plan_allocation/list"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -228,7 +212,7 @@ func RegisterAuthorizeServiceHandlerServer(ctx context.Context, mux *runtime.Ser
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/thallo.AuthorizeService/Detail", runtime.WithHTTPPathPattern("/v1/external_treatment_plan_allocation/{id}"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/thallo.AuthorizeService/Detail", runtime.WithHTTPPathPattern("/v1/external_treatment_plan_allocation"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -342,7 +326,7 @@ func RegisterAuthorizeServiceHandlerClient(ctx context.Context, mux *runtime.Ser
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/thallo.AuthorizeService/List", runtime.WithHTTPPathPattern("/v1/external_treatment_plan_allocation"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/thallo.AuthorizeService/List", runtime.WithHTTPPathPattern("/v1/external_treatment_plan_allocation/list"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -364,7 +348,7 @@ func RegisterAuthorizeServiceHandlerClient(ctx context.Context, mux *runtime.Ser
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/thallo.AuthorizeService/Detail", runtime.WithHTTPPathPattern("/v1/external_treatment_plan_allocation/{id}"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/thallo.AuthorizeService/Detail", runtime.WithHTTPPathPattern("/v1/external_treatment_plan_allocation"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -428,9 +412,9 @@ func RegisterAuthorizeServiceHandlerClient(ctx context.Context, mux *runtime.Ser
 }
 
 var (
-	pattern_AuthorizeService_List_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "external_treatment_plan_allocation"}, ""))
+	pattern_AuthorizeService_List_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "external_treatment_plan_allocation", "list"}, ""))
 
-	pattern_AuthorizeService_Detail_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "external_treatment_plan_allocation", "id"}, ""))
+	pattern_AuthorizeService_Detail_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "external_treatment_plan_allocation"}, ""))
 
 	pattern_AuthorizeService_GetByMechanismCode_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "external_treatment_plan_allocation", "get_by_mechanism_code"}, ""))
 

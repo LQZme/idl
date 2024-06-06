@@ -7237,6 +7237,59 @@
 				]
 			}
 		},
+		"/v1/external_treatment_plan_allocation/list": {
+			"get": {
+				"operationId": "AuthorizeService_List",
+				"parameters": [
+					{
+						"format": "int32",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"format": "int32",
+						"in": "query",
+						"name": "page_size",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "来源，1运营后台 2机构自定义",
+						"format": "int32",
+						"in": "query",
+						"name": "source",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloAuthorizeListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取方案列表",
+				"tags": [
+					"AuthorizeService"
+				]
+			}
+		},
 		"/v1/external_treatment_plan_allocation/upload": {
 			"post": {
 				"operationId": "ExternalTreatmentAllocationService_UploadImage",
@@ -7271,8 +7324,8 @@
 			}
 		},
 		"/v1/external_treatment_plan_allocation/{id}": {
-			"get": {
-				"operationId": "AuthorizeService_Detail",
+			"put": {
+				"operationId": "AllocationService_ChangeStatus",
 				"parameters": [
 					{
 						"format": "int32",
@@ -7280,13 +7333,29 @@
 						"name": "id",
 						"required": true,
 						"type": "integer"
+					},
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"properties": {
+								"status": {
+									"format": "int32",
+									"title": "状态 1启用 -1停用",
+									"type": "integer"
+								}
+							},
+							"type": "object"
+						}
 					}
 				],
 				"responses": {
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/thalloMechanismExternalAuthorize"
+							"properties": {},
+							"type": "object"
 						}
 					},
 					"default": {
@@ -7296,9 +7365,9 @@
 						}
 					}
 				},
-				"summary": "获取方案详情",
+				"summary": "启用、停用",
 				"tags": [
-					"AuthorizeService"
+					"AllocationService"
 				]
 			}
 		},

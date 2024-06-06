@@ -18,13 +18,13 @@
   "paths": {
     "/v1/external_treatment_plan_allocation": {
       "get": {
-        "summary": "获取方案列表",
-        "operationId": "AuthorizeService_List",
+        "summary": "获取方案详情",
+        "operationId": "AuthorizeService_Detail",
         "responses": {
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/thalloAuthorizeListResponse"
+              "$ref": "#/definitions/thalloMechanismExternalAuthorize"
             }
           },
           "default": {
@@ -36,28 +36,7 @@
         },
         "parameters": [
           {
-            "name": "page",
-            "in": "query",
-            "required": false,
-            "type": "integer",
-            "format": "int32"
-          },
-          {
-            "name": "page_size",
-            "in": "query",
-            "required": false,
-            "type": "integer",
-            "format": "int32"
-          },
-          {
-            "name": "mechanism_code",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "source",
-            "description": "来源，1运营后台 2机构自定义",
+            "name": "id",
             "in": "query",
             "required": false,
             "type": "integer",
@@ -132,15 +111,15 @@
         ]
       }
     },
-    "/v1/external_treatment_plan_allocation/{id}": {
+    "/v1/external_treatment_plan_allocation/list": {
       "get": {
-        "summary": "获取方案详情",
-        "operationId": "AuthorizeService_Detail",
+        "summary": "获取方案列表",
+        "operationId": "AuthorizeService_List",
         "responses": {
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/thalloMechanismExternalAuthorize"
+              "$ref": "#/definitions/thalloAuthorizeListResponse"
             }
           },
           "default": {
@@ -152,9 +131,30 @@
         },
         "parameters": [
           {
-            "name": "id",
-            "in": "path",
-            "required": true,
+            "name": "page",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          },
+          {
+            "name": "page_size",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          },
+          {
+            "name": "mechanism_code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "source",
+            "description": "来源，1运营后台 2机构自定义",
+            "in": "query",
+            "required": false,
             "type": "integer",
             "format": "int32"
           }
