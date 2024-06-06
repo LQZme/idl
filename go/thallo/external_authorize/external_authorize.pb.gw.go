@@ -119,25 +119,19 @@ func local_request_AuthorizeService_Detail_0(ctx context.Context, marshaler runt
 
 }
 
+var (
+	filter_AuthorizeService_GetByMechanismCode_0 = &utilities.DoubleArray{Encoding: map[string]int{}, Base: []int(nil), Check: []int(nil)}
+)
+
 func request_AuthorizeService_GetByMechanismCode_0(ctx context.Context, marshaler runtime.Marshaler, client AuthorizeServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq AuthorizeGetByMechanismCodeRequest
 	var metadata runtime.ServerMetadata
 
-	var (
-		val string
-		ok  bool
-		err error
-		_   = err
-	)
-
-	val, ok = pathParams["mechanism_code"]
-	if !ok {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "mechanism_code")
+	if err := req.ParseForm(); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
-
-	protoReq.MechanismCode, err = runtime.String(val)
-	if err != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "mechanism_code", err)
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_AuthorizeService_GetByMechanismCode_0); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
 	msg, err := client.GetByMechanismCode(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
@@ -149,21 +143,11 @@ func local_request_AuthorizeService_GetByMechanismCode_0(ctx context.Context, ma
 	var protoReq AuthorizeGetByMechanismCodeRequest
 	var metadata runtime.ServerMetadata
 
-	var (
-		val string
-		ok  bool
-		err error
-		_   = err
-	)
-
-	val, ok = pathParams["mechanism_code"]
-	if !ok {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "mechanism_code")
+	if err := req.ParseForm(); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
-
-	protoReq.MechanismCode, err = runtime.String(val)
-	if err != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "mechanism_code", err)
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_AuthorizeService_GetByMechanismCode_0); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
 	msg, err := server.GetByMechanismCode(ctx, &protoReq)
@@ -269,7 +253,7 @@ func RegisterAuthorizeServiceHandlerServer(ctx context.Context, mux *runtime.Ser
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/thallo.AuthorizeService/GetByMechanismCode", runtime.WithHTTPPathPattern("/v1/external_treatment_plan_allocation/mechanism_code/{mechanism_code}"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/thallo.AuthorizeService/GetByMechanismCode", runtime.WithHTTPPathPattern("/v1/external_treatment_plan_allocation/get_by_mechanism_code"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -402,7 +386,7 @@ func RegisterAuthorizeServiceHandlerClient(ctx context.Context, mux *runtime.Ser
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/thallo.AuthorizeService/GetByMechanismCode", runtime.WithHTTPPathPattern("/v1/external_treatment_plan_allocation/mechanism_code/{mechanism_code}"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/thallo.AuthorizeService/GetByMechanismCode", runtime.WithHTTPPathPattern("/v1/external_treatment_plan_allocation/get_by_mechanism_code"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -448,7 +432,7 @@ var (
 
 	pattern_AuthorizeService_Detail_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "external_treatment_plan_allocation", "id"}, ""))
 
-	pattern_AuthorizeService_GetByMechanismCode_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 1, 0, 4, 1, 5, 2}, []string{"v1", "external_treatment_plan_allocation", "mechanism_code"}, ""))
+	pattern_AuthorizeService_GetByMechanismCode_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "external_treatment_plan_allocation", "get_by_mechanism_code"}, ""))
 
 	pattern_AuthorizeService_Create_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "external_treatment_plan_allocation"}, ""))
 )

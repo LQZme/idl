@@ -101,7 +101,7 @@
         ]
       }
     },
-    "/v1/external_treatment_plan_allocation/mechanism_code/{mechanism_code}": {
+    "/v1/external_treatment_plan_allocation/get_by_mechanism_code": {
       "get": {
         "summary": "根据机构代码获取授权信息",
         "operationId": "AuthorizeService_GetByMechanismCode",
@@ -122,8 +122,8 @@
         "parameters": [
           {
             "name": "mechanism_code",
-            "in": "path",
-            "required": true,
+            "in": "query",
+            "required": false,
             "type": "string"
           }
         ],

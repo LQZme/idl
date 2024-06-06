@@ -9231,24 +9231,24 @@ public final class ThalloMechanismExternalAuthorize {
       "2\".thallo.MechanismExternalAuthorize\"$\n\026" +
       "AuthorizeDetailRequest\022\n\n\002id\030\001 \001(\005\"<\n\"Au" +
       "thorizeGetByMechanismCodeRequest\022\026\n\016mech" +
-      "anism_code\030\001 \001(\t2\260\004\n\020AuthorizeService\022s\n" +
+      "anism_code\030\001 \001(\t2\246\004\n\020AuthorizeService\022s\n" +
       "\004List\022\034.thallo.AuthorizeListRequest\032\035.th" +
       "allo.AuthorizeListResponse\".\202\323\344\223\002(\022&/v1/" +
       "external_treatment_plan_allocation\022\201\001\n\006D" +
       "etail\022\036.thallo.AuthorizeDetailRequest\032\"." +
       "thallo.MechanismExternalAuthorize\"3\202\323\344\223\002" +
       "-\022+/v1/external_treatment_plan_allocatio" +
-      "n/{id}\022\264\001\n\022GetByMechanismCode\022*.thallo.A" +
+      "n/{id}\022\252\001\n\022GetByMechanismCode\022*.thallo.A" +
       "uthorizeGetByMechanismCodeRequest\032\".thal" +
-      "lo.MechanismExternalAuthorize\"N\202\323\344\223\002H\022F/" +
-      "v1/external_treatment_plan_allocation/me" +
-      "chanism_code/{mechanism_code}\022l\n\006Create\022" +
-      "\027.thallo.AuthorizeCreate\032\026.google.protob" +
-      "uf.Empty\"1\202\323\344\223\002+\"&/v1/external_treatment" +
-      "_plan_allocation:\001*Bg\n\006thalloB ThalloMec" +
-      "hanismExternalAuthorizeZ;gitlab.yzygs.co" +
-      "m/physician/idl/go/thallo/external_autho" +
-      "rizeb\006proto3"
+      "lo.MechanismExternalAuthorize\"D\202\323\344\223\002>\022</" +
+      "v1/external_treatment_plan_allocation/ge" +
+      "t_by_mechanism_code\022l\n\006Create\022\027.thallo.A" +
+      "uthorizeCreate\032\026.google.protobuf.Empty\"1" +
+      "\202\323\344\223\002+\"&/v1/external_treatment_plan_allo" +
+      "cation:\001*Bg\n\006thalloB ThalloMechanismExte" +
+      "rnalAuthorizeZ;gitlab.yzygs.com/physicia" +
+      "n/idl/go/thallo/external_authorizeb\006prot" +
+      "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

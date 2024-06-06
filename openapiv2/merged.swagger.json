@@ -7206,14 +7206,14 @@
 				]
 			}
 		},
-		"/v1/external_treatment_plan_allocation/mechanism_code/{mechanism_code}": {
+		"/v1/external_treatment_plan_allocation/get_by_mechanism_code": {
 			"get": {
 				"operationId": "AuthorizeService_GetByMechanismCode",
 				"parameters": [
 					{
-						"in": "path",
+						"in": "query",
 						"name": "mechanism_code",
-						"required": true,
+						"required": false,
 						"type": "string"
 					}
 				],
