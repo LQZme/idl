@@ -152,9 +152,8 @@ message ExternalTreatmentPlan {
 
 // 自定义操作列表
 message CustomStep {
-  string name = 1; // 步骤名称
   string content = 2; // 步骤内容
-  string pictures = 3; // 配图
+  repeated string picture_or_video = 3; // 图片或视频
 }
 
 // 古法经络按摩操作列表
