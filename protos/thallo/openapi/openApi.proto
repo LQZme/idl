@@ -57,6 +57,13 @@ service OpenApiService{
       body: "*"
     };
   };
+  // 作废外治外治执行记录
+  rpc ExternalTreatmentExecPlanCancel(thallo.InvalidRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/openapi/v1/external_treatment_execution_plan/record/invalid"
+      body: "*"
+    };
+  };
 }
 
 message ExternalTreatmentPlanCancelReq{
