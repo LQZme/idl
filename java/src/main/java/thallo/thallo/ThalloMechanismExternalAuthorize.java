@@ -8604,6 +8604,558 @@ public final class ThalloMechanismExternalAuthorize {
 
   }
 
+  public interface AuthorizeGetByMechanismCodeRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:thallo.AuthorizeGetByMechanismCodeRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string mechanism_code = 1;</code>
+     * @return The mechanismCode.
+     */
+    java.lang.String getMechanismCode();
+    /**
+     * <code>string mechanism_code = 1;</code>
+     * @return The bytes for mechanismCode.
+     */
+    com.google.protobuf.ByteString
+        getMechanismCodeBytes();
+  }
+  /**
+   * Protobuf type {@code thallo.AuthorizeGetByMechanismCodeRequest}
+   */
+  public static final class AuthorizeGetByMechanismCodeRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:thallo.AuthorizeGetByMechanismCodeRequest)
+      AuthorizeGetByMechanismCodeRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use AuthorizeGetByMechanismCodeRequest.newBuilder() to construct.
+    private AuthorizeGetByMechanismCodeRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private AuthorizeGetByMechanismCodeRequest() {
+      mechanismCode_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new AuthorizeGetByMechanismCodeRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return thallo.ThalloMechanismExternalAuthorize.internal_static_thallo_AuthorizeGetByMechanismCodeRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return thallo.ThalloMechanismExternalAuthorize.internal_static_thallo_AuthorizeGetByMechanismCodeRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest.class, thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest.Builder.class);
+    }
+
+    public static final int MECHANISM_CODE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismCode_ = "";
+    /**
+     * <code>string mechanism_code = 1;</code>
+     * @return The mechanismCode.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismCode() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string mechanism_code = 1;</code>
+     * @return The bytes for mechanismCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismCodeBytes() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, mechanismCode_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, mechanismCode_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest)) {
+        return super.equals(obj);
+      }
+      thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest other = (thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest) obj;
+
+      if (!getMechanismCode()
+          .equals(other.getMechanismCode())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismCode().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code thallo.AuthorizeGetByMechanismCodeRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:thallo.AuthorizeGetByMechanismCodeRequest)
+        thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return thallo.ThalloMechanismExternalAuthorize.internal_static_thallo_AuthorizeGetByMechanismCodeRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return thallo.ThalloMechanismExternalAuthorize.internal_static_thallo_AuthorizeGetByMechanismCodeRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest.class, thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest.Builder.class);
+      }
+
+      // Construct using thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        mechanismCode_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return thallo.ThalloMechanismExternalAuthorize.internal_static_thallo_AuthorizeGetByMechanismCodeRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest getDefaultInstanceForType() {
+        return thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest build() {
+        thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest buildPartial() {
+        thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest result = new thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.mechanismCode_ = mechanismCode_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest) {
+          return mergeFrom((thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest other) {
+        if (other == thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest.getDefaultInstance()) return this;
+        if (!other.getMechanismCode().isEmpty()) {
+          mechanismCode_ = other.mechanismCode_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                mechanismCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object mechanismCode_ = "";
+      /**
+       * <code>string mechanism_code = 1;</code>
+       * @return The mechanismCode.
+       */
+      public java.lang.String getMechanismCode() {
+        java.lang.Object ref = mechanismCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string mechanism_code = 1;</code>
+       * @return The bytes for mechanismCode.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismCodeBytes() {
+        java.lang.Object ref = mechanismCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string mechanism_code = 1;</code>
+       * @param value The mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string mechanism_code = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismCode() {
+        mechanismCode_ = getDefaultInstance().getMechanismCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string mechanism_code = 1;</code>
+       * @param value The bytes for mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:thallo.AuthorizeGetByMechanismCodeRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:thallo.AuthorizeGetByMechanismCodeRequest)
+    private static final thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest();
+    }
+
+    public static thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<AuthorizeGetByMechanismCodeRequest>
+        PARSER = new com.google.protobuf.AbstractParser<AuthorizeGetByMechanismCodeRequest>() {
+      @java.lang.Override
+      public AuthorizeGetByMechanismCodeRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<AuthorizeGetByMechanismCodeRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<AuthorizeGetByMechanismCodeRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_thallo_AuthorizeCreate_descriptor;
   private static final 
@@ -8639,6 +9191,11 @@ public final class ThalloMechanismExternalAuthorize {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_thallo_AuthorizeDetailRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_thallo_AuthorizeGetByMechanismCodeRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_thallo_AuthorizeGetByMechanismCodeRequest_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -8672,20 +9229,26 @@ public final class ThalloMechanismExternalAuthorize {
       "ode\030\007 \001(\t\022\016\n\006source\030\010 \001(\005\"Y\n\025AuthorizeLi" +
       "stResponse\022\r\n\005total\030\001 \001(\005\0221\n\005items\030\002 \003(\013" +
       "2\".thallo.MechanismExternalAuthorize\"$\n\026" +
-      "AuthorizeDetailRequest\022\n\n\002id\030\001 \001(\0052\371\002\n\020A" +
-      "uthorizeService\022s\n\004List\022\034.thallo.Authori" +
-      "zeListRequest\032\035.thallo.AuthorizeListResp" +
-      "onse\".\202\323\344\223\002(\022&/v1/external_treatment_pla" +
-      "n_allocation\022\201\001\n\006Detail\022\036.thallo.Authori" +
-      "zeDetailRequest\032\".thallo.MechanismExtern" +
-      "alAuthorize\"3\202\323\344\223\002-\022+/v1/external_treatm" +
-      "ent_plan_allocation/{id}\022l\n\006Create\022\027.tha" +
-      "llo.AuthorizeCreate\032\026.google.protobuf.Em" +
-      "pty\"1\202\323\344\223\002+\"&/v1/external_treatment_plan" +
-      "_allocation:\001*Bg\n\006thalloB ThalloMechanis" +
-      "mExternalAuthorizeZ;gitlab.yzygs.com/phy" +
-      "sician/idl/go/thallo/external_authorizeb" +
-      "\006proto3"
+      "AuthorizeDetailRequest\022\n\n\002id\030\001 \001(\005\"<\n\"Au" +
+      "thorizeGetByMechanismCodeRequest\022\026\n\016mech" +
+      "anism_code\030\001 \001(\t2\260\004\n\020AuthorizeService\022s\n" +
+      "\004List\022\034.thallo.AuthorizeListRequest\032\035.th" +
+      "allo.AuthorizeListResponse\".\202\323\344\223\002(\022&/v1/" +
+      "external_treatment_plan_allocation\022\201\001\n\006D" +
+      "etail\022\036.thallo.AuthorizeDetailRequest\032\"." +
+      "thallo.MechanismExternalAuthorize\"3\202\323\344\223\002" +
+      "-\022+/v1/external_treatment_plan_allocatio" +
+      "n/{id}\022\264\001\n\022GetByMechanismCode\022*.thallo.A" +
+      "uthorizeGetByMechanismCodeRequest\032\".thal" +
+      "lo.MechanismExternalAuthorize\"N\202\323\344\223\002H\022F/" +
+      "v1/external_treatment_plan_allocation/me" +
+      "chanism_code/{mechanism_code}\022l\n\006Create\022" +
+      "\027.thallo.AuthorizeCreate\032\026.google.protob" +
+      "uf.Empty\"1\202\323\344\223\002+\"&/v1/external_treatment" +
+      "_plan_allocation:\001*Bg\n\006thalloB ThalloMec" +
+      "hanismExternalAuthorizeZ;gitlab.yzygs.co" +
+      "m/physician/idl/go/thallo/external_autho" +
+      "rizeb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -8735,6 +9298,12 @@ public final class ThalloMechanismExternalAuthorize {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_AuthorizeDetailRequest_descriptor,
         new java.lang.String[] { "Id", });
+    internal_static_thallo_AuthorizeGetByMechanismCodeRequest_descriptor =
+      getDescriptor().getMessageTypes().get(7);
+    internal_static_thallo_AuthorizeGetByMechanismCodeRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_thallo_AuthorizeGetByMechanismCodeRequest_descriptor,
+        new java.lang.String[] { "MechanismCode", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

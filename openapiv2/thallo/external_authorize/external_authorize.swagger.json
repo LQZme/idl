@@ -69,7 +69,7 @@
         ]
       },
       "post": {
-        "summary": "创建方案",
+        "summary": "新增授权",
         "operationId": "AuthorizeService_Create",
         "responses": {
           "200": {
@@ -94,6 +94,37 @@
             "schema": {
               "$ref": "#/definitions/thalloAuthorizeCreate"
             }
+          }
+        ],
+        "tags": [
+          "AuthorizeService"
+        ]
+      }
+    },
+    "/v1/external_treatment_plan_allocation/mechanism_code/{mechanism_code}": {
+      "get": {
+        "summary": "根据机构代码获取授权信息",
+        "operationId": "AuthorizeService_GetByMechanismCode",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/thalloMechanismExternalAuthorize"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "mechanism_code",
+            "in": "path",
+            "required": true,
+            "type": "string"
           }
         ],
         "tags": [

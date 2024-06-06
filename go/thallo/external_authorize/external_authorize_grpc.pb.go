@@ -27,7 +27,9 @@ type AuthorizeServiceClient interface {
 	List(ctx context.Context, in *AuthorizeListRequest, opts ...grpc.CallOption) (*AuthorizeListResponse, error)
 	// 获取方案详情
 	Detail(ctx context.Context, in *AuthorizeDetailRequest, opts ...grpc.CallOption) (*MechanismExternalAuthorize, error)
-	// 创建方案
+	// 根据机构代码获取授权信息
+	GetByMechanismCode(ctx context.Context, in *AuthorizeGetByMechanismCodeRequest, opts ...grpc.CallOption) (*MechanismExternalAuthorize, error)
+	// 新增授权
 	Create(ctx context.Context, in *AuthorizeCreate, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
@@ -57,6 +59,15 @@ func (c *authorizeServiceClient) Detail(ctx context.Context, in *AuthorizeDetail
 	return out, nil
 }
 
+func (c *authorizeServiceClient) GetByMechanismCode(ctx context.Context, in *AuthorizeGetByMechanismCodeRequest, opts ...grpc.CallOption) (*MechanismExternalAuthorize, error) {
+	out := new(MechanismExternalAuthorize)
+	err := c.cc.Invoke(ctx, "/thallo.AuthorizeService/GetByMechanismCode", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *authorizeServiceClient) Create(ctx context.Context, in *AuthorizeCreate, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/thallo.AuthorizeService/Create", in, out, opts...)
@@ -74,7 +85,9 @@ type AuthorizeServiceServer interface {
 	List(context.Context, *AuthorizeListRequest) (*AuthorizeListResponse, error)
 	// 获取方案详情
 	Detail(context.Context, *AuthorizeDetailRequest) (*MechanismExternalAuthorize, error)
-	// 创建方案
+	// 根据机构代码获取授权信息
+	GetByMechanismCode(context.Context, *AuthorizeGetByMechanismCodeRequest) (*MechanismExternalAuthorize, error)
+	// 新增授权
 	Create(context.Context, *AuthorizeCreate) (*emptypb.Empty, error)
 	mustEmbedUnimplementedAuthorizeServiceServer()
 }
@@ -88,6 +101,9 @@ func (UnimplementedAuthorizeServiceServer) List(context.Context, *AuthorizeListR
 }
 func (UnimplementedAuthorizeServiceServer) Detail(context.Context, *AuthorizeDetailRequest) (*MechanismExternalAuthorize, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Detail not implemented")
+}
+func (UnimplementedAuthorizeServiceServer) GetByMechanismCode(context.Context, *AuthorizeGetByMechanismCodeRequest) (*MechanismExternalAuthorize, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetByMechanismCode not implemented")
 }
 func (UnimplementedAuthorizeServiceServer) Create(context.Context, *AuthorizeCreate) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Create not implemented")
@@ -141,6 +157,24 @@ func _AuthorizeService_Detail_Handler(srv interface{}, ctx context.Context, dec 
 	return interceptor(ctx, in, info, handler)
 }
 
+func _AuthorizeService_GetByMechanismCode_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(AuthorizeGetByMechanismCodeRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(AuthorizeServiceServer).GetByMechanismCode(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.AuthorizeService/GetByMechanismCode",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(AuthorizeServiceServer).GetByMechanismCode(ctx, req.(*AuthorizeGetByMechanismCodeRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _AuthorizeService_Create_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(AuthorizeCreate)
 	if err := dec(in); err != nil {
@@ -173,6 +207,10 @@ var AuthorizeService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "Detail",
 			Handler:    _AuthorizeService_Detail_Handler,
+		},
+		{
+			MethodName: "GetByMechanismCode",
+			Handler:    _AuthorizeService_GetByMechanismCode_Handler,
 		},
 		{
 			MethodName: "Create",

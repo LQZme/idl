@@ -7206,6 +7206,37 @@
 				]
 			}
 		},
+		"/v1/external_treatment_plan_allocation/mechanism_code/{mechanism_code}": {
+			"get": {
+				"operationId": "AuthorizeService_GetByMechanismCode",
+				"parameters": [
+					{
+						"in": "path",
+						"name": "mechanism_code",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloMechanismExternalAuthorize"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据机构代码获取授权信息",
+				"tags": [
+					"AuthorizeService"
+				]
+			}
+		},
 		"/v1/external_treatment_plan_allocation/upload": {
 			"post": {
 				"operationId": "ExternalTreatmentAllocationService_UploadImage",

@@ -77,6 +77,37 @@ public final class AuthorizeServiceGrpc {
     return getDetailMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest,
+      thallo.ThalloMechanismExternalAuthorize.MechanismExternalAuthorize> getGetByMechanismCodeMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetByMechanismCode",
+      requestType = thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest.class,
+      responseType = thallo.ThalloMechanismExternalAuthorize.MechanismExternalAuthorize.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest,
+      thallo.ThalloMechanismExternalAuthorize.MechanismExternalAuthorize> getGetByMechanismCodeMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest, thallo.ThalloMechanismExternalAuthorize.MechanismExternalAuthorize> getGetByMechanismCodeMethod;
+    if ((getGetByMechanismCodeMethod = AuthorizeServiceGrpc.getGetByMechanismCodeMethod) == null) {
+      synchronized (AuthorizeServiceGrpc.class) {
+        if ((getGetByMechanismCodeMethod = AuthorizeServiceGrpc.getGetByMechanismCodeMethod) == null) {
+          AuthorizeServiceGrpc.getGetByMechanismCodeMethod = getGetByMechanismCodeMethod =
+              io.grpc.MethodDescriptor.<thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest, thallo.ThalloMechanismExternalAuthorize.MechanismExternalAuthorize>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetByMechanismCode"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloMechanismExternalAuthorize.MechanismExternalAuthorize.getDefaultInstance()))
+              .setSchemaDescriptor(new AuthorizeServiceMethodDescriptorSupplier("GetByMechanismCode"))
+              .build();
+        }
+      }
+    }
+    return getGetByMechanismCodeMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate,
       com.google.protobuf.Empty> getCreateMethod;
 
@@ -178,7 +209,17 @@ public final class AuthorizeServiceGrpc {
 
     /**
      * <pre>
-     * 创建方案
+     * 根据机构代码获取授权信息
+     * </pre>
+     */
+    public void getByMechanismCode(thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloMechanismExternalAuthorize.MechanismExternalAuthorize> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetByMechanismCodeMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 新增授权
      * </pre>
      */
     public void create(thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate request,
@@ -202,6 +243,13 @@ public final class AuthorizeServiceGrpc {
                 thallo.ThalloMechanismExternalAuthorize.AuthorizeDetailRequest,
                 thallo.ThalloMechanismExternalAuthorize.MechanismExternalAuthorize>(
                   this, METHODID_DETAIL)))
+          .addMethod(
+            getGetByMechanismCodeMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest,
+                thallo.ThalloMechanismExternalAuthorize.MechanismExternalAuthorize>(
+                  this, METHODID_GET_BY_MECHANISM_CODE)))
           .addMethod(
             getCreateMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -251,7 +299,18 @@ public final class AuthorizeServiceGrpc {
 
     /**
      * <pre>
-     * 创建方案
+     * 根据机构代码获取授权信息
+     * </pre>
+     */
+    public void getByMechanismCode(thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloMechanismExternalAuthorize.MechanismExternalAuthorize> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetByMechanismCodeMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 新增授权
      * </pre>
      */
     public void create(thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate request,
@@ -297,7 +356,17 @@ public final class AuthorizeServiceGrpc {
 
     /**
      * <pre>
-     * 创建方案
+     * 根据机构代码获取授权信息
+     * </pre>
+     */
+    public thallo.ThalloMechanismExternalAuthorize.MechanismExternalAuthorize getByMechanismCode(thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetByMechanismCodeMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 新增授权
      * </pre>
      */
     public com.google.protobuf.Empty create(thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate request) {
@@ -344,7 +413,18 @@ public final class AuthorizeServiceGrpc {
 
     /**
      * <pre>
-     * 创建方案
+     * 根据机构代码获取授权信息
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloMechanismExternalAuthorize.MechanismExternalAuthorize> getByMechanismCode(
+        thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetByMechanismCodeMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * 新增授权
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> create(
@@ -356,7 +436,8 @@ public final class AuthorizeServiceGrpc {
 
   private static final int METHODID_LIST = 0;
   private static final int METHODID_DETAIL = 1;
-  private static final int METHODID_CREATE = 2;
+  private static final int METHODID_GET_BY_MECHANISM_CODE = 2;
+  private static final int METHODID_CREATE = 3;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -381,6 +462,10 @@ public final class AuthorizeServiceGrpc {
           break;
         case METHODID_DETAIL:
           serviceImpl.detail((thallo.ThalloMechanismExternalAuthorize.AuthorizeDetailRequest) request,
+              (io.grpc.stub.StreamObserver<thallo.ThalloMechanismExternalAuthorize.MechanismExternalAuthorize>) responseObserver);
+          break;
+        case METHODID_GET_BY_MECHANISM_CODE:
+          serviceImpl.getByMechanismCode((thallo.ThalloMechanismExternalAuthorize.AuthorizeGetByMechanismCodeRequest) request,
               (io.grpc.stub.StreamObserver<thallo.ThalloMechanismExternalAuthorize.MechanismExternalAuthorize>) responseObserver);
           break;
         case METHODID_CREATE:
@@ -450,6 +535,7 @@ public final class AuthorizeServiceGrpc {
               .setSchemaDescriptor(new AuthorizeServiceFileDescriptorSupplier())
               .addMethod(getListMethod())
               .addMethod(getDetailMethod())
+              .addMethod(getGetByMechanismCodeMethod())
               .addMethod(getCreateMethod())
               .build();
         }
