@@ -959,11 +959,7 @@ func (m *CustomStep) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Name
-
 	// no validation rules for Content
-
-	// no validation rules for Pictures
 
 	if len(errors) > 0 {
 		return CustomStepMultiError(errors)

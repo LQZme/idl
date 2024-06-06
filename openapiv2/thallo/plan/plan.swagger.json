@@ -486,17 +486,16 @@
     "thalloCustomStep": {
       "type": "object",
       "properties": {
-        "name": {
-          "type": "string",
-          "title": "步骤名称"
-        },
         "content": {
           "type": "string",
           "title": "步骤内容"
         },
-        "pictures": {
-          "type": "string",
-          "title": "配图"
+        "picture_or_video": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "图片或视频"
         }
       },
       "title": "自定义操作列表"

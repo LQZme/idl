@@ -35635,13 +35635,12 @@
 					"title": "步骤内容",
 					"type": "string"
 				},
-				"name": {
-					"title": "步骤名称",
-					"type": "string"
-				},
-				"pictures": {
-					"title": "配图",
-					"type": "string"
+				"picture_or_video": {
+					"items": {
+						"type": "string"
+					},
+					"title": "图片或视频",
+					"type": "array"
 				}
 			},
 			"title": "自定义操作列表",
