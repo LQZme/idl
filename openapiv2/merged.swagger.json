@@ -15708,19 +15708,6 @@
 			},
 			"type": "object"
 		},
-		"apolloexternal_treatment_execution_planInvalidRequest": {
-			"properties": {
-				"ids": {
-					"items": {
-						"format": "int64",
-						"type": "string"
-					},
-					"title": "待作废的执行记录id列表",
-					"type": "array"
-				}
-			},
-			"type": "object"
-		},
 		"apolloexternal_treatment_execution_planListExecRecordResponse": {
 			"properties": {
 				"records": {
@@ -16207,24 +16194,6 @@
 				}
 			},
 			"title": "生命能量5s疗法和九象5S特色调理",
-			"type": "object"
-		},
-		"apolloexternal_treatment_planListPlanResponse": {
-			"properties": {
-				"items": {
-					"items": {
-						"$ref": "#/definitions/apolloexternal_treatment_planExternalTreatmentPlan",
-						"type": "object"
-					},
-					"title": "方案列表",
-					"type": "array"
-				},
-				"total": {
-					"format": "int64",
-					"title": "总数",
-					"type": "string"
-				}
-			},
 			"type": "object"
 		},
 		"apolloexternal_treatment_planMassageStep": {
