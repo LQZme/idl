@@ -293,6 +293,10 @@ func (m *ClinicCheckQueryDtoRequest) validate(all bool) error {
 		// no validation rules for ClinicCode
 	}
 
+	if m.InspectProjectCode != nil {
+		// no validation rules for InspectProjectCode
+	}
+
 	if m.InspectTypeCode != nil {
 		// no validation rules for InspectTypeCode
 	}

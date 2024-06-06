@@ -1559,6 +1559,13 @@
 						"type": "string"
 					},
 					{
+						"description": "检查类型编码  调用机构管理相关配置获取对应编码",
+						"in": "query",
+						"name": "inspectProjectCode",
+						"required": false,
+						"type": "string"
+					},
+					{
 						"description": "检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】",
 						"in": "query",
 						"name": "inspectTypeCode",
@@ -16411,6 +16418,10 @@
 				},
 				"endTime": {
 					"title": "结束时间  2023-09-11 19:33",
+					"type": "string"
+				},
+				"inspectProjectCode": {
+					"title": "检查类型编码  调用机构管理相关配置获取对应编码",
 					"type": "string"
 				},
 				"inspectTypeCode": {

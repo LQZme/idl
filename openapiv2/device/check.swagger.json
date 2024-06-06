@@ -922,6 +922,10 @@
           "type": "string",
           "title": "机构code"
         },
+        "inspectProjectCode": {
+          "type": "string",
+          "title": "检查类型编码  调用机构管理相关配置获取对应编码"
+        },
         "inspectTypeCode": {
           "type": "string",
           "title": "检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】"
