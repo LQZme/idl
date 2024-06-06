@@ -789,6 +789,41 @@
         }
       }
     },
+    "GetExecRecordResponseAcupoint": {
+      "type": "object",
+      "properties": {
+        "acupoint_code": {
+          "type": "string"
+        },
+        "acupoint_name": {
+          "type": "string"
+        },
+        "knowledge": {
+          "$ref": "#/definitions/GetExecRecordResponseknowledge"
+        }
+      }
+    },
+    "GetExecRecordResponseknowledge": {
+      "type": "object",
+      "properties": {
+        "position": {
+          "type": "string",
+          "title": "定位"
+        },
+        "attending": {
+          "type": "string",
+          "title": "主治"
+        },
+        "operation": {
+          "type": "string",
+          "title": "操作"
+        },
+        "taboo": {
+          "type": "string",
+          "title": "禁忌"
+        }
+      }
+    },
     "OrderPageResponseOrderPageList": {
       "type": "object",
       "properties": {
@@ -889,17 +924,6 @@
             "type": "object",
             "$ref": "#/definitions/protobufAny"
           }
-        }
-      }
-    },
-    "thalloAcupoint": {
-      "type": "object",
-      "properties": {
-        "acupoint_code": {
-          "type": "string"
-        },
-        "acupoint_name": {
-          "type": "string"
         }
       }
     },
@@ -1603,7 +1627,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/thalloAcupoint"
+            "$ref": "#/definitions/GetExecRecordResponseAcupoint"
           },
           "title": "穴位对照信息"
         },
