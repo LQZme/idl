@@ -25,7 +25,14 @@ service AuthorizeService {
         };
     };
 
-    // 创建方案
+    // 根据机构代码获取授权信息
+    rpc GetByMechanismCode(AuthorizeGetByMechanismCodeRequest) returns(MechanismExternalAuthorize) {
+        option (google.api.http) = {
+            get: "/v1/external_treatment_plan_allocation/mechanism_code/{mechanism_code}"
+        };
+    };
+
+    // 新增授权
     rpc Create(AuthorizeCreate) returns(google.protobuf.Empty) {
         option (google.api.http) = {
             post: "/v1/external_treatment_plan_allocation"
@@ -83,4 +90,8 @@ message AuthorizeListResponse {
 
 message AuthorizeDetailRequest {
     int32 id = 1;
+}
+
+message AuthorizeGetByMechanismCodeRequest {
+    string mechanism_code = 1;
 }
