@@ -3715,7 +3715,7 @@ func (m *UpdateTreatmentStateRequest) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for ExecRecordDetailId
+	// no validation rules for ExecRecordId
 
 	// no validation rules for TreatmentState
 

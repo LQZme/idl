@@ -2285,10 +2285,10 @@
     "thalloUpdateTreatmentStateRequest": {
       "type": "object",
       "properties": {
-        "exec_record_detail_id": {
+        "exec_record_id": {
           "type": "integer",
           "format": "int32",
-          "title": "exec_record_detail表的id"
+          "title": "exec_record 表的id"
         },
         "treatment_state": {
           "type": "integer",

@@ -38030,9 +38030,9 @@
 		},
 		"thalloUpdateTreatmentStateRequest": {
 			"properties": {
-				"exec_record_detail_id": {
+				"exec_record_id": {
 					"format": "int32",
-					"title": "exec_record_detail表的id",
+					"title": "exec_record 表的id",
 					"type": "integer"
 				},
 				"treatment_state": {
