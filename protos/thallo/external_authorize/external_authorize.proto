@@ -28,7 +28,7 @@ service AuthorizeService {
     // 根据机构代码获取授权信息
     rpc GetByMechanismCode(AuthorizeGetByMechanismCodeRequest) returns(MechanismExternalAuthorize) {
         option (google.api.http) = {
-            get: "/v1/external_treatment_plan_allocation/mechanism_code/{mechanism_code}"
+            get: "/v1/external_treatment_plan_allocation/get_by_mechanism_code"
         };
     };
 
