@@ -49,6 +49,40 @@
         ]
       }
     },
+    "/openapi/v1/external_treatment_execution_plan/record/invalid": {
+      "post": {
+        "summary": "作废外治外治执行记录",
+        "operationId": "OpenApiService_ExternalTreatmentExecPlanCancel",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/thalloInvalidRequest"
+            }
+          }
+        ],
+        "tags": [
+          "OpenApiService"
+        ]
+      }
+    },
     "/openapi/v1/external_treatment_plan": {
       "post": {
         "summary": "创建外治方案",
@@ -794,6 +828,19 @@
         }
       },
       "title": "生命能量5s疗法和九象5S特色调理"
+    },
+    "thalloInvalidRequest": {
+      "type": "object",
+      "properties": {
+        "ids": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "title": "待作废的执行记录id列表"
+        }
+      }
     },
     "thalloListPlanResponse": {
       "type": "object",

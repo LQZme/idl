@@ -623,7 +623,7 @@ public final class ThalloOpenApi {
       "o/medicaladvice/MedicalAdviceService.pro" +
       "to\032\037thallo/order/OrderService.proto\".\n\036E" +
       "xternalTreatmentPlanCancelReq\022\014\n\004code\030\001 " +
-      "\001(\t2\211\010\n\016OpenApiService\022\217\001\n\034ExternalTreat" +
+      "\001(\t2\246\t\n\016OpenApiService\022\217\001\n\034ExternalTreat" +
       "mentPlanTypeGet\022\026.google.protobuf.Empty\032" +
       "%.thallo.ExternalTreatmentPlanTypeResp\"0" +
       "\202\323\344\223\002*\022(/openapi/v1/external_treatment_p" +
@@ -648,10 +648,13 @@ public final class ThalloOpenApi {
       "code}\022\227\001\n\037ExternalTreatmentExecPlanCreat" +
       "e\022\032.thallo.OrderCreateRequest\032\036.thallo.E" +
       "xternalTreatmentOrder\"8\202\323\344\223\0022\"-/openapi/" +
-      "v1/external_treatment_execution_plan:\001*B" +
-      "I\n\006thalloB\rThalloOpenApiZ0gitlab.yzygs.c" +
-      "om/physician/idl/go/thallo/openapib\006prot" +
-      "o3"
+      "v1/external_treatment_execution_plan:\001*\022" +
+      "\232\001\n\037ExternalTreatmentExecPlanCancel\022\026.th" +
+      "allo.InvalidRequest\032\026.google.protobuf.Em" +
+      "pty\"G\202\323\344\223\002A\"</openapi/v1/external_treatm" +
+      "ent_execution_plan/record/invalid:\001*BI\n\006" +
+      "thalloB\rThalloOpenApiZ0gitlab.yzygs.com/" +
+      "physician/idl/go/thallo/openapib\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

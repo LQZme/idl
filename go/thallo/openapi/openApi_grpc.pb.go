@@ -41,6 +41,8 @@ type OpenApiServiceClient interface {
 	ExternalTreatmentPlanCancel(ctx context.Context, in *ExternalTreatmentPlanCancelReq, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 创建外治订单
 	ExternalTreatmentExecPlanCreate(ctx context.Context, in *order.OrderCreateRequest, opts ...grpc.CallOption) (*order.ExternalTreatmentOrder, error)
+	// 作废外治外治执行记录
+	ExternalTreatmentExecPlanCancel(ctx context.Context, in *order.InvalidRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
 type openApiServiceClient struct {
@@ -114,6 +116,15 @@ func (c *openApiServiceClient) ExternalTreatmentExecPlanCreate(ctx context.Conte
 	return out, nil
 }
 
+func (c *openApiServiceClient) ExternalTreatmentExecPlanCancel(ctx context.Context, in *order.InvalidRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/thallo.OpenApiService/ExternalTreatmentExecPlanCancel", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // OpenApiServiceServer is the server API for OpenApiService service.
 // All implementations must embed UnimplementedOpenApiServiceServer
 // for forward compatibility
@@ -132,6 +143,8 @@ type OpenApiServiceServer interface {
 	ExternalTreatmentPlanCancel(context.Context, *ExternalTreatmentPlanCancelReq) (*emptypb.Empty, error)
 	// 创建外治订单
 	ExternalTreatmentExecPlanCreate(context.Context, *order.OrderCreateRequest) (*order.ExternalTreatmentOrder, error)
+	// 作废外治外治执行记录
+	ExternalTreatmentExecPlanCancel(context.Context, *order.InvalidRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedOpenApiServiceServer()
 }
 
@@ -159,6 +172,9 @@ func (UnimplementedOpenApiServiceServer) ExternalTreatmentPlanCancel(context.Con
 }
 func (UnimplementedOpenApiServiceServer) ExternalTreatmentExecPlanCreate(context.Context, *order.OrderCreateRequest) (*order.ExternalTreatmentOrder, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ExternalTreatmentExecPlanCreate not implemented")
+}
+func (UnimplementedOpenApiServiceServer) ExternalTreatmentExecPlanCancel(context.Context, *order.InvalidRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method ExternalTreatmentExecPlanCancel not implemented")
 }
 func (UnimplementedOpenApiServiceServer) mustEmbedUnimplementedOpenApiServiceServer() {}
 
@@ -299,6 +315,24 @@ func _OpenApiService_ExternalTreatmentExecPlanCreate_Handler(srv interface{}, ct
 	return interceptor(ctx, in, info, handler)
 }
 
+func _OpenApiService_ExternalTreatmentExecPlanCancel_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(order.InvalidRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenApiServiceServer).ExternalTreatmentExecPlanCancel(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.OpenApiService/ExternalTreatmentExecPlanCancel",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenApiServiceServer).ExternalTreatmentExecPlanCancel(ctx, req.(*order.InvalidRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // OpenApiService_ServiceDesc is the grpc.ServiceDesc for OpenApiService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -333,6 +367,10 @@ var OpenApiService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "ExternalTreatmentExecPlanCreate",
 			Handler:    _OpenApiService_ExternalTreatmentExecPlanCreate_Handler,
+		},
+		{
+			MethodName: "ExternalTreatmentExecPlanCancel",
+			Handler:    _OpenApiService_ExternalTreatmentExecPlanCancel_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

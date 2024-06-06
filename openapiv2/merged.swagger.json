@@ -1618,14 +1618,14 @@
 		},
 		"/openapi/v1/external_treatment_execution_plan/record/invalid": {
 			"post": {
-				"operationId": "Openapi_ExternalTreatmentExecPlanCancel",
+				"operationId": "OpenApiService_ExternalTreatmentExecPlanCancel",
 				"parameters": [
 					{
 						"in": "body",
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/apolloexternal_treatment_execution_planInvalidRequest"
+							"$ref": "#/definitions/thalloInvalidRequest"
 						}
 					}
 				],
@@ -1646,7 +1646,7 @@
 				},
 				"summary": "作废外治外治执行记录",
 				"tags": [
-					"Openapi"
+					"OpenApiService"
 				]
 			}
 		},
