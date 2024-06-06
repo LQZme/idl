@@ -14,14 +14,14 @@ service AuthorizeService {
     // 获取方案列表
     rpc List(AuthorizeListRequest) returns(AuthorizeListResponse) {
         option (google.api.http) = {
-            get: "/v1/external_treatment_plan_allocation"
+            get: "/v1/external_treatment_plan_allocation/list"
         };
     };
 
     // 获取方案详情
     rpc Detail(AuthorizeDetailRequest) returns(MechanismExternalAuthorize) {
         option (google.api.http) = {
-            get: "/v1/external_treatment_plan_allocation/{id}"
+            get: "/v1/external_treatment_plan_allocation"
         };
     };
 
