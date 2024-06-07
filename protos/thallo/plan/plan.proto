@@ -89,6 +89,8 @@ message ExternalTreatmentPlanInfoReq {
   string plan_name = 5;
   // 方案类型
   int32  type = 6;
+  //创建人
+  string creator = 7;
 }
 
 message ChangePlanStatusRequest {
