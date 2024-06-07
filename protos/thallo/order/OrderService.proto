@@ -11,6 +11,7 @@ import "thallo/plan/plan.proto";
 import "google/protobuf/wrappers.proto";
 
 service OrderService{
+
   // 创建外治订单
   rpc Create(OrderCreateRequest) returns(ExternalTreatmentOrder) {
     option (google.api.http) = {
@@ -18,42 +19,49 @@ service OrderService{
       body: "*"
     };
   };
+
   // 获取详情
   rpc Get(OrderGetRequest) returns(OrderDetail) {
     option (google.api.http) = {
       get: "/v1/external_treatment_execution_plan/{id}"
     };
   };
+
   // 获取列表
   rpc List(OrderPageRequest) returns(OrderPageResponse) {
     option (google.api.http) = {
       get: "/v1/external_treatment_execution_plan"
     };
   };
+
   //外治订单打印
   rpc OrderPrint(OrderNoRequest) returns(OrderPrintResponse) {
     option (google.api.http) = {
       get: "/v1/external_treatment_order/print/{orderNo}"
     };
   };
+
   //外治订单统计
   rpc OrderStatistic(OrderNoRequest) returns(OrderStatisticResponse) {
     option (google.api.http) = {
       get: "/v1/external_treatment_order/statistic/{orderNo}"
     };
   };
+
   // 获取各项目执行情况列表
   rpc ListExecRecord(ListExecRecordRequest) returns (ListExecRecordResponse) {
     option (google.api.http) = {
       get: "/v1/external_treatment_execution_plan/record"
     };
   };
+
   // 预约列表
   rpc AppointmentExecPage(AppointmentExecPageRequest) returns (AppointmentExecPageResponse) {
     option (google.api.http) = {
       get: "/v1/external_treatment_execution_plan/appoint/record"
     };
   };
+
   //预约
   rpc BatchAppointment(BatchAppointRequest) returns (google.protobuf.Empty) {
     option (google.api.http) = {
@@ -61,6 +69,7 @@ service OrderService{
       body: "*"
     };
   };
+
   //取消预约
   rpc AppointmentCancel(AppointmentCancelRequest) returns (google.protobuf.Empty) {
     option (google.api.http) = {
@@ -68,6 +77,7 @@ service OrderService{
       body: "*"
     };
   };
+
   // 获取该机构所有已开始的执行列表
   rpc QueryAllExecRecordPage(OrderAndroidPageRequest) returns (OrderAndroidPageResponse) {
     option (google.api.http) = {
@@ -75,6 +85,7 @@ service OrderService{
       body: "*"
     };
   };
+
   // 执行某项目
   rpc Exec(ExecRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
@@ -82,6 +93,7 @@ service OrderService{
       body: "*"
     };
   };
+
   // 批量执行
   rpc BatchExec(BatchExecRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
@@ -89,18 +101,21 @@ service OrderService{
       body: "*"
     };
   }
+
   // 获取打印时项目执行情况
   rpc PrintSituation(PrintSituationRequest) returns(PrintSituationResponse) {
     option (google.api.http) = {
       get: "/v1/external_treatment_execution_plan/record/{id}"
     };
   };
+
   // 获取执行详情
   rpc GetExecRecord(GetExecRecordRequest) returns(GetExecRecordResponse) {
     option (google.api.http) = {
       get: "/v1/external_treatment_execution_plan/record/detail/{id}"
     };
   };
+
   // 作废
   rpc Invalid(InvalidRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
@@ -108,6 +123,7 @@ service OrderService{
       body: "*"
     };
   };
+
   // 更新治疗状态
   rpc UpdateTreatmentState(UpdateTreatmentStateRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
@@ -115,6 +131,14 @@ service OrderService{
       body: "*"
     };
   };
+
+  // 获取治疗按钮状态
+  rpc GetTreatmentBtnState(TreatmentBtnStateRequest) returns(TreatmentBtnStateResponse) {
+    option (google.api.http) = {
+      get: "/v1/external_treatment_execution_plan/record/treatment_btn_state"
+    };
+  };
+
   //外治屏批量保存理疗师
   rpc UpdatePhysiotherapists(BatchUpdateTreatmentListRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
@@ -524,8 +548,6 @@ message GetExecRecordResponse {
   thallo.ExternalTreatmentPlan plan_info = 18; // 方案详情
 }
 
-
-
 // 订单补偿表
 message OrderCompensation {
   int32 id = 1;
@@ -602,7 +624,6 @@ message AppointmentExecPageResponse{
   }
 }
 
-
 message UpdateTreatmentStateRequest {
   // exec_record 表的id
   int32 exec_record_id = 1;
@@ -614,9 +635,18 @@ message BatchUpdateTreatmentListRequest{
   repeated BatchUpdateTreatmentRequest items = 1;
 }
 
-message BatchUpdateTreatmentRequest{
+message BatchUpdateTreatmentRequest {
   //订单子项的id
   int32 id = 1;
   //理疗师名称
   string physiotherapist = 2;
+}
+
+message TreatmentBtnStateRequest {
+  int32 exec_record_id = 1;
+}
+
+message TreatmentBtnStateResponse {
+  // 按钮状态 1 开始治疗 2 结束治疗
+  int32 state = 1;
 }
