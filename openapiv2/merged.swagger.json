@@ -6208,6 +6208,38 @@
 				]
 			}
 		},
+		"/v1/external_treatment_execution_plan/record/treatment_btn_state": {
+			"get": {
+				"operationId": "OrderService_GetTreatmentBtnState",
+				"parameters": [
+					{
+						"format": "int32",
+						"in": "query",
+						"name": "exec_record_id",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloTreatmentBtnStateResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取治疗按钮状态",
+				"tags": [
+					"OrderService"
+				]
+			}
+		},
 		"/v1/external_treatment_execution_plan/record/treatment_status": {
 			"put": {
 				"operationId": "OrderService_UpdateTreatmentState",
@@ -38114,6 +38146,16 @@
 					},
 					"title": "集合",
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"thalloTreatmentBtnStateResponse": {
+			"properties": {
+				"state": {
+					"format": "int32",
+					"title": "按钮状态 1 开始治疗 2 结束治疗",
+					"type": "integer"
 				}
 			},
 			"type": "object"

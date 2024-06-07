@@ -55,6 +55,8 @@ type OrderServiceClient interface {
 	Invalid(ctx context.Context, in *InvalidRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 更新治疗状态
 	UpdateTreatmentState(ctx context.Context, in *UpdateTreatmentStateRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 获取治疗按钮状态
+	GetTreatmentBtnState(ctx context.Context, in *TreatmentBtnStateRequest, opts ...grpc.CallOption) (*TreatmentBtnStateResponse, error)
 	// 外治屏批量保存理疗师
 	UpdatePhysiotherapists(ctx context.Context, in *BatchUpdateTreatmentListRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
@@ -211,6 +213,15 @@ func (c *orderServiceClient) UpdateTreatmentState(ctx context.Context, in *Updat
 	return out, nil
 }
 
+func (c *orderServiceClient) GetTreatmentBtnState(ctx context.Context, in *TreatmentBtnStateRequest, opts ...grpc.CallOption) (*TreatmentBtnStateResponse, error) {
+	out := new(TreatmentBtnStateResponse)
+	err := c.cc.Invoke(ctx, "/thallo.OrderService/GetTreatmentBtnState", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *orderServiceClient) UpdatePhysiotherapists(ctx context.Context, in *BatchUpdateTreatmentListRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/thallo.OrderService/UpdatePhysiotherapists", in, out, opts...)
@@ -256,6 +267,8 @@ type OrderServiceServer interface {
 	Invalid(context.Context, *InvalidRequest) (*emptypb.Empty, error)
 	// 更新治疗状态
 	UpdateTreatmentState(context.Context, *UpdateTreatmentStateRequest) (*emptypb.Empty, error)
+	// 获取治疗按钮状态
+	GetTreatmentBtnState(context.Context, *TreatmentBtnStateRequest) (*TreatmentBtnStateResponse, error)
 	// 外治屏批量保存理疗师
 	UpdatePhysiotherapists(context.Context, *BatchUpdateTreatmentListRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedOrderServiceServer()
@@ -312,6 +325,9 @@ func (UnimplementedOrderServiceServer) Invalid(context.Context, *InvalidRequest)
 }
 func (UnimplementedOrderServiceServer) UpdateTreatmentState(context.Context, *UpdateTreatmentStateRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method UpdateTreatmentState not implemented")
+}
+func (UnimplementedOrderServiceServer) GetTreatmentBtnState(context.Context, *TreatmentBtnStateRequest) (*TreatmentBtnStateResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetTreatmentBtnState not implemented")
 }
 func (UnimplementedOrderServiceServer) UpdatePhysiotherapists(context.Context, *BatchUpdateTreatmentListRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method UpdatePhysiotherapists not implemented")
@@ -617,6 +633,24 @@ func _OrderService_UpdateTreatmentState_Handler(srv interface{}, ctx context.Con
 	return interceptor(ctx, in, info, handler)
 }
 
+func _OrderService_GetTreatmentBtnState_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(TreatmentBtnStateRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OrderServiceServer).GetTreatmentBtnState(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.OrderService/GetTreatmentBtnState",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OrderServiceServer).GetTreatmentBtnState(ctx, req.(*TreatmentBtnStateRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _OrderService_UpdatePhysiotherapists_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(BatchUpdateTreatmentListRequest)
 	if err := dec(in); err != nil {
@@ -705,6 +739,10 @@ var OrderService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "UpdateTreatmentState",
 			Handler:    _OrderService_UpdateTreatmentState_Handler,
+		},
+		{
+			MethodName: "GetTreatmentBtnState",
+			Handler:    _OrderService_GetTreatmentBtnState_Handler,
 		},
 		{
 			MethodName: "UpdatePhysiotherapists",

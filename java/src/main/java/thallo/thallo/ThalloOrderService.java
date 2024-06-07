@@ -53123,6 +53123,978 @@ public final class ThalloOrderService {
 
   }
 
+  public interface TreatmentBtnStateRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:thallo.TreatmentBtnStateRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>int32 exec_record_id = 1;</code>
+     * @return The execRecordId.
+     */
+    int getExecRecordId();
+  }
+  /**
+   * Protobuf type {@code thallo.TreatmentBtnStateRequest}
+   */
+  public static final class TreatmentBtnStateRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:thallo.TreatmentBtnStateRequest)
+      TreatmentBtnStateRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use TreatmentBtnStateRequest.newBuilder() to construct.
+    private TreatmentBtnStateRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private TreatmentBtnStateRequest() {
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new TreatmentBtnStateRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return thallo.ThalloOrderService.internal_static_thallo_TreatmentBtnStateRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return thallo.ThalloOrderService.internal_static_thallo_TreatmentBtnStateRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              thallo.ThalloOrderService.TreatmentBtnStateRequest.class, thallo.ThalloOrderService.TreatmentBtnStateRequest.Builder.class);
+    }
+
+    public static final int EXEC_RECORD_ID_FIELD_NUMBER = 1;
+    private int execRecordId_ = 0;
+    /**
+     * <code>int32 exec_record_id = 1;</code>
+     * @return The execRecordId.
+     */
+    @java.lang.Override
+    public int getExecRecordId() {
+      return execRecordId_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (execRecordId_ != 0) {
+        output.writeInt32(1, execRecordId_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (execRecordId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(1, execRecordId_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof thallo.ThalloOrderService.TreatmentBtnStateRequest)) {
+        return super.equals(obj);
+      }
+      thallo.ThalloOrderService.TreatmentBtnStateRequest other = (thallo.ThalloOrderService.TreatmentBtnStateRequest) obj;
+
+      if (getExecRecordId()
+          != other.getExecRecordId()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + EXEC_RECORD_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getExecRecordId();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static thallo.ThalloOrderService.TreatmentBtnStateRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static thallo.ThalloOrderService.TreatmentBtnStateRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static thallo.ThalloOrderService.TreatmentBtnStateRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static thallo.ThalloOrderService.TreatmentBtnStateRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static thallo.ThalloOrderService.TreatmentBtnStateRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static thallo.ThalloOrderService.TreatmentBtnStateRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static thallo.ThalloOrderService.TreatmentBtnStateRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static thallo.ThalloOrderService.TreatmentBtnStateRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static thallo.ThalloOrderService.TreatmentBtnStateRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static thallo.ThalloOrderService.TreatmentBtnStateRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static thallo.ThalloOrderService.TreatmentBtnStateRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static thallo.ThalloOrderService.TreatmentBtnStateRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(thallo.ThalloOrderService.TreatmentBtnStateRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code thallo.TreatmentBtnStateRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:thallo.TreatmentBtnStateRequest)
+        thallo.ThalloOrderService.TreatmentBtnStateRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return thallo.ThalloOrderService.internal_static_thallo_TreatmentBtnStateRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return thallo.ThalloOrderService.internal_static_thallo_TreatmentBtnStateRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                thallo.ThalloOrderService.TreatmentBtnStateRequest.class, thallo.ThalloOrderService.TreatmentBtnStateRequest.Builder.class);
+      }
+
+      // Construct using thallo.ThalloOrderService.TreatmentBtnStateRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        execRecordId_ = 0;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return thallo.ThalloOrderService.internal_static_thallo_TreatmentBtnStateRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public thallo.ThalloOrderService.TreatmentBtnStateRequest getDefaultInstanceForType() {
+        return thallo.ThalloOrderService.TreatmentBtnStateRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public thallo.ThalloOrderService.TreatmentBtnStateRequest build() {
+        thallo.ThalloOrderService.TreatmentBtnStateRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public thallo.ThalloOrderService.TreatmentBtnStateRequest buildPartial() {
+        thallo.ThalloOrderService.TreatmentBtnStateRequest result = new thallo.ThalloOrderService.TreatmentBtnStateRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(thallo.ThalloOrderService.TreatmentBtnStateRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.execRecordId_ = execRecordId_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof thallo.ThalloOrderService.TreatmentBtnStateRequest) {
+          return mergeFrom((thallo.ThalloOrderService.TreatmentBtnStateRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(thallo.ThalloOrderService.TreatmentBtnStateRequest other) {
+        if (other == thallo.ThalloOrderService.TreatmentBtnStateRequest.getDefaultInstance()) return this;
+        if (other.getExecRecordId() != 0) {
+          setExecRecordId(other.getExecRecordId());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                execRecordId_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private int execRecordId_ ;
+      /**
+       * <code>int32 exec_record_id = 1;</code>
+       * @return The execRecordId.
+       */
+      @java.lang.Override
+      public int getExecRecordId() {
+        return execRecordId_;
+      }
+      /**
+       * <code>int32 exec_record_id = 1;</code>
+       * @param value The execRecordId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setExecRecordId(int value) {
+
+        execRecordId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 exec_record_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearExecRecordId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        execRecordId_ = 0;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:thallo.TreatmentBtnStateRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:thallo.TreatmentBtnStateRequest)
+    private static final thallo.ThalloOrderService.TreatmentBtnStateRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new thallo.ThalloOrderService.TreatmentBtnStateRequest();
+    }
+
+    public static thallo.ThalloOrderService.TreatmentBtnStateRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<TreatmentBtnStateRequest>
+        PARSER = new com.google.protobuf.AbstractParser<TreatmentBtnStateRequest>() {
+      @java.lang.Override
+      public TreatmentBtnStateRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<TreatmentBtnStateRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<TreatmentBtnStateRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public thallo.ThalloOrderService.TreatmentBtnStateRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface TreatmentBtnStateResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:thallo.TreatmentBtnStateResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 按钮状态 1 开始治疗 2 结束治疗
+     * </pre>
+     *
+     * <code>int32 state = 1;</code>
+     * @return The state.
+     */
+    int getState();
+  }
+  /**
+   * Protobuf type {@code thallo.TreatmentBtnStateResponse}
+   */
+  public static final class TreatmentBtnStateResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:thallo.TreatmentBtnStateResponse)
+      TreatmentBtnStateResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use TreatmentBtnStateResponse.newBuilder() to construct.
+    private TreatmentBtnStateResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private TreatmentBtnStateResponse() {
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new TreatmentBtnStateResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return thallo.ThalloOrderService.internal_static_thallo_TreatmentBtnStateResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return thallo.ThalloOrderService.internal_static_thallo_TreatmentBtnStateResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              thallo.ThalloOrderService.TreatmentBtnStateResponse.class, thallo.ThalloOrderService.TreatmentBtnStateResponse.Builder.class);
+    }
+
+    public static final int STATE_FIELD_NUMBER = 1;
+    private int state_ = 0;
+    /**
+     * <pre>
+     * 按钮状态 1 开始治疗 2 结束治疗
+     * </pre>
+     *
+     * <code>int32 state = 1;</code>
+     * @return The state.
+     */
+    @java.lang.Override
+    public int getState() {
+      return state_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (state_ != 0) {
+        output.writeInt32(1, state_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (state_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(1, state_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof thallo.ThalloOrderService.TreatmentBtnStateResponse)) {
+        return super.equals(obj);
+      }
+      thallo.ThalloOrderService.TreatmentBtnStateResponse other = (thallo.ThalloOrderService.TreatmentBtnStateResponse) obj;
+
+      if (getState()
+          != other.getState()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + STATE_FIELD_NUMBER;
+      hash = (53 * hash) + getState();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static thallo.ThalloOrderService.TreatmentBtnStateResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static thallo.ThalloOrderService.TreatmentBtnStateResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static thallo.ThalloOrderService.TreatmentBtnStateResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static thallo.ThalloOrderService.TreatmentBtnStateResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static thallo.ThalloOrderService.TreatmentBtnStateResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static thallo.ThalloOrderService.TreatmentBtnStateResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static thallo.ThalloOrderService.TreatmentBtnStateResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static thallo.ThalloOrderService.TreatmentBtnStateResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static thallo.ThalloOrderService.TreatmentBtnStateResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static thallo.ThalloOrderService.TreatmentBtnStateResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static thallo.ThalloOrderService.TreatmentBtnStateResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static thallo.ThalloOrderService.TreatmentBtnStateResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(thallo.ThalloOrderService.TreatmentBtnStateResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code thallo.TreatmentBtnStateResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:thallo.TreatmentBtnStateResponse)
+        thallo.ThalloOrderService.TreatmentBtnStateResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return thallo.ThalloOrderService.internal_static_thallo_TreatmentBtnStateResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return thallo.ThalloOrderService.internal_static_thallo_TreatmentBtnStateResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                thallo.ThalloOrderService.TreatmentBtnStateResponse.class, thallo.ThalloOrderService.TreatmentBtnStateResponse.Builder.class);
+      }
+
+      // Construct using thallo.ThalloOrderService.TreatmentBtnStateResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        state_ = 0;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return thallo.ThalloOrderService.internal_static_thallo_TreatmentBtnStateResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public thallo.ThalloOrderService.TreatmentBtnStateResponse getDefaultInstanceForType() {
+        return thallo.ThalloOrderService.TreatmentBtnStateResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public thallo.ThalloOrderService.TreatmentBtnStateResponse build() {
+        thallo.ThalloOrderService.TreatmentBtnStateResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public thallo.ThalloOrderService.TreatmentBtnStateResponse buildPartial() {
+        thallo.ThalloOrderService.TreatmentBtnStateResponse result = new thallo.ThalloOrderService.TreatmentBtnStateResponse(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(thallo.ThalloOrderService.TreatmentBtnStateResponse result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.state_ = state_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof thallo.ThalloOrderService.TreatmentBtnStateResponse) {
+          return mergeFrom((thallo.ThalloOrderService.TreatmentBtnStateResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(thallo.ThalloOrderService.TreatmentBtnStateResponse other) {
+        if (other == thallo.ThalloOrderService.TreatmentBtnStateResponse.getDefaultInstance()) return this;
+        if (other.getState() != 0) {
+          setState(other.getState());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                state_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private int state_ ;
+      /**
+       * <pre>
+       * 按钮状态 1 开始治疗 2 结束治疗
+       * </pre>
+       *
+       * <code>int32 state = 1;</code>
+       * @return The state.
+       */
+      @java.lang.Override
+      public int getState() {
+        return state_;
+      }
+      /**
+       * <pre>
+       * 按钮状态 1 开始治疗 2 结束治疗
+       * </pre>
+       *
+       * <code>int32 state = 1;</code>
+       * @param value The state to set.
+       * @return This builder for chaining.
+       */
+      public Builder setState(int value) {
+
+        state_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 按钮状态 1 开始治疗 2 结束治疗
+       * </pre>
+       *
+       * <code>int32 state = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearState() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        state_ = 0;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:thallo.TreatmentBtnStateResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:thallo.TreatmentBtnStateResponse)
+    private static final thallo.ThalloOrderService.TreatmentBtnStateResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new thallo.ThalloOrderService.TreatmentBtnStateResponse();
+    }
+
+    public static thallo.ThalloOrderService.TreatmentBtnStateResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<TreatmentBtnStateResponse>
+        PARSER = new com.google.protobuf.AbstractParser<TreatmentBtnStateResponse>() {
+      @java.lang.Override
+      public TreatmentBtnStateResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<TreatmentBtnStateResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<TreatmentBtnStateResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public thallo.ThalloOrderService.TreatmentBtnStateResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_thallo_OrderNoRequest_descriptor;
   private static final 
@@ -53308,6 +54280,16 @@ public final class ThalloOrderService {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_thallo_BatchUpdateTreatmentRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_thallo_TreatmentBtnStateRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_thallo_TreatmentBtnStateRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_thallo_TreatmentBtnStateResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_thallo_TreatmentBtnStateResponse_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -53465,67 +54447,74 @@ public final class ThalloOrderService {
       "reatmentListRequest\0222\n\005items\030\001 \003(\0132#.tha" +
       "llo.BatchUpdateTreatmentRequest\"B\n\033Batch" +
       "UpdateTreatmentRequest\022\n\n\002id\030\001 \001(\005\022\027\n\017ph" +
-      "ysiotherapist\030\002 \001(\t2\227\022\n\014OrderService\022v\n\006" +
-      "Create\022\032.thallo.OrderCreateRequest\032\036.tha" +
-      "llo.ExternalTreatmentOrder\"0\202\323\344\223\002*\"%/v1/" +
-      "external_treatment_execution_plan:\001*\022g\n\003" +
-      "Get\022\027.thallo.OrderGetRequest\032\023.thallo.Or" +
-      "derDetail\"2\202\323\344\223\002,\022*/v1/external_treatmen" +
-      "t_execution_plan/{id}\022j\n\004List\022\030.thallo.O" +
-      "rderPageRequest\032\031.thallo.OrderPageRespon" +
-      "se\"-\202\323\344\223\002\'\022%/v1/external_treatment_execu" +
-      "tion_plan\022v\n\nOrderPrint\022\026.thallo.OrderNo" +
-      "Request\032\032.thallo.OrderPrintResponse\"4\202\323\344" +
-      "\223\002.\022,/v1/external_treatment_order/print/" +
-      "{orderNo}\022\202\001\n\016OrderStatistic\022\026.thallo.Or" +
-      "derNoRequest\032\036.thallo.OrderStatisticResp" +
-      "onse\"8\202\323\344\223\0022\0220/v1/external_treatment_ord" +
-      "er/statistic/{orderNo}\022\205\001\n\016ListExecRecor" +
-      "d\022\035.thallo.ListExecRecordRequest\032\036.thall" +
-      "o.ListExecRecordResponse\"4\202\323\344\223\002.\022,/v1/ex" +
-      "ternal_treatment_execution_plan/record\022\234" +
-      "\001\n\023AppointmentExecPage\022\".thallo.Appointm" +
-      "entExecPageRequest\032#.thallo.AppointmentE" +
-      "xecPageResponse\"<\202\323\344\223\0026\0224/v1/external_tr" +
-      "eatment_execution_plan/appoint/record\022\207\001" +
-      "\n\020BatchAppointment\022\033.thallo.BatchAppoint" +
-      "Request\032\026.google.protobuf.Empty\">\202\323\344\223\0028\"" +
-      "3/v1/external_treatment_execution_plan/b" +
-      "atch/appoint:\001*\022\216\001\n\021AppointmentCancel\022 ." +
-      "thallo.AppointmentCancelRequest\032\026.google" +
-      ".protobuf.Empty\"?\202\323\344\223\0029\"4/v1/external_tr" +
-      "eatment_execution_plan/appoint/cancel:\001*" +
-      "\022\244\001\n\026QueryAllExecRecordPage\022\037.thallo.Ord" +
-      "erAndroidPageRequest\032 .thallo.OrderAndro" +
-      "idPageResponse\"G\202\323\344\223\002A\"</v1/external_tre" +
-      "atment_execution_plan/queryAllExecRecord" +
-      "Page:\001*\022q\n\004Exec\022\023.thallo.ExecRequest\032\026.g" +
-      "oogle.protobuf.Empty\"<\202\323\344\223\0026\0321/v1/extern" +
-      "al_treatment_execution_plan/record/exec:" +
-      "\001*\022\201\001\n\tBatchExec\022\030.thallo.BatchExecReque" +
-      "st\032\026.google.protobuf.Empty\"B\202\323\344\223\002<\0327/v1/" +
-      "external_treatment_execution_plan/record" +
-      "/batch_exec:\001*\022\212\001\n\016PrintSituation\022\035.thal" +
-      "lo.PrintSituationRequest\032\036.thallo.PrintS" +
-      "ituationResponse\"9\202\323\344\223\0023\0221/v1/external_t" +
-      "reatment_execution_plan/record/{id}\022\216\001\n\r" +
-      "GetExecRecord\022\034.thallo.GetExecRecordRequ" +
-      "est\032\035.thallo.GetExecRecordResponse\"@\202\323\344\223" +
-      "\002:\0228/v1/external_treatment_execution_pla" +
-      "n/record/detail/{id}\022z\n\007Invalid\022\026.thallo" +
-      ".InvalidRequest\032\026.google.protobuf.Empty\"" +
-      "?\202\323\344\223\0029\0324/v1/external_treatment_executio" +
-      "n_plan/record/invalid:\001*\022\235\001\n\024UpdateTreat" +
-      "mentState\022#.thallo.UpdateTreatmentStateR" +
-      "equest\032\026.google.protobuf.Empty\"H\202\323\344\223\002B\032=" +
-      "/v1/external_treatment_execution_plan/re" +
-      "cord/treatment_status:\001*\022\242\001\n\026UpdatePhysi" +
-      "otherapists\022\'.thallo.BatchUpdateTreatmen" +
-      "tListRequest\032\026.google.protobuf.Empty\"G\202\323" +
-      "\344\223\002A\032</v1/external_treatment_execution_p" +
-      "lan/updatePhysiotherapists:\001*BL\n\006thalloB" +
-      "\022ThalloOrderServiceZ.gitlab.yzygs.com/ph" +
-      "ysician/idl/go/thallo/orderb\006proto3"
+      "ysiotherapist\030\002 \001(\t\"2\n\030TreatmentBtnState" +
+      "Request\022\026\n\016exec_record_id\030\001 \001(\005\"*\n\031Treat" +
+      "mentBtnStateResponse\022\r\n\005state\030\001 \001(\0052\277\023\n\014" +
+      "OrderService\022v\n\006Create\022\032.thallo.OrderCre" +
+      "ateRequest\032\036.thallo.ExternalTreatmentOrd" +
+      "er\"0\202\323\344\223\002*\"%/v1/external_treatment_execu" +
+      "tion_plan:\001*\022g\n\003Get\022\027.thallo.OrderGetReq" +
+      "uest\032\023.thallo.OrderDetail\"2\202\323\344\223\002,\022*/v1/e" +
+      "xternal_treatment_execution_plan/{id}\022j\n" +
+      "\004List\022\030.thallo.OrderPageRequest\032\031.thallo" +
+      ".OrderPageResponse\"-\202\323\344\223\002\'\022%/v1/external" +
+      "_treatment_execution_plan\022v\n\nOrderPrint\022" +
+      "\026.thallo.OrderNoRequest\032\032.thallo.OrderPr" +
+      "intResponse\"4\202\323\344\223\002.\022,/v1/external_treatm" +
+      "ent_order/print/{orderNo}\022\202\001\n\016OrderStati" +
+      "stic\022\026.thallo.OrderNoRequest\032\036.thallo.Or" +
+      "derStatisticResponse\"8\202\323\344\223\0022\0220/v1/extern" +
+      "al_treatment_order/statistic/{orderNo}\022\205" +
+      "\001\n\016ListExecRecord\022\035.thallo.ListExecRecor" +
+      "dRequest\032\036.thallo.ListExecRecordResponse" +
+      "\"4\202\323\344\223\002.\022,/v1/external_treatment_executi" +
+      "on_plan/record\022\234\001\n\023AppointmentExecPage\022\"" +
+      ".thallo.AppointmentExecPageRequest\032#.tha" +
+      "llo.AppointmentExecPageResponse\"<\202\323\344\223\0026\022" +
+      "4/v1/external_treatment_execution_plan/a" +
+      "ppoint/record\022\207\001\n\020BatchAppointment\022\033.tha" +
+      "llo.BatchAppointRequest\032\026.google.protobu" +
+      "f.Empty\">\202\323\344\223\0028\"3/v1/external_treatment_" +
+      "execution_plan/batch/appoint:\001*\022\216\001\n\021Appo" +
+      "intmentCancel\022 .thallo.AppointmentCancel" +
+      "Request\032\026.google.protobuf.Empty\"?\202\323\344\223\0029\"" +
+      "4/v1/external_treatment_execution_plan/a" +
+      "ppoint/cancel:\001*\022\244\001\n\026QueryAllExecRecordP" +
+      "age\022\037.thallo.OrderAndroidPageRequest\032 .t" +
+      "hallo.OrderAndroidPageResponse\"G\202\323\344\223\002A\"<" +
+      "/v1/external_treatment_execution_plan/qu" +
+      "eryAllExecRecordPage:\001*\022q\n\004Exec\022\023.thallo" +
+      ".ExecRequest\032\026.google.protobuf.Empty\"<\202\323" +
+      "\344\223\0026\0321/v1/external_treatment_execution_p" +
+      "lan/record/exec:\001*\022\201\001\n\tBatchExec\022\030.thall" +
+      "o.BatchExecRequest\032\026.google.protobuf.Emp" +
+      "ty\"B\202\323\344\223\002<\0327/v1/external_treatment_execu" +
+      "tion_plan/record/batch_exec:\001*\022\212\001\n\016Print" +
+      "Situation\022\035.thallo.PrintSituationRequest" +
+      "\032\036.thallo.PrintSituationResponse\"9\202\323\344\223\0023" +
+      "\0221/v1/external_treatment_execution_plan/" +
+      "record/{id}\022\216\001\n\rGetExecRecord\022\034.thallo.G" +
+      "etExecRecordRequest\032\035.thallo.GetExecReco" +
+      "rdResponse\"@\202\323\344\223\002:\0228/v1/external_treatme" +
+      "nt_execution_plan/record/detail/{id}\022z\n\007" +
+      "Invalid\022\026.thallo.InvalidRequest\032\026.google" +
+      ".protobuf.Empty\"?\202\323\344\223\0029\0324/v1/external_tr" +
+      "eatment_execution_plan/record/invalid:\001*" +
+      "\022\235\001\n\024UpdateTreatmentState\022#.thallo.Updat" +
+      "eTreatmentStateRequest\032\026.google.protobuf" +
+      ".Empty\"H\202\323\344\223\002B\032=/v1/external_treatment_e" +
+      "xecution_plan/record/treatment_status:\001*" +
+      "\022\245\001\n\024GetTreatmentBtnState\022 .thallo.Treat" +
+      "mentBtnStateRequest\032!.thallo.TreatmentBt" +
+      "nStateResponse\"H\202\323\344\223\002B\022@/v1/external_tre" +
+      "atment_execution_plan/record/treatment_b" +
+      "tn_state\022\242\001\n\026UpdatePhysiotherapists\022\'.th" +
+      "allo.BatchUpdateTreatmentListRequest\032\026.g" +
+      "oogle.protobuf.Empty\"G\202\323\344\223\002A\032</v1/extern" +
+      "al_treatment_execution_plan/updatePhysio" +
+      "therapists:\001*BL\n\006thalloB\022ThalloOrderServ" +
+      "iceZ.gitlab.yzygs.com/physician/idl/go/t" +
+      "hallo/orderb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -53757,6 +54746,18 @@ public final class ThalloOrderService {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_BatchUpdateTreatmentRequest_descriptor,
         new java.lang.String[] { "Id", "Physiotherapist", });
+    internal_static_thallo_TreatmentBtnStateRequest_descriptor =
+      getDescriptor().getMessageTypes().get(32);
+    internal_static_thallo_TreatmentBtnStateRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_thallo_TreatmentBtnStateRequest_descriptor,
+        new java.lang.String[] { "ExecRecordId", });
+    internal_static_thallo_TreatmentBtnStateResponse_descriptor =
+      getDescriptor().getMessageTypes().get(33);
+    internal_static_thallo_TreatmentBtnStateResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_thallo_TreatmentBtnStateResponse_descriptor,
+        new java.lang.String[] { "State", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

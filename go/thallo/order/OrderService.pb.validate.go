@@ -4044,6 +4044,214 @@ var _ interface {
 	ErrorName() string
 } = BatchUpdateTreatmentRequestValidationError{}
 
+// Validate checks the field values on TreatmentBtnStateRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *TreatmentBtnStateRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on TreatmentBtnStateRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// TreatmentBtnStateRequestMultiError, or nil if none found.
+func (m *TreatmentBtnStateRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *TreatmentBtnStateRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for ExecRecordId
+
+	if len(errors) > 0 {
+		return TreatmentBtnStateRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// TreatmentBtnStateRequestMultiError is an error wrapping multiple validation
+// errors returned by TreatmentBtnStateRequest.ValidateAll() if the designated
+// constraints aren't met.
+type TreatmentBtnStateRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m TreatmentBtnStateRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m TreatmentBtnStateRequestMultiError) AllErrors() []error { return m }
+
+// TreatmentBtnStateRequestValidationError is the validation error returned by
+// TreatmentBtnStateRequest.Validate if the designated constraints aren't met.
+type TreatmentBtnStateRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e TreatmentBtnStateRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e TreatmentBtnStateRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e TreatmentBtnStateRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e TreatmentBtnStateRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e TreatmentBtnStateRequestValidationError) ErrorName() string {
+	return "TreatmentBtnStateRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e TreatmentBtnStateRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sTreatmentBtnStateRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = TreatmentBtnStateRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = TreatmentBtnStateRequestValidationError{}
+
+// Validate checks the field values on TreatmentBtnStateResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *TreatmentBtnStateResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on TreatmentBtnStateResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// TreatmentBtnStateResponseMultiError, or nil if none found.
+func (m *TreatmentBtnStateResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *TreatmentBtnStateResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for State
+
+	if len(errors) > 0 {
+		return TreatmentBtnStateResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// TreatmentBtnStateResponseMultiError is an error wrapping multiple validation
+// errors returned by TreatmentBtnStateResponse.ValidateAll() if the
+// designated constraints aren't met.
+type TreatmentBtnStateResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m TreatmentBtnStateResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m TreatmentBtnStateResponseMultiError) AllErrors() []error { return m }
+
+// TreatmentBtnStateResponseValidationError is the validation error returned by
+// TreatmentBtnStateResponse.Validate if the designated constraints aren't met.
+type TreatmentBtnStateResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e TreatmentBtnStateResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e TreatmentBtnStateResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e TreatmentBtnStateResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e TreatmentBtnStateResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e TreatmentBtnStateResponseValidationError) ErrorName() string {
+	return "TreatmentBtnStateResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e TreatmentBtnStateResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sTreatmentBtnStateResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = TreatmentBtnStateResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = TreatmentBtnStateResponseValidationError{}
+
 // Validate checks the field values on
 // OrderStatisticResponse_OrderStatisticListItem with the rules defined in the
 // proto definition for this message. If any rules are violated, the first

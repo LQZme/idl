@@ -511,6 +511,37 @@ public final class OrderServiceGrpc {
     return getUpdateTreatmentStateMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloOrderService.TreatmentBtnStateRequest,
+      thallo.ThalloOrderService.TreatmentBtnStateResponse> getGetTreatmentBtnStateMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetTreatmentBtnState",
+      requestType = thallo.ThalloOrderService.TreatmentBtnStateRequest.class,
+      responseType = thallo.ThalloOrderService.TreatmentBtnStateResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<thallo.ThalloOrderService.TreatmentBtnStateRequest,
+      thallo.ThalloOrderService.TreatmentBtnStateResponse> getGetTreatmentBtnStateMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloOrderService.TreatmentBtnStateRequest, thallo.ThalloOrderService.TreatmentBtnStateResponse> getGetTreatmentBtnStateMethod;
+    if ((getGetTreatmentBtnStateMethod = OrderServiceGrpc.getGetTreatmentBtnStateMethod) == null) {
+      synchronized (OrderServiceGrpc.class) {
+        if ((getGetTreatmentBtnStateMethod = OrderServiceGrpc.getGetTreatmentBtnStateMethod) == null) {
+          OrderServiceGrpc.getGetTreatmentBtnStateMethod = getGetTreatmentBtnStateMethod =
+              io.grpc.MethodDescriptor.<thallo.ThalloOrderService.TreatmentBtnStateRequest, thallo.ThalloOrderService.TreatmentBtnStateResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetTreatmentBtnState"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloOrderService.TreatmentBtnStateRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloOrderService.TreatmentBtnStateResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new OrderServiceMethodDescriptorSupplier("GetTreatmentBtnState"))
+              .build();
+        }
+      }
+    }
+    return getGetTreatmentBtnStateMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<thallo.ThalloOrderService.BatchUpdateTreatmentListRequest,
       com.google.protobuf.Empty> getUpdatePhysiotherapistsMethod;
 
@@ -752,6 +783,16 @@ public final class OrderServiceGrpc {
 
     /**
      * <pre>
+     * 获取治疗按钮状态
+     * </pre>
+     */
+    public void getTreatmentBtnState(thallo.ThalloOrderService.TreatmentBtnStateRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloOrderService.TreatmentBtnStateResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetTreatmentBtnStateMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      *外治屏批量保存理疗师
      * </pre>
      */
@@ -874,6 +915,13 @@ public final class OrderServiceGrpc {
                 thallo.ThalloOrderService.UpdateTreatmentStateRequest,
                 com.google.protobuf.Empty>(
                   this, METHODID_UPDATE_TREATMENT_STATE)))
+          .addMethod(
+            getGetTreatmentBtnStateMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                thallo.ThalloOrderService.TreatmentBtnStateRequest,
+                thallo.ThalloOrderService.TreatmentBtnStateResponse>(
+                  this, METHODID_GET_TREATMENT_BTN_STATE)))
           .addMethod(
             getUpdatePhysiotherapistsMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -1077,6 +1125,17 @@ public final class OrderServiceGrpc {
 
     /**
      * <pre>
+     * 获取治疗按钮状态
+     * </pre>
+     */
+    public void getTreatmentBtnState(thallo.ThalloOrderService.TreatmentBtnStateRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloOrderService.TreatmentBtnStateResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetTreatmentBtnStateMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
      *外治屏批量保存理疗师
      * </pre>
      */
@@ -1259,6 +1318,16 @@ public final class OrderServiceGrpc {
     public com.google.protobuf.Empty updateTreatmentState(thallo.ThalloOrderService.UpdateTreatmentStateRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getUpdateTreatmentStateMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 获取治疗按钮状态
+     * </pre>
+     */
+    public thallo.ThalloOrderService.TreatmentBtnStateResponse getTreatmentBtnState(thallo.ThalloOrderService.TreatmentBtnStateRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetTreatmentBtnStateMethod(), getCallOptions(), request);
     }
 
     /**
@@ -1464,6 +1533,17 @@ public final class OrderServiceGrpc {
 
     /**
      * <pre>
+     * 获取治疗按钮状态
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloOrderService.TreatmentBtnStateResponse> getTreatmentBtnState(
+        thallo.ThalloOrderService.TreatmentBtnStateRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetTreatmentBtnStateMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      *外治屏批量保存理疗师
      * </pre>
      */
@@ -1490,7 +1570,8 @@ public final class OrderServiceGrpc {
   private static final int METHODID_GET_EXEC_RECORD = 13;
   private static final int METHODID_INVALID = 14;
   private static final int METHODID_UPDATE_TREATMENT_STATE = 15;
-  private static final int METHODID_UPDATE_PHYSIOTHERAPISTS = 16;
+  private static final int METHODID_GET_TREATMENT_BTN_STATE = 16;
+  private static final int METHODID_UPDATE_PHYSIOTHERAPISTS = 17;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -1573,6 +1654,10 @@ public final class OrderServiceGrpc {
           serviceImpl.updateTreatmentState((thallo.ThalloOrderService.UpdateTreatmentStateRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
+        case METHODID_GET_TREATMENT_BTN_STATE:
+          serviceImpl.getTreatmentBtnState((thallo.ThalloOrderService.TreatmentBtnStateRequest) request,
+              (io.grpc.stub.StreamObserver<thallo.ThalloOrderService.TreatmentBtnStateResponse>) responseObserver);
+          break;
         case METHODID_UPDATE_PHYSIOTHERAPISTS:
           serviceImpl.updatePhysiotherapists((thallo.ThalloOrderService.BatchUpdateTreatmentListRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
@@ -1654,6 +1739,7 @@ public final class OrderServiceGrpc {
               .addMethod(getGetExecRecordMethod())
               .addMethod(getInvalidMethod())
               .addMethod(getUpdateTreatmentStateMethod())
+              .addMethod(getGetTreatmentBtnStateMethod())
               .addMethod(getUpdatePhysiotherapistsMethod())
               .build();
         }
