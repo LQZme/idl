@@ -173,6 +173,8 @@ func (m *ExternalTreatmentPlanInfoReq) validate(all bool) error {
 
 	// no validation rules for Type
 
+	// no validation rules for Creator
+
 	if len(errors) > 0 {
 		return ExternalTreatmentPlanInfoReqMultiError(errors)
 	}

@@ -1762,6 +1762,13 @@
 						"name": "type",
 						"required": false,
 						"type": "integer"
+					},
+					{
+						"description": "创建人",
+						"in": "query",
+						"name": "creator",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -6798,6 +6805,13 @@
 						"name": "type",
 						"required": false,
 						"type": "integer"
+					},
+					{
+						"description": "创建人",
+						"in": "query",
+						"name": "creator",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -6934,6 +6948,13 @@
 						"name": "type",
 						"required": false,
 						"type": "integer"
+					},
+					{
+						"description": "创建人",
+						"in": "query",
+						"name": "creator",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {

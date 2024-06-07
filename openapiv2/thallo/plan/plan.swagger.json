@@ -225,6 +225,13 @@
             "required": false,
             "type": "integer",
             "format": "int32"
+          },
+          {
+            "name": "creator",
+            "description": "创建人",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [
@@ -327,6 +334,13 @@
             "required": false,
             "type": "integer",
             "format": "int32"
+          },
+          {
+            "name": "creator",
+            "description": "创建人",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [
