@@ -1277,6 +1277,10 @@
         "plan_info": {
           "type": "string",
           "title": "方案快照"
+        },
+        "remark": {
+          "type": "string",
+          "title": "医嘱事项"
         }
       },
       "title": "外治订单项目执行记录表"

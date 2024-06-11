@@ -36422,6 +36422,10 @@
 					"title": "项目名称",
 					"type": "string"
 				},
+				"remark": {
+					"title": "医嘱事项",
+					"type": "string"
+				},
 				"start_time": {
 					"title": "服务开始时间",
 					"type": "string"

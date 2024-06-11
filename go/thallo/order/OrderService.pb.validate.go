@@ -612,6 +612,8 @@ func (m *ExternalTreatmentOrderExecRecord) validate(all bool) error {
 
 	// no validation rules for PlanInfo
 
+	// no validation rules for Remark
+
 	if len(errors) > 0 {
 		return ExternalTreatmentOrderExecRecordMultiError(errors)
 	}
