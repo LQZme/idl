@@ -5331,19 +5331,10 @@ public final class ThalloOrderService {
       int getTotalNum();
 
       /**
-       * <code>.google.protobuf.Int32Value surplusNum = 3;</code>
-       * @return Whether the surplusNum field is set.
-       */
-      boolean hasSurplusNum();
-      /**
-       * <code>.google.protobuf.Int32Value surplusNum = 3;</code>
+       * <code>int32 surplusNum = 3;</code>
        * @return The surplusNum.
        */
-      com.google.protobuf.Int32Value getSurplusNum();
-      /**
-       * <code>.google.protobuf.Int32Value surplusNum = 3;</code>
-       */
-      com.google.protobuf.Int32ValueOrBuilder getSurplusNumOrBuilder();
+      int getSurplusNum();
     }
     /**
      * Protobuf type {@code thallo.OrderStatisticResponse.OrderStatisticListItem}
@@ -5432,29 +5423,14 @@ public final class ThalloOrderService {
       }
 
       public static final int SURPLUSNUM_FIELD_NUMBER = 3;
-      private com.google.protobuf.Int32Value surplusNum_;
+      private int surplusNum_ = 0;
       /**
-       * <code>.google.protobuf.Int32Value surplusNum = 3;</code>
-       * @return Whether the surplusNum field is set.
-       */
-      @java.lang.Override
-      public boolean hasSurplusNum() {
-        return surplusNum_ != null;
-      }
-      /**
-       * <code>.google.protobuf.Int32Value surplusNum = 3;</code>
+       * <code>int32 surplusNum = 3;</code>
        * @return The surplusNum.
        */
       @java.lang.Override
-      public com.google.protobuf.Int32Value getSurplusNum() {
-        return surplusNum_ == null ? com.google.protobuf.Int32Value.getDefaultInstance() : surplusNum_;
-      }
-      /**
-       * <code>.google.protobuf.Int32Value surplusNum = 3;</code>
-       */
-      @java.lang.Override
-      public com.google.protobuf.Int32ValueOrBuilder getSurplusNumOrBuilder() {
-        return surplusNum_ == null ? com.google.protobuf.Int32Value.getDefaultInstance() : surplusNum_;
+      public int getSurplusNum() {
+        return surplusNum_;
       }
 
       private byte memoizedIsInitialized = -1;
@@ -5477,8 +5453,8 @@ public final class ThalloOrderService {
         if (totalNum_ != 0) {
           output.writeInt32(2, totalNum_);
         }
-        if (surplusNum_ != null) {
-          output.writeMessage(3, getSurplusNum());
+        if (surplusNum_ != 0) {
+          output.writeInt32(3, surplusNum_);
         }
         getUnknownFields().writeTo(output);
       }
@@ -5496,9 +5472,9 @@ public final class ThalloOrderService {
           size += com.google.protobuf.CodedOutputStream
             .computeInt32Size(2, totalNum_);
         }
-        if (surplusNum_ != null) {
+        if (surplusNum_ != 0) {
           size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(3, getSurplusNum());
+            .computeInt32Size(3, surplusNum_);
         }
         size += getUnknownFields().getSerializedSize();
         memoizedSize = size;
@@ -5519,11 +5495,8 @@ public final class ThalloOrderService {
             .equals(other.getName())) return false;
         if (getTotalNum()
             != other.getTotalNum()) return false;
-        if (hasSurplusNum() != other.hasSurplusNum()) return false;
-        if (hasSurplusNum()) {
-          if (!getSurplusNum()
-              .equals(other.getSurplusNum())) return false;
-        }
+        if (getSurplusNum()
+            != other.getSurplusNum()) return false;
         if (!getUnknownFields().equals(other.getUnknownFields())) return false;
         return true;
       }
@@ -5539,10 +5512,8 @@ public final class ThalloOrderService {
         hash = (53 * hash) + getName().hashCode();
         hash = (37 * hash) + TOTALNUM_FIELD_NUMBER;
         hash = (53 * hash) + getTotalNum();
-        if (hasSurplusNum()) {
-          hash = (37 * hash) + SURPLUSNUM_FIELD_NUMBER;
-          hash = (53 * hash) + getSurplusNum().hashCode();
-        }
+        hash = (37 * hash) + SURPLUSNUM_FIELD_NUMBER;
+        hash = (53 * hash) + getSurplusNum();
         hash = (29 * hash) + getUnknownFields().hashCode();
         memoizedHashCode = hash;
         return hash;
@@ -5676,11 +5647,7 @@ public final class ThalloOrderService {
           bitField0_ = 0;
           name_ = "";
           totalNum_ = 0;
-          surplusNum_ = null;
-          if (surplusNumBuilder_ != null) {
-            surplusNumBuilder_.dispose();
-            surplusNumBuilder_ = null;
-          }
+          surplusNum_ = 0;
           return this;
         }
 
@@ -5721,9 +5688,7 @@ public final class ThalloOrderService {
             result.totalNum_ = totalNum_;
           }
           if (((from_bitField0_ & 0x00000004) != 0)) {
-            result.surplusNum_ = surplusNumBuilder_ == null
-                ? surplusNum_
-                : surplusNumBuilder_.build();
+            result.surplusNum_ = surplusNum_;
           }
         }
 
@@ -5779,8 +5744,8 @@ public final class ThalloOrderService {
           if (other.getTotalNum() != 0) {
             setTotalNum(other.getTotalNum());
           }
-          if (other.hasSurplusNum()) {
-            mergeSurplusNum(other.getSurplusNum());
+          if (other.getSurplusNum() != 0) {
+            setSurplusNum(other.getSurplusNum());
           }
           this.mergeUnknownFields(other.getUnknownFields());
           onChanged();
@@ -5818,13 +5783,11 @@ public final class ThalloOrderService {
                   bitField0_ |= 0x00000002;
                   break;
                 } // case 16
-                case 26: {
-                  input.readMessage(
-                      getSurplusNumFieldBuilder().getBuilder(),
-                      extensionRegistry);
+                case 24: {
+                  surplusNum_ = input.readInt32();
                   bitField0_ |= 0x00000004;
                   break;
-                } // case 26
+                } // case 24
                 default: {
                   if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                     done = true; // was an endgroup tag
@@ -5946,123 +5909,36 @@ public final class ThalloOrderService {
           return this;
         }
 
-        private com.google.protobuf.Int32Value surplusNum_;
-        private com.google.protobuf.SingleFieldBuilderV3<
-            com.google.protobuf.Int32Value, com.google.protobuf.Int32Value.Builder, com.google.protobuf.Int32ValueOrBuilder> surplusNumBuilder_;
+        private int surplusNum_ ;
         /**
-         * <code>.google.protobuf.Int32Value surplusNum = 3;</code>
-         * @return Whether the surplusNum field is set.
-         */
-        public boolean hasSurplusNum() {
-          return ((bitField0_ & 0x00000004) != 0);
-        }
-        /**
-         * <code>.google.protobuf.Int32Value surplusNum = 3;</code>
+         * <code>int32 surplusNum = 3;</code>
          * @return The surplusNum.
          */
-        public com.google.protobuf.Int32Value getSurplusNum() {
-          if (surplusNumBuilder_ == null) {
-            return surplusNum_ == null ? com.google.protobuf.Int32Value.getDefaultInstance() : surplusNum_;
-          } else {
-            return surplusNumBuilder_.getMessage();
-          }
+        @java.lang.Override
+        public int getSurplusNum() {
+          return surplusNum_;
         }
         /**
-         * <code>.google.protobuf.Int32Value surplusNum = 3;</code>
+         * <code>int32 surplusNum = 3;</code>
+         * @param value The surplusNum to set.
+         * @return This builder for chaining.
          */
-        public Builder setSurplusNum(com.google.protobuf.Int32Value value) {
-          if (surplusNumBuilder_ == null) {
-            if (value == null) {
-              throw new NullPointerException();
-            }
-            surplusNum_ = value;
-          } else {
-            surplusNumBuilder_.setMessage(value);
-          }
+        public Builder setSurplusNum(int value) {
+
+          surplusNum_ = value;
           bitField0_ |= 0x00000004;
           onChanged();
           return this;
         }
         /**
-         * <code>.google.protobuf.Int32Value surplusNum = 3;</code>
-         */
-        public Builder setSurplusNum(
-            com.google.protobuf.Int32Value.Builder builderForValue) {
-          if (surplusNumBuilder_ == null) {
-            surplusNum_ = builderForValue.build();
-          } else {
-            surplusNumBuilder_.setMessage(builderForValue.build());
-          }
-          bitField0_ |= 0x00000004;
-          onChanged();
-          return this;
-        }
-        /**
-         * <code>.google.protobuf.Int32Value surplusNum = 3;</code>
-         */
-        public Builder mergeSurplusNum(com.google.protobuf.Int32Value value) {
-          if (surplusNumBuilder_ == null) {
-            if (((bitField0_ & 0x00000004) != 0) &&
-              surplusNum_ != null &&
-              surplusNum_ != com.google.protobuf.Int32Value.getDefaultInstance()) {
-              getSurplusNumBuilder().mergeFrom(value);
-            } else {
-              surplusNum_ = value;
-            }
-          } else {
-            surplusNumBuilder_.mergeFrom(value);
-          }
-          bitField0_ |= 0x00000004;
-          onChanged();
-          return this;
-        }
-        /**
-         * <code>.google.protobuf.Int32Value surplusNum = 3;</code>
+         * <code>int32 surplusNum = 3;</code>
+         * @return This builder for chaining.
          */
         public Builder clearSurplusNum() {
           bitField0_ = (bitField0_ & ~0x00000004);
-          surplusNum_ = null;
-          if (surplusNumBuilder_ != null) {
-            surplusNumBuilder_.dispose();
-            surplusNumBuilder_ = null;
-          }
+          surplusNum_ = 0;
           onChanged();
           return this;
-        }
-        /**
-         * <code>.google.protobuf.Int32Value surplusNum = 3;</code>
-         */
-        public com.google.protobuf.Int32Value.Builder getSurplusNumBuilder() {
-          bitField0_ |= 0x00000004;
-          onChanged();
-          return getSurplusNumFieldBuilder().getBuilder();
-        }
-        /**
-         * <code>.google.protobuf.Int32Value surplusNum = 3;</code>
-         */
-        public com.google.protobuf.Int32ValueOrBuilder getSurplusNumOrBuilder() {
-          if (surplusNumBuilder_ != null) {
-            return surplusNumBuilder_.getMessageOrBuilder();
-          } else {
-            return surplusNum_ == null ?
-                com.google.protobuf.Int32Value.getDefaultInstance() : surplusNum_;
-          }
-        }
-        /**
-         * <code>.google.protobuf.Int32Value surplusNum = 3;</code>
-         */
-        private com.google.protobuf.SingleFieldBuilderV3<
-            com.google.protobuf.Int32Value, com.google.protobuf.Int32Value.Builder, com.google.protobuf.Int32ValueOrBuilder> 
-            getSurplusNumFieldBuilder() {
-          if (surplusNumBuilder_ == null) {
-            surplusNumBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-                com.google.protobuf.Int32Value, com.google.protobuf.Int32Value.Builder, com.google.protobuf.Int32ValueOrBuilder>(
-                    getSurplusNum(),
-                    getParentForChildren(),
-                    isClean());
-            surplusNum_ = null;
-          }
-          return surplusNumBuilder_;
         }
         @java.lang.Override
         public final Builder setUnknownFields(
@@ -54317,204 +54193,203 @@ public final class ThalloOrderService {
       "westernMedicineDiagnosis\030\022 \001(\t\022 \n\030chines" +
       "eMedicineDiagnosis\030\023 \001(\t\022\031\n\021therapeuticM" +
       "ethod\030\024 \001(\t\022\025\n\rmedicalAdvice\030\025 \001(\t\022\027\n\017pr" +
-      "ojectNameList\030\026 \003(\t\"\310\001\n\026OrderStatisticRe" +
+      "ojectNameList\030\026 \003(\t\"\253\001\n\026OrderStatisticRe" +
       "sponse\022C\n\004list\030\001 \003(\01325.thallo.OrderStati" +
-      "sticResponse.OrderStatisticListItem\032i\n\026O" +
+      "sticResponse.OrderStatisticListItem\032L\n\026O" +
       "rderStatisticListItem\022\014\n\004name\030\001 \001(\t\022\020\n\010t" +
-      "otalNum\030\002 \001(\005\022/\n\nsurplusNum\030\003 \001(\0132\033.goog" +
-      "le.protobuf.Int32Value\"\375\001\n\026ExternalTreat" +
-      "mentOrder\022\n\n\002id\030\001 \001(\005\022\020\n\010order_no\030\002 \001(\t\022" +
-      "\014\n\004name\030\003 \001(\t\022\016\n\006gender\030\004 \001(\005\022\013\n\003age\030\005 \001" +
-      "(\005\022\r\n\005phone\030\006 \001(\t\022\021\n\tdiagnosis\030\007 \001(\t\022\023\n\013" +
-      "create_time\030\010 \001(\t\022\016\n\006status\030\t \001(\005\022\016\n\006doc" +
-      "tor\030\n \001(\t\022\033\n\023medical_advice_time\030\013 \001(\t\022\016" +
-      "\n\006remark\030\014 \001(\t\022\026\n\016mechanism_code\030\r \001(\t\"\352" +
-      "\003\n ExternalTreatmentOrderExecRecord\022\n\n\002i" +
-      "d\030\001 \001(\005\022\024\n\014project_name\030\013 \001(\t\022\021\n\tplan_na" +
-      "me\030\002 \001(\t\022\026\n\016treatment_room\030\003 \001(\t\022\016\n\006doct" +
-      "or\030\004 \001(\t\022\027\n\017physiotherapist\030\005 \001(\t\022\020\n\010dur" +
-      "ation\030\006 \001(\005\022\016\n\006status\030\010 \001(\005\022\023\n\013status_sh" +
-      "ow\030\026 \001(\t\022\023\n\013create_time\030\t \001(\t\022\021\n\texec_ti" +
-      "me\030\017 \001(\t\022\022\n\nstart_time\030\014 \001(\t\022\020\n\010end_time" +
-      "\030\r \001(\t\022\026\n\016mechanism_code\030\020 \001(\t\022\024\n\014patien" +
-      "t_name\030\021 \001(\t\022\026\n\016invalid_status\030\022 \001(\005\022\033\n\023" +
-      "invalid_status_show\030\023 \001(\t\022\032\n\022appointment" +
-      "_status\030\024 \001(\005\022\037\n\027appointment_status_show" +
-      "\030\025 \001(\t\022\030\n\020appointment_time\030\027 \001(\t\022\021\n\tplan" +
-      "_info\030\030 \001(\t\"\215\002\n\022OrderCreateRequest\022\022\n\npa" +
-      "tient_id\030\001 \001(\t\022\025\n\routpatient_no\030\002 \001(\t\022\025\n" +
-      "\rimplement_ids\030\003 \003(\005\022\020\n\010order_no\030\004 \001(\t\022\026" +
-      "\n\016mechanism_code\030\005 \001(\t\022\024\n\014patient_name\030\006" +
-      " \001(\t\022\r\n\005phone\030\007 \001(\t\022\021\n\tdiagnosis\030\010 \001(\t\022\016" +
-      "\n\006doctor\030\t \001(\t\022\026\n\016diagnosis_time\030\n \001(\t\022\016" +
-      "\n\006remark\030\013 \001(\t\022\016\n\006gender\030\014 \001(\005\022\013\n\003age\030\r " +
-      "\001(\005\"\035\n\017OrderGetRequest\022\n\n\002id\030\001 \001(\005\"{\n\013Or" +
-      "derDetail\022-\n\005basic\030\001 \001(\0132\036.thallo.Extern" +
-      "alTreatmentOrder\022=\n\010projects\030\002 \003(\0132+.tha" +
-      "llo.ExternalTreatmentOrderProjectDetail\"" +
-      "w\n#ExternalTreatmentOrderProjectDetail\022\021" +
-      "\n\tplan_code\030\001 \001(\t\022\021\n\tplan_name\030\002 \001(\t\022\023\n\013" +
-      "total_times\030\003 \001(\005\022\025\n\rsurplus_times\030\004 \001(\005" +
-      "\"\305\001\n\020OrderPageRequest\022\014\n\004page\030\001 \001(\005\022\021\n\tp" +
-      "age_size\030\002 \001(\005\022\020\n\010order_no\030\003 \001(\t\022\014\n\004name" +
-      "\030\004 \001(\t\022\r\n\005phone\030\005 \001(\t\022\022\n\nstart_time\030\006 \001(" +
-      "\t\022\020\n\010end_time\030\007 \001(\t\022\026\n\016mechanism_code\030\010 " +
-      "\001(\t\022\023\n\013projectName\030\t \001(\t\022\016\n\006status\030\n \001(\005" +
-      "\"\317\002\n\021OrderPageResponse\022\r\n\005total\030\001 \001(\005\0226\n" +
-      "\005items\030\002 \003(\0132\'.thallo.OrderPageResponse." +
-      "OrderPageList\032\362\001\n\rOrderPageList\022\020\n\010order" +
-      "_no\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\016\n\006gender\030\003 \001(\005\022" +
-      "\022\n\ngenderShow\030\004 \001(\t\022\013\n\003age\030\005 \001(\005\022\r\n\005phon" +
-      "e\030\006 \001(\t\022\027\n\017projectNameList\030\007 \003(\t\022\021\n\tdiag" +
-      "nosis\030\010 \001(\t\022\023\n\013create_time\030\t \001(\t\022\016\n\006stat" +
-      "us\030\n \001(\005\022\022\n\nstatusShow\030\013 \001(\t\022\034\n\024desensit" +
-      "izationPhone\030\014 \001(\t\"\276\001\n\025ListExecRecordReq" +
-      "uest\022\017\n\007orderNo\030\001 \001(\t\022\016\n\006status\030\002 \001(\005\022\026\n" +
-      "\016mechanism_code\030\003 \001(\t\022\024\n\014patient_name\030\004 " +
-      "\001(\t\022\027\n\017physiotherapist\030\006 \001(\t\022\016\n\006source\030\007" +
-      " \001(\005\022\014\n\004page\030\010 \001(\005\022\021\n\tpage_size\030\t \001(\005\022\014\n" +
-      "\004type\030\n \001(\005\"\262\001\n\027OrderAndroidPageRequest\022" +
-      "\016\n\006status\030\001 \001(\005\022\026\n\016mechanism_code\030\002 \001(\t\022" +
-      "\024\n\014patient_name\030\003 \001(\t\022\021\n\tplan_name\030\004 \001(\t" +
-      "\022\014\n\004mine\030\005 \001(\005\022\014\n\004page\030\006 \001(\005\022\021\n\tpage_siz" +
-      "e\030\007 \001(\005\022\027\n\017physiotherapist\030\010 \001(\t\"X\n\030Orde" +
-      "rAndroidPageResponse\022-\n\005items\030\001 \003(\0132\036.th" +
-      "allo.OrderAndroidExecRecord\022\r\n\005total\030\002 \001" +
-      "(\005\"\331\002\n\026OrderAndroidExecRecord\022\n\n\002id\030\001 \001(" +
-      "\005\022\021\n\tplan_name\030\002 \001(\t\022\024\n\014patient_name\030\003 \001" +
-      "(\t\022\027\n\017physiotherapist\030\004 \001(\t\022\020\n\010duration\030" +
-      "\005 \001(\005\022\016\n\006status\030\006 \001(\005\022\023\n\013status_show\030\007 \001" +
-      "(\t\022\021\n\texec_time\030\010 \001(\t\022\022\n\nstart_time\030\t \001(" +
-      "\t\022\020\n\010end_time\030\n \001(\t\022\026\n\016mechanism_code\030\013 " +
-      "\001(\t\022\021\n\tplan_info\030\014 \001(\t\022\033\n\023is_contain_sub" +
-      "_plan\030\r \001(\010\0229\n\ndetailList\030\016 \003(\0132%.thallo" +
-      ".OrderExecRecordDetailResponse\"\240\001\n\035Order" +
-      "ExecRecordDetailResponse\022\n\n\002id\030\001 \001(\005\022\026\n\016" +
-      "mechanism_code\030\002 \001(\t\022\017\n\007orderId\030\003 \001(\005\022\024\n" +
-      "\014execRecordId\030\004 \001(\005\022\014\n\004name\030\005 \001(\t\022\r\n\005sta" +
-      "te\030\006 \001(\005\022\027\n\017physiotherapist\030\007 \001(\t\"`\n\026Lis" +
-      "tExecRecordResponse\0227\n\005items\030\001 \003(\0132(.tha" +
-      "llo.ExternalTreatmentOrderExecRecord\022\r\n\005" +
-      "total\030\002 \001(\005\"o\n\013ExecRequest\022\n\n\002id\030\001 \001(\005\022\021" +
-      "\n\toperation\030\002 \001(\005\022\027\n\017physiotherapist\030\003 \001" +
-      "(\t\022\026\n\016treatment_room\030\004 \001(\t\022\020\n\010bed_code\030\005" +
-      " \001(\t\"b\n\020BatchExecRequest\022\013\n\003ids\030\001 \003(\005\022\027\n" +
-      "\017physiotherapist\030\002 \001(\t\022\026\n\016treatment_room" +
-      "\030\003 \001(\t\022\020\n\010bed_code\030\004 \001(\t\"#\n\025PrintSituati" +
-      "onRequest\022\n\n\002id\030\001 \001(\005\"W\n\026PrintSituationR" +
-      "esponse\022=\n\010projects\030\001 \003(\0132+.thallo.Exter" +
-      "nalTreatmentOrderProjectDetail\"\"\n\024GetExe" +
-      "cRecordRequest\022\n\n\002id\030\001 \001(\005\"\235\005\n\025GetExecRe" +
-      "cordResponse\022\n\n\002id\030\001 \001(\005\022\020\n\010order_id\030\n \001" +
-      "(\005\022\021\n\tplan_code\030\013 \001(\t\022\021\n\tplan_name\030\002 \001(\t" +
-      "\022\026\n\016treatment_room\030\003 \001(\t\022\016\n\006doctor\030\004 \001(\t" +
-      "\022\027\n\017physiotherapist\030\005 \001(\t\022\020\n\010duration\030\006 " +
-      "\001(\005\022\016\n\006status\030\010 \001(\005\022\023\n\013create_time\030\t \001(\t" +
+      "otalNum\030\002 \001(\005\022\022\n\nsurplusNum\030\003 \001(\005\"\375\001\n\026Ex" +
+      "ternalTreatmentOrder\022\n\n\002id\030\001 \001(\005\022\020\n\010orde" +
+      "r_no\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\016\n\006gender\030\004 \001(\005" +
+      "\022\013\n\003age\030\005 \001(\005\022\r\n\005phone\030\006 \001(\t\022\021\n\tdiagnosi" +
+      "s\030\007 \001(\t\022\023\n\013create_time\030\010 \001(\t\022\016\n\006status\030\t" +
+      " \001(\005\022\016\n\006doctor\030\n \001(\t\022\033\n\023medical_advice_t" +
+      "ime\030\013 \001(\t\022\016\n\006remark\030\014 \001(\t\022\026\n\016mechanism_c" +
+      "ode\030\r \001(\t\"\352\003\n ExternalTreatmentOrderExec" +
+      "Record\022\n\n\002id\030\001 \001(\005\022\024\n\014project_name\030\013 \001(\t" +
+      "\022\021\n\tplan_name\030\002 \001(\t\022\026\n\016treatment_room\030\003 " +
+      "\001(\t\022\016\n\006doctor\030\004 \001(\t\022\027\n\017physiotherapist\030\005" +
+      " \001(\t\022\020\n\010duration\030\006 \001(\005\022\016\n\006status\030\010 \001(\005\022\023" +
+      "\n\013status_show\030\026 \001(\t\022\023\n\013create_time\030\t \001(\t" +
       "\022\021\n\texec_time\030\017 \001(\t\022\022\n\nstart_time\030\014 \001(\t\022" +
       "\020\n\010end_time\030\r \001(\t\022\026\n\016mechanism_code\030\020 \001(" +
-      "\t\022\024\n\014patient_name\030\021 \001(\t\0229\n\tacupoints\030\' \003" +
-      "(\0132&.thallo.GetExecRecordResponse.Acupoi" +
-      "nt\022\016\n\006gender\030( \001(\005\022\013\n\003age\030) \001(\005\022\r\n\005phone" +
-      "\030* \001(\t\0220\n\tplan_info\030\022 \001(\0132\035.thallo.Exter" +
-      "nalTreatmentPlan\032t\n\010Acupoint\022\025\n\racupoint" +
-      "_code\030\001 \001(\t\022\025\n\racupoint_name\030\002 \001(\t\022:\n\tkn" +
-      "owledge\030\003 \001(\0132\'.thallo.GetExecRecordResp" +
-      "onse.knowledge\032R\n\tknowledge\022\020\n\010position\030" +
-      "\001 \001(\t\022\021\n\tattending\030\002 \001(\t\022\021\n\toperation\030\003 " +
-      "\001(\t\022\r\n\005taboo\030\004 \001(\t\"\275\001\n\021OrderCompensation" +
-      "\022\n\n\002id\030\001 \001(\005\022\022\n\npatient_id\030\002 \001(\t\022\025\n\routp" +
-      "atient_no\030\003 \001(\t\022\025\n\rimplement_ids\030\004 \001(\t\022\020" +
-      "\n\010order_no\030\005 \001(\t\022\016\n\006status\030\006 \001(\005\022\016\n\006resu" +
-      "lt\030\007 \001(\t\022\023\n\013create_time\030\010 \001(\t\022\023\n\013update_" +
-      "time\030\t \001(\t\"\035\n\016InvalidRequest\022\013\n\003ids\030\001 \003(" +
-      "\005\"\257\001\n\032AppointmentExecPageRequest\022\014\n\004page" +
-      "\030\001 \001(\005\022\021\n\tpage_size\030\002 \001(\005\022\020\n\010planName\030\003 " +
-      "\001(\t\022\023\n\013patientName\030\004 \001(\t\022\016\n\006status\030\005 \001(\005" +
-      "\022\025\n\rmechanismCode\030\006 \001(\t\022\021\n\tbeginTime\030\007 \001" +
-      "(\t\022\017\n\007endTime\030\010 \001(\t\">\n\023BatchAppointReque" +
-      "st\022\016\n\006idList\030\001 \003(\005\022\027\n\017appointmentTime\030\002 " +
-      "\001(\t\"&\n\030AppointmentCancelRequest\022\n\n\002id\030\001 " +
-      "\001(\005\"\252\002\n\033AppointmentExecPageResponse\022\r\n\005t" +
-      "otal\030\001 \001(\005\022J\n\005items\030\002 \003(\0132;.thallo.Appoi" +
-      "ntmentExecPageResponse.AppointmentExecPa" +
-      "geList\032\257\001\n\027AppointmentExecPageList\022\n\n\002id" +
-      "\030\001 \001(\005\022\017\n\007orderNo\030\002 \001(\t\022\023\n\013projectName\030\003" +
-      " \001(\t\022\023\n\013patientName\030\004 \001(\t\022\020\n\010planName\030\005 " +
-      "\001(\t\022\027\n\017appointmentTime\030\006 \001(\t\022\016\n\006status\030\007" +
-      " \001(\005\022\022\n\nstatusShow\030\010 \001(\t\"N\n\033UpdateTreatm" +
-      "entStateRequest\022\026\n\016exec_record_id\030\001 \001(\005\022" +
-      "\027\n\017treatment_state\030\002 \001(\005\"U\n\037BatchUpdateT" +
-      "reatmentListRequest\0222\n\005items\030\001 \003(\0132#.tha" +
-      "llo.BatchUpdateTreatmentRequest\"B\n\033Batch" +
-      "UpdateTreatmentRequest\022\n\n\002id\030\001 \001(\005\022\027\n\017ph" +
-      "ysiotherapist\030\002 \001(\t\"2\n\030TreatmentBtnState" +
-      "Request\022\026\n\016exec_record_id\030\001 \001(\005\"*\n\031Treat" +
-      "mentBtnStateResponse\022\r\n\005state\030\001 \001(\0052\277\023\n\014" +
-      "OrderService\022v\n\006Create\022\032.thallo.OrderCre" +
-      "ateRequest\032\036.thallo.ExternalTreatmentOrd" +
-      "er\"0\202\323\344\223\002*\"%/v1/external_treatment_execu" +
-      "tion_plan:\001*\022g\n\003Get\022\027.thallo.OrderGetReq" +
-      "uest\032\023.thallo.OrderDetail\"2\202\323\344\223\002,\022*/v1/e" +
-      "xternal_treatment_execution_plan/{id}\022j\n" +
-      "\004List\022\030.thallo.OrderPageRequest\032\031.thallo" +
-      ".OrderPageResponse\"-\202\323\344\223\002\'\022%/v1/external" +
-      "_treatment_execution_plan\022v\n\nOrderPrint\022" +
-      "\026.thallo.OrderNoRequest\032\032.thallo.OrderPr" +
-      "intResponse\"4\202\323\344\223\002.\022,/v1/external_treatm" +
-      "ent_order/print/{orderNo}\022\202\001\n\016OrderStati" +
-      "stic\022\026.thallo.OrderNoRequest\032\036.thallo.Or" +
-      "derStatisticResponse\"8\202\323\344\223\0022\0220/v1/extern" +
-      "al_treatment_order/statistic/{orderNo}\022\205" +
-      "\001\n\016ListExecRecord\022\035.thallo.ListExecRecor" +
-      "dRequest\032\036.thallo.ListExecRecordResponse" +
-      "\"4\202\323\344\223\002.\022,/v1/external_treatment_executi" +
-      "on_plan/record\022\234\001\n\023AppointmentExecPage\022\"" +
-      ".thallo.AppointmentExecPageRequest\032#.tha" +
-      "llo.AppointmentExecPageResponse\"<\202\323\344\223\0026\022" +
-      "4/v1/external_treatment_execution_plan/a" +
-      "ppoint/record\022\207\001\n\020BatchAppointment\022\033.tha" +
-      "llo.BatchAppointRequest\032\026.google.protobu" +
-      "f.Empty\">\202\323\344\223\0028\"3/v1/external_treatment_" +
-      "execution_plan/batch/appoint:\001*\022\216\001\n\021Appo" +
-      "intmentCancel\022 .thallo.AppointmentCancel" +
-      "Request\032\026.google.protobuf.Empty\"?\202\323\344\223\0029\"" +
-      "4/v1/external_treatment_execution_plan/a" +
-      "ppoint/cancel:\001*\022\244\001\n\026QueryAllExecRecordP" +
-      "age\022\037.thallo.OrderAndroidPageRequest\032 .t" +
-      "hallo.OrderAndroidPageResponse\"G\202\323\344\223\002A\"<" +
-      "/v1/external_treatment_execution_plan/qu" +
-      "eryAllExecRecordPage:\001*\022q\n\004Exec\022\023.thallo" +
-      ".ExecRequest\032\026.google.protobuf.Empty\"<\202\323" +
-      "\344\223\0026\0321/v1/external_treatment_execution_p" +
-      "lan/record/exec:\001*\022\201\001\n\tBatchExec\022\030.thall" +
-      "o.BatchExecRequest\032\026.google.protobuf.Emp" +
-      "ty\"B\202\323\344\223\002<\0327/v1/external_treatment_execu" +
-      "tion_plan/record/batch_exec:\001*\022\212\001\n\016Print" +
-      "Situation\022\035.thallo.PrintSituationRequest" +
-      "\032\036.thallo.PrintSituationResponse\"9\202\323\344\223\0023" +
-      "\0221/v1/external_treatment_execution_plan/" +
-      "record/{id}\022\216\001\n\rGetExecRecord\022\034.thallo.G" +
-      "etExecRecordRequest\032\035.thallo.GetExecReco" +
-      "rdResponse\"@\202\323\344\223\002:\0228/v1/external_treatme" +
-      "nt_execution_plan/record/detail/{id}\022z\n\007" +
-      "Invalid\022\026.thallo.InvalidRequest\032\026.google" +
-      ".protobuf.Empty\"?\202\323\344\223\0029\0324/v1/external_tr" +
-      "eatment_execution_plan/record/invalid:\001*" +
-      "\022\235\001\n\024UpdateTreatmentState\022#.thallo.Updat" +
-      "eTreatmentStateRequest\032\026.google.protobuf" +
-      ".Empty\"H\202\323\344\223\002B\032=/v1/external_treatment_e" +
-      "xecution_plan/record/treatment_status:\001*" +
-      "\022\245\001\n\024GetTreatmentBtnState\022 .thallo.Treat" +
-      "mentBtnStateRequest\032!.thallo.TreatmentBt" +
-      "nStateResponse\"H\202\323\344\223\002B\022@/v1/external_tre" +
-      "atment_execution_plan/record/treatment_b" +
-      "tn_state\022\242\001\n\026UpdatePhysiotherapists\022\'.th" +
-      "allo.BatchUpdateTreatmentListRequest\032\026.g" +
-      "oogle.protobuf.Empty\"G\202\323\344\223\002A\032</v1/extern" +
-      "al_treatment_execution_plan/updatePhysio" +
-      "therapists:\001*BL\n\006thalloB\022ThalloOrderServ" +
-      "iceZ.gitlab.yzygs.com/physician/idl/go/t" +
-      "hallo/orderb\006proto3"
+      "\t\022\024\n\014patient_name\030\021 \001(\t\022\026\n\016invalid_statu" +
+      "s\030\022 \001(\005\022\033\n\023invalid_status_show\030\023 \001(\t\022\032\n\022" +
+      "appointment_status\030\024 \001(\005\022\037\n\027appointment_" +
+      "status_show\030\025 \001(\t\022\030\n\020appointment_time\030\027 " +
+      "\001(\t\022\021\n\tplan_info\030\030 \001(\t\"\215\002\n\022OrderCreateRe" +
+      "quest\022\022\n\npatient_id\030\001 \001(\t\022\025\n\routpatient_" +
+      "no\030\002 \001(\t\022\025\n\rimplement_ids\030\003 \003(\005\022\020\n\010order" +
+      "_no\030\004 \001(\t\022\026\n\016mechanism_code\030\005 \001(\t\022\024\n\014pat" +
+      "ient_name\030\006 \001(\t\022\r\n\005phone\030\007 \001(\t\022\021\n\tdiagno" +
+      "sis\030\010 \001(\t\022\016\n\006doctor\030\t \001(\t\022\026\n\016diagnosis_t" +
+      "ime\030\n \001(\t\022\016\n\006remark\030\013 \001(\t\022\016\n\006gender\030\014 \001(" +
+      "\005\022\013\n\003age\030\r \001(\005\"\035\n\017OrderGetRequest\022\n\n\002id\030" +
+      "\001 \001(\005\"{\n\013OrderDetail\022-\n\005basic\030\001 \001(\0132\036.th" +
+      "allo.ExternalTreatmentOrder\022=\n\010projects\030" +
+      "\002 \003(\0132+.thallo.ExternalTreatmentOrderPro" +
+      "jectDetail\"w\n#ExternalTreatmentOrderProj" +
+      "ectDetail\022\021\n\tplan_code\030\001 \001(\t\022\021\n\tplan_nam" +
+      "e\030\002 \001(\t\022\023\n\013total_times\030\003 \001(\005\022\025\n\rsurplus_" +
+      "times\030\004 \001(\005\"\305\001\n\020OrderPageRequest\022\014\n\004page" +
+      "\030\001 \001(\005\022\021\n\tpage_size\030\002 \001(\005\022\020\n\010order_no\030\003 " +
+      "\001(\t\022\014\n\004name\030\004 \001(\t\022\r\n\005phone\030\005 \001(\t\022\022\n\nstar" +
+      "t_time\030\006 \001(\t\022\020\n\010end_time\030\007 \001(\t\022\026\n\016mechan" +
+      "ism_code\030\010 \001(\t\022\023\n\013projectName\030\t \001(\t\022\016\n\006s" +
+      "tatus\030\n \001(\005\"\317\002\n\021OrderPageResponse\022\r\n\005tot" +
+      "al\030\001 \001(\005\0226\n\005items\030\002 \003(\0132\'.thallo.OrderPa" +
+      "geResponse.OrderPageList\032\362\001\n\rOrderPageLi" +
+      "st\022\020\n\010order_no\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\016\n\006ge" +
+      "nder\030\003 \001(\005\022\022\n\ngenderShow\030\004 \001(\t\022\013\n\003age\030\005 " +
+      "\001(\005\022\r\n\005phone\030\006 \001(\t\022\027\n\017projectNameList\030\007 " +
+      "\003(\t\022\021\n\tdiagnosis\030\010 \001(\t\022\023\n\013create_time\030\t " +
+      "\001(\t\022\016\n\006status\030\n \001(\005\022\022\n\nstatusShow\030\013 \001(\t\022" +
+      "\034\n\024desensitizationPhone\030\014 \001(\t\"\276\001\n\025ListEx" +
+      "ecRecordRequest\022\017\n\007orderNo\030\001 \001(\t\022\016\n\006stat" +
+      "us\030\002 \001(\005\022\026\n\016mechanism_code\030\003 \001(\t\022\024\n\014pati" +
+      "ent_name\030\004 \001(\t\022\027\n\017physiotherapist\030\006 \001(\t\022" +
+      "\016\n\006source\030\007 \001(\005\022\014\n\004page\030\010 \001(\005\022\021\n\tpage_si" +
+      "ze\030\t \001(\005\022\014\n\004type\030\n \001(\005\"\262\001\n\027OrderAndroidP" +
+      "ageRequest\022\016\n\006status\030\001 \001(\005\022\026\n\016mechanism_" +
+      "code\030\002 \001(\t\022\024\n\014patient_name\030\003 \001(\t\022\021\n\tplan" +
+      "_name\030\004 \001(\t\022\014\n\004mine\030\005 \001(\005\022\014\n\004page\030\006 \001(\005\022" +
+      "\021\n\tpage_size\030\007 \001(\005\022\027\n\017physiotherapist\030\010 " +
+      "\001(\t\"X\n\030OrderAndroidPageResponse\022-\n\005items" +
+      "\030\001 \003(\0132\036.thallo.OrderAndroidExecRecord\022\r" +
+      "\n\005total\030\002 \001(\005\"\331\002\n\026OrderAndroidExecRecord" +
+      "\022\n\n\002id\030\001 \001(\005\022\021\n\tplan_name\030\002 \001(\t\022\024\n\014patie" +
+      "nt_name\030\003 \001(\t\022\027\n\017physiotherapist\030\004 \001(\t\022\020" +
+      "\n\010duration\030\005 \001(\005\022\016\n\006status\030\006 \001(\005\022\023\n\013stat" +
+      "us_show\030\007 \001(\t\022\021\n\texec_time\030\010 \001(\t\022\022\n\nstar" +
+      "t_time\030\t \001(\t\022\020\n\010end_time\030\n \001(\t\022\026\n\016mechan" +
+      "ism_code\030\013 \001(\t\022\021\n\tplan_info\030\014 \001(\t\022\033\n\023is_" +
+      "contain_sub_plan\030\r \001(\010\0229\n\ndetailList\030\016 \003" +
+      "(\0132%.thallo.OrderExecRecordDetailRespons" +
+      "e\"\240\001\n\035OrderExecRecordDetailResponse\022\n\n\002i" +
+      "d\030\001 \001(\005\022\026\n\016mechanism_code\030\002 \001(\t\022\017\n\007order" +
+      "Id\030\003 \001(\005\022\024\n\014execRecordId\030\004 \001(\005\022\014\n\004name\030\005" +
+      " \001(\t\022\r\n\005state\030\006 \001(\005\022\027\n\017physiotherapist\030\007" +
+      " \001(\t\"`\n\026ListExecRecordResponse\0227\n\005items\030" +
+      "\001 \003(\0132(.thallo.ExternalTreatmentOrderExe" +
+      "cRecord\022\r\n\005total\030\002 \001(\005\"o\n\013ExecRequest\022\n\n" +
+      "\002id\030\001 \001(\005\022\021\n\toperation\030\002 \001(\005\022\027\n\017physioth" +
+      "erapist\030\003 \001(\t\022\026\n\016treatment_room\030\004 \001(\t\022\020\n" +
+      "\010bed_code\030\005 \001(\t\"b\n\020BatchExecRequest\022\013\n\003i" +
+      "ds\030\001 \003(\005\022\027\n\017physiotherapist\030\002 \001(\t\022\026\n\016tre" +
+      "atment_room\030\003 \001(\t\022\020\n\010bed_code\030\004 \001(\t\"#\n\025P" +
+      "rintSituationRequest\022\n\n\002id\030\001 \001(\005\"W\n\026Prin" +
+      "tSituationResponse\022=\n\010projects\030\001 \003(\0132+.t" +
+      "hallo.ExternalTreatmentOrderProjectDetai" +
+      "l\"\"\n\024GetExecRecordRequest\022\n\n\002id\030\001 \001(\005\"\235\005" +
+      "\n\025GetExecRecordResponse\022\n\n\002id\030\001 \001(\005\022\020\n\010o" +
+      "rder_id\030\n \001(\005\022\021\n\tplan_code\030\013 \001(\t\022\021\n\tplan" +
+      "_name\030\002 \001(\t\022\026\n\016treatment_room\030\003 \001(\t\022\016\n\006d" +
+      "octor\030\004 \001(\t\022\027\n\017physiotherapist\030\005 \001(\t\022\020\n\010" +
+      "duration\030\006 \001(\005\022\016\n\006status\030\010 \001(\005\022\023\n\013create" +
+      "_time\030\t \001(\t\022\021\n\texec_time\030\017 \001(\t\022\022\n\nstart_" +
+      "time\030\014 \001(\t\022\020\n\010end_time\030\r \001(\t\022\026\n\016mechanis" +
+      "m_code\030\020 \001(\t\022\024\n\014patient_name\030\021 \001(\t\0229\n\tac" +
+      "upoints\030\' \003(\0132&.thallo.GetExecRecordResp" +
+      "onse.Acupoint\022\016\n\006gender\030( \001(\005\022\013\n\003age\030) \001" +
+      "(\005\022\r\n\005phone\030* \001(\t\0220\n\tplan_info\030\022 \001(\0132\035.t" +
+      "hallo.ExternalTreatmentPlan\032t\n\010Acupoint\022" +
+      "\025\n\racupoint_code\030\001 \001(\t\022\025\n\racupoint_name\030" +
+      "\002 \001(\t\022:\n\tknowledge\030\003 \001(\0132\'.thallo.GetExe" +
+      "cRecordResponse.knowledge\032R\n\tknowledge\022\020" +
+      "\n\010position\030\001 \001(\t\022\021\n\tattending\030\002 \001(\t\022\021\n\to" +
+      "peration\030\003 \001(\t\022\r\n\005taboo\030\004 \001(\t\"\275\001\n\021OrderC" +
+      "ompensation\022\n\n\002id\030\001 \001(\005\022\022\n\npatient_id\030\002 " +
+      "\001(\t\022\025\n\routpatient_no\030\003 \001(\t\022\025\n\rimplement_" +
+      "ids\030\004 \001(\t\022\020\n\010order_no\030\005 \001(\t\022\016\n\006status\030\006 " +
+      "\001(\005\022\016\n\006result\030\007 \001(\t\022\023\n\013create_time\030\010 \001(\t" +
+      "\022\023\n\013update_time\030\t \001(\t\"\035\n\016InvalidRequest\022" +
+      "\013\n\003ids\030\001 \003(\005\"\257\001\n\032AppointmentExecPageRequ" +
+      "est\022\014\n\004page\030\001 \001(\005\022\021\n\tpage_size\030\002 \001(\005\022\020\n\010" +
+      "planName\030\003 \001(\t\022\023\n\013patientName\030\004 \001(\t\022\016\n\006s" +
+      "tatus\030\005 \001(\005\022\025\n\rmechanismCode\030\006 \001(\t\022\021\n\tbe" +
+      "ginTime\030\007 \001(\t\022\017\n\007endTime\030\010 \001(\t\">\n\023BatchA" +
+      "ppointRequest\022\016\n\006idList\030\001 \003(\005\022\027\n\017appoint" +
+      "mentTime\030\002 \001(\t\"&\n\030AppointmentCancelReque" +
+      "st\022\n\n\002id\030\001 \001(\005\"\252\002\n\033AppointmentExecPageRe" +
+      "sponse\022\r\n\005total\030\001 \001(\005\022J\n\005items\030\002 \003(\0132;.t" +
+      "hallo.AppointmentExecPageResponse.Appoin" +
+      "tmentExecPageList\032\257\001\n\027AppointmentExecPag" +
+      "eList\022\n\n\002id\030\001 \001(\005\022\017\n\007orderNo\030\002 \001(\t\022\023\n\013pr" +
+      "ojectName\030\003 \001(\t\022\023\n\013patientName\030\004 \001(\t\022\020\n\010" +
+      "planName\030\005 \001(\t\022\027\n\017appointmentTime\030\006 \001(\t\022" +
+      "\016\n\006status\030\007 \001(\005\022\022\n\nstatusShow\030\010 \001(\t\"N\n\033U" +
+      "pdateTreatmentStateRequest\022\026\n\016exec_recor" +
+      "d_id\030\001 \001(\005\022\027\n\017treatment_state\030\002 \001(\005\"U\n\037B" +
+      "atchUpdateTreatmentListRequest\0222\n\005items\030" +
+      "\001 \003(\0132#.thallo.BatchUpdateTreatmentReque" +
+      "st\"B\n\033BatchUpdateTreatmentRequest\022\n\n\002id\030" +
+      "\001 \001(\005\022\027\n\017physiotherapist\030\002 \001(\t\"2\n\030Treatm" +
+      "entBtnStateRequest\022\026\n\016exec_record_id\030\001 \001" +
+      "(\005\"*\n\031TreatmentBtnStateResponse\022\r\n\005state" +
+      "\030\001 \001(\0052\277\023\n\014OrderService\022v\n\006Create\022\032.thal" +
+      "lo.OrderCreateRequest\032\036.thallo.ExternalT" +
+      "reatmentOrder\"0\202\323\344\223\002*\"%/v1/external_trea" +
+      "tment_execution_plan:\001*\022g\n\003Get\022\027.thallo." +
+      "OrderGetRequest\032\023.thallo.OrderDetail\"2\202\323" +
+      "\344\223\002,\022*/v1/external_treatment_execution_p" +
+      "lan/{id}\022j\n\004List\022\030.thallo.OrderPageReque" +
+      "st\032\031.thallo.OrderPageResponse\"-\202\323\344\223\002\'\022%/" +
+      "v1/external_treatment_execution_plan\022v\n\n" +
+      "OrderPrint\022\026.thallo.OrderNoRequest\032\032.tha" +
+      "llo.OrderPrintResponse\"4\202\323\344\223\002.\022,/v1/exte" +
+      "rnal_treatment_order/print/{orderNo}\022\202\001\n" +
+      "\016OrderStatistic\022\026.thallo.OrderNoRequest\032" +
+      "\036.thallo.OrderStatisticResponse\"8\202\323\344\223\0022\022" +
+      "0/v1/external_treatment_order/statistic/" +
+      "{orderNo}\022\205\001\n\016ListExecRecord\022\035.thallo.Li" +
+      "stExecRecordRequest\032\036.thallo.ListExecRec" +
+      "ordResponse\"4\202\323\344\223\002.\022,/v1/external_treatm" +
+      "ent_execution_plan/record\022\234\001\n\023Appointmen" +
+      "tExecPage\022\".thallo.AppointmentExecPageRe" +
+      "quest\032#.thallo.AppointmentExecPageRespon" +
+      "se\"<\202\323\344\223\0026\0224/v1/external_treatment_execu" +
+      "tion_plan/appoint/record\022\207\001\n\020BatchAppoin" +
+      "tment\022\033.thallo.BatchAppointRequest\032\026.goo" +
+      "gle.protobuf.Empty\">\202\323\344\223\0028\"3/v1/external" +
+      "_treatment_execution_plan/batch/appoint:" +
+      "\001*\022\216\001\n\021AppointmentCancel\022 .thallo.Appoin" +
+      "tmentCancelRequest\032\026.google.protobuf.Emp" +
+      "ty\"?\202\323\344\223\0029\"4/v1/external_treatment_execu" +
+      "tion_plan/appoint/cancel:\001*\022\244\001\n\026QueryAll" +
+      "ExecRecordPage\022\037.thallo.OrderAndroidPage" +
+      "Request\032 .thallo.OrderAndroidPageRespons" +
+      "e\"G\202\323\344\223\002A\"</v1/external_treatment_execut" +
+      "ion_plan/queryAllExecRecordPage:\001*\022q\n\004Ex" +
+      "ec\022\023.thallo.ExecRequest\032\026.google.protobu" +
+      "f.Empty\"<\202\323\344\223\0026\0321/v1/external_treatment_" +
+      "execution_plan/record/exec:\001*\022\201\001\n\tBatchE" +
+      "xec\022\030.thallo.BatchExecRequest\032\026.google.p" +
+      "rotobuf.Empty\"B\202\323\344\223\002<\0327/v1/external_trea" +
+      "tment_execution_plan/record/batch_exec:\001" +
+      "*\022\212\001\n\016PrintSituation\022\035.thallo.PrintSitua" +
+      "tionRequest\032\036.thallo.PrintSituationRespo" +
+      "nse\"9\202\323\344\223\0023\0221/v1/external_treatment_exec" +
+      "ution_plan/record/{id}\022\216\001\n\rGetExecRecord" +
+      "\022\034.thallo.GetExecRecordRequest\032\035.thallo." +
+      "GetExecRecordResponse\"@\202\323\344\223\002:\0228/v1/exter" +
+      "nal_treatment_execution_plan/record/deta" +
+      "il/{id}\022z\n\007Invalid\022\026.thallo.InvalidReque" +
+      "st\032\026.google.protobuf.Empty\"?\202\323\344\223\0029\0324/v1/" +
+      "external_treatment_execution_plan/record" +
+      "/invalid:\001*\022\235\001\n\024UpdateTreatmentState\022#.t" +
+      "hallo.UpdateTreatmentStateRequest\032\026.goog" +
+      "le.protobuf.Empty\"H\202\323\344\223\002B\032=/v1/external_" +
+      "treatment_execution_plan/record/treatmen" +
+      "t_status:\001*\022\245\001\n\024GetTreatmentBtnState\022 .t" +
+      "hallo.TreatmentBtnStateRequest\032!.thallo." +
+      "TreatmentBtnStateResponse\"H\202\323\344\223\002B\022@/v1/e" +
+      "xternal_treatment_execution_plan/record/" +
+      "treatment_btn_state\022\242\001\n\026UpdatePhysiother" +
+      "apists\022\'.thallo.BatchUpdateTreatmentList" +
+      "Request\032\026.google.protobuf.Empty\"G\202\323\344\223\002A\032" +
+      "</v1/external_treatment_execution_plan/u" +
+      "pdatePhysiotherapists:\001*BL\n\006thalloB\022Thal" +
+      "loOrderServiceZ.gitlab.yzygs.com/physici" +
+      "an/idl/go/thallo/orderb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
