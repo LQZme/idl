@@ -289,6 +289,8 @@ message ExternalTreatmentOrderExecRecord {
   string appointment_time = 23;
   // 方案快照
   string plan_info = 24;
+  //医嘱事项
+  string remark = 25;
 }
 
 message OrderCreateRequest {
