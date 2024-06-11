@@ -36,7 +36,7 @@ type ExternalConsumableServiceClient interface {
 	// 处方引用缺失耗材弹窗标识和明细
 	GetLackConsumableList(ctx context.Context, in *ListByProjectRequest, opts ...grpc.CallOption) (*LackConsumableAllResponse, error)
 	// 开立外治根据方案计算耗材
-	GetListByProject(ctx context.Context, in *ListByProjectRequest, opts ...grpc.CallOption) (*ExternalConsumableListResponse, error)
+	GetListByProject(ctx context.Context, in *ListByProjectRequest, opts ...grpc.CallOption) (*GetListByProjectResponse, error)
 	// 获取机构下授权耗材列表
 	GetAuthList(ctx context.Context, in *GetAuthListRequest, opts ...grpc.CallOption) (*GetAuthListResponse, error)
 }
@@ -103,8 +103,8 @@ func (c *externalConsumableServiceClient) GetLackConsumableList(ctx context.Cont
 	return out, nil
 }
 
-func (c *externalConsumableServiceClient) GetListByProject(ctx context.Context, in *ListByProjectRequest, opts ...grpc.CallOption) (*ExternalConsumableListResponse, error) {
-	out := new(ExternalConsumableListResponse)
+func (c *externalConsumableServiceClient) GetListByProject(ctx context.Context, in *ListByProjectRequest, opts ...grpc.CallOption) (*GetListByProjectResponse, error) {
+	out := new(GetListByProjectResponse)
 	err := c.cc.Invoke(ctx, "/thallo.ExternalConsumableService/GetListByProject", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -138,7 +138,7 @@ type ExternalConsumableServiceServer interface {
 	// 处方引用缺失耗材弹窗标识和明细
 	GetLackConsumableList(context.Context, *ListByProjectRequest) (*LackConsumableAllResponse, error)
 	// 开立外治根据方案计算耗材
-	GetListByProject(context.Context, *ListByProjectRequest) (*ExternalConsumableListResponse, error)
+	GetListByProject(context.Context, *ListByProjectRequest) (*GetListByProjectResponse, error)
 	// 获取机构下授权耗材列表
 	GetAuthList(context.Context, *GetAuthListRequest) (*GetAuthListResponse, error)
 	mustEmbedUnimplementedExternalConsumableServiceServer()
@@ -166,7 +166,7 @@ func (UnimplementedExternalConsumableServiceServer) GetSingle(context.Context, *
 func (UnimplementedExternalConsumableServiceServer) GetLackConsumableList(context.Context, *ListByProjectRequest) (*LackConsumableAllResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetLackConsumableList not implemented")
 }
-func (UnimplementedExternalConsumableServiceServer) GetListByProject(context.Context, *ListByProjectRequest) (*ExternalConsumableListResponse, error) {
+func (UnimplementedExternalConsumableServiceServer) GetListByProject(context.Context, *ListByProjectRequest) (*GetListByProjectResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetListByProject not implemented")
 }
 func (UnimplementedExternalConsumableServiceServer) GetAuthList(context.Context, *GetAuthListRequest) (*GetAuthListResponse, error) {

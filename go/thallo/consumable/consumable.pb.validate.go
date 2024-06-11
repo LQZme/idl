@@ -658,6 +658,142 @@ var _ interface {
 	ErrorName() string
 } = ExternalConsumableListResponseValidationError{}
 
+// Validate checks the field values on GetListByProjectResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GetListByProjectResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetListByProjectResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetListByProjectResponseMultiError, or nil if none found.
+func (m *GetListByProjectResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetListByProjectResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, GetListByProjectResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, GetListByProjectResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return GetListByProjectResponseValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return GetListByProjectResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetListByProjectResponseMultiError is an error wrapping multiple validation
+// errors returned by GetListByProjectResponse.ValidateAll() if the designated
+// constraints aren't met.
+type GetListByProjectResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetListByProjectResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetListByProjectResponseMultiError) AllErrors() []error { return m }
+
+// GetListByProjectResponseValidationError is the validation error returned by
+// GetListByProjectResponse.Validate if the designated constraints aren't met.
+type GetListByProjectResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetListByProjectResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetListByProjectResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetListByProjectResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetListByProjectResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetListByProjectResponseValidationError) ErrorName() string {
+	return "GetListByProjectResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetListByProjectResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetListByProjectResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetListByProjectResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetListByProjectResponseValidationError{}
+
 // Validate checks the field values on ExternalConsumablePageRequest with the
 // rules defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
@@ -1034,6 +1170,116 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = ExternalConsumableVOResponseValidationError{}
+
+// Validate checks the field values on GetVOByProject with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *GetVOByProject) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetVOByProject with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in GetVOByProjectMultiError,
+// or nil if none found.
+func (m *GetVOByProject) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetVOByProject) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for Code
+
+	// no validation rules for Name
+
+	// no validation rules for Unit
+
+	// no validation rules for Type
+
+	if len(errors) > 0 {
+		return GetVOByProjectMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetVOByProjectMultiError is an error wrapping multiple validation errors
+// returned by GetVOByProject.ValidateAll() if the designated constraints
+// aren't met.
+type GetVOByProjectMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetVOByProjectMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetVOByProjectMultiError) AllErrors() []error { return m }
+
+// GetVOByProjectValidationError is the validation error returned by
+// GetVOByProject.Validate if the designated constraints aren't met.
+type GetVOByProjectValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetVOByProjectValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetVOByProjectValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetVOByProjectValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetVOByProjectValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetVOByProjectValidationError) ErrorName() string { return "GetVOByProjectValidationError" }
+
+// Error satisfies the builtin error interface
+func (e GetVOByProjectValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetVOByProject.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetVOByProjectValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetVOByProjectValidationError{}
 
 // Validate checks the field values on ExternalConsumableAddRequest with the
 // rules defined in the proto definition for this message. If any rules are

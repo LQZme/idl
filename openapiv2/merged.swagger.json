@@ -5242,7 +5242,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/thalloExternalConsumableListResponse"
+							"$ref": "#/definitions/thalloGetListByProjectResponse"
 						}
 					},
 					"default": {
@@ -37242,6 +37242,19 @@
 			},
 			"type": "object"
 		},
+		"thalloGetListByProjectResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/thalloGetVOByProject",
+						"type": "object"
+					},
+					"title": "耗材列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"thalloGetPlansResponse": {
 			"properties": {
 				"items": {
@@ -37254,6 +37267,30 @@
 				"total": {
 					"format": "int32",
 					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"thalloGetVOByProject": {
+			"properties": {
+				"code": {
+					"title": "耗材编码",
+					"type": "string"
+				},
+				"id": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"name": {
+					"title": "耗材名称",
+					"type": "string"
+				},
+				"type": {
+					"type": "string"
+				},
+				"unit": {
+					"title": "耗材单位",
+					"type": "string"
 				}
 			},
 			"type": "object"
