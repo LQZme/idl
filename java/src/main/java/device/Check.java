@@ -38375,6 +38375,26 @@ public final class Check {
      */
     com.google.protobuf.ByteString
         getContentBytes();
+
+    /**
+     * <pre>
+     * 当前报告id
+     * </pre>
+     *
+     * <code>string reportId = 3;</code>
+     * @return The reportId.
+     */
+    java.lang.String getReportId();
+    /**
+     * <pre>
+     * 当前报告id
+     * </pre>
+     *
+     * <code>string reportId = 3;</code>
+     * @return The bytes for reportId.
+     */
+    com.google.protobuf.ByteString
+        getReportIdBytes();
   }
   /**
    * Protobuf type {@code device.CheckIdContentRequest}
@@ -38391,6 +38411,7 @@ public final class Check {
     private CheckIdContentRequest() {
       checkId_ = "";
       content_ = "";
+      reportId_ = "";
     }
 
     @java.lang.Override
@@ -38507,6 +38528,53 @@ public final class Check {
       }
     }
 
+    public static final int REPORTID_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object reportId_ = "";
+    /**
+     * <pre>
+     * 当前报告id
+     * </pre>
+     *
+     * <code>string reportId = 3;</code>
+     * @return The reportId.
+     */
+    @java.lang.Override
+    public java.lang.String getReportId() {
+      java.lang.Object ref = reportId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        reportId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 当前报告id
+     * </pre>
+     *
+     * <code>string reportId = 3;</code>
+     * @return The bytes for reportId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getReportIdBytes() {
+      java.lang.Object ref = reportId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        reportId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -38527,6 +38595,9 @@ public final class Check {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(content_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, content_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, reportId_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -38541,6 +38612,9 @@ public final class Check {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(content_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, content_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, reportId_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -38561,6 +38635,8 @@ public final class Check {
           .equals(other.getCheckId())) return false;
       if (!getContent()
           .equals(other.getContent())) return false;
+      if (!getReportId()
+          .equals(other.getReportId())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -38576,6 +38652,8 @@ public final class Check {
       hash = (53 * hash) + getCheckId().hashCode();
       hash = (37 * hash) + CONTENT_FIELD_NUMBER;
       hash = (53 * hash) + getContent().hashCode();
+      hash = (37 * hash) + REPORTID_FIELD_NUMBER;
+      hash = (53 * hash) + getReportId().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -38709,6 +38787,7 @@ public final class Check {
         bitField0_ = 0;
         checkId_ = "";
         content_ = "";
+        reportId_ = "";
         return this;
       }
 
@@ -38747,6 +38826,9 @@ public final class Check {
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.content_ = content_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.reportId_ = reportId_;
         }
       }
 
@@ -38804,6 +38886,11 @@ public final class Check {
           bitField0_ |= 0x00000002;
           onChanged();
         }
+        if (!other.getReportId().isEmpty()) {
+          reportId_ = other.reportId_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -38840,6 +38927,11 @@ public final class Check {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
+              case 26: {
+                reportId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -39037,6 +39129,98 @@ public final class Check {
         checkByteStringIsUtf8(value);
         content_ = value;
         bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object reportId_ = "";
+      /**
+       * <pre>
+       * 当前报告id
+       * </pre>
+       *
+       * <code>string reportId = 3;</code>
+       * @return The reportId.
+       */
+      public java.lang.String getReportId() {
+        java.lang.Object ref = reportId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          reportId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 当前报告id
+       * </pre>
+       *
+       * <code>string reportId = 3;</code>
+       * @return The bytes for reportId.
+       */
+      public com.google.protobuf.ByteString
+          getReportIdBytes() {
+        java.lang.Object ref = reportId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          reportId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 当前报告id
+       * </pre>
+       *
+       * <code>string reportId = 3;</code>
+       * @param value The reportId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setReportId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        reportId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 当前报告id
+       * </pre>
+       *
+       * <code>string reportId = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearReportId() {
+        reportId_ = getDefaultInstance().getReportId();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 当前报告id
+       * </pre>
+       *
+       * <code>string reportId = 3;</code>
+       * @param value The bytes for reportId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setReportIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        reportId_ = value;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -39372,59 +39556,59 @@ public final class Check {
       "tIdB\r\n\013_clinicCodeB\n\n\010_visitNoB\022\n\020_inspe" +
       "ctTypeCodeB\025\n\023_inspectProjectCode\"%\n\025Che" +
       "ckIdStatusResponse\022\014\n\004flag\030\001 \001(\010\"!\n\016Chec" +
-      "kIdRequest\022\017\n\007checkId\030\001 \001(\t\"9\n\025CheckIdCo" +
+      "kIdRequest\022\017\n\007checkId\030\001 \001(\t\"K\n\025CheckIdCo" +
       "ntentRequest\022\017\n\007checkId\030\001 \001(\t\022\017\n\007content" +
-      "\030\002 \001(\t*\257\001\n\014Check_Status\022\013\n\007WAITING\020\000\022\010\n\004" +
-      "DONE\020\n\022\026\n\022PENDING_EVALUATION\020\013\022\r\n\tCANCEL" +
-      "LED\020\024\022\025\n\021REPORT_GENERATING\020\036\022\032\n\026REPORT_G" +
-      "ENERATE_FAILED\020(\022\030\n\024REPORT_WAITING_EDITE" +
-      "\0202\022\024\n\020REPORT_PUBLISHED\020<2\335\r\n\014CheckServic" +
-      "e\022u\n\016UploadInfrared\022\033.device.InfraredDat" +
-      "aRequest\032\032.device.InfraredVoResponse\"*\202\323" +
-      "\344\223\002$\"\037/infrared-check/infrared/upload:\001*" +
-      "\022\214\001\n\024QueryClinicCheckList\022\".device.Clini" +
-      "cCheckQueryDtoRequest\032#.device.CheckInfo" +
-      "ListVoPageResponse\"+\202\323\344\223\002%\" /infrared-ch" +
-      "eck/clinicCheck/list:\001*\022\214\001\n\024QueryDeviceC" +
-      "heckList\022\".device.DeviceCheckQueryDtoReq" +
-      "uest\032#.device.CheckInfoListVoPageRespons" +
-      "e\"+\202\323\344\223\002%\" /infrared-check/deviceCheck/l" +
-      "ist:\001*\022\200\001\n\027CreateClinicCheckRecord\022\023.dev" +
-      "ice.CheckRecord\032\033.device.CreateCheckResp" +
-      "onse\"3\202\323\344\223\002-\"(/infrared-check/clinicChec" +
-      "k/createRecord:\001*\022\220\001\n\027CreateDeviceCheckR" +
-      "ecord\022).device.CreateCheckRecordInsertDt" +
-      "oRequest\032\025.device.CheckRecordVo\"3\202\323\344\223\002-\"" +
-      "(/infrared-check/deviceCheck/createRecor" +
-      "d:\001*\022\177\n\023GetDeviceCheckAlias\022\027.device.Dev" +
-      "iceSnRequest\032\034.device.CheckAliasVoRespon" +
-      "se\"1\202\323\344\223\002+\022)/infrared-check/deviceCheck/" +
-      "getCheckAlias\022q\n\rGetRecordById\022\026.device." +
-      "CheckIdRequest\032\025.device.CheckRecordVo\"1\202" +
-      "\323\344\223\002+\022)/infrared-check/clinicCheck/getRe" +
-      "cordById\022\206\001\n\025UpdateStatusByCheckId\022\034.dev" +
-      "ice.CheckIdStatusRequest\032\035.device.CheckI" +
-      "dStatusResponse\"0\202\323\344\223\002*\"%/infrared-check" +
-      "/updateStatusByCheckId:\001*\022q\n\014GetLastChec" +
-      "k\022\030.device.CheckLastRequest\032\025.device.Che" +
-      "ckRecordVo\"0\202\323\344\223\002*\022(/infrared-check/clin" +
-      "icCheck/getLastCheck\022\203\001\n\025GetLastCheckAll" +
-      "Status\022\030.device.CheckLastRequest\032\025.devic" +
-      "e.CheckRecordVo\"9\202\323\344\223\0023\0221/infrared-check" +
-      "/clinicCheck/getLastCheckAllStatus\022\211\001\n\026U" +
-      "pdateContentByCheckId\022\035.device.CheckIdCo" +
-      "ntentRequest\032\035.device.CheckIdStatusRespo" +
-      "nse\"1\202\323\344\223\002+\"&/infrared-check/UpdateConte" +
-      "ntByCheckId:\001*\022\221\001\n\026GetCheckListByCheckId" +
-      "s\022\027.device.CheckIdsRequest\032\037.device.Chec" +
-      "kInfoListVoResponse\"=\202\323\344\223\0027\"2/infrared-c" +
-      "heck/clinicCheck/getCheckListByCheckIds:" +
-      "\001*\022\213\001\n\020SaveInfraredTemp\022\037.device.SaveInf" +
-      "raredTempRequest\032 .device.SaveInfraredTe" +
-      "mpResponse\"4\202\323\344\223\002.\")/infrared-check/infr" +
-      "ared/saveInfraredTemp:\001*B9\n\006deviceB\005Chec" +
-      "kZ(gitlab.yzygs.com/physician/idl/go/dev" +
-      "iceb\006proto3"
+      "\030\002 \001(\t\022\020\n\010reportId\030\003 \001(\t*\257\001\n\014Check_Statu" +
+      "s\022\013\n\007WAITING\020\000\022\010\n\004DONE\020\n\022\026\n\022PENDING_EVAL" +
+      "UATION\020\013\022\r\n\tCANCELLED\020\024\022\025\n\021REPORT_GENERA" +
+      "TING\020\036\022\032\n\026REPORT_GENERATE_FAILED\020(\022\030\n\024RE" +
+      "PORT_WAITING_EDITE\0202\022\024\n\020REPORT_PUBLISHED" +
+      "\020<2\335\r\n\014CheckService\022u\n\016UploadInfrared\022\033." +
+      "device.InfraredDataRequest\032\032.device.Infr" +
+      "aredVoResponse\"*\202\323\344\223\002$\"\037/infrared-check/" +
+      "infrared/upload:\001*\022\214\001\n\024QueryClinicCheckL" +
+      "ist\022\".device.ClinicCheckQueryDtoRequest\032" +
+      "#.device.CheckInfoListVoPageResponse\"+\202\323" +
+      "\344\223\002%\" /infrared-check/clinicCheck/list:\001" +
+      "*\022\214\001\n\024QueryDeviceCheckList\022\".device.Devi" +
+      "ceCheckQueryDtoRequest\032#.device.CheckInf" +
+      "oListVoPageResponse\"+\202\323\344\223\002%\" /infrared-c" +
+      "heck/deviceCheck/list:\001*\022\200\001\n\027CreateClini" +
+      "cCheckRecord\022\023.device.CheckRecord\032\033.devi" +
+      "ce.CreateCheckResponse\"3\202\323\344\223\002-\"(/infrare" +
+      "d-check/clinicCheck/createRecord:\001*\022\220\001\n\027" +
+      "CreateDeviceCheckRecord\022).device.CreateC" +
+      "heckRecordInsertDtoRequest\032\025.device.Chec" +
+      "kRecordVo\"3\202\323\344\223\002-\"(/infrared-check/devic" +
+      "eCheck/createRecord:\001*\022\177\n\023GetDeviceCheck" +
+      "Alias\022\027.device.DeviceSnRequest\032\034.device." +
+      "CheckAliasVoResponse\"1\202\323\344\223\002+\022)/infrared-" +
+      "check/deviceCheck/getCheckAlias\022q\n\rGetRe" +
+      "cordById\022\026.device.CheckIdRequest\032\025.devic" +
+      "e.CheckRecordVo\"1\202\323\344\223\002+\022)/infrared-check" +
+      "/clinicCheck/getRecordById\022\206\001\n\025UpdateSta" +
+      "tusByCheckId\022\034.device.CheckIdStatusReque" +
+      "st\032\035.device.CheckIdStatusResponse\"0\202\323\344\223\002" +
+      "*\"%/infrared-check/updateStatusByCheckId" +
+      ":\001*\022q\n\014GetLastCheck\022\030.device.CheckLastRe" +
+      "quest\032\025.device.CheckRecordVo\"0\202\323\344\223\002*\022(/i" +
+      "nfrared-check/clinicCheck/getLastCheck\022\203" +
+      "\001\n\025GetLastCheckAllStatus\022\030.device.CheckL" +
+      "astRequest\032\025.device.CheckRecordVo\"9\202\323\344\223\002" +
+      "3\0221/infrared-check/clinicCheck/getLastCh" +
+      "eckAllStatus\022\211\001\n\026UpdateContentByCheckId\022" +
+      "\035.device.CheckIdContentRequest\032\035.device." +
+      "CheckIdStatusResponse\"1\202\323\344\223\002+\"&/infrared" +
+      "-check/UpdateContentByCheckId:\001*\022\221\001\n\026Get" +
+      "CheckListByCheckIds\022\027.device.CheckIdsReq" +
+      "uest\032\037.device.CheckInfoListVoResponse\"=\202" +
+      "\323\344\223\0027\"2/infrared-check/clinicCheck/getCh" +
+      "eckListByCheckIds:\001*\022\213\001\n\020SaveInfraredTem" +
+      "p\022\037.device.SaveInfraredTempRequest\032 .dev" +
+      "ice.SaveInfraredTempResponse\"4\202\323\344\223\002.\")/i" +
+      "nfrared-check/infrared/saveInfraredTemp:" +
+      "\001*B9\n\006deviceB\005CheckZ(gitlab.yzygs.com/ph" +
+      "ysician/idl/go/deviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -39568,7 +39752,7 @@ public final class Check {
     internal_static_device_CheckIdContentRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_CheckIdContentRequest_descriptor,
-        new java.lang.String[] { "CheckId", "Content", });
+        new java.lang.String[] { "CheckId", "Content", "ReportId", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

@@ -16097,6 +16097,10 @@
 				"content": {
 					"title": "content内容",
 					"type": "string"
+				},
+				"reportId": {
+					"title": "当前报告id",
+					"type": "string"
 				}
 			},
 			"type": "object"
