@@ -26,6 +26,10 @@ type InfraredCheckServiceClient interface {
 	GetTInfraredCheck(ctx context.Context, in *GetTInfraredCheckRequest, opts ...grpc.CallOption) (*ListInfraredCheckResponse, error)
 	// 创建红外检查数据
 	CreateTInfraredCheck(ctx context.Context, in *CreateTInfraredCheckRequest, opts ...grpc.CallOption) (*CreateTInfraredCheckResponse, error)
+	// 更新红外检查数据
+	UpdateTInfraredCheck(ctx context.Context, in *UpdateTInfraredCheckRequest, opts ...grpc.CallOption) (*UpdateTInfraredCheckResponse, error)
+	// 更新红外检查数据
+	UpdateBatchTInfraredCheck(ctx context.Context, in *UpdateBatchTInfraredCheckRequest, opts ...grpc.CallOption) (*UpdateTInfraredCheckResponse, error)
 	// 接收红外检查完成通知
 	NotifyInfraredCheckFinish(ctx context.Context, in *InfraredCheckFinishRequest, opts ...grpc.CallOption) (*InfraredCheckFinishResponse, error)
 	// 查询红外检查影像数据
@@ -58,6 +62,24 @@ func (c *infraredCheckServiceClient) CreateTInfraredCheck(ctx context.Context, i
 	return out, nil
 }
 
+func (c *infraredCheckServiceClient) UpdateTInfraredCheck(ctx context.Context, in *UpdateTInfraredCheckRequest, opts ...grpc.CallOption) (*UpdateTInfraredCheckResponse, error) {
+	out := new(UpdateTInfraredCheckResponse)
+	err := c.cc.Invoke(ctx, "/data.medical.InfraredCheckService/UpdateTInfraredCheck", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *infraredCheckServiceClient) UpdateBatchTInfraredCheck(ctx context.Context, in *UpdateBatchTInfraredCheckRequest, opts ...grpc.CallOption) (*UpdateTInfraredCheckResponse, error) {
+	out := new(UpdateTInfraredCheckResponse)
+	err := c.cc.Invoke(ctx, "/data.medical.InfraredCheckService/UpdateBatchTInfraredCheck", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *infraredCheckServiceClient) NotifyInfraredCheckFinish(ctx context.Context, in *InfraredCheckFinishRequest, opts ...grpc.CallOption) (*InfraredCheckFinishResponse, error) {
 	out := new(InfraredCheckFinishResponse)
 	err := c.cc.Invoke(ctx, "/data.medical.InfraredCheckService/NotifyInfraredCheckFinish", in, out, opts...)
@@ -84,6 +106,10 @@ type InfraredCheckServiceServer interface {
 	GetTInfraredCheck(context.Context, *GetTInfraredCheckRequest) (*ListInfraredCheckResponse, error)
 	// 创建红外检查数据
 	CreateTInfraredCheck(context.Context, *CreateTInfraredCheckRequest) (*CreateTInfraredCheckResponse, error)
+	// 更新红外检查数据
+	UpdateTInfraredCheck(context.Context, *UpdateTInfraredCheckRequest) (*UpdateTInfraredCheckResponse, error)
+	// 更新红外检查数据
+	UpdateBatchTInfraredCheck(context.Context, *UpdateBatchTInfraredCheckRequest) (*UpdateTInfraredCheckResponse, error)
 	// 接收红外检查完成通知
 	NotifyInfraredCheckFinish(context.Context, *InfraredCheckFinishRequest) (*InfraredCheckFinishResponse, error)
 	// 查询红外检查影像数据
@@ -100,6 +126,12 @@ func (UnimplementedInfraredCheckServiceServer) GetTInfraredCheck(context.Context
 }
 func (UnimplementedInfraredCheckServiceServer) CreateTInfraredCheck(context.Context, *CreateTInfraredCheckRequest) (*CreateTInfraredCheckResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateTInfraredCheck not implemented")
+}
+func (UnimplementedInfraredCheckServiceServer) UpdateTInfraredCheck(context.Context, *UpdateTInfraredCheckRequest) (*UpdateTInfraredCheckResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method UpdateTInfraredCheck not implemented")
+}
+func (UnimplementedInfraredCheckServiceServer) UpdateBatchTInfraredCheck(context.Context, *UpdateBatchTInfraredCheckRequest) (*UpdateTInfraredCheckResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method UpdateBatchTInfraredCheck not implemented")
 }
 func (UnimplementedInfraredCheckServiceServer) NotifyInfraredCheckFinish(context.Context, *InfraredCheckFinishRequest) (*InfraredCheckFinishResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method NotifyInfraredCheckFinish not implemented")
@@ -156,6 +188,42 @@ func _InfraredCheckService_CreateTInfraredCheck_Handler(srv interface{}, ctx con
 	return interceptor(ctx, in, info, handler)
 }
 
+func _InfraredCheckService_UpdateTInfraredCheck_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(UpdateTInfraredCheckRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(InfraredCheckServiceServer).UpdateTInfraredCheck(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/data.medical.InfraredCheckService/UpdateTInfraredCheck",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(InfraredCheckServiceServer).UpdateTInfraredCheck(ctx, req.(*UpdateTInfraredCheckRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _InfraredCheckService_UpdateBatchTInfraredCheck_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(UpdateBatchTInfraredCheckRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(InfraredCheckServiceServer).UpdateBatchTInfraredCheck(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/data.medical.InfraredCheckService/UpdateBatchTInfraredCheck",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(InfraredCheckServiceServer).UpdateBatchTInfraredCheck(ctx, req.(*UpdateBatchTInfraredCheckRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _InfraredCheckService_NotifyInfraredCheckFinish_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(InfraredCheckFinishRequest)
 	if err := dec(in); err != nil {
@@ -206,6 +274,14 @@ var InfraredCheckService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "CreateTInfraredCheck",
 			Handler:    _InfraredCheckService_CreateTInfraredCheck_Handler,
+		},
+		{
+			MethodName: "UpdateTInfraredCheck",
+			Handler:    _InfraredCheckService_UpdateTInfraredCheck_Handler,
+		},
+		{
+			MethodName: "UpdateBatchTInfraredCheck",
+			Handler:    _InfraredCheckService_UpdateBatchTInfraredCheck_Handler,
 		},
 		{
 			MethodName: "NotifyInfraredCheckFinish",

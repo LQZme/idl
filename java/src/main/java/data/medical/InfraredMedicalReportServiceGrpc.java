@@ -232,6 +232,37 @@ public final class InfraredMedicalReportServiceGrpc {
     return getUpdateMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<data.medical.InfraredMedicalReportClass.UpdateReportStatusRequest,
+      data.medical.InfraredMedicalReportClass.UpdateReportStatusResponse> getUpdateReportStatusMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "UpdateReportStatus",
+      requestType = data.medical.InfraredMedicalReportClass.UpdateReportStatusRequest.class,
+      responseType = data.medical.InfraredMedicalReportClass.UpdateReportStatusResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<data.medical.InfraredMedicalReportClass.UpdateReportStatusRequest,
+      data.medical.InfraredMedicalReportClass.UpdateReportStatusResponse> getUpdateReportStatusMethod() {
+    io.grpc.MethodDescriptor<data.medical.InfraredMedicalReportClass.UpdateReportStatusRequest, data.medical.InfraredMedicalReportClass.UpdateReportStatusResponse> getUpdateReportStatusMethod;
+    if ((getUpdateReportStatusMethod = InfraredMedicalReportServiceGrpc.getUpdateReportStatusMethod) == null) {
+      synchronized (InfraredMedicalReportServiceGrpc.class) {
+        if ((getUpdateReportStatusMethod = InfraredMedicalReportServiceGrpc.getUpdateReportStatusMethod) == null) {
+          InfraredMedicalReportServiceGrpc.getUpdateReportStatusMethod = getUpdateReportStatusMethod =
+              io.grpc.MethodDescriptor.<data.medical.InfraredMedicalReportClass.UpdateReportStatusRequest, data.medical.InfraredMedicalReportClass.UpdateReportStatusResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "UpdateReportStatus"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.InfraredMedicalReportClass.UpdateReportStatusRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.InfraredMedicalReportClass.UpdateReportStatusResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new InfraredMedicalReportServiceMethodDescriptorSupplier("UpdateReportStatus"))
+              .build();
+        }
+      }
+    }
+    return getUpdateReportStatusMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -350,6 +381,16 @@ public final class InfraredMedicalReportServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getUpdateMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 更新报告状态，仅供脑卒中，乳腺报告使用，待评估状态值为：11
+     * </pre>
+     */
+    public void updateReportStatus(data.medical.InfraredMedicalReportClass.UpdateReportStatusRequest request,
+        io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.UpdateReportStatusResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getUpdateReportStatusMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -401,6 +442,13 @@ public final class InfraredMedicalReportServiceGrpc {
                 data.medical.InfraredMedicalReportClass.InfraredMedicalReport,
                 data.medical.InfraredMedicalReportClass.InfraredMedicalReport>(
                   this, METHODID_UPDATE)))
+          .addMethod(
+            getUpdateReportStatusMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                data.medical.InfraredMedicalReportClass.UpdateReportStatusRequest,
+                data.medical.InfraredMedicalReportClass.UpdateReportStatusResponse>(
+                  this, METHODID_UPDATE_REPORT_STATUS)))
           .build();
     }
   }
@@ -495,6 +543,17 @@ public final class InfraredMedicalReportServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getUpdateMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 更新报告状态，仅供脑卒中，乳腺报告使用，待评估状态值为：11
+     * </pre>
+     */
+    public void updateReportStatus(data.medical.InfraredMedicalReportClass.UpdateReportStatusRequest request,
+        io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.UpdateReportStatusResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getUpdateReportStatusMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -579,6 +638,16 @@ public final class InfraredMedicalReportServiceGrpc {
     public data.medical.InfraredMedicalReportClass.InfraredMedicalReport update(data.medical.InfraredMedicalReportClass.InfraredMedicalReport request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getUpdateMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 更新报告状态，仅供脑卒中，乳腺报告使用，待评估状态值为：11
+     * </pre>
+     */
+    public data.medical.InfraredMedicalReportClass.UpdateReportStatusResponse updateReportStatus(data.medical.InfraredMedicalReportClass.UpdateReportStatusRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getUpdateReportStatusMethod(), getCallOptions(), request);
     }
   }
 
@@ -672,6 +741,17 @@ public final class InfraredMedicalReportServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getUpdateMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 更新报告状态，仅供脑卒中，乳腺报告使用，待评估状态值为：11
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<data.medical.InfraredMedicalReportClass.UpdateReportStatusResponse> updateReportStatus(
+        data.medical.InfraredMedicalReportClass.UpdateReportStatusRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getUpdateReportStatusMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_GET = 0;
@@ -681,6 +761,7 @@ public final class InfraredMedicalReportServiceGrpc {
   private static final int METHODID_GET_DETAIL = 4;
   private static final int METHODID_CREATE = 5;
   private static final int METHODID_UPDATE = 6;
+  private static final int METHODID_UPDATE_REPORT_STATUS = 7;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -726,6 +807,10 @@ public final class InfraredMedicalReportServiceGrpc {
         case METHODID_UPDATE:
           serviceImpl.update((data.medical.InfraredMedicalReportClass.InfraredMedicalReport) request,
               (io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.InfraredMedicalReport>) responseObserver);
+          break;
+        case METHODID_UPDATE_REPORT_STATUS:
+          serviceImpl.updateReportStatus((data.medical.InfraredMedicalReportClass.UpdateReportStatusRequest) request,
+              (io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.UpdateReportStatusResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -795,6 +880,7 @@ public final class InfraredMedicalReportServiceGrpc {
               .addMethod(getGetDetailMethod())
               .addMethod(getCreateMethod())
               .addMethod(getUpdateMethod())
+              .addMethod(getUpdateReportStatusMethod())
               .build();
         }
       }

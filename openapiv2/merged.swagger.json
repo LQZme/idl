@@ -484,6 +484,39 @@
 				]
 			}
 		},
+		"/infrared-check/UpdateContentByCheckId": {
+			"post": {
+				"operationId": "CheckService_UpdateContentByCheckId",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/deviceCheckIdContentRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceCheckIdStatusResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据检查id修改检查内容",
+				"tags": [
+					"CheckService"
+				]
+			}
+		},
 		"/infrared-check/clinicCheck/createRecord": {
 			"post": {
 				"operationId": "CheckService_CreateClinicCheckRecord",
@@ -512,6 +545,39 @@
 					}
 				},
 				"summary": "外部his,素问检查创建接口",
+				"tags": [
+					"CheckService"
+				]
+			}
+		},
+		"/infrared-check/clinicCheck/getCheckListByCheckIds": {
+			"post": {
+				"operationId": "CheckService_GetCheckListByCheckIds",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/deviceCheckIdsRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceCheckInfoListVoResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据checkIds批量获取检查列表信息",
 				"tags": [
 					"CheckService"
 				]
@@ -795,6 +861,39 @@
 					}
 				},
 				"summary": "设备端红外舌面检查列表",
+				"tags": [
+					"CheckService"
+				]
+			}
+		},
+		"/infrared-check/infrared/saveInfraredTemp": {
+			"post": {
+				"operationId": "CheckService_SaveInfraredTemp",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/deviceSaveInfraredTempRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceSaveInfraredTempResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "保存红外图像温窗温宽",
 				"tags": [
 					"CheckService"
 				]
@@ -1348,7 +1447,7 @@
 						"type": "string"
 					},
 					{
-						"description": "检查状态  检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布",
+						"description": "检查状态  检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布",
 						"format": "int64",
 						"in": "query",
 						"name": "checkStatus",
@@ -1511,7 +1610,7 @@
 						"type": "string"
 					},
 					{
-						"description": "检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布",
+						"description": "检查状态 0 待检查 10 已检查 11 待评估 20 已取消 30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布",
 						"format": "int64",
 						"in": "query",
 						"name": "checkStatus",
@@ -1522,6 +1621,13 @@
 						"description": "机构code",
 						"in": "query",
 						"name": "clinicCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "检查类型编码  调用机构管理相关配置获取对应编码",
+						"in": "query",
+						"name": "inspectProjectCode",
 						"required": false,
 						"type": "string"
 					},
@@ -1561,6 +1667,20 @@
 						"name": "size",
 						"required": false,
 						"type": "integer"
+					},
+					{
+						"description": "排序字段 年龄：age 申请时间：applicationTime",
+						"in": "query",
+						"name": "orderBy",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "排序规则 默认降序 false",
+						"in": "query",
+						"name": "ascFlag",
+						"required": false,
+						"type": "boolean"
 					}
 				],
 				"responses": {
@@ -7877,6 +7997,99 @@
 				]
 			}
 		},
+		"/v1/get_check_config": {
+			"get": {
+				"operationId": "MechanismModelConfigService_GetCheckConfig",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/mechanism_model_configGetCheckConfigResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取检查配置",
+				"tags": [
+					"MechanismModelConfigService"
+				]
+			}
+		},
+		"/v1/get_config": {
+			"get": {
+				"operationId": "MechanismModelConfigService_GetConfig",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/mechanism_model_configMechanismModelConfig"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取配置",
+				"tags": [
+					"MechanismModelConfigService"
+				]
+			}
+		},
+		"/v1/get_system_config": {
+			"get": {
+				"operationId": "MechanismModelConfigService_GetSystemConfig",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/mechanism_model_configGetSystemConfigResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取机构和全局配置",
+				"tags": [
+					"MechanismModelConfigService"
+				]
+			}
+		},
 		"/v1/global/agency_push_switch": {
 			"get": {
 				"operationId": "GlobalAgencyPushSwitchService_List",
@@ -8808,6 +9021,72 @@
 				]
 			}
 		},
+		"/v1/infrared/check/update": {
+			"post": {
+				"operationId": "InfraredCheckService_UpdateTInfraredCheck",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalUpdateTInfraredCheckRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalUpdateTInfraredCheckResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新红外检查数据",
+				"tags": [
+					"InfraredCheckService"
+				]
+			}
+		},
+		"/v1/infrared/check/update/batch": {
+			"post": {
+				"operationId": "InfraredCheckService_UpdateBatchTInfraredCheck",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalUpdateBatchTInfraredCheckRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalUpdateTInfraredCheckResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新红外检查数据",
+				"tags": [
+					"InfraredCheckService"
+				]
+			}
+		},
 		"/v1/infrared/check/{checkId}": {
 			"get": {
 				"operationId": "InfraredCheckService_GetTInfraredCheck",
@@ -8960,6 +9239,53 @@
 					}
 				},
 				"summary": "根据check_id获取报告摘要",
+				"tags": [
+					"InfraredMedicalReportService"
+				]
+			}
+		},
+		"/v1/infrared/medical/report/update_status/{report_id}": {
+			"post": {
+				"operationId": "InfraredMedicalReportService_UpdateReportStatus",
+				"parameters": [
+					{
+						"in": "path",
+						"name": "report_id",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"properties": {
+								"status": {
+									"format": "int32",
+									"title": "报告状态",
+									"type": "integer"
+								}
+							},
+							"title": "报告状态请求",
+							"type": "object"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalUpdateReportStatusResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新报告状态，仅供脑卒中，乳腺报告使用，待评估状态值为：11",
 				"tags": [
 					"InfraredMedicalReportService"
 				]
@@ -13726,6 +14052,80 @@
 				]
 			}
 		},
+		"/v1/report/reassess": {
+			"get": {
+				"operationId": "ReportService_ResetAssessReport",
+				"parameters": [
+					{
+						"description": "检查id",
+						"in": "query",
+						"name": "check_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "报告ID",
+						"in": "query",
+						"name": "reportId",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "重新评估报告 (脑卒中，乳腺)",
+				"tags": [
+					"ReportService"
+				]
+			}
+		},
+		"/v1/report/release/batch_report": {
+			"post": {
+				"operationId": "ReportService_GeneBatchReleaseReport",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/reportGeneBatchReleaseReportRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "批量编辑报告数据后更新pdf",
+				"tags": [
+					"ReportService"
+				]
+			}
+		},
 		"/v1/report/release/report": {
 			"get": {
 				"operationId": "ReportService_GeneReleaseReport",
@@ -14107,6 +14507,40 @@
 				"summary": "脑卒中风险等级对应描述及解决方案列表",
 				"tags": [
 					"RiskDictService"
+				]
+			}
+		},
+		"/v1/save_config": {
+			"post": {
+				"operationId": "MechanismModelConfigService_SaveConfig",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/mechanism_model_configSaveConfigRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "保存配置",
+				"tags": [
+					"MechanismModelConfigService"
 				]
 			}
 		},
@@ -17673,6 +18107,10 @@
 					"title": "机构名称",
 					"type": "string"
 				},
+				"content": {
+					"title": "content 脑卒中/乳腺初始化结构数据",
+					"type": "string"
+				},
 				"diseaseAbstract": {
 					"title": "病情摘要",
 					"type": "string"
@@ -17921,6 +18359,38 @@
 			},
 			"type": "object"
 		},
+		"deviceCheckAssociationReport": {
+			"properties": {
+				"checkId": {
+					"type": "string"
+				},
+				"checkStatus": {
+					"format": "int64",
+					"title": "检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布",
+					"type": "string"
+				},
+				"reportId": {
+					"items": {
+						"type": "string"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"deviceCheckIdContentRequest": {
+			"properties": {
+				"checkId": {
+					"title": "检查id",
+					"type": "string"
+				},
+				"content": {
+					"title": "content内容",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"deviceCheckIdStatusRequest": {
 			"properties": {
 				"checkId": {
@@ -17929,7 +18399,7 @@
 				},
 				"checkStatus": {
 					"format": "int64",
-					"title": "检查状态  检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布",
+					"title": "检查状态  检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布",
 					"type": "string"
 				}
 			},
@@ -17940,6 +18410,17 @@
 				"flag": {
 					"title": "修改成功与否",
 					"type": "boolean"
+				}
+			},
+			"type": "object"
+		},
+		"deviceCheckIdsRequest": {
+			"properties": {
+				"checkIds": {
+					"items": {
+						"type": "string"
+					},
+					"type": "array"
 				}
 			},
 			"type": "object"
@@ -17973,6 +18454,19 @@
 			"title": "红外舌面检查列表返回vo",
 			"type": "object"
 		},
+		"deviceCheckInfoListVoResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/deviceCheckAssociationReport",
+						"type": "object"
+					},
+					"title": "数组",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"deviceCheckRecord": {
 			"properties": {
 				"age": {
@@ -17989,7 +18483,7 @@
 				},
 				"checkStatus": {
 					"format": "int64",
-					"title": "检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布",
+					"title": "检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布",
 					"type": "string"
 				},
 				"checkType": {
@@ -18081,7 +18575,7 @@
 				},
 				"checkStatus": {
 					"format": "int64",
-					"title": "检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布",
+					"title": "检查状态 0 待检查 10 已检查  11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布",
 					"type": "string"
 				},
 				"checkTime": {
@@ -18099,6 +18593,10 @@
 				},
 				"clinicName": {
 					"title": "机构名称",
+					"type": "string"
+				},
+				"content": {
+					"title": "content 脑卒中/乳腺初始化结构数据",
 					"type": "string"
 				},
 				"diseaseAbstract": {
@@ -18210,13 +18708,17 @@
 		},
 		"deviceClinicCheckQueryDtoRequest": {
 			"properties": {
+				"ascFlag": {
+					"title": "排序规则 默认降序 false",
+					"type": "boolean"
+				},
 				"checkId": {
 					"title": "检查id",
 					"type": "string"
 				},
 				"checkStatus": {
 					"format": "int64",
-					"title": "检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布",
+					"title": "检查状态 0 待检查 10 已检查 11 待评估 20 已取消 30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布",
 					"type": "string"
 				},
 				"clinicCode": {
@@ -18232,8 +18734,16 @@
 					"title": "结束时间  2023-09-11 19:33",
 					"type": "string"
 				},
+				"inspectProjectCode": {
+					"title": "检查类型编码  调用机构管理相关配置获取对应编码",
+					"type": "string"
+				},
 				"inspectTypeCode": {
 					"title": "检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】",
+					"type": "string"
+				},
+				"orderBy": {
+					"title": "排序字段 年龄：age 申请时间：applicationTime",
 					"type": "string"
 				},
 				"patientId": {
@@ -18367,7 +18877,7 @@
 			"properties": {
 				"checkStatus": {
 					"format": "int64",
-					"title": "检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布",
+					"title": "检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布",
 					"type": "string"
 				},
 				"checkType": {
@@ -19021,6 +19531,32 @@
 				}
 			},
 			"title": "红外图像上传返回参数",
+			"type": "object"
+		},
+		"deviceSaveInfraredTempRequest": {
+			"properties": {
+				"checkId": {
+					"title": "检查ID\n@gotags: binding:\"required\"",
+					"type": "string"
+				},
+				"warmWidth": {
+					"title": "温宽\n@gotags: binding:\"required\"",
+					"type": "string"
+				},
+				"warmWindow": {
+					"title": "温窗\n@gotags: binding:\"required\"",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"deviceSaveInfraredTempResponse": {
+			"properties": {
+				"flag": {
+					"title": "创建成功与否",
+					"type": "boolean"
+				}
+			},
 			"type": "object"
 		},
 		"deviceSnCodesQueryRequest": {
@@ -21262,6 +21798,156 @@
 			},
 			"type": "object"
 		},
+		"mechanism_model_configConfigItems": {
+			"properties": {
+				"config_code": {
+					"title": "配置唯一标识",
+					"type": "string"
+				},
+				"config_name": {
+					"title": "配置名称",
+					"type": "string"
+				},
+				"config_type": {
+					"title": "配置类型 'switch','select','text'",
+					"type": "string"
+				},
+				"config_value": {
+					"title": "配置值",
+					"type": "string"
+				},
+				"dict_name": {
+					"title": "字典名称",
+					"type": "string"
+				},
+				"dict_type": {
+					"title": "字典类型  'check' 检查",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"title": "id",
+					"type": "string"
+				},
+				"operation_time": {
+					"title": "操作时间",
+					"type": "string"
+				},
+				"operator": {
+					"title": "操作人",
+					"type": "string"
+				},
+				"report_versions": {
+					"items": {
+						"$ref": "#/definitions/mechanism_model_configReportVersion",
+						"type": "object"
+					},
+					"title": "关联报告 = 4;",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"mechanism_model_configGetCheckConfigResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/mechanism_model_configConfigItems",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				}
+			},
+			"title": "获取检查配置响应",
+			"type": "object"
+		},
+		"mechanism_model_configGetSystemConfigResponse": {
+			"properties": {
+				"config": {
+					"title": "配置json",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"mechanism_model_configMechanismModelConfig": {
+			"properties": {
+				"config_value": {
+					"title": "配置项序列化",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"operation_time": {
+					"title": "操作时间",
+					"type": "string"
+				},
+				"operator": {
+					"title": "操作人",
+					"type": "string"
+				}
+			},
+			"title": "系统配置表",
+			"type": "object"
+		},
+		"mechanism_model_configReportVersion": {
+			"properties": {
+				"report_name": {
+					"title": "报告名称",
+					"type": "string"
+				},
+				"report_version": {
+					"title": "报告版本",
+					"type": "string"
+				},
+				"report_version_id": {
+					"format": "int64",
+					"title": "报告id",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"mechanism_model_configSaveConfigRequest": {
+			"properties": {
+				"config_value": {
+					"title": "配置项序列化",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"mechanism_name": {
+					"title": "机构名称",
+					"type": "string"
+				},
+				"operator": {
+					"title": "操作人",
+					"type": "string"
+				}
+			},
+			"title": "保存配置请求",
+			"type": "object"
+		},
 		"medicalAlgoReceiveFinishResponse": {
 			"properties": {
 				"algoVersion": {
@@ -21315,6 +22001,10 @@
 				},
 				"clinicName": {
 					"title": "机构名称",
+					"type": "string"
+				},
+				"content": {
+					"title": "content 脑卒中/乳腺初始化结构数据",
 					"type": "string"
 				},
 				"diseaseAbstract": {
@@ -24514,6 +25204,27 @@
 		"medicalInfraredCheckFinishResponse": {
 			"properties": {
 				"result": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"medicalInfraredCheckImageInfo": {
+			"properties": {
+				"imageUrl": {
+					"title": "图像地址",
+					"type": "string"
+				},
+				"positionType": {
+					"title": "体位类型",
+					"type": "string"
+				},
+				"warmWidth": {
+					"title": "温宽",
+					"type": "string"
+				},
+				"warmWindow": {
+					"title": "温窗",
 					"type": "string"
 				}
 			},
@@ -29019,6 +29730,30 @@
 			},
 			"type": "object"
 		},
+		"medicalUpdateBatchTInfraredCheckRequest": {
+			"properties": {
+				"checkId": {
+					"type": "string"
+				},
+				"imageList": {
+					"items": {
+						"$ref": "#/definitions/medicalInfraredCheckImageInfo",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"medicalUpdateReportStatusResponse": {
+			"properties": {
+				"result": {
+					"type": "string"
+				}
+			},
+			"title": "报告状态响应",
+			"type": "object"
+		},
 		"medicalUpdateTAlgoRecordRequest": {
 			"properties": {
 				"algo_id": {
@@ -29063,6 +29798,43 @@
 					"format": "int32",
 					"title": "更新结果",
 					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"medicalUpdateTInfraredCheckRequest": {
+			"properties": {
+				"checkId": {
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"title": "id",
+					"type": "string"
+				},
+				"imageUrl": {
+					"title": "图像地址",
+					"type": "string"
+				},
+				"positionType": {
+					"title": "体位类型",
+					"type": "string"
+				},
+				"warmWidth": {
+					"title": "温宽",
+					"type": "string"
+				},
+				"warmWindow": {
+					"title": "温窗",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"medicalUpdateTInfraredCheckResponse": {
+			"properties": {
+				"result": {
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -35123,6 +35895,18 @@
 				}
 			},
 			"title": "地区item表",
+			"type": "object"
+		},
+		"reportGeneBatchReleaseReportRequest": {
+			"properties": {
+				"check_id": {
+					"items": {
+						"type": "string"
+					},
+					"title": "修改的报告列表",
+					"type": "array"
+				}
+			},
 			"type": "object"
 		},
 		"reportGetPlatformReportAddressResp": {
