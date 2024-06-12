@@ -580,6 +580,10 @@
         "content": {
           "type": "string",
           "title": "content内容"
+        },
+        "reportId": {
+          "type": "string",
+          "title": "当前报告id"
         }
       }
     },

@@ -3003,6 +3003,8 @@ func (m *CheckIdContentRequest) validate(all bool) error {
 
 	// no validation rules for Content
 
+	// no validation rules for ReportId
+
 	if len(errors) > 0 {
 		return CheckIdContentRequestMultiError(errors)
 	}

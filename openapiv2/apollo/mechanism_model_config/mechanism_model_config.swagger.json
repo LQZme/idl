@@ -37,6 +37,14 @@
         "parameters": [
           {
             "name": "mechanism_code",
+            "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "config_code",
+            "description": "检查标识",
             "in": "query",
             "required": false,
             "type": "string"
@@ -68,6 +76,14 @@
         "parameters": [
           {
             "name": "mechanism_code",
+            "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "config_code",
+            "description": "检查标识",
             "in": "query",
             "required": false,
             "type": "string"
@@ -99,6 +115,14 @@
         "parameters": [
           {
             "name": "mechanism_code",
+            "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "config_code",
+            "description": "检查标识",
             "in": "query",
             "required": false,
             "type": "string"

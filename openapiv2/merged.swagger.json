@@ -8002,8 +8002,16 @@
 				"operationId": "MechanismModelConfigService_GetCheckConfig",
 				"parameters": [
 					{
+						"description": "机构code",
 						"in": "query",
 						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "检查标识",
+						"in": "query",
+						"name": "config_code",
 						"required": false,
 						"type": "string"
 					}
@@ -8033,8 +8041,16 @@
 				"operationId": "MechanismModelConfigService_GetConfig",
 				"parameters": [
 					{
+						"description": "机构code",
 						"in": "query",
 						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "检查标识",
+						"in": "query",
+						"name": "config_code",
 						"required": false,
 						"type": "string"
 					}
@@ -8064,8 +8080,16 @@
 				"operationId": "MechanismModelConfigService_GetSystemConfig",
 				"parameters": [
 					{
+						"description": "机构code",
 						"in": "query",
 						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "检查标识",
+						"in": "query",
+						"name": "config_code",
 						"required": false,
 						"type": "string"
 					}
@@ -18386,6 +18410,10 @@
 				},
 				"content": {
 					"title": "content内容",
+					"type": "string"
+				},
+				"reportId": {
+					"title": "当前报告id",
 					"type": "string"
 				}
 			},
