@@ -283,6 +283,8 @@ func (m *GetConfigRequest) validate(all bool) error {
 
 	// no validation rules for MechanismCode
 
+	// no validation rules for ConfigCode
+
 	if len(errors) > 0 {
 		return GetConfigRequestMultiError(errors)
 	}

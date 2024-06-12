@@ -62,7 +62,8 @@ message SaveConfigRequest {
 
 // 获取配置请求
 message GetConfigRequest {
-  string mechanism_code = 1;
+  string mechanism_code = 1; // 机构code
+  string config_code = 2; // 检查标识
 }
 
 // 获取检查配置响应
