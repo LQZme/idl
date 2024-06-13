@@ -246,53 +246,6 @@ message ExternalTreatmentOrder {
   string mechanism_code = 13;
 }
 
-// 外治订单项目执行记录表
-message ExternalTreatmentOrderExecRecord {
-  int32 id = 1;
-  //项目名称
-  string project_name = 11;
-  // 方案名称
-  string plan_name = 2;
-  // 治疗室
-  string treatment_room = 3;
-  // 医生（开方医生）
-  string doctor = 4;
-  // 理疗师
-  string physiotherapist = 5;
-  // 时长(分钟)
-  int32 duration = 6;
-  // 状态
-  int32 status = 8;
-  // 状态描述
-  string status_show = 22;
-  // 创建时间
-  string create_time = 9;
-  // 执行时间
-  string exec_time = 15;
-  // 服务开始时间
-  string start_time = 12;
-  // 服务结束时间
-  string end_time = 13;
-  // 机构code
-  string mechanism_code = 16;
-  // 患者姓名
-  string patient_name = 17;
-  // 作废状态
-  int32 invalid_status = 18;
-  //作废状态描述
-  string invalid_status_show = 19;
-  // 预约状态
-  int32 appointment_status = 20;
-  // 预约状态描述
-  string appointment_status_show = 21;
-  // 预约时间
-  string appointment_time = 23;
-  // 方案快照
-  string plan_info = 24;
-  //医嘱事项
-  string remark = 25;
-}
-
 message OrderCreateRequest {
   // 患者id 患者表中的patient_id字段
   string patient_id = 1;
@@ -481,7 +434,55 @@ message OrderExecRecordDetailResponse{
 }
 
 message ListExecRecordResponse {
-  repeated ExternalTreatmentOrderExecRecord items = 1; // 执行记录列表
+  // 执行记录列表
+  repeated ExternalTreatmentOrderExecRecord items = 1;
+  message ExternalTreatmentOrderExecRecord {
+    int32 id = 1;
+    //项目名称
+    string project_name = 11;
+    // 方案名称
+    string plan_name = 2;
+    // 治疗室
+    string treatment_room = 3;
+    // 医生（开方医生）
+    string doctor = 4;
+    // 理疗师
+    string physiotherapist = 5;
+    // 时长(分钟)
+    int32 duration = 6;
+    // 状态
+    int32 status = 8;
+    // 状态描述
+    string status_show = 22;
+    // 创建时间
+    string create_time = 9;
+    // 执行时间
+    string exec_time = 15;
+    // 服务开始时间
+    string start_time = 12;
+    // 服务结束时间
+    string end_time = 13;
+    // 机构code
+    string mechanism_code = 16;
+    // 患者姓名
+    string patient_name = 17;
+    // 作废状态
+    int32 invalid_status = 18;
+    //作废状态描述
+    string invalid_status_show = 19;
+    // 预约状态
+    int32 appointment_status = 20;
+    // 预约状态描述
+    string appointment_status_show = 21;
+    // 预约时间
+    string appointment_time = 23;
+    // 方案快照
+    string plan_info = 24;
+    //医嘱事项
+    string remark = 25;
+    //服务名称集合
+    repeated string service_name_list = 26;
+  }
   int32 total = 2; // 总数
 }
 
