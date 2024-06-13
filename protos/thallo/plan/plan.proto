@@ -91,6 +91,14 @@ message ExternalTreatmentPlanInfoReq {
   int32  type = 6;
   //创建人
   string creator = 7;
+  // 病症名称
+  string disease = 8;
+  // 病症编码
+  string diseaseCode = 9;
+  // 证型名称
+  string dialecticalClassification = 10;
+  // 辩证编码
+  string dialecticalClassificationCode = 11;
 }
 
 message ChangePlanStatusRequest {

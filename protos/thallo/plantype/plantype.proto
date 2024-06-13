@@ -28,6 +28,12 @@ service PlanTypeService {
       get: "/v1/external_treatment_plan_type/auth/list"
     };
   };
+  // 获取机构下授权外治方案类型(优先级排序)
+  rpc GetAuthTypePriorityList(GetAuthTypeRequest) returns(GetAuthTypeResponse) {
+    option (google.api.http) = {
+      get: "/v1/external_treatment_plan_type/auth/priority/list"
+    };
+  };
   // 获取启用列表
   rpc EnableList(google.protobuf.Empty) returns(ListResponse) {
     option (google.api.http) = {
