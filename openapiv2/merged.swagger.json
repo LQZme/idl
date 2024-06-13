@@ -15776,6 +15776,110 @@
 			},
 			"type": "object"
 		},
+		"ListExecRecordResponseExternalTreatmentOrderExecRecord": {
+			"properties": {
+				"appointment_status": {
+					"format": "int32",
+					"title": "预约状态",
+					"type": "integer"
+				},
+				"appointment_status_show": {
+					"title": "预约状态描述",
+					"type": "string"
+				},
+				"appointment_time": {
+					"title": "预约时间",
+					"type": "string"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"doctor": {
+					"title": "医生（开方医生）",
+					"type": "string"
+				},
+				"duration": {
+					"format": "int32",
+					"title": "时长(分钟)",
+					"type": "integer"
+				},
+				"end_time": {
+					"title": "服务结束时间",
+					"type": "string"
+				},
+				"exec_time": {
+					"title": "执行时间",
+					"type": "string"
+				},
+				"id": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"invalid_status": {
+					"format": "int32",
+					"title": "作废状态",
+					"type": "integer"
+				},
+				"invalid_status_show": {
+					"title": "作废状态描述",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"patient_name": {
+					"title": "患者姓名",
+					"type": "string"
+				},
+				"physiotherapist": {
+					"title": "理疗师",
+					"type": "string"
+				},
+				"plan_info": {
+					"title": "方案快照",
+					"type": "string"
+				},
+				"plan_name": {
+					"title": "方案名称",
+					"type": "string"
+				},
+				"project_name": {
+					"title": "项目名称",
+					"type": "string"
+				},
+				"remark": {
+					"title": "医嘱事项",
+					"type": "string"
+				},
+				"service_name_list": {
+					"items": {
+						"type": "string"
+					},
+					"title": "服务名称集合",
+					"type": "array"
+				},
+				"start_time": {
+					"title": "服务开始时间",
+					"type": "string"
+				},
+				"status": {
+					"format": "int32",
+					"title": "状态",
+					"type": "integer"
+				},
+				"status_show": {
+					"title": "状态描述",
+					"type": "string"
+				},
+				"treatment_room": {
+					"title": "治疗室",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"ListResponseListItem": {
 			"properties": {
 				"code": {
@@ -37154,104 +37258,6 @@
 			"title": "外治订单表",
 			"type": "object"
 		},
-		"thalloExternalTreatmentOrderExecRecord": {
-			"properties": {
-				"appointment_status": {
-					"format": "int32",
-					"title": "预约状态",
-					"type": "integer"
-				},
-				"appointment_status_show": {
-					"title": "预约状态描述",
-					"type": "string"
-				},
-				"appointment_time": {
-					"title": "预约时间",
-					"type": "string"
-				},
-				"create_time": {
-					"title": "创建时间",
-					"type": "string"
-				},
-				"doctor": {
-					"title": "医生（开方医生）",
-					"type": "string"
-				},
-				"duration": {
-					"format": "int32",
-					"title": "时长(分钟)",
-					"type": "integer"
-				},
-				"end_time": {
-					"title": "服务结束时间",
-					"type": "string"
-				},
-				"exec_time": {
-					"title": "执行时间",
-					"type": "string"
-				},
-				"id": {
-					"format": "int32",
-					"type": "integer"
-				},
-				"invalid_status": {
-					"format": "int32",
-					"title": "作废状态",
-					"type": "integer"
-				},
-				"invalid_status_show": {
-					"title": "作废状态描述",
-					"type": "string"
-				},
-				"mechanism_code": {
-					"title": "机构code",
-					"type": "string"
-				},
-				"patient_name": {
-					"title": "患者姓名",
-					"type": "string"
-				},
-				"physiotherapist": {
-					"title": "理疗师",
-					"type": "string"
-				},
-				"plan_info": {
-					"title": "方案快照",
-					"type": "string"
-				},
-				"plan_name": {
-					"title": "方案名称",
-					"type": "string"
-				},
-				"project_name": {
-					"title": "项目名称",
-					"type": "string"
-				},
-				"remark": {
-					"title": "医嘱事项",
-					"type": "string"
-				},
-				"start_time": {
-					"title": "服务开始时间",
-					"type": "string"
-				},
-				"status": {
-					"format": "int32",
-					"title": "状态",
-					"type": "integer"
-				},
-				"status_show": {
-					"title": "状态描述",
-					"type": "string"
-				},
-				"treatment_room": {
-					"title": "治疗室",
-					"type": "string"
-				}
-			},
-			"title": "外治订单项目执行记录表",
-			"type": "object"
-		},
 		"thalloExternalTreatmentOrderProjectDetail": {
 			"properties": {
 				"plan_code": {
@@ -38173,7 +38179,7 @@
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/thalloExternalTreatmentOrderExecRecord",
+						"$ref": "#/definitions/thalloListExecRecordResponseExternalTreatmentOrderExecRecord",
 						"type": "object"
 					},
 					"title": "执行记录列表",
@@ -38183,6 +38189,110 @@
 					"format": "int32",
 					"title": "总数",
 					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"thalloListExecRecordResponseExternalTreatmentOrderExecRecord": {
+			"properties": {
+				"appointment_status": {
+					"format": "int32",
+					"title": "预约状态",
+					"type": "integer"
+				},
+				"appointment_status_show": {
+					"title": "预约状态描述",
+					"type": "string"
+				},
+				"appointment_time": {
+					"title": "预约时间",
+					"type": "string"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"doctor": {
+					"title": "医生（开方医生）",
+					"type": "string"
+				},
+				"duration": {
+					"format": "int32",
+					"title": "时长(分钟)",
+					"type": "integer"
+				},
+				"end_time": {
+					"title": "服务结束时间",
+					"type": "string"
+				},
+				"exec_time": {
+					"title": "执行时间",
+					"type": "string"
+				},
+				"id": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"invalid_status": {
+					"format": "int32",
+					"title": "作废状态",
+					"type": "integer"
+				},
+				"invalid_status_show": {
+					"title": "作废状态描述",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"patient_name": {
+					"title": "患者姓名",
+					"type": "string"
+				},
+				"physiotherapist": {
+					"title": "理疗师",
+					"type": "string"
+				},
+				"plan_info": {
+					"title": "方案快照",
+					"type": "string"
+				},
+				"plan_name": {
+					"title": "方案名称",
+					"type": "string"
+				},
+				"project_name": {
+					"title": "项目名称",
+					"type": "string"
+				},
+				"remark": {
+					"title": "医嘱事项",
+					"type": "string"
+				},
+				"service_name_list": {
+					"items": {
+						"type": "string"
+					},
+					"title": "服务名称集合",
+					"type": "array"
+				},
+				"start_time": {
+					"title": "服务开始时间",
+					"type": "string"
+				},
+				"status": {
+					"format": "int32",
+					"title": "状态",
+					"type": "integer"
+				},
+				"status_show": {
+					"title": "状态描述",
+					"type": "string"
+				},
+				"treatment_room": {
+					"title": "治疗室",
+					"type": "string"
 				}
 			},
 			"type": "object"

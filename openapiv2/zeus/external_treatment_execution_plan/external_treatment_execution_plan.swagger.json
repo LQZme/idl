@@ -521,7 +521,25 @@
         }
       }
     },
-    "thalloExternalTreatmentOrderExecRecord": {
+    "thalloListExecRecordResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloListExecRecordResponseExternalTreatmentOrderExecRecord"
+          },
+          "title": "执行记录列表"
+        },
+        "total": {
+          "type": "integer",
+          "format": "int32",
+          "title": "总数"
+        }
+      }
+    },
+    "thalloListExecRecordResponseExternalTreatmentOrderExecRecord": {
       "type": "object",
       "properties": {
         "id": {
@@ -615,25 +633,13 @@
         "remark": {
           "type": "string",
           "title": "医嘱事项"
-        }
-      },
-      "title": "外治订单项目执行记录表"
-    },
-    "thalloListExecRecordResponse": {
-      "type": "object",
-      "properties": {
-        "items": {
+        },
+        "service_name_list": {
           "type": "array",
           "items": {
-            "type": "object",
-            "$ref": "#/definitions/thalloExternalTreatmentOrderExecRecord"
+            "type": "string"
           },
-          "title": "执行记录列表"
-        },
-        "total": {
-          "type": "integer",
-          "format": "int32",
-          "title": "总数"
+          "title": "服务名称集合"
         }
       }
     },
