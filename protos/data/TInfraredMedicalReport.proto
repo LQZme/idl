@@ -74,7 +74,7 @@ service InfraredMedicalReportService {
   }
 
   // 删除报告
-  rpc delete(DeleteReportRequest) returns (DeleteReportResponse) {
+  rpc Delete(DeleteReportRequest) returns (DeleteReportResponse) {
     option (google.api.http) = {
       post: "/v1/infrared/medical/report/delete/{check_id}"
       body: "*"
