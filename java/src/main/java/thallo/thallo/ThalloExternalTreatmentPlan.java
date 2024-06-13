@@ -707,6 +707,86 @@ public final class ThalloExternalTreatmentPlan {
      */
     com.google.protobuf.ByteString
         getCreatorBytes();
+
+    /**
+     * <pre>
+     * 病症名称
+     * </pre>
+     *
+     * <code>string disease = 8;</code>
+     * @return The disease.
+     */
+    java.lang.String getDisease();
+    /**
+     * <pre>
+     * 病症名称
+     * </pre>
+     *
+     * <code>string disease = 8;</code>
+     * @return The bytes for disease.
+     */
+    com.google.protobuf.ByteString
+        getDiseaseBytes();
+
+    /**
+     * <pre>
+     * 病症编码
+     * </pre>
+     *
+     * <code>string diseaseCode = 9;</code>
+     * @return The diseaseCode.
+     */
+    java.lang.String getDiseaseCode();
+    /**
+     * <pre>
+     * 病症编码
+     * </pre>
+     *
+     * <code>string diseaseCode = 9;</code>
+     * @return The bytes for diseaseCode.
+     */
+    com.google.protobuf.ByteString
+        getDiseaseCodeBytes();
+
+    /**
+     * <pre>
+     * 证型名称
+     * </pre>
+     *
+     * <code>string dialecticalClassification = 10;</code>
+     * @return The dialecticalClassification.
+     */
+    java.lang.String getDialecticalClassification();
+    /**
+     * <pre>
+     * 证型名称
+     * </pre>
+     *
+     * <code>string dialecticalClassification = 10;</code>
+     * @return The bytes for dialecticalClassification.
+     */
+    com.google.protobuf.ByteString
+        getDialecticalClassificationBytes();
+
+    /**
+     * <pre>
+     * 辩证编码
+     * </pre>
+     *
+     * <code>string dialecticalClassificationCode = 11;</code>
+     * @return The dialecticalClassificationCode.
+     */
+    java.lang.String getDialecticalClassificationCode();
+    /**
+     * <pre>
+     * 辩证编码
+     * </pre>
+     *
+     * <code>string dialecticalClassificationCode = 11;</code>
+     * @return The bytes for dialecticalClassificationCode.
+     */
+    com.google.protobuf.ByteString
+        getDialecticalClassificationCodeBytes();
   }
   /**
    * Protobuf type {@code thallo.ExternalTreatmentPlanInfoReq}
@@ -725,6 +805,10 @@ public final class ThalloExternalTreatmentPlan {
       planCode_ = "";
       planName_ = "";
       creator_ = "";
+      disease_ = "";
+      diseaseCode_ = "";
+      dialecticalClassification_ = "";
+      dialecticalClassificationCode_ = "";
     }
 
     @java.lang.Override
@@ -972,6 +1056,194 @@ public final class ThalloExternalTreatmentPlan {
       }
     }
 
+    public static final int DISEASE_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object disease_ = "";
+    /**
+     * <pre>
+     * 病症名称
+     * </pre>
+     *
+     * <code>string disease = 8;</code>
+     * @return The disease.
+     */
+    @java.lang.Override
+    public java.lang.String getDisease() {
+      java.lang.Object ref = disease_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        disease_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 病症名称
+     * </pre>
+     *
+     * <code>string disease = 8;</code>
+     * @return The bytes for disease.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDiseaseBytes() {
+      java.lang.Object ref = disease_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        disease_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DISEASECODE_FIELD_NUMBER = 9;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object diseaseCode_ = "";
+    /**
+     * <pre>
+     * 病症编码
+     * </pre>
+     *
+     * <code>string diseaseCode = 9;</code>
+     * @return The diseaseCode.
+     */
+    @java.lang.Override
+    public java.lang.String getDiseaseCode() {
+      java.lang.Object ref = diseaseCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        diseaseCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 病症编码
+     * </pre>
+     *
+     * <code>string diseaseCode = 9;</code>
+     * @return The bytes for diseaseCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDiseaseCodeBytes() {
+      java.lang.Object ref = diseaseCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        diseaseCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DIALECTICALCLASSIFICATION_FIELD_NUMBER = 10;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object dialecticalClassification_ = "";
+    /**
+     * <pre>
+     * 证型名称
+     * </pre>
+     *
+     * <code>string dialecticalClassification = 10;</code>
+     * @return The dialecticalClassification.
+     */
+    @java.lang.Override
+    public java.lang.String getDialecticalClassification() {
+      java.lang.Object ref = dialecticalClassification_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        dialecticalClassification_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 证型名称
+     * </pre>
+     *
+     * <code>string dialecticalClassification = 10;</code>
+     * @return The bytes for dialecticalClassification.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDialecticalClassificationBytes() {
+      java.lang.Object ref = dialecticalClassification_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        dialecticalClassification_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DIALECTICALCLASSIFICATIONCODE_FIELD_NUMBER = 11;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object dialecticalClassificationCode_ = "";
+    /**
+     * <pre>
+     * 辩证编码
+     * </pre>
+     *
+     * <code>string dialecticalClassificationCode = 11;</code>
+     * @return The dialecticalClassificationCode.
+     */
+    @java.lang.Override
+    public java.lang.String getDialecticalClassificationCode() {
+      java.lang.Object ref = dialecticalClassificationCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        dialecticalClassificationCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 辩证编码
+     * </pre>
+     *
+     * <code>string dialecticalClassificationCode = 11;</code>
+     * @return The bytes for dialecticalClassificationCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDialecticalClassificationCodeBytes() {
+      java.lang.Object ref = dialecticalClassificationCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        dialecticalClassificationCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -1007,6 +1279,18 @@ public final class ThalloExternalTreatmentPlan {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(creator_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 7, creator_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(disease_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, disease_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diseaseCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, diseaseCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dialecticalClassification_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, dialecticalClassification_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dialecticalClassificationCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, dialecticalClassificationCode_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -1040,6 +1324,18 @@ public final class ThalloExternalTreatmentPlan {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(creator_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, creator_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(disease_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, disease_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diseaseCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, diseaseCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dialecticalClassification_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, dialecticalClassification_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dialecticalClassificationCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, dialecticalClassificationCode_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -1069,6 +1365,14 @@ public final class ThalloExternalTreatmentPlan {
           != other.getType()) return false;
       if (!getCreator()
           .equals(other.getCreator())) return false;
+      if (!getDisease()
+          .equals(other.getDisease())) return false;
+      if (!getDiseaseCode()
+          .equals(other.getDiseaseCode())) return false;
+      if (!getDialecticalClassification()
+          .equals(other.getDialecticalClassification())) return false;
+      if (!getDialecticalClassificationCode()
+          .equals(other.getDialecticalClassificationCode())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1094,6 +1398,14 @@ public final class ThalloExternalTreatmentPlan {
       hash = (53 * hash) + getType();
       hash = (37 * hash) + CREATOR_FIELD_NUMBER;
       hash = (53 * hash) + getCreator().hashCode();
+      hash = (37 * hash) + DISEASE_FIELD_NUMBER;
+      hash = (53 * hash) + getDisease().hashCode();
+      hash = (37 * hash) + DISEASECODE_FIELD_NUMBER;
+      hash = (53 * hash) + getDiseaseCode().hashCode();
+      hash = (37 * hash) + DIALECTICALCLASSIFICATION_FIELD_NUMBER;
+      hash = (53 * hash) + getDialecticalClassification().hashCode();
+      hash = (37 * hash) + DIALECTICALCLASSIFICATIONCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getDialecticalClassificationCode().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -1232,6 +1544,10 @@ public final class ThalloExternalTreatmentPlan {
         planName_ = "";
         type_ = 0;
         creator_ = "";
+        disease_ = "";
+        diseaseCode_ = "";
+        dialecticalClassification_ = "";
+        dialecticalClassificationCode_ = "";
         return this;
       }
 
@@ -1285,6 +1601,18 @@ public final class ThalloExternalTreatmentPlan {
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
           result.creator_ = creator_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.disease_ = disease_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.diseaseCode_ = diseaseCode_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.dialecticalClassification_ = dialecticalClassification_;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
+          result.dialecticalClassificationCode_ = dialecticalClassificationCode_;
         }
       }
 
@@ -1361,6 +1689,26 @@ public final class ThalloExternalTreatmentPlan {
           bitField0_ |= 0x00000040;
           onChanged();
         }
+        if (!other.getDisease().isEmpty()) {
+          disease_ = other.disease_;
+          bitField0_ |= 0x00000080;
+          onChanged();
+        }
+        if (!other.getDiseaseCode().isEmpty()) {
+          diseaseCode_ = other.diseaseCode_;
+          bitField0_ |= 0x00000100;
+          onChanged();
+        }
+        if (!other.getDialecticalClassification().isEmpty()) {
+          dialecticalClassification_ = other.dialecticalClassification_;
+          bitField0_ |= 0x00000200;
+          onChanged();
+        }
+        if (!other.getDialecticalClassificationCode().isEmpty()) {
+          dialecticalClassificationCode_ = other.dialecticalClassificationCode_;
+          bitField0_ |= 0x00000400;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -1422,6 +1770,26 @@ public final class ThalloExternalTreatmentPlan {
                 bitField0_ |= 0x00000040;
                 break;
               } // case 58
+              case 66: {
+                disease_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 66
+              case 74: {
+                diseaseCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 74
+              case 82: {
+                dialecticalClassification_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 82
+              case 90: {
+                dialecticalClassificationCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 90
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1911,6 +2279,374 @@ public final class ThalloExternalTreatmentPlan {
         checkByteStringIsUtf8(value);
         creator_ = value;
         bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object disease_ = "";
+      /**
+       * <pre>
+       * 病症名称
+       * </pre>
+       *
+       * <code>string disease = 8;</code>
+       * @return The disease.
+       */
+      public java.lang.String getDisease() {
+        java.lang.Object ref = disease_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          disease_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 病症名称
+       * </pre>
+       *
+       * <code>string disease = 8;</code>
+       * @return The bytes for disease.
+       */
+      public com.google.protobuf.ByteString
+          getDiseaseBytes() {
+        java.lang.Object ref = disease_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          disease_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 病症名称
+       * </pre>
+       *
+       * <code>string disease = 8;</code>
+       * @param value The disease to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDisease(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        disease_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 病症名称
+       * </pre>
+       *
+       * <code>string disease = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDisease() {
+        disease_ = getDefaultInstance().getDisease();
+        bitField0_ = (bitField0_ & ~0x00000080);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 病症名称
+       * </pre>
+       *
+       * <code>string disease = 8;</code>
+       * @param value The bytes for disease to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDiseaseBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        disease_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object diseaseCode_ = "";
+      /**
+       * <pre>
+       * 病症编码
+       * </pre>
+       *
+       * <code>string diseaseCode = 9;</code>
+       * @return The diseaseCode.
+       */
+      public java.lang.String getDiseaseCode() {
+        java.lang.Object ref = diseaseCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          diseaseCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 病症编码
+       * </pre>
+       *
+       * <code>string diseaseCode = 9;</code>
+       * @return The bytes for diseaseCode.
+       */
+      public com.google.protobuf.ByteString
+          getDiseaseCodeBytes() {
+        java.lang.Object ref = diseaseCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          diseaseCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 病症编码
+       * </pre>
+       *
+       * <code>string diseaseCode = 9;</code>
+       * @param value The diseaseCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDiseaseCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        diseaseCode_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 病症编码
+       * </pre>
+       *
+       * <code>string diseaseCode = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDiseaseCode() {
+        diseaseCode_ = getDefaultInstance().getDiseaseCode();
+        bitField0_ = (bitField0_ & ~0x00000100);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 病症编码
+       * </pre>
+       *
+       * <code>string diseaseCode = 9;</code>
+       * @param value The bytes for diseaseCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDiseaseCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        diseaseCode_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object dialecticalClassification_ = "";
+      /**
+       * <pre>
+       * 证型名称
+       * </pre>
+       *
+       * <code>string dialecticalClassification = 10;</code>
+       * @return The dialecticalClassification.
+       */
+      public java.lang.String getDialecticalClassification() {
+        java.lang.Object ref = dialecticalClassification_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          dialecticalClassification_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 证型名称
+       * </pre>
+       *
+       * <code>string dialecticalClassification = 10;</code>
+       * @return The bytes for dialecticalClassification.
+       */
+      public com.google.protobuf.ByteString
+          getDialecticalClassificationBytes() {
+        java.lang.Object ref = dialecticalClassification_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          dialecticalClassification_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 证型名称
+       * </pre>
+       *
+       * <code>string dialecticalClassification = 10;</code>
+       * @param value The dialecticalClassification to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDialecticalClassification(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        dialecticalClassification_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 证型名称
+       * </pre>
+       *
+       * <code>string dialecticalClassification = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDialecticalClassification() {
+        dialecticalClassification_ = getDefaultInstance().getDialecticalClassification();
+        bitField0_ = (bitField0_ & ~0x00000200);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 证型名称
+       * </pre>
+       *
+       * <code>string dialecticalClassification = 10;</code>
+       * @param value The bytes for dialecticalClassification to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDialecticalClassificationBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        dialecticalClassification_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object dialecticalClassificationCode_ = "";
+      /**
+       * <pre>
+       * 辩证编码
+       * </pre>
+       *
+       * <code>string dialecticalClassificationCode = 11;</code>
+       * @return The dialecticalClassificationCode.
+       */
+      public java.lang.String getDialecticalClassificationCode() {
+        java.lang.Object ref = dialecticalClassificationCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          dialecticalClassificationCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 辩证编码
+       * </pre>
+       *
+       * <code>string dialecticalClassificationCode = 11;</code>
+       * @return The bytes for dialecticalClassificationCode.
+       */
+      public com.google.protobuf.ByteString
+          getDialecticalClassificationCodeBytes() {
+        java.lang.Object ref = dialecticalClassificationCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          dialecticalClassificationCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 辩证编码
+       * </pre>
+       *
+       * <code>string dialecticalClassificationCode = 11;</code>
+       * @param value The dialecticalClassificationCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDialecticalClassificationCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        dialecticalClassificationCode_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 辩证编码
+       * </pre>
+       *
+       * <code>string dialecticalClassificationCode = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDialecticalClassificationCode() {
+        dialecticalClassificationCode_ = getDefaultInstance().getDialecticalClassificationCode();
+        bitField0_ = (bitField0_ & ~0x00000400);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 辩证编码
+       * </pre>
+       *
+       * <code>string dialecticalClassificationCode = 11;</code>
+       * @param value The bytes for dialecticalClassificationCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDialecticalClassificationCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        dialecticalClassificationCode_ = value;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -34641,113 +35377,116 @@ public final class ThalloExternalTreatmentPlan {
       "\n\026thallo/plan/plan.proto\022\006thallo\032\033google" +
       "/protobuf/empty.proto\032\034google/api/annota" +
       "tions.proto\")\n\024GetPlanByCodeRequest\022\021\n\tp" +
-      "lan_code\030\001 \001(\t\"\234\001\n\034ExternalTreatmentPlan" +
+      "lan_code\030\001 \001(\t\"\214\002\n\034ExternalTreatmentPlan" +
       "InfoReq\022\014\n\004page\030\001 \001(\005\022\021\n\tpage_size\030\002 \001(\005" +
       "\022\026\n\016mechanism_code\030\003 \001(\t\022\021\n\tplan_code\030\004 " +
       "\001(\t\022\021\n\tplan_name\030\005 \001(\t\022\014\n\004type\030\006 \001(\005\022\017\n\007" +
-      "creator\030\007 \001(\t\"7\n\027ChangePlanStatusRequest" +
-      "\022\014\n\004code\030\001 \001(\t\022\016\n\006status\030\002 \001(\005\"\207\n\n\025Exter" +
-      "nalTreatmentPlan\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003" +
-      " \001(\t\022\014\n\004desc\030\004 \001(\t\022\024\n\014disease_code\030\027 \001(\t" +
-      "\022\017\n\007disease\030\r \001(\t\022\"\n\032dialectical_classif" +
-      "ication\030\016 \001(\t\022\'\n\037dialectical_classificat" +
-      "ion_code\030\030 \001(\t\022\025\n\rmain_acupoint\030\017 \001(\t\022\031\n" +
-      "\021matching_acupoint\030\020 \001(\t\022\020\n\010physique\030\021 \001" +
-      "(\t\022\020\n\010syndrome\030\022 \001(\t\022\026\n\016total_duration\030\006" +
-      " \001(\005\022\030\n\020classic_original\030\007 \001(\t\022\014\n\004type\030\010" +
-      " \001(\005\022\017\n\007creator\030\t \001(\t\022\023\n\013create_time\030\n \001" +
-      "(\t\022\016\n\006status\030\013 \001(\005\022\020\n\010pictures\030\014 \001(\t\022\016\n\006" +
-      "videos\0304 \001(\t\022\016\n\006remark\030\023 \001(\t\022\026\n\016mechanis" +
-      "m_code\030\024 \001(\t\022\021\n\tattribute\030\025 \001(\005\022\032\n\022thera" +
-      "peutic_method\030\026 \001(\t\022\017\n\007updater\030\031 \001(\t\022\023\n\013" +
-      "update_time\030\032 \001(\t\022\024\n\014service_name\030# \001(\t\022" +
-      "\024\n\014display_type\030( \001(\005\022\027\n\017recommend_group" +
-      "\030) \001(\t\022\030\n\020recommend_action\030* \001(\t\022\030\n\020reco" +
-      "mmend_course\030+ \001(\t\022\026\n\016recommend_star\030, \001" +
-      "(\002\022\016\n\006source\030- \001(\t\022\022\n\nliterature\030. \001(\t\022\021" +
-      "\n\tpinyin_mf\030/ \001(\t\022\016\n\006pinyin\0300 \001(\t\022\026\n\016mec" +
-      "hanism_name\030% \001(\t\022#\n\twrap_info\0302 \001(\0132\020.t" +
-      "hallo.WrapInfo\022+\n\017consumable_list\0301 \003(\0132" +
-      "\022.thallo.Consumable\022%\n\010services\030  \003(\0132\023." +
-      "thallo.ServiceInfo\022*\n\rmassage_steps\030\033 \003(" +
-      "\0132\023.thallo.MassageStep\022\"\n\tpot_steps\030\034 \003(" +
-      "\0132\017.thallo.PotStep\0222\n\021moxibustion_steps\030" +
-      "\035 \003(\0132\027.thallo.MoxibustionStep\022,\n\016physic" +
-      "al_steps\030\036 \003(\0132\024.thallo.PhysicalStep\022\"\n\t" +
-      "pat_steps\030\037 \003(\0132\017.thallo.PatStep\022,\n\021life" +
-      "_energy_steps\030! \003(\0132\021.thallo.FiveSStep\022)" +
-      "\n\016regulate_steps\030\" \003(\0132\021.thallo.FiveSSte" +
-      "p\022(\n\014custom_steps\030$ \003(\0132\022.thallo.CustomS" +
-      "tep\022#\n\tpain_list\0303 \003(\0132\020.thallo.PainInfo" +
-      "\"7\n\nCustomStep\022\017\n\007content\030\002 \001(\t\022\030\n\020pictu" +
-      "re_or_video\030\003 \003(\t\"N\n\013ServiceInfo\022\014\n\004name" +
-      "\030\001 \001(\t\022\017\n\007details\030\002 \001(\t\022\020\n\010pictures\030\003 \001(" +
-      "\t\022\016\n\006remark\030\004 \001(\t\"\255\001\n\013MassageStep\022\017\n\007con" +
-      "tent\030\004 \001(\t\022\024\n\014key_acupoint\030\005 \001(\t\022\020\n\010posi" +
-      "tion\030\006 \001(\t\022\022\n\ntechniques\030\007 \003(\t\022\033\n\023operat" +
-      "ion_direction\030\010 \001(\t\022\020\n\010duration\030\t \001(\005\022\020\n" +
-      "\010efficacy\030\n \001(\t\022\020\n\010pictures\030\013 \001(\t\"\201\001\n\007Po" +
-      "tStep\022\017\n\007content\030\004 \001(\t\022\033\n\023acupoint_extra" +
-      "ction\030\005 \001(\t\022\022\n\ntechniques\030\006 \003(\t\022\020\n\010durat" +
-      "ion\030\007 \001(\005\022\020\n\010efficacy\030\010 \001(\t\022\020\n\010pictures\030" +
-      "\t \001(\t\"g\n\017MoxibustionStep\022\017\n\007content\030\004 \001(" +
-      "\t\022\014\n\004part\030\005 \001(\t\022\021\n\toperation\030\006 \001(\t\022\020\n\010ef" +
-      "ficacy\030\007 \001(\t\022\020\n\010pictures\030\010 \001(\t\"?\n\014Physic" +
-      "alStep\022\014\n\004name\030\004 \001(\t\022\017\n\007content\030\005 \001(\t\022\020\n" +
-      "\010pictures\030\006 \001(\t\"\251\001\n\007PatStep\022\017\n\007content\030\004" +
-      " \001(\t\022\024\n\014key_acupoint\030\005 \001(\t\022\020\n\010position\030\006" +
-      " \001(\t\022\022\n\ntechniques\030\007 \003(\t\022\033\n\023operation_di" +
-      "rection\030\010 \001(\t\022\020\n\010duration\030\t \001(\005\022\020\n\010effic" +
-      "acy\030\n \001(\t\022\020\n\010pictures\030\013 \001(\t\"\225\001\n\tFiveSSte" +
-      "p\022\017\n\007content\030\004 \001(\t\022\020\n\010position\030\006 \001(\t\022\022\n\n" +
+      "creator\030\007 \001(\t\022\017\n\007disease\030\010 \001(\t\022\023\n\013diseas" +
+      "eCode\030\t \001(\t\022!\n\031dialecticalClassification" +
+      "\030\n \001(\t\022%\n\035dialecticalClassificationCode\030" +
+      "\013 \001(\t\"7\n\027ChangePlanStatusRequest\022\014\n\004code" +
+      "\030\001 \001(\t\022\016\n\006status\030\002 \001(\005\"\207\n\n\025ExternalTreat" +
+      "mentPlan\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004" +
+      "desc\030\004 \001(\t\022\024\n\014disease_code\030\027 \001(\t\022\017\n\007dise" +
+      "ase\030\r \001(\t\022\"\n\032dialectical_classification\030" +
+      "\016 \001(\t\022\'\n\037dialectical_classification_code" +
+      "\030\030 \001(\t\022\025\n\rmain_acupoint\030\017 \001(\t\022\031\n\021matchin" +
+      "g_acupoint\030\020 \001(\t\022\020\n\010physique\030\021 \001(\t\022\020\n\010sy" +
+      "ndrome\030\022 \001(\t\022\026\n\016total_duration\030\006 \001(\005\022\030\n\020" +
+      "classic_original\030\007 \001(\t\022\014\n\004type\030\010 \001(\005\022\017\n\007" +
+      "creator\030\t \001(\t\022\023\n\013create_time\030\n \001(\t\022\016\n\006st" +
+      "atus\030\013 \001(\005\022\020\n\010pictures\030\014 \001(\t\022\016\n\006videos\0304" +
+      " \001(\t\022\016\n\006remark\030\023 \001(\t\022\026\n\016mechanism_code\030\024" +
+      " \001(\t\022\021\n\tattribute\030\025 \001(\005\022\032\n\022therapeutic_m" +
+      "ethod\030\026 \001(\t\022\017\n\007updater\030\031 \001(\t\022\023\n\013update_t" +
+      "ime\030\032 \001(\t\022\024\n\014service_name\030# \001(\t\022\024\n\014displ" +
+      "ay_type\030( \001(\005\022\027\n\017recommend_group\030) \001(\t\022\030" +
+      "\n\020recommend_action\030* \001(\t\022\030\n\020recommend_co" +
+      "urse\030+ \001(\t\022\026\n\016recommend_star\030, \001(\002\022\016\n\006so" +
+      "urce\030- \001(\t\022\022\n\nliterature\030. \001(\t\022\021\n\tpinyin" +
+      "_mf\030/ \001(\t\022\016\n\006pinyin\0300 \001(\t\022\026\n\016mechanism_n" +
+      "ame\030% \001(\t\022#\n\twrap_info\0302 \001(\0132\020.thallo.Wr" +
+      "apInfo\022+\n\017consumable_list\0301 \003(\0132\022.thallo" +
+      ".Consumable\022%\n\010services\030  \003(\0132\023.thallo.S" +
+      "erviceInfo\022*\n\rmassage_steps\030\033 \003(\0132\023.thal" +
+      "lo.MassageStep\022\"\n\tpot_steps\030\034 \003(\0132\017.thal" +
+      "lo.PotStep\0222\n\021moxibustion_steps\030\035 \003(\0132\027." +
+      "thallo.MoxibustionStep\022,\n\016physical_steps" +
+      "\030\036 \003(\0132\024.thallo.PhysicalStep\022\"\n\tpat_step" +
+      "s\030\037 \003(\0132\017.thallo.PatStep\022,\n\021life_energy_" +
+      "steps\030! \003(\0132\021.thallo.FiveSStep\022)\n\016regula" +
+      "te_steps\030\" \003(\0132\021.thallo.FiveSStep\022(\n\014cus" +
+      "tom_steps\030$ \003(\0132\022.thallo.CustomStep\022#\n\tp" +
+      "ain_list\0303 \003(\0132\020.thallo.PainInfo\"7\n\nCust" +
+      "omStep\022\017\n\007content\030\002 \001(\t\022\030\n\020picture_or_vi" +
+      "deo\030\003 \003(\t\"N\n\013ServiceInfo\022\014\n\004name\030\001 \001(\t\022\017" +
+      "\n\007details\030\002 \001(\t\022\020\n\010pictures\030\003 \001(\t\022\016\n\006rem" +
+      "ark\030\004 \001(\t\"\255\001\n\013MassageStep\022\017\n\007content\030\004 \001" +
+      "(\t\022\024\n\014key_acupoint\030\005 \001(\t\022\020\n\010position\030\006 \001" +
+      "(\t\022\022\n\ntechniques\030\007 \003(\t\022\033\n\023operation_dire" +
+      "ction\030\010 \001(\t\022\020\n\010duration\030\t \001(\005\022\020\n\010efficac" +
+      "y\030\n \001(\t\022\020\n\010pictures\030\013 \001(\t\"\201\001\n\007PotStep\022\017\n" +
+      "\007content\030\004 \001(\t\022\033\n\023acupoint_extraction\030\005 " +
+      "\001(\t\022\022\n\ntechniques\030\006 \003(\t\022\020\n\010duration\030\007 \001(" +
+      "\005\022\020\n\010efficacy\030\010 \001(\t\022\020\n\010pictures\030\t \001(\t\"g\n" +
+      "\017MoxibustionStep\022\017\n\007content\030\004 \001(\t\022\014\n\004par" +
+      "t\030\005 \001(\t\022\021\n\toperation\030\006 \001(\t\022\020\n\010efficacy\030\007" +
+      " \001(\t\022\020\n\010pictures\030\010 \001(\t\"?\n\014PhysicalStep\022\014" +
+      "\n\004name\030\004 \001(\t\022\017\n\007content\030\005 \001(\t\022\020\n\010picture" +
+      "s\030\006 \001(\t\"\251\001\n\007PatStep\022\017\n\007content\030\004 \001(\t\022\024\n\014" +
+      "key_acupoint\030\005 \001(\t\022\020\n\010position\030\006 \001(\t\022\022\n\n" +
       "techniques\030\007 \003(\t\022\033\n\023operation_direction\030" +
       "\010 \001(\t\022\020\n\010duration\030\t \001(\005\022\020\n\010efficacy\030\n \001(" +
-      "\t\022\020\n\010pictures\030\013 \001(\t\"P\n\nConsumable\022\n\n\002id\030" +
-      "\001 \001(\005\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004typ" +
-      "e\030\004 \001(\t\022\014\n\004unit\030\005 \001(\t\"\320\001\n\010WrapInfo\022\014\n\004na" +
-      "me\030\001 \001(\t\022\017\n\007content\030\002 \001(\t\022\022\n\ntop_energy\030" +
-      "\003 \001(\005\022\025\n\rbottom_energy\030\004 \001(\005\022\032\n\022moxibust" +
-      "ion_energy\030\005 \001(\005\022\021\n\twork_time\030\006 \001(\005\022\025\n\ri" +
-      "nfrared_time\030\007 \001(\005\022\026\n\016sterilize_time\030\010 \001" +
-      "(\005\022\016\n\006remark\030\t \001(\t\022\014\n\004tips\030\n \001(\t\"C\n\010Pain" +
-      "Info\022\014\n\004name\030\001 \001(\t\022)\n\010contents\030\002 \003(\0132\027.t" +
-      "hallo.PainInfoContent\"4\n\017PainInfoContent" +
-      "\022\017\n\007content\030\001 \001(\t\022\020\n\010pictures\030\002 \001(\t\"&\n\030B" +
-      "atchChangeStatusRequest\022\n\n\002id\030\001 \003(\005\",\n\034B" +
-      "atchChangePlanStatusRequest\022\014\n\004code\030\001 \003(" +
-      "\t\"\227\001\n\017ListPlanRequest\022\014\n\004page\030\001 \001(\005\022\021\n\tp" +
-      "age_size\030\002 \001(\005\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004 \001" +
-      "(\005\022\016\n\006status\030\005 \001(\005\022\017\n\007creator\030\006 \001(\t\022\026\n\016m" +
-      "echanism_code\030\007 \001(\t\022\016\n\006source\030\010 \001(\005\"O\n\020L" +
-      "istPlanResponse\022\r\n\005total\030\001 \001(\005\022,\n\005items\030" +
-      "\002 \003(\0132\035.thallo.ExternalTreatmentPlan2\303\007\n" +
-      "\013PlanService\022^\n\004List\022\027.thallo.ListPlanRe" +
-      "quest\032\030.thallo.ListPlanResponse\"#\202\323\344\223\002\035\022" +
-      "\033/v1/external_treatment_plan\022y\n\tGetByCod" +
-      "e\022\034.thallo.GetPlanByCodeRequest\032\035.thallo" +
-      ".ExternalTreatmentPlan\"/\202\323\344\223\002)\022\'/v1/exte" +
-      "rnal_treatment_plan/{plan_code}\022g\n\006Creat" +
-      "e\022\035.thallo.ExternalTreatmentPlan\032\026.googl" +
-      "e.protobuf.Empty\"&\202\323\344\223\002 \"\033/v1/external_t" +
-      "reatment_plan:\001*\022g\n\006Update\022\035.thallo.Exte" +
-      "rnalTreatmentPlan\032\026.google.protobuf.Empt" +
-      "y\"&\202\323\344\223\002 \032\033/v1/external_treatment_plan:\001" +
-      "*\022|\n\nGetDetails\022$.thallo.ExternalTreatme" +
-      "ntPlanInfoReq\032\030.thallo.ListPlanResponse\"" +
-      ".\202\323\344\223\002(\022&/v1/external_treatment_plan/fet" +
-      "ch/info\022v\n\014ChangeStatus\022\037.thallo.ChangeP" +
-      "lanStatusRequest\032\026.google.protobuf.Empty" +
-      "\"-\202\323\344\223\002\'\032\"/v1/external_treatment_plan/{c" +
-      "ode}:\001*\022\206\001\n\021BatchChangeStatus\022$.thallo.B" +
-      "atchChangePlanStatusRequest\032\026.google.pro" +
-      "tobuf.Empty\"3\202\323\344\223\002-\032(/v1/external_treatm" +
-      "ent_plan/batch/update:\001*\022\207\001\n\025GetAuthoriz" +
-      "edPlanList\022$.thallo.ExternalTreatmentPla" +
-      "nInfoReq\032\030.thallo.ListPlanResponse\".\202\323\344\223" +
-      "\002(\022&/v1/external_treatment_plan/authoriz" +
-      "edBT\n\006thalloB\033ThalloExternalTreatmentPla" +
-      "nZ-gitlab.yzygs.com/physician/idl/go/tha" +
-      "llo/planb\006proto3"
+      "\t\022\020\n\010pictures\030\013 \001(\t\"\225\001\n\tFiveSStep\022\017\n\007con" +
+      "tent\030\004 \001(\t\022\020\n\010position\030\006 \001(\t\022\022\n\ntechniqu" +
+      "es\030\007 \003(\t\022\033\n\023operation_direction\030\010 \001(\t\022\020\n" +
+      "\010duration\030\t \001(\005\022\020\n\010efficacy\030\n \001(\t\022\020\n\010pic" +
+      "tures\030\013 \001(\t\"P\n\nConsumable\022\n\n\002id\030\001 \001(\005\022\014\n" +
+      "\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004 \001(\t\022" +
+      "\014\n\004unit\030\005 \001(\t\"\320\001\n\010WrapInfo\022\014\n\004name\030\001 \001(\t" +
+      "\022\017\n\007content\030\002 \001(\t\022\022\n\ntop_energy\030\003 \001(\005\022\025\n" +
+      "\rbottom_energy\030\004 \001(\005\022\032\n\022moxibustion_ener" +
+      "gy\030\005 \001(\005\022\021\n\twork_time\030\006 \001(\005\022\025\n\rinfrared_" +
+      "time\030\007 \001(\005\022\026\n\016sterilize_time\030\010 \001(\005\022\016\n\006re" +
+      "mark\030\t \001(\t\022\014\n\004tips\030\n \001(\t\"C\n\010PainInfo\022\014\n\004" +
+      "name\030\001 \001(\t\022)\n\010contents\030\002 \003(\0132\027.thallo.Pa" +
+      "inInfoContent\"4\n\017PainInfoContent\022\017\n\007cont" +
+      "ent\030\001 \001(\t\022\020\n\010pictures\030\002 \001(\t\"&\n\030BatchChan" +
+      "geStatusRequest\022\n\n\002id\030\001 \003(\005\",\n\034BatchChan" +
+      "gePlanStatusRequest\022\014\n\004code\030\001 \003(\t\"\227\001\n\017Li" +
+      "stPlanRequest\022\014\n\004page\030\001 \001(\005\022\021\n\tpage_size" +
+      "\030\002 \001(\005\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004 \001(\005\022\016\n\006st" +
+      "atus\030\005 \001(\005\022\017\n\007creator\030\006 \001(\t\022\026\n\016mechanism" +
+      "_code\030\007 \001(\t\022\016\n\006source\030\010 \001(\005\"O\n\020ListPlanR" +
+      "esponse\022\r\n\005total\030\001 \001(\005\022,\n\005items\030\002 \003(\0132\035." +
+      "thallo.ExternalTreatmentPlan2\303\007\n\013PlanSer" +
+      "vice\022^\n\004List\022\027.thallo.ListPlanRequest\032\030." +
+      "thallo.ListPlanResponse\"#\202\323\344\223\002\035\022\033/v1/ext" +
+      "ernal_treatment_plan\022y\n\tGetByCode\022\034.thal" +
+      "lo.GetPlanByCodeRequest\032\035.thallo.Externa" +
+      "lTreatmentPlan\"/\202\323\344\223\002)\022\'/v1/external_tre" +
+      "atment_plan/{plan_code}\022g\n\006Create\022\035.thal" +
+      "lo.ExternalTreatmentPlan\032\026.google.protob" +
+      "uf.Empty\"&\202\323\344\223\002 \"\033/v1/external_treatment" +
+      "_plan:\001*\022g\n\006Update\022\035.thallo.ExternalTrea" +
+      "tmentPlan\032\026.google.protobuf.Empty\"&\202\323\344\223\002" +
+      " \032\033/v1/external_treatment_plan:\001*\022|\n\nGet" +
+      "Details\022$.thallo.ExternalTreatmentPlanIn" +
+      "foReq\032\030.thallo.ListPlanResponse\".\202\323\344\223\002(\022" +
+      "&/v1/external_treatment_plan/fetch/info\022" +
+      "v\n\014ChangeStatus\022\037.thallo.ChangePlanStatu" +
+      "sRequest\032\026.google.protobuf.Empty\"-\202\323\344\223\002\'" +
+      "\032\"/v1/external_treatment_plan/{code}:\001*\022" +
+      "\206\001\n\021BatchChangeStatus\022$.thallo.BatchChan" +
+      "gePlanStatusRequest\032\026.google.protobuf.Em" +
+      "pty\"3\202\323\344\223\002-\032(/v1/external_treatment_plan" +
+      "/batch/update:\001*\022\207\001\n\025GetAuthorizedPlanLi" +
+      "st\022$.thallo.ExternalTreatmentPlanInfoReq" +
+      "\032\030.thallo.ListPlanResponse\".\202\323\344\223\002(\022&/v1/" +
+      "external_treatment_plan/authorizedBT\n\006th" +
+      "alloB\033ThalloExternalTreatmentPlanZ-gitla" +
+      "b.yzygs.com/physician/idl/go/thallo/plan" +
+      "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -34766,7 +35505,7 @@ public final class ThalloExternalTreatmentPlan {
     internal_static_thallo_ExternalTreatmentPlanInfoReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_ExternalTreatmentPlanInfoReq_descriptor,
-        new java.lang.String[] { "Page", "PageSize", "MechanismCode", "PlanCode", "PlanName", "Type", "Creator", });
+        new java.lang.String[] { "Page", "PageSize", "MechanismCode", "PlanCode", "PlanName", "Type", "Creator", "Disease", "DiseaseCode", "DialecticalClassification", "DialecticalClassificationCode", });
     internal_static_thallo_ChangePlanStatusRequest_descriptor =
       getDescriptor().getMessageTypes().get(2);
     internal_static_thallo_ChangePlanStatusRequest_fieldAccessorTable = new

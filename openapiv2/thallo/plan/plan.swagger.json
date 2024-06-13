@@ -232,6 +232,34 @@
             "in": "query",
             "required": false,
             "type": "string"
+          },
+          {
+            "name": "disease",
+            "description": "病症名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "diseaseCode",
+            "description": "病症编码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "dialecticalClassification",
+            "description": "证型名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "dialecticalClassificationCode",
+            "description": "辩证编码",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [
@@ -338,6 +366,34 @@
           {
             "name": "creator",
             "description": "创建人",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "disease",
+            "description": "病症名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "diseaseCode",
+            "description": "病症编码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "dialecticalClassification",
+            "description": "证型名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "dialecticalClassificationCode",
+            "description": "辩证编码",
             "in": "query",
             "required": false,
             "type": "string"

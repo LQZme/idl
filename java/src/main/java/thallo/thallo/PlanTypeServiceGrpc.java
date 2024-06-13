@@ -108,6 +108,37 @@ public final class PlanTypeServiceGrpc {
     return getGetAuthTypeListMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest,
+      thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse> getGetAuthTypePriorityListMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetAuthTypePriorityList",
+      requestType = thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest.class,
+      responseType = thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest,
+      thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse> getGetAuthTypePriorityListMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest, thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse> getGetAuthTypePriorityListMethod;
+    if ((getGetAuthTypePriorityListMethod = PlanTypeServiceGrpc.getGetAuthTypePriorityListMethod) == null) {
+      synchronized (PlanTypeServiceGrpc.class) {
+        if ((getGetAuthTypePriorityListMethod = PlanTypeServiceGrpc.getGetAuthTypePriorityListMethod) == null) {
+          PlanTypeServiceGrpc.getGetAuthTypePriorityListMethod = getGetAuthTypePriorityListMethod =
+              io.grpc.MethodDescriptor.<thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest, thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetAuthTypePriorityList"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new PlanTypeServiceMethodDescriptorSupplier("GetAuthTypePriorityList"))
+              .build();
+        }
+      }
+    }
+    return getGetAuthTypePriorityListMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<com.google.protobuf.Empty,
       thallo.ThalloExternalTreatmentPlanType.ListResponse> getEnableListMethod;
 
@@ -281,6 +312,16 @@ public final class PlanTypeServiceGrpc {
 
     /**
      * <pre>
+     * 获取机构下授权外治方案类型(优先级排序)
+     * </pre>
+     */
+    public void getAuthTypePriorityList(thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetAuthTypePriorityListMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      * 获取启用列表
      * </pre>
      */
@@ -332,6 +373,13 @@ public final class PlanTypeServiceGrpc {
                 thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest,
                 thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse>(
                   this, METHODID_GET_AUTH_TYPE_LIST)))
+          .addMethod(
+            getGetAuthTypePriorityListMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest,
+                thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse>(
+                  this, METHODID_GET_AUTH_TYPE_PRIORITY_LIST)))
           .addMethod(
             getEnableListMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -402,6 +450,17 @@ public final class PlanTypeServiceGrpc {
         io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetAuthTypeListMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 获取机构下授权外治方案类型(优先级排序)
+     * </pre>
+     */
+    public void getAuthTypePriorityList(thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetAuthTypePriorityListMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -484,6 +543,16 @@ public final class PlanTypeServiceGrpc {
 
     /**
      * <pre>
+     * 获取机构下授权外治方案类型(优先级排序)
+     * </pre>
+     */
+    public thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse getAuthTypePriorityList(thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetAuthTypePriorityListMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
      * 获取启用列表
      * </pre>
      */
@@ -562,6 +631,17 @@ public final class PlanTypeServiceGrpc {
 
     /**
      * <pre>
+     * 获取机构下授权外治方案类型(优先级排序)
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse> getAuthTypePriorityList(
+        thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetAuthTypePriorityListMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      * 获取启用列表
      * </pre>
      */
@@ -597,9 +677,10 @@ public final class PlanTypeServiceGrpc {
   private static final int METHODID_PAGE = 0;
   private static final int METHODID_GET_TYPE_LIST = 1;
   private static final int METHODID_GET_AUTH_TYPE_LIST = 2;
-  private static final int METHODID_ENABLE_LIST = 3;
-  private static final int METHODID_CREATE = 4;
-  private static final int METHODID_CHANGE_STATUS = 5;
+  private static final int METHODID_GET_AUTH_TYPE_PRIORITY_LIST = 3;
+  private static final int METHODID_ENABLE_LIST = 4;
+  private static final int METHODID_CREATE = 5;
+  private static final int METHODID_CHANGE_STATUS = 6;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -628,6 +709,10 @@ public final class PlanTypeServiceGrpc {
           break;
         case METHODID_GET_AUTH_TYPE_LIST:
           serviceImpl.getAuthTypeList((thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest) request,
+              (io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse>) responseObserver);
+          break;
+        case METHODID_GET_AUTH_TYPE_PRIORITY_LIST:
+          serviceImpl.getAuthTypePriorityList((thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest) request,
               (io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse>) responseObserver);
           break;
         case METHODID_ENABLE_LIST:
@@ -706,6 +791,7 @@ public final class PlanTypeServiceGrpc {
               .addMethod(getPageMethod())
               .addMethod(getGetTypeListMethod())
               .addMethod(getGetAuthTypeListMethod())
+              .addMethod(getGetAuthTypePriorityListMethod())
               .addMethod(getEnableListMethod())
               .addMethod(getCreateMethod())
               .addMethod(getChangeStatusMethod())

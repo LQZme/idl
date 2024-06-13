@@ -1889,6 +1889,34 @@
 						"name": "creator",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "病症名称",
+						"in": "query",
+						"name": "disease",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "病症编码",
+						"in": "query",
+						"name": "diseaseCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "证型名称",
+						"in": "query",
+						"name": "dialecticalClassification",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "辩证编码",
+						"in": "query",
+						"name": "dialecticalClassificationCode",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -6964,6 +6992,34 @@
 						"name": "creator",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "病症名称",
+						"in": "query",
+						"name": "disease",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "病症编码",
+						"in": "query",
+						"name": "diseaseCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "证型名称",
+						"in": "query",
+						"name": "dialecticalClassification",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "辩证编码",
+						"in": "query",
+						"name": "dialecticalClassificationCode",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -7105,6 +7161,34 @@
 						"description": "创建人",
 						"in": "query",
 						"name": "creator",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "病症名称",
+						"in": "query",
+						"name": "disease",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "病症编码",
+						"in": "query",
+						"name": "diseaseCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "证型名称",
+						"in": "query",
+						"name": "dialecticalClassification",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "辩证编码",
+						"in": "query",
+						"name": "dialecticalClassificationCode",
 						"required": false,
 						"type": "string"
 					}
@@ -7604,6 +7688,37 @@
 					}
 				},
 				"summary": "获取机构下授权外治方案类型",
+				"tags": [
+					"PlanTypeService"
+				]
+			}
+		},
+		"/v1/external_treatment_plan_type/auth/priority/list": {
+			"get": {
+				"operationId": "PlanTypeService_GetAuthTypePriorityList",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "mechanismCode",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloGetAuthTypeResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取机构下授权外治方案类型(优先级排序)",
 				"tags": [
 					"PlanTypeService"
 				]

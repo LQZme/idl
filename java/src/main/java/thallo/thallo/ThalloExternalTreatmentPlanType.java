@@ -10568,7 +10568,7 @@ public final class ThalloExternalTreatmentPlanType {
       "t\022\025\n\rmechanismCode\030\001 \001(\t\"\177\n\023GetAuthTypeR" +
       "esponse\0229\n\004list\030\001 \003(\0132+.thallo.GetAuthTy" +
       "peResponse.GetAuthTypeList\032-\n\017GetAuthTyp" +
-      "eList\022\014\n\004type\030\001 \001(\005\022\014\n\004name\030\002 \001(\t2\364\005\n\017Pl" +
+      "eList\022\014\n\004type\030\001 \001(\005\022\014\n\004name\030\002 \001(\t2\206\007\n\017Pl" +
       "anTypeService\022`\n\004page\022\023.thallo.PageReque" +
       "st\032\024.thallo.PageResponse\"-\202\323\344\223\002\'\022%/v1/ex" +
       "ternal_treatment_plan_type/page\022{\n\013GetTy" +
@@ -10578,19 +10578,22 @@ public final class ThalloExternalTreatmentPlanType {
       "GetAuthTypeList\022\032.thallo.GetAuthTypeRequ" +
       "est\032\033.thallo.GetAuthTypeResponse\"2\202\323\344\223\002," +
       "\022*/v1/external_treatment_plan_type/auth/" +
-      "list\022p\n\nEnableList\022\026.google.protobuf.Emp" +
-      "ty\032\024.thallo.ListResponse\"4\202\323\344\223\002.\022,/v1/ex" +
-      "ternal_treatment_plan_type/enable/list\022v" +
-      "\n\006Create\022\'.thallo.CreateExternalTreatmen" +
-      "tPlanType\032\026.google.protobuf.Empty\"+\202\323\344\223\002" +
-      "%\" /v1/external_treatment_plan_type:\001*\022\227" +
-      "\001\n\014ChangeStatus\0224.thallo.ChangeExternalT" +
-      "reatmentPlanTypeStatusRequest\032\026.google.p" +
-      "rotobuf.Empty\"9\202\323\344\223\0023\"./v1/external_trea" +
-      "tment_plan_type/change/status:\001*B\\\n\006thal" +
-      "loB\037ThalloExternalTreatmentPlanTypeZ1git" +
-      "lab.yzygs.com/physician/idl/go/thallo/pl" +
-      "antypeb\006proto3"
+      "list\022\217\001\n\027GetAuthTypePriorityList\022\032.thall" +
+      "o.GetAuthTypeRequest\032\033.thallo.GetAuthTyp" +
+      "eResponse\";\202\323\344\223\0025\0223/v1/external_treatmen" +
+      "t_plan_type/auth/priority/list\022p\n\nEnable" +
+      "List\022\026.google.protobuf.Empty\032\024.thallo.Li" +
+      "stResponse\"4\202\323\344\223\002.\022,/v1/external_treatme" +
+      "nt_plan_type/enable/list\022v\n\006Create\022\'.tha" +
+      "llo.CreateExternalTreatmentPlanType\032\026.go" +
+      "ogle.protobuf.Empty\"+\202\323\344\223\002%\" /v1/externa" +
+      "l_treatment_plan_type:\001*\022\227\001\n\014ChangeStatu" +
+      "s\0224.thallo.ChangeExternalTreatmentPlanTy" +
+      "peStatusRequest\032\026.google.protobuf.Empty\"" +
+      "9\202\323\344\223\0023\"./v1/external_treatment_plan_typ" +
+      "e/change/status:\001*B\\\n\006thalloB\037ThalloExte" +
+      "rnalTreatmentPlanTypeZ1gitlab.yzygs.com/" +
+      "physician/idl/go/thallo/plantypeb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

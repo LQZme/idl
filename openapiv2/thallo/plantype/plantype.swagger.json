@@ -81,6 +81,37 @@
         ]
       }
     },
+    "/v1/external_treatment_plan_type/auth/priority/list": {
+      "get": {
+        "summary": "获取机构下授权外治方案类型(优先级排序)",
+        "operationId": "PlanTypeService_GetAuthTypePriorityList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/thalloGetAuthTypeResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "mechanismCode",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "PlanTypeService"
+        ]
+      }
+    },
     "/v1/external_treatment_plan_type/change/status": {
       "post": {
         "summary": "启用、停用",

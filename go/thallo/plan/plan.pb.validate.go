@@ -175,6 +175,14 @@ func (m *ExternalTreatmentPlanInfoReq) validate(all bool) error {
 
 	// no validation rules for Creator
 
+	// no validation rules for Disease
+
+	// no validation rules for DiseaseCode
+
+	// no validation rules for DialecticalClassification
+
+	// no validation rules for DialecticalClassificationCode
+
 	if len(errors) > 0 {
 		return ExternalTreatmentPlanInfoReqMultiError(errors)
 	}
