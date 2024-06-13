@@ -7799,7 +7799,7 @@
 		},
 		"/v1/infrared/medical/report/delete/{check_id}": {
 			"post": {
-				"operationId": "InfraredMedicalReportService_delete",
+				"operationId": "InfraredMedicalReportService_Delete",
 				"parameters": [
 					{
 						"in": "path",

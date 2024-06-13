@@ -267,7 +267,7 @@ public final class InfraredMedicalReportServiceGrpc {
       data.medical.InfraredMedicalReportClass.DeleteReportResponse> getDeleteMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "delete",
+      fullMethodName = SERVICE_NAME + '/' + "Delete",
       requestType = data.medical.InfraredMedicalReportClass.DeleteReportRequest.class,
       responseType = data.medical.InfraredMedicalReportClass.DeleteReportResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
@@ -280,13 +280,13 @@ public final class InfraredMedicalReportServiceGrpc {
           InfraredMedicalReportServiceGrpc.getDeleteMethod = getDeleteMethod =
               io.grpc.MethodDescriptor.<data.medical.InfraredMedicalReportClass.DeleteReportRequest, data.medical.InfraredMedicalReportClass.DeleteReportResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "delete"))
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Delete"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   data.medical.InfraredMedicalReportClass.DeleteReportRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   data.medical.InfraredMedicalReportClass.DeleteReportResponse.getDefaultInstance()))
-              .setSchemaDescriptor(new InfraredMedicalReportServiceMethodDescriptorSupplier("delete"))
+              .setSchemaDescriptor(new InfraredMedicalReportServiceMethodDescriptorSupplier("Delete"))
               .build();
         }
       }

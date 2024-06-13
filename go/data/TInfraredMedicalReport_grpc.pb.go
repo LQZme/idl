@@ -124,7 +124,7 @@ func (c *infraredMedicalReportServiceClient) UpdateReportStatus(ctx context.Cont
 
 func (c *infraredMedicalReportServiceClient) Delete(ctx context.Context, in *DeleteReportRequest, opts ...grpc.CallOption) (*DeleteReportResponse, error) {
 	out := new(DeleteReportResponse)
-	err := c.cc.Invoke(ctx, "/data.medical.InfraredMedicalReportService/delete", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/data.medical.InfraredMedicalReportService/Delete", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -355,7 +355,7 @@ func _InfraredMedicalReportService_Delete_Handler(srv interface{}, ctx context.C
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/data.medical.InfraredMedicalReportService/delete",
+		FullMethod: "/data.medical.InfraredMedicalReportService/Delete",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(InfraredMedicalReportServiceServer).Delete(ctx, req.(*DeleteReportRequest))
@@ -403,7 +403,7 @@ var InfraredMedicalReportService_ServiceDesc = grpc.ServiceDesc{
 			Handler:    _InfraredMedicalReportService_UpdateReportStatus_Handler,
 		},
 		{
-			MethodName: "delete",
+			MethodName: "Delete",
 			Handler:    _InfraredMedicalReportService_Delete_Handler,
 		},
 	},

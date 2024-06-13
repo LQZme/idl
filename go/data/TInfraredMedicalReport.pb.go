@@ -2595,7 +2595,7 @@ var file_data_TInfraredMedicalReport_proto_rawDesc = []byte{
 	0x6e, 0x66, 0x72, 0x61, 0x72, 0x65, 0x64, 0x2f, 0x6d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x2f,
 	0x72, 0x65, 0x70, 0x6f, 0x72, 0x74, 0x2f, 0x75, 0x70, 0x64, 0x61, 0x74, 0x65, 0x5f, 0x73, 0x74,
 	0x61, 0x74, 0x75, 0x73, 0x2f, 0x7b, 0x72, 0x65, 0x70, 0x6f, 0x72, 0x74, 0x5f, 0x69, 0x64, 0x7d,
-	0x3a, 0x01, 0x2a, 0x12, 0x89, 0x01, 0x0a, 0x06, 0x64, 0x65, 0x6c, 0x65, 0x74, 0x65, 0x12, 0x21,
+	0x3a, 0x01, 0x2a, 0x12, 0x89, 0x01, 0x0a, 0x06, 0x44, 0x65, 0x6c, 0x65, 0x74, 0x65, 0x12, 0x21,
 	0x2e, 0x64, 0x61, 0x74, 0x61, 0x2e, 0x6d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x2e, 0x44, 0x65,
 	0x6c, 0x65, 0x74, 0x65, 0x52, 0x65, 0x70, 0x6f, 0x72, 0x74, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73,
 	0x74, 0x1a, 0x22, 0x2e, 0x64, 0x61, 0x74, 0x61, 0x2e, 0x6d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c,
@@ -2704,7 +2704,7 @@ var file_data_TInfraredMedicalReport_proto_depIdxs = []int32{
 	25, // 37: data.medical.InfraredMedicalReportService.Create:input_type -> data.medical.InfraredMedicalReport
 	25, // 38: data.medical.InfraredMedicalReportService.Update:input_type -> data.medical.InfraredMedicalReport
 	2,  // 39: data.medical.InfraredMedicalReportService.UpdateReportStatus:input_type -> data.medical.UpdateReportStatusRequest
-	0,  // 40: data.medical.InfraredMedicalReportService.delete:input_type -> data.medical.DeleteReportRequest
+	0,  // 40: data.medical.InfraredMedicalReportService.Delete:input_type -> data.medical.DeleteReportRequest
 	19, // 41: data.medical.InfraredMedicalReportService.Get:output_type -> data.medical.GetResponse
 	20, // 42: data.medical.InfraredMedicalReportService.GetOne:output_type -> data.medical.GetOneResponse
 	21, // 43: data.medical.InfraredMedicalReportService.GetList:output_type -> data.medical.GetListResponse
@@ -2713,7 +2713,7 @@ var file_data_TInfraredMedicalReport_proto_depIdxs = []int32{
 	25, // 46: data.medical.InfraredMedicalReportService.Create:output_type -> data.medical.InfraredMedicalReport
 	25, // 47: data.medical.InfraredMedicalReportService.Update:output_type -> data.medical.InfraredMedicalReport
 	3,  // 48: data.medical.InfraredMedicalReportService.UpdateReportStatus:output_type -> data.medical.UpdateReportStatusResponse
-	1,  // 49: data.medical.InfraredMedicalReportService.delete:output_type -> data.medical.DeleteReportResponse
+	1,  // 49: data.medical.InfraredMedicalReportService.Delete:output_type -> data.medical.DeleteReportResponse
 	41, // [41:50] is the sub-list for method output_type
 	32, // [32:41] is the sub-list for method input_type
 	32, // [32:32] is the sub-list for extension type_name

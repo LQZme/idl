@@ -38782,7 +38782,7 @@ public final class InfraredMedicalReportClass {
       "medical.UpdateReportStatusRequest\032(.data" +
       ".medical.UpdateReportStatusResponse\"@\202\323\344" +
       "\223\002:\"5/v1/infrared/medical/report/update_" +
-      "status/{report_id}:\001*\022\211\001\n\006delete\022!.data." +
+      "status/{report_id}:\001*\022\211\001\n\006Delete\022!.data." +
       "medical.DeleteReportRequest\032\".data.medic" +
       "al.DeleteReportResponse\"8\202\323\344\223\0022\"-/v1/inf" +
       "rared/medical/report/delete/{check_id}:\001" +

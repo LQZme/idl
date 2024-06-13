@@ -52,7 +52,7 @@
     "/v1/infrared/medical/report/delete/{check_id}": {
       "post": {
         "summary": "删除报告",
-        "operationId": "InfraredMedicalReportService_delete",
+        "operationId": "InfraredMedicalReportService_Delete",
         "responses": {
           "200": {
             "description": "A successful response.",
