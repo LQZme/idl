@@ -14086,13 +14086,6 @@
 						"name": "check_id",
 						"required": false,
 						"type": "string"
-					},
-					{
-						"description": "报告ID",
-						"in": "query",
-						"name": "reportId",
-						"required": false,
-						"type": "string"
 					}
 				],
 				"responses": {

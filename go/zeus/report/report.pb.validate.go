@@ -481,8 +481,6 @@ func (m *ResetAssessReportRequest) validate(all bool) error {
 
 	// no validation rules for CheckId
 
-	// no validation rules for ReportId
-
 	if len(errors) > 0 {
 		return ResetAssessReportRequestMultiError(errors)
 	}
