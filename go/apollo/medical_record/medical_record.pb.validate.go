@@ -867,6 +867,8 @@ func (m *MedicalRecord) validate(all bool) error {
 
 	// no validation rules for Department
 
+	// no validation rules for ChiefComplaintKeyword
+
 	if len(errors) > 0 {
 		return MedicalRecordMultiError(errors)
 	}
