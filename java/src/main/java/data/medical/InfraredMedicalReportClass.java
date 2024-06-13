@@ -14,6 +14,1126 @@ public final class InfraredMedicalReportClass {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
+  public interface DeleteReportRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:data.medical.DeleteReportRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string check_id = 1;</code>
+     * @return The checkId.
+     */
+    java.lang.String getCheckId();
+    /**
+     * <code>string check_id = 1;</code>
+     * @return The bytes for checkId.
+     */
+    com.google.protobuf.ByteString
+        getCheckIdBytes();
+  }
+  /**
+   * <pre>
+   * 报告状态请求
+   * </pre>
+   *
+   * Protobuf type {@code data.medical.DeleteReportRequest}
+   */
+  public static final class DeleteReportRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:data.medical.DeleteReportRequest)
+      DeleteReportRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use DeleteReportRequest.newBuilder() to construct.
+    private DeleteReportRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private DeleteReportRequest() {
+      checkId_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new DeleteReportRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return data.medical.InfraredMedicalReportClass.internal_static_data_medical_DeleteReportRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return data.medical.InfraredMedicalReportClass.internal_static_data_medical_DeleteReportRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              data.medical.InfraredMedicalReportClass.DeleteReportRequest.class, data.medical.InfraredMedicalReportClass.DeleteReportRequest.Builder.class);
+    }
+
+    public static final int CHECK_ID_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object checkId_ = "";
+    /**
+     * <code>string check_id = 1;</code>
+     * @return The checkId.
+     */
+    @java.lang.Override
+    public java.lang.String getCheckId() {
+      java.lang.Object ref = checkId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        checkId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string check_id = 1;</code>
+     * @return The bytes for checkId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCheckIdBytes() {
+      java.lang.Object ref = checkId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        checkId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, checkId_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, checkId_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof data.medical.InfraredMedicalReportClass.DeleteReportRequest)) {
+        return super.equals(obj);
+      }
+      data.medical.InfraredMedicalReportClass.DeleteReportRequest other = (data.medical.InfraredMedicalReportClass.DeleteReportRequest) obj;
+
+      if (!getCheckId()
+          .equals(other.getCheckId())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + CHECK_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getCheckId().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static data.medical.InfraredMedicalReportClass.DeleteReportRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.InfraredMedicalReportClass.DeleteReportRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.InfraredMedicalReportClass.DeleteReportRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.InfraredMedicalReportClass.DeleteReportRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.InfraredMedicalReportClass.DeleteReportRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.InfraredMedicalReportClass.DeleteReportRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.InfraredMedicalReportClass.DeleteReportRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.InfraredMedicalReportClass.DeleteReportRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static data.medical.InfraredMedicalReportClass.DeleteReportRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static data.medical.InfraredMedicalReportClass.DeleteReportRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static data.medical.InfraredMedicalReportClass.DeleteReportRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.InfraredMedicalReportClass.DeleteReportRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(data.medical.InfraredMedicalReportClass.DeleteReportRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * <pre>
+     * 报告状态请求
+     * </pre>
+     *
+     * Protobuf type {@code data.medical.DeleteReportRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:data.medical.DeleteReportRequest)
+        data.medical.InfraredMedicalReportClass.DeleteReportRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return data.medical.InfraredMedicalReportClass.internal_static_data_medical_DeleteReportRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return data.medical.InfraredMedicalReportClass.internal_static_data_medical_DeleteReportRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                data.medical.InfraredMedicalReportClass.DeleteReportRequest.class, data.medical.InfraredMedicalReportClass.DeleteReportRequest.Builder.class);
+      }
+
+      // Construct using data.medical.InfraredMedicalReportClass.DeleteReportRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        checkId_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return data.medical.InfraredMedicalReportClass.internal_static_data_medical_DeleteReportRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public data.medical.InfraredMedicalReportClass.DeleteReportRequest getDefaultInstanceForType() {
+        return data.medical.InfraredMedicalReportClass.DeleteReportRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public data.medical.InfraredMedicalReportClass.DeleteReportRequest build() {
+        data.medical.InfraredMedicalReportClass.DeleteReportRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public data.medical.InfraredMedicalReportClass.DeleteReportRequest buildPartial() {
+        data.medical.InfraredMedicalReportClass.DeleteReportRequest result = new data.medical.InfraredMedicalReportClass.DeleteReportRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(data.medical.InfraredMedicalReportClass.DeleteReportRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.checkId_ = checkId_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof data.medical.InfraredMedicalReportClass.DeleteReportRequest) {
+          return mergeFrom((data.medical.InfraredMedicalReportClass.DeleteReportRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(data.medical.InfraredMedicalReportClass.DeleteReportRequest other) {
+        if (other == data.medical.InfraredMedicalReportClass.DeleteReportRequest.getDefaultInstance()) return this;
+        if (!other.getCheckId().isEmpty()) {
+          checkId_ = other.checkId_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                checkId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object checkId_ = "";
+      /**
+       * <code>string check_id = 1;</code>
+       * @return The checkId.
+       */
+      public java.lang.String getCheckId() {
+        java.lang.Object ref = checkId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          checkId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string check_id = 1;</code>
+       * @return The bytes for checkId.
+       */
+      public com.google.protobuf.ByteString
+          getCheckIdBytes() {
+        java.lang.Object ref = checkId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          checkId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string check_id = 1;</code>
+       * @param value The checkId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string check_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCheckId() {
+        checkId_ = getDefaultInstance().getCheckId();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string check_id = 1;</code>
+       * @param value The bytes for checkId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        checkId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:data.medical.DeleteReportRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:data.medical.DeleteReportRequest)
+    private static final data.medical.InfraredMedicalReportClass.DeleteReportRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new data.medical.InfraredMedicalReportClass.DeleteReportRequest();
+    }
+
+    public static data.medical.InfraredMedicalReportClass.DeleteReportRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<DeleteReportRequest>
+        PARSER = new com.google.protobuf.AbstractParser<DeleteReportRequest>() {
+      @java.lang.Override
+      public DeleteReportRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<DeleteReportRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<DeleteReportRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public data.medical.InfraredMedicalReportClass.DeleteReportRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface DeleteReportResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:data.medical.DeleteReportResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string result = 1;</code>
+     * @return The result.
+     */
+    java.lang.String getResult();
+    /**
+     * <code>string result = 1;</code>
+     * @return The bytes for result.
+     */
+    com.google.protobuf.ByteString
+        getResultBytes();
+  }
+  /**
+   * <pre>
+   * 报告状态响应
+   * </pre>
+   *
+   * Protobuf type {@code data.medical.DeleteReportResponse}
+   */
+  public static final class DeleteReportResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:data.medical.DeleteReportResponse)
+      DeleteReportResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use DeleteReportResponse.newBuilder() to construct.
+    private DeleteReportResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private DeleteReportResponse() {
+      result_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new DeleteReportResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return data.medical.InfraredMedicalReportClass.internal_static_data_medical_DeleteReportResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return data.medical.InfraredMedicalReportClass.internal_static_data_medical_DeleteReportResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              data.medical.InfraredMedicalReportClass.DeleteReportResponse.class, data.medical.InfraredMedicalReportClass.DeleteReportResponse.Builder.class);
+    }
+
+    public static final int RESULT_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object result_ = "";
+    /**
+     * <code>string result = 1;</code>
+     * @return The result.
+     */
+    @java.lang.Override
+    public java.lang.String getResult() {
+      java.lang.Object ref = result_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        result_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string result = 1;</code>
+     * @return The bytes for result.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getResultBytes() {
+      java.lang.Object ref = result_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        result_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(result_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, result_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(result_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, result_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof data.medical.InfraredMedicalReportClass.DeleteReportResponse)) {
+        return super.equals(obj);
+      }
+      data.medical.InfraredMedicalReportClass.DeleteReportResponse other = (data.medical.InfraredMedicalReportClass.DeleteReportResponse) obj;
+
+      if (!getResult()
+          .equals(other.getResult())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + RESULT_FIELD_NUMBER;
+      hash = (53 * hash) + getResult().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static data.medical.InfraredMedicalReportClass.DeleteReportResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.InfraredMedicalReportClass.DeleteReportResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.InfraredMedicalReportClass.DeleteReportResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.InfraredMedicalReportClass.DeleteReportResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.InfraredMedicalReportClass.DeleteReportResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.InfraredMedicalReportClass.DeleteReportResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.InfraredMedicalReportClass.DeleteReportResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.InfraredMedicalReportClass.DeleteReportResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static data.medical.InfraredMedicalReportClass.DeleteReportResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static data.medical.InfraredMedicalReportClass.DeleteReportResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static data.medical.InfraredMedicalReportClass.DeleteReportResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.InfraredMedicalReportClass.DeleteReportResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(data.medical.InfraredMedicalReportClass.DeleteReportResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * <pre>
+     * 报告状态响应
+     * </pre>
+     *
+     * Protobuf type {@code data.medical.DeleteReportResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:data.medical.DeleteReportResponse)
+        data.medical.InfraredMedicalReportClass.DeleteReportResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return data.medical.InfraredMedicalReportClass.internal_static_data_medical_DeleteReportResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return data.medical.InfraredMedicalReportClass.internal_static_data_medical_DeleteReportResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                data.medical.InfraredMedicalReportClass.DeleteReportResponse.class, data.medical.InfraredMedicalReportClass.DeleteReportResponse.Builder.class);
+      }
+
+      // Construct using data.medical.InfraredMedicalReportClass.DeleteReportResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        result_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return data.medical.InfraredMedicalReportClass.internal_static_data_medical_DeleteReportResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public data.medical.InfraredMedicalReportClass.DeleteReportResponse getDefaultInstanceForType() {
+        return data.medical.InfraredMedicalReportClass.DeleteReportResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public data.medical.InfraredMedicalReportClass.DeleteReportResponse build() {
+        data.medical.InfraredMedicalReportClass.DeleteReportResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public data.medical.InfraredMedicalReportClass.DeleteReportResponse buildPartial() {
+        data.medical.InfraredMedicalReportClass.DeleteReportResponse result = new data.medical.InfraredMedicalReportClass.DeleteReportResponse(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(data.medical.InfraredMedicalReportClass.DeleteReportResponse result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.result_ = result_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof data.medical.InfraredMedicalReportClass.DeleteReportResponse) {
+          return mergeFrom((data.medical.InfraredMedicalReportClass.DeleteReportResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(data.medical.InfraredMedicalReportClass.DeleteReportResponse other) {
+        if (other == data.medical.InfraredMedicalReportClass.DeleteReportResponse.getDefaultInstance()) return this;
+        if (!other.getResult().isEmpty()) {
+          result_ = other.result_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                result_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object result_ = "";
+      /**
+       * <code>string result = 1;</code>
+       * @return The result.
+       */
+      public java.lang.String getResult() {
+        java.lang.Object ref = result_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          result_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string result = 1;</code>
+       * @return The bytes for result.
+       */
+      public com.google.protobuf.ByteString
+          getResultBytes() {
+        java.lang.Object ref = result_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          result_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string result = 1;</code>
+       * @param value The result to set.
+       * @return This builder for chaining.
+       */
+      public Builder setResult(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        result_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string result = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearResult() {
+        result_ = getDefaultInstance().getResult();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string result = 1;</code>
+       * @param value The bytes for result to set.
+       * @return This builder for chaining.
+       */
+      public Builder setResultBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        result_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:data.medical.DeleteReportResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:data.medical.DeleteReportResponse)
+    private static final data.medical.InfraredMedicalReportClass.DeleteReportResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new data.medical.InfraredMedicalReportClass.DeleteReportResponse();
+    }
+
+    public static data.medical.InfraredMedicalReportClass.DeleteReportResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<DeleteReportResponse>
+        PARSER = new com.google.protobuf.AbstractParser<DeleteReportResponse>() {
+      @java.lang.Override
+      public DeleteReportResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<DeleteReportResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<DeleteReportResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public data.medical.InfraredMedicalReportClass.DeleteReportResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface UpdateReportStatusRequestOrBuilder extends
       // @@protoc_insertion_point(interface_extends:data.medical.UpdateReportStatusRequest)
       com.google.protobuf.MessageOrBuilder {
@@ -37379,6 +38499,16 @@ public final class InfraredMedicalReportClass {
   }
 
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_data_medical_DeleteReportRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_data_medical_DeleteReportRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_data_medical_DeleteReportResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_data_medical_DeleteReportResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_data_medical_UpdateReportStatusRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -37518,141 +38648,147 @@ public final class InfraredMedicalReportClass {
       "_algorithm/western_algorithm.proto\0326algo" +
       "/infrared_v2_algorithm/infrared_v2_algor" +
       "ithm.proto\032 data/TMedicalRecordInspect.p" +
-      "roto\">\n\031UpdateReportStatusRequest\022\021\n\trep" +
-      "ort_id\030\001 \001(\t\022\016\n\006status\030\002 \001(\005\",\n\032UpdateRe" +
-      "portStatusResponse\022\016\n\006result\030\001 \001(\t\"[\n\005Br" +
-      "ain\022\022\n\nrisk_level\030\001 \001(\t\022\031\n\021check_descrip" +
-      "tion\030\002 \001(\t\022\014\n\004heat\030\003 \001(\t\022\025\n\rischemic_sit" +
-      "e\030\004 \001(\t\"\275\003\n\020BreastExamReport\022&\n\004left\030\001 \001" +
-      "(\0132\030.data.medical.LeftBreast\022(\n\005right\030\002 " +
-      "\001(\0132\031.data.medical.RightBreast\022=\n\024axilla" +
-      "ry_lymph_nodes\030\003 \003(\0132\037.data.medical.Axil" +
-      "laryLymphNode\022\014\n\004risk\030\004 \001(\t\022\021\n\trecommend" +
-      "\030\005 \001(\t\0228\n\021armpit_other_desc\030\006 \001(\0132\035.data" +
-      ".medical.ArmpitOtherDesc\022,\n\016artery_check" +
-      "ed\030\007 \003(\0132\024.data.medical.Artery\022(\n\010positi" +
-      "on\030\010 \001(\0132\026.data.medical.Position\022\023\n\013radi" +
-      "o_Value\030\t \001(\t\022\024\n\014skin_lesions\030\n \001(\t\022\021\n\td" +
-      "epressed\030\013 \001(\t\022\021\n\tdegreeNum\030\014 \001(\t\022\024\n\014com" +
-      "pareState\030\r \001(\t\"v\n\nLeftBreast\022\022\n\nimpress" +
-      "ion\030\001 \001(\t\022-\n\013heat_source\030\002 \003(\0132\030.data.me" +
-      "dical.HeatSource\022\025\n\rnipple_areola\030\003 \001(\t\022" +
-      "\016\n\006armpit\030\004 \001(\t\"w\n\013RightBreast\022\022\n\nimpres" +
+      "roto\"\'\n\023DeleteReportRequest\022\020\n\010check_id\030" +
+      "\001 \001(\t\"&\n\024DeleteReportResponse\022\016\n\006result\030" +
+      "\001 \001(\t\">\n\031UpdateReportStatusRequest\022\021\n\tre" +
+      "port_id\030\001 \001(\t\022\016\n\006status\030\002 \001(\005\",\n\032UpdateR" +
+      "eportStatusResponse\022\016\n\006result\030\001 \001(\t\"[\n\005B" +
+      "rain\022\022\n\nrisk_level\030\001 \001(\t\022\031\n\021check_descri" +
+      "ption\030\002 \001(\t\022\014\n\004heat\030\003 \001(\t\022\025\n\rischemic_si" +
+      "te\030\004 \001(\t\"\275\003\n\020BreastExamReport\022&\n\004left\030\001 " +
+      "\001(\0132\030.data.medical.LeftBreast\022(\n\005right\030\002" +
+      " \001(\0132\031.data.medical.RightBreast\022=\n\024axill" +
+      "ary_lymph_nodes\030\003 \003(\0132\037.data.medical.Axi" +
+      "llaryLymphNode\022\014\n\004risk\030\004 \001(\t\022\021\n\trecommen" +
+      "d\030\005 \001(\t\0228\n\021armpit_other_desc\030\006 \001(\0132\035.dat" +
+      "a.medical.ArmpitOtherDesc\022,\n\016artery_chec" +
+      "ked\030\007 \003(\0132\024.data.medical.Artery\022(\n\010posit" +
+      "ion\030\010 \001(\0132\026.data.medical.Position\022\023\n\013rad" +
+      "io_Value\030\t \001(\t\022\024\n\014skin_lesions\030\n \001(\t\022\021\n\t" +
+      "depressed\030\013 \001(\t\022\021\n\tdegreeNum\030\014 \001(\t\022\024\n\014co" +
+      "mpareState\030\r \001(\t\"v\n\nLeftBreast\022\022\n\nimpres" +
       "sion\030\001 \001(\t\022-\n\013heat_source\030\002 \003(\0132\030.data.m" +
       "edical.HeatSource\022\025\n\rnipple_areola\030\003 \001(\t" +
-      "\022\016\n\006armpit\030\004 \001(\t\"*\n\nHeatSource\022\r\n\005label\030" +
-      "\001 \001(\t\022\r\n\005value\030\002 \001(\t\"O\n\021AxillaryLymphNod" +
-      "e\022\n\n\002id\030\001 \001(\005\022\022\n\nrisk_level\030\002 \001(\t\022\032\n\022art" +
-      "ery_description\030\003 \001(\t\"j\n\017ArmpitOtherDesc" +
-      "\022\034\n\024symmetry_description\030\001 \001(\t\022\033\n\023unifor" +
-      "m_description\030\002 \001(\t\022\034\n\024gradient_descript" +
-      "ion\030\003 \001(\t\"\010\n\006Artery\"\n\n\010Position\"\230\002\n\010Risk" +
-      "Dict\022\n\n\002id\030\001 \001(\003\022\014\n\004code\030\002 \001(\t\022\022\n\nrisk_l" +
-      "evel\030\003 \001(\t\022\031\n\021check_description\030\004 \001(\t\022!\n" +
-      "\031check_project_description\030\005 \001(\t\022\032\n\022dang" +
-      "er_description\030\006 \001(\t\022\026\n\016diet_recommend\030\007" +
-      " \001(\t\022\026\n\016day_suggestion\030\010 \001(\t\022\030\n\020drug_des" +
-      "cription\030\t \001(\t\022\033\n\023surgery_description\030\n " +
-      "\001(\t\022\017\n\007science\030\013 \001(\t\022\014\n\004heat\030\014 \001(\t\"\036\n\nGe" +
-      "tRequest\022\020\n\010check_id\030\001 \001(\t\"/\n\rGetOneRequ" +
-      "est\022\020\n\010check_id\030\001 \001(\t\022\014\n\004type\030\002 \001(\t\"\"\n\016G" +
-      "etListRequest\022\020\n\010check_id\030\001 \001(\t\"(\n\024GetSi" +
-      "mpleListRequest\022\020\n\010check_id\030\001 \001(\t\"%\n\020Get" +
-      "DetailRequest\022\021\n\treport_id\030\001 \001(\t\"\363\001\n\013Get" +
-      "Response\0223\n\006report\030\001 \001(\0132#.data.medical." +
-      "InfraredMedicalReport\0221\n\014check_record\030\002 " +
-      "\001(\0132\033.data.medical.CheckRecordVo\0227\n\nchec" +
-      "k_info\030\003 \003(\0132#.data.medical.InfraredChec" +
-      "kResponse\022C\n\026medical_record_inspect\030\004 \001(" +
-      "\0132#.data.medical.TMedicalRecordInspect\"\366" +
-      "\001\n\016GetOneResponse\0223\n\006report\030\001 \001(\0132#.data" +
-      ".medical.InfraredMedicalReport\0221\n\014check_" +
-      "record\030\002 \001(\0132\033.data.medical.CheckRecordV" +
-      "o\0227\n\ncheck_info\030\003 \003(\0132#.data.medical.Inf" +
-      "raredCheckResponse\022C\n\026medical_record_ins" +
-      "pect\030\004 \001(\0132#.data.medical.TMedicalRecord" +
-      "Inspect\"\367\001\n\017GetListResponse\0223\n\006report\030\001 " +
-      "\003(\0132#.data.medical.InfraredMedicalReport" +
-      "\0221\n\014check_record\030\002 \001(\0132\033.data.medical.Ch" +
-      "eckRecordVo\0227\n\ncheck_info\030\003 \003(\0132#.data.m" +
-      "edical.InfraredCheckResponse\022C\n\026medical_" +
-      "record_inspect\030\004 \001(\0132#.data.medical.TMed" +
-      "icalRecordInspect\"\343\001\n\020ReportSimpleInfo\022\021" +
-      "\n\treport_id\030\001 \001(\t\022\020\n\010check_id\030\002 \001(\t\022\017\n\007p" +
-      "df_url\030\003 \001(\t\022\016\n\006status\030\004 \001(\t\022\014\n\004type\030\005 \001" +
-      "(\t\022\017\n\007message\030\006 \001(\t\022\023\n\013report_time\030\007 \001(\t" +
-      "\022\023\n\013create_time\030\010 \001(\t\022\023\n\013update_time\030\t \001" +
-      "(\t\022\026\n\016report_version\030\n \001(\t\022\023\n\013report_nam" +
-      "e\030\013 \001(\t\"E\n\025GetSimpleListResponse\022,\n\004list" +
-      "\030\001 \003(\0132\036.data.medical.ReportSimpleInfo\"H" +
-      "\n\021GetDetailResponse\0223\n\006report\030\001 \001(\0132#.da" +
-      "ta.medical.InfraredMedicalReport\"\320\n\n\025Inf" +
-      "raredMedicalReport\022\n\n\002id\030\001 \001(\003\022\021\n\treport" +
-      "_id\030\002 \001(\t\022\020\n\010check_id\030\003 \001(\t\022\023\n\013report_ti" +
-      "me\030\004 \001(\t\022\021\n\tdoctor_id\030\005 \001(\t\022\023\n\013doctor_na" +
-      "me\030\006 \001(\t\022\030\n\020last_update_time\030\007 \001(\t\022\036\n\026re" +
-      "port_recommendations\030\010 \001(\t\022\022\n\npatient_id" +
-      "\030\t \001(\t\022\024\n\014patient_name\030\n \001(\t\022\023\n\013patient_" +
-      "age\030\013 \001(\003\022\023\n\013patient_sex\030\014 \001(\003\0224\n\ncheck_" +
-      "list\030\r \003(\0132 .western_algorithm.CheckList" +
-      "Item\022:\n\rpositive_list\030\016 \003(\0132#.western_al" +
-      "gorithm.PositiveListItem\022>\n\021alg_positive" +
-      "_list\030\023 \003(\0132#.western_algorithm.Positive" +
-      "ListItem\0220\n\010hb_temps\030\017 \003(\0132\036.infrared_v2" +
-      "_algorithm.HbTemps\022:\n\022ren_du_temperature" +
-      "\030\020 \003(\0132\036.infrared_v2_algorithm.HbTemps\022," +
-      "\n\014sympton_list\030\021 \003(\0132\026.data.medical.Synd" +
-      "rome\0229\n\020alg_sympton_list\030\024 \003(\0132\037.infrare" +
-      "d_v2_algorithm.Syndrome\0229\n\014constitution\030" +
-      "\022 \003(\0132#.infrared_v2_algorithm.Constituti" +
-      "on\022=\n\020alg_constitution\030\025 \003(\0132#.infrared_" +
-      "v2_algorithm.Constitution\022\016\n\006status\030\026 \001(" +
-      "\003\022\023\n\013clinic_code\030\027 \001(\t\022\023\n\013clinic_name\030\030 " +
-      "\001(\t\022\030\n\020application_time\030\031 \001(\t\022\022\n\ncheck_t" +
-      "ime\030\032 \001(\t\022=\n\017sub_health_list\030\033 \003(\0132$.wes" +
-      "tern_algorithm.SubHealthListItem\022\014\n\004type" +
-      "\030\034 \001(\t\022\017\n\007version\030\035 \001(\t\022\024\n\014display_name\030" +
-      "\036 \001(\t\022\017\n\007content\030\037 \001(\t\022\021\n\trequestId\030! \001(" +
-      "\t\022\016\n\006pdfUrl\030\" \001(\t\022\017\n\007message\030# \001(\t\022\025\n\rou" +
-      "tpatient_no\030  \001(\t\022\030\n\020inpatient_number\030* " +
-      "\001(\t\022\037\n\027medical_department_name\030+ \001(\t\022\032\n\022" +
-      "hospital_area_name\030, \001(\t\022\022\n\nbed_number\030$" +
-      " \001(\t\022#\n\033inspect_medical_doctor_name\030% \001(" +
-      "\t\022\031\n\021inspection_result\030& \001(\t\022\026\n\016check_po" +
-      "sition\030\' \001(\t\022\r\n\005phone\030( \001(\t\022\031\n\021outpatien" +
-      "t_number\030) \001(\t\022\023\n\013report_name\030- \001(\t\"K\n\010S" +
-      "yndrome\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022\023\n\013p" +
-      "erformance\030\003 \001(\t\022\016\n\006notice\030\004 \001(\t2\321\010\n\034Inf" +
-      "raredMedicalReportService\022j\n\003Get\022\030.data." +
-      "medical.GetRequest\032\031.data.medical.GetRes" +
-      "ponse\".\202\323\344\223\002(\022&/v1/infrared/medical/repo" +
-      "rt/{check_id}\022z\n\006GetOne\022\033.data.medical.G" +
-      "etOneRequest\032\034.data.medical.GetOneRespon" +
-      "se\"5\202\323\344\223\002/\022-/v1/infrared/medical/report/" +
-      "{check_id}/{type}\022{\n\007GetList\022\034.data.medi" +
-      "cal.GetListRequest\032\035.data.medical.GetLis" +
-      "tResponse\"3\202\323\344\223\002-\022+/v1/infrared/medical/" +
-      "report/list/{check_id}\022\223\001\n\rGetSimpleList" +
-      "\022\".data.medical.GetSimpleListRequest\032#.d" +
-      "ata.medical.GetSimpleListResponse\"9\202\323\344\223\002" +
-      "3\0221/v1/infrared/medical/report/simplelis" +
-      "t/{check_id}\022\204\001\n\tGetDetail\022\036.data.medica" +
-      "l.GetDetailRequest\032\037.data.medical.GetDet" +
-      "ailResponse\"6\202\323\344\223\0020\022./v1/infrared/medica" +
-      "l/report/detail/{report_id}\022z\n\006Create\022#." +
-      "data.medical.InfraredMedicalReport\032#.dat" +
-      "a.medical.InfraredMedicalReport\"&\202\323\344\223\002 \"" +
-      "\033/v1/infrared/medical/report:\001*\022\206\001\n\006Upda" +
-      "te\022#.data.medical.InfraredMedicalReport\032" +
-      "#.data.medical.InfraredMedicalReport\"2\202\323" +
-      "\344\223\002,\"\'/v1/infrared/medical/report/{repor" +
-      "t_id}:\001*\022\251\001\n\022UpdateReportStatus\022\'.data.m" +
-      "edical.UpdateReportStatusRequest\032(.data." +
-      "medical.UpdateReportStatusResponse\"@\202\323\344\223" +
-      "\002:\"5/v1/infrared/medical/report/update_s" +
-      "tatus/{report_id}:\001*BR\n\014data.medicalB\032In" +
-      "fraredMedicalReportClassZ&gitlab.yzygs.c" +
-      "om/physician/idl/go/datab\006proto3"
+      "\022\016\n\006armpit\030\004 \001(\t\"w\n\013RightBreast\022\022\n\nimpre" +
+      "ssion\030\001 \001(\t\022-\n\013heat_source\030\002 \003(\0132\030.data." +
+      "medical.HeatSource\022\025\n\rnipple_areola\030\003 \001(" +
+      "\t\022\016\n\006armpit\030\004 \001(\t\"*\n\nHeatSource\022\r\n\005label" +
+      "\030\001 \001(\t\022\r\n\005value\030\002 \001(\t\"O\n\021AxillaryLymphNo" +
+      "de\022\n\n\002id\030\001 \001(\005\022\022\n\nrisk_level\030\002 \001(\t\022\032\n\022ar" +
+      "tery_description\030\003 \001(\t\"j\n\017ArmpitOtherDes" +
+      "c\022\034\n\024symmetry_description\030\001 \001(\t\022\033\n\023unifo" +
+      "rm_description\030\002 \001(\t\022\034\n\024gradient_descrip" +
+      "tion\030\003 \001(\t\"\010\n\006Artery\"\n\n\010Position\"\230\002\n\010Ris" +
+      "kDict\022\n\n\002id\030\001 \001(\003\022\014\n\004code\030\002 \001(\t\022\022\n\nrisk_" +
+      "level\030\003 \001(\t\022\031\n\021check_description\030\004 \001(\t\022!" +
+      "\n\031check_project_description\030\005 \001(\t\022\032\n\022dan" +
+      "ger_description\030\006 \001(\t\022\026\n\016diet_recommend\030" +
+      "\007 \001(\t\022\026\n\016day_suggestion\030\010 \001(\t\022\030\n\020drug_de" +
+      "scription\030\t \001(\t\022\033\n\023surgery_description\030\n" +
+      " \001(\t\022\017\n\007science\030\013 \001(\t\022\014\n\004heat\030\014 \001(\t\"\036\n\nG" +
+      "etRequest\022\020\n\010check_id\030\001 \001(\t\"/\n\rGetOneReq" +
+      "uest\022\020\n\010check_id\030\001 \001(\t\022\014\n\004type\030\002 \001(\t\"\"\n\016" +
+      "GetListRequest\022\020\n\010check_id\030\001 \001(\t\"(\n\024GetS" +
+      "impleListRequest\022\020\n\010check_id\030\001 \001(\t\"%\n\020Ge" +
+      "tDetailRequest\022\021\n\treport_id\030\001 \001(\t\"\363\001\n\013Ge" +
+      "tResponse\0223\n\006report\030\001 \001(\0132#.data.medical" +
+      ".InfraredMedicalReport\0221\n\014check_record\030\002" +
+      " \001(\0132\033.data.medical.CheckRecordVo\0227\n\nche" +
+      "ck_info\030\003 \003(\0132#.data.medical.InfraredChe" +
+      "ckResponse\022C\n\026medical_record_inspect\030\004 \001" +
+      "(\0132#.data.medical.TMedicalRecordInspect\"" +
+      "\366\001\n\016GetOneResponse\0223\n\006report\030\001 \001(\0132#.dat" +
+      "a.medical.InfraredMedicalReport\0221\n\014check" +
+      "_record\030\002 \001(\0132\033.data.medical.CheckRecord" +
+      "Vo\0227\n\ncheck_info\030\003 \003(\0132#.data.medical.In" +
+      "fraredCheckResponse\022C\n\026medical_record_in" +
+      "spect\030\004 \001(\0132#.data.medical.TMedicalRecor" +
+      "dInspect\"\367\001\n\017GetListResponse\0223\n\006report\030\001" +
+      " \003(\0132#.data.medical.InfraredMedicalRepor" +
+      "t\0221\n\014check_record\030\002 \001(\0132\033.data.medical.C" +
+      "heckRecordVo\0227\n\ncheck_info\030\003 \003(\0132#.data." +
+      "medical.InfraredCheckResponse\022C\n\026medical" +
+      "_record_inspect\030\004 \001(\0132#.data.medical.TMe" +
+      "dicalRecordInspect\"\343\001\n\020ReportSimpleInfo\022" +
+      "\021\n\treport_id\030\001 \001(\t\022\020\n\010check_id\030\002 \001(\t\022\017\n\007" +
+      "pdf_url\030\003 \001(\t\022\016\n\006status\030\004 \001(\t\022\014\n\004type\030\005 " +
+      "\001(\t\022\017\n\007message\030\006 \001(\t\022\023\n\013report_time\030\007 \001(" +
+      "\t\022\023\n\013create_time\030\010 \001(\t\022\023\n\013update_time\030\t " +
+      "\001(\t\022\026\n\016report_version\030\n \001(\t\022\023\n\013report_na" +
+      "me\030\013 \001(\t\"E\n\025GetSimpleListResponse\022,\n\004lis" +
+      "t\030\001 \003(\0132\036.data.medical.ReportSimpleInfo\"" +
+      "H\n\021GetDetailResponse\0223\n\006report\030\001 \001(\0132#.d" +
+      "ata.medical.InfraredMedicalReport\"\320\n\n\025In" +
+      "fraredMedicalReport\022\n\n\002id\030\001 \001(\003\022\021\n\trepor" +
+      "t_id\030\002 \001(\t\022\020\n\010check_id\030\003 \001(\t\022\023\n\013report_t" +
+      "ime\030\004 \001(\t\022\021\n\tdoctor_id\030\005 \001(\t\022\023\n\013doctor_n" +
+      "ame\030\006 \001(\t\022\030\n\020last_update_time\030\007 \001(\t\022\036\n\026r" +
+      "eport_recommendations\030\010 \001(\t\022\022\n\npatient_i" +
+      "d\030\t \001(\t\022\024\n\014patient_name\030\n \001(\t\022\023\n\013patient" +
+      "_age\030\013 \001(\003\022\023\n\013patient_sex\030\014 \001(\003\0224\n\ncheck" +
+      "_list\030\r \003(\0132 .western_algorithm.CheckLis" +
+      "tItem\022:\n\rpositive_list\030\016 \003(\0132#.western_a" +
+      "lgorithm.PositiveListItem\022>\n\021alg_positiv" +
+      "e_list\030\023 \003(\0132#.western_algorithm.Positiv" +
+      "eListItem\0220\n\010hb_temps\030\017 \003(\0132\036.infrared_v" +
+      "2_algorithm.HbTemps\022:\n\022ren_du_temperatur" +
+      "e\030\020 \003(\0132\036.infrared_v2_algorithm.HbTemps\022" +
+      ",\n\014sympton_list\030\021 \003(\0132\026.data.medical.Syn" +
+      "drome\0229\n\020alg_sympton_list\030\024 \003(\0132\037.infrar" +
+      "ed_v2_algorithm.Syndrome\0229\n\014constitution" +
+      "\030\022 \003(\0132#.infrared_v2_algorithm.Constitut" +
+      "ion\022=\n\020alg_constitution\030\025 \003(\0132#.infrared" +
+      "_v2_algorithm.Constitution\022\016\n\006status\030\026 \001" +
+      "(\003\022\023\n\013clinic_code\030\027 \001(\t\022\023\n\013clinic_name\030\030" +
+      " \001(\t\022\030\n\020application_time\030\031 \001(\t\022\022\n\ncheck_" +
+      "time\030\032 \001(\t\022=\n\017sub_health_list\030\033 \003(\0132$.we" +
+      "stern_algorithm.SubHealthListItem\022\014\n\004typ" +
+      "e\030\034 \001(\t\022\017\n\007version\030\035 \001(\t\022\024\n\014display_name" +
+      "\030\036 \001(\t\022\017\n\007content\030\037 \001(\t\022\021\n\trequestId\030! \001" +
+      "(\t\022\016\n\006pdfUrl\030\" \001(\t\022\017\n\007message\030# \001(\t\022\025\n\ro" +
+      "utpatient_no\030  \001(\t\022\030\n\020inpatient_number\030*" +
+      " \001(\t\022\037\n\027medical_department_name\030+ \001(\t\022\032\n" +
+      "\022hospital_area_name\030, \001(\t\022\022\n\nbed_number\030" +
+      "$ \001(\t\022#\n\033inspect_medical_doctor_name\030% \001" +
+      "(\t\022\031\n\021inspection_result\030& \001(\t\022\026\n\016check_p" +
+      "osition\030\' \001(\t\022\r\n\005phone\030( \001(\t\022\031\n\021outpatie" +
+      "nt_number\030) \001(\t\022\023\n\013report_name\030- \001(\t\"K\n\010" +
+      "Syndrome\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022\023\n\013" +
+      "performance\030\003 \001(\t\022\016\n\006notice\030\004 \001(\t2\335\t\n\034In" +
+      "fraredMedicalReportService\022j\n\003Get\022\030.data" +
+      ".medical.GetRequest\032\031.data.medical.GetRe" +
+      "sponse\".\202\323\344\223\002(\022&/v1/infrared/medical/rep" +
+      "ort/{check_id}\022z\n\006GetOne\022\033.data.medical." +
+      "GetOneRequest\032\034.data.medical.GetOneRespo" +
+      "nse\"5\202\323\344\223\002/\022-/v1/infrared/medical/report" +
+      "/{check_id}/{type}\022{\n\007GetList\022\034.data.med" +
+      "ical.GetListRequest\032\035.data.medical.GetLi" +
+      "stResponse\"3\202\323\344\223\002-\022+/v1/infrared/medical" +
+      "/report/list/{check_id}\022\223\001\n\rGetSimpleLis" +
+      "t\022\".data.medical.GetSimpleListRequest\032#." +
+      "data.medical.GetSimpleListResponse\"9\202\323\344\223" +
+      "\0023\0221/v1/infrared/medical/report/simpleli" +
+      "st/{check_id}\022\204\001\n\tGetDetail\022\036.data.medic" +
+      "al.GetDetailRequest\032\037.data.medical.GetDe" +
+      "tailResponse\"6\202\323\344\223\0020\022./v1/infrared/medic" +
+      "al/report/detail/{report_id}\022z\n\006Create\022#" +
+      ".data.medical.InfraredMedicalReport\032#.da" +
+      "ta.medical.InfraredMedicalReport\"&\202\323\344\223\002 " +
+      "\"\033/v1/infrared/medical/report:\001*\022\206\001\n\006Upd" +
+      "ate\022#.data.medical.InfraredMedicalReport" +
+      "\032#.data.medical.InfraredMedicalReport\"2\202" +
+      "\323\344\223\002,\"\'/v1/infrared/medical/report/{repo" +
+      "rt_id}:\001*\022\251\001\n\022UpdateReportStatus\022\'.data." +
+      "medical.UpdateReportStatusRequest\032(.data" +
+      ".medical.UpdateReportStatusResponse\"@\202\323\344" +
+      "\223\002:\"5/v1/infrared/medical/report/update_" +
+      "status/{report_id}:\001*\022\211\001\n\006delete\022!.data." +
+      "medical.DeleteReportRequest\032\".data.medic" +
+      "al.DeleteReportResponse\"8\202\323\344\223\0022\"-/v1/inf" +
+      "rared/medical/report/delete/{check_id}:\001" +
+      "*BR\n\014data.medicalB\032InfraredMedicalReport" +
+      "ClassZ&gitlab.yzygs.com/physician/idl/go" +
+      "/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -37663,152 +38799,164 @@ public final class InfraredMedicalReportClass {
           infrared_v2_algorithm.InfraredV2AlgorithmClass.getDescriptor(),
           data.medical.MedicalRecordInspect.getDescriptor(),
         });
-    internal_static_data_medical_UpdateReportStatusRequest_descriptor =
+    internal_static_data_medical_DeleteReportRequest_descriptor =
       getDescriptor().getMessageTypes().get(0);
+    internal_static_data_medical_DeleteReportRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_data_medical_DeleteReportRequest_descriptor,
+        new java.lang.String[] { "CheckId", });
+    internal_static_data_medical_DeleteReportResponse_descriptor =
+      getDescriptor().getMessageTypes().get(1);
+    internal_static_data_medical_DeleteReportResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_data_medical_DeleteReportResponse_descriptor,
+        new java.lang.String[] { "Result", });
+    internal_static_data_medical_UpdateReportStatusRequest_descriptor =
+      getDescriptor().getMessageTypes().get(2);
     internal_static_data_medical_UpdateReportStatusRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_UpdateReportStatusRequest_descriptor,
         new java.lang.String[] { "ReportId", "Status", });
     internal_static_data_medical_UpdateReportStatusResponse_descriptor =
-      getDescriptor().getMessageTypes().get(1);
+      getDescriptor().getMessageTypes().get(3);
     internal_static_data_medical_UpdateReportStatusResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_UpdateReportStatusResponse_descriptor,
         new java.lang.String[] { "Result", });
     internal_static_data_medical_Brain_descriptor =
-      getDescriptor().getMessageTypes().get(2);
+      getDescriptor().getMessageTypes().get(4);
     internal_static_data_medical_Brain_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_Brain_descriptor,
         new java.lang.String[] { "RiskLevel", "CheckDescription", "Heat", "IschemicSite", });
     internal_static_data_medical_BreastExamReport_descriptor =
-      getDescriptor().getMessageTypes().get(3);
+      getDescriptor().getMessageTypes().get(5);
     internal_static_data_medical_BreastExamReport_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_BreastExamReport_descriptor,
         new java.lang.String[] { "Left", "Right", "AxillaryLymphNodes", "Risk", "Recommend", "ArmpitOtherDesc", "ArteryChecked", "Position", "RadioValue", "SkinLesions", "Depressed", "DegreeNum", "CompareState", });
     internal_static_data_medical_LeftBreast_descriptor =
-      getDescriptor().getMessageTypes().get(4);
+      getDescriptor().getMessageTypes().get(6);
     internal_static_data_medical_LeftBreast_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_LeftBreast_descriptor,
         new java.lang.String[] { "Impression", "HeatSource", "NippleAreola", "Armpit", });
     internal_static_data_medical_RightBreast_descriptor =
-      getDescriptor().getMessageTypes().get(5);
+      getDescriptor().getMessageTypes().get(7);
     internal_static_data_medical_RightBreast_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_RightBreast_descriptor,
         new java.lang.String[] { "Impression", "HeatSource", "NippleAreola", "Armpit", });
     internal_static_data_medical_HeatSource_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(8);
     internal_static_data_medical_HeatSource_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_HeatSource_descriptor,
         new java.lang.String[] { "Label", "Value", });
     internal_static_data_medical_AxillaryLymphNode_descriptor =
-      getDescriptor().getMessageTypes().get(7);
+      getDescriptor().getMessageTypes().get(9);
     internal_static_data_medical_AxillaryLymphNode_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_AxillaryLymphNode_descriptor,
         new java.lang.String[] { "Id", "RiskLevel", "ArteryDescription", });
     internal_static_data_medical_ArmpitOtherDesc_descriptor =
-      getDescriptor().getMessageTypes().get(8);
+      getDescriptor().getMessageTypes().get(10);
     internal_static_data_medical_ArmpitOtherDesc_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_ArmpitOtherDesc_descriptor,
         new java.lang.String[] { "SymmetryDescription", "UniformDescription", "GradientDescription", });
     internal_static_data_medical_Artery_descriptor =
-      getDescriptor().getMessageTypes().get(9);
+      getDescriptor().getMessageTypes().get(11);
     internal_static_data_medical_Artery_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_Artery_descriptor,
         new java.lang.String[] { });
     internal_static_data_medical_Position_descriptor =
-      getDescriptor().getMessageTypes().get(10);
+      getDescriptor().getMessageTypes().get(12);
     internal_static_data_medical_Position_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_Position_descriptor,
         new java.lang.String[] { });
     internal_static_data_medical_RiskDict_descriptor =
-      getDescriptor().getMessageTypes().get(11);
+      getDescriptor().getMessageTypes().get(13);
     internal_static_data_medical_RiskDict_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_RiskDict_descriptor,
         new java.lang.String[] { "Id", "Code", "RiskLevel", "CheckDescription", "CheckProjectDescription", "DangerDescription", "DietRecommend", "DaySuggestion", "DrugDescription", "SurgeryDescription", "Science", "Heat", });
     internal_static_data_medical_GetRequest_descriptor =
-      getDescriptor().getMessageTypes().get(12);
+      getDescriptor().getMessageTypes().get(14);
     internal_static_data_medical_GetRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_GetRequest_descriptor,
         new java.lang.String[] { "CheckId", });
     internal_static_data_medical_GetOneRequest_descriptor =
-      getDescriptor().getMessageTypes().get(13);
+      getDescriptor().getMessageTypes().get(15);
     internal_static_data_medical_GetOneRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_GetOneRequest_descriptor,
         new java.lang.String[] { "CheckId", "Type", });
     internal_static_data_medical_GetListRequest_descriptor =
-      getDescriptor().getMessageTypes().get(14);
+      getDescriptor().getMessageTypes().get(16);
     internal_static_data_medical_GetListRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_GetListRequest_descriptor,
         new java.lang.String[] { "CheckId", });
     internal_static_data_medical_GetSimpleListRequest_descriptor =
-      getDescriptor().getMessageTypes().get(15);
+      getDescriptor().getMessageTypes().get(17);
     internal_static_data_medical_GetSimpleListRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_GetSimpleListRequest_descriptor,
         new java.lang.String[] { "CheckId", });
     internal_static_data_medical_GetDetailRequest_descriptor =
-      getDescriptor().getMessageTypes().get(16);
+      getDescriptor().getMessageTypes().get(18);
     internal_static_data_medical_GetDetailRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_GetDetailRequest_descriptor,
         new java.lang.String[] { "ReportId", });
     internal_static_data_medical_GetResponse_descriptor =
-      getDescriptor().getMessageTypes().get(17);
+      getDescriptor().getMessageTypes().get(19);
     internal_static_data_medical_GetResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_GetResponse_descriptor,
         new java.lang.String[] { "Report", "CheckRecord", "CheckInfo", "MedicalRecordInspect", });
     internal_static_data_medical_GetOneResponse_descriptor =
-      getDescriptor().getMessageTypes().get(18);
+      getDescriptor().getMessageTypes().get(20);
     internal_static_data_medical_GetOneResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_GetOneResponse_descriptor,
         new java.lang.String[] { "Report", "CheckRecord", "CheckInfo", "MedicalRecordInspect", });
     internal_static_data_medical_GetListResponse_descriptor =
-      getDescriptor().getMessageTypes().get(19);
+      getDescriptor().getMessageTypes().get(21);
     internal_static_data_medical_GetListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_GetListResponse_descriptor,
         new java.lang.String[] { "Report", "CheckRecord", "CheckInfo", "MedicalRecordInspect", });
     internal_static_data_medical_ReportSimpleInfo_descriptor =
-      getDescriptor().getMessageTypes().get(20);
+      getDescriptor().getMessageTypes().get(22);
     internal_static_data_medical_ReportSimpleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_ReportSimpleInfo_descriptor,
         new java.lang.String[] { "ReportId", "CheckId", "PdfUrl", "Status", "Type", "Message", "ReportTime", "CreateTime", "UpdateTime", "ReportVersion", "ReportName", });
     internal_static_data_medical_GetSimpleListResponse_descriptor =
-      getDescriptor().getMessageTypes().get(21);
+      getDescriptor().getMessageTypes().get(23);
     internal_static_data_medical_GetSimpleListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_GetSimpleListResponse_descriptor,
         new java.lang.String[] { "List", });
     internal_static_data_medical_GetDetailResponse_descriptor =
-      getDescriptor().getMessageTypes().get(22);
+      getDescriptor().getMessageTypes().get(24);
     internal_static_data_medical_GetDetailResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_GetDetailResponse_descriptor,
         new java.lang.String[] { "Report", });
     internal_static_data_medical_InfraredMedicalReport_descriptor =
-      getDescriptor().getMessageTypes().get(23);
+      getDescriptor().getMessageTypes().get(25);
     internal_static_data_medical_InfraredMedicalReport_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_InfraredMedicalReport_descriptor,
         new java.lang.String[] { "Id", "ReportId", "CheckId", "ReportTime", "DoctorId", "DoctorName", "LastUpdateTime", "ReportRecommendations", "PatientId", "PatientName", "PatientAge", "PatientSex", "CheckList", "PositiveList", "AlgPositiveList", "HbTemps", "RenDuTemperature", "SymptonList", "AlgSymptonList", "Constitution", "AlgConstitution", "Status", "ClinicCode", "ClinicName", "ApplicationTime", "CheckTime", "SubHealthList", "Type", "Version", "DisplayName", "Content", "RequestId", "PdfUrl", "Message", "OutpatientNo", "InpatientNumber", "MedicalDepartmentName", "HospitalAreaName", "BedNumber", "InspectMedicalDoctorName", "InspectionResult", "CheckPosition", "Phone", "OutpatientNumber", "ReportName", });
     internal_static_data_medical_Syndrome_descriptor =
-      getDescriptor().getMessageTypes().get(24);
+      getDescriptor().getMessageTypes().get(26);
     internal_static_data_medical_Syndrome_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_Syndrome_descriptor,
