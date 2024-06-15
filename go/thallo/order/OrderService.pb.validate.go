@@ -1882,6 +1882,10 @@ func (m *OrderExecRecordDetailResponse) validate(all bool) error {
 
 	// no validation rules for Physiotherapist
 
+	// no validation rules for StartTime
+
+	// no validation rules for EndTime
+
 	if len(errors) > 0 {
 		return OrderExecRecordDetailResponseMultiError(errors)
 	}
@@ -2779,6 +2783,40 @@ func (m *GetExecRecordResponse) validate(all bool) error {
 				cause:  err,
 			}
 		}
+	}
+
+	for idx, item := range m.GetDetailList() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, GetExecRecordResponseValidationError{
+						field:  fmt.Sprintf("DetailList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, GetExecRecordResponseValidationError{
+						field:  fmt.Sprintf("DetailList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return GetExecRecordResponseValidationError{
+					field:  fmt.Sprintf("DetailList[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
 	}
 
 	if len(errors) > 0 {

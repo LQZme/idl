@@ -26752,6 +26752,46 @@ public final class ThalloOrderService {
      */
     com.google.protobuf.ByteString
         getPhysiotherapistBytes();
+
+    /**
+     * <pre>
+     * 开始时间
+     * </pre>
+     *
+     * <code>string start_time = 8;</code>
+     * @return The startTime.
+     */
+    java.lang.String getStartTime();
+    /**
+     * <pre>
+     * 开始时间
+     * </pre>
+     *
+     * <code>string start_time = 8;</code>
+     * @return The bytes for startTime.
+     */
+    com.google.protobuf.ByteString
+        getStartTimeBytes();
+
+    /**
+     * <pre>
+     * 结束时间
+     * </pre>
+     *
+     * <code>string end_time = 9;</code>
+     * @return The endTime.
+     */
+    java.lang.String getEndTime();
+    /**
+     * <pre>
+     * 结束时间
+     * </pre>
+     *
+     * <code>string end_time = 9;</code>
+     * @return The bytes for endTime.
+     */
+    com.google.protobuf.ByteString
+        getEndTimeBytes();
   }
   /**
    * Protobuf type {@code thallo.OrderExecRecordDetailResponse}
@@ -26769,6 +26809,8 @@ public final class ThalloOrderService {
       mechanismCode_ = "";
       name_ = "";
       physiotherapist_ = "";
+      startTime_ = "";
+      endTime_ = "";
     }
 
     @java.lang.Override
@@ -26988,6 +27030,100 @@ public final class ThalloOrderService {
       }
     }
 
+    public static final int START_TIME_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object startTime_ = "";
+    /**
+     * <pre>
+     * 开始时间
+     * </pre>
+     *
+     * <code>string start_time = 8;</code>
+     * @return The startTime.
+     */
+    @java.lang.Override
+    public java.lang.String getStartTime() {
+      java.lang.Object ref = startTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        startTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 开始时间
+     * </pre>
+     *
+     * <code>string start_time = 8;</code>
+     * @return The bytes for startTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getStartTimeBytes() {
+      java.lang.Object ref = startTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        startTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int END_TIME_FIELD_NUMBER = 9;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object endTime_ = "";
+    /**
+     * <pre>
+     * 结束时间
+     * </pre>
+     *
+     * <code>string end_time = 9;</code>
+     * @return The endTime.
+     */
+    @java.lang.Override
+    public java.lang.String getEndTime() {
+      java.lang.Object ref = endTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        endTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 结束时间
+     * </pre>
+     *
+     * <code>string end_time = 9;</code>
+     * @return The bytes for endTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getEndTimeBytes() {
+      java.lang.Object ref = endTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        endTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -27023,6 +27159,12 @@ public final class ThalloOrderService {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(physiotherapist_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 7, physiotherapist_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(startTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, startTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(endTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, endTime_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -27057,6 +27199,12 @@ public final class ThalloOrderService {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(physiotherapist_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, physiotherapist_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(startTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, startTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(endTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, endTime_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -27086,6 +27234,10 @@ public final class ThalloOrderService {
           != other.getState()) return false;
       if (!getPhysiotherapist()
           .equals(other.getPhysiotherapist())) return false;
+      if (!getStartTime()
+          .equals(other.getStartTime())) return false;
+      if (!getEndTime()
+          .equals(other.getEndTime())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -27111,6 +27263,10 @@ public final class ThalloOrderService {
       hash = (53 * hash) + getState();
       hash = (37 * hash) + PHYSIOTHERAPIST_FIELD_NUMBER;
       hash = (53 * hash) + getPhysiotherapist().hashCode();
+      hash = (37 * hash) + START_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getStartTime().hashCode();
+      hash = (37 * hash) + END_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getEndTime().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -27249,6 +27405,8 @@ public final class ThalloOrderService {
         name_ = "";
         state_ = 0;
         physiotherapist_ = "";
+        startTime_ = "";
+        endTime_ = "";
         return this;
       }
 
@@ -27302,6 +27460,12 @@ public final class ThalloOrderService {
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
           result.physiotherapist_ = physiotherapist_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.startTime_ = startTime_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.endTime_ = endTime_;
         }
       }
 
@@ -27376,6 +27540,16 @@ public final class ThalloOrderService {
           bitField0_ |= 0x00000040;
           onChanged();
         }
+        if (!other.getStartTime().isEmpty()) {
+          startTime_ = other.startTime_;
+          bitField0_ |= 0x00000080;
+          onChanged();
+        }
+        if (!other.getEndTime().isEmpty()) {
+          endTime_ = other.endTime_;
+          bitField0_ |= 0x00000100;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -27437,6 +27611,16 @@ public final class ThalloOrderService {
                 bitField0_ |= 0x00000040;
                 break;
               } // case 58
+              case 66: {
+                startTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 66
+              case 74: {
+                endTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 74
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -27890,6 +28074,190 @@ public final class ThalloOrderService {
         checkByteStringIsUtf8(value);
         physiotherapist_ = value;
         bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object startTime_ = "";
+      /**
+       * <pre>
+       * 开始时间
+       * </pre>
+       *
+       * <code>string start_time = 8;</code>
+       * @return The startTime.
+       */
+      public java.lang.String getStartTime() {
+        java.lang.Object ref = startTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          startTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 开始时间
+       * </pre>
+       *
+       * <code>string start_time = 8;</code>
+       * @return The bytes for startTime.
+       */
+      public com.google.protobuf.ByteString
+          getStartTimeBytes() {
+        java.lang.Object ref = startTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          startTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 开始时间
+       * </pre>
+       *
+       * <code>string start_time = 8;</code>
+       * @param value The startTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStartTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        startTime_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 开始时间
+       * </pre>
+       *
+       * <code>string start_time = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStartTime() {
+        startTime_ = getDefaultInstance().getStartTime();
+        bitField0_ = (bitField0_ & ~0x00000080);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 开始时间
+       * </pre>
+       *
+       * <code>string start_time = 8;</code>
+       * @param value The bytes for startTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStartTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        startTime_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object endTime_ = "";
+      /**
+       * <pre>
+       * 结束时间
+       * </pre>
+       *
+       * <code>string end_time = 9;</code>
+       * @return The endTime.
+       */
+      public java.lang.String getEndTime() {
+        java.lang.Object ref = endTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          endTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 结束时间
+       * </pre>
+       *
+       * <code>string end_time = 9;</code>
+       * @return The bytes for endTime.
+       */
+      public com.google.protobuf.ByteString
+          getEndTimeBytes() {
+        java.lang.Object ref = endTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          endTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 结束时间
+       * </pre>
+       *
+       * <code>string end_time = 9;</code>
+       * @param value The endTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEndTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        endTime_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 结束时间
+       * </pre>
+       *
+       * <code>string end_time = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEndTime() {
+        endTime_ = getDefaultInstance().getEndTime();
+        bitField0_ = (bitField0_ & ~0x00000100);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 结束时间
+       * </pre>
+       *
+       * <code>string end_time = 9;</code>
+       * @param value The bytes for endTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEndTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        endTime_ = value;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -37793,6 +38161,50 @@ public final class ThalloOrderService {
      * <code>.thallo.ExternalTreatmentPlan plan_info = 18;</code>
      */
     thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanOrBuilder getPlanInfoOrBuilder();
+
+    /**
+     * <pre>
+     * 执行记录详情
+     * </pre>
+     *
+     * <code>repeated .thallo.OrderExecRecordDetailResponse detailList = 43;</code>
+     */
+    java.util.List<thallo.ThalloOrderService.OrderExecRecordDetailResponse> 
+        getDetailListList();
+    /**
+     * <pre>
+     * 执行记录详情
+     * </pre>
+     *
+     * <code>repeated .thallo.OrderExecRecordDetailResponse detailList = 43;</code>
+     */
+    thallo.ThalloOrderService.OrderExecRecordDetailResponse getDetailList(int index);
+    /**
+     * <pre>
+     * 执行记录详情
+     * </pre>
+     *
+     * <code>repeated .thallo.OrderExecRecordDetailResponse detailList = 43;</code>
+     */
+    int getDetailListCount();
+    /**
+     * <pre>
+     * 执行记录详情
+     * </pre>
+     *
+     * <code>repeated .thallo.OrderExecRecordDetailResponse detailList = 43;</code>
+     */
+    java.util.List<? extends thallo.ThalloOrderService.OrderExecRecordDetailResponseOrBuilder> 
+        getDetailListOrBuilderList();
+    /**
+     * <pre>
+     * 执行记录详情
+     * </pre>
+     *
+     * <code>repeated .thallo.OrderExecRecordDetailResponse detailList = 43;</code>
+     */
+    thallo.ThalloOrderService.OrderExecRecordDetailResponseOrBuilder getDetailListOrBuilder(
+        int index);
   }
   /**
    * Protobuf type {@code thallo.GetExecRecordResponse}
@@ -37820,6 +38232,7 @@ public final class ThalloOrderService {
       patientName_ = "";
       acupoints_ = java.util.Collections.emptyList();
       phone_ = "";
+      detailList_ = java.util.Collections.emptyList();
     }
 
     @java.lang.Override
@@ -40627,6 +41040,67 @@ public final class ThalloOrderService {
       return planInfo_ == null ? thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan.getDefaultInstance() : planInfo_;
     }
 
+    public static final int DETAILLIST_FIELD_NUMBER = 43;
+    @SuppressWarnings("serial")
+    private java.util.List<thallo.ThalloOrderService.OrderExecRecordDetailResponse> detailList_;
+    /**
+     * <pre>
+     * 执行记录详情
+     * </pre>
+     *
+     * <code>repeated .thallo.OrderExecRecordDetailResponse detailList = 43;</code>
+     */
+    @java.lang.Override
+    public java.util.List<thallo.ThalloOrderService.OrderExecRecordDetailResponse> getDetailListList() {
+      return detailList_;
+    }
+    /**
+     * <pre>
+     * 执行记录详情
+     * </pre>
+     *
+     * <code>repeated .thallo.OrderExecRecordDetailResponse detailList = 43;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends thallo.ThalloOrderService.OrderExecRecordDetailResponseOrBuilder> 
+        getDetailListOrBuilderList() {
+      return detailList_;
+    }
+    /**
+     * <pre>
+     * 执行记录详情
+     * </pre>
+     *
+     * <code>repeated .thallo.OrderExecRecordDetailResponse detailList = 43;</code>
+     */
+    @java.lang.Override
+    public int getDetailListCount() {
+      return detailList_.size();
+    }
+    /**
+     * <pre>
+     * 执行记录详情
+     * </pre>
+     *
+     * <code>repeated .thallo.OrderExecRecordDetailResponse detailList = 43;</code>
+     */
+    @java.lang.Override
+    public thallo.ThalloOrderService.OrderExecRecordDetailResponse getDetailList(int index) {
+      return detailList_.get(index);
+    }
+    /**
+     * <pre>
+     * 执行记录详情
+     * </pre>
+     *
+     * <code>repeated .thallo.OrderExecRecordDetailResponse detailList = 43;</code>
+     */
+    @java.lang.Override
+    public thallo.ThalloOrderService.OrderExecRecordDetailResponseOrBuilder getDetailListOrBuilder(
+        int index) {
+      return detailList_.get(index);
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -40700,6 +41174,9 @@ public final class ThalloOrderService {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 42, phone_);
+      }
+      for (int i = 0; i < detailList_.size(); i++) {
+        output.writeMessage(43, detailList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -40778,6 +41255,10 @@ public final class ThalloOrderService {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(42, phone_);
       }
+      for (int i = 0; i < detailList_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(43, detailList_.get(i));
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -40836,6 +41317,8 @@ public final class ThalloOrderService {
         if (!getPlanInfo()
             .equals(other.getPlanInfo())) return false;
       }
+      if (!getDetailListList()
+          .equals(other.getDetailListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -40890,6 +41373,10 @@ public final class ThalloOrderService {
       if (hasPlanInfo()) {
         hash = (37 * hash) + PLAN_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getPlanInfo().hashCode();
+      }
+      if (getDetailListCount() > 0) {
+        hash = (37 * hash) + DETAILLIST_FIELD_NUMBER;
+        hash = (53 * hash) + getDetailListList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -41052,6 +41539,13 @@ public final class ThalloOrderService {
           planInfoBuilder_.dispose();
           planInfoBuilder_ = null;
         }
+        if (detailListBuilder_ == null) {
+          detailList_ = java.util.Collections.emptyList();
+        } else {
+          detailList_ = null;
+          detailListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00100000);
         return this;
       }
 
@@ -41093,6 +41587,15 @@ public final class ThalloOrderService {
           result.acupoints_ = acupoints_;
         } else {
           result.acupoints_ = acupointsBuilder_.build();
+        }
+        if (detailListBuilder_ == null) {
+          if (((bitField0_ & 0x00100000) != 0)) {
+            detailList_ = java.util.Collections.unmodifiableList(detailList_);
+            bitField0_ = (bitField0_ & ~0x00100000);
+          }
+          result.detailList_ = detailList_;
+        } else {
+          result.detailList_ = detailListBuilder_.build();
         }
       }
 
@@ -41310,6 +41813,32 @@ public final class ThalloOrderService {
         if (other.hasPlanInfo()) {
           mergePlanInfo(other.getPlanInfo());
         }
+        if (detailListBuilder_ == null) {
+          if (!other.detailList_.isEmpty()) {
+            if (detailList_.isEmpty()) {
+              detailList_ = other.detailList_;
+              bitField0_ = (bitField0_ & ~0x00100000);
+            } else {
+              ensureDetailListIsMutable();
+              detailList_.addAll(other.detailList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.detailList_.isEmpty()) {
+            if (detailListBuilder_.isEmpty()) {
+              detailListBuilder_.dispose();
+              detailListBuilder_ = null;
+              detailList_ = other.detailList_;
+              bitField0_ = (bitField0_ & ~0x00100000);
+              detailListBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getDetailListFieldBuilder() : null;
+            } else {
+              detailListBuilder_.addAllMessages(other.detailList_);
+            }
+          }
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -41446,6 +41975,19 @@ public final class ThalloOrderService {
                 bitField0_ |= 0x00040000;
                 break;
               } // case 338
+              case 346: {
+                thallo.ThalloOrderService.OrderExecRecordDetailResponse m =
+                    input.readMessage(
+                        thallo.ThalloOrderService.OrderExecRecordDetailResponse.parser(),
+                        extensionRegistry);
+                if (detailListBuilder_ == null) {
+                  ensureDetailListIsMutable();
+                  detailList_.add(m);
+                } else {
+                  detailListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 346
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -43284,6 +43826,318 @@ public final class ThalloOrderService {
           planInfo_ = null;
         }
         return planInfoBuilder_;
+      }
+
+      private java.util.List<thallo.ThalloOrderService.OrderExecRecordDetailResponse> detailList_ =
+        java.util.Collections.emptyList();
+      private void ensureDetailListIsMutable() {
+        if (!((bitField0_ & 0x00100000) != 0)) {
+          detailList_ = new java.util.ArrayList<thallo.ThalloOrderService.OrderExecRecordDetailResponse>(detailList_);
+          bitField0_ |= 0x00100000;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          thallo.ThalloOrderService.OrderExecRecordDetailResponse, thallo.ThalloOrderService.OrderExecRecordDetailResponse.Builder, thallo.ThalloOrderService.OrderExecRecordDetailResponseOrBuilder> detailListBuilder_;
+
+      /**
+       * <pre>
+       * 执行记录详情
+       * </pre>
+       *
+       * <code>repeated .thallo.OrderExecRecordDetailResponse detailList = 43;</code>
+       */
+      public java.util.List<thallo.ThalloOrderService.OrderExecRecordDetailResponse> getDetailListList() {
+        if (detailListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(detailList_);
+        } else {
+          return detailListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       * 执行记录详情
+       * </pre>
+       *
+       * <code>repeated .thallo.OrderExecRecordDetailResponse detailList = 43;</code>
+       */
+      public int getDetailListCount() {
+        if (detailListBuilder_ == null) {
+          return detailList_.size();
+        } else {
+          return detailListBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       * 执行记录详情
+       * </pre>
+       *
+       * <code>repeated .thallo.OrderExecRecordDetailResponse detailList = 43;</code>
+       */
+      public thallo.ThalloOrderService.OrderExecRecordDetailResponse getDetailList(int index) {
+        if (detailListBuilder_ == null) {
+          return detailList_.get(index);
+        } else {
+          return detailListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 执行记录详情
+       * </pre>
+       *
+       * <code>repeated .thallo.OrderExecRecordDetailResponse detailList = 43;</code>
+       */
+      public Builder setDetailList(
+          int index, thallo.ThalloOrderService.OrderExecRecordDetailResponse value) {
+        if (detailListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureDetailListIsMutable();
+          detailList_.set(index, value);
+          onChanged();
+        } else {
+          detailListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 执行记录详情
+       * </pre>
+       *
+       * <code>repeated .thallo.OrderExecRecordDetailResponse detailList = 43;</code>
+       */
+      public Builder setDetailList(
+          int index, thallo.ThalloOrderService.OrderExecRecordDetailResponse.Builder builderForValue) {
+        if (detailListBuilder_ == null) {
+          ensureDetailListIsMutable();
+          detailList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          detailListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 执行记录详情
+       * </pre>
+       *
+       * <code>repeated .thallo.OrderExecRecordDetailResponse detailList = 43;</code>
+       */
+      public Builder addDetailList(thallo.ThalloOrderService.OrderExecRecordDetailResponse value) {
+        if (detailListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureDetailListIsMutable();
+          detailList_.add(value);
+          onChanged();
+        } else {
+          detailListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 执行记录详情
+       * </pre>
+       *
+       * <code>repeated .thallo.OrderExecRecordDetailResponse detailList = 43;</code>
+       */
+      public Builder addDetailList(
+          int index, thallo.ThalloOrderService.OrderExecRecordDetailResponse value) {
+        if (detailListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureDetailListIsMutable();
+          detailList_.add(index, value);
+          onChanged();
+        } else {
+          detailListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 执行记录详情
+       * </pre>
+       *
+       * <code>repeated .thallo.OrderExecRecordDetailResponse detailList = 43;</code>
+       */
+      public Builder addDetailList(
+          thallo.ThalloOrderService.OrderExecRecordDetailResponse.Builder builderForValue) {
+        if (detailListBuilder_ == null) {
+          ensureDetailListIsMutable();
+          detailList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          detailListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 执行记录详情
+       * </pre>
+       *
+       * <code>repeated .thallo.OrderExecRecordDetailResponse detailList = 43;</code>
+       */
+      public Builder addDetailList(
+          int index, thallo.ThalloOrderService.OrderExecRecordDetailResponse.Builder builderForValue) {
+        if (detailListBuilder_ == null) {
+          ensureDetailListIsMutable();
+          detailList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          detailListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 执行记录详情
+       * </pre>
+       *
+       * <code>repeated .thallo.OrderExecRecordDetailResponse detailList = 43;</code>
+       */
+      public Builder addAllDetailList(
+          java.lang.Iterable<? extends thallo.ThalloOrderService.OrderExecRecordDetailResponse> values) {
+        if (detailListBuilder_ == null) {
+          ensureDetailListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, detailList_);
+          onChanged();
+        } else {
+          detailListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 执行记录详情
+       * </pre>
+       *
+       * <code>repeated .thallo.OrderExecRecordDetailResponse detailList = 43;</code>
+       */
+      public Builder clearDetailList() {
+        if (detailListBuilder_ == null) {
+          detailList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00100000);
+          onChanged();
+        } else {
+          detailListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 执行记录详情
+       * </pre>
+       *
+       * <code>repeated .thallo.OrderExecRecordDetailResponse detailList = 43;</code>
+       */
+      public Builder removeDetailList(int index) {
+        if (detailListBuilder_ == null) {
+          ensureDetailListIsMutable();
+          detailList_.remove(index);
+          onChanged();
+        } else {
+          detailListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 执行记录详情
+       * </pre>
+       *
+       * <code>repeated .thallo.OrderExecRecordDetailResponse detailList = 43;</code>
+       */
+      public thallo.ThalloOrderService.OrderExecRecordDetailResponse.Builder getDetailListBuilder(
+          int index) {
+        return getDetailListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 执行记录详情
+       * </pre>
+       *
+       * <code>repeated .thallo.OrderExecRecordDetailResponse detailList = 43;</code>
+       */
+      public thallo.ThalloOrderService.OrderExecRecordDetailResponseOrBuilder getDetailListOrBuilder(
+          int index) {
+        if (detailListBuilder_ == null) {
+          return detailList_.get(index);  } else {
+          return detailListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 执行记录详情
+       * </pre>
+       *
+       * <code>repeated .thallo.OrderExecRecordDetailResponse detailList = 43;</code>
+       */
+      public java.util.List<? extends thallo.ThalloOrderService.OrderExecRecordDetailResponseOrBuilder> 
+           getDetailListOrBuilderList() {
+        if (detailListBuilder_ != null) {
+          return detailListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(detailList_);
+        }
+      }
+      /**
+       * <pre>
+       * 执行记录详情
+       * </pre>
+       *
+       * <code>repeated .thallo.OrderExecRecordDetailResponse detailList = 43;</code>
+       */
+      public thallo.ThalloOrderService.OrderExecRecordDetailResponse.Builder addDetailListBuilder() {
+        return getDetailListFieldBuilder().addBuilder(
+            thallo.ThalloOrderService.OrderExecRecordDetailResponse.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 执行记录详情
+       * </pre>
+       *
+       * <code>repeated .thallo.OrderExecRecordDetailResponse detailList = 43;</code>
+       */
+      public thallo.ThalloOrderService.OrderExecRecordDetailResponse.Builder addDetailListBuilder(
+          int index) {
+        return getDetailListFieldBuilder().addBuilder(
+            index, thallo.ThalloOrderService.OrderExecRecordDetailResponse.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 执行记录详情
+       * </pre>
+       *
+       * <code>repeated .thallo.OrderExecRecordDetailResponse detailList = 43;</code>
+       */
+      public java.util.List<thallo.ThalloOrderService.OrderExecRecordDetailResponse.Builder> 
+           getDetailListBuilderList() {
+        return getDetailListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          thallo.ThalloOrderService.OrderExecRecordDetailResponse, thallo.ThalloOrderService.OrderExecRecordDetailResponse.Builder, thallo.ThalloOrderService.OrderExecRecordDetailResponseOrBuilder> 
+          getDetailListFieldBuilder() {
+        if (detailListBuilder_ == null) {
+          detailListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              thallo.ThalloOrderService.OrderExecRecordDetailResponse, thallo.ThalloOrderService.OrderExecRecordDetailResponse.Builder, thallo.ThalloOrderService.OrderExecRecordDetailResponseOrBuilder>(
+                  detailList_,
+                  ((bitField0_ & 0x00100000) != 0),
+                  getParentForChildren(),
+                  isClean());
+          detailList_ = null;
+        }
+        return detailListBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -54709,147 +55563,149 @@ public final class ThalloOrderService {
       "\020\n\010end_time\030\n \001(\t\022\026\n\016mechanism_code\030\013 \001(" +
       "\t\022\021\n\tplan_info\030\014 \001(\t\022\033\n\023is_contain_sub_p" +
       "lan\030\r \001(\010\0229\n\ndetailList\030\016 \003(\0132%.thallo.O" +
-      "rderExecRecordDetailResponse\"\240\001\n\035OrderEx" +
+      "rderExecRecordDetailResponse\"\306\001\n\035OrderEx" +
       "ecRecordDetailResponse\022\n\n\002id\030\001 \001(\005\022\026\n\016me" +
       "chanism_code\030\002 \001(\t\022\017\n\007orderId\030\003 \001(\005\022\024\n\014e" +
       "xecRecordId\030\004 \001(\005\022\014\n\004name\030\005 \001(\t\022\r\n\005state" +
-      "\030\006 \001(\005\022\027\n\017physiotherapist\030\007 \001(\t\"\217\005\n\026List" +
-      "ExecRecordResponse\022N\n\005items\030\001 \003(\0132?.thal" +
-      "lo.ListExecRecordResponse.ExternalTreatm" +
-      "entOrderExecRecord\022\r\n\005total\030\002 \001(\005\032\225\004\n Ex" +
-      "ternalTreatmentOrderExecRecord\022\n\n\002id\030\001 \001" +
-      "(\005\022\024\n\014project_name\030\013 \001(\t\022\021\n\tplan_name\030\002 " +
-      "\001(\t\022\026\n\016treatment_room\030\003 \001(\t\022\016\n\006doctor\030\004 " +
-      "\001(\t\022\027\n\017physiotherapist\030\005 \001(\t\022\020\n\010duration" +
-      "\030\006 \001(\005\022\016\n\006status\030\010 \001(\005\022\023\n\013status_show\030\026 " +
-      "\001(\t\022\023\n\013create_time\030\t \001(\t\022\021\n\texec_time\030\017 " +
-      "\001(\t\022\022\n\nstart_time\030\014 \001(\t\022\020\n\010end_time\030\r \001(" +
-      "\t\022\026\n\016mechanism_code\030\020 \001(\t\022\024\n\014patient_nam" +
-      "e\030\021 \001(\t\022\026\n\016invalid_status\030\022 \001(\005\022\033\n\023inval" +
-      "id_status_show\030\023 \001(\t\022\032\n\022appointment_stat" +
-      "us\030\024 \001(\005\022\037\n\027appointment_status_show\030\025 \001(" +
-      "\t\022\030\n\020appointment_time\030\027 \001(\t\022\021\n\tplan_info" +
-      "\030\030 \001(\t\022\016\n\006remark\030\031 \001(\t\022\031\n\021service_name_l" +
-      "ist\030\032 \003(\t\"o\n\013ExecRequest\022\n\n\002id\030\001 \001(\005\022\021\n\t" +
-      "operation\030\002 \001(\005\022\027\n\017physiotherapist\030\003 \001(\t" +
-      "\022\026\n\016treatment_room\030\004 \001(\t\022\020\n\010bed_code\030\005 \001" +
-      "(\t\"b\n\020BatchExecRequest\022\013\n\003ids\030\001 \003(\005\022\027\n\017p" +
-      "hysiotherapist\030\002 \001(\t\022\026\n\016treatment_room\030\003" +
-      " \001(\t\022\020\n\010bed_code\030\004 \001(\t\"#\n\025PrintSituation" +
-      "Request\022\n\n\002id\030\001 \001(\005\"W\n\026PrintSituationRes" +
-      "ponse\022=\n\010projects\030\001 \003(\0132+.thallo.Externa" +
-      "lTreatmentOrderProjectDetail\"\"\n\024GetExecR" +
-      "ecordRequest\022\n\n\002id\030\001 \001(\005\"\235\005\n\025GetExecReco" +
-      "rdResponse\022\n\n\002id\030\001 \001(\005\022\020\n\010order_id\030\n \001(\005" +
-      "\022\021\n\tplan_code\030\013 \001(\t\022\021\n\tplan_name\030\002 \001(\t\022\026" +
-      "\n\016treatment_room\030\003 \001(\t\022\016\n\006doctor\030\004 \001(\t\022\027" +
-      "\n\017physiotherapist\030\005 \001(\t\022\020\n\010duration\030\006 \001(" +
-      "\005\022\016\n\006status\030\010 \001(\005\022\023\n\013create_time\030\t \001(\t\022\021" +
-      "\n\texec_time\030\017 \001(\t\022\022\n\nstart_time\030\014 \001(\t\022\020\n" +
-      "\010end_time\030\r \001(\t\022\026\n\016mechanism_code\030\020 \001(\t\022" +
-      "\024\n\014patient_name\030\021 \001(\t\0229\n\tacupoints\030\' \003(\013" +
-      "2&.thallo.GetExecRecordResponse.Acupoint" +
-      "\022\016\n\006gender\030( \001(\005\022\013\n\003age\030) \001(\005\022\r\n\005phone\030*" +
-      " \001(\t\0220\n\tplan_info\030\022 \001(\0132\035.thallo.Externa" +
-      "lTreatmentPlan\032t\n\010Acupoint\022\025\n\racupoint_c" +
-      "ode\030\001 \001(\t\022\025\n\racupoint_name\030\002 \001(\t\022:\n\tknow" +
-      "ledge\030\003 \001(\0132\'.thallo.GetExecRecordRespon" +
-      "se.knowledge\032R\n\tknowledge\022\020\n\010position\030\001 " +
-      "\001(\t\022\021\n\tattending\030\002 \001(\t\022\021\n\toperation\030\003 \001(" +
-      "\t\022\r\n\005taboo\030\004 \001(\t\"\275\001\n\021OrderCompensation\022\n" +
-      "\n\002id\030\001 \001(\005\022\022\n\npatient_id\030\002 \001(\t\022\025\n\routpat" +
-      "ient_no\030\003 \001(\t\022\025\n\rimplement_ids\030\004 \001(\t\022\020\n\010" +
-      "order_no\030\005 \001(\t\022\016\n\006status\030\006 \001(\005\022\016\n\006result" +
-      "\030\007 \001(\t\022\023\n\013create_time\030\010 \001(\t\022\023\n\013update_ti" +
-      "me\030\t \001(\t\"\035\n\016InvalidRequest\022\013\n\003ids\030\001 \003(\005\"" +
-      "\257\001\n\032AppointmentExecPageRequest\022\014\n\004page\030\001" +
-      " \001(\005\022\021\n\tpage_size\030\002 \001(\005\022\020\n\010planName\030\003 \001(" +
-      "\t\022\023\n\013patientName\030\004 \001(\t\022\016\n\006status\030\005 \001(\005\022\025" +
-      "\n\rmechanismCode\030\006 \001(\t\022\021\n\tbeginTime\030\007 \001(\t" +
-      "\022\017\n\007endTime\030\010 \001(\t\">\n\023BatchAppointRequest" +
-      "\022\016\n\006idList\030\001 \003(\005\022\027\n\017appointmentTime\030\002 \001(" +
-      "\t\"&\n\030AppointmentCancelRequest\022\n\n\002id\030\001 \001(" +
-      "\005\"\252\002\n\033AppointmentExecPageResponse\022\r\n\005tot" +
-      "al\030\001 \001(\005\022J\n\005items\030\002 \003(\0132;.thallo.Appoint" +
-      "mentExecPageResponse.AppointmentExecPage" +
-      "List\032\257\001\n\027AppointmentExecPageList\022\n\n\002id\030\001" +
-      " \001(\005\022\017\n\007orderNo\030\002 \001(\t\022\023\n\013projectName\030\003 \001" +
-      "(\t\022\023\n\013patientName\030\004 \001(\t\022\020\n\010planName\030\005 \001(" +
-      "\t\022\027\n\017appointmentTime\030\006 \001(\t\022\016\n\006status\030\007 \001" +
-      "(\005\022\022\n\nstatusShow\030\010 \001(\t\"N\n\033UpdateTreatmen" +
-      "tStateRequest\022\026\n\016exec_record_id\030\001 \001(\005\022\027\n" +
-      "\017treatment_state\030\002 \001(\005\"U\n\037BatchUpdateTre" +
-      "atmentListRequest\0222\n\005items\030\001 \003(\0132#.thall" +
-      "o.BatchUpdateTreatmentRequest\"B\n\033BatchUp" +
-      "dateTreatmentRequest\022\n\n\002id\030\001 \001(\005\022\027\n\017phys" +
-      "iotherapist\030\002 \001(\t\"2\n\030TreatmentBtnStateRe" +
-      "quest\022\026\n\016exec_record_id\030\001 \001(\005\"*\n\031Treatme" +
-      "ntBtnStateResponse\022\r\n\005state\030\001 \001(\0052\277\023\n\014Or" +
-      "derService\022v\n\006Create\022\032.thallo.OrderCreat" +
-      "eRequest\032\036.thallo.ExternalTreatmentOrder" +
-      "\"0\202\323\344\223\002*\"%/v1/external_treatment_executi" +
-      "on_plan:\001*\022g\n\003Get\022\027.thallo.OrderGetReque" +
-      "st\032\023.thallo.OrderDetail\"2\202\323\344\223\002,\022*/v1/ext" +
-      "ernal_treatment_execution_plan/{id}\022j\n\004L" +
-      "ist\022\030.thallo.OrderPageRequest\032\031.thallo.O" +
-      "rderPageResponse\"-\202\323\344\223\002\'\022%/v1/external_t" +
-      "reatment_execution_plan\022v\n\nOrderPrint\022\026." +
-      "thallo.OrderNoRequest\032\032.thallo.OrderPrin" +
-      "tResponse\"4\202\323\344\223\002.\022,/v1/external_treatmen" +
-      "t_order/print/{orderNo}\022\202\001\n\016OrderStatist" +
-      "ic\022\026.thallo.OrderNoRequest\032\036.thallo.Orde" +
-      "rStatisticResponse\"8\202\323\344\223\0022\0220/v1/external" +
-      "_treatment_order/statistic/{orderNo}\022\205\001\n" +
-      "\016ListExecRecord\022\035.thallo.ListExecRecordR" +
-      "equest\032\036.thallo.ListExecRecordResponse\"4" +
-      "\202\323\344\223\002.\022,/v1/external_treatment_execution" +
-      "_plan/record\022\234\001\n\023AppointmentExecPage\022\".t" +
-      "hallo.AppointmentExecPageRequest\032#.thall" +
-      "o.AppointmentExecPageResponse\"<\202\323\344\223\0026\0224/" +
-      "v1/external_treatment_execution_plan/app" +
-      "oint/record\022\207\001\n\020BatchAppointment\022\033.thall" +
-      "o.BatchAppointRequest\032\026.google.protobuf." +
-      "Empty\">\202\323\344\223\0028\"3/v1/external_treatment_ex" +
-      "ecution_plan/batch/appoint:\001*\022\216\001\n\021Appoin" +
-      "tmentCancel\022 .thallo.AppointmentCancelRe" +
-      "quest\032\026.google.protobuf.Empty\"?\202\323\344\223\0029\"4/" +
-      "v1/external_treatment_execution_plan/app" +
-      "oint/cancel:\001*\022\244\001\n\026QueryAllExecRecordPag" +
-      "e\022\037.thallo.OrderAndroidPageRequest\032 .tha" +
-      "llo.OrderAndroidPageResponse\"G\202\323\344\223\002A\"</v" +
-      "1/external_treatment_execution_plan/quer" +
-      "yAllExecRecordPage:\001*\022q\n\004Exec\022\023.thallo.E" +
-      "xecRequest\032\026.google.protobuf.Empty\"<\202\323\344\223" +
-      "\0026\0321/v1/external_treatment_execution_pla" +
-      "n/record/exec:\001*\022\201\001\n\tBatchExec\022\030.thallo." +
-      "BatchExecRequest\032\026.google.protobuf.Empty" +
-      "\"B\202\323\344\223\002<\0327/v1/external_treatment_executi" +
-      "on_plan/record/batch_exec:\001*\022\212\001\n\016PrintSi" +
-      "tuation\022\035.thallo.PrintSituationRequest\032\036" +
-      ".thallo.PrintSituationResponse\"9\202\323\344\223\0023\0221" +
+      "\030\006 \001(\005\022\027\n\017physiotherapist\030\007 \001(\t\022\022\n\nstart" +
+      "_time\030\010 \001(\t\022\020\n\010end_time\030\t \001(\t\"\217\005\n\026ListEx" +
+      "ecRecordResponse\022N\n\005items\030\001 \003(\0132?.thallo" +
+      ".ListExecRecordResponse.ExternalTreatmen" +
+      "tOrderExecRecord\022\r\n\005total\030\002 \001(\005\032\225\004\n Exte" +
+      "rnalTreatmentOrderExecRecord\022\n\n\002id\030\001 \001(\005" +
+      "\022\024\n\014project_name\030\013 \001(\t\022\021\n\tplan_name\030\002 \001(" +
+      "\t\022\026\n\016treatment_room\030\003 \001(\t\022\016\n\006doctor\030\004 \001(" +
+      "\t\022\027\n\017physiotherapist\030\005 \001(\t\022\020\n\010duration\030\006" +
+      " \001(\005\022\016\n\006status\030\010 \001(\005\022\023\n\013status_show\030\026 \001(" +
+      "\t\022\023\n\013create_time\030\t \001(\t\022\021\n\texec_time\030\017 \001(" +
+      "\t\022\022\n\nstart_time\030\014 \001(\t\022\020\n\010end_time\030\r \001(\t\022" +
+      "\026\n\016mechanism_code\030\020 \001(\t\022\024\n\014patient_name\030" +
+      "\021 \001(\t\022\026\n\016invalid_status\030\022 \001(\005\022\033\n\023invalid" +
+      "_status_show\030\023 \001(\t\022\032\n\022appointment_status" +
+      "\030\024 \001(\005\022\037\n\027appointment_status_show\030\025 \001(\t\022" +
+      "\030\n\020appointment_time\030\027 \001(\t\022\021\n\tplan_info\030\030" +
+      " \001(\t\022\016\n\006remark\030\031 \001(\t\022\031\n\021service_name_lis" +
+      "t\030\032 \003(\t\"o\n\013ExecRequest\022\n\n\002id\030\001 \001(\005\022\021\n\top" +
+      "eration\030\002 \001(\005\022\027\n\017physiotherapist\030\003 \001(\t\022\026" +
+      "\n\016treatment_room\030\004 \001(\t\022\020\n\010bed_code\030\005 \001(\t" +
+      "\"b\n\020BatchExecRequest\022\013\n\003ids\030\001 \003(\005\022\027\n\017phy" +
+      "siotherapist\030\002 \001(\t\022\026\n\016treatment_room\030\003 \001" +
+      "(\t\022\020\n\010bed_code\030\004 \001(\t\"#\n\025PrintSituationRe" +
+      "quest\022\n\n\002id\030\001 \001(\005\"W\n\026PrintSituationRespo" +
+      "nse\022=\n\010projects\030\001 \003(\0132+.thallo.ExternalT" +
+      "reatmentOrderProjectDetail\"\"\n\024GetExecRec" +
+      "ordRequest\022\n\n\002id\030\001 \001(\005\"\330\005\n\025GetExecRecord" +
+      "Response\022\n\n\002id\030\001 \001(\005\022\020\n\010order_id\030\n \001(\005\022\021" +
+      "\n\tplan_code\030\013 \001(\t\022\021\n\tplan_name\030\002 \001(\t\022\026\n\016" +
+      "treatment_room\030\003 \001(\t\022\016\n\006doctor\030\004 \001(\t\022\027\n\017" +
+      "physiotherapist\030\005 \001(\t\022\020\n\010duration\030\006 \001(\005\022" +
+      "\016\n\006status\030\010 \001(\005\022\023\n\013create_time\030\t \001(\t\022\021\n\t" +
+      "exec_time\030\017 \001(\t\022\022\n\nstart_time\030\014 \001(\t\022\020\n\010e" +
+      "nd_time\030\r \001(\t\022\026\n\016mechanism_code\030\020 \001(\t\022\024\n" +
+      "\014patient_name\030\021 \001(\t\0229\n\tacupoints\030\' \003(\0132&" +
+      ".thallo.GetExecRecordResponse.Acupoint\022\016" +
+      "\n\006gender\030( \001(\005\022\013\n\003age\030) \001(\005\022\r\n\005phone\030* \001" +
+      "(\t\0220\n\tplan_info\030\022 \001(\0132\035.thallo.ExternalT" +
+      "reatmentPlan\0229\n\ndetailList\030+ \003(\0132%.thall" +
+      "o.OrderExecRecordDetailResponse\032t\n\010Acupo" +
+      "int\022\025\n\racupoint_code\030\001 \001(\t\022\025\n\racupoint_n" +
+      "ame\030\002 \001(\t\022:\n\tknowledge\030\003 \001(\0132\'.thallo.Ge" +
+      "tExecRecordResponse.knowledge\032R\n\tknowled" +
+      "ge\022\020\n\010position\030\001 \001(\t\022\021\n\tattending\030\002 \001(\t\022" +
+      "\021\n\toperation\030\003 \001(\t\022\r\n\005taboo\030\004 \001(\t\"\275\001\n\021Or" +
+      "derCompensation\022\n\n\002id\030\001 \001(\005\022\022\n\npatient_i" +
+      "d\030\002 \001(\t\022\025\n\routpatient_no\030\003 \001(\t\022\025\n\rimplem" +
+      "ent_ids\030\004 \001(\t\022\020\n\010order_no\030\005 \001(\t\022\016\n\006statu" +
+      "s\030\006 \001(\005\022\016\n\006result\030\007 \001(\t\022\023\n\013create_time\030\010" +
+      " \001(\t\022\023\n\013update_time\030\t \001(\t\"\035\n\016InvalidRequ" +
+      "est\022\013\n\003ids\030\001 \003(\005\"\257\001\n\032AppointmentExecPage" +
+      "Request\022\014\n\004page\030\001 \001(\005\022\021\n\tpage_size\030\002 \001(\005" +
+      "\022\020\n\010planName\030\003 \001(\t\022\023\n\013patientName\030\004 \001(\t\022" +
+      "\016\n\006status\030\005 \001(\005\022\025\n\rmechanismCode\030\006 \001(\t\022\021" +
+      "\n\tbeginTime\030\007 \001(\t\022\017\n\007endTime\030\010 \001(\t\">\n\023Ba" +
+      "tchAppointRequest\022\016\n\006idList\030\001 \003(\005\022\027\n\017app" +
+      "ointmentTime\030\002 \001(\t\"&\n\030AppointmentCancelR" +
+      "equest\022\n\n\002id\030\001 \001(\005\"\252\002\n\033AppointmentExecPa" +
+      "geResponse\022\r\n\005total\030\001 \001(\005\022J\n\005items\030\002 \003(\013" +
+      "2;.thallo.AppointmentExecPageResponse.Ap" +
+      "pointmentExecPageList\032\257\001\n\027AppointmentExe" +
+      "cPageList\022\n\n\002id\030\001 \001(\005\022\017\n\007orderNo\030\002 \001(\t\022\023" +
+      "\n\013projectName\030\003 \001(\t\022\023\n\013patientName\030\004 \001(\t" +
+      "\022\020\n\010planName\030\005 \001(\t\022\027\n\017appointmentTime\030\006 " +
+      "\001(\t\022\016\n\006status\030\007 \001(\005\022\022\n\nstatusShow\030\010 \001(\t\"" +
+      "N\n\033UpdateTreatmentStateRequest\022\026\n\016exec_r" +
+      "ecord_id\030\001 \001(\005\022\027\n\017treatment_state\030\002 \001(\005\"" +
+      "U\n\037BatchUpdateTreatmentListRequest\0222\n\005it" +
+      "ems\030\001 \003(\0132#.thallo.BatchUpdateTreatmentR" +
+      "equest\"B\n\033BatchUpdateTreatmentRequest\022\n\n" +
+      "\002id\030\001 \001(\005\022\027\n\017physiotherapist\030\002 \001(\t\"2\n\030Tr" +
+      "eatmentBtnStateRequest\022\026\n\016exec_record_id" +
+      "\030\001 \001(\005\"*\n\031TreatmentBtnStateResponse\022\r\n\005s" +
+      "tate\030\001 \001(\0052\277\023\n\014OrderService\022v\n\006Create\022\032." +
+      "thallo.OrderCreateRequest\032\036.thallo.Exter" +
+      "nalTreatmentOrder\"0\202\323\344\223\002*\"%/v1/external_" +
+      "treatment_execution_plan:\001*\022g\n\003Get\022\027.tha" +
+      "llo.OrderGetRequest\032\023.thallo.OrderDetail" +
+      "\"2\202\323\344\223\002,\022*/v1/external_treatment_executi" +
+      "on_plan/{id}\022j\n\004List\022\030.thallo.OrderPageR" +
+      "equest\032\031.thallo.OrderPageResponse\"-\202\323\344\223\002" +
+      "\'\022%/v1/external_treatment_execution_plan" +
+      "\022v\n\nOrderPrint\022\026.thallo.OrderNoRequest\032\032" +
+      ".thallo.OrderPrintResponse\"4\202\323\344\223\002.\022,/v1/" +
+      "external_treatment_order/print/{orderNo}" +
+      "\022\202\001\n\016OrderStatistic\022\026.thallo.OrderNoRequ" +
+      "est\032\036.thallo.OrderStatisticResponse\"8\202\323\344" +
+      "\223\0022\0220/v1/external_treatment_order/statis" +
+      "tic/{orderNo}\022\205\001\n\016ListExecRecord\022\035.thall" +
+      "o.ListExecRecordRequest\032\036.thallo.ListExe" +
+      "cRecordResponse\"4\202\323\344\223\002.\022,/v1/external_tr" +
+      "eatment_execution_plan/record\022\234\001\n\023Appoin" +
+      "tmentExecPage\022\".thallo.AppointmentExecPa" +
+      "geRequest\032#.thallo.AppointmentExecPageRe" +
+      "sponse\"<\202\323\344\223\0026\0224/v1/external_treatment_e" +
+      "xecution_plan/appoint/record\022\207\001\n\020BatchAp" +
+      "pointment\022\033.thallo.BatchAppointRequest\032\026" +
+      ".google.protobuf.Empty\">\202\323\344\223\0028\"3/v1/exte" +
+      "rnal_treatment_execution_plan/batch/appo" +
+      "int:\001*\022\216\001\n\021AppointmentCancel\022 .thallo.Ap" +
+      "pointmentCancelRequest\032\026.google.protobuf" +
+      ".Empty\"?\202\323\344\223\0029\"4/v1/external_treatment_e" +
+      "xecution_plan/appoint/cancel:\001*\022\244\001\n\026Quer" +
+      "yAllExecRecordPage\022\037.thallo.OrderAndroid" +
+      "PageRequest\032 .thallo.OrderAndroidPageRes" +
+      "ponse\"G\202\323\344\223\002A\"</v1/external_treatment_ex" +
+      "ecution_plan/queryAllExecRecordPage:\001*\022q" +
+      "\n\004Exec\022\023.thallo.ExecRequest\032\026.google.pro" +
+      "tobuf.Empty\"<\202\323\344\223\0026\0321/v1/external_treatm" +
+      "ent_execution_plan/record/exec:\001*\022\201\001\n\tBa" +
+      "tchExec\022\030.thallo.BatchExecRequest\032\026.goog" +
+      "le.protobuf.Empty\"B\202\323\344\223\002<\0327/v1/external_" +
+      "treatment_execution_plan/record/batch_ex" +
+      "ec:\001*\022\212\001\n\016PrintSituation\022\035.thallo.PrintS" +
+      "ituationRequest\032\036.thallo.PrintSituationR" +
+      "esponse\"9\202\323\344\223\0023\0221/v1/external_treatment_" +
+      "execution_plan/record/{id}\022\216\001\n\rGetExecRe" +
+      "cord\022\034.thallo.GetExecRecordRequest\032\035.tha" +
+      "llo.GetExecRecordResponse\"@\202\323\344\223\002:\0228/v1/e" +
+      "xternal_treatment_execution_plan/record/" +
+      "detail/{id}\022z\n\007Invalid\022\026.thallo.InvalidR" +
+      "equest\032\026.google.protobuf.Empty\"?\202\323\344\223\0029\0324" +
       "/v1/external_treatment_execution_plan/re" +
-      "cord/{id}\022\216\001\n\rGetExecRecord\022\034.thallo.Get" +
-      "ExecRecordRequest\032\035.thallo.GetExecRecord" +
-      "Response\"@\202\323\344\223\002:\0228/v1/external_treatment" +
-      "_execution_plan/record/detail/{id}\022z\n\007In" +
-      "valid\022\026.thallo.InvalidRequest\032\026.google.p" +
-      "rotobuf.Empty\"?\202\323\344\223\0029\0324/v1/external_trea" +
-      "tment_execution_plan/record/invalid:\001*\022\235" +
-      "\001\n\024UpdateTreatmentState\022#.thallo.UpdateT" +
-      "reatmentStateRequest\032\026.google.protobuf.E" +
-      "mpty\"H\202\323\344\223\002B\032=/v1/external_treatment_exe" +
-      "cution_plan/record/treatment_status:\001*\022\245" +
-      "\001\n\024GetTreatmentBtnState\022 .thallo.Treatme" +
-      "ntBtnStateRequest\032!.thallo.TreatmentBtnS" +
-      "tateResponse\"H\202\323\344\223\002B\022@/v1/external_treat" +
-      "ment_execution_plan/record/treatment_btn" +
-      "_state\022\242\001\n\026UpdatePhysiotherapists\022\'.thal" +
-      "lo.BatchUpdateTreatmentListRequest\032\026.goo" +
-      "gle.protobuf.Empty\"G\202\323\344\223\002A\032</v1/external" +
-      "_treatment_execution_plan/updatePhysioth" +
-      "erapists:\001*BL\n\006thalloB\022ThalloOrderServic" +
-      "eZ.gitlab.yzygs.com/physician/idl/go/tha" +
-      "llo/orderb\006proto3"
+      "cord/invalid:\001*\022\235\001\n\024UpdateTreatmentState" +
+      "\022#.thallo.UpdateTreatmentStateRequest\032\026." +
+      "google.protobuf.Empty\"H\202\323\344\223\002B\032=/v1/exter" +
+      "nal_treatment_execution_plan/record/trea" +
+      "tment_status:\001*\022\245\001\n\024GetTreatmentBtnState" +
+      "\022 .thallo.TreatmentBtnStateRequest\032!.tha" +
+      "llo.TreatmentBtnStateResponse\"H\202\323\344\223\002B\022@/" +
+      "v1/external_treatment_execution_plan/rec" +
+      "ord/treatment_btn_state\022\242\001\n\026UpdatePhysio" +
+      "therapists\022\'.thallo.BatchUpdateTreatment" +
+      "ListRequest\032\026.google.protobuf.Empty\"G\202\323\344" +
+      "\223\002A\032</v1/external_treatment_execution_pl" +
+      "an/updatePhysiotherapists:\001*BL\n\006thalloB\022" +
+      "ThalloOrderServiceZ.gitlab.yzygs.com/phy" +
+      "sician/idl/go/thallo/orderb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -54960,7 +55816,7 @@ public final class ThalloOrderService {
     internal_static_thallo_OrderExecRecordDetailResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_OrderExecRecordDetailResponse_descriptor,
-        new java.lang.String[] { "Id", "MechanismCode", "OrderId", "ExecRecordId", "Name", "State", "Physiotherapist", });
+        new java.lang.String[] { "Id", "MechanismCode", "OrderId", "ExecRecordId", "Name", "State", "Physiotherapist", "StartTime", "EndTime", });
     internal_static_thallo_ListExecRecordResponse_descriptor =
       getDescriptor().getMessageTypes().get(15);
     internal_static_thallo_ListExecRecordResponse_fieldAccessorTable = new
@@ -55008,7 +55864,7 @@ public final class ThalloOrderService {
     internal_static_thallo_GetExecRecordResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_GetExecRecordResponse_descriptor,
-        new java.lang.String[] { "Id", "OrderId", "PlanCode", "PlanName", "TreatmentRoom", "Doctor", "Physiotherapist", "Duration", "Status", "CreateTime", "ExecTime", "StartTime", "EndTime", "MechanismCode", "PatientName", "Acupoints", "Gender", "Age", "Phone", "PlanInfo", });
+        new java.lang.String[] { "Id", "OrderId", "PlanCode", "PlanName", "TreatmentRoom", "Doctor", "Physiotherapist", "Duration", "Status", "CreateTime", "ExecTime", "StartTime", "EndTime", "MechanismCode", "PatientName", "Acupoints", "Gender", "Age", "Phone", "PlanInfo", "DetailList", });
     internal_static_thallo_GetExecRecordResponse_Acupoint_descriptor =
       internal_static_thallo_GetExecRecordResponse_descriptor.getNestedTypes().get(0);
     internal_static_thallo_GetExecRecordResponse_Acupoint_fieldAccessorTable = new

@@ -1690,6 +1690,14 @@
         "plan_info": {
           "$ref": "#/definitions/thalloExternalTreatmentPlan",
           "title": "方案详情"
+        },
+        "detailList": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloOrderExecRecordDetailResponse"
+          },
+          "title": "执行记录详情"
         }
       }
     },
@@ -2029,6 +2037,14 @@
         "physiotherapist": {
           "type": "string",
           "title": "理疗师"
+        },
+        "start_time": {
+          "type": "string",
+          "title": "开始时间"
+        },
+        "end_time": {
+          "type": "string",
+          "title": "结束时间"
         }
       }
     },
