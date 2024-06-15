@@ -25,6 +25,13 @@ service InnerService {
       get: "/inner/modify/plan/pinyin"
     };
   };
+
+  // 方案名称清洗
+  rpc ModifyPlanName(InnerModifyRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      get: "/inner/modify/plan/name"
+    };
+  };
 }
 
 message InnerModifyRequest {

@@ -146,6 +146,13 @@ service OrderService{
       body: "*"
     };
   };
+
+  // 外治屏执行中记录更新为执行完成
+  rpc cronJob(google.protobuf.Empty) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      get: "/v1/external_treatment_execution_plan/cronJob"
+    };
+  };
 }
 
 message OrderNoRequest{
