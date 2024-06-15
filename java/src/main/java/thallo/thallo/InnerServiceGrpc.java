@@ -77,6 +77,37 @@ public final class InnerServiceGrpc {
     return getModifyPlanPinyinMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloInner.InnerModifyRequest,
+      com.google.protobuf.Empty> getModifyPlanNameMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "ModifyPlanName",
+      requestType = thallo.ThalloInner.InnerModifyRequest.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<thallo.ThalloInner.InnerModifyRequest,
+      com.google.protobuf.Empty> getModifyPlanNameMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloInner.InnerModifyRequest, com.google.protobuf.Empty> getModifyPlanNameMethod;
+    if ((getModifyPlanNameMethod = InnerServiceGrpc.getModifyPlanNameMethod) == null) {
+      synchronized (InnerServiceGrpc.class) {
+        if ((getModifyPlanNameMethod = InnerServiceGrpc.getModifyPlanNameMethod) == null) {
+          InnerServiceGrpc.getModifyPlanNameMethod = getModifyPlanNameMethod =
+              io.grpc.MethodDescriptor.<thallo.ThalloInner.InnerModifyRequest, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ModifyPlanName"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloInner.InnerModifyRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new InnerServiceMethodDescriptorSupplier("ModifyPlanName"))
+              .build();
+        }
+      }
+    }
+    return getModifyPlanNameMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -145,6 +176,16 @@ public final class InnerServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getModifyPlanPinyinMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 方案名称清洗
+     * </pre>
+     */
+    public void modifyPlanName(thallo.ThalloInner.InnerModifyRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getModifyPlanNameMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -161,6 +202,13 @@ public final class InnerServiceGrpc {
                 thallo.ThalloInner.InnerModifyRequest,
                 com.google.protobuf.Empty>(
                   this, METHODID_MODIFY_PLAN_PINYIN)))
+          .addMethod(
+            getModifyPlanNameMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                thallo.ThalloInner.InnerModifyRequest,
+                com.google.protobuf.Empty>(
+                  this, METHODID_MODIFY_PLAN_NAME)))
           .build();
     }
   }
@@ -200,6 +248,17 @@ public final class InnerServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getModifyPlanPinyinMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 方案名称清洗
+     * </pre>
+     */
+    public void modifyPlanName(thallo.ThalloInner.InnerModifyRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getModifyPlanNameMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -234,6 +293,16 @@ public final class InnerServiceGrpc {
     public com.google.protobuf.Empty modifyPlanPinyin(thallo.ThalloInner.InnerModifyRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getModifyPlanPinyinMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 方案名称清洗
+     * </pre>
+     */
+    public com.google.protobuf.Empty modifyPlanName(thallo.ThalloInner.InnerModifyRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getModifyPlanNameMethod(), getCallOptions(), request);
     }
   }
 
@@ -272,10 +341,22 @@ public final class InnerServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getModifyPlanPinyinMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 方案名称清洗
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> modifyPlanName(
+        thallo.ThalloInner.InnerModifyRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getModifyPlanNameMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_MODIFY_ACUPUNCTURE_POINT = 0;
   private static final int METHODID_MODIFY_PLAN_PINYIN = 1;
+  private static final int METHODID_MODIFY_PLAN_NAME = 2;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -300,6 +381,10 @@ public final class InnerServiceGrpc {
           break;
         case METHODID_MODIFY_PLAN_PINYIN:
           serviceImpl.modifyPlanPinyin((thallo.ThalloInner.InnerModifyRequest) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
+        case METHODID_MODIFY_PLAN_NAME:
+          serviceImpl.modifyPlanName((thallo.ThalloInner.InnerModifyRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         default:
@@ -365,6 +450,7 @@ public final class InnerServiceGrpc {
               .setSchemaDescriptor(new InnerServiceFileDescriptorSupplier())
               .addMethod(getModifyAcupuncturePointMethod())
               .addMethod(getModifyPlanPinyinMethod())
+              .addMethod(getModifyPlanNameMethod())
               .build();
         }
       }

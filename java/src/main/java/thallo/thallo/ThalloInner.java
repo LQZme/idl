@@ -619,15 +619,17 @@ public final class ThalloInner {
       "\n\030thallo/inner/inner.proto\022\006thallo\032\033goog" +
       "le/protobuf/empty.proto\032\034google/api/anno" +
       "tations.proto\"\"\n\022InnerModifyRequest\022\014\n\004c" +
-      "ode\030\001 \001(\t2\365\001\n\014InnerService\022z\n\026ModifyAcup" +
+      "ode\030\001 \001(\t2\334\002\n\014InnerService\022z\n\026ModifyAcup" +
       "uncturePoint\022\032.thallo.InnerModifyRequest" +
       "\032\026.google.protobuf.Empty\",\202\323\344\223\002&\022$/inner" +
       "/modify/plan/acupuncture/point\022i\n\020Modify" +
       "PlanPinyin\022\032.thallo.InnerModifyRequest\032\026" +
       ".google.protobuf.Empty\"!\202\323\344\223\002\033\022\031/inner/m" +
-      "odify/plan/pinyinBE\n\006thalloB\013ThalloInner" +
-      "Z.gitlab.yzygs.com/physician/idl/go/thal" +
-      "lo/innerb\006proto3"
+      "odify/plan/pinyin\022e\n\016ModifyPlanName\022\032.th" +
+      "allo.InnerModifyRequest\032\026.google.protobu" +
+      "f.Empty\"\037\202\323\344\223\002\031\022\027/inner/modify/plan/name" +
+      "BE\n\006thalloB\013ThalloInnerZ.gitlab.yzygs.co" +
+      "m/physician/idl/go/thallo/innerb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

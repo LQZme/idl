@@ -55641,7 +55641,7 @@ public final class ThalloOrderService {
       "st\022\n\n\002id\030\001 \001(\005\022\027\n\017physiotherapist\030\002 \001(\t\"" +
       "2\n\030TreatmentBtnStateRequest\022\026\n\016exec_reco" +
       "rd_id\030\001 \001(\005\"*\n\031TreatmentBtnStateResponse" +
-      "\022\r\n\005state\030\001 \001(\0052\277\023\n\014OrderService\022v\n\006Crea" +
+      "\022\r\n\005state\030\001 \001(\0052\261\024\n\014OrderService\022v\n\006Crea" +
       "te\022\032.thallo.OrderCreateRequest\032\036.thallo." +
       "ExternalTreatmentOrder\"0\202\323\344\223\002*\"%/v1/exte" +
       "rnal_treatment_execution_plan:\001*\022g\n\003Get\022" +
@@ -55703,9 +55703,12 @@ public final class ThalloOrderService {
       "hysiotherapists\022\'.thallo.BatchUpdateTrea" +
       "tmentListRequest\032\026.google.protobuf.Empty" +
       "\"G\202\323\344\223\002A\032</v1/external_treatment_executi" +
-      "on_plan/updatePhysiotherapists:\001*BL\n\006tha" +
-      "lloB\022ThalloOrderServiceZ.gitlab.yzygs.co" +
-      "m/physician/idl/go/thallo/orderb\006proto3"
+      "on_plan/updatePhysiotherapists:\001*\022p\n\007cro" +
+      "nJob\022\026.google.protobuf.Empty\032\026.google.pr" +
+      "otobuf.Empty\"5\202\323\344\223\002/\022-/v1/external_treat" +
+      "ment_execution_plan/cronJobBL\n\006thalloB\022T" +
+      "halloOrderServiceZ.gitlab.yzygs.com/phys" +
+      "ician/idl/go/thallo/orderb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

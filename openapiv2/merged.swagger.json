@@ -998,6 +998,39 @@
 				]
 			}
 		},
+		"/inner/modify/plan/name": {
+			"get": {
+				"operationId": "InnerService_ModifyPlanName",
+				"parameters": [
+					{
+						"description": "配置方案编码",
+						"in": "query",
+						"name": "code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "方案名称清洗",
+				"tags": [
+					"InnerService"
+				]
+			}
+		},
 		"/inner/modify/plan/pinyin": {
 			"get": {
 				"operationId": "InnerService_ModifyPlanPinyin",
@@ -6092,6 +6125,30 @@
 					}
 				},
 				"summary": "预约",
+				"tags": [
+					"OrderService"
+				]
+			}
+		},
+		"/v1/external_treatment_execution_plan/cronJob": {
+			"get": {
+				"operationId": "OrderService_cronJob",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "外治屏执行中记录更新为执行完成",
 				"tags": [
 					"OrderService"
 				]

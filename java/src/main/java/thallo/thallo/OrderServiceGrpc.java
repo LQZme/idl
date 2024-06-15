@@ -573,6 +573,37 @@ public final class OrderServiceGrpc {
     return getUpdatePhysiotherapistsMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<com.google.protobuf.Empty,
+      com.google.protobuf.Empty> getCronJobMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "cronJob",
+      requestType = com.google.protobuf.Empty.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<com.google.protobuf.Empty,
+      com.google.protobuf.Empty> getCronJobMethod() {
+    io.grpc.MethodDescriptor<com.google.protobuf.Empty, com.google.protobuf.Empty> getCronJobMethod;
+    if ((getCronJobMethod = OrderServiceGrpc.getCronJobMethod) == null) {
+      synchronized (OrderServiceGrpc.class) {
+        if ((getCronJobMethod = OrderServiceGrpc.getCronJobMethod) == null) {
+          OrderServiceGrpc.getCronJobMethod = getCronJobMethod =
+              io.grpc.MethodDescriptor.<com.google.protobuf.Empty, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "cronJob"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new OrderServiceMethodDescriptorSupplier("cronJob"))
+              .build();
+        }
+      }
+    }
+    return getCronJobMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -801,6 +832,16 @@ public final class OrderServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getUpdatePhysiotherapistsMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 外治屏执行中记录更新为执行完成
+     * </pre>
+     */
+    public void cronJob(com.google.protobuf.Empty request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCronJobMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -929,6 +970,13 @@ public final class OrderServiceGrpc {
                 thallo.ThalloOrderService.BatchUpdateTreatmentListRequest,
                 com.google.protobuf.Empty>(
                   this, METHODID_UPDATE_PHYSIOTHERAPISTS)))
+          .addMethod(
+            getCronJobMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                com.google.protobuf.Empty,
+                com.google.protobuf.Empty>(
+                  this, METHODID_CRON_JOB)))
           .build();
     }
   }
@@ -1144,6 +1192,17 @@ public final class OrderServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getUpdatePhysiotherapistsMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 外治屏执行中记录更新为执行完成
+     * </pre>
+     */
+    public void cronJob(com.google.protobuf.Empty request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getCronJobMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -1338,6 +1397,16 @@ public final class OrderServiceGrpc {
     public com.google.protobuf.Empty updatePhysiotherapists(thallo.ThalloOrderService.BatchUpdateTreatmentListRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getUpdatePhysiotherapistsMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 外治屏执行中记录更新为执行完成
+     * </pre>
+     */
+    public com.google.protobuf.Empty cronJob(com.google.protobuf.Empty request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getCronJobMethod(), getCallOptions(), request);
     }
   }
 
@@ -1552,6 +1621,17 @@ public final class OrderServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getUpdatePhysiotherapistsMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 外治屏执行中记录更新为执行完成
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> cronJob(
+        com.google.protobuf.Empty request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getCronJobMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_CREATE = 0;
@@ -1572,6 +1652,7 @@ public final class OrderServiceGrpc {
   private static final int METHODID_UPDATE_TREATMENT_STATE = 15;
   private static final int METHODID_GET_TREATMENT_BTN_STATE = 16;
   private static final int METHODID_UPDATE_PHYSIOTHERAPISTS = 17;
+  private static final int METHODID_CRON_JOB = 18;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -1662,6 +1743,10 @@ public final class OrderServiceGrpc {
           serviceImpl.updatePhysiotherapists((thallo.ThalloOrderService.BatchUpdateTreatmentListRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
+        case METHODID_CRON_JOB:
+          serviceImpl.cronJob((com.google.protobuf.Empty) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
         default:
           throw new AssertionError();
       }
@@ -1741,6 +1826,7 @@ public final class OrderServiceGrpc {
               .addMethod(getUpdateTreatmentStateMethod())
               .addMethod(getGetTreatmentBtnStateMethod())
               .addMethod(getUpdatePhysiotherapistsMethod())
+              .addMethod(getCronJobMethod())
               .build();
         }
       }

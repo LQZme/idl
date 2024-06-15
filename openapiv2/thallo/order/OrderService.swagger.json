@@ -293,6 +293,30 @@
         ]
       }
     },
+    "/v1/external_treatment_execution_plan/cronJob": {
+      "get": {
+        "summary": "外治屏执行中记录更新为执行完成",
+        "operationId": "OrderService_cronJob",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "tags": [
+          "OrderService"
+        ]
+      }
+    },
     "/v1/external_treatment_execution_plan/queryAllExecRecordPage": {
       "post": {
         "summary": "获取该机构所有已开始的执行列表",

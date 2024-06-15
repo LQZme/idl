@@ -27,6 +27,8 @@ type InnerServiceClient interface {
 	ModifyAcupuncturePoint(ctx context.Context, in *InnerModifyRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 方案拼音补充
 	ModifyPlanPinyin(ctx context.Context, in *InnerModifyRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 方案名称清洗
+	ModifyPlanName(ctx context.Context, in *InnerModifyRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
 type innerServiceClient struct {
@@ -55,6 +57,15 @@ func (c *innerServiceClient) ModifyPlanPinyin(ctx context.Context, in *InnerModi
 	return out, nil
 }
 
+func (c *innerServiceClient) ModifyPlanName(ctx context.Context, in *InnerModifyRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/thallo.InnerService/ModifyPlanName", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // InnerServiceServer is the server API for InnerService service.
 // All implementations must embed UnimplementedInnerServiceServer
 // for forward compatibility
@@ -63,6 +74,8 @@ type InnerServiceServer interface {
 	ModifyAcupuncturePoint(context.Context, *InnerModifyRequest) (*emptypb.Empty, error)
 	// 方案拼音补充
 	ModifyPlanPinyin(context.Context, *InnerModifyRequest) (*emptypb.Empty, error)
+	// 方案名称清洗
+	ModifyPlanName(context.Context, *InnerModifyRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedInnerServiceServer()
 }
 
@@ -75,6 +88,9 @@ func (UnimplementedInnerServiceServer) ModifyAcupuncturePoint(context.Context, *
 }
 func (UnimplementedInnerServiceServer) ModifyPlanPinyin(context.Context, *InnerModifyRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ModifyPlanPinyin not implemented")
+}
+func (UnimplementedInnerServiceServer) ModifyPlanName(context.Context, *InnerModifyRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method ModifyPlanName not implemented")
 }
 func (UnimplementedInnerServiceServer) mustEmbedUnimplementedInnerServiceServer() {}
 
@@ -125,6 +141,24 @@ func _InnerService_ModifyPlanPinyin_Handler(srv interface{}, ctx context.Context
 	return interceptor(ctx, in, info, handler)
 }
 
+func _InnerService_ModifyPlanName_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(InnerModifyRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(InnerServiceServer).ModifyPlanName(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.InnerService/ModifyPlanName",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(InnerServiceServer).ModifyPlanName(ctx, req.(*InnerModifyRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // InnerService_ServiceDesc is the grpc.ServiceDesc for InnerService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -139,6 +173,10 @@ var InnerService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "ModifyPlanPinyin",
 			Handler:    _InnerService_ModifyPlanPinyin_Handler,
+		},
+		{
+			MethodName: "ModifyPlanName",
+			Handler:    _InnerService_ModifyPlanName_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

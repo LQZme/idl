@@ -59,6 +59,8 @@ type OrderServiceClient interface {
 	GetTreatmentBtnState(ctx context.Context, in *TreatmentBtnStateRequest, opts ...grpc.CallOption) (*TreatmentBtnStateResponse, error)
 	// 外治屏批量保存理疗师
 	UpdatePhysiotherapists(ctx context.Context, in *BatchUpdateTreatmentListRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 外治屏执行中记录更新为执行完成
+	CronJob(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
 type orderServiceClient struct {
@@ -231,6 +233,15 @@ func (c *orderServiceClient) UpdatePhysiotherapists(ctx context.Context, in *Bat
 	return out, nil
 }
 
+func (c *orderServiceClient) CronJob(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/thallo.OrderService/cronJob", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // OrderServiceServer is the server API for OrderService service.
 // All implementations must embed UnimplementedOrderServiceServer
 // for forward compatibility
@@ -271,6 +282,8 @@ type OrderServiceServer interface {
 	GetTreatmentBtnState(context.Context, *TreatmentBtnStateRequest) (*TreatmentBtnStateResponse, error)
 	// 外治屏批量保存理疗师
 	UpdatePhysiotherapists(context.Context, *BatchUpdateTreatmentListRequest) (*emptypb.Empty, error)
+	// 外治屏执行中记录更新为执行完成
+	CronJob(context.Context, *emptypb.Empty) (*emptypb.Empty, error)
 	mustEmbedUnimplementedOrderServiceServer()
 }
 
@@ -331,6 +344,9 @@ func (UnimplementedOrderServiceServer) GetTreatmentBtnState(context.Context, *Tr
 }
 func (UnimplementedOrderServiceServer) UpdatePhysiotherapists(context.Context, *BatchUpdateTreatmentListRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method UpdatePhysiotherapists not implemented")
+}
+func (UnimplementedOrderServiceServer) CronJob(context.Context, *emptypb.Empty) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CronJob not implemented")
 }
 func (UnimplementedOrderServiceServer) mustEmbedUnimplementedOrderServiceServer() {}
 
@@ -669,6 +685,24 @@ func _OrderService_UpdatePhysiotherapists_Handler(srv interface{}, ctx context.C
 	return interceptor(ctx, in, info, handler)
 }
 
+func _OrderService_CronJob_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(emptypb.Empty)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OrderServiceServer).CronJob(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.OrderService/cronJob",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OrderServiceServer).CronJob(ctx, req.(*emptypb.Empty))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // OrderService_ServiceDesc is the grpc.ServiceDesc for OrderService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -747,6 +781,10 @@ var OrderService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "UpdatePhysiotherapists",
 			Handler:    _OrderService_UpdatePhysiotherapists_Handler,
+		},
+		{
+			MethodName: "cronJob",
+			Handler:    _OrderService_CronJob_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
