@@ -38252,7 +38252,7 @@
 					"title": "创建时间",
 					"type": "string"
 				},
-				"detailList": {
+				"detail_list": {
 					"items": {
 						"$ref": "#/definitions/thalloOrderExecRecordDetailResponse",
 						"type": "object"

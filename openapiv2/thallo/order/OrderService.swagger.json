@@ -1691,7 +1691,7 @@
           "$ref": "#/definitions/thalloExternalTreatmentPlan",
           "title": "方案详情"
         },
-        "detailList": {
+        "detail_list": {
           "type": "array",
           "items": {
             "type": "object",
