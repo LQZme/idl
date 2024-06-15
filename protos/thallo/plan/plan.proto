@@ -123,6 +123,7 @@ message ExternalTreatmentPlan {
   int32 total_duration = 6; // 总时长（分钟）
   string classic_original = 7; // 经典原文
   int32 type = 8; // 项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义, 14九象疼痛调理方案（新增）
+  string type_name = 53; // 项目名称
   string creator = 9; // 创建人
   string create_time = 10; // 创建时间
   int32 status = 11; // 状态， 1启用 -1停用

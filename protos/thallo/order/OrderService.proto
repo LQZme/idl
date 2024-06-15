@@ -414,7 +414,7 @@ message OrderAndroidExecRecord{
   //是否包含子项目  true包含  false不包含
   bool is_contain_sub_plan = 13;
   //子项数据
-  repeated OrderExecRecordDetailResponse detailList = 14;
+  repeated OrderExecRecordDetailResponse detail_list = 14;
 }
 
 message OrderExecRecordDetailResponse{
@@ -422,9 +422,9 @@ message OrderExecRecordDetailResponse{
   //机构code
   string mechanism_code = 2;
   //外治订单id
-  int32 orderId = 3;
+  int32 order_id = 3;
   //订单执行记录id
-  int32 execRecordId = 4;
+  int32 exec_record_id = 4;
   //明细名称
   string name = 5;
   //状态 -1 待执行 1 已执行
