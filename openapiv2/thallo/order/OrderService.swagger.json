@@ -1375,6 +1375,10 @@
           "format": "int32",
           "title": "项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义, 14九象疼痛调理方案（新增）"
         },
+        "type_name": {
+          "type": "string",
+          "title": "项目名称"
+        },
         "creator": {
           "type": "string",
           "title": "创建人"
@@ -1857,7 +1861,7 @@
           "type": "boolean",
           "title": "是否包含子项目  true包含  false不包含"
         },
-        "detailList": {
+        "detail_list": {
           "type": "array",
           "items": {
             "type": "object",
@@ -2015,12 +2019,12 @@
           "type": "string",
           "title": "机构code"
         },
-        "orderId": {
+        "order_id": {
           "type": "integer",
           "format": "int32",
           "title": "外治订单id"
         },
-        "execRecordId": {
+        "exec_record_id": {
           "type": "integer",
           "format": "int32",
           "title": "订单执行记录id"

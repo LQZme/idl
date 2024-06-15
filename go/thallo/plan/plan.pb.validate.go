@@ -420,6 +420,8 @@ func (m *ExternalTreatmentPlan) validate(all bool) error {
 
 	// no validation rules for Type
 
+	// no validation rules for TypeName
+
 	// no validation rules for Creator
 
 	// no validation rules for CreateTime
