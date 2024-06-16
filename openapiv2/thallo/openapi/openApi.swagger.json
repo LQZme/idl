@@ -245,6 +245,18 @@
             "in": "query",
             "required": false,
             "type": "string"
+          },
+          {
+            "name": "customTypeList",
+            "description": "外治方案类型集合",
+            "in": "query",
+            "required": false,
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "format": "int32"
+            },
+            "collectionFormat": "multi"
           }
         ],
         "tags": [

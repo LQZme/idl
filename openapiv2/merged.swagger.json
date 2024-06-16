@@ -1950,6 +1950,18 @@
 						"name": "dialecticalClassificationCode",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"collectionFormat": "multi",
+						"description": "外治方案类型集合",
+						"in": "query",
+						"items": {
+							"format": "int32",
+							"type": "integer"
+						},
+						"name": "customTypeList",
+						"required": false,
+						"type": "array"
 					}
 				],
 				"responses": {
@@ -7077,6 +7089,18 @@
 						"name": "dialecticalClassificationCode",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"collectionFormat": "multi",
+						"description": "外治方案类型集合",
+						"in": "query",
+						"items": {
+							"format": "int32",
+							"type": "integer"
+						},
+						"name": "customTypeList",
+						"required": false,
+						"type": "array"
 					}
 				],
 				"responses": {
@@ -7248,6 +7272,18 @@
 						"name": "dialecticalClassificationCode",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"collectionFormat": "multi",
+						"description": "外治方案类型集合",
+						"in": "query",
+						"items": {
+							"format": "int32",
+							"type": "integer"
+						},
+						"name": "customTypeList",
+						"required": false,
+						"type": "array"
 					}
 				],
 				"responses": {
