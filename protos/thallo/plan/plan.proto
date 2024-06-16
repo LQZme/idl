@@ -99,6 +99,8 @@ message ExternalTreatmentPlanInfoReq {
   string dialecticalClassification = 10;
   // 辩证编码
   string dialecticalClassificationCode = 11;
+  // 外治方案类型集合
+  repeated int32 customTypeList = 12;
 }
 
 message ChangePlanStatusRequest {
