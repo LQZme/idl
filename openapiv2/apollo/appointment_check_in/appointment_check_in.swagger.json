@@ -25,7 +25,7 @@
           "format": "int64",
           "title": "总数"
         },
-        "appointment_user_info": {
+        "appointment_patient_info": {
           "type": "array",
           "items": {
             "type": "object",
@@ -38,7 +38,7 @@
     "appointment_check_inInfoResponse": {
       "type": "object",
       "properties": {
-        "user_info": {
+        "patient_info": {
           "type": "array",
           "items": {
             "type": "object",

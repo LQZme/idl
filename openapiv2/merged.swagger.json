@@ -3593,7 +3593,7 @@
 					{
 						"description": "姓名",
 						"in": "query",
-						"name": "name",
+						"name": "patient_name",
 						"required": false,
 						"type": "string"
 					},
@@ -3661,9 +3661,9 @@
 						"type": "string"
 					},
 					{
-						"description": "姓名",
+						"description": "患者姓名",
 						"in": "query",
-						"name": "name",
+						"name": "patient_name",
 						"required": false,
 						"type": "string"
 					},
@@ -14510,7 +14510,7 @@
 		},
 		"apolloappointment_check_inListResponse": {
 			"properties": {
-				"appointment_user_info": {
+				"appointment_patient_info": {
 					"items": {
 						"$ref": "#/definitions/patientPatient",
 						"type": "object"
@@ -14804,6 +14804,10 @@
 					"title": "就诊医生",
 					"type": "string"
 				},
+				"patient_info": {
+					"$ref": "#/definitions/patientPatient",
+					"title": "用户信息"
+				},
 				"price": {
 					"format": "float",
 					"title": "价格",
@@ -14812,10 +14816,6 @@
 				"serve_item": {
 					"title": "服务项目",
 					"type": "string"
-				},
-				"user_info": {
-					"$ref": "#/definitions/patientPatient",
-					"title": "用户信息"
 				},
 				"visiting_date": {
 					"title": "就诊日期",
@@ -14826,7 +14826,7 @@
 		},
 		"appointment_check_inInfoResponse": {
 			"properties": {
-				"user_info": {
+				"patient_info": {
 					"items": {
 						"$ref": "#/definitions/patientPatient",
 						"type": "object"
@@ -14843,13 +14843,13 @@
 		},
 		"appointment_check_inUpdateStatusRequest": {
 			"properties": {
+				"appointment_id": {
+					"title": "预约号",
+					"type": "string"
+				},
 				"appointment_status": {
 					"format": "int64",
 					"title": "预约状态：2签到 -1取消",
-					"type": "string"
-				},
-				"outpatient_no": {
-					"title": "就诊号",
 					"type": "string"
 				}
 			},

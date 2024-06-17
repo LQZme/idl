@@ -61,7 +61,7 @@ func (m *ListRequest) validate(all bool) error {
 
 	// no validation rules for PageSize
 
-	// no validation rules for Name
+	// no validation rules for PatientName
 
 	// no validation rules for Phone
 
@@ -172,7 +172,7 @@ func (m *ListResponse) validate(all bool) error {
 
 	// no validation rules for Total
 
-	for idx, item := range m.GetAppointmentUserInfo() {
+	for idx, item := range m.GetAppointmentPatientInfo() {
 		_, _ = idx, item
 
 		if all {
@@ -180,7 +180,7 @@ func (m *ListResponse) validate(all bool) error {
 			case interface{ ValidateAll() error }:
 				if err := v.ValidateAll(); err != nil {
 					errors = append(errors, ListResponseValidationError{
-						field:  fmt.Sprintf("AppointmentUserInfo[%v]", idx),
+						field:  fmt.Sprintf("AppointmentPatientInfo[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -188,7 +188,7 @@ func (m *ListResponse) validate(all bool) error {
 			case interface{ Validate() error }:
 				if err := v.Validate(); err != nil {
 					errors = append(errors, ListResponseValidationError{
-						field:  fmt.Sprintf("AppointmentUserInfo[%v]", idx),
+						field:  fmt.Sprintf("AppointmentPatientInfo[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -197,7 +197,7 @@ func (m *ListResponse) validate(all bool) error {
 		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
 				return ListResponseValidationError{
-					field:  fmt.Sprintf("AppointmentUserInfo[%v]", idx),
+					field:  fmt.Sprintf("AppointmentPatientInfo[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
 				}
@@ -305,7 +305,7 @@ func (m *InfoRequest) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Name
+	// no validation rules for PatientName
 
 	// no validation rules for Phone
 
@@ -412,7 +412,7 @@ func (m *InfoResponse) validate(all bool) error {
 
 	var errors []error
 
-	for idx, item := range m.GetUserInfo() {
+	for idx, item := range m.GetPatientInfo() {
 		_, _ = idx, item
 
 		if all {
@@ -420,7 +420,7 @@ func (m *InfoResponse) validate(all bool) error {
 			case interface{ ValidateAll() error }:
 				if err := v.ValidateAll(); err != nil {
 					errors = append(errors, InfoResponseValidationError{
-						field:  fmt.Sprintf("UserInfo[%v]", idx),
+						field:  fmt.Sprintf("PatientInfo[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -428,7 +428,7 @@ func (m *InfoResponse) validate(all bool) error {
 			case interface{ Validate() error }:
 				if err := v.Validate(); err != nil {
 					errors = append(errors, InfoResponseValidationError{
-						field:  fmt.Sprintf("UserInfo[%v]", idx),
+						field:  fmt.Sprintf("PatientInfo[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -437,7 +437,7 @@ func (m *InfoResponse) validate(all bool) error {
 		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
 				return InfoResponseValidationError{
-					field:  fmt.Sprintf("UserInfo[%v]", idx),
+					field:  fmt.Sprintf("PatientInfo[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
 				}
@@ -546,11 +546,11 @@ func (m *CreateRequest) validate(all bool) error {
 	var errors []error
 
 	if all {
-		switch v := interface{}(m.GetUserInfo()).(type) {
+		switch v := interface{}(m.GetPatientInfo()).(type) {
 		case interface{ ValidateAll() error }:
 			if err := v.ValidateAll(); err != nil {
 				errors = append(errors, CreateRequestValidationError{
-					field:  "UserInfo",
+					field:  "PatientInfo",
 					reason: "embedded message failed validation",
 					cause:  err,
 				})
@@ -558,16 +558,16 @@ func (m *CreateRequest) validate(all bool) error {
 		case interface{ Validate() error }:
 			if err := v.Validate(); err != nil {
 				errors = append(errors, CreateRequestValidationError{
-					field:  "UserInfo",
+					field:  "PatientInfo",
 					reason: "embedded message failed validation",
 					cause:  err,
 				})
 			}
 		}
-	} else if v, ok := interface{}(m.GetUserInfo()).(interface{ Validate() error }); ok {
+	} else if v, ok := interface{}(m.GetPatientInfo()).(interface{ Validate() error }); ok {
 		if err := v.Validate(); err != nil {
 			return CreateRequestValidationError{
-				field:  "UserInfo",
+				field:  "PatientInfo",
 				reason: "embedded message failed validation",
 				cause:  err,
 			}
@@ -684,7 +684,7 @@ func (m *UpdateStatusRequest) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for OutpatientNo
+	// no validation rules for AppointmentId
 
 	// no validation rules for AppointmentStatus
 

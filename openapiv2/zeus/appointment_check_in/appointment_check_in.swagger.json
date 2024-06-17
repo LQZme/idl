@@ -102,7 +102,7 @@
         },
         "parameters": [
           {
-            "name": "name",
+            "name": "patient_name",
             "description": "姓名",
             "in": "query",
             "required": false,
@@ -172,8 +172,8 @@
             "format": "int64"
           },
           {
-            "name": "name",
-            "description": "姓名",
+            "name": "patient_name",
+            "description": "患者姓名",
             "in": "query",
             "required": false,
             "type": "string"
@@ -255,7 +255,7 @@
           "format": "int64",
           "title": "总数"
         },
-        "appointment_user_info": {
+        "appointment_patient_info": {
           "type": "array",
           "items": {
             "type": "object",
@@ -268,7 +268,7 @@
     "appointment_check_inCreateRequest": {
       "type": "object",
       "properties": {
-        "user_info": {
+        "patient_info": {
           "$ref": "#/definitions/patientPatient",
           "title": "用户信息"
         },
@@ -298,7 +298,7 @@
     "appointment_check_inInfoResponse": {
       "type": "object",
       "properties": {
-        "user_info": {
+        "patient_info": {
           "type": "array",
           "items": {
             "type": "object",
@@ -315,9 +315,9 @@
     "appointment_check_inUpdateStatusRequest": {
       "type": "object",
       "properties": {
-        "outpatient_no": {
+        "appointment_id": {
           "type": "string",
-          "title": "就诊号"
+          "title": "预约号"
         },
         "appointment_status": {
           "type": "string",
