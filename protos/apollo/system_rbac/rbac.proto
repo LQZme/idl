@@ -208,7 +208,7 @@ service SystemRBACService {
   // GetPermissions 获取用户在指定机构下的资源
   rpc GetPermissions(GetPermissionsRequest) returns(GetPermissionsResponse) {
     option (google.api.http) = {
-      get: "/v1/system_rbac/users/{user_id}/organizations/{org_code}/"
+      get: "/v1/system_rbac/users/{user_id}/organizations/{org_code}"
     };
-  }
+  };
 }
