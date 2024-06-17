@@ -182,6 +182,45 @@
         ]
       }
     },
+    "/v1/infrared/medical/report/update_fail/{check_id}": {
+      "post": {
+        "summary": "删除报告",
+        "operationId": "InfraredMedicalReportService_UpdateReportFail",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalUpdateReportFailResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "check_id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "type": "object"
+            }
+          }
+        ],
+        "tags": [
+          "InfraredMedicalReportService"
+        ]
+      }
+    },
     "/v1/infrared/medical/report/update_status/{report_id}": {
       "post": {
         "summary": "更新报告状态，仅供脑卒中，乳腺报告使用，待评估状态值为：11",
@@ -1702,6 +1741,14 @@
         "birthday": {
           "type": "string",
           "title": "生日"
+        }
+      }
+    },
+    "medicalUpdateReportFailResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "string"
         }
       }
     },

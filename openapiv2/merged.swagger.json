@@ -9516,6 +9516,45 @@
 				]
 			}
 		},
+		"/v1/infrared/medical/report/update_fail/{check_id}": {
+			"post": {
+				"operationId": "InfraredMedicalReportService_UpdateReportFail",
+				"parameters": [
+					{
+						"in": "path",
+						"name": "check_id",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"type": "object"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalUpdateReportFailResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "删除报告",
+				"tags": [
+					"InfraredMedicalReportService"
+				]
+			}
+		},
 		"/v1/infrared/medical/report/update_status/{report_id}": {
 			"post": {
 				"operationId": "InfraredMedicalReportService_UpdateReportStatus",
@@ -30156,6 +30195,14 @@
 						"type": "object"
 					},
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"medicalUpdateReportFailResponse": {
+			"properties": {
+				"result": {
+					"type": "string"
 				}
 			},
 			"type": "object"

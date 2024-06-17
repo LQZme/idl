@@ -294,6 +294,37 @@ public final class InfraredMedicalReportServiceGrpc {
     return getDeleteMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<data.medical.InfraredMedicalReportClass.UpdateReportFailRequest,
+      data.medical.InfraredMedicalReportClass.UpdateReportFailResponse> getUpdateReportFailMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "UpdateReportFail",
+      requestType = data.medical.InfraredMedicalReportClass.UpdateReportFailRequest.class,
+      responseType = data.medical.InfraredMedicalReportClass.UpdateReportFailResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<data.medical.InfraredMedicalReportClass.UpdateReportFailRequest,
+      data.medical.InfraredMedicalReportClass.UpdateReportFailResponse> getUpdateReportFailMethod() {
+    io.grpc.MethodDescriptor<data.medical.InfraredMedicalReportClass.UpdateReportFailRequest, data.medical.InfraredMedicalReportClass.UpdateReportFailResponse> getUpdateReportFailMethod;
+    if ((getUpdateReportFailMethod = InfraredMedicalReportServiceGrpc.getUpdateReportFailMethod) == null) {
+      synchronized (InfraredMedicalReportServiceGrpc.class) {
+        if ((getUpdateReportFailMethod = InfraredMedicalReportServiceGrpc.getUpdateReportFailMethod) == null) {
+          InfraredMedicalReportServiceGrpc.getUpdateReportFailMethod = getUpdateReportFailMethod =
+              io.grpc.MethodDescriptor.<data.medical.InfraredMedicalReportClass.UpdateReportFailRequest, data.medical.InfraredMedicalReportClass.UpdateReportFailResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "UpdateReportFail"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.InfraredMedicalReportClass.UpdateReportFailRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.InfraredMedicalReportClass.UpdateReportFailResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new InfraredMedicalReportServiceMethodDescriptorSupplier("UpdateReportFail"))
+              .build();
+        }
+      }
+    }
+    return getUpdateReportFailMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -432,6 +463,16 @@ public final class InfraredMedicalReportServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getDeleteMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 删除报告
+     * </pre>
+     */
+    public void updateReportFail(data.medical.InfraredMedicalReportClass.UpdateReportFailRequest request,
+        io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.UpdateReportFailResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getUpdateReportFailMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -497,6 +538,13 @@ public final class InfraredMedicalReportServiceGrpc {
                 data.medical.InfraredMedicalReportClass.DeleteReportRequest,
                 data.medical.InfraredMedicalReportClass.DeleteReportResponse>(
                   this, METHODID_DELETE)))
+          .addMethod(
+            getUpdateReportFailMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                data.medical.InfraredMedicalReportClass.UpdateReportFailRequest,
+                data.medical.InfraredMedicalReportClass.UpdateReportFailResponse>(
+                  this, METHODID_UPDATE_REPORT_FAIL)))
           .build();
     }
   }
@@ -613,6 +661,17 @@ public final class InfraredMedicalReportServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getDeleteMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 删除报告
+     * </pre>
+     */
+    public void updateReportFail(data.medical.InfraredMedicalReportClass.UpdateReportFailRequest request,
+        io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.UpdateReportFailResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getUpdateReportFailMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -717,6 +776,16 @@ public final class InfraredMedicalReportServiceGrpc {
     public data.medical.InfraredMedicalReportClass.DeleteReportResponse delete(data.medical.InfraredMedicalReportClass.DeleteReportRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getDeleteMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 删除报告
+     * </pre>
+     */
+    public data.medical.InfraredMedicalReportClass.UpdateReportFailResponse updateReportFail(data.medical.InfraredMedicalReportClass.UpdateReportFailRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getUpdateReportFailMethod(), getCallOptions(), request);
     }
   }
 
@@ -832,6 +901,17 @@ public final class InfraredMedicalReportServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getDeleteMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 删除报告
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<data.medical.InfraredMedicalReportClass.UpdateReportFailResponse> updateReportFail(
+        data.medical.InfraredMedicalReportClass.UpdateReportFailRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getUpdateReportFailMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_GET = 0;
@@ -843,6 +923,7 @@ public final class InfraredMedicalReportServiceGrpc {
   private static final int METHODID_UPDATE = 6;
   private static final int METHODID_UPDATE_REPORT_STATUS = 7;
   private static final int METHODID_DELETE = 8;
+  private static final int METHODID_UPDATE_REPORT_FAIL = 9;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -896,6 +977,10 @@ public final class InfraredMedicalReportServiceGrpc {
         case METHODID_DELETE:
           serviceImpl.delete((data.medical.InfraredMedicalReportClass.DeleteReportRequest) request,
               (io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.DeleteReportResponse>) responseObserver);
+          break;
+        case METHODID_UPDATE_REPORT_FAIL:
+          serviceImpl.updateReportFail((data.medical.InfraredMedicalReportClass.UpdateReportFailRequest) request,
+              (io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.UpdateReportFailResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -967,6 +1052,7 @@ public final class InfraredMedicalReportServiceGrpc {
               .addMethod(getUpdateMethod())
               .addMethod(getUpdateReportStatusMethod())
               .addMethod(getDeleteMethod())
+              .addMethod(getUpdateReportFailMethod())
               .build();
         }
       }

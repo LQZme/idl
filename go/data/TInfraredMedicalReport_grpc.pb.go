@@ -40,6 +40,8 @@ type InfraredMedicalReportServiceClient interface {
 	UpdateReportStatus(ctx context.Context, in *UpdateReportStatusRequest, opts ...grpc.CallOption) (*UpdateReportStatusResponse, error)
 	// 删除报告
 	Delete(ctx context.Context, in *DeleteReportRequest, opts ...grpc.CallOption) (*DeleteReportResponse, error)
+	// 删除报告
+	UpdateReportFail(ctx context.Context, in *UpdateReportFailRequest, opts ...grpc.CallOption) (*UpdateReportFailResponse, error)
 }
 
 type infraredMedicalReportServiceClient struct {
@@ -131,6 +133,15 @@ func (c *infraredMedicalReportServiceClient) Delete(ctx context.Context, in *Del
 	return out, nil
 }
 
+func (c *infraredMedicalReportServiceClient) UpdateReportFail(ctx context.Context, in *UpdateReportFailRequest, opts ...grpc.CallOption) (*UpdateReportFailResponse, error) {
+	out := new(UpdateReportFailResponse)
+	err := c.cc.Invoke(ctx, "/data.medical.InfraredMedicalReportService/UpdateReportFail", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // InfraredMedicalReportServiceServer is the server API for InfraredMedicalReportService service.
 // All implementations must embed UnimplementedInfraredMedicalReportServiceServer
 // for forward compatibility
@@ -153,6 +164,8 @@ type InfraredMedicalReportServiceServer interface {
 	UpdateReportStatus(context.Context, *UpdateReportStatusRequest) (*UpdateReportStatusResponse, error)
 	// 删除报告
 	Delete(context.Context, *DeleteReportRequest) (*DeleteReportResponse, error)
+	// 删除报告
+	UpdateReportFail(context.Context, *UpdateReportFailRequest) (*UpdateReportFailResponse, error)
 	mustEmbedUnimplementedInfraredMedicalReportServiceServer()
 }
 
@@ -186,6 +199,9 @@ func (UnimplementedInfraredMedicalReportServiceServer) UpdateReportStatus(contex
 }
 func (UnimplementedInfraredMedicalReportServiceServer) Delete(context.Context, *DeleteReportRequest) (*DeleteReportResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Delete not implemented")
+}
+func (UnimplementedInfraredMedicalReportServiceServer) UpdateReportFail(context.Context, *UpdateReportFailRequest) (*UpdateReportFailResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method UpdateReportFail not implemented")
 }
 func (UnimplementedInfraredMedicalReportServiceServer) mustEmbedUnimplementedInfraredMedicalReportServiceServer() {
 }
@@ -363,6 +379,24 @@ func _InfraredMedicalReportService_Delete_Handler(srv interface{}, ctx context.C
 	return interceptor(ctx, in, info, handler)
 }
 
+func _InfraredMedicalReportService_UpdateReportFail_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(UpdateReportFailRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(InfraredMedicalReportServiceServer).UpdateReportFail(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/data.medical.InfraredMedicalReportService/UpdateReportFail",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(InfraredMedicalReportServiceServer).UpdateReportFail(ctx, req.(*UpdateReportFailRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // InfraredMedicalReportService_ServiceDesc is the grpc.ServiceDesc for InfraredMedicalReportService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -405,6 +439,10 @@ var InfraredMedicalReportService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "Delete",
 			Handler:    _InfraredMedicalReportService_Delete_Handler,
+		},
+		{
+			MethodName: "UpdateReportFail",
+			Handler:    _InfraredMedicalReportService_UpdateReportFail_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

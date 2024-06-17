@@ -35,6 +35,214 @@ var (
 	_ = sort.Sort
 )
 
+// Validate checks the field values on UpdateReportFailRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *UpdateReportFailRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on UpdateReportFailRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// UpdateReportFailRequestMultiError, or nil if none found.
+func (m *UpdateReportFailRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *UpdateReportFailRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for CheckId
+
+	if len(errors) > 0 {
+		return UpdateReportFailRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// UpdateReportFailRequestMultiError is an error wrapping multiple validation
+// errors returned by UpdateReportFailRequest.ValidateAll() if the designated
+// constraints aren't met.
+type UpdateReportFailRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m UpdateReportFailRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m UpdateReportFailRequestMultiError) AllErrors() []error { return m }
+
+// UpdateReportFailRequestValidationError is the validation error returned by
+// UpdateReportFailRequest.Validate if the designated constraints aren't met.
+type UpdateReportFailRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e UpdateReportFailRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e UpdateReportFailRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e UpdateReportFailRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e UpdateReportFailRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e UpdateReportFailRequestValidationError) ErrorName() string {
+	return "UpdateReportFailRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e UpdateReportFailRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sUpdateReportFailRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = UpdateReportFailRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = UpdateReportFailRequestValidationError{}
+
+// Validate checks the field values on UpdateReportFailResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *UpdateReportFailResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on UpdateReportFailResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// UpdateReportFailResponseMultiError, or nil if none found.
+func (m *UpdateReportFailResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *UpdateReportFailResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Result
+
+	if len(errors) > 0 {
+		return UpdateReportFailResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// UpdateReportFailResponseMultiError is an error wrapping multiple validation
+// errors returned by UpdateReportFailResponse.ValidateAll() if the designated
+// constraints aren't met.
+type UpdateReportFailResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m UpdateReportFailResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m UpdateReportFailResponseMultiError) AllErrors() []error { return m }
+
+// UpdateReportFailResponseValidationError is the validation error returned by
+// UpdateReportFailResponse.Validate if the designated constraints aren't met.
+type UpdateReportFailResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e UpdateReportFailResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e UpdateReportFailResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e UpdateReportFailResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e UpdateReportFailResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e UpdateReportFailResponseValidationError) ErrorName() string {
+	return "UpdateReportFailResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e UpdateReportFailResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sUpdateReportFailResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = UpdateReportFailResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = UpdateReportFailResponseValidationError{}
+
 // Validate checks the field values on DeleteReportRequest with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
