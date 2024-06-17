@@ -1,0 +1,234 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "apollo/appointment_check_in/appointment_check_in.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "AppointmentCheckInService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {},
+  "definitions": {
+    "apolloappointment_check_inListResponse": {
+      "type": "object",
+      "properties": {
+        "total": {
+          "type": "string",
+          "format": "int64",
+          "title": "总数"
+        },
+        "appointment_user_info": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/patientPatient"
+          },
+          "title": "预约信息"
+        }
+      }
+    },
+    "appointment_check_inInfoResponse": {
+      "type": "object",
+      "properties": {
+        "user_info": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/patientPatient"
+          },
+          "title": "用户信息"
+        }
+      }
+    },
+    "appointment_check_inRemainingTicketsResponse": {
+      "type": "object",
+      "title": "todo:等逯秋志定义好排班信息直接用 排班信息"
+    },
+    "patientPatient": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "name": {
+          "type": "string",
+          "title": "姓名"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        },
+        "gender": {
+          "type": "string",
+          "format": "int64",
+          "title": "性别, 1男 2女"
+        },
+        "id_card": {
+          "type": "string",
+          "title": "身份证号"
+        },
+        "card_type": {
+          "type": "string",
+          "title": "证件类型"
+        },
+        "nation": {
+          "type": "string",
+          "title": "民族"
+        },
+        "marry_status": {
+          "type": "string",
+          "title": "婚姻状况"
+        },
+        "contact": {
+          "type": "string",
+          "title": "联系人"
+        },
+        "relationship": {
+          "type": "string",
+          "title": "关系"
+        },
+        "contact_phone": {
+          "type": "string",
+          "title": "联系人电话"
+        },
+        "education": {
+          "type": "string",
+          "title": "文化程度"
+        },
+        "occupation": {
+          "type": "string",
+          "title": "职业"
+        },
+        "work_unit": {
+          "type": "string",
+          "title": "工作单位"
+        },
+        "birth_place": {
+          "type": "string",
+          "title": "出生地"
+        },
+        "hometown": {
+          "type": "string",
+          "title": "籍贯"
+        },
+        "current_address": {
+          "type": "string",
+          "title": "现地址"
+        },
+        "current_address_add": {
+          "type": "string",
+          "title": "现地址(补充)"
+        },
+        "hometown_address": {
+          "type": "string",
+          "title": "户籍地址"
+        },
+        "hometown_address_add": {
+          "type": "string",
+          "title": "户籍地址（补充）"
+        },
+        "address_type": {
+          "type": "string",
+          "title": "常住类型"
+        },
+        "nationality": {
+          "type": "string",
+          "title": "国籍"
+        },
+        "email": {
+          "type": "string",
+          "title": "邮箱"
+        },
+        "province": {
+          "type": "string",
+          "title": "省"
+        },
+        "city": {
+          "type": "string",
+          "title": "市"
+        },
+        "county": {
+          "type": "string",
+          "title": "县"
+        },
+        "province_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "省id"
+        },
+        "city_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "市id"
+        },
+        "county_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "县id"
+        },
+        "address": {
+          "type": "string",
+          "title": "详细住址"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "生日（出生日期）"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "outpatient_id": {
+          "type": "string",
+          "title": "门诊ID"
+        },
+        "inpatient_id": {
+          "type": "string",
+          "title": "住院ID"
+        },
+        "patient_id": {
+          "type": "string",
+          "title": "患者ID"
+        }
+      },
+      "title": "患者表"
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}

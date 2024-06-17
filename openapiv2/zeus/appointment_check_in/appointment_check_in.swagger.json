@@ -84,7 +84,7 @@
     },
     "/v1/appointment_check_in/info": {
       "get": {
-        "summary": "查询预约列表",
+        "summary": "查询预约用户信息",
         "operationId": "AppointmentCheckInService_Info",
         "responses": {
           "200": {
@@ -130,7 +130,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/zeusappointment_check_inListResponse"
+              "$ref": "#/definitions/apolloappointment_check_inListResponse"
             }
           },
           "default": {
@@ -172,7 +172,7 @@
             "type": "string"
           },
           {
-            "name": "visiting_department",
+            "name": "department",
             "description": "就诊科室",
             "in": "query",
             "required": false,
@@ -187,7 +187,7 @@
           },
           {
             "name": "appointment_status",
-            "description": "预约状态",
+            "description": "预约状态：0全部 1已预约 2已签到 -1已取消",
             "in": "query",
             "required": false,
             "type": "string",
@@ -198,15 +198,86 @@
           "AppointmentCheckInService"
         ]
       }
+    },
+    "/v1/appointment_check_in/remaining_tickets": {
+      "get": {
+        "summary": "获取余票",
+        "operationId": "AppointmentCheckInService_RemainingTickets",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/appointment_check_inRemainingTicketsResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "appointment_date",
+            "description": "预约日期",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "AppointmentCheckInService"
+        ]
+      }
     }
   },
   "definitions": {
+    "apolloappointment_check_inListResponse": {
+      "type": "object",
+      "properties": {
+        "total": {
+          "type": "string",
+          "format": "int64",
+          "title": "总数"
+        },
+        "appointment_user_info": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/patientPatient"
+          },
+          "title": "预约信息"
+        }
+      }
+    },
     "appointment_check_inCreateRequest": {
       "type": "object",
       "properties": {
         "user_info": {
           "$ref": "#/definitions/patientPatient",
-          "title": "todo:等王浩定义号档案信息直接用 用户信息"
+          "title": "用户信息"
+        },
+        "visiting_date": {
+          "type": "string",
+          "title": "就诊日期"
+        },
+        "department": {
+          "type": "string",
+          "title": "就诊科室"
+        },
+        "docker": {
+          "type": "string",
+          "title": "就诊医生"
+        },
+        "serve_item": {
+          "type": "string",
+          "title": "服务项目"
+        },
+        "price": {
+          "type": "number",
+          "format": "float",
+          "title": "价格"
         }
       }
     },
@@ -219,9 +290,13 @@
             "type": "object",
             "$ref": "#/definitions/patientPatient"
           },
-          "title": "todo:等王浩定义号档案信息直接用 用户信息"
+          "title": "用户信息"
         }
       }
+    },
+    "appointment_check_inRemainingTicketsResponse": {
+      "type": "object",
+      "title": "todo:等逯秋志定义好排班信息直接用 排班信息"
     },
     "appointment_check_inUpdateStatusRequest": {
       "type": "object",
@@ -233,7 +308,7 @@
         "appointment_status": {
           "type": "string",
           "format": "int64",
-          "title": "预约状态：1已预约 2已签到 -1已取消"
+          "title": "预约状态：2签到 -1取消"
         }
       }
     },
@@ -412,24 +487,6 @@
             "type": "object",
             "$ref": "#/definitions/protobufAny"
           }
-        }
-      }
-    },
-    "zeusappointment_check_inListResponse": {
-      "type": "object",
-      "properties": {
-        "total": {
-          "type": "string",
-          "format": "int64",
-          "title": "总数"
-        },
-        "appointment_user_info": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/patientPatient"
-          },
-          "title": "todo:等王浩定义号档案信息直接用 预约信息"
         }
       }
     }

@@ -8,6 +8,7 @@ package appointment_check_in
 
 import (
 	context "context"
+	appointment_check_in "gitlab.yzygs.com/physician/idl/go/apollo/appointment_check_in"
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
@@ -24,13 +25,15 @@ const _ = grpc.SupportPackageIsVersion7
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type AppointmentCheckInServiceClient interface {
 	// 查询预约列表
-	List(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*ListResponse, error)
-	// 查询预约列表
-	Info(ctx context.Context, in *InfoRequest, opts ...grpc.CallOption) (*InfoResponse, error)
+	List(ctx context.Context, in *appointment_check_in.ListRequest, opts ...grpc.CallOption) (*appointment_check_in.ListResponse, error)
+	// 查询预约用户信息
+	Info(ctx context.Context, in *appointment_check_in.InfoRequest, opts ...grpc.CallOption) (*appointment_check_in.InfoResponse, error)
+	// 获取余票
+	RemainingTickets(ctx context.Context, in *appointment_check_in.RemainingTicketsRequest, opts ...grpc.CallOption) (*appointment_check_in.RemainingTicketsResponse, error)
 	// 预约登记
-	Create(ctx context.Context, in *CreateRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	Create(ctx context.Context, in *appointment_check_in.CreateRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 修改预约的状态
-	UpdateStatus(ctx context.Context, in *UpdateStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	UpdateStatus(ctx context.Context, in *appointment_check_in.UpdateStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
 type appointmentCheckInServiceClient struct {
@@ -41,8 +44,8 @@ func NewAppointmentCheckInServiceClient(cc grpc.ClientConnInterface) Appointment
 	return &appointmentCheckInServiceClient{cc}
 }
 
-func (c *appointmentCheckInServiceClient) List(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*ListResponse, error) {
-	out := new(ListResponse)
+func (c *appointmentCheckInServiceClient) List(ctx context.Context, in *appointment_check_in.ListRequest, opts ...grpc.CallOption) (*appointment_check_in.ListResponse, error) {
+	out := new(appointment_check_in.ListResponse)
 	err := c.cc.Invoke(ctx, "/zeus.appointment_check_in.AppointmentCheckInService/List", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -50,8 +53,8 @@ func (c *appointmentCheckInServiceClient) List(ctx context.Context, in *ListRequ
 	return out, nil
 }
 
-func (c *appointmentCheckInServiceClient) Info(ctx context.Context, in *InfoRequest, opts ...grpc.CallOption) (*InfoResponse, error) {
-	out := new(InfoResponse)
+func (c *appointmentCheckInServiceClient) Info(ctx context.Context, in *appointment_check_in.InfoRequest, opts ...grpc.CallOption) (*appointment_check_in.InfoResponse, error) {
+	out := new(appointment_check_in.InfoResponse)
 	err := c.cc.Invoke(ctx, "/zeus.appointment_check_in.AppointmentCheckInService/Info", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -59,7 +62,16 @@ func (c *appointmentCheckInServiceClient) Info(ctx context.Context, in *InfoRequ
 	return out, nil
 }
 
-func (c *appointmentCheckInServiceClient) Create(ctx context.Context, in *CreateRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+func (c *appointmentCheckInServiceClient) RemainingTickets(ctx context.Context, in *appointment_check_in.RemainingTicketsRequest, opts ...grpc.CallOption) (*appointment_check_in.RemainingTicketsResponse, error) {
+	out := new(appointment_check_in.RemainingTicketsResponse)
+	err := c.cc.Invoke(ctx, "/zeus.appointment_check_in.AppointmentCheckInService/RemainingTickets", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *appointmentCheckInServiceClient) Create(ctx context.Context, in *appointment_check_in.CreateRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/zeus.appointment_check_in.AppointmentCheckInService/Create", in, out, opts...)
 	if err != nil {
@@ -68,7 +80,7 @@ func (c *appointmentCheckInServiceClient) Create(ctx context.Context, in *Create
 	return out, nil
 }
 
-func (c *appointmentCheckInServiceClient) UpdateStatus(ctx context.Context, in *UpdateStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+func (c *appointmentCheckInServiceClient) UpdateStatus(ctx context.Context, in *appointment_check_in.UpdateStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/zeus.appointment_check_in.AppointmentCheckInService/UpdateStatus", in, out, opts...)
 	if err != nil {
@@ -82,13 +94,15 @@ func (c *appointmentCheckInServiceClient) UpdateStatus(ctx context.Context, in *
 // for forward compatibility
 type AppointmentCheckInServiceServer interface {
 	// 查询预约列表
-	List(context.Context, *ListRequest) (*ListResponse, error)
-	// 查询预约列表
-	Info(context.Context, *InfoRequest) (*InfoResponse, error)
+	List(context.Context, *appointment_check_in.ListRequest) (*appointment_check_in.ListResponse, error)
+	// 查询预约用户信息
+	Info(context.Context, *appointment_check_in.InfoRequest) (*appointment_check_in.InfoResponse, error)
+	// 获取余票
+	RemainingTickets(context.Context, *appointment_check_in.RemainingTicketsRequest) (*appointment_check_in.RemainingTicketsResponse, error)
 	// 预约登记
-	Create(context.Context, *CreateRequest) (*emptypb.Empty, error)
+	Create(context.Context, *appointment_check_in.CreateRequest) (*emptypb.Empty, error)
 	// 修改预约的状态
-	UpdateStatus(context.Context, *UpdateStatusRequest) (*emptypb.Empty, error)
+	UpdateStatus(context.Context, *appointment_check_in.UpdateStatusRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedAppointmentCheckInServiceServer()
 }
 
@@ -96,16 +110,19 @@ type AppointmentCheckInServiceServer interface {
 type UnimplementedAppointmentCheckInServiceServer struct {
 }
 
-func (UnimplementedAppointmentCheckInServiceServer) List(context.Context, *ListRequest) (*ListResponse, error) {
+func (UnimplementedAppointmentCheckInServiceServer) List(context.Context, *appointment_check_in.ListRequest) (*appointment_check_in.ListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
 }
-func (UnimplementedAppointmentCheckInServiceServer) Info(context.Context, *InfoRequest) (*InfoResponse, error) {
+func (UnimplementedAppointmentCheckInServiceServer) Info(context.Context, *appointment_check_in.InfoRequest) (*appointment_check_in.InfoResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Info not implemented")
 }
-func (UnimplementedAppointmentCheckInServiceServer) Create(context.Context, *CreateRequest) (*emptypb.Empty, error) {
+func (UnimplementedAppointmentCheckInServiceServer) RemainingTickets(context.Context, *appointment_check_in.RemainingTicketsRequest) (*appointment_check_in.RemainingTicketsResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method RemainingTickets not implemented")
+}
+func (UnimplementedAppointmentCheckInServiceServer) Create(context.Context, *appointment_check_in.CreateRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Create not implemented")
 }
-func (UnimplementedAppointmentCheckInServiceServer) UpdateStatus(context.Context, *UpdateStatusRequest) (*emptypb.Empty, error) {
+func (UnimplementedAppointmentCheckInServiceServer) UpdateStatus(context.Context, *appointment_check_in.UpdateStatusRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method UpdateStatus not implemented")
 }
 func (UnimplementedAppointmentCheckInServiceServer) mustEmbedUnimplementedAppointmentCheckInServiceServer() {
@@ -123,7 +140,7 @@ func RegisterAppointmentCheckInServiceServer(s grpc.ServiceRegistrar, srv Appoin
 }
 
 func _AppointmentCheckInService_List_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(ListRequest)
+	in := new(appointment_check_in.ListRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -135,13 +152,13 @@ func _AppointmentCheckInService_List_Handler(srv interface{}, ctx context.Contex
 		FullMethod: "/zeus.appointment_check_in.AppointmentCheckInService/List",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(AppointmentCheckInServiceServer).List(ctx, req.(*ListRequest))
+		return srv.(AppointmentCheckInServiceServer).List(ctx, req.(*appointment_check_in.ListRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
 func _AppointmentCheckInService_Info_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(InfoRequest)
+	in := new(appointment_check_in.InfoRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -153,13 +170,31 @@ func _AppointmentCheckInService_Info_Handler(srv interface{}, ctx context.Contex
 		FullMethod: "/zeus.appointment_check_in.AppointmentCheckInService/Info",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(AppointmentCheckInServiceServer).Info(ctx, req.(*InfoRequest))
+		return srv.(AppointmentCheckInServiceServer).Info(ctx, req.(*appointment_check_in.InfoRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _AppointmentCheckInService_RemainingTickets_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(appointment_check_in.RemainingTicketsRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(AppointmentCheckInServiceServer).RemainingTickets(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/zeus.appointment_check_in.AppointmentCheckInService/RemainingTickets",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(AppointmentCheckInServiceServer).RemainingTickets(ctx, req.(*appointment_check_in.RemainingTicketsRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
 func _AppointmentCheckInService_Create_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(CreateRequest)
+	in := new(appointment_check_in.CreateRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -171,13 +206,13 @@ func _AppointmentCheckInService_Create_Handler(srv interface{}, ctx context.Cont
 		FullMethod: "/zeus.appointment_check_in.AppointmentCheckInService/Create",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(AppointmentCheckInServiceServer).Create(ctx, req.(*CreateRequest))
+		return srv.(AppointmentCheckInServiceServer).Create(ctx, req.(*appointment_check_in.CreateRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
 func _AppointmentCheckInService_UpdateStatus_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(UpdateStatusRequest)
+	in := new(appointment_check_in.UpdateStatusRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -189,7 +224,7 @@ func _AppointmentCheckInService_UpdateStatus_Handler(srv interface{}, ctx contex
 		FullMethod: "/zeus.appointment_check_in.AppointmentCheckInService/UpdateStatus",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(AppointmentCheckInServiceServer).UpdateStatus(ctx, req.(*UpdateStatusRequest))
+		return srv.(AppointmentCheckInServiceServer).UpdateStatus(ctx, req.(*appointment_check_in.UpdateStatusRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -208,6 +243,10 @@ var AppointmentCheckInService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "Info",
 			Handler:    _AppointmentCheckInService_Info_Handler,
+		},
+		{
+			MethodName: "RemainingTickets",
+			Handler:    _AppointmentCheckInService_RemainingTickets_Handler,
 		},
 		{
 			MethodName: "Create",
