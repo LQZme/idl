@@ -1,0 +1,73 @@
+syntax = "proto3";
+
+package apollo.appointment_check_in;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/appointment_check_in";
+option java_package = "zeus.appointment_check_in";
+option java_outer_classname = "AppointmentCheckInOuterClass";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+import "apollo/patient/patient.proto";
+
+service AppointmentCheckInService {
+  // 查询预约列表
+  rpc List(ListRequest) returns(ListResponse) {};
+
+  // 查询预约用户信息
+  rpc Info(InfoRequest) returns(InfoResponse) {};
+
+  // 获取余票
+  rpc RemainingTickets(RemainingTicketsRequest) returns(RemainingTicketsResponse) {};
+
+  // 预约登记
+  rpc Create(CreateRequest) returns(google.protobuf.Empty) {};
+
+  // 修改预约的状态
+  rpc UpdateStatus(UpdateStatusRequest) returns(google.protobuf.Empty) {};
+}
+
+message ListRequest {
+  int64 page = 1; // 页数
+  int64 page_size = 2; // 页大小
+  string name = 3; // 姓名
+  string phone = 4; // 手机号
+  string department = 5; // 就诊科室
+  string appointment_time = 6; // 预约时间
+  int64 appointment_status = 7; // 预约状态：0全部 1已预约 2已签到 -1已取消
+}
+
+message ListResponse {
+  int64 total = 1; // 总数
+  repeated apollo.patient.Patient appointment_user_info = 2; // 预约信息
+}
+
+message InfoRequest {
+  string name = 1; // 姓名
+  int64 is_mechanism = 2; // 是否仅显示本机构档案：1是 0否
+}
+
+message InfoResponse {
+  repeated apollo.patient.Patient user_info = 1; // 用户信息
+}
+
+message CreateRequest {
+  apollo.patient.Patient user_info = 1; // 用户信息
+  string visiting_date = 2; // 就诊日期
+  string department = 3; // 就诊科室
+  string docker = 4; // 就诊医生
+  string serve_item = 5; // 服务项目
+  float price = 6; // 价格
+}
+
+message UpdateStatusRequest {
+  string outpatient_no = 1; // 就诊号
+  int64 appointment_status = 2; // 预约状态：2签到 -1取消
+}
+
+message RemainingTicketsRequest {
+  string appointment_date = 1; // 预约日期
+}
+
+message RemainingTicketsResponse {
+  // todo:等逯秋志定义好排班信息直接用 排班信息
+}

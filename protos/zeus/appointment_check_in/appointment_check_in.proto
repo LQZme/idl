@@ -7,25 +7,32 @@ option java_package = "zeus.appointment_check_in";
 option java_outer_classname = "AppointmentCheckInOuterClass";
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
-import "apollo/patient/patient.proto";
+import "apollo/appointment_check_in/appointment_check_in.proto";
 
 service AppointmentCheckInService {
   // 查询预约列表
-  rpc List(ListRequest) returns(ListResponse) {
+  rpc List(apollo.appointment_check_in.ListRequest) returns(apollo.appointment_check_in.ListResponse) {
     option (google.api.http) = {
       get: "/v1/appointment_check_in/list"
     };
   };
 
-  // 查询预约列表
-  rpc Info(InfoRequest) returns(InfoResponse) {
+  // 查询预约用户信息
+  rpc Info(apollo.appointment_check_in.InfoRequest) returns(apollo.appointment_check_in.InfoResponse) {
     option (google.api.http) = {
       get: "/v1/appointment_check_in/info"
     };
   };
 
+  // 获取余票
+  rpc RemainingTickets(apollo.appointment_check_in.RemainingTicketsRequest) returns(apollo.appointment_check_in.RemainingTicketsResponse) {
+    option (google.api.http) = {
+      get: "/v1/appointment_check_in/remaining_tickets"
+    };
+  };
+
   // 预约登记
-  rpc Create(CreateRequest) returns(google.protobuf.Empty) {
+  rpc Create(apollo.appointment_check_in.CreateRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       post: "/v1/appointment_check_in"
       body: "*"
@@ -33,43 +40,10 @@ service AppointmentCheckInService {
   };
 
   // 修改预约的状态
-  rpc UpdateStatus(UpdateStatusRequest) returns(google.protobuf.Empty) {
+  rpc UpdateStatus(apollo.appointment_check_in.UpdateStatusRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       put: "/v1/appointment_check_in"
       body: "*"
     };
   };
-}
-
-message ListRequest {
-  int64 page = 1; // 页数
-  int64 page_size = 2; // 页大小
-  string name = 3; // 姓名
-  string phone = 4; // 手机号
-  string visiting_department = 5; // 就诊科室
-  string appointment_time = 6; // 预约时间
-  int64 appointment_status = 7; // 预约状态
-}
-
-message ListResponse {
-  int64 total = 1; // 总数
-  repeated apollo.patient.Patient appointment_user_info = 2; // todo:等王浩定义号档案信息直接用 预约信息
-}
-
-message InfoRequest {
-  string name = 1; // 姓名
-  int64 is_mechanism = 2; // 是否仅显示本机构档案：1是 0否
-}
-
-message InfoResponse {
-  repeated apollo.patient.Patient user_info = 1; // todo:等王浩定义号档案信息直接用 用户信息
-}
-
-message CreateRequest {
-  apollo.patient.Patient user_info = 1; // todo:等王浩定义号档案信息直接用 用户信息
-}
-
-message UpdateStatusRequest {
-  string outpatient_no = 1; // 就诊号
-  int64 appointment_status = 2; // 预约状态：1已预约 2已签到 -1已取消
 }
