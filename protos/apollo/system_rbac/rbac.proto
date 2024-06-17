@@ -155,7 +155,7 @@ service SystemRBACService {
   // EnableRole 角色启停
   rpc EnableRole(EnableRoleRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
-      post: "/v1/system_rbac/roles"
+      post: "/v1/system_rbac/roles/{code}/enable"
       body: "*"
     };
   };
