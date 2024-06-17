@@ -8,6 +8,7 @@ package patient
 
 import (
 	context "context"
+	patient "gitlab.yzygs.com/physician/idl/go/apollo/patient"
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
@@ -28,6 +29,8 @@ type PatientServiceClient interface {
 	OutpatientMedicalRecordList(ctx context.Context, in *OutpatientMedicalRecordListRequest, opts ...grpc.CallOption) (*OutpatientMedicalRecordListResponse, error)
 	// 获取患者门诊病历详情
 	OutpatientMedicalRecordInfo(ctx context.Context, in *OutpatientMedicalRecordInfoRequest, opts ...grpc.CallOption) (*OutpatientMedicalRecord, error)
+	// 新建/更新 健康档案
+	CreatePatientInfo(ctx context.Context, in *patient.Patient, opts ...grpc.CallOption) (*patient.Patient, error)
 }
 
 type patientServiceClient struct {
@@ -65,6 +68,15 @@ func (c *patientServiceClient) OutpatientMedicalRecordInfo(ctx context.Context, 
 	return out, nil
 }
 
+func (c *patientServiceClient) CreatePatientInfo(ctx context.Context, in *patient.Patient, opts ...grpc.CallOption) (*patient.Patient, error) {
+	out := new(patient.Patient)
+	err := c.cc.Invoke(ctx, "/zeus.patient.PatientService/CreatePatientInfo", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // PatientServiceServer is the server API for PatientService service.
 // All implementations must embed UnimplementedPatientServiceServer
 // for forward compatibility
@@ -75,6 +87,8 @@ type PatientServiceServer interface {
 	OutpatientMedicalRecordList(context.Context, *OutpatientMedicalRecordListRequest) (*OutpatientMedicalRecordListResponse, error)
 	// 获取患者门诊病历详情
 	OutpatientMedicalRecordInfo(context.Context, *OutpatientMedicalRecordInfoRequest) (*OutpatientMedicalRecord, error)
+	// 新建/更新 健康档案
+	CreatePatientInfo(context.Context, *patient.Patient) (*patient.Patient, error)
 	mustEmbedUnimplementedPatientServiceServer()
 }
 
@@ -90,6 +104,9 @@ func (UnimplementedPatientServiceServer) OutpatientMedicalRecordList(context.Con
 }
 func (UnimplementedPatientServiceServer) OutpatientMedicalRecordInfo(context.Context, *OutpatientMedicalRecordInfoRequest) (*OutpatientMedicalRecord, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method OutpatientMedicalRecordInfo not implemented")
+}
+func (UnimplementedPatientServiceServer) CreatePatientInfo(context.Context, *patient.Patient) (*patient.Patient, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CreatePatientInfo not implemented")
 }
 func (UnimplementedPatientServiceServer) mustEmbedUnimplementedPatientServiceServer() {}
 
@@ -158,6 +175,24 @@ func _PatientService_OutpatientMedicalRecordInfo_Handler(srv interface{}, ctx co
 	return interceptor(ctx, in, info, handler)
 }
 
+func _PatientService_CreatePatientInfo_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(patient.Patient)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(PatientServiceServer).CreatePatientInfo(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/zeus.patient.PatientService/CreatePatientInfo",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(PatientServiceServer).CreatePatientInfo(ctx, req.(*patient.Patient))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // PatientService_ServiceDesc is the grpc.ServiceDesc for PatientService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -176,6 +211,10 @@ var PatientService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "OutpatientMedicalRecordInfo",
 			Handler:    _PatientService_OutpatientMedicalRecordInfo_Handler,
+		},
+		{
+			MethodName: "CreatePatientInfo",
+			Handler:    _PatientService_CreatePatientInfo_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

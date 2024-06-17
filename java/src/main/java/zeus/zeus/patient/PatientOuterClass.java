@@ -19078,89 +19078,94 @@ public final class PatientOuterClass {
       "\n\032zeus/patient/patient.proto\022\014zeus.patie" +
       "nt\0326data/TMedicalRecordOutpatientChinese" +
       "Prescription.proto\032 data/TMedicalRecordI" +
-      "nspect.proto\032\034google/api/annotations.pro" +
-      "to\"h\n\022PatientListRequest\022\022\n\npatient_id\030\001" +
-      " \001(\t\022\017\n\007id_card\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004p" +
-      "age\030\004 \001(\003\022\021\n\tpage_size\030\005 \001(\003\"J\n\023PatientL" +
-      "istResponse\022$\n\005items\030\001 \003(\0132\025.zeus.patien" +
-      "t.patient\022\r\n\005total\030\002 \001(\003\"\275\001\n\007patient\022\022\n\n" +
-      "patient_id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\013\n\003sex\030\003 " +
-      "\001(\t\022\013\n\003age\030\004 \001(\003\022\020\n\010birthday\030\005 \001(\t\022\023\n\013he" +
-      "alth_card\030\006 \001(\t\022\017\n\007id_card\030\007 \001(\t\022\r\n\005phon" +
-      "e\030\010 \001(\t\022\022\n\nemployment\030\t \001(\t\022\033\n\023Permanent" +
-      "_residence\030\n \001(\t\"Y\n\"OutpatientMedicalRec" +
-      "ordListRequest\022\022\n\npatient_id\030\001 \001(\t\022\014\n\004pa" +
-      "ge\030\002 \001(\003\022\021\n\tpage_size\030\003 \001(\003\"j\n#Outpatien" +
-      "tMedicalRecordListResponse\0224\n\005items\030\001 \003(" +
-      "\0132%.zeus.patient.OutpatientMedicalRecord" +
-      "\022\r\n\005total\030\002 \001(\003\"S\n\"OutpatientMedicalReco" +
-      "rdInfoRequest\022\022\n\npatient_id\030\001 \001(\t\022\031\n\021med" +
-      "ical_record_id\030\002 \001(\003\"\233\006\n\027OutpatientMedic" +
-      "alRecord\022\031\n\021medical_record_id\030\001 \001(\t\022\022\n\np" +
-      "atient_id\030\002 \001(\t\022\025\n\routpatient_id\030\003 \001(\t\022\014" +
-      "\n\004name\030\004 \001(\t\022\013\n\003age\030\005 \001(\t\022\013\n\003sex\030\006 \001(\t\022\020" +
-      "\n\010birthday\030\007 \001(\t\022!\n\031visiting_institution" +
-      "_name\030\010 \001(\t\022!\n\031visiting_institution_code" +
-      "\030\t \001(\t\022 \n\030visiting_department_name\030\n \001(\t" +
-      "\022 \n\030visiting_department_code\030\013 \001(\t\022\034\n\024vi" +
-      "siting_doctor_name\030\014 \001(\t\022\034\n\024visiting_doc" +
-      "tor_code\030\r \001(\t\022\025\n\rvisiting_time\030\016 \001(\t\022\027\n" +
-      "\017chief_complaint\030\017 \001(\t\022\037\n\027present_illnes" +
-      "s_history\030\020 \001(\t\022\024\n\014past_history\030\021 \001(\t\022\034\n" +
-      "\024physical_examination\030\022 \001(\t\022\035\n\025auxiliary" +
-      "_examination\030\023 \001(\t\022\026\n\016four_diagnosis\030\024 \001" +
-      "(\t\022\031\n\021chinese_diagnosis\030\025 \001(\t\022\025\n\rsyndrom" +
-      "e_type\030\026 \001(\t\022\021\n\ttreatment\030\027 \001(\t\022\031\n\021weste" +
-      "rn_diagnosis\030\030 \001(\t\022\024\n\014outpatientNo\030\031 \001(\t" +
-      "\022\020\n\010is_first\030\034 \001(\t\022@\n\025chinese_prescripti" +
-      "ons\030\032 \003(\0132!.zeus.patient.ChinesePrescrip" +
-      "tion\0224\n\010inspects\030\033 \003(\0132\".zeus.patient.Me" +
-      "dicalRecordInspect\"\337\006\n\023ChinesePrescripti" +
-      "on\022\024\n\014outpatientNo\030\001 \001(\t\022!\n\031medical_orga" +
-      "nization_code\030\002 \001(\t\022\031\n\021outpatient_number" +
-      "\030\003 \001(\t\022\033\n\023prescription_number\030\004 \001(\t\022\031\n\021p" +
-      "rescription_type\030\005 \001(\t\022 \n\030prescription_c" +
-      "reate_date\030\006 \001(\t\022\031\n\021prescription_days\030\007 " +
-      "\001(\005\022$\n\034prescription_department_name\030\010 \001(" +
-      "\t\022\"\n\032prescription_department_id\030\t \001(\t\022\024\n" +
-      "\014patient_name\030\n \001(\t\022\022\n\npatient_id\030\013 \001(\t\022" +
-      "\013\n\003sex\030\014 \001(\t\022\020\n\010age_year\030\r \001(\t\022\027\n\017tmcDis" +
-      "ease_code\030\020 \001(\t\022\030\n\020tmcSymptoms_code\030\021 \001(" +
-      "\t\022\033\n\023tmc_decoction_count\030\033 \001(\t\022\034\n\024tmc_de" +
-      "coction_method\030\034 \001(\t\022\026\n\016tmc_use_method\030\035" +
-      " \001(\t\022\016\n\006method\030\036 \001(\t\022!\n\031prescription_dru" +
-      "gs_doctor\030\037 \001(\t\022#\n\033prescription_examine_" +
-      "doctor\030  \001(\t\022#\n\033prescription_formula_doc" +
-      "tor\030! \001(\t\022!\n\031prescription_check_doctor\030\"" +
-      " \001(\t\022!\n\031prescription_grant_doctor\030# \001(\t\022" +
-      "\031\n\021prescription_note\030$ \001(\t\022H\n\005items\030% \003(" +
-      "\01329.data.medical.TMedicalRecordOutpatien" +
-      "tChinesePrescription\022!\n\031tmc_decoction_me" +
-      "thod_name\030& \001(\t\022\033\n\023tmc_use_method_name\030\'" +
-      " \001(\t\"a\n\024MedicalRecordInspect\0229\n\014inspect_" +
-      "info\030\001 \001(\0132#.data.medical.TMedicalRecord" +
-      "Inspect\022\016\n\006status\030\002 \001(\0032\370\003\n\016PatientServi" +
-      "ce\022l\n\013PatientList\022 .zeus.patient.Patient" +
-      "ListRequest\032!.zeus.patient.PatientListRe" +
-      "sponse\"\030\202\323\344\223\002\022\022\020/v1/patient/list\022\266\001\n\033Out" +
-      "patientMedicalRecordList\0220.zeus.patient." +
-      "OutpatientMedicalRecordListRequest\0321.zeu" +
-      "s.patient.OutpatientMedicalRecordListRes" +
-      "ponse\"2\202\323\344\223\002,\022*/v1/outpatient/medical_re" +
-      "cord/{patient_id}\022\276\001\n\033OutpatientMedicalR" +
-      "ecordInfo\0220.zeus.patient.OutpatientMedic" +
-      "alRecordInfoRequest\032%.zeus.patient.Outpa" +
-      "tientMedicalRecord\"F\202\323\344\223\002@\022>/v1/outpatie" +
-      "nt/medical_record/{patient_id}/{medical_" +
-      "record_id}BQ\n\014zeus.patientB\021PatientOuter" +
-      "ClassZ.gitlab.yzygs.com/physician/idl/go" +
-      "/zeus/patientb\006proto3"
+      "nspect.proto\032\034apollo/patient/patient.pro" +
+      "to\032\034google/api/annotations.proto\"h\n\022Pati" +
+      "entListRequest\022\022\n\npatient_id\030\001 \001(\t\022\017\n\007id" +
+      "_card\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004page\030\004 \001(\003\022" +
+      "\021\n\tpage_size\030\005 \001(\003\"J\n\023PatientListRespons" +
+      "e\022$\n\005items\030\001 \003(\0132\025.zeus.patient.patient\022" +
+      "\r\n\005total\030\002 \001(\003\"\275\001\n\007patient\022\022\n\npatient_id" +
+      "\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\013\n\003sex\030\003 \001(\t\022\013\n\003age" +
+      "\030\004 \001(\003\022\020\n\010birthday\030\005 \001(\t\022\023\n\013health_card\030" +
+      "\006 \001(\t\022\017\n\007id_card\030\007 \001(\t\022\r\n\005phone\030\010 \001(\t\022\022\n" +
+      "\nemployment\030\t \001(\t\022\033\n\023Permanent_residence" +
+      "\030\n \001(\t\"Y\n\"OutpatientMedicalRecordListReq" +
+      "uest\022\022\n\npatient_id\030\001 \001(\t\022\014\n\004page\030\002 \001(\003\022\021" +
+      "\n\tpage_size\030\003 \001(\003\"j\n#OutpatientMedicalRe" +
+      "cordListResponse\0224\n\005items\030\001 \003(\0132%.zeus.p" +
+      "atient.OutpatientMedicalRecord\022\r\n\005total\030" +
+      "\002 \001(\003\"S\n\"OutpatientMedicalRecordInfoRequ" +
+      "est\022\022\n\npatient_id\030\001 \001(\t\022\031\n\021medical_recor" +
+      "d_id\030\002 \001(\003\"\233\006\n\027OutpatientMedicalRecord\022\031" +
+      "\n\021medical_record_id\030\001 \001(\t\022\022\n\npatient_id\030" +
+      "\002 \001(\t\022\025\n\routpatient_id\030\003 \001(\t\022\014\n\004name\030\004 \001" +
+      "(\t\022\013\n\003age\030\005 \001(\t\022\013\n\003sex\030\006 \001(\t\022\020\n\010birthday" +
+      "\030\007 \001(\t\022!\n\031visiting_institution_name\030\010 \001(" +
+      "\t\022!\n\031visiting_institution_code\030\t \001(\t\022 \n\030" +
+      "visiting_department_name\030\n \001(\t\022 \n\030visiti" +
+      "ng_department_code\030\013 \001(\t\022\034\n\024visiting_doc" +
+      "tor_name\030\014 \001(\t\022\034\n\024visiting_doctor_code\030\r" +
+      " \001(\t\022\025\n\rvisiting_time\030\016 \001(\t\022\027\n\017chief_com" +
+      "plaint\030\017 \001(\t\022\037\n\027present_illness_history\030" +
+      "\020 \001(\t\022\024\n\014past_history\030\021 \001(\t\022\034\n\024physical_" +
+      "examination\030\022 \001(\t\022\035\n\025auxiliary_examinati" +
+      "on\030\023 \001(\t\022\026\n\016four_diagnosis\030\024 \001(\t\022\031\n\021chin" +
+      "ese_diagnosis\030\025 \001(\t\022\025\n\rsyndrome_type\030\026 \001" +
+      "(\t\022\021\n\ttreatment\030\027 \001(\t\022\031\n\021western_diagnos" +
+      "is\030\030 \001(\t\022\024\n\014outpatientNo\030\031 \001(\t\022\020\n\010is_fir" +
+      "st\030\034 \001(\t\022@\n\025chinese_prescriptions\030\032 \003(\0132" +
+      "!.zeus.patient.ChinesePrescription\0224\n\010in" +
+      "spects\030\033 \003(\0132\".zeus.patient.MedicalRecor" +
+      "dInspect\"\337\006\n\023ChinesePrescription\022\024\n\014outp" +
+      "atientNo\030\001 \001(\t\022!\n\031medical_organization_c" +
+      "ode\030\002 \001(\t\022\031\n\021outpatient_number\030\003 \001(\t\022\033\n\023" +
+      "prescription_number\030\004 \001(\t\022\031\n\021prescriptio" +
+      "n_type\030\005 \001(\t\022 \n\030prescription_create_date" +
+      "\030\006 \001(\t\022\031\n\021prescription_days\030\007 \001(\005\022$\n\034pre" +
+      "scription_department_name\030\010 \001(\t\022\"\n\032presc" +
+      "ription_department_id\030\t \001(\t\022\024\n\014patient_n" +
+      "ame\030\n \001(\t\022\022\n\npatient_id\030\013 \001(\t\022\013\n\003sex\030\014 \001" +
+      "(\t\022\020\n\010age_year\030\r \001(\t\022\027\n\017tmcDisease_code\030" +
+      "\020 \001(\t\022\030\n\020tmcSymptoms_code\030\021 \001(\t\022\033\n\023tmc_d" +
+      "ecoction_count\030\033 \001(\t\022\034\n\024tmc_decoction_me" +
+      "thod\030\034 \001(\t\022\026\n\016tmc_use_method\030\035 \001(\t\022\016\n\006me" +
+      "thod\030\036 \001(\t\022!\n\031prescription_drugs_doctor\030" +
+      "\037 \001(\t\022#\n\033prescription_examine_doctor\030  \001" +
+      "(\t\022#\n\033prescription_formula_doctor\030! \001(\t\022" +
+      "!\n\031prescription_check_doctor\030\" \001(\t\022!\n\031pr" +
+      "escription_grant_doctor\030# \001(\t\022\031\n\021prescri" +
+      "ption_note\030$ \001(\t\022H\n\005items\030% \003(\01329.data.m" +
+      "edical.TMedicalRecordOutpatientChinesePr" +
+      "escription\022!\n\031tmc_decoction_method_name\030" +
+      "& \001(\t\022\033\n\023tmc_use_method_name\030\' \001(\t\"a\n\024Me" +
+      "dicalRecordInspect\0229\n\014inspect_info\030\001 \001(\013" +
+      "2#.data.medical.TMedicalRecordInspect\022\016\n" +
+      "\006status\030\002 \001(\0032\362\004\n\016PatientService\022l\n\013Pati" +
+      "entList\022 .zeus.patient.PatientListReques" +
+      "t\032!.zeus.patient.PatientListResponse\"\030\202\323" +
+      "\344\223\002\022\022\020/v1/patient/list\022\266\001\n\033OutpatientMed" +
+      "icalRecordList\0220.zeus.patient.Outpatient" +
+      "MedicalRecordListRequest\0321.zeus.patient." +
+      "OutpatientMedicalRecordListResponse\"2\202\323\344" +
+      "\223\002,\022*/v1/outpatient/medical_record/{pati" +
+      "ent_id}\022\276\001\n\033OutpatientMedicalRecordInfo\022" +
+      "0.zeus.patient.OutpatientMedicalRecordIn" +
+      "foRequest\032%.zeus.patient.OutpatientMedic" +
+      "alRecord\"F\202\323\344\223\002@\022>/v1/outpatient/medical" +
+      "_record/{patient_id}/{medical_record_id}" +
+      "\022x\n\021CreatePatientInfo\022\027.apollo.patient.P" +
+      "atient\032\027.apollo.patient.Patient\"1\202\323\344\223\002+\"" +
+      ")/v1/patient/create_or_update/patient_in" +
+      "foBQ\n\014zeus.patientB\021PatientOuterClassZ.g" +
+      "itlab.yzygs.com/physician/idl/go/zeus/pa" +
+      "tientb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           data.medical.MedicalRecordOutpatientChinesePrescription.getDescriptor(),
           data.medical.MedicalRecordInspect.getDescriptor(),
+          apollo.patient.PatientOuterClass.getDescriptor(),
           com.google.api.AnnotationsProto.getDescriptor(),
         });
     internal_static_zeus_patient_PatientListRequest_descriptor =
@@ -19224,6 +19229,7 @@ public final class PatientOuterClass {
         .internalUpdateFileDescriptor(descriptor, registry);
     data.medical.MedicalRecordOutpatientChinesePrescription.getDescriptor();
     data.medical.MedicalRecordInspect.getDescriptor();
+    apollo.patient.PatientOuterClass.getDescriptor();
     com.google.api.AnnotationsProto.getDescriptor();
   }
 
