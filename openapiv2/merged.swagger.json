@@ -13537,6 +13537,525 @@
 				]
 			}
 		},
+		"/v1/system_rbac/resource": {
+			"get": {
+				"operationId": "SystemRBACService_ListResources",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "pageSize",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"in": "query",
+						"name": "org_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "ListResources 资源列表",
+				"tags": [
+					"SystemRBACService"
+				]
+			},
+			"post": {
+				"operationId": "SystemRBACService_CreateResource",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/system_rbacCreateResourceRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "CreateResource 创建资源",
+				"tags": [
+					"SystemRBACService"
+				]
+			}
+		},
+		"/v1/system_rbac/resource/enable": {
+			"post": {
+				"operationId": "SystemRBACService_EnableResource",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/system_rbacEnableResourceRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "EnableResource 启停资源",
+				"tags": [
+					"SystemRBACService"
+				]
+			}
+		},
+		"/v1/system_rbac/resource/{code}": {
+			"delete": {
+				"operationId": "SystemRBACService_DeleteResources",
+				"parameters": [
+					{
+						"in": "path",
+						"name": "code",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "query",
+						"name": "org_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "DeleteResources 资源列表",
+				"tags": [
+					"SystemRBACService"
+				]
+			},
+			"post": {
+				"operationId": "SystemRBACService_UpdateResource",
+				"parameters": [
+					{
+						"description": "资源code",
+						"in": "path",
+						"name": "code",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"properties": {
+								"actions": {
+									"items": {
+										"$ref": "#/definitions/system_rbacAction",
+										"type": "object"
+									},
+									"title": "动作",
+									"type": "array"
+								},
+								"group_code": {
+									"title": "资源分组",
+									"type": "string"
+								},
+								"name": {
+									"title": "资源名称",
+									"type": "string"
+								}
+							},
+							"type": "object"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "UpdateResource 更新资源",
+				"tags": [
+					"SystemRBACService"
+				]
+			}
+		},
+		"/v1/system_rbac/roles": {
+			"get": {
+				"operationId": "SystemRBACService_ListRoles",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "pageSize",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"in": "query",
+						"name": "org_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/system_rbacListRolesResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "ListRoles 角色列表。如果不设置page和pageSize默认查询所有的角色",
+				"tags": [
+					"SystemRBACService"
+				]
+			},
+			"post": {
+				"operationId": "SystemRBACService_CreateRole",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/system_rbacCreateRoleRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "CreateRole 创建角色。创建角色的时候可以选择当前角色对应的资源",
+				"tags": [
+					"SystemRBACService"
+				]
+			}
+		},
+		"/v1/system_rbac/roles/{code}": {
+			"delete": {
+				"operationId": "SystemRBACService_DeleteRole",
+				"parameters": [
+					{
+						"description": "角色code",
+						"in": "path",
+						"name": "code",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "org_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "DeleteRole 删除角色",
+				"tags": [
+					"SystemRBACService"
+				]
+			},
+			"post": {
+				"operationId": "SystemRBACService_UpdateRole",
+				"parameters": [
+					{
+						"in": "path",
+						"name": "code",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"properties": {
+								"org_code": {
+									"type": "string"
+								},
+								"resources": {
+									"items": {
+										"$ref": "#/definitions/system_rbacCreateRoleRequestResource",
+										"type": "object"
+									},
+									"title": "角色关联的资源",
+									"type": "array"
+								}
+							},
+							"title": "CreateRoleRequest 在创建角色的时候可以选择当前角色对应的资源。当前创建角色只能是全局的",
+							"type": "object"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "UpdateRole 更新角色。和CreateRole接口的参数一致。org_code和role_code将组成唯一索引",
+				"tags": [
+					"SystemRBACService"
+				]
+			}
+		},
+		"/v1/system_rbac/roles/{code}/enable": {
+			"post": {
+				"operationId": "SystemRBACService_EnableRole",
+				"parameters": [
+					{
+						"in": "path",
+						"name": "code",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"properties": {
+								"enabled": {
+									"title": "角色启用还是禁止",
+									"type": "boolean"
+								},
+								"org_code": {
+									"type": "string"
+								}
+							},
+							"type": "object"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "EnableRole 角色启停",
+				"tags": [
+					"SystemRBACService"
+				]
+			}
+		},
+		"/v1/system_rbac/users/{user_id}": {
+			"post": {
+				"operationId": "SystemRBACService_AssignRoles",
+				"parameters": [
+					{
+						"description": "用户id",
+						"format": "int64",
+						"in": "path",
+						"name": "user_id",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"properties": {
+								"org_code": {
+									"title": "确定是哪个机构添加",
+									"type": "string"
+								},
+								"roles": {
+									"items": {
+										"$ref": "#/definitions/system_rbacRole",
+										"type": "object"
+									},
+									"title": "和用户发送关联的角色",
+									"type": "array"
+								}
+							},
+							"type": "object"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "AddRoles 用户和角色关联",
+				"tags": [
+					"SystemRBACService"
+				]
+			}
+		},
+		"/v1/system_rbac/users/{user_id}/organizations/{org_code}": {
+			"get": {
+				"operationId": "SystemRBACService_GetPermissions",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "user_id",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "path",
+						"name": "org_code",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/system_rbacGetPermissionsResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "GetPermissions 获取用户在指定机构下的资源",
+				"tags": [
+					"SystemRBACService"
+				]
+			}
+		},
 		"/v1/therapeutic_method": {
 			"get": {
 				"operationId": "TherapeuticMethodService_List",
@@ -34258,6 +34777,182 @@
 				"total": {
 					"format": "int64",
 					"title": "总数",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"system_rbacAction": {
+			"properties": {
+				"code": {
+					"type": "string"
+				},
+				"name": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"system_rbacCreateResourceRequest": {
+			"properties": {
+				"actions": {
+					"items": {
+						"$ref": "#/definitions/system_rbacAction",
+						"type": "object"
+					},
+					"title": "动作",
+					"type": "array"
+				},
+				"code": {
+					"title": "资源code",
+					"type": "string"
+				},
+				"group_code": {
+					"title": "资源分组",
+					"type": "string"
+				},
+				"name": {
+					"title": "资源名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"system_rbacCreateRoleRequest": {
+			"properties": {
+				"code": {
+					"type": "string"
+				},
+				"org_code": {
+					"type": "string"
+				},
+				"resources": {
+					"items": {
+						"$ref": "#/definitions/system_rbacCreateRoleRequestResource",
+						"type": "object"
+					},
+					"title": "角色关联的资源",
+					"type": "array"
+				}
+			},
+			"title": "CreateRoleRequest 在创建角色的时候可以选择当前角色对应的资源。当前创建角色只能是全局的",
+			"type": "object"
+		},
+		"system_rbacCreateRoleRequestResource": {
+			"properties": {
+				"actions": {
+					"items": {
+						"type": "string"
+					},
+					"title": "action code",
+					"type": "array"
+				},
+				"children": {
+					"items": {
+						"$ref": "#/definitions/system_rbacCreateRoleRequestResource",
+						"type": "object"
+					},
+					"title": "下级资源",
+					"type": "array"
+				},
+				"code": {
+					"title": "资源code",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"system_rbacEnableResourceRequest": {
+			"properties": {
+				"code": {
+					"type": "string"
+				},
+				"enabled": {
+					"type": "boolean"
+				},
+				"org_code": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"system_rbacGetPermissionsResponse": {
+			"properties": {
+				"resources": {
+					"items": {
+						"$ref": "#/definitions/system_rbacGetPermissionsResponseResource",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"system_rbacGetPermissionsResponseResource": {
+			"properties": {
+				"actions": {
+					"items": {
+						"type": "string"
+					},
+					"title": "action code",
+					"type": "array"
+				},
+				"children": {
+					"items": {
+						"$ref": "#/definitions/system_rbacGetPermissionsResponseResource",
+						"type": "object"
+					},
+					"title": "下级资源",
+					"type": "array"
+				},
+				"code": {
+					"title": "资源code",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"system_rbacListRolesResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/system_rbacRole",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"system_rbacRole": {
+			"properties": {
+				"code": {
+					"type": "string"
+				},
+				"create_time": {
+					"type": "string"
+				},
+				"creator": {
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"name": {
+					"type": "string"
+				},
+				"org_code": {
+					"type": "string"
+				},
+				"update_time": {
+					"type": "string"
+				},
+				"updater": {
 					"type": "string"
 				}
 			},

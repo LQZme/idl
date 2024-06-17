@@ -1532,39 +1532,28 @@ public final class SystemRBACClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <pre>
-     * 机构code。目前版本默认为global
-     * </pre>
-     *
-     * <code>string org_code = 1;</code>
+     * <code>string code = 1;</code>
+     * @return The code.
+     */
+    java.lang.String getCode();
+    /**
+     * <code>string code = 1;</code>
+     * @return The bytes for code.
+     */
+    com.google.protobuf.ByteString
+        getCodeBytes();
+
+    /**
+     * <code>string org_code = 2;</code>
      * @return The orgCode.
      */
     java.lang.String getOrgCode();
     /**
-     * <pre>
-     * 机构code。目前版本默认为global
-     * </pre>
-     *
-     * <code>string org_code = 1;</code>
+     * <code>string org_code = 2;</code>
      * @return The bytes for orgCode.
      */
     com.google.protobuf.ByteString
         getOrgCodeBytes();
-
-    /**
-     * <code>.apollo.system_rbac.CreateRoleRequest.Role role = 2;</code>
-     * @return Whether the role field is set.
-     */
-    boolean hasRole();
-    /**
-     * <code>.apollo.system_rbac.CreateRoleRequest.Role role = 2;</code>
-     * @return The role.
-     */
-    apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role getRole();
-    /**
-     * <code>.apollo.system_rbac.CreateRoleRequest.Role role = 2;</code>
-     */
-    apollo.system_rbac.SystemRBACClass.CreateRoleRequest.RoleOrBuilder getRoleOrBuilder();
 
     /**
      * <pre>
@@ -1627,6 +1616,7 @@ public final class SystemRBACClass {
       super(builder);
     }
     private CreateRoleRequest() {
+      code_ = "";
       orgCode_ = "";
       resources_ = java.util.Collections.emptyList();
     }
@@ -1649,871 +1639,6 @@ public final class SystemRBACClass {
       return apollo.system_rbac.SystemRBACClass.internal_static_apollo_system_rbac_CreateRoleRequest_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               apollo.system_rbac.SystemRBACClass.CreateRoleRequest.class, apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Builder.class);
-    }
-
-    public interface RoleOrBuilder extends
-        // @@protoc_insertion_point(interface_extends:apollo.system_rbac.CreateRoleRequest.Role)
-        com.google.protobuf.MessageOrBuilder {
-
-      /**
-       * <pre>
-       * 角色code
-       * </pre>
-       *
-       * <code>string code = 1;</code>
-       * @return The code.
-       */
-      java.lang.String getCode();
-      /**
-       * <pre>
-       * 角色code
-       * </pre>
-       *
-       * <code>string code = 1;</code>
-       * @return The bytes for code.
-       */
-      com.google.protobuf.ByteString
-          getCodeBytes();
-
-      /**
-       * <pre>
-       * 角色名称
-       * </pre>
-       *
-       * <code>string name = 2;</code>
-       * @return The name.
-       */
-      java.lang.String getName();
-      /**
-       * <pre>
-       * 角色名称
-       * </pre>
-       *
-       * <code>string name = 2;</code>
-       * @return The bytes for name.
-       */
-      com.google.protobuf.ByteString
-          getNameBytes();
-
-      /**
-       * <pre>
-       * 角色状态
-       * </pre>
-       *
-       * <code>bool status = 3;</code>
-       * @return The status.
-       */
-      boolean getStatus();
-    }
-    /**
-     * Protobuf type {@code apollo.system_rbac.CreateRoleRequest.Role}
-     */
-    public static final class Role extends
-        com.google.protobuf.GeneratedMessageV3 implements
-        // @@protoc_insertion_point(message_implements:apollo.system_rbac.CreateRoleRequest.Role)
-        RoleOrBuilder {
-    private static final long serialVersionUID = 0L;
-      // Use Role.newBuilder() to construct.
-      private Role(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
-        super(builder);
-      }
-      private Role() {
-        code_ = "";
-        name_ = "";
-      }
-
-      @java.lang.Override
-      @SuppressWarnings({"unused"})
-      protected java.lang.Object newInstance(
-          UnusedPrivateParameter unused) {
-        return new Role();
-      }
-
-      public static final com.google.protobuf.Descriptors.Descriptor
-          getDescriptor() {
-        return apollo.system_rbac.SystemRBACClass.internal_static_apollo_system_rbac_CreateRoleRequest_Role_descriptor;
-      }
-
-      @java.lang.Override
-      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-          internalGetFieldAccessorTable() {
-        return apollo.system_rbac.SystemRBACClass.internal_static_apollo_system_rbac_CreateRoleRequest_Role_fieldAccessorTable
-            .ensureFieldAccessorsInitialized(
-                apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role.class, apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role.Builder.class);
-      }
-
-      public static final int CODE_FIELD_NUMBER = 1;
-      @SuppressWarnings("serial")
-      private volatile java.lang.Object code_ = "";
-      /**
-       * <pre>
-       * 角色code
-       * </pre>
-       *
-       * <code>string code = 1;</code>
-       * @return The code.
-       */
-      @java.lang.Override
-      public java.lang.String getCode() {
-        java.lang.Object ref = code_;
-        if (ref instanceof java.lang.String) {
-          return (java.lang.String) ref;
-        } else {
-          com.google.protobuf.ByteString bs = 
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          code_ = s;
-          return s;
-        }
-      }
-      /**
-       * <pre>
-       * 角色code
-       * </pre>
-       *
-       * <code>string code = 1;</code>
-       * @return The bytes for code.
-       */
-      @java.lang.Override
-      public com.google.protobuf.ByteString
-          getCodeBytes() {
-        java.lang.Object ref = code_;
-        if (ref instanceof java.lang.String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          code_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-
-      public static final int NAME_FIELD_NUMBER = 2;
-      @SuppressWarnings("serial")
-      private volatile java.lang.Object name_ = "";
-      /**
-       * <pre>
-       * 角色名称
-       * </pre>
-       *
-       * <code>string name = 2;</code>
-       * @return The name.
-       */
-      @java.lang.Override
-      public java.lang.String getName() {
-        java.lang.Object ref = name_;
-        if (ref instanceof java.lang.String) {
-          return (java.lang.String) ref;
-        } else {
-          com.google.protobuf.ByteString bs = 
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          name_ = s;
-          return s;
-        }
-      }
-      /**
-       * <pre>
-       * 角色名称
-       * </pre>
-       *
-       * <code>string name = 2;</code>
-       * @return The bytes for name.
-       */
-      @java.lang.Override
-      public com.google.protobuf.ByteString
-          getNameBytes() {
-        java.lang.Object ref = name_;
-        if (ref instanceof java.lang.String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          name_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-
-      public static final int STATUS_FIELD_NUMBER = 3;
-      private boolean status_ = false;
-      /**
-       * <pre>
-       * 角色状态
-       * </pre>
-       *
-       * <code>bool status = 3;</code>
-       * @return The status.
-       */
-      @java.lang.Override
-      public boolean getStatus() {
-        return status_;
-      }
-
-      private byte memoizedIsInitialized = -1;
-      @java.lang.Override
-      public final boolean isInitialized() {
-        byte isInitialized = memoizedIsInitialized;
-        if (isInitialized == 1) return true;
-        if (isInitialized == 0) return false;
-
-        memoizedIsInitialized = 1;
-        return true;
-      }
-
-      @java.lang.Override
-      public void writeTo(com.google.protobuf.CodedOutputStream output)
-                          throws java.io.IOException {
-        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
-          com.google.protobuf.GeneratedMessageV3.writeString(output, 1, code_);
-        }
-        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
-          com.google.protobuf.GeneratedMessageV3.writeString(output, 2, name_);
-        }
-        if (status_ != false) {
-          output.writeBool(3, status_);
-        }
-        getUnknownFields().writeTo(output);
-      }
-
-      @java.lang.Override
-      public int getSerializedSize() {
-        int size = memoizedSize;
-        if (size != -1) return size;
-
-        size = 0;
-        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
-          size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, code_);
-        }
-        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
-          size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, name_);
-        }
-        if (status_ != false) {
-          size += com.google.protobuf.CodedOutputStream
-            .computeBoolSize(3, status_);
-        }
-        size += getUnknownFields().getSerializedSize();
-        memoizedSize = size;
-        return size;
-      }
-
-      @java.lang.Override
-      public boolean equals(final java.lang.Object obj) {
-        if (obj == this) {
-         return true;
-        }
-        if (!(obj instanceof apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role)) {
-          return super.equals(obj);
-        }
-        apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role other = (apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role) obj;
-
-        if (!getCode()
-            .equals(other.getCode())) return false;
-        if (!getName()
-            .equals(other.getName())) return false;
-        if (getStatus()
-            != other.getStatus()) return false;
-        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-        return true;
-      }
-
-      @java.lang.Override
-      public int hashCode() {
-        if (memoizedHashCode != 0) {
-          return memoizedHashCode;
-        }
-        int hash = 41;
-        hash = (19 * hash) + getDescriptor().hashCode();
-        hash = (37 * hash) + CODE_FIELD_NUMBER;
-        hash = (53 * hash) + getCode().hashCode();
-        hash = (37 * hash) + NAME_FIELD_NUMBER;
-        hash = (53 * hash) + getName().hashCode();
-        hash = (37 * hash) + STATUS_FIELD_NUMBER;
-        hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-            getStatus());
-        hash = (29 * hash) + getUnknownFields().hashCode();
-        memoizedHashCode = hash;
-        return hash;
-      }
-
-      public static apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role parseFrom(
-          java.nio.ByteBuffer data)
-          throws com.google.protobuf.InvalidProtocolBufferException {
-        return PARSER.parseFrom(data);
-      }
-      public static apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role parseFrom(
-          java.nio.ByteBuffer data,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws com.google.protobuf.InvalidProtocolBufferException {
-        return PARSER.parseFrom(data, extensionRegistry);
-      }
-      public static apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role parseFrom(
-          com.google.protobuf.ByteString data)
-          throws com.google.protobuf.InvalidProtocolBufferException {
-        return PARSER.parseFrom(data);
-      }
-      public static apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role parseFrom(
-          com.google.protobuf.ByteString data,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws com.google.protobuf.InvalidProtocolBufferException {
-        return PARSER.parseFrom(data, extensionRegistry);
-      }
-      public static apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role parseFrom(byte[] data)
-          throws com.google.protobuf.InvalidProtocolBufferException {
-        return PARSER.parseFrom(data);
-      }
-      public static apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role parseFrom(
-          byte[] data,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws com.google.protobuf.InvalidProtocolBufferException {
-        return PARSER.parseFrom(data, extensionRegistry);
-      }
-      public static apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role parseFrom(java.io.InputStream input)
-          throws java.io.IOException {
-        return com.google.protobuf.GeneratedMessageV3
-            .parseWithIOException(PARSER, input);
-      }
-      public static apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role parseFrom(
-          java.io.InputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws java.io.IOException {
-        return com.google.protobuf.GeneratedMessageV3
-            .parseWithIOException(PARSER, input, extensionRegistry);
-      }
-
-      public static apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role parseDelimitedFrom(java.io.InputStream input)
-          throws java.io.IOException {
-        return com.google.protobuf.GeneratedMessageV3
-            .parseDelimitedWithIOException(PARSER, input);
-      }
-
-      public static apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role parseDelimitedFrom(
-          java.io.InputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws java.io.IOException {
-        return com.google.protobuf.GeneratedMessageV3
-            .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-      }
-      public static apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role parseFrom(
-          com.google.protobuf.CodedInputStream input)
-          throws java.io.IOException {
-        return com.google.protobuf.GeneratedMessageV3
-            .parseWithIOException(PARSER, input);
-      }
-      public static apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role parseFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws java.io.IOException {
-        return com.google.protobuf.GeneratedMessageV3
-            .parseWithIOException(PARSER, input, extensionRegistry);
-      }
-
-      @java.lang.Override
-      public Builder newBuilderForType() { return newBuilder(); }
-      public static Builder newBuilder() {
-        return DEFAULT_INSTANCE.toBuilder();
-      }
-      public static Builder newBuilder(apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role prototype) {
-        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-      }
-      @java.lang.Override
-      public Builder toBuilder() {
-        return this == DEFAULT_INSTANCE
-            ? new Builder() : new Builder().mergeFrom(this);
-      }
-
-      @java.lang.Override
-      protected Builder newBuilderForType(
-          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-        Builder builder = new Builder(parent);
-        return builder;
-      }
-      /**
-       * Protobuf type {@code apollo.system_rbac.CreateRoleRequest.Role}
-       */
-      public static final class Builder extends
-          com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-          // @@protoc_insertion_point(builder_implements:apollo.system_rbac.CreateRoleRequest.Role)
-          apollo.system_rbac.SystemRBACClass.CreateRoleRequest.RoleOrBuilder {
-        public static final com.google.protobuf.Descriptors.Descriptor
-            getDescriptor() {
-          return apollo.system_rbac.SystemRBACClass.internal_static_apollo_system_rbac_CreateRoleRequest_Role_descriptor;
-        }
-
-        @java.lang.Override
-        protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-            internalGetFieldAccessorTable() {
-          return apollo.system_rbac.SystemRBACClass.internal_static_apollo_system_rbac_CreateRoleRequest_Role_fieldAccessorTable
-              .ensureFieldAccessorsInitialized(
-                  apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role.class, apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role.Builder.class);
-        }
-
-        // Construct using apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role.newBuilder()
-        private Builder() {
-
-        }
-
-        private Builder(
-            com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-          super(parent);
-
-        }
-        @java.lang.Override
-        public Builder clear() {
-          super.clear();
-          bitField0_ = 0;
-          code_ = "";
-          name_ = "";
-          status_ = false;
-          return this;
-        }
-
-        @java.lang.Override
-        public com.google.protobuf.Descriptors.Descriptor
-            getDescriptorForType() {
-          return apollo.system_rbac.SystemRBACClass.internal_static_apollo_system_rbac_CreateRoleRequest_Role_descriptor;
-        }
-
-        @java.lang.Override
-        public apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role getDefaultInstanceForType() {
-          return apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role.getDefaultInstance();
-        }
-
-        @java.lang.Override
-        public apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role build() {
-          apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role result = buildPartial();
-          if (!result.isInitialized()) {
-            throw newUninitializedMessageException(result);
-          }
-          return result;
-        }
-
-        @java.lang.Override
-        public apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role buildPartial() {
-          apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role result = new apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role(this);
-          if (bitField0_ != 0) { buildPartial0(result); }
-          onBuilt();
-          return result;
-        }
-
-        private void buildPartial0(apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role result) {
-          int from_bitField0_ = bitField0_;
-          if (((from_bitField0_ & 0x00000001) != 0)) {
-            result.code_ = code_;
-          }
-          if (((from_bitField0_ & 0x00000002) != 0)) {
-            result.name_ = name_;
-          }
-          if (((from_bitField0_ & 0x00000004) != 0)) {
-            result.status_ = status_;
-          }
-        }
-
-        @java.lang.Override
-        public Builder clone() {
-          return super.clone();
-        }
-        @java.lang.Override
-        public Builder setField(
-            com.google.protobuf.Descriptors.FieldDescriptor field,
-            java.lang.Object value) {
-          return super.setField(field, value);
-        }
-        @java.lang.Override
-        public Builder clearField(
-            com.google.protobuf.Descriptors.FieldDescriptor field) {
-          return super.clearField(field);
-        }
-        @java.lang.Override
-        public Builder clearOneof(
-            com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-          return super.clearOneof(oneof);
-        }
-        @java.lang.Override
-        public Builder setRepeatedField(
-            com.google.protobuf.Descriptors.FieldDescriptor field,
-            int index, java.lang.Object value) {
-          return super.setRepeatedField(field, index, value);
-        }
-        @java.lang.Override
-        public Builder addRepeatedField(
-            com.google.protobuf.Descriptors.FieldDescriptor field,
-            java.lang.Object value) {
-          return super.addRepeatedField(field, value);
-        }
-        @java.lang.Override
-        public Builder mergeFrom(com.google.protobuf.Message other) {
-          if (other instanceof apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role) {
-            return mergeFrom((apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role)other);
-          } else {
-            super.mergeFrom(other);
-            return this;
-          }
-        }
-
-        public Builder mergeFrom(apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role other) {
-          if (other == apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role.getDefaultInstance()) return this;
-          if (!other.getCode().isEmpty()) {
-            code_ = other.code_;
-            bitField0_ |= 0x00000001;
-            onChanged();
-          }
-          if (!other.getName().isEmpty()) {
-            name_ = other.name_;
-            bitField0_ |= 0x00000002;
-            onChanged();
-          }
-          if (other.getStatus() != false) {
-            setStatus(other.getStatus());
-          }
-          this.mergeUnknownFields(other.getUnknownFields());
-          onChanged();
-          return this;
-        }
-
-        @java.lang.Override
-        public final boolean isInitialized() {
-          return true;
-        }
-
-        @java.lang.Override
-        public Builder mergeFrom(
-            com.google.protobuf.CodedInputStream input,
-            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-            throws java.io.IOException {
-          if (extensionRegistry == null) {
-            throw new java.lang.NullPointerException();
-          }
-          try {
-            boolean done = false;
-            while (!done) {
-              int tag = input.readTag();
-              switch (tag) {
-                case 0:
-                  done = true;
-                  break;
-                case 10: {
-                  code_ = input.readStringRequireUtf8();
-                  bitField0_ |= 0x00000001;
-                  break;
-                } // case 10
-                case 18: {
-                  name_ = input.readStringRequireUtf8();
-                  bitField0_ |= 0x00000002;
-                  break;
-                } // case 18
-                case 24: {
-                  status_ = input.readBool();
-                  bitField0_ |= 0x00000004;
-                  break;
-                } // case 24
-                default: {
-                  if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                    done = true; // was an endgroup tag
-                  }
-                  break;
-                } // default:
-              } // switch (tag)
-            } // while (!done)
-          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-            throw e.unwrapIOException();
-          } finally {
-            onChanged();
-          } // finally
-          return this;
-        }
-        private int bitField0_;
-
-        private java.lang.Object code_ = "";
-        /**
-         * <pre>
-         * 角色code
-         * </pre>
-         *
-         * <code>string code = 1;</code>
-         * @return The code.
-         */
-        public java.lang.String getCode() {
-          java.lang.Object ref = code_;
-          if (!(ref instanceof java.lang.String)) {
-            com.google.protobuf.ByteString bs =
-                (com.google.protobuf.ByteString) ref;
-            java.lang.String s = bs.toStringUtf8();
-            code_ = s;
-            return s;
-          } else {
-            return (java.lang.String) ref;
-          }
-        }
-        /**
-         * <pre>
-         * 角色code
-         * </pre>
-         *
-         * <code>string code = 1;</code>
-         * @return The bytes for code.
-         */
-        public com.google.protobuf.ByteString
-            getCodeBytes() {
-          java.lang.Object ref = code_;
-          if (ref instanceof String) {
-            com.google.protobuf.ByteString b = 
-                com.google.protobuf.ByteString.copyFromUtf8(
-                    (java.lang.String) ref);
-            code_ = b;
-            return b;
-          } else {
-            return (com.google.protobuf.ByteString) ref;
-          }
-        }
-        /**
-         * <pre>
-         * 角色code
-         * </pre>
-         *
-         * <code>string code = 1;</code>
-         * @param value The code to set.
-         * @return This builder for chaining.
-         */
-        public Builder setCode(
-            java.lang.String value) {
-          if (value == null) { throw new NullPointerException(); }
-          code_ = value;
-          bitField0_ |= 0x00000001;
-          onChanged();
-          return this;
-        }
-        /**
-         * <pre>
-         * 角色code
-         * </pre>
-         *
-         * <code>string code = 1;</code>
-         * @return This builder for chaining.
-         */
-        public Builder clearCode() {
-          code_ = getDefaultInstance().getCode();
-          bitField0_ = (bitField0_ & ~0x00000001);
-          onChanged();
-          return this;
-        }
-        /**
-         * <pre>
-         * 角色code
-         * </pre>
-         *
-         * <code>string code = 1;</code>
-         * @param value The bytes for code to set.
-         * @return This builder for chaining.
-         */
-        public Builder setCodeBytes(
-            com.google.protobuf.ByteString value) {
-          if (value == null) { throw new NullPointerException(); }
-          checkByteStringIsUtf8(value);
-          code_ = value;
-          bitField0_ |= 0x00000001;
-          onChanged();
-          return this;
-        }
-
-        private java.lang.Object name_ = "";
-        /**
-         * <pre>
-         * 角色名称
-         * </pre>
-         *
-         * <code>string name = 2;</code>
-         * @return The name.
-         */
-        public java.lang.String getName() {
-          java.lang.Object ref = name_;
-          if (!(ref instanceof java.lang.String)) {
-            com.google.protobuf.ByteString bs =
-                (com.google.protobuf.ByteString) ref;
-            java.lang.String s = bs.toStringUtf8();
-            name_ = s;
-            return s;
-          } else {
-            return (java.lang.String) ref;
-          }
-        }
-        /**
-         * <pre>
-         * 角色名称
-         * </pre>
-         *
-         * <code>string name = 2;</code>
-         * @return The bytes for name.
-         */
-        public com.google.protobuf.ByteString
-            getNameBytes() {
-          java.lang.Object ref = name_;
-          if (ref instanceof String) {
-            com.google.protobuf.ByteString b = 
-                com.google.protobuf.ByteString.copyFromUtf8(
-                    (java.lang.String) ref);
-            name_ = b;
-            return b;
-          } else {
-            return (com.google.protobuf.ByteString) ref;
-          }
-        }
-        /**
-         * <pre>
-         * 角色名称
-         * </pre>
-         *
-         * <code>string name = 2;</code>
-         * @param value The name to set.
-         * @return This builder for chaining.
-         */
-        public Builder setName(
-            java.lang.String value) {
-          if (value == null) { throw new NullPointerException(); }
-          name_ = value;
-          bitField0_ |= 0x00000002;
-          onChanged();
-          return this;
-        }
-        /**
-         * <pre>
-         * 角色名称
-         * </pre>
-         *
-         * <code>string name = 2;</code>
-         * @return This builder for chaining.
-         */
-        public Builder clearName() {
-          name_ = getDefaultInstance().getName();
-          bitField0_ = (bitField0_ & ~0x00000002);
-          onChanged();
-          return this;
-        }
-        /**
-         * <pre>
-         * 角色名称
-         * </pre>
-         *
-         * <code>string name = 2;</code>
-         * @param value The bytes for name to set.
-         * @return This builder for chaining.
-         */
-        public Builder setNameBytes(
-            com.google.protobuf.ByteString value) {
-          if (value == null) { throw new NullPointerException(); }
-          checkByteStringIsUtf8(value);
-          name_ = value;
-          bitField0_ |= 0x00000002;
-          onChanged();
-          return this;
-        }
-
-        private boolean status_ ;
-        /**
-         * <pre>
-         * 角色状态
-         * </pre>
-         *
-         * <code>bool status = 3;</code>
-         * @return The status.
-         */
-        @java.lang.Override
-        public boolean getStatus() {
-          return status_;
-        }
-        /**
-         * <pre>
-         * 角色状态
-         * </pre>
-         *
-         * <code>bool status = 3;</code>
-         * @param value The status to set.
-         * @return This builder for chaining.
-         */
-        public Builder setStatus(boolean value) {
-
-          status_ = value;
-          bitField0_ |= 0x00000004;
-          onChanged();
-          return this;
-        }
-        /**
-         * <pre>
-         * 角色状态
-         * </pre>
-         *
-         * <code>bool status = 3;</code>
-         * @return This builder for chaining.
-         */
-        public Builder clearStatus() {
-          bitField0_ = (bitField0_ & ~0x00000004);
-          status_ = false;
-          onChanged();
-          return this;
-        }
-        @java.lang.Override
-        public final Builder setUnknownFields(
-            final com.google.protobuf.UnknownFieldSet unknownFields) {
-          return super.setUnknownFields(unknownFields);
-        }
-
-        @java.lang.Override
-        public final Builder mergeUnknownFields(
-            final com.google.protobuf.UnknownFieldSet unknownFields) {
-          return super.mergeUnknownFields(unknownFields);
-        }
-
-
-        // @@protoc_insertion_point(builder_scope:apollo.system_rbac.CreateRoleRequest.Role)
-      }
-
-      // @@protoc_insertion_point(class_scope:apollo.system_rbac.CreateRoleRequest.Role)
-      private static final apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role DEFAULT_INSTANCE;
-      static {
-        DEFAULT_INSTANCE = new apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role();
-      }
-
-      public static apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role getDefaultInstance() {
-        return DEFAULT_INSTANCE;
-      }
-
-      private static final com.google.protobuf.Parser<Role>
-          PARSER = new com.google.protobuf.AbstractParser<Role>() {
-        @java.lang.Override
-        public Role parsePartialFrom(
-            com.google.protobuf.CodedInputStream input,
-            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-            throws com.google.protobuf.InvalidProtocolBufferException {
-          Builder builder = newBuilder();
-          try {
-            builder.mergeFrom(input, extensionRegistry);
-          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-            throw e.setUnfinishedMessage(builder.buildPartial());
-          } catch (com.google.protobuf.UninitializedMessageException e) {
-            throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-          } catch (java.io.IOException e) {
-            throw new com.google.protobuf.InvalidProtocolBufferException(e)
-                .setUnfinishedMessage(builder.buildPartial());
-          }
-          return builder.buildPartial();
-        }
-      };
-
-      public static com.google.protobuf.Parser<Role> parser() {
-        return PARSER;
-      }
-
-      @java.lang.Override
-      public com.google.protobuf.Parser<Role> getParserForType() {
-        return PARSER;
-      }
-
-      @java.lang.Override
-      public apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role getDefaultInstanceForType() {
-        return DEFAULT_INSTANCE;
-      }
-
     }
 
     public interface ResourceOrBuilder extends
@@ -3876,15 +3001,50 @@ public final class SystemRBACClass {
 
     }
 
-    public static final int ORG_CODE_FIELD_NUMBER = 1;
+    public static final int CODE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object code_ = "";
+    /**
+     * <code>string code = 1;</code>
+     * @return The code.
+     */
+    @java.lang.Override
+    public java.lang.String getCode() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        code_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string code = 1;</code>
+     * @return The bytes for code.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCodeBytes() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        code_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int ORG_CODE_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private volatile java.lang.Object orgCode_ = "";
     /**
-     * <pre>
-     * 机构code。目前版本默认为global
-     * </pre>
-     *
-     * <code>string org_code = 1;</code>
+     * <code>string org_code = 2;</code>
      * @return The orgCode.
      */
     @java.lang.Override
@@ -3901,11 +3061,7 @@ public final class SystemRBACClass {
       }
     }
     /**
-     * <pre>
-     * 机构code。目前版本默认为global
-     * </pre>
-     *
-     * <code>string org_code = 1;</code>
+     * <code>string org_code = 2;</code>
      * @return The bytes for orgCode.
      */
     @java.lang.Override
@@ -3921,32 +3077,6 @@ public final class SystemRBACClass {
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
-    }
-
-    public static final int ROLE_FIELD_NUMBER = 2;
-    private apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role role_;
-    /**
-     * <code>.apollo.system_rbac.CreateRoleRequest.Role role = 2;</code>
-     * @return Whether the role field is set.
-     */
-    @java.lang.Override
-    public boolean hasRole() {
-      return role_ != null;
-    }
-    /**
-     * <code>.apollo.system_rbac.CreateRoleRequest.Role role = 2;</code>
-     * @return The role.
-     */
-    @java.lang.Override
-    public apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role getRole() {
-      return role_ == null ? apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role.getDefaultInstance() : role_;
-    }
-    /**
-     * <code>.apollo.system_rbac.CreateRoleRequest.Role role = 2;</code>
-     */
-    @java.lang.Override
-    public apollo.system_rbac.SystemRBACClass.CreateRoleRequest.RoleOrBuilder getRoleOrBuilder() {
-      return role_ == null ? apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role.getDefaultInstance() : role_;
     }
 
     public static final int RESOURCES_FIELD_NUMBER = 4;
@@ -4024,11 +3154,11 @@ public final class SystemRBACClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(orgCode_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, orgCode_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, code_);
       }
-      if (role_ != null) {
-        output.writeMessage(2, getRole());
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(orgCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, orgCode_);
       }
       for (int i = 0; i < resources_.size(); i++) {
         output.writeMessage(4, resources_.get(i));
@@ -4042,12 +3172,11 @@ public final class SystemRBACClass {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(orgCode_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, orgCode_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, code_);
       }
-      if (role_ != null) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, getRole());
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(orgCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, orgCode_);
       }
       for (int i = 0; i < resources_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
@@ -4068,13 +3197,10 @@ public final class SystemRBACClass {
       }
       apollo.system_rbac.SystemRBACClass.CreateRoleRequest other = (apollo.system_rbac.SystemRBACClass.CreateRoleRequest) obj;
 
+      if (!getCode()
+          .equals(other.getCode())) return false;
       if (!getOrgCode()
           .equals(other.getOrgCode())) return false;
-      if (hasRole() != other.hasRole()) return false;
-      if (hasRole()) {
-        if (!getRole()
-            .equals(other.getRole())) return false;
-      }
       if (!getResourcesList()
           .equals(other.getResourcesList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -4088,12 +3214,10 @@ public final class SystemRBACClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getCode().hashCode();
       hash = (37 * hash) + ORG_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getOrgCode().hashCode();
-      if (hasRole()) {
-        hash = (37 * hash) + ROLE_FIELD_NUMBER;
-        hash = (53 * hash) + getRole().hashCode();
-      }
       if (getResourcesCount() > 0) {
         hash = (37 * hash) + RESOURCES_FIELD_NUMBER;
         hash = (53 * hash) + getResourcesList().hashCode();
@@ -4233,12 +3357,8 @@ public final class SystemRBACClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        code_ = "";
         orgCode_ = "";
-        role_ = null;
-        if (roleBuilder_ != null) {
-          roleBuilder_.dispose();
-          roleBuilder_ = null;
-        }
         if (resourcesBuilder_ == null) {
           resources_ = java.util.Collections.emptyList();
         } else {
@@ -4293,12 +3413,10 @@ public final class SystemRBACClass {
       private void buildPartial0(apollo.system_rbac.SystemRBACClass.CreateRoleRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.orgCode_ = orgCode_;
+          result.code_ = code_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.role_ = roleBuilder_ == null
-              ? role_
-              : roleBuilder_.build();
+          result.orgCode_ = orgCode_;
         }
       }
 
@@ -4346,13 +3464,15 @@ public final class SystemRBACClass {
 
       public Builder mergeFrom(apollo.system_rbac.SystemRBACClass.CreateRoleRequest other) {
         if (other == apollo.system_rbac.SystemRBACClass.CreateRoleRequest.getDefaultInstance()) return this;
-        if (!other.getOrgCode().isEmpty()) {
-          orgCode_ = other.orgCode_;
+        if (!other.getCode().isEmpty()) {
+          code_ = other.code_;
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (other.hasRole()) {
-          mergeRole(other.getRole());
+        if (!other.getOrgCode().isEmpty()) {
+          orgCode_ = other.orgCode_;
+          bitField0_ |= 0x00000002;
+          onChanged();
         }
         if (resourcesBuilder_ == null) {
           if (!other.resources_.isEmpty()) {
@@ -4407,14 +3527,12 @@ public final class SystemRBACClass {
                 done = true;
                 break;
               case 10: {
-                orgCode_ = input.readStringRequireUtf8();
+                code_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
               case 18: {
-                input.readMessage(
-                    getRoleFieldBuilder().getBuilder(),
-                    extensionRegistry);
+                orgCode_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
@@ -4448,13 +3566,81 @@ public final class SystemRBACClass {
       }
       private int bitField0_;
 
+      private java.lang.Object code_ = "";
+      /**
+       * <code>string code = 1;</code>
+       * @return The code.
+       */
+      public java.lang.String getCode() {
+        java.lang.Object ref = code_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          code_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string code = 1;</code>
+       * @return The bytes for code.
+       */
+      public com.google.protobuf.ByteString
+          getCodeBytes() {
+        java.lang.Object ref = code_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          code_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string code = 1;</code>
+       * @param value The code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        code_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string code = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCode() {
+        code_ = getDefaultInstance().getCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string code = 1;</code>
+       * @param value The bytes for code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        code_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
       private java.lang.Object orgCode_ = "";
       /**
-       * <pre>
-       * 机构code。目前版本默认为global
-       * </pre>
-       *
-       * <code>string org_code = 1;</code>
+       * <code>string org_code = 2;</code>
        * @return The orgCode.
        */
       public java.lang.String getOrgCode() {
@@ -4470,11 +3656,7 @@ public final class SystemRBACClass {
         }
       }
       /**
-       * <pre>
-       * 机构code。目前版本默认为global
-       * </pre>
-       *
-       * <code>string org_code = 1;</code>
+       * <code>string org_code = 2;</code>
        * @return The bytes for orgCode.
        */
       public com.google.protobuf.ByteString
@@ -4491,11 +3673,7 @@ public final class SystemRBACClass {
         }
       }
       /**
-       * <pre>
-       * 机构code。目前版本默认为global
-       * </pre>
-       *
-       * <code>string org_code = 1;</code>
+       * <code>string org_code = 2;</code>
        * @param value The orgCode to set.
        * @return This builder for chaining.
        */
@@ -4503,30 +3681,22 @@ public final class SystemRBACClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         orgCode_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <pre>
-       * 机构code。目前版本默认为global
-       * </pre>
-       *
-       * <code>string org_code = 1;</code>
+       * <code>string org_code = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearOrgCode() {
         orgCode_ = getDefaultInstance().getOrgCode();
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
       /**
-       * <pre>
-       * 机构code。目前版本默认为global
-       * </pre>
-       *
-       * <code>string org_code = 1;</code>
+       * <code>string org_code = 2;</code>
        * @param value The bytes for orgCode to set.
        * @return This builder for chaining.
        */
@@ -4535,128 +3705,9 @@ public final class SystemRBACClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         orgCode_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-
-      private apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role role_;
-      private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role, apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role.Builder, apollo.system_rbac.SystemRBACClass.CreateRoleRequest.RoleOrBuilder> roleBuilder_;
-      /**
-       * <code>.apollo.system_rbac.CreateRoleRequest.Role role = 2;</code>
-       * @return Whether the role field is set.
-       */
-      public boolean hasRole() {
-        return ((bitField0_ & 0x00000002) != 0);
-      }
-      /**
-       * <code>.apollo.system_rbac.CreateRoleRequest.Role role = 2;</code>
-       * @return The role.
-       */
-      public apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role getRole() {
-        if (roleBuilder_ == null) {
-          return role_ == null ? apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role.getDefaultInstance() : role_;
-        } else {
-          return roleBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.apollo.system_rbac.CreateRoleRequest.Role role = 2;</code>
-       */
-      public Builder setRole(apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role value) {
-        if (roleBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          role_ = value;
-        } else {
-          roleBuilder_.setMessage(value);
-        }
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
-      }
-      /**
-       * <code>.apollo.system_rbac.CreateRoleRequest.Role role = 2;</code>
-       */
-      public Builder setRole(
-          apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role.Builder builderForValue) {
-        if (roleBuilder_ == null) {
-          role_ = builderForValue.build();
-        } else {
-          roleBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.apollo.system_rbac.CreateRoleRequest.Role role = 2;</code>
-       */
-      public Builder mergeRole(apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role value) {
-        if (roleBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
-            role_ != null &&
-            role_ != apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role.getDefaultInstance()) {
-            getRoleBuilder().mergeFrom(value);
-          } else {
-            role_ = value;
-          }
-        } else {
-          roleBuilder_.mergeFrom(value);
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.apollo.system_rbac.CreateRoleRequest.Role role = 2;</code>
-       */
-      public Builder clearRole() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        role_ = null;
-        if (roleBuilder_ != null) {
-          roleBuilder_.dispose();
-          roleBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.apollo.system_rbac.CreateRoleRequest.Role role = 2;</code>
-       */
-      public apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role.Builder getRoleBuilder() {
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return getRoleFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.apollo.system_rbac.CreateRoleRequest.Role role = 2;</code>
-       */
-      public apollo.system_rbac.SystemRBACClass.CreateRoleRequest.RoleOrBuilder getRoleOrBuilder() {
-        if (roleBuilder_ != null) {
-          return roleBuilder_.getMessageOrBuilder();
-        } else {
-          return role_ == null ?
-              apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role.getDefaultInstance() : role_;
-        }
-      }
-      /**
-       * <code>.apollo.system_rbac.CreateRoleRequest.Role role = 2;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role, apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role.Builder, apollo.system_rbac.SystemRBACClass.CreateRoleRequest.RoleOrBuilder> 
-          getRoleFieldBuilder() {
-        if (roleBuilder_ == null) {
-          roleBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-              apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role, apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Role.Builder, apollo.system_rbac.SystemRBACClass.CreateRoleRequest.RoleOrBuilder>(
-                  getRole(),
-                  getParentForChildren(),
-                  isClean());
-          role_ = null;
-        }
-        return roleBuilder_;
       }
 
       private java.util.List<apollo.system_rbac.SystemRBACClass.CreateRoleRequest.Resource> resources_ =
@@ -5063,20 +4114,20 @@ public final class SystemRBACClass {
      * 角色code
      * </pre>
      *
-     * <code>string role_code = 2;</code>
-     * @return The roleCode.
+     * <code>string code = 2;</code>
+     * @return The code.
      */
-    java.lang.String getRoleCode();
+    java.lang.String getCode();
     /**
      * <pre>
      * 角色code
      * </pre>
      *
-     * <code>string role_code = 2;</code>
-     * @return The bytes for roleCode.
+     * <code>string code = 2;</code>
+     * @return The bytes for code.
      */
     com.google.protobuf.ByteString
-        getRoleCodeBytes();
+        getCodeBytes();
   }
   /**
    * Protobuf type {@code apollo.system_rbac.DeleteRoleRequest}
@@ -5092,7 +4143,7 @@ public final class SystemRBACClass {
     }
     private DeleteRoleRequest() {
       orgCode_ = "";
-      roleCode_ = "";
+      code_ = "";
     }
 
     @java.lang.Override
@@ -5162,27 +4213,27 @@ public final class SystemRBACClass {
       }
     }
 
-    public static final int ROLE_CODE_FIELD_NUMBER = 2;
+    public static final int CODE_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object roleCode_ = "";
+    private volatile java.lang.Object code_ = "";
     /**
      * <pre>
      * 角色code
      * </pre>
      *
-     * <code>string role_code = 2;</code>
-     * @return The roleCode.
+     * <code>string code = 2;</code>
+     * @return The code.
      */
     @java.lang.Override
-    public java.lang.String getRoleCode() {
-      java.lang.Object ref = roleCode_;
+    public java.lang.String getCode() {
+      java.lang.Object ref = code_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        roleCode_ = s;
+        code_ = s;
         return s;
       }
     }
@@ -5191,18 +4242,18 @@ public final class SystemRBACClass {
      * 角色code
      * </pre>
      *
-     * <code>string role_code = 2;</code>
-     * @return The bytes for roleCode.
+     * <code>string code = 2;</code>
+     * @return The bytes for code.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getRoleCodeBytes() {
-      java.lang.Object ref = roleCode_;
+        getCodeBytes() {
+      java.lang.Object ref = code_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        roleCode_ = b;
+        code_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -5226,8 +4277,8 @@ public final class SystemRBACClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(orgCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, orgCode_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(roleCode_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, roleCode_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, code_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -5241,8 +4292,8 @@ public final class SystemRBACClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(orgCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, orgCode_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(roleCode_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, roleCode_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, code_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -5261,8 +4312,8 @@ public final class SystemRBACClass {
 
       if (!getOrgCode()
           .equals(other.getOrgCode())) return false;
-      if (!getRoleCode()
-          .equals(other.getRoleCode())) return false;
+      if (!getCode()
+          .equals(other.getCode())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -5276,8 +4327,8 @@ public final class SystemRBACClass {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + ORG_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getOrgCode().hashCode();
-      hash = (37 * hash) + ROLE_CODE_FIELD_NUMBER;
-      hash = (53 * hash) + getRoleCode().hashCode();
+      hash = (37 * hash) + CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getCode().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -5410,7 +4461,7 @@ public final class SystemRBACClass {
         super.clear();
         bitField0_ = 0;
         orgCode_ = "";
-        roleCode_ = "";
+        code_ = "";
         return this;
       }
 
@@ -5448,7 +4499,7 @@ public final class SystemRBACClass {
           result.orgCode_ = orgCode_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.roleCode_ = roleCode_;
+          result.code_ = code_;
         }
       }
 
@@ -5501,8 +4552,8 @@ public final class SystemRBACClass {
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (!other.getRoleCode().isEmpty()) {
-          roleCode_ = other.roleCode_;
+        if (!other.getCode().isEmpty()) {
+          code_ = other.code_;
           bitField0_ |= 0x00000002;
           onChanged();
         }
@@ -5538,7 +4589,7 @@ public final class SystemRBACClass {
                 break;
               } // case 10
               case 18: {
-                roleCode_ = input.readStringRequireUtf8();
+                code_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
@@ -5651,22 +4702,22 @@ public final class SystemRBACClass {
         return this;
       }
 
-      private java.lang.Object roleCode_ = "";
+      private java.lang.Object code_ = "";
       /**
        * <pre>
        * 角色code
        * </pre>
        *
-       * <code>string role_code = 2;</code>
-       * @return The roleCode.
+       * <code>string code = 2;</code>
+       * @return The code.
        */
-      public java.lang.String getRoleCode() {
-        java.lang.Object ref = roleCode_;
+      public java.lang.String getCode() {
+        java.lang.Object ref = code_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          roleCode_ = s;
+          code_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -5677,17 +4728,17 @@ public final class SystemRBACClass {
        * 角色code
        * </pre>
        *
-       * <code>string role_code = 2;</code>
-       * @return The bytes for roleCode.
+       * <code>string code = 2;</code>
+       * @return The bytes for code.
        */
       public com.google.protobuf.ByteString
-          getRoleCodeBytes() {
-        java.lang.Object ref = roleCode_;
+          getCodeBytes() {
+        java.lang.Object ref = code_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          roleCode_ = b;
+          code_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -5698,14 +4749,14 @@ public final class SystemRBACClass {
        * 角色code
        * </pre>
        *
-       * <code>string role_code = 2;</code>
-       * @param value The roleCode to set.
+       * <code>string code = 2;</code>
+       * @param value The code to set.
        * @return This builder for chaining.
        */
-      public Builder setRoleCode(
+      public Builder setCode(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        roleCode_ = value;
+        code_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
@@ -5715,11 +4766,11 @@ public final class SystemRBACClass {
        * 角色code
        * </pre>
        *
-       * <code>string role_code = 2;</code>
+       * <code>string code = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearRoleCode() {
-        roleCode_ = getDefaultInstance().getRoleCode();
+      public Builder clearCode() {
+        code_ = getDefaultInstance().getCode();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
@@ -5729,15 +4780,15 @@ public final class SystemRBACClass {
        * 角色code
        * </pre>
        *
-       * <code>string role_code = 2;</code>
-       * @param value The bytes for roleCode to set.
+       * <code>string code = 2;</code>
+       * @param value The bytes for code to set.
        * @return This builder for chaining.
        */
-      public Builder setRoleCodeBytes(
+      public Builder setCodeBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        roleCode_ = value;
+        code_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
@@ -14137,16 +13188,16 @@ public final class SystemRBACClass {
         getOrgCodeBytes();
 
     /**
-     * <code>string role_code = 2;</code>
-     * @return The roleCode.
+     * <code>string code = 2;</code>
+     * @return The code.
      */
-    java.lang.String getRoleCode();
+    java.lang.String getCode();
     /**
-     * <code>string role_code = 2;</code>
-     * @return The bytes for roleCode.
+     * <code>string code = 2;</code>
+     * @return The bytes for code.
      */
     com.google.protobuf.ByteString
-        getRoleCodeBytes();
+        getCodeBytes();
 
     /**
      * <pre>
@@ -14172,7 +13223,7 @@ public final class SystemRBACClass {
     }
     private EnableRoleRequest() {
       orgCode_ = "";
-      roleCode_ = "";
+      code_ = "";
     }
 
     @java.lang.Override
@@ -14234,39 +13285,39 @@ public final class SystemRBACClass {
       }
     }
 
-    public static final int ROLE_CODE_FIELD_NUMBER = 2;
+    public static final int CODE_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object roleCode_ = "";
+    private volatile java.lang.Object code_ = "";
     /**
-     * <code>string role_code = 2;</code>
-     * @return The roleCode.
+     * <code>string code = 2;</code>
+     * @return The code.
      */
     @java.lang.Override
-    public java.lang.String getRoleCode() {
-      java.lang.Object ref = roleCode_;
+    public java.lang.String getCode() {
+      java.lang.Object ref = code_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        roleCode_ = s;
+        code_ = s;
         return s;
       }
     }
     /**
-     * <code>string role_code = 2;</code>
-     * @return The bytes for roleCode.
+     * <code>string code = 2;</code>
+     * @return The bytes for code.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getRoleCodeBytes() {
-      java.lang.Object ref = roleCode_;
+        getCodeBytes() {
+      java.lang.Object ref = code_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        roleCode_ = b;
+        code_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -14305,8 +13356,8 @@ public final class SystemRBACClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(orgCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, orgCode_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(roleCode_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, roleCode_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, code_);
       }
       if (enabled_ != false) {
         output.writeBool(3, enabled_);
@@ -14323,8 +13374,8 @@ public final class SystemRBACClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(orgCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, orgCode_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(roleCode_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, roleCode_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, code_);
       }
       if (enabled_ != false) {
         size += com.google.protobuf.CodedOutputStream
@@ -14347,8 +13398,8 @@ public final class SystemRBACClass {
 
       if (!getOrgCode()
           .equals(other.getOrgCode())) return false;
-      if (!getRoleCode()
-          .equals(other.getRoleCode())) return false;
+      if (!getCode()
+          .equals(other.getCode())) return false;
       if (getEnabled()
           != other.getEnabled()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -14364,8 +13415,8 @@ public final class SystemRBACClass {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + ORG_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getOrgCode().hashCode();
-      hash = (37 * hash) + ROLE_CODE_FIELD_NUMBER;
-      hash = (53 * hash) + getRoleCode().hashCode();
+      hash = (37 * hash) + CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getCode().hashCode();
       hash = (37 * hash) + ENABLED_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getEnabled());
@@ -14501,7 +13552,7 @@ public final class SystemRBACClass {
         super.clear();
         bitField0_ = 0;
         orgCode_ = "";
-        roleCode_ = "";
+        code_ = "";
         enabled_ = false;
         return this;
       }
@@ -14540,7 +13591,7 @@ public final class SystemRBACClass {
           result.orgCode_ = orgCode_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.roleCode_ = roleCode_;
+          result.code_ = code_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.enabled_ = enabled_;
@@ -14596,8 +13647,8 @@ public final class SystemRBACClass {
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (!other.getRoleCode().isEmpty()) {
-          roleCode_ = other.roleCode_;
+        if (!other.getCode().isEmpty()) {
+          code_ = other.code_;
           bitField0_ |= 0x00000002;
           onChanged();
         }
@@ -14636,7 +13687,7 @@ public final class SystemRBACClass {
                 break;
               } // case 10
               case 18: {
-                roleCode_ = input.readStringRequireUtf8();
+                code_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
@@ -14734,73 +13785,73 @@ public final class SystemRBACClass {
         return this;
       }
 
-      private java.lang.Object roleCode_ = "";
+      private java.lang.Object code_ = "";
       /**
-       * <code>string role_code = 2;</code>
-       * @return The roleCode.
+       * <code>string code = 2;</code>
+       * @return The code.
        */
-      public java.lang.String getRoleCode() {
-        java.lang.Object ref = roleCode_;
+      public java.lang.String getCode() {
+        java.lang.Object ref = code_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          roleCode_ = s;
+          code_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
         }
       }
       /**
-       * <code>string role_code = 2;</code>
-       * @return The bytes for roleCode.
+       * <code>string code = 2;</code>
+       * @return The bytes for code.
        */
       public com.google.protobuf.ByteString
-          getRoleCodeBytes() {
-        java.lang.Object ref = roleCode_;
+          getCodeBytes() {
+        java.lang.Object ref = code_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          roleCode_ = b;
+          code_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
         }
       }
       /**
-       * <code>string role_code = 2;</code>
-       * @param value The roleCode to set.
+       * <code>string code = 2;</code>
+       * @param value The code to set.
        * @return This builder for chaining.
        */
-      public Builder setRoleCode(
+      public Builder setCode(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        roleCode_ = value;
+        code_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>string role_code = 2;</code>
+       * <code>string code = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearRoleCode() {
-        roleCode_ = getDefaultInstance().getRoleCode();
+      public Builder clearCode() {
+        code_ = getDefaultInstance().getCode();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
       /**
-       * <code>string role_code = 2;</code>
-       * @param value The bytes for roleCode to set.
+       * <code>string code = 2;</code>
+       * @param value The bytes for code to set.
        * @return This builder for chaining.
        */
-      public Builder setRoleCodeBytes(
+      public Builder setCodeBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        roleCode_ = value;
+        code_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
@@ -14913,6 +13964,4246 @@ public final class SystemRBACClass {
 
   }
 
+  public interface DeleteResourceRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.system_rbac.DeleteResourceRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string code = 1;</code>
+     * @return The code.
+     */
+    java.lang.String getCode();
+    /**
+     * <code>string code = 1;</code>
+     * @return The bytes for code.
+     */
+    com.google.protobuf.ByteString
+        getCodeBytes();
+
+    /**
+     * <code>string org_code = 2;</code>
+     * @return The orgCode.
+     */
+    java.lang.String getOrgCode();
+    /**
+     * <code>string org_code = 2;</code>
+     * @return The bytes for orgCode.
+     */
+    com.google.protobuf.ByteString
+        getOrgCodeBytes();
+  }
+  /**
+   * Protobuf type {@code apollo.system_rbac.DeleteResourceRequest}
+   */
+  public static final class DeleteResourceRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.system_rbac.DeleteResourceRequest)
+      DeleteResourceRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use DeleteResourceRequest.newBuilder() to construct.
+    private DeleteResourceRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private DeleteResourceRequest() {
+      code_ = "";
+      orgCode_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new DeleteResourceRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.system_rbac.SystemRBACClass.internal_static_apollo_system_rbac_DeleteResourceRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.system_rbac.SystemRBACClass.internal_static_apollo_system_rbac_DeleteResourceRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.system_rbac.SystemRBACClass.DeleteResourceRequest.class, apollo.system_rbac.SystemRBACClass.DeleteResourceRequest.Builder.class);
+    }
+
+    public static final int CODE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object code_ = "";
+    /**
+     * <code>string code = 1;</code>
+     * @return The code.
+     */
+    @java.lang.Override
+    public java.lang.String getCode() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        code_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string code = 1;</code>
+     * @return The bytes for code.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCodeBytes() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        code_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int ORG_CODE_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object orgCode_ = "";
+    /**
+     * <code>string org_code = 2;</code>
+     * @return The orgCode.
+     */
+    @java.lang.Override
+    public java.lang.String getOrgCode() {
+      java.lang.Object ref = orgCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        orgCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string org_code = 2;</code>
+     * @return The bytes for orgCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getOrgCodeBytes() {
+      java.lang.Object ref = orgCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        orgCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, code_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(orgCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, orgCode_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, code_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(orgCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, orgCode_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.system_rbac.SystemRBACClass.DeleteResourceRequest)) {
+        return super.equals(obj);
+      }
+      apollo.system_rbac.SystemRBACClass.DeleteResourceRequest other = (apollo.system_rbac.SystemRBACClass.DeleteResourceRequest) obj;
+
+      if (!getCode()
+          .equals(other.getCode())) return false;
+      if (!getOrgCode()
+          .equals(other.getOrgCode())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getCode().hashCode();
+      hash = (37 * hash) + ORG_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getOrgCode().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.system_rbac.SystemRBACClass.DeleteResourceRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.system_rbac.SystemRBACClass.DeleteResourceRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.system_rbac.SystemRBACClass.DeleteResourceRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.system_rbac.SystemRBACClass.DeleteResourceRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.system_rbac.SystemRBACClass.DeleteResourceRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.system_rbac.SystemRBACClass.DeleteResourceRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.system_rbac.SystemRBACClass.DeleteResourceRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.system_rbac.SystemRBACClass.DeleteResourceRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.system_rbac.SystemRBACClass.DeleteResourceRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.system_rbac.SystemRBACClass.DeleteResourceRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.system_rbac.SystemRBACClass.DeleteResourceRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.system_rbac.SystemRBACClass.DeleteResourceRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.system_rbac.SystemRBACClass.DeleteResourceRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.system_rbac.DeleteResourceRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.system_rbac.DeleteResourceRequest)
+        apollo.system_rbac.SystemRBACClass.DeleteResourceRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.system_rbac.SystemRBACClass.internal_static_apollo_system_rbac_DeleteResourceRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.system_rbac.SystemRBACClass.internal_static_apollo_system_rbac_DeleteResourceRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.system_rbac.SystemRBACClass.DeleteResourceRequest.class, apollo.system_rbac.SystemRBACClass.DeleteResourceRequest.Builder.class);
+      }
+
+      // Construct using apollo.system_rbac.SystemRBACClass.DeleteResourceRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        code_ = "";
+        orgCode_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.system_rbac.SystemRBACClass.internal_static_apollo_system_rbac_DeleteResourceRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.system_rbac.SystemRBACClass.DeleteResourceRequest getDefaultInstanceForType() {
+        return apollo.system_rbac.SystemRBACClass.DeleteResourceRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.system_rbac.SystemRBACClass.DeleteResourceRequest build() {
+        apollo.system_rbac.SystemRBACClass.DeleteResourceRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.system_rbac.SystemRBACClass.DeleteResourceRequest buildPartial() {
+        apollo.system_rbac.SystemRBACClass.DeleteResourceRequest result = new apollo.system_rbac.SystemRBACClass.DeleteResourceRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.system_rbac.SystemRBACClass.DeleteResourceRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.code_ = code_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.orgCode_ = orgCode_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.system_rbac.SystemRBACClass.DeleteResourceRequest) {
+          return mergeFrom((apollo.system_rbac.SystemRBACClass.DeleteResourceRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.system_rbac.SystemRBACClass.DeleteResourceRequest other) {
+        if (other == apollo.system_rbac.SystemRBACClass.DeleteResourceRequest.getDefaultInstance()) return this;
+        if (!other.getCode().isEmpty()) {
+          code_ = other.code_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getOrgCode().isEmpty()) {
+          orgCode_ = other.orgCode_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                code_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                orgCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object code_ = "";
+      /**
+       * <code>string code = 1;</code>
+       * @return The code.
+       */
+      public java.lang.String getCode() {
+        java.lang.Object ref = code_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          code_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string code = 1;</code>
+       * @return The bytes for code.
+       */
+      public com.google.protobuf.ByteString
+          getCodeBytes() {
+        java.lang.Object ref = code_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          code_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string code = 1;</code>
+       * @param value The code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        code_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string code = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCode() {
+        code_ = getDefaultInstance().getCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string code = 1;</code>
+       * @param value The bytes for code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        code_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object orgCode_ = "";
+      /**
+       * <code>string org_code = 2;</code>
+       * @return The orgCode.
+       */
+      public java.lang.String getOrgCode() {
+        java.lang.Object ref = orgCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          orgCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string org_code = 2;</code>
+       * @return The bytes for orgCode.
+       */
+      public com.google.protobuf.ByteString
+          getOrgCodeBytes() {
+        java.lang.Object ref = orgCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          orgCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string org_code = 2;</code>
+       * @param value The orgCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOrgCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        orgCode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string org_code = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOrgCode() {
+        orgCode_ = getDefaultInstance().getOrgCode();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string org_code = 2;</code>
+       * @param value The bytes for orgCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOrgCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        orgCode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.system_rbac.DeleteResourceRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.system_rbac.DeleteResourceRequest)
+    private static final apollo.system_rbac.SystemRBACClass.DeleteResourceRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.system_rbac.SystemRBACClass.DeleteResourceRequest();
+    }
+
+    public static apollo.system_rbac.SystemRBACClass.DeleteResourceRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<DeleteResourceRequest>
+        PARSER = new com.google.protobuf.AbstractParser<DeleteResourceRequest>() {
+      @java.lang.Override
+      public DeleteResourceRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<DeleteResourceRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<DeleteResourceRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.system_rbac.SystemRBACClass.DeleteResourceRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface EnableResourceRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.system_rbac.EnableResourceRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string code = 1;</code>
+     * @return The code.
+     */
+    java.lang.String getCode();
+    /**
+     * <code>string code = 1;</code>
+     * @return The bytes for code.
+     */
+    com.google.protobuf.ByteString
+        getCodeBytes();
+
+    /**
+     * <code>string org_code = 2;</code>
+     * @return The orgCode.
+     */
+    java.lang.String getOrgCode();
+    /**
+     * <code>string org_code = 2;</code>
+     * @return The bytes for orgCode.
+     */
+    com.google.protobuf.ByteString
+        getOrgCodeBytes();
+
+    /**
+     * <code>bool enabled = 3;</code>
+     * @return The enabled.
+     */
+    boolean getEnabled();
+  }
+  /**
+   * Protobuf type {@code apollo.system_rbac.EnableResourceRequest}
+   */
+  public static final class EnableResourceRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.system_rbac.EnableResourceRequest)
+      EnableResourceRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use EnableResourceRequest.newBuilder() to construct.
+    private EnableResourceRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private EnableResourceRequest() {
+      code_ = "";
+      orgCode_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new EnableResourceRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.system_rbac.SystemRBACClass.internal_static_apollo_system_rbac_EnableResourceRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.system_rbac.SystemRBACClass.internal_static_apollo_system_rbac_EnableResourceRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.system_rbac.SystemRBACClass.EnableResourceRequest.class, apollo.system_rbac.SystemRBACClass.EnableResourceRequest.Builder.class);
+    }
+
+    public static final int CODE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object code_ = "";
+    /**
+     * <code>string code = 1;</code>
+     * @return The code.
+     */
+    @java.lang.Override
+    public java.lang.String getCode() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        code_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string code = 1;</code>
+     * @return The bytes for code.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCodeBytes() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        code_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int ORG_CODE_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object orgCode_ = "";
+    /**
+     * <code>string org_code = 2;</code>
+     * @return The orgCode.
+     */
+    @java.lang.Override
+    public java.lang.String getOrgCode() {
+      java.lang.Object ref = orgCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        orgCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string org_code = 2;</code>
+     * @return The bytes for orgCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getOrgCodeBytes() {
+      java.lang.Object ref = orgCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        orgCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int ENABLED_FIELD_NUMBER = 3;
+    private boolean enabled_ = false;
+    /**
+     * <code>bool enabled = 3;</code>
+     * @return The enabled.
+     */
+    @java.lang.Override
+    public boolean getEnabled() {
+      return enabled_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, code_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(orgCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, orgCode_);
+      }
+      if (enabled_ != false) {
+        output.writeBool(3, enabled_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, code_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(orgCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, orgCode_);
+      }
+      if (enabled_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(3, enabled_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.system_rbac.SystemRBACClass.EnableResourceRequest)) {
+        return super.equals(obj);
+      }
+      apollo.system_rbac.SystemRBACClass.EnableResourceRequest other = (apollo.system_rbac.SystemRBACClass.EnableResourceRequest) obj;
+
+      if (!getCode()
+          .equals(other.getCode())) return false;
+      if (!getOrgCode()
+          .equals(other.getOrgCode())) return false;
+      if (getEnabled()
+          != other.getEnabled()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getCode().hashCode();
+      hash = (37 * hash) + ORG_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getOrgCode().hashCode();
+      hash = (37 * hash) + ENABLED_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getEnabled());
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.system_rbac.SystemRBACClass.EnableResourceRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.system_rbac.SystemRBACClass.EnableResourceRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.system_rbac.SystemRBACClass.EnableResourceRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.system_rbac.SystemRBACClass.EnableResourceRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.system_rbac.SystemRBACClass.EnableResourceRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.system_rbac.SystemRBACClass.EnableResourceRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.system_rbac.SystemRBACClass.EnableResourceRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.system_rbac.SystemRBACClass.EnableResourceRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.system_rbac.SystemRBACClass.EnableResourceRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.system_rbac.SystemRBACClass.EnableResourceRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.system_rbac.SystemRBACClass.EnableResourceRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.system_rbac.SystemRBACClass.EnableResourceRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.system_rbac.SystemRBACClass.EnableResourceRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.system_rbac.EnableResourceRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.system_rbac.EnableResourceRequest)
+        apollo.system_rbac.SystemRBACClass.EnableResourceRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.system_rbac.SystemRBACClass.internal_static_apollo_system_rbac_EnableResourceRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.system_rbac.SystemRBACClass.internal_static_apollo_system_rbac_EnableResourceRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.system_rbac.SystemRBACClass.EnableResourceRequest.class, apollo.system_rbac.SystemRBACClass.EnableResourceRequest.Builder.class);
+      }
+
+      // Construct using apollo.system_rbac.SystemRBACClass.EnableResourceRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        code_ = "";
+        orgCode_ = "";
+        enabled_ = false;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.system_rbac.SystemRBACClass.internal_static_apollo_system_rbac_EnableResourceRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.system_rbac.SystemRBACClass.EnableResourceRequest getDefaultInstanceForType() {
+        return apollo.system_rbac.SystemRBACClass.EnableResourceRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.system_rbac.SystemRBACClass.EnableResourceRequest build() {
+        apollo.system_rbac.SystemRBACClass.EnableResourceRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.system_rbac.SystemRBACClass.EnableResourceRequest buildPartial() {
+        apollo.system_rbac.SystemRBACClass.EnableResourceRequest result = new apollo.system_rbac.SystemRBACClass.EnableResourceRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.system_rbac.SystemRBACClass.EnableResourceRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.code_ = code_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.orgCode_ = orgCode_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.enabled_ = enabled_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.system_rbac.SystemRBACClass.EnableResourceRequest) {
+          return mergeFrom((apollo.system_rbac.SystemRBACClass.EnableResourceRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.system_rbac.SystemRBACClass.EnableResourceRequest other) {
+        if (other == apollo.system_rbac.SystemRBACClass.EnableResourceRequest.getDefaultInstance()) return this;
+        if (!other.getCode().isEmpty()) {
+          code_ = other.code_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getOrgCode().isEmpty()) {
+          orgCode_ = other.orgCode_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (other.getEnabled() != false) {
+          setEnabled(other.getEnabled());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                code_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                orgCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 24: {
+                enabled_ = input.readBool();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 24
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object code_ = "";
+      /**
+       * <code>string code = 1;</code>
+       * @return The code.
+       */
+      public java.lang.String getCode() {
+        java.lang.Object ref = code_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          code_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string code = 1;</code>
+       * @return The bytes for code.
+       */
+      public com.google.protobuf.ByteString
+          getCodeBytes() {
+        java.lang.Object ref = code_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          code_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string code = 1;</code>
+       * @param value The code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        code_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string code = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCode() {
+        code_ = getDefaultInstance().getCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string code = 1;</code>
+       * @param value The bytes for code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        code_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object orgCode_ = "";
+      /**
+       * <code>string org_code = 2;</code>
+       * @return The orgCode.
+       */
+      public java.lang.String getOrgCode() {
+        java.lang.Object ref = orgCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          orgCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string org_code = 2;</code>
+       * @return The bytes for orgCode.
+       */
+      public com.google.protobuf.ByteString
+          getOrgCodeBytes() {
+        java.lang.Object ref = orgCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          orgCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string org_code = 2;</code>
+       * @param value The orgCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOrgCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        orgCode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string org_code = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOrgCode() {
+        orgCode_ = getDefaultInstance().getOrgCode();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string org_code = 2;</code>
+       * @param value The bytes for orgCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOrgCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        orgCode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private boolean enabled_ ;
+      /**
+       * <code>bool enabled = 3;</code>
+       * @return The enabled.
+       */
+      @java.lang.Override
+      public boolean getEnabled() {
+        return enabled_;
+      }
+      /**
+       * <code>bool enabled = 3;</code>
+       * @param value The enabled to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEnabled(boolean value) {
+
+        enabled_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool enabled = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEnabled() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        enabled_ = false;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.system_rbac.EnableResourceRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.system_rbac.EnableResourceRequest)
+    private static final apollo.system_rbac.SystemRBACClass.EnableResourceRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.system_rbac.SystemRBACClass.EnableResourceRequest();
+    }
+
+    public static apollo.system_rbac.SystemRBACClass.EnableResourceRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<EnableResourceRequest>
+        PARSER = new com.google.protobuf.AbstractParser<EnableResourceRequest>() {
+      @java.lang.Override
+      public EnableResourceRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<EnableResourceRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<EnableResourceRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.system_rbac.SystemRBACClass.EnableResourceRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GetPermissionsRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.system_rbac.GetPermissionsRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string org_code = 1;</code>
+     * @return The orgCode.
+     */
+    java.lang.String getOrgCode();
+    /**
+     * <code>string org_code = 1;</code>
+     * @return The bytes for orgCode.
+     */
+    com.google.protobuf.ByteString
+        getOrgCodeBytes();
+
+    /**
+     * <code>int64 user_id = 2;</code>
+     * @return The userId.
+     */
+    long getUserId();
+  }
+  /**
+   * Protobuf type {@code apollo.system_rbac.GetPermissionsRequest}
+   */
+  public static final class GetPermissionsRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.system_rbac.GetPermissionsRequest)
+      GetPermissionsRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetPermissionsRequest.newBuilder() to construct.
+    private GetPermissionsRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetPermissionsRequest() {
+      orgCode_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetPermissionsRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.system_rbac.SystemRBACClass.internal_static_apollo_system_rbac_GetPermissionsRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.system_rbac.SystemRBACClass.internal_static_apollo_system_rbac_GetPermissionsRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.system_rbac.SystemRBACClass.GetPermissionsRequest.class, apollo.system_rbac.SystemRBACClass.GetPermissionsRequest.Builder.class);
+    }
+
+    public static final int ORG_CODE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object orgCode_ = "";
+    /**
+     * <code>string org_code = 1;</code>
+     * @return The orgCode.
+     */
+    @java.lang.Override
+    public java.lang.String getOrgCode() {
+      java.lang.Object ref = orgCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        orgCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string org_code = 1;</code>
+     * @return The bytes for orgCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getOrgCodeBytes() {
+      java.lang.Object ref = orgCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        orgCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int USER_ID_FIELD_NUMBER = 2;
+    private long userId_ = 0L;
+    /**
+     * <code>int64 user_id = 2;</code>
+     * @return The userId.
+     */
+    @java.lang.Override
+    public long getUserId() {
+      return userId_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(orgCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, orgCode_);
+      }
+      if (userId_ != 0L) {
+        output.writeInt64(2, userId_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(orgCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, orgCode_);
+      }
+      if (userId_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(2, userId_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.system_rbac.SystemRBACClass.GetPermissionsRequest)) {
+        return super.equals(obj);
+      }
+      apollo.system_rbac.SystemRBACClass.GetPermissionsRequest other = (apollo.system_rbac.SystemRBACClass.GetPermissionsRequest) obj;
+
+      if (!getOrgCode()
+          .equals(other.getOrgCode())) return false;
+      if (getUserId()
+          != other.getUserId()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ORG_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getOrgCode().hashCode();
+      hash = (37 * hash) + USER_ID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getUserId());
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.system_rbac.SystemRBACClass.GetPermissionsRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.system_rbac.SystemRBACClass.GetPermissionsRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.system_rbac.SystemRBACClass.GetPermissionsRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.system_rbac.SystemRBACClass.GetPermissionsRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.system_rbac.SystemRBACClass.GetPermissionsRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.system_rbac.SystemRBACClass.GetPermissionsRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.system_rbac.SystemRBACClass.GetPermissionsRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.system_rbac.SystemRBACClass.GetPermissionsRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.system_rbac.SystemRBACClass.GetPermissionsRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.system_rbac.SystemRBACClass.GetPermissionsRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.system_rbac.SystemRBACClass.GetPermissionsRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.system_rbac.SystemRBACClass.GetPermissionsRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.system_rbac.SystemRBACClass.GetPermissionsRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.system_rbac.GetPermissionsRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.system_rbac.GetPermissionsRequest)
+        apollo.system_rbac.SystemRBACClass.GetPermissionsRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.system_rbac.SystemRBACClass.internal_static_apollo_system_rbac_GetPermissionsRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.system_rbac.SystemRBACClass.internal_static_apollo_system_rbac_GetPermissionsRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.system_rbac.SystemRBACClass.GetPermissionsRequest.class, apollo.system_rbac.SystemRBACClass.GetPermissionsRequest.Builder.class);
+      }
+
+      // Construct using apollo.system_rbac.SystemRBACClass.GetPermissionsRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        orgCode_ = "";
+        userId_ = 0L;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.system_rbac.SystemRBACClass.internal_static_apollo_system_rbac_GetPermissionsRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.system_rbac.SystemRBACClass.GetPermissionsRequest getDefaultInstanceForType() {
+        return apollo.system_rbac.SystemRBACClass.GetPermissionsRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.system_rbac.SystemRBACClass.GetPermissionsRequest build() {
+        apollo.system_rbac.SystemRBACClass.GetPermissionsRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.system_rbac.SystemRBACClass.GetPermissionsRequest buildPartial() {
+        apollo.system_rbac.SystemRBACClass.GetPermissionsRequest result = new apollo.system_rbac.SystemRBACClass.GetPermissionsRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.system_rbac.SystemRBACClass.GetPermissionsRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.orgCode_ = orgCode_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.userId_ = userId_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.system_rbac.SystemRBACClass.GetPermissionsRequest) {
+          return mergeFrom((apollo.system_rbac.SystemRBACClass.GetPermissionsRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.system_rbac.SystemRBACClass.GetPermissionsRequest other) {
+        if (other == apollo.system_rbac.SystemRBACClass.GetPermissionsRequest.getDefaultInstance()) return this;
+        if (!other.getOrgCode().isEmpty()) {
+          orgCode_ = other.orgCode_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (other.getUserId() != 0L) {
+          setUserId(other.getUserId());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                orgCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 16: {
+                userId_ = input.readInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object orgCode_ = "";
+      /**
+       * <code>string org_code = 1;</code>
+       * @return The orgCode.
+       */
+      public java.lang.String getOrgCode() {
+        java.lang.Object ref = orgCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          orgCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string org_code = 1;</code>
+       * @return The bytes for orgCode.
+       */
+      public com.google.protobuf.ByteString
+          getOrgCodeBytes() {
+        java.lang.Object ref = orgCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          orgCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string org_code = 1;</code>
+       * @param value The orgCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOrgCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        orgCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string org_code = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOrgCode() {
+        orgCode_ = getDefaultInstance().getOrgCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string org_code = 1;</code>
+       * @param value The bytes for orgCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOrgCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        orgCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private long userId_ ;
+      /**
+       * <code>int64 user_id = 2;</code>
+       * @return The userId.
+       */
+      @java.lang.Override
+      public long getUserId() {
+        return userId_;
+      }
+      /**
+       * <code>int64 user_id = 2;</code>
+       * @param value The userId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUserId(long value) {
+
+        userId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 user_id = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUserId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        userId_ = 0L;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.system_rbac.GetPermissionsRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.system_rbac.GetPermissionsRequest)
+    private static final apollo.system_rbac.SystemRBACClass.GetPermissionsRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.system_rbac.SystemRBACClass.GetPermissionsRequest();
+    }
+
+    public static apollo.system_rbac.SystemRBACClass.GetPermissionsRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetPermissionsRequest>
+        PARSER = new com.google.protobuf.AbstractParser<GetPermissionsRequest>() {
+      @java.lang.Override
+      public GetPermissionsRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetPermissionsRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetPermissionsRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.system_rbac.SystemRBACClass.GetPermissionsRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GetPermissionsResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.system_rbac.GetPermissionsResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource resources = 1;</code>
+     */
+    java.util.List<apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource> 
+        getResourcesList();
+    /**
+     * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource resources = 1;</code>
+     */
+    apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource getResources(int index);
+    /**
+     * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource resources = 1;</code>
+     */
+    int getResourcesCount();
+    /**
+     * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource resources = 1;</code>
+     */
+    java.util.List<? extends apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.ResourceOrBuilder> 
+        getResourcesOrBuilderList();
+    /**
+     * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource resources = 1;</code>
+     */
+    apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.ResourceOrBuilder getResourcesOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code apollo.system_rbac.GetPermissionsResponse}
+   */
+  public static final class GetPermissionsResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.system_rbac.GetPermissionsResponse)
+      GetPermissionsResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetPermissionsResponse.newBuilder() to construct.
+    private GetPermissionsResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetPermissionsResponse() {
+      resources_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetPermissionsResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.system_rbac.SystemRBACClass.internal_static_apollo_system_rbac_GetPermissionsResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.system_rbac.SystemRBACClass.internal_static_apollo_system_rbac_GetPermissionsResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.class, apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Builder.class);
+    }
+
+    public interface ResourceOrBuilder extends
+        // @@protoc_insertion_point(interface_extends:apollo.system_rbac.GetPermissionsResponse.Resource)
+        com.google.protobuf.MessageOrBuilder {
+
+      /**
+       * <pre>
+       * 资源code
+       * </pre>
+       *
+       * <code>string code = 1;</code>
+       * @return The code.
+       */
+      java.lang.String getCode();
+      /**
+       * <pre>
+       * 资源code
+       * </pre>
+       *
+       * <code>string code = 1;</code>
+       * @return The bytes for code.
+       */
+      com.google.protobuf.ByteString
+          getCodeBytes();
+
+      /**
+       * <pre>
+       * 下级资源
+       * </pre>
+       *
+       * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource children = 2;</code>
+       */
+      java.util.List<apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource> 
+          getChildrenList();
+      /**
+       * <pre>
+       * 下级资源
+       * </pre>
+       *
+       * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource children = 2;</code>
+       */
+      apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource getChildren(int index);
+      /**
+       * <pre>
+       * 下级资源
+       * </pre>
+       *
+       * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource children = 2;</code>
+       */
+      int getChildrenCount();
+      /**
+       * <pre>
+       * 下级资源
+       * </pre>
+       *
+       * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource children = 2;</code>
+       */
+      java.util.List<? extends apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.ResourceOrBuilder> 
+          getChildrenOrBuilderList();
+      /**
+       * <pre>
+       * 下级资源
+       * </pre>
+       *
+       * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource children = 2;</code>
+       */
+      apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.ResourceOrBuilder getChildrenOrBuilder(
+          int index);
+
+      /**
+       * <pre>
+       * action code
+       * </pre>
+       *
+       * <code>repeated string actions = 3;</code>
+       * @return A list containing the actions.
+       */
+      java.util.List<java.lang.String>
+          getActionsList();
+      /**
+       * <pre>
+       * action code
+       * </pre>
+       *
+       * <code>repeated string actions = 3;</code>
+       * @return The count of actions.
+       */
+      int getActionsCount();
+      /**
+       * <pre>
+       * action code
+       * </pre>
+       *
+       * <code>repeated string actions = 3;</code>
+       * @param index The index of the element to return.
+       * @return The actions at the given index.
+       */
+      java.lang.String getActions(int index);
+      /**
+       * <pre>
+       * action code
+       * </pre>
+       *
+       * <code>repeated string actions = 3;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the actions at the given index.
+       */
+      com.google.protobuf.ByteString
+          getActionsBytes(int index);
+    }
+    /**
+     * Protobuf type {@code apollo.system_rbac.GetPermissionsResponse.Resource}
+     */
+    public static final class Resource extends
+        com.google.protobuf.GeneratedMessageV3 implements
+        // @@protoc_insertion_point(message_implements:apollo.system_rbac.GetPermissionsResponse.Resource)
+        ResourceOrBuilder {
+    private static final long serialVersionUID = 0L;
+      // Use Resource.newBuilder() to construct.
+      private Resource(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+        super(builder);
+      }
+      private Resource() {
+        code_ = "";
+        children_ = java.util.Collections.emptyList();
+        actions_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
+      }
+
+      @java.lang.Override
+      @SuppressWarnings({"unused"})
+      protected java.lang.Object newInstance(
+          UnusedPrivateParameter unused) {
+        return new Resource();
+      }
+
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.system_rbac.SystemRBACClass.internal_static_apollo_system_rbac_GetPermissionsResponse_Resource_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.system_rbac.SystemRBACClass.internal_static_apollo_system_rbac_GetPermissionsResponse_Resource_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource.class, apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource.Builder.class);
+      }
+
+      public static final int CODE_FIELD_NUMBER = 1;
+      @SuppressWarnings("serial")
+      private volatile java.lang.Object code_ = "";
+      /**
+       * <pre>
+       * 资源code
+       * </pre>
+       *
+       * <code>string code = 1;</code>
+       * @return The code.
+       */
+      @java.lang.Override
+      public java.lang.String getCode() {
+        java.lang.Object ref = code_;
+        if (ref instanceof java.lang.String) {
+          return (java.lang.String) ref;
+        } else {
+          com.google.protobuf.ByteString bs = 
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          code_ = s;
+          return s;
+        }
+      }
+      /**
+       * <pre>
+       * 资源code
+       * </pre>
+       *
+       * <code>string code = 1;</code>
+       * @return The bytes for code.
+       */
+      @java.lang.Override
+      public com.google.protobuf.ByteString
+          getCodeBytes() {
+        java.lang.Object ref = code_;
+        if (ref instanceof java.lang.String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          code_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+
+      public static final int CHILDREN_FIELD_NUMBER = 2;
+      @SuppressWarnings("serial")
+      private java.util.List<apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource> children_;
+      /**
+       * <pre>
+       * 下级资源
+       * </pre>
+       *
+       * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource children = 2;</code>
+       */
+      @java.lang.Override
+      public java.util.List<apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource> getChildrenList() {
+        return children_;
+      }
+      /**
+       * <pre>
+       * 下级资源
+       * </pre>
+       *
+       * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource children = 2;</code>
+       */
+      @java.lang.Override
+      public java.util.List<? extends apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.ResourceOrBuilder> 
+          getChildrenOrBuilderList() {
+        return children_;
+      }
+      /**
+       * <pre>
+       * 下级资源
+       * </pre>
+       *
+       * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource children = 2;</code>
+       */
+      @java.lang.Override
+      public int getChildrenCount() {
+        return children_.size();
+      }
+      /**
+       * <pre>
+       * 下级资源
+       * </pre>
+       *
+       * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource children = 2;</code>
+       */
+      @java.lang.Override
+      public apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource getChildren(int index) {
+        return children_.get(index);
+      }
+      /**
+       * <pre>
+       * 下级资源
+       * </pre>
+       *
+       * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource children = 2;</code>
+       */
+      @java.lang.Override
+      public apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.ResourceOrBuilder getChildrenOrBuilder(
+          int index) {
+        return children_.get(index);
+      }
+
+      public static final int ACTIONS_FIELD_NUMBER = 3;
+      @SuppressWarnings("serial")
+      private com.google.protobuf.LazyStringArrayList actions_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      /**
+       * <pre>
+       * action code
+       * </pre>
+       *
+       * <code>repeated string actions = 3;</code>
+       * @return A list containing the actions.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getActionsList() {
+        return actions_;
+      }
+      /**
+       * <pre>
+       * action code
+       * </pre>
+       *
+       * <code>repeated string actions = 3;</code>
+       * @return The count of actions.
+       */
+      public int getActionsCount() {
+        return actions_.size();
+      }
+      /**
+       * <pre>
+       * action code
+       * </pre>
+       *
+       * <code>repeated string actions = 3;</code>
+       * @param index The index of the element to return.
+       * @return The actions at the given index.
+       */
+      public java.lang.String getActions(int index) {
+        return actions_.get(index);
+      }
+      /**
+       * <pre>
+       * action code
+       * </pre>
+       *
+       * <code>repeated string actions = 3;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the actions at the given index.
+       */
+      public com.google.protobuf.ByteString
+          getActionsBytes(int index) {
+        return actions_.getByteString(index);
+      }
+
+      private byte memoizedIsInitialized = -1;
+      @java.lang.Override
+      public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
+      }
+
+      @java.lang.Override
+      public void writeTo(com.google.protobuf.CodedOutputStream output)
+                          throws java.io.IOException {
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+          com.google.protobuf.GeneratedMessageV3.writeString(output, 1, code_);
+        }
+        for (int i = 0; i < children_.size(); i++) {
+          output.writeMessage(2, children_.get(i));
+        }
+        for (int i = 0; i < actions_.size(); i++) {
+          com.google.protobuf.GeneratedMessageV3.writeString(output, 3, actions_.getRaw(i));
+        }
+        getUnknownFields().writeTo(output);
+      }
+
+      @java.lang.Override
+      public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+          size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, code_);
+        }
+        for (int i = 0; i < children_.size(); i++) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeMessageSize(2, children_.get(i));
+        }
+        {
+          int dataSize = 0;
+          for (int i = 0; i < actions_.size(); i++) {
+            dataSize += computeStringSizeNoTag(actions_.getRaw(i));
+          }
+          size += dataSize;
+          size += 1 * getActionsList().size();
+        }
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+      }
+
+      @java.lang.Override
+      public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+         return true;
+        }
+        if (!(obj instanceof apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource)) {
+          return super.equals(obj);
+        }
+        apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource other = (apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource) obj;
+
+        if (!getCode()
+            .equals(other.getCode())) return false;
+        if (!getChildrenList()
+            .equals(other.getChildrenList())) return false;
+        if (!getActionsList()
+            .equals(other.getActionsList())) return false;
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+      }
+
+      @java.lang.Override
+      public int hashCode() {
+        if (memoizedHashCode != 0) {
+          return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        hash = (37 * hash) + CODE_FIELD_NUMBER;
+        hash = (53 * hash) + getCode().hashCode();
+        if (getChildrenCount() > 0) {
+          hash = (37 * hash) + CHILDREN_FIELD_NUMBER;
+          hash = (53 * hash) + getChildrenList().hashCode();
+        }
+        if (getActionsCount() > 0) {
+          hash = (37 * hash) + ACTIONS_FIELD_NUMBER;
+          hash = (53 * hash) + getActionsList().hashCode();
+        }
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+      }
+
+      public static apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource parseFrom(
+          java.nio.ByteBuffer data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource parseFrom(
+          java.nio.ByteBuffer data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource parseFrom(
+          com.google.protobuf.ByteString data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource parseFrom(
+          com.google.protobuf.ByteString data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource parseFrom(byte[] data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource parseFrom(
+          byte[] data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource parseFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseWithIOException(PARSER, input);
+      }
+      public static apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource parseFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      public static apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource parseDelimitedFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseDelimitedWithIOException(PARSER, input);
+      }
+
+      public static apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource parseDelimitedFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+      }
+      public static apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource parseFrom(
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseWithIOException(PARSER, input);
+      }
+      public static apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource parseFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      @java.lang.Override
+      public Builder newBuilderForType() { return newBuilder(); }
+      public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+      }
+      public static Builder newBuilder(apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+      }
+      @java.lang.Override
+      public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+            ? new Builder() : new Builder().mergeFrom(this);
+      }
+
+      @java.lang.Override
+      protected Builder newBuilderForType(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+      }
+      /**
+       * Protobuf type {@code apollo.system_rbac.GetPermissionsResponse.Resource}
+       */
+      public static final class Builder extends
+          com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+          // @@protoc_insertion_point(builder_implements:apollo.system_rbac.GetPermissionsResponse.Resource)
+          apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.ResourceOrBuilder {
+        public static final com.google.protobuf.Descriptors.Descriptor
+            getDescriptor() {
+          return apollo.system_rbac.SystemRBACClass.internal_static_apollo_system_rbac_GetPermissionsResponse_Resource_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+            internalGetFieldAccessorTable() {
+          return apollo.system_rbac.SystemRBACClass.internal_static_apollo_system_rbac_GetPermissionsResponse_Resource_fieldAccessorTable
+              .ensureFieldAccessorsInitialized(
+                  apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource.class, apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource.Builder.class);
+        }
+
+        // Construct using apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+            com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+          super(parent);
+
+        }
+        @java.lang.Override
+        public Builder clear() {
+          super.clear();
+          bitField0_ = 0;
+          code_ = "";
+          if (childrenBuilder_ == null) {
+            children_ = java.util.Collections.emptyList();
+          } else {
+            children_ = null;
+            childrenBuilder_.clear();
+          }
+          bitField0_ = (bitField0_ & ~0x00000002);
+          actions_ =
+              com.google.protobuf.LazyStringArrayList.emptyList();
+          return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+            getDescriptorForType() {
+          return apollo.system_rbac.SystemRBACClass.internal_static_apollo_system_rbac_GetPermissionsResponse_Resource_descriptor;
+        }
+
+        @java.lang.Override
+        public apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource getDefaultInstanceForType() {
+          return apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource build() {
+          apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource result = buildPartial();
+          if (!result.isInitialized()) {
+            throw newUninitializedMessageException(result);
+          }
+          return result;
+        }
+
+        @java.lang.Override
+        public apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource buildPartial() {
+          apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource result = new apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource(this);
+          buildPartialRepeatedFields(result);
+          if (bitField0_ != 0) { buildPartial0(result); }
+          onBuilt();
+          return result;
+        }
+
+        private void buildPartialRepeatedFields(apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource result) {
+          if (childrenBuilder_ == null) {
+            if (((bitField0_ & 0x00000002) != 0)) {
+              children_ = java.util.Collections.unmodifiableList(children_);
+              bitField0_ = (bitField0_ & ~0x00000002);
+            }
+            result.children_ = children_;
+          } else {
+            result.children_ = childrenBuilder_.build();
+          }
+        }
+
+        private void buildPartial0(apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource result) {
+          int from_bitField0_ = bitField0_;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            result.code_ = code_;
+          }
+          if (((from_bitField0_ & 0x00000004) != 0)) {
+            actions_.makeImmutable();
+            result.actions_ = actions_;
+          }
+        }
+
+        @java.lang.Override
+        public Builder clone() {
+          return super.clone();
+        }
+        @java.lang.Override
+        public Builder setField(
+            com.google.protobuf.Descriptors.FieldDescriptor field,
+            java.lang.Object value) {
+          return super.setField(field, value);
+        }
+        @java.lang.Override
+        public Builder clearField(
+            com.google.protobuf.Descriptors.FieldDescriptor field) {
+          return super.clearField(field);
+        }
+        @java.lang.Override
+        public Builder clearOneof(
+            com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+          return super.clearOneof(oneof);
+        }
+        @java.lang.Override
+        public Builder setRepeatedField(
+            com.google.protobuf.Descriptors.FieldDescriptor field,
+            int index, java.lang.Object value) {
+          return super.setRepeatedField(field, index, value);
+        }
+        @java.lang.Override
+        public Builder addRepeatedField(
+            com.google.protobuf.Descriptors.FieldDescriptor field,
+            java.lang.Object value) {
+          return super.addRepeatedField(field, value);
+        }
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+          if (other instanceof apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource) {
+            return mergeFrom((apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource)other);
+          } else {
+            super.mergeFrom(other);
+            return this;
+          }
+        }
+
+        public Builder mergeFrom(apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource other) {
+          if (other == apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource.getDefaultInstance()) return this;
+          if (!other.getCode().isEmpty()) {
+            code_ = other.code_;
+            bitField0_ |= 0x00000001;
+            onChanged();
+          }
+          if (childrenBuilder_ == null) {
+            if (!other.children_.isEmpty()) {
+              if (children_.isEmpty()) {
+                children_ = other.children_;
+                bitField0_ = (bitField0_ & ~0x00000002);
+              } else {
+                ensureChildrenIsMutable();
+                children_.addAll(other.children_);
+              }
+              onChanged();
+            }
+          } else {
+            if (!other.children_.isEmpty()) {
+              if (childrenBuilder_.isEmpty()) {
+                childrenBuilder_.dispose();
+                childrenBuilder_ = null;
+                children_ = other.children_;
+                bitField0_ = (bitField0_ & ~0x00000002);
+                childrenBuilder_ = 
+                  com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                     getChildrenFieldBuilder() : null;
+              } else {
+                childrenBuilder_.addAllMessages(other.children_);
+              }
+            }
+          }
+          if (!other.actions_.isEmpty()) {
+            if (actions_.isEmpty()) {
+              actions_ = other.actions_;
+              bitField0_ |= 0x00000004;
+            } else {
+              ensureActionsIsMutable();
+              actions_.addAll(other.actions_);
+            }
+            onChanged();
+          }
+          this.mergeUnknownFields(other.getUnknownFields());
+          onChanged();
+          return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+          return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          if (extensionRegistry == null) {
+            throw new java.lang.NullPointerException();
+          }
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 10: {
+                  code_ = input.readStringRequireUtf8();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 10
+                case 18: {
+                  apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource m =
+                      input.readMessage(
+                          apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource.parser(),
+                          extensionRegistry);
+                  if (childrenBuilder_ == null) {
+                    ensureChildrenIsMutable();
+                    children_.add(m);
+                  } else {
+                    childrenBuilder_.addMessage(m);
+                  }
+                  break;
+                } // case 18
+                case 26: {
+                  java.lang.String s = input.readStringRequireUtf8();
+                  ensureActionsIsMutable();
+                  actions_.add(s);
+                  break;
+                } // case 26
+                default: {
+                  if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                    done = true; // was an endgroup tag
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          } finally {
+            onChanged();
+          } // finally
+          return this;
+        }
+        private int bitField0_;
+
+        private java.lang.Object code_ = "";
+        /**
+         * <pre>
+         * 资源code
+         * </pre>
+         *
+         * <code>string code = 1;</code>
+         * @return The code.
+         */
+        public java.lang.String getCode() {
+          java.lang.Object ref = code_;
+          if (!(ref instanceof java.lang.String)) {
+            com.google.protobuf.ByteString bs =
+                (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            code_ = s;
+            return s;
+          } else {
+            return (java.lang.String) ref;
+          }
+        }
+        /**
+         * <pre>
+         * 资源code
+         * </pre>
+         *
+         * <code>string code = 1;</code>
+         * @return The bytes for code.
+         */
+        public com.google.protobuf.ByteString
+            getCodeBytes() {
+          java.lang.Object ref = code_;
+          if (ref instanceof String) {
+            com.google.protobuf.ByteString b = 
+                com.google.protobuf.ByteString.copyFromUtf8(
+                    (java.lang.String) ref);
+            code_ = b;
+            return b;
+          } else {
+            return (com.google.protobuf.ByteString) ref;
+          }
+        }
+        /**
+         * <pre>
+         * 资源code
+         * </pre>
+         *
+         * <code>string code = 1;</code>
+         * @param value The code to set.
+         * @return This builder for chaining.
+         */
+        public Builder setCode(
+            java.lang.String value) {
+          if (value == null) { throw new NullPointerException(); }
+          code_ = value;
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         * 资源code
+         * </pre>
+         *
+         * <code>string code = 1;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearCode() {
+          code_ = getDefaultInstance().getCode();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         * 资源code
+         * </pre>
+         *
+         * <code>string code = 1;</code>
+         * @param value The bytes for code to set.
+         * @return This builder for chaining.
+         */
+        public Builder setCodeBytes(
+            com.google.protobuf.ByteString value) {
+          if (value == null) { throw new NullPointerException(); }
+          checkByteStringIsUtf8(value);
+          code_ = value;
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+
+        private java.util.List<apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource> children_ =
+          java.util.Collections.emptyList();
+        private void ensureChildrenIsMutable() {
+          if (!((bitField0_ & 0x00000002) != 0)) {
+            children_ = new java.util.ArrayList<apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource>(children_);
+            bitField0_ |= 0x00000002;
+           }
+        }
+
+        private com.google.protobuf.RepeatedFieldBuilderV3<
+            apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource, apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource.Builder, apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.ResourceOrBuilder> childrenBuilder_;
+
+        /**
+         * <pre>
+         * 下级资源
+         * </pre>
+         *
+         * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource children = 2;</code>
+         */
+        public java.util.List<apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource> getChildrenList() {
+          if (childrenBuilder_ == null) {
+            return java.util.Collections.unmodifiableList(children_);
+          } else {
+            return childrenBuilder_.getMessageList();
+          }
+        }
+        /**
+         * <pre>
+         * 下级资源
+         * </pre>
+         *
+         * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource children = 2;</code>
+         */
+        public int getChildrenCount() {
+          if (childrenBuilder_ == null) {
+            return children_.size();
+          } else {
+            return childrenBuilder_.getCount();
+          }
+        }
+        /**
+         * <pre>
+         * 下级资源
+         * </pre>
+         *
+         * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource children = 2;</code>
+         */
+        public apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource getChildren(int index) {
+          if (childrenBuilder_ == null) {
+            return children_.get(index);
+          } else {
+            return childrenBuilder_.getMessage(index);
+          }
+        }
+        /**
+         * <pre>
+         * 下级资源
+         * </pre>
+         *
+         * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource children = 2;</code>
+         */
+        public Builder setChildren(
+            int index, apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource value) {
+          if (childrenBuilder_ == null) {
+            if (value == null) {
+              throw new NullPointerException();
+            }
+            ensureChildrenIsMutable();
+            children_.set(index, value);
+            onChanged();
+          } else {
+            childrenBuilder_.setMessage(index, value);
+          }
+          return this;
+        }
+        /**
+         * <pre>
+         * 下级资源
+         * </pre>
+         *
+         * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource children = 2;</code>
+         */
+        public Builder setChildren(
+            int index, apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource.Builder builderForValue) {
+          if (childrenBuilder_ == null) {
+            ensureChildrenIsMutable();
+            children_.set(index, builderForValue.build());
+            onChanged();
+          } else {
+            childrenBuilder_.setMessage(index, builderForValue.build());
+          }
+          return this;
+        }
+        /**
+         * <pre>
+         * 下级资源
+         * </pre>
+         *
+         * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource children = 2;</code>
+         */
+        public Builder addChildren(apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource value) {
+          if (childrenBuilder_ == null) {
+            if (value == null) {
+              throw new NullPointerException();
+            }
+            ensureChildrenIsMutable();
+            children_.add(value);
+            onChanged();
+          } else {
+            childrenBuilder_.addMessage(value);
+          }
+          return this;
+        }
+        /**
+         * <pre>
+         * 下级资源
+         * </pre>
+         *
+         * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource children = 2;</code>
+         */
+        public Builder addChildren(
+            int index, apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource value) {
+          if (childrenBuilder_ == null) {
+            if (value == null) {
+              throw new NullPointerException();
+            }
+            ensureChildrenIsMutable();
+            children_.add(index, value);
+            onChanged();
+          } else {
+            childrenBuilder_.addMessage(index, value);
+          }
+          return this;
+        }
+        /**
+         * <pre>
+         * 下级资源
+         * </pre>
+         *
+         * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource children = 2;</code>
+         */
+        public Builder addChildren(
+            apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource.Builder builderForValue) {
+          if (childrenBuilder_ == null) {
+            ensureChildrenIsMutable();
+            children_.add(builderForValue.build());
+            onChanged();
+          } else {
+            childrenBuilder_.addMessage(builderForValue.build());
+          }
+          return this;
+        }
+        /**
+         * <pre>
+         * 下级资源
+         * </pre>
+         *
+         * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource children = 2;</code>
+         */
+        public Builder addChildren(
+            int index, apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource.Builder builderForValue) {
+          if (childrenBuilder_ == null) {
+            ensureChildrenIsMutable();
+            children_.add(index, builderForValue.build());
+            onChanged();
+          } else {
+            childrenBuilder_.addMessage(index, builderForValue.build());
+          }
+          return this;
+        }
+        /**
+         * <pre>
+         * 下级资源
+         * </pre>
+         *
+         * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource children = 2;</code>
+         */
+        public Builder addAllChildren(
+            java.lang.Iterable<? extends apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource> values) {
+          if (childrenBuilder_ == null) {
+            ensureChildrenIsMutable();
+            com.google.protobuf.AbstractMessageLite.Builder.addAll(
+                values, children_);
+            onChanged();
+          } else {
+            childrenBuilder_.addAllMessages(values);
+          }
+          return this;
+        }
+        /**
+         * <pre>
+         * 下级资源
+         * </pre>
+         *
+         * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource children = 2;</code>
+         */
+        public Builder clearChildren() {
+          if (childrenBuilder_ == null) {
+            children_ = java.util.Collections.emptyList();
+            bitField0_ = (bitField0_ & ~0x00000002);
+            onChanged();
+          } else {
+            childrenBuilder_.clear();
+          }
+          return this;
+        }
+        /**
+         * <pre>
+         * 下级资源
+         * </pre>
+         *
+         * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource children = 2;</code>
+         */
+        public Builder removeChildren(int index) {
+          if (childrenBuilder_ == null) {
+            ensureChildrenIsMutable();
+            children_.remove(index);
+            onChanged();
+          } else {
+            childrenBuilder_.remove(index);
+          }
+          return this;
+        }
+        /**
+         * <pre>
+         * 下级资源
+         * </pre>
+         *
+         * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource children = 2;</code>
+         */
+        public apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource.Builder getChildrenBuilder(
+            int index) {
+          return getChildrenFieldBuilder().getBuilder(index);
+        }
+        /**
+         * <pre>
+         * 下级资源
+         * </pre>
+         *
+         * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource children = 2;</code>
+         */
+        public apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.ResourceOrBuilder getChildrenOrBuilder(
+            int index) {
+          if (childrenBuilder_ == null) {
+            return children_.get(index);  } else {
+            return childrenBuilder_.getMessageOrBuilder(index);
+          }
+        }
+        /**
+         * <pre>
+         * 下级资源
+         * </pre>
+         *
+         * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource children = 2;</code>
+         */
+        public java.util.List<? extends apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.ResourceOrBuilder> 
+             getChildrenOrBuilderList() {
+          if (childrenBuilder_ != null) {
+            return childrenBuilder_.getMessageOrBuilderList();
+          } else {
+            return java.util.Collections.unmodifiableList(children_);
+          }
+        }
+        /**
+         * <pre>
+         * 下级资源
+         * </pre>
+         *
+         * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource children = 2;</code>
+         */
+        public apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource.Builder addChildrenBuilder() {
+          return getChildrenFieldBuilder().addBuilder(
+              apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource.getDefaultInstance());
+        }
+        /**
+         * <pre>
+         * 下级资源
+         * </pre>
+         *
+         * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource children = 2;</code>
+         */
+        public apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource.Builder addChildrenBuilder(
+            int index) {
+          return getChildrenFieldBuilder().addBuilder(
+              index, apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource.getDefaultInstance());
+        }
+        /**
+         * <pre>
+         * 下级资源
+         * </pre>
+         *
+         * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource children = 2;</code>
+         */
+        public java.util.List<apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource.Builder> 
+             getChildrenBuilderList() {
+          return getChildrenFieldBuilder().getBuilderList();
+        }
+        private com.google.protobuf.RepeatedFieldBuilderV3<
+            apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource, apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource.Builder, apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.ResourceOrBuilder> 
+            getChildrenFieldBuilder() {
+          if (childrenBuilder_ == null) {
+            childrenBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+                apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource, apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource.Builder, apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.ResourceOrBuilder>(
+                    children_,
+                    ((bitField0_ & 0x00000002) != 0),
+                    getParentForChildren(),
+                    isClean());
+            children_ = null;
+          }
+          return childrenBuilder_;
+        }
+
+        private com.google.protobuf.LazyStringArrayList actions_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
+        private void ensureActionsIsMutable() {
+          if (!actions_.isModifiable()) {
+            actions_ = new com.google.protobuf.LazyStringArrayList(actions_);
+          }
+          bitField0_ |= 0x00000004;
+        }
+        /**
+         * <pre>
+         * action code
+         * </pre>
+         *
+         * <code>repeated string actions = 3;</code>
+         * @return A list containing the actions.
+         */
+        public com.google.protobuf.ProtocolStringList
+            getActionsList() {
+          actions_.makeImmutable();
+          return actions_;
+        }
+        /**
+         * <pre>
+         * action code
+         * </pre>
+         *
+         * <code>repeated string actions = 3;</code>
+         * @return The count of actions.
+         */
+        public int getActionsCount() {
+          return actions_.size();
+        }
+        /**
+         * <pre>
+         * action code
+         * </pre>
+         *
+         * <code>repeated string actions = 3;</code>
+         * @param index The index of the element to return.
+         * @return The actions at the given index.
+         */
+        public java.lang.String getActions(int index) {
+          return actions_.get(index);
+        }
+        /**
+         * <pre>
+         * action code
+         * </pre>
+         *
+         * <code>repeated string actions = 3;</code>
+         * @param index The index of the value to return.
+         * @return The bytes of the actions at the given index.
+         */
+        public com.google.protobuf.ByteString
+            getActionsBytes(int index) {
+          return actions_.getByteString(index);
+        }
+        /**
+         * <pre>
+         * action code
+         * </pre>
+         *
+         * <code>repeated string actions = 3;</code>
+         * @param index The index to set the value at.
+         * @param value The actions to set.
+         * @return This builder for chaining.
+         */
+        public Builder setActions(
+            int index, java.lang.String value) {
+          if (value == null) { throw new NullPointerException(); }
+          ensureActionsIsMutable();
+          actions_.set(index, value);
+          bitField0_ |= 0x00000004;
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         * action code
+         * </pre>
+         *
+         * <code>repeated string actions = 3;</code>
+         * @param value The actions to add.
+         * @return This builder for chaining.
+         */
+        public Builder addActions(
+            java.lang.String value) {
+          if (value == null) { throw new NullPointerException(); }
+          ensureActionsIsMutable();
+          actions_.add(value);
+          bitField0_ |= 0x00000004;
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         * action code
+         * </pre>
+         *
+         * <code>repeated string actions = 3;</code>
+         * @param values The actions to add.
+         * @return This builder for chaining.
+         */
+        public Builder addAllActions(
+            java.lang.Iterable<java.lang.String> values) {
+          ensureActionsIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, actions_);
+          bitField0_ |= 0x00000004;
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         * action code
+         * </pre>
+         *
+         * <code>repeated string actions = 3;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearActions() {
+          actions_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000004);;
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         * action code
+         * </pre>
+         *
+         * <code>repeated string actions = 3;</code>
+         * @param value The bytes of the actions to add.
+         * @return This builder for chaining.
+         */
+        public Builder addActionsBytes(
+            com.google.protobuf.ByteString value) {
+          if (value == null) { throw new NullPointerException(); }
+          checkByteStringIsUtf8(value);
+          ensureActionsIsMutable();
+          actions_.add(value);
+          bitField0_ |= 0x00000004;
+          onChanged();
+          return this;
+        }
+        @java.lang.Override
+        public final Builder setUnknownFields(
+            final com.google.protobuf.UnknownFieldSet unknownFields) {
+          return super.setUnknownFields(unknownFields);
+        }
+
+        @java.lang.Override
+        public final Builder mergeUnknownFields(
+            final com.google.protobuf.UnknownFieldSet unknownFields) {
+          return super.mergeUnknownFields(unknownFields);
+        }
+
+
+        // @@protoc_insertion_point(builder_scope:apollo.system_rbac.GetPermissionsResponse.Resource)
+      }
+
+      // @@protoc_insertion_point(class_scope:apollo.system_rbac.GetPermissionsResponse.Resource)
+      private static final apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource DEFAULT_INSTANCE;
+      static {
+        DEFAULT_INSTANCE = new apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource();
+      }
+
+      public static apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+      }
+
+      private static final com.google.protobuf.Parser<Resource>
+          PARSER = new com.google.protobuf.AbstractParser<Resource>() {
+        @java.lang.Override
+        public Resource parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.setUnfinishedMessage(builder.buildPartial());
+          } catch (com.google.protobuf.UninitializedMessageException e) {
+            throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+          } catch (java.io.IOException e) {
+            throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                .setUnfinishedMessage(builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+      };
+
+      public static com.google.protobuf.Parser<Resource> parser() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Parser<Resource> getParserForType() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+      }
+
+    }
+
+    public static final int RESOURCES_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private java.util.List<apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource> resources_;
+    /**
+     * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource resources = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource> getResourcesList() {
+      return resources_;
+    }
+    /**
+     * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource resources = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.ResourceOrBuilder> 
+        getResourcesOrBuilderList() {
+      return resources_;
+    }
+    /**
+     * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource resources = 1;</code>
+     */
+    @java.lang.Override
+    public int getResourcesCount() {
+      return resources_.size();
+    }
+    /**
+     * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource resources = 1;</code>
+     */
+    @java.lang.Override
+    public apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource getResources(int index) {
+      return resources_.get(index);
+    }
+    /**
+     * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource resources = 1;</code>
+     */
+    @java.lang.Override
+    public apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.ResourceOrBuilder getResourcesOrBuilder(
+        int index) {
+      return resources_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      for (int i = 0; i < resources_.size(); i++) {
+        output.writeMessage(1, resources_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      for (int i = 0; i < resources_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, resources_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.system_rbac.SystemRBACClass.GetPermissionsResponse)) {
+        return super.equals(obj);
+      }
+      apollo.system_rbac.SystemRBACClass.GetPermissionsResponse other = (apollo.system_rbac.SystemRBACClass.GetPermissionsResponse) obj;
+
+      if (!getResourcesList()
+          .equals(other.getResourcesList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (getResourcesCount() > 0) {
+        hash = (37 * hash) + RESOURCES_FIELD_NUMBER;
+        hash = (53 * hash) + getResourcesList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.system_rbac.SystemRBACClass.GetPermissionsResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.system_rbac.SystemRBACClass.GetPermissionsResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.system_rbac.SystemRBACClass.GetPermissionsResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.system_rbac.SystemRBACClass.GetPermissionsResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.system_rbac.SystemRBACClass.GetPermissionsResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.system_rbac.SystemRBACClass.GetPermissionsResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.system_rbac.SystemRBACClass.GetPermissionsResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.system_rbac.SystemRBACClass.GetPermissionsResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.system_rbac.SystemRBACClass.GetPermissionsResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.system_rbac.SystemRBACClass.GetPermissionsResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.system_rbac.SystemRBACClass.GetPermissionsResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.system_rbac.SystemRBACClass.GetPermissionsResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.system_rbac.SystemRBACClass.GetPermissionsResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.system_rbac.GetPermissionsResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.system_rbac.GetPermissionsResponse)
+        apollo.system_rbac.SystemRBACClass.GetPermissionsResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.system_rbac.SystemRBACClass.internal_static_apollo_system_rbac_GetPermissionsResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.system_rbac.SystemRBACClass.internal_static_apollo_system_rbac_GetPermissionsResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.class, apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Builder.class);
+      }
+
+      // Construct using apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        if (resourcesBuilder_ == null) {
+          resources_ = java.util.Collections.emptyList();
+        } else {
+          resources_ = null;
+          resourcesBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000001);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.system_rbac.SystemRBACClass.internal_static_apollo_system_rbac_GetPermissionsResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.system_rbac.SystemRBACClass.GetPermissionsResponse getDefaultInstanceForType() {
+        return apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.system_rbac.SystemRBACClass.GetPermissionsResponse build() {
+        apollo.system_rbac.SystemRBACClass.GetPermissionsResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.system_rbac.SystemRBACClass.GetPermissionsResponse buildPartial() {
+        apollo.system_rbac.SystemRBACClass.GetPermissionsResponse result = new apollo.system_rbac.SystemRBACClass.GetPermissionsResponse(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(apollo.system_rbac.SystemRBACClass.GetPermissionsResponse result) {
+        if (resourcesBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0)) {
+            resources_ = java.util.Collections.unmodifiableList(resources_);
+            bitField0_ = (bitField0_ & ~0x00000001);
+          }
+          result.resources_ = resources_;
+        } else {
+          result.resources_ = resourcesBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(apollo.system_rbac.SystemRBACClass.GetPermissionsResponse result) {
+        int from_bitField0_ = bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.system_rbac.SystemRBACClass.GetPermissionsResponse) {
+          return mergeFrom((apollo.system_rbac.SystemRBACClass.GetPermissionsResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.system_rbac.SystemRBACClass.GetPermissionsResponse other) {
+        if (other == apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.getDefaultInstance()) return this;
+        if (resourcesBuilder_ == null) {
+          if (!other.resources_.isEmpty()) {
+            if (resources_.isEmpty()) {
+              resources_ = other.resources_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+            } else {
+              ensureResourcesIsMutable();
+              resources_.addAll(other.resources_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.resources_.isEmpty()) {
+            if (resourcesBuilder_.isEmpty()) {
+              resourcesBuilder_.dispose();
+              resourcesBuilder_ = null;
+              resources_ = other.resources_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              resourcesBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getResourcesFieldBuilder() : null;
+            } else {
+              resourcesBuilder_.addAllMessages(other.resources_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource m =
+                    input.readMessage(
+                        apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource.parser(),
+                        extensionRegistry);
+                if (resourcesBuilder_ == null) {
+                  ensureResourcesIsMutable();
+                  resources_.add(m);
+                } else {
+                  resourcesBuilder_.addMessage(m);
+                }
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.util.List<apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource> resources_ =
+        java.util.Collections.emptyList();
+      private void ensureResourcesIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          resources_ = new java.util.ArrayList<apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource>(resources_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource, apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource.Builder, apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.ResourceOrBuilder> resourcesBuilder_;
+
+      /**
+       * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource resources = 1;</code>
+       */
+      public java.util.List<apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource> getResourcesList() {
+        if (resourcesBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(resources_);
+        } else {
+          return resourcesBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource resources = 1;</code>
+       */
+      public int getResourcesCount() {
+        if (resourcesBuilder_ == null) {
+          return resources_.size();
+        } else {
+          return resourcesBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource resources = 1;</code>
+       */
+      public apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource getResources(int index) {
+        if (resourcesBuilder_ == null) {
+          return resources_.get(index);
+        } else {
+          return resourcesBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource resources = 1;</code>
+       */
+      public Builder setResources(
+          int index, apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource value) {
+        if (resourcesBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureResourcesIsMutable();
+          resources_.set(index, value);
+          onChanged();
+        } else {
+          resourcesBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource resources = 1;</code>
+       */
+      public Builder setResources(
+          int index, apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource.Builder builderForValue) {
+        if (resourcesBuilder_ == null) {
+          ensureResourcesIsMutable();
+          resources_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          resourcesBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource resources = 1;</code>
+       */
+      public Builder addResources(apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource value) {
+        if (resourcesBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureResourcesIsMutable();
+          resources_.add(value);
+          onChanged();
+        } else {
+          resourcesBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource resources = 1;</code>
+       */
+      public Builder addResources(
+          int index, apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource value) {
+        if (resourcesBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureResourcesIsMutable();
+          resources_.add(index, value);
+          onChanged();
+        } else {
+          resourcesBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource resources = 1;</code>
+       */
+      public Builder addResources(
+          apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource.Builder builderForValue) {
+        if (resourcesBuilder_ == null) {
+          ensureResourcesIsMutable();
+          resources_.add(builderForValue.build());
+          onChanged();
+        } else {
+          resourcesBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource resources = 1;</code>
+       */
+      public Builder addResources(
+          int index, apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource.Builder builderForValue) {
+        if (resourcesBuilder_ == null) {
+          ensureResourcesIsMutable();
+          resources_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          resourcesBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource resources = 1;</code>
+       */
+      public Builder addAllResources(
+          java.lang.Iterable<? extends apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource> values) {
+        if (resourcesBuilder_ == null) {
+          ensureResourcesIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, resources_);
+          onChanged();
+        } else {
+          resourcesBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource resources = 1;</code>
+       */
+      public Builder clearResources() {
+        if (resourcesBuilder_ == null) {
+          resources_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          resourcesBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource resources = 1;</code>
+       */
+      public Builder removeResources(int index) {
+        if (resourcesBuilder_ == null) {
+          ensureResourcesIsMutable();
+          resources_.remove(index);
+          onChanged();
+        } else {
+          resourcesBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource resources = 1;</code>
+       */
+      public apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource.Builder getResourcesBuilder(
+          int index) {
+        return getResourcesFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource resources = 1;</code>
+       */
+      public apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.ResourceOrBuilder getResourcesOrBuilder(
+          int index) {
+        if (resourcesBuilder_ == null) {
+          return resources_.get(index);  } else {
+          return resourcesBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource resources = 1;</code>
+       */
+      public java.util.List<? extends apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.ResourceOrBuilder> 
+           getResourcesOrBuilderList() {
+        if (resourcesBuilder_ != null) {
+          return resourcesBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(resources_);
+        }
+      }
+      /**
+       * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource resources = 1;</code>
+       */
+      public apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource.Builder addResourcesBuilder() {
+        return getResourcesFieldBuilder().addBuilder(
+            apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource resources = 1;</code>
+       */
+      public apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource.Builder addResourcesBuilder(
+          int index) {
+        return getResourcesFieldBuilder().addBuilder(
+            index, apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .apollo.system_rbac.GetPermissionsResponse.Resource resources = 1;</code>
+       */
+      public java.util.List<apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource.Builder> 
+           getResourcesBuilderList() {
+        return getResourcesFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource, apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource.Builder, apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.ResourceOrBuilder> 
+          getResourcesFieldBuilder() {
+        if (resourcesBuilder_ == null) {
+          resourcesBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource, apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.Resource.Builder, apollo.system_rbac.SystemRBACClass.GetPermissionsResponse.ResourceOrBuilder>(
+                  resources_,
+                  ((bitField0_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          resources_ = null;
+        }
+        return resourcesBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.system_rbac.GetPermissionsResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.system_rbac.GetPermissionsResponse)
+    private static final apollo.system_rbac.SystemRBACClass.GetPermissionsResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.system_rbac.SystemRBACClass.GetPermissionsResponse();
+    }
+
+    public static apollo.system_rbac.SystemRBACClass.GetPermissionsResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetPermissionsResponse>
+        PARSER = new com.google.protobuf.AbstractParser<GetPermissionsResponse>() {
+      @java.lang.Override
+      public GetPermissionsResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetPermissionsResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetPermissionsResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.system_rbac.SystemRBACClass.GetPermissionsResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_system_rbac_Role_descriptor;
   private static final 
@@ -14923,11 +18214,6 @@ public final class SystemRBACClass {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_system_rbac_CreateRoleRequest_fieldAccessorTable;
-  private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_apollo_system_rbac_CreateRoleRequest_Role_descriptor;
-  private static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_apollo_system_rbac_CreateRoleRequest_Role_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_system_rbac_CreateRoleRequest_Resource_descriptor;
   private static final 
@@ -14983,6 +18269,31 @@ public final class SystemRBACClass {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_system_rbac_EnableRoleRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_system_rbac_DeleteResourceRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_system_rbac_DeleteResourceRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_system_rbac_EnableResourceRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_system_rbac_EnableResourceRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_system_rbac_GetPermissionsRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_system_rbac_GetPermissionsRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_system_rbac_GetPermissionsResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_system_rbac_GetPermissionsResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_system_rbac_GetPermissionsResponse_Resource_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_system_rbac_GetPermissionsResponse_Resource_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -14998,56 +18309,85 @@ public final class SystemRBACClass {
       "\n\n\002id\030\001 \001(\003\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022" +
       "\023\n\013create_time\030\004 \001(\t\022\017\n\007creator\030\005 \001(\t\022\023\n" +
       "\013update_time\030\006 \001(\t\022\017\n\007updater\030\007 \001(\t\022\020\n\010o" +
-      "rg_code\030\010 \001(\t\"\303\002\n\021CreateRoleRequest\022\020\n\010o" +
-      "rg_code\030\001 \001(\t\0228\n\004role\030\002 \001(\0132*.apollo.sys" +
-      "tem_rbac.CreateRoleRequest.Role\022A\n\tresou" +
-      "rces\030\004 \003(\0132..apollo.system_rbac.CreateRo" +
-      "leRequest.Resource\0322\n\004Role\022\014\n\004code\030\001 \001(\t" +
-      "\022\014\n\004name\030\002 \001(\t\022\016\n\006status\030\003 \001(\010\032k\n\010Resour" +
-      "ce\022\014\n\004code\030\001 \001(\t\022@\n\010children\030\002 \003(\0132..apo" +
-      "llo.system_rbac.CreateRoleRequest.Resour" +
-      "ce\022\017\n\007actions\030\003 \003(\t\"8\n\021DeleteRoleRequest" +
-      "\022\020\n\010org_code\030\001 \001(\t\022\021\n\trole_code\030\002 \001(\t\"D\n" +
-      "\020ListRolesRequest\022\014\n\004page\030\001 \001(\003\022\020\n\010pageS" +
-      "ize\030\002 \001(\003\022\020\n\010org_code\030\003 \001(\t\"K\n\021ListRoles" +
-      "Response\022\'\n\005items\030\001 \003(\0132\030.apollo.system_" +
-      "rbac.Role\022\r\n\005total\030\002 \001(\003\"`\n\022AssignRolesR" +
-      "equest\022\020\n\010org_code\030\001 \001(\t\022\017\n\007user_id\030\002 \001(" +
-      "\003\022\'\n\005roles\030\003 \003(\0132\030.apollo.system_rbac.Ro" +
-      "le\"\275\001\n\010Resource\022\n\n\002id\030\001 \001(\003\022\014\n\004code\030\002 \001(" +
-      "\t\022\014\n\004name\030\003 \001(\t\022+\n\007actions\030\004 \003(\0132\032.apoll" +
-      "o.system_rbac.Action\022\023\n\013create_time\030\005 \001(" +
-      "\t\022\017\n\007creator\030\006 \001(\t\022\023\n\013update_time\030\007 \001(\t\022" +
-      "\017\n\007updater\030\010 \001(\t\022\020\n\010org_code\030\t \001(\t\"$\n\006Ac" +
-      "tion\022\014\n\004code\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\"t\n\025Crea" +
-      "teResourceRequest\022\022\n\ngroup_code\030\001 \001(\t\022\014\n" +
-      "\004name\030\002 \001(\t\022\014\n\004code\030\003 \001(\t\022+\n\007actions\030\004 \003" +
-      "(\0132\032.apollo.system_rbac.Action\"H\n\024ListRe" +
-      "sourcesRequest\022\014\n\004page\030\001 \001(\003\022\020\n\010pageSize" +
-      "\030\002 \001(\003\022\020\n\010org_code\030\003 \001(\t\"R\n\024ListResource" +
-      "Response\022+\n\005items\030\001 \003(\0132\034.apollo.system_" +
-      "rbac.Resource\022\r\n\005total\030\002 \001(\003\"I\n\021EnableRo" +
-      "leRequest\022\020\n\010org_code\030\001 \001(\t\022\021\n\trole_code" +
-      "\030\002 \001(\t\022\017\n\007enabled\030\003 \001(\0102\230\005\n\021SystemRBACSe" +
-      "rvice\022K\n\nCreateRole\022%.apollo.system_rbac" +
-      ".CreateRoleRequest\032\026.google.protobuf.Emp" +
-      "ty\022K\n\nDeleteRole\022%.apollo.system_rbac.De" +
-      "leteRoleRequest\032\026.google.protobuf.Empty\022" +
-      "K\n\nUpdateRole\022%.apollo.system_rbac.Creat" +
-      "eRoleRequest\032\026.google.protobuf.Empty\022K\n\n" +
-      "EnableRole\022%.apollo.system_rbac.EnableRo" +
-      "leRequest\032\026.google.protobuf.Empty\022X\n\tLis" +
-      "tRoles\022$.apollo.system_rbac.ListRolesReq" +
-      "uest\032%.apollo.system_rbac.ListRolesRespo" +
-      "nse\022M\n\013AssignRoles\022&.apollo.system_rbac." +
-      "AssignRolesRequest\032\026.google.protobuf.Emp" +
-      "ty\022S\n\016CreateResource\022).apollo.system_rba" +
-      "c.CreateResourceRequest\032\026.google.protobu" +
-      "f.Empty\022Q\n\rListResources\022(.apollo.system" +
-      "_rbac.ListResourcesRequest\032\026.google.prot" +
-      "obuf.EmptyB[\n\022apollo.system_rbacB\017System" +
-      "RBACClassZ4gitlab.yzygs.com/physician/id" +
-      "l/go/apollo/system_rbacb\006proto3"
+      "rg_code\030\010 \001(\t\"\343\001\n\021CreateRoleRequest\022\014\n\004c" +
+      "ode\030\001 \001(\t\022\020\n\010org_code\030\002 \001(\t\022A\n\tresources" +
+      "\030\004 \003(\0132..apollo.system_rbac.CreateRoleRe" +
+      "quest.Resource\032k\n\010Resource\022\014\n\004code\030\001 \001(\t" +
+      "\022@\n\010children\030\002 \003(\0132..apollo.system_rbac." +
+      "CreateRoleRequest.Resource\022\017\n\007actions\030\003 " +
+      "\003(\t\"3\n\021DeleteRoleRequest\022\020\n\010org_code\030\001 \001" +
+      "(\t\022\014\n\004code\030\002 \001(\t\"D\n\020ListRolesRequest\022\014\n\004" +
+      "page\030\001 \001(\003\022\020\n\010pageSize\030\002 \001(\003\022\020\n\010org_code" +
+      "\030\003 \001(\t\"K\n\021ListRolesResponse\022\'\n\005items\030\001 \003" +
+      "(\0132\030.apollo.system_rbac.Role\022\r\n\005total\030\002 " +
+      "\001(\003\"`\n\022AssignRolesRequest\022\020\n\010org_code\030\001 " +
+      "\001(\t\022\017\n\007user_id\030\002 \001(\003\022\'\n\005roles\030\003 \003(\0132\030.ap" +
+      "ollo.system_rbac.Role\"\275\001\n\010Resource\022\n\n\002id" +
+      "\030\001 \001(\003\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022+\n\007ac" +
+      "tions\030\004 \003(\0132\032.apollo.system_rbac.Action\022" +
+      "\023\n\013create_time\030\005 \001(\t\022\017\n\007creator\030\006 \001(\t\022\023\n" +
+      "\013update_time\030\007 \001(\t\022\017\n\007updater\030\010 \001(\t\022\020\n\010o" +
+      "rg_code\030\t \001(\t\"$\n\006Action\022\014\n\004code\030\001 \001(\t\022\014\n" +
+      "\004name\030\002 \001(\t\"t\n\025CreateResourceRequest\022\022\n\n" +
+      "group_code\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\014\n\004code\030\003" +
+      " \001(\t\022+\n\007actions\030\004 \003(\0132\032.apollo.system_rb" +
+      "ac.Action\"H\n\024ListResourcesRequest\022\014\n\004pag" +
+      "e\030\001 \001(\003\022\020\n\010pageSize\030\002 \001(\003\022\020\n\010org_code\030\003 " +
+      "\001(\t\"R\n\024ListResourceResponse\022+\n\005items\030\001 \003" +
+      "(\0132\034.apollo.system_rbac.Resource\022\r\n\005tota" +
+      "l\030\002 \001(\003\"D\n\021EnableRoleRequest\022\020\n\010org_code" +
+      "\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022\017\n\007enabled\030\003 \001(\010\"7\n" +
+      "\025DeleteResourceRequest\022\014\n\004code\030\001 \001(\t\022\020\n\010" +
+      "org_code\030\002 \001(\t\"H\n\025EnableResourceRequest\022" +
+      "\014\n\004code\030\001 \001(\t\022\020\n\010org_code\030\002 \001(\t\022\017\n\007enabl" +
+      "ed\030\003 \001(\010\":\n\025GetPermissionsRequest\022\020\n\010org" +
+      "_code\030\001 \001(\t\022\017\n\007user_id\030\002 \001(\003\"\322\001\n\026GetPerm" +
+      "issionsResponse\022F\n\tresources\030\001 \003(\01323.apo" +
+      "llo.system_rbac.GetPermissionsResponse.R" +
+      "esource\032p\n\010Resource\022\014\n\004code\030\001 \001(\t\022E\n\010chi" +
+      "ldren\030\002 \003(\01323.apollo.system_rbac.GetPerm" +
+      "issionsResponse.Resource\022\017\n\007actions\030\003 \003(" +
+      "\t2\370\013\n\021SystemRBACService\022m\n\nCreateRole\022%." +
+      "apollo.system_rbac.CreateRoleRequest\032\026.g" +
+      "oogle.protobuf.Empty\" \202\323\344\223\002\032\"\025/v1/system" +
+      "_rbac/roles:\001*\022q\n\nDeleteRole\022%.apollo.sy" +
+      "stem_rbac.DeleteRoleRequest\032\026.google.pro" +
+      "tobuf.Empty\"$\202\323\344\223\002\036*\034/v1/system_rbac/rol" +
+      "es/{code}\022t\n\nUpdateRole\022%.apollo.system_" +
+      "rbac.CreateRoleRequest\032\026.google.protobuf" +
+      ".Empty\"\'\202\323\344\223\002!\"\034/v1/system_rbac/roles/{c" +
+      "ode}:\001*\022{\n\nEnableRole\022%.apollo.system_rb" +
+      "ac.EnableRoleRequest\032\026.google.protobuf.E" +
+      "mpty\".\202\323\344\223\002(\"#/v1/system_rbac/roles/{cod" +
+      "e}/enable:\001*\022w\n\tListRoles\022$.apollo.syste" +
+      "m_rbac.ListRolesRequest\032%.apollo.system_" +
+      "rbac.ListRolesResponse\"\035\202\323\344\223\002\027\022\025/v1/syst" +
+      "em_rbac/roles\022y\n\013AssignRoles\022&.apollo.sy" +
+      "stem_rbac.AssignRolesRequest\032\026.google.pr" +
+      "otobuf.Empty\"*\202\323\344\223\002$\"\037/v1/system_rbac/us" +
+      "ers/{user_id}:\001*\022x\n\016CreateResource\022).apo" +
+      "llo.system_rbac.CreateResourceRequest\032\026." +
+      "google.protobuf.Empty\"#\202\323\344\223\002\035\"\030/v1/syste" +
+      "m_rbac/resource:\001*\022s\n\rListResources\022(.ap" +
+      "ollo.system_rbac.ListResourcesRequest\032\026." +
+      "google.protobuf.Empty\" \202\323\344\223\002\032\022\030/v1/syste" +
+      "m_rbac/resource\022}\n\017DeleteResources\022).apo" +
+      "llo.system_rbac.DeleteResourceRequest\032\026." +
+      "google.protobuf.Empty\"\'\202\323\344\223\002!*\037/v1/syste" +
+      "m_rbac/resource/{code}\022\177\n\016UpdateResource" +
+      "\022).apollo.system_rbac.CreateResourceRequ" +
+      "est\032\026.google.protobuf.Empty\"*\202\323\344\223\002$\"\037/v1" +
+      "/system_rbac/resource/{code}:\001*\022\177\n\016Enabl" +
+      "eResource\022).apollo.system_rbac.EnableRes" +
+      "ourceRequest\032\026.google.protobuf.Empty\"*\202\323" +
+      "\344\223\002$\"\037/v1/system_rbac/resource/enable:\001*" +
+      "\022\251\001\n\016GetPermissions\022).apollo.system_rbac" +
+      ".GetPermissionsRequest\032*.apollo.system_r" +
+      "bac.GetPermissionsResponse\"@\202\323\344\223\002:\0228/v1/" +
+      "system_rbac/users/{user_id}/organization" +
+      "s/{org_code}B[\n\022apollo.system_rbacB\017Syst" +
+      "emRBACClassZ4gitlab.yzygs.com/physician/" +
+      "idl/go/apollo/system_rbacb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -15066,15 +18406,9 @@ public final class SystemRBACClass {
     internal_static_apollo_system_rbac_CreateRoleRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_system_rbac_CreateRoleRequest_descriptor,
-        new java.lang.String[] { "OrgCode", "Role", "Resources", });
-    internal_static_apollo_system_rbac_CreateRoleRequest_Role_descriptor =
-      internal_static_apollo_system_rbac_CreateRoleRequest_descriptor.getNestedTypes().get(0);
-    internal_static_apollo_system_rbac_CreateRoleRequest_Role_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_apollo_system_rbac_CreateRoleRequest_Role_descriptor,
-        new java.lang.String[] { "Code", "Name", "Status", });
+        new java.lang.String[] { "Code", "OrgCode", "Resources", });
     internal_static_apollo_system_rbac_CreateRoleRequest_Resource_descriptor =
-      internal_static_apollo_system_rbac_CreateRoleRequest_descriptor.getNestedTypes().get(1);
+      internal_static_apollo_system_rbac_CreateRoleRequest_descriptor.getNestedTypes().get(0);
     internal_static_apollo_system_rbac_CreateRoleRequest_Resource_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_system_rbac_CreateRoleRequest_Resource_descriptor,
@@ -15084,7 +18418,7 @@ public final class SystemRBACClass {
     internal_static_apollo_system_rbac_DeleteRoleRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_system_rbac_DeleteRoleRequest_descriptor,
-        new java.lang.String[] { "OrgCode", "RoleCode", });
+        new java.lang.String[] { "OrgCode", "Code", });
     internal_static_apollo_system_rbac_ListRolesRequest_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_apollo_system_rbac_ListRolesRequest_fieldAccessorTable = new
@@ -15138,7 +18472,42 @@ public final class SystemRBACClass {
     internal_static_apollo_system_rbac_EnableRoleRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_system_rbac_EnableRoleRequest_descriptor,
-        new java.lang.String[] { "OrgCode", "RoleCode", "Enabled", });
+        new java.lang.String[] { "OrgCode", "Code", "Enabled", });
+    internal_static_apollo_system_rbac_DeleteResourceRequest_descriptor =
+      getDescriptor().getMessageTypes().get(12);
+    internal_static_apollo_system_rbac_DeleteResourceRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_system_rbac_DeleteResourceRequest_descriptor,
+        new java.lang.String[] { "Code", "OrgCode", });
+    internal_static_apollo_system_rbac_EnableResourceRequest_descriptor =
+      getDescriptor().getMessageTypes().get(13);
+    internal_static_apollo_system_rbac_EnableResourceRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_system_rbac_EnableResourceRequest_descriptor,
+        new java.lang.String[] { "Code", "OrgCode", "Enabled", });
+    internal_static_apollo_system_rbac_GetPermissionsRequest_descriptor =
+      getDescriptor().getMessageTypes().get(14);
+    internal_static_apollo_system_rbac_GetPermissionsRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_system_rbac_GetPermissionsRequest_descriptor,
+        new java.lang.String[] { "OrgCode", "UserId", });
+    internal_static_apollo_system_rbac_GetPermissionsResponse_descriptor =
+      getDescriptor().getMessageTypes().get(15);
+    internal_static_apollo_system_rbac_GetPermissionsResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_system_rbac_GetPermissionsResponse_descriptor,
+        new java.lang.String[] { "Resources", });
+    internal_static_apollo_system_rbac_GetPermissionsResponse_Resource_descriptor =
+      internal_static_apollo_system_rbac_GetPermissionsResponse_descriptor.getNestedTypes().get(0);
+    internal_static_apollo_system_rbac_GetPermissionsResponse_Resource_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_system_rbac_GetPermissionsResponse_Resource_descriptor,
+        new java.lang.String[] { "Code", "Children", "Actions", });
+    com.google.protobuf.ExtensionRegistry registry =
+        com.google.protobuf.ExtensionRegistry.newInstance();
+    registry.add(com.google.api.AnnotationsProto.http);
+    com.google.protobuf.Descriptors.FileDescriptor
+        .internalUpdateFileDescriptor(descriptor, registry);
     com.google.api.AnnotationsProto.getDescriptor();
     com.google.protobuf.EmptyProto.getDescriptor();
   }
