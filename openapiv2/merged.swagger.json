@@ -14512,7 +14512,7 @@
 			"properties": {
 				"appointment_info": {
 					"items": {
-						"$ref": "#/definitions/appointment_check_inAppointmentInfo",
+						"$ref": "#/definitions/appointment_check_inAppointmentCheckIn",
 						"type": "object"
 					},
 					"title": "患者预约信息",
@@ -14794,7 +14794,7 @@
 			},
 			"type": "object"
 		},
-		"appointment_check_inAppointmentInfo": {
+		"appointment_check_inAppointmentCheckIn": {
 			"properties": {
 				"age": {
 					"format": "int64",

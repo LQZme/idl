@@ -283,22 +283,22 @@ var _ interface {
 	ErrorName() string
 } = ListResponseValidationError{}
 
-// Validate checks the field values on AppointmentInfo with the rules defined
-// in the proto definition for this message. If any rules are violated, the
-// first error encountered is returned, or nil if there are no violations.
-func (m *AppointmentInfo) Validate() error {
+// Validate checks the field values on AppointmentCheckIn with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *AppointmentCheckIn) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on AppointmentInfo with the rules
+// ValidateAll checks the field values on AppointmentCheckIn with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the result is a list of violation errors wrapped in
-// AppointmentInfoMultiError, or nil if none found.
-func (m *AppointmentInfo) ValidateAll() error {
+// AppointmentCheckInMultiError, or nil if none found.
+func (m *AppointmentCheckIn) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *AppointmentInfo) validate(all bool) error {
+func (m *AppointmentCheckIn) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -336,19 +336,19 @@ func (m *AppointmentInfo) validate(all bool) error {
 	// no validation rules for Operator
 
 	if len(errors) > 0 {
-		return AppointmentInfoMultiError(errors)
+		return AppointmentCheckInMultiError(errors)
 	}
 
 	return nil
 }
 
-// AppointmentInfoMultiError is an error wrapping multiple validation errors
-// returned by AppointmentInfo.ValidateAll() if the designated constraints
+// AppointmentCheckInMultiError is an error wrapping multiple validation errors
+// returned by AppointmentCheckIn.ValidateAll() if the designated constraints
 // aren't met.
-type AppointmentInfoMultiError []error
+type AppointmentCheckInMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m AppointmentInfoMultiError) Error() string {
+func (m AppointmentCheckInMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -357,11 +357,11 @@ func (m AppointmentInfoMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m AppointmentInfoMultiError) AllErrors() []error { return m }
+func (m AppointmentCheckInMultiError) AllErrors() []error { return m }
 
-// AppointmentInfoValidationError is the validation error returned by
-// AppointmentInfo.Validate if the designated constraints aren't met.
-type AppointmentInfoValidationError struct {
+// AppointmentCheckInValidationError is the validation error returned by
+// AppointmentCheckIn.Validate if the designated constraints aren't met.
+type AppointmentCheckInValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -369,22 +369,24 @@ type AppointmentInfoValidationError struct {
 }
 
 // Field function returns field value.
-func (e AppointmentInfoValidationError) Field() string { return e.field }
+func (e AppointmentCheckInValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e AppointmentInfoValidationError) Reason() string { return e.reason }
+func (e AppointmentCheckInValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e AppointmentInfoValidationError) Cause() error { return e.cause }
+func (e AppointmentCheckInValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e AppointmentInfoValidationError) Key() bool { return e.key }
+func (e AppointmentCheckInValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e AppointmentInfoValidationError) ErrorName() string { return "AppointmentInfoValidationError" }
+func (e AppointmentCheckInValidationError) ErrorName() string {
+	return "AppointmentCheckInValidationError"
+}
 
 // Error satisfies the builtin error interface
-func (e AppointmentInfoValidationError) Error() string {
+func (e AppointmentCheckInValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -396,14 +398,14 @@ func (e AppointmentInfoValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sAppointmentInfo.%s: %s%s",
+		"invalid %sAppointmentCheckIn.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = AppointmentInfoValidationError{}
+var _ error = AppointmentCheckInValidationError{}
 
 var _ interface {
 	Field() string
@@ -411,7 +413,7 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = AppointmentInfoValidationError{}
+} = AppointmentCheckInValidationError{}
 
 // Validate checks the field values on CreateRequest with the rules defined in
 // the proto definition for this message. If any rules are violated, the first

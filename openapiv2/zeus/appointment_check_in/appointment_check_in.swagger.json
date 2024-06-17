@@ -259,13 +259,13 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/appointment_check_inAppointmentInfo"
+            "$ref": "#/definitions/appointment_check_inAppointmentCheckIn"
           },
           "title": "患者预约信息"
         }
       }
     },
-    "appointment_check_inAppointmentInfo": {
+    "appointment_check_inAppointmentCheckIn": {
       "type": "object",
       "properties": {
         "id": {
