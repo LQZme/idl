@@ -25,26 +25,82 @@
           "format": "int64",
           "title": "总数"
         },
-        "appointment_patient_info": {
+        "appointment_info": {
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/patientPatient"
+            "$ref": "#/definitions/appointment_check_inAppointmentInfo"
           },
-          "title": "预约信息"
+          "title": "患者预约信息"
         }
       }
     },
-    "appointment_check_inInfoResponse": {
+    "appointment_check_inAppointmentInfo": {
       "type": "object",
       "properties": {
-        "patient_info": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/patientPatient"
-          },
-          "title": "用户信息"
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "appointment_id": {
+          "type": "string",
+          "title": "预约号"
+        },
+        "patient_name": {
+          "type": "string",
+          "title": "患者信息"
+        },
+        "gender": {
+          "type": "string",
+          "format": "int64",
+          "title": "性别：1男 2女"
+        },
+        "age": {
+          "type": "string",
+          "format": "int64",
+          "title": "年龄"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        },
+        "department": {
+          "type": "string",
+          "title": "就诊科室"
+        },
+        "doctor": {
+          "type": "string",
+          "title": "医生"
+        },
+        "service_item": {
+          "type": "string",
+          "title": "服务项目"
+        },
+        "price": {
+          "type": "number",
+          "format": "float",
+          "title": "价格"
+        },
+        "expected_arrival_date": {
+          "type": "string",
+          "title": "预计到诊日期"
+        },
+        "appointment_status": {
+          "type": "string",
+          "format": "int64",
+          "title": "预约状态：1已预约 2已签到 -1已取消"
+        },
+        "appointment_time": {
+          "type": "string",
+          "title": "预约时间"
+        },
+        "operation_time": {
+          "type": "string",
+          "title": "操作时间"
+        },
+        "operator": {
+          "type": "string",
+          "title": "操作人"
         }
       }
     },

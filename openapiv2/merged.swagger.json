@@ -14510,12 +14510,12 @@
 		},
 		"apolloappointment_check_inListResponse": {
 			"properties": {
-				"appointment_patient_info": {
+				"appointment_info": {
 					"items": {
-						"$ref": "#/definitions/patientPatient",
+						"$ref": "#/definitions/appointment_check_inAppointmentInfo",
 						"type": "object"
 					},
-					"title": "预约信息",
+					"title": "患者预约信息",
 					"type": "array"
 				},
 				"total": {
@@ -14794,6 +14794,75 @@
 			},
 			"type": "object"
 		},
+		"appointment_check_inAppointmentInfo": {
+			"properties": {
+				"age": {
+					"format": "int64",
+					"title": "年龄",
+					"type": "string"
+				},
+				"appointment_id": {
+					"title": "预约号",
+					"type": "string"
+				},
+				"appointment_status": {
+					"format": "int64",
+					"title": "预约状态：1已预约 2已签到 -1已取消",
+					"type": "string"
+				},
+				"appointment_time": {
+					"title": "预约时间",
+					"type": "string"
+				},
+				"department": {
+					"title": "就诊科室",
+					"type": "string"
+				},
+				"doctor": {
+					"title": "医生",
+					"type": "string"
+				},
+				"expected_arrival_date": {
+					"title": "预计到诊日期",
+					"type": "string"
+				},
+				"gender": {
+					"format": "int64",
+					"title": "性别：1男 2女",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"operation_time": {
+					"title": "操作时间",
+					"type": "string"
+				},
+				"operator": {
+					"title": "操作人",
+					"type": "string"
+				},
+				"patient_name": {
+					"title": "患者信息",
+					"type": "string"
+				},
+				"phone": {
+					"title": "手机号",
+					"type": "string"
+				},
+				"price": {
+					"format": "float",
+					"title": "价格",
+					"type": "number"
+				},
+				"service_item": {
+					"title": "服务项目",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"appointment_check_inCreateRequest": {
 			"properties": {
 				"department": {
@@ -14804,21 +14873,21 @@
 					"title": "就诊医生",
 					"type": "string"
 				},
+				"expected_arrival_date": {
+					"title": "预计到诊日期",
+					"type": "string"
+				},
 				"patient_info": {
 					"$ref": "#/definitions/patientPatient",
-					"title": "用户信息"
+					"title": "患者信息"
 				},
 				"price": {
 					"format": "float",
 					"title": "价格",
 					"type": "number"
 				},
-				"serve_item": {
+				"service_item": {
 					"title": "服务项目",
-					"type": "string"
-				},
-				"visiting_date": {
-					"title": "就诊日期",
 					"type": "string"
 				}
 			},
@@ -14831,7 +14900,7 @@
 						"$ref": "#/definitions/patientPatient",
 						"type": "object"
 					},
-					"title": "用户信息",
+					"title": "患者信息",
 					"type": "array"
 				}
 			},

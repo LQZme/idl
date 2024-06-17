@@ -172,7 +172,7 @@ func (m *ListResponse) validate(all bool) error {
 
 	// no validation rules for Total
 
-	for idx, item := range m.GetAppointmentPatientInfo() {
+	for idx, item := range m.GetAppointmentInfo() {
 		_, _ = idx, item
 
 		if all {
@@ -180,7 +180,7 @@ func (m *ListResponse) validate(all bool) error {
 			case interface{ ValidateAll() error }:
 				if err := v.ValidateAll(); err != nil {
 					errors = append(errors, ListResponseValidationError{
-						field:  fmt.Sprintf("AppointmentPatientInfo[%v]", idx),
+						field:  fmt.Sprintf("AppointmentInfo[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -188,7 +188,7 @@ func (m *ListResponse) validate(all bool) error {
 			case interface{ Validate() error }:
 				if err := v.Validate(); err != nil {
 					errors = append(errors, ListResponseValidationError{
-						field:  fmt.Sprintf("AppointmentPatientInfo[%v]", idx),
+						field:  fmt.Sprintf("AppointmentInfo[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -197,7 +197,7 @@ func (m *ListResponse) validate(all bool) error {
 		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
 				return ListResponseValidationError{
-					field:  fmt.Sprintf("AppointmentPatientInfo[%v]", idx),
+					field:  fmt.Sprintf("AppointmentInfo[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
 				}
@@ -283,49 +283,72 @@ var _ interface {
 	ErrorName() string
 } = ListResponseValidationError{}
 
-// Validate checks the field values on InfoRequest with the rules defined in
-// the proto definition for this message. If any rules are violated, the first
-// error encountered is returned, or nil if there are no violations.
-func (m *InfoRequest) Validate() error {
+// Validate checks the field values on AppointmentInfo with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *AppointmentInfo) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on InfoRequest with the rules defined in
-// the proto definition for this message. If any rules are violated, the
-// result is a list of violation errors wrapped in InfoRequestMultiError, or
-// nil if none found.
-func (m *InfoRequest) ValidateAll() error {
+// ValidateAll checks the field values on AppointmentInfo with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// AppointmentInfoMultiError, or nil if none found.
+func (m *AppointmentInfo) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *InfoRequest) validate(all bool) error {
+func (m *AppointmentInfo) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
 
 	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for AppointmentId
 
 	// no validation rules for PatientName
 
+	// no validation rules for Gender
+
+	// no validation rules for Age
+
 	// no validation rules for Phone
 
-	// no validation rules for IdCard
+	// no validation rules for Department
 
-	// no validation rules for IsMechanism
+	// no validation rules for Doctor
+
+	// no validation rules for ServiceItem
+
+	// no validation rules for Price
+
+	// no validation rules for ExpectedArrivalDate
+
+	// no validation rules for AppointmentStatus
+
+	// no validation rules for AppointmentTime
+
+	// no validation rules for OperationTime
+
+	// no validation rules for Operator
 
 	if len(errors) > 0 {
-		return InfoRequestMultiError(errors)
+		return AppointmentInfoMultiError(errors)
 	}
 
 	return nil
 }
 
-// InfoRequestMultiError is an error wrapping multiple validation errors
-// returned by InfoRequest.ValidateAll() if the designated constraints aren't met.
-type InfoRequestMultiError []error
+// AppointmentInfoMultiError is an error wrapping multiple validation errors
+// returned by AppointmentInfo.ValidateAll() if the designated constraints
+// aren't met.
+type AppointmentInfoMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m InfoRequestMultiError) Error() string {
+func (m AppointmentInfoMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -334,11 +357,11 @@ func (m InfoRequestMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m InfoRequestMultiError) AllErrors() []error { return m }
+func (m AppointmentInfoMultiError) AllErrors() []error { return m }
 
-// InfoRequestValidationError is the validation error returned by
-// InfoRequest.Validate if the designated constraints aren't met.
-type InfoRequestValidationError struct {
+// AppointmentInfoValidationError is the validation error returned by
+// AppointmentInfo.Validate if the designated constraints aren't met.
+type AppointmentInfoValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -346,22 +369,22 @@ type InfoRequestValidationError struct {
 }
 
 // Field function returns field value.
-func (e InfoRequestValidationError) Field() string { return e.field }
+func (e AppointmentInfoValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e InfoRequestValidationError) Reason() string { return e.reason }
+func (e AppointmentInfoValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e InfoRequestValidationError) Cause() error { return e.cause }
+func (e AppointmentInfoValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e InfoRequestValidationError) Key() bool { return e.key }
+func (e AppointmentInfoValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e InfoRequestValidationError) ErrorName() string { return "InfoRequestValidationError" }
+func (e AppointmentInfoValidationError) ErrorName() string { return "AppointmentInfoValidationError" }
 
 // Error satisfies the builtin error interface
-func (e InfoRequestValidationError) Error() string {
+func (e AppointmentInfoValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -373,14 +396,14 @@ func (e InfoRequestValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sInfoRequest.%s: %s%s",
+		"invalid %sAppointmentInfo.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = InfoRequestValidationError{}
+var _ error = AppointmentInfoValidationError{}
 
 var _ interface {
 	Field() string
@@ -388,140 +411,7 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = InfoRequestValidationError{}
-
-// Validate checks the field values on InfoResponse with the rules defined in
-// the proto definition for this message. If any rules are violated, the first
-// error encountered is returned, or nil if there are no violations.
-func (m *InfoResponse) Validate() error {
-	return m.validate(false)
-}
-
-// ValidateAll checks the field values on InfoResponse with the rules defined
-// in the proto definition for this message. If any rules are violated, the
-// result is a list of violation errors wrapped in InfoResponseMultiError, or
-// nil if none found.
-func (m *InfoResponse) ValidateAll() error {
-	return m.validate(true)
-}
-
-func (m *InfoResponse) validate(all bool) error {
-	if m == nil {
-		return nil
-	}
-
-	var errors []error
-
-	for idx, item := range m.GetPatientInfo() {
-		_, _ = idx, item
-
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, InfoResponseValidationError{
-						field:  fmt.Sprintf("PatientInfo[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, InfoResponseValidationError{
-						field:  fmt.Sprintf("PatientInfo[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
-			if err := v.Validate(); err != nil {
-				return InfoResponseValidationError{
-					field:  fmt.Sprintf("PatientInfo[%v]", idx),
-					reason: "embedded message failed validation",
-					cause:  err,
-				}
-			}
-		}
-
-	}
-
-	if len(errors) > 0 {
-		return InfoResponseMultiError(errors)
-	}
-
-	return nil
-}
-
-// InfoResponseMultiError is an error wrapping multiple validation errors
-// returned by InfoResponse.ValidateAll() if the designated constraints aren't met.
-type InfoResponseMultiError []error
-
-// Error returns a concatenation of all the error messages it wraps.
-func (m InfoResponseMultiError) Error() string {
-	var msgs []string
-	for _, err := range m {
-		msgs = append(msgs, err.Error())
-	}
-	return strings.Join(msgs, "; ")
-}
-
-// AllErrors returns a list of validation violation errors.
-func (m InfoResponseMultiError) AllErrors() []error { return m }
-
-// InfoResponseValidationError is the validation error returned by
-// InfoResponse.Validate if the designated constraints aren't met.
-type InfoResponseValidationError struct {
-	field  string
-	reason string
-	cause  error
-	key    bool
-}
-
-// Field function returns field value.
-func (e InfoResponseValidationError) Field() string { return e.field }
-
-// Reason function returns reason value.
-func (e InfoResponseValidationError) Reason() string { return e.reason }
-
-// Cause function returns cause value.
-func (e InfoResponseValidationError) Cause() error { return e.cause }
-
-// Key function returns key value.
-func (e InfoResponseValidationError) Key() bool { return e.key }
-
-// ErrorName returns error name.
-func (e InfoResponseValidationError) ErrorName() string { return "InfoResponseValidationError" }
-
-// Error satisfies the builtin error interface
-func (e InfoResponseValidationError) Error() string {
-	cause := ""
-	if e.cause != nil {
-		cause = fmt.Sprintf(" | caused by: %v", e.cause)
-	}
-
-	key := ""
-	if e.key {
-		key = "key for "
-	}
-
-	return fmt.Sprintf(
-		"invalid %sInfoResponse.%s: %s%s",
-		key,
-		e.field,
-		e.reason,
-		cause)
-}
-
-var _ error = InfoResponseValidationError{}
-
-var _ interface {
-	Field() string
-	Reason() string
-	Key() bool
-	Cause() error
-	ErrorName() string
-} = InfoResponseValidationError{}
+} = AppointmentInfoValidationError{}
 
 // Validate checks the field values on CreateRequest with the rules defined in
 // the proto definition for this message. If any rules are violated, the first
@@ -574,13 +464,13 @@ func (m *CreateRequest) validate(all bool) error {
 		}
 	}
 
-	// no validation rules for VisitingDate
+	// no validation rules for ExpectedArrivalDate
 
 	// no validation rules for Department
 
 	// no validation rules for Docker
 
-	// no validation rules for ServeItem
+	// no validation rules for ServiceItem
 
 	// no validation rules for Price
 

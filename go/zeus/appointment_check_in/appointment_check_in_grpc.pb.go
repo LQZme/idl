@@ -27,7 +27,7 @@ type AppointmentCheckInServiceClient interface {
 	// 查询预约列表
 	List(ctx context.Context, in *appointment_check_in.ListRequest, opts ...grpc.CallOption) (*appointment_check_in.ListResponse, error)
 	// 查询预约用户信息
-	Info(ctx context.Context, in *appointment_check_in.InfoRequest, opts ...grpc.CallOption) (*appointment_check_in.InfoResponse, error)
+	Info(ctx context.Context, in *InfoRequest, opts ...grpc.CallOption) (*InfoResponse, error)
 	// 获取余票
 	RemainingTickets(ctx context.Context, in *appointment_check_in.RemainingTicketsRequest, opts ...grpc.CallOption) (*appointment_check_in.RemainingTicketsResponse, error)
 	// 预约登记
@@ -53,8 +53,8 @@ func (c *appointmentCheckInServiceClient) List(ctx context.Context, in *appointm
 	return out, nil
 }
 
-func (c *appointmentCheckInServiceClient) Info(ctx context.Context, in *appointment_check_in.InfoRequest, opts ...grpc.CallOption) (*appointment_check_in.InfoResponse, error) {
-	out := new(appointment_check_in.InfoResponse)
+func (c *appointmentCheckInServiceClient) Info(ctx context.Context, in *InfoRequest, opts ...grpc.CallOption) (*InfoResponse, error) {
+	out := new(InfoResponse)
 	err := c.cc.Invoke(ctx, "/zeus.appointment_check_in.AppointmentCheckInService/Info", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -96,7 +96,7 @@ type AppointmentCheckInServiceServer interface {
 	// 查询预约列表
 	List(context.Context, *appointment_check_in.ListRequest) (*appointment_check_in.ListResponse, error)
 	// 查询预约用户信息
-	Info(context.Context, *appointment_check_in.InfoRequest) (*appointment_check_in.InfoResponse, error)
+	Info(context.Context, *InfoRequest) (*InfoResponse, error)
 	// 获取余票
 	RemainingTickets(context.Context, *appointment_check_in.RemainingTicketsRequest) (*appointment_check_in.RemainingTicketsResponse, error)
 	// 预约登记
@@ -113,7 +113,7 @@ type UnimplementedAppointmentCheckInServiceServer struct {
 func (UnimplementedAppointmentCheckInServiceServer) List(context.Context, *appointment_check_in.ListRequest) (*appointment_check_in.ListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
 }
-func (UnimplementedAppointmentCheckInServiceServer) Info(context.Context, *appointment_check_in.InfoRequest) (*appointment_check_in.InfoResponse, error) {
+func (UnimplementedAppointmentCheckInServiceServer) Info(context.Context, *InfoRequest) (*InfoResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Info not implemented")
 }
 func (UnimplementedAppointmentCheckInServiceServer) RemainingTickets(context.Context, *appointment_check_in.RemainingTicketsRequest) (*appointment_check_in.RemainingTicketsResponse, error) {
@@ -158,7 +158,7 @@ func _AppointmentCheckInService_List_Handler(srv interface{}, ctx context.Contex
 }
 
 func _AppointmentCheckInService_Info_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(appointment_check_in.InfoRequest)
+	in := new(InfoRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -170,7 +170,7 @@ func _AppointmentCheckInService_Info_Handler(srv interface{}, ctx context.Contex
 		FullMethod: "/zeus.appointment_check_in.AppointmentCheckInService/Info",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(AppointmentCheckInServiceServer).Info(ctx, req.(*appointment_check_in.InfoRequest))
+		return srv.(AppointmentCheckInServiceServer).Info(ctx, req.(*InfoRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }

@@ -1449,46 +1449,46 @@ public final class AppointmentCheckInOuterClass {
 
     /**
      * <pre>
-     * 预约信息
+     * 患者预约信息
      * </pre>
      *
-     * <code>repeated .apollo.patient.Patient appointment_patient_info = 2;</code>
+     * <code>repeated .apollo.appointment_check_in.AppointmentInfo appointment_info = 2;</code>
      */
-    java.util.List<apollo.patient.PatientOuterClass.Patient> 
-        getAppointmentPatientInfoList();
+    java.util.List<zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo> 
+        getAppointmentInfoList();
     /**
      * <pre>
-     * 预约信息
+     * 患者预约信息
      * </pre>
      *
-     * <code>repeated .apollo.patient.Patient appointment_patient_info = 2;</code>
+     * <code>repeated .apollo.appointment_check_in.AppointmentInfo appointment_info = 2;</code>
      */
-    apollo.patient.PatientOuterClass.Patient getAppointmentPatientInfo(int index);
+    zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo getAppointmentInfo(int index);
     /**
      * <pre>
-     * 预约信息
+     * 患者预约信息
      * </pre>
      *
-     * <code>repeated .apollo.patient.Patient appointment_patient_info = 2;</code>
+     * <code>repeated .apollo.appointment_check_in.AppointmentInfo appointment_info = 2;</code>
      */
-    int getAppointmentPatientInfoCount();
+    int getAppointmentInfoCount();
     /**
      * <pre>
-     * 预约信息
+     * 患者预约信息
      * </pre>
      *
-     * <code>repeated .apollo.patient.Patient appointment_patient_info = 2;</code>
+     * <code>repeated .apollo.appointment_check_in.AppointmentInfo appointment_info = 2;</code>
      */
-    java.util.List<? extends apollo.patient.PatientOuterClass.PatientOrBuilder> 
-        getAppointmentPatientInfoOrBuilderList();
+    java.util.List<? extends zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfoOrBuilder> 
+        getAppointmentInfoOrBuilderList();
     /**
      * <pre>
-     * 预约信息
+     * 患者预约信息
      * </pre>
      *
-     * <code>repeated .apollo.patient.Patient appointment_patient_info = 2;</code>
+     * <code>repeated .apollo.appointment_check_in.AppointmentInfo appointment_info = 2;</code>
      */
-    apollo.patient.PatientOuterClass.PatientOrBuilder getAppointmentPatientInfoOrBuilder(
+    zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfoOrBuilder getAppointmentInfoOrBuilder(
         int index);
   }
   /**
@@ -1504,7 +1504,7 @@ public final class AppointmentCheckInOuterClass {
       super(builder);
     }
     private ListResponse() {
-      appointmentPatientInfo_ = java.util.Collections.emptyList();
+      appointmentInfo_ = java.util.Collections.emptyList();
     }
 
     @java.lang.Override
@@ -1542,65 +1542,65 @@ public final class AppointmentCheckInOuterClass {
       return total_;
     }
 
-    public static final int APPOINTMENT_PATIENT_INFO_FIELD_NUMBER = 2;
+    public static final int APPOINTMENT_INFO_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private java.util.List<apollo.patient.PatientOuterClass.Patient> appointmentPatientInfo_;
+    private java.util.List<zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo> appointmentInfo_;
     /**
      * <pre>
-     * 预约信息
+     * 患者预约信息
      * </pre>
      *
-     * <code>repeated .apollo.patient.Patient appointment_patient_info = 2;</code>
+     * <code>repeated .apollo.appointment_check_in.AppointmentInfo appointment_info = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<apollo.patient.PatientOuterClass.Patient> getAppointmentPatientInfoList() {
-      return appointmentPatientInfo_;
+    public java.util.List<zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo> getAppointmentInfoList() {
+      return appointmentInfo_;
     }
     /**
      * <pre>
-     * 预约信息
+     * 患者预约信息
      * </pre>
      *
-     * <code>repeated .apollo.patient.Patient appointment_patient_info = 2;</code>
+     * <code>repeated .apollo.appointment_check_in.AppointmentInfo appointment_info = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends apollo.patient.PatientOuterClass.PatientOrBuilder> 
-        getAppointmentPatientInfoOrBuilderList() {
-      return appointmentPatientInfo_;
+    public java.util.List<? extends zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfoOrBuilder> 
+        getAppointmentInfoOrBuilderList() {
+      return appointmentInfo_;
     }
     /**
      * <pre>
-     * 预约信息
+     * 患者预约信息
      * </pre>
      *
-     * <code>repeated .apollo.patient.Patient appointment_patient_info = 2;</code>
+     * <code>repeated .apollo.appointment_check_in.AppointmentInfo appointment_info = 2;</code>
      */
     @java.lang.Override
-    public int getAppointmentPatientInfoCount() {
-      return appointmentPatientInfo_.size();
+    public int getAppointmentInfoCount() {
+      return appointmentInfo_.size();
     }
     /**
      * <pre>
-     * 预约信息
+     * 患者预约信息
      * </pre>
      *
-     * <code>repeated .apollo.patient.Patient appointment_patient_info = 2;</code>
+     * <code>repeated .apollo.appointment_check_in.AppointmentInfo appointment_info = 2;</code>
      */
     @java.lang.Override
-    public apollo.patient.PatientOuterClass.Patient getAppointmentPatientInfo(int index) {
-      return appointmentPatientInfo_.get(index);
+    public zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo getAppointmentInfo(int index) {
+      return appointmentInfo_.get(index);
     }
     /**
      * <pre>
-     * 预约信息
+     * 患者预约信息
      * </pre>
      *
-     * <code>repeated .apollo.patient.Patient appointment_patient_info = 2;</code>
+     * <code>repeated .apollo.appointment_check_in.AppointmentInfo appointment_info = 2;</code>
      */
     @java.lang.Override
-    public apollo.patient.PatientOuterClass.PatientOrBuilder getAppointmentPatientInfoOrBuilder(
+    public zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfoOrBuilder getAppointmentInfoOrBuilder(
         int index) {
-      return appointmentPatientInfo_.get(index);
+      return appointmentInfo_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -1620,8 +1620,8 @@ public final class AppointmentCheckInOuterClass {
       if (total_ != 0L) {
         output.writeInt64(1, total_);
       }
-      for (int i = 0; i < appointmentPatientInfo_.size(); i++) {
-        output.writeMessage(2, appointmentPatientInfo_.get(i));
+      for (int i = 0; i < appointmentInfo_.size(); i++) {
+        output.writeMessage(2, appointmentInfo_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -1636,9 +1636,9 @@ public final class AppointmentCheckInOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(1, total_);
       }
-      for (int i = 0; i < appointmentPatientInfo_.size(); i++) {
+      for (int i = 0; i < appointmentInfo_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, appointmentPatientInfo_.get(i));
+          .computeMessageSize(2, appointmentInfo_.get(i));
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -1657,8 +1657,8 @@ public final class AppointmentCheckInOuterClass {
 
       if (getTotal()
           != other.getTotal()) return false;
-      if (!getAppointmentPatientInfoList()
-          .equals(other.getAppointmentPatientInfoList())) return false;
+      if (!getAppointmentInfoList()
+          .equals(other.getAppointmentInfoList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1673,9 +1673,9 @@ public final class AppointmentCheckInOuterClass {
       hash = (37 * hash) + TOTAL_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getTotal());
-      if (getAppointmentPatientInfoCount() > 0) {
-        hash = (37 * hash) + APPOINTMENT_PATIENT_INFO_FIELD_NUMBER;
-        hash = (53 * hash) + getAppointmentPatientInfoList().hashCode();
+      if (getAppointmentInfoCount() > 0) {
+        hash = (37 * hash) + APPOINTMENT_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getAppointmentInfoList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -1809,11 +1809,11 @@ public final class AppointmentCheckInOuterClass {
         super.clear();
         bitField0_ = 0;
         total_ = 0L;
-        if (appointmentPatientInfoBuilder_ == null) {
-          appointmentPatientInfo_ = java.util.Collections.emptyList();
+        if (appointmentInfoBuilder_ == null) {
+          appointmentInfo_ = java.util.Collections.emptyList();
         } else {
-          appointmentPatientInfo_ = null;
-          appointmentPatientInfoBuilder_.clear();
+          appointmentInfo_ = null;
+          appointmentInfoBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);
         return this;
@@ -1849,14 +1849,14 @@ public final class AppointmentCheckInOuterClass {
       }
 
       private void buildPartialRepeatedFields(zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse result) {
-        if (appointmentPatientInfoBuilder_ == null) {
+        if (appointmentInfoBuilder_ == null) {
           if (((bitField0_ & 0x00000002) != 0)) {
-            appointmentPatientInfo_ = java.util.Collections.unmodifiableList(appointmentPatientInfo_);
+            appointmentInfo_ = java.util.Collections.unmodifiableList(appointmentInfo_);
             bitField0_ = (bitField0_ & ~0x00000002);
           }
-          result.appointmentPatientInfo_ = appointmentPatientInfo_;
+          result.appointmentInfo_ = appointmentInfo_;
         } else {
-          result.appointmentPatientInfo_ = appointmentPatientInfoBuilder_.build();
+          result.appointmentInfo_ = appointmentInfoBuilder_.build();
         }
       }
 
@@ -1914,29 +1914,29 @@ public final class AppointmentCheckInOuterClass {
         if (other.getTotal() != 0L) {
           setTotal(other.getTotal());
         }
-        if (appointmentPatientInfoBuilder_ == null) {
-          if (!other.appointmentPatientInfo_.isEmpty()) {
-            if (appointmentPatientInfo_.isEmpty()) {
-              appointmentPatientInfo_ = other.appointmentPatientInfo_;
+        if (appointmentInfoBuilder_ == null) {
+          if (!other.appointmentInfo_.isEmpty()) {
+            if (appointmentInfo_.isEmpty()) {
+              appointmentInfo_ = other.appointmentInfo_;
               bitField0_ = (bitField0_ & ~0x00000002);
             } else {
-              ensureAppointmentPatientInfoIsMutable();
-              appointmentPatientInfo_.addAll(other.appointmentPatientInfo_);
+              ensureAppointmentInfoIsMutable();
+              appointmentInfo_.addAll(other.appointmentInfo_);
             }
             onChanged();
           }
         } else {
-          if (!other.appointmentPatientInfo_.isEmpty()) {
-            if (appointmentPatientInfoBuilder_.isEmpty()) {
-              appointmentPatientInfoBuilder_.dispose();
-              appointmentPatientInfoBuilder_ = null;
-              appointmentPatientInfo_ = other.appointmentPatientInfo_;
+          if (!other.appointmentInfo_.isEmpty()) {
+            if (appointmentInfoBuilder_.isEmpty()) {
+              appointmentInfoBuilder_.dispose();
+              appointmentInfoBuilder_ = null;
+              appointmentInfo_ = other.appointmentInfo_;
               bitField0_ = (bitField0_ & ~0x00000002);
-              appointmentPatientInfoBuilder_ = 
+              appointmentInfoBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
-                   getAppointmentPatientInfoFieldBuilder() : null;
+                   getAppointmentInfoFieldBuilder() : null;
             } else {
-              appointmentPatientInfoBuilder_.addAllMessages(other.appointmentPatientInfo_);
+              appointmentInfoBuilder_.addAllMessages(other.appointmentInfo_);
             }
           }
         }
@@ -1972,15 +1972,15 @@ public final class AppointmentCheckInOuterClass {
                 break;
               } // case 8
               case 18: {
-                apollo.patient.PatientOuterClass.Patient m =
+                zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo m =
                     input.readMessage(
-                        apollo.patient.PatientOuterClass.Patient.parser(),
+                        zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo.parser(),
                         extensionRegistry);
-                if (appointmentPatientInfoBuilder_ == null) {
-                  ensureAppointmentPatientInfoIsMutable();
-                  appointmentPatientInfo_.add(m);
+                if (appointmentInfoBuilder_ == null) {
+                  ensureAppointmentInfoIsMutable();
+                  appointmentInfo_.add(m);
                 } else {
-                  appointmentPatientInfoBuilder_.addMessage(m);
+                  appointmentInfoBuilder_.addMessage(m);
                 }
                 break;
               } // case 18
@@ -2045,316 +2045,316 @@ public final class AppointmentCheckInOuterClass {
         return this;
       }
 
-      private java.util.List<apollo.patient.PatientOuterClass.Patient> appointmentPatientInfo_ =
+      private java.util.List<zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo> appointmentInfo_ =
         java.util.Collections.emptyList();
-      private void ensureAppointmentPatientInfoIsMutable() {
+      private void ensureAppointmentInfoIsMutable() {
         if (!((bitField0_ & 0x00000002) != 0)) {
-          appointmentPatientInfo_ = new java.util.ArrayList<apollo.patient.PatientOuterClass.Patient>(appointmentPatientInfo_);
+          appointmentInfo_ = new java.util.ArrayList<zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo>(appointmentInfo_);
           bitField0_ |= 0x00000002;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.patient.PatientOuterClass.Patient, apollo.patient.PatientOuterClass.Patient.Builder, apollo.patient.PatientOuterClass.PatientOrBuilder> appointmentPatientInfoBuilder_;
+          zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo, zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo.Builder, zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfoOrBuilder> appointmentInfoBuilder_;
 
       /**
        * <pre>
-       * 预约信息
+       * 患者预约信息
        * </pre>
        *
-       * <code>repeated .apollo.patient.Patient appointment_patient_info = 2;</code>
+       * <code>repeated .apollo.appointment_check_in.AppointmentInfo appointment_info = 2;</code>
        */
-      public java.util.List<apollo.patient.PatientOuterClass.Patient> getAppointmentPatientInfoList() {
-        if (appointmentPatientInfoBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(appointmentPatientInfo_);
+      public java.util.List<zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo> getAppointmentInfoList() {
+        if (appointmentInfoBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(appointmentInfo_);
         } else {
-          return appointmentPatientInfoBuilder_.getMessageList();
+          return appointmentInfoBuilder_.getMessageList();
         }
       }
       /**
        * <pre>
-       * 预约信息
+       * 患者预约信息
        * </pre>
        *
-       * <code>repeated .apollo.patient.Patient appointment_patient_info = 2;</code>
+       * <code>repeated .apollo.appointment_check_in.AppointmentInfo appointment_info = 2;</code>
        */
-      public int getAppointmentPatientInfoCount() {
-        if (appointmentPatientInfoBuilder_ == null) {
-          return appointmentPatientInfo_.size();
+      public int getAppointmentInfoCount() {
+        if (appointmentInfoBuilder_ == null) {
+          return appointmentInfo_.size();
         } else {
-          return appointmentPatientInfoBuilder_.getCount();
+          return appointmentInfoBuilder_.getCount();
         }
       }
       /**
        * <pre>
-       * 预约信息
+       * 患者预约信息
        * </pre>
        *
-       * <code>repeated .apollo.patient.Patient appointment_patient_info = 2;</code>
+       * <code>repeated .apollo.appointment_check_in.AppointmentInfo appointment_info = 2;</code>
        */
-      public apollo.patient.PatientOuterClass.Patient getAppointmentPatientInfo(int index) {
-        if (appointmentPatientInfoBuilder_ == null) {
-          return appointmentPatientInfo_.get(index);
+      public zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo getAppointmentInfo(int index) {
+        if (appointmentInfoBuilder_ == null) {
+          return appointmentInfo_.get(index);
         } else {
-          return appointmentPatientInfoBuilder_.getMessage(index);
+          return appointmentInfoBuilder_.getMessage(index);
         }
       }
       /**
        * <pre>
-       * 预约信息
+       * 患者预约信息
        * </pre>
        *
-       * <code>repeated .apollo.patient.Patient appointment_patient_info = 2;</code>
+       * <code>repeated .apollo.appointment_check_in.AppointmentInfo appointment_info = 2;</code>
        */
-      public Builder setAppointmentPatientInfo(
-          int index, apollo.patient.PatientOuterClass.Patient value) {
-        if (appointmentPatientInfoBuilder_ == null) {
+      public Builder setAppointmentInfo(
+          int index, zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo value) {
+        if (appointmentInfoBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensureAppointmentPatientInfoIsMutable();
-          appointmentPatientInfo_.set(index, value);
+          ensureAppointmentInfoIsMutable();
+          appointmentInfo_.set(index, value);
           onChanged();
         } else {
-          appointmentPatientInfoBuilder_.setMessage(index, value);
+          appointmentInfoBuilder_.setMessage(index, value);
         }
         return this;
       }
       /**
        * <pre>
-       * 预约信息
+       * 患者预约信息
        * </pre>
        *
-       * <code>repeated .apollo.patient.Patient appointment_patient_info = 2;</code>
+       * <code>repeated .apollo.appointment_check_in.AppointmentInfo appointment_info = 2;</code>
        */
-      public Builder setAppointmentPatientInfo(
-          int index, apollo.patient.PatientOuterClass.Patient.Builder builderForValue) {
-        if (appointmentPatientInfoBuilder_ == null) {
-          ensureAppointmentPatientInfoIsMutable();
-          appointmentPatientInfo_.set(index, builderForValue.build());
+      public Builder setAppointmentInfo(
+          int index, zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo.Builder builderForValue) {
+        if (appointmentInfoBuilder_ == null) {
+          ensureAppointmentInfoIsMutable();
+          appointmentInfo_.set(index, builderForValue.build());
           onChanged();
         } else {
-          appointmentPatientInfoBuilder_.setMessage(index, builderForValue.build());
+          appointmentInfoBuilder_.setMessage(index, builderForValue.build());
         }
         return this;
       }
       /**
        * <pre>
-       * 预约信息
+       * 患者预约信息
        * </pre>
        *
-       * <code>repeated .apollo.patient.Patient appointment_patient_info = 2;</code>
+       * <code>repeated .apollo.appointment_check_in.AppointmentInfo appointment_info = 2;</code>
        */
-      public Builder addAppointmentPatientInfo(apollo.patient.PatientOuterClass.Patient value) {
-        if (appointmentPatientInfoBuilder_ == null) {
+      public Builder addAppointmentInfo(zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo value) {
+        if (appointmentInfoBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensureAppointmentPatientInfoIsMutable();
-          appointmentPatientInfo_.add(value);
+          ensureAppointmentInfoIsMutable();
+          appointmentInfo_.add(value);
           onChanged();
         } else {
-          appointmentPatientInfoBuilder_.addMessage(value);
+          appointmentInfoBuilder_.addMessage(value);
         }
         return this;
       }
       /**
        * <pre>
-       * 预约信息
+       * 患者预约信息
        * </pre>
        *
-       * <code>repeated .apollo.patient.Patient appointment_patient_info = 2;</code>
+       * <code>repeated .apollo.appointment_check_in.AppointmentInfo appointment_info = 2;</code>
        */
-      public Builder addAppointmentPatientInfo(
-          int index, apollo.patient.PatientOuterClass.Patient value) {
-        if (appointmentPatientInfoBuilder_ == null) {
+      public Builder addAppointmentInfo(
+          int index, zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo value) {
+        if (appointmentInfoBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensureAppointmentPatientInfoIsMutable();
-          appointmentPatientInfo_.add(index, value);
+          ensureAppointmentInfoIsMutable();
+          appointmentInfo_.add(index, value);
           onChanged();
         } else {
-          appointmentPatientInfoBuilder_.addMessage(index, value);
+          appointmentInfoBuilder_.addMessage(index, value);
         }
         return this;
       }
       /**
        * <pre>
-       * 预约信息
+       * 患者预约信息
        * </pre>
        *
-       * <code>repeated .apollo.patient.Patient appointment_patient_info = 2;</code>
+       * <code>repeated .apollo.appointment_check_in.AppointmentInfo appointment_info = 2;</code>
        */
-      public Builder addAppointmentPatientInfo(
-          apollo.patient.PatientOuterClass.Patient.Builder builderForValue) {
-        if (appointmentPatientInfoBuilder_ == null) {
-          ensureAppointmentPatientInfoIsMutable();
-          appointmentPatientInfo_.add(builderForValue.build());
+      public Builder addAppointmentInfo(
+          zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo.Builder builderForValue) {
+        if (appointmentInfoBuilder_ == null) {
+          ensureAppointmentInfoIsMutable();
+          appointmentInfo_.add(builderForValue.build());
           onChanged();
         } else {
-          appointmentPatientInfoBuilder_.addMessage(builderForValue.build());
+          appointmentInfoBuilder_.addMessage(builderForValue.build());
         }
         return this;
       }
       /**
        * <pre>
-       * 预约信息
+       * 患者预约信息
        * </pre>
        *
-       * <code>repeated .apollo.patient.Patient appointment_patient_info = 2;</code>
+       * <code>repeated .apollo.appointment_check_in.AppointmentInfo appointment_info = 2;</code>
        */
-      public Builder addAppointmentPatientInfo(
-          int index, apollo.patient.PatientOuterClass.Patient.Builder builderForValue) {
-        if (appointmentPatientInfoBuilder_ == null) {
-          ensureAppointmentPatientInfoIsMutable();
-          appointmentPatientInfo_.add(index, builderForValue.build());
+      public Builder addAppointmentInfo(
+          int index, zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo.Builder builderForValue) {
+        if (appointmentInfoBuilder_ == null) {
+          ensureAppointmentInfoIsMutable();
+          appointmentInfo_.add(index, builderForValue.build());
           onChanged();
         } else {
-          appointmentPatientInfoBuilder_.addMessage(index, builderForValue.build());
+          appointmentInfoBuilder_.addMessage(index, builderForValue.build());
         }
         return this;
       }
       /**
        * <pre>
-       * 预约信息
+       * 患者预约信息
        * </pre>
        *
-       * <code>repeated .apollo.patient.Patient appointment_patient_info = 2;</code>
+       * <code>repeated .apollo.appointment_check_in.AppointmentInfo appointment_info = 2;</code>
        */
-      public Builder addAllAppointmentPatientInfo(
-          java.lang.Iterable<? extends apollo.patient.PatientOuterClass.Patient> values) {
-        if (appointmentPatientInfoBuilder_ == null) {
-          ensureAppointmentPatientInfoIsMutable();
+      public Builder addAllAppointmentInfo(
+          java.lang.Iterable<? extends zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo> values) {
+        if (appointmentInfoBuilder_ == null) {
+          ensureAppointmentInfoIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, appointmentPatientInfo_);
+              values, appointmentInfo_);
           onChanged();
         } else {
-          appointmentPatientInfoBuilder_.addAllMessages(values);
+          appointmentInfoBuilder_.addAllMessages(values);
         }
         return this;
       }
       /**
        * <pre>
-       * 预约信息
+       * 患者预约信息
        * </pre>
        *
-       * <code>repeated .apollo.patient.Patient appointment_patient_info = 2;</code>
+       * <code>repeated .apollo.appointment_check_in.AppointmentInfo appointment_info = 2;</code>
        */
-      public Builder clearAppointmentPatientInfo() {
-        if (appointmentPatientInfoBuilder_ == null) {
-          appointmentPatientInfo_ = java.util.Collections.emptyList();
+      public Builder clearAppointmentInfo() {
+        if (appointmentInfoBuilder_ == null) {
+          appointmentInfo_ = java.util.Collections.emptyList();
           bitField0_ = (bitField0_ & ~0x00000002);
           onChanged();
         } else {
-          appointmentPatientInfoBuilder_.clear();
+          appointmentInfoBuilder_.clear();
         }
         return this;
       }
       /**
        * <pre>
-       * 预约信息
+       * 患者预约信息
        * </pre>
        *
-       * <code>repeated .apollo.patient.Patient appointment_patient_info = 2;</code>
+       * <code>repeated .apollo.appointment_check_in.AppointmentInfo appointment_info = 2;</code>
        */
-      public Builder removeAppointmentPatientInfo(int index) {
-        if (appointmentPatientInfoBuilder_ == null) {
-          ensureAppointmentPatientInfoIsMutable();
-          appointmentPatientInfo_.remove(index);
+      public Builder removeAppointmentInfo(int index) {
+        if (appointmentInfoBuilder_ == null) {
+          ensureAppointmentInfoIsMutable();
+          appointmentInfo_.remove(index);
           onChanged();
         } else {
-          appointmentPatientInfoBuilder_.remove(index);
+          appointmentInfoBuilder_.remove(index);
         }
         return this;
       }
       /**
        * <pre>
-       * 预约信息
+       * 患者预约信息
        * </pre>
        *
-       * <code>repeated .apollo.patient.Patient appointment_patient_info = 2;</code>
+       * <code>repeated .apollo.appointment_check_in.AppointmentInfo appointment_info = 2;</code>
        */
-      public apollo.patient.PatientOuterClass.Patient.Builder getAppointmentPatientInfoBuilder(
+      public zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo.Builder getAppointmentInfoBuilder(
           int index) {
-        return getAppointmentPatientInfoFieldBuilder().getBuilder(index);
+        return getAppointmentInfoFieldBuilder().getBuilder(index);
       }
       /**
        * <pre>
-       * 预约信息
+       * 患者预约信息
        * </pre>
        *
-       * <code>repeated .apollo.patient.Patient appointment_patient_info = 2;</code>
+       * <code>repeated .apollo.appointment_check_in.AppointmentInfo appointment_info = 2;</code>
        */
-      public apollo.patient.PatientOuterClass.PatientOrBuilder getAppointmentPatientInfoOrBuilder(
+      public zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfoOrBuilder getAppointmentInfoOrBuilder(
           int index) {
-        if (appointmentPatientInfoBuilder_ == null) {
-          return appointmentPatientInfo_.get(index);  } else {
-          return appointmentPatientInfoBuilder_.getMessageOrBuilder(index);
+        if (appointmentInfoBuilder_ == null) {
+          return appointmentInfo_.get(index);  } else {
+          return appointmentInfoBuilder_.getMessageOrBuilder(index);
         }
       }
       /**
        * <pre>
-       * 预约信息
+       * 患者预约信息
        * </pre>
        *
-       * <code>repeated .apollo.patient.Patient appointment_patient_info = 2;</code>
+       * <code>repeated .apollo.appointment_check_in.AppointmentInfo appointment_info = 2;</code>
        */
-      public java.util.List<? extends apollo.patient.PatientOuterClass.PatientOrBuilder> 
-           getAppointmentPatientInfoOrBuilderList() {
-        if (appointmentPatientInfoBuilder_ != null) {
-          return appointmentPatientInfoBuilder_.getMessageOrBuilderList();
+      public java.util.List<? extends zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfoOrBuilder> 
+           getAppointmentInfoOrBuilderList() {
+        if (appointmentInfoBuilder_ != null) {
+          return appointmentInfoBuilder_.getMessageOrBuilderList();
         } else {
-          return java.util.Collections.unmodifiableList(appointmentPatientInfo_);
+          return java.util.Collections.unmodifiableList(appointmentInfo_);
         }
       }
       /**
        * <pre>
-       * 预约信息
+       * 患者预约信息
        * </pre>
        *
-       * <code>repeated .apollo.patient.Patient appointment_patient_info = 2;</code>
+       * <code>repeated .apollo.appointment_check_in.AppointmentInfo appointment_info = 2;</code>
        */
-      public apollo.patient.PatientOuterClass.Patient.Builder addAppointmentPatientInfoBuilder() {
-        return getAppointmentPatientInfoFieldBuilder().addBuilder(
-            apollo.patient.PatientOuterClass.Patient.getDefaultInstance());
+      public zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo.Builder addAppointmentInfoBuilder() {
+        return getAppointmentInfoFieldBuilder().addBuilder(
+            zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo.getDefaultInstance());
       }
       /**
        * <pre>
-       * 预约信息
+       * 患者预约信息
        * </pre>
        *
-       * <code>repeated .apollo.patient.Patient appointment_patient_info = 2;</code>
+       * <code>repeated .apollo.appointment_check_in.AppointmentInfo appointment_info = 2;</code>
        */
-      public apollo.patient.PatientOuterClass.Patient.Builder addAppointmentPatientInfoBuilder(
+      public zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo.Builder addAppointmentInfoBuilder(
           int index) {
-        return getAppointmentPatientInfoFieldBuilder().addBuilder(
-            index, apollo.patient.PatientOuterClass.Patient.getDefaultInstance());
+        return getAppointmentInfoFieldBuilder().addBuilder(
+            index, zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo.getDefaultInstance());
       }
       /**
        * <pre>
-       * 预约信息
+       * 患者预约信息
        * </pre>
        *
-       * <code>repeated .apollo.patient.Patient appointment_patient_info = 2;</code>
+       * <code>repeated .apollo.appointment_check_in.AppointmentInfo appointment_info = 2;</code>
        */
-      public java.util.List<apollo.patient.PatientOuterClass.Patient.Builder> 
-           getAppointmentPatientInfoBuilderList() {
-        return getAppointmentPatientInfoFieldBuilder().getBuilderList();
+      public java.util.List<zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo.Builder> 
+           getAppointmentInfoBuilderList() {
+        return getAppointmentInfoFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.patient.PatientOuterClass.Patient, apollo.patient.PatientOuterClass.Patient.Builder, apollo.patient.PatientOuterClass.PatientOrBuilder> 
-          getAppointmentPatientInfoFieldBuilder() {
-        if (appointmentPatientInfoBuilder_ == null) {
-          appointmentPatientInfoBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              apollo.patient.PatientOuterClass.Patient, apollo.patient.PatientOuterClass.Patient.Builder, apollo.patient.PatientOuterClass.PatientOrBuilder>(
-                  appointmentPatientInfo_,
+          zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo, zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo.Builder, zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfoOrBuilder> 
+          getAppointmentInfoFieldBuilder() {
+        if (appointmentInfoBuilder_ == null) {
+          appointmentInfoBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo, zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo.Builder, zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfoOrBuilder>(
+                  appointmentInfo_,
                   ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
                   isClean());
-          appointmentPatientInfo_ = null;
+          appointmentInfo_ = null;
         }
-        return appointmentPatientInfoBuilder_;
+        return appointmentInfoBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -2420,25 +2420,51 @@ public final class AppointmentCheckInOuterClass {
 
   }
 
-  public interface InfoRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:apollo.appointment_check_in.InfoRequest)
+  public interface AppointmentInfoOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.appointment_check_in.AppointmentInfo)
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>int64 id = 1;</code>
+     * @return The id.
+     */
+    long getId();
+
+    /**
      * <pre>
-     * 姓名
+     * 预约号
      * </pre>
      *
-     * <code>string patient_name = 1;</code>
+     * <code>string appointment_id = 2;</code>
+     * @return The appointmentId.
+     */
+    java.lang.String getAppointmentId();
+    /**
+     * <pre>
+     * 预约号
+     * </pre>
+     *
+     * <code>string appointment_id = 2;</code>
+     * @return The bytes for appointmentId.
+     */
+    com.google.protobuf.ByteString
+        getAppointmentIdBytes();
+
+    /**
+     * <pre>
+     * 患者信息
+     * </pre>
+     *
+     * <code>string patient_name = 3;</code>
      * @return The patientName.
      */
     java.lang.String getPatientName();
     /**
      * <pre>
-     * 姓名
+     * 患者信息
      * </pre>
      *
-     * <code>string patient_name = 1;</code>
+     * <code>string patient_name = 3;</code>
      * @return The bytes for patientName.
      */
     com.google.protobuf.ByteString
@@ -2446,10 +2472,30 @@ public final class AppointmentCheckInOuterClass {
 
     /**
      * <pre>
+     * 性别：1男 2女
+     * </pre>
+     *
+     * <code>int64 gender = 4;</code>
+     * @return The gender.
+     */
+    long getGender();
+
+    /**
+     * <pre>
+     * 年龄
+     * </pre>
+     *
+     * <code>int64 age = 5;</code>
+     * @return The age.
+     */
+    long getAge();
+
+    /**
+     * <pre>
      * 手机号
      * </pre>
      *
-     * <code>string phone = 3;</code>
+     * <code>string phone = 6;</code>
      * @return The phone.
      */
     java.lang.String getPhone();
@@ -2458,7 +2504,7 @@ public final class AppointmentCheckInOuterClass {
      * 手机号
      * </pre>
      *
-     * <code>string phone = 3;</code>
+     * <code>string phone = 6;</code>
      * @return The bytes for phone.
      */
     com.google.protobuf.ByteString
@@ -2466,81 +2512,276 @@ public final class AppointmentCheckInOuterClass {
 
     /**
      * <pre>
-     * 身份证号
+     * 就诊科室
      * </pre>
      *
-     * <code>string id_card = 4;</code>
-     * @return The idCard.
+     * <code>string department = 7;</code>
+     * @return The department.
      */
-    java.lang.String getIdCard();
+    java.lang.String getDepartment();
     /**
      * <pre>
-     * 身份证号
+     * 就诊科室
      * </pre>
      *
-     * <code>string id_card = 4;</code>
-     * @return The bytes for idCard.
+     * <code>string department = 7;</code>
+     * @return The bytes for department.
      */
     com.google.protobuf.ByteString
-        getIdCardBytes();
+        getDepartmentBytes();
 
     /**
      * <pre>
-     * 是否仅显示本机构档案：1是 0否
+     * 医生
      * </pre>
      *
-     * <code>int64 is_mechanism = 2;</code>
-     * @return The isMechanism.
+     * <code>string doctor = 8;</code>
+     * @return The doctor.
      */
-    long getIsMechanism();
+    java.lang.String getDoctor();
+    /**
+     * <pre>
+     * 医生
+     * </pre>
+     *
+     * <code>string doctor = 8;</code>
+     * @return The bytes for doctor.
+     */
+    com.google.protobuf.ByteString
+        getDoctorBytes();
+
+    /**
+     * <pre>
+     * 服务项目
+     * </pre>
+     *
+     * <code>string service_item = 9;</code>
+     * @return The serviceItem.
+     */
+    java.lang.String getServiceItem();
+    /**
+     * <pre>
+     * 服务项目
+     * </pre>
+     *
+     * <code>string service_item = 9;</code>
+     * @return The bytes for serviceItem.
+     */
+    com.google.protobuf.ByteString
+        getServiceItemBytes();
+
+    /**
+     * <pre>
+     * 价格
+     * </pre>
+     *
+     * <code>float price = 10;</code>
+     * @return The price.
+     */
+    float getPrice();
+
+    /**
+     * <pre>
+     * 预计到诊日期
+     * </pre>
+     *
+     * <code>string expected_arrival_date = 11;</code>
+     * @return The expectedArrivalDate.
+     */
+    java.lang.String getExpectedArrivalDate();
+    /**
+     * <pre>
+     * 预计到诊日期
+     * </pre>
+     *
+     * <code>string expected_arrival_date = 11;</code>
+     * @return The bytes for expectedArrivalDate.
+     */
+    com.google.protobuf.ByteString
+        getExpectedArrivalDateBytes();
+
+    /**
+     * <pre>
+     * 预约状态：1已预约 2已签到 -1已取消
+     * </pre>
+     *
+     * <code>int64 appointment_status = 12;</code>
+     * @return The appointmentStatus.
+     */
+    long getAppointmentStatus();
+
+    /**
+     * <pre>
+     * 预约时间
+     * </pre>
+     *
+     * <code>string appointment_time = 13;</code>
+     * @return The appointmentTime.
+     */
+    java.lang.String getAppointmentTime();
+    /**
+     * <pre>
+     * 预约时间
+     * </pre>
+     *
+     * <code>string appointment_time = 13;</code>
+     * @return The bytes for appointmentTime.
+     */
+    com.google.protobuf.ByteString
+        getAppointmentTimeBytes();
+
+    /**
+     * <pre>
+     * 操作时间
+     * </pre>
+     *
+     * <code>string operation_time = 14;</code>
+     * @return The operationTime.
+     */
+    java.lang.String getOperationTime();
+    /**
+     * <pre>
+     * 操作时间
+     * </pre>
+     *
+     * <code>string operation_time = 14;</code>
+     * @return The bytes for operationTime.
+     */
+    com.google.protobuf.ByteString
+        getOperationTimeBytes();
+
+    /**
+     * <pre>
+     * 操作人
+     * </pre>
+     *
+     * <code>string operator = 15;</code>
+     * @return The operator.
+     */
+    java.lang.String getOperator();
+    /**
+     * <pre>
+     * 操作人
+     * </pre>
+     *
+     * <code>string operator = 15;</code>
+     * @return The bytes for operator.
+     */
+    com.google.protobuf.ByteString
+        getOperatorBytes();
   }
   /**
-   * Protobuf type {@code apollo.appointment_check_in.InfoRequest}
+   * Protobuf type {@code apollo.appointment_check_in.AppointmentInfo}
    */
-  public static final class InfoRequest extends
+  public static final class AppointmentInfo extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:apollo.appointment_check_in.InfoRequest)
-      InfoRequestOrBuilder {
+      // @@protoc_insertion_point(message_implements:apollo.appointment_check_in.AppointmentInfo)
+      AppointmentInfoOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use InfoRequest.newBuilder() to construct.
-    private InfoRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use AppointmentInfo.newBuilder() to construct.
+    private AppointmentInfo(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private InfoRequest() {
+    private AppointmentInfo() {
+      appointmentId_ = "";
       patientName_ = "";
       phone_ = "";
-      idCard_ = "";
+      department_ = "";
+      doctor_ = "";
+      serviceItem_ = "";
+      expectedArrivalDate_ = "";
+      appointmentTime_ = "";
+      operationTime_ = "";
+      operator_ = "";
     }
 
     @java.lang.Override
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new InfoRequest();
+      return new AppointmentInfo();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return zeus.appointment_check_in.AppointmentCheckInOuterClass.internal_static_apollo_appointment_check_in_InfoRequest_descriptor;
+      return zeus.appointment_check_in.AppointmentCheckInOuterClass.internal_static_apollo_appointment_check_in_AppointmentInfo_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return zeus.appointment_check_in.AppointmentCheckInOuterClass.internal_static_apollo_appointment_check_in_InfoRequest_fieldAccessorTable
+      return zeus.appointment_check_in.AppointmentCheckInOuterClass.internal_static_apollo_appointment_check_in_AppointmentInfo_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoRequest.class, zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoRequest.Builder.class);
+              zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo.class, zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo.Builder.class);
     }
 
-    public static final int PATIENT_NAME_FIELD_NUMBER = 1;
+    public static final int ID_FIELD_NUMBER = 1;
+    private long id_ = 0L;
+    /**
+     * <code>int64 id = 1;</code>
+     * @return The id.
+     */
+    @java.lang.Override
+    public long getId() {
+      return id_;
+    }
+
+    public static final int APPOINTMENT_ID_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object appointmentId_ = "";
+    /**
+     * <pre>
+     * 预约号
+     * </pre>
+     *
+     * <code>string appointment_id = 2;</code>
+     * @return The appointmentId.
+     */
+    @java.lang.Override
+    public java.lang.String getAppointmentId() {
+      java.lang.Object ref = appointmentId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        appointmentId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 预约号
+     * </pre>
+     *
+     * <code>string appointment_id = 2;</code>
+     * @return The bytes for appointmentId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getAppointmentIdBytes() {
+      java.lang.Object ref = appointmentId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        appointmentId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PATIENT_NAME_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private volatile java.lang.Object patientName_ = "";
     /**
      * <pre>
-     * 姓名
+     * 患者信息
      * </pre>
      *
-     * <code>string patient_name = 1;</code>
+     * <code>string patient_name = 3;</code>
      * @return The patientName.
      */
     @java.lang.Override
@@ -2558,10 +2799,10 @@ public final class AppointmentCheckInOuterClass {
     }
     /**
      * <pre>
-     * 姓名
+     * 患者信息
      * </pre>
      *
-     * <code>string patient_name = 1;</code>
+     * <code>string patient_name = 3;</code>
      * @return The bytes for patientName.
      */
     @java.lang.Override
@@ -2579,7 +2820,37 @@ public final class AppointmentCheckInOuterClass {
       }
     }
 
-    public static final int PHONE_FIELD_NUMBER = 3;
+    public static final int GENDER_FIELD_NUMBER = 4;
+    private long gender_ = 0L;
+    /**
+     * <pre>
+     * 性别：1男 2女
+     * </pre>
+     *
+     * <code>int64 gender = 4;</code>
+     * @return The gender.
+     */
+    @java.lang.Override
+    public long getGender() {
+      return gender_;
+    }
+
+    public static final int AGE_FIELD_NUMBER = 5;
+    private long age_ = 0L;
+    /**
+     * <pre>
+     * 年龄
+     * </pre>
+     *
+     * <code>int64 age = 5;</code>
+     * @return The age.
+     */
+    @java.lang.Override
+    public long getAge() {
+      return age_;
+    }
+
+    public static final int PHONE_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private volatile java.lang.Object phone_ = "";
     /**
@@ -2587,7 +2858,7 @@ public final class AppointmentCheckInOuterClass {
      * 手机号
      * </pre>
      *
-     * <code>string phone = 3;</code>
+     * <code>string phone = 6;</code>
      * @return The phone.
      */
     @java.lang.Override
@@ -2608,7 +2879,7 @@ public final class AppointmentCheckInOuterClass {
      * 手机号
      * </pre>
      *
-     * <code>string phone = 3;</code>
+     * <code>string phone = 6;</code>
      * @return The bytes for phone.
      */
     @java.lang.Override
@@ -2626,66 +2897,363 @@ public final class AppointmentCheckInOuterClass {
       }
     }
 
-    public static final int ID_CARD_FIELD_NUMBER = 4;
+    public static final int DEPARTMENT_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object idCard_ = "";
+    private volatile java.lang.Object department_ = "";
     /**
      * <pre>
-     * 身份证号
+     * 就诊科室
      * </pre>
      *
-     * <code>string id_card = 4;</code>
-     * @return The idCard.
+     * <code>string department = 7;</code>
+     * @return The department.
      */
     @java.lang.Override
-    public java.lang.String getIdCard() {
-      java.lang.Object ref = idCard_;
+    public java.lang.String getDepartment() {
+      java.lang.Object ref = department_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        idCard_ = s;
+        department_ = s;
         return s;
       }
     }
     /**
      * <pre>
-     * 身份证号
+     * 就诊科室
      * </pre>
      *
-     * <code>string id_card = 4;</code>
-     * @return The bytes for idCard.
+     * <code>string department = 7;</code>
+     * @return The bytes for department.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getIdCardBytes() {
-      java.lang.Object ref = idCard_;
+        getDepartmentBytes() {
+      java.lang.Object ref = department_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        idCard_ = b;
+        department_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
     }
 
-    public static final int IS_MECHANISM_FIELD_NUMBER = 2;
-    private long isMechanism_ = 0L;
+    public static final int DOCTOR_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object doctor_ = "";
     /**
      * <pre>
-     * 是否仅显示本机构档案：1是 0否
+     * 医生
      * </pre>
      *
-     * <code>int64 is_mechanism = 2;</code>
-     * @return The isMechanism.
+     * <code>string doctor = 8;</code>
+     * @return The doctor.
      */
     @java.lang.Override
-    public long getIsMechanism() {
-      return isMechanism_;
+    public java.lang.String getDoctor() {
+      java.lang.Object ref = doctor_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        doctor_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 医生
+     * </pre>
+     *
+     * <code>string doctor = 8;</code>
+     * @return The bytes for doctor.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDoctorBytes() {
+      java.lang.Object ref = doctor_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        doctor_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int SERVICE_ITEM_FIELD_NUMBER = 9;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object serviceItem_ = "";
+    /**
+     * <pre>
+     * 服务项目
+     * </pre>
+     *
+     * <code>string service_item = 9;</code>
+     * @return The serviceItem.
+     */
+    @java.lang.Override
+    public java.lang.String getServiceItem() {
+      java.lang.Object ref = serviceItem_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        serviceItem_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 服务项目
+     * </pre>
+     *
+     * <code>string service_item = 9;</code>
+     * @return The bytes for serviceItem.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getServiceItemBytes() {
+      java.lang.Object ref = serviceItem_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        serviceItem_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PRICE_FIELD_NUMBER = 10;
+    private float price_ = 0F;
+    /**
+     * <pre>
+     * 价格
+     * </pre>
+     *
+     * <code>float price = 10;</code>
+     * @return The price.
+     */
+    @java.lang.Override
+    public float getPrice() {
+      return price_;
+    }
+
+    public static final int EXPECTED_ARRIVAL_DATE_FIELD_NUMBER = 11;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object expectedArrivalDate_ = "";
+    /**
+     * <pre>
+     * 预计到诊日期
+     * </pre>
+     *
+     * <code>string expected_arrival_date = 11;</code>
+     * @return The expectedArrivalDate.
+     */
+    @java.lang.Override
+    public java.lang.String getExpectedArrivalDate() {
+      java.lang.Object ref = expectedArrivalDate_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        expectedArrivalDate_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 预计到诊日期
+     * </pre>
+     *
+     * <code>string expected_arrival_date = 11;</code>
+     * @return The bytes for expectedArrivalDate.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getExpectedArrivalDateBytes() {
+      java.lang.Object ref = expectedArrivalDate_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        expectedArrivalDate_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int APPOINTMENT_STATUS_FIELD_NUMBER = 12;
+    private long appointmentStatus_ = 0L;
+    /**
+     * <pre>
+     * 预约状态：1已预约 2已签到 -1已取消
+     * </pre>
+     *
+     * <code>int64 appointment_status = 12;</code>
+     * @return The appointmentStatus.
+     */
+    @java.lang.Override
+    public long getAppointmentStatus() {
+      return appointmentStatus_;
+    }
+
+    public static final int APPOINTMENT_TIME_FIELD_NUMBER = 13;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object appointmentTime_ = "";
+    /**
+     * <pre>
+     * 预约时间
+     * </pre>
+     *
+     * <code>string appointment_time = 13;</code>
+     * @return The appointmentTime.
+     */
+    @java.lang.Override
+    public java.lang.String getAppointmentTime() {
+      java.lang.Object ref = appointmentTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        appointmentTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 预约时间
+     * </pre>
+     *
+     * <code>string appointment_time = 13;</code>
+     * @return The bytes for appointmentTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getAppointmentTimeBytes() {
+      java.lang.Object ref = appointmentTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        appointmentTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int OPERATION_TIME_FIELD_NUMBER = 14;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object operationTime_ = "";
+    /**
+     * <pre>
+     * 操作时间
+     * </pre>
+     *
+     * <code>string operation_time = 14;</code>
+     * @return The operationTime.
+     */
+    @java.lang.Override
+    public java.lang.String getOperationTime() {
+      java.lang.Object ref = operationTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        operationTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 操作时间
+     * </pre>
+     *
+     * <code>string operation_time = 14;</code>
+     * @return The bytes for operationTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getOperationTimeBytes() {
+      java.lang.Object ref = operationTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        operationTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int OPERATOR_FIELD_NUMBER = 15;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object operator_ = "";
+    /**
+     * <pre>
+     * 操作人
+     * </pre>
+     *
+     * <code>string operator = 15;</code>
+     * @return The operator.
+     */
+    @java.lang.Override
+    public java.lang.String getOperator() {
+      java.lang.Object ref = operator_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        operator_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 操作人
+     * </pre>
+     *
+     * <code>string operator = 15;</code>
+     * @return The bytes for operator.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getOperatorBytes() {
+      java.lang.Object ref = operator_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        operator_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     private byte memoizedIsInitialized = -1;
@@ -2702,17 +3270,50 @@ public final class AppointmentCheckInOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientName_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, patientName_);
+      if (id_ != 0L) {
+        output.writeInt64(1, id_);
       }
-      if (isMechanism_ != 0L) {
-        output.writeInt64(2, isMechanism_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(appointmentId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, appointmentId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, patientName_);
+      }
+      if (gender_ != 0L) {
+        output.writeInt64(4, gender_);
+      }
+      if (age_ != 0L) {
+        output.writeInt64(5, age_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, phone_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, phone_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(idCard_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, idCard_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(department_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, department_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctor_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, doctor_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(serviceItem_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, serviceItem_);
+      }
+      if (java.lang.Float.floatToRawIntBits(price_) != 0) {
+        output.writeFloat(10, price_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(expectedArrivalDate_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, expectedArrivalDate_);
+      }
+      if (appointmentStatus_ != 0L) {
+        output.writeInt64(12, appointmentStatus_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(appointmentTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 13, appointmentTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operationTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 14, operationTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operator_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 15, operator_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -2723,18 +3324,55 @@ public final class AppointmentCheckInOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientName_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, patientName_);
-      }
-      if (isMechanism_ != 0L) {
+      if (id_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(2, isMechanism_);
+          .computeInt64Size(1, id_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(appointmentId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, appointmentId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, patientName_);
+      }
+      if (gender_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(4, gender_);
+      }
+      if (age_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(5, age_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, phone_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, phone_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(idCard_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, idCard_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(department_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, department_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctor_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, doctor_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(serviceItem_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, serviceItem_);
+      }
+      if (java.lang.Float.floatToRawIntBits(price_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(10, price_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(expectedArrivalDate_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, expectedArrivalDate_);
+      }
+      if (appointmentStatus_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(12, appointmentStatus_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(appointmentTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(13, appointmentTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operationTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(14, operationTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operator_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(15, operator_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -2746,19 +3384,42 @@ public final class AppointmentCheckInOuterClass {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoRequest)) {
+      if (!(obj instanceof zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo)) {
         return super.equals(obj);
       }
-      zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoRequest other = (zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoRequest) obj;
+      zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo other = (zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo) obj;
 
+      if (getId()
+          != other.getId()) return false;
+      if (!getAppointmentId()
+          .equals(other.getAppointmentId())) return false;
       if (!getPatientName()
           .equals(other.getPatientName())) return false;
+      if (getGender()
+          != other.getGender()) return false;
+      if (getAge()
+          != other.getAge()) return false;
       if (!getPhone()
           .equals(other.getPhone())) return false;
-      if (!getIdCard()
-          .equals(other.getIdCard())) return false;
-      if (getIsMechanism()
-          != other.getIsMechanism()) return false;
+      if (!getDepartment()
+          .equals(other.getDepartment())) return false;
+      if (!getDoctor()
+          .equals(other.getDoctor())) return false;
+      if (!getServiceItem()
+          .equals(other.getServiceItem())) return false;
+      if (java.lang.Float.floatToIntBits(getPrice())
+          != java.lang.Float.floatToIntBits(
+              other.getPrice())) return false;
+      if (!getExpectedArrivalDate()
+          .equals(other.getExpectedArrivalDate())) return false;
+      if (getAppointmentStatus()
+          != other.getAppointmentStatus()) return false;
+      if (!getAppointmentTime()
+          .equals(other.getAppointmentTime())) return false;
+      if (!getOperationTime()
+          .equals(other.getOperationTime())) return false;
+      if (!getOperator()
+          .equals(other.getOperator())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -2770,58 +3431,84 @@ public final class AppointmentCheckInOuterClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getId());
+      hash = (37 * hash) + APPOINTMENT_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getAppointmentId().hashCode();
       hash = (37 * hash) + PATIENT_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getPatientName().hashCode();
+      hash = (37 * hash) + GENDER_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getGender());
+      hash = (37 * hash) + AGE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getAge());
       hash = (37 * hash) + PHONE_FIELD_NUMBER;
       hash = (53 * hash) + getPhone().hashCode();
-      hash = (37 * hash) + ID_CARD_FIELD_NUMBER;
-      hash = (53 * hash) + getIdCard().hashCode();
-      hash = (37 * hash) + IS_MECHANISM_FIELD_NUMBER;
+      hash = (37 * hash) + DEPARTMENT_FIELD_NUMBER;
+      hash = (53 * hash) + getDepartment().hashCode();
+      hash = (37 * hash) + DOCTOR_FIELD_NUMBER;
+      hash = (53 * hash) + getDoctor().hashCode();
+      hash = (37 * hash) + SERVICE_ITEM_FIELD_NUMBER;
+      hash = (53 * hash) + getServiceItem().hashCode();
+      hash = (37 * hash) + PRICE_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getPrice());
+      hash = (37 * hash) + EXPECTED_ARRIVAL_DATE_FIELD_NUMBER;
+      hash = (53 * hash) + getExpectedArrivalDate().hashCode();
+      hash = (37 * hash) + APPOINTMENT_STATUS_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getIsMechanism());
+          getAppointmentStatus());
+      hash = (37 * hash) + APPOINTMENT_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getAppointmentTime().hashCode();
+      hash = (37 * hash) + OPERATION_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getOperationTime().hashCode();
+      hash = (37 * hash) + OPERATOR_FIELD_NUMBER;
+      hash = (53 * hash) + getOperator().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
     }
 
-    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoRequest parseFrom(
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoRequest parseFrom(
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoRequest parseFrom(
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoRequest parseFrom(
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoRequest parseFrom(byte[] data)
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoRequest parseFrom(
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoRequest parseFrom(java.io.InputStream input)
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoRequest parseFrom(
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -2829,26 +3516,26 @@ public final class AppointmentCheckInOuterClass {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoRequest parseDelimitedFrom(java.io.InputStream input)
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoRequest parseDelimitedFrom(
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoRequest parseFrom(
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoRequest parseFrom(
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -2861,7 +3548,7 @@ public final class AppointmentCheckInOuterClass {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoRequest prototype) {
+    public static Builder newBuilder(zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -2877,26 +3564,26 @@ public final class AppointmentCheckInOuterClass {
       return builder;
     }
     /**
-     * Protobuf type {@code apollo.appointment_check_in.InfoRequest}
+     * Protobuf type {@code apollo.appointment_check_in.AppointmentInfo}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:apollo.appointment_check_in.InfoRequest)
-        zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoRequestOrBuilder {
+        // @@protoc_insertion_point(builder_implements:apollo.appointment_check_in.AppointmentInfo)
+        zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfoOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return zeus.appointment_check_in.AppointmentCheckInOuterClass.internal_static_apollo_appointment_check_in_InfoRequest_descriptor;
+        return zeus.appointment_check_in.AppointmentCheckInOuterClass.internal_static_apollo_appointment_check_in_AppointmentInfo_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return zeus.appointment_check_in.AppointmentCheckInOuterClass.internal_static_apollo_appointment_check_in_InfoRequest_fieldAccessorTable
+        return zeus.appointment_check_in.AppointmentCheckInOuterClass.internal_static_apollo_appointment_check_in_AppointmentInfo_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoRequest.class, zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoRequest.Builder.class);
+                zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo.class, zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo.Builder.class);
       }
 
-      // Construct using zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoRequest.newBuilder()
+      // Construct using zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo.newBuilder()
       private Builder() {
 
       }
@@ -2910,27 +3597,38 @@ public final class AppointmentCheckInOuterClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        id_ = 0L;
+        appointmentId_ = "";
         patientName_ = "";
+        gender_ = 0L;
+        age_ = 0L;
         phone_ = "";
-        idCard_ = "";
-        isMechanism_ = 0L;
+        department_ = "";
+        doctor_ = "";
+        serviceItem_ = "";
+        price_ = 0F;
+        expectedArrivalDate_ = "";
+        appointmentStatus_ = 0L;
+        appointmentTime_ = "";
+        operationTime_ = "";
+        operator_ = "";
         return this;
       }
 
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return zeus.appointment_check_in.AppointmentCheckInOuterClass.internal_static_apollo_appointment_check_in_InfoRequest_descriptor;
+        return zeus.appointment_check_in.AppointmentCheckInOuterClass.internal_static_apollo_appointment_check_in_AppointmentInfo_descriptor;
       }
 
       @java.lang.Override
-      public zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoRequest getDefaultInstanceForType() {
-        return zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoRequest.getDefaultInstance();
+      public zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo getDefaultInstanceForType() {
+        return zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo.getDefaultInstance();
       }
 
       @java.lang.Override
-      public zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoRequest build() {
-        zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoRequest result = buildPartial();
+      public zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo build() {
+        zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -2938,26 +3636,59 @@ public final class AppointmentCheckInOuterClass {
       }
 
       @java.lang.Override
-      public zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoRequest buildPartial() {
-        zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoRequest result = new zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoRequest(this);
+      public zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo buildPartial() {
+        zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo result = new zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoRequest result) {
+      private void buildPartial0(zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.patientName_ = patientName_;
+          result.id_ = id_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.phone_ = phone_;
+          result.appointmentId_ = appointmentId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.idCard_ = idCard_;
+          result.patientName_ = patientName_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.isMechanism_ = isMechanism_;
+          result.gender_ = gender_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.age_ = age_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.phone_ = phone_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.department_ = department_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.doctor_ = doctor_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.serviceItem_ = serviceItem_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.price_ = price_;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
+          result.expectedArrivalDate_ = expectedArrivalDate_;
+        }
+        if (((from_bitField0_ & 0x00000800) != 0)) {
+          result.appointmentStatus_ = appointmentStatus_;
+        }
+        if (((from_bitField0_ & 0x00001000) != 0)) {
+          result.appointmentTime_ = appointmentTime_;
+        }
+        if (((from_bitField0_ & 0x00002000) != 0)) {
+          result.operationTime_ = operationTime_;
+        }
+        if (((from_bitField0_ & 0x00004000) != 0)) {
+          result.operator_ = operator_;
         }
       }
 
@@ -2995,33 +3726,80 @@ public final class AppointmentCheckInOuterClass {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoRequest) {
-          return mergeFrom((zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoRequest)other);
+        if (other instanceof zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo) {
+          return mergeFrom((zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoRequest other) {
-        if (other == zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoRequest.getDefaultInstance()) return this;
-        if (!other.getPatientName().isEmpty()) {
-          patientName_ = other.patientName_;
-          bitField0_ |= 0x00000001;
-          onChanged();
+      public Builder mergeFrom(zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo other) {
+        if (other == zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo.getDefaultInstance()) return this;
+        if (other.getId() != 0L) {
+          setId(other.getId());
         }
-        if (!other.getPhone().isEmpty()) {
-          phone_ = other.phone_;
+        if (!other.getAppointmentId().isEmpty()) {
+          appointmentId_ = other.appointmentId_;
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (!other.getIdCard().isEmpty()) {
-          idCard_ = other.idCard_;
+        if (!other.getPatientName().isEmpty()) {
+          patientName_ = other.patientName_;
           bitField0_ |= 0x00000004;
           onChanged();
         }
-        if (other.getIsMechanism() != 0L) {
-          setIsMechanism(other.getIsMechanism());
+        if (other.getGender() != 0L) {
+          setGender(other.getGender());
+        }
+        if (other.getAge() != 0L) {
+          setAge(other.getAge());
+        }
+        if (!other.getPhone().isEmpty()) {
+          phone_ = other.phone_;
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
+        if (!other.getDepartment().isEmpty()) {
+          department_ = other.department_;
+          bitField0_ |= 0x00000040;
+          onChanged();
+        }
+        if (!other.getDoctor().isEmpty()) {
+          doctor_ = other.doctor_;
+          bitField0_ |= 0x00000080;
+          onChanged();
+        }
+        if (!other.getServiceItem().isEmpty()) {
+          serviceItem_ = other.serviceItem_;
+          bitField0_ |= 0x00000100;
+          onChanged();
+        }
+        if (other.getPrice() != 0F) {
+          setPrice(other.getPrice());
+        }
+        if (!other.getExpectedArrivalDate().isEmpty()) {
+          expectedArrivalDate_ = other.expectedArrivalDate_;
+          bitField0_ |= 0x00000400;
+          onChanged();
+        }
+        if (other.getAppointmentStatus() != 0L) {
+          setAppointmentStatus(other.getAppointmentStatus());
+        }
+        if (!other.getAppointmentTime().isEmpty()) {
+          appointmentTime_ = other.appointmentTime_;
+          bitField0_ |= 0x00001000;
+          onChanged();
+        }
+        if (!other.getOperationTime().isEmpty()) {
+          operationTime_ = other.operationTime_;
+          bitField0_ |= 0x00002000;
+          onChanged();
+        }
+        if (!other.getOperator().isEmpty()) {
+          operator_ = other.operator_;
+          bitField0_ |= 0x00004000;
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -3049,26 +3827,81 @@ public final class AppointmentCheckInOuterClass {
               case 0:
                 done = true;
                 break;
-              case 10: {
-                patientName_ = input.readStringRequireUtf8();
+              case 8: {
+                id_ = input.readInt64();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 10
-              case 16: {
-                isMechanism_ = input.readInt64();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 16
-              case 26: {
-                phone_ = input.readStringRequireUtf8();
+              } // case 8
+              case 18: {
+                appointmentId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 26
-              case 34: {
-                idCard_ = input.readStringRequireUtf8();
+              } // case 18
+              case 26: {
+                patientName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 34
+              } // case 26
+              case 32: {
+                gender_ = input.readInt64();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 32
+              case 40: {
+                age_ = input.readInt64();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 40
+              case 50: {
+                phone_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 50
+              case 58: {
+                department_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 58
+              case 66: {
+                doctor_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 66
+              case 74: {
+                serviceItem_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 74
+              case 85: {
+                price_ = input.readFloat();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 85
+              case 90: {
+                expectedArrivalDate_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 90
+              case 96: {
+                appointmentStatus_ = input.readInt64();
+                bitField0_ |= 0x00000800;
+                break;
+              } // case 96
+              case 106: {
+                appointmentTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00001000;
+                break;
+              } // case 106
+              case 114: {
+                operationTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00002000;
+                break;
+              } // case 114
+              case 122: {
+                operator_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00004000;
+                break;
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -3086,13 +3919,137 @@ public final class AppointmentCheckInOuterClass {
       }
       private int bitField0_;
 
+      private long id_ ;
+      /**
+       * <code>int64 id = 1;</code>
+       * @return The id.
+       */
+      @java.lang.Override
+      public long getId() {
+        return id_;
+      }
+      /**
+       * <code>int64 id = 1;</code>
+       * @param value The id to set.
+       * @return This builder for chaining.
+       */
+      public Builder setId(long value) {
+
+        id_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        id_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object appointmentId_ = "";
+      /**
+       * <pre>
+       * 预约号
+       * </pre>
+       *
+       * <code>string appointment_id = 2;</code>
+       * @return The appointmentId.
+       */
+      public java.lang.String getAppointmentId() {
+        java.lang.Object ref = appointmentId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          appointmentId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 预约号
+       * </pre>
+       *
+       * <code>string appointment_id = 2;</code>
+       * @return The bytes for appointmentId.
+       */
+      public com.google.protobuf.ByteString
+          getAppointmentIdBytes() {
+        java.lang.Object ref = appointmentId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          appointmentId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 预约号
+       * </pre>
+       *
+       * <code>string appointment_id = 2;</code>
+       * @param value The appointmentId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAppointmentId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        appointmentId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 预约号
+       * </pre>
+       *
+       * <code>string appointment_id = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAppointmentId() {
+        appointmentId_ = getDefaultInstance().getAppointmentId();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 预约号
+       * </pre>
+       *
+       * <code>string appointment_id = 2;</code>
+       * @param value The bytes for appointmentId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAppointmentIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        appointmentId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
       private java.lang.Object patientName_ = "";
       /**
        * <pre>
-       * 姓名
+       * 患者信息
        * </pre>
        *
-       * <code>string patient_name = 1;</code>
+       * <code>string patient_name = 3;</code>
        * @return The patientName.
        */
       public java.lang.String getPatientName() {
@@ -3109,10 +4066,10 @@ public final class AppointmentCheckInOuterClass {
       }
       /**
        * <pre>
-       * 姓名
+       * 患者信息
        * </pre>
        *
-       * <code>string patient_name = 1;</code>
+       * <code>string patient_name = 3;</code>
        * @return The bytes for patientName.
        */
       public com.google.protobuf.ByteString
@@ -3130,10 +4087,10 @@ public final class AppointmentCheckInOuterClass {
       }
       /**
        * <pre>
-       * 姓名
+       * 患者信息
        * </pre>
        *
-       * <code>string patient_name = 1;</code>
+       * <code>string patient_name = 3;</code>
        * @param value The patientName to set.
        * @return This builder for chaining.
        */
@@ -3141,30 +4098,30 @@ public final class AppointmentCheckInOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         patientName_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 姓名
+       * 患者信息
        * </pre>
        *
-       * <code>string patient_name = 1;</code>
+       * <code>string patient_name = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearPatientName() {
         patientName_ = getDefaultInstance().getPatientName();
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 姓名
+       * 患者信息
        * </pre>
        *
-       * <code>string patient_name = 1;</code>
+       * <code>string patient_name = 3;</code>
        * @param value The bytes for patientName to set.
        * @return This builder for chaining.
        */
@@ -3173,7 +4130,95 @@ public final class AppointmentCheckInOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         patientName_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private long gender_ ;
+      /**
+       * <pre>
+       * 性别：1男 2女
+       * </pre>
+       *
+       * <code>int64 gender = 4;</code>
+       * @return The gender.
+       */
+      @java.lang.Override
+      public long getGender() {
+        return gender_;
+      }
+      /**
+       * <pre>
+       * 性别：1男 2女
+       * </pre>
+       *
+       * <code>int64 gender = 4;</code>
+       * @param value The gender to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGender(long value) {
+
+        gender_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 性别：1男 2女
+       * </pre>
+       *
+       * <code>int64 gender = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGender() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        gender_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long age_ ;
+      /**
+       * <pre>
+       * 年龄
+       * </pre>
+       *
+       * <code>int64 age = 5;</code>
+       * @return The age.
+       */
+      @java.lang.Override
+      public long getAge() {
+        return age_;
+      }
+      /**
+       * <pre>
+       * 年龄
+       * </pre>
+       *
+       * <code>int64 age = 5;</code>
+       * @param value The age to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAge(long value) {
+
+        age_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 年龄
+       * </pre>
+       *
+       * <code>int64 age = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAge() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        age_ = 0L;
         onChanged();
         return this;
       }
@@ -3184,7 +4229,7 @@ public final class AppointmentCheckInOuterClass {
        * 手机号
        * </pre>
        *
-       * <code>string phone = 3;</code>
+       * <code>string phone = 6;</code>
        * @return The phone.
        */
       public java.lang.String getPhone() {
@@ -3204,7 +4249,7 @@ public final class AppointmentCheckInOuterClass {
        * 手机号
        * </pre>
        *
-       * <code>string phone = 3;</code>
+       * <code>string phone = 6;</code>
        * @return The bytes for phone.
        */
       public com.google.protobuf.ByteString
@@ -3225,7 +4270,7 @@ public final class AppointmentCheckInOuterClass {
        * 手机号
        * </pre>
        *
-       * <code>string phone = 3;</code>
+       * <code>string phone = 6;</code>
        * @param value The phone to set.
        * @return This builder for chaining.
        */
@@ -3233,7 +4278,7 @@ public final class AppointmentCheckInOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         phone_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -3242,12 +4287,12 @@ public final class AppointmentCheckInOuterClass {
        * 手机号
        * </pre>
        *
-       * <code>string phone = 3;</code>
+       * <code>string phone = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearPhone() {
         phone_ = getDefaultInstance().getPhone();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;
       }
@@ -3256,7 +4301,7 @@ public final class AppointmentCheckInOuterClass {
        * 手机号
        * </pre>
        *
-       * <code>string phone = 3;</code>
+       * <code>string phone = 6;</code>
        * @param value The bytes for phone to set.
        * @return This builder for chaining.
        */
@@ -3265,27 +4310,27 @@ public final class AppointmentCheckInOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         phone_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
 
-      private java.lang.Object idCard_ = "";
+      private java.lang.Object department_ = "";
       /**
        * <pre>
-       * 身份证号
+       * 就诊科室
        * </pre>
        *
-       * <code>string id_card = 4;</code>
-       * @return The idCard.
+       * <code>string department = 7;</code>
+       * @return The department.
        */
-      public java.lang.String getIdCard() {
-        java.lang.Object ref = idCard_;
+      public java.lang.String getDepartment() {
+        java.lang.Object ref = department_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          idCard_ = s;
+          department_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -3293,20 +4338,20 @@ public final class AppointmentCheckInOuterClass {
       }
       /**
        * <pre>
-       * 身份证号
+       * 就诊科室
        * </pre>
        *
-       * <code>string id_card = 4;</code>
-       * @return The bytes for idCard.
+       * <code>string department = 7;</code>
+       * @return The bytes for department.
        */
       public com.google.protobuf.ByteString
-          getIdCardBytes() {
-        java.lang.Object ref = idCard_;
+          getDepartmentBytes() {
+        java.lang.Object ref = department_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          idCard_ = b;
+          department_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -3314,94 +4359,690 @@ public final class AppointmentCheckInOuterClass {
       }
       /**
        * <pre>
-       * 身份证号
+       * 就诊科室
        * </pre>
        *
-       * <code>string id_card = 4;</code>
-       * @param value The idCard to set.
+       * <code>string department = 7;</code>
+       * @param value The department to set.
        * @return This builder for chaining.
        */
-      public Builder setIdCard(
+      public Builder setDepartment(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        idCard_ = value;
-        bitField0_ |= 0x00000004;
+        department_ = value;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 身份证号
+       * 就诊科室
        * </pre>
        *
-       * <code>string id_card = 4;</code>
+       * <code>string department = 7;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIdCard() {
-        idCard_ = getDefaultInstance().getIdCard();
-        bitField0_ = (bitField0_ & ~0x00000004);
+      public Builder clearDepartment() {
+        department_ = getDefaultInstance().getDepartment();
+        bitField0_ = (bitField0_ & ~0x00000040);
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 身份证号
+       * 就诊科室
        * </pre>
        *
-       * <code>string id_card = 4;</code>
-       * @param value The bytes for idCard to set.
+       * <code>string department = 7;</code>
+       * @param value The bytes for department to set.
        * @return This builder for chaining.
        */
-      public Builder setIdCardBytes(
+      public Builder setDepartmentBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        idCard_ = value;
-        bitField0_ |= 0x00000004;
+        department_ = value;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
 
-      private long isMechanism_ ;
+      private java.lang.Object doctor_ = "";
       /**
        * <pre>
-       * 是否仅显示本机构档案：1是 0否
+       * 医生
        * </pre>
        *
-       * <code>int64 is_mechanism = 2;</code>
-       * @return The isMechanism.
+       * <code>string doctor = 8;</code>
+       * @return The doctor.
+       */
+      public java.lang.String getDoctor() {
+        java.lang.Object ref = doctor_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          doctor_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 医生
+       * </pre>
+       *
+       * <code>string doctor = 8;</code>
+       * @return The bytes for doctor.
+       */
+      public com.google.protobuf.ByteString
+          getDoctorBytes() {
+        java.lang.Object ref = doctor_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          doctor_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 医生
+       * </pre>
+       *
+       * <code>string doctor = 8;</code>
+       * @param value The doctor to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDoctor(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        doctor_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 医生
+       * </pre>
+       *
+       * <code>string doctor = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDoctor() {
+        doctor_ = getDefaultInstance().getDoctor();
+        bitField0_ = (bitField0_ & ~0x00000080);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 医生
+       * </pre>
+       *
+       * <code>string doctor = 8;</code>
+       * @param value The bytes for doctor to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDoctorBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        doctor_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object serviceItem_ = "";
+      /**
+       * <pre>
+       * 服务项目
+       * </pre>
+       *
+       * <code>string service_item = 9;</code>
+       * @return The serviceItem.
+       */
+      public java.lang.String getServiceItem() {
+        java.lang.Object ref = serviceItem_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          serviceItem_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 服务项目
+       * </pre>
+       *
+       * <code>string service_item = 9;</code>
+       * @return The bytes for serviceItem.
+       */
+      public com.google.protobuf.ByteString
+          getServiceItemBytes() {
+        java.lang.Object ref = serviceItem_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          serviceItem_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 服务项目
+       * </pre>
+       *
+       * <code>string service_item = 9;</code>
+       * @param value The serviceItem to set.
+       * @return This builder for chaining.
+       */
+      public Builder setServiceItem(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        serviceItem_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 服务项目
+       * </pre>
+       *
+       * <code>string service_item = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearServiceItem() {
+        serviceItem_ = getDefaultInstance().getServiceItem();
+        bitField0_ = (bitField0_ & ~0x00000100);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 服务项目
+       * </pre>
+       *
+       * <code>string service_item = 9;</code>
+       * @param value The bytes for serviceItem to set.
+       * @return This builder for chaining.
+       */
+      public Builder setServiceItemBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        serviceItem_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+
+      private float price_ ;
+      /**
+       * <pre>
+       * 价格
+       * </pre>
+       *
+       * <code>float price = 10;</code>
+       * @return The price.
        */
       @java.lang.Override
-      public long getIsMechanism() {
-        return isMechanism_;
+      public float getPrice() {
+        return price_;
       }
       /**
        * <pre>
-       * 是否仅显示本机构档案：1是 0否
+       * 价格
        * </pre>
        *
-       * <code>int64 is_mechanism = 2;</code>
-       * @param value The isMechanism to set.
+       * <code>float price = 10;</code>
+       * @param value The price to set.
        * @return This builder for chaining.
        */
-      public Builder setIsMechanism(long value) {
+      public Builder setPrice(float value) {
 
-        isMechanism_ = value;
-        bitField0_ |= 0x00000008;
+        price_ = value;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 是否仅显示本机构档案：1是 0否
+       * 价格
        * </pre>
        *
-       * <code>int64 is_mechanism = 2;</code>
+       * <code>float price = 10;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIsMechanism() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        isMechanism_ = 0L;
+      public Builder clearPrice() {
+        bitField0_ = (bitField0_ & ~0x00000200);
+        price_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object expectedArrivalDate_ = "";
+      /**
+       * <pre>
+       * 预计到诊日期
+       * </pre>
+       *
+       * <code>string expected_arrival_date = 11;</code>
+       * @return The expectedArrivalDate.
+       */
+      public java.lang.String getExpectedArrivalDate() {
+        java.lang.Object ref = expectedArrivalDate_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          expectedArrivalDate_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 预计到诊日期
+       * </pre>
+       *
+       * <code>string expected_arrival_date = 11;</code>
+       * @return The bytes for expectedArrivalDate.
+       */
+      public com.google.protobuf.ByteString
+          getExpectedArrivalDateBytes() {
+        java.lang.Object ref = expectedArrivalDate_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          expectedArrivalDate_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 预计到诊日期
+       * </pre>
+       *
+       * <code>string expected_arrival_date = 11;</code>
+       * @param value The expectedArrivalDate to set.
+       * @return This builder for chaining.
+       */
+      public Builder setExpectedArrivalDate(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        expectedArrivalDate_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 预计到诊日期
+       * </pre>
+       *
+       * <code>string expected_arrival_date = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearExpectedArrivalDate() {
+        expectedArrivalDate_ = getDefaultInstance().getExpectedArrivalDate();
+        bitField0_ = (bitField0_ & ~0x00000400);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 预计到诊日期
+       * </pre>
+       *
+       * <code>string expected_arrival_date = 11;</code>
+       * @param value The bytes for expectedArrivalDate to set.
+       * @return This builder for chaining.
+       */
+      public Builder setExpectedArrivalDateBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        expectedArrivalDate_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+
+      private long appointmentStatus_ ;
+      /**
+       * <pre>
+       * 预约状态：1已预约 2已签到 -1已取消
+       * </pre>
+       *
+       * <code>int64 appointment_status = 12;</code>
+       * @return The appointmentStatus.
+       */
+      @java.lang.Override
+      public long getAppointmentStatus() {
+        return appointmentStatus_;
+      }
+      /**
+       * <pre>
+       * 预约状态：1已预约 2已签到 -1已取消
+       * </pre>
+       *
+       * <code>int64 appointment_status = 12;</code>
+       * @param value The appointmentStatus to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAppointmentStatus(long value) {
+
+        appointmentStatus_ = value;
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 预约状态：1已预约 2已签到 -1已取消
+       * </pre>
+       *
+       * <code>int64 appointment_status = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAppointmentStatus() {
+        bitField0_ = (bitField0_ & ~0x00000800);
+        appointmentStatus_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object appointmentTime_ = "";
+      /**
+       * <pre>
+       * 预约时间
+       * </pre>
+       *
+       * <code>string appointment_time = 13;</code>
+       * @return The appointmentTime.
+       */
+      public java.lang.String getAppointmentTime() {
+        java.lang.Object ref = appointmentTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          appointmentTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 预约时间
+       * </pre>
+       *
+       * <code>string appointment_time = 13;</code>
+       * @return The bytes for appointmentTime.
+       */
+      public com.google.protobuf.ByteString
+          getAppointmentTimeBytes() {
+        java.lang.Object ref = appointmentTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          appointmentTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 预约时间
+       * </pre>
+       *
+       * <code>string appointment_time = 13;</code>
+       * @param value The appointmentTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAppointmentTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        appointmentTime_ = value;
+        bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 预约时间
+       * </pre>
+       *
+       * <code>string appointment_time = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAppointmentTime() {
+        appointmentTime_ = getDefaultInstance().getAppointmentTime();
+        bitField0_ = (bitField0_ & ~0x00001000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 预约时间
+       * </pre>
+       *
+       * <code>string appointment_time = 13;</code>
+       * @param value The bytes for appointmentTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAppointmentTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        appointmentTime_ = value;
+        bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object operationTime_ = "";
+      /**
+       * <pre>
+       * 操作时间
+       * </pre>
+       *
+       * <code>string operation_time = 14;</code>
+       * @return The operationTime.
+       */
+      public java.lang.String getOperationTime() {
+        java.lang.Object ref = operationTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          operationTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 操作时间
+       * </pre>
+       *
+       * <code>string operation_time = 14;</code>
+       * @return The bytes for operationTime.
+       */
+      public com.google.protobuf.ByteString
+          getOperationTimeBytes() {
+        java.lang.Object ref = operationTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          operationTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 操作时间
+       * </pre>
+       *
+       * <code>string operation_time = 14;</code>
+       * @param value The operationTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOperationTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        operationTime_ = value;
+        bitField0_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 操作时间
+       * </pre>
+       *
+       * <code>string operation_time = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOperationTime() {
+        operationTime_ = getDefaultInstance().getOperationTime();
+        bitField0_ = (bitField0_ & ~0x00002000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 操作时间
+       * </pre>
+       *
+       * <code>string operation_time = 14;</code>
+       * @param value The bytes for operationTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOperationTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        operationTime_ = value;
+        bitField0_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object operator_ = "";
+      /**
+       * <pre>
+       * 操作人
+       * </pre>
+       *
+       * <code>string operator = 15;</code>
+       * @return The operator.
+       */
+      public java.lang.String getOperator() {
+        java.lang.Object ref = operator_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          operator_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 操作人
+       * </pre>
+       *
+       * <code>string operator = 15;</code>
+       * @return The bytes for operator.
+       */
+      public com.google.protobuf.ByteString
+          getOperatorBytes() {
+        java.lang.Object ref = operator_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          operator_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 操作人
+       * </pre>
+       *
+       * <code>string operator = 15;</code>
+       * @param value The operator to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOperator(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        operator_ = value;
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 操作人
+       * </pre>
+       *
+       * <code>string operator = 15;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOperator() {
+        operator_ = getDefaultInstance().getOperator();
+        bitField0_ = (bitField0_ & ~0x00004000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 操作人
+       * </pre>
+       *
+       * <code>string operator = 15;</code>
+       * @param value The bytes for operator to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOperatorBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        operator_ = value;
+        bitField0_ |= 0x00004000;
         onChanged();
         return this;
       }
@@ -3418,23 +5059,23 @@ public final class AppointmentCheckInOuterClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:apollo.appointment_check_in.InfoRequest)
+      // @@protoc_insertion_point(builder_scope:apollo.appointment_check_in.AppointmentInfo)
     }
 
-    // @@protoc_insertion_point(class_scope:apollo.appointment_check_in.InfoRequest)
-    private static final zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoRequest DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:apollo.appointment_check_in.AppointmentInfo)
+    private static final zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoRequest();
+      DEFAULT_INSTANCE = new zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo();
     }
 
-    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoRequest getDefaultInstance() {
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<InfoRequest>
-        PARSER = new com.google.protobuf.AbstractParser<InfoRequest>() {
+    private static final com.google.protobuf.Parser<AppointmentInfo>
+        PARSER = new com.google.protobuf.AbstractParser<AppointmentInfo>() {
       @java.lang.Override
-      public InfoRequest parsePartialFrom(
+      public AppointmentInfo parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -3453,911 +5094,17 @@ public final class AppointmentCheckInOuterClass {
       }
     };
 
-    public static com.google.protobuf.Parser<InfoRequest> parser() {
+    public static com.google.protobuf.Parser<AppointmentInfo> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<InfoRequest> getParserForType() {
+    public com.google.protobuf.Parser<AppointmentInfo> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoRequest getDefaultInstanceForType() {
-      return DEFAULT_INSTANCE;
-    }
-
-  }
-
-  public interface InfoResponseOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:apollo.appointment_check_in.InfoResponse)
-      com.google.protobuf.MessageOrBuilder {
-
-    /**
-     * <pre>
-     * 用户信息
-     * </pre>
-     *
-     * <code>repeated .apollo.patient.Patient patient_info = 1;</code>
-     */
-    java.util.List<apollo.patient.PatientOuterClass.Patient> 
-        getPatientInfoList();
-    /**
-     * <pre>
-     * 用户信息
-     * </pre>
-     *
-     * <code>repeated .apollo.patient.Patient patient_info = 1;</code>
-     */
-    apollo.patient.PatientOuterClass.Patient getPatientInfo(int index);
-    /**
-     * <pre>
-     * 用户信息
-     * </pre>
-     *
-     * <code>repeated .apollo.patient.Patient patient_info = 1;</code>
-     */
-    int getPatientInfoCount();
-    /**
-     * <pre>
-     * 用户信息
-     * </pre>
-     *
-     * <code>repeated .apollo.patient.Patient patient_info = 1;</code>
-     */
-    java.util.List<? extends apollo.patient.PatientOuterClass.PatientOrBuilder> 
-        getPatientInfoOrBuilderList();
-    /**
-     * <pre>
-     * 用户信息
-     * </pre>
-     *
-     * <code>repeated .apollo.patient.Patient patient_info = 1;</code>
-     */
-    apollo.patient.PatientOuterClass.PatientOrBuilder getPatientInfoOrBuilder(
-        int index);
-  }
-  /**
-   * Protobuf type {@code apollo.appointment_check_in.InfoResponse}
-   */
-  public static final class InfoResponse extends
-      com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:apollo.appointment_check_in.InfoResponse)
-      InfoResponseOrBuilder {
-  private static final long serialVersionUID = 0L;
-    // Use InfoResponse.newBuilder() to construct.
-    private InfoResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
-      super(builder);
-    }
-    private InfoResponse() {
-      patientInfo_ = java.util.Collections.emptyList();
-    }
-
-    @java.lang.Override
-    @SuppressWarnings({"unused"})
-    protected java.lang.Object newInstance(
-        UnusedPrivateParameter unused) {
-      return new InfoResponse();
-    }
-
-    public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return zeus.appointment_check_in.AppointmentCheckInOuterClass.internal_static_apollo_appointment_check_in_InfoResponse_descriptor;
-    }
-
-    @java.lang.Override
-    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return zeus.appointment_check_in.AppointmentCheckInOuterClass.internal_static_apollo_appointment_check_in_InfoResponse_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoResponse.class, zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoResponse.Builder.class);
-    }
-
-    public static final int PATIENT_INFO_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private java.util.List<apollo.patient.PatientOuterClass.Patient> patientInfo_;
-    /**
-     * <pre>
-     * 用户信息
-     * </pre>
-     *
-     * <code>repeated .apollo.patient.Patient patient_info = 1;</code>
-     */
-    @java.lang.Override
-    public java.util.List<apollo.patient.PatientOuterClass.Patient> getPatientInfoList() {
-      return patientInfo_;
-    }
-    /**
-     * <pre>
-     * 用户信息
-     * </pre>
-     *
-     * <code>repeated .apollo.patient.Patient patient_info = 1;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends apollo.patient.PatientOuterClass.PatientOrBuilder> 
-        getPatientInfoOrBuilderList() {
-      return patientInfo_;
-    }
-    /**
-     * <pre>
-     * 用户信息
-     * </pre>
-     *
-     * <code>repeated .apollo.patient.Patient patient_info = 1;</code>
-     */
-    @java.lang.Override
-    public int getPatientInfoCount() {
-      return patientInfo_.size();
-    }
-    /**
-     * <pre>
-     * 用户信息
-     * </pre>
-     *
-     * <code>repeated .apollo.patient.Patient patient_info = 1;</code>
-     */
-    @java.lang.Override
-    public apollo.patient.PatientOuterClass.Patient getPatientInfo(int index) {
-      return patientInfo_.get(index);
-    }
-    /**
-     * <pre>
-     * 用户信息
-     * </pre>
-     *
-     * <code>repeated .apollo.patient.Patient patient_info = 1;</code>
-     */
-    @java.lang.Override
-    public apollo.patient.PatientOuterClass.PatientOrBuilder getPatientInfoOrBuilder(
-        int index) {
-      return patientInfo_.get(index);
-    }
-
-    private byte memoizedIsInitialized = -1;
-    @java.lang.Override
-    public final boolean isInitialized() {
-      byte isInitialized = memoizedIsInitialized;
-      if (isInitialized == 1) return true;
-      if (isInitialized == 0) return false;
-
-      memoizedIsInitialized = 1;
-      return true;
-    }
-
-    @java.lang.Override
-    public void writeTo(com.google.protobuf.CodedOutputStream output)
-                        throws java.io.IOException {
-      for (int i = 0; i < patientInfo_.size(); i++) {
-        output.writeMessage(1, patientInfo_.get(i));
-      }
-      getUnknownFields().writeTo(output);
-    }
-
-    @java.lang.Override
-    public int getSerializedSize() {
-      int size = memoizedSize;
-      if (size != -1) return size;
-
-      size = 0;
-      for (int i = 0; i < patientInfo_.size(); i++) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, patientInfo_.get(i));
-      }
-      size += getUnknownFields().getSerializedSize();
-      memoizedSize = size;
-      return size;
-    }
-
-    @java.lang.Override
-    public boolean equals(final java.lang.Object obj) {
-      if (obj == this) {
-       return true;
-      }
-      if (!(obj instanceof zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoResponse)) {
-        return super.equals(obj);
-      }
-      zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoResponse other = (zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoResponse) obj;
-
-      if (!getPatientInfoList()
-          .equals(other.getPatientInfoList())) return false;
-      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-      return true;
-    }
-
-    @java.lang.Override
-    public int hashCode() {
-      if (memoizedHashCode != 0) {
-        return memoizedHashCode;
-      }
-      int hash = 41;
-      hash = (19 * hash) + getDescriptor().hashCode();
-      if (getPatientInfoCount() > 0) {
-        hash = (37 * hash) + PATIENT_INFO_FIELD_NUMBER;
-        hash = (53 * hash) + getPatientInfoList().hashCode();
-      }
-      hash = (29 * hash) + getUnknownFields().hashCode();
-      memoizedHashCode = hash;
-      return hash;
-    }
-
-    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoResponse parseFrom(
-        java.nio.ByteBuffer data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoResponse parseFrom(
-        java.nio.ByteBuffer data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoResponse parseFrom(
-        com.google.protobuf.ByteString data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoResponse parseFrom(
-        com.google.protobuf.ByteString data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoResponse parseFrom(byte[] data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoResponse parseFrom(
-        byte[] data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoResponse parseFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input);
-    }
-    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoResponse parseFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoResponse parseDelimitedFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseDelimitedWithIOException(PARSER, input);
-    }
-
-    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoResponse parseDelimitedFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-    }
-    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoResponse parseFrom(
-        com.google.protobuf.CodedInputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input);
-    }
-    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoResponse parseFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    @java.lang.Override
-    public Builder newBuilderForType() { return newBuilder(); }
-    public static Builder newBuilder() {
-      return DEFAULT_INSTANCE.toBuilder();
-    }
-    public static Builder newBuilder(zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoResponse prototype) {
-      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-    }
-    @java.lang.Override
-    public Builder toBuilder() {
-      return this == DEFAULT_INSTANCE
-          ? new Builder() : new Builder().mergeFrom(this);
-    }
-
-    @java.lang.Override
-    protected Builder newBuilderForType(
-        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-      Builder builder = new Builder(parent);
-      return builder;
-    }
-    /**
-     * Protobuf type {@code apollo.appointment_check_in.InfoResponse}
-     */
-    public static final class Builder extends
-        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:apollo.appointment_check_in.InfoResponse)
-        zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoResponseOrBuilder {
-      public static final com.google.protobuf.Descriptors.Descriptor
-          getDescriptor() {
-        return zeus.appointment_check_in.AppointmentCheckInOuterClass.internal_static_apollo_appointment_check_in_InfoResponse_descriptor;
-      }
-
-      @java.lang.Override
-      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-          internalGetFieldAccessorTable() {
-        return zeus.appointment_check_in.AppointmentCheckInOuterClass.internal_static_apollo_appointment_check_in_InfoResponse_fieldAccessorTable
-            .ensureFieldAccessorsInitialized(
-                zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoResponse.class, zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoResponse.Builder.class);
-      }
-
-      // Construct using zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoResponse.newBuilder()
-      private Builder() {
-
-      }
-
-      private Builder(
-          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-        super(parent);
-
-      }
-      @java.lang.Override
-      public Builder clear() {
-        super.clear();
-        bitField0_ = 0;
-        if (patientInfoBuilder_ == null) {
-          patientInfo_ = java.util.Collections.emptyList();
-        } else {
-          patientInfo_ = null;
-          patientInfoBuilder_.clear();
-        }
-        bitField0_ = (bitField0_ & ~0x00000001);
-        return this;
-      }
-
-      @java.lang.Override
-      public com.google.protobuf.Descriptors.Descriptor
-          getDescriptorForType() {
-        return zeus.appointment_check_in.AppointmentCheckInOuterClass.internal_static_apollo_appointment_check_in_InfoResponse_descriptor;
-      }
-
-      @java.lang.Override
-      public zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoResponse getDefaultInstanceForType() {
-        return zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoResponse.getDefaultInstance();
-      }
-
-      @java.lang.Override
-      public zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoResponse build() {
-        zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoResponse result = buildPartial();
-        if (!result.isInitialized()) {
-          throw newUninitializedMessageException(result);
-        }
-        return result;
-      }
-
-      @java.lang.Override
-      public zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoResponse buildPartial() {
-        zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoResponse result = new zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoResponse(this);
-        buildPartialRepeatedFields(result);
-        if (bitField0_ != 0) { buildPartial0(result); }
-        onBuilt();
-        return result;
-      }
-
-      private void buildPartialRepeatedFields(zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoResponse result) {
-        if (patientInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
-            patientInfo_ = java.util.Collections.unmodifiableList(patientInfo_);
-            bitField0_ = (bitField0_ & ~0x00000001);
-          }
-          result.patientInfo_ = patientInfo_;
-        } else {
-          result.patientInfo_ = patientInfoBuilder_.build();
-        }
-      }
-
-      private void buildPartial0(zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoResponse result) {
-        int from_bitField0_ = bitField0_;
-      }
-
-      @java.lang.Override
-      public Builder clone() {
-        return super.clone();
-      }
-      @java.lang.Override
-      public Builder setField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          java.lang.Object value) {
-        return super.setField(field, value);
-      }
-      @java.lang.Override
-      public Builder clearField(
-          com.google.protobuf.Descriptors.FieldDescriptor field) {
-        return super.clearField(field);
-      }
-      @java.lang.Override
-      public Builder clearOneof(
-          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-        return super.clearOneof(oneof);
-      }
-      @java.lang.Override
-      public Builder setRepeatedField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          int index, java.lang.Object value) {
-        return super.setRepeatedField(field, index, value);
-      }
-      @java.lang.Override
-      public Builder addRepeatedField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          java.lang.Object value) {
-        return super.addRepeatedField(field, value);
-      }
-      @java.lang.Override
-      public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoResponse) {
-          return mergeFrom((zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoResponse)other);
-        } else {
-          super.mergeFrom(other);
-          return this;
-        }
-      }
-
-      public Builder mergeFrom(zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoResponse other) {
-        if (other == zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoResponse.getDefaultInstance()) return this;
-        if (patientInfoBuilder_ == null) {
-          if (!other.patientInfo_.isEmpty()) {
-            if (patientInfo_.isEmpty()) {
-              patientInfo_ = other.patientInfo_;
-              bitField0_ = (bitField0_ & ~0x00000001);
-            } else {
-              ensurePatientInfoIsMutable();
-              patientInfo_.addAll(other.patientInfo_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.patientInfo_.isEmpty()) {
-            if (patientInfoBuilder_.isEmpty()) {
-              patientInfoBuilder_.dispose();
-              patientInfoBuilder_ = null;
-              patientInfo_ = other.patientInfo_;
-              bitField0_ = (bitField0_ & ~0x00000001);
-              patientInfoBuilder_ = 
-                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
-                   getPatientInfoFieldBuilder() : null;
-            } else {
-              patientInfoBuilder_.addAllMessages(other.patientInfo_);
-            }
-          }
-        }
-        this.mergeUnknownFields(other.getUnknownFields());
-        onChanged();
-        return this;
-      }
-
-      @java.lang.Override
-      public final boolean isInitialized() {
-        return true;
-      }
-
-      @java.lang.Override
-      public Builder mergeFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws java.io.IOException {
-        if (extensionRegistry == null) {
-          throw new java.lang.NullPointerException();
-        }
-        try {
-          boolean done = false;
-          while (!done) {
-            int tag = input.readTag();
-            switch (tag) {
-              case 0:
-                done = true;
-                break;
-              case 10: {
-                apollo.patient.PatientOuterClass.Patient m =
-                    input.readMessage(
-                        apollo.patient.PatientOuterClass.Patient.parser(),
-                        extensionRegistry);
-                if (patientInfoBuilder_ == null) {
-                  ensurePatientInfoIsMutable();
-                  patientInfo_.add(m);
-                } else {
-                  patientInfoBuilder_.addMessage(m);
-                }
-                break;
-              } // case 10
-              default: {
-                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                  done = true; // was an endgroup tag
-                }
-                break;
-              } // default:
-            } // switch (tag)
-          } // while (!done)
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.unwrapIOException();
-        } finally {
-          onChanged();
-        } // finally
-        return this;
-      }
-      private int bitField0_;
-
-      private java.util.List<apollo.patient.PatientOuterClass.Patient> patientInfo_ =
-        java.util.Collections.emptyList();
-      private void ensurePatientInfoIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
-          patientInfo_ = new java.util.ArrayList<apollo.patient.PatientOuterClass.Patient>(patientInfo_);
-          bitField0_ |= 0x00000001;
-         }
-      }
-
-      private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.patient.PatientOuterClass.Patient, apollo.patient.PatientOuterClass.Patient.Builder, apollo.patient.PatientOuterClass.PatientOrBuilder> patientInfoBuilder_;
-
-      /**
-       * <pre>
-       * 用户信息
-       * </pre>
-       *
-       * <code>repeated .apollo.patient.Patient patient_info = 1;</code>
-       */
-      public java.util.List<apollo.patient.PatientOuterClass.Patient> getPatientInfoList() {
-        if (patientInfoBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(patientInfo_);
-        } else {
-          return patientInfoBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <pre>
-       * 用户信息
-       * </pre>
-       *
-       * <code>repeated .apollo.patient.Patient patient_info = 1;</code>
-       */
-      public int getPatientInfoCount() {
-        if (patientInfoBuilder_ == null) {
-          return patientInfo_.size();
-        } else {
-          return patientInfoBuilder_.getCount();
-        }
-      }
-      /**
-       * <pre>
-       * 用户信息
-       * </pre>
-       *
-       * <code>repeated .apollo.patient.Patient patient_info = 1;</code>
-       */
-      public apollo.patient.PatientOuterClass.Patient getPatientInfo(int index) {
-        if (patientInfoBuilder_ == null) {
-          return patientInfo_.get(index);
-        } else {
-          return patientInfoBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <pre>
-       * 用户信息
-       * </pre>
-       *
-       * <code>repeated .apollo.patient.Patient patient_info = 1;</code>
-       */
-      public Builder setPatientInfo(
-          int index, apollo.patient.PatientOuterClass.Patient value) {
-        if (patientInfoBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          ensurePatientInfoIsMutable();
-          patientInfo_.set(index, value);
-          onChanged();
-        } else {
-          patientInfoBuilder_.setMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 用户信息
-       * </pre>
-       *
-       * <code>repeated .apollo.patient.Patient patient_info = 1;</code>
-       */
-      public Builder setPatientInfo(
-          int index, apollo.patient.PatientOuterClass.Patient.Builder builderForValue) {
-        if (patientInfoBuilder_ == null) {
-          ensurePatientInfoIsMutable();
-          patientInfo_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          patientInfoBuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 用户信息
-       * </pre>
-       *
-       * <code>repeated .apollo.patient.Patient patient_info = 1;</code>
-       */
-      public Builder addPatientInfo(apollo.patient.PatientOuterClass.Patient value) {
-        if (patientInfoBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          ensurePatientInfoIsMutable();
-          patientInfo_.add(value);
-          onChanged();
-        } else {
-          patientInfoBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 用户信息
-       * </pre>
-       *
-       * <code>repeated .apollo.patient.Patient patient_info = 1;</code>
-       */
-      public Builder addPatientInfo(
-          int index, apollo.patient.PatientOuterClass.Patient value) {
-        if (patientInfoBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          ensurePatientInfoIsMutable();
-          patientInfo_.add(index, value);
-          onChanged();
-        } else {
-          patientInfoBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 用户信息
-       * </pre>
-       *
-       * <code>repeated .apollo.patient.Patient patient_info = 1;</code>
-       */
-      public Builder addPatientInfo(
-          apollo.patient.PatientOuterClass.Patient.Builder builderForValue) {
-        if (patientInfoBuilder_ == null) {
-          ensurePatientInfoIsMutable();
-          patientInfo_.add(builderForValue.build());
-          onChanged();
-        } else {
-          patientInfoBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 用户信息
-       * </pre>
-       *
-       * <code>repeated .apollo.patient.Patient patient_info = 1;</code>
-       */
-      public Builder addPatientInfo(
-          int index, apollo.patient.PatientOuterClass.Patient.Builder builderForValue) {
-        if (patientInfoBuilder_ == null) {
-          ensurePatientInfoIsMutable();
-          patientInfo_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          patientInfoBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 用户信息
-       * </pre>
-       *
-       * <code>repeated .apollo.patient.Patient patient_info = 1;</code>
-       */
-      public Builder addAllPatientInfo(
-          java.lang.Iterable<? extends apollo.patient.PatientOuterClass.Patient> values) {
-        if (patientInfoBuilder_ == null) {
-          ensurePatientInfoIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, patientInfo_);
-          onChanged();
-        } else {
-          patientInfoBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 用户信息
-       * </pre>
-       *
-       * <code>repeated .apollo.patient.Patient patient_info = 1;</code>
-       */
-      public Builder clearPatientInfo() {
-        if (patientInfoBuilder_ == null) {
-          patientInfo_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
-          onChanged();
-        } else {
-          patientInfoBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 用户信息
-       * </pre>
-       *
-       * <code>repeated .apollo.patient.Patient patient_info = 1;</code>
-       */
-      public Builder removePatientInfo(int index) {
-        if (patientInfoBuilder_ == null) {
-          ensurePatientInfoIsMutable();
-          patientInfo_.remove(index);
-          onChanged();
-        } else {
-          patientInfoBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 用户信息
-       * </pre>
-       *
-       * <code>repeated .apollo.patient.Patient patient_info = 1;</code>
-       */
-      public apollo.patient.PatientOuterClass.Patient.Builder getPatientInfoBuilder(
-          int index) {
-        return getPatientInfoFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <pre>
-       * 用户信息
-       * </pre>
-       *
-       * <code>repeated .apollo.patient.Patient patient_info = 1;</code>
-       */
-      public apollo.patient.PatientOuterClass.PatientOrBuilder getPatientInfoOrBuilder(
-          int index) {
-        if (patientInfoBuilder_ == null) {
-          return patientInfo_.get(index);  } else {
-          return patientInfoBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <pre>
-       * 用户信息
-       * </pre>
-       *
-       * <code>repeated .apollo.patient.Patient patient_info = 1;</code>
-       */
-      public java.util.List<? extends apollo.patient.PatientOuterClass.PatientOrBuilder> 
-           getPatientInfoOrBuilderList() {
-        if (patientInfoBuilder_ != null) {
-          return patientInfoBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(patientInfo_);
-        }
-      }
-      /**
-       * <pre>
-       * 用户信息
-       * </pre>
-       *
-       * <code>repeated .apollo.patient.Patient patient_info = 1;</code>
-       */
-      public apollo.patient.PatientOuterClass.Patient.Builder addPatientInfoBuilder() {
-        return getPatientInfoFieldBuilder().addBuilder(
-            apollo.patient.PatientOuterClass.Patient.getDefaultInstance());
-      }
-      /**
-       * <pre>
-       * 用户信息
-       * </pre>
-       *
-       * <code>repeated .apollo.patient.Patient patient_info = 1;</code>
-       */
-      public apollo.patient.PatientOuterClass.Patient.Builder addPatientInfoBuilder(
-          int index) {
-        return getPatientInfoFieldBuilder().addBuilder(
-            index, apollo.patient.PatientOuterClass.Patient.getDefaultInstance());
-      }
-      /**
-       * <pre>
-       * 用户信息
-       * </pre>
-       *
-       * <code>repeated .apollo.patient.Patient patient_info = 1;</code>
-       */
-      public java.util.List<apollo.patient.PatientOuterClass.Patient.Builder> 
-           getPatientInfoBuilderList() {
-        return getPatientInfoFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.patient.PatientOuterClass.Patient, apollo.patient.PatientOuterClass.Patient.Builder, apollo.patient.PatientOuterClass.PatientOrBuilder> 
-          getPatientInfoFieldBuilder() {
-        if (patientInfoBuilder_ == null) {
-          patientInfoBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              apollo.patient.PatientOuterClass.Patient, apollo.patient.PatientOuterClass.Patient.Builder, apollo.patient.PatientOuterClass.PatientOrBuilder>(
-                  patientInfo_,
-                  ((bitField0_ & 0x00000001) != 0),
-                  getParentForChildren(),
-                  isClean());
-          patientInfo_ = null;
-        }
-        return patientInfoBuilder_;
-      }
-      @java.lang.Override
-      public final Builder setUnknownFields(
-          final com.google.protobuf.UnknownFieldSet unknownFields) {
-        return super.setUnknownFields(unknownFields);
-      }
-
-      @java.lang.Override
-      public final Builder mergeUnknownFields(
-          final com.google.protobuf.UnknownFieldSet unknownFields) {
-        return super.mergeUnknownFields(unknownFields);
-      }
-
-
-      // @@protoc_insertion_point(builder_scope:apollo.appointment_check_in.InfoResponse)
-    }
-
-    // @@protoc_insertion_point(class_scope:apollo.appointment_check_in.InfoResponse)
-    private static final zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoResponse DEFAULT_INSTANCE;
-    static {
-      DEFAULT_INSTANCE = new zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoResponse();
-    }
-
-    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoResponse getDefaultInstance() {
-      return DEFAULT_INSTANCE;
-    }
-
-    private static final com.google.protobuf.Parser<InfoResponse>
-        PARSER = new com.google.protobuf.AbstractParser<InfoResponse>() {
-      @java.lang.Override
-      public InfoResponse parsePartialFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.setUnfinishedMessage(builder.buildPartial());
-        } catch (com.google.protobuf.UninitializedMessageException e) {
-          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-        } catch (java.io.IOException e) {
-          throw new com.google.protobuf.InvalidProtocolBufferException(e)
-              .setUnfinishedMessage(builder.buildPartial());
-        }
-        return builder.buildPartial();
-      }
-    };
-
-    public static com.google.protobuf.Parser<InfoResponse> parser() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public com.google.protobuf.Parser<InfoResponse> getParserForType() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public zeus.appointment_check_in.AppointmentCheckInOuterClass.InfoResponse getDefaultInstanceForType() {
+    public zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentInfo getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -4369,7 +5116,7 @@ public final class AppointmentCheckInOuterClass {
 
     /**
      * <pre>
-     * 用户信息
+     * 患者信息
      * </pre>
      *
      * <code>.apollo.patient.Patient patient_info = 1;</code>
@@ -4378,7 +5125,7 @@ public final class AppointmentCheckInOuterClass {
     boolean hasPatientInfo();
     /**
      * <pre>
-     * 用户信息
+     * 患者信息
      * </pre>
      *
      * <code>.apollo.patient.Patient patient_info = 1;</code>
@@ -4387,7 +5134,7 @@ public final class AppointmentCheckInOuterClass {
     apollo.patient.PatientOuterClass.Patient getPatientInfo();
     /**
      * <pre>
-     * 用户信息
+     * 患者信息
      * </pre>
      *
      * <code>.apollo.patient.Patient patient_info = 1;</code>
@@ -4396,23 +5143,23 @@ public final class AppointmentCheckInOuterClass {
 
     /**
      * <pre>
-     * 就诊日期
+     * 预计到诊日期
      * </pre>
      *
-     * <code>string visiting_date = 2;</code>
-     * @return The visitingDate.
+     * <code>string expected_arrival_date = 2;</code>
+     * @return The expectedArrivalDate.
      */
-    java.lang.String getVisitingDate();
+    java.lang.String getExpectedArrivalDate();
     /**
      * <pre>
-     * 就诊日期
+     * 预计到诊日期
      * </pre>
      *
-     * <code>string visiting_date = 2;</code>
-     * @return The bytes for visitingDate.
+     * <code>string expected_arrival_date = 2;</code>
+     * @return The bytes for expectedArrivalDate.
      */
     com.google.protobuf.ByteString
-        getVisitingDateBytes();
+        getExpectedArrivalDateBytes();
 
     /**
      * <pre>
@@ -4459,20 +5206,20 @@ public final class AppointmentCheckInOuterClass {
      * 服务项目
      * </pre>
      *
-     * <code>string serve_item = 5;</code>
-     * @return The serveItem.
+     * <code>string service_item = 5;</code>
+     * @return The serviceItem.
      */
-    java.lang.String getServeItem();
+    java.lang.String getServiceItem();
     /**
      * <pre>
      * 服务项目
      * </pre>
      *
-     * <code>string serve_item = 5;</code>
-     * @return The bytes for serveItem.
+     * <code>string service_item = 5;</code>
+     * @return The bytes for serviceItem.
      */
     com.google.protobuf.ByteString
-        getServeItemBytes();
+        getServiceItemBytes();
 
     /**
      * <pre>
@@ -4497,10 +5244,10 @@ public final class AppointmentCheckInOuterClass {
       super(builder);
     }
     private CreateRequest() {
-      visitingDate_ = "";
+      expectedArrivalDate_ = "";
       department_ = "";
       docker_ = "";
-      serveItem_ = "";
+      serviceItem_ = "";
     }
 
     @java.lang.Override
@@ -4527,7 +5274,7 @@ public final class AppointmentCheckInOuterClass {
     private apollo.patient.PatientOuterClass.Patient patientInfo_;
     /**
      * <pre>
-     * 用户信息
+     * 患者信息
      * </pre>
      *
      * <code>.apollo.patient.Patient patient_info = 1;</code>
@@ -4539,7 +5286,7 @@ public final class AppointmentCheckInOuterClass {
     }
     /**
      * <pre>
-     * 用户信息
+     * 患者信息
      * </pre>
      *
      * <code>.apollo.patient.Patient patient_info = 1;</code>
@@ -4551,7 +5298,7 @@ public final class AppointmentCheckInOuterClass {
     }
     /**
      * <pre>
-     * 用户信息
+     * 患者信息
      * </pre>
      *
      * <code>.apollo.patient.Patient patient_info = 1;</code>
@@ -4561,47 +5308,47 @@ public final class AppointmentCheckInOuterClass {
       return patientInfo_ == null ? apollo.patient.PatientOuterClass.Patient.getDefaultInstance() : patientInfo_;
     }
 
-    public static final int VISITING_DATE_FIELD_NUMBER = 2;
+    public static final int EXPECTED_ARRIVAL_DATE_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object visitingDate_ = "";
+    private volatile java.lang.Object expectedArrivalDate_ = "";
     /**
      * <pre>
-     * 就诊日期
+     * 预计到诊日期
      * </pre>
      *
-     * <code>string visiting_date = 2;</code>
-     * @return The visitingDate.
+     * <code>string expected_arrival_date = 2;</code>
+     * @return The expectedArrivalDate.
      */
     @java.lang.Override
-    public java.lang.String getVisitingDate() {
-      java.lang.Object ref = visitingDate_;
+    public java.lang.String getExpectedArrivalDate() {
+      java.lang.Object ref = expectedArrivalDate_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        visitingDate_ = s;
+        expectedArrivalDate_ = s;
         return s;
       }
     }
     /**
      * <pre>
-     * 就诊日期
+     * 预计到诊日期
      * </pre>
      *
-     * <code>string visiting_date = 2;</code>
-     * @return The bytes for visitingDate.
+     * <code>string expected_arrival_date = 2;</code>
+     * @return The bytes for expectedArrivalDate.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getVisitingDateBytes() {
-      java.lang.Object ref = visitingDate_;
+        getExpectedArrivalDateBytes() {
+      java.lang.Object ref = expectedArrivalDate_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        visitingDate_ = b;
+        expectedArrivalDate_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -4702,27 +5449,27 @@ public final class AppointmentCheckInOuterClass {
       }
     }
 
-    public static final int SERVE_ITEM_FIELD_NUMBER = 5;
+    public static final int SERVICE_ITEM_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object serveItem_ = "";
+    private volatile java.lang.Object serviceItem_ = "";
     /**
      * <pre>
      * 服务项目
      * </pre>
      *
-     * <code>string serve_item = 5;</code>
-     * @return The serveItem.
+     * <code>string service_item = 5;</code>
+     * @return The serviceItem.
      */
     @java.lang.Override
-    public java.lang.String getServeItem() {
-      java.lang.Object ref = serveItem_;
+    public java.lang.String getServiceItem() {
+      java.lang.Object ref = serviceItem_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        serveItem_ = s;
+        serviceItem_ = s;
         return s;
       }
     }
@@ -4731,18 +5478,18 @@ public final class AppointmentCheckInOuterClass {
      * 服务项目
      * </pre>
      *
-     * <code>string serve_item = 5;</code>
-     * @return The bytes for serveItem.
+     * <code>string service_item = 5;</code>
+     * @return The bytes for serviceItem.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getServeItemBytes() {
-      java.lang.Object ref = serveItem_;
+        getServiceItemBytes() {
+      java.lang.Object ref = serviceItem_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        serveItem_ = b;
+        serviceItem_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -4781,8 +5528,8 @@ public final class AppointmentCheckInOuterClass {
       if (patientInfo_ != null) {
         output.writeMessage(1, getPatientInfo());
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(visitingDate_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, visitingDate_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(expectedArrivalDate_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, expectedArrivalDate_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(department_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, department_);
@@ -4790,8 +5537,8 @@ public final class AppointmentCheckInOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(docker_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, docker_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(serveItem_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, serveItem_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(serviceItem_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, serviceItem_);
       }
       if (java.lang.Float.floatToRawIntBits(price_) != 0) {
         output.writeFloat(6, price_);
@@ -4809,8 +5556,8 @@ public final class AppointmentCheckInOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(1, getPatientInfo());
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(visitingDate_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, visitingDate_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(expectedArrivalDate_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, expectedArrivalDate_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(department_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, department_);
@@ -4818,8 +5565,8 @@ public final class AppointmentCheckInOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(docker_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, docker_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(serveItem_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, serveItem_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(serviceItem_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, serviceItem_);
       }
       if (java.lang.Float.floatToRawIntBits(price_) != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -4845,14 +5592,14 @@ public final class AppointmentCheckInOuterClass {
         if (!getPatientInfo()
             .equals(other.getPatientInfo())) return false;
       }
-      if (!getVisitingDate()
-          .equals(other.getVisitingDate())) return false;
+      if (!getExpectedArrivalDate()
+          .equals(other.getExpectedArrivalDate())) return false;
       if (!getDepartment()
           .equals(other.getDepartment())) return false;
       if (!getDocker()
           .equals(other.getDocker())) return false;
-      if (!getServeItem()
-          .equals(other.getServeItem())) return false;
+      if (!getServiceItem()
+          .equals(other.getServiceItem())) return false;
       if (java.lang.Float.floatToIntBits(getPrice())
           != java.lang.Float.floatToIntBits(
               other.getPrice())) return false;
@@ -4871,14 +5618,14 @@ public final class AppointmentCheckInOuterClass {
         hash = (37 * hash) + PATIENT_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getPatientInfo().hashCode();
       }
-      hash = (37 * hash) + VISITING_DATE_FIELD_NUMBER;
-      hash = (53 * hash) + getVisitingDate().hashCode();
+      hash = (37 * hash) + EXPECTED_ARRIVAL_DATE_FIELD_NUMBER;
+      hash = (53 * hash) + getExpectedArrivalDate().hashCode();
       hash = (37 * hash) + DEPARTMENT_FIELD_NUMBER;
       hash = (53 * hash) + getDepartment().hashCode();
       hash = (37 * hash) + DOCKER_FIELD_NUMBER;
       hash = (53 * hash) + getDocker().hashCode();
-      hash = (37 * hash) + SERVE_ITEM_FIELD_NUMBER;
-      hash = (53 * hash) + getServeItem().hashCode();
+      hash = (37 * hash) + SERVICE_ITEM_FIELD_NUMBER;
+      hash = (53 * hash) + getServiceItem().hashCode();
       hash = (37 * hash) + PRICE_FIELD_NUMBER;
       hash = (53 * hash) + java.lang.Float.floatToIntBits(
           getPrice());
@@ -5018,10 +5765,10 @@ public final class AppointmentCheckInOuterClass {
           patientInfoBuilder_.dispose();
           patientInfoBuilder_ = null;
         }
-        visitingDate_ = "";
+        expectedArrivalDate_ = "";
         department_ = "";
         docker_ = "";
-        serveItem_ = "";
+        serviceItem_ = "";
         price_ = 0F;
         return this;
       }
@@ -5062,7 +5809,7 @@ public final class AppointmentCheckInOuterClass {
               : patientInfoBuilder_.build();
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.visitingDate_ = visitingDate_;
+          result.expectedArrivalDate_ = expectedArrivalDate_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.department_ = department_;
@@ -5071,7 +5818,7 @@ public final class AppointmentCheckInOuterClass {
           result.docker_ = docker_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.serveItem_ = serveItem_;
+          result.serviceItem_ = serviceItem_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
           result.price_ = price_;
@@ -5125,8 +5872,8 @@ public final class AppointmentCheckInOuterClass {
         if (other.hasPatientInfo()) {
           mergePatientInfo(other.getPatientInfo());
         }
-        if (!other.getVisitingDate().isEmpty()) {
-          visitingDate_ = other.visitingDate_;
+        if (!other.getExpectedArrivalDate().isEmpty()) {
+          expectedArrivalDate_ = other.expectedArrivalDate_;
           bitField0_ |= 0x00000002;
           onChanged();
         }
@@ -5140,8 +5887,8 @@ public final class AppointmentCheckInOuterClass {
           bitField0_ |= 0x00000008;
           onChanged();
         }
-        if (!other.getServeItem().isEmpty()) {
-          serveItem_ = other.serveItem_;
+        if (!other.getServiceItem().isEmpty()) {
+          serviceItem_ = other.serviceItem_;
           bitField0_ |= 0x00000010;
           onChanged();
         }
@@ -5182,7 +5929,7 @@ public final class AppointmentCheckInOuterClass {
                 break;
               } // case 10
               case 18: {
-                visitingDate_ = input.readStringRequireUtf8();
+                expectedArrivalDate_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
@@ -5197,7 +5944,7 @@ public final class AppointmentCheckInOuterClass {
                 break;
               } // case 34
               case 42: {
-                serveItem_ = input.readStringRequireUtf8();
+                serviceItem_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000010;
                 break;
               } // case 42
@@ -5228,7 +5975,7 @@ public final class AppointmentCheckInOuterClass {
           apollo.patient.PatientOuterClass.Patient, apollo.patient.PatientOuterClass.Patient.Builder, apollo.patient.PatientOuterClass.PatientOrBuilder> patientInfoBuilder_;
       /**
        * <pre>
-       * 用户信息
+       * 患者信息
        * </pre>
        *
        * <code>.apollo.patient.Patient patient_info = 1;</code>
@@ -5239,7 +5986,7 @@ public final class AppointmentCheckInOuterClass {
       }
       /**
        * <pre>
-       * 用户信息
+       * 患者信息
        * </pre>
        *
        * <code>.apollo.patient.Patient patient_info = 1;</code>
@@ -5254,7 +6001,7 @@ public final class AppointmentCheckInOuterClass {
       }
       /**
        * <pre>
-       * 用户信息
+       * 患者信息
        * </pre>
        *
        * <code>.apollo.patient.Patient patient_info = 1;</code>
@@ -5274,7 +6021,7 @@ public final class AppointmentCheckInOuterClass {
       }
       /**
        * <pre>
-       * 用户信息
+       * 患者信息
        * </pre>
        *
        * <code>.apollo.patient.Patient patient_info = 1;</code>
@@ -5292,7 +6039,7 @@ public final class AppointmentCheckInOuterClass {
       }
       /**
        * <pre>
-       * 用户信息
+       * 患者信息
        * </pre>
        *
        * <code>.apollo.patient.Patient patient_info = 1;</code>
@@ -5315,7 +6062,7 @@ public final class AppointmentCheckInOuterClass {
       }
       /**
        * <pre>
-       * 用户信息
+       * 患者信息
        * </pre>
        *
        * <code>.apollo.patient.Patient patient_info = 1;</code>
@@ -5332,7 +6079,7 @@ public final class AppointmentCheckInOuterClass {
       }
       /**
        * <pre>
-       * 用户信息
+       * 患者信息
        * </pre>
        *
        * <code>.apollo.patient.Patient patient_info = 1;</code>
@@ -5344,7 +6091,7 @@ public final class AppointmentCheckInOuterClass {
       }
       /**
        * <pre>
-       * 用户信息
+       * 患者信息
        * </pre>
        *
        * <code>.apollo.patient.Patient patient_info = 1;</code>
@@ -5359,7 +6106,7 @@ public final class AppointmentCheckInOuterClass {
       }
       /**
        * <pre>
-       * 用户信息
+       * 患者信息
        * </pre>
        *
        * <code>.apollo.patient.Patient patient_info = 1;</code>
@@ -5378,22 +6125,22 @@ public final class AppointmentCheckInOuterClass {
         return patientInfoBuilder_;
       }
 
-      private java.lang.Object visitingDate_ = "";
+      private java.lang.Object expectedArrivalDate_ = "";
       /**
        * <pre>
-       * 就诊日期
+       * 预计到诊日期
        * </pre>
        *
-       * <code>string visiting_date = 2;</code>
-       * @return The visitingDate.
+       * <code>string expected_arrival_date = 2;</code>
+       * @return The expectedArrivalDate.
        */
-      public java.lang.String getVisitingDate() {
-        java.lang.Object ref = visitingDate_;
+      public java.lang.String getExpectedArrivalDate() {
+        java.lang.Object ref = expectedArrivalDate_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          visitingDate_ = s;
+          expectedArrivalDate_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -5401,20 +6148,20 @@ public final class AppointmentCheckInOuterClass {
       }
       /**
        * <pre>
-       * 就诊日期
+       * 预计到诊日期
        * </pre>
        *
-       * <code>string visiting_date = 2;</code>
-       * @return The bytes for visitingDate.
+       * <code>string expected_arrival_date = 2;</code>
+       * @return The bytes for expectedArrivalDate.
        */
       public com.google.protobuf.ByteString
-          getVisitingDateBytes() {
-        java.lang.Object ref = visitingDate_;
+          getExpectedArrivalDateBytes() {
+        java.lang.Object ref = expectedArrivalDate_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          visitingDate_ = b;
+          expectedArrivalDate_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -5422,49 +6169,49 @@ public final class AppointmentCheckInOuterClass {
       }
       /**
        * <pre>
-       * 就诊日期
+       * 预计到诊日期
        * </pre>
        *
-       * <code>string visiting_date = 2;</code>
-       * @param value The visitingDate to set.
+       * <code>string expected_arrival_date = 2;</code>
+       * @param value The expectedArrivalDate to set.
        * @return This builder for chaining.
        */
-      public Builder setVisitingDate(
+      public Builder setExpectedArrivalDate(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        visitingDate_ = value;
+        expectedArrivalDate_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 就诊日期
+       * 预计到诊日期
        * </pre>
        *
-       * <code>string visiting_date = 2;</code>
+       * <code>string expected_arrival_date = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearVisitingDate() {
-        visitingDate_ = getDefaultInstance().getVisitingDate();
+      public Builder clearExpectedArrivalDate() {
+        expectedArrivalDate_ = getDefaultInstance().getExpectedArrivalDate();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 就诊日期
+       * 预计到诊日期
        * </pre>
        *
-       * <code>string visiting_date = 2;</code>
-       * @param value The bytes for visitingDate to set.
+       * <code>string expected_arrival_date = 2;</code>
+       * @param value The bytes for expectedArrivalDate to set.
        * @return This builder for chaining.
        */
-      public Builder setVisitingDateBytes(
+      public Builder setExpectedArrivalDateBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        visitingDate_ = value;
+        expectedArrivalDate_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
@@ -5654,22 +6401,22 @@ public final class AppointmentCheckInOuterClass {
         return this;
       }
 
-      private java.lang.Object serveItem_ = "";
+      private java.lang.Object serviceItem_ = "";
       /**
        * <pre>
        * 服务项目
        * </pre>
        *
-       * <code>string serve_item = 5;</code>
-       * @return The serveItem.
+       * <code>string service_item = 5;</code>
+       * @return The serviceItem.
        */
-      public java.lang.String getServeItem() {
-        java.lang.Object ref = serveItem_;
+      public java.lang.String getServiceItem() {
+        java.lang.Object ref = serviceItem_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          serveItem_ = s;
+          serviceItem_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -5680,17 +6427,17 @@ public final class AppointmentCheckInOuterClass {
        * 服务项目
        * </pre>
        *
-       * <code>string serve_item = 5;</code>
-       * @return The bytes for serveItem.
+       * <code>string service_item = 5;</code>
+       * @return The bytes for serviceItem.
        */
       public com.google.protobuf.ByteString
-          getServeItemBytes() {
-        java.lang.Object ref = serveItem_;
+          getServiceItemBytes() {
+        java.lang.Object ref = serviceItem_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          serveItem_ = b;
+          serviceItem_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -5701,14 +6448,14 @@ public final class AppointmentCheckInOuterClass {
        * 服务项目
        * </pre>
        *
-       * <code>string serve_item = 5;</code>
-       * @param value The serveItem to set.
+       * <code>string service_item = 5;</code>
+       * @param value The serviceItem to set.
        * @return This builder for chaining.
        */
-      public Builder setServeItem(
+      public Builder setServiceItem(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        serveItem_ = value;
+        serviceItem_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
@@ -5718,11 +6465,11 @@ public final class AppointmentCheckInOuterClass {
        * 服务项目
        * </pre>
        *
-       * <code>string serve_item = 5;</code>
+       * <code>string service_item = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearServeItem() {
-        serveItem_ = getDefaultInstance().getServeItem();
+      public Builder clearServiceItem() {
+        serviceItem_ = getDefaultInstance().getServiceItem();
         bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
@@ -5732,15 +6479,15 @@ public final class AppointmentCheckInOuterClass {
        * 服务项目
        * </pre>
        *
-       * <code>string serve_item = 5;</code>
-       * @param value The bytes for serveItem to set.
+       * <code>string service_item = 5;</code>
+       * @param value The bytes for serviceItem to set.
        * @return This builder for chaining.
        */
-      public Builder setServeItemBytes(
+      public Builder setServiceItemBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        serveItem_ = value;
+        serviceItem_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
@@ -7538,15 +8285,10 @@ public final class AppointmentCheckInOuterClass {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_appointment_check_in_ListResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_apollo_appointment_check_in_InfoRequest_descriptor;
+    internal_static_apollo_appointment_check_in_AppointmentInfo_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_apollo_appointment_check_in_InfoRequest_fieldAccessorTable;
-  private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_apollo_appointment_check_in_InfoResponse_descriptor;
-  private static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_apollo_appointment_check_in_InfoResponse_fieldAccessorTable;
+      internal_static_apollo_appointment_check_in_AppointmentInfo_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_appointment_check_in_CreateRequest_descriptor;
   private static final 
@@ -7584,37 +8326,40 @@ public final class AppointmentCheckInOuterClass {
       " \001(\003\022\021\n\tpage_size\030\002 \001(\003\022\024\n\014patient_name\030" +
       "\003 \001(\t\022\r\n\005phone\030\004 \001(\t\022\022\n\ndepartment\030\005 \001(\t" +
       "\022\030\n\020appointment_time\030\006 \001(\t\022\032\n\022appointmen" +
-      "t_status\030\007 \001(\003\"X\n\014ListResponse\022\r\n\005total\030" +
-      "\001 \001(\003\0229\n\030appointment_patient_info\030\002 \003(\0132" +
-      "\027.apollo.patient.Patient\"Y\n\013InfoRequest\022" +
-      "\024\n\014patient_name\030\001 \001(\t\022\r\n\005phone\030\003 \001(\t\022\017\n\007" +
-      "id_card\030\004 \001(\t\022\024\n\014is_mechanism\030\002 \001(\003\"=\n\014I" +
-      "nfoResponse\022-\n\014patient_info\030\001 \003(\0132\027.apol" +
-      "lo.patient.Patient\"\234\001\n\rCreateRequest\022-\n\014" +
-      "patient_info\030\001 \001(\0132\027.apollo.patient.Pati" +
-      "ent\022\025\n\rvisiting_date\030\002 \001(\t\022\022\n\ndepartment" +
-      "\030\003 \001(\t\022\016\n\006docker\030\004 \001(\t\022\022\n\nserve_item\030\005 \001" +
-      "(\t\022\r\n\005price\030\006 \001(\002\"I\n\023UpdateStatusRequest" +
-      "\022\026\n\016appointment_id\030\001 \001(\t\022\032\n\022appointment_" +
-      "status\030\002 \001(\003\"3\n\027RemainingTicketsRequest\022" +
-      "\030\n\020appointment_date\030\001 \001(\t\"\032\n\030RemainingTi" +
-      "cketsResponse2\211\004\n\031AppointmentCheckInServ" +
-      "ice\022]\n\004List\022(.apollo.appointment_check_i" +
-      "n.ListRequest\032).apollo.appointment_check" +
-      "_in.ListResponse\"\000\022]\n\004Info\022(.apollo.appo" +
-      "intment_check_in.InfoRequest\032).apollo.ap" +
-      "pointment_check_in.InfoResponse\"\000\022\201\001\n\020Re" +
-      "mainingTickets\0224.apollo.appointment_chec" +
-      "k_in.RemainingTicketsRequest\0325.apollo.ap" +
-      "pointment_check_in.RemainingTicketsRespo" +
-      "nse\"\000\022N\n\006Create\022*.apollo.appointment_che" +
-      "ck_in.CreateRequest\032\026.google.protobuf.Em" +
-      "pty\"\000\022Z\n\014UpdateStatus\0220.apollo.appointme" +
-      "nt_check_in.UpdateStatusRequest\032\026.google" +
-      ".protobuf.Empty\"\000Bx\n\031zeus.appointment_ch" +
-      "eck_inB\034AppointmentCheckInOuterClassZ=gi" +
-      "tlab.yzygs.com/physician/idl/go/apollo/a" +
-      "ppointment_check_inb\006proto3"
+      "t_status\030\007 \001(\003\"e\n\014ListResponse\022\r\n\005total\030" +
+      "\001 \001(\003\022F\n\020appointment_info\030\002 \003(\0132,.apollo" +
+      ".appointment_check_in.AppointmentInfo\"\277\002" +
+      "\n\017AppointmentInfo\022\n\n\002id\030\001 \001(\003\022\026\n\016appoint" +
+      "ment_id\030\002 \001(\t\022\024\n\014patient_name\030\003 \001(\t\022\016\n\006g" +
+      "ender\030\004 \001(\003\022\013\n\003age\030\005 \001(\003\022\r\n\005phone\030\006 \001(\t\022" +
+      "\022\n\ndepartment\030\007 \001(\t\022\016\n\006doctor\030\010 \001(\t\022\024\n\014s" +
+      "ervice_item\030\t \001(\t\022\r\n\005price\030\n \001(\002\022\035\n\025expe" +
+      "cted_arrival_date\030\013 \001(\t\022\032\n\022appointment_s" +
+      "tatus\030\014 \001(\003\022\030\n\020appointment_time\030\r \001(\t\022\026\n" +
+      "\016operation_time\030\016 \001(\t\022\020\n\010operator\030\017 \001(\t\"" +
+      "\246\001\n\rCreateRequest\022-\n\014patient_info\030\001 \001(\0132" +
+      "\027.apollo.patient.Patient\022\035\n\025expected_arr" +
+      "ival_date\030\002 \001(\t\022\022\n\ndepartment\030\003 \001(\t\022\016\n\006d" +
+      "ocker\030\004 \001(\t\022\024\n\014service_item\030\005 \001(\t\022\r\n\005pri" +
+      "ce\030\006 \001(\002\"I\n\023UpdateStatusRequest\022\026\n\016appoi" +
+      "ntment_id\030\001 \001(\t\022\032\n\022appointment_status\030\002 " +
+      "\001(\003\"3\n\027RemainingTicketsRequest\022\030\n\020appoin" +
+      "tment_date\030\001 \001(\t\"\032\n\030RemainingTicketsResp" +
+      "onse2\252\003\n\031AppointmentCheckInService\022]\n\004Li" +
+      "st\022(.apollo.appointment_check_in.ListReq" +
+      "uest\032).apollo.appointment_check_in.ListR" +
+      "esponse\"\000\022\201\001\n\020RemainingTickets\0224.apollo." +
+      "appointment_check_in.RemainingTicketsReq" +
+      "uest\0325.apollo.appointment_check_in.Remai" +
+      "ningTicketsResponse\"\000\022N\n\006Create\022*.apollo" +
+      ".appointment_check_in.CreateRequest\032\026.go" +
+      "ogle.protobuf.Empty\"\000\022Z\n\014UpdateStatus\0220." +
+      "apollo.appointment_check_in.UpdateStatus" +
+      "Request\032\026.google.protobuf.Empty\"\000Bx\n\031zeu" +
+      "s.appointment_check_inB\034AppointmentCheck" +
+      "InOuterClassZ=gitlab.yzygs.com/physician" +
+      "/idl/go/apollo/appointment_check_inb\006pro" +
+      "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -7634,39 +8379,33 @@ public final class AppointmentCheckInOuterClass {
     internal_static_apollo_appointment_check_in_ListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_appointment_check_in_ListResponse_descriptor,
-        new java.lang.String[] { "Total", "AppointmentPatientInfo", });
-    internal_static_apollo_appointment_check_in_InfoRequest_descriptor =
+        new java.lang.String[] { "Total", "AppointmentInfo", });
+    internal_static_apollo_appointment_check_in_AppointmentInfo_descriptor =
       getDescriptor().getMessageTypes().get(2);
-    internal_static_apollo_appointment_check_in_InfoRequest_fieldAccessorTable = new
+    internal_static_apollo_appointment_check_in_AppointmentInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_apollo_appointment_check_in_InfoRequest_descriptor,
-        new java.lang.String[] { "PatientName", "Phone", "IdCard", "IsMechanism", });
-    internal_static_apollo_appointment_check_in_InfoResponse_descriptor =
-      getDescriptor().getMessageTypes().get(3);
-    internal_static_apollo_appointment_check_in_InfoResponse_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_apollo_appointment_check_in_InfoResponse_descriptor,
-        new java.lang.String[] { "PatientInfo", });
+        internal_static_apollo_appointment_check_in_AppointmentInfo_descriptor,
+        new java.lang.String[] { "Id", "AppointmentId", "PatientName", "Gender", "Age", "Phone", "Department", "Doctor", "ServiceItem", "Price", "ExpectedArrivalDate", "AppointmentStatus", "AppointmentTime", "OperationTime", "Operator", });
     internal_static_apollo_appointment_check_in_CreateRequest_descriptor =
-      getDescriptor().getMessageTypes().get(4);
+      getDescriptor().getMessageTypes().get(3);
     internal_static_apollo_appointment_check_in_CreateRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_appointment_check_in_CreateRequest_descriptor,
-        new java.lang.String[] { "PatientInfo", "VisitingDate", "Department", "Docker", "ServeItem", "Price", });
+        new java.lang.String[] { "PatientInfo", "ExpectedArrivalDate", "Department", "Docker", "ServiceItem", "Price", });
     internal_static_apollo_appointment_check_in_UpdateStatusRequest_descriptor =
-      getDescriptor().getMessageTypes().get(5);
+      getDescriptor().getMessageTypes().get(4);
     internal_static_apollo_appointment_check_in_UpdateStatusRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_appointment_check_in_UpdateStatusRequest_descriptor,
         new java.lang.String[] { "AppointmentId", "AppointmentStatus", });
     internal_static_apollo_appointment_check_in_RemainingTicketsRequest_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(5);
     internal_static_apollo_appointment_check_in_RemainingTicketsRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_appointment_check_in_RemainingTicketsRequest_descriptor,
         new java.lang.String[] { "AppointmentDate", });
     internal_static_apollo_appointment_check_in_RemainingTicketsResponse_descriptor =
-      getDescriptor().getMessageTypes().get(7);
+      getDescriptor().getMessageTypes().get(6);
     internal_static_apollo_appointment_check_in_RemainingTicketsResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_appointment_check_in_RemainingTicketsResponse_descriptor,
