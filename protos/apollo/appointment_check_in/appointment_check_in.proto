@@ -43,6 +43,8 @@ message ListResponse {
 
 message InfoRequest {
   string name = 1; // 姓名
+  string phone = 3; // 手机号
+  string id_card = 4; // 身份证号
   int64 is_mechanism = 2; // 是否仅显示本机构档案：1是 0否
 }
 
