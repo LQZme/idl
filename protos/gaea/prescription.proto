@@ -1,0 +1,62 @@
+syntax = "proto3";
+
+package gaea;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/gaea/prescription";
+option java_package = "gaea";
+option java_outer_classname = "GaeaPrescription";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+service PrescriptionService {
+  // 新建或更新处方
+  rpc CreateUpdatePrescription(PrescriptionBasicAndDrugInfo) returns(CreateUpdateResponse) {
+    option (google.api.http) = {
+      post: "/v1/prescription"
+      body: "*"
+    };
+  };
+}
+
+message PrescriptionBasicAndDrugInfo {
+  // 病历id
+  int64 medical_record_id = 1;
+  // 处方名称
+  string prescription_name = 2;
+  // 加工类型，中药服法id
+  string machining_type = 4;
+  // 总剂数
+  int64 dosage_total = 5;
+  // 每日剂数
+  int64 daily_dosage = 6;
+  // 分几次服用
+  int64 daily_frequency = 7;
+  // 处方说明
+  string desc = 8;
+  // 药材信息列表
+  repeated DrugInfo drugs = 9;
+  message DrugInfo {
+    int64 id = 1;
+    int64 prescription_id = 8; // 处方id
+    string his_drug_id = 2; // 药材id(his)
+    string his_drug_name = 3; // 药材名称(his)
+    string center_drug_id = 6; // 药材id(算法中台)
+    string center_drug_name = 7; // 药材名称(算法中台)
+    string unit = 4; // 单位
+    int64 quantity = 5; // 数量
+    string machining_type = 9; // 加工类型, 中药材煎法id
+    int64 max_limit_quantity = 15; // 最高限制数量
+    int64 toxicity = 16; // 毒性 0无 1无毒 2小毒 3大毒 4有毒
+  }
+  int64 id = 10;
+  // 处方编号
+  string prescription_no = 11;
+  // 机构code
+  string mechanism_code = 12;
+}
+
+message CreateUpdateResponse {
+  PrescriptionBasicAndDrugInfo detail = 1; // 处方和药材信息
+  string create_time = 3; // 创建时间
+  string update_time = 4; // 更新时间
+}

@@ -66,7 +66,41 @@ func (m *Patient) validate(all bool) error {
 
 	// no validation rules for IdCard
 
+	// no validation rules for CardType
+
+	// no validation rules for Nation
+
+	// no validation rules for MarryStatus
+
+	// no validation rules for Contact
+
+	// no validation rules for Relationship
+
+	// no validation rules for ContactPhone
+
+	// no validation rules for Education
+
 	// no validation rules for Occupation
+
+	// no validation rules for WorkUnit
+
+	// no validation rules for BirthPlace
+
+	// no validation rules for Hometown
+
+	// no validation rules for CurrentAddress
+
+	// no validation rules for CurrentAddressAdd
+
+	// no validation rules for HometownAddress
+
+	// no validation rules for HometownAddressAdd
+
+	// no validation rules for AddressType
+
+	// no validation rules for Nationality
+
+	// no validation rules for Email
 
 	// no validation rules for Province
 
