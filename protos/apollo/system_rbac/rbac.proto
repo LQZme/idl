@@ -24,15 +24,8 @@ message Role {
 
 // CreateRoleRequest 在创建角色的时候可以选择当前角色对应的资源。当前创建角色只能是全局的
 message CreateRoleRequest {
-  string org_code = 1; // 机构code。目前版本默认为global
-
-  message Role {
-    string  code = 1; // 角色code
-    string name = 2; // 角色名称
-    bool status = 3; // 角色状态
-  }
-
-  Role role = 2;
+  string code = 1;
+  string org_code = 2;
 
   message Resource {
     string code = 1; // 资源code
@@ -47,7 +40,7 @@ message CreateRoleRequest {
 
 message DeleteRoleRequest {
   string org_code = 1; // 机构code
-  string role_code = 2; // 角色code
+  string code = 2; // 角色code
 }
 
 
@@ -108,25 +101,97 @@ message ListResourceResponse {
 
 message EnableRoleRequest {
   string org_code = 1;
-  string role_code = 2;
+  string code = 2;
   bool enabled = 3; // 角色启用还是禁止
+}
+
+message DeleteResourceRequest {
+  string code = 1;
+  string org_code = 2;
+}
+
+message EnableResourceRequest {
+  string code = 1;
+  string org_code = 2;
+  bool enabled = 3;
 }
 
 service SystemRBACService {
   // CreateRole 创建角色。创建角色的时候可以选择当前角色对应的资源
-  rpc CreateRole(CreateRoleRequest) returns(google.protobuf.Empty);
+  rpc CreateRole(CreateRoleRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/system_rbac/roles"
+      body: "*"
+    };
+  };
   // DeleteRole 删除角色
-  rpc DeleteRole(DeleteRoleRequest) returns(google.protobuf.Empty);
+  rpc DeleteRole(DeleteRoleRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/system_rbac/roles/{code}"
+      body: "*"
+    };
+  };
   // UpdateRole 更新角色。和CreateRole接口的参数一致。org_code和role_code将组成唯一索引
-  rpc UpdateRole(CreateRoleRequest) returns(google.protobuf.Empty);
+  rpc UpdateRole(CreateRoleRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/system_rbac/roles/{code}"
+      body: "*"
+    };
+  };
   // EnableRole 角色启停
-  rpc EnableRole(EnableRoleRequest) returns(google.protobuf.Empty);
+  rpc EnableRole(EnableRoleRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/system_rbac/roles"
+      body: "*"
+    };
+  };
   // ListRoles 角色列表。如果不设置page和pageSize默认查询所有的角色
-  rpc ListRoles(ListRolesRequest) returns(ListRolesResponse);
+  rpc ListRoles(ListRolesRequest) returns(ListRolesResponse) {
+    option (google.api.http) = {
+      get: "/v1/system_rbac/roles"
+      body: "*"
+    };
+  };
   // AddRoles 用户和角色关联
-  rpc AssignRoles(AssignRolesRequest) returns(google.protobuf.Empty);
+  rpc AssignRoles(AssignRolesRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/system_rbac/users/{user_id}"
+      body: "*"
+    };
+  };
   // CreateResource 创建资源
-  rpc CreateResource(CreateResourceRequest) returns(google.protobuf.Empty);
+  rpc CreateResource(CreateResourceRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/system_rbac/resource"
+      body: "*"
+    };
+  };
   // ListResources 资源列表
-  rpc ListResources(ListResourcesRequest) returns(google.protobuf.Empty);
+  rpc ListResources(ListResourcesRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      get: "/v1/system_rbac/resource"
+      body: "*"
+    };
+  };
+  // DeleteResources 资源列表
+  rpc DeleteResources(DeleteResourceRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/system_rbac/resource/{code}"
+      body: "*"
+    };
+  };
+  // UpdateResource 更新资源
+  rpc UpdateResource(CreateResourceRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/system_rbac/resource/{code}"
+      body: "*"
+    };
+  };
+  //
+  rpc EnableResource(EnableResourceRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/system_rbac/resource/enable"
+      body: "*"
+    };
+  };
 }
