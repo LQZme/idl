@@ -620,6 +620,8 @@ func (m *CreateTMedicalRecordUserInfoRequest) validate(all bool) error {
 
 	// no validation rules for ContactsName
 
+	// no validation rules for Relationship
+
 	// no validation rules for ContactsPhone
 
 	// no validation rules for ArchivesDate
@@ -633,6 +635,24 @@ func (m *CreateTMedicalRecordUserInfoRequest) validate(all bool) error {
 	// no validation rules for InpatientNumber
 
 	// no validation rules for Address
+
+	// no validation rules for Education
+
+	// no validation rules for BirthPlace
+
+	// no validation rules for Hometown
+
+	// no validation rules for CurrentAddress
+
+	// no validation rules for CurrentAddressAdd
+
+	// no validation rules for HometownAddress
+
+	// no validation rules for HometownAddressAdd
+
+	// no validation rules for Nationality
+
+	// no validation rules for Email
 
 	if len(errors) > 0 {
 		return CreateTMedicalRecordUserInfoRequestMultiError(errors)
