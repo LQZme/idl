@@ -175,6 +175,8 @@ message CreateTMedicalRecordUserInfoRequest {
   string phone = 23;
   //联系人姓名
   string contactsName = 24;
+  //关系编码GB/T4761
+  string relationship  = 41;
   //联系人手机号
   string contactsPhone = 25;
   //建档日期
@@ -189,6 +191,24 @@ message CreateTMedicalRecordUserInfoRequest {
   string inpatientNumber = 30;
   //详细地址
   string address = 31;
+  //文化程度编码GB/T4658
+  string education = 32;
+  //出生地
+  string birth_place = 33;
+  //籍贯
+  string hometown = 34;
+  //现地址
+  string current_address = 35;
+  //现地址(补充)
+  string current_address_add  = 36;
+  //户籍地址
+  string hometown_address = 37;
+  //户籍地址（补充）
+  string hometown_address_add = 38;
+  //国籍
+  string nationality = 39;
+  //邮箱
+  string email = 40;
 }
 
 message CreateTMedicalRecordUserInfoResponse {
