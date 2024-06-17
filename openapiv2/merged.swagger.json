@@ -3598,6 +3598,20 @@
 						"type": "string"
 					},
 					{
+						"description": "手机号",
+						"in": "query",
+						"name": "phone",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "身份证号",
+						"in": "query",
+						"name": "id_card",
+						"required": false,
+						"type": "string"
+					},
+					{
 						"description": "是否仅显示本机构档案：1是 0否",
 						"format": "int64",
 						"in": "query",

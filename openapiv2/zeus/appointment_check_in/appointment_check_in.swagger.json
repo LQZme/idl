@@ -109,6 +109,20 @@
             "type": "string"
           },
           {
+            "name": "phone",
+            "description": "手机号",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "id_card",
+            "description": "身份证号",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
             "name": "is_mechanism",
             "description": "是否仅显示本机构档案：1是 0否",
             "in": "query",

@@ -307,6 +307,10 @@ func (m *InfoRequest) validate(all bool) error {
 
 	// no validation rules for Name
 
+	// no validation rules for Phone
+
+	// no validation rules for IdCard
+
 	// no validation rules for IsMechanism
 
 	if len(errors) > 0 {

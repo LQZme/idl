@@ -2446,6 +2446,46 @@ public final class AppointmentCheckInOuterClass {
 
     /**
      * <pre>
+     * 手机号
+     * </pre>
+     *
+     * <code>string phone = 3;</code>
+     * @return The phone.
+     */
+    java.lang.String getPhone();
+    /**
+     * <pre>
+     * 手机号
+     * </pre>
+     *
+     * <code>string phone = 3;</code>
+     * @return The bytes for phone.
+     */
+    com.google.protobuf.ByteString
+        getPhoneBytes();
+
+    /**
+     * <pre>
+     * 身份证号
+     * </pre>
+     *
+     * <code>string id_card = 4;</code>
+     * @return The idCard.
+     */
+    java.lang.String getIdCard();
+    /**
+     * <pre>
+     * 身份证号
+     * </pre>
+     *
+     * <code>string id_card = 4;</code>
+     * @return The bytes for idCard.
+     */
+    com.google.protobuf.ByteString
+        getIdCardBytes();
+
+    /**
+     * <pre>
      * 是否仅显示本机构档案：1是 0否
      * </pre>
      *
@@ -2468,6 +2508,8 @@ public final class AppointmentCheckInOuterClass {
     }
     private InfoRequest() {
       name_ = "";
+      phone_ = "";
+      idCard_ = "";
     }
 
     @java.lang.Override
@@ -2537,6 +2579,100 @@ public final class AppointmentCheckInOuterClass {
       }
     }
 
+    public static final int PHONE_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object phone_ = "";
+    /**
+     * <pre>
+     * 手机号
+     * </pre>
+     *
+     * <code>string phone = 3;</code>
+     * @return The phone.
+     */
+    @java.lang.Override
+    public java.lang.String getPhone() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        phone_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 手机号
+     * </pre>
+     *
+     * <code>string phone = 3;</code>
+     * @return The bytes for phone.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPhoneBytes() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        phone_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int ID_CARD_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object idCard_ = "";
+    /**
+     * <pre>
+     * 身份证号
+     * </pre>
+     *
+     * <code>string id_card = 4;</code>
+     * @return The idCard.
+     */
+    @java.lang.Override
+    public java.lang.String getIdCard() {
+      java.lang.Object ref = idCard_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        idCard_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 身份证号
+     * </pre>
+     *
+     * <code>string id_card = 4;</code>
+     * @return The bytes for idCard.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getIdCardBytes() {
+      java.lang.Object ref = idCard_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        idCard_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     public static final int IS_MECHANISM_FIELD_NUMBER = 2;
     private long isMechanism_ = 0L;
     /**
@@ -2572,6 +2708,12 @@ public final class AppointmentCheckInOuterClass {
       if (isMechanism_ != 0L) {
         output.writeInt64(2, isMechanism_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, phone_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(idCard_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, idCard_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -2587,6 +2729,12 @@ public final class AppointmentCheckInOuterClass {
       if (isMechanism_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(2, isMechanism_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, phone_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(idCard_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, idCard_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -2605,6 +2753,10 @@ public final class AppointmentCheckInOuterClass {
 
       if (!getName()
           .equals(other.getName())) return false;
+      if (!getPhone()
+          .equals(other.getPhone())) return false;
+      if (!getIdCard()
+          .equals(other.getIdCard())) return false;
       if (getIsMechanism()
           != other.getIsMechanism()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -2620,6 +2772,10 @@ public final class AppointmentCheckInOuterClass {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
+      hash = (37 * hash) + PHONE_FIELD_NUMBER;
+      hash = (53 * hash) + getPhone().hashCode();
+      hash = (37 * hash) + ID_CARD_FIELD_NUMBER;
+      hash = (53 * hash) + getIdCard().hashCode();
       hash = (37 * hash) + IS_MECHANISM_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getIsMechanism());
@@ -2755,6 +2911,8 @@ public final class AppointmentCheckInOuterClass {
         super.clear();
         bitField0_ = 0;
         name_ = "";
+        phone_ = "";
+        idCard_ = "";
         isMechanism_ = 0L;
         return this;
       }
@@ -2793,6 +2951,12 @@ public final class AppointmentCheckInOuterClass {
           result.name_ = name_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.phone_ = phone_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.idCard_ = idCard_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.isMechanism_ = isMechanism_;
         }
       }
@@ -2846,6 +3010,16 @@ public final class AppointmentCheckInOuterClass {
           bitField0_ |= 0x00000001;
           onChanged();
         }
+        if (!other.getPhone().isEmpty()) {
+          phone_ = other.phone_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getIdCard().isEmpty()) {
+          idCard_ = other.idCard_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
         if (other.getIsMechanism() != 0L) {
           setIsMechanism(other.getIsMechanism());
         }
@@ -2882,9 +3056,19 @@ public final class AppointmentCheckInOuterClass {
               } // case 10
               case 16: {
                 isMechanism_ = input.readInt64();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 16
+              case 26: {
+                phone_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 26
+              case 34: {
+                idCard_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2994,6 +3178,190 @@ public final class AppointmentCheckInOuterClass {
         return this;
       }
 
+      private java.lang.Object phone_ = "";
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 3;</code>
+       * @return The phone.
+       */
+      public java.lang.String getPhone() {
+        java.lang.Object ref = phone_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          phone_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 3;</code>
+       * @return The bytes for phone.
+       */
+      public com.google.protobuf.ByteString
+          getPhoneBytes() {
+        java.lang.Object ref = phone_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          phone_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 3;</code>
+       * @param value The phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhone(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        phone_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPhone() {
+        phone_ = getDefaultInstance().getPhone();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 3;</code>
+       * @param value The bytes for phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhoneBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        phone_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object idCard_ = "";
+      /**
+       * <pre>
+       * 身份证号
+       * </pre>
+       *
+       * <code>string id_card = 4;</code>
+       * @return The idCard.
+       */
+      public java.lang.String getIdCard() {
+        java.lang.Object ref = idCard_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          idCard_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 身份证号
+       * </pre>
+       *
+       * <code>string id_card = 4;</code>
+       * @return The bytes for idCard.
+       */
+      public com.google.protobuf.ByteString
+          getIdCardBytes() {
+        java.lang.Object ref = idCard_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          idCard_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 身份证号
+       * </pre>
+       *
+       * <code>string id_card = 4;</code>
+       * @param value The idCard to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIdCard(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        idCard_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 身份证号
+       * </pre>
+       *
+       * <code>string id_card = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIdCard() {
+        idCard_ = getDefaultInstance().getIdCard();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 身份证号
+       * </pre>
+       *
+       * <code>string id_card = 4;</code>
+       * @param value The bytes for idCard to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIdCardBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        idCard_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
       private long isMechanism_ ;
       /**
        * <pre>
@@ -3019,7 +3387,7 @@ public final class AppointmentCheckInOuterClass {
       public Builder setIsMechanism(long value) {
 
         isMechanism_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -3032,7 +3400,7 @@ public final class AppointmentCheckInOuterClass {
        * @return This builder for chaining.
        */
       public Builder clearIsMechanism() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000008);
         isMechanism_ = 0L;
         onChanged();
         return this;
@@ -7218,34 +7586,35 @@ public final class AppointmentCheckInOuterClass {
       "intment_time\030\006 \001(\t\022\032\n\022appointment_status" +
       "\030\007 \001(\003\"U\n\014ListResponse\022\r\n\005total\030\001 \001(\003\0226\n" +
       "\025appointment_user_info\030\002 \003(\0132\027.apollo.pa" +
-      "tient.Patient\"1\n\013InfoRequest\022\014\n\004name\030\001 \001" +
-      "(\t\022\024\n\014is_mechanism\030\002 \001(\003\":\n\014InfoResponse" +
-      "\022*\n\tuser_info\030\001 \003(\0132\027.apollo.patient.Pat" +
-      "ient\"\231\001\n\rCreateRequest\022*\n\tuser_info\030\001 \001(" +
-      "\0132\027.apollo.patient.Patient\022\025\n\rvisiting_d" +
-      "ate\030\002 \001(\t\022\022\n\ndepartment\030\003 \001(\t\022\016\n\006docker\030" +
-      "\004 \001(\t\022\022\n\nserve_item\030\005 \001(\t\022\r\n\005price\030\006 \001(\002" +
-      "\"H\n\023UpdateStatusRequest\022\025\n\routpatient_no" +
-      "\030\001 \001(\t\022\032\n\022appointment_status\030\002 \001(\003\"3\n\027Re" +
-      "mainingTicketsRequest\022\030\n\020appointment_dat" +
-      "e\030\001 \001(\t\"\032\n\030RemainingTicketsResponse2\211\004\n\031" +
-      "AppointmentCheckInService\022]\n\004List\022(.apol" +
-      "lo.appointment_check_in.ListRequest\032).ap" +
-      "ollo.appointment_check_in.ListResponse\"\000" +
-      "\022]\n\004Info\022(.apollo.appointment_check_in.I" +
-      "nfoRequest\032).apollo.appointment_check_in" +
-      ".InfoResponse\"\000\022\201\001\n\020RemainingTickets\0224.a" +
-      "pollo.appointment_check_in.RemainingTick" +
-      "etsRequest\0325.apollo.appointment_check_in" +
-      ".RemainingTicketsResponse\"\000\022N\n\006Create\022*." +
-      "apollo.appointment_check_in.CreateReques" +
-      "t\032\026.google.protobuf.Empty\"\000\022Z\n\014UpdateSta" +
-      "tus\0220.apollo.appointment_check_in.Update" +
-      "StatusRequest\032\026.google.protobuf.Empty\"\000B" +
-      "x\n\031zeus.appointment_check_inB\034Appointmen" +
-      "tCheckInOuterClassZ=gitlab.yzygs.com/phy" +
-      "sician/idl/go/apollo/appointment_check_i" +
-      "nb\006proto3"
+      "tient.Patient\"Q\n\013InfoRequest\022\014\n\004name\030\001 \001" +
+      "(\t\022\r\n\005phone\030\003 \001(\t\022\017\n\007id_card\030\004 \001(\t\022\024\n\014is" +
+      "_mechanism\030\002 \001(\003\":\n\014InfoResponse\022*\n\tuser" +
+      "_info\030\001 \003(\0132\027.apollo.patient.Patient\"\231\001\n" +
+      "\rCreateRequest\022*\n\tuser_info\030\001 \001(\0132\027.apol" +
+      "lo.patient.Patient\022\025\n\rvisiting_date\030\002 \001(" +
+      "\t\022\022\n\ndepartment\030\003 \001(\t\022\016\n\006docker\030\004 \001(\t\022\022\n" +
+      "\nserve_item\030\005 \001(\t\022\r\n\005price\030\006 \001(\002\"H\n\023Upda" +
+      "teStatusRequest\022\025\n\routpatient_no\030\001 \001(\t\022\032" +
+      "\n\022appointment_status\030\002 \001(\003\"3\n\027RemainingT" +
+      "icketsRequest\022\030\n\020appointment_date\030\001 \001(\t\"" +
+      "\032\n\030RemainingTicketsResponse2\211\004\n\031Appointm" +
+      "entCheckInService\022]\n\004List\022(.apollo.appoi" +
+      "ntment_check_in.ListRequest\032).apollo.app" +
+      "ointment_check_in.ListResponse\"\000\022]\n\004Info" +
+      "\022(.apollo.appointment_check_in.InfoReque" +
+      "st\032).apollo.appointment_check_in.InfoRes" +
+      "ponse\"\000\022\201\001\n\020RemainingTickets\0224.apollo.ap" +
+      "pointment_check_in.RemainingTicketsReque" +
+      "st\0325.apollo.appointment_check_in.Remaini" +
+      "ngTicketsResponse\"\000\022N\n\006Create\022*.apollo.a" +
+      "ppointment_check_in.CreateRequest\032\026.goog" +
+      "le.protobuf.Empty\"\000\022Z\n\014UpdateStatus\0220.ap" +
+      "ollo.appointment_check_in.UpdateStatusRe" +
+      "quest\032\026.google.protobuf.Empty\"\000Bx\n\031zeus." +
+      "appointment_check_inB\034AppointmentCheckIn" +
+      "OuterClassZ=gitlab.yzygs.com/physician/i" +
+      "dl/go/apollo/appointment_check_inb\006proto" +
+      "3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -7271,7 +7640,7 @@ public final class AppointmentCheckInOuterClass {
     internal_static_apollo_appointment_check_in_InfoRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_appointment_check_in_InfoRequest_descriptor,
-        new java.lang.String[] { "Name", "IsMechanism", });
+        new java.lang.String[] { "Name", "Phone", "IdCard", "IsMechanism", });
     internal_static_apollo_appointment_check_in_InfoResponse_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_apollo_appointment_check_in_InfoResponse_fieldAccessorTable = new
