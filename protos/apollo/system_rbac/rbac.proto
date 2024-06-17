@@ -1,0 +1,132 @@
+syntax = "proto3";
+
+package apollo.system_rbac;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/system_rbac";
+option java_package = "apollo.system_rbac";
+option java_outer_classname = "SystemRBACClass";
+import "google/api/annotations.proto";
+import "google/protobuf/empty.proto";
+
+
+message Role {
+  int64 id = 1;
+  string code = 2;
+  string name = 3;
+
+  string create_time = 4;
+  string creator = 5;
+  string update_time = 6;
+  string updater = 7;
+
+  string org_code = 8;
+}
+
+// CreateRoleRequest 在创建角色的时候可以选择当前角色对应的资源。当前创建角色只能是全局的
+message CreateRoleRequest {
+  string org_code = 1; // 机构code。目前版本默认为global
+
+  message Role {
+    string  code = 1; // 角色code
+    string name = 2; // 角色名称
+    bool status = 3; // 角色状态
+  }
+
+  Role role = 2;
+
+  message Resource {
+    string code = 1; // 资源code
+    repeated Resource children = 2; // 下级资源
+    repeated string actions = 3; // action code
+  }
+
+  // 角色关联的资源
+  repeated Resource resources = 4;
+}
+
+
+message DeleteRoleRequest {
+  string org_code = 1; // 机构code
+  string role_code = 2; // 角色code
+}
+
+
+message ListRolesRequest {
+  int64 page = 1;
+  int64 pageSize = 2;
+  string org_code = 3;
+}
+
+message ListRolesResponse {
+  repeated Role items = 1;
+  int64 total = 2;
+}
+
+message AssignRolesRequest {
+  string org_code = 1; // 确定是哪个机构添加
+  int64 user_id = 2; // 用户id
+  repeated Role roles = 3; // 和用户发送关联的角色
+}
+
+message Resource {
+  int64 id = 1;
+  string code = 2;
+  string name = 3;
+  repeated Action actions = 4;
+
+  string create_time = 5;
+  string creator = 6;
+  string update_time = 7;
+  string updater = 8;
+
+  string org_code = 9;
+}
+
+message Action {
+  string  code = 1;
+  string name = 2;
+}
+
+message CreateResourceRequest {
+  string group_code = 1; // 资源分组
+  string name = 2; // 资源名称
+  string code = 3; // 资源code
+
+  repeated Action actions = 4; // 动作
+}
+
+message ListResourcesRequest {
+  int64 page = 1;
+  int64 pageSize = 2;
+  string org_code = 3;
+}
+
+message ListResourceResponse {
+  repeated Resource items = 1;
+  int64 total = 2;
+}
+
+message EnableRoleRequest {
+  string org_code = 1;
+  string role_code = 2;
+  bool enabled = 3; // 角色启用还是禁止
+}
+
+service SystemRBACService {
+  // CreateRole 创建角色。创建角色的时候可以选择当前角色对应的资源
+  rpc CreateRole(CreateRoleRequest) returns(google.protobuf.Empty);
+  // DeleteRole 删除角色
+  rpc DeleteRole(DeleteRoleRequest) returns(google.protobuf.Empty);
+  // UpdateRole 更新角色。和CreateRole接口的参数一致。org_code和role_code将组成唯一索引
+  rpc UpdateRole(CreateRoleRequest) returns(google.protobuf.Empty);
+  // EnableRole 角色启停
+  rpc EnableRole(EnableRoleRequest) returns(google.protobuf.Empty);
+  // ListRoles 角色列表。如果不设置page和pageSize默认查询所有的角色
+  rpc ListRoles(ListRolesRequest) returns(ListRolesResponse);
+  // AddRoles 用户和角色关联
+  rpc AssignRoles(AssignRolesRequest) returns(google.protobuf.Empty);
+  // CreateResource 创建资源
+  rpc CreateResource(CreateResourceRequest) returns(google.protobuf.Empty);
+  // ListResources 资源列表
+  rpc ListResources(ListResourcesRequest) returns(google.protobuf.Empty);
+}
