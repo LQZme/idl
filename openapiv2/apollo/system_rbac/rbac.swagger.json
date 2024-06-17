@@ -1,0 +1,147 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "apollo/system_rbac/rbac.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "SystemRBACService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {},
+  "definitions": {
+    "apollosystem_rbacRole": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "code": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "create_time": {
+          "type": "string"
+        },
+        "creator": {
+          "type": "string"
+        },
+        "update_time": {
+          "type": "string"
+        },
+        "updater": {
+          "type": "string"
+        },
+        "org_code": {
+          "type": "string"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    },
+    "system_rbacAction": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        }
+      }
+    },
+    "system_rbacCreateRoleRequestResource": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "title": "资源code"
+        },
+        "children": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/system_rbacCreateRoleRequestResource"
+          },
+          "title": "下级资源"
+        },
+        "actions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "action code"
+        }
+      }
+    },
+    "system_rbacCreateRoleRequestRole": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "title": "角色code"
+        },
+        "name": {
+          "type": "string",
+          "title": "角色名称"
+        },
+        "status": {
+          "type": "boolean",
+          "title": "角色状态"
+        }
+      }
+    },
+    "system_rbacListRolesResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/apollosystem_rbacRole"
+          }
+        },
+        "total": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    }
+  }
+}
