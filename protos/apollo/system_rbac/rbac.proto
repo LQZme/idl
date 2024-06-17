@@ -116,6 +116,21 @@ message EnableResourceRequest {
   bool enabled = 3;
 }
 
+message GetPermissionsRequest {
+    string org_code = 1;
+    int64 user_id = 2;
+}
+
+message GetPermissionsResponse {
+  message Resource {
+    string code = 1; // 资源code
+    repeated Resource children = 2; // 下级资源
+    repeated string actions = 3; // action code
+  }
+
+  repeated Resource resources = 1;
+}
+
 service SystemRBACService {
   // CreateRole 创建角色。创建角色的时候可以选择当前角色对应的资源
   rpc CreateRole(CreateRoleRequest) returns(google.protobuf.Empty) {
@@ -128,7 +143,6 @@ service SystemRBACService {
   rpc DeleteRole(DeleteRoleRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       delete: "/v1/system_rbac/roles/{code}"
-      body: "*"
     };
   };
   // UpdateRole 更新角色。和CreateRole接口的参数一致。org_code和role_code将组成唯一索引
@@ -149,7 +163,6 @@ service SystemRBACService {
   rpc ListRoles(ListRolesRequest) returns(ListRolesResponse) {
     option (google.api.http) = {
       get: "/v1/system_rbac/roles"
-      body: "*"
     };
   };
   // AddRoles 用户和角色关联
@@ -170,14 +183,12 @@ service SystemRBACService {
   rpc ListResources(ListResourcesRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       get: "/v1/system_rbac/resource"
-      body: "*"
     };
   };
   // DeleteResources 资源列表
   rpc DeleteResources(DeleteResourceRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       delete: "/v1/system_rbac/resource/{code}"
-      body: "*"
     };
   };
   // UpdateResource 更新资源
@@ -187,11 +198,17 @@ service SystemRBACService {
       body: "*"
     };
   };
-  //
+  // EnableResource 启停资源
   rpc EnableResource(EnableResourceRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       post: "/v1/system_rbac/resource/enable"
       body: "*"
     };
   };
+  // GetPermissions 获取用户在指定机构下的资源
+  rpc GetPermissions(GetPermissionsRequest) returns(GetPermissionsResponse) {
+    option (google.api.http) = {
+      get: "/v1/system_rbac/users/{user_id}/organizations/{org_code}/"
+    };
+  }
 }
