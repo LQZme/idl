@@ -3520,6 +3520,189 @@
 				]
 			}
 		},
+		"/v1/appointment_check_in": {
+			"post": {
+				"operationId": "AppointmentCheckInService_Create",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/appointment_check_inCreateRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "预约登记",
+				"tags": [
+					"AppointmentCheckInService"
+				]
+			},
+			"put": {
+				"operationId": "AppointmentCheckInService_UpdateStatus",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/appointment_check_inUpdateStatusRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "修改预约的状态",
+				"tags": [
+					"AppointmentCheckInService"
+				]
+			}
+		},
+		"/v1/appointment_check_in/info": {
+			"get": {
+				"operationId": "AppointmentCheckInService_Info",
+				"parameters": [
+					{
+						"description": "姓名",
+						"in": "query",
+						"name": "name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "是否仅显示本机构档案：1是 0否",
+						"format": "int64",
+						"in": "query",
+						"name": "is_mechanism",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/appointment_check_inInfoResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "查询预约列表",
+				"tags": [
+					"AppointmentCheckInService"
+				]
+			}
+		},
+		"/v1/appointment_check_in/list": {
+			"get": {
+				"operationId": "AppointmentCheckInService_List",
+				"parameters": [
+					{
+						"description": "页数",
+						"format": "int64",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "页大小",
+						"format": "int64",
+						"in": "query",
+						"name": "page_size",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "姓名",
+						"in": "query",
+						"name": "name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "手机号",
+						"in": "query",
+						"name": "phone",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "就诊科室",
+						"in": "query",
+						"name": "visiting_department",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "预约时间",
+						"in": "query",
+						"name": "appointment_time",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "预约状态",
+						"format": "int64",
+						"in": "query",
+						"name": "appointment_status",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/zeusappointment_check_inListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "查询预约列表",
+				"tags": [
+					"AppointmentCheckInService"
+				]
+			}
+		},
 		"/v1/artery_source": {
 			"get": {
 				"operationId": "MammaryDictService_ArterySource",
@@ -10440,6 +10623,13 @@
 						"name": "patient_id",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "服务科室",
+						"in": "query",
+						"name": "department",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -14209,6 +14399,42 @@
 						"type": "object"
 					},
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"appointment_check_inCreateRequest": {
+			"properties": {
+				"user_info": {
+					"$ref": "#/definitions/patientPatient",
+					"title": "todo:等王浩定义号档案信息直接用 用户信息"
+				}
+			},
+			"type": "object"
+		},
+		"appointment_check_inInfoResponse": {
+			"properties": {
+				"user_info": {
+					"items": {
+						"$ref": "#/definitions/patientPatient",
+						"type": "object"
+					},
+					"title": "todo:等王浩定义号档案信息直接用 用户信息",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"appointment_check_inUpdateStatusRequest": {
+			"properties": {
+				"appointment_status": {
+					"format": "int64",
+					"title": "预约状态：1已预约 2已签到 -1已取消",
+					"type": "string"
+				},
+				"outpatient_no": {
+					"title": "就诊号",
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -35528,6 +35754,24 @@
 				}
 			},
 			"title": "角色",
+			"type": "object"
+		},
+		"zeusappointment_check_inListResponse": {
+			"properties": {
+				"appointment_user_info": {
+					"items": {
+						"$ref": "#/definitions/patientPatient",
+						"type": "object"
+					},
+					"title": "todo:等王浩定义号档案信息直接用 预约信息",
+					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"title": "总数",
+					"type": "string"
+				}
+			},
 			"type": "object"
 		},
 		"zeusexternal_treatment_planCreatePlanAllocationRequest": {

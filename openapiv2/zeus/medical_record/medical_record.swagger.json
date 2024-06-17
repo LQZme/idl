@@ -91,6 +91,13 @@
             "in": "query",
             "required": false,
             "type": "string"
+          },
+          {
+            "name": "department",
+            "description": "服务科室",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [
