@@ -38,7 +38,6 @@ service DepartmentService {
   rpc DepartmentDelete(DepartmentDeleteRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       delete: "/v1/department"
-      body: "*"
     };
   }
 
