@@ -103,8 +103,8 @@ message DepartmentLinkAttributes {
 // 科室列表请求
 message DepartmentListRequest {
   string mechanism_code = 1; // 机构code
-  string code = 2; // 科室编码
-  string name = 3; // 科室名称
+  string department_code = 2; // 科室编码
+  string department_name = 3; // 科室名称
   int64  sort = 4; //范围，1全局 2机构
   int64  status = 5; //状态， 1启用  -1停用
   int64  page = 6; //页码
@@ -120,25 +120,23 @@ message DepartmentListResponse {
 // 科室新增请求
 message DepartmentAddRequest {
   string mechanism_code = 1; // 机构code
-  string code = 2; // 科室编码
-  string name = 3; // 科室名称
+  string department_code = 2; // 科室编码
+  string department_name = 3; // 科室名称
   string img = 4; // 科室图片地址
-  string attributes_codes = 5; // 科室属性code,多个属性逗号分隔
   int64  sort = 6; //范围，1全局 2机构
-  int64  status = 7; //状态， 1启用  -1停用
-  string  remark = 8; //描述
+  string  remark = 7; //描述
+  repeated string attributes_code = 8; // 属性编码
 }
 
 // 科室修改请求
 message DepartmentUpdateRequest {
   int64 id = 1;
-  string code = 2; // 科室编码
-  string name = 3; // 科室名称
+  string department_code = 2; // 科室编码
+  string department_name = 3; // 科室名称
   string img = 4; // 科室图片地址
-  string attributes_codes = 5; // 科室属性code,多个属性逗号分隔
   int64  sort = 6; //范围，1全局 2机构
-  int64  status = 7; //状态， 1启用  -1停用
-  string  remark = 8; //描述
+  string  remark = 7; //描述
+  repeated string attributes_code = 8; // 属性编码
 }
 
 // 科室删除请求
