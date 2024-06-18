@@ -9,7 +9,37 @@ import "google/api/annotations.proto";
 import "google/protobuf/empty.proto";
 
 
+// Role 一般在角色的详情结构体中使用
 message Role {
+  int64 id = 1;
+  string code = 2;
+  string name = 3;
+
+  string create_time = 4;
+  string creator = 5;
+  string update_time = 6;
+  string updater = 7;
+
+  string org_code = 8;
+
+  message Action {
+    string code = 1;
+    bool checked = 2; // 是否选择
+  }
+
+  message Resource {
+    string code = 1; // 资源code
+    repeated Resource children = 2; // 下级资源
+    repeated Action actions = 3; // action code
+
+    bool checked = 4; // 是否选择
+  }
+
+  repeated Resource resource = 9;
+}
+
+// RoleItem 一般在角色列表中使用
+message RoleItem {
   int64 id = 1;
   string code = 2;
   string name = 3;
@@ -27,10 +57,18 @@ message CreateRoleRequest {
   string code = 1;
   string org_code = 2;
   string name = 3;
+
+  message Action {
+    string code = 1;
+    bool checked = 2; // 是否选择
+  }
+
   message Resource {
     string code = 1; // 资源code
     repeated Resource children = 2; // 下级资源
-    repeated string actions = 3; // action code
+    repeated Action actions = 3; // action code
+
+    bool checked = 4; // 是否选择
   }
 
   // 角色关联的资源
@@ -51,13 +89,17 @@ message ListRolesRequest {
 }
 
 message ListRolesResponse {
-  repeated Role items = 1;
+  repeated RoleItem items = 1;
   int64 total = 2;
 }
 
 message AssignRolesRequest {
   string org_code = 1; // 确定是哪个机构添加
   int64 user_id = 2; // 用户id
+  message Role {
+    string code = 1;
+    bool checked = 2; // 是否关联
+  }
   repeated Role roles = 3; // 和用户发送关联的角色
 }
 
@@ -73,6 +115,7 @@ message Resource {
   string updater = 8;
 
   string org_code = 9;
+  repeated Resource children = 10;
 }
 
 message Action {
@@ -81,7 +124,7 @@ message Action {
 }
 
 message CreateResourceRequest {
-  string group_code = 1; // 资源分组
+  string parent_code = 1; // 资源分组
   string name = 2; // 资源名称
   string code = 3; // 资源code
 
@@ -135,16 +178,25 @@ message UpdateRoleResourceRequest {
   string org_code = 1;
   string code = 2; // role code
 
-  message Resource {
-    string code = 1; // 资源code
-    repeated Resource children = 2; // 下级资源
-    repeated string actions = 3; // action code
+  message Action {
+    string code = 1;
+    bool checked = 2; // 是否选择
   }
 
-  // 添加的资源
+  message Resource {
+    string code = 1; // 资源code
+    repeated Action actions = 3; // action code
+    bool check = 4;
+  }
+
+  // 操作的的资源
   Resource resource = 3;
-  // 添加资源还是取消
-  bool check = 4;
+}
+
+
+message GetRoleRequest {
+  string org_code = 1; // 组织code。默认是全局角色
+  string code = 2; // 角色code
 }
 
 service SystemRBACService {
@@ -168,7 +220,7 @@ service SystemRBACService {
       body: "*"
     };
   };
-  // UpdateRoleResourceRequest
+  // UpdateRoleResourceRequest 取消角色和资源的关联
   rpc UpdateRoleResource(UpdateRoleResourceRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       post: "/v1/system_rbac/roles/{code}/resources"
@@ -180,6 +232,12 @@ service SystemRBACService {
     option (google.api.http) = {
       post: "/v1/system_rbac/roles/{code}/enable"
       body: "*"
+    };
+  };
+  //
+  rpc GetRole(GetRoleRequest) returns(Role) {
+    option (google.api.http) = {
+      get: "/v1/system_rbac/roles/{code}"
     };
   };
   // ListRoles 角色列表。如果不设置page和pageSize默认查询所有的角色
