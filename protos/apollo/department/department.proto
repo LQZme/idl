@@ -137,22 +137,22 @@ message DepartmentUpdateRequest {
 
 // 科室删除请求
 message DepartmentDeleteRequest {
-  int64 id = 1;
+  int64 id = 1; // 科室id
 }
 
 // 科室属性列表响应
 message DepartmentAttributesListResponse {
-  repeated DepartmentAttributes department_attributes = 1;
+  repeated DepartmentAttributes department_attributes = 1; // 科室属性列表
 }
 
 // 科室详情请求
 message DepartmentDetailRequest {
-  int64 id = 1;
+  int64 id = 1; // 科室id
 }
 
 // 科室启用、停用请求
 message DepartmentStatusRequest {
-  int64 id = 1;
-  int64 status = 2;
+  int64 id = 1; // 科室id
+  int64 status = 2; //状态， 1启用  -1停用
 }
 
