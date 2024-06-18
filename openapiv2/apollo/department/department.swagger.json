@@ -57,14 +57,6 @@
             "type": "string"
           },
           {
-            "name": "sort",
-            "description": "范围，1全局 2机构",
-            "in": "query",
-            "required": false,
-            "type": "string",
-            "format": "int64"
-          },
-          {
             "name": "status",
             "description": "状态， 1启用  -1停用",
             "in": "query",
@@ -324,7 +316,7 @@
         "sort": {
           "type": "string",
           "format": "int64",
-          "title": "范围，1全局 2机构"
+          "title": "排序"
         },
         "status": {
           "type": "string",
@@ -373,10 +365,14 @@
           "type": "string",
           "title": "科室图片地址"
         },
+        "creator": {
+          "type": "string",
+          "title": "创建人"
+        },
         "sort": {
           "type": "string",
           "format": "int64",
-          "title": "范围，1全局 2机构"
+          "title": "排序"
         },
         "remark": {
           "type": "string",
@@ -479,7 +475,7 @@
         "sort": {
           "type": "string",
           "format": "int64",
-          "title": "范围，1全局 2机构"
+          "title": "排序"
         },
         "remark": {
           "type": "string",

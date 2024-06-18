@@ -274,22 +274,22 @@ var _ interface {
 	ErrorName() string
 } = DepartmentAttributesValidationError{}
 
-// Validate checks the field values on DepartmentLinkAttributes with the rules
-// defined in the proto definition for this message. If any rules are
+// Validate checks the field values on DepartmentBindingAttributes with the
+// rules defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
-func (m *DepartmentLinkAttributes) Validate() error {
+func (m *DepartmentBindingAttributes) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on DepartmentLinkAttributes with the
+// ValidateAll checks the field values on DepartmentBindingAttributes with the
 // rules defined in the proto definition for this message. If any rules are
 // violated, the result is a list of violation errors wrapped in
-// DepartmentLinkAttributesMultiError, or nil if none found.
-func (m *DepartmentLinkAttributes) ValidateAll() error {
+// DepartmentBindingAttributesMultiError, or nil if none found.
+func (m *DepartmentBindingAttributes) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *DepartmentLinkAttributes) validate(all bool) error {
+func (m *DepartmentBindingAttributes) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -305,19 +305,19 @@ func (m *DepartmentLinkAttributes) validate(all bool) error {
 	// no validation rules for AttributesCode
 
 	if len(errors) > 0 {
-		return DepartmentLinkAttributesMultiError(errors)
+		return DepartmentBindingAttributesMultiError(errors)
 	}
 
 	return nil
 }
 
-// DepartmentLinkAttributesMultiError is an error wrapping multiple validation
-// errors returned by DepartmentLinkAttributes.ValidateAll() if the designated
-// constraints aren't met.
-type DepartmentLinkAttributesMultiError []error
+// DepartmentBindingAttributesMultiError is an error wrapping multiple
+// validation errors returned by DepartmentBindingAttributes.ValidateAll() if
+// the designated constraints aren't met.
+type DepartmentBindingAttributesMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m DepartmentLinkAttributesMultiError) Error() string {
+func (m DepartmentBindingAttributesMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -326,11 +326,12 @@ func (m DepartmentLinkAttributesMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m DepartmentLinkAttributesMultiError) AllErrors() []error { return m }
+func (m DepartmentBindingAttributesMultiError) AllErrors() []error { return m }
 
-// DepartmentLinkAttributesValidationError is the validation error returned by
-// DepartmentLinkAttributes.Validate if the designated constraints aren't met.
-type DepartmentLinkAttributesValidationError struct {
+// DepartmentBindingAttributesValidationError is the validation error returned
+// by DepartmentBindingAttributes.Validate if the designated constraints
+// aren't met.
+type DepartmentBindingAttributesValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -338,24 +339,24 @@ type DepartmentLinkAttributesValidationError struct {
 }
 
 // Field function returns field value.
-func (e DepartmentLinkAttributesValidationError) Field() string { return e.field }
+func (e DepartmentBindingAttributesValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e DepartmentLinkAttributesValidationError) Reason() string { return e.reason }
+func (e DepartmentBindingAttributesValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e DepartmentLinkAttributesValidationError) Cause() error { return e.cause }
+func (e DepartmentBindingAttributesValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e DepartmentLinkAttributesValidationError) Key() bool { return e.key }
+func (e DepartmentBindingAttributesValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e DepartmentLinkAttributesValidationError) ErrorName() string {
-	return "DepartmentLinkAttributesValidationError"
+func (e DepartmentBindingAttributesValidationError) ErrorName() string {
+	return "DepartmentBindingAttributesValidationError"
 }
 
 // Error satisfies the builtin error interface
-func (e DepartmentLinkAttributesValidationError) Error() string {
+func (e DepartmentBindingAttributesValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -367,14 +368,14 @@ func (e DepartmentLinkAttributesValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sDepartmentLinkAttributes.%s: %s%s",
+		"invalid %sDepartmentBindingAttributes.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = DepartmentLinkAttributesValidationError{}
+var _ error = DepartmentBindingAttributesValidationError{}
 
 var _ interface {
 	Field() string
@@ -382,7 +383,7 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = DepartmentLinkAttributesValidationError{}
+} = DepartmentBindingAttributesValidationError{}
 
 // Validate checks the field values on DepartmentListRequest with the rules
 // defined in the proto definition for this message. If any rules are
@@ -411,8 +412,6 @@ func (m *DepartmentListRequest) validate(all bool) error {
 	// no validation rules for DepartmentCode
 
 	// no validation rules for DepartmentName
-
-	// no validation rules for Sort
 
 	// no validation rules for Status
 
@@ -667,6 +666,8 @@ func (m *DepartmentAddRequest) validate(all bool) error {
 	// no validation rules for DepartmentName
 
 	// no validation rules for Img
+
+	// no validation rules for Creator
 
 	// no validation rules for Sort
 
