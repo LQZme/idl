@@ -72,7 +72,7 @@ message Department {
   string department_code = 3; // 科室编码
   string department_name = 4; // 科室名称
   string img = 5; // 科室图片地址
-  int64  sort = 6; //范围，1全局 2机构
+  int64  sort = 6; //排序
   int64  status = 7; //状态， 1启用  -1停用
   string  remark = 8; //描述
   string  creator = 9; //创建人
@@ -93,7 +93,7 @@ message DepartmentAttributes {
 }
 
 // 科室和属性关联表
-message DepartmentLinkAttributes {
+message DepartmentBindingAttributes {
   int64 id = 1;
   string mechanism_code = 3; // 机构code
   string department_code = 4; // 科室编码
@@ -105,7 +105,6 @@ message DepartmentListRequest {
   string mechanism_code = 1; // 机构code
   string department_code = 2; // 科室编码
   string department_name = 3; // 科室名称
-  int64  sort = 4; //范围，1全局 2机构
   int64  status = 5; //状态， 1启用  -1停用
   int64  page = 6; //页码
   int64  page_size = 7; //每页数量
@@ -123,7 +122,8 @@ message DepartmentAddRequest {
   string department_code = 2; // 科室编码
   string department_name = 3; // 科室名称
   string img = 4; // 科室图片地址
-  int64  sort = 6; //范围，1全局 2机构
+  string creator = 5; //创建人
+  int64  sort = 6; //排序
   string  remark = 7; //描述
   repeated string attributes_code = 8; // 属性编码
 }
@@ -134,7 +134,7 @@ message DepartmentUpdateRequest {
   string department_code = 2; // 科室编码
   string department_name = 3; // 科室名称
   string img = 4; // 科室图片地址
-  int64  sort = 6; //范围，1全局 2机构
+  int64  sort = 6; //排序
   string  remark = 7; //描述
   repeated string attributes_code = 8; // 属性编码
 }
