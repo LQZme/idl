@@ -144,6 +144,7 @@ message DepartmentUpdateRequest {
   int64  sort = 6; //排序
   string  remark = 7; //描述
   repeated string attributes_code = 8; // 属性编码
+  string updater = 9; //修改人
 }
 
 // 科室删除请求
