@@ -61,13 +61,11 @@ func (m *Department) validate(all bool) error {
 
 	// no validation rules for MechanismCode
 
-	// no validation rules for Code
+	// no validation rules for DepartmentCode
 
-	// no validation rules for Name
+	// no validation rules for DepartmentName
 
 	// no validation rules for Img
-
-	// no validation rules for AttributesCodes
 
 	// no validation rules for Sort
 
@@ -184,9 +182,9 @@ func (m *DepartmentAttributes) validate(all bool) error {
 
 	// no validation rules for Id
 
-	// no validation rules for Code
+	// no validation rules for AttributesCode
 
-	// no validation rules for Name
+	// no validation rules for AttributesName
 
 	// no validation rules for Creator
 
@@ -275,6 +273,116 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = DepartmentAttributesValidationError{}
+
+// Validate checks the field values on DepartmentLinkAttributes with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *DepartmentLinkAttributes) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on DepartmentLinkAttributes with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// DepartmentLinkAttributesMultiError, or nil if none found.
+func (m *DepartmentLinkAttributes) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *DepartmentLinkAttributes) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for DepartmentCode
+
+	// no validation rules for AttributesCode
+
+	if len(errors) > 0 {
+		return DepartmentLinkAttributesMultiError(errors)
+	}
+
+	return nil
+}
+
+// DepartmentLinkAttributesMultiError is an error wrapping multiple validation
+// errors returned by DepartmentLinkAttributes.ValidateAll() if the designated
+// constraints aren't met.
+type DepartmentLinkAttributesMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m DepartmentLinkAttributesMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m DepartmentLinkAttributesMultiError) AllErrors() []error { return m }
+
+// DepartmentLinkAttributesValidationError is the validation error returned by
+// DepartmentLinkAttributes.Validate if the designated constraints aren't met.
+type DepartmentLinkAttributesValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e DepartmentLinkAttributesValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e DepartmentLinkAttributesValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e DepartmentLinkAttributesValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e DepartmentLinkAttributesValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e DepartmentLinkAttributesValidationError) ErrorName() string {
+	return "DepartmentLinkAttributesValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e DepartmentLinkAttributesValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sDepartmentLinkAttributes.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = DepartmentLinkAttributesValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = DepartmentLinkAttributesValidationError{}
 
 // Validate checks the field values on DepartmentListRequest with the rules
 // defined in the proto definition for this message. If any rules are

@@ -309,21 +309,17 @@
           "type": "string",
           "title": "机构code"
         },
-        "code": {
+        "department_code": {
           "type": "string",
           "title": "科室编码"
         },
-        "name": {
+        "department_name": {
           "type": "string",
           "title": "科室名称"
         },
         "img": {
           "type": "string",
           "title": "科室图片地址"
-        },
-        "attributes_codes": {
-          "type": "string",
-          "title": "科室属性code,多个属性逗号分隔"
         },
         "sort": {
           "type": "string",
@@ -405,11 +401,11 @@
           "type": "string",
           "format": "int64"
         },
-        "code": {
+        "attributes_code": {
           "type": "string",
           "title": "属性编码"
         },
-        "name": {
+        "attributes_name": {
           "type": "string",
           "title": "属性名称"
         },

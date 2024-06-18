@@ -453,10 +453,9 @@
           "type": "string",
           "title": "服务名称"
         },
-        "time_number": {
+        "time_unit": {
           "type": "string",
-          "format": "int64",
-          "title": "时间"
+          "title": "时间单位"
         },
         "price": {
           "type": "number",
