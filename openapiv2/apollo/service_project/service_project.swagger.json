@@ -453,9 +453,9 @@
           "type": "string",
           "title": "服务名称"
         },
-        "time_unit": {
+        "cure_minute": {
           "type": "string",
-          "title": "时间单位"
+          "title": "治疗分钟"
         },
         "price": {
           "type": "number",
