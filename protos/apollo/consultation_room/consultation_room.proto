@@ -19,7 +19,7 @@ service ConsultationRoomService {
   // 诊室 启用、停用
   rpc ChangeStatus(ChangeRoomStatusRequest) returns(google.protobuf.Empty){
     option (google.api.http) = {
-      put: "/v1/consultation_room/{code}"
+      put: "/v1/consultation_room/change_status"
       body: "*"
     };
   };
