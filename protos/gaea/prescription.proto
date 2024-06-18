@@ -10,7 +10,7 @@ import "google/api/annotations.proto";
 
 service PrescriptionService {
   // 新建或更新处方
-  rpc CreateUpdate(PrescriptionInfo) returns(CreateUpdateResponse) {
+  rpc CreateUpdate(PrescriptionInfo) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       post: "/v1/prescription"
       body: "*"
