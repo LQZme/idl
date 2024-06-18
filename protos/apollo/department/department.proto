@@ -65,6 +65,12 @@ service DepartmentService {
 
 }
 
+// 属性结构
+message Attribute {
+  string code = 1; // 属性编码
+  string name = 2; // 属性名称
+}
+
 // 科室表
 message Department {
   int64 id = 1;
@@ -79,6 +85,7 @@ message Department {
   string  create_time = 10; //创建时间
   string  updater = 11; //修改人
   string  update_time = 12; //修改时间
+  repeated string Attribute = 13; // 关联属性
 }
 
 // 科室属性表
