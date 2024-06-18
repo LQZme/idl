@@ -936,8 +936,6 @@ func (m *UpdateTMedicalRecordUserInfoRequest) validate(all bool) error {
 
 	// no validation rules for ContactsName
 
-	// no validation rules for Relationship
-
 	// no validation rules for ContactsPhone
 
 	// no validation rules for ArchivesDate
@@ -969,6 +967,8 @@ func (m *UpdateTMedicalRecordUserInfoRequest) validate(all bool) error {
 	// no validation rules for Nationality
 
 	// no validation rules for Email
+
+	// no validation rules for Relationship
 
 	if len(errors) > 0 {
 		return UpdateTMedicalRecordUserInfoRequestMultiError(errors)

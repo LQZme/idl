@@ -681,10 +681,6 @@
           "type": "string",
           "title": "联系人姓名"
         },
-        "relationship": {
-          "type": "string",
-          "title": "关系编码GB/T4761"
-        },
         "contactsPhone": {
           "type": "string",
           "title": "联系人手机号"
@@ -748,6 +744,10 @@
         "email": {
           "type": "string",
           "title": "邮箱"
+        },
+        "relationship": {
+          "type": "string",
+          "title": "关系编码GB/T4761"
         }
       }
     },

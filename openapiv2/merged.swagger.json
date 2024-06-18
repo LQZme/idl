@@ -4647,6 +4647,286 @@
 				]
 			}
 		},
+		"/v1/department": {
+			"delete": {
+				"operationId": "DepartmentService_DepartmentDelete",
+				"parameters": [
+					{
+						"description": "科室id",
+						"format": "int64",
+						"in": "query",
+						"name": "id",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "科室删除",
+				"tags": [
+					"DepartmentService"
+				]
+			},
+			"get": {
+				"operationId": "DepartmentService_DepartmentList",
+				"parameters": [
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "科室编码",
+						"in": "query",
+						"name": "department_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "科室名称",
+						"in": "query",
+						"name": "department_name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "范围，1全局 2机构",
+						"format": "int64",
+						"in": "query",
+						"name": "sort",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "状态， 1启用  -1停用",
+						"format": "int64",
+						"in": "query",
+						"name": "status",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "页码",
+						"format": "int64",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "每页数量",
+						"format": "int64",
+						"in": "query",
+						"name": "page_size",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/departmentDepartmentListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取科室列表",
+				"tags": [
+					"DepartmentService"
+				]
+			},
+			"post": {
+				"operationId": "DepartmentService_DepartmentAdd",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/departmentDepartmentAddRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "科室新增",
+				"tags": [
+					"DepartmentService"
+				]
+			},
+			"put": {
+				"operationId": "DepartmentService_DepartmentUpdate",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/departmentDepartmentUpdateRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "科室修改",
+				"tags": [
+					"DepartmentService"
+				]
+			}
+		},
+		"/v1/department/detail/{id}": {
+			"get": {
+				"operationId": "DepartmentService_DepartmentDetail",
+				"parameters": [
+					{
+						"description": "科室id",
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/departmentDepartment"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "科室详情",
+				"tags": [
+					"DepartmentService"
+				]
+			}
+		},
+		"/v1/department_attributes": {
+			"get": {
+				"operationId": "DepartmentService_DepartmentAttributesList",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/departmentDepartmentAttributesListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "科室属性列表",
+				"tags": [
+					"DepartmentService"
+				]
+			}
+		},
+		"/v1/department_change/{id}": {
+			"put": {
+				"operationId": "DepartmentService_DepartmentStatus",
+				"parameters": [
+					{
+						"description": "科室id",
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"properties": {
+								"status": {
+									"format": "int64",
+									"title": "状态， 1启用  -1停用",
+									"type": "string"
+								}
+							},
+							"title": "科室启用、停用请求",
+							"type": "object"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "科室启用、停用",
+				"tags": [
+					"DepartmentService"
+				]
+			}
+		},
 		"/v1/examination_medical_advice": {
 			"post": {
 				"operationId": "ExaminationMedicalAdviceService_CreateUpdate",
@@ -12210,15 +12490,103 @@
 			}
 		},
 		"/v1/prescription": {
+			"get": {
+				"operationId": "PrescriptionService_List",
+				"parameters": [
+					{
+						"description": "处方编号",
+						"in": "query",
+						"name": "prescription_no",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "患者姓名",
+						"in": "query",
+						"name": "patient_name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "患者手机号",
+						"in": "query",
+						"name": "patient_phone",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "处方类型",
+						"format": "int32",
+						"in": "query",
+						"name": "prescription_type",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "科室科室编码",
+						"in": "query",
+						"name": "department_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "缴费状态",
+						"format": "int32",
+						"in": "query",
+						"name": "payment_state",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"format": "int32",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"format": "int32",
+						"in": "query",
+						"name": "page_size",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaPrescriptionListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取处方列表",
+				"tags": [
+					"PrescriptionService"
+				]
+			},
 			"post": {
-				"operationId": "PrescriptionService_CreateUpdatePrescription",
+				"operationId": "PrescriptionService_CreateUpdate",
 				"parameters": [
 					{
 						"in": "body",
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/gaeaPrescriptionBasicAndDrugInfo"
+							"$ref": "#/definitions/gaeaPrescriptionInfo"
 						}
 					}
 				],
@@ -12226,7 +12594,8 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/gaeaCreateUpdateResponse"
+							"properties": {},
+							"type": "object"
 						}
 					},
 					"default": {
@@ -12307,24 +12676,22 @@
 			}
 		},
 		"/v1/prescription/{id}": {
-			"delete": {
-				"operationId": "PrescriptionService_DeletePrescription",
+			"get": {
+				"operationId": "PrescriptionService_Get",
 				"parameters": [
 					{
-						"description": "处方id",
-						"format": "int64",
+						"format": "int32",
 						"in": "path",
 						"name": "id",
 						"required": true,
-						"type": "string"
+						"type": "integer"
 					}
 				],
 				"responses": {
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"properties": {},
-							"type": "object"
+							"$ref": "#/definitions/gaeaPrescriptionInfo"
 						}
 					},
 					"default": {
@@ -12334,7 +12701,7 @@
 						}
 					}
 				},
-				"summary": "删除处方",
+				"summary": "获取处方详情",
 				"tags": [
 					"PrescriptionService"
 				]
@@ -13050,6 +13417,318 @@
 				"summary": "脑卒中风险等级对应描述及解决方案列表",
 				"tags": [
 					"RiskDictService"
+				]
+			}
+		},
+		"/v1/service_project_add": {
+			"post": {
+				"operationId": "ServiceProjectService_ServiceProjectAdd",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/service_projectServiceProjectAddRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "服务项目新增",
+				"tags": [
+					"ServiceProjectService"
+				]
+			}
+		},
+		"/v1/service_project_change/{id}": {
+			"put": {
+				"operationId": "ServiceProjectService_ServiceProjectChangeStatus",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"properties": {
+								"status": {
+									"format": "int64",
+									"title": "状态， 1启用  -1停用",
+									"type": "string"
+								}
+							},
+							"title": "服务项目启用、停用请求",
+							"type": "object"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "服务项目启用、停用",
+				"tags": [
+					"ServiceProjectService"
+				]
+			}
+		},
+		"/v1/service_project_delete/{id}": {
+			"delete": {
+				"operationId": "ServiceProjectService_ServiceProjectDelete",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "服务项目删除",
+				"tags": [
+					"ServiceProjectService"
+				]
+			}
+		},
+		"/v1/service_project_detail/{id}": {
+			"get": {
+				"operationId": "ServiceProjectService_ServiceProjectDetail",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/service_projectServiceProjectDetailResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "服务项目详情",
+				"tags": [
+					"ServiceProjectService"
+				]
+			}
+		},
+		"/v1/service_project_list": {
+			"get": {
+				"operationId": "ServiceProjectService_ServiceProjectList",
+				"parameters": [
+					{
+						"description": "页码",
+						"format": "int64",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "每页数量",
+						"format": "int64",
+						"in": "query",
+						"name": "page_size",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "服务类型 1外治2检查3问诊",
+						"format": "int64",
+						"in": "query",
+						"name": "service_type",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "类型编码",
+						"in": "query",
+						"name": "code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "类型名称",
+						"in": "query",
+						"name": "code_name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "服务名称",
+						"in": "query",
+						"name": "service_name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "状态， 1启用  -1停用",
+						"format": "int64",
+						"in": "query",
+						"name": "status",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/service_projectServiceProjectListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取服务项目列表",
+				"tags": [
+					"ServiceProjectService"
+				]
+			}
+		},
+		"/v1/service_project_update/{id}": {
+			"put": {
+				"operationId": "ServiceProjectService_ServiceProjectUpdate",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"properties": {
+								"code": {
+									"title": "类型编码",
+									"type": "string"
+								},
+								"code_name": {
+									"title": "类型名称",
+									"type": "string"
+								},
+								"mechanism_code": {
+									"title": "机构code",
+									"type": "string"
+								},
+								"price": {
+									"format": "float",
+									"title": "价格",
+									"type": "number"
+								},
+								"remark": {
+									"title": "描述",
+									"type": "string"
+								},
+								"service_name": {
+									"title": "服务名称",
+									"type": "string"
+								},
+								"service_type": {
+									"format": "int64",
+									"title": "服务类型 1外治2检查3问诊",
+									"type": "string"
+								},
+								"time_number": {
+									"format": "int64",
+									"title": "时间",
+									"type": "string"
+								}
+							},
+							"title": "服务项目修改请求",
+							"type": "object"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "服务项目修改",
+				"tags": [
+					"ServiceProjectService"
 				]
 			}
 		},
@@ -14160,59 +14839,6 @@
 				},
 				"userName": {
 					"title": "操作人",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"PrescriptionBasicAndDrugInfoDrugInfo": {
-			"properties": {
-				"center_drug_id": {
-					"title": "药材id(算法中台)",
-					"type": "string"
-				},
-				"center_drug_name": {
-					"title": "药材名称(算法中台)",
-					"type": "string"
-				},
-				"his_drug_id": {
-					"title": "药材id(his)",
-					"type": "string"
-				},
-				"his_drug_name": {
-					"title": "药材名称(his)",
-					"type": "string"
-				},
-				"id": {
-					"format": "int64",
-					"type": "string"
-				},
-				"machining_type": {
-					"title": "加工类型, 中药材煎法id",
-					"type": "string"
-				},
-				"max_limit_quantity": {
-					"format": "int64",
-					"title": "最高限制数量",
-					"type": "string"
-				},
-				"prescription_id": {
-					"format": "int64",
-					"title": "处方id",
-					"type": "string"
-				},
-				"quantity": {
-					"format": "int64",
-					"title": "数量",
-					"type": "string"
-				},
-				"toxicity": {
-					"format": "int64",
-					"title": "毒性 0无 1无毒 2小毒 3大毒 4有毒",
-					"type": "string"
-				},
-				"unit": {
-					"title": "单位",
 					"type": "string"
 				}
 			},
@@ -15877,6 +16503,203 @@
 					"type": "string"
 				}
 			},
+			"type": "object"
+		},
+		"departmentDepartment": {
+			"properties": {
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"creator": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"department_code": {
+					"title": "科室编码",
+					"type": "string"
+				},
+				"department_name": {
+					"title": "科室名称",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"img": {
+					"title": "科室图片地址",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"remark": {
+					"title": "描述",
+					"type": "string"
+				},
+				"sort": {
+					"format": "int64",
+					"title": "范围，1全局 2机构",
+					"type": "string"
+				},
+				"status": {
+					"format": "int64",
+					"title": "状态， 1启用  -1停用",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "修改时间",
+					"type": "string"
+				},
+				"updater": {
+					"title": "修改人",
+					"type": "string"
+				}
+			},
+			"title": "科室表",
+			"type": "object"
+		},
+		"departmentDepartmentAddRequest": {
+			"properties": {
+				"attributes_code": {
+					"items": {
+						"type": "string"
+					},
+					"title": "属性编码",
+					"type": "array"
+				},
+				"department_code": {
+					"title": "科室编码",
+					"type": "string"
+				},
+				"department_name": {
+					"title": "科室名称",
+					"type": "string"
+				},
+				"img": {
+					"title": "科室图片地址",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"remark": {
+					"title": "描述",
+					"type": "string"
+				},
+				"sort": {
+					"format": "int64",
+					"title": "范围，1全局 2机构",
+					"type": "string"
+				}
+			},
+			"title": "科室新增请求",
+			"type": "object"
+		},
+		"departmentDepartmentAttributes": {
+			"properties": {
+				"attributes_code": {
+					"title": "属性编码",
+					"type": "string"
+				},
+				"attributes_name": {
+					"title": "属性名称",
+					"type": "string"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"creator": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "修改时间",
+					"type": "string"
+				},
+				"updater": {
+					"title": "修改人",
+					"type": "string"
+				}
+			},
+			"title": "科室属性表",
+			"type": "object"
+		},
+		"departmentDepartmentAttributesListResponse": {
+			"properties": {
+				"department_attributes": {
+					"items": {
+						"$ref": "#/definitions/departmentDepartmentAttributes",
+						"type": "object"
+					},
+					"title": "科室属性列表",
+					"type": "array"
+				}
+			},
+			"title": "科室属性列表响应",
+			"type": "object"
+		},
+		"departmentDepartmentListResponse": {
+			"properties": {
+				"department": {
+					"items": {
+						"$ref": "#/definitions/departmentDepartment",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"type": "string"
+				}
+			},
+			"title": "科室列表响应",
+			"type": "object"
+		},
+		"departmentDepartmentUpdateRequest": {
+			"properties": {
+				"attributes_code": {
+					"items": {
+						"type": "string"
+					},
+					"title": "属性编码",
+					"type": "array"
+				},
+				"department_code": {
+					"title": "科室编码",
+					"type": "string"
+				},
+				"department_name": {
+					"title": "科室名称",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"img": {
+					"title": "科室图片地址",
+					"type": "string"
+				},
+				"remark": {
+					"title": "描述",
+					"type": "string"
+				},
+				"sort": {
+					"format": "int64",
+					"title": "范围，1全局 2机构",
+					"type": "string"
+				}
+			},
+			"title": "科室修改请求",
 			"type": "object"
 		},
 		"deviceBatchCreateDeviceFlagResponse": {
@@ -19003,25 +19826,65 @@
 			"title": "服法字典",
 			"type": "object"
 		},
-		"gaeaCreateUpdateResponse": {
+		"gaeaDrugInfo": {
 			"properties": {
-				"create_time": {
-					"title": "创建时间",
+				"center_drug_id": {
+					"title": "药材id(算法中台)",
 					"type": "string"
 				},
-				"detail": {
-					"$ref": "#/definitions/gaeaPrescriptionBasicAndDrugInfo",
-					"title": "处方和药材信息"
+				"center_drug_name": {
+					"title": "药材名称(算法中台)",
+					"type": "string"
 				},
-				"update_time": {
-					"title": "更新时间",
+				"his_drug_id": {
+					"title": "药材id(his)",
+					"type": "string"
+				},
+				"his_drug_name": {
+					"title": "药材名称(his)",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"machining_type": {
+					"title": "加工类型, 中药材煎法id",
+					"type": "string"
+				},
+				"max_limit_quantity": {
+					"format": "int64",
+					"title": "最高限制数量",
+					"type": "string"
+				},
+				"prescription_id": {
+					"format": "int64",
+					"title": "处方id",
+					"type": "string"
+				},
+				"quantity": {
+					"format": "int64",
+					"title": "数量",
+					"type": "string"
+				},
+				"toxicity": {
+					"format": "int64",
+					"title": "毒性 0无 1无毒 2小毒 3大毒 4有毒",
+					"type": "string"
+				},
+				"unit": {
+					"title": "单位",
 					"type": "string"
 				}
 			},
 			"type": "object"
 		},
-		"gaeaPrescriptionBasicAndDrugInfo": {
+		"gaeaPrescriptionInfo": {
 			"properties": {
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
 				"daily_dosage": {
 					"format": "int64",
 					"title": "每日剂数",
@@ -19030,6 +19893,14 @@
 				"daily_frequency": {
 					"format": "int64",
 					"title": "分几次服用",
+					"type": "string"
+				},
+				"department_code": {
+					"title": "科室科室编码",
+					"type": "string"
+				},
+				"department_name": {
+					"title": "科室名称",
 					"type": "string"
 				},
 				"desc": {
@@ -19043,7 +19914,7 @@
 				},
 				"drugs": {
 					"items": {
-						"$ref": "#/definitions/PrescriptionBasicAndDrugInfoDrugInfo",
+						"$ref": "#/definitions/gaeaDrugInfo",
 						"type": "object"
 					},
 					"title": "药材信息列表",
@@ -19052,6 +19923,11 @@
 				"id": {
 					"format": "int64",
 					"type": "string"
+				},
+				"is_agent": {
+					"format": "int32",
+					"title": "是否代煎",
+					"type": "integer"
 				},
 				"machining_type": {
 					"title": "加工类型，中药服法id",
@@ -19066,6 +19942,27 @@
 					"title": "病历id",
 					"type": "string"
 				},
+				"patient_name": {
+					"title": "患者姓名",
+					"type": "string"
+				},
+				"patient_phone": {
+					"title": "患者手机号",
+					"type": "string"
+				},
+				"payment_state": {
+					"format": "int32",
+					"title": "缴费状态",
+					"type": "integer"
+				},
+				"payment_time": {
+					"title": "缴费时间",
+					"type": "string"
+				},
+				"prescription_doctor": {
+					"title": "处方医生",
+					"type": "string"
+				},
 				"prescription_name": {
 					"title": "处方名称",
 					"type": "string"
@@ -19073,6 +19970,48 @@
 				"prescription_no": {
 					"title": "处方编号",
 					"type": "string"
+				},
+				"prescription_state": {
+					"format": "int32",
+					"title": "处方状态",
+					"type": "integer"
+				},
+				"prescription_type": {
+					"format": "int32",
+					"title": "处方类型",
+					"type": "integer"
+				},
+				"reject_reason": {
+					"title": "驳回原因",
+					"type": "string"
+				},
+				"reject_time": {
+					"title": "驳回时间",
+					"type": "string"
+				},
+				"reject_user": {
+					"title": "驳回人",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaPrescriptionListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/gaeaPrescriptionInfo",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"total": {
+					"format": "int32",
+					"type": "integer"
 				}
 			},
 			"type": "object"
@@ -34178,6 +35117,138 @@
 					"type": "string"
 				}
 			},
+			"type": "object"
+		},
+		"service_projectServiceProjectAddRequest": {
+			"properties": {
+				"code": {
+					"title": "类型编码",
+					"type": "string"
+				},
+				"code_name": {
+					"title": "类型名称",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"price": {
+					"format": "float",
+					"title": "价格",
+					"type": "number"
+				},
+				"remark": {
+					"title": "描述",
+					"type": "string"
+				},
+				"service_name": {
+					"title": "服务名称",
+					"type": "string"
+				},
+				"service_type": {
+					"format": "int64",
+					"title": "服务类型 1外治2检查3问诊",
+					"type": "string"
+				},
+				"time_number": {
+					"format": "int64",
+					"title": "时间",
+					"type": "string"
+				}
+			},
+			"title": "服务项目新增请求",
+			"type": "object"
+		},
+		"service_projectServiceProjectDetailResponse": {
+			"properties": {
+				"data": {
+					"$ref": "#/definitions/service_projectservice_project"
+				}
+			},
+			"title": "服务项目详情响应",
+			"type": "object"
+		},
+		"service_projectServiceProjectListResponse": {
+			"properties": {
+				"data": {
+					"items": {
+						"$ref": "#/definitions/service_projectservice_project",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"type": "string"
+				}
+			},
+			"title": "服务项目列表响应",
+			"type": "object"
+		},
+		"service_projectservice_project": {
+			"properties": {
+				"code": {
+					"title": "类型编码",
+					"type": "string"
+				},
+				"code_name": {
+					"title": "类型名称",
+					"type": "string"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"creator": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"price": {
+					"format": "float",
+					"title": "价格",
+					"type": "number"
+				},
+				"remark": {
+					"title": "描述",
+					"type": "string"
+				},
+				"service_name": {
+					"title": "服务名称",
+					"type": "string"
+				},
+				"service_type": {
+					"format": "int64",
+					"title": "服务类型 1外治2检查3问诊",
+					"type": "string"
+				},
+				"status": {
+					"format": "int64",
+					"title": "状态， 1启用  -1停用",
+					"type": "string"
+				},
+				"time_unit": {
+					"title": "时间单位",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "修改时间",
+					"type": "string"
+				},
+				"updater": {
+					"title": "修改人",
+					"type": "string"
+				}
+			},
+			"title": "服务项目表",
 			"type": "object"
 		},
 		"surveyAnswerInfoResponse": {
