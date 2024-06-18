@@ -16,15 +16,15 @@
     "application/json"
   ],
   "paths": {
-    "/v1/algo/record": {
+    "/v1/charge": {
       "get": {
-        "summary": "查询收费单/打印凭条",
+        "summary": "通过orderId查询缴费单",
         "operationId": "ChargeService_GetTCharge",
         "responses": {
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/medicalChargePrintingResponse"
+              "$ref": "#/definitions/medicalTCharge"
             }
           },
           "default": {
@@ -76,42 +76,11 @@
         "tags": [
           "ChargeService"
         ]
-      },
-      "put": {
-        "summary": "批量更新收费单",
-        "operationId": "ChargeService_UpdateTCharge",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/medicalChargeResponse"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "body",
-            "in": "body",
-            "required": true,
-            "schema": {
-              "$ref": "#/definitions/medicalListChargeRequest"
-            }
-          }
-        ],
-        "tags": [
-          "ChargeService"
-        ]
       }
     },
-    "/v1/algo/record/list": {
+    "/v1/charge/list": {
       "post": {
-        "summary": "分页查询算法记录",
+        "summary": "分页查询缴费单",
         "operationId": "ChargeService_QueryTChargeInfo",
         "responses": {
           "200": {
@@ -141,27 +110,112 @@
           "ChargeService"
         ]
       }
+    },
+    "/v1/charge/payment": {
+      "put": {
+        "summary": "批量缴费",
+        "operationId": "ChargeService_PaymentTCharge",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalChargeResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalListChargeRequest"
+            }
+          }
+        ],
+        "tags": [
+          "ChargeService"
+        ]
+      }
+    },
+    "/v1/charge/printing": {
+      "get": {
+        "summary": "打印凭条",
+        "operationId": "ChargeService_PrintingTCharge",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalPrintingResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "orderId",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "ChargeService"
+        ]
+      }
+    },
+    "/v1/charge/refunds": {
+      "get": {
+        "summary": "取消/退费",
+        "operationId": "ChargeService_RefundsTCharge",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalChargeResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "orderId",
+            "description": "订单id",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "type",
+            "description": "1取消 2退款",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "ChargeService"
+        ]
+      }
     }
   },
   "definitions": {
-    "medicalChargePrintingResponse": {
-      "type": "object",
-      "properties": {
-        "charge": {
-          "$ref": "#/definitions/medicalTCharge"
-        },
-        "name": {
-          "type": "string"
-        },
-        "diagnosisDate": {
-          "type": "string"
-        },
-        "totalAmount": {
-          "type": "number",
-          "format": "double"
-        }
-      }
-    },
     "medicalChargeResponse": {
       "type": "object",
       "properties": {
@@ -193,6 +247,24 @@
             "$ref": "#/definitions/medicalTCharge"
           },
           "title": "list"
+        }
+      }
+    },
+    "medicalPrintingResponse": {
+      "type": "object",
+      "properties": {
+        "charge": {
+          "$ref": "#/definitions/medicalTCharge"
+        },
+        "name": {
+          "type": "string"
+        },
+        "diagnosisDate": {
+          "type": "string"
+        },
+        "totalAmount": {
+          "type": "number",
+          "format": "double"
         }
       }
     },
@@ -296,6 +368,14 @@
         "remark": {
           "type": "string",
           "title": "备注"
+        },
+        "discount": {
+          "type": "string",
+          "title": "折扣"
+        },
+        "paymentId": {
+          "type": "string",
+          "title": "缴费批次id"
         },
         "createTime": {
           "type": "string",
