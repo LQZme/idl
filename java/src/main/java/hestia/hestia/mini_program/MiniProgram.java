@@ -19,16 +19,28 @@ public final class MiniProgram {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string Code = 1;</code>
-     * @return The code.
+     * <code>string auth_code = 1;</code>
+     * @return The authCode.
      */
-    java.lang.String getCode();
+    java.lang.String getAuthCode();
     /**
-     * <code>string Code = 1;</code>
-     * @return The bytes for code.
+     * <code>string auth_code = 1;</code>
+     * @return The bytes for authCode.
      */
     com.google.protobuf.ByteString
-        getCodeBytes();
+        getAuthCodeBytes();
+
+    /**
+     * <code>string phone_code = 2;</code>
+     * @return The phoneCode.
+     */
+    java.lang.String getPhoneCode();
+    /**
+     * <code>string phone_code = 2;</code>
+     * @return The bytes for phoneCode.
+     */
+    com.google.protobuf.ByteString
+        getPhoneCodeBytes();
   }
   /**
    * Protobuf type {@code hestia.mini_program.LoginParams}
@@ -43,7 +55,8 @@ public final class MiniProgram {
       super(builder);
     }
     private LoginParams() {
-      code_ = "";
+      authCode_ = "";
+      phoneCode_ = "";
     }
 
     @java.lang.Override
@@ -66,39 +79,78 @@ public final class MiniProgram {
               hestia.mini_program.MiniProgram.LoginParams.class, hestia.mini_program.MiniProgram.LoginParams.Builder.class);
     }
 
-    public static final int CODE_FIELD_NUMBER = 1;
+    public static final int AUTH_CODE_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object code_ = "";
+    private volatile java.lang.Object authCode_ = "";
     /**
-     * <code>string Code = 1;</code>
-     * @return The code.
+     * <code>string auth_code = 1;</code>
+     * @return The authCode.
      */
     @java.lang.Override
-    public java.lang.String getCode() {
-      java.lang.Object ref = code_;
+    public java.lang.String getAuthCode() {
+      java.lang.Object ref = authCode_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        code_ = s;
+        authCode_ = s;
         return s;
       }
     }
     /**
-     * <code>string Code = 1;</code>
-     * @return The bytes for code.
+     * <code>string auth_code = 1;</code>
+     * @return The bytes for authCode.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getCodeBytes() {
-      java.lang.Object ref = code_;
+        getAuthCodeBytes() {
+      java.lang.Object ref = authCode_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        code_ = b;
+        authCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PHONE_CODE_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object phoneCode_ = "";
+    /**
+     * <code>string phone_code = 2;</code>
+     * @return The phoneCode.
+     */
+    @java.lang.Override
+    public java.lang.String getPhoneCode() {
+      java.lang.Object ref = phoneCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        phoneCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string phone_code = 2;</code>
+     * @return The bytes for phoneCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPhoneCodeBytes() {
+      java.lang.Object ref = phoneCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        phoneCode_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -119,8 +171,11 @@ public final class MiniProgram {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, code_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(authCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, authCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phoneCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, phoneCode_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -131,8 +186,11 @@ public final class MiniProgram {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, code_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(authCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, authCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phoneCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, phoneCode_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -149,8 +207,10 @@ public final class MiniProgram {
       }
       hestia.mini_program.MiniProgram.LoginParams other = (hestia.mini_program.MiniProgram.LoginParams) obj;
 
-      if (!getCode()
-          .equals(other.getCode())) return false;
+      if (!getAuthCode()
+          .equals(other.getAuthCode())) return false;
+      if (!getPhoneCode()
+          .equals(other.getPhoneCode())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -162,8 +222,10 @@ public final class MiniProgram {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + CODE_FIELD_NUMBER;
-      hash = (53 * hash) + getCode().hashCode();
+      hash = (37 * hash) + AUTH_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getAuthCode().hashCode();
+      hash = (37 * hash) + PHONE_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getPhoneCode().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -295,7 +357,8 @@ public final class MiniProgram {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        code_ = "";
+        authCode_ = "";
+        phoneCode_ = "";
         return this;
       }
 
@@ -330,7 +393,10 @@ public final class MiniProgram {
       private void buildPartial0(hestia.mini_program.MiniProgram.LoginParams result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.code_ = code_;
+          result.authCode_ = authCode_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.phoneCode_ = phoneCode_;
         }
       }
 
@@ -378,9 +444,14 @@ public final class MiniProgram {
 
       public Builder mergeFrom(hestia.mini_program.MiniProgram.LoginParams other) {
         if (other == hestia.mini_program.MiniProgram.LoginParams.getDefaultInstance()) return this;
-        if (!other.getCode().isEmpty()) {
-          code_ = other.code_;
+        if (!other.getAuthCode().isEmpty()) {
+          authCode_ = other.authCode_;
           bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getPhoneCode().isEmpty()) {
+          phoneCode_ = other.phoneCode_;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -410,10 +481,15 @@ public final class MiniProgram {
                 done = true;
                 break;
               case 10: {
-                code_ = input.readStringRequireUtf8();
+                authCode_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
+              case 18: {
+                phoneCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -431,74 +507,146 @@ public final class MiniProgram {
       }
       private int bitField0_;
 
-      private java.lang.Object code_ = "";
+      private java.lang.Object authCode_ = "";
       /**
-       * <code>string Code = 1;</code>
-       * @return The code.
+       * <code>string auth_code = 1;</code>
+       * @return The authCode.
        */
-      public java.lang.String getCode() {
-        java.lang.Object ref = code_;
+      public java.lang.String getAuthCode() {
+        java.lang.Object ref = authCode_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          code_ = s;
+          authCode_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
         }
       }
       /**
-       * <code>string Code = 1;</code>
-       * @return The bytes for code.
+       * <code>string auth_code = 1;</code>
+       * @return The bytes for authCode.
        */
       public com.google.protobuf.ByteString
-          getCodeBytes() {
-        java.lang.Object ref = code_;
+          getAuthCodeBytes() {
+        java.lang.Object ref = authCode_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          code_ = b;
+          authCode_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
         }
       }
       /**
-       * <code>string Code = 1;</code>
-       * @param value The code to set.
+       * <code>string auth_code = 1;</code>
+       * @param value The authCode to set.
        * @return This builder for chaining.
        */
-      public Builder setCode(
+      public Builder setAuthCode(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        code_ = value;
+        authCode_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>string Code = 1;</code>
+       * <code>string auth_code = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCode() {
-        code_ = getDefaultInstance().getCode();
+      public Builder clearAuthCode() {
+        authCode_ = getDefaultInstance().getAuthCode();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
       /**
-       * <code>string Code = 1;</code>
-       * @param value The bytes for code to set.
+       * <code>string auth_code = 1;</code>
+       * @param value The bytes for authCode to set.
        * @return This builder for chaining.
        */
-      public Builder setCodeBytes(
+      public Builder setAuthCodeBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        code_ = value;
+        authCode_ = value;
         bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object phoneCode_ = "";
+      /**
+       * <code>string phone_code = 2;</code>
+       * @return The phoneCode.
+       */
+      public java.lang.String getPhoneCode() {
+        java.lang.Object ref = phoneCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          phoneCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string phone_code = 2;</code>
+       * @return The bytes for phoneCode.
+       */
+      public com.google.protobuf.ByteString
+          getPhoneCodeBytes() {
+        java.lang.Object ref = phoneCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          phoneCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string phone_code = 2;</code>
+       * @param value The phoneCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhoneCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        phoneCode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string phone_code = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPhoneCode() {
+        phoneCode_ = getDefaultInstance().getPhoneCode();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string phone_code = 2;</code>
+       * @param value The bytes for phoneCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhoneCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        phoneCode_ = value;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -587,6 +735,18 @@ public final class MiniProgram {
      * @return The expire.
      */
     long getExpire();
+
+    /**
+     * <code>string phone = 3;</code>
+     * @return The phone.
+     */
+    java.lang.String getPhone();
+    /**
+     * <code>string phone = 3;</code>
+     * @return The bytes for phone.
+     */
+    com.google.protobuf.ByteString
+        getPhoneBytes();
   }
   /**
    * Protobuf type {@code hestia.mini_program.LoginResponse}
@@ -602,6 +762,7 @@ public final class MiniProgram {
     }
     private LoginResponse() {
       token_ = "";
+      phone_ = "";
     }
 
     @java.lang.Override
@@ -674,6 +835,45 @@ public final class MiniProgram {
       return expire_;
     }
 
+    public static final int PHONE_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object phone_ = "";
+    /**
+     * <code>string phone = 3;</code>
+     * @return The phone.
+     */
+    @java.lang.Override
+    public java.lang.String getPhone() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        phone_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string phone = 3;</code>
+     * @return The bytes for phone.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPhoneBytes() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        phone_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -694,6 +894,9 @@ public final class MiniProgram {
       if (expire_ != 0L) {
         output.writeInt64(2, expire_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, phone_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -709,6 +912,9 @@ public final class MiniProgram {
       if (expire_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(2, expire_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, phone_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -729,6 +935,8 @@ public final class MiniProgram {
           .equals(other.getToken())) return false;
       if (getExpire()
           != other.getExpire()) return false;
+      if (!getPhone()
+          .equals(other.getPhone())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -745,6 +953,8 @@ public final class MiniProgram {
       hash = (37 * hash) + EXPIRE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getExpire());
+      hash = (37 * hash) + PHONE_FIELD_NUMBER;
+      hash = (53 * hash) + getPhone().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -878,6 +1088,7 @@ public final class MiniProgram {
         bitField0_ = 0;
         token_ = "";
         expire_ = 0L;
+        phone_ = "";
         return this;
       }
 
@@ -916,6 +1127,9 @@ public final class MiniProgram {
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.expire_ = expire_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.phone_ = phone_;
         }
       }
 
@@ -971,6 +1185,11 @@ public final class MiniProgram {
         if (other.getExpire() != 0L) {
           setExpire(other.getExpire());
         }
+        if (!other.getPhone().isEmpty()) {
+          phone_ = other.phone_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -1007,6 +1226,11 @@ public final class MiniProgram {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
+              case 26: {
+                phone_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1127,6 +1351,78 @@ public final class MiniProgram {
         onChanged();
         return this;
       }
+
+      private java.lang.Object phone_ = "";
+      /**
+       * <code>string phone = 3;</code>
+       * @return The phone.
+       */
+      public java.lang.String getPhone() {
+        java.lang.Object ref = phone_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          phone_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string phone = 3;</code>
+       * @return The bytes for phone.
+       */
+      public com.google.protobuf.ByteString
+          getPhoneBytes() {
+        java.lang.Object ref = phone_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          phone_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string phone = 3;</code>
+       * @param value The phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhone(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        phone_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string phone = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPhone() {
+        phone_ = getDefaultInstance().getPhone();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string phone = 3;</code>
+       * @param value The bytes for phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhoneBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        phone_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -1196,16 +1492,64 @@ public final class MiniProgram {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string Code = 1;</code>
-     * @return The code.
+     * <code>string raw_data = 1;</code>
+     * @return The rawData.
      */
-    java.lang.String getCode();
+    java.lang.String getRawData();
     /**
-     * <code>string Code = 1;</code>
-     * @return The bytes for code.
+     * <code>string raw_data = 1;</code>
+     * @return The bytes for rawData.
      */
     com.google.protobuf.ByteString
-        getCodeBytes();
+        getRawDataBytes();
+
+    /**
+     * <code>string signature = 2;</code>
+     * @return The signature.
+     */
+    java.lang.String getSignature();
+    /**
+     * <code>string signature = 2;</code>
+     * @return The bytes for signature.
+     */
+    com.google.protobuf.ByteString
+        getSignatureBytes();
+
+    /**
+     * <code>string encrypted_data = 3;</code>
+     * @return The encryptedData.
+     */
+    java.lang.String getEncryptedData();
+    /**
+     * <code>string encrypted_data = 3;</code>
+     * @return The bytes for encryptedData.
+     */
+    com.google.protobuf.ByteString
+        getEncryptedDataBytes();
+
+    /**
+     * <code>string iv = 4;</code>
+     * @return The iv.
+     */
+    java.lang.String getIv();
+    /**
+     * <code>string iv = 4;</code>
+     * @return The bytes for iv.
+     */
+    com.google.protobuf.ByteString
+        getIvBytes();
+
+    /**
+     * <code>string phone = 5;</code>
+     * @return The phone.
+     */
+    java.lang.String getPhone();
+    /**
+     * <code>string phone = 5;</code>
+     * @return The bytes for phone.
+     */
+    com.google.protobuf.ByteString
+        getPhoneBytes();
   }
   /**
    * Protobuf type {@code hestia.mini_program.UserInfoParams}
@@ -1220,7 +1564,11 @@ public final class MiniProgram {
       super(builder);
     }
     private UserInfoParams() {
-      code_ = "";
+      rawData_ = "";
+      signature_ = "";
+      encryptedData_ = "";
+      iv_ = "";
+      phone_ = "";
     }
 
     @java.lang.Override
@@ -1243,39 +1591,195 @@ public final class MiniProgram {
               hestia.mini_program.MiniProgram.UserInfoParams.class, hestia.mini_program.MiniProgram.UserInfoParams.Builder.class);
     }
 
-    public static final int CODE_FIELD_NUMBER = 1;
+    public static final int RAW_DATA_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object code_ = "";
+    private volatile java.lang.Object rawData_ = "";
     /**
-     * <code>string Code = 1;</code>
-     * @return The code.
+     * <code>string raw_data = 1;</code>
+     * @return The rawData.
      */
     @java.lang.Override
-    public java.lang.String getCode() {
-      java.lang.Object ref = code_;
+    public java.lang.String getRawData() {
+      java.lang.Object ref = rawData_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        code_ = s;
+        rawData_ = s;
         return s;
       }
     }
     /**
-     * <code>string Code = 1;</code>
-     * @return The bytes for code.
+     * <code>string raw_data = 1;</code>
+     * @return The bytes for rawData.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getCodeBytes() {
-      java.lang.Object ref = code_;
+        getRawDataBytes() {
+      java.lang.Object ref = rawData_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        code_ = b;
+        rawData_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int SIGNATURE_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object signature_ = "";
+    /**
+     * <code>string signature = 2;</code>
+     * @return The signature.
+     */
+    @java.lang.Override
+    public java.lang.String getSignature() {
+      java.lang.Object ref = signature_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        signature_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string signature = 2;</code>
+     * @return The bytes for signature.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getSignatureBytes() {
+      java.lang.Object ref = signature_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        signature_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int ENCRYPTED_DATA_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object encryptedData_ = "";
+    /**
+     * <code>string encrypted_data = 3;</code>
+     * @return The encryptedData.
+     */
+    @java.lang.Override
+    public java.lang.String getEncryptedData() {
+      java.lang.Object ref = encryptedData_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        encryptedData_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string encrypted_data = 3;</code>
+     * @return The bytes for encryptedData.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getEncryptedDataBytes() {
+      java.lang.Object ref = encryptedData_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        encryptedData_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int IV_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object iv_ = "";
+    /**
+     * <code>string iv = 4;</code>
+     * @return The iv.
+     */
+    @java.lang.Override
+    public java.lang.String getIv() {
+      java.lang.Object ref = iv_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        iv_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string iv = 4;</code>
+     * @return The bytes for iv.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getIvBytes() {
+      java.lang.Object ref = iv_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        iv_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PHONE_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object phone_ = "";
+    /**
+     * <code>string phone = 5;</code>
+     * @return The phone.
+     */
+    @java.lang.Override
+    public java.lang.String getPhone() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        phone_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string phone = 5;</code>
+     * @return The bytes for phone.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPhoneBytes() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        phone_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -1296,8 +1800,20 @@ public final class MiniProgram {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, code_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(rawData_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, rawData_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(signature_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, signature_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(encryptedData_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, encryptedData_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(iv_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, iv_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, phone_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -1308,8 +1824,20 @@ public final class MiniProgram {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, code_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(rawData_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, rawData_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(signature_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, signature_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(encryptedData_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, encryptedData_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(iv_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, iv_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, phone_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -1326,8 +1854,16 @@ public final class MiniProgram {
       }
       hestia.mini_program.MiniProgram.UserInfoParams other = (hestia.mini_program.MiniProgram.UserInfoParams) obj;
 
-      if (!getCode()
-          .equals(other.getCode())) return false;
+      if (!getRawData()
+          .equals(other.getRawData())) return false;
+      if (!getSignature()
+          .equals(other.getSignature())) return false;
+      if (!getEncryptedData()
+          .equals(other.getEncryptedData())) return false;
+      if (!getIv()
+          .equals(other.getIv())) return false;
+      if (!getPhone()
+          .equals(other.getPhone())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1339,8 +1875,16 @@ public final class MiniProgram {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + CODE_FIELD_NUMBER;
-      hash = (53 * hash) + getCode().hashCode();
+      hash = (37 * hash) + RAW_DATA_FIELD_NUMBER;
+      hash = (53 * hash) + getRawData().hashCode();
+      hash = (37 * hash) + SIGNATURE_FIELD_NUMBER;
+      hash = (53 * hash) + getSignature().hashCode();
+      hash = (37 * hash) + ENCRYPTED_DATA_FIELD_NUMBER;
+      hash = (53 * hash) + getEncryptedData().hashCode();
+      hash = (37 * hash) + IV_FIELD_NUMBER;
+      hash = (53 * hash) + getIv().hashCode();
+      hash = (37 * hash) + PHONE_FIELD_NUMBER;
+      hash = (53 * hash) + getPhone().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -1472,7 +2016,11 @@ public final class MiniProgram {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        code_ = "";
+        rawData_ = "";
+        signature_ = "";
+        encryptedData_ = "";
+        iv_ = "";
+        phone_ = "";
         return this;
       }
 
@@ -1507,7 +2055,19 @@ public final class MiniProgram {
       private void buildPartial0(hestia.mini_program.MiniProgram.UserInfoParams result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.code_ = code_;
+          result.rawData_ = rawData_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.signature_ = signature_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.encryptedData_ = encryptedData_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.iv_ = iv_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.phone_ = phone_;
         }
       }
 
@@ -1555,9 +2115,29 @@ public final class MiniProgram {
 
       public Builder mergeFrom(hestia.mini_program.MiniProgram.UserInfoParams other) {
         if (other == hestia.mini_program.MiniProgram.UserInfoParams.getDefaultInstance()) return this;
-        if (!other.getCode().isEmpty()) {
-          code_ = other.code_;
+        if (!other.getRawData().isEmpty()) {
+          rawData_ = other.rawData_;
           bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getSignature().isEmpty()) {
+          signature_ = other.signature_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getEncryptedData().isEmpty()) {
+          encryptedData_ = other.encryptedData_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (!other.getIv().isEmpty()) {
+          iv_ = other.iv_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
+        if (!other.getPhone().isEmpty()) {
+          phone_ = other.phone_;
+          bitField0_ |= 0x00000010;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -1587,10 +2167,30 @@ public final class MiniProgram {
                 done = true;
                 break;
               case 10: {
-                code_ = input.readStringRequireUtf8();
+                rawData_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
+              case 18: {
+                signature_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                encryptedData_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 34: {
+                iv_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
+              case 42: {
+                phone_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 42
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1608,74 +2208,362 @@ public final class MiniProgram {
       }
       private int bitField0_;
 
-      private java.lang.Object code_ = "";
+      private java.lang.Object rawData_ = "";
       /**
-       * <code>string Code = 1;</code>
-       * @return The code.
+       * <code>string raw_data = 1;</code>
+       * @return The rawData.
        */
-      public java.lang.String getCode() {
-        java.lang.Object ref = code_;
+      public java.lang.String getRawData() {
+        java.lang.Object ref = rawData_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          code_ = s;
+          rawData_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
         }
       }
       /**
-       * <code>string Code = 1;</code>
-       * @return The bytes for code.
+       * <code>string raw_data = 1;</code>
+       * @return The bytes for rawData.
        */
       public com.google.protobuf.ByteString
-          getCodeBytes() {
-        java.lang.Object ref = code_;
+          getRawDataBytes() {
+        java.lang.Object ref = rawData_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          code_ = b;
+          rawData_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
         }
       }
       /**
-       * <code>string Code = 1;</code>
-       * @param value The code to set.
+       * <code>string raw_data = 1;</code>
+       * @param value The rawData to set.
        * @return This builder for chaining.
        */
-      public Builder setCode(
+      public Builder setRawData(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        code_ = value;
+        rawData_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>string Code = 1;</code>
+       * <code>string raw_data = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCode() {
-        code_ = getDefaultInstance().getCode();
+      public Builder clearRawData() {
+        rawData_ = getDefaultInstance().getRawData();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
       /**
-       * <code>string Code = 1;</code>
-       * @param value The bytes for code to set.
+       * <code>string raw_data = 1;</code>
+       * @param value The bytes for rawData to set.
        * @return This builder for chaining.
        */
-      public Builder setCodeBytes(
+      public Builder setRawDataBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        code_ = value;
+        rawData_ = value;
         bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object signature_ = "";
+      /**
+       * <code>string signature = 2;</code>
+       * @return The signature.
+       */
+      public java.lang.String getSignature() {
+        java.lang.Object ref = signature_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          signature_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string signature = 2;</code>
+       * @return The bytes for signature.
+       */
+      public com.google.protobuf.ByteString
+          getSignatureBytes() {
+        java.lang.Object ref = signature_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          signature_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string signature = 2;</code>
+       * @param value The signature to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSignature(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        signature_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string signature = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSignature() {
+        signature_ = getDefaultInstance().getSignature();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string signature = 2;</code>
+       * @param value The bytes for signature to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSignatureBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        signature_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object encryptedData_ = "";
+      /**
+       * <code>string encrypted_data = 3;</code>
+       * @return The encryptedData.
+       */
+      public java.lang.String getEncryptedData() {
+        java.lang.Object ref = encryptedData_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          encryptedData_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string encrypted_data = 3;</code>
+       * @return The bytes for encryptedData.
+       */
+      public com.google.protobuf.ByteString
+          getEncryptedDataBytes() {
+        java.lang.Object ref = encryptedData_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          encryptedData_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string encrypted_data = 3;</code>
+       * @param value The encryptedData to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEncryptedData(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        encryptedData_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string encrypted_data = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEncryptedData() {
+        encryptedData_ = getDefaultInstance().getEncryptedData();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string encrypted_data = 3;</code>
+       * @param value The bytes for encryptedData to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEncryptedDataBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        encryptedData_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object iv_ = "";
+      /**
+       * <code>string iv = 4;</code>
+       * @return The iv.
+       */
+      public java.lang.String getIv() {
+        java.lang.Object ref = iv_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          iv_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string iv = 4;</code>
+       * @return The bytes for iv.
+       */
+      public com.google.protobuf.ByteString
+          getIvBytes() {
+        java.lang.Object ref = iv_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          iv_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string iv = 4;</code>
+       * @param value The iv to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIv(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        iv_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string iv = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIv() {
+        iv_ = getDefaultInstance().getIv();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string iv = 4;</code>
+       * @param value The bytes for iv to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIvBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        iv_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object phone_ = "";
+      /**
+       * <code>string phone = 5;</code>
+       * @return The phone.
+       */
+      public java.lang.String getPhone() {
+        java.lang.Object ref = phone_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          phone_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string phone = 5;</code>
+       * @return The bytes for phone.
+       */
+      public com.google.protobuf.ByteString
+          getPhoneBytes() {
+        java.lang.Object ref = phone_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          phone_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string phone = 5;</code>
+       * @param value The phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhone(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        phone_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string phone = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPhone() {
+        phone_ = getDefaultInstance().getPhone();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string phone = 5;</code>
+       * @param value The bytes for phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhoneBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        phone_ = value;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -1770,17 +2658,20 @@ public final class MiniProgram {
       "\n&hestia/mini_program/mini_program.proto" +
       "\022\023hestia.mini_program\032)data/TResidentHea" +
       "lthRecordsUserInfo.proto\032\034google/api/ann" +
-      "otations.proto\"\033\n\013LoginParams\022\014\n\004Code\030\001 " +
-      "\001(\t\".\n\rLoginResponse\022\r\n\005token\030\001 \001(\t\022\016\n\006e" +
-      "xpire\030\002 \001(\003\"\036\n\016UserInfoParams\022\014\n\004Code\030\001 " +
-      "\001(\t2\347\001\n\022MiniProgramService\022`\n\005Login\022 .he" +
-      "stia.mini_program.LoginParams\032\".hestia.m" +
-      "ini_program.LoginResponse\"\021\202\323\344\223\002\013\022\t/v1/l" +
-      "ogin\022o\n\010UserInfo\022#.hestia.mini_program.U" +
-      "serInfoParams\032,.data.medical.TResidentHe" +
-      "althRecordsUserInfo\"\020\202\323\344\223\002\n\022\010/v1/userB7Z" +
-      "5gitlab.yzygs.com/physician/idl/go/hesti" +
-      "a/mini_programb\006proto3"
+      "otations.proto\"4\n\013LoginParams\022\021\n\tauth_co" +
+      "de\030\001 \001(\t\022\022\n\nphone_code\030\002 \001(\t\"=\n\rLoginRes" +
+      "ponse\022\r\n\005token\030\001 \001(\t\022\016\n\006expire\030\002 \001(\003\022\r\n\005" +
+      "phone\030\003 \001(\t\"h\n\016UserInfoParams\022\020\n\010raw_dat" +
+      "a\030\001 \001(\t\022\021\n\tsignature\030\002 \001(\t\022\026\n\016encrypted_" +
+      "data\030\003 \001(\t\022\n\n\002iv\030\004 \001(\t\022\r\n\005phone\030\005 \001(\t2\347\001" +
+      "\n\022MiniProgramService\022`\n\005Login\022 .hestia.m" +
+      "ini_program.LoginParams\032\".hestia.mini_pr" +
+      "ogram.LoginResponse\"\021\202\323\344\223\002\013\022\t/v1/login\022o" +
+      "\n\010UserInfo\022#.hestia.mini_program.UserInf" +
+      "oParams\032,.data.medical.TResidentHealthRe" +
+      "cordsUserInfo\"\020\202\323\344\223\002\n\022\010/v1/userB7Z5gitla" +
+      "b.yzygs.com/physician/idl/go/hestia/mini" +
+      "_programb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1793,19 +2684,19 @@ public final class MiniProgram {
     internal_static_hestia_mini_program_LoginParams_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_hestia_mini_program_LoginParams_descriptor,
-        new java.lang.String[] { "Code", });
+        new java.lang.String[] { "AuthCode", "PhoneCode", });
     internal_static_hestia_mini_program_LoginResponse_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_hestia_mini_program_LoginResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_hestia_mini_program_LoginResponse_descriptor,
-        new java.lang.String[] { "Token", "Expire", });
+        new java.lang.String[] { "Token", "Expire", "Phone", });
     internal_static_hestia_mini_program_UserInfoParams_descriptor =
       getDescriptor().getMessageTypes().get(2);
     internal_static_hestia_mini_program_UserInfoParams_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_hestia_mini_program_UserInfoParams_descriptor,
-        new java.lang.String[] { "Code", });
+        new java.lang.String[] { "RawData", "Signature", "EncryptedData", "Iv", "Phone", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

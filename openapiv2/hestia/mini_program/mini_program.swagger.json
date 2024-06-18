@@ -36,7 +36,13 @@
         },
         "parameters": [
           {
-            "name": "Code",
+            "name": "auth_code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "phone_code",
             "in": "query",
             "required": false,
             "type": "string"
@@ -67,7 +73,31 @@
         },
         "parameters": [
           {
-            "name": "Code",
+            "name": "raw_data",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "signature",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "encrypted_data",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "iv",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "phone",
             "in": "query",
             "required": false,
             "type": "string"
@@ -281,6 +311,9 @@
         "expire": {
           "type": "string",
           "format": "int64"
+        },
+        "phone": {
+          "type": "string"
         }
       }
     },

@@ -8259,7 +8259,13 @@
 				"parameters": [
 					{
 						"in": "query",
-						"name": "Code",
+						"name": "auth_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"in": "query",
+						"name": "phone_code",
 						"required": false,
 						"type": "string"
 					}
@@ -13944,7 +13950,31 @@
 				"parameters": [
 					{
 						"in": "query",
-						"name": "Code",
+						"name": "raw_data",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"in": "query",
+						"name": "signature",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"in": "query",
+						"name": "encrypted_data",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"in": "query",
+						"name": "iv",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"in": "query",
+						"name": "phone",
 						"required": false,
 						"type": "string"
 					}
@@ -31353,6 +31383,9 @@
 			"properties": {
 				"expire": {
 					"format": "int64",
+					"type": "string"
+				},
+				"phone": {
 					"type": "string"
 				},
 				"token": {

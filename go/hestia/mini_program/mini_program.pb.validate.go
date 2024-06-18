@@ -57,7 +57,9 @@ func (m *LoginParams) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Code
+	// no validation rules for AuthCode
+
+	// no validation rules for PhoneCode
 
 	if len(errors) > 0 {
 		return LoginParamsMultiError(errors)
@@ -162,6 +164,8 @@ func (m *LoginResponse) validate(all bool) error {
 
 	// no validation rules for Expire
 
+	// no validation rules for Phone
+
 	if len(errors) > 0 {
 		return LoginResponseMultiError(errors)
 	}
@@ -262,7 +266,15 @@ func (m *UserInfoParams) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Code
+	// no validation rules for RawData
+
+	// no validation rules for Signature
+
+	// no validation rules for EncryptedData
+
+	// no validation rules for Iv
+
+	// no validation rules for Phone
 
 	if len(errors) > 0 {
 		return UserInfoParamsMultiError(errors)
