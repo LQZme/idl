@@ -1674,7 +1674,7 @@
                   "type": "string",
                   "title": "文化程度编码GB/T4658"
                 },
-                "birth_place": {
+                "birthPlace": {
                   "type": "string",
                   "title": "出生地"
                 },
@@ -1682,19 +1682,19 @@
                   "type": "string",
                   "title": "籍贯"
                 },
-                "current_address": {
+                "currentAddress": {
                   "type": "string",
                   "title": "现地址"
                 },
-                "current_address_add": {
+                "currentAddressAdd": {
                   "type": "string",
                   "title": "现地址(补充)"
                 },
-                "hometown_address": {
+                "hometownAddress": {
                   "type": "string",
                   "title": "户籍地址"
                 },
-                "hometown_address_add": {
+                "hometownAddressAdd": {
                   "type": "string",
                   "title": "户籍地址（补充）"
                 },
@@ -3775,7 +3775,7 @@
           "type": "string",
           "title": "文化程度编码GB/T4658"
         },
-        "birth_place": {
+        "birthPlace": {
           "type": "string",
           "title": "出生地"
         },
@@ -3783,19 +3783,19 @@
           "type": "string",
           "title": "籍贯"
         },
-        "current_address": {
+        "currentAddress": {
           "type": "string",
           "title": "现地址"
         },
-        "current_address_add": {
+        "currentAddressAdd": {
           "type": "string",
           "title": "现地址(补充)"
         },
-        "hometown_address": {
+        "hometownAddress": {
           "type": "string",
           "title": "户籍地址"
         },
-        "hometown_address_add": {
+        "hometownAddressAdd": {
           "type": "string",
           "title": "户籍地址（补充）"
         },
@@ -5080,7 +5080,7 @@
           "type": "string",
           "title": "文化程度编码GB/T4658"
         },
-        "birth_place": {
+        "birthPlace": {
           "type": "string",
           "title": "出生地"
         },
@@ -5088,19 +5088,19 @@
           "type": "string",
           "title": "籍贯"
         },
-        "current_address": {
+        "currentAddress": {
           "type": "string",
           "title": "现地址"
         },
-        "current_address_add": {
+        "currentAddressAdd": {
           "type": "string",
           "title": "现地址(补充)"
         },
-        "hometown_address": {
+        "hometownAddress": {
           "type": "string",
           "title": "户籍地址"
         },
-        "hometown_address_add": {
+        "hometownAddressAdd": {
           "type": "string",
           "title": "户籍地址（补充）"
         },

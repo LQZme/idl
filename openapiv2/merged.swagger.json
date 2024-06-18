@@ -2692,7 +2692,7 @@
 									"title": "建档者姓名",
 									"type": "string"
 								},
-								"birth_place": {
+								"birthPlace": {
 									"title": "出生地",
 									"type": "string"
 								},
@@ -2724,11 +2724,11 @@
 									"title": "县(区)",
 									"type": "string"
 								},
-								"current_address": {
+								"currentAddress": {
 									"title": "现地址",
 									"type": "string"
 								},
-								"current_address_add": {
+								"currentAddressAdd": {
 									"title": "现地址(补充)",
 									"type": "string"
 								},
@@ -2760,11 +2760,11 @@
 									"title": "籍贯",
 									"type": "string"
 								},
-								"hometown_address": {
+								"hometownAddress": {
 									"title": "户籍地址",
 									"type": "string"
 								},
-								"hometown_address_add": {
+								"hometownAddressAdd": {
 									"title": "户籍地址（补充）",
 									"type": "string"
 								},
@@ -23047,7 +23047,7 @@
 					"title": "建档者姓名",
 					"type": "string"
 				},
-				"birth_place": {
+				"birthPlace": {
 					"title": "出生地",
 					"type": "string"
 				},
@@ -23079,11 +23079,11 @@
 					"title": "县(区)",
 					"type": "string"
 				},
-				"current_address": {
+				"currentAddress": {
 					"title": "现地址",
 					"type": "string"
 				},
-				"current_address_add": {
+				"currentAddressAdd": {
 					"title": "现地址(补充)",
 					"type": "string"
 				},
@@ -23115,11 +23115,11 @@
 					"title": "籍贯",
 					"type": "string"
 				},
-				"hometown_address": {
+				"hometownAddress": {
 					"title": "户籍地址",
 					"type": "string"
 				},
-				"hometown_address_add": {
+				"hometownAddressAdd": {
 					"title": "户籍地址（补充）",
 					"type": "string"
 				},
@@ -27375,7 +27375,7 @@
 					"title": "建档者姓名",
 					"type": "string"
 				},
-				"birth_place": {
+				"birthPlace": {
 					"title": "出生地",
 					"type": "string"
 				},
@@ -27411,11 +27411,11 @@
 					"title": "创建时间",
 					"type": "string"
 				},
-				"current_address": {
+				"currentAddress": {
 					"title": "现地址",
 					"type": "string"
 				},
-				"current_address_add": {
+				"currentAddressAdd": {
 					"title": "现地址(补充)",
 					"type": "string"
 				},
@@ -27447,11 +27447,11 @@
 					"title": "籍贯",
 					"type": "string"
 				},
-				"hometown_address": {
+				"hometownAddress": {
 					"title": "户籍地址",
 					"type": "string"
 				},
-				"hometown_address_add": {
+				"hometownAddressAdd": {
 					"title": "户籍地址（补充）",
 					"type": "string"
 				},
@@ -30650,7 +30650,7 @@
 					"title": "建档者姓名",
 					"type": "string"
 				},
-				"birth_place": {
+				"birthPlace": {
 					"title": "出生地",
 					"type": "string"
 				},
@@ -30682,11 +30682,11 @@
 					"title": "县(区)",
 					"type": "string"
 				},
-				"current_address": {
+				"currentAddress": {
 					"title": "现地址",
 					"type": "string"
 				},
-				"current_address_add": {
+				"currentAddressAdd": {
 					"title": "现地址(补充)",
 					"type": "string"
 				},
@@ -30718,11 +30718,11 @@
 					"title": "籍贯",
 					"type": "string"
 				},
-				"hometown_address": {
+				"hometownAddress": {
 					"title": "户籍地址",
 					"type": "string"
 				},
-				"hometown_address_add": {
+				"hometownAddressAdd": {
 					"title": "户籍地址（补充）",
 					"type": "string"
 				},
