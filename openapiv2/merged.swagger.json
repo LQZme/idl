@@ -4285,7 +4285,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/consultation_roomConsultationRoomInfo"
+							"$ref": "#/definitions/consultation_roomConsultationRoom"
 						}
 					}
 				],
@@ -4293,7 +4293,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/consultation_roomConsultationRoomInfo"
+							"$ref": "#/definitions/consultation_roomConsultationRoom"
 						}
 					},
 					"default": {
@@ -4316,7 +4316,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/consultation_roomConsultationRoomInfo"
+							"$ref": "#/definitions/consultation_roomConsultationRoom"
 						}
 					}
 				],
@@ -4324,7 +4324,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/consultation_roomConsultationRoomInfo"
+							"$ref": "#/definitions/consultation_roomConsultationRoom"
 						}
 					},
 					"default": {
@@ -4397,6 +4397,20 @@
 						"description": "机构code",
 						"in": "query",
 						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page_size",
 						"required": false,
 						"type": "string"
 					}
@@ -16183,11 +16197,15 @@
 					"format": "int64",
 					"title": "诊室状态 （1:启用；2:停用）",
 					"type": "string"
+				},
+				"updater": {
+					"title": "更新人",
+					"type": "string"
 				}
 			},
 			"type": "object"
 		},
-		"consultation_roomConsultationRoomInfo": {
+		"consultation_roomConsultationRoom": {
 			"properties": {
 				"create_time": {
 					"title": "创建时间",
@@ -16231,11 +16249,15 @@
 			"properties": {
 				"list": {
 					"items": {
-						"$ref": "#/definitions/consultation_roomConsultationRoomInfo",
+						"$ref": "#/definitions/consultation_roomConsultationRoom",
 						"type": "object"
 					},
 					"title": "诊室列表",
 					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"type": "string"
 				}
 			},
 			"type": "object"

@@ -102,7 +102,7 @@ func local_request_ConsultationRoomService_ChangeStatus_0(ctx context.Context, m
 }
 
 func request_ConsultationRoomService_Create_0(ctx context.Context, marshaler runtime.Marshaler, client ConsultationRoomServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq ConsultationRoomInfo
+	var protoReq ConsultationRoom
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -119,7 +119,7 @@ func request_ConsultationRoomService_Create_0(ctx context.Context, marshaler run
 }
 
 func local_request_ConsultationRoomService_Create_0(ctx context.Context, marshaler runtime.Marshaler, server ConsultationRoomServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq ConsultationRoomInfo
+	var protoReq ConsultationRoom
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -136,7 +136,7 @@ func local_request_ConsultationRoomService_Create_0(ctx context.Context, marshal
 }
 
 func request_ConsultationRoomService_Update_0(ctx context.Context, marshaler runtime.Marshaler, client ConsultationRoomServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq ConsultationRoomInfo
+	var protoReq ConsultationRoom
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -153,7 +153,7 @@ func request_ConsultationRoomService_Update_0(ctx context.Context, marshaler run
 }
 
 func local_request_ConsultationRoomService_Update_0(ctx context.Context, marshaler runtime.Marshaler, server ConsultationRoomServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq ConsultationRoomInfo
+	var protoReq ConsultationRoom
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)

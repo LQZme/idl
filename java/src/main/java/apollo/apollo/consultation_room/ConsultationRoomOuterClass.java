@@ -14,8 +14,8 @@ public final class ConsultationRoomOuterClass {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
-  public interface ConsultationRoomInfoOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:apollo.consultation_room.ConsultationRoomInfo)
+  public interface ConsultationRoomOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.consultation_room.ConsultationRoom)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -163,18 +163,18 @@ public final class ConsultationRoomOuterClass {
    * 诊室表
    * </pre>
    *
-   * Protobuf type {@code apollo.consultation_room.ConsultationRoomInfo}
+   * Protobuf type {@code apollo.consultation_room.ConsultationRoom}
    */
-  public static final class ConsultationRoomInfo extends
+  public static final class ConsultationRoom extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:apollo.consultation_room.ConsultationRoomInfo)
-      ConsultationRoomInfoOrBuilder {
+      // @@protoc_insertion_point(message_implements:apollo.consultation_room.ConsultationRoom)
+      ConsultationRoomOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use ConsultationRoomInfo.newBuilder() to construct.
-    private ConsultationRoomInfo(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use ConsultationRoom.newBuilder() to construct.
+    private ConsultationRoom(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private ConsultationRoomInfo() {
+    private ConsultationRoom() {
       roomName_ = "";
       mechanismCode_ = "";
       creator_ = "";
@@ -187,20 +187,20 @@ public final class ConsultationRoomOuterClass {
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new ConsultationRoomInfo();
+      return new ConsultationRoom();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return apollo.consultation_room.ConsultationRoomOuterClass.internal_static_apollo_consultation_room_ConsultationRoomInfo_descriptor;
+      return apollo.consultation_room.ConsultationRoomOuterClass.internal_static_apollo_consultation_room_ConsultationRoom_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return apollo.consultation_room.ConsultationRoomOuterClass.internal_static_apollo_consultation_room_ConsultationRoomInfo_fieldAccessorTable
+      return apollo.consultation_room.ConsultationRoomOuterClass.internal_static_apollo_consultation_room_ConsultationRoom_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo.class, apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo.Builder.class);
+              apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom.class, apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom.Builder.class);
     }
 
     public static final int ID_FIELD_NUMBER = 1;
@@ -598,10 +598,10 @@ public final class ConsultationRoomOuterClass {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo)) {
+      if (!(obj instanceof apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom)) {
         return super.equals(obj);
       }
-      apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo other = (apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo) obj;
+      apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom other = (apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom) obj;
 
       if (getId()
           != other.getId()) return false;
@@ -653,44 +653,44 @@ public final class ConsultationRoomOuterClass {
       return hash;
     }
 
-    public static apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo parseFrom(
+    public static apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo parseFrom(
+    public static apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo parseFrom(
+    public static apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo parseFrom(
+    public static apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo parseFrom(byte[] data)
+    public static apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo parseFrom(
+    public static apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo parseFrom(java.io.InputStream input)
+    public static apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo parseFrom(
+    public static apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -698,26 +698,26 @@ public final class ConsultationRoomOuterClass {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo parseDelimitedFrom(java.io.InputStream input)
+    public static apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo parseDelimitedFrom(
+    public static apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo parseFrom(
+    public static apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo parseFrom(
+    public static apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -730,7 +730,7 @@ public final class ConsultationRoomOuterClass {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo prototype) {
+    public static Builder newBuilder(apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -750,26 +750,26 @@ public final class ConsultationRoomOuterClass {
      * 诊室表
      * </pre>
      *
-     * Protobuf type {@code apollo.consultation_room.ConsultationRoomInfo}
+     * Protobuf type {@code apollo.consultation_room.ConsultationRoom}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:apollo.consultation_room.ConsultationRoomInfo)
-        apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfoOrBuilder {
+        // @@protoc_insertion_point(builder_implements:apollo.consultation_room.ConsultationRoom)
+        apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return apollo.consultation_room.ConsultationRoomOuterClass.internal_static_apollo_consultation_room_ConsultationRoomInfo_descriptor;
+        return apollo.consultation_room.ConsultationRoomOuterClass.internal_static_apollo_consultation_room_ConsultationRoom_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return apollo.consultation_room.ConsultationRoomOuterClass.internal_static_apollo_consultation_room_ConsultationRoomInfo_fieldAccessorTable
+        return apollo.consultation_room.ConsultationRoomOuterClass.internal_static_apollo_consultation_room_ConsultationRoom_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo.class, apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo.Builder.class);
+                apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom.class, apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom.Builder.class);
       }
 
-      // Construct using apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo.newBuilder()
+      // Construct using apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom.newBuilder()
       private Builder() {
 
       }
@@ -797,17 +797,17 @@ public final class ConsultationRoomOuterClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return apollo.consultation_room.ConsultationRoomOuterClass.internal_static_apollo_consultation_room_ConsultationRoomInfo_descriptor;
+        return apollo.consultation_room.ConsultationRoomOuterClass.internal_static_apollo_consultation_room_ConsultationRoom_descriptor;
       }
 
       @java.lang.Override
-      public apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo getDefaultInstanceForType() {
-        return apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo.getDefaultInstance();
+      public apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom getDefaultInstanceForType() {
+        return apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom.getDefaultInstance();
       }
 
       @java.lang.Override
-      public apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo build() {
-        apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo result = buildPartial();
+      public apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom build() {
+        apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -815,14 +815,14 @@ public final class ConsultationRoomOuterClass {
       }
 
       @java.lang.Override
-      public apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo buildPartial() {
-        apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo result = new apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo(this);
+      public apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom buildPartial() {
+        apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom result = new apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo result) {
+      private void buildPartial0(apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.id_ = id_;
@@ -884,16 +884,16 @@ public final class ConsultationRoomOuterClass {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo) {
-          return mergeFrom((apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo)other);
+        if (other instanceof apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom) {
+          return mergeFrom((apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo other) {
-        if (other == apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo.getDefaultInstance()) return this;
+      public Builder mergeFrom(apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom other) {
+        if (other == apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom.getDefaultInstance()) return this;
         if (other.getId() != 0L) {
           setId(other.getId());
         }
@@ -1665,23 +1665,23 @@ public final class ConsultationRoomOuterClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:apollo.consultation_room.ConsultationRoomInfo)
+      // @@protoc_insertion_point(builder_scope:apollo.consultation_room.ConsultationRoom)
     }
 
-    // @@protoc_insertion_point(class_scope:apollo.consultation_room.ConsultationRoomInfo)
-    private static final apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:apollo.consultation_room.ConsultationRoom)
+    private static final apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo();
+      DEFAULT_INSTANCE = new apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom();
     }
 
-    public static apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo getDefaultInstance() {
+    public static apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<ConsultationRoomInfo>
-        PARSER = new com.google.protobuf.AbstractParser<ConsultationRoomInfo>() {
+    private static final com.google.protobuf.Parser<ConsultationRoom>
+        PARSER = new com.google.protobuf.AbstractParser<ConsultationRoom>() {
       @java.lang.Override
-      public ConsultationRoomInfo parsePartialFrom(
+      public ConsultationRoom parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -1700,17 +1700,17 @@ public final class ConsultationRoomOuterClass {
       }
     };
 
-    public static com.google.protobuf.Parser<ConsultationRoomInfo> parser() {
+    public static com.google.protobuf.Parser<ConsultationRoom> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<ConsultationRoomInfo> getParserForType() {
+    public com.google.protobuf.Parser<ConsultationRoom> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo getDefaultInstanceForType() {
+    public apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -1769,6 +1769,18 @@ public final class ConsultationRoomOuterClass {
      */
     com.google.protobuf.ByteString
         getMechanismCodeBytes();
+
+    /**
+     * <code>int64 page = 4;</code>
+     * @return The page.
+     */
+    long getPage();
+
+    /**
+     * <code>int64 page_size = 5;</code>
+     * @return The pageSize.
+     */
+    long getPageSize();
   }
   /**
    * Protobuf type {@code apollo.consultation_room.ListRoomRequest}
@@ -1916,6 +1928,28 @@ public final class ConsultationRoomOuterClass {
       }
     }
 
+    public static final int PAGE_FIELD_NUMBER = 4;
+    private long page_ = 0L;
+    /**
+     * <code>int64 page = 4;</code>
+     * @return The page.
+     */
+    @java.lang.Override
+    public long getPage() {
+      return page_;
+    }
+
+    public static final int PAGE_SIZE_FIELD_NUMBER = 5;
+    private long pageSize_ = 0L;
+    /**
+     * <code>int64 page_size = 5;</code>
+     * @return The pageSize.
+     */
+    @java.lang.Override
+    public long getPageSize() {
+      return pageSize_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -1939,6 +1973,12 @@ public final class ConsultationRoomOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, mechanismCode_);
       }
+      if (page_ != 0L) {
+        output.writeInt64(4, page_);
+      }
+      if (pageSize_ != 0L) {
+        output.writeInt64(5, pageSize_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -1957,6 +1997,14 @@ public final class ConsultationRoomOuterClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, mechanismCode_);
+      }
+      if (page_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(4, page_);
+      }
+      if (pageSize_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(5, pageSize_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -1979,6 +2027,10 @@ public final class ConsultationRoomOuterClass {
           != other.getRoomStatus()) return false;
       if (!getMechanismCode()
           .equals(other.getMechanismCode())) return false;
+      if (getPage()
+          != other.getPage()) return false;
+      if (getPageSize()
+          != other.getPageSize()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1996,6 +2048,12 @@ public final class ConsultationRoomOuterClass {
       hash = (53 * hash) + getRoomStatus();
       hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getMechanismCode().hashCode();
+      hash = (37 * hash) + PAGE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getPage());
+      hash = (37 * hash) + PAGE_SIZE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getPageSize());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -2130,6 +2188,8 @@ public final class ConsultationRoomOuterClass {
         roomName_ = "";
         roomStatus_ = 0;
         mechanismCode_ = "";
+        page_ = 0L;
+        pageSize_ = 0L;
         return this;
       }
 
@@ -2171,6 +2231,12 @@ public final class ConsultationRoomOuterClass {
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.mechanismCode_ = mechanismCode_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.page_ = page_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.pageSize_ = pageSize_;
         }
       }
 
@@ -2231,6 +2297,12 @@ public final class ConsultationRoomOuterClass {
           bitField0_ |= 0x00000004;
           onChanged();
         }
+        if (other.getPage() != 0L) {
+          setPage(other.getPage());
+        }
+        if (other.getPageSize() != 0L) {
+          setPageSize(other.getPageSize());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -2272,6 +2344,16 @@ public final class ConsultationRoomOuterClass {
                 bitField0_ |= 0x00000004;
                 break;
               } // case 26
+              case 32: {
+                page_ = input.readInt64();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 32
+              case 40: {
+                pageSize_ = input.readInt64();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 40
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2516,6 +2598,70 @@ public final class ConsultationRoomOuterClass {
         onChanged();
         return this;
       }
+
+      private long page_ ;
+      /**
+       * <code>int64 page = 4;</code>
+       * @return The page.
+       */
+      @java.lang.Override
+      public long getPage() {
+        return page_;
+      }
+      /**
+       * <code>int64 page = 4;</code>
+       * @param value The page to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPage(long value) {
+
+        page_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 page = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPage() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        page_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long pageSize_ ;
+      /**
+       * <code>int64 page_size = 5;</code>
+       * @return The pageSize.
+       */
+      @java.lang.Override
+      public long getPageSize() {
+        return pageSize_;
+      }
+      /**
+       * <code>int64 page_size = 5;</code>
+       * @param value The pageSize to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPageSize(long value) {
+
+        pageSize_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 page_size = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPageSize() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        pageSize_ = 0L;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -2585,28 +2731,34 @@ public final class ConsultationRoomOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>int64 total = 1;</code>
+     * @return The total.
+     */
+    long getTotal();
+
+    /**
      * <pre>
      *诊室列表
      * </pre>
      *
-     * <code>repeated .apollo.consultation_room.ConsultationRoomInfo list = 1;</code>
+     * <code>repeated .apollo.consultation_room.ConsultationRoom list = 2;</code>
      */
-    java.util.List<apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo> 
+    java.util.List<apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom> 
         getListList();
     /**
      * <pre>
      *诊室列表
      * </pre>
      *
-     * <code>repeated .apollo.consultation_room.ConsultationRoomInfo list = 1;</code>
+     * <code>repeated .apollo.consultation_room.ConsultationRoom list = 2;</code>
      */
-    apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo getList(int index);
+    apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom getList(int index);
     /**
      * <pre>
      *诊室列表
      * </pre>
      *
-     * <code>repeated .apollo.consultation_room.ConsultationRoomInfo list = 1;</code>
+     * <code>repeated .apollo.consultation_room.ConsultationRoom list = 2;</code>
      */
     int getListCount();
     /**
@@ -2614,18 +2766,18 @@ public final class ConsultationRoomOuterClass {
      *诊室列表
      * </pre>
      *
-     * <code>repeated .apollo.consultation_room.ConsultationRoomInfo list = 1;</code>
+     * <code>repeated .apollo.consultation_room.ConsultationRoom list = 2;</code>
      */
-    java.util.List<? extends apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfoOrBuilder> 
+    java.util.List<? extends apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomOrBuilder> 
         getListOrBuilderList();
     /**
      * <pre>
      *诊室列表
      * </pre>
      *
-     * <code>repeated .apollo.consultation_room.ConsultationRoomInfo list = 1;</code>
+     * <code>repeated .apollo.consultation_room.ConsultationRoom list = 2;</code>
      */
-    apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfoOrBuilder getListOrBuilder(
+    apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomOrBuilder getListOrBuilder(
         int index);
   }
   /**
@@ -2664,18 +2816,29 @@ public final class ConsultationRoomOuterClass {
               apollo.consultation_room.ConsultationRoomOuterClass.ListRoomResponse.class, apollo.consultation_room.ConsultationRoomOuterClass.ListRoomResponse.Builder.class);
     }
 
-    public static final int LIST_FIELD_NUMBER = 1;
+    public static final int TOTAL_FIELD_NUMBER = 1;
+    private long total_ = 0L;
+    /**
+     * <code>int64 total = 1;</code>
+     * @return The total.
+     */
+    @java.lang.Override
+    public long getTotal() {
+      return total_;
+    }
+
+    public static final int LIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private java.util.List<apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo> list_;
+    private java.util.List<apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom> list_;
     /**
      * <pre>
      *诊室列表
      * </pre>
      *
-     * <code>repeated .apollo.consultation_room.ConsultationRoomInfo list = 1;</code>
+     * <code>repeated .apollo.consultation_room.ConsultationRoom list = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo> getListList() {
+    public java.util.List<apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom> getListList() {
       return list_;
     }
     /**
@@ -2683,10 +2846,10 @@ public final class ConsultationRoomOuterClass {
      *诊室列表
      * </pre>
      *
-     * <code>repeated .apollo.consultation_room.ConsultationRoomInfo list = 1;</code>
+     * <code>repeated .apollo.consultation_room.ConsultationRoom list = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfoOrBuilder> 
+    public java.util.List<? extends apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomOrBuilder> 
         getListOrBuilderList() {
       return list_;
     }
@@ -2695,7 +2858,7 @@ public final class ConsultationRoomOuterClass {
      *诊室列表
      * </pre>
      *
-     * <code>repeated .apollo.consultation_room.ConsultationRoomInfo list = 1;</code>
+     * <code>repeated .apollo.consultation_room.ConsultationRoom list = 2;</code>
      */
     @java.lang.Override
     public int getListCount() {
@@ -2706,10 +2869,10 @@ public final class ConsultationRoomOuterClass {
      *诊室列表
      * </pre>
      *
-     * <code>repeated .apollo.consultation_room.ConsultationRoomInfo list = 1;</code>
+     * <code>repeated .apollo.consultation_room.ConsultationRoom list = 2;</code>
      */
     @java.lang.Override
-    public apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo getList(int index) {
+    public apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom getList(int index) {
       return list_.get(index);
     }
     /**
@@ -2717,10 +2880,10 @@ public final class ConsultationRoomOuterClass {
      *诊室列表
      * </pre>
      *
-     * <code>repeated .apollo.consultation_room.ConsultationRoomInfo list = 1;</code>
+     * <code>repeated .apollo.consultation_room.ConsultationRoom list = 2;</code>
      */
     @java.lang.Override
-    public apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfoOrBuilder getListOrBuilder(
+    public apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomOrBuilder getListOrBuilder(
         int index) {
       return list_.get(index);
     }
@@ -2739,8 +2902,11 @@ public final class ConsultationRoomOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (total_ != 0L) {
+        output.writeInt64(1, total_);
+      }
       for (int i = 0; i < list_.size(); i++) {
-        output.writeMessage(1, list_.get(i));
+        output.writeMessage(2, list_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -2751,9 +2917,13 @@ public final class ConsultationRoomOuterClass {
       if (size != -1) return size;
 
       size = 0;
+      if (total_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(1, total_);
+      }
       for (int i = 0; i < list_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, list_.get(i));
+          .computeMessageSize(2, list_.get(i));
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -2770,6 +2940,8 @@ public final class ConsultationRoomOuterClass {
       }
       apollo.consultation_room.ConsultationRoomOuterClass.ListRoomResponse other = (apollo.consultation_room.ConsultationRoomOuterClass.ListRoomResponse) obj;
 
+      if (getTotal()
+          != other.getTotal()) return false;
       if (!getListList()
           .equals(other.getListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -2783,6 +2955,9 @@ public final class ConsultationRoomOuterClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + TOTAL_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getTotal());
       if (getListCount() > 0) {
         hash = (37 * hash) + LIST_FIELD_NUMBER;
         hash = (53 * hash) + getListList().hashCode();
@@ -2918,13 +3093,14 @@ public final class ConsultationRoomOuterClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        total_ = 0L;
         if (listBuilder_ == null) {
           list_ = java.util.Collections.emptyList();
         } else {
           list_ = null;
           listBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         return this;
       }
 
@@ -2959,9 +3135,9 @@ public final class ConsultationRoomOuterClass {
 
       private void buildPartialRepeatedFields(apollo.consultation_room.ConsultationRoomOuterClass.ListRoomResponse result) {
         if (listBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
+          if (((bitField0_ & 0x00000002) != 0)) {
             list_ = java.util.Collections.unmodifiableList(list_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000002);
           }
           result.list_ = list_;
         } else {
@@ -2971,6 +3147,9 @@ public final class ConsultationRoomOuterClass {
 
       private void buildPartial0(apollo.consultation_room.ConsultationRoomOuterClass.ListRoomResponse result) {
         int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.total_ = total_;
+        }
       }
 
       @java.lang.Override
@@ -3017,11 +3196,14 @@ public final class ConsultationRoomOuterClass {
 
       public Builder mergeFrom(apollo.consultation_room.ConsultationRoomOuterClass.ListRoomResponse other) {
         if (other == apollo.consultation_room.ConsultationRoomOuterClass.ListRoomResponse.getDefaultInstance()) return this;
+        if (other.getTotal() != 0L) {
+          setTotal(other.getTotal());
+        }
         if (listBuilder_ == null) {
           if (!other.list_.isEmpty()) {
             if (list_.isEmpty()) {
               list_ = other.list_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
             } else {
               ensureListIsMutable();
               list_.addAll(other.list_);
@@ -3034,7 +3216,7 @@ public final class ConsultationRoomOuterClass {
               listBuilder_.dispose();
               listBuilder_ = null;
               list_ = other.list_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
               listBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getListFieldBuilder() : null;
@@ -3069,10 +3251,15 @@ public final class ConsultationRoomOuterClass {
               case 0:
                 done = true;
                 break;
-              case 10: {
-                apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo m =
+              case 8: {
+                total_ = input.readInt64();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 18: {
+                apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom m =
                     input.readMessage(
-                        apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo.parser(),
+                        apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom.parser(),
                         extensionRegistry);
                 if (listBuilder_ == null) {
                   ensureListIsMutable();
@@ -3081,7 +3268,7 @@ public final class ConsultationRoomOuterClass {
                   listBuilder_.addMessage(m);
                 }
                 break;
-              } // case 10
+              } // case 18
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -3099,26 +3286,58 @@ public final class ConsultationRoomOuterClass {
       }
       private int bitField0_;
 
-      private java.util.List<apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo> list_ =
+      private long total_ ;
+      /**
+       * <code>int64 total = 1;</code>
+       * @return The total.
+       */
+      @java.lang.Override
+      public long getTotal() {
+        return total_;
+      }
+      /**
+       * <code>int64 total = 1;</code>
+       * @param value The total to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTotal(long value) {
+
+        total_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 total = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTotal() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        total_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.util.List<apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom> list_ =
         java.util.Collections.emptyList();
       private void ensureListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
-          list_ = new java.util.ArrayList<apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo>(list_);
-          bitField0_ |= 0x00000001;
+        if (!((bitField0_ & 0x00000002) != 0)) {
+          list_ = new java.util.ArrayList<apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom>(list_);
+          bitField0_ |= 0x00000002;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo, apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo.Builder, apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfoOrBuilder> listBuilder_;
+          apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom, apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom.Builder, apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomOrBuilder> listBuilder_;
 
       /**
        * <pre>
        *诊室列表
        * </pre>
        *
-       * <code>repeated .apollo.consultation_room.ConsultationRoomInfo list = 1;</code>
+       * <code>repeated .apollo.consultation_room.ConsultationRoom list = 2;</code>
        */
-      public java.util.List<apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo> getListList() {
+      public java.util.List<apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom> getListList() {
         if (listBuilder_ == null) {
           return java.util.Collections.unmodifiableList(list_);
         } else {
@@ -3130,7 +3349,7 @@ public final class ConsultationRoomOuterClass {
        *诊室列表
        * </pre>
        *
-       * <code>repeated .apollo.consultation_room.ConsultationRoomInfo list = 1;</code>
+       * <code>repeated .apollo.consultation_room.ConsultationRoom list = 2;</code>
        */
       public int getListCount() {
         if (listBuilder_ == null) {
@@ -3144,9 +3363,9 @@ public final class ConsultationRoomOuterClass {
        *诊室列表
        * </pre>
        *
-       * <code>repeated .apollo.consultation_room.ConsultationRoomInfo list = 1;</code>
+       * <code>repeated .apollo.consultation_room.ConsultationRoom list = 2;</code>
        */
-      public apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo getList(int index) {
+      public apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom getList(int index) {
         if (listBuilder_ == null) {
           return list_.get(index);
         } else {
@@ -3158,10 +3377,10 @@ public final class ConsultationRoomOuterClass {
        *诊室列表
        * </pre>
        *
-       * <code>repeated .apollo.consultation_room.ConsultationRoomInfo list = 1;</code>
+       * <code>repeated .apollo.consultation_room.ConsultationRoom list = 2;</code>
        */
       public Builder setList(
-          int index, apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo value) {
+          int index, apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom value) {
         if (listBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -3179,10 +3398,10 @@ public final class ConsultationRoomOuterClass {
        *诊室列表
        * </pre>
        *
-       * <code>repeated .apollo.consultation_room.ConsultationRoomInfo list = 1;</code>
+       * <code>repeated .apollo.consultation_room.ConsultationRoom list = 2;</code>
        */
       public Builder setList(
-          int index, apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo.Builder builderForValue) {
+          int index, apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom.Builder builderForValue) {
         if (listBuilder_ == null) {
           ensureListIsMutable();
           list_.set(index, builderForValue.build());
@@ -3197,9 +3416,9 @@ public final class ConsultationRoomOuterClass {
        *诊室列表
        * </pre>
        *
-       * <code>repeated .apollo.consultation_room.ConsultationRoomInfo list = 1;</code>
+       * <code>repeated .apollo.consultation_room.ConsultationRoom list = 2;</code>
        */
-      public Builder addList(apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo value) {
+      public Builder addList(apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom value) {
         if (listBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -3217,10 +3436,10 @@ public final class ConsultationRoomOuterClass {
        *诊室列表
        * </pre>
        *
-       * <code>repeated .apollo.consultation_room.ConsultationRoomInfo list = 1;</code>
+       * <code>repeated .apollo.consultation_room.ConsultationRoom list = 2;</code>
        */
       public Builder addList(
-          int index, apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo value) {
+          int index, apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom value) {
         if (listBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -3238,10 +3457,10 @@ public final class ConsultationRoomOuterClass {
        *诊室列表
        * </pre>
        *
-       * <code>repeated .apollo.consultation_room.ConsultationRoomInfo list = 1;</code>
+       * <code>repeated .apollo.consultation_room.ConsultationRoom list = 2;</code>
        */
       public Builder addList(
-          apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo.Builder builderForValue) {
+          apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom.Builder builderForValue) {
         if (listBuilder_ == null) {
           ensureListIsMutable();
           list_.add(builderForValue.build());
@@ -3256,10 +3475,10 @@ public final class ConsultationRoomOuterClass {
        *诊室列表
        * </pre>
        *
-       * <code>repeated .apollo.consultation_room.ConsultationRoomInfo list = 1;</code>
+       * <code>repeated .apollo.consultation_room.ConsultationRoom list = 2;</code>
        */
       public Builder addList(
-          int index, apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo.Builder builderForValue) {
+          int index, apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom.Builder builderForValue) {
         if (listBuilder_ == null) {
           ensureListIsMutable();
           list_.add(index, builderForValue.build());
@@ -3274,10 +3493,10 @@ public final class ConsultationRoomOuterClass {
        *诊室列表
        * </pre>
        *
-       * <code>repeated .apollo.consultation_room.ConsultationRoomInfo list = 1;</code>
+       * <code>repeated .apollo.consultation_room.ConsultationRoom list = 2;</code>
        */
       public Builder addAllList(
-          java.lang.Iterable<? extends apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo> values) {
+          java.lang.Iterable<? extends apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom> values) {
         if (listBuilder_ == null) {
           ensureListIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -3293,12 +3512,12 @@ public final class ConsultationRoomOuterClass {
        *诊室列表
        * </pre>
        *
-       * <code>repeated .apollo.consultation_room.ConsultationRoomInfo list = 1;</code>
+       * <code>repeated .apollo.consultation_room.ConsultationRoom list = 2;</code>
        */
       public Builder clearList() {
         if (listBuilder_ == null) {
           list_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000002);
           onChanged();
         } else {
           listBuilder_.clear();
@@ -3310,7 +3529,7 @@ public final class ConsultationRoomOuterClass {
        *诊室列表
        * </pre>
        *
-       * <code>repeated .apollo.consultation_room.ConsultationRoomInfo list = 1;</code>
+       * <code>repeated .apollo.consultation_room.ConsultationRoom list = 2;</code>
        */
       public Builder removeList(int index) {
         if (listBuilder_ == null) {
@@ -3327,9 +3546,9 @@ public final class ConsultationRoomOuterClass {
        *诊室列表
        * </pre>
        *
-       * <code>repeated .apollo.consultation_room.ConsultationRoomInfo list = 1;</code>
+       * <code>repeated .apollo.consultation_room.ConsultationRoom list = 2;</code>
        */
-      public apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo.Builder getListBuilder(
+      public apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom.Builder getListBuilder(
           int index) {
         return getListFieldBuilder().getBuilder(index);
       }
@@ -3338,9 +3557,9 @@ public final class ConsultationRoomOuterClass {
        *诊室列表
        * </pre>
        *
-       * <code>repeated .apollo.consultation_room.ConsultationRoomInfo list = 1;</code>
+       * <code>repeated .apollo.consultation_room.ConsultationRoom list = 2;</code>
        */
-      public apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfoOrBuilder getListOrBuilder(
+      public apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomOrBuilder getListOrBuilder(
           int index) {
         if (listBuilder_ == null) {
           return list_.get(index);  } else {
@@ -3352,9 +3571,9 @@ public final class ConsultationRoomOuterClass {
        *诊室列表
        * </pre>
        *
-       * <code>repeated .apollo.consultation_room.ConsultationRoomInfo list = 1;</code>
+       * <code>repeated .apollo.consultation_room.ConsultationRoom list = 2;</code>
        */
-      public java.util.List<? extends apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfoOrBuilder> 
+      public java.util.List<? extends apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomOrBuilder> 
            getListOrBuilderList() {
         if (listBuilder_ != null) {
           return listBuilder_.getMessageOrBuilderList();
@@ -3367,43 +3586,43 @@ public final class ConsultationRoomOuterClass {
        *诊室列表
        * </pre>
        *
-       * <code>repeated .apollo.consultation_room.ConsultationRoomInfo list = 1;</code>
+       * <code>repeated .apollo.consultation_room.ConsultationRoom list = 2;</code>
        */
-      public apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo.Builder addListBuilder() {
+      public apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom.Builder addListBuilder() {
         return getListFieldBuilder().addBuilder(
-            apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo.getDefaultInstance());
+            apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom.getDefaultInstance());
       }
       /**
        * <pre>
        *诊室列表
        * </pre>
        *
-       * <code>repeated .apollo.consultation_room.ConsultationRoomInfo list = 1;</code>
+       * <code>repeated .apollo.consultation_room.ConsultationRoom list = 2;</code>
        */
-      public apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo.Builder addListBuilder(
+      public apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom.Builder addListBuilder(
           int index) {
         return getListFieldBuilder().addBuilder(
-            index, apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo.getDefaultInstance());
+            index, apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom.getDefaultInstance());
       }
       /**
        * <pre>
        *诊室列表
        * </pre>
        *
-       * <code>repeated .apollo.consultation_room.ConsultationRoomInfo list = 1;</code>
+       * <code>repeated .apollo.consultation_room.ConsultationRoom list = 2;</code>
        */
-      public java.util.List<apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo.Builder> 
+      public java.util.List<apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom.Builder> 
            getListBuilderList() {
         return getListFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo, apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo.Builder, apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfoOrBuilder> 
+          apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom, apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom.Builder, apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomOrBuilder> 
           getListFieldBuilder() {
         if (listBuilder_ == null) {
           listBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo, apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfo.Builder, apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomInfoOrBuilder>(
+              apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom, apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom.Builder, apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoomOrBuilder>(
                   list_,
-                  ((bitField0_ & 0x00000001) != 0),
+                  ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
                   isClean());
           list_ = null;
@@ -3493,10 +3712,30 @@ public final class ConsultationRoomOuterClass {
      * 诊室状态 （1:启用；2:停用）
      * </pre>
      *
-     * <code>int64 room_status = 3;</code>
+     * <code>int64 room_status = 2;</code>
      * @return The roomStatus.
      */
     long getRoomStatus();
+
+    /**
+     * <pre>
+     *更新人
+     * </pre>
+     *
+     * <code>string updater = 3;</code>
+     * @return The updater.
+     */
+    java.lang.String getUpdater();
+    /**
+     * <pre>
+     *更新人
+     * </pre>
+     *
+     * <code>string updater = 3;</code>
+     * @return The bytes for updater.
+     */
+    com.google.protobuf.ByteString
+        getUpdaterBytes();
   }
   /**
    * Protobuf type {@code apollo.consultation_room.ChangeRoomStatusRequest}
@@ -3511,6 +3750,7 @@ public final class ConsultationRoomOuterClass {
       super(builder);
     }
     private ChangeRoomStatusRequest() {
+      updater_ = "";
     }
 
     @java.lang.Override
@@ -3548,19 +3788,66 @@ public final class ConsultationRoomOuterClass {
       return id_;
     }
 
-    public static final int ROOM_STATUS_FIELD_NUMBER = 3;
+    public static final int ROOM_STATUS_FIELD_NUMBER = 2;
     private long roomStatus_ = 0L;
     /**
      * <pre>
      * 诊室状态 （1:启用；2:停用）
      * </pre>
      *
-     * <code>int64 room_status = 3;</code>
+     * <code>int64 room_status = 2;</code>
      * @return The roomStatus.
      */
     @java.lang.Override
     public long getRoomStatus() {
       return roomStatus_;
+    }
+
+    public static final int UPDATER_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object updater_ = "";
+    /**
+     * <pre>
+     *更新人
+     * </pre>
+     *
+     * <code>string updater = 3;</code>
+     * @return The updater.
+     */
+    @java.lang.Override
+    public java.lang.String getUpdater() {
+      java.lang.Object ref = updater_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        updater_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *更新人
+     * </pre>
+     *
+     * <code>string updater = 3;</code>
+     * @return The bytes for updater.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUpdaterBytes() {
+      java.lang.Object ref = updater_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        updater_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     private byte memoizedIsInitialized = -1;
@@ -3581,7 +3868,10 @@ public final class ConsultationRoomOuterClass {
         output.writeInt64(1, id_);
       }
       if (roomStatus_ != 0L) {
-        output.writeInt64(3, roomStatus_);
+        output.writeInt64(2, roomStatus_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updater_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, updater_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -3598,7 +3888,10 @@ public final class ConsultationRoomOuterClass {
       }
       if (roomStatus_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(3, roomStatus_);
+          .computeInt64Size(2, roomStatus_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updater_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, updater_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -3619,6 +3912,8 @@ public final class ConsultationRoomOuterClass {
           != other.getId()) return false;
       if (getRoomStatus()
           != other.getRoomStatus()) return false;
+      if (!getUpdater()
+          .equals(other.getUpdater())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -3636,6 +3931,8 @@ public final class ConsultationRoomOuterClass {
       hash = (37 * hash) + ROOM_STATUS_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getRoomStatus());
+      hash = (37 * hash) + UPDATER_FIELD_NUMBER;
+      hash = (53 * hash) + getUpdater().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -3769,6 +4066,7 @@ public final class ConsultationRoomOuterClass {
         bitField0_ = 0;
         id_ = 0L;
         roomStatus_ = 0L;
+        updater_ = "";
         return this;
       }
 
@@ -3807,6 +4105,9 @@ public final class ConsultationRoomOuterClass {
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.roomStatus_ = roomStatus_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.updater_ = updater_;
         }
       }
 
@@ -3860,6 +4161,11 @@ public final class ConsultationRoomOuterClass {
         if (other.getRoomStatus() != 0L) {
           setRoomStatus(other.getRoomStatus());
         }
+        if (!other.getUpdater().isEmpty()) {
+          updater_ = other.updater_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -3891,11 +4197,16 @@ public final class ConsultationRoomOuterClass {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
-              case 24: {
+              case 16: {
                 roomStatus_ = input.readInt64();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 24
+              } // case 16
+              case 26: {
+                updater_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -3963,7 +4274,7 @@ public final class ConsultationRoomOuterClass {
        * 诊室状态 （1:启用；2:停用）
        * </pre>
        *
-       * <code>int64 room_status = 3;</code>
+       * <code>int64 room_status = 2;</code>
        * @return The roomStatus.
        */
       @java.lang.Override
@@ -3975,7 +4286,7 @@ public final class ConsultationRoomOuterClass {
        * 诊室状态 （1:启用；2:停用）
        * </pre>
        *
-       * <code>int64 room_status = 3;</code>
+       * <code>int64 room_status = 2;</code>
        * @param value The roomStatus to set.
        * @return This builder for chaining.
        */
@@ -3991,12 +4302,104 @@ public final class ConsultationRoomOuterClass {
        * 诊室状态 （1:启用；2:停用）
        * </pre>
        *
-       * <code>int64 room_status = 3;</code>
+       * <code>int64 room_status = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearRoomStatus() {
         bitField0_ = (bitField0_ & ~0x00000002);
         roomStatus_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object updater_ = "";
+      /**
+       * <pre>
+       *更新人
+       * </pre>
+       *
+       * <code>string updater = 3;</code>
+       * @return The updater.
+       */
+      public java.lang.String getUpdater() {
+        java.lang.Object ref = updater_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          updater_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *更新人
+       * </pre>
+       *
+       * <code>string updater = 3;</code>
+       * @return The bytes for updater.
+       */
+      public com.google.protobuf.ByteString
+          getUpdaterBytes() {
+        java.lang.Object ref = updater_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          updater_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *更新人
+       * </pre>
+       *
+       * <code>string updater = 3;</code>
+       * @param value The updater to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUpdater(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        updater_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *更新人
+       * </pre>
+       *
+       * <code>string updater = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUpdater() {
+        updater_ = getDefaultInstance().getUpdater();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *更新人
+       * </pre>
+       *
+       * <code>string updater = 3;</code>
+       * @param value The bytes for updater to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUpdaterBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        updater_ = value;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -4065,10 +4468,10 @@ public final class ConsultationRoomOuterClass {
   }
 
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_apollo_consultation_room_ConsultationRoomInfo_descriptor;
+    internal_static_apollo_consultation_room_ConsultationRoom_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_apollo_consultation_room_ConsultationRoomInfo_fieldAccessorTable;
+      internal_static_apollo_consultation_room_ConsultationRoom_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_consultation_room_ListRoomRequest_descriptor;
   private static final 
@@ -4096,35 +4499,36 @@ public final class ConsultationRoomOuterClass {
       "\n0apollo/consultation_room/consultation_" +
       "room.proto\022\030apollo.consultation_room\032\033go" +
       "ogle/protobuf/empty.proto\032\034google/api/an" +
-      "notations.proto\"\256\001\n\024ConsultationRoomInfo" +
-      "\022\n\n\002id\030\001 \001(\003\022\021\n\troom_name\030\002 \001(\t\022\023\n\013room_" +
-      "status\030\003 \001(\003\022\026\n\016mechanism_code\030\004 \001(\t\022\017\n\007" +
-      "creator\030\005 \001(\t\022\023\n\013create_time\030\006 \001(\t\022\017\n\007up" +
-      "dater\030\007 \001(\t\022\023\n\013update_time\030\010 \001(\t\"Q\n\017List" +
-      "RoomRequest\022\021\n\troom_name\030\001 \001(\t\022\023\n\013room_s" +
-      "tatus\030\002 \001(\005\022\026\n\016mechanism_code\030\003 \001(\t\"P\n\020L" +
-      "istRoomResponse\022<\n\004list\030\001 \003(\0132..apollo.c" +
-      "onsultation_room.ConsultationRoomInfo\":\n" +
+      "notations.proto\"\252\001\n\020ConsultationRoom\022\n\n\002" +
+      "id\030\001 \001(\003\022\021\n\troom_name\030\002 \001(\t\022\023\n\013room_stat" +
+      "us\030\003 \001(\003\022\026\n\016mechanism_code\030\004 \001(\t\022\017\n\007crea" +
+      "tor\030\005 \001(\t\022\023\n\013create_time\030\006 \001(\t\022\017\n\007update" +
+      "r\030\007 \001(\t\022\023\n\013update_time\030\010 \001(\t\"r\n\017ListRoom" +
+      "Request\022\021\n\troom_name\030\001 \001(\t\022\023\n\013room_statu" +
+      "s\030\002 \001(\005\022\026\n\016mechanism_code\030\003 \001(\t\022\014\n\004page\030" +
+      "\004 \001(\003\022\021\n\tpage_size\030\005 \001(\003\"[\n\020ListRoomResp" +
+      "onse\022\r\n\005total\030\001 \001(\003\0228\n\004list\030\002 \003(\0132*.apol" +
+      "lo.consultation_room.ConsultationRoom\"K\n" +
       "\027ChangeRoomStatusRequest\022\n\n\002id\030\001 \001(\003\022\023\n\013" +
-      "room_status\030\003 \001(\0032\303\004\n\027ConsultationRoomSe" +
-      "rvice\022\201\001\n\004List\022).apollo.consultation_roo" +
-      "m.ListRoomRequest\032*.apollo.consultation_" +
-      "room.ListRoomResponse\"\"\202\323\344\223\002\034\022\032/v1/consu" +
-      "ltation_room/list\022\211\001\n\014ChangeStatus\0221.apo" +
-      "llo.consultation_room.ChangeRoomStatusRe" +
-      "quest\032\026.google.protobuf.Empty\".\202\323\344\223\002(\032#/" +
-      "v1/consultation_room/change_status:\001*\022\212\001" +
-      "\n\006Create\022..apollo.consultation_room.Cons" +
-      "ultationRoomInfo\032..apollo.consultation_r" +
-      "oom.ConsultationRoomInfo\" \202\323\344\223\002\032\"\025/v1/co" +
-      "nsultation_room:\001*\022\212\001\n\006Update\022..apollo.c" +
-      "onsultation_room.ConsultationRoomInfo\032.." +
-      "apollo.consultation_room.ConsultationRoo" +
-      "mInfo\" \202\323\344\223\002\032\032\025/v1/consultation_room:\001*B" +
-      "r\n\030apollo.consultation_roomB\032Consultatio" +
-      "nRoomOuterClassZ:gitlab.yzygs.com/physic" +
-      "ian/idl/go/apollo/consultation_roomb\006pro" +
-      "to3"
+      "room_status\030\002 \001(\003\022\017\n\007updater\030\003 \001(\t2\263\004\n\027C" +
+      "onsultationRoomService\022\201\001\n\004List\022).apollo" +
+      ".consultation_room.ListRoomRequest\032*.apo" +
+      "llo.consultation_room.ListRoomResponse\"\"" +
+      "\202\323\344\223\002\034\022\032/v1/consultation_room/list\022\211\001\n\014C" +
+      "hangeStatus\0221.apollo.consultation_room.C" +
+      "hangeRoomStatusRequest\032\026.google.protobuf" +
+      ".Empty\".\202\323\344\223\002(\032#/v1/consultation_room/ch" +
+      "ange_status:\001*\022\202\001\n\006Create\022*.apollo.consu" +
+      "ltation_room.ConsultationRoom\032*.apollo.c" +
+      "onsultation_room.ConsultationRoom\" \202\323\344\223\002" +
+      "\032\"\025/v1/consultation_room:\001*\022\202\001\n\006Update\022*" +
+      ".apollo.consultation_room.ConsultationRo" +
+      "om\032*.apollo.consultation_room.Consultati" +
+      "onRoom\" \202\323\344\223\002\032\032\025/v1/consultation_room:\001*" +
+      "Br\n\030apollo.consultation_roomB\032Consultati" +
+      "onRoomOuterClassZ:gitlab.yzygs.com/physi" +
+      "cian/idl/go/apollo/consultation_roomb\006pr" +
+      "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -4132,30 +4536,30 @@ public final class ConsultationRoomOuterClass {
           com.google.protobuf.EmptyProto.getDescriptor(),
           com.google.api.AnnotationsProto.getDescriptor(),
         });
-    internal_static_apollo_consultation_room_ConsultationRoomInfo_descriptor =
+    internal_static_apollo_consultation_room_ConsultationRoom_descriptor =
       getDescriptor().getMessageTypes().get(0);
-    internal_static_apollo_consultation_room_ConsultationRoomInfo_fieldAccessorTable = new
+    internal_static_apollo_consultation_room_ConsultationRoom_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_apollo_consultation_room_ConsultationRoomInfo_descriptor,
+        internal_static_apollo_consultation_room_ConsultationRoom_descriptor,
         new java.lang.String[] { "Id", "RoomName", "RoomStatus", "MechanismCode", "Creator", "CreateTime", "Updater", "UpdateTime", });
     internal_static_apollo_consultation_room_ListRoomRequest_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_apollo_consultation_room_ListRoomRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_consultation_room_ListRoomRequest_descriptor,
-        new java.lang.String[] { "RoomName", "RoomStatus", "MechanismCode", });
+        new java.lang.String[] { "RoomName", "RoomStatus", "MechanismCode", "Page", "PageSize", });
     internal_static_apollo_consultation_room_ListRoomResponse_descriptor =
       getDescriptor().getMessageTypes().get(2);
     internal_static_apollo_consultation_room_ListRoomResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_consultation_room_ListRoomResponse_descriptor,
-        new java.lang.String[] { "List", });
+        new java.lang.String[] { "Total", "List", });
     internal_static_apollo_consultation_room_ChangeRoomStatusRequest_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_apollo_consultation_room_ChangeRoomStatusRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_consultation_room_ChangeRoomStatusRequest_descriptor,
-        new java.lang.String[] { "Id", "RoomStatus", });
+        new java.lang.String[] { "Id", "RoomStatus", "Updater", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

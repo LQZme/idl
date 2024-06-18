@@ -35,22 +35,22 @@ var (
 	_ = sort.Sort
 )
 
-// Validate checks the field values on ConsultationRoomInfo with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *ConsultationRoomInfo) Validate() error {
+// Validate checks the field values on ConsultationRoom with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *ConsultationRoom) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on ConsultationRoomInfo with the rules
+// ValidateAll checks the field values on ConsultationRoom with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the result is a list of violation errors wrapped in
-// ConsultationRoomInfoMultiError, or nil if none found.
-func (m *ConsultationRoomInfo) ValidateAll() error {
+// ConsultationRoomMultiError, or nil if none found.
+func (m *ConsultationRoom) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *ConsultationRoomInfo) validate(all bool) error {
+func (m *ConsultationRoom) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -74,19 +74,19 @@ func (m *ConsultationRoomInfo) validate(all bool) error {
 	// no validation rules for UpdateTime
 
 	if len(errors) > 0 {
-		return ConsultationRoomInfoMultiError(errors)
+		return ConsultationRoomMultiError(errors)
 	}
 
 	return nil
 }
 
-// ConsultationRoomInfoMultiError is an error wrapping multiple validation
-// errors returned by ConsultationRoomInfo.ValidateAll() if the designated
-// constraints aren't met.
-type ConsultationRoomInfoMultiError []error
+// ConsultationRoomMultiError is an error wrapping multiple validation errors
+// returned by ConsultationRoom.ValidateAll() if the designated constraints
+// aren't met.
+type ConsultationRoomMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m ConsultationRoomInfoMultiError) Error() string {
+func (m ConsultationRoomMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -95,11 +95,11 @@ func (m ConsultationRoomInfoMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m ConsultationRoomInfoMultiError) AllErrors() []error { return m }
+func (m ConsultationRoomMultiError) AllErrors() []error { return m }
 
-// ConsultationRoomInfoValidationError is the validation error returned by
-// ConsultationRoomInfo.Validate if the designated constraints aren't met.
-type ConsultationRoomInfoValidationError struct {
+// ConsultationRoomValidationError is the validation error returned by
+// ConsultationRoom.Validate if the designated constraints aren't met.
+type ConsultationRoomValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -107,24 +107,22 @@ type ConsultationRoomInfoValidationError struct {
 }
 
 // Field function returns field value.
-func (e ConsultationRoomInfoValidationError) Field() string { return e.field }
+func (e ConsultationRoomValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e ConsultationRoomInfoValidationError) Reason() string { return e.reason }
+func (e ConsultationRoomValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e ConsultationRoomInfoValidationError) Cause() error { return e.cause }
+func (e ConsultationRoomValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e ConsultationRoomInfoValidationError) Key() bool { return e.key }
+func (e ConsultationRoomValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e ConsultationRoomInfoValidationError) ErrorName() string {
-	return "ConsultationRoomInfoValidationError"
-}
+func (e ConsultationRoomValidationError) ErrorName() string { return "ConsultationRoomValidationError" }
 
 // Error satisfies the builtin error interface
-func (e ConsultationRoomInfoValidationError) Error() string {
+func (e ConsultationRoomValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -136,14 +134,14 @@ func (e ConsultationRoomInfoValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sConsultationRoomInfo.%s: %s%s",
+		"invalid %sConsultationRoom.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = ConsultationRoomInfoValidationError{}
+var _ error = ConsultationRoomValidationError{}
 
 var _ interface {
 	Field() string
@@ -151,7 +149,7 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = ConsultationRoomInfoValidationError{}
+} = ConsultationRoomValidationError{}
 
 // Validate checks the field values on ListRoomRequest with the rules defined
 // in the proto definition for this message. If any rules are violated, the
@@ -180,6 +178,10 @@ func (m *ListRoomRequest) validate(all bool) error {
 	// no validation rules for RoomStatus
 
 	// no validation rules for MechanismCode
+
+	// no validation rules for Page
+
+	// no validation rules for PageSize
 
 	if len(errors) > 0 {
 		return ListRoomRequestMultiError(errors)
@@ -280,6 +282,8 @@ func (m *ListRoomResponse) validate(all bool) error {
 	}
 
 	var errors []error
+
+	// no validation rules for Total
 
 	for idx, item := range m.GetList() {
 		_, _ = idx, item
@@ -418,6 +422,8 @@ func (m *ChangeRoomStatusRequest) validate(all bool) error {
 	// no validation rules for Id
 
 	// no validation rules for RoomStatus
+
+	// no validation rules for Updater
 
 	if len(errors) > 0 {
 		return ChangeRoomStatusRequestMultiError(errors)
