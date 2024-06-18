@@ -69,28 +69,35 @@ service DepartmentService {
 message Department {
   int64 id = 1;
   string mechanism_code = 2; // 机构code
-  string code = 3; // 科室编码
-  string name = 4; // 科室名称
+  string department_code = 3; // 科室编码
+  string department_name = 4; // 科室名称
   string img = 5; // 科室图片地址
-  string attributes_codes = 6; // 科室属性code,多个属性逗号分隔
-  int64  sort = 7; //范围，1全局 2机构
-  int64  status = 8; //状态， 1启用  -1停用
-  string  remark = 9; //描述
-  string  creator = 10; //创建人
-  string  create_time = 11; //创建时间
-  string  updater = 12; //修改人
-  string  update_time = 13; //修改时间
+  int64  sort = 6; //范围，1全局 2机构
+  int64  status = 7; //状态， 1启用  -1停用
+  string  remark = 8; //描述
+  string  creator = 9; //创建人
+  string  create_time = 10; //创建时间
+  string  updater = 11; //修改人
+  string  update_time = 12; //修改时间
 }
 
 // 科室属性表
 message DepartmentAttributes {
   int64 id = 1;
-  string code = 3; // 属性编码
-  string name = 4; // 属性名称
+  string attributes_code = 3; // 属性编码
+  string attributes_name = 4; // 属性名称
   string  creator = 5; //创建人
   string  create_time = 6; //创建时间
   string  updater = 7; //修改人
   string  update_time = 8; //修改时间
+}
+
+// 科室和属性关联表
+message DepartmentLinkAttributes {
+  int64 id = 1;
+  string mechanism_code = 3; // 机构code
+  string department_code = 4; // 科室编码
+  string attributes_code = 5; // 属性编码
 }
 
 // 科室列表请求

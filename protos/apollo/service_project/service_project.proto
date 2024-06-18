@@ -62,7 +62,7 @@ message service_project {
   string code = 4; // 类型编码
   string code_name = 5; // 类型名称
   string service_name = 6; // 服务名称
-  int64 time_number = 7; //时间
+  string time_unit = 7; //时间单位
   float price = 8; //价格
   string remark = 9; // 描述
   int64  status = 10; //状态， 1启用  -1停用
