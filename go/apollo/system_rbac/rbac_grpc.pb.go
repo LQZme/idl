@@ -29,6 +29,8 @@ type SystemRBACServiceClient interface {
 	DeleteRole(ctx context.Context, in *DeleteRoleRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// UpdateRole 更新角色。和CreateRole接口的参数一致。org_code和role_code将组成唯一索引
 	UpdateRole(ctx context.Context, in *CreateRoleRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// UpdateRoleResourceRequest
+	UpdateRoleResource(ctx context.Context, in *UpdateRoleResourceRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// EnableRole 角色启停
 	EnableRole(ctx context.Context, in *EnableRoleRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// ListRoles 角色列表。如果不设置page和pageSize默认查询所有的角色
@@ -38,8 +40,8 @@ type SystemRBACServiceClient interface {
 	// CreateResource 创建资源
 	CreateResource(ctx context.Context, in *CreateResourceRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// ListResources 资源列表
-	ListResources(ctx context.Context, in *ListResourcesRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
-	// DeleteResources 资源列表
+	ListResources(ctx context.Context, in *ListResourcesRequest, opts ...grpc.CallOption) (*ListResourceResponse, error)
+	// DeleteResources 删除资源
 	DeleteResources(ctx context.Context, in *DeleteResourceRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// UpdateResource 更新资源
 	UpdateResource(ctx context.Context, in *CreateResourceRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
@@ -84,6 +86,15 @@ func (c *systemRBACServiceClient) UpdateRole(ctx context.Context, in *CreateRole
 	return out, nil
 }
 
+func (c *systemRBACServiceClient) UpdateRoleResource(ctx context.Context, in *UpdateRoleResourceRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/apollo.system_rbac.SystemRBACService/UpdateRoleResource", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *systemRBACServiceClient) EnableRole(ctx context.Context, in *EnableRoleRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/apollo.system_rbac.SystemRBACService/EnableRole", in, out, opts...)
@@ -120,8 +131,8 @@ func (c *systemRBACServiceClient) CreateResource(ctx context.Context, in *Create
 	return out, nil
 }
 
-func (c *systemRBACServiceClient) ListResources(ctx context.Context, in *ListResourcesRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
-	out := new(emptypb.Empty)
+func (c *systemRBACServiceClient) ListResources(ctx context.Context, in *ListResourcesRequest, opts ...grpc.CallOption) (*ListResourceResponse, error) {
+	out := new(ListResourceResponse)
 	err := c.cc.Invoke(ctx, "/apollo.system_rbac.SystemRBACService/ListResources", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -175,6 +186,8 @@ type SystemRBACServiceServer interface {
 	DeleteRole(context.Context, *DeleteRoleRequest) (*emptypb.Empty, error)
 	// UpdateRole 更新角色。和CreateRole接口的参数一致。org_code和role_code将组成唯一索引
 	UpdateRole(context.Context, *CreateRoleRequest) (*emptypb.Empty, error)
+	// UpdateRoleResourceRequest
+	UpdateRoleResource(context.Context, *UpdateRoleResourceRequest) (*emptypb.Empty, error)
 	// EnableRole 角色启停
 	EnableRole(context.Context, *EnableRoleRequest) (*emptypb.Empty, error)
 	// ListRoles 角色列表。如果不设置page和pageSize默认查询所有的角色
@@ -184,8 +197,8 @@ type SystemRBACServiceServer interface {
 	// CreateResource 创建资源
 	CreateResource(context.Context, *CreateResourceRequest) (*emptypb.Empty, error)
 	// ListResources 资源列表
-	ListResources(context.Context, *ListResourcesRequest) (*emptypb.Empty, error)
-	// DeleteResources 资源列表
+	ListResources(context.Context, *ListResourcesRequest) (*ListResourceResponse, error)
+	// DeleteResources 删除资源
 	DeleteResources(context.Context, *DeleteResourceRequest) (*emptypb.Empty, error)
 	// UpdateResource 更新资源
 	UpdateResource(context.Context, *CreateResourceRequest) (*emptypb.Empty, error)
@@ -209,6 +222,9 @@ func (UnimplementedSystemRBACServiceServer) DeleteRole(context.Context, *DeleteR
 func (UnimplementedSystemRBACServiceServer) UpdateRole(context.Context, *CreateRoleRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method UpdateRole not implemented")
 }
+func (UnimplementedSystemRBACServiceServer) UpdateRoleResource(context.Context, *UpdateRoleResourceRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method UpdateRoleResource not implemented")
+}
 func (UnimplementedSystemRBACServiceServer) EnableRole(context.Context, *EnableRoleRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method EnableRole not implemented")
 }
@@ -221,7 +237,7 @@ func (UnimplementedSystemRBACServiceServer) AssignRoles(context.Context, *Assign
 func (UnimplementedSystemRBACServiceServer) CreateResource(context.Context, *CreateResourceRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateResource not implemented")
 }
-func (UnimplementedSystemRBACServiceServer) ListResources(context.Context, *ListResourcesRequest) (*emptypb.Empty, error) {
+func (UnimplementedSystemRBACServiceServer) ListResources(context.Context, *ListResourcesRequest) (*ListResourceResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ListResources not implemented")
 }
 func (UnimplementedSystemRBACServiceServer) DeleteResources(context.Context, *DeleteResourceRequest) (*emptypb.Empty, error) {
@@ -299,6 +315,24 @@ func _SystemRBACService_UpdateRole_Handler(srv interface{}, ctx context.Context,
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(SystemRBACServiceServer).UpdateRole(ctx, req.(*CreateRoleRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _SystemRBACService_UpdateRoleResource_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(UpdateRoleResourceRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(SystemRBACServiceServer).UpdateRoleResource(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.system_rbac.SystemRBACService/UpdateRoleResource",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(SystemRBACServiceServer).UpdateRoleResource(ctx, req.(*UpdateRoleResourceRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -483,6 +517,10 @@ var SystemRBACService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "UpdateRole",
 			Handler:    _SystemRBACService_UpdateRole_Handler,
+		},
+		{
+			MethodName: "UpdateRoleResource",
+			Handler:    _SystemRBACService_UpdateRoleResource_Handler,
 		},
 		{
 			MethodName: "EnableRole",
