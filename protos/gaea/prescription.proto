@@ -30,6 +30,14 @@ service PrescriptionService {
       get: "/v1/prescription/{id}"
     };
   };
+
+  // 更新处方状态
+  rpc UpdateState(PrescriptionUpdateStateRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/v1/prescription/state/{id}"
+      body: "*"
+    };
+  };
 }
 
 message PrescriptionInfo {
@@ -137,4 +145,10 @@ message PrescriptionListResponse {
 
 message PrescriptionGetRequest {
   int32 id = 1;
+}
+
+
+message PrescriptionUpdateStateRequest {
+  int32 id = 1;
+  int32 state = 2;
 }
