@@ -7,7 +7,7 @@ option java_package = "apollo.system_rbac";
 option java_outer_classname = "SystemRBACClass";
 import "google/api/annotations.proto";
 import "google/protobuf/empty.proto";
-
+import "validate/validate.proto";
 
 // Role 一般在角色的详情结构体中使用
 message Role {
@@ -24,15 +24,17 @@ message Role {
 
   message Action {
     string code = 1;
-    bool checked = 2; // 是否选择
+    string name = 2;
+    bool checked = 3; // 是否选择
   }
 
   message Resource {
     string code = 1; // 资源code
-    repeated Resource children = 2; // 下级资源
-    repeated Action actions = 3; // action code
+    string name = 2;
+    repeated Resource children = 3; // 下级资源
+    repeated Action actions = 4; // action code
 
-    bool checked = 4; // 是否选择
+    bool checked = 5; // 是否选择
   }
 
   repeated Resource resource = 9;
