@@ -33,7 +33,7 @@ service PatientService {
   };
 
   //添加患者基本信息数据
-  rpc CreateTMedicalRecordUserInfo(data.medical.CreateTMedicalRecordUserInfoRequest) returns (data.medical.CreateTMedicalRecordUserInfoResponse) {
+  rpc CreatePatientInfo(data.medical.CreateTMedicalRecordUserInfoRequest) returns (data.medical.CreateTMedicalRecordUserInfoResponse) {
     option (google.api.http) = {
       post: "/v1/patient/create/patient_info"
       body: "*"
