@@ -476,7 +476,7 @@ func (m *CreateRequest) validate(all bool) error {
 		}
 	}
 
-	// no validation rules for ExpectedArrivalDate
+	// no validation rules for ExpectedArrivalTime
 
 	// no validation rules for Department
 

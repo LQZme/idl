@@ -365,9 +365,9 @@
           "$ref": "#/definitions/patientPatient",
           "title": "患者信息"
         },
-        "expected_arrival_date": {
+        "expected_arrival_time": {
           "type": "string",
-          "title": "预计到诊日期"
+          "title": "预计到诊时间"
         },
         "department": {
           "type": "string",
