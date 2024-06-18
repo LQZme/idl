@@ -583,16 +583,10 @@ public final class MiniProgram {
         getTokenBytes();
 
     /**
-     * <code>string expire = 2;</code>
+     * <code>int64 expire = 2;</code>
      * @return The expire.
      */
-    java.lang.String getExpire();
-    /**
-     * <code>string expire = 2;</code>
-     * @return The bytes for expire.
-     */
-    com.google.protobuf.ByteString
-        getExpireBytes();
+    long getExpire();
   }
   /**
    * Protobuf type {@code hestia.mini_program.LoginResponse}
@@ -608,7 +602,6 @@ public final class MiniProgram {
     }
     private LoginResponse() {
       token_ = "";
-      expire_ = "";
     }
 
     @java.lang.Override
@@ -671,42 +664,14 @@ public final class MiniProgram {
     }
 
     public static final int EXPIRE_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object expire_ = "";
+    private long expire_ = 0L;
     /**
-     * <code>string expire = 2;</code>
+     * <code>int64 expire = 2;</code>
      * @return The expire.
      */
     @java.lang.Override
-    public java.lang.String getExpire() {
-      java.lang.Object ref = expire_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        expire_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string expire = 2;</code>
-     * @return The bytes for expire.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getExpireBytes() {
-      java.lang.Object ref = expire_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        expire_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public long getExpire() {
+      return expire_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -726,8 +691,8 @@ public final class MiniProgram {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(token_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, token_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(expire_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, expire_);
+      if (expire_ != 0L) {
+        output.writeInt64(2, expire_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -741,8 +706,9 @@ public final class MiniProgram {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(token_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, token_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(expire_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, expire_);
+      if (expire_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(2, expire_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -761,8 +727,8 @@ public final class MiniProgram {
 
       if (!getToken()
           .equals(other.getToken())) return false;
-      if (!getExpire()
-          .equals(other.getExpire())) return false;
+      if (getExpire()
+          != other.getExpire()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -777,7 +743,8 @@ public final class MiniProgram {
       hash = (37 * hash) + TOKEN_FIELD_NUMBER;
       hash = (53 * hash) + getToken().hashCode();
       hash = (37 * hash) + EXPIRE_FIELD_NUMBER;
-      hash = (53 * hash) + getExpire().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getExpire());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -910,7 +877,7 @@ public final class MiniProgram {
         super.clear();
         bitField0_ = 0;
         token_ = "";
-        expire_ = "";
+        expire_ = 0L;
         return this;
       }
 
@@ -1001,10 +968,8 @@ public final class MiniProgram {
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (!other.getExpire().isEmpty()) {
-          expire_ = other.expire_;
-          bitField0_ |= 0x00000002;
-          onChanged();
+        if (other.getExpire() != 0L) {
+          setExpire(other.getExpire());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -1037,11 +1002,11 @@ public final class MiniProgram {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
-              case 18: {
-                expire_ = input.readStringRequireUtf8();
+              case 16: {
+                expire_ = input.readInt64();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 18
+              } // case 16
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1131,74 +1096,34 @@ public final class MiniProgram {
         return this;
       }
 
-      private java.lang.Object expire_ = "";
+      private long expire_ ;
       /**
-       * <code>string expire = 2;</code>
+       * <code>int64 expire = 2;</code>
        * @return The expire.
        */
-      public java.lang.String getExpire() {
-        java.lang.Object ref = expire_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          expire_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public long getExpire() {
+        return expire_;
       }
       /**
-       * <code>string expire = 2;</code>
-       * @return The bytes for expire.
-       */
-      public com.google.protobuf.ByteString
-          getExpireBytes() {
-        java.lang.Object ref = expire_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          expire_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string expire = 2;</code>
+       * <code>int64 expire = 2;</code>
        * @param value The expire to set.
        * @return This builder for chaining.
        */
-      public Builder setExpire(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setExpire(long value) {
+
         expire_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>string expire = 2;</code>
+       * <code>int64 expire = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearExpire() {
-        expire_ = getDefaultInstance().getExpire();
         bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string expire = 2;</code>
-       * @param value The bytes for expire to set.
-       * @return This builder for chaining.
-       */
-      public Builder setExpireBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        expire_ = value;
-        bitField0_ |= 0x00000002;
+        expire_ = 0L;
         onChanged();
         return this;
       }
@@ -1847,7 +1772,7 @@ public final class MiniProgram {
       "lthRecordsUserInfo.proto\032\034google/api/ann" +
       "otations.proto\"\033\n\013LoginParams\022\014\n\004Code\030\001 " +
       "\001(\t\".\n\rLoginResponse\022\r\n\005token\030\001 \001(\t\022\016\n\006e" +
-      "xpire\030\002 \001(\t\"\036\n\016UserInfoParams\022\014\n\004Code\030\001 " +
+      "xpire\030\002 \001(\003\"\036\n\016UserInfoParams\022\014\n\004Code\030\001 " +
       "\001(\t2\347\001\n\022MiniProgramService\022`\n\005Login\022 .he" +
       "stia.mini_program.LoginParams\032\".hestia.m" +
       "ini_program.LoginResponse\"\021\202\323\344\223\002\013\022\t/v1/l" +

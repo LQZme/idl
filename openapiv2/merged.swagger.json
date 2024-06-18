@@ -31352,6 +31352,7 @@
 		"mini_programLoginResponse": {
 			"properties": {
 				"expire": {
+					"format": "int64",
 					"type": "string"
 				},
 				"token": {
