@@ -26,7 +26,7 @@ service AppointmentCheckInService {
   };
 
   // 获取余票
-  rpc RemainingTickets(apollo.appointment_check_in.RemainingTicketsRequest) returns(apollo.appointment_check_in.RemainingTicketsResponse) {
+  rpc RemainingTickets(RemainingTicketsRequest) returns(RemainingTicketsResponse) {
     option (google.api.http) = {
       get: "/v1/appointment_check_in/remaining_tickets"
     };
@@ -58,4 +58,12 @@ message InfoRequest {
 
 message InfoResponse {
   repeated apollo.patient.Patient patient_info = 1; // 患者信息
+}
+
+message RemainingTicketsRequest {
+  string appointment_date = 1; // 预约日期
+}
+
+message RemainingTicketsResponse {
+  // todo:等逯秋志定义好排班信息直接用 排班信息
 }

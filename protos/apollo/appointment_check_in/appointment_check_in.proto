@@ -13,9 +13,6 @@ service AppointmentCheckInService {
   // 查询预约列表
   rpc List(ListRequest) returns(ListResponse) {};
 
-  // 获取余票
-  rpc RemainingTickets(RemainingTicketsRequest) returns(RemainingTicketsResponse) {};
-
   // 预约登记
   rpc Create(CreateRequest) returns(google.protobuf.Empty) {};
 
@@ -75,10 +72,3 @@ message UpdateStatusRequest {
   int64 appointment_status = 2; // 预约状态：2签到 -1取消
 }
 
-message RemainingTicketsRequest {
-  string appointment_date = 1; // 预约日期
-}
-
-message RemainingTicketsResponse {
-  // todo:等逯秋志定义好排班信息直接用 排班信息
-}
