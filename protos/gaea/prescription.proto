@@ -10,7 +10,7 @@ import "google/api/annotations.proto";
 
 service PrescriptionService {
   // 新建或更新处方
-  rpc CreateUpdate(PrescriptionInfo) returns(CreateUpdateResponse) {
+  rpc CreateUpdate(PrescriptionInfo) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       post: "/v1/prescription"
       body: "*"
@@ -28,6 +28,14 @@ service PrescriptionService {
   rpc Get(PrescriptionGetRequest) returns(PrescriptionInfo) {
     option (google.api.http) = {
       get: "/v1/prescription/{id}"
+    };
+  };
+
+  // 更新处方状态
+  rpc UpdateState(PrescriptionUpdateStateRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/v1/prescription/state/{id}"
+      body: "*"
     };
   };
 }
@@ -137,4 +145,10 @@ message PrescriptionListResponse {
 
 message PrescriptionGetRequest {
   int32 id = 1;
+}
+
+
+message PrescriptionUpdateStateRequest {
+  int32 id = 1;
+  int32 state = 2;
 }

@@ -2004,6 +2004,13 @@
 						"name": "name",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "手机号",
+						"in": "query",
+						"name": "phone",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -2685,6 +2692,10 @@
 									"title": "建档者姓名",
 									"type": "string"
 								},
+								"birthPlace": {
+									"title": "出生地",
+									"type": "string"
+								},
 								"birthday": {
 									"title": "患者出生年月日 yyyy-MM-dd",
 									"type": "string"
@@ -2713,6 +2724,22 @@
 									"title": "县(区)",
 									"type": "string"
 								},
+								"currentAddress": {
+									"title": "现地址",
+									"type": "string"
+								},
+								"currentAddressAdd": {
+									"title": "现地址(补充)",
+									"type": "string"
+								},
+								"education": {
+									"title": "文化程度编码GB/T4658",
+									"type": "string"
+								},
+								"email": {
+									"title": "邮箱",
+									"type": "string"
+								},
 								"employment": {
 									"title": "职业GB/T2261.4",
 									"type": "string"
@@ -2727,6 +2754,18 @@
 								},
 								"healthCode": {
 									"title": "健康档案编号",
+									"type": "string"
+								},
+								"hometown": {
+									"title": "籍贯",
+									"type": "string"
+								},
+								"hometownAddress": {
+									"title": "户籍地址",
+									"type": "string"
+								},
+								"hometownAddressAdd": {
+									"title": "户籍地址（补充）",
 									"type": "string"
 								},
 								"houseNumber": {
@@ -2770,6 +2809,10 @@
 									"title": "民族GB/T3304",
 									"type": "string"
 								},
+								"nationality": {
+									"title": "国籍",
+									"type": "string"
+								},
 								"outpatientNumber": {
 									"title": "门诊号",
 									"type": "string"
@@ -2784,6 +2827,10 @@
 								},
 								"province": {
 									"title": "省(自治区,直辖市)",
+									"type": "string"
+								},
+								"relationship": {
+									"title": "关系编码GB/T4761",
 									"type": "string"
 								},
 								"sex": {
@@ -12443,15 +12490,103 @@
 			}
 		},
 		"/v1/prescription": {
+			"get": {
+				"operationId": "PrescriptionService_List",
+				"parameters": [
+					{
+						"description": "处方编号",
+						"in": "query",
+						"name": "prescription_no",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "患者姓名",
+						"in": "query",
+						"name": "patient_name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "患者手机号",
+						"in": "query",
+						"name": "patient_phone",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "处方类型",
+						"format": "int32",
+						"in": "query",
+						"name": "prescription_type",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "科室科室编码",
+						"in": "query",
+						"name": "department_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "缴费状态",
+						"format": "int32",
+						"in": "query",
+						"name": "payment_state",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"format": "int32",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"format": "int32",
+						"in": "query",
+						"name": "page_size",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaPrescriptionListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取处方列表",
+				"tags": [
+					"PrescriptionService"
+				]
+			},
 			"post": {
-				"operationId": "PrescriptionService_CreateUpdatePrescription",
+				"operationId": "PrescriptionService_CreateUpdate",
 				"parameters": [
 					{
 						"in": "body",
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/gaeaPrescriptionBasicAndDrugInfo"
+							"$ref": "#/definitions/gaeaPrescriptionInfo"
 						}
 					}
 				],
@@ -12459,7 +12594,8 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/gaeaCreateUpdateResponse"
+							"properties": {},
+							"type": "object"
 						}
 					},
 					"default": {
@@ -12539,17 +12675,30 @@
 				]
 			}
 		},
-		"/v1/prescription/{id}": {
-			"delete": {
-				"operationId": "PrescriptionService_DeletePrescription",
+		"/v1/prescription/state/{id}": {
+			"put": {
+				"operationId": "PrescriptionService_UpdateState",
 				"parameters": [
 					{
-						"description": "处方id",
-						"format": "int64",
+						"format": "int32",
 						"in": "path",
 						"name": "id",
 						"required": true,
-						"type": "string"
+						"type": "integer"
+					},
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"properties": {
+								"state": {
+									"format": "int32",
+									"type": "integer"
+								}
+							},
+							"type": "object"
+						}
 					}
 				],
 				"responses": {
@@ -12567,7 +12716,39 @@
 						}
 					}
 				},
-				"summary": "删除处方",
+				"summary": "更新处方状态",
+				"tags": [
+					"PrescriptionService"
+				]
+			}
+		},
+		"/v1/prescription/{id}": {
+			"get": {
+				"operationId": "PrescriptionService_Get",
+				"parameters": [
+					{
+						"format": "int32",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaPrescriptionInfo"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取处方详情",
 				"tags": [
 					"PrescriptionService"
 				]
@@ -14705,59 +14886,6 @@
 				},
 				"userName": {
 					"title": "操作人",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"PrescriptionBasicAndDrugInfoDrugInfo": {
-			"properties": {
-				"center_drug_id": {
-					"title": "药材id(算法中台)",
-					"type": "string"
-				},
-				"center_drug_name": {
-					"title": "药材名称(算法中台)",
-					"type": "string"
-				},
-				"his_drug_id": {
-					"title": "药材id(his)",
-					"type": "string"
-				},
-				"his_drug_name": {
-					"title": "药材名称(his)",
-					"type": "string"
-				},
-				"id": {
-					"format": "int64",
-					"type": "string"
-				},
-				"machining_type": {
-					"title": "加工类型, 中药材煎法id",
-					"type": "string"
-				},
-				"max_limit_quantity": {
-					"format": "int64",
-					"title": "最高限制数量",
-					"type": "string"
-				},
-				"prescription_id": {
-					"format": "int64",
-					"title": "处方id",
-					"type": "string"
-				},
-				"quantity": {
-					"format": "int64",
-					"title": "数量",
-					"type": "string"
-				},
-				"toxicity": {
-					"format": "int64",
-					"title": "毒性 0无 1无毒 2小毒 3大毒 4有毒",
-					"type": "string"
-				},
-				"unit": {
-					"title": "单位",
 					"type": "string"
 				}
 			},
@@ -19745,25 +19873,65 @@
 			"title": "服法字典",
 			"type": "object"
 		},
-		"gaeaCreateUpdateResponse": {
+		"gaeaDrugInfo": {
 			"properties": {
-				"create_time": {
-					"title": "创建时间",
+				"center_drug_id": {
+					"title": "药材id(算法中台)",
 					"type": "string"
 				},
-				"detail": {
-					"$ref": "#/definitions/gaeaPrescriptionBasicAndDrugInfo",
-					"title": "处方和药材信息"
+				"center_drug_name": {
+					"title": "药材名称(算法中台)",
+					"type": "string"
 				},
-				"update_time": {
-					"title": "更新时间",
+				"his_drug_id": {
+					"title": "药材id(his)",
+					"type": "string"
+				},
+				"his_drug_name": {
+					"title": "药材名称(his)",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"machining_type": {
+					"title": "加工类型, 中药材煎法id",
+					"type": "string"
+				},
+				"max_limit_quantity": {
+					"format": "int64",
+					"title": "最高限制数量",
+					"type": "string"
+				},
+				"prescription_id": {
+					"format": "int64",
+					"title": "处方id",
+					"type": "string"
+				},
+				"quantity": {
+					"format": "int64",
+					"title": "数量",
+					"type": "string"
+				},
+				"toxicity": {
+					"format": "int64",
+					"title": "毒性 0无 1无毒 2小毒 3大毒 4有毒",
+					"type": "string"
+				},
+				"unit": {
+					"title": "单位",
 					"type": "string"
 				}
 			},
 			"type": "object"
 		},
-		"gaeaPrescriptionBasicAndDrugInfo": {
+		"gaeaPrescriptionInfo": {
 			"properties": {
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
 				"daily_dosage": {
 					"format": "int64",
 					"title": "每日剂数",
@@ -19772,6 +19940,14 @@
 				"daily_frequency": {
 					"format": "int64",
 					"title": "分几次服用",
+					"type": "string"
+				},
+				"department_code": {
+					"title": "科室科室编码",
+					"type": "string"
+				},
+				"department_name": {
+					"title": "科室名称",
 					"type": "string"
 				},
 				"desc": {
@@ -19785,7 +19961,7 @@
 				},
 				"drugs": {
 					"items": {
-						"$ref": "#/definitions/PrescriptionBasicAndDrugInfoDrugInfo",
+						"$ref": "#/definitions/gaeaDrugInfo",
 						"type": "object"
 					},
 					"title": "药材信息列表",
@@ -19794,6 +19970,11 @@
 				"id": {
 					"format": "int64",
 					"type": "string"
+				},
+				"is_agent": {
+					"format": "int32",
+					"title": "是否代煎",
+					"type": "integer"
 				},
 				"machining_type": {
 					"title": "加工类型，中药服法id",
@@ -19808,6 +19989,27 @@
 					"title": "病历id",
 					"type": "string"
 				},
+				"patient_name": {
+					"title": "患者姓名",
+					"type": "string"
+				},
+				"patient_phone": {
+					"title": "患者手机号",
+					"type": "string"
+				},
+				"payment_state": {
+					"format": "int32",
+					"title": "缴费状态",
+					"type": "integer"
+				},
+				"payment_time": {
+					"title": "缴费时间",
+					"type": "string"
+				},
+				"prescription_doctor": {
+					"title": "处方医生",
+					"type": "string"
+				},
 				"prescription_name": {
 					"title": "处方名称",
 					"type": "string"
@@ -19815,6 +20017,48 @@
 				"prescription_no": {
 					"title": "处方编号",
 					"type": "string"
+				},
+				"prescription_state": {
+					"format": "int32",
+					"title": "处方状态",
+					"type": "integer"
+				},
+				"prescription_type": {
+					"format": "int32",
+					"title": "处方类型",
+					"type": "integer"
+				},
+				"reject_reason": {
+					"title": "驳回原因",
+					"type": "string"
+				},
+				"reject_time": {
+					"title": "驳回时间",
+					"type": "string"
+				},
+				"reject_user": {
+					"title": "驳回人",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaPrescriptionListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/gaeaPrescriptionInfo",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"total": {
+					"format": "int32",
+					"type": "integer"
 				}
 			},
 			"type": "object"
@@ -22803,6 +23047,10 @@
 					"title": "建档者姓名",
 					"type": "string"
 				},
+				"birthPlace": {
+					"title": "出生地",
+					"type": "string"
+				},
 				"birthday": {
 					"title": "患者出生年月日 yyyy-MM-dd",
 					"type": "string"
@@ -22831,6 +23079,22 @@
 					"title": "县(区)",
 					"type": "string"
 				},
+				"currentAddress": {
+					"title": "现地址",
+					"type": "string"
+				},
+				"currentAddressAdd": {
+					"title": "现地址(补充)",
+					"type": "string"
+				},
+				"education": {
+					"title": "文化程度编码GB/T4658",
+					"type": "string"
+				},
+				"email": {
+					"title": "邮箱",
+					"type": "string"
+				},
 				"employment": {
 					"title": "职业GB/T2261.4",
 					"type": "string"
@@ -22845,6 +23109,18 @@
 				},
 				"healthCode": {
 					"title": "健康档案编号",
+					"type": "string"
+				},
+				"hometown": {
+					"title": "籍贯",
+					"type": "string"
+				},
+				"hometownAddress": {
+					"title": "户籍地址",
+					"type": "string"
+				},
+				"hometownAddressAdd": {
+					"title": "户籍地址（补充）",
 					"type": "string"
 				},
 				"houseNumber": {
@@ -22883,6 +23159,10 @@
 					"title": "民族GB/T3304",
 					"type": "string"
 				},
+				"nationality": {
+					"title": "国籍",
+					"type": "string"
+				},
 				"outpatientNumber": {
 					"title": "门诊号",
 					"type": "string"
@@ -22901,6 +23181,10 @@
 				},
 				"province": {
 					"title": "省(自治区,直辖市)",
+					"type": "string"
+				},
+				"relationship": {
+					"title": "关系编码GB/T4761",
 					"type": "string"
 				},
 				"sex": {
@@ -25096,6 +25380,10 @@
 					"title": "病人id",
 					"type": "string"
 				},
+				"phone": {
+					"title": "手机号",
+					"type": "string"
+				},
 				"startTime": {
 					"title": "创建日期-开始时间 yyyy-MM-dd HH:mm:ss",
 					"type": "string"
@@ -27087,6 +27375,10 @@
 					"title": "建档者姓名",
 					"type": "string"
 				},
+				"birthPlace": {
+					"title": "出生地",
+					"type": "string"
+				},
 				"birthday": {
 					"title": "患者出生年月日 yyyy-MM-dd",
 					"type": "string"
@@ -27119,6 +27411,22 @@
 					"title": "创建时间",
 					"type": "string"
 				},
+				"currentAddress": {
+					"title": "现地址",
+					"type": "string"
+				},
+				"currentAddressAdd": {
+					"title": "现地址(补充)",
+					"type": "string"
+				},
+				"education": {
+					"title": "文化程度编码GB/T4658",
+					"type": "string"
+				},
+				"email": {
+					"title": "邮箱",
+					"type": "string"
+				},
 				"employment": {
 					"title": "职业GB/T2261.4",
 					"type": "string"
@@ -27133,6 +27441,18 @@
 				},
 				"healthCode": {
 					"title": "健康档案编号",
+					"type": "string"
+				},
+				"hometown": {
+					"title": "籍贯",
+					"type": "string"
+				},
+				"hometownAddress": {
+					"title": "户籍地址",
+					"type": "string"
+				},
+				"hometownAddressAdd": {
+					"title": "户籍地址（补充）",
 					"type": "string"
 				},
 				"houseNumber": {
@@ -27176,6 +27496,10 @@
 					"title": "民族GB/T3304",
 					"type": "string"
 				},
+				"nationality": {
+					"title": "国籍",
+					"type": "string"
+				},
 				"outpatientNumber": {
 					"title": "门诊号",
 					"type": "string"
@@ -27194,6 +27518,10 @@
 				},
 				"province": {
 					"title": "省(自治区,直辖市)",
+					"type": "string"
+				},
+				"relationship": {
+					"title": "关系编码GB/T4761",
 					"type": "string"
 				},
 				"sex": {
@@ -30322,6 +30650,10 @@
 					"title": "建档者姓名",
 					"type": "string"
 				},
+				"birthPlace": {
+					"title": "出生地",
+					"type": "string"
+				},
 				"birthday": {
 					"title": "患者出生年月日 yyyy-MM-dd",
 					"type": "string"
@@ -30350,6 +30682,22 @@
 					"title": "县(区)",
 					"type": "string"
 				},
+				"currentAddress": {
+					"title": "现地址",
+					"type": "string"
+				},
+				"currentAddressAdd": {
+					"title": "现地址(补充)",
+					"type": "string"
+				},
+				"education": {
+					"title": "文化程度编码GB/T4658",
+					"type": "string"
+				},
+				"email": {
+					"title": "邮箱",
+					"type": "string"
+				},
 				"employment": {
 					"title": "职业GB/T2261.4",
 					"type": "string"
@@ -30364,6 +30712,18 @@
 				},
 				"healthCode": {
 					"title": "健康档案编号",
+					"type": "string"
+				},
+				"hometown": {
+					"title": "籍贯",
+					"type": "string"
+				},
+				"hometownAddress": {
+					"title": "户籍地址",
+					"type": "string"
+				},
+				"hometownAddressAdd": {
+					"title": "户籍地址（补充）",
 					"type": "string"
 				},
 				"houseNumber": {
@@ -30407,6 +30767,10 @@
 					"title": "民族GB/T3304",
 					"type": "string"
 				},
+				"nationality": {
+					"title": "国籍",
+					"type": "string"
+				},
 				"outpatientNumber": {
 					"title": "门诊号",
 					"type": "string"
@@ -30425,6 +30789,10 @@
 				},
 				"province": {
 					"title": "省(自治区,直辖市)",
+					"type": "string"
+				},
+				"relationship": {
+					"title": "关系编码GB/T4761",
 					"type": "string"
 				},
 				"sex": {

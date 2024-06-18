@@ -256,6 +256,26 @@ func (m *TMedicalRecordUserInfo) validate(all bool) error {
 
 	// no validation rules for Address
 
+	// no validation rules for Education
+
+	// no validation rules for BirthPlace
+
+	// no validation rules for Hometown
+
+	// no validation rules for CurrentAddress
+
+	// no validation rules for CurrentAddressAdd
+
+	// no validation rules for HometownAddress
+
+	// no validation rules for HometownAddressAdd
+
+	// no validation rules for Nationality
+
+	// no validation rules for Email
+
+	// no validation rules for Relationship
+
 	if len(errors) > 0 {
 		return TMedicalRecordUserInfoMultiError(errors)
 	}
@@ -634,6 +654,26 @@ func (m *CreateTMedicalRecordUserInfoRequest) validate(all bool) error {
 
 	// no validation rules for Address
 
+	// no validation rules for Education
+
+	// no validation rules for BirthPlace
+
+	// no validation rules for Hometown
+
+	// no validation rules for CurrentAddress
+
+	// no validation rules for CurrentAddressAdd
+
+	// no validation rules for HometownAddress
+
+	// no validation rules for HometownAddressAdd
+
+	// no validation rules for Nationality
+
+	// no validation rules for Email
+
+	// no validation rules for Relationship
+
 	if len(errors) > 0 {
 		return CreateTMedicalRecordUserInfoRequestMultiError(errors)
 	}
@@ -910,6 +950,26 @@ func (m *UpdateTMedicalRecordUserInfoRequest) validate(all bool) error {
 
 	// no validation rules for Address
 
+	// no validation rules for Education
+
+	// no validation rules for BirthPlace
+
+	// no validation rules for Hometown
+
+	// no validation rules for CurrentAddress
+
+	// no validation rules for CurrentAddressAdd
+
+	// no validation rules for HometownAddress
+
+	// no validation rules for HometownAddressAdd
+
+	// no validation rules for Nationality
+
+	// no validation rules for Email
+
+	// no validation rules for Relationship
+
 	if len(errors) > 0 {
 		return UpdateTMedicalRecordUserInfoRequestMultiError(errors)
 	}
@@ -1137,6 +1197,8 @@ func (m *QueryTMedicalRecordUserInfoRequest) validate(all bool) error {
 	// no validation rules for IdCardCode
 
 	// no validation rules for Name
+
+	// no validation rules for Phone
 
 	if len(errors) > 0 {
 		return QueryTMedicalRecordUserInfoRequestMultiError(errors)
