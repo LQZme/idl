@@ -1,0 +1,36 @@
+syntax = "proto3";
+
+package hestia.mini_program;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/hestia/mini_program";
+
+import "data/TResidentHealthRecordsUserInfo.proto";
+import "google/api/annotations.proto";
+
+service MiniProgramService {
+    //小程序登录
+    rpc Login(LoginParams) returns (LoginResponse){
+      option (google.api.http) = {
+        get: "/v1/login"
+      };
+    }
+
+    rpc UserInfo(UserInfoParams) returns (data.medical.TResidentHealthRecordsUserInfo) {
+      option (google.api.http) = {
+        get: "/v1/user"
+      };
+    }
+}
+
+message LoginParams {
+   string Code = 1;
+}
+
+message LoginResponse {
+  string token = 1;
+  string expire = 2;
+}
+
+message UserInfoParams {
+  string Code = 1;
+}
