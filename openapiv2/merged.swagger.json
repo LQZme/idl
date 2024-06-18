@@ -21063,6 +21063,32 @@
 			},
 			"type": "object"
 		},
+		"medicalChargePrintingResponse": {
+			"properties": {
+				"charge": {
+					"$ref": "#/definitions/medicalTCharge"
+				},
+				"diagnosisDate": {
+					"type": "string"
+				},
+				"name": {
+					"type": "string"
+				},
+				"totalAmount": {
+					"format": "double",
+					"type": "number"
+				}
+			},
+			"type": "object"
+		},
+		"medicalChargeResponse": {
+			"properties": {
+				"result": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"medicalCheckRecordVo": {
 			"properties": {
 				"age": {
@@ -24714,6 +24740,32 @@
 			},
 			"type": "object"
 		},
+		"medicalListChargeRequest": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/medicalTCharge",
+						"type": "object"
+					},
+					"title": "list",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"medicalListChargeResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/medicalTCharge",
+						"type": "object"
+					},
+					"title": "list",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"medicalListInfraredCheckRecordResponse": {
 			"properties": {
 				"checkRecordList": {
@@ -25024,6 +25076,45 @@
 					"format": "int32",
 					"title": "条数",
 					"type": "integer"
+				},
+				"startTime": {
+					"title": "创建日期-开始时间 yyyy-MM-dd HH:mm:ss",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"medicalQueryTChargeRequest": {
+			"properties": {
+				"code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"endTime": {
+					"title": "创建日期-结束时间 yyyy-MM-dd HH:mm:ss",
+					"type": "string"
+				},
+				"name": {
+					"title": "姓名",
+					"type": "string"
+				},
+				"outpatientNumber": {
+					"title": "就诊号",
+					"type": "string"
+				},
+				"pageNum": {
+					"format": "int32",
+					"title": "页数",
+					"type": "integer"
+				},
+				"pageSize": {
+					"format": "int32",
+					"title": "条数",
+					"type": "integer"
+				},
+				"phone": {
+					"title": "手机号",
+					"type": "string"
 				},
 				"startTime": {
 					"title": "创建日期-开始时间 yyyy-MM-dd HH:mm:ss",
@@ -25695,6 +25786,78 @@
 					"format": "int32",
 					"title": "状态  1 已提交  2 回调成功  3 回调失败",
 					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"medicalTCharge": {
+			"properties": {
+				"cashier": {
+					"title": "收银员",
+					"type": "string"
+				},
+				"createTime": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"discountAmount": {
+					"format": "double",
+					"title": "折让金额",
+					"type": "number"
+				},
+				"id": {
+					"format": "int64",
+					"title": "主键id",
+					"type": "string"
+				},
+				"orderId": {
+					"title": "订单id",
+					"type": "string"
+				},
+				"orderName": {
+					"title": "订单名称",
+					"type": "string"
+				},
+				"orderType": {
+					"format": "int32",
+					"title": "订单类型 1 外治 2 处方 3检查",
+					"type": "integer"
+				},
+				"outpatientNumber": {
+					"title": "就诊号",
+					"type": "string"
+				},
+				"paymentDate": {
+					"title": "支付时间 yyyy-mm-dd hh:mm:ss",
+					"type": "string"
+				},
+				"paymentSource": {
+					"format": "int32",
+					"title": "支付渠道 1现金 2支付宝 3银豹 4飞鹰平台 5其他收费",
+					"type": "integer"
+				},
+				"paymentStatus": {
+					"format": "int32",
+					"title": "支付状态 1 未收费、2 已收费、3 已退费、4 已取消",
+					"type": "integer"
+				},
+				"receivableAmount": {
+					"format": "double",
+					"title": "实收金额",
+					"type": "number"
+				},
+				"remark": {
+					"title": "备注",
+					"type": "string"
+				},
+				"retailAmount": {
+					"format": "double",
+					"title": "零售金额",
+					"type": "number"
+				},
+				"updateTime": {
+					"title": "更新时间",
+					"type": "string"
 				}
 			},
 			"type": "object"
