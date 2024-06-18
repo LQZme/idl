@@ -26,7 +26,7 @@ message Role {
 message CreateRoleRequest {
   string code = 1;
   string org_code = 2;
-
+  string name = 3;
   message Resource {
     string code = 1; // 资源code
     repeated Resource children = 2; // 下级资源
@@ -131,6 +131,22 @@ message GetPermissionsResponse {
   repeated Resource resources = 1;
 }
 
+message UpdateRoleResourceRequest {
+  string org_code = 1;
+  string code = 2; // role code
+
+  message Resource {
+    string code = 1; // 资源code
+    repeated Resource children = 2; // 下级资源
+    repeated string actions = 3; // action code
+  }
+
+  // 添加的资源
+  Resource resource = 3;
+  // 添加资源还是取消
+  bool check = 4;
+}
+
 service SystemRBACService {
   // CreateRole 创建角色。创建角色的时候可以选择当前角色对应的资源
   rpc CreateRole(CreateRoleRequest) returns(google.protobuf.Empty) {
@@ -152,6 +168,13 @@ service SystemRBACService {
       body: "*"
     };
   };
+  // UpdateRoleResourceRequest
+  rpc UpdateRoleResource(UpdateRoleResourceRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/system_rbac/roles/{code}/resources"
+      body: "*"
+    };
+  };
   // EnableRole 角色启停
   rpc EnableRole(EnableRoleRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
@@ -168,7 +191,7 @@ service SystemRBACService {
   // AddRoles 用户和角色关联
   rpc AssignRoles(AssignRolesRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
-      post: "/v1/system_rbac/users/{user_id}"
+      post: "/v1/system_rbac/users/{user_id}/roles"
       body: "*"
     };
   };
@@ -180,12 +203,12 @@ service SystemRBACService {
     };
   };
   // ListResources 资源列表
-  rpc ListResources(ListResourcesRequest) returns(google.protobuf.Empty) {
+  rpc ListResources(ListResourcesRequest) returns(ListResourceResponse) {
     option (google.api.http) = {
       get: "/v1/system_rbac/resource"
     };
   };
-  // DeleteResources 资源列表
+  // DeleteResources 删除资源
   rpc DeleteResources(DeleteResourceRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       delete: "/v1/system_rbac/resource/{code}"
