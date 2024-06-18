@@ -15,6 +15,7 @@ service MiniProgramService {
       };
     }
 
+    //获取用户信息
     rpc UserInfo(UserInfoParams) returns (data.medical.TResidentHealthRecordsUserInfo) {
       option (google.api.http) = {
         get: "/v1/user"
