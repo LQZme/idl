@@ -29,10 +29,11 @@ type SystemRBACServiceClient interface {
 	DeleteRole(ctx context.Context, in *DeleteRoleRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// UpdateRole 更新角色。和CreateRole接口的参数一致。org_code和role_code将组成唯一索引
 	UpdateRole(ctx context.Context, in *CreateRoleRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
-	// UpdateRoleResourceRequest
+	// UpdateRoleResourceRequest 取消角色和资源的关联
 	UpdateRoleResource(ctx context.Context, in *UpdateRoleResourceRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// EnableRole 角色启停
 	EnableRole(ctx context.Context, in *EnableRoleRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	GetRole(ctx context.Context, in *GetRoleRequest, opts ...grpc.CallOption) (*Role, error)
 	// ListRoles 角色列表。如果不设置page和pageSize默认查询所有的角色
 	ListRoles(ctx context.Context, in *ListRolesRequest, opts ...grpc.CallOption) (*ListRolesResponse, error)
 	// AssignRoles 用户和角色关联
@@ -98,6 +99,15 @@ func (c *systemRBACServiceClient) UpdateRoleResource(ctx context.Context, in *Up
 func (c *systemRBACServiceClient) EnableRole(ctx context.Context, in *EnableRoleRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/apollo.system_rbac.SystemRBACService/EnableRole", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *systemRBACServiceClient) GetRole(ctx context.Context, in *GetRoleRequest, opts ...grpc.CallOption) (*Role, error) {
+	out := new(Role)
+	err := c.cc.Invoke(ctx, "/apollo.system_rbac.SystemRBACService/GetRole", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -186,10 +196,11 @@ type SystemRBACServiceServer interface {
 	DeleteRole(context.Context, *DeleteRoleRequest) (*emptypb.Empty, error)
 	// UpdateRole 更新角色。和CreateRole接口的参数一致。org_code和role_code将组成唯一索引
 	UpdateRole(context.Context, *CreateRoleRequest) (*emptypb.Empty, error)
-	// UpdateRoleResourceRequest
+	// UpdateRoleResourceRequest 取消角色和资源的关联
 	UpdateRoleResource(context.Context, *UpdateRoleResourceRequest) (*emptypb.Empty, error)
 	// EnableRole 角色启停
 	EnableRole(context.Context, *EnableRoleRequest) (*emptypb.Empty, error)
+	GetRole(context.Context, *GetRoleRequest) (*Role, error)
 	// ListRoles 角色列表。如果不设置page和pageSize默认查询所有的角色
 	ListRoles(context.Context, *ListRolesRequest) (*ListRolesResponse, error)
 	// AssignRoles 用户和角色关联
@@ -227,6 +238,9 @@ func (UnimplementedSystemRBACServiceServer) UpdateRoleResource(context.Context, 
 }
 func (UnimplementedSystemRBACServiceServer) EnableRole(context.Context, *EnableRoleRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method EnableRole not implemented")
+}
+func (UnimplementedSystemRBACServiceServer) GetRole(context.Context, *GetRoleRequest) (*Role, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetRole not implemented")
 }
 func (UnimplementedSystemRBACServiceServer) ListRoles(context.Context, *ListRolesRequest) (*ListRolesResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ListRoles not implemented")
@@ -351,6 +365,24 @@ func _SystemRBACService_EnableRole_Handler(srv interface{}, ctx context.Context,
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(SystemRBACServiceServer).EnableRole(ctx, req.(*EnableRoleRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _SystemRBACService_GetRole_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetRoleRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(SystemRBACServiceServer).GetRole(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.system_rbac.SystemRBACService/GetRole",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(SystemRBACServiceServer).GetRole(ctx, req.(*GetRoleRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -525,6 +557,10 @@ var SystemRBACService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "EnableRole",
 			Handler:    _SystemRBACService_EnableRole_Handler,
+		},
+		{
+			MethodName: "GetRole",
+			Handler:    _SystemRBACService_GetRole_Handler,
 		},
 		{
 			MethodName: "ListRoles",

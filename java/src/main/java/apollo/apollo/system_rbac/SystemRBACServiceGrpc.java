@@ -170,6 +170,37 @@ public final class SystemRBACServiceGrpc {
     return getEnableRoleMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.system_rbac.SystemRBACClass.GetRoleRequest,
+      apollo.system_rbac.SystemRBACClass.Role> getGetRoleMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetRole",
+      requestType = apollo.system_rbac.SystemRBACClass.GetRoleRequest.class,
+      responseType = apollo.system_rbac.SystemRBACClass.Role.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.system_rbac.SystemRBACClass.GetRoleRequest,
+      apollo.system_rbac.SystemRBACClass.Role> getGetRoleMethod() {
+    io.grpc.MethodDescriptor<apollo.system_rbac.SystemRBACClass.GetRoleRequest, apollo.system_rbac.SystemRBACClass.Role> getGetRoleMethod;
+    if ((getGetRoleMethod = SystemRBACServiceGrpc.getGetRoleMethod) == null) {
+      synchronized (SystemRBACServiceGrpc.class) {
+        if ((getGetRoleMethod = SystemRBACServiceGrpc.getGetRoleMethod) == null) {
+          SystemRBACServiceGrpc.getGetRoleMethod = getGetRoleMethod =
+              io.grpc.MethodDescriptor.<apollo.system_rbac.SystemRBACClass.GetRoleRequest, apollo.system_rbac.SystemRBACClass.Role>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetRole"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.system_rbac.SystemRBACClass.GetRoleRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.system_rbac.SystemRBACClass.Role.getDefaultInstance()))
+              .setSchemaDescriptor(new SystemRBACServiceMethodDescriptorSupplier("GetRole"))
+              .build();
+        }
+      }
+    }
+    return getGetRoleMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<apollo.system_rbac.SystemRBACClass.ListRolesRequest,
       apollo.system_rbac.SystemRBACClass.ListRolesResponse> getListRolesMethod;
 
@@ -498,7 +529,7 @@ public final class SystemRBACServiceGrpc {
 
     /**
      * <pre>
-     * UpdateRoleResourceRequest
+     * UpdateRoleResourceRequest 取消角色和资源的关联
      * </pre>
      */
     public void updateRoleResource(apollo.system_rbac.SystemRBACClass.UpdateRoleResourceRequest request,
@@ -514,6 +545,13 @@ public final class SystemRBACServiceGrpc {
     public void enableRole(apollo.system_rbac.SystemRBACClass.EnableRoleRequest request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getEnableRoleMethod(), responseObserver);
+    }
+
+    /**
+     */
+    public void getRole(apollo.system_rbac.SystemRBACClass.GetRoleRequest request,
+        io.grpc.stub.StreamObserver<apollo.system_rbac.SystemRBACClass.Role> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetRoleMethod(), responseObserver);
     }
 
     /**
@@ -634,6 +672,13 @@ public final class SystemRBACServiceGrpc {
                 com.google.protobuf.Empty>(
                   this, METHODID_ENABLE_ROLE)))
           .addMethod(
+            getGetRoleMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.system_rbac.SystemRBACClass.GetRoleRequest,
+                apollo.system_rbac.SystemRBACClass.Role>(
+                  this, METHODID_GET_ROLE)))
+          .addMethod(
             getListRolesMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
@@ -742,7 +787,7 @@ public final class SystemRBACServiceGrpc {
 
     /**
      * <pre>
-     * UpdateRoleResourceRequest
+     * UpdateRoleResourceRequest 取消角色和资源的关联
      * </pre>
      */
     public void updateRoleResource(apollo.system_rbac.SystemRBACClass.UpdateRoleResourceRequest request,
@@ -760,6 +805,14 @@ public final class SystemRBACServiceGrpc {
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getEnableRoleMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     */
+    public void getRole(apollo.system_rbac.SystemRBACClass.GetRoleRequest request,
+        io.grpc.stub.StreamObserver<apollo.system_rbac.SystemRBACClass.Role> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetRoleMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -897,7 +950,7 @@ public final class SystemRBACServiceGrpc {
 
     /**
      * <pre>
-     * UpdateRoleResourceRequest
+     * UpdateRoleResourceRequest 取消角色和资源的关联
      * </pre>
      */
     public com.google.protobuf.Empty updateRoleResource(apollo.system_rbac.SystemRBACClass.UpdateRoleResourceRequest request) {
@@ -913,6 +966,13 @@ public final class SystemRBACServiceGrpc {
     public com.google.protobuf.Empty enableRole(apollo.system_rbac.SystemRBACClass.EnableRoleRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getEnableRoleMethod(), getCallOptions(), request);
+    }
+
+    /**
+     */
+    public apollo.system_rbac.SystemRBACClass.Role getRole(apollo.system_rbac.SystemRBACClass.GetRoleRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetRoleMethod(), getCallOptions(), request);
     }
 
     /**
@@ -1045,7 +1105,7 @@ public final class SystemRBACServiceGrpc {
 
     /**
      * <pre>
-     * UpdateRoleResourceRequest
+     * UpdateRoleResourceRequest 取消角色和资源的关联
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> updateRoleResource(
@@ -1063,6 +1123,14 @@ public final class SystemRBACServiceGrpc {
         apollo.system_rbac.SystemRBACClass.EnableRoleRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getEnableRoleMethod(), getCallOptions()), request);
+    }
+
+    /**
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.system_rbac.SystemRBACClass.Role> getRole(
+        apollo.system_rbac.SystemRBACClass.GetRoleRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetRoleMethod(), getCallOptions()), request);
     }
 
     /**
@@ -1159,14 +1227,15 @@ public final class SystemRBACServiceGrpc {
   private static final int METHODID_UPDATE_ROLE = 2;
   private static final int METHODID_UPDATE_ROLE_RESOURCE = 3;
   private static final int METHODID_ENABLE_ROLE = 4;
-  private static final int METHODID_LIST_ROLES = 5;
-  private static final int METHODID_ASSIGN_ROLES = 6;
-  private static final int METHODID_CREATE_RESOURCE = 7;
-  private static final int METHODID_LIST_RESOURCES = 8;
-  private static final int METHODID_DELETE_RESOURCES = 9;
-  private static final int METHODID_UPDATE_RESOURCE = 10;
-  private static final int METHODID_ENABLE_RESOURCE = 11;
-  private static final int METHODID_GET_PERMISSIONS = 12;
+  private static final int METHODID_GET_ROLE = 5;
+  private static final int METHODID_LIST_ROLES = 6;
+  private static final int METHODID_ASSIGN_ROLES = 7;
+  private static final int METHODID_CREATE_RESOURCE = 8;
+  private static final int METHODID_LIST_RESOURCES = 9;
+  private static final int METHODID_DELETE_RESOURCES = 10;
+  private static final int METHODID_UPDATE_RESOURCE = 11;
+  private static final int METHODID_ENABLE_RESOURCE = 12;
+  private static final int METHODID_GET_PERMISSIONS = 13;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -1204,6 +1273,10 @@ public final class SystemRBACServiceGrpc {
         case METHODID_ENABLE_ROLE:
           serviceImpl.enableRole((apollo.system_rbac.SystemRBACClass.EnableRoleRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
+        case METHODID_GET_ROLE:
+          serviceImpl.getRole((apollo.system_rbac.SystemRBACClass.GetRoleRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.system_rbac.SystemRBACClass.Role>) responseObserver);
           break;
         case METHODID_LIST_ROLES:
           serviceImpl.listRoles((apollo.system_rbac.SystemRBACClass.ListRolesRequest) request,
@@ -1303,6 +1376,7 @@ public final class SystemRBACServiceGrpc {
               .addMethod(getUpdateRoleMethod())
               .addMethod(getUpdateRoleResourceMethod())
               .addMethod(getEnableRoleMethod())
+              .addMethod(getGetRoleMethod())
               .addMethod(getListRolesMethod())
               .addMethod(getAssignRolesMethod())
               .addMethod(getCreateResourceMethod())

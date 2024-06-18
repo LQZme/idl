@@ -197,7 +197,7 @@
             "schema": {
               "type": "object",
               "properties": {
-                "group_code": {
+                "parent_code": {
                   "type": "string",
                   "title": "资源分组"
                 },
@@ -209,7 +209,7 @@
                   "type": "array",
                   "items": {
                     "type": "object",
-                    "$ref": "#/definitions/system_rbacAction"
+                    "$ref": "#/definitions/apollosystem_rbacAction"
                   },
                   "title": "动作"
                 }
@@ -300,6 +300,42 @@
       }
     },
     "/v1/system_rbac/roles/{code}": {
+      "get": {
+        "operationId": "SystemRBACService_GetRole",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/apollosystem_rbacRole"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "code",
+            "description": "角色code",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "org_code",
+            "description": "组织code。默认是全局角色",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "SystemRBACService"
+        ]
+      },
       "delete": {
         "summary": "DeleteRole 删除角色",
         "operationId": "SystemRBACService_DeleteRole",
@@ -445,7 +481,7 @@
     },
     "/v1/system_rbac/roles/{code}/resources": {
       "post": {
-        "summary": "UpdateRoleResourceRequest",
+        "summary": "UpdateRoleResourceRequest 取消角色和资源的关联",
         "operationId": "SystemRBACService_UpdateRoleResource",
         "responses": {
           "200": {
@@ -482,11 +518,7 @@
                 },
                 "resource": {
                   "$ref": "#/definitions/system_rbacUpdateRoleResourceRequestResource",
-                  "title": "添加的资源"
-                },
-                "check": {
-                  "type": "boolean",
-                  "title": "添加资源还是取消"
+                  "title": "操作的的资源"
                 }
               }
             }
@@ -578,7 +610,7 @@
                   "type": "array",
                   "items": {
                     "type": "object",
-                    "$ref": "#/definitions/system_rbacRole"
+                    "$ref": "#/definitions/system_rbacAssignRolesRequestRole"
                   },
                   "title": "和用户发送关联的角色"
                 }
@@ -593,6 +625,17 @@
     }
   },
   "definitions": {
+    "apollosystem_rbacAction": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        }
+      }
+    },
     "apollosystem_rbacResource": {
       "type": "object",
       "properties": {
@@ -610,7 +653,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/system_rbacAction"
+            "$ref": "#/definitions/apollosystem_rbacAction"
           }
         },
         "create_time": {
@@ -627,8 +670,53 @@
         },
         "org_code": {
           "type": "string"
+        },
+        "children": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/apollosystem_rbacResource"
+          }
         }
       }
+    },
+    "apollosystem_rbacRole": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "code": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "create_time": {
+          "type": "string"
+        },
+        "creator": {
+          "type": "string"
+        },
+        "update_time": {
+          "type": "string"
+        },
+        "updater": {
+          "type": "string"
+        },
+        "org_code": {
+          "type": "string"
+        },
+        "resource": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/system_rbacRoleResource"
+          }
+        }
+      },
+      "title": "Role 一般在角色的详情结构体中使用"
     },
     "protobufAny": {
       "type": "object",
@@ -658,21 +746,22 @@
         }
       }
     },
-    "system_rbacAction": {
+    "system_rbacAssignRolesRequestRole": {
       "type": "object",
       "properties": {
         "code": {
           "type": "string"
         },
-        "name": {
-          "type": "string"
+        "checked": {
+          "type": "boolean",
+          "title": "是否关联"
         }
       }
     },
     "system_rbacCreateResourceRequest": {
       "type": "object",
       "properties": {
-        "group_code": {
+        "parent_code": {
           "type": "string",
           "title": "资源分组"
         },
@@ -688,7 +777,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/system_rbacAction"
+            "$ref": "#/definitions/apollosystem_rbacAction"
           },
           "title": "动作"
         }
@@ -717,6 +806,18 @@
       },
       "title": "CreateRoleRequest 在创建角色的时候可以选择当前角色对应的资源。当前创建角色只能是全局的"
     },
+    "system_rbacCreateRoleRequestAction": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "checked": {
+          "type": "boolean",
+          "title": "是否选择"
+        }
+      }
+    },
     "system_rbacCreateRoleRequestResource": {
       "type": "object",
       "properties": {
@@ -735,9 +836,14 @@
         "actions": {
           "type": "array",
           "items": {
-            "type": "string"
+            "type": "object",
+            "$ref": "#/definitions/system_rbacCreateRoleRequestAction"
           },
           "title": "action code"
+        },
+        "checked": {
+          "type": "boolean",
+          "title": "是否选择"
         }
       }
     },
@@ -814,7 +920,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/system_rbacRole"
+            "$ref": "#/definitions/system_rbacRoleItem"
           }
         },
         "total": {
@@ -823,7 +929,19 @@
         }
       }
     },
-    "system_rbacRole": {
+    "system_rbacRoleAction": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "checked": {
+          "type": "boolean",
+          "title": "是否选择"
+        }
+      }
+    },
+    "system_rbacRoleItem": {
       "type": "object",
       "properties": {
         "id": {
@@ -851,9 +969,10 @@
         "org_code": {
           "type": "string"
         }
-      }
+      },
+      "title": "RoleItem 一般在角色列表中使用"
     },
-    "system_rbacUpdateRoleResourceRequestResource": {
+    "system_rbacRoleResource": {
       "type": "object",
       "properties": {
         "code": {
@@ -864,16 +983,53 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/system_rbacUpdateRoleResourceRequestResource"
+            "$ref": "#/definitions/system_rbacRoleResource"
           },
           "title": "下级资源"
         },
         "actions": {
           "type": "array",
           "items": {
-            "type": "string"
+            "type": "object",
+            "$ref": "#/definitions/system_rbacRoleAction"
           },
           "title": "action code"
+        },
+        "checked": {
+          "type": "boolean",
+          "title": "是否选择"
+        }
+      }
+    },
+    "system_rbacUpdateRoleResourceRequestAction": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "checked": {
+          "type": "boolean",
+          "title": "是否选择"
+        }
+      }
+    },
+    "system_rbacUpdateRoleResourceRequestResource": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "title": "资源code"
+        },
+        "actions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/system_rbacUpdateRoleResourceRequestAction"
+          },
+          "title": "action code"
+        },
+        "check": {
+          "type": "boolean"
         }
       }
     }
