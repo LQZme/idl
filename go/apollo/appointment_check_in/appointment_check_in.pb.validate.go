@@ -67,7 +67,9 @@ func (m *ListRequest) validate(all bool) error {
 
 	// no validation rules for Department
 
-	// no validation rules for AppointmentTime
+	// no validation rules for StartTime
+
+	// no validation rules for EndTime
 
 	// no validation rules for AppointmentStatus
 

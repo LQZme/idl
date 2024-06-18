@@ -100,30 +100,50 @@ public final class AppointmentCheckInOuterClass {
 
     /**
      * <pre>
-     * 预约时间
+     * 开始时间
      * </pre>
      *
-     * <code>string appointment_time = 6;</code>
-     * @return The appointmentTime.
+     * <code>string start_time = 6;</code>
+     * @return The startTime.
      */
-    java.lang.String getAppointmentTime();
+    java.lang.String getStartTime();
     /**
      * <pre>
-     * 预约时间
+     * 开始时间
      * </pre>
      *
-     * <code>string appointment_time = 6;</code>
-     * @return The bytes for appointmentTime.
+     * <code>string start_time = 6;</code>
+     * @return The bytes for startTime.
      */
     com.google.protobuf.ByteString
-        getAppointmentTimeBytes();
+        getStartTimeBytes();
+
+    /**
+     * <pre>
+     * 结束时间
+     * </pre>
+     *
+     * <code>string end_time = 7;</code>
+     * @return The endTime.
+     */
+    java.lang.String getEndTime();
+    /**
+     * <pre>
+     * 结束时间
+     * </pre>
+     *
+     * <code>string end_time = 7;</code>
+     * @return The bytes for endTime.
+     */
+    com.google.protobuf.ByteString
+        getEndTimeBytes();
 
     /**
      * <pre>
      * 预约状态：0全部 1已预约 2已签到 -1已取消
      * </pre>
      *
-     * <code>int64 appointment_status = 7;</code>
+     * <code>int64 appointment_status = 8;</code>
      * @return The appointmentStatus.
      */
     long getAppointmentStatus();
@@ -144,7 +164,8 @@ public final class AppointmentCheckInOuterClass {
       patientName_ = "";
       phone_ = "";
       department_ = "";
-      appointmentTime_ = "";
+      startTime_ = "";
+      endTime_ = "";
     }
 
     @java.lang.Override
@@ -338,61 +359,108 @@ public final class AppointmentCheckInOuterClass {
       }
     }
 
-    public static final int APPOINTMENT_TIME_FIELD_NUMBER = 6;
+    public static final int START_TIME_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object appointmentTime_ = "";
+    private volatile java.lang.Object startTime_ = "";
     /**
      * <pre>
-     * 预约时间
+     * 开始时间
      * </pre>
      *
-     * <code>string appointment_time = 6;</code>
-     * @return The appointmentTime.
+     * <code>string start_time = 6;</code>
+     * @return The startTime.
      */
     @java.lang.Override
-    public java.lang.String getAppointmentTime() {
-      java.lang.Object ref = appointmentTime_;
+    public java.lang.String getStartTime() {
+      java.lang.Object ref = startTime_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        appointmentTime_ = s;
+        startTime_ = s;
         return s;
       }
     }
     /**
      * <pre>
-     * 预约时间
+     * 开始时间
      * </pre>
      *
-     * <code>string appointment_time = 6;</code>
-     * @return The bytes for appointmentTime.
+     * <code>string start_time = 6;</code>
+     * @return The bytes for startTime.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getAppointmentTimeBytes() {
-      java.lang.Object ref = appointmentTime_;
+        getStartTimeBytes() {
+      java.lang.Object ref = startTime_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        appointmentTime_ = b;
+        startTime_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
     }
 
-    public static final int APPOINTMENT_STATUS_FIELD_NUMBER = 7;
+    public static final int END_TIME_FIELD_NUMBER = 7;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object endTime_ = "";
+    /**
+     * <pre>
+     * 结束时间
+     * </pre>
+     *
+     * <code>string end_time = 7;</code>
+     * @return The endTime.
+     */
+    @java.lang.Override
+    public java.lang.String getEndTime() {
+      java.lang.Object ref = endTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        endTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 结束时间
+     * </pre>
+     *
+     * <code>string end_time = 7;</code>
+     * @return The bytes for endTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getEndTimeBytes() {
+      java.lang.Object ref = endTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        endTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int APPOINTMENT_STATUS_FIELD_NUMBER = 8;
     private long appointmentStatus_ = 0L;
     /**
      * <pre>
      * 预约状态：0全部 1已预约 2已签到 -1已取消
      * </pre>
      *
-     * <code>int64 appointment_status = 7;</code>
+     * <code>int64 appointment_status = 8;</code>
      * @return The appointmentStatus.
      */
     @java.lang.Override
@@ -429,11 +497,14 @@ public final class AppointmentCheckInOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(department_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 5, department_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(appointmentTime_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, appointmentTime_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(startTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, startTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(endTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, endTime_);
       }
       if (appointmentStatus_ != 0L) {
-        output.writeInt64(7, appointmentStatus_);
+        output.writeInt64(8, appointmentStatus_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -461,12 +532,15 @@ public final class AppointmentCheckInOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(department_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, department_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(appointmentTime_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, appointmentTime_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(startTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, startTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(endTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, endTime_);
       }
       if (appointmentStatus_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(7, appointmentStatus_);
+          .computeInt64Size(8, appointmentStatus_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -493,8 +567,10 @@ public final class AppointmentCheckInOuterClass {
           .equals(other.getPhone())) return false;
       if (!getDepartment()
           .equals(other.getDepartment())) return false;
-      if (!getAppointmentTime()
-          .equals(other.getAppointmentTime())) return false;
+      if (!getStartTime()
+          .equals(other.getStartTime())) return false;
+      if (!getEndTime()
+          .equals(other.getEndTime())) return false;
       if (getAppointmentStatus()
           != other.getAppointmentStatus()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -520,8 +596,10 @@ public final class AppointmentCheckInOuterClass {
       hash = (53 * hash) + getPhone().hashCode();
       hash = (37 * hash) + DEPARTMENT_FIELD_NUMBER;
       hash = (53 * hash) + getDepartment().hashCode();
-      hash = (37 * hash) + APPOINTMENT_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getAppointmentTime().hashCode();
+      hash = (37 * hash) + START_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getStartTime().hashCode();
+      hash = (37 * hash) + END_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getEndTime().hashCode();
       hash = (37 * hash) + APPOINTMENT_STATUS_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getAppointmentStatus());
@@ -661,7 +739,8 @@ public final class AppointmentCheckInOuterClass {
         patientName_ = "";
         phone_ = "";
         department_ = "";
-        appointmentTime_ = "";
+        startTime_ = "";
+        endTime_ = "";
         appointmentStatus_ = 0L;
         return this;
       }
@@ -712,9 +791,12 @@ public final class AppointmentCheckInOuterClass {
           result.department_ = department_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.appointmentTime_ = appointmentTime_;
+          result.startTime_ = startTime_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.endTime_ = endTime_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
           result.appointmentStatus_ = appointmentStatus_;
         }
       }
@@ -784,9 +866,14 @@ public final class AppointmentCheckInOuterClass {
           bitField0_ |= 0x00000010;
           onChanged();
         }
-        if (!other.getAppointmentTime().isEmpty()) {
-          appointmentTime_ = other.appointmentTime_;
+        if (!other.getStartTime().isEmpty()) {
+          startTime_ = other.startTime_;
           bitField0_ |= 0x00000020;
+          onChanged();
+        }
+        if (!other.getEndTime().isEmpty()) {
+          endTime_ = other.endTime_;
+          bitField0_ |= 0x00000040;
           onChanged();
         }
         if (other.getAppointmentStatus() != 0L) {
@@ -844,15 +931,20 @@ public final class AppointmentCheckInOuterClass {
                 break;
               } // case 42
               case 50: {
-                appointmentTime_ = input.readStringRequireUtf8();
+                startTime_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000020;
                 break;
               } // case 50
-              case 56: {
-                appointmentStatus_ = input.readInt64();
+              case 58: {
+                endTime_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 56
+              } // case 58
+              case 64: {
+                appointmentStatus_ = input.readInt64();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 64
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1234,22 +1326,22 @@ public final class AppointmentCheckInOuterClass {
         return this;
       }
 
-      private java.lang.Object appointmentTime_ = "";
+      private java.lang.Object startTime_ = "";
       /**
        * <pre>
-       * 预约时间
+       * 开始时间
        * </pre>
        *
-       * <code>string appointment_time = 6;</code>
-       * @return The appointmentTime.
+       * <code>string start_time = 6;</code>
+       * @return The startTime.
        */
-      public java.lang.String getAppointmentTime() {
-        java.lang.Object ref = appointmentTime_;
+      public java.lang.String getStartTime() {
+        java.lang.Object ref = startTime_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          appointmentTime_ = s;
+          startTime_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -1257,20 +1349,20 @@ public final class AppointmentCheckInOuterClass {
       }
       /**
        * <pre>
-       * 预约时间
+       * 开始时间
        * </pre>
        *
-       * <code>string appointment_time = 6;</code>
-       * @return The bytes for appointmentTime.
+       * <code>string start_time = 6;</code>
+       * @return The bytes for startTime.
        */
       public com.google.protobuf.ByteString
-          getAppointmentTimeBytes() {
-        java.lang.Object ref = appointmentTime_;
+          getStartTimeBytes() {
+        java.lang.Object ref = startTime_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          appointmentTime_ = b;
+          startTime_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -1278,50 +1370,142 @@ public final class AppointmentCheckInOuterClass {
       }
       /**
        * <pre>
-       * 预约时间
+       * 开始时间
        * </pre>
        *
-       * <code>string appointment_time = 6;</code>
-       * @param value The appointmentTime to set.
+       * <code>string start_time = 6;</code>
+       * @param value The startTime to set.
        * @return This builder for chaining.
        */
-      public Builder setAppointmentTime(
+      public Builder setStartTime(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        appointmentTime_ = value;
+        startTime_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 预约时间
+       * 开始时间
        * </pre>
        *
-       * <code>string appointment_time = 6;</code>
+       * <code>string start_time = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearAppointmentTime() {
-        appointmentTime_ = getDefaultInstance().getAppointmentTime();
+      public Builder clearStartTime() {
+        startTime_ = getDefaultInstance().getStartTime();
         bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 预约时间
+       * 开始时间
        * </pre>
        *
-       * <code>string appointment_time = 6;</code>
-       * @param value The bytes for appointmentTime to set.
+       * <code>string start_time = 6;</code>
+       * @param value The bytes for startTime to set.
        * @return This builder for chaining.
        */
-      public Builder setAppointmentTimeBytes(
+      public Builder setStartTimeBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        appointmentTime_ = value;
+        startTime_ = value;
         bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object endTime_ = "";
+      /**
+       * <pre>
+       * 结束时间
+       * </pre>
+       *
+       * <code>string end_time = 7;</code>
+       * @return The endTime.
+       */
+      public java.lang.String getEndTime() {
+        java.lang.Object ref = endTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          endTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 结束时间
+       * </pre>
+       *
+       * <code>string end_time = 7;</code>
+       * @return The bytes for endTime.
+       */
+      public com.google.protobuf.ByteString
+          getEndTimeBytes() {
+        java.lang.Object ref = endTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          endTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 结束时间
+       * </pre>
+       *
+       * <code>string end_time = 7;</code>
+       * @param value The endTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEndTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        endTime_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 结束时间
+       * </pre>
+       *
+       * <code>string end_time = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEndTime() {
+        endTime_ = getDefaultInstance().getEndTime();
+        bitField0_ = (bitField0_ & ~0x00000040);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 结束时间
+       * </pre>
+       *
+       * <code>string end_time = 7;</code>
+       * @param value The bytes for endTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEndTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        endTime_ = value;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -1332,7 +1516,7 @@ public final class AppointmentCheckInOuterClass {
        * 预约状态：0全部 1已预约 2已签到 -1已取消
        * </pre>
        *
-       * <code>int64 appointment_status = 7;</code>
+       * <code>int64 appointment_status = 8;</code>
        * @return The appointmentStatus.
        */
       @java.lang.Override
@@ -1344,14 +1528,14 @@ public final class AppointmentCheckInOuterClass {
        * 预约状态：0全部 1已预约 2已签到 -1已取消
        * </pre>
        *
-       * <code>int64 appointment_status = 7;</code>
+       * <code>int64 appointment_status = 8;</code>
        * @param value The appointmentStatus to set.
        * @return This builder for chaining.
        */
       public Builder setAppointmentStatus(long value) {
 
         appointmentStatus_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -1360,11 +1544,11 @@ public final class AppointmentCheckInOuterClass {
        * 预约状态：0全部 1已预约 2已签到 -1已取消
        * </pre>
        *
-       * <code>int64 appointment_status = 7;</code>
+       * <code>int64 appointment_status = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearAppointmentStatus() {
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000080);
         appointmentStatus_ = 0L;
         onChanged();
         return this;
@@ -8322,44 +8506,44 @@ public final class AppointmentCheckInOuterClass {
       "t_check_in.proto\022\033apollo.appointment_che" +
       "ck_in\032\033google/protobuf/empty.proto\032\034goog" +
       "le/api/annotations.proto\032\034apollo/patient" +
-      "/patient.proto\"\235\001\n\013ListRequest\022\014\n\004page\030\001" +
+      "/patient.proto\"\251\001\n\013ListRequest\022\014\n\004page\030\001" +
       " \001(\003\022\021\n\tpage_size\030\002 \001(\003\022\024\n\014patient_name\030" +
       "\003 \001(\t\022\r\n\005phone\030\004 \001(\t\022\022\n\ndepartment\030\005 \001(\t" +
-      "\022\030\n\020appointment_time\030\006 \001(\t\022\032\n\022appointmen" +
-      "t_status\030\007 \001(\003\"h\n\014ListResponse\022\r\n\005total\030" +
-      "\001 \001(\003\022I\n\020appointment_info\030\002 \003(\0132/.apollo" +
-      ".appointment_check_in.AppointmentCheckIn" +
-      "\"\302\002\n\022AppointmentCheckIn\022\n\n\002id\030\001 \001(\003\022\026\n\016a" +
-      "ppointment_id\030\002 \001(\t\022\024\n\014patient_name\030\003 \001(" +
-      "\t\022\016\n\006gender\030\004 \001(\003\022\013\n\003age\030\005 \001(\003\022\r\n\005phone\030" +
-      "\006 \001(\t\022\022\n\ndepartment\030\007 \001(\t\022\016\n\006doctor\030\010 \001(" +
-      "\t\022\024\n\014service_item\030\t \001(\t\022\r\n\005price\030\n \001(\002\022\035" +
-      "\n\025expected_arrival_date\030\013 \001(\t\022\032\n\022appoint" +
-      "ment_status\030\014 \001(\003\022\030\n\020appointment_time\030\r " +
-      "\001(\t\022\026\n\016operation_time\030\016 \001(\t\022\020\n\010operator\030" +
-      "\017 \001(\t\"\246\001\n\rCreateRequest\022-\n\014patient_info\030" +
-      "\001 \001(\0132\027.apollo.patient.Patient\022\035\n\025expect" +
-      "ed_arrival_date\030\002 \001(\t\022\022\n\ndepartment\030\003 \001(" +
-      "\t\022\016\n\006docker\030\004 \001(\t\022\024\n\014service_item\030\005 \001(\t\022" +
-      "\r\n\005price\030\006 \001(\002\"I\n\023UpdateStatusRequest\022\026\n" +
-      "\016appointment_id\030\001 \001(\t\022\032\n\022appointment_sta" +
-      "tus\030\002 \001(\003\"3\n\027RemainingTicketsRequest\022\030\n\020" +
-      "appointment_date\030\001 \001(\t\"\032\n\030RemainingTicke" +
-      "tsResponse2\252\003\n\031AppointmentCheckInService" +
-      "\022]\n\004List\022(.apollo.appointment_check_in.L" +
-      "istRequest\032).apollo.appointment_check_in" +
-      ".ListResponse\"\000\022\201\001\n\020RemainingTickets\0224.a" +
-      "pollo.appointment_check_in.RemainingTick" +
-      "etsRequest\0325.apollo.appointment_check_in" +
-      ".RemainingTicketsResponse\"\000\022N\n\006Create\022*." +
-      "apollo.appointment_check_in.CreateReques" +
-      "t\032\026.google.protobuf.Empty\"\000\022Z\n\014UpdateSta" +
-      "tus\0220.apollo.appointment_check_in.Update" +
-      "StatusRequest\032\026.google.protobuf.Empty\"\000B" +
-      "x\n\031zeus.appointment_check_inB\034Appointmen" +
-      "tCheckInOuterClassZ=gitlab.yzygs.com/phy" +
-      "sician/idl/go/apollo/appointment_check_i" +
-      "nb\006proto3"
+      "\022\022\n\nstart_time\030\006 \001(\t\022\020\n\010end_time\030\007 \001(\t\022\032" +
+      "\n\022appointment_status\030\010 \001(\003\"h\n\014ListRespon" +
+      "se\022\r\n\005total\030\001 \001(\003\022I\n\020appointment_info\030\002 " +
+      "\003(\0132/.apollo.appointment_check_in.Appoin" +
+      "tmentCheckIn\"\302\002\n\022AppointmentCheckIn\022\n\n\002i" +
+      "d\030\001 \001(\003\022\026\n\016appointment_id\030\002 \001(\t\022\024\n\014patie" +
+      "nt_name\030\003 \001(\t\022\016\n\006gender\030\004 \001(\003\022\013\n\003age\030\005 \001" +
+      "(\003\022\r\n\005phone\030\006 \001(\t\022\022\n\ndepartment\030\007 \001(\t\022\016\n" +
+      "\006doctor\030\010 \001(\t\022\024\n\014service_item\030\t \001(\t\022\r\n\005p" +
+      "rice\030\n \001(\002\022\035\n\025expected_arrival_date\030\013 \001(" +
+      "\t\022\032\n\022appointment_status\030\014 \001(\003\022\030\n\020appoint" +
+      "ment_time\030\r \001(\t\022\026\n\016operation_time\030\016 \001(\t\022" +
+      "\020\n\010operator\030\017 \001(\t\"\246\001\n\rCreateRequest\022-\n\014p" +
+      "atient_info\030\001 \001(\0132\027.apollo.patient.Patie" +
+      "nt\022\035\n\025expected_arrival_date\030\002 \001(\t\022\022\n\ndep" +
+      "artment\030\003 \001(\t\022\016\n\006docker\030\004 \001(\t\022\024\n\014service" +
+      "_item\030\005 \001(\t\022\r\n\005price\030\006 \001(\002\"I\n\023UpdateStat" +
+      "usRequest\022\026\n\016appointment_id\030\001 \001(\t\022\032\n\022app" +
+      "ointment_status\030\002 \001(\003\"3\n\027RemainingTicket" +
+      "sRequest\022\030\n\020appointment_date\030\001 \001(\t\"\032\n\030Re" +
+      "mainingTicketsResponse2\252\003\n\031AppointmentCh" +
+      "eckInService\022]\n\004List\022(.apollo.appointmen" +
+      "t_check_in.ListRequest\032).apollo.appointm" +
+      "ent_check_in.ListResponse\"\000\022\201\001\n\020Remainin" +
+      "gTickets\0224.apollo.appointment_check_in.R" +
+      "emainingTicketsRequest\0325.apollo.appointm" +
+      "ent_check_in.RemainingTicketsResponse\"\000\022" +
+      "N\n\006Create\022*.apollo.appointment_check_in." +
+      "CreateRequest\032\026.google.protobuf.Empty\"\000\022" +
+      "Z\n\014UpdateStatus\0220.apollo.appointment_che" +
+      "ck_in.UpdateStatusRequest\032\026.google.proto" +
+      "buf.Empty\"\000Bx\n\031zeus.appointment_check_in" +
+      "B\034AppointmentCheckInOuterClassZ=gitlab.y" +
+      "zygs.com/physician/idl/go/apollo/appoint" +
+      "ment_check_inb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -8373,7 +8557,7 @@ public final class AppointmentCheckInOuterClass {
     internal_static_apollo_appointment_check_in_ListRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_appointment_check_in_ListRequest_descriptor,
-        new java.lang.String[] { "Page", "PageSize", "PatientName", "Phone", "Department", "AppointmentTime", "AppointmentStatus", });
+        new java.lang.String[] { "Page", "PageSize", "PatientName", "Phone", "Department", "StartTime", "EndTime", "AppointmentStatus", });
     internal_static_apollo_appointment_check_in_ListResponse_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_apollo_appointment_check_in_ListResponse_fieldAccessorTable = new

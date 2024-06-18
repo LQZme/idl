@@ -193,8 +193,15 @@
             "type": "string"
           },
           {
-            "name": "appointment_time",
-            "description": "预约时间",
+            "name": "start_time",
+            "description": "开始时间",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "end_time",
+            "description": "结束时间",
             "in": "query",
             "required": false,
             "type": "string"
