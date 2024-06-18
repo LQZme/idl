@@ -1,0 +1,128 @@
+syntax = "proto3";
+
+package data.medical;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/data";
+option java_package = "data.medical";
+option java_outer_classname = "Charge";
+import "google/api/annotations.proto";
+
+//收费管理
+service ChargeService {
+  //查询收费单/打印凭条
+  rpc GetTCharge(GetTChargeRequest) returns (ChargePrintingResponse) {
+    option (google.api.http) = {
+      get: "/v1/algo/record"
+    };
+  };
+  // 创建收费单
+  rpc CreateTCharge(TCharge) returns (ChargeResponse) {
+    option (google.api.http) = {
+      post: "/v1/algo/record"
+      body: "*"
+    };
+  };
+  // 批量更新收费单
+  rpc UpdateTCharge(ListChargeRequest) returns (ChargeResponse) {
+    option (google.api.http) = {
+      put: "/v1/algo/record"
+      body: "*"
+    };
+  };
+  // 分页查询算法记录
+  rpc QueryTChargeInfo(QueryTChargeRequest) returns (ListChargeResponse) {
+    option (google.api.http) = {
+      post: "/v1/algo/record/list"
+      body: "*"
+    };
+  };
+
+}
+
+
+message GetTChargeRequest{
+  string orderId = 1;
+}
+
+
+message GetTChargeByOidRequest{
+  string outpatientNumber = 1;
+}
+
+
+message ChargeResponse{
+  string result = 1;
+}
+
+message TCharge {
+  //主键id
+  int64 id = 1;
+  //订单id
+  string orderId = 2;
+  //订单名称
+  string orderName = 3;
+  //零售金额
+  double retailAmount = 4;
+  //实收金额
+  double receivableAmount = 5;
+  //折让金额
+  double discountAmount = 6;
+  //支付状态 1 未收费、2 已收费、3 已退费、4 已取消
+  int32 paymentStatus = 7;
+  //支付渠道 1现金 2支付宝 3银豹 4飞鹰平台 5其他收费
+  int32 paymentSource = 8;
+  //支付时间 yyyy-mm-dd hh:mm:ss
+  string paymentDate = 9;
+  //订单类型 1 外治 2 处方 3检查
+  int32 orderType = 10;
+  //就诊号
+  string outpatientNumber = 11;
+  //收银员
+  string cashier = 12;
+  //备注
+  string remark =13;
+  //创建时间
+  string createTime = 14;
+  //更新时间
+  string updateTime = 15;
+
+}
+
+message QueryTChargeRequest {
+  //就诊号
+  string outpatientNumber = 1;
+  //姓名
+  string name = 2;
+  //手机号
+  string phone = 3;
+  //创建日期-开始时间 yyyy-MM-dd HH:mm:ss
+  string startTime = 4;
+  //创建日期-结束时间 yyyy-MM-dd HH:mm:ss
+  string endTime = 5;
+  //页数
+  int32 pageNum = 6;
+  //条数
+  int32 pageSize = 7;
+  //机构code
+  string code = 8;
+}
+
+message ListChargeRequest {
+  //list
+  repeated TCharge items =1 ;
+}
+
+
+message ChargePrintingResponse{
+
+  TCharge charge = 1;
+  string name = 2;
+  string diagnosisDate = 3;
+  double totalAmount = 4;
+}
+
+message ListChargeResponse {
+  //list
+ repeated TCharge items =1 ;
+}
+
