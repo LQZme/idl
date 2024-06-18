@@ -25,14 +25,14 @@ service ConsultationRoomService {
   };
 
   // 创建诊室
-  rpc Create(ConsultationRoomInfo) returns(ConsultationRoomInfo) {
+  rpc Create(ConsultationRoom) returns(ConsultationRoom) {
     option (google.api.http) = {
       post: "/v1/consultation_room"
       body: "*"
     };
   };
   // 更新诊室
-  rpc Update(ConsultationRoomInfo) returns(ConsultationRoomInfo) {
+  rpc Update(ConsultationRoom) returns(ConsultationRoom) {
     option (google.api.http) = {
       put: "/v1/consultation_room"
       body: "*"
@@ -43,7 +43,7 @@ service ConsultationRoomService {
 
 
 // 诊室表
-message ConsultationRoomInfo {
+message ConsultationRoom {
   int64 id = 1; // 主键
   string room_name = 2; // 诊室名称
   int64 room_status = 3; // 诊室状态 （1:启用；2:停用）
@@ -58,12 +58,16 @@ message ListRoomRequest{
   string room_name = 1; // 诊室名称
   int32 room_status = 2; // 诊室状态 （1:启用；2:停用）
   string mechanism_code = 3; // 机构code
+  int64 page = 4;
+  int64 page_size = 5;
 }
 message ListRoomResponse{
-  repeated ConsultationRoomInfo list = 1; //诊室列表
+  int64 total = 1;
+  repeated ConsultationRoom list = 2; //诊室列表
 }
 
 message ChangeRoomStatusRequest{
   int64 id = 1; // 主键
-  int64 room_status = 3; // 诊室状态 （1:启用；2:停用）
+  int64 room_status = 2; // 诊室状态 （1:启用；2:停用）
+  string updater = 3; //更新人
 }
