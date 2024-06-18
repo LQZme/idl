@@ -14932,13 +14932,13 @@
 		},
 		"appointment_check_inUpdateStatusRequest": {
 			"properties": {
-				"appointment_id": {
-					"title": "预约号",
-					"type": "string"
-				},
 				"appointment_status": {
 					"format": "int64",
 					"title": "预约状态：2签到 -1取消",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
 					"type": "string"
 				}
 			},
