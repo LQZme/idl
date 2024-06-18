@@ -49,6 +49,7 @@
     },
     "/v1/user": {
       "get": {
+        "summary": "获取用户信息",
         "operationId": "MiniProgramService_UserInfo",
         "responses": {
           "200": {

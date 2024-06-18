@@ -25,6 +25,7 @@ const _ = grpc.SupportPackageIsVersion7
 type MiniProgramServiceClient interface {
 	// 小程序登录
 	Login(ctx context.Context, in *LoginParams, opts ...grpc.CallOption) (*LoginResponse, error)
+	// 获取用户信息
 	UserInfo(ctx context.Context, in *UserInfoParams, opts ...grpc.CallOption) (*data.TResidentHealthRecordsUserInfo, error)
 }
 
@@ -60,6 +61,7 @@ func (c *miniProgramServiceClient) UserInfo(ctx context.Context, in *UserInfoPar
 type MiniProgramServiceServer interface {
 	// 小程序登录
 	Login(context.Context, *LoginParams) (*LoginResponse, error)
+	// 获取用户信息
 	UserInfo(context.Context, *UserInfoParams) (*data.TResidentHealthRecordsUserInfo, error)
 	mustEmbedUnimplementedMiniProgramServiceServer()
 }

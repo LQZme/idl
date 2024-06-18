@@ -136,6 +136,9 @@ public final class MiniProgramServiceGrpc {
     }
 
     /**
+     * <pre>
+     *获取用户信息
+     * </pre>
      */
     public void userInfo(hestia.mini_program.MiniProgram.UserInfoParams request,
         io.grpc.stub.StreamObserver<data.medical.ResidentHealthRecordsUserInfo.TResidentHealthRecordsUserInfo> responseObserver) {
@@ -188,6 +191,9 @@ public final class MiniProgramServiceGrpc {
     }
 
     /**
+     * <pre>
+     *获取用户信息
+     * </pre>
      */
     public void userInfo(hestia.mini_program.MiniProgram.UserInfoParams request,
         io.grpc.stub.StreamObserver<data.medical.ResidentHealthRecordsUserInfo.TResidentHealthRecordsUserInfo> responseObserver) {
@@ -221,6 +227,9 @@ public final class MiniProgramServiceGrpc {
     }
 
     /**
+     * <pre>
+     *获取用户信息
+     * </pre>
      */
     public data.medical.ResidentHealthRecordsUserInfo.TResidentHealthRecordsUserInfo userInfo(hestia.mini_program.MiniProgram.UserInfoParams request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
@@ -254,6 +263,9 @@ public final class MiniProgramServiceGrpc {
     }
 
     /**
+     * <pre>
+     *获取用户信息
+     * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<data.medical.ResidentHealthRecordsUserInfo.TResidentHealthRecordsUserInfo> userInfo(
         hestia.mini_program.MiniProgram.UserInfoParams request) {
