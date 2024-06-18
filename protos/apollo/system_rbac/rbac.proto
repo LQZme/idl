@@ -40,26 +40,26 @@ message Role {
 
 // RoleItem 一般在角色列表中使用
 message RoleItem {
-  int64 id = 1;
-  string code = 2;
-  string name = 3;
+  int64 id = 1; // 角色id
+  string code = 2; // 角色code
+  string name = 3; // 角色名称
 
   string create_time = 4;
-  string creator = 5;
+  string creator = 5; // 角色的创建者
   string update_time = 6;
-  string updater = 7;
+  string updater = 7; // 角色的更行者
 
-  string org_code = 8;
+  string org_code = 8; // 机构code。如果为空可以认为是全局
 }
 
 // CreateRoleRequest 在创建角色的时候可以选择当前角色对应的资源。当前创建角色只能是全局的
 message CreateRoleRequest {
-  string code = 1;
-  string org_code = 2;
-  string name = 3;
+  string code = 1; // 角色code（或者叫做key）
+  string org_code = 2; // 结构code。如果是全局的角色可以不用填
+  string name = 3; // 角色的name
 
   message Action {
-    string code = 1;
+    string code = 1; // action的code
     bool checked = 2; // 是否选择
   }
 
