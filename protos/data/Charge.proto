@@ -41,7 +41,6 @@ service ChargeService {
    rpc RefundsTCharge(RefundsRequest) returns (ChargeResponse){
      option (google.api.http) = {
        get: "/v1/charge/refunds"
-       body: "*"
      };
    }
 
@@ -49,7 +48,6 @@ service ChargeService {
   rpc PrintingTCharge(GetTChargeRequest) returns (PrintingResponse){
     option (google.api.http) = {
       get: "/v1/charge/printing"
-      body: "*"
     };
   }
 }
