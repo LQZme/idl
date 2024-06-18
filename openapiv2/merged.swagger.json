@@ -16544,11 +16544,26 @@
 			},
 			"type": "object"
 		},
+		"departmentAttributeData": {
+			"properties": {
+				"code": {
+					"title": "属性编码",
+					"type": "string"
+				},
+				"name": {
+					"title": "属性名称",
+					"type": "string"
+				}
+			},
+			"title": "属性结构",
+			"type": "object"
+		},
 		"departmentDepartment": {
 			"properties": {
-				"Attribute": {
+				"attribute": {
 					"items": {
-						"type": "string"
+						"$ref": "#/definitions/departmentAttributeData",
+						"type": "object"
 					},
 					"title": "关联属性",
 					"type": "array"

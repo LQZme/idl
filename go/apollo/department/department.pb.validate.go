@@ -35,22 +35,22 @@ var (
 	_ = sort.Sort
 )
 
-// Validate checks the field values on Attribute with the rules defined in the
-// proto definition for this message. If any rules are violated, the first
+// Validate checks the field values on AttributeData with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
 // error encountered is returned, or nil if there are no violations.
-func (m *Attribute) Validate() error {
+func (m *AttributeData) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on Attribute with the rules defined in
-// the proto definition for this message. If any rules are violated, the
-// result is a list of violation errors wrapped in AttributeMultiError, or nil
-// if none found.
-func (m *Attribute) ValidateAll() error {
+// ValidateAll checks the field values on AttributeData with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in AttributeDataMultiError, or
+// nil if none found.
+func (m *AttributeData) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *Attribute) validate(all bool) error {
+func (m *AttributeData) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -62,18 +62,19 @@ func (m *Attribute) validate(all bool) error {
 	// no validation rules for Name
 
 	if len(errors) > 0 {
-		return AttributeMultiError(errors)
+		return AttributeDataMultiError(errors)
 	}
 
 	return nil
 }
 
-// AttributeMultiError is an error wrapping multiple validation errors returned
-// by Attribute.ValidateAll() if the designated constraints aren't met.
-type AttributeMultiError []error
+// AttributeDataMultiError is an error wrapping multiple validation errors
+// returned by AttributeData.ValidateAll() if the designated constraints
+// aren't met.
+type AttributeDataMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m AttributeMultiError) Error() string {
+func (m AttributeDataMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -82,11 +83,11 @@ func (m AttributeMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m AttributeMultiError) AllErrors() []error { return m }
+func (m AttributeDataMultiError) AllErrors() []error { return m }
 
-// AttributeValidationError is the validation error returned by
-// Attribute.Validate if the designated constraints aren't met.
-type AttributeValidationError struct {
+// AttributeDataValidationError is the validation error returned by
+// AttributeData.Validate if the designated constraints aren't met.
+type AttributeDataValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -94,22 +95,22 @@ type AttributeValidationError struct {
 }
 
 // Field function returns field value.
-func (e AttributeValidationError) Field() string { return e.field }
+func (e AttributeDataValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e AttributeValidationError) Reason() string { return e.reason }
+func (e AttributeDataValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e AttributeValidationError) Cause() error { return e.cause }
+func (e AttributeDataValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e AttributeValidationError) Key() bool { return e.key }
+func (e AttributeDataValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e AttributeValidationError) ErrorName() string { return "AttributeValidationError" }
+func (e AttributeDataValidationError) ErrorName() string { return "AttributeDataValidationError" }
 
 // Error satisfies the builtin error interface
-func (e AttributeValidationError) Error() string {
+func (e AttributeDataValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -121,14 +122,14 @@ func (e AttributeValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sAttribute.%s: %s%s",
+		"invalid %sAttributeData.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = AttributeValidationError{}
+var _ error = AttributeDataValidationError{}
 
 var _ interface {
 	Field() string
@@ -136,7 +137,7 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = AttributeValidationError{}
+} = AttributeDataValidationError{}
 
 // Validate checks the field values on Department with the rules defined in the
 // proto definition for this message. If any rules are violated, the first
@@ -183,6 +184,40 @@ func (m *Department) validate(all bool) error {
 	// no validation rules for Updater
 
 	// no validation rules for UpdateTime
+
+	for idx, item := range m.GetAttribute() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, DepartmentValidationError{
+						field:  fmt.Sprintf("Attribute[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, DepartmentValidationError{
+						field:  fmt.Sprintf("Attribute[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return DepartmentValidationError{
+					field:  fmt.Sprintf("Attribute[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
 
 	if len(errors) > 0 {
 		return DepartmentMultiError(errors)

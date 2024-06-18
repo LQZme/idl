@@ -290,6 +290,20 @@
     }
   },
   "definitions": {
+    "departmentAttributeData": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "title": "属性编码"
+        },
+        "name": {
+          "type": "string",
+          "title": "属性名称"
+        }
+      },
+      "title": "属性结构"
+    },
     "departmentDepartment": {
       "type": "object",
       "properties": {
@@ -343,10 +357,11 @@
           "type": "string",
           "title": "修改时间"
         },
-        "Attribute": {
+        "attribute": {
           "type": "array",
           "items": {
-            "type": "string"
+            "type": "object",
+            "$ref": "#/definitions/departmentAttributeData"
           },
           "title": "关联属性"
         }
