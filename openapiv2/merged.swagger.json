@@ -8253,6 +8253,37 @@
 				]
 			}
 		},
+		"/v1/login": {
+			"get": {
+				"operationId": "MiniProgramService_Login",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "Code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/mini_programLoginResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "小程序登录",
+				"tags": [
+					"MiniProgramService"
+				]
+			}
+		},
 		"/v1/mammary_risk": {
 			"get": {
 				"operationId": "MammaryDictService_MammaryRisk",
@@ -13904,6 +13935,36 @@
 				"summary": "删除",
 				"tags": [
 					"TonguePulseService"
+				]
+			}
+		},
+		"/v1/user": {
+			"get": {
+				"operationId": "MiniProgramService_UserInfo",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "Code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalTResidentHealthRecordsUserInfo"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"tags": [
+					"MiniProgramService"
 				]
 			}
 		},
@@ -31285,6 +31346,17 @@
 				}
 			},
 			"title": "中药服法表",
+			"type": "object"
+		},
+		"mini_programLoginResponse": {
+			"properties": {
+				"expire": {
+					"type": "string"
+				},
+				"token": {
+					"type": "string"
+				}
+			},
 			"type": "object"
 		},
 		"multiple_symptomsDiseaseNode": {
