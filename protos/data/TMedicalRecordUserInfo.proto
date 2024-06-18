@@ -114,6 +114,26 @@ message TMedicalRecordUserInfo {
   string updateTime = 33;
   //详细地址
   string address = 34;
+  //文化程度编码GB/T4658
+  string education = 35;
+  //出生地
+  string birth_place = 36;
+  //籍贯
+  string hometown = 37;
+  //现地址
+  string current_address = 38;
+  //现地址(补充)
+  string current_address_add  = 39;
+  //户籍地址
+  string hometown_address = 40;
+  //户籍地址（补充）
+  string hometown_address_add = 41;
+  //国籍
+  string nationality = 42;
+  //邮箱
+  string email = 43;
+  //关系编码GB/T4761
+  string relationship  = 44;
 }
 
 
@@ -175,8 +195,6 @@ message CreateTMedicalRecordUserInfoRequest {
   string phone = 23;
   //联系人姓名
   string contactsName = 24;
-  //关系编码GB/T4761
-  string relationship  = 41;
   //联系人手机号
   string contactsPhone = 25;
   //建档日期
@@ -209,6 +227,8 @@ message CreateTMedicalRecordUserInfoRequest {
   string nationality = 39;
   //邮箱
   string email = 40;
+  //关系编码GB/T4761
+  string relationship  = 41;
 }
 
 message CreateTMedicalRecordUserInfoResponse {
@@ -269,7 +289,7 @@ message UpdateTMedicalRecordUserInfoRequest {
   //联系人姓名
   string contactsName = 25;
   //关系编码GB/T4761
-  string relationship  = 41;
+  string relationship  = 42;
   //联系人手机号
   string contactsPhone = 26;
   //建档日期
@@ -285,23 +305,23 @@ message UpdateTMedicalRecordUserInfoRequest {
   //详细地址
   string address = 32;
   //文化程度编码GB/T4658
-  string education = 32;
+  string education = 33;
   //出生地
-  string birth_place = 33;
+  string birth_place = 34;
   //籍贯
-  string hometown = 34;
+  string hometown = 35;
   //现地址
-  string current_address = 35;
+  string current_address = 36;
   //现地址(补充)
-  string current_address_add  = 36;
+  string current_address_add  = 37;
   //户籍地址
-  string hometown_address = 37;
+  string hometown_address = 38;
   //户籍地址（补充）
-  string hometown_address_add = 38;
+  string hometown_address_add = 39;
   //国籍
-  string nationality = 39;
+  string nationality = 40;
   //邮箱
-  string email = 40;
+  string email = 41;
 }
 
 message UpdateTMedicalRecordUserInfoResponse {
@@ -326,6 +346,8 @@ message QueryTMedicalRecordUserInfoRequest {
   string idCardCode = 7;
   //姓名
   string name = 8;
+  //手机号
+  string phone = 9;
 }
 
 
