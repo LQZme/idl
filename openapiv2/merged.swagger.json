@@ -16546,6 +16546,13 @@
 		},
 		"departmentDepartment": {
 			"properties": {
+				"Attribute": {
+					"items": {
+						"type": "string"
+					},
+					"title": "关联属性",
+					"type": "array"
+				},
 				"create_time": {
 					"title": "创建时间",
 					"type": "string"

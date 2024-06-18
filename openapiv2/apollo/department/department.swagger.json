@@ -342,6 +342,13 @@
         "update_time": {
           "type": "string",
           "title": "修改时间"
+        },
+        "Attribute": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "关联属性"
         }
       },
       "title": "科室表"
