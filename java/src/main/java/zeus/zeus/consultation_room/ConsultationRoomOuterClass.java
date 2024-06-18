@@ -27,11 +27,25 @@ public final class ConsultationRoomOuterClass {
       "om.proto\022\026zeus.consultation_room\032\033google" +
       "/protobuf/empty.proto\0320apollo/consultati" +
       "on_room/consultation_room.proto\032\034google/" +
-      "api/annotations.proto2\037\n\035GlobalConsultat" +
-      "ionRoomServiceBn\n\026zeus.consultation_room" +
-      "B\032ConsultationRoomOuterClassZ8gitlab.yzy" +
-      "gs.com/physician/idl/go/zeus/consultatio" +
-      "n_roomb\006proto3"
+      "api/annotations.proto2\314\004\n\035GlobalConsulta" +
+      "tionRoomService\022\206\001\n\004List\022).apollo.consul" +
+      "tation_room.ListRoomRequest\032*.apollo.con" +
+      "sultation_room.ListRoomResponse\"\'\202\323\344\223\002!\022" +
+      "\037/v1/consultation_room/room_list\022\211\001\n\014Cha" +
+      "ngeStatus\0221.apollo.consultation_room.Cha" +
+      "ngeRoomStatusRequest\032\026.google.protobuf.E" +
+      "mpty\".\202\323\344\223\002(\032#/v1/consultation_room/chan" +
+      "ge_status:\001*\022\211\001\n\006Create\022*.apollo.consult" +
+      "ation_room.ConsultationRoom\032*.apollo.con" +
+      "sultation_room.ConsultationRoom\"\'\202\323\344\223\002!\"" +
+      "\034/v1/consultation_room/create:\001*\022\211\001\n\006Upd" +
+      "ate\022*.apollo.consultation_room.Consultat" +
+      "ionRoom\032*.apollo.consultation_room.Consu" +
+      "ltationRoom\"\'\202\323\344\223\002!\032\034/v1/consultation_ro" +
+      "om/update:\001*Bn\n\026zeus.consultation_roomB\032" +
+      "ConsultationRoomOuterClassZ8gitlab.yzygs" +
+      ".com/physician/idl/go/zeus/consultation_" +
+      "roomb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -40,6 +54,11 @@ public final class ConsultationRoomOuterClass {
           apollo.consultation_room.ConsultationRoomOuterClass.getDescriptor(),
           com.google.api.AnnotationsProto.getDescriptor(),
         });
+    com.google.protobuf.ExtensionRegistry registry =
+        com.google.protobuf.ExtensionRegistry.newInstance();
+    registry.add(com.google.api.AnnotationsProto.http);
+    com.google.protobuf.Descriptors.FileDescriptor
+        .internalUpdateFileDescriptor(descriptor, registry);
     com.google.protobuf.EmptyProto.getDescriptor();
     apollo.consultation_room.ConsultationRoomOuterClass.getDescriptor();
     com.google.api.AnnotationsProto.getDescriptor();

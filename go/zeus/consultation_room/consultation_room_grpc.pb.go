@@ -7,7 +7,12 @@
 package consultation_room
 
 import (
+	context "context"
+	consultation_room "gitlab.yzygs.com/physician/idl/go/apollo/consultation_room"
 	grpc "google.golang.org/grpc"
+	codes "google.golang.org/grpc/codes"
+	status "google.golang.org/grpc/status"
+	emptypb "google.golang.org/protobuf/types/known/emptypb"
 )
 
 // This is a compile-time assertion to ensure that this generated file
@@ -19,6 +24,14 @@ const _ = grpc.SupportPackageIsVersion7
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type GlobalConsultationRoomServiceClient interface {
+	// 获取方案列表
+	List(ctx context.Context, in *consultation_room.ListRoomRequest, opts ...grpc.CallOption) (*consultation_room.ListRoomResponse, error)
+	// 诊室 启用、停用
+	ChangeStatus(ctx context.Context, in *consultation_room.ChangeRoomStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 创建诊室
+	Create(ctx context.Context, in *consultation_room.ConsultationRoom, opts ...grpc.CallOption) (*consultation_room.ConsultationRoom, error)
+	// 更新诊室
+	Update(ctx context.Context, in *consultation_room.ConsultationRoom, opts ...grpc.CallOption) (*consultation_room.ConsultationRoom, error)
 }
 
 type globalConsultationRoomServiceClient struct {
@@ -29,10 +42,54 @@ func NewGlobalConsultationRoomServiceClient(cc grpc.ClientConnInterface) GlobalC
 	return &globalConsultationRoomServiceClient{cc}
 }
 
+func (c *globalConsultationRoomServiceClient) List(ctx context.Context, in *consultation_room.ListRoomRequest, opts ...grpc.CallOption) (*consultation_room.ListRoomResponse, error) {
+	out := new(consultation_room.ListRoomResponse)
+	err := c.cc.Invoke(ctx, "/zeus.consultation_room.GlobalConsultationRoomService/List", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *globalConsultationRoomServiceClient) ChangeStatus(ctx context.Context, in *consultation_room.ChangeRoomStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/zeus.consultation_room.GlobalConsultationRoomService/ChangeStatus", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *globalConsultationRoomServiceClient) Create(ctx context.Context, in *consultation_room.ConsultationRoom, opts ...grpc.CallOption) (*consultation_room.ConsultationRoom, error) {
+	out := new(consultation_room.ConsultationRoom)
+	err := c.cc.Invoke(ctx, "/zeus.consultation_room.GlobalConsultationRoomService/Create", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *globalConsultationRoomServiceClient) Update(ctx context.Context, in *consultation_room.ConsultationRoom, opts ...grpc.CallOption) (*consultation_room.ConsultationRoom, error) {
+	out := new(consultation_room.ConsultationRoom)
+	err := c.cc.Invoke(ctx, "/zeus.consultation_room.GlobalConsultationRoomService/Update", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // GlobalConsultationRoomServiceServer is the server API for GlobalConsultationRoomService service.
 // All implementations must embed UnimplementedGlobalConsultationRoomServiceServer
 // for forward compatibility
 type GlobalConsultationRoomServiceServer interface {
+	// 获取方案列表
+	List(context.Context, *consultation_room.ListRoomRequest) (*consultation_room.ListRoomResponse, error)
+	// 诊室 启用、停用
+	ChangeStatus(context.Context, *consultation_room.ChangeRoomStatusRequest) (*emptypb.Empty, error)
+	// 创建诊室
+	Create(context.Context, *consultation_room.ConsultationRoom) (*consultation_room.ConsultationRoom, error)
+	// 更新诊室
+	Update(context.Context, *consultation_room.ConsultationRoom) (*consultation_room.ConsultationRoom, error)
 	mustEmbedUnimplementedGlobalConsultationRoomServiceServer()
 }
 
@@ -40,6 +97,18 @@ type GlobalConsultationRoomServiceServer interface {
 type UnimplementedGlobalConsultationRoomServiceServer struct {
 }
 
+func (UnimplementedGlobalConsultationRoomServiceServer) List(context.Context, *consultation_room.ListRoomRequest) (*consultation_room.ListRoomResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
+}
+func (UnimplementedGlobalConsultationRoomServiceServer) ChangeStatus(context.Context, *consultation_room.ChangeRoomStatusRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method ChangeStatus not implemented")
+}
+func (UnimplementedGlobalConsultationRoomServiceServer) Create(context.Context, *consultation_room.ConsultationRoom) (*consultation_room.ConsultationRoom, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method Create not implemented")
+}
+func (UnimplementedGlobalConsultationRoomServiceServer) Update(context.Context, *consultation_room.ConsultationRoom) (*consultation_room.ConsultationRoom, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method Update not implemented")
+}
 func (UnimplementedGlobalConsultationRoomServiceServer) mustEmbedUnimplementedGlobalConsultationRoomServiceServer() {
 }
 
@@ -54,13 +123,102 @@ func RegisterGlobalConsultationRoomServiceServer(s grpc.ServiceRegistrar, srv Gl
 	s.RegisterService(&GlobalConsultationRoomService_ServiceDesc, srv)
 }
 
+func _GlobalConsultationRoomService_List_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(consultation_room.ListRoomRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(GlobalConsultationRoomServiceServer).List(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/zeus.consultation_room.GlobalConsultationRoomService/List",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(GlobalConsultationRoomServiceServer).List(ctx, req.(*consultation_room.ListRoomRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _GlobalConsultationRoomService_ChangeStatus_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(consultation_room.ChangeRoomStatusRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(GlobalConsultationRoomServiceServer).ChangeStatus(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/zeus.consultation_room.GlobalConsultationRoomService/ChangeStatus",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(GlobalConsultationRoomServiceServer).ChangeStatus(ctx, req.(*consultation_room.ChangeRoomStatusRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _GlobalConsultationRoomService_Create_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(consultation_room.ConsultationRoom)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(GlobalConsultationRoomServiceServer).Create(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/zeus.consultation_room.GlobalConsultationRoomService/Create",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(GlobalConsultationRoomServiceServer).Create(ctx, req.(*consultation_room.ConsultationRoom))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _GlobalConsultationRoomService_Update_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(consultation_room.ConsultationRoom)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(GlobalConsultationRoomServiceServer).Update(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/zeus.consultation_room.GlobalConsultationRoomService/Update",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(GlobalConsultationRoomServiceServer).Update(ctx, req.(*consultation_room.ConsultationRoom))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // GlobalConsultationRoomService_ServiceDesc is the grpc.ServiceDesc for GlobalConsultationRoomService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
 var GlobalConsultationRoomService_ServiceDesc = grpc.ServiceDesc{
 	ServiceName: "zeus.consultation_room.GlobalConsultationRoomService",
 	HandlerType: (*GlobalConsultationRoomServiceServer)(nil),
-	Methods:     []grpc.MethodDesc{},
-	Streams:     []grpc.StreamDesc{},
-	Metadata:    "zeus/consultation_room/consultation_room.proto",
+	Methods: []grpc.MethodDesc{
+		{
+			MethodName: "List",
+			Handler:    _GlobalConsultationRoomService_List_Handler,
+		},
+		{
+			MethodName: "ChangeStatus",
+			Handler:    _GlobalConsultationRoomService_ChangeStatus_Handler,
+		},
+		{
+			MethodName: "Create",
+			Handler:    _GlobalConsultationRoomService_Create_Handler,
+		},
+		{
+			MethodName: "Update",
+			Handler:    _GlobalConsultationRoomService_Update_Handler,
+		},
+	},
+	Streams:  []grpc.StreamDesc{},
+	Metadata: "zeus/consultation_room/consultation_room.proto",
 }
