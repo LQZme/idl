@@ -29,8 +29,9 @@ message ListRequest {
   string patient_name = 3; // 患者姓名
   string phone = 4; // 手机号
   string department = 5; // 就诊科室
-  string appointment_time = 6; // 预约时间
-  int64 appointment_status = 7; // 预约状态：0全部 1已预约 2已签到 -1已取消
+  string start_time = 6; // 开始时间
+  string end_time = 7; // 结束时间
+  int64 appointment_status = 8; // 预约状态：0全部 1已预约 2已签到 -1已取消
 }
 
 message ListResponse {
