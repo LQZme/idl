@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+package zeus.consultation_room;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/zeus/consultation_room";
+option java_package = "zeus.consultation_room";
+option java_outer_classname = "ConsultationRoomOuterClass";
+import "google/protobuf/empty.proto";
+import "apollo/consultation_room/consultation_room.proto";
+import "google/api/annotations.proto";
+
+
+service GlobalConsultationRoomService {
+//  // 创建
+//  rpc CreateUpdate(apollo.examination_medical_advice.CreateRequest) returns(apollo.examination_medical_advice.CreateResponse) {
+//    option (google.api.http) = {
+//      post: "/v1/examination_medical_advice"
+//      body: "*"
+//    };
+//  };
+}
