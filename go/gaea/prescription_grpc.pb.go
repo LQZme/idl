@@ -11,6 +11,7 @@ import (
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
+	emptypb "google.golang.org/protobuf/types/known/emptypb"
 )
 
 // This is a compile-time assertion to ensure that this generated file
@@ -23,7 +24,11 @@ const _ = grpc.SupportPackageIsVersion7
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type PrescriptionServiceClient interface {
 	// 新建或更新处方
-	CreateUpdatePrescription(ctx context.Context, in *PrescriptionBasicAndDrugInfo, opts ...grpc.CallOption) (*CreateUpdateResponse, error)
+	CreateUpdate(ctx context.Context, in *PrescriptionInfo, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 获取处方列表
+	List(ctx context.Context, in *PrescriptionListRequest, opts ...grpc.CallOption) (*PrescriptionListResponse, error)
+	// 获取处方详情
+	Get(ctx context.Context, in *PrescriptionGetRequest, opts ...grpc.CallOption) (*PrescriptionInfo, error)
 }
 
 type prescriptionServiceClient struct {
@@ -34,9 +39,27 @@ func NewPrescriptionServiceClient(cc grpc.ClientConnInterface) PrescriptionServi
 	return &prescriptionServiceClient{cc}
 }
 
-func (c *prescriptionServiceClient) CreateUpdatePrescription(ctx context.Context, in *PrescriptionBasicAndDrugInfo, opts ...grpc.CallOption) (*CreateUpdateResponse, error) {
-	out := new(CreateUpdateResponse)
-	err := c.cc.Invoke(ctx, "/gaea.PrescriptionService/CreateUpdatePrescription", in, out, opts...)
+func (c *prescriptionServiceClient) CreateUpdate(ctx context.Context, in *PrescriptionInfo, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/gaea.PrescriptionService/CreateUpdate", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *prescriptionServiceClient) List(ctx context.Context, in *PrescriptionListRequest, opts ...grpc.CallOption) (*PrescriptionListResponse, error) {
+	out := new(PrescriptionListResponse)
+	err := c.cc.Invoke(ctx, "/gaea.PrescriptionService/List", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *prescriptionServiceClient) Get(ctx context.Context, in *PrescriptionGetRequest, opts ...grpc.CallOption) (*PrescriptionInfo, error) {
+	out := new(PrescriptionInfo)
+	err := c.cc.Invoke(ctx, "/gaea.PrescriptionService/Get", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -48,7 +71,11 @@ func (c *prescriptionServiceClient) CreateUpdatePrescription(ctx context.Context
 // for forward compatibility
 type PrescriptionServiceServer interface {
 	// 新建或更新处方
-	CreateUpdatePrescription(context.Context, *PrescriptionBasicAndDrugInfo) (*CreateUpdateResponse, error)
+	CreateUpdate(context.Context, *PrescriptionInfo) (*emptypb.Empty, error)
+	// 获取处方列表
+	List(context.Context, *PrescriptionListRequest) (*PrescriptionListResponse, error)
+	// 获取处方详情
+	Get(context.Context, *PrescriptionGetRequest) (*PrescriptionInfo, error)
 	mustEmbedUnimplementedPrescriptionServiceServer()
 }
 
@@ -56,8 +83,14 @@ type PrescriptionServiceServer interface {
 type UnimplementedPrescriptionServiceServer struct {
 }
 
-func (UnimplementedPrescriptionServiceServer) CreateUpdatePrescription(context.Context, *PrescriptionBasicAndDrugInfo) (*CreateUpdateResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdatePrescription not implemented")
+func (UnimplementedPrescriptionServiceServer) CreateUpdate(context.Context, *PrescriptionInfo) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdate not implemented")
+}
+func (UnimplementedPrescriptionServiceServer) List(context.Context, *PrescriptionListRequest) (*PrescriptionListResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
+}
+func (UnimplementedPrescriptionServiceServer) Get(context.Context, *PrescriptionGetRequest) (*PrescriptionInfo, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method Get not implemented")
 }
 func (UnimplementedPrescriptionServiceServer) mustEmbedUnimplementedPrescriptionServiceServer() {}
 
@@ -72,20 +105,56 @@ func RegisterPrescriptionServiceServer(s grpc.ServiceRegistrar, srv Prescription
 	s.RegisterService(&PrescriptionService_ServiceDesc, srv)
 }
 
-func _PrescriptionService_CreateUpdatePrescription_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(PrescriptionBasicAndDrugInfo)
+func _PrescriptionService_CreateUpdate_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(PrescriptionInfo)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(PrescriptionServiceServer).CreateUpdatePrescription(ctx, in)
+		return srv.(PrescriptionServiceServer).CreateUpdate(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/gaea.PrescriptionService/CreateUpdatePrescription",
+		FullMethod: "/gaea.PrescriptionService/CreateUpdate",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(PrescriptionServiceServer).CreateUpdatePrescription(ctx, req.(*PrescriptionBasicAndDrugInfo))
+		return srv.(PrescriptionServiceServer).CreateUpdate(ctx, req.(*PrescriptionInfo))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _PrescriptionService_List_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(PrescriptionListRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(PrescriptionServiceServer).List(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/gaea.PrescriptionService/List",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(PrescriptionServiceServer).List(ctx, req.(*PrescriptionListRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _PrescriptionService_Get_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(PrescriptionGetRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(PrescriptionServiceServer).Get(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/gaea.PrescriptionService/Get",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(PrescriptionServiceServer).Get(ctx, req.(*PrescriptionGetRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -98,8 +167,16 @@ var PrescriptionService_ServiceDesc = grpc.ServiceDesc{
 	HandlerType: (*PrescriptionServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
-			MethodName: "CreateUpdatePrescription",
-			Handler:    _PrescriptionService_CreateUpdatePrescription_Handler,
+			MethodName: "CreateUpdate",
+			Handler:    _PrescriptionService_CreateUpdate_Handler,
+		},
+		{
+			MethodName: "List",
+			Handler:    _PrescriptionService_List_Handler,
+		},
+		{
+			MethodName: "Get",
+			Handler:    _PrescriptionService_Get_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

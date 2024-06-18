@@ -288,8 +288,6 @@ message UpdateTMedicalRecordUserInfoRequest {
   string phone = 24;
   //联系人姓名
   string contactsName = 25;
-  //关系编码GB/T4761
-  string relationship  = 42;
   //联系人手机号
   string contactsPhone = 26;
   //建档日期
@@ -322,6 +320,8 @@ message UpdateTMedicalRecordUserInfoRequest {
   string nationality = 40;
   //邮箱
   string email = 41;
+  //关系编码GB/T4761
+  string relationship  = 42;
 }
 
 message UpdateTMedicalRecordUserInfoResponse {

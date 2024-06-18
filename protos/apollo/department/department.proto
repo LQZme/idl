@@ -1,0 +1,162 @@
+syntax = "proto3";
+
+package apollo.department;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/department";
+option java_package = "apollo.department";
+option java_outer_classname = "DepartmentClass";
+import "google/protobuf/empty.proto";
+import "google/protobuf/struct.proto";
+import "google/api/annotations.proto";
+import "validate/validate.proto";
+
+service DepartmentService {
+  // 获取科室列表
+  rpc DepartmentList(DepartmentListRequest) returns(DepartmentListResponse) {
+    option (google.api.http) = {
+      get: "/v1/department"
+    };
+  }
+
+  // 科室新增
+  rpc DepartmentAdd(DepartmentAddRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/department"
+      body: "*"
+    };
+  }
+
+  // 科室修改
+  rpc DepartmentUpdate(DepartmentUpdateRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/v1/department"
+      body: "*"
+    };
+  }
+
+// 科室删除
+  rpc DepartmentDelete(DepartmentDeleteRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/department"
+    };
+  }
+
+  // 科室详情
+  rpc DepartmentDetail(DepartmentDetailRequest) returns(Department) {
+    option (google.api.http) = {
+      get: "/v1/department/detail/{id}"
+    };
+  }
+
+  // 科室启用、停用
+  rpc DepartmentStatus(DepartmentStatusRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/v1/department_change/{id}"
+      body: "*"
+    };
+  }
+
+  // 科室属性列表
+  rpc DepartmentAttributesList(google.protobuf.Empty) returns(DepartmentAttributesListResponse) {
+    option (google.api.http) = {
+      get: "/v1/department_attributes"
+    };
+  }
+
+}
+
+// 科室表
+message Department {
+  int64 id = 1;
+  string mechanism_code = 2; // 机构code
+  string department_code = 3; // 科室编码
+  string department_name = 4; // 科室名称
+  string img = 5; // 科室图片地址
+  int64  sort = 6; //范围，1全局 2机构
+  int64  status = 7; //状态， 1启用  -1停用
+  string  remark = 8; //描述
+  string  creator = 9; //创建人
+  string  create_time = 10; //创建时间
+  string  updater = 11; //修改人
+  string  update_time = 12; //修改时间
+}
+
+// 科室属性表
+message DepartmentAttributes {
+  int64 id = 1;
+  string attributes_code = 3; // 属性编码
+  string attributes_name = 4; // 属性名称
+  string  creator = 5; //创建人
+  string  create_time = 6; //创建时间
+  string  updater = 7; //修改人
+  string  update_time = 8; //修改时间
+}
+
+// 科室和属性关联表
+message DepartmentLinkAttributes {
+  int64 id = 1;
+  string mechanism_code = 3; // 机构code
+  string department_code = 4; // 科室编码
+  string attributes_code = 5; // 属性编码
+}
+
+// 科室列表请求
+message DepartmentListRequest {
+  string mechanism_code = 1; // 机构code
+  string department_code = 2; // 科室编码
+  string department_name = 3; // 科室名称
+  int64  sort = 4; //范围，1全局 2机构
+  int64  status = 5; //状态， 1启用  -1停用
+  int64  page = 6; //页码
+  int64  page_size = 7; //每页数量
+}
+
+// 科室列表响应
+message DepartmentListResponse {
+  repeated Department department = 1;
+  int64 total = 2;
+}
+
+// 科室新增请求
+message DepartmentAddRequest {
+  string mechanism_code = 1; // 机构code
+  string department_code = 2; // 科室编码
+  string department_name = 3; // 科室名称
+  string img = 4; // 科室图片地址
+  int64  sort = 6; //范围，1全局 2机构
+  string  remark = 7; //描述
+  repeated string attributes_code = 8; // 属性编码
+}
+
+// 科室修改请求
+message DepartmentUpdateRequest {
+  int64 id = 1;
+  string department_code = 2; // 科室编码
+  string department_name = 3; // 科室名称
+  string img = 4; // 科室图片地址
+  int64  sort = 6; //范围，1全局 2机构
+  string  remark = 7; //描述
+  repeated string attributes_code = 8; // 属性编码
+}
+
+// 科室删除请求
+message DepartmentDeleteRequest {
+  int64 id = 1; // 科室id
+}
+
+// 科室属性列表响应
+message DepartmentAttributesListResponse {
+  repeated DepartmentAttributes department_attributes = 1; // 科室属性列表
+}
+
+// 科室详情请求
+message DepartmentDetailRequest {
+  int64 id = 1; // 科室id
+}
+
+// 科室启用、停用请求
+message DepartmentStatusRequest {
+  int64 id = 1; // 科室id
+  int64 status = 2; //状态， 1启用  -1停用
+}
+
