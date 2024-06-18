@@ -117,17 +117,17 @@ message TMedicalRecordUserInfo {
   //文化程度编码GB/T4658
   string education = 35;
   //出生地
-  string birth_place = 36;
+  string birthPlace = 36;
   //籍贯
   string hometown = 37;
   //现地址
-  string current_address = 38;
+  string currentAddress = 38;
   //现地址(补充)
-  string current_address_add  = 39;
+  string currentAddressAdd  = 39;
   //户籍地址
-  string hometown_address = 40;
+  string hometownAddress = 40;
   //户籍地址（补充）
-  string hometown_address_add = 41;
+  string hometownAddressAdd = 41;
   //国籍
   string nationality = 42;
   //邮箱
@@ -212,17 +212,17 @@ message CreateTMedicalRecordUserInfoRequest {
   //文化程度编码GB/T4658
   string education = 32;
   //出生地
-  string birth_place = 33;
+  string birthPlace = 33;
   //籍贯
   string hometown = 34;
   //现地址
-  string current_address = 35;
+  string currentAddress = 35;
   //现地址(补充)
-  string current_address_add  = 36;
+  string currentAddressAdd  = 36;
   //户籍地址
-  string hometown_address = 37;
+  string hometownAddress = 37;
   //户籍地址（补充）
-  string hometown_address_add = 38;
+  string hometownAddressAdd = 38;
   //国籍
   string nationality = 39;
   //邮箱
@@ -305,17 +305,17 @@ message UpdateTMedicalRecordUserInfoRequest {
   //文化程度编码GB/T4658
   string education = 33;
   //出生地
-  string birth_place = 34;
+  string birthPlace = 34;
   //籍贯
   string hometown = 35;
   //现地址
-  string current_address = 36;
+  string currentAddress = 36;
   //现地址(补充)
-  string current_address_add  = 37;
+  string currentAddressAdd  = 37;
   //户籍地址
-  string hometown_address = 38;
+  string hometownAddress = 38;
   //户籍地址（补充）
-  string hometown_address_add = 39;
+  string hometownAddressAdd = 39;
   //国籍
   string nationality = 40;
   //邮箱
