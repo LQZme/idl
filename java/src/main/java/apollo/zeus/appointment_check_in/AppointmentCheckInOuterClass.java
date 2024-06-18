@@ -5930,20 +5930,20 @@ public final class AppointmentCheckInOuterClass {
      * 就诊医生
      * </pre>
      *
-     * <code>string docker = 4;</code>
-     * @return The docker.
+     * <code>string doctor = 4;</code>
+     * @return The doctor.
      */
-    java.lang.String getDocker();
+    java.lang.String getDoctor();
     /**
      * <pre>
      * 就诊医生
      * </pre>
      *
-     * <code>string docker = 4;</code>
-     * @return The bytes for docker.
+     * <code>string doctor = 4;</code>
+     * @return The bytes for doctor.
      */
     com.google.protobuf.ByteString
-        getDockerBytes();
+        getDoctorBytes();
 
     /**
      * <pre>
@@ -5990,7 +5990,7 @@ public final class AppointmentCheckInOuterClass {
     private CreateRequest() {
       expectedArrivalDate_ = "";
       department_ = "";
-      docker_ = "";
+      doctor_ = "";
       serviceItem_ = "";
     }
 
@@ -6146,27 +6146,27 @@ public final class AppointmentCheckInOuterClass {
       }
     }
 
-    public static final int DOCKER_FIELD_NUMBER = 4;
+    public static final int DOCTOR_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object docker_ = "";
+    private volatile java.lang.Object doctor_ = "";
     /**
      * <pre>
      * 就诊医生
      * </pre>
      *
-     * <code>string docker = 4;</code>
-     * @return The docker.
+     * <code>string doctor = 4;</code>
+     * @return The doctor.
      */
     @java.lang.Override
-    public java.lang.String getDocker() {
-      java.lang.Object ref = docker_;
+    public java.lang.String getDoctor() {
+      java.lang.Object ref = doctor_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        docker_ = s;
+        doctor_ = s;
         return s;
       }
     }
@@ -6175,18 +6175,18 @@ public final class AppointmentCheckInOuterClass {
      * 就诊医生
      * </pre>
      *
-     * <code>string docker = 4;</code>
-     * @return The bytes for docker.
+     * <code>string doctor = 4;</code>
+     * @return The bytes for doctor.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getDockerBytes() {
-      java.lang.Object ref = docker_;
+        getDoctorBytes() {
+      java.lang.Object ref = doctor_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        docker_ = b;
+        doctor_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -6278,8 +6278,8 @@ public final class AppointmentCheckInOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(department_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, department_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(docker_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, docker_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctor_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, doctor_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(serviceItem_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 5, serviceItem_);
@@ -6306,8 +6306,8 @@ public final class AppointmentCheckInOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(department_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, department_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(docker_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, docker_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctor_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, doctor_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(serviceItem_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, serviceItem_);
@@ -6340,8 +6340,8 @@ public final class AppointmentCheckInOuterClass {
           .equals(other.getExpectedArrivalDate())) return false;
       if (!getDepartment()
           .equals(other.getDepartment())) return false;
-      if (!getDocker()
-          .equals(other.getDocker())) return false;
+      if (!getDoctor()
+          .equals(other.getDoctor())) return false;
       if (!getServiceItem()
           .equals(other.getServiceItem())) return false;
       if (java.lang.Float.floatToIntBits(getPrice())
@@ -6366,8 +6366,8 @@ public final class AppointmentCheckInOuterClass {
       hash = (53 * hash) + getExpectedArrivalDate().hashCode();
       hash = (37 * hash) + DEPARTMENT_FIELD_NUMBER;
       hash = (53 * hash) + getDepartment().hashCode();
-      hash = (37 * hash) + DOCKER_FIELD_NUMBER;
-      hash = (53 * hash) + getDocker().hashCode();
+      hash = (37 * hash) + DOCTOR_FIELD_NUMBER;
+      hash = (53 * hash) + getDoctor().hashCode();
       hash = (37 * hash) + SERVICE_ITEM_FIELD_NUMBER;
       hash = (53 * hash) + getServiceItem().hashCode();
       hash = (37 * hash) + PRICE_FIELD_NUMBER;
@@ -6511,7 +6511,7 @@ public final class AppointmentCheckInOuterClass {
         }
         expectedArrivalDate_ = "";
         department_ = "";
-        docker_ = "";
+        doctor_ = "";
         serviceItem_ = "";
         price_ = 0F;
         return this;
@@ -6559,7 +6559,7 @@ public final class AppointmentCheckInOuterClass {
           result.department_ = department_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.docker_ = docker_;
+          result.doctor_ = doctor_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.serviceItem_ = serviceItem_;
@@ -6626,8 +6626,8 @@ public final class AppointmentCheckInOuterClass {
           bitField0_ |= 0x00000004;
           onChanged();
         }
-        if (!other.getDocker().isEmpty()) {
-          docker_ = other.docker_;
+        if (!other.getDoctor().isEmpty()) {
+          doctor_ = other.doctor_;
           bitField0_ |= 0x00000008;
           onChanged();
         }
@@ -6683,7 +6683,7 @@ public final class AppointmentCheckInOuterClass {
                 break;
               } // case 26
               case 34: {
-                docker_ = input.readStringRequireUtf8();
+                doctor_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000008;
                 break;
               } // case 34
@@ -7053,22 +7053,22 @@ public final class AppointmentCheckInOuterClass {
         return this;
       }
 
-      private java.lang.Object docker_ = "";
+      private java.lang.Object doctor_ = "";
       /**
        * <pre>
        * 就诊医生
        * </pre>
        *
-       * <code>string docker = 4;</code>
-       * @return The docker.
+       * <code>string doctor = 4;</code>
+       * @return The doctor.
        */
-      public java.lang.String getDocker() {
-        java.lang.Object ref = docker_;
+      public java.lang.String getDoctor() {
+        java.lang.Object ref = doctor_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          docker_ = s;
+          doctor_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -7079,17 +7079,17 @@ public final class AppointmentCheckInOuterClass {
        * 就诊医生
        * </pre>
        *
-       * <code>string docker = 4;</code>
-       * @return The bytes for docker.
+       * <code>string doctor = 4;</code>
+       * @return The bytes for doctor.
        */
       public com.google.protobuf.ByteString
-          getDockerBytes() {
-        java.lang.Object ref = docker_;
+          getDoctorBytes() {
+        java.lang.Object ref = doctor_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          docker_ = b;
+          doctor_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -7100,14 +7100,14 @@ public final class AppointmentCheckInOuterClass {
        * 就诊医生
        * </pre>
        *
-       * <code>string docker = 4;</code>
-       * @param value The docker to set.
+       * <code>string doctor = 4;</code>
+       * @param value The doctor to set.
        * @return This builder for chaining.
        */
-      public Builder setDocker(
+      public Builder setDoctor(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        docker_ = value;
+        doctor_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
@@ -7117,11 +7117,11 @@ public final class AppointmentCheckInOuterClass {
        * 就诊医生
        * </pre>
        *
-       * <code>string docker = 4;</code>
+       * <code>string doctor = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearDocker() {
-        docker_ = getDefaultInstance().getDocker();
+      public Builder clearDoctor() {
+        doctor_ = getDefaultInstance().getDoctor();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
@@ -7131,15 +7131,15 @@ public final class AppointmentCheckInOuterClass {
        * 就诊医生
        * </pre>
        *
-       * <code>string docker = 4;</code>
-       * @param value The bytes for docker to set.
+       * <code>string doctor = 4;</code>
+       * @param value The bytes for doctor to set.
        * @return This builder for chaining.
        */
-      public Builder setDockerBytes(
+      public Builder setDoctorBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        docker_ = value;
+        doctor_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
@@ -7971,7 +7971,7 @@ public final class AppointmentCheckInOuterClass {
       "pdater\030\021 \001(\t\022\023\n\013update_time\030\022 \001(\t\"\246\001\n\rCr" +
       "eateRequest\022-\n\014patient_info\030\001 \001(\0132\027.apol" +
       "lo.patient.Patient\022\035\n\025expected_arrival_d" +
-      "ate\030\002 \001(\t\022\022\n\ndepartment\030\003 \001(\t\022\016\n\006docker\030" +
+      "ate\030\002 \001(\t\022\022\n\ndepartment\030\003 \001(\t\022\016\n\006doctor\030" +
       "\004 \001(\t\022\024\n\014service_item\030\005 \001(\t\022\r\n\005price\030\006 \001" +
       "(\002\"=\n\023UpdateStatusRequest\022\n\n\002id\030\001 \001(\003\022\032\n" +
       "\022appointment_status\030\002 \001(\0032\246\002\n\031Appointmen" +
@@ -8017,7 +8017,7 @@ public final class AppointmentCheckInOuterClass {
     internal_static_apollo_appointment_check_in_CreateRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_appointment_check_in_CreateRequest_descriptor,
-        new java.lang.String[] { "PatientInfo", "ExpectedArrivalDate", "Department", "Docker", "ServiceItem", "Price", });
+        new java.lang.String[] { "PatientInfo", "ExpectedArrivalDate", "Department", "Doctor", "ServiceItem", "Price", });
     internal_static_apollo_appointment_check_in_UpdateStatusRequest_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_apollo_appointment_check_in_UpdateStatusRequest_fieldAccessorTable = new

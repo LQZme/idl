@@ -14889,7 +14889,7 @@
 					"title": "就诊科室",
 					"type": "string"
 				},
-				"docker": {
+				"doctor": {
 					"title": "就诊医生",
 					"type": "string"
 				},

@@ -478,7 +478,7 @@ func (m *CreateRequest) validate(all bool) error {
 
 	// no validation rules for Department
 
-	// no validation rules for Docker
+	// no validation rules for Doctor
 
 	// no validation rules for ServiceItem
 

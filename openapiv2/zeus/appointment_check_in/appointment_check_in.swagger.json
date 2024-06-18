@@ -369,7 +369,7 @@
           "type": "string",
           "title": "就诊科室"
         },
-        "docker": {
+        "doctor": {
           "type": "string",
           "title": "就诊医生"
         },
