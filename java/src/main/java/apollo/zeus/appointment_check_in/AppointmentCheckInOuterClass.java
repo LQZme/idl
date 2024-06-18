@@ -2766,23 +2766,23 @@ public final class AppointmentCheckInOuterClass {
 
     /**
      * <pre>
-     * 预计到诊日期
+     * 预计到诊时间
      * </pre>
      *
-     * <code>string expected_arrival_date = 11;</code>
-     * @return The expectedArrivalDate.
+     * <code>string expected_arrival_time = 11;</code>
+     * @return The expectedArrivalTime.
      */
-    java.lang.String getExpectedArrivalDate();
+    java.lang.String getExpectedArrivalTime();
     /**
      * <pre>
-     * 预计到诊日期
+     * 预计到诊时间
      * </pre>
      *
-     * <code>string expected_arrival_date = 11;</code>
-     * @return The bytes for expectedArrivalDate.
+     * <code>string expected_arrival_time = 11;</code>
+     * @return The bytes for expectedArrivalTime.
      */
     com.google.protobuf.ByteString
-        getExpectedArrivalDateBytes();
+        getExpectedArrivalTimeBytes();
 
     /**
      * <pre>
@@ -2873,7 +2873,7 @@ public final class AppointmentCheckInOuterClass {
       department_ = "";
       doctor_ = "";
       serviceItem_ = "";
-      expectedArrivalDate_ = "";
+      expectedArrivalTime_ = "";
       appointmentTime_ = "";
       operationTime_ = "";
       operator_ = "";
@@ -3237,47 +3237,47 @@ public final class AppointmentCheckInOuterClass {
       return price_;
     }
 
-    public static final int EXPECTED_ARRIVAL_DATE_FIELD_NUMBER = 11;
+    public static final int EXPECTED_ARRIVAL_TIME_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object expectedArrivalDate_ = "";
+    private volatile java.lang.Object expectedArrivalTime_ = "";
     /**
      * <pre>
-     * 预计到诊日期
+     * 预计到诊时间
      * </pre>
      *
-     * <code>string expected_arrival_date = 11;</code>
-     * @return The expectedArrivalDate.
+     * <code>string expected_arrival_time = 11;</code>
+     * @return The expectedArrivalTime.
      */
     @java.lang.Override
-    public java.lang.String getExpectedArrivalDate() {
-      java.lang.Object ref = expectedArrivalDate_;
+    public java.lang.String getExpectedArrivalTime() {
+      java.lang.Object ref = expectedArrivalTime_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        expectedArrivalDate_ = s;
+        expectedArrivalTime_ = s;
         return s;
       }
     }
     /**
      * <pre>
-     * 预计到诊日期
+     * 预计到诊时间
      * </pre>
      *
-     * <code>string expected_arrival_date = 11;</code>
-     * @return The bytes for expectedArrivalDate.
+     * <code>string expected_arrival_time = 11;</code>
+     * @return The bytes for expectedArrivalTime.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getExpectedArrivalDateBytes() {
-      java.lang.Object ref = expectedArrivalDate_;
+        getExpectedArrivalTimeBytes() {
+      java.lang.Object ref = expectedArrivalTime_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        expectedArrivalDate_ = b;
+        expectedArrivalTime_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -3484,8 +3484,8 @@ public final class AppointmentCheckInOuterClass {
       if (java.lang.Float.floatToRawIntBits(price_) != 0) {
         output.writeFloat(10, price_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(expectedArrivalDate_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, expectedArrivalDate_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(expectedArrivalTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, expectedArrivalTime_);
       }
       if (appointmentStatus_ != 0L) {
         output.writeInt64(12, appointmentStatus_);
@@ -3542,8 +3542,8 @@ public final class AppointmentCheckInOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeFloatSize(10, price_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(expectedArrivalDate_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, expectedArrivalDate_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(expectedArrivalTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, expectedArrivalTime_);
       }
       if (appointmentStatus_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
@@ -3594,8 +3594,8 @@ public final class AppointmentCheckInOuterClass {
       if (java.lang.Float.floatToIntBits(getPrice())
           != java.lang.Float.floatToIntBits(
               other.getPrice())) return false;
-      if (!getExpectedArrivalDate()
-          .equals(other.getExpectedArrivalDate())) return false;
+      if (!getExpectedArrivalTime()
+          .equals(other.getExpectedArrivalTime())) return false;
       if (getAppointmentStatus()
           != other.getAppointmentStatus()) return false;
       if (!getAppointmentTime()
@@ -3639,8 +3639,8 @@ public final class AppointmentCheckInOuterClass {
       hash = (37 * hash) + PRICE_FIELD_NUMBER;
       hash = (53 * hash) + java.lang.Float.floatToIntBits(
           getPrice());
-      hash = (37 * hash) + EXPECTED_ARRIVAL_DATE_FIELD_NUMBER;
-      hash = (53 * hash) + getExpectedArrivalDate().hashCode();
+      hash = (37 * hash) + EXPECTED_ARRIVAL_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getExpectedArrivalTime().hashCode();
       hash = (37 * hash) + APPOINTMENT_STATUS_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getAppointmentStatus());
@@ -3791,7 +3791,7 @@ public final class AppointmentCheckInOuterClass {
         doctor_ = "";
         serviceItem_ = "";
         price_ = 0F;
-        expectedArrivalDate_ = "";
+        expectedArrivalTime_ = "";
         appointmentStatus_ = 0L;
         appointmentTime_ = "";
         operationTime_ = "";
@@ -3860,7 +3860,7 @@ public final class AppointmentCheckInOuterClass {
           result.price_ = price_;
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {
-          result.expectedArrivalDate_ = expectedArrivalDate_;
+          result.expectedArrivalTime_ = expectedArrivalTime_;
         }
         if (((from_bitField0_ & 0x00000800) != 0)) {
           result.appointmentStatus_ = appointmentStatus_;
@@ -3962,8 +3962,8 @@ public final class AppointmentCheckInOuterClass {
         if (other.getPrice() != 0F) {
           setPrice(other.getPrice());
         }
-        if (!other.getExpectedArrivalDate().isEmpty()) {
-          expectedArrivalDate_ = other.expectedArrivalDate_;
+        if (!other.getExpectedArrivalTime().isEmpty()) {
+          expectedArrivalTime_ = other.expectedArrivalTime_;
           bitField0_ |= 0x00000400;
           onChanged();
         }
@@ -4062,7 +4062,7 @@ public final class AppointmentCheckInOuterClass {
                 break;
               } // case 85
               case 90: {
-                expectedArrivalDate_ = input.readStringRequireUtf8();
+                expectedArrivalTime_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000400;
                 break;
               } // case 90
@@ -4819,22 +4819,22 @@ public final class AppointmentCheckInOuterClass {
         return this;
       }
 
-      private java.lang.Object expectedArrivalDate_ = "";
+      private java.lang.Object expectedArrivalTime_ = "";
       /**
        * <pre>
-       * 预计到诊日期
+       * 预计到诊时间
        * </pre>
        *
-       * <code>string expected_arrival_date = 11;</code>
-       * @return The expectedArrivalDate.
+       * <code>string expected_arrival_time = 11;</code>
+       * @return The expectedArrivalTime.
        */
-      public java.lang.String getExpectedArrivalDate() {
-        java.lang.Object ref = expectedArrivalDate_;
+      public java.lang.String getExpectedArrivalTime() {
+        java.lang.Object ref = expectedArrivalTime_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          expectedArrivalDate_ = s;
+          expectedArrivalTime_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -4842,20 +4842,20 @@ public final class AppointmentCheckInOuterClass {
       }
       /**
        * <pre>
-       * 预计到诊日期
+       * 预计到诊时间
        * </pre>
        *
-       * <code>string expected_arrival_date = 11;</code>
-       * @return The bytes for expectedArrivalDate.
+       * <code>string expected_arrival_time = 11;</code>
+       * @return The bytes for expectedArrivalTime.
        */
       public com.google.protobuf.ByteString
-          getExpectedArrivalDateBytes() {
-        java.lang.Object ref = expectedArrivalDate_;
+          getExpectedArrivalTimeBytes() {
+        java.lang.Object ref = expectedArrivalTime_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          expectedArrivalDate_ = b;
+          expectedArrivalTime_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -4863,49 +4863,49 @@ public final class AppointmentCheckInOuterClass {
       }
       /**
        * <pre>
-       * 预计到诊日期
+       * 预计到诊时间
        * </pre>
        *
-       * <code>string expected_arrival_date = 11;</code>
-       * @param value The expectedArrivalDate to set.
+       * <code>string expected_arrival_time = 11;</code>
+       * @param value The expectedArrivalTime to set.
        * @return This builder for chaining.
        */
-      public Builder setExpectedArrivalDate(
+      public Builder setExpectedArrivalTime(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        expectedArrivalDate_ = value;
+        expectedArrivalTime_ = value;
         bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 预计到诊日期
+       * 预计到诊时间
        * </pre>
        *
-       * <code>string expected_arrival_date = 11;</code>
+       * <code>string expected_arrival_time = 11;</code>
        * @return This builder for chaining.
        */
-      public Builder clearExpectedArrivalDate() {
-        expectedArrivalDate_ = getDefaultInstance().getExpectedArrivalDate();
+      public Builder clearExpectedArrivalTime() {
+        expectedArrivalTime_ = getDefaultInstance().getExpectedArrivalTime();
         bitField0_ = (bitField0_ & ~0x00000400);
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 预计到诊日期
+       * 预计到诊时间
        * </pre>
        *
-       * <code>string expected_arrival_date = 11;</code>
-       * @param value The bytes for expectedArrivalDate to set.
+       * <code>string expected_arrival_time = 11;</code>
+       * @param value The bytes for expectedArrivalTime to set.
        * @return This builder for chaining.
        */
-      public Builder setExpectedArrivalDateBytes(
+      public Builder setExpectedArrivalTimeBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        expectedArrivalDate_ = value;
+        expectedArrivalTime_ = value;
         bitField0_ |= 0x00000400;
         onChanged();
         return this;
@@ -8518,7 +8518,7 @@ public final class AppointmentCheckInOuterClass {
       "nt_name\030\003 \001(\t\022\016\n\006gender\030\004 \001(\003\022\013\n\003age\030\005 \001" +
       "(\003\022\r\n\005phone\030\006 \001(\t\022\022\n\ndepartment\030\007 \001(\t\022\016\n" +
       "\006doctor\030\010 \001(\t\022\024\n\014service_item\030\t \001(\t\022\r\n\005p" +
-      "rice\030\n \001(\002\022\035\n\025expected_arrival_date\030\013 \001(" +
+      "rice\030\n \001(\002\022\035\n\025expected_arrival_time\030\013 \001(" +
       "\t\022\032\n\022appointment_status\030\014 \001(\003\022\030\n\020appoint" +
       "ment_time\030\r \001(\t\022\026\n\016operation_time\030\016 \001(\t\022" +
       "\020\n\010operator\030\017 \001(\t\"\246\001\n\rCreateRequest\022-\n\014p" +
@@ -8569,7 +8569,7 @@ public final class AppointmentCheckInOuterClass {
     internal_static_apollo_appointment_check_in_AppointmentCheckIn_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_appointment_check_in_AppointmentCheckIn_descriptor,
-        new java.lang.String[] { "Id", "AppointmentId", "PatientName", "Gender", "Age", "Phone", "Department", "Doctor", "ServiceItem", "Price", "ExpectedArrivalDate", "AppointmentStatus", "AppointmentTime", "OperationTime", "Operator", });
+        new java.lang.String[] { "Id", "AppointmentId", "PatientName", "Gender", "Age", "Phone", "Department", "Doctor", "ServiceItem", "Price", "ExpectedArrivalTime", "AppointmentStatus", "AppointmentTime", "OperationTime", "Operator", });
     internal_static_apollo_appointment_check_in_CreateRequest_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_apollo_appointment_check_in_CreateRequest_fieldAccessorTable = new

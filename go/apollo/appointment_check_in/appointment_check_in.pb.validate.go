@@ -327,7 +327,7 @@ func (m *AppointmentCheckIn) validate(all bool) error {
 
 	// no validation rules for Price
 
-	// no validation rules for ExpectedArrivalDate
+	// no validation rules for ExpectedArrivalTime
 
 	// no validation rules for AppointmentStatus
 

@@ -14829,8 +14829,8 @@
 					"title": "医生",
 					"type": "string"
 				},
-				"expected_arrival_date": {
-					"title": "预计到诊日期",
+				"expected_arrival_time": {
+					"title": "预计到诊时间",
 					"type": "string"
 				},
 				"gender": {
