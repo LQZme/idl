@@ -2430,6 +2430,8 @@ func (m *Role_Action) validate(all bool) error {
 
 	// no validation rules for Code
 
+	// no validation rules for Name
+
 	// no validation rules for Checked
 
 	if len(errors) > 0 {
@@ -2532,6 +2534,8 @@ func (m *Role_Resource) validate(all bool) error {
 	var errors []error
 
 	// no validation rules for Code
+
+	// no validation rules for Name
 
 	for idx, item := range m.GetChildren() {
 		_, _ = idx, item

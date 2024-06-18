@@ -35161,6 +35161,9 @@
 				},
 				"code": {
 					"type": "string"
+				},
+				"name": {
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -35226,6 +35229,9 @@
 				},
 				"code": {
 					"title": "资源code",
+					"type": "string"
+				},
+				"name": {
 					"type": "string"
 				}
 			},
