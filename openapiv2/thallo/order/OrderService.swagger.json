@@ -804,6 +804,37 @@
           "OrderService"
         ]
       }
+    },
+    "/v1/screen/plan/name/select/ist": {
+      "get": {
+        "summary": "外治屏项目名称下拉选",
+        "operationId": "OrderService_AndroidSelectList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/thalloAndroidListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "mechanismCode",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "OrderService"
+        ]
+      }
     }
   },
   "definitions": {
@@ -1083,6 +1114,17 @@
           "items": {
             "type": "object",
             "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    },
+    "thalloAndroidListResponse": {
+      "type": "object",
+      "properties": {
+        "planNameList": {
+          "type": "array",
+          "items": {
+            "type": "string"
           }
         }
       }

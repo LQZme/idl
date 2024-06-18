@@ -604,6 +604,37 @@ public final class OrderServiceGrpc {
     return getCronJobMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloOrderService.AndroidListRequest,
+      thallo.ThalloOrderService.AndroidListResponse> getAndroidSelectListMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "AndroidSelectList",
+      requestType = thallo.ThalloOrderService.AndroidListRequest.class,
+      responseType = thallo.ThalloOrderService.AndroidListResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<thallo.ThalloOrderService.AndroidListRequest,
+      thallo.ThalloOrderService.AndroidListResponse> getAndroidSelectListMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloOrderService.AndroidListRequest, thallo.ThalloOrderService.AndroidListResponse> getAndroidSelectListMethod;
+    if ((getAndroidSelectListMethod = OrderServiceGrpc.getAndroidSelectListMethod) == null) {
+      synchronized (OrderServiceGrpc.class) {
+        if ((getAndroidSelectListMethod = OrderServiceGrpc.getAndroidSelectListMethod) == null) {
+          OrderServiceGrpc.getAndroidSelectListMethod = getAndroidSelectListMethod =
+              io.grpc.MethodDescriptor.<thallo.ThalloOrderService.AndroidListRequest, thallo.ThalloOrderService.AndroidListResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "AndroidSelectList"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloOrderService.AndroidListRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloOrderService.AndroidListResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new OrderServiceMethodDescriptorSupplier("AndroidSelectList"))
+              .build();
+        }
+      }
+    }
+    return getAndroidSelectListMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -842,6 +873,16 @@ public final class OrderServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCronJobMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 外治屏项目名称下拉选
+     * </pre>
+     */
+    public void androidSelectList(thallo.ThalloOrderService.AndroidListRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloOrderService.AndroidListResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getAndroidSelectListMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -977,6 +1018,13 @@ public final class OrderServiceGrpc {
                 com.google.protobuf.Empty,
                 com.google.protobuf.Empty>(
                   this, METHODID_CRON_JOB)))
+          .addMethod(
+            getAndroidSelectListMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                thallo.ThalloOrderService.AndroidListRequest,
+                thallo.ThalloOrderService.AndroidListResponse>(
+                  this, METHODID_ANDROID_SELECT_LIST)))
           .build();
     }
   }
@@ -1203,6 +1251,17 @@ public final class OrderServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getCronJobMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 外治屏项目名称下拉选
+     * </pre>
+     */
+    public void androidSelectList(thallo.ThalloOrderService.AndroidListRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloOrderService.AndroidListResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getAndroidSelectListMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -1407,6 +1466,16 @@ public final class OrderServiceGrpc {
     public com.google.protobuf.Empty cronJob(com.google.protobuf.Empty request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getCronJobMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 外治屏项目名称下拉选
+     * </pre>
+     */
+    public thallo.ThalloOrderService.AndroidListResponse androidSelectList(thallo.ThalloOrderService.AndroidListRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getAndroidSelectListMethod(), getCallOptions(), request);
     }
   }
 
@@ -1632,6 +1701,17 @@ public final class OrderServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getCronJobMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 外治屏项目名称下拉选
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloOrderService.AndroidListResponse> androidSelectList(
+        thallo.ThalloOrderService.AndroidListRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getAndroidSelectListMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_CREATE = 0;
@@ -1653,6 +1733,7 @@ public final class OrderServiceGrpc {
   private static final int METHODID_GET_TREATMENT_BTN_STATE = 16;
   private static final int METHODID_UPDATE_PHYSIOTHERAPISTS = 17;
   private static final int METHODID_CRON_JOB = 18;
+  private static final int METHODID_ANDROID_SELECT_LIST = 19;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -1747,6 +1828,10 @@ public final class OrderServiceGrpc {
           serviceImpl.cronJob((com.google.protobuf.Empty) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
+        case METHODID_ANDROID_SELECT_LIST:
+          serviceImpl.androidSelectList((thallo.ThalloOrderService.AndroidListRequest) request,
+              (io.grpc.stub.StreamObserver<thallo.ThalloOrderService.AndroidListResponse>) responseObserver);
+          break;
         default:
           throw new AssertionError();
       }
@@ -1827,6 +1912,7 @@ public final class OrderServiceGrpc {
               .addMethod(getGetTreatmentBtnStateMethod())
               .addMethod(getUpdatePhysiotherapistsMethod())
               .addMethod(getCronJobMethod())
+              .addMethod(getAndroidSelectListMethod())
               .build();
         }
       }

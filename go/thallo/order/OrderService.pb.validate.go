@@ -35,6 +35,212 @@ var (
 	_ = sort.Sort
 )
 
+// Validate checks the field values on AndroidListRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *AndroidListRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on AndroidListRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// AndroidListRequestMultiError, or nil if none found.
+func (m *AndroidListRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *AndroidListRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for MechanismCode
+
+	if len(errors) > 0 {
+		return AndroidListRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// AndroidListRequestMultiError is an error wrapping multiple validation errors
+// returned by AndroidListRequest.ValidateAll() if the designated constraints
+// aren't met.
+type AndroidListRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m AndroidListRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m AndroidListRequestMultiError) AllErrors() []error { return m }
+
+// AndroidListRequestValidationError is the validation error returned by
+// AndroidListRequest.Validate if the designated constraints aren't met.
+type AndroidListRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e AndroidListRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e AndroidListRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e AndroidListRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e AndroidListRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e AndroidListRequestValidationError) ErrorName() string {
+	return "AndroidListRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e AndroidListRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sAndroidListRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = AndroidListRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = AndroidListRequestValidationError{}
+
+// Validate checks the field values on AndroidListResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *AndroidListResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on AndroidListResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// AndroidListResponseMultiError, or nil if none found.
+func (m *AndroidListResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *AndroidListResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	if len(errors) > 0 {
+		return AndroidListResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// AndroidListResponseMultiError is an error wrapping multiple validation
+// errors returned by AndroidListResponse.ValidateAll() if the designated
+// constraints aren't met.
+type AndroidListResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m AndroidListResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m AndroidListResponseMultiError) AllErrors() []error { return m }
+
+// AndroidListResponseValidationError is the validation error returned by
+// AndroidListResponse.Validate if the designated constraints aren't met.
+type AndroidListResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e AndroidListResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e AndroidListResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e AndroidListResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e AndroidListResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e AndroidListResponseValidationError) ErrorName() string {
+	return "AndroidListResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e AndroidListResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sAndroidListResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = AndroidListResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = AndroidListResponseValidationError{}
+
 // Validate checks the field values on OrderNoRequest with the rules defined in
 // the proto definition for this message. If any rules are violated, the first
 // error encountered is returned, or nil if there are no violations.

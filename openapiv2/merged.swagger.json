@@ -14881,6 +14881,37 @@
 				]
 			}
 		},
+		"/v1/screen/plan/name/select/ist": {
+			"get": {
+				"operationId": "OrderService_AndroidSelectList",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "mechanismCode",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloAndroidListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "外治屏项目名称下拉选",
+				"tags": [
+					"OrderService"
+				]
+			}
+		},
 		"/v1/survey_list": {
 			"get": {
 				"operationId": "SurveyService_SurveyAll",
@@ -36794,6 +36825,17 @@
 					"items": {
 						"format": "int32",
 						"type": "integer"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"thalloAndroidListResponse": {
+			"properties": {
+				"planNameList": {
+					"items": {
+						"type": "string"
 					},
 					"type": "array"
 				}

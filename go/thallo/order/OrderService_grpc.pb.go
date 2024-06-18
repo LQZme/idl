@@ -61,6 +61,8 @@ type OrderServiceClient interface {
 	UpdatePhysiotherapists(ctx context.Context, in *BatchUpdateTreatmentListRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 外治屏执行中记录更新为执行完成
 	CronJob(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 外治屏项目名称下拉选
+	AndroidSelectList(ctx context.Context, in *AndroidListRequest, opts ...grpc.CallOption) (*AndroidListResponse, error)
 }
 
 type orderServiceClient struct {
@@ -242,6 +244,15 @@ func (c *orderServiceClient) CronJob(ctx context.Context, in *emptypb.Empty, opt
 	return out, nil
 }
 
+func (c *orderServiceClient) AndroidSelectList(ctx context.Context, in *AndroidListRequest, opts ...grpc.CallOption) (*AndroidListResponse, error) {
+	out := new(AndroidListResponse)
+	err := c.cc.Invoke(ctx, "/thallo.OrderService/AndroidSelectList", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // OrderServiceServer is the server API for OrderService service.
 // All implementations must embed UnimplementedOrderServiceServer
 // for forward compatibility
@@ -284,6 +295,8 @@ type OrderServiceServer interface {
 	UpdatePhysiotherapists(context.Context, *BatchUpdateTreatmentListRequest) (*emptypb.Empty, error)
 	// 外治屏执行中记录更新为执行完成
 	CronJob(context.Context, *emptypb.Empty) (*emptypb.Empty, error)
+	// 外治屏项目名称下拉选
+	AndroidSelectList(context.Context, *AndroidListRequest) (*AndroidListResponse, error)
 	mustEmbedUnimplementedOrderServiceServer()
 }
 
@@ -347,6 +360,9 @@ func (UnimplementedOrderServiceServer) UpdatePhysiotherapists(context.Context, *
 }
 func (UnimplementedOrderServiceServer) CronJob(context.Context, *emptypb.Empty) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CronJob not implemented")
+}
+func (UnimplementedOrderServiceServer) AndroidSelectList(context.Context, *AndroidListRequest) (*AndroidListResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method AndroidSelectList not implemented")
 }
 func (UnimplementedOrderServiceServer) mustEmbedUnimplementedOrderServiceServer() {}
 
@@ -703,6 +719,24 @@ func _OrderService_CronJob_Handler(srv interface{}, ctx context.Context, dec fun
 	return interceptor(ctx, in, info, handler)
 }
 
+func _OrderService_AndroidSelectList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(AndroidListRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OrderServiceServer).AndroidSelectList(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.OrderService/AndroidSelectList",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OrderServiceServer).AndroidSelectList(ctx, req.(*AndroidListRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // OrderService_ServiceDesc is the grpc.ServiceDesc for OrderService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -785,6 +819,10 @@ var OrderService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "cronJob",
 			Handler:    _OrderService_CronJob_Handler,
+		},
+		{
+			MethodName: "AndroidSelectList",
+			Handler:    _OrderService_AndroidSelectList_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
