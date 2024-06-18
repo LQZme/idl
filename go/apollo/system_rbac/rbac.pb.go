@@ -140,14 +140,14 @@ type RoleItem struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	Id         int64  `protobuf:"varint,1,opt,name=id,proto3" json:"id,omitempty"`
-	Code       string `protobuf:"bytes,2,opt,name=code,proto3" json:"code,omitempty"`
-	Name       string `protobuf:"bytes,3,opt,name=name,proto3" json:"name,omitempty"`
+	Id         int64  `protobuf:"varint,1,opt,name=id,proto3" json:"id,omitempty"`    // 角色id
+	Code       string `protobuf:"bytes,2,opt,name=code,proto3" json:"code,omitempty"` // 角色code
+	Name       string `protobuf:"bytes,3,opt,name=name,proto3" json:"name,omitempty"` // 角色名称
 	CreateTime string `protobuf:"bytes,4,opt,name=create_time,json=createTime,proto3" json:"create_time,omitempty"`
-	Creator    string `protobuf:"bytes,5,opt,name=creator,proto3" json:"creator,omitempty"`
+	Creator    string `protobuf:"bytes,5,opt,name=creator,proto3" json:"creator,omitempty"` // 角色的创建者
 	UpdateTime string `protobuf:"bytes,6,opt,name=update_time,json=updateTime,proto3" json:"update_time,omitempty"`
-	Updater    string `protobuf:"bytes,7,opt,name=updater,proto3" json:"updater,omitempty"`
-	OrgCode    string `protobuf:"bytes,8,opt,name=org_code,json=orgCode,proto3" json:"org_code,omitempty"`
+	Updater    string `protobuf:"bytes,7,opt,name=updater,proto3" json:"updater,omitempty"`                // 角色的更行者
+	OrgCode    string `protobuf:"bytes,8,opt,name=org_code,json=orgCode,proto3" json:"org_code,omitempty"` // 机构code。如果为空可以认为是全局
 }
 
 func (x *RoleItem) Reset() {
@@ -244,9 +244,9 @@ type CreateRoleRequest struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	Code    string `protobuf:"bytes,1,opt,name=code,proto3" json:"code,omitempty"`
-	OrgCode string `protobuf:"bytes,2,opt,name=org_code,json=orgCode,proto3" json:"org_code,omitempty"`
-	Name    string `protobuf:"bytes,3,opt,name=name,proto3" json:"name,omitempty"`
+	Code    string `protobuf:"bytes,1,opt,name=code,proto3" json:"code,omitempty"`                      // 角色code（或者叫做key）
+	OrgCode string `protobuf:"bytes,2,opt,name=org_code,json=orgCode,proto3" json:"org_code,omitempty"` // 结构code。如果是全局的角色可以不用填
+	Name    string `protobuf:"bytes,3,opt,name=name,proto3" json:"name,omitempty"`                      // 角色的name
 	// 角色关联的资源
 	Resources []*CreateRoleRequest_Resource `protobuf:"bytes,4,rep,name=resources,proto3" json:"resources,omitempty"`
 }
@@ -1443,7 +1443,7 @@ type CreateRoleRequest_Action struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	Code    string `protobuf:"bytes,1,opt,name=code,proto3" json:"code,omitempty"`
+	Code    string `protobuf:"bytes,1,opt,name=code,proto3" json:"code,omitempty"`        // action的code
 	Checked bool   `protobuf:"varint,2,opt,name=checked,proto3" json:"checked,omitempty"` // 是否选择
 }
 

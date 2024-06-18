@@ -395,6 +395,7 @@
         "parameters": [
           {
             "name": "code",
+            "description": "角色code（或者叫做key）",
             "in": "path",
             "required": true,
             "type": "string"
@@ -407,10 +408,12 @@
               "type": "object",
               "properties": {
                 "org_code": {
-                  "type": "string"
+                  "type": "string",
+                  "title": "结构code。如果是全局的角色可以不用填"
                 },
                 "name": {
-                  "type": "string"
+                  "type": "string",
+                  "title": "角色的name"
                 },
                 "resources": {
                   "type": "array",
@@ -787,13 +790,16 @@
       "type": "object",
       "properties": {
         "code": {
-          "type": "string"
+          "type": "string",
+          "title": "角色code（或者叫做key）"
         },
         "org_code": {
-          "type": "string"
+          "type": "string",
+          "title": "结构code。如果是全局的角色可以不用填"
         },
         "name": {
-          "type": "string"
+          "type": "string",
+          "title": "角色的name"
         },
         "resources": {
           "type": "array",
@@ -810,7 +816,8 @@
       "type": "object",
       "properties": {
         "code": {
-          "type": "string"
+          "type": "string",
+          "title": "action的code"
         },
         "checked": {
           "type": "boolean",
@@ -946,28 +953,34 @@
       "properties": {
         "id": {
           "type": "string",
-          "format": "int64"
+          "format": "int64",
+          "title": "角色id"
         },
         "code": {
-          "type": "string"
+          "type": "string",
+          "title": "角色code"
         },
         "name": {
-          "type": "string"
+          "type": "string",
+          "title": "角色名称"
         },
         "create_time": {
           "type": "string"
         },
         "creator": {
-          "type": "string"
+          "type": "string",
+          "title": "角色的创建者"
         },
         "update_time": {
           "type": "string"
         },
         "updater": {
-          "type": "string"
+          "type": "string",
+          "title": "角色的更行者"
         },
         "org_code": {
-          "type": "string"
+          "type": "string",
+          "title": "机构code。如果为空可以认为是全局"
         }
       },
       "title": "RoleItem 一般在角色列表中使用"

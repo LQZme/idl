@@ -4220,17 +4220,29 @@ public final class SystemRBACClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     * 角色id
+     * </pre>
+     *
      * <code>int64 id = 1;</code>
      * @return The id.
      */
     long getId();
 
     /**
+     * <pre>
+     * 角色code
+     * </pre>
+     *
      * <code>string code = 2;</code>
      * @return The code.
      */
     java.lang.String getCode();
     /**
+     * <pre>
+     * 角色code
+     * </pre>
+     *
      * <code>string code = 2;</code>
      * @return The bytes for code.
      */
@@ -4238,11 +4250,19 @@ public final class SystemRBACClass {
         getCodeBytes();
 
     /**
+     * <pre>
+     * 角色名称
+     * </pre>
+     *
      * <code>string name = 3;</code>
      * @return The name.
      */
     java.lang.String getName();
     /**
+     * <pre>
+     * 角色名称
+     * </pre>
+     *
      * <code>string name = 3;</code>
      * @return The bytes for name.
      */
@@ -4262,11 +4282,19 @@ public final class SystemRBACClass {
         getCreateTimeBytes();
 
     /**
+     * <pre>
+     * 角色的创建者
+     * </pre>
+     *
      * <code>string creator = 5;</code>
      * @return The creator.
      */
     java.lang.String getCreator();
     /**
+     * <pre>
+     * 角色的创建者
+     * </pre>
+     *
      * <code>string creator = 5;</code>
      * @return The bytes for creator.
      */
@@ -4286,11 +4314,19 @@ public final class SystemRBACClass {
         getUpdateTimeBytes();
 
     /**
+     * <pre>
+     * 角色的更行者
+     * </pre>
+     *
      * <code>string updater = 7;</code>
      * @return The updater.
      */
     java.lang.String getUpdater();
     /**
+     * <pre>
+     * 角色的更行者
+     * </pre>
+     *
      * <code>string updater = 7;</code>
      * @return The bytes for updater.
      */
@@ -4298,11 +4334,19 @@ public final class SystemRBACClass {
         getUpdaterBytes();
 
     /**
+     * <pre>
+     * 机构code。如果为空可以认为是全局
+     * </pre>
+     *
      * <code>string org_code = 8;</code>
      * @return The orgCode.
      */
     java.lang.String getOrgCode();
     /**
+     * <pre>
+     * 机构code。如果为空可以认为是全局
+     * </pre>
+     *
      * <code>string org_code = 8;</code>
      * @return The bytes for orgCode.
      */
@@ -4358,6 +4402,10 @@ public final class SystemRBACClass {
     public static final int ID_FIELD_NUMBER = 1;
     private long id_ = 0L;
     /**
+     * <pre>
+     * 角色id
+     * </pre>
+     *
      * <code>int64 id = 1;</code>
      * @return The id.
      */
@@ -4370,6 +4418,10 @@ public final class SystemRBACClass {
     @SuppressWarnings("serial")
     private volatile java.lang.Object code_ = "";
     /**
+     * <pre>
+     * 角色code
+     * </pre>
+     *
      * <code>string code = 2;</code>
      * @return The code.
      */
@@ -4387,6 +4439,10 @@ public final class SystemRBACClass {
       }
     }
     /**
+     * <pre>
+     * 角色code
+     * </pre>
+     *
      * <code>string code = 2;</code>
      * @return The bytes for code.
      */
@@ -4409,6 +4465,10 @@ public final class SystemRBACClass {
     @SuppressWarnings("serial")
     private volatile java.lang.Object name_ = "";
     /**
+     * <pre>
+     * 角色名称
+     * </pre>
+     *
      * <code>string name = 3;</code>
      * @return The name.
      */
@@ -4426,6 +4486,10 @@ public final class SystemRBACClass {
       }
     }
     /**
+     * <pre>
+     * 角色名称
+     * </pre>
+     *
      * <code>string name = 3;</code>
      * @return The bytes for name.
      */
@@ -4487,6 +4551,10 @@ public final class SystemRBACClass {
     @SuppressWarnings("serial")
     private volatile java.lang.Object creator_ = "";
     /**
+     * <pre>
+     * 角色的创建者
+     * </pre>
+     *
      * <code>string creator = 5;</code>
      * @return The creator.
      */
@@ -4504,6 +4572,10 @@ public final class SystemRBACClass {
       }
     }
     /**
+     * <pre>
+     * 角色的创建者
+     * </pre>
+     *
      * <code>string creator = 5;</code>
      * @return The bytes for creator.
      */
@@ -4565,6 +4637,10 @@ public final class SystemRBACClass {
     @SuppressWarnings("serial")
     private volatile java.lang.Object updater_ = "";
     /**
+     * <pre>
+     * 角色的更行者
+     * </pre>
+     *
      * <code>string updater = 7;</code>
      * @return The updater.
      */
@@ -4582,6 +4658,10 @@ public final class SystemRBACClass {
       }
     }
     /**
+     * <pre>
+     * 角色的更行者
+     * </pre>
+     *
      * <code>string updater = 7;</code>
      * @return The bytes for updater.
      */
@@ -4604,6 +4684,10 @@ public final class SystemRBACClass {
     @SuppressWarnings("serial")
     private volatile java.lang.Object orgCode_ = "";
     /**
+     * <pre>
+     * 机构code。如果为空可以认为是全局
+     * </pre>
+     *
      * <code>string org_code = 8;</code>
      * @return The orgCode.
      */
@@ -4621,6 +4705,10 @@ public final class SystemRBACClass {
       }
     }
     /**
+     * <pre>
+     * 机构code。如果为空可以认为是全局
+     * </pre>
+     *
      * <code>string org_code = 8;</code>
      * @return The bytes for orgCode.
      */
@@ -5139,6 +5227,10 @@ public final class SystemRBACClass {
 
       private long id_ ;
       /**
+       * <pre>
+       * 角色id
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @return The id.
        */
@@ -5147,6 +5239,10 @@ public final class SystemRBACClass {
         return id_;
       }
       /**
+       * <pre>
+       * 角色id
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @param value The id to set.
        * @return This builder for chaining.
@@ -5159,6 +5255,10 @@ public final class SystemRBACClass {
         return this;
       }
       /**
+       * <pre>
+       * 角色id
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @return This builder for chaining.
        */
@@ -5171,6 +5271,10 @@ public final class SystemRBACClass {
 
       private java.lang.Object code_ = "";
       /**
+       * <pre>
+       * 角色code
+       * </pre>
+       *
        * <code>string code = 2;</code>
        * @return The code.
        */
@@ -5187,6 +5291,10 @@ public final class SystemRBACClass {
         }
       }
       /**
+       * <pre>
+       * 角色code
+       * </pre>
+       *
        * <code>string code = 2;</code>
        * @return The bytes for code.
        */
@@ -5204,6 +5312,10 @@ public final class SystemRBACClass {
         }
       }
       /**
+       * <pre>
+       * 角色code
+       * </pre>
+       *
        * <code>string code = 2;</code>
        * @param value The code to set.
        * @return This builder for chaining.
@@ -5217,6 +5329,10 @@ public final class SystemRBACClass {
         return this;
       }
       /**
+       * <pre>
+       * 角色code
+       * </pre>
+       *
        * <code>string code = 2;</code>
        * @return This builder for chaining.
        */
@@ -5227,6 +5343,10 @@ public final class SystemRBACClass {
         return this;
       }
       /**
+       * <pre>
+       * 角色code
+       * </pre>
+       *
        * <code>string code = 2;</code>
        * @param value The bytes for code to set.
        * @return This builder for chaining.
@@ -5243,6 +5363,10 @@ public final class SystemRBACClass {
 
       private java.lang.Object name_ = "";
       /**
+       * <pre>
+       * 角色名称
+       * </pre>
+       *
        * <code>string name = 3;</code>
        * @return The name.
        */
@@ -5259,6 +5383,10 @@ public final class SystemRBACClass {
         }
       }
       /**
+       * <pre>
+       * 角色名称
+       * </pre>
+       *
        * <code>string name = 3;</code>
        * @return The bytes for name.
        */
@@ -5276,6 +5404,10 @@ public final class SystemRBACClass {
         }
       }
       /**
+       * <pre>
+       * 角色名称
+       * </pre>
+       *
        * <code>string name = 3;</code>
        * @param value The name to set.
        * @return This builder for chaining.
@@ -5289,6 +5421,10 @@ public final class SystemRBACClass {
         return this;
       }
       /**
+       * <pre>
+       * 角色名称
+       * </pre>
+       *
        * <code>string name = 3;</code>
        * @return This builder for chaining.
        */
@@ -5299,6 +5435,10 @@ public final class SystemRBACClass {
         return this;
       }
       /**
+       * <pre>
+       * 角色名称
+       * </pre>
+       *
        * <code>string name = 3;</code>
        * @param value The bytes for name to set.
        * @return This builder for chaining.
@@ -5387,6 +5527,10 @@ public final class SystemRBACClass {
 
       private java.lang.Object creator_ = "";
       /**
+       * <pre>
+       * 角色的创建者
+       * </pre>
+       *
        * <code>string creator = 5;</code>
        * @return The creator.
        */
@@ -5403,6 +5547,10 @@ public final class SystemRBACClass {
         }
       }
       /**
+       * <pre>
+       * 角色的创建者
+       * </pre>
+       *
        * <code>string creator = 5;</code>
        * @return The bytes for creator.
        */
@@ -5420,6 +5568,10 @@ public final class SystemRBACClass {
         }
       }
       /**
+       * <pre>
+       * 角色的创建者
+       * </pre>
+       *
        * <code>string creator = 5;</code>
        * @param value The creator to set.
        * @return This builder for chaining.
@@ -5433,6 +5585,10 @@ public final class SystemRBACClass {
         return this;
       }
       /**
+       * <pre>
+       * 角色的创建者
+       * </pre>
+       *
        * <code>string creator = 5;</code>
        * @return This builder for chaining.
        */
@@ -5443,6 +5599,10 @@ public final class SystemRBACClass {
         return this;
       }
       /**
+       * <pre>
+       * 角色的创建者
+       * </pre>
+       *
        * <code>string creator = 5;</code>
        * @param value The bytes for creator to set.
        * @return This builder for chaining.
@@ -5531,6 +5691,10 @@ public final class SystemRBACClass {
 
       private java.lang.Object updater_ = "";
       /**
+       * <pre>
+       * 角色的更行者
+       * </pre>
+       *
        * <code>string updater = 7;</code>
        * @return The updater.
        */
@@ -5547,6 +5711,10 @@ public final class SystemRBACClass {
         }
       }
       /**
+       * <pre>
+       * 角色的更行者
+       * </pre>
+       *
        * <code>string updater = 7;</code>
        * @return The bytes for updater.
        */
@@ -5564,6 +5732,10 @@ public final class SystemRBACClass {
         }
       }
       /**
+       * <pre>
+       * 角色的更行者
+       * </pre>
+       *
        * <code>string updater = 7;</code>
        * @param value The updater to set.
        * @return This builder for chaining.
@@ -5577,6 +5749,10 @@ public final class SystemRBACClass {
         return this;
       }
       /**
+       * <pre>
+       * 角色的更行者
+       * </pre>
+       *
        * <code>string updater = 7;</code>
        * @return This builder for chaining.
        */
@@ -5587,6 +5763,10 @@ public final class SystemRBACClass {
         return this;
       }
       /**
+       * <pre>
+       * 角色的更行者
+       * </pre>
+       *
        * <code>string updater = 7;</code>
        * @param value The bytes for updater to set.
        * @return This builder for chaining.
@@ -5603,6 +5783,10 @@ public final class SystemRBACClass {
 
       private java.lang.Object orgCode_ = "";
       /**
+       * <pre>
+       * 机构code。如果为空可以认为是全局
+       * </pre>
+       *
        * <code>string org_code = 8;</code>
        * @return The orgCode.
        */
@@ -5619,6 +5803,10 @@ public final class SystemRBACClass {
         }
       }
       /**
+       * <pre>
+       * 机构code。如果为空可以认为是全局
+       * </pre>
+       *
        * <code>string org_code = 8;</code>
        * @return The bytes for orgCode.
        */
@@ -5636,6 +5824,10 @@ public final class SystemRBACClass {
         }
       }
       /**
+       * <pre>
+       * 机构code。如果为空可以认为是全局
+       * </pre>
+       *
        * <code>string org_code = 8;</code>
        * @param value The orgCode to set.
        * @return This builder for chaining.
@@ -5649,6 +5841,10 @@ public final class SystemRBACClass {
         return this;
       }
       /**
+       * <pre>
+       * 机构code。如果为空可以认为是全局
+       * </pre>
+       *
        * <code>string org_code = 8;</code>
        * @return This builder for chaining.
        */
@@ -5659,6 +5855,10 @@ public final class SystemRBACClass {
         return this;
       }
       /**
+       * <pre>
+       * 机构code。如果为空可以认为是全局
+       * </pre>
+       *
        * <code>string org_code = 8;</code>
        * @param value The bytes for orgCode to set.
        * @return This builder for chaining.
@@ -5741,11 +5941,19 @@ public final class SystemRBACClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     * 角色code（或者叫做key）
+     * </pre>
+     *
      * <code>string code = 1;</code>
      * @return The code.
      */
     java.lang.String getCode();
     /**
+     * <pre>
+     * 角色code（或者叫做key）
+     * </pre>
+     *
      * <code>string code = 1;</code>
      * @return The bytes for code.
      */
@@ -5753,11 +5961,19 @@ public final class SystemRBACClass {
         getCodeBytes();
 
     /**
+     * <pre>
+     * 结构code。如果是全局的角色可以不用填
+     * </pre>
+     *
      * <code>string org_code = 2;</code>
      * @return The orgCode.
      */
     java.lang.String getOrgCode();
     /**
+     * <pre>
+     * 结构code。如果是全局的角色可以不用填
+     * </pre>
+     *
      * <code>string org_code = 2;</code>
      * @return The bytes for orgCode.
      */
@@ -5765,11 +5981,19 @@ public final class SystemRBACClass {
         getOrgCodeBytes();
 
     /**
+     * <pre>
+     * 角色的name
+     * </pre>
+     *
      * <code>string name = 3;</code>
      * @return The name.
      */
     java.lang.String getName();
     /**
+     * <pre>
+     * 角色的name
+     * </pre>
+     *
      * <code>string name = 3;</code>
      * @return The bytes for name.
      */
@@ -5868,11 +6092,19 @@ public final class SystemRBACClass {
         com.google.protobuf.MessageOrBuilder {
 
       /**
+       * <pre>
+       * action的code
+       * </pre>
+       *
        * <code>string code = 1;</code>
        * @return The code.
        */
       java.lang.String getCode();
       /**
+       * <pre>
+       * action的code
+       * </pre>
+       *
        * <code>string code = 1;</code>
        * @return The bytes for code.
        */
@@ -5929,6 +6161,10 @@ public final class SystemRBACClass {
       @SuppressWarnings("serial")
       private volatile java.lang.Object code_ = "";
       /**
+       * <pre>
+       * action的code
+       * </pre>
+       *
        * <code>string code = 1;</code>
        * @return The code.
        */
@@ -5946,6 +6182,10 @@ public final class SystemRBACClass {
         }
       }
       /**
+       * <pre>
+       * action的code
+       * </pre>
+       *
        * <code>string code = 1;</code>
        * @return The bytes for code.
        */
@@ -6331,6 +6571,10 @@ public final class SystemRBACClass {
 
         private java.lang.Object code_ = "";
         /**
+         * <pre>
+         * action的code
+         * </pre>
+         *
          * <code>string code = 1;</code>
          * @return The code.
          */
@@ -6347,6 +6591,10 @@ public final class SystemRBACClass {
           }
         }
         /**
+         * <pre>
+         * action的code
+         * </pre>
+         *
          * <code>string code = 1;</code>
          * @return The bytes for code.
          */
@@ -6364,6 +6612,10 @@ public final class SystemRBACClass {
           }
         }
         /**
+         * <pre>
+         * action的code
+         * </pre>
+         *
          * <code>string code = 1;</code>
          * @param value The code to set.
          * @return This builder for chaining.
@@ -6377,6 +6629,10 @@ public final class SystemRBACClass {
           return this;
         }
         /**
+         * <pre>
+         * action的code
+         * </pre>
+         *
          * <code>string code = 1;</code>
          * @return This builder for chaining.
          */
@@ -6387,6 +6643,10 @@ public final class SystemRBACClass {
           return this;
         }
         /**
+         * <pre>
+         * action的code
+         * </pre>
+         *
          * <code>string code = 1;</code>
          * @param value The bytes for code to set.
          * @return This builder for chaining.
@@ -8169,6 +8429,10 @@ public final class SystemRBACClass {
     @SuppressWarnings("serial")
     private volatile java.lang.Object code_ = "";
     /**
+     * <pre>
+     * 角色code（或者叫做key）
+     * </pre>
+     *
      * <code>string code = 1;</code>
      * @return The code.
      */
@@ -8186,6 +8450,10 @@ public final class SystemRBACClass {
       }
     }
     /**
+     * <pre>
+     * 角色code（或者叫做key）
+     * </pre>
+     *
      * <code>string code = 1;</code>
      * @return The bytes for code.
      */
@@ -8208,6 +8476,10 @@ public final class SystemRBACClass {
     @SuppressWarnings("serial")
     private volatile java.lang.Object orgCode_ = "";
     /**
+     * <pre>
+     * 结构code。如果是全局的角色可以不用填
+     * </pre>
+     *
      * <code>string org_code = 2;</code>
      * @return The orgCode.
      */
@@ -8225,6 +8497,10 @@ public final class SystemRBACClass {
       }
     }
     /**
+     * <pre>
+     * 结构code。如果是全局的角色可以不用填
+     * </pre>
+     *
      * <code>string org_code = 2;</code>
      * @return The bytes for orgCode.
      */
@@ -8247,6 +8523,10 @@ public final class SystemRBACClass {
     @SuppressWarnings("serial")
     private volatile java.lang.Object name_ = "";
     /**
+     * <pre>
+     * 角色的name
+     * </pre>
+     *
      * <code>string name = 3;</code>
      * @return The name.
      */
@@ -8264,6 +8544,10 @@ public final class SystemRBACClass {
       }
     }
     /**
+     * <pre>
+     * 角色的name
+     * </pre>
+     *
      * <code>string name = 3;</code>
      * @return The bytes for name.
      */
@@ -8795,6 +9079,10 @@ public final class SystemRBACClass {
 
       private java.lang.Object code_ = "";
       /**
+       * <pre>
+       * 角色code（或者叫做key）
+       * </pre>
+       *
        * <code>string code = 1;</code>
        * @return The code.
        */
@@ -8811,6 +9099,10 @@ public final class SystemRBACClass {
         }
       }
       /**
+       * <pre>
+       * 角色code（或者叫做key）
+       * </pre>
+       *
        * <code>string code = 1;</code>
        * @return The bytes for code.
        */
@@ -8828,6 +9120,10 @@ public final class SystemRBACClass {
         }
       }
       /**
+       * <pre>
+       * 角色code（或者叫做key）
+       * </pre>
+       *
        * <code>string code = 1;</code>
        * @param value The code to set.
        * @return This builder for chaining.
@@ -8841,6 +9137,10 @@ public final class SystemRBACClass {
         return this;
       }
       /**
+       * <pre>
+       * 角色code（或者叫做key）
+       * </pre>
+       *
        * <code>string code = 1;</code>
        * @return This builder for chaining.
        */
@@ -8851,6 +9151,10 @@ public final class SystemRBACClass {
         return this;
       }
       /**
+       * <pre>
+       * 角色code（或者叫做key）
+       * </pre>
+       *
        * <code>string code = 1;</code>
        * @param value The bytes for code to set.
        * @return This builder for chaining.
@@ -8867,6 +9171,10 @@ public final class SystemRBACClass {
 
       private java.lang.Object orgCode_ = "";
       /**
+       * <pre>
+       * 结构code。如果是全局的角色可以不用填
+       * </pre>
+       *
        * <code>string org_code = 2;</code>
        * @return The orgCode.
        */
@@ -8883,6 +9191,10 @@ public final class SystemRBACClass {
         }
       }
       /**
+       * <pre>
+       * 结构code。如果是全局的角色可以不用填
+       * </pre>
+       *
        * <code>string org_code = 2;</code>
        * @return The bytes for orgCode.
        */
@@ -8900,6 +9212,10 @@ public final class SystemRBACClass {
         }
       }
       /**
+       * <pre>
+       * 结构code。如果是全局的角色可以不用填
+       * </pre>
+       *
        * <code>string org_code = 2;</code>
        * @param value The orgCode to set.
        * @return This builder for chaining.
@@ -8913,6 +9229,10 @@ public final class SystemRBACClass {
         return this;
       }
       /**
+       * <pre>
+       * 结构code。如果是全局的角色可以不用填
+       * </pre>
+       *
        * <code>string org_code = 2;</code>
        * @return This builder for chaining.
        */
@@ -8923,6 +9243,10 @@ public final class SystemRBACClass {
         return this;
       }
       /**
+       * <pre>
+       * 结构code。如果是全局的角色可以不用填
+       * </pre>
+       *
        * <code>string org_code = 2;</code>
        * @param value The bytes for orgCode to set.
        * @return This builder for chaining.
@@ -8939,6 +9263,10 @@ public final class SystemRBACClass {
 
       private java.lang.Object name_ = "";
       /**
+       * <pre>
+       * 角色的name
+       * </pre>
+       *
        * <code>string name = 3;</code>
        * @return The name.
        */
@@ -8955,6 +9283,10 @@ public final class SystemRBACClass {
         }
       }
       /**
+       * <pre>
+       * 角色的name
+       * </pre>
+       *
        * <code>string name = 3;</code>
        * @return The bytes for name.
        */
@@ -8972,6 +9304,10 @@ public final class SystemRBACClass {
         }
       }
       /**
+       * <pre>
+       * 角色的name
+       * </pre>
+       *
        * <code>string name = 3;</code>
        * @param value The name to set.
        * @return This builder for chaining.
@@ -8985,6 +9321,10 @@ public final class SystemRBACClass {
         return this;
       }
       /**
+       * <pre>
+       * 角色的name
+       * </pre>
+       *
        * <code>string name = 3;</code>
        * @return This builder for chaining.
        */
@@ -8995,6 +9335,10 @@ public final class SystemRBACClass {
         return this;
       }
       /**
+       * <pre>
+       * 角色的name
+       * </pre>
+       *
        * <code>string name = 3;</code>
        * @param value The bytes for name to set.
        * @return This builder for chaining.

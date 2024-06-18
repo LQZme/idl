@@ -13899,6 +13899,7 @@
 				"operationId": "SystemRBACService_UpdateRole",
 				"parameters": [
 					{
+						"description": "角色code（或者叫做key）",
 						"in": "path",
 						"name": "code",
 						"required": true,
@@ -13911,9 +13912,11 @@
 						"schema": {
 							"properties": {
 								"name": {
+									"title": "角色的name",
 									"type": "string"
 								},
 								"org_code": {
+									"title": "结构code。如果是全局的角色可以不用填",
 									"type": "string"
 								},
 								"resources": {
@@ -35003,12 +35006,15 @@
 		"system_rbacCreateRoleRequest": {
 			"properties": {
 				"code": {
+					"title": "角色code（或者叫做key）",
 					"type": "string"
 				},
 				"name": {
+					"title": "角色的name",
 					"type": "string"
 				},
 				"org_code": {
+					"title": "结构code。如果是全局的角色可以不用填",
 					"type": "string"
 				},
 				"resources": {
@@ -35030,6 +35036,7 @@
 					"type": "boolean"
 				},
 				"code": {
+					"title": "action的code",
 					"type": "string"
 				}
 			},
@@ -35161,28 +35168,34 @@
 		"system_rbacRoleItem": {
 			"properties": {
 				"code": {
+					"title": "角色code",
 					"type": "string"
 				},
 				"create_time": {
 					"type": "string"
 				},
 				"creator": {
+					"title": "角色的创建者",
 					"type": "string"
 				},
 				"id": {
 					"format": "int64",
+					"title": "角色id",
 					"type": "string"
 				},
 				"name": {
+					"title": "角色名称",
 					"type": "string"
 				},
 				"org_code": {
+					"title": "机构code。如果为空可以认为是全局",
 					"type": "string"
 				},
 				"update_time": {
 					"type": "string"
 				},
 				"updater": {
+					"title": "角色的更行者",
 					"type": "string"
 				}
 			},
