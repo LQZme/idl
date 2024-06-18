@@ -4646,14 +4646,14 @@
 					{
 						"description": "科室编码",
 						"in": "query",
-						"name": "code",
+						"name": "department_code",
 						"required": false,
 						"type": "string"
 					},
 					{
 						"description": "科室名称",
 						"in": "query",
-						"name": "name",
+						"name": "department_name",
 						"required": false,
 						"type": "string"
 					},
@@ -16482,12 +16482,19 @@
 		},
 		"departmentDepartmentAddRequest": {
 			"properties": {
-				"attributes_codes": {
-					"title": "科室属性code,多个属性逗号分隔",
+				"attributes_code": {
+					"items": {
+						"type": "string"
+					},
+					"title": "属性编码",
+					"type": "array"
+				},
+				"department_code": {
+					"title": "科室编码",
 					"type": "string"
 				},
-				"code": {
-					"title": "科室编码",
+				"department_name": {
+					"title": "科室名称",
 					"type": "string"
 				},
 				"img": {
@@ -16498,10 +16505,6 @@
 					"title": "机构code",
 					"type": "string"
 				},
-				"name": {
-					"title": "科室名称",
-					"type": "string"
-				},
 				"remark": {
 					"title": "描述",
 					"type": "string"
@@ -16509,11 +16512,6 @@
 				"sort": {
 					"format": "int64",
 					"title": "范围，1全局 2机构",
-					"type": "string"
-				},
-				"status": {
-					"format": "int64",
-					"title": "状态， 1启用  -1停用",
 					"type": "string"
 				}
 			},
@@ -16587,12 +16585,19 @@
 		},
 		"departmentDepartmentUpdateRequest": {
 			"properties": {
-				"attributes_codes": {
-					"title": "科室属性code,多个属性逗号分隔",
+				"attributes_code": {
+					"items": {
+						"type": "string"
+					},
+					"title": "属性编码",
+					"type": "array"
+				},
+				"department_code": {
+					"title": "科室编码",
 					"type": "string"
 				},
-				"code": {
-					"title": "科室编码",
+				"department_name": {
+					"title": "科室名称",
 					"type": "string"
 				},
 				"id": {
@@ -16603,10 +16608,6 @@
 					"title": "科室图片地址",
 					"type": "string"
 				},
-				"name": {
-					"title": "科室名称",
-					"type": "string"
-				},
 				"remark": {
 					"title": "描述",
 					"type": "string"
@@ -16614,11 +16615,6 @@
 				"sort": {
 					"format": "int64",
 					"title": "范围，1全局 2机构",
-					"type": "string"
-				},
-				"status": {
-					"format": "int64",
-					"title": "状态， 1启用  -1停用",
 					"type": "string"
 				}
 			},

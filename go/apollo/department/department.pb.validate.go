@@ -408,9 +408,9 @@ func (m *DepartmentListRequest) validate(all bool) error {
 
 	// no validation rules for MechanismCode
 
-	// no validation rules for Code
+	// no validation rules for DepartmentCode
 
-	// no validation rules for Name
+	// no validation rules for DepartmentName
 
 	// no validation rules for Sort
 
@@ -662,17 +662,13 @@ func (m *DepartmentAddRequest) validate(all bool) error {
 
 	// no validation rules for MechanismCode
 
-	// no validation rules for Code
+	// no validation rules for DepartmentCode
 
-	// no validation rules for Name
+	// no validation rules for DepartmentName
 
 	// no validation rules for Img
 
-	// no validation rules for AttributesCodes
-
 	// no validation rules for Sort
-
-	// no validation rules for Status
 
 	// no validation rules for Remark
 
@@ -780,17 +776,13 @@ func (m *DepartmentUpdateRequest) validate(all bool) error {
 
 	// no validation rules for Id
 
-	// no validation rules for Code
+	// no validation rules for DepartmentCode
 
-	// no validation rules for Name
+	// no validation rules for DepartmentName
 
 	// no validation rules for Img
 
-	// no validation rules for AttributesCodes
-
 	// no validation rules for Sort
-
-	// no validation rules for Status
 
 	// no validation rules for Remark
 
