@@ -63,7 +63,7 @@ message ListRoomRequest{
 }
 message ListRoomResponse{
   int64 total = 1;
-  repeated ConsultationRoom list = 2; //诊室列表
+  repeated ConsultationRoom items = 2; //诊室列表
 }
 
 message ChangeRoomStatusRequest{
