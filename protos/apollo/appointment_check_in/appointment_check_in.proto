@@ -50,7 +50,7 @@ message AppointmentCheckIn {
   string doctor = 8; // 医生
   string service_item = 9; // 服务项目
   float price = 10; // 价格
-  string expected_arrival_date = 11; // 预计到诊日期
+  string expected_arrival_time = 11; // 预计到诊时间
   int64 appointment_status = 12; // 预约状态：1已预约 2已签到 -1已取消
   string appointment_time = 13; // 预约时间
   string operation_time = 14; // 操作时间
