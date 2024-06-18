@@ -188,7 +188,7 @@ service SystemRBACService {
       get: "/v1/system_rbac/roles"
     };
   };
-  // AddRoles 用户和角色关联
+  // AssignRoles 用户和角色关联
   rpc AssignRoles(AssignRolesRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       post: "/v1/system_rbac/users/{user_id}/roles"
