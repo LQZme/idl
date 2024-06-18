@@ -108,6 +108,37 @@ public final class PatientServiceGrpc {
     return getOutpatientMedicalRecordInfoMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.patient.PatientOuterClass.Patient,
+      apollo.patient.PatientOuterClass.Patient> getCreatePatientInfoMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "CreatePatientInfo",
+      requestType = apollo.patient.PatientOuterClass.Patient.class,
+      responseType = apollo.patient.PatientOuterClass.Patient.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.patient.PatientOuterClass.Patient,
+      apollo.patient.PatientOuterClass.Patient> getCreatePatientInfoMethod() {
+    io.grpc.MethodDescriptor<apollo.patient.PatientOuterClass.Patient, apollo.patient.PatientOuterClass.Patient> getCreatePatientInfoMethod;
+    if ((getCreatePatientInfoMethod = PatientServiceGrpc.getCreatePatientInfoMethod) == null) {
+      synchronized (PatientServiceGrpc.class) {
+        if ((getCreatePatientInfoMethod = PatientServiceGrpc.getCreatePatientInfoMethod) == null) {
+          PatientServiceGrpc.getCreatePatientInfoMethod = getCreatePatientInfoMethod =
+              io.grpc.MethodDescriptor.<apollo.patient.PatientOuterClass.Patient, apollo.patient.PatientOuterClass.Patient>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CreatePatientInfo"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.patient.PatientOuterClass.Patient.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.patient.PatientOuterClass.Patient.getDefaultInstance()))
+              .setSchemaDescriptor(new PatientServiceMethodDescriptorSupplier("CreatePatientInfo"))
+              .build();
+        }
+      }
+    }
+    return getCreatePatientInfoMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -186,6 +217,16 @@ public final class PatientServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getOutpatientMedicalRecordInfoMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 新建/更新 健康档案
+     * </pre>
+     */
+    public void createPatientInfo(apollo.patient.PatientOuterClass.Patient request,
+        io.grpc.stub.StreamObserver<apollo.patient.PatientOuterClass.Patient> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreatePatientInfoMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -209,6 +250,13 @@ public final class PatientServiceGrpc {
                 zeus.patient.PatientOuterClass.OutpatientMedicalRecordInfoRequest,
                 zeus.patient.PatientOuterClass.OutpatientMedicalRecord>(
                   this, METHODID_OUTPATIENT_MEDICAL_RECORD_INFO)))
+          .addMethod(
+            getCreatePatientInfoMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.patient.PatientOuterClass.Patient,
+                apollo.patient.PatientOuterClass.Patient>(
+                  this, METHODID_CREATE_PATIENT_INFO)))
           .build();
     }
   }
@@ -259,6 +307,17 @@ public final class PatientServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getOutpatientMedicalRecordInfoMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 新建/更新 健康档案
+     * </pre>
+     */
+    public void createPatientInfo(apollo.patient.PatientOuterClass.Patient request,
+        io.grpc.stub.StreamObserver<apollo.patient.PatientOuterClass.Patient> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getCreatePatientInfoMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -303,6 +362,16 @@ public final class PatientServiceGrpc {
     public zeus.patient.PatientOuterClass.OutpatientMedicalRecord outpatientMedicalRecordInfo(zeus.patient.PatientOuterClass.OutpatientMedicalRecordInfoRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getOutpatientMedicalRecordInfoMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 新建/更新 健康档案
+     * </pre>
+     */
+    public apollo.patient.PatientOuterClass.Patient createPatientInfo(apollo.patient.PatientOuterClass.Patient request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getCreatePatientInfoMethod(), getCallOptions(), request);
     }
   }
 
@@ -352,11 +421,23 @@ public final class PatientServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getOutpatientMedicalRecordInfoMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 新建/更新 健康档案
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.patient.PatientOuterClass.Patient> createPatientInfo(
+        apollo.patient.PatientOuterClass.Patient request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getCreatePatientInfoMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_PATIENT_LIST = 0;
   private static final int METHODID_OUTPATIENT_MEDICAL_RECORD_LIST = 1;
   private static final int METHODID_OUTPATIENT_MEDICAL_RECORD_INFO = 2;
+  private static final int METHODID_CREATE_PATIENT_INFO = 3;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -386,6 +467,10 @@ public final class PatientServiceGrpc {
         case METHODID_OUTPATIENT_MEDICAL_RECORD_INFO:
           serviceImpl.outpatientMedicalRecordInfo((zeus.patient.PatientOuterClass.OutpatientMedicalRecordInfoRequest) request,
               (io.grpc.stub.StreamObserver<zeus.patient.PatientOuterClass.OutpatientMedicalRecord>) responseObserver);
+          break;
+        case METHODID_CREATE_PATIENT_INFO:
+          serviceImpl.createPatientInfo((apollo.patient.PatientOuterClass.Patient) request,
+              (io.grpc.stub.StreamObserver<apollo.patient.PatientOuterClass.Patient>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -451,6 +536,7 @@ public final class PatientServiceGrpc {
               .addMethod(getPatientListMethod())
               .addMethod(getOutpatientMedicalRecordListMethod())
               .addMethod(getOutpatientMedicalRecordInfoMethod())
+              .addMethod(getCreatePatientInfoMethod())
               .build();
         }
       }

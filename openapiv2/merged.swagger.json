@@ -2004,6 +2004,13 @@
 						"name": "name",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "手机号",
+						"in": "query",
+						"name": "phone",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -2685,6 +2692,10 @@
 									"title": "建档者姓名",
 									"type": "string"
 								},
+								"birth_place": {
+									"title": "出生地",
+									"type": "string"
+								},
 								"birthday": {
 									"title": "患者出生年月日 yyyy-MM-dd",
 									"type": "string"
@@ -2713,6 +2724,22 @@
 									"title": "县(区)",
 									"type": "string"
 								},
+								"current_address": {
+									"title": "现地址",
+									"type": "string"
+								},
+								"current_address_add": {
+									"title": "现地址(补充)",
+									"type": "string"
+								},
+								"education": {
+									"title": "文化程度编码GB/T4658",
+									"type": "string"
+								},
+								"email": {
+									"title": "邮箱",
+									"type": "string"
+								},
 								"employment": {
 									"title": "职业GB/T2261.4",
 									"type": "string"
@@ -2727,6 +2754,18 @@
 								},
 								"healthCode": {
 									"title": "健康档案编号",
+									"type": "string"
+								},
+								"hometown": {
+									"title": "籍贯",
+									"type": "string"
+								},
+								"hometown_address": {
+									"title": "户籍地址",
+									"type": "string"
+								},
+								"hometown_address_add": {
+									"title": "户籍地址（补充）",
 									"type": "string"
 								},
 								"houseNumber": {
@@ -2770,6 +2809,10 @@
 									"title": "民族GB/T3304",
 									"type": "string"
 								},
+								"nationality": {
+									"title": "国籍",
+									"type": "string"
+								},
 								"outpatientNumber": {
 									"title": "门诊号",
 									"type": "string"
@@ -2784,6 +2827,10 @@
 								},
 								"province": {
 									"title": "省(自治区,直辖市)",
+									"type": "string"
+								},
+								"relationship": {
+									"title": "关系编码GB/T4761",
 									"type": "string"
 								},
 								"sex": {
@@ -11725,6 +11772,280 @@
 					}
 				},
 				"summary": "患者列表",
+				"tags": [
+					"PatientService"
+				]
+			}
+		},
+		"/v1/patient/create_or_update/patient_info": {
+			"post": {
+				"operationId": "PatientService_CreatePatientInfo",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "姓名",
+						"in": "query",
+						"name": "name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "手机号",
+						"in": "query",
+						"name": "phone",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "性别, 1男 2女",
+						"format": "int64",
+						"in": "query",
+						"name": "gender",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "身份证号",
+						"in": "query",
+						"name": "id_card",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "证件类型",
+						"in": "query",
+						"name": "card_type",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "民族",
+						"in": "query",
+						"name": "nation",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "婚姻状况",
+						"in": "query",
+						"name": "marry_status",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "联系人",
+						"in": "query",
+						"name": "contact",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "关系",
+						"in": "query",
+						"name": "relationship",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "联系人电话",
+						"in": "query",
+						"name": "contact_phone",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "文化程度",
+						"in": "query",
+						"name": "education",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "职业",
+						"in": "query",
+						"name": "occupation",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "工作单位",
+						"in": "query",
+						"name": "work_unit",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "出生地",
+						"in": "query",
+						"name": "birth_place",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "籍贯",
+						"in": "query",
+						"name": "hometown",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "现地址",
+						"in": "query",
+						"name": "current_address",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "现地址(补充)",
+						"in": "query",
+						"name": "current_address_add",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "户籍地址",
+						"in": "query",
+						"name": "hometown_address",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "户籍地址（补充）",
+						"in": "query",
+						"name": "hometown_address_add",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "常住类型",
+						"in": "query",
+						"name": "address_type",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "国籍",
+						"in": "query",
+						"name": "nationality",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "邮箱",
+						"in": "query",
+						"name": "email",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "省",
+						"in": "query",
+						"name": "province",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "市",
+						"in": "query",
+						"name": "city",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "县",
+						"in": "query",
+						"name": "county",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "省id",
+						"format": "int64",
+						"in": "query",
+						"name": "province_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "市id",
+						"format": "int64",
+						"in": "query",
+						"name": "city_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "县id",
+						"format": "int64",
+						"in": "query",
+						"name": "county_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "详细住址",
+						"in": "query",
+						"name": "address",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "生日（出生日期）",
+						"in": "query",
+						"name": "birthday",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "创建时间",
+						"in": "query",
+						"name": "create_time",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "门诊ID",
+						"in": "query",
+						"name": "outpatient_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "住院ID",
+						"in": "query",
+						"name": "inpatient_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "患者ID",
+						"in": "query",
+						"name": "patient_id",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/patientPatient"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "新建/更新 健康档案",
 				"tags": [
 					"PatientService"
 				]
@@ -24073,6 +24394,10 @@
 					"title": "病人id",
 					"type": "string"
 				},
+				"phone": {
+					"title": "手机号",
+					"type": "string"
+				},
 				"startTime": {
 					"title": "创建日期-开始时间 yyyy-MM-dd HH:mm:ss",
 					"type": "string"
@@ -26064,6 +26389,10 @@
 					"title": "建档者姓名",
 					"type": "string"
 				},
+				"birth_place": {
+					"title": "出生地",
+					"type": "string"
+				},
 				"birthday": {
 					"title": "患者出生年月日 yyyy-MM-dd",
 					"type": "string"
@@ -26096,6 +26425,22 @@
 					"title": "创建时间",
 					"type": "string"
 				},
+				"current_address": {
+					"title": "现地址",
+					"type": "string"
+				},
+				"current_address_add": {
+					"title": "现地址(补充)",
+					"type": "string"
+				},
+				"education": {
+					"title": "文化程度编码GB/T4658",
+					"type": "string"
+				},
+				"email": {
+					"title": "邮箱",
+					"type": "string"
+				},
 				"employment": {
 					"title": "职业GB/T2261.4",
 					"type": "string"
@@ -26110,6 +26455,18 @@
 				},
 				"healthCode": {
 					"title": "健康档案编号",
+					"type": "string"
+				},
+				"hometown": {
+					"title": "籍贯",
+					"type": "string"
+				},
+				"hometown_address": {
+					"title": "户籍地址",
+					"type": "string"
+				},
+				"hometown_address_add": {
+					"title": "户籍地址（补充）",
 					"type": "string"
 				},
 				"houseNumber": {
@@ -26153,6 +26510,10 @@
 					"title": "民族GB/T3304",
 					"type": "string"
 				},
+				"nationality": {
+					"title": "国籍",
+					"type": "string"
+				},
 				"outpatientNumber": {
 					"title": "门诊号",
 					"type": "string"
@@ -26171,6 +26532,10 @@
 				},
 				"province": {
 					"title": "省(自治区,直辖市)",
+					"type": "string"
+				},
+				"relationship": {
+					"title": "关系编码GB/T4761",
 					"type": "string"
 				},
 				"sex": {
@@ -29299,6 +29664,10 @@
 					"title": "建档者姓名",
 					"type": "string"
 				},
+				"birth_place": {
+					"title": "出生地",
+					"type": "string"
+				},
 				"birthday": {
 					"title": "患者出生年月日 yyyy-MM-dd",
 					"type": "string"
@@ -29327,6 +29696,22 @@
 					"title": "县(区)",
 					"type": "string"
 				},
+				"current_address": {
+					"title": "现地址",
+					"type": "string"
+				},
+				"current_address_add": {
+					"title": "现地址(补充)",
+					"type": "string"
+				},
+				"education": {
+					"title": "文化程度编码GB/T4658",
+					"type": "string"
+				},
+				"email": {
+					"title": "邮箱",
+					"type": "string"
+				},
 				"employment": {
 					"title": "职业GB/T2261.4",
 					"type": "string"
@@ -29341,6 +29726,18 @@
 				},
 				"healthCode": {
 					"title": "健康档案编号",
+					"type": "string"
+				},
+				"hometown": {
+					"title": "籍贯",
+					"type": "string"
+				},
+				"hometown_address": {
+					"title": "户籍地址",
+					"type": "string"
+				},
+				"hometown_address_add": {
+					"title": "户籍地址（补充）",
 					"type": "string"
 				},
 				"houseNumber": {
@@ -29384,6 +29781,10 @@
 					"title": "民族GB/T3304",
 					"type": "string"
 				},
+				"nationality": {
+					"title": "国籍",
+					"type": "string"
+				},
 				"outpatientNumber": {
 					"title": "门诊号",
 					"type": "string"
@@ -29402,6 +29803,10 @@
 				},
 				"province": {
 					"title": "省(自治区,直辖市)",
+					"type": "string"
+				},
+				"relationship": {
+					"title": "关系编码GB/T4761",
 					"type": "string"
 				},
 				"sex": {

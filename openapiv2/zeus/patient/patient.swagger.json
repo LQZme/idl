@@ -102,6 +102,280 @@
         ]
       }
     },
+    "/v1/patient/create_or_update/patient_info": {
+      "post": {
+        "summary": "新建/更新 健康档案",
+        "operationId": "PatientService_CreatePatientInfo",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/patientPatient"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "name",
+            "description": "姓名",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "phone",
+            "description": "手机号",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "gender",
+            "description": "性别, 1男 2女",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "id_card",
+            "description": "身份证号",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "card_type",
+            "description": "证件类型",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "nation",
+            "description": "民族",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "marry_status",
+            "description": "婚姻状况",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "contact",
+            "description": "联系人",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "relationship",
+            "description": "关系",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "contact_phone",
+            "description": "联系人电话",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "education",
+            "description": "文化程度",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "occupation",
+            "description": "职业",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "work_unit",
+            "description": "工作单位",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "birth_place",
+            "description": "出生地",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "hometown",
+            "description": "籍贯",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "current_address",
+            "description": "现地址",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "current_address_add",
+            "description": "现地址(补充)",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "hometown_address",
+            "description": "户籍地址",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "hometown_address_add",
+            "description": "户籍地址（补充）",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "address_type",
+            "description": "常住类型",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "nationality",
+            "description": "国籍",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "email",
+            "description": "邮箱",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "province",
+            "description": "省",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "city",
+            "description": "市",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "county",
+            "description": "县",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "province_id",
+            "description": "省id",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "city_id",
+            "description": "市id",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "county_id",
+            "description": "县id",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "address",
+            "description": "详细住址",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "birthday",
+            "description": "生日（出生日期）",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "create_time",
+            "description": "创建时间",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "outpatient_id",
+            "description": "门诊ID",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "inpatient_id",
+            "description": "住院ID",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "patient_id",
+            "description": "患者ID",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "PatientService"
+        ]
+      }
+    },
     "/v1/patient/list": {
       "get": {
         "summary": "获取患者列表",
@@ -968,6 +1242,156 @@
           "format": "int64"
         }
       }
+    },
+    "patientPatient": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "name": {
+          "type": "string",
+          "title": "姓名"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        },
+        "gender": {
+          "type": "string",
+          "format": "int64",
+          "title": "性别, 1男 2女"
+        },
+        "id_card": {
+          "type": "string",
+          "title": "身份证号"
+        },
+        "card_type": {
+          "type": "string",
+          "title": "证件类型"
+        },
+        "nation": {
+          "type": "string",
+          "title": "民族"
+        },
+        "marry_status": {
+          "type": "string",
+          "title": "婚姻状况"
+        },
+        "contact": {
+          "type": "string",
+          "title": "联系人"
+        },
+        "relationship": {
+          "type": "string",
+          "title": "关系"
+        },
+        "contact_phone": {
+          "type": "string",
+          "title": "联系人电话"
+        },
+        "education": {
+          "type": "string",
+          "title": "文化程度"
+        },
+        "occupation": {
+          "type": "string",
+          "title": "职业"
+        },
+        "work_unit": {
+          "type": "string",
+          "title": "工作单位"
+        },
+        "birth_place": {
+          "type": "string",
+          "title": "出生地"
+        },
+        "hometown": {
+          "type": "string",
+          "title": "籍贯"
+        },
+        "current_address": {
+          "type": "string",
+          "title": "现地址"
+        },
+        "current_address_add": {
+          "type": "string",
+          "title": "现地址(补充)"
+        },
+        "hometown_address": {
+          "type": "string",
+          "title": "户籍地址"
+        },
+        "hometown_address_add": {
+          "type": "string",
+          "title": "户籍地址（补充）"
+        },
+        "address_type": {
+          "type": "string",
+          "title": "常住类型"
+        },
+        "nationality": {
+          "type": "string",
+          "title": "国籍"
+        },
+        "email": {
+          "type": "string",
+          "title": "邮箱"
+        },
+        "province": {
+          "type": "string",
+          "title": "省"
+        },
+        "city": {
+          "type": "string",
+          "title": "市"
+        },
+        "county": {
+          "type": "string",
+          "title": "县"
+        },
+        "province_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "省id"
+        },
+        "city_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "市id"
+        },
+        "county_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "县id"
+        },
+        "address": {
+          "type": "string",
+          "title": "详细住址"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "生日（出生日期）"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "outpatient_id": {
+          "type": "string",
+          "title": "门诊ID"
+        },
+        "inpatient_id": {
+          "type": "string",
+          "title": "住院ID"
+        },
+        "patient_id": {
+          "type": "string",
+          "title": "患者ID"
+        }
+      },
+      "title": "患者表"
     },
     "patientPatientListResponse": {
       "type": "object",
