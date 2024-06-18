@@ -528,7 +528,7 @@ public final class SystemRBACServiceGrpc {
 
     /**
      * <pre>
-     * AddRoles 用户和角色关联
+     * AssignRoles 用户和角色关联
      * </pre>
      */
     public void assignRoles(apollo.system_rbac.SystemRBACClass.AssignRolesRequest request,
@@ -775,7 +775,7 @@ public final class SystemRBACServiceGrpc {
 
     /**
      * <pre>
-     * AddRoles 用户和角色关联
+     * AssignRoles 用户和角色关联
      * </pre>
      */
     public void assignRoles(apollo.system_rbac.SystemRBACClass.AssignRolesRequest request,
@@ -927,7 +927,7 @@ public final class SystemRBACServiceGrpc {
 
     /**
      * <pre>
-     * AddRoles 用户和角色关联
+     * AssignRoles 用户和角色关联
      * </pre>
      */
     public com.google.protobuf.Empty assignRoles(apollo.system_rbac.SystemRBACClass.AssignRolesRequest request) {
@@ -1078,7 +1078,7 @@ public final class SystemRBACServiceGrpc {
 
     /**
      * <pre>
-     * AddRoles 用户和角色关联
+     * AssignRoles 用户和角色关联
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> assignRoles(

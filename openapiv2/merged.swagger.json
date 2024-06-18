@@ -14106,7 +14106,7 @@
 						}
 					}
 				},
-				"summary": "AddRoles 用户和角色关联",
+				"summary": "AssignRoles 用户和角色关联",
 				"tags": [
 					"SystemRBACService"
 				]

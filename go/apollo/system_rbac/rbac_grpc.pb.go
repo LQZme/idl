@@ -35,7 +35,7 @@ type SystemRBACServiceClient interface {
 	EnableRole(ctx context.Context, in *EnableRoleRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// ListRoles 角色列表。如果不设置page和pageSize默认查询所有的角色
 	ListRoles(ctx context.Context, in *ListRolesRequest, opts ...grpc.CallOption) (*ListRolesResponse, error)
-	// AddRoles 用户和角色关联
+	// AssignRoles 用户和角色关联
 	AssignRoles(ctx context.Context, in *AssignRolesRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// CreateResource 创建资源
 	CreateResource(ctx context.Context, in *CreateResourceRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
@@ -192,7 +192,7 @@ type SystemRBACServiceServer interface {
 	EnableRole(context.Context, *EnableRoleRequest) (*emptypb.Empty, error)
 	// ListRoles 角色列表。如果不设置page和pageSize默认查询所有的角色
 	ListRoles(context.Context, *ListRolesRequest) (*ListRolesResponse, error)
-	// AddRoles 用户和角色关联
+	// AssignRoles 用户和角色关联
 	AssignRoles(context.Context, *AssignRolesRequest) (*emptypb.Empty, error)
 	// CreateResource 创建资源
 	CreateResource(context.Context, *CreateResourceRequest) (*emptypb.Empty, error)
