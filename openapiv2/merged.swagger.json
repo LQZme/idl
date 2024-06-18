@@ -12675,6 +12675,53 @@
 				]
 			}
 		},
+		"/v1/prescription/state/{id}": {
+			"put": {
+				"operationId": "PrescriptionService_UpdateState",
+				"parameters": [
+					{
+						"format": "int32",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "integer"
+					},
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"properties": {
+								"state": {
+									"format": "int32",
+									"type": "integer"
+								}
+							},
+							"type": "object"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新处方状态",
+				"tags": [
+					"PrescriptionService"
+				]
+			}
+		},
 		"/v1/prescription/{id}": {
 			"get": {
 				"operationId": "PrescriptionService_Get",
