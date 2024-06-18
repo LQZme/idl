@@ -68,7 +68,7 @@ message CreateRequest {
 }
 
 message UpdateStatusRequest {
-  string appointment_id = 1; // 预约号
+  int64 id = 1;
   int64 appointment_status = 2; // 预约状态：2签到 -1取消
 }
 
