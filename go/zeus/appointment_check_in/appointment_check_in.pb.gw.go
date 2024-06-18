@@ -109,7 +109,7 @@ var (
 )
 
 func request_AppointmentCheckInService_RemainingTickets_0(ctx context.Context, marshaler runtime.Marshaler, client AppointmentCheckInServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq appointment_check_in.RemainingTicketsRequest
+	var protoReq RemainingTicketsRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
@@ -125,7 +125,7 @@ func request_AppointmentCheckInService_RemainingTickets_0(ctx context.Context, m
 }
 
 func local_request_AppointmentCheckInService_RemainingTickets_0(ctx context.Context, marshaler runtime.Marshaler, server AppointmentCheckInServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq appointment_check_in.RemainingTicketsRequest
+	var protoReq RemainingTicketsRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {

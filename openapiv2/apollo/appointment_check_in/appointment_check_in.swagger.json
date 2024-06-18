@@ -117,10 +117,6 @@
       },
       "title": "预约签到表"
     },
-    "appointment_check_inRemainingTicketsResponse": {
-      "type": "object",
-      "title": "todo:等逯秋志定义好排班信息直接用 排班信息"
-    },
     "patientPatient": {
       "type": "object",
       "properties": {

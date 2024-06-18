@@ -25,8 +25,6 @@ const _ = grpc.SupportPackageIsVersion7
 type AppointmentCheckInServiceClient interface {
 	// 查询预约列表
 	List(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*ListResponse, error)
-	// 获取余票
-	RemainingTickets(ctx context.Context, in *RemainingTicketsRequest, opts ...grpc.CallOption) (*RemainingTicketsResponse, error)
 	// 预约登记
 	Create(ctx context.Context, in *CreateRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 修改预约的状态
@@ -44,15 +42,6 @@ func NewAppointmentCheckInServiceClient(cc grpc.ClientConnInterface) Appointment
 func (c *appointmentCheckInServiceClient) List(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*ListResponse, error) {
 	out := new(ListResponse)
 	err := c.cc.Invoke(ctx, "/apollo.appointment_check_in.AppointmentCheckInService/List", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
-func (c *appointmentCheckInServiceClient) RemainingTickets(ctx context.Context, in *RemainingTicketsRequest, opts ...grpc.CallOption) (*RemainingTicketsResponse, error) {
-	out := new(RemainingTicketsResponse)
-	err := c.cc.Invoke(ctx, "/apollo.appointment_check_in.AppointmentCheckInService/RemainingTickets", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -83,8 +72,6 @@ func (c *appointmentCheckInServiceClient) UpdateStatus(ctx context.Context, in *
 type AppointmentCheckInServiceServer interface {
 	// 查询预约列表
 	List(context.Context, *ListRequest) (*ListResponse, error)
-	// 获取余票
-	RemainingTickets(context.Context, *RemainingTicketsRequest) (*RemainingTicketsResponse, error)
 	// 预约登记
 	Create(context.Context, *CreateRequest) (*emptypb.Empty, error)
 	// 修改预约的状态
@@ -98,9 +85,6 @@ type UnimplementedAppointmentCheckInServiceServer struct {
 
 func (UnimplementedAppointmentCheckInServiceServer) List(context.Context, *ListRequest) (*ListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
-}
-func (UnimplementedAppointmentCheckInServiceServer) RemainingTickets(context.Context, *RemainingTicketsRequest) (*RemainingTicketsResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method RemainingTickets not implemented")
 }
 func (UnimplementedAppointmentCheckInServiceServer) Create(context.Context, *CreateRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Create not implemented")
@@ -136,24 +120,6 @@ func _AppointmentCheckInService_List_Handler(srv interface{}, ctx context.Contex
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(AppointmentCheckInServiceServer).List(ctx, req.(*ListRequest))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
-func _AppointmentCheckInService_RemainingTickets_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(RemainingTicketsRequest)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(AppointmentCheckInServiceServer).RemainingTickets(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/apollo.appointment_check_in.AppointmentCheckInService/RemainingTickets",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(AppointmentCheckInServiceServer).RemainingTickets(ctx, req.(*RemainingTicketsRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -204,10 +170,6 @@ var AppointmentCheckInService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "List",
 			Handler:    _AppointmentCheckInService_List_Handler,
-		},
-		{
-			MethodName: "RemainingTickets",
-			Handler:    _AppointmentCheckInService_RemainingTickets_Handler,
 		},
 		{
 			MethodName: "Create",

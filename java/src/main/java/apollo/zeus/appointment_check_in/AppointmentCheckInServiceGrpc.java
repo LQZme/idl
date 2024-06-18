@@ -46,37 +46,6 @@ public final class AppointmentCheckInServiceGrpc {
     return getListMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<zeus.appointment_check_in.AppointmentCheckInOuterClass.RemainingTicketsRequest,
-      zeus.appointment_check_in.AppointmentCheckInOuterClass.RemainingTicketsResponse> getRemainingTicketsMethod;
-
-  @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "RemainingTickets",
-      requestType = zeus.appointment_check_in.AppointmentCheckInOuterClass.RemainingTicketsRequest.class,
-      responseType = zeus.appointment_check_in.AppointmentCheckInOuterClass.RemainingTicketsResponse.class,
-      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<zeus.appointment_check_in.AppointmentCheckInOuterClass.RemainingTicketsRequest,
-      zeus.appointment_check_in.AppointmentCheckInOuterClass.RemainingTicketsResponse> getRemainingTicketsMethod() {
-    io.grpc.MethodDescriptor<zeus.appointment_check_in.AppointmentCheckInOuterClass.RemainingTicketsRequest, zeus.appointment_check_in.AppointmentCheckInOuterClass.RemainingTicketsResponse> getRemainingTicketsMethod;
-    if ((getRemainingTicketsMethod = AppointmentCheckInServiceGrpc.getRemainingTicketsMethod) == null) {
-      synchronized (AppointmentCheckInServiceGrpc.class) {
-        if ((getRemainingTicketsMethod = AppointmentCheckInServiceGrpc.getRemainingTicketsMethod) == null) {
-          AppointmentCheckInServiceGrpc.getRemainingTicketsMethod = getRemainingTicketsMethod =
-              io.grpc.MethodDescriptor.<zeus.appointment_check_in.AppointmentCheckInOuterClass.RemainingTicketsRequest, zeus.appointment_check_in.AppointmentCheckInOuterClass.RemainingTicketsResponse>newBuilder()
-              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "RemainingTickets"))
-              .setSampledToLocalTracing(true)
-              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.appointment_check_in.AppointmentCheckInOuterClass.RemainingTicketsRequest.getDefaultInstance()))
-              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.appointment_check_in.AppointmentCheckInOuterClass.RemainingTicketsResponse.getDefaultInstance()))
-              .setSchemaDescriptor(new AppointmentCheckInServiceMethodDescriptorSupplier("RemainingTickets"))
-              .build();
-        }
-      }
-    }
-    return getRemainingTicketsMethod;
-  }
-
   private static volatile io.grpc.MethodDescriptor<zeus.appointment_check_in.AppointmentCheckInOuterClass.CreateRequest,
       com.google.protobuf.Empty> getCreateMethod;
 
@@ -199,16 +168,6 @@ public final class AppointmentCheckInServiceGrpc {
 
     /**
      * <pre>
-     * 获取余票
-     * </pre>
-     */
-    public void remainingTickets(zeus.appointment_check_in.AppointmentCheckInOuterClass.RemainingTicketsRequest request,
-        io.grpc.stub.StreamObserver<zeus.appointment_check_in.AppointmentCheckInOuterClass.RemainingTicketsResponse> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getRemainingTicketsMethod(), responseObserver);
-    }
-
-    /**
-     * <pre>
      * 预约登记
      * </pre>
      */
@@ -236,13 +195,6 @@ public final class AppointmentCheckInServiceGrpc {
                 zeus.appointment_check_in.AppointmentCheckInOuterClass.ListRequest,
                 zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse>(
                   this, METHODID_LIST)))
-          .addMethod(
-            getRemainingTicketsMethod(),
-            io.grpc.stub.ServerCalls.asyncUnaryCall(
-              new MethodHandlers<
-                zeus.appointment_check_in.AppointmentCheckInOuterClass.RemainingTicketsRequest,
-                zeus.appointment_check_in.AppointmentCheckInOuterClass.RemainingTicketsResponse>(
-                  this, METHODID_REMAINING_TICKETS)))
           .addMethod(
             getCreateMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -284,17 +236,6 @@ public final class AppointmentCheckInServiceGrpc {
         io.grpc.stub.StreamObserver<zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getListMethod(), getCallOptions()), request, responseObserver);
-    }
-
-    /**
-     * <pre>
-     * 获取余票
-     * </pre>
-     */
-    public void remainingTickets(zeus.appointment_check_in.AppointmentCheckInOuterClass.RemainingTicketsRequest request,
-        io.grpc.stub.StreamObserver<zeus.appointment_check_in.AppointmentCheckInOuterClass.RemainingTicketsResponse> responseObserver) {
-      io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getRemainingTicketsMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -346,16 +287,6 @@ public final class AppointmentCheckInServiceGrpc {
 
     /**
      * <pre>
-     * 获取余票
-     * </pre>
-     */
-    public zeus.appointment_check_in.AppointmentCheckInOuterClass.RemainingTicketsResponse remainingTickets(zeus.appointment_check_in.AppointmentCheckInOuterClass.RemainingTicketsRequest request) {
-      return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getRemainingTicketsMethod(), getCallOptions(), request);
-    }
-
-    /**
-     * <pre>
      * 预约登记
      * </pre>
      */
@@ -402,17 +333,6 @@ public final class AppointmentCheckInServiceGrpc {
 
     /**
      * <pre>
-     * 获取余票
-     * </pre>
-     */
-    public com.google.common.util.concurrent.ListenableFuture<zeus.appointment_check_in.AppointmentCheckInOuterClass.RemainingTicketsResponse> remainingTickets(
-        zeus.appointment_check_in.AppointmentCheckInOuterClass.RemainingTicketsRequest request) {
-      return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getRemainingTicketsMethod(), getCallOptions()), request);
-    }
-
-    /**
-     * <pre>
      * 预约登记
      * </pre>
      */
@@ -435,9 +355,8 @@ public final class AppointmentCheckInServiceGrpc {
   }
 
   private static final int METHODID_LIST = 0;
-  private static final int METHODID_REMAINING_TICKETS = 1;
-  private static final int METHODID_CREATE = 2;
-  private static final int METHODID_UPDATE_STATUS = 3;
+  private static final int METHODID_CREATE = 1;
+  private static final int METHODID_UPDATE_STATUS = 2;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -459,10 +378,6 @@ public final class AppointmentCheckInServiceGrpc {
         case METHODID_LIST:
           serviceImpl.list((zeus.appointment_check_in.AppointmentCheckInOuterClass.ListRequest) request,
               (io.grpc.stub.StreamObserver<zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse>) responseObserver);
-          break;
-        case METHODID_REMAINING_TICKETS:
-          serviceImpl.remainingTickets((zeus.appointment_check_in.AppointmentCheckInOuterClass.RemainingTicketsRequest) request,
-              (io.grpc.stub.StreamObserver<zeus.appointment_check_in.AppointmentCheckInOuterClass.RemainingTicketsResponse>) responseObserver);
           break;
         case METHODID_CREATE:
           serviceImpl.create((zeus.appointment_check_in.AppointmentCheckInOuterClass.CreateRequest) request,
@@ -534,7 +449,6 @@ public final class AppointmentCheckInServiceGrpc {
           serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
               .setSchemaDescriptor(new AppointmentCheckInServiceFileDescriptorSupplier())
               .addMethod(getListMethod())
-              .addMethod(getRemainingTicketsMethod())
               .addMethod(getCreateMethod())
               .addMethod(getUpdateStatusMethod())
               .build();
