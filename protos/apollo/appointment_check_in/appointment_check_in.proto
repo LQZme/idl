@@ -62,7 +62,7 @@ message CreateRequest {
   apollo.patient.Patient patient_info = 1; // 患者信息
   string expected_arrival_date = 2; // 预计到诊日期
   string department = 3; // 就诊科室
-  string docker = 4; // 就诊医生
+  string doctor = 4; // 就诊医生
   string service_item = 5; // 服务项目
   float price = 6; // 价格
 }
