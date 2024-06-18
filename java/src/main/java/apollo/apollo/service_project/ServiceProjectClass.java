@@ -116,23 +116,23 @@ public final class ServiceProjectClass {
 
     /**
      * <pre>
-     *时间单位
+     *治疗分钟
      * </pre>
      *
-     * <code>string time_unit = 7;</code>
-     * @return The timeUnit.
+     * <code>string cure_minute = 7;</code>
+     * @return The cureMinute.
      */
-    java.lang.String getTimeUnit();
+    java.lang.String getCureMinute();
     /**
      * <pre>
-     *时间单位
+     *治疗分钟
      * </pre>
      *
-     * <code>string time_unit = 7;</code>
-     * @return The bytes for timeUnit.
+     * <code>string cure_minute = 7;</code>
+     * @return The bytes for cureMinute.
      */
     com.google.protobuf.ByteString
-        getTimeUnitBytes();
+        getCureMinuteBytes();
 
     /**
      * <pre>
@@ -275,7 +275,7 @@ public final class ServiceProjectClass {
       code_ = "";
       codeName_ = "";
       serviceName_ = "";
-      timeUnit_ = "";
+      cureMinute_ = "";
       remark_ = "";
       creator_ = "";
       createTime_ = "";
@@ -517,47 +517,47 @@ public final class ServiceProjectClass {
       }
     }
 
-    public static final int TIME_UNIT_FIELD_NUMBER = 7;
+    public static final int CURE_MINUTE_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object timeUnit_ = "";
+    private volatile java.lang.Object cureMinute_ = "";
     /**
      * <pre>
-     *时间单位
+     *治疗分钟
      * </pre>
      *
-     * <code>string time_unit = 7;</code>
-     * @return The timeUnit.
+     * <code>string cure_minute = 7;</code>
+     * @return The cureMinute.
      */
     @java.lang.Override
-    public java.lang.String getTimeUnit() {
-      java.lang.Object ref = timeUnit_;
+    public java.lang.String getCureMinute() {
+      java.lang.Object ref = cureMinute_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        timeUnit_ = s;
+        cureMinute_ = s;
         return s;
       }
     }
     /**
      * <pre>
-     *时间单位
+     *治疗分钟
      * </pre>
      *
-     * <code>string time_unit = 7;</code>
-     * @return The bytes for timeUnit.
+     * <code>string cure_minute = 7;</code>
+     * @return The bytes for cureMinute.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getTimeUnitBytes() {
-      java.lang.Object ref = timeUnit_;
+        getCureMinuteBytes() {
+      java.lang.Object ref = cureMinute_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        timeUnit_ = b;
+        cureMinute_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -861,8 +861,8 @@ public final class ServiceProjectClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(serviceName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 6, serviceName_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(timeUnit_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, timeUnit_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(cureMinute_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, cureMinute_);
       }
       if (java.lang.Float.floatToRawIntBits(price_) != 0) {
         output.writeFloat(8, price_);
@@ -914,8 +914,8 @@ public final class ServiceProjectClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(serviceName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, serviceName_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(timeUnit_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, timeUnit_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(cureMinute_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, cureMinute_);
       }
       if (java.lang.Float.floatToRawIntBits(price_) != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -967,8 +967,8 @@ public final class ServiceProjectClass {
           .equals(other.getCodeName())) return false;
       if (!getServiceName()
           .equals(other.getServiceName())) return false;
-      if (!getTimeUnit()
-          .equals(other.getTimeUnit())) return false;
+      if (!getCureMinute()
+          .equals(other.getCureMinute())) return false;
       if (java.lang.Float.floatToIntBits(getPrice())
           != java.lang.Float.floatToIntBits(
               other.getPrice())) return false;
@@ -1009,8 +1009,8 @@ public final class ServiceProjectClass {
       hash = (53 * hash) + getCodeName().hashCode();
       hash = (37 * hash) + SERVICE_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getServiceName().hashCode();
-      hash = (37 * hash) + TIME_UNIT_FIELD_NUMBER;
-      hash = (53 * hash) + getTimeUnit().hashCode();
+      hash = (37 * hash) + CURE_MINUTE_FIELD_NUMBER;
+      hash = (53 * hash) + getCureMinute().hashCode();
       hash = (37 * hash) + PRICE_FIELD_NUMBER;
       hash = (53 * hash) + java.lang.Float.floatToIntBits(
           getPrice());
@@ -1168,7 +1168,7 @@ public final class ServiceProjectClass {
         code_ = "";
         codeName_ = "";
         serviceName_ = "";
-        timeUnit_ = "";
+        cureMinute_ = "";
         price_ = 0F;
         remark_ = "";
         status_ = 0L;
@@ -1228,7 +1228,7 @@ public final class ServiceProjectClass {
           result.serviceName_ = serviceName_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.timeUnit_ = timeUnit_;
+          result.cureMinute_ = cureMinute_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
           result.price_ = price_;
@@ -1323,8 +1323,8 @@ public final class ServiceProjectClass {
           bitField0_ |= 0x00000020;
           onChanged();
         }
-        if (!other.getTimeUnit().isEmpty()) {
-          timeUnit_ = other.timeUnit_;
+        if (!other.getCureMinute().isEmpty()) {
+          cureMinute_ = other.cureMinute_;
           bitField0_ |= 0x00000040;
           onChanged();
         }
@@ -1416,7 +1416,7 @@ public final class ServiceProjectClass {
                 break;
               } // case 50
               case 58: {
-                timeUnit_ = input.readStringRequireUtf8();
+                cureMinute_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000040;
                 break;
               } // case 58
@@ -1916,22 +1916,22 @@ public final class ServiceProjectClass {
         return this;
       }
 
-      private java.lang.Object timeUnit_ = "";
+      private java.lang.Object cureMinute_ = "";
       /**
        * <pre>
-       *时间单位
+       *治疗分钟
        * </pre>
        *
-       * <code>string time_unit = 7;</code>
-       * @return The timeUnit.
+       * <code>string cure_minute = 7;</code>
+       * @return The cureMinute.
        */
-      public java.lang.String getTimeUnit() {
-        java.lang.Object ref = timeUnit_;
+      public java.lang.String getCureMinute() {
+        java.lang.Object ref = cureMinute_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          timeUnit_ = s;
+          cureMinute_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -1939,20 +1939,20 @@ public final class ServiceProjectClass {
       }
       /**
        * <pre>
-       *时间单位
+       *治疗分钟
        * </pre>
        *
-       * <code>string time_unit = 7;</code>
-       * @return The bytes for timeUnit.
+       * <code>string cure_minute = 7;</code>
+       * @return The bytes for cureMinute.
        */
       public com.google.protobuf.ByteString
-          getTimeUnitBytes() {
-        java.lang.Object ref = timeUnit_;
+          getCureMinuteBytes() {
+        java.lang.Object ref = cureMinute_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          timeUnit_ = b;
+          cureMinute_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -1960,49 +1960,49 @@ public final class ServiceProjectClass {
       }
       /**
        * <pre>
-       *时间单位
+       *治疗分钟
        * </pre>
        *
-       * <code>string time_unit = 7;</code>
-       * @param value The timeUnit to set.
+       * <code>string cure_minute = 7;</code>
+       * @param value The cureMinute to set.
        * @return This builder for chaining.
        */
-      public Builder setTimeUnit(
+      public Builder setCureMinute(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        timeUnit_ = value;
+        cureMinute_ = value;
         bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       *时间单位
+       *治疗分钟
        * </pre>
        *
-       * <code>string time_unit = 7;</code>
+       * <code>string cure_minute = 7;</code>
        * @return This builder for chaining.
        */
-      public Builder clearTimeUnit() {
-        timeUnit_ = getDefaultInstance().getTimeUnit();
+      public Builder clearCureMinute() {
+        cureMinute_ = getDefaultInstance().getCureMinute();
         bitField0_ = (bitField0_ & ~0x00000040);
         onChanged();
         return this;
       }
       /**
        * <pre>
-       *时间单位
+       *治疗分钟
        * </pre>
        *
-       * <code>string time_unit = 7;</code>
-       * @param value The bytes for timeUnit to set.
+       * <code>string cure_minute = 7;</code>
+       * @param value The bytes for cureMinute to set.
        * @return This builder for chaining.
        */
-      public Builder setTimeUnitBytes(
+      public Builder setCureMinuteBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        timeUnit_ = value;
+        cureMinute_ = value;
         bitField0_ |= 0x00000040;
         onChanged();
         return this;
@@ -10513,63 +10513,63 @@ public final class ServiceProjectClass {
       ".proto\022\026apollo.service_project\032\033google/p" +
       "rotobuf/empty.proto\032\034google/protobuf/str" +
       "uct.proto\032\034google/api/annotations.proto\032" +
-      "\027validate/validate.proto\"\220\002\n\017service_pro" +
+      "\027validate/validate.proto\"\222\002\n\017service_pro" +
       "ject\022\n\n\002id\030\001 \001(\003\022\026\n\016mechanism_code\030\002 \001(\t" +
       "\022\024\n\014service_type\030\003 \001(\003\022\014\n\004code\030\004 \001(\t\022\021\n\t" +
-      "code_name\030\005 \001(\t\022\024\n\014service_name\030\006 \001(\t\022\021\n" +
-      "\ttime_unit\030\007 \001(\t\022\r\n\005price\030\010 \001(\002\022\016\n\006remar" +
-      "k\030\t \001(\t\022\016\n\006status\030\n \001(\003\022\017\n\007creator\030\013 \001(\t" +
-      "\022\023\n\013create_time\030\014 \001(\t\022\017\n\007updater\030\r \001(\t\022\023" +
-      "\n\013update_time\030\016 \001(\t\"\261\001\n\031ServiceProjectLi" +
-      "stRequest\022\014\n\004page\030\001 \001(\003\022\021\n\tpage_size\030\002 \001" +
-      "(\003\022\026\n\016mechanism_code\030\003 \001(\t\022\024\n\014service_ty" +
-      "pe\030\004 \001(\003\022\014\n\004code\030\005 \001(\t\022\021\n\tcode_name\030\006 \001(" +
-      "\t\022\024\n\014service_name\030\007 \001(\t\022\016\n\006status\030\010 \001(\003\"" +
-      "b\n\032ServiceProjectListResponse\0225\n\004data\030\001 " +
-      "\003(\0132\'.apollo.service_project.service_pro" +
-      "ject\022\r\n\005total\030\002 \001(\003\"?\n!ServiceProjectCha" +
-      "ngeStatusRequest\022\n\n\002id\030\001 \001(\003\022\016\n\006status\030\002" +
-      " \001(\003\"\263\001\n\030ServiceProjectAddRequest\022\026\n\016mec" +
-      "hanism_code\030\001 \001(\t\022\024\n\014service_type\030\002 \001(\003\022" +
-      "\014\n\004code\030\003 \001(\t\022\021\n\tcode_name\030\004 \001(\t\022\024\n\014serv" +
-      "ice_name\030\005 \001(\t\022\023\n\013time_number\030\006 \001(\003\022\r\n\005p" +
-      "rice\030\007 \001(\002\022\016\n\006remark\030\010 \001(\t\"\302\001\n\033ServicePr" +
-      "ojectUpdateRequest\022\n\n\002id\030\001 \001(\003\022\026\n\016mechan" +
-      "ism_code\030\002 \001(\t\022\024\n\014service_type\030\003 \001(\003\022\014\n\004" +
-      "code\030\004 \001(\t\022\021\n\tcode_name\030\005 \001(\t\022\024\n\014service" +
-      "_name\030\006 \001(\t\022\023\n\013time_number\030\007 \001(\003\022\r\n\005pric" +
-      "e\030\010 \001(\002\022\016\n\006remark\030\t \001(\t\")\n\033ServiceProjec" +
-      "tDeleteRequest\022\n\n\002id\030\001 \001(\003\")\n\033ServicePro" +
-      "jectDetailRequest\022\n\n\002id\030\001 \001(\003\"U\n\034Service" +
-      "ProjectDetailResponse\0225\n\004data\030\001 \001(\0132\'.ap" +
-      "ollo.service_project.service_project2\247\007\n" +
-      "\025ServiceProjectService\022\235\001\n\022ServiceProjec" +
-      "tList\0221.apollo.service_project.ServicePr" +
-      "ojectListRequest\0322.apollo.service_projec" +
-      "t.ServiceProjectListResponse\" \202\323\344\223\002\032\022\030/v" +
-      "1/service_project_list\022\233\001\n\032ServiceProjec" +
-      "tChangeStatus\0229.apollo.service_project.S" +
-      "erviceProjectChangeStatusRequest\032\026.googl" +
+      "code_name\030\005 \001(\t\022\024\n\014service_name\030\006 \001(\t\022\023\n" +
+      "\013cure_minute\030\007 \001(\t\022\r\n\005price\030\010 \001(\002\022\016\n\006rem" +
+      "ark\030\t \001(\t\022\016\n\006status\030\n \001(\003\022\017\n\007creator\030\013 \001" +
+      "(\t\022\023\n\013create_time\030\014 \001(\t\022\017\n\007updater\030\r \001(\t" +
+      "\022\023\n\013update_time\030\016 \001(\t\"\261\001\n\031ServiceProject" +
+      "ListRequest\022\014\n\004page\030\001 \001(\003\022\021\n\tpage_size\030\002" +
+      " \001(\003\022\026\n\016mechanism_code\030\003 \001(\t\022\024\n\014service_" +
+      "type\030\004 \001(\003\022\014\n\004code\030\005 \001(\t\022\021\n\tcode_name\030\006 " +
+      "\001(\t\022\024\n\014service_name\030\007 \001(\t\022\016\n\006status\030\010 \001(" +
+      "\003\"b\n\032ServiceProjectListResponse\0225\n\004data\030" +
+      "\001 \003(\0132\'.apollo.service_project.service_p" +
+      "roject\022\r\n\005total\030\002 \001(\003\"?\n!ServiceProjectC" +
+      "hangeStatusRequest\022\n\n\002id\030\001 \001(\003\022\016\n\006status" +
+      "\030\002 \001(\003\"\263\001\n\030ServiceProjectAddRequest\022\026\n\016m" +
+      "echanism_code\030\001 \001(\t\022\024\n\014service_type\030\002 \001(" +
+      "\003\022\014\n\004code\030\003 \001(\t\022\021\n\tcode_name\030\004 \001(\t\022\024\n\014se" +
+      "rvice_name\030\005 \001(\t\022\023\n\013time_number\030\006 \001(\003\022\r\n" +
+      "\005price\030\007 \001(\002\022\016\n\006remark\030\010 \001(\t\"\302\001\n\033Service" +
+      "ProjectUpdateRequest\022\n\n\002id\030\001 \001(\003\022\026\n\016mech" +
+      "anism_code\030\002 \001(\t\022\024\n\014service_type\030\003 \001(\003\022\014" +
+      "\n\004code\030\004 \001(\t\022\021\n\tcode_name\030\005 \001(\t\022\024\n\014servi" +
+      "ce_name\030\006 \001(\t\022\023\n\013time_number\030\007 \001(\003\022\r\n\005pr" +
+      "ice\030\010 \001(\002\022\016\n\006remark\030\t \001(\t\")\n\033ServiceProj" +
+      "ectDeleteRequest\022\n\n\002id\030\001 \001(\003\")\n\033ServiceP" +
+      "rojectDetailRequest\022\n\n\002id\030\001 \001(\003\"U\n\034Servi" +
+      "ceProjectDetailResponse\0225\n\004data\030\001 \001(\0132\'." +
+      "apollo.service_project.service_project2\247" +
+      "\007\n\025ServiceProjectService\022\235\001\n\022ServiceProj" +
+      "ectList\0221.apollo.service_project.Service" +
+      "ProjectListRequest\0322.apollo.service_proj" +
+      "ect.ServiceProjectListResponse\" \202\323\344\223\002\032\022\030" +
+      "/v1/service_project_list\022\233\001\n\032ServiceProj" +
+      "ectChangeStatus\0229.apollo.service_project" +
+      ".ServiceProjectChangeStatusRequest\032\026.goo" +
+      "gle.protobuf.Empty\"*\202\323\344\223\002$\032\037/v1/service_" +
+      "project_change/{id}:\001*\022\201\001\n\021ServiceProjec" +
+      "tAdd\0220.apollo.service_project.ServicePro" +
+      "jectAddRequest\032\026.google.protobuf.Empty\"\"" +
+      "\202\323\344\223\002\034\"\027/v1/service_project_add:\001*\022\217\001\n\024S" +
+      "erviceProjectUpdate\0223.apollo.service_pro" +
+      "ject.ServiceProjectUpdateRequest\032\026.googl" +
       "e.protobuf.Empty\"*\202\323\344\223\002$\032\037/v1/service_pr" +
-      "oject_change/{id}:\001*\022\201\001\n\021ServiceProjectA" +
-      "dd\0220.apollo.service_project.ServiceProje" +
-      "ctAddRequest\032\026.google.protobuf.Empty\"\"\202\323" +
-      "\344\223\002\034\"\027/v1/service_project_add:\001*\022\217\001\n\024Ser" +
-      "viceProjectUpdate\0223.apollo.service_proje" +
-      "ct.ServiceProjectUpdateRequest\032\026.google." +
-      "protobuf.Empty\"*\202\323\344\223\002$\032\037/v1/service_proj" +
-      "ect_update/{id}:\001*\022\214\001\n\024ServiceProjectDel" +
-      "ete\0223.apollo.service_project.ServiceProj" +
-      "ectDeleteRequest\032\026.google.protobuf.Empty" +
-      "\"\'\202\323\344\223\002!*\037/v1/service_project_delete/{id" +
-      "}\022\252\001\n\024ServiceProjectDetail\0223.apollo.serv" +
-      "ice_project.ServiceProjectDetailRequest\032" +
-      "4.apollo.service_project.ServiceProjectD" +
-      "etailResponse\"\'\202\323\344\223\002!\022\037/v1/service_proje" +
-      "ct_detail/{id}Bg\n\026apollo.service_project" +
-      "B\023ServiceProjectClassZ8gitlab.yzygs.com/" +
-      "physician/idl/go/apollo/service_projectb" +
-      "\006proto3"
+      "oject_update/{id}:\001*\022\214\001\n\024ServiceProjectD" +
+      "elete\0223.apollo.service_project.ServicePr" +
+      "ojectDeleteRequest\032\026.google.protobuf.Emp" +
+      "ty\"\'\202\323\344\223\002!*\037/v1/service_project_delete/{" +
+      "id}\022\252\001\n\024ServiceProjectDetail\0223.apollo.se" +
+      "rvice_project.ServiceProjectDetailReques" +
+      "t\0324.apollo.service_project.ServiceProjec" +
+      "tDetailResponse\"\'\202\323\344\223\002!\022\037/v1/service_pro" +
+      "ject_detail/{id}Bg\n\026apollo.service_proje" +
+      "ctB\023ServiceProjectClassZ8gitlab.yzygs.co" +
+      "m/physician/idl/go/apollo/service_projec" +
+      "tb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -10584,7 +10584,7 @@ public final class ServiceProjectClass {
     internal_static_apollo_service_project_service_project_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_service_project_service_project_descriptor,
-        new java.lang.String[] { "Id", "MechanismCode", "ServiceType", "Code", "CodeName", "ServiceName", "TimeUnit", "Price", "Remark", "Status", "Creator", "CreateTime", "Updater", "UpdateTime", });
+        new java.lang.String[] { "Id", "MechanismCode", "ServiceType", "Code", "CodeName", "ServiceName", "CureMinute", "Price", "Remark", "Status", "Creator", "CreateTime", "Updater", "UpdateTime", });
     internal_static_apollo_service_project_ServiceProjectListRequest_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_apollo_service_project_ServiceProjectListRequest_fieldAccessorTable = new

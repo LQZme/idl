@@ -35432,6 +35432,10 @@
 					"title": "创建人",
 					"type": "string"
 				},
+				"cure_minute": {
+					"title": "治疗分钟",
+					"type": "string"
+				},
 				"id": {
 					"format": "int64",
 					"type": "string"
@@ -35461,10 +35465,6 @@
 				"status": {
 					"format": "int64",
 					"title": "状态， 1启用  -1停用",
-					"type": "string"
-				},
-				"time_unit": {
-					"title": "时间单位",
 					"type": "string"
 				},
 				"update_time": {
