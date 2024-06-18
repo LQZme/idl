@@ -157,7 +157,7 @@ service OrderService{
   // 外治屏项目名称下拉选
   rpc AndroidSelectList(AndroidListRequest) returns(AndroidListResponse) {
     option (google.api.http) = {
-      get: "/v1/screen/plan/name/select/ist"
+      get: "/v1/screen/plan/name/select/list"
     };
   };
 }
