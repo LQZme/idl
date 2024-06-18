@@ -331,11 +331,17 @@ func (m *AppointmentCheckIn) validate(all bool) error {
 
 	// no validation rules for AppointmentStatus
 
-	// no validation rules for AppointmentTime
+	// no validation rules for CheckInTime
 
-	// no validation rules for OperationTime
+	// no validation rules for CheckInPeople
 
-	// no validation rules for Operator
+	// no validation rules for Creator
+
+	// no validation rules for CreateTime
+
+	// no validation rules for Updater
+
+	// no validation rules for UpdateTime
 
 	if len(errors) > 0 {
 		return AppointmentCheckInMultiError(errors)

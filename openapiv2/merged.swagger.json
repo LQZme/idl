@@ -14817,8 +14817,20 @@
 					"title": "预约状态：1已预约 2已签到 -1已取消",
 					"type": "string"
 				},
-				"appointment_time": {
-					"title": "预约时间",
+				"check_in_people": {
+					"title": "签到人",
+					"type": "string"
+				},
+				"check_in_time": {
+					"title": "签到时间",
+					"type": "string"
+				},
+				"create_time": {
+					"title": "创建/预约时间",
+					"type": "string"
+				},
+				"creator": {
+					"title": "创建人",
 					"type": "string"
 				},
 				"department": {
@@ -14842,14 +14854,6 @@
 					"format": "int64",
 					"type": "string"
 				},
-				"operation_time": {
-					"title": "操作时间",
-					"type": "string"
-				},
-				"operator": {
-					"title": "操作人",
-					"type": "string"
-				},
 				"patient_name": {
 					"title": "患者信息",
 					"type": "string"
@@ -14866,8 +14870,17 @@
 				"service_item": {
 					"title": "服务项目",
 					"type": "string"
+				},
+				"update_time": {
+					"title": "修改时间",
+					"type": "string"
+				},
+				"updater": {
+					"title": "修改人",
+					"type": "string"
 				}
 			},
+			"title": "预约签到表",
 			"type": "object"
 		},
 		"appointment_check_inCreateRequest": {

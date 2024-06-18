@@ -327,19 +327,32 @@
           "format": "int64",
           "title": "预约状态：1已预约 2已签到 -1已取消"
         },
-        "appointment_time": {
+        "check_in_time": {
           "type": "string",
-          "title": "预约时间"
+          "title": "签到时间"
         },
-        "operation_time": {
+        "check_in_people": {
           "type": "string",
-          "title": "操作时间"
+          "title": "签到人"
         },
-        "operator": {
+        "creator": {
           "type": "string",
-          "title": "操作人"
+          "title": "创建人"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建/预约时间"
+        },
+        "updater": {
+          "type": "string",
+          "title": "修改人"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "修改时间"
         }
-      }
+      },
+      "title": "预约签到表"
     },
     "appointment_check_inCreateRequest": {
       "type": "object",
