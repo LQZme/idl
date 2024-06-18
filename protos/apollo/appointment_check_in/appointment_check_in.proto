@@ -61,7 +61,7 @@ message AppointmentCheckIn {
 message CreateRequest {
   int64 appointment_id = 1;
   apollo.patient.Patient patient_info = 2; // 患者信息
-  string expected_arrival_date = 3; // 预计到诊日期
+  string expected_arrival_time = 3; // 预计到诊时间
   string department = 4; // 就诊科室
   string doctor = 5; // 就诊医生
   string service_item = 6; // 服务项目
