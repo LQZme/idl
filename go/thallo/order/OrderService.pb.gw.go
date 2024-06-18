@@ -1285,7 +1285,7 @@ func RegisterOrderServiceHandlerServer(ctx context.Context, mux *runtime.ServeMu
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/thallo.OrderService/AndroidSelectList", runtime.WithHTTPPathPattern("/v1/screen/plan/name/select/ist"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/thallo.OrderService/AndroidSelectList", runtime.WithHTTPPathPattern("/v1/screen/plan/name/select/list"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -1767,7 +1767,7 @@ func RegisterOrderServiceHandlerClient(ctx context.Context, mux *runtime.ServeMu
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/thallo.OrderService/AndroidSelectList", runtime.WithHTTPPathPattern("/v1/screen/plan/name/select/ist"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/thallo.OrderService/AndroidSelectList", runtime.WithHTTPPathPattern("/v1/screen/plan/name/select/list"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -1825,7 +1825,7 @@ var (
 
 	pattern_OrderService_CronJob_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "external_treatment_execution_plan", "cronJob"}, ""))
 
-	pattern_OrderService_AndroidSelectList_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3, 2, 4, 2, 5}, []string{"v1", "screen", "plan", "name", "select", "ist"}, ""))
+	pattern_OrderService_AndroidSelectList_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3, 2, 4, 2, 5}, []string{"v1", "screen", "plan", "name", "select", "list"}, ""))
 )
 
 var (

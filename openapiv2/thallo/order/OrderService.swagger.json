@@ -805,7 +805,7 @@
         ]
       }
     },
-    "/v1/screen/plan/name/select/ist": {
+    "/v1/screen/plan/name/select/list": {
       "get": {
         "summary": "外治屏项目名称下拉选",
         "operationId": "OrderService_AndroidSelectList",

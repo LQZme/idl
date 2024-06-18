@@ -56823,7 +56823,7 @@ public final class ThalloOrderService {
       "tmentRequest\022\n\n\002id\030\001 \001(\005\022\027\n\017physiotherap" +
       "ist\030\002 \001(\t\"2\n\030TreatmentBtnStateRequest\022\026\n" +
       "\016exec_record_id\030\001 \001(\005\"*\n\031TreatmentBtnSta" +
-      "teResponse\022\r\n\005state\030\001 \001(\0052\250\025\n\014OrderServi" +
+      "teResponse\022\r\n\005state\030\001 \001(\0052\251\025\n\014OrderServi" +
       "ce\022v\n\006Create\022\032.thallo.OrderCreateRequest" +
       "\032\036.thallo.ExternalTreatmentOrder\"0\202\323\344\223\002*" +
       "\"%/v1/external_treatment_execution_plan:" +
@@ -56888,13 +56888,13 @@ public final class ThalloOrderService {
       "nt_execution_plan/updatePhysiotherapists" +
       ":\001*\022p\n\007cronJob\022\026.google.protobuf.Empty\032\026" +
       ".google.protobuf.Empty\"5\202\323\344\223\002/\022-/v1/exte" +
-      "rnal_treatment_execution_plan/cronJob\022u\n" +
+      "rnal_treatment_execution_plan/cronJob\022v\n" +
       "\021AndroidSelectList\022\032.thallo.AndroidListR" +
-      "equest\032\033.thallo.AndroidListResponse\"\'\202\323\344" +
-      "\223\002!\022\037/v1/screen/plan/name/select/istBL\n\006" +
-      "thalloB\022ThalloOrderServiceZ.gitlab.yzygs" +
-      ".com/physician/idl/go/thallo/orderb\006prot" +
-      "o3"
+      "equest\032\033.thallo.AndroidListResponse\"(\202\323\344" +
+      "\223\002\"\022 /v1/screen/plan/name/select/listBL\n" +
+      "\006thalloB\022ThalloOrderServiceZ.gitlab.yzyg" +
+      "s.com/physician/idl/go/thallo/orderb\006pro" +
+      "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
