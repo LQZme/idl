@@ -59,16 +59,21 @@ message AppointmentCheckIn {
 }
 
 message CreateRequest {
-  apollo.patient.Patient patient_info = 1; // 患者信息
-  string expected_arrival_date = 2; // 预计到诊日期
-  string department = 3; // 就诊科室
-  string doctor = 4; // 就诊医生
-  string service_item = 5; // 服务项目
-  float price = 6; // 价格
+  int64 appointment_id = 1;
+  apollo.patient.Patient patient_info = 2; // 患者信息
+  string expected_arrival_date = 3; // 预计到诊日期
+  string department = 4; // 就诊科室
+  string doctor = 5; // 就诊医生
+  string service_item = 6; // 服务项目
+  float price = 7; // 价格
+  string creator = 8; // 创建人
+  string updater = 9; // 更新人
 }
 
 message UpdateStatusRequest {
   int64 id = 1;
   int64 appointment_status = 2; // 预约状态：2签到 -1取消
+  string creator = 3; // 创建人
+  string updater = 4; // 更新人
 }
 
