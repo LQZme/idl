@@ -357,6 +357,10 @@
     "appointment_check_inCreateRequest": {
       "type": "object",
       "properties": {
+        "appointment_id": {
+          "type": "string",
+          "format": "int64"
+        },
         "patient_info": {
           "$ref": "#/definitions/patientPatient",
           "title": "患者信息"
@@ -381,6 +385,14 @@
           "type": "number",
           "format": "float",
           "title": "价格"
+        },
+        "creator": {
+          "type": "string",
+          "title": "创建人"
+        },
+        "updater": {
+          "type": "string",
+          "title": "更新人"
         }
       }
     },
@@ -412,6 +424,14 @@
           "type": "string",
           "format": "int64",
           "title": "预约状态：2签到 -1取消"
+        },
+        "creator": {
+          "type": "string",
+          "title": "创建人"
+        },
+        "updater": {
+          "type": "string",
+          "title": "更新人"
         }
       }
     },

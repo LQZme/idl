@@ -14885,6 +14885,14 @@
 		},
 		"appointment_check_inCreateRequest": {
 			"properties": {
+				"appointment_id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"creator": {
+					"title": "创建人",
+					"type": "string"
+				},
 				"department": {
 					"title": "就诊科室",
 					"type": "string"
@@ -14908,6 +14916,10 @@
 				},
 				"service_item": {
 					"title": "服务项目",
+					"type": "string"
+				},
+				"updater": {
+					"title": "更新人",
 					"type": "string"
 				}
 			},
@@ -14937,8 +14949,16 @@
 					"title": "预约状态：2签到 -1取消",
 					"type": "string"
 				},
+				"creator": {
+					"title": "创建人",
+					"type": "string"
+				},
 				"id": {
 					"format": "int64",
+					"type": "string"
+				},
+				"updater": {
+					"title": "更新人",
 					"type": "string"
 				}
 			},

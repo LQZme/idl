@@ -445,6 +445,8 @@ func (m *CreateRequest) validate(all bool) error {
 
 	var errors []error
 
+	// no validation rules for AppointmentId
+
 	if all {
 		switch v := interface{}(m.GetPatientInfo()).(type) {
 		case interface{ ValidateAll() error }:
@@ -483,6 +485,10 @@ func (m *CreateRequest) validate(all bool) error {
 	// no validation rules for ServiceItem
 
 	// no validation rules for Price
+
+	// no validation rules for Creator
+
+	// no validation rules for Updater
 
 	if len(errors) > 0 {
 		return CreateRequestMultiError(errors)
@@ -587,6 +593,10 @@ func (m *UpdateStatusRequest) validate(all bool) error {
 	// no validation rules for Id
 
 	// no validation rules for AppointmentStatus
+
+	// no validation rules for Creator
+
+	// no validation rules for Updater
 
 	if len(errors) > 0 {
 		return UpdateStatusRequestMultiError(errors)
