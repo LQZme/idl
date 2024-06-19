@@ -25256,20 +25256,12 @@
 					"title": "总数",
 					"type": "string"
 				},
-				"items": {
+				"pageList": {
 					"items": {
-						"$ref": "#/definitions/medicalTCharge",
+						"$ref": "#/definitions/medicalpageList",
 						"type": "object"
 					},
-					"title": "缴费列表",
-					"type": "array"
-				},
-				"outpatientItems": {
-					"items": {
-						"$ref": "#/definitions/medicalOutpatientItem",
-						"type": "object"
-					},
-					"title": "就诊列表",
+					"title": "分页列表",
 					"type": "array"
 				}
 			},
@@ -26378,8 +26370,9 @@
 					"type": "string"
 				},
 				"discount": {
+					"format": "double",
 					"title": "折扣",
-					"type": "string"
+					"type": "number"
 				},
 				"discountAmount": {
 					"format": "double",
@@ -32968,6 +32961,22 @@
 			"properties": {
 				"inspect": {
 					"$ref": "#/definitions/medicalTMedicalRecordInspect"
+				}
+			},
+			"type": "object"
+		},
+		"medicalpageList": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/medicalTCharge",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"outpatientItems": {
+					"$ref": "#/definitions/medicalOutpatientItem",
+					"title": "病历"
 				}
 			},
 			"type": "object"
