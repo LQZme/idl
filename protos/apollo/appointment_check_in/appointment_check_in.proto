@@ -18,7 +18,7 @@ service AppointmentCheckInService {
   rpc Create(CreateRequest) returns(google.protobuf.Empty) {};
 
   // 修改预约的状态
-  rpc UpdateStatus(UpdateStatusRequest) returns(apollo.medical_record.MedicalRecord) {};
+  rpc UpdateStatus(UpdateStatusRequest) returns(AppointmentCheckIn) {};
 }
 
 message ListRequest {
@@ -77,9 +77,5 @@ message UpdateStatusRequest {
   int64 appointment_status = 2; // 预约状态：2签到 -1取消
   string creator = 3; // 创建人
   string updater = 4; // 更新人
-}
-
-message UpdateStatusResponse {
-  AppointmentCheckIn appointment_info = 1; // 患者预约信息-
 }
 
