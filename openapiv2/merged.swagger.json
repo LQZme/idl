@@ -11796,6 +11796,44 @@
 				]
 			}
 		},
+		"/v1/metadata_dict/search": {
+			"get": {
+				"operationId": "MetadataDictService_Search",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "search_body",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "元数据数字编码(类别)",
+						"in": "query",
+						"name": "code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/metadata_dictListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "搜索",
+				"tags": [
+					"MetadataDictService"
+				]
+			}
+		},
 		"/v1/occupation": {
 			"get": {
 				"operationId": "OccupationService_List",
@@ -32345,6 +32383,77 @@
 				}
 			},
 			"title": "中药服法表",
+			"type": "object"
+		},
+		"metadata_dictListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/metadata_dictMetadataDict",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"metadata_dictMetadataDict": {
+			"properties": {
+				"caption": {
+					"title": "元数据值说明",
+					"type": "string"
+				},
+				"code": {
+					"title": "元数据数字编码(类别)",
+					"type": "string"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"creator": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"letter_value": {
+					"title": "元数据字母值",
+					"type": "string"
+				},
+				"meaning": {
+					"title": "元数据值含义",
+					"type": "string"
+				},
+				"name": {
+					"title": "元数据编码名称",
+					"type": "string"
+				},
+				"pinyin": {
+					"title": "拼音全拼",
+					"type": "string"
+				},
+				"pinyin_mf": {
+					"title": "拼音声母",
+					"type": "string"
+				},
+				"status": {
+					"format": "int32",
+					"title": "状态 1启用 -1停用",
+					"type": "integer"
+				},
+				"value": {
+					"title": "元数据数字值",
+					"type": "string"
+				}
+			},
+			"title": "元数据字典表",
 			"type": "object"
 		},
 		"multiple_symptomsDiseaseNode": {

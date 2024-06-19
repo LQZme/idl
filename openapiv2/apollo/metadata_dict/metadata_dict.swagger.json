@@ -1,0 +1,159 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "apollo/metadata_dict/metadata_dict.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "MetadataDictService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/metadata_dict/search": {
+      "get": {
+        "summary": "搜索",
+        "operationId": "MetadataDictService_Search",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/metadata_dictListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "search_body",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "code",
+            "description": "元数据数字编码(类别)",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "MetadataDictService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "metadata_dictListResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/metadata_dictMetadataDict"
+          }
+        },
+        "total": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "metadata_dictMetadataDict": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "code": {
+          "type": "string",
+          "title": "元数据数字编码(类别)"
+        },
+        "name": {
+          "type": "string",
+          "title": "元数据编码名称"
+        },
+        "value": {
+          "type": "string",
+          "title": "元数据数字值"
+        },
+        "letter_value": {
+          "type": "string",
+          "title": "元数据字母值"
+        },
+        "meaning": {
+          "type": "string",
+          "title": "元数据值含义"
+        },
+        "caption": {
+          "type": "string",
+          "title": "元数据值说明"
+        },
+        "status": {
+          "type": "integer",
+          "format": "int32",
+          "title": "状态 1启用 -1停用"
+        },
+        "pinyin_mf": {
+          "type": "string",
+          "title": "拼音声母"
+        },
+        "pinyin": {
+          "type": "string",
+          "title": "拼音全拼"
+        },
+        "creator": {
+          "type": "string",
+          "title": "创建人"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        }
+      },
+      "title": "元数据字典表"
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}
