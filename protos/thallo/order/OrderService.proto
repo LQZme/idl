@@ -67,6 +67,21 @@ service OrderService{
       body: "*"
     };
   };
+  // 外治订单下是否存在执行中(及已完成)项目
+  rpc OrderCheck(OrderCheckRequest) returns(OrderCheckResponse) {
+    option (google.api.http) = {
+      get: "/v1/data/order/check"
+    };
+  };
+}
+
+// 创建订单请求
+message OrderCheckRequest{
+  string order_no = 1;
+}
+
+message OrderCheckResponse{
+  int32 result = 1;
 }
 
 // 外治订单表
@@ -226,7 +241,7 @@ message ListExecRecordRequest {
 message ListAllRecordRequest {
   int32 status = 1; // 执行状态，1未开始 2待执行 3执行中 4已完成 5已撤回
   string mechanism_code = 2; // 机构code
-  string patient_name =3; // 患者姓名
+  string patient_name = 3; // 患者姓名
   string plan_name = 4; // 项目名称
   int32 mine = 5; // 是否仅看我的，1是 2否
   int32 page = 6;

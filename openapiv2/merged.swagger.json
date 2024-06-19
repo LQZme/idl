@@ -702,6 +702,38 @@
 				]
 			}
 		},
+		"/infrared-check/clinicCheck/refundCheck": {
+			"get": {
+				"operationId": "CheckService_RefundCheck",
+				"parameters": [
+					{
+						"description": "检查id",
+						"in": "query",
+						"name": "checkId",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceRefundCheckResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "判断检查是否符合退款条件",
+				"tags": [
+					"CheckService"
+				]
+			}
+		},
 		"/infrared-check/deviceCheck/createRecord": {
 			"post": {
 				"operationId": "CheckService_CreateDeviceCheckRecord",
@@ -4843,6 +4875,37 @@
 				"summary": "更新",
 				"tags": [
 					"InfraredCheckTempMeasureMaskService"
+				]
+			}
+		},
+		"/v1/data/order/check": {
+			"get": {
+				"operationId": "OrderService_OrderCheck",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "order_no",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloOrderCheckResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "外治订单下是否存在执行中(及已完成)项目",
+				"tags": [
+					"OrderService"
 				]
 			}
 		},
@@ -18170,6 +18233,15 @@
 			"title": "红外图像上传返回参数",
 			"type": "object"
 		},
+		"deviceRefundCheckResponse": {
+			"properties": {
+				"result": {
+					"format": "int32",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
 		"deviceSnCodesQueryRequest": {
 			"properties": {
 				"snCodes": {
@@ -21265,7 +21337,8 @@
 		"medicalChargeResponse": {
 			"properties": {
 				"result": {
-					"type": "string"
+					"format": "int32",
+					"type": "integer"
 				}
 			},
 			"type": "object"
@@ -26061,6 +26134,10 @@
 					"format": "double",
 					"title": "零售金额",
 					"type": "number"
+				},
+				"thirdId": {
+					"title": "三方业务id 处方就是处方单号 外治就是外治单号 检查就是检查单号",
+					"type": "string"
 				},
 				"updateTime": {
 					"title": "更新时间",
@@ -36975,6 +37052,15 @@
 				}
 			},
 			"title": "智能红外光灸步骤表",
+			"type": "object"
+		},
+		"thalloOrderCheckResponse": {
+			"properties": {
+				"result": {
+					"format": "int32",
+					"type": "integer"
+				}
+			},
 			"type": "object"
 		},
 		"thalloOrderCreateRequest": {

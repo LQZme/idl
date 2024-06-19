@@ -33666,6 +33666,482 @@ public final class Check {
 
   }
 
+  public interface RefundCheckResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:device.RefundCheckResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>int32 result = 1;</code>
+     * @return The result.
+     */
+    int getResult();
+  }
+  /**
+   * Protobuf type {@code device.RefundCheckResponse}
+   */
+  public static final class RefundCheckResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:device.RefundCheckResponse)
+      RefundCheckResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use RefundCheckResponse.newBuilder() to construct.
+    private RefundCheckResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private RefundCheckResponse() {
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new RefundCheckResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return device.Check.internal_static_device_RefundCheckResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return device.Check.internal_static_device_RefundCheckResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              device.Check.RefundCheckResponse.class, device.Check.RefundCheckResponse.Builder.class);
+    }
+
+    public static final int RESULT_FIELD_NUMBER = 1;
+    private int result_ = 0;
+    /**
+     * <code>int32 result = 1;</code>
+     * @return The result.
+     */
+    @java.lang.Override
+    public int getResult() {
+      return result_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (result_ != 0) {
+        output.writeInt32(1, result_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (result_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(1, result_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof device.Check.RefundCheckResponse)) {
+        return super.equals(obj);
+      }
+      device.Check.RefundCheckResponse other = (device.Check.RefundCheckResponse) obj;
+
+      if (getResult()
+          != other.getResult()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + RESULT_FIELD_NUMBER;
+      hash = (53 * hash) + getResult();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static device.Check.RefundCheckResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static device.Check.RefundCheckResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static device.Check.RefundCheckResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static device.Check.RefundCheckResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static device.Check.RefundCheckResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static device.Check.RefundCheckResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static device.Check.RefundCheckResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static device.Check.RefundCheckResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static device.Check.RefundCheckResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static device.Check.RefundCheckResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static device.Check.RefundCheckResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static device.Check.RefundCheckResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(device.Check.RefundCheckResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code device.RefundCheckResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:device.RefundCheckResponse)
+        device.Check.RefundCheckResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return device.Check.internal_static_device_RefundCheckResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return device.Check.internal_static_device_RefundCheckResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                device.Check.RefundCheckResponse.class, device.Check.RefundCheckResponse.Builder.class);
+      }
+
+      // Construct using device.Check.RefundCheckResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        result_ = 0;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return device.Check.internal_static_device_RefundCheckResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public device.Check.RefundCheckResponse getDefaultInstanceForType() {
+        return device.Check.RefundCheckResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public device.Check.RefundCheckResponse build() {
+        device.Check.RefundCheckResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public device.Check.RefundCheckResponse buildPartial() {
+        device.Check.RefundCheckResponse result = new device.Check.RefundCheckResponse(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(device.Check.RefundCheckResponse result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.result_ = result_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof device.Check.RefundCheckResponse) {
+          return mergeFrom((device.Check.RefundCheckResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(device.Check.RefundCheckResponse other) {
+        if (other == device.Check.RefundCheckResponse.getDefaultInstance()) return this;
+        if (other.getResult() != 0) {
+          setResult(other.getResult());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                result_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private int result_ ;
+      /**
+       * <code>int32 result = 1;</code>
+       * @return The result.
+       */
+      @java.lang.Override
+      public int getResult() {
+        return result_;
+      }
+      /**
+       * <code>int32 result = 1;</code>
+       * @param value The result to set.
+       * @return This builder for chaining.
+       */
+      public Builder setResult(int value) {
+
+        result_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 result = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearResult() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        result_ = 0;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:device.RefundCheckResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:device.RefundCheckResponse)
+    private static final device.Check.RefundCheckResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new device.Check.RefundCheckResponse();
+    }
+
+    public static device.Check.RefundCheckResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<RefundCheckResponse>
+        PARSER = new com.google.protobuf.AbstractParser<RefundCheckResponse>() {
+      @java.lang.Override
+      public RefundCheckResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<RefundCheckResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<RefundCheckResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public device.Check.RefundCheckResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_device_ClinicCheckQueryDtoRequest_descriptor;
   private static final 
@@ -33751,6 +34227,11 @@ public final class Check {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_device_CheckIdRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_device_RefundCheckResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_device_RefundCheckResponse_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -33892,46 +34373,50 @@ public final class Check {
       "tientIdB\r\n\013_clinicCodeB\n\n\010_visitNoB\022\n\020_i" +
       "nspectTypeCodeB\025\n\023_inspectProjectCode\"%\n" +
       "\025CheckIdStatusResponse\022\014\n\004flag\030\001 \001(\010\"!\n\016" +
-      "CheckIdRequest\022\017\n\007checkId\030\001 \001(\t*\227\001\n\014Chec" +
-      "k_Status\022\013\n\007WAITING\020\000\022\010\n\004DONE\020\n\022\r\n\tCANCE" +
-      "LLED\020\024\022\025\n\021REPORT_GENERATING\020\036\022\032\n\026REPORT_" +
-      "GENERATE_FAILED\020(\022\030\n\024REPORT_WAITING_EDIT" +
-      "E\0202\022\024\n\020REPORT_PUBLISHED\020<2\257\n\n\014CheckServi" +
-      "ce\022u\n\016UploadInfrared\022\033.device.InfraredDa" +
-      "taRequest\032\032.device.InfraredVoResponse\"*\202" +
-      "\323\344\223\002$\"\037/infrared-check/infrared/upload:\001" +
-      "*\022\214\001\n\024QueryClinicCheckList\022\".device.Clin" +
-      "icCheckQueryDtoRequest\032#.device.CheckInf" +
-      "oListVoPageResponse\"+\202\323\344\223\002%\" /infrared-c" +
-      "heck/clinicCheck/list:\001*\022\214\001\n\024QueryDevice" +
-      "CheckList\022\".device.DeviceCheckQueryDtoRe" +
-      "quest\032#.device.CheckInfoListVoPageRespon" +
-      "se\"+\202\323\344\223\002%\" /infrared-check/deviceCheck/" +
-      "list:\001*\022\200\001\n\027CreateClinicCheckRecord\022\023.de" +
-      "vice.CheckRecord\032\033.device.CreateCheckRes" +
-      "ponse\"3\202\323\344\223\002-\"(/infrared-check/clinicChe" +
-      "ck/createRecord:\001*\022\220\001\n\027CreateDeviceCheck" +
-      "Record\022).device.CreateCheckRecordInsertD" +
-      "toRequest\032\025.device.CheckRecordVo\"3\202\323\344\223\002-" +
-      "\"(/infrared-check/deviceCheck/createReco" +
-      "rd:\001*\022\177\n\023GetDeviceCheckAlias\022\027.device.De" +
-      "viceSnRequest\032\034.device.CheckAliasVoRespo" +
-      "nse\"1\202\323\344\223\002+\022)/infrared-check/deviceCheck" +
-      "/getCheckAlias\022q\n\rGetRecordById\022\026.device" +
-      ".CheckIdRequest\032\025.device.CheckRecordVo\"1" +
-      "\202\323\344\223\002+\022)/infrared-check/clinicCheck/getR" +
-      "ecordById\022\206\001\n\025UpdateStatusByCheckId\022\034.de" +
-      "vice.CheckIdStatusRequest\032\035.device.Check" +
-      "IdStatusResponse\"0\202\323\344\223\002*\"%/infrared-chec" +
-      "k/updateStatusByCheckId:\001*\022q\n\014GetLastChe" +
-      "ck\022\030.device.CheckLastRequest\032\025.device.Ch" +
-      "eckRecordVo\"0\202\323\344\223\002*\022(/infrared-check/cli" +
-      "nicCheck/getLastCheck\022\203\001\n\025GetLastCheckAl" +
-      "lStatus\022\030.device.CheckLastRequest\032\025.devi" +
-      "ce.CheckRecordVo\"9\202\323\344\223\0023\0221/infrared-chec" +
-      "k/clinicCheck/getLastCheckAllStatusB9\n\006d" +
-      "eviceB\005CheckZ(gitlab.yzygs.com/physician" +
-      "/idl/go/deviceb\006proto3"
+      "CheckIdRequest\022\017\n\007checkId\030\001 \001(\t\"%\n\023Refun" +
+      "dCheckResponse\022\016\n\006result\030\001 \001(\005*\227\001\n\014Check" +
+      "_Status\022\013\n\007WAITING\020\000\022\010\n\004DONE\020\n\022\r\n\tCANCEL" +
+      "LED\020\024\022\025\n\021REPORT_GENERATING\020\036\022\032\n\026REPORT_G" +
+      "ENERATE_FAILED\020(\022\030\n\024REPORT_WAITING_EDITE" +
+      "\0202\022\024\n\020REPORT_PUBLISHED\020<2\244\013\n\014CheckServic" +
+      "e\022u\n\016UploadInfrared\022\033.device.InfraredDat" +
+      "aRequest\032\032.device.InfraredVoResponse\"*\202\323" +
+      "\344\223\002$\"\037/infrared-check/infrared/upload:\001*" +
+      "\022\214\001\n\024QueryClinicCheckList\022\".device.Clini" +
+      "cCheckQueryDtoRequest\032#.device.CheckInfo" +
+      "ListVoPageResponse\"+\202\323\344\223\002%\" /infrared-ch" +
+      "eck/clinicCheck/list:\001*\022\214\001\n\024QueryDeviceC" +
+      "heckList\022\".device.DeviceCheckQueryDtoReq" +
+      "uest\032#.device.CheckInfoListVoPageRespons" +
+      "e\"+\202\323\344\223\002%\" /infrared-check/deviceCheck/l" +
+      "ist:\001*\022\200\001\n\027CreateClinicCheckRecord\022\023.dev" +
+      "ice.CheckRecord\032\033.device.CreateCheckResp" +
+      "onse\"3\202\323\344\223\002-\"(/infrared-check/clinicChec" +
+      "k/createRecord:\001*\022\220\001\n\027CreateDeviceCheckR" +
+      "ecord\022).device.CreateCheckRecordInsertDt" +
+      "oRequest\032\025.device.CheckRecordVo\"3\202\323\344\223\002-\"" +
+      "(/infrared-check/deviceCheck/createRecor" +
+      "d:\001*\022\177\n\023GetDeviceCheckAlias\022\027.device.Dev" +
+      "iceSnRequest\032\034.device.CheckAliasVoRespon" +
+      "se\"1\202\323\344\223\002+\022)/infrared-check/deviceCheck/" +
+      "getCheckAlias\022q\n\rGetRecordById\022\026.device." +
+      "CheckIdRequest\032\025.device.CheckRecordVo\"1\202" +
+      "\323\344\223\002+\022)/infrared-check/clinicCheck/getRe" +
+      "cordById\022s\n\013RefundCheck\022\026.device.CheckId" +
+      "Request\032\033.device.RefundCheckResponse\"/\202\323" +
+      "\344\223\002)\022\'/infrared-check/clinicCheck/refund" +
+      "Check\022\206\001\n\025UpdateStatusByCheckId\022\034.device" +
+      ".CheckIdStatusRequest\032\035.device.CheckIdSt" +
+      "atusResponse\"0\202\323\344\223\002*\"%/infrared-check/up" +
+      "dateStatusByCheckId:\001*\022q\n\014GetLastCheck\022\030" +
+      ".device.CheckLastRequest\032\025.device.CheckR" +
+      "ecordVo\"0\202\323\344\223\002*\022(/infrared-check/clinicC" +
+      "heck/getLastCheck\022\203\001\n\025GetLastCheckAllSta" +
+      "tus\022\030.device.CheckLastRequest\032\025.device.C" +
+      "heckRecordVo\"9\202\323\344\223\0023\0221/infrared-check/cl" +
+      "inicCheck/getLastCheckAllStatusB9\n\006devic" +
+      "eB\005CheckZ(gitlab.yzygs.com/physician/idl" +
+      "/go/deviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -34040,6 +34525,12 @@ public final class Check {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_CheckIdRequest_descriptor,
         new java.lang.String[] { "CheckId", });
+    internal_static_device_RefundCheckResponse_descriptor =
+      getDescriptor().getMessageTypes().get(17);
+    internal_static_device_RefundCheckResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_device_RefundCheckResponse_descriptor,
+        new java.lang.String[] { "Result", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

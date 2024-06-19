@@ -221,7 +221,8 @@
       "type": "object",
       "properties": {
         "result": {
-          "type": "string"
+          "type": "integer",
+          "format": "int32"
         }
       }
     },
@@ -385,6 +386,10 @@
         "updateTime": {
           "type": "string",
           "title": "更新时间"
+        },
+        "thirdId": {
+          "type": "string",
+          "title": "三方业务id 处方就是处方单号 外治就是外治单号 检查就是检查单号"
         }
       }
     },

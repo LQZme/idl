@@ -2406,3 +2406,107 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = CheckIdRequestValidationError{}
+
+// Validate checks the field values on RefundCheckResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *RefundCheckResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on RefundCheckResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// RefundCheckResponseMultiError, or nil if none found.
+func (m *RefundCheckResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *RefundCheckResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Result
+
+	if len(errors) > 0 {
+		return RefundCheckResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// RefundCheckResponseMultiError is an error wrapping multiple validation
+// errors returned by RefundCheckResponse.ValidateAll() if the designated
+// constraints aren't met.
+type RefundCheckResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m RefundCheckResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m RefundCheckResponseMultiError) AllErrors() []error { return m }
+
+// RefundCheckResponseValidationError is the validation error returned by
+// RefundCheckResponse.Validate if the designated constraints aren't met.
+type RefundCheckResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e RefundCheckResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e RefundCheckResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e RefundCheckResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e RefundCheckResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e RefundCheckResponseValidationError) ErrorName() string {
+	return "RefundCheckResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e RefundCheckResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sRefundCheckResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = RefundCheckResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = RefundCheckResponseValidationError{}
