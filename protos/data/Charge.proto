@@ -57,7 +57,7 @@ message RefundsRequest{
   //订单id
   string orderId = 1;
   //1取消 2退款
-  string type = 2;
+  int32 type = 2;
 }
 
 
