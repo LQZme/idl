@@ -1504,6 +1504,8 @@ func (m *DepartmentStatusRequest) validate(all bool) error {
 
 	// no validation rules for Status
 
+	// no validation rules for Updater
+
 	if len(errors) > 0 {
 		return DepartmentStatusRequestMultiError(errors)
 	}

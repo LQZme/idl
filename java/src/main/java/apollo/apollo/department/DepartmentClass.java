@@ -16268,6 +16268,26 @@ public final class DepartmentClass {
      * @return The status.
      */
     long getStatus();
+
+    /**
+     * <pre>
+     *修改人
+     * </pre>
+     *
+     * <code>string updater = 3;</code>
+     * @return The updater.
+     */
+    java.lang.String getUpdater();
+    /**
+     * <pre>
+     *修改人
+     * </pre>
+     *
+     * <code>string updater = 3;</code>
+     * @return The bytes for updater.
+     */
+    com.google.protobuf.ByteString
+        getUpdaterBytes();
   }
   /**
    * <pre>
@@ -16286,6 +16306,7 @@ public final class DepartmentClass {
       super(builder);
     }
     private DepartmentStatusRequest() {
+      updater_ = "";
     }
 
     @java.lang.Override
@@ -16338,6 +16359,53 @@ public final class DepartmentClass {
       return status_;
     }
 
+    public static final int UPDATER_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object updater_ = "";
+    /**
+     * <pre>
+     *修改人
+     * </pre>
+     *
+     * <code>string updater = 3;</code>
+     * @return The updater.
+     */
+    @java.lang.Override
+    public java.lang.String getUpdater() {
+      java.lang.Object ref = updater_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        updater_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *修改人
+     * </pre>
+     *
+     * <code>string updater = 3;</code>
+     * @return The bytes for updater.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUpdaterBytes() {
+      java.lang.Object ref = updater_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        updater_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -16358,6 +16426,9 @@ public final class DepartmentClass {
       if (status_ != 0L) {
         output.writeInt64(2, status_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updater_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, updater_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -16374,6 +16445,9 @@ public final class DepartmentClass {
       if (status_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(2, status_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updater_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, updater_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -16394,6 +16468,8 @@ public final class DepartmentClass {
           != other.getId()) return false;
       if (getStatus()
           != other.getStatus()) return false;
+      if (!getUpdater()
+          .equals(other.getUpdater())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -16411,6 +16487,8 @@ public final class DepartmentClass {
       hash = (37 * hash) + STATUS_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getStatus());
+      hash = (37 * hash) + UPDATER_FIELD_NUMBER;
+      hash = (53 * hash) + getUpdater().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -16548,6 +16626,7 @@ public final class DepartmentClass {
         bitField0_ = 0;
         id_ = 0L;
         status_ = 0L;
+        updater_ = "";
         return this;
       }
 
@@ -16586,6 +16665,9 @@ public final class DepartmentClass {
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.status_ = status_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.updater_ = updater_;
         }
       }
 
@@ -16639,6 +16721,11 @@ public final class DepartmentClass {
         if (other.getStatus() != 0L) {
           setStatus(other.getStatus());
         }
+        if (!other.getUpdater().isEmpty()) {
+          updater_ = other.updater_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -16675,6 +16762,11 @@ public final class DepartmentClass {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
+              case 26: {
+                updater_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -16776,6 +16868,98 @@ public final class DepartmentClass {
       public Builder clearStatus() {
         bitField0_ = (bitField0_ & ~0x00000002);
         status_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object updater_ = "";
+      /**
+       * <pre>
+       *修改人
+       * </pre>
+       *
+       * <code>string updater = 3;</code>
+       * @return The updater.
+       */
+      public java.lang.String getUpdater() {
+        java.lang.Object ref = updater_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          updater_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *修改人
+       * </pre>
+       *
+       * <code>string updater = 3;</code>
+       * @return The bytes for updater.
+       */
+      public com.google.protobuf.ByteString
+          getUpdaterBytes() {
+        java.lang.Object ref = updater_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          updater_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *修改人
+       * </pre>
+       *
+       * <code>string updater = 3;</code>
+       * @param value The updater to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUpdater(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        updater_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *修改人
+       * </pre>
+       *
+       * <code>string updater = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUpdater() {
+        updater_ = getDefaultInstance().getUpdater();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *修改人
+       * </pre>
+       *
+       * <code>string updater = 3;</code>
+       * @param value The bytes for updater to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUpdaterBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        updater_ = value;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -16962,33 +17146,33 @@ public final class DepartmentClass {
       "tAttributesListResponse\022F\n\025department_at" +
       "tributes\030\001 \003(\0132\'.apollo.department.Depar" +
       "tmentAttributes\"%\n\027DepartmentDetailReque" +
-      "st\022\n\n\002id\030\001 \001(\003\"5\n\027DepartmentStatusReques" +
-      "t\022\n\n\002id\030\001 \001(\003\022\016\n\006status\030\002 \001(\0032\362\006\n\021Depart" +
-      "mentService\022}\n\016DepartmentList\022(.apollo.d" +
-      "epartment.DepartmentListRequest\032).apollo" +
-      ".department.DepartmentListResponse\"\026\202\323\344\223" +
-      "\002\020\022\016/v1/department\022k\n\rDepartmentAdd\022\'.ap" +
-      "ollo.department.DepartmentAddRequest\032\026.g" +
-      "oogle.protobuf.Empty\"\031\202\323\344\223\002\023\"\016/v1/depart" +
-      "ment:\001*\022q\n\020DepartmentUpdate\022*.apollo.dep" +
-      "artment.DepartmentUpdateRequest\032\026.google" +
-      ".protobuf.Empty\"\031\202\323\344\223\002\023\032\016/v1/department:" +
-      "\001*\022n\n\020DepartmentDelete\022*.apollo.departme" +
-      "nt.DepartmentDeleteRequest\032\026.google.prot" +
-      "obuf.Empty\"\026\202\323\344\223\002\020*\016/v1/department\022\201\001\n\020D" +
-      "epartmentDetail\022*.apollo.department.Depa" +
-      "rtmentDetailRequest\032\035.apollo.department." +
-      "Department\"\"\202\323\344\223\002\034\022\032/v1/department/detai" +
-      "l/{id}\022}\n\020DepartmentStatus\022*.apollo.depa" +
-      "rtment.DepartmentStatusRequest\032\026.google." +
-      "protobuf.Empty\"%\202\323\344\223\002\037\032\032/v1/department_c" +
-      "hange/{id}:\001*\022\212\001\n\030DepartmentAttributesLi" +
-      "st\022\026.google.protobuf.Empty\0323.apollo.depa" +
-      "rtment.DepartmentAttributesListResponse\"" +
-      "!\202\323\344\223\002\033\022\031/v1/department_attributesBY\n\021ap" +
-      "ollo.departmentB\017DepartmentClassZ3gitlab" +
-      ".yzygs.com/physician/idl/go/apollo/depar" +
-      "tmentb\006proto3"
+      "st\022\n\n\002id\030\001 \001(\003\"F\n\027DepartmentStatusReques" +
+      "t\022\n\n\002id\030\001 \001(\003\022\016\n\006status\030\002 \001(\003\022\017\n\007updater" +
+      "\030\003 \001(\t2\366\006\n\021DepartmentService\022}\n\016Departme" +
+      "ntList\022(.apollo.department.DepartmentLis" +
+      "tRequest\032).apollo.department.DepartmentL" +
+      "istResponse\"\026\202\323\344\223\002\020\022\016/v1/department\022k\n\rD" +
+      "epartmentAdd\022\'.apollo.department.Departm" +
+      "entAddRequest\032\026.google.protobuf.Empty\"\031\202" +
+      "\323\344\223\002\023\"\016/v1/department:\001*\022q\n\020DepartmentUp" +
+      "date\022*.apollo.department.DepartmentUpdat" +
+      "eRequest\032\026.google.protobuf.Empty\"\031\202\323\344\223\002\023" +
+      "\032\016/v1/department:\001*\022n\n\020DepartmentDelete\022" +
+      "*.apollo.department.DepartmentDeleteRequ" +
+      "est\032\026.google.protobuf.Empty\"\026\202\323\344\223\002\020*\016/v1" +
+      "/department\022\205\001\n\020DepartmentDetail\022*.apoll" +
+      "o.department.DepartmentDetailRequest\032!.a" +
+      "pollo.department.DepartmentItem\"\"\202\323\344\223\002\034\022" +
+      "\032/v1/department/detail/{id}\022}\n\020Departmen" +
+      "tStatus\022*.apollo.department.DepartmentSt" +
+      "atusRequest\032\026.google.protobuf.Empty\"%\202\323\344" +
+      "\223\002\037\032\032/v1/department_change/{id}:\001*\022\212\001\n\030D" +
+      "epartmentAttributesList\022\026.google.protobu" +
+      "f.Empty\0323.apollo.department.DepartmentAt" +
+      "tributesListResponse\"!\202\323\344\223\002\033\022\031/v1/depart" +
+      "ment_attributesBY\n\021apollo.departmentB\017De" +
+      "partmentClassZ3gitlab.yzygs.com/physicia" +
+      "n/idl/go/apollo/departmentb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -17075,7 +17259,7 @@ public final class DepartmentClass {
     internal_static_apollo_department_DepartmentStatusRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_department_DepartmentStatusRequest_descriptor,
-        new java.lang.String[] { "Id", "Status", });
+        new java.lang.String[] { "Id", "Status", "Updater", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

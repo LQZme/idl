@@ -5092,7 +5092,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/departmentDepartment"
+							"$ref": "#/definitions/departmentDepartmentItem"
 						}
 					},
 					"default": {
@@ -5152,6 +5152,10 @@
 								"status": {
 									"format": "int64",
 									"title": "状态， 1启用  -1停用",
+									"type": "string"
+								},
+								"updater": {
+									"title": "修改人",
 									"type": "string"
 								}
 							},
@@ -16818,62 +16822,6 @@
 				}
 			},
 			"title": "属性结构",
-			"type": "object"
-		},
-		"departmentDepartment": {
-			"properties": {
-				"create_time": {
-					"title": "创建时间",
-					"type": "string"
-				},
-				"creator": {
-					"title": "创建人",
-					"type": "string"
-				},
-				"department_code": {
-					"title": "科室编码",
-					"type": "string"
-				},
-				"department_name": {
-					"title": "科室名称",
-					"type": "string"
-				},
-				"id": {
-					"format": "int64",
-					"type": "string"
-				},
-				"img": {
-					"title": "科室图片地址",
-					"type": "string"
-				},
-				"mechanism_code": {
-					"title": "机构code",
-					"type": "string"
-				},
-				"remark": {
-					"title": "描述",
-					"type": "string"
-				},
-				"sort": {
-					"format": "int64",
-					"title": "排序",
-					"type": "string"
-				},
-				"status": {
-					"format": "int64",
-					"title": "状态， 1启用  -1停用",
-					"type": "string"
-				},
-				"update_time": {
-					"title": "修改时间",
-					"type": "string"
-				},
-				"updater": {
-					"title": "修改人",
-					"type": "string"
-				}
-			},
-			"title": "科室表",
 			"type": "object"
 		},
 		"departmentDepartmentAddRequest": {
