@@ -32,10 +32,10 @@ service PatientService {
     };
   };
 
-  //添加患者基本信息数据
-  rpc CreatePatientInfo(data.medical.CreateTMedicalRecordUserInfoRequest) returns (data.medical.CreateTMedicalRecordUserInfoResponse) {
+  //新建患者档案
+  rpc CreatePatientArchives(data.medical.CreateTMedicalRecordUserInfoRequest) returns (data.medical.CreateTMedicalRecordUserInfoResponse) {
     option (google.api.http) = {
-      post: "/v1/patient/create/patient_info"
+      post: "/v1/patient/archives/creat"
       body: "*"
     };
   };
