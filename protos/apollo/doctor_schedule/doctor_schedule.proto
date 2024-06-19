@@ -4,7 +4,7 @@ package apollo.doctor_schedule;
 
 option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/doctor_schedule";
 option java_package = "apollo.doctor_schedule";
-option java_outer_classname = "DoctorScheduleClass";
+option java_outer_classname = "DoctorSchedulingClass";
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
 
