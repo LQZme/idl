@@ -116,6 +116,8 @@ message TCharge {
   string createTime = 16;
   //更新时间
   string updateTime = 17;
+  //三方业务id 处方就是处方单号 外治就是外治单号 检查就是检查单号
+  string thirdId = 18;
 
 }
 
