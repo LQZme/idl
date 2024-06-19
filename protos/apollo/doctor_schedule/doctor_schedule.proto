@@ -129,8 +129,9 @@ message UpdateRequest {
 message DashboardListRequest {
   string doctor_name = 1; // 医生姓名
   string room_name = 2; // 科室名称
-  int64 range = 3; // 范围 1上周 2本周 3下周  11上月 12本月 13下月
-  string clinic_code = 4; // 机构编码
+  string start_time = 3; // 开始时间
+  string end_time = 4; // 结束时间
+  string clinic_code = 5; // 机构编码
 }
 
 message DashboardListResponse {
