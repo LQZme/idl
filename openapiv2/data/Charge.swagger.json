@@ -206,7 +206,8 @@
             "description": "1取消 2退款",
             "in": "query",
             "required": false,
-            "type": "string"
+            "type": "integer",
+            "format": "int32"
           }
         ],
         "tags": [
@@ -220,7 +221,8 @@
       "type": "object",
       "properties": {
         "result": {
-          "type": "string"
+          "type": "integer",
+          "format": "int32"
         }
       }
     },

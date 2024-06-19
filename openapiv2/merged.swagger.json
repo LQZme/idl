@@ -4175,10 +4175,11 @@
 					},
 					{
 						"description": "1取消 2退款",
+						"format": "int32",
 						"in": "query",
 						"name": "type",
 						"required": false,
-						"type": "string"
+						"type": "integer"
 					}
 				],
 				"responses": {
@@ -21356,7 +21357,8 @@
 		"medicalChargeResponse": {
 			"properties": {
 				"result": {
-					"type": "string"
+					"format": "int32",
+					"type": "integer"
 				}
 			},
 			"type": "object"
