@@ -58,6 +58,11 @@ message AppointmentCheckIn {
   string create_time = 16; // 创建/预约时间
   string updater = 17; // 修改人
   string update_time = 18; // 修改时间
+  string cost_strategy = 20; // 费用策略
+  string patient_source = 21; // 患者来源
+  string expected_arrival_time_period = 22; // 预计到诊时间段
+  string remark = 23; // 说明
+  string consultation_room = 24; // 诊室
 }
 
 message CreateRequest {
@@ -70,6 +75,11 @@ message CreateRequest {
   float price = 7; // 价格
   string creator = 8; // 创建人
   string updater = 9; // 更新人
+  string cost_strategy = 10; // 费用策略
+  string patient_source = 11; // 患者来源
+  string expected_arrival_time_period = 12; // 预计到诊时间段
+  string remark = 13; // 说明
+  string consultation_room = 14; // 诊室
 }
 
 message UpdateStatusRequest {

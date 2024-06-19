@@ -17,6 +17,14 @@ service AppointmentCheckInService {
     };
   };
 
+  // 查询预约列表
+  rpc Info
+      (apollo.appointment_check_in.ListRequest) returns(apollo.appointment_check_in.ListResponse) {
+    option (google.api.http) = {
+      get: "/v1/appointment_check_in/list"
+    };
+  };
+
   // 获取余票
   rpc RemainingTickets(RemainingTicketsRequest) returns(RemainingTicketsResponse) {
     option (google.api.http) = {
