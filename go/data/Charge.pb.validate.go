@@ -639,6 +639,8 @@ func (m *TCharge) validate(all bool) error {
 
 	// no validation rules for UpdateTime
 
+	// no validation rules for ThirdId
+
 	if len(errors) > 0 {
 		return TChargeMultiError(errors)
 	}
