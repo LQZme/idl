@@ -16,6 +16,37 @@
     "application/json"
   ],
   "paths": {
+    "/v1/data/order/check": {
+      "get": {
+        "summary": "外治订单下是否存在执行中(及已完成)项目",
+        "operationId": "OrderService_OrderCheck",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/thalloOrderCheckResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "order_no",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "OrderService"
+        ]
+      }
+    },
     "/v1/external_treatment_execution_plan": {
       "get": {
         "summary": "获取列表",
@@ -1123,6 +1154,15 @@
         }
       },
       "title": "智能红外光灸步骤表"
+    },
+    "thalloOrderCheckResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "integer",
+          "format": "int32"
+        }
+      }
     },
     "thalloOrderCreateRequest": {
       "type": "object",

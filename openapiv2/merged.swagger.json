@@ -4846,6 +4846,37 @@
 				]
 			}
 		},
+		"/v1/data/order/check": {
+			"get": {
+				"operationId": "OrderService_OrderCheck",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "order_no",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloOrderCheckResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "外治订单下是否存在执行中(及已完成)项目",
+				"tags": [
+					"OrderService"
+				]
+			}
+		},
 		"/v1/department": {
 			"delete": {
 				"operationId": "DepartmentService_DepartmentDelete",
@@ -36976,6 +37007,15 @@
 				}
 			},
 			"title": "智能红外光灸步骤表",
+			"type": "object"
+		},
+		"thalloOrderCheckResponse": {
+			"properties": {
+				"result": {
+					"format": "int32",
+					"type": "integer"
+				}
+			},
 			"type": "object"
 		},
 		"thalloOrderCreateRequest": {
