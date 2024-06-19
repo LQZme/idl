@@ -85,9 +85,10 @@ message DeleteRoleRequest {
 
 
 message ListRolesRequest {
-  int64 page = 1;
-  int64 pageSize = 2;
-  string org_code = 3;
+  int64 page = 1; // 页码
+  int64 pageSize = 2; // 分页大小
+  string org_code = 3; // 组织code
+  string code = 4; // 角色code
 }
 
 message ListRolesResponse {
@@ -134,9 +135,10 @@ message CreateResourceRequest {
 }
 
 message ListResourcesRequest {
-  int64 page = 1;
-  int64 pageSize = 2;
-  string org_code = 3;
+  int64 page = 1; // 页码
+  int64 pageSize = 2; // 分页大小
+  string org_code = 3; // 机构code
+  string code = 4; // 资源code
 }
 
 message ListResourceResponse {
