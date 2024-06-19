@@ -63,6 +63,8 @@ message AppointmentCheckIn {
   string expected_arrival_time_period = 22; // 预计到诊时间段
   string remark = 23; // 说明
   string consultation_room = 24; // 诊室
+  string mechanism_code = 25; // 机构code
+  string mechanism_name = 26; // 机构name
 }
 
 message CreateRequest {
@@ -80,6 +82,8 @@ message CreateRequest {
   string expected_arrival_time_period = 12; // 预计到诊时间段
   string remark = 13; // 说明
   string consultation_room = 14; // 诊室
+  string mechanism_code = 15; // 机构code
+  string mechanism_name = 16; // 机构name
 }
 
 message UpdateStatusRequest {
