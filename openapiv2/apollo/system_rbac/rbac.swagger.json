@@ -898,6 +898,18 @@
             "$ref": "#/definitions/system_rbacGetPermissionsResponseResource"
           }
         }
+      },
+      "title": "GetPermissionsResponse 这里的资源是没有check字段的"
+    },
+    "system_rbacGetPermissionsResponseAction": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        }
       }
     },
     "system_rbacGetPermissionsResponseResource": {
@@ -906,6 +918,9 @@
         "code": {
           "type": "string",
           "title": "资源code"
+        },
+        "name": {
+          "type": "string"
         },
         "children": {
           "type": "array",
@@ -918,7 +933,8 @@
         "actions": {
           "type": "array",
           "items": {
-            "type": "string"
+            "type": "object",
+            "$ref": "#/definitions/system_rbacGetPermissionsResponseAction"
           },
           "title": "action code"
         }
