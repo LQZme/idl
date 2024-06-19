@@ -13542,6 +13542,7 @@
 				"operationId": "SystemRBACService_ListResources",
 				"parameters": [
 					{
+						"description": "页码",
 						"format": "int64",
 						"in": "query",
 						"name": "page",
@@ -13549,6 +13550,7 @@
 						"type": "string"
 					},
 					{
+						"description": "分页大小",
 						"format": "int64",
 						"in": "query",
 						"name": "pageSize",
@@ -13556,8 +13558,16 @@
 						"type": "string"
 					},
 					{
+						"description": "机构code",
 						"in": "query",
 						"name": "org_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "资源code",
+						"in": "query",
+						"name": "code",
 						"required": false,
 						"type": "string"
 					}
@@ -13748,6 +13758,7 @@
 				"operationId": "SystemRBACService_ListRoles",
 				"parameters": [
 					{
+						"description": "页码",
 						"format": "int64",
 						"in": "query",
 						"name": "page",
@@ -13755,6 +13766,7 @@
 						"type": "string"
 					},
 					{
+						"description": "分页大小",
 						"format": "int64",
 						"in": "query",
 						"name": "pageSize",
@@ -13762,8 +13774,16 @@
 						"type": "string"
 					},
 					{
+						"description": "组织code",
 						"in": "query",
 						"name": "org_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "角色code",
+						"in": "query",
+						"name": "code",
 						"required": false,
 						"type": "string"
 					}

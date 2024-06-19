@@ -37,6 +37,7 @@
         "parameters": [
           {
             "name": "page",
+            "description": "页码",
             "in": "query",
             "required": false,
             "type": "string",
@@ -44,6 +45,7 @@
           },
           {
             "name": "pageSize",
+            "description": "分页大小",
             "in": "query",
             "required": false,
             "type": "string",
@@ -51,6 +53,14 @@
           },
           {
             "name": "org_code",
+            "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "code",
+            "description": "资源code",
             "in": "query",
             "required": false,
             "type": "string"
@@ -243,6 +253,7 @@
         "parameters": [
           {
             "name": "page",
+            "description": "页码",
             "in": "query",
             "required": false,
             "type": "string",
@@ -250,6 +261,7 @@
           },
           {
             "name": "pageSize",
+            "description": "分页大小",
             "in": "query",
             "required": false,
             "type": "string",
@@ -257,6 +269,14 @@
           },
           {
             "name": "org_code",
+            "description": "组织code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "code",
+            "description": "角色code",
             "in": "query",
             "required": false,
             "type": "string"

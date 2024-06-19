@@ -10801,28 +10801,64 @@ public final class SystemRBACClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     * 页码
+     * </pre>
+     *
      * <code>int64 page = 1;</code>
      * @return The page.
      */
     long getPage();
 
     /**
+     * <pre>
+     * 分页大小
+     * </pre>
+     *
      * <code>int64 pageSize = 2;</code>
      * @return The pageSize.
      */
     long getPageSize();
 
     /**
+     * <pre>
+     * 组织code
+     * </pre>
+     *
      * <code>string org_code = 3;</code>
      * @return The orgCode.
      */
     java.lang.String getOrgCode();
     /**
+     * <pre>
+     * 组织code
+     * </pre>
+     *
      * <code>string org_code = 3;</code>
      * @return The bytes for orgCode.
      */
     com.google.protobuf.ByteString
         getOrgCodeBytes();
+
+    /**
+     * <pre>
+     * 角色code
+     * </pre>
+     *
+     * <code>string code = 4;</code>
+     * @return The code.
+     */
+    java.lang.String getCode();
+    /**
+     * <pre>
+     * 角色code
+     * </pre>
+     *
+     * <code>string code = 4;</code>
+     * @return The bytes for code.
+     */
+    com.google.protobuf.ByteString
+        getCodeBytes();
   }
   /**
    * Protobuf type {@code apollo.system_rbac.ListRolesRequest}
@@ -10838,6 +10874,7 @@ public final class SystemRBACClass {
     }
     private ListRolesRequest() {
       orgCode_ = "";
+      code_ = "";
     }
 
     @java.lang.Override
@@ -10863,6 +10900,10 @@ public final class SystemRBACClass {
     public static final int PAGE_FIELD_NUMBER = 1;
     private long page_ = 0L;
     /**
+     * <pre>
+     * 页码
+     * </pre>
+     *
      * <code>int64 page = 1;</code>
      * @return The page.
      */
@@ -10874,6 +10915,10 @@ public final class SystemRBACClass {
     public static final int PAGESIZE_FIELD_NUMBER = 2;
     private long pageSize_ = 0L;
     /**
+     * <pre>
+     * 分页大小
+     * </pre>
+     *
      * <code>int64 pageSize = 2;</code>
      * @return The pageSize.
      */
@@ -10886,6 +10931,10 @@ public final class SystemRBACClass {
     @SuppressWarnings("serial")
     private volatile java.lang.Object orgCode_ = "";
     /**
+     * <pre>
+     * 组织code
+     * </pre>
+     *
      * <code>string org_code = 3;</code>
      * @return The orgCode.
      */
@@ -10903,6 +10952,10 @@ public final class SystemRBACClass {
       }
     }
     /**
+     * <pre>
+     * 组织code
+     * </pre>
+     *
      * <code>string org_code = 3;</code>
      * @return The bytes for orgCode.
      */
@@ -10915,6 +10968,53 @@ public final class SystemRBACClass {
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         orgCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CODE_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object code_ = "";
+    /**
+     * <pre>
+     * 角色code
+     * </pre>
+     *
+     * <code>string code = 4;</code>
+     * @return The code.
+     */
+    @java.lang.Override
+    public java.lang.String getCode() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        code_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 角色code
+     * </pre>
+     *
+     * <code>string code = 4;</code>
+     * @return The bytes for code.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCodeBytes() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        code_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -10944,6 +11044,9 @@ public final class SystemRBACClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(orgCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, orgCode_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, code_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -10963,6 +11066,9 @@ public final class SystemRBACClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(orgCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, orgCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, code_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -10985,6 +11091,8 @@ public final class SystemRBACClass {
           != other.getPageSize()) return false;
       if (!getOrgCode()
           .equals(other.getOrgCode())) return false;
+      if (!getCode()
+          .equals(other.getCode())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -11004,6 +11112,8 @@ public final class SystemRBACClass {
           getPageSize());
       hash = (37 * hash) + ORG_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getOrgCode().hashCode();
+      hash = (37 * hash) + CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getCode().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -11138,6 +11248,7 @@ public final class SystemRBACClass {
         page_ = 0L;
         pageSize_ = 0L;
         orgCode_ = "";
+        code_ = "";
         return this;
       }
 
@@ -11179,6 +11290,9 @@ public final class SystemRBACClass {
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.orgCode_ = orgCode_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.code_ = code_;
         }
       }
 
@@ -11237,6 +11351,11 @@ public final class SystemRBACClass {
           bitField0_ |= 0x00000004;
           onChanged();
         }
+        if (!other.getCode().isEmpty()) {
+          code_ = other.code_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -11278,6 +11397,11 @@ public final class SystemRBACClass {
                 bitField0_ |= 0x00000004;
                 break;
               } // case 26
+              case 34: {
+                code_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -11297,6 +11421,10 @@ public final class SystemRBACClass {
 
       private long page_ ;
       /**
+       * <pre>
+       * 页码
+       * </pre>
+       *
        * <code>int64 page = 1;</code>
        * @return The page.
        */
@@ -11305,6 +11433,10 @@ public final class SystemRBACClass {
         return page_;
       }
       /**
+       * <pre>
+       * 页码
+       * </pre>
+       *
        * <code>int64 page = 1;</code>
        * @param value The page to set.
        * @return This builder for chaining.
@@ -11317,6 +11449,10 @@ public final class SystemRBACClass {
         return this;
       }
       /**
+       * <pre>
+       * 页码
+       * </pre>
+       *
        * <code>int64 page = 1;</code>
        * @return This builder for chaining.
        */
@@ -11329,6 +11465,10 @@ public final class SystemRBACClass {
 
       private long pageSize_ ;
       /**
+       * <pre>
+       * 分页大小
+       * </pre>
+       *
        * <code>int64 pageSize = 2;</code>
        * @return The pageSize.
        */
@@ -11337,6 +11477,10 @@ public final class SystemRBACClass {
         return pageSize_;
       }
       /**
+       * <pre>
+       * 分页大小
+       * </pre>
+       *
        * <code>int64 pageSize = 2;</code>
        * @param value The pageSize to set.
        * @return This builder for chaining.
@@ -11349,6 +11493,10 @@ public final class SystemRBACClass {
         return this;
       }
       /**
+       * <pre>
+       * 分页大小
+       * </pre>
+       *
        * <code>int64 pageSize = 2;</code>
        * @return This builder for chaining.
        */
@@ -11361,6 +11509,10 @@ public final class SystemRBACClass {
 
       private java.lang.Object orgCode_ = "";
       /**
+       * <pre>
+       * 组织code
+       * </pre>
+       *
        * <code>string org_code = 3;</code>
        * @return The orgCode.
        */
@@ -11377,6 +11529,10 @@ public final class SystemRBACClass {
         }
       }
       /**
+       * <pre>
+       * 组织code
+       * </pre>
+       *
        * <code>string org_code = 3;</code>
        * @return The bytes for orgCode.
        */
@@ -11394,6 +11550,10 @@ public final class SystemRBACClass {
         }
       }
       /**
+       * <pre>
+       * 组织code
+       * </pre>
+       *
        * <code>string org_code = 3;</code>
        * @param value The orgCode to set.
        * @return This builder for chaining.
@@ -11407,6 +11567,10 @@ public final class SystemRBACClass {
         return this;
       }
       /**
+       * <pre>
+       * 组织code
+       * </pre>
+       *
        * <code>string org_code = 3;</code>
        * @return This builder for chaining.
        */
@@ -11417,6 +11581,10 @@ public final class SystemRBACClass {
         return this;
       }
       /**
+       * <pre>
+       * 组织code
+       * </pre>
+       *
        * <code>string org_code = 3;</code>
        * @param value The bytes for orgCode to set.
        * @return This builder for chaining.
@@ -11427,6 +11595,98 @@ public final class SystemRBACClass {
         checkByteStringIsUtf8(value);
         orgCode_ = value;
         bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object code_ = "";
+      /**
+       * <pre>
+       * 角色code
+       * </pre>
+       *
+       * <code>string code = 4;</code>
+       * @return The code.
+       */
+      public java.lang.String getCode() {
+        java.lang.Object ref = code_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          code_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 角色code
+       * </pre>
+       *
+       * <code>string code = 4;</code>
+       * @return The bytes for code.
+       */
+      public com.google.protobuf.ByteString
+          getCodeBytes() {
+        java.lang.Object ref = code_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          code_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 角色code
+       * </pre>
+       *
+       * <code>string code = 4;</code>
+       * @param value The code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        code_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 角色code
+       * </pre>
+       *
+       * <code>string code = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCode() {
+        code_ = getDefaultInstance().getCode();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 角色code
+       * </pre>
+       *
+       * <code>string code = 4;</code>
+       * @param value The bytes for code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        code_ = value;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -18581,28 +18841,64 @@ public final class SystemRBACClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     * 页码
+     * </pre>
+     *
      * <code>int64 page = 1;</code>
      * @return The page.
      */
     long getPage();
 
     /**
+     * <pre>
+     * 分页大小
+     * </pre>
+     *
      * <code>int64 pageSize = 2;</code>
      * @return The pageSize.
      */
     long getPageSize();
 
     /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
      * <code>string org_code = 3;</code>
      * @return The orgCode.
      */
     java.lang.String getOrgCode();
     /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
      * <code>string org_code = 3;</code>
      * @return The bytes for orgCode.
      */
     com.google.protobuf.ByteString
         getOrgCodeBytes();
+
+    /**
+     * <pre>
+     * 资源code
+     * </pre>
+     *
+     * <code>string code = 4;</code>
+     * @return The code.
+     */
+    java.lang.String getCode();
+    /**
+     * <pre>
+     * 资源code
+     * </pre>
+     *
+     * <code>string code = 4;</code>
+     * @return The bytes for code.
+     */
+    com.google.protobuf.ByteString
+        getCodeBytes();
   }
   /**
    * Protobuf type {@code apollo.system_rbac.ListResourcesRequest}
@@ -18618,6 +18914,7 @@ public final class SystemRBACClass {
     }
     private ListResourcesRequest() {
       orgCode_ = "";
+      code_ = "";
     }
 
     @java.lang.Override
@@ -18643,6 +18940,10 @@ public final class SystemRBACClass {
     public static final int PAGE_FIELD_NUMBER = 1;
     private long page_ = 0L;
     /**
+     * <pre>
+     * 页码
+     * </pre>
+     *
      * <code>int64 page = 1;</code>
      * @return The page.
      */
@@ -18654,6 +18955,10 @@ public final class SystemRBACClass {
     public static final int PAGESIZE_FIELD_NUMBER = 2;
     private long pageSize_ = 0L;
     /**
+     * <pre>
+     * 分页大小
+     * </pre>
+     *
      * <code>int64 pageSize = 2;</code>
      * @return The pageSize.
      */
@@ -18666,6 +18971,10 @@ public final class SystemRBACClass {
     @SuppressWarnings("serial")
     private volatile java.lang.Object orgCode_ = "";
     /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
      * <code>string org_code = 3;</code>
      * @return The orgCode.
      */
@@ -18683,6 +18992,10 @@ public final class SystemRBACClass {
       }
     }
     /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
      * <code>string org_code = 3;</code>
      * @return The bytes for orgCode.
      */
@@ -18695,6 +19008,53 @@ public final class SystemRBACClass {
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         orgCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CODE_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object code_ = "";
+    /**
+     * <pre>
+     * 资源code
+     * </pre>
+     *
+     * <code>string code = 4;</code>
+     * @return The code.
+     */
+    @java.lang.Override
+    public java.lang.String getCode() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        code_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 资源code
+     * </pre>
+     *
+     * <code>string code = 4;</code>
+     * @return The bytes for code.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCodeBytes() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        code_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -18724,6 +19084,9 @@ public final class SystemRBACClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(orgCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, orgCode_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, code_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -18743,6 +19106,9 @@ public final class SystemRBACClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(orgCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, orgCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, code_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -18765,6 +19131,8 @@ public final class SystemRBACClass {
           != other.getPageSize()) return false;
       if (!getOrgCode()
           .equals(other.getOrgCode())) return false;
+      if (!getCode()
+          .equals(other.getCode())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -18784,6 +19152,8 @@ public final class SystemRBACClass {
           getPageSize());
       hash = (37 * hash) + ORG_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getOrgCode().hashCode();
+      hash = (37 * hash) + CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getCode().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -18918,6 +19288,7 @@ public final class SystemRBACClass {
         page_ = 0L;
         pageSize_ = 0L;
         orgCode_ = "";
+        code_ = "";
         return this;
       }
 
@@ -18959,6 +19330,9 @@ public final class SystemRBACClass {
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.orgCode_ = orgCode_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.code_ = code_;
         }
       }
 
@@ -19017,6 +19391,11 @@ public final class SystemRBACClass {
           bitField0_ |= 0x00000004;
           onChanged();
         }
+        if (!other.getCode().isEmpty()) {
+          code_ = other.code_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -19058,6 +19437,11 @@ public final class SystemRBACClass {
                 bitField0_ |= 0x00000004;
                 break;
               } // case 26
+              case 34: {
+                code_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -19077,6 +19461,10 @@ public final class SystemRBACClass {
 
       private long page_ ;
       /**
+       * <pre>
+       * 页码
+       * </pre>
+       *
        * <code>int64 page = 1;</code>
        * @return The page.
        */
@@ -19085,6 +19473,10 @@ public final class SystemRBACClass {
         return page_;
       }
       /**
+       * <pre>
+       * 页码
+       * </pre>
+       *
        * <code>int64 page = 1;</code>
        * @param value The page to set.
        * @return This builder for chaining.
@@ -19097,6 +19489,10 @@ public final class SystemRBACClass {
         return this;
       }
       /**
+       * <pre>
+       * 页码
+       * </pre>
+       *
        * <code>int64 page = 1;</code>
        * @return This builder for chaining.
        */
@@ -19109,6 +19505,10 @@ public final class SystemRBACClass {
 
       private long pageSize_ ;
       /**
+       * <pre>
+       * 分页大小
+       * </pre>
+       *
        * <code>int64 pageSize = 2;</code>
        * @return The pageSize.
        */
@@ -19117,6 +19517,10 @@ public final class SystemRBACClass {
         return pageSize_;
       }
       /**
+       * <pre>
+       * 分页大小
+       * </pre>
+       *
        * <code>int64 pageSize = 2;</code>
        * @param value The pageSize to set.
        * @return This builder for chaining.
@@ -19129,6 +19533,10 @@ public final class SystemRBACClass {
         return this;
       }
       /**
+       * <pre>
+       * 分页大小
+       * </pre>
+       *
        * <code>int64 pageSize = 2;</code>
        * @return This builder for chaining.
        */
@@ -19141,6 +19549,10 @@ public final class SystemRBACClass {
 
       private java.lang.Object orgCode_ = "";
       /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
        * <code>string org_code = 3;</code>
        * @return The orgCode.
        */
@@ -19157,6 +19569,10 @@ public final class SystemRBACClass {
         }
       }
       /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
        * <code>string org_code = 3;</code>
        * @return The bytes for orgCode.
        */
@@ -19174,6 +19590,10 @@ public final class SystemRBACClass {
         }
       }
       /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
        * <code>string org_code = 3;</code>
        * @param value The orgCode to set.
        * @return This builder for chaining.
@@ -19187,6 +19607,10 @@ public final class SystemRBACClass {
         return this;
       }
       /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
        * <code>string org_code = 3;</code>
        * @return This builder for chaining.
        */
@@ -19197,6 +19621,10 @@ public final class SystemRBACClass {
         return this;
       }
       /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
        * <code>string org_code = 3;</code>
        * @param value The bytes for orgCode to set.
        * @return This builder for chaining.
@@ -19207,6 +19635,98 @@ public final class SystemRBACClass {
         checkByteStringIsUtf8(value);
         orgCode_ = value;
         bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object code_ = "";
+      /**
+       * <pre>
+       * 资源code
+       * </pre>
+       *
+       * <code>string code = 4;</code>
+       * @return The code.
+       */
+      public java.lang.String getCode() {
+        java.lang.Object ref = code_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          code_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 资源code
+       * </pre>
+       *
+       * <code>string code = 4;</code>
+       * @return The bytes for code.
+       */
+      public com.google.protobuf.ByteString
+          getCodeBytes() {
+        java.lang.Object ref = code_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          code_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 资源code
+       * </pre>
+       *
+       * <code>string code = 4;</code>
+       * @param value The code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        code_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 资源code
+       * </pre>
+       *
+       * <code>string code = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCode() {
+        code_ = getDefaultInstance().getCode();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 资源code
+       * </pre>
+       *
+       * <code>string code = 4;</code>
+       * @param value The bytes for code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        code_ = value;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -28893,97 +29413,97 @@ public final class SystemRBACClass {
       "rce\022=\n\007actions\030\003 \003(\0132,.apollo.system_rba" +
       "c.CreateRoleRequest.Action\022\017\n\007checked\030\004 " +
       "\001(\010\"3\n\021DeleteRoleRequest\022\020\n\010org_code\030\001 \001" +
-      "(\t\022\014\n\004code\030\002 \001(\t\"D\n\020ListRolesRequest\022\014\n\004" +
+      "(\t\022\014\n\004code\030\002 \001(\t\"R\n\020ListRolesRequest\022\014\n\004" +
       "page\030\001 \001(\003\022\020\n\010pageSize\030\002 \001(\003\022\020\n\010org_code" +
-      "\030\003 \001(\t\"O\n\021ListRolesResponse\022+\n\005items\030\001 \003" +
-      "(\0132\034.apollo.system_rbac.RoleItem\022\r\n\005tota" +
-      "l\030\002 \001(\003\"\232\001\n\022AssignRolesRequest\022\020\n\010org_co" +
-      "de\030\001 \001(\t\022\017\n\007user_id\030\002 \001(\003\022:\n\005roles\030\003 \003(\013" +
-      "2+.apollo.system_rbac.AssignRolesRequest" +
-      ".Role\032%\n\004Role\022\014\n\004code\030\001 \001(\t\022\017\n\007checked\030\002" +
-      " \001(\010\"\355\001\n\010Resource\022\n\n\002id\030\001 \001(\003\022\014\n\004code\030\002 " +
-      "\001(\t\022\014\n\004name\030\003 \001(\t\022+\n\007actions\030\004 \003(\0132\032.apo" +
-      "llo.system_rbac.Action\022\023\n\013create_time\030\005 " +
-      "\001(\t\022\017\n\007creator\030\006 \001(\t\022\023\n\013update_time\030\007 \001(" +
-      "\t\022\017\n\007updater\030\010 \001(\t\022\020\n\010org_code\030\t \001(\t\022.\n\010" +
-      "children\030\n \003(\0132\034.apollo.system_rbac.Reso" +
-      "urce\"$\n\006Action\022\014\n\004code\030\001 \001(\t\022\014\n\004name\030\002 \001" +
-      "(\t\"u\n\025CreateResourceRequest\022\023\n\013parent_co" +
-      "de\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\014\n\004code\030\003 \001(\t\022+\n\007" +
-      "actions\030\004 \003(\0132\032.apollo.system_rbac.Actio" +
-      "n\"H\n\024ListResourcesRequest\022\014\n\004page\030\001 \001(\003\022" +
-      "\020\n\010pageSize\030\002 \001(\003\022\020\n\010org_code\030\003 \001(\t\"R\n\024L" +
-      "istResourceResponse\022+\n\005items\030\001 \003(\0132\034.apo" +
-      "llo.system_rbac.Resource\022\r\n\005total\030\002 \001(\003\"" +
-      "D\n\021EnableRoleRequest\022\020\n\010org_code\030\001 \001(\t\022\014" +
-      "\n\004code\030\002 \001(\t\022\017\n\007enabled\030\003 \001(\010\"7\n\025DeleteR" +
-      "esourceRequest\022\014\n\004code\030\001 \001(\t\022\020\n\010org_code" +
-      "\030\002 \001(\t\"H\n\025EnableResourceRequest\022\014\n\004code\030" +
-      "\001 \001(\t\022\020\n\010org_code\030\002 \001(\t\022\017\n\007enabled\030\003 \001(\010" +
-      "\":\n\025GetPermissionsRequest\022\020\n\010org_code\030\001 " +
-      "\001(\t\022\017\n\007user_id\030\002 \001(\003\"\322\001\n\026GetPermissionsR" +
-      "esponse\022F\n\tresources\030\001 \003(\01323.apollo.syst" +
-      "em_rbac.GetPermissionsResponse.Resource\032" +
-      "p\n\010Resource\022\014\n\004code\030\001 \001(\t\022E\n\010children\030\002 " +
-      "\003(\01323.apollo.system_rbac.GetPermissionsR" +
-      "esponse.Resource\022\017\n\007actions\030\003 \003(\t\"\236\002\n\031Up" +
-      "dateRoleResourceRequest\022\020\n\010org_code\030\001 \001(" +
-      "\t\022\014\n\004code\030\002 \001(\t\022H\n\010resource\030\003 \001(\01326.apol" +
-      "lo.system_rbac.UpdateRoleResourceRequest" +
-      ".Resource\032\'\n\006Action\022\014\n\004code\030\001 \001(\t\022\017\n\007che" +
-      "cked\030\002 \001(\010\032n\n\010Resource\022\014\n\004code\030\001 \001(\t\022E\n\007" +
-      "actions\030\003 \003(\01324.apollo.system_rbac.Updat" +
-      "eRoleResourceRequest.Action\022\r\n\005check\030\004 \001" +
-      "(\010\"0\n\016GetRoleRequest\022\020\n\010org_code\030\001 \001(\t\022\014" +
-      "\n\004code\030\002 \001(\t2\221\016\n\021SystemRBACService\022m\n\nCr" +
-      "eateRole\022%.apollo.system_rbac.CreateRole" +
-      "Request\032\026.google.protobuf.Empty\" \202\323\344\223\002\032\"" +
-      "\025/v1/system_rbac/roles:\001*\022q\n\nDeleteRole\022" +
-      "%.apollo.system_rbac.DeleteRoleRequest\032\026" +
-      ".google.protobuf.Empty\"$\202\323\344\223\002\036*\034/v1/syst" +
-      "em_rbac/roles/{code}\022t\n\nUpdateRole\022%.apo" +
-      "llo.system_rbac.CreateRoleRequest\032\026.goog" +
-      "le.protobuf.Empty\"\'\202\323\344\223\002!\"\034/v1/system_rb" +
-      "ac/roles/{code}:\001*\022\216\001\n\022UpdateRoleResourc" +
-      "e\022-.apollo.system_rbac.UpdateRoleResourc" +
-      "eRequest\032\026.google.protobuf.Empty\"1\202\323\344\223\002+" +
-      "\"&/v1/system_rbac/roles/{code}/resources" +
-      ":\001*\022{\n\nEnableRole\022%.apollo.system_rbac.E" +
-      "nableRoleRequest\032\026.google.protobuf.Empty" +
-      "\".\202\323\344\223\002(\"#/v1/system_rbac/roles/{code}/e" +
-      "nable:\001*\022m\n\007GetRole\022\".apollo.system_rbac" +
-      ".GetRoleRequest\032\030.apollo.system_rbac.Rol" +
-      "e\"$\202\323\344\223\002\036\022\034/v1/system_rbac/roles/{code}\022" +
-      "w\n\tListRoles\022$.apollo.system_rbac.ListRo" +
-      "lesRequest\032%.apollo.system_rbac.ListRole" +
-      "sResponse\"\035\202\323\344\223\002\027\022\025/v1/system_rbac/roles" +
-      "\022\177\n\013AssignRoles\022&.apollo.system_rbac.Ass" +
-      "ignRolesRequest\032\026.google.protobuf.Empty\"" +
-      "0\202\323\344\223\002*\"%/v1/system_rbac/users/{user_id}" +
-      "/roles:\001*\022x\n\016CreateResource\022).apollo.sys" +
-      "tem_rbac.CreateResourceRequest\032\026.google." +
-      "protobuf.Empty\"#\202\323\344\223\002\035\"\030/v1/system_rbac/" +
-      "resource:\001*\022\205\001\n\rListResources\022(.apollo.s" +
-      "ystem_rbac.ListResourcesRequest\032(.apollo" +
-      ".system_rbac.ListResourceResponse\" \202\323\344\223\002" +
-      "\032\022\030/v1/system_rbac/resource\022}\n\017DeleteRes" +
-      "ources\022).apollo.system_rbac.DeleteResour" +
-      "ceRequest\032\026.google.protobuf.Empty\"\'\202\323\344\223\002" +
-      "!*\037/v1/system_rbac/resource/{code}\022\177\n\016Up" +
-      "dateResource\022).apollo.system_rbac.Create" +
-      "ResourceRequest\032\026.google.protobuf.Empty\"" +
-      "*\202\323\344\223\002$\"\037/v1/system_rbac/resource/{code}" +
-      ":\001*\022\177\n\016EnableResource\022).apollo.system_rb" +
-      "ac.EnableResourceRequest\032\026.google.protob" +
-      "uf.Empty\"*\202\323\344\223\002$\"\037/v1/system_rbac/resour" +
-      "ce/enable:\001*\022\251\001\n\016GetPermissions\022).apollo" +
-      ".system_rbac.GetPermissionsRequest\032*.apo" +
-      "llo.system_rbac.GetPermissionsResponse\"@" +
-      "\202\323\344\223\002:\0228/v1/system_rbac/users/{user_id}/" +
-      "organizations/{org_code}B[\n\022apollo.syste" +
-      "m_rbacB\017SystemRBACClassZ4gitlab.yzygs.co" +
-      "m/physician/idl/go/apollo/system_rbacb\006p" +
-      "roto3"
+      "\030\003 \001(\t\022\014\n\004code\030\004 \001(\t\"O\n\021ListRolesRespons" +
+      "e\022+\n\005items\030\001 \003(\0132\034.apollo.system_rbac.Ro" +
+      "leItem\022\r\n\005total\030\002 \001(\003\"\232\001\n\022AssignRolesReq" +
+      "uest\022\020\n\010org_code\030\001 \001(\t\022\017\n\007user_id\030\002 \001(\003\022" +
+      ":\n\005roles\030\003 \003(\0132+.apollo.system_rbac.Assi" +
+      "gnRolesRequest.Role\032%\n\004Role\022\014\n\004code\030\001 \001(" +
+      "\t\022\017\n\007checked\030\002 \001(\010\"\355\001\n\010Resource\022\n\n\002id\030\001 " +
+      "\001(\003\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022+\n\007actio" +
+      "ns\030\004 \003(\0132\032.apollo.system_rbac.Action\022\023\n\013" +
+      "create_time\030\005 \001(\t\022\017\n\007creator\030\006 \001(\t\022\023\n\013up" +
+      "date_time\030\007 \001(\t\022\017\n\007updater\030\010 \001(\t\022\020\n\010org_" +
+      "code\030\t \001(\t\022.\n\010children\030\n \003(\0132\034.apollo.sy" +
+      "stem_rbac.Resource\"$\n\006Action\022\014\n\004code\030\001 \001" +
+      "(\t\022\014\n\004name\030\002 \001(\t\"u\n\025CreateResourceReques" +
+      "t\022\023\n\013parent_code\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\014\n\004" +
+      "code\030\003 \001(\t\022+\n\007actions\030\004 \003(\0132\032.apollo.sys" +
+      "tem_rbac.Action\"V\n\024ListResourcesRequest\022" +
+      "\014\n\004page\030\001 \001(\003\022\020\n\010pageSize\030\002 \001(\003\022\020\n\010org_c" +
+      "ode\030\003 \001(\t\022\014\n\004code\030\004 \001(\t\"R\n\024ListResourceR" +
+      "esponse\022+\n\005items\030\001 \003(\0132\034.apollo.system_r" +
+      "bac.Resource\022\r\n\005total\030\002 \001(\003\"D\n\021EnableRol" +
+      "eRequest\022\020\n\010org_code\030\001 \001(\t\022\014\n\004code\030\002 \001(\t" +
+      "\022\017\n\007enabled\030\003 \001(\010\"7\n\025DeleteResourceReque" +
+      "st\022\014\n\004code\030\001 \001(\t\022\020\n\010org_code\030\002 \001(\t\"H\n\025En" +
+      "ableResourceRequest\022\014\n\004code\030\001 \001(\t\022\020\n\010org" +
+      "_code\030\002 \001(\t\022\017\n\007enabled\030\003 \001(\010\":\n\025GetPermi" +
+      "ssionsRequest\022\020\n\010org_code\030\001 \001(\t\022\017\n\007user_" +
+      "id\030\002 \001(\003\"\322\001\n\026GetPermissionsResponse\022F\n\tr" +
+      "esources\030\001 \003(\01323.apollo.system_rbac.GetP" +
+      "ermissionsResponse.Resource\032p\n\010Resource\022" +
+      "\014\n\004code\030\001 \001(\t\022E\n\010children\030\002 \003(\01323.apollo" +
+      ".system_rbac.GetPermissionsResponse.Reso" +
+      "urce\022\017\n\007actions\030\003 \003(\t\"\236\002\n\031UpdateRoleReso" +
+      "urceRequest\022\020\n\010org_code\030\001 \001(\t\022\014\n\004code\030\002 " +
+      "\001(\t\022H\n\010resource\030\003 \001(\01326.apollo.system_rb" +
+      "ac.UpdateRoleResourceRequest.Resource\032\'\n" +
+      "\006Action\022\014\n\004code\030\001 \001(\t\022\017\n\007checked\030\002 \001(\010\032n" +
+      "\n\010Resource\022\014\n\004code\030\001 \001(\t\022E\n\007actions\030\003 \003(" +
+      "\01324.apollo.system_rbac.UpdateRoleResourc" +
+      "eRequest.Action\022\r\n\005check\030\004 \001(\010\"0\n\016GetRol" +
+      "eRequest\022\020\n\010org_code\030\001 \001(\t\022\014\n\004code\030\002 \001(\t" +
+      "2\221\016\n\021SystemRBACService\022m\n\nCreateRole\022%.a" +
+      "pollo.system_rbac.CreateRoleRequest\032\026.go" +
+      "ogle.protobuf.Empty\" \202\323\344\223\002\032\"\025/v1/system_" +
+      "rbac/roles:\001*\022q\n\nDeleteRole\022%.apollo.sys" +
+      "tem_rbac.DeleteRoleRequest\032\026.google.prot" +
+      "obuf.Empty\"$\202\323\344\223\002\036*\034/v1/system_rbac/role" +
+      "s/{code}\022t\n\nUpdateRole\022%.apollo.system_r" +
+      "bac.CreateRoleRequest\032\026.google.protobuf." +
+      "Empty\"\'\202\323\344\223\002!\"\034/v1/system_rbac/roles/{co" +
+      "de}:\001*\022\216\001\n\022UpdateRoleResource\022-.apollo.s" +
+      "ystem_rbac.UpdateRoleResourceRequest\032\026.g" +
+      "oogle.protobuf.Empty\"1\202\323\344\223\002+\"&/v1/system" +
+      "_rbac/roles/{code}/resources:\001*\022{\n\nEnabl" +
+      "eRole\022%.apollo.system_rbac.EnableRoleReq" +
+      "uest\032\026.google.protobuf.Empty\".\202\323\344\223\002(\"#/v" +
+      "1/system_rbac/roles/{code}/enable:\001*\022m\n\007" +
+      "GetRole\022\".apollo.system_rbac.GetRoleRequ" +
+      "est\032\030.apollo.system_rbac.Role\"$\202\323\344\223\002\036\022\034/" +
+      "v1/system_rbac/roles/{code}\022w\n\tListRoles" +
+      "\022$.apollo.system_rbac.ListRolesRequest\032%" +
+      ".apollo.system_rbac.ListRolesResponse\"\035\202" +
+      "\323\344\223\002\027\022\025/v1/system_rbac/roles\022\177\n\013AssignRo" +
+      "les\022&.apollo.system_rbac.AssignRolesRequ" +
+      "est\032\026.google.protobuf.Empty\"0\202\323\344\223\002*\"%/v1" +
+      "/system_rbac/users/{user_id}/roles:\001*\022x\n" +
+      "\016CreateResource\022).apollo.system_rbac.Cre" +
+      "ateResourceRequest\032\026.google.protobuf.Emp" +
+      "ty\"#\202\323\344\223\002\035\"\030/v1/system_rbac/resource:\001*\022" +
+      "\205\001\n\rListResources\022(.apollo.system_rbac.L" +
+      "istResourcesRequest\032(.apollo.system_rbac" +
+      ".ListResourceResponse\" \202\323\344\223\002\032\022\030/v1/syste" +
+      "m_rbac/resource\022}\n\017DeleteResources\022).apo" +
+      "llo.system_rbac.DeleteResourceRequest\032\026." +
+      "google.protobuf.Empty\"\'\202\323\344\223\002!*\037/v1/syste" +
+      "m_rbac/resource/{code}\022\177\n\016UpdateResource" +
+      "\022).apollo.system_rbac.CreateResourceRequ" +
+      "est\032\026.google.protobuf.Empty\"*\202\323\344\223\002$\"\037/v1" +
+      "/system_rbac/resource/{code}:\001*\022\177\n\016Enabl" +
+      "eResource\022).apollo.system_rbac.EnableRes" +
+      "ourceRequest\032\026.google.protobuf.Empty\"*\202\323" +
+      "\344\223\002$\"\037/v1/system_rbac/resource/enable:\001*" +
+      "\022\251\001\n\016GetPermissions\022).apollo.system_rbac" +
+      ".GetPermissionsRequest\032*.apollo.system_r" +
+      "bac.GetPermissionsResponse\"@\202\323\344\223\002:\0228/v1/" +
+      "system_rbac/users/{user_id}/organization" +
+      "s/{org_code}B[\n\022apollo.system_rbacB\017Syst" +
+      "emRBACClassZ4gitlab.yzygs.com/physician/" +
+      "idl/go/apollo/system_rbacb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -29045,7 +29565,7 @@ public final class SystemRBACClass {
     internal_static_apollo_system_rbac_ListRolesRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_system_rbac_ListRolesRequest_descriptor,
-        new java.lang.String[] { "Page", "PageSize", "OrgCode", });
+        new java.lang.String[] { "Page", "PageSize", "OrgCode", "Code", });
     internal_static_apollo_system_rbac_ListRolesResponse_descriptor =
       getDescriptor().getMessageTypes().get(5);
     internal_static_apollo_system_rbac_ListRolesResponse_fieldAccessorTable = new
@@ -29087,7 +29607,7 @@ public final class SystemRBACClass {
     internal_static_apollo_system_rbac_ListResourcesRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_system_rbac_ListResourcesRequest_descriptor,
-        new java.lang.String[] { "Page", "PageSize", "OrgCode", });
+        new java.lang.String[] { "Page", "PageSize", "OrgCode", "Code", });
     internal_static_apollo_system_rbac_ListResourceResponse_descriptor =
       getDescriptor().getMessageTypes().get(11);
     internal_static_apollo_system_rbac_ListResourceResponse_fieldAccessorTable = new

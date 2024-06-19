@@ -574,6 +574,8 @@ func (m *ListRolesRequest) validate(all bool) error {
 
 	// no validation rules for OrgCode
 
+	// no validation rules for Code
+
 	if len(errors) > 0 {
 		return ListRolesRequestMultiError(errors)
 	}
@@ -1384,6 +1386,8 @@ func (m *ListResourcesRequest) validate(all bool) error {
 	// no validation rules for PageSize
 
 	// no validation rules for OrgCode
+
+	// no validation rules for Code
 
 	if len(errors) > 0 {
 		return ListResourcesRequestMultiError(errors)
