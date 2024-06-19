@@ -1803,10 +1803,34 @@ public final class Charge {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     *返回结果 1 成功 2 失败
+     * </pre>
+     *
      * <code>int32 result = 1;</code>
      * @return The result.
      */
     int getResult();
+
+    /**
+     * <pre>
+     *成功/失败原因
+     * </pre>
+     *
+     * <code>string message = 2;</code>
+     * @return The message.
+     */
+    java.lang.String getMessage();
+    /**
+     * <pre>
+     *成功/失败原因
+     * </pre>
+     *
+     * <code>string message = 2;</code>
+     * @return The bytes for message.
+     */
+    com.google.protobuf.ByteString
+        getMessageBytes();
   }
   /**
    * Protobuf type {@code data.medical.ChargeResponse}
@@ -1821,6 +1845,7 @@ public final class Charge {
       super(builder);
     }
     private ChargeResponse() {
+      message_ = "";
     }
 
     @java.lang.Override
@@ -1846,12 +1871,63 @@ public final class Charge {
     public static final int RESULT_FIELD_NUMBER = 1;
     private int result_ = 0;
     /**
+     * <pre>
+     *返回结果 1 成功 2 失败
+     * </pre>
+     *
      * <code>int32 result = 1;</code>
      * @return The result.
      */
     @java.lang.Override
     public int getResult() {
       return result_;
+    }
+
+    public static final int MESSAGE_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object message_ = "";
+    /**
+     * <pre>
+     *成功/失败原因
+     * </pre>
+     *
+     * <code>string message = 2;</code>
+     * @return The message.
+     */
+    @java.lang.Override
+    public java.lang.String getMessage() {
+      java.lang.Object ref = message_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        message_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *成功/失败原因
+     * </pre>
+     *
+     * <code>string message = 2;</code>
+     * @return The bytes for message.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMessageBytes() {
+      java.lang.Object ref = message_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        message_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     private byte memoizedIsInitialized = -1;
@@ -1871,6 +1947,9 @@ public final class Charge {
       if (result_ != 0) {
         output.writeInt32(1, result_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(message_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, message_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -1883,6 +1962,9 @@ public final class Charge {
       if (result_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(1, result_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(message_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, message_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -1901,6 +1983,8 @@ public final class Charge {
 
       if (getResult()
           != other.getResult()) return false;
+      if (!getMessage()
+          .equals(other.getMessage())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1914,6 +1998,8 @@ public final class Charge {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + RESULT_FIELD_NUMBER;
       hash = (53 * hash) + getResult();
+      hash = (37 * hash) + MESSAGE_FIELD_NUMBER;
+      hash = (53 * hash) + getMessage().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -2046,6 +2132,7 @@ public final class Charge {
         super.clear();
         bitField0_ = 0;
         result_ = 0;
+        message_ = "";
         return this;
       }
 
@@ -2081,6 +2168,9 @@ public final class Charge {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.result_ = result_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.message_ = message_;
         }
       }
 
@@ -2131,6 +2221,11 @@ public final class Charge {
         if (other.getResult() != 0) {
           setResult(other.getResult());
         }
+        if (!other.getMessage().isEmpty()) {
+          message_ = other.message_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -2162,6 +2257,11 @@ public final class Charge {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
+              case 18: {
+                message_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2181,6 +2281,10 @@ public final class Charge {
 
       private int result_ ;
       /**
+       * <pre>
+       *返回结果 1 成功 2 失败
+       * </pre>
+       *
        * <code>int32 result = 1;</code>
        * @return The result.
        */
@@ -2189,6 +2293,10 @@ public final class Charge {
         return result_;
       }
       /**
+       * <pre>
+       *返回结果 1 成功 2 失败
+       * </pre>
+       *
        * <code>int32 result = 1;</code>
        * @param value The result to set.
        * @return This builder for chaining.
@@ -2201,12 +2309,108 @@ public final class Charge {
         return this;
       }
       /**
+       * <pre>
+       *返回结果 1 成功 2 失败
+       * </pre>
+       *
        * <code>int32 result = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearResult() {
         bitField0_ = (bitField0_ & ~0x00000001);
         result_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object message_ = "";
+      /**
+       * <pre>
+       *成功/失败原因
+       * </pre>
+       *
+       * <code>string message = 2;</code>
+       * @return The message.
+       */
+      public java.lang.String getMessage() {
+        java.lang.Object ref = message_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          message_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *成功/失败原因
+       * </pre>
+       *
+       * <code>string message = 2;</code>
+       * @return The bytes for message.
+       */
+      public com.google.protobuf.ByteString
+          getMessageBytes() {
+        java.lang.Object ref = message_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          message_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *成功/失败原因
+       * </pre>
+       *
+       * <code>string message = 2;</code>
+       * @param value The message to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMessage(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        message_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *成功/失败原因
+       * </pre>
+       *
+       * <code>string message = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMessage() {
+        message_ = getDefaultInstance().getMessage();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *成功/失败原因
+       * </pre>
+       *
+       * <code>string message = 2;</code>
+       * @param value The bytes for message to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMessageBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        message_ = value;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -2279,26 +2483,63 @@ public final class Charge {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.data.medical.TCharge charge = 1;</code>
-     * @return Whether the charge field is set.
+     * <pre>
+     *缴费单列表
+     * </pre>
+     *
+     * <code>repeated .data.medical.TCharge charge = 1;</code>
      */
-    boolean hasCharge();
+    java.util.List<data.medical.Charge.TCharge> 
+        getChargeList();
     /**
-     * <code>.data.medical.TCharge charge = 1;</code>
-     * @return The charge.
+     * <pre>
+     *缴费单列表
+     * </pre>
+     *
+     * <code>repeated .data.medical.TCharge charge = 1;</code>
      */
-    data.medical.Charge.TCharge getCharge();
+    data.medical.Charge.TCharge getCharge(int index);
     /**
-     * <code>.data.medical.TCharge charge = 1;</code>
+     * <pre>
+     *缴费单列表
+     * </pre>
+     *
+     * <code>repeated .data.medical.TCharge charge = 1;</code>
      */
-    data.medical.Charge.TChargeOrBuilder getChargeOrBuilder();
+    int getChargeCount();
+    /**
+     * <pre>
+     *缴费单列表
+     * </pre>
+     *
+     * <code>repeated .data.medical.TCharge charge = 1;</code>
+     */
+    java.util.List<? extends data.medical.Charge.TChargeOrBuilder> 
+        getChargeOrBuilderList();
+    /**
+     * <pre>
+     *缴费单列表
+     * </pre>
+     *
+     * <code>repeated .data.medical.TCharge charge = 1;</code>
+     */
+    data.medical.Charge.TChargeOrBuilder getChargeOrBuilder(
+        int index);
 
     /**
+     * <pre>
+     *姓名
+     * </pre>
+     *
      * <code>string name = 2;</code>
      * @return The name.
      */
     java.lang.String getName();
     /**
+     * <pre>
+     *姓名
+     * </pre>
+     *
      * <code>string name = 2;</code>
      * @return The bytes for name.
      */
@@ -2306,11 +2547,19 @@ public final class Charge {
         getNameBytes();
 
     /**
+     * <pre>
+     *就诊日期
+     * </pre>
+     *
      * <code>string diagnosisDate = 3;</code>
      * @return The diagnosisDate.
      */
     java.lang.String getDiagnosisDate();
     /**
+     * <pre>
+     *就诊日期
+     * </pre>
+     *
      * <code>string diagnosisDate = 3;</code>
      * @return The bytes for diagnosisDate.
      */
@@ -2318,10 +2567,84 @@ public final class Charge {
         getDiagnosisDateBytes();
 
     /**
+     * <pre>
+     *合计金额
+     * </pre>
+     *
      * <code>double totalAmount = 4;</code>
      * @return The totalAmount.
      */
     double getTotalAmount();
+
+    /**
+     * <pre>
+     *就诊号
+     * </pre>
+     *
+     * <code>string outpatientNumber = 5;</code>
+     * @return The outpatientNumber.
+     */
+    java.lang.String getOutpatientNumber();
+    /**
+     * <pre>
+     *就诊号
+     * </pre>
+     *
+     * <code>string outpatientNumber = 5;</code>
+     * @return The bytes for outpatientNumber.
+     */
+    com.google.protobuf.ByteString
+        getOutpatientNumberBytes();
+
+    /**
+     * <pre>
+     *支付渠道 1现金 2支付宝 3银豹 4飞鹰平台 5其他收费
+     * </pre>
+     *
+     * <code>int32 paymentSource = 6;</code>
+     * @return The paymentSource.
+     */
+    int getPaymentSource();
+
+    /**
+     * <pre>
+     *支付时间 yyyy-mm-dd hh:mm:ss
+     * </pre>
+     *
+     * <code>string paymentDate = 7;</code>
+     * @return The paymentDate.
+     */
+    java.lang.String getPaymentDate();
+    /**
+     * <pre>
+     *支付时间 yyyy-mm-dd hh:mm:ss
+     * </pre>
+     *
+     * <code>string paymentDate = 7;</code>
+     * @return The bytes for paymentDate.
+     */
+    com.google.protobuf.ByteString
+        getPaymentDateBytes();
+
+    /**
+     * <pre>
+     *收银员
+     * </pre>
+     *
+     * <code>string cashier = 8;</code>
+     * @return The cashier.
+     */
+    java.lang.String getCashier();
+    /**
+     * <pre>
+     *收银员
+     * </pre>
+     *
+     * <code>string cashier = 8;</code>
+     * @return The bytes for cashier.
+     */
+    com.google.protobuf.ByteString
+        getCashierBytes();
   }
   /**
    * Protobuf type {@code data.medical.PrintingResponse}
@@ -2336,8 +2659,12 @@ public final class Charge {
       super(builder);
     }
     private PrintingResponse() {
+      charge_ = java.util.Collections.emptyList();
       name_ = "";
       diagnosisDate_ = "";
+      outpatientNumber_ = "";
+      paymentDate_ = "";
+      cashier_ = "";
     }
 
     @java.lang.Override
@@ -2361,35 +2688,74 @@ public final class Charge {
     }
 
     public static final int CHARGE_FIELD_NUMBER = 1;
-    private data.medical.Charge.TCharge charge_;
+    @SuppressWarnings("serial")
+    private java.util.List<data.medical.Charge.TCharge> charge_;
     /**
-     * <code>.data.medical.TCharge charge = 1;</code>
-     * @return Whether the charge field is set.
+     * <pre>
+     *缴费单列表
+     * </pre>
+     *
+     * <code>repeated .data.medical.TCharge charge = 1;</code>
      */
     @java.lang.Override
-    public boolean hasCharge() {
-      return charge_ != null;
+    public java.util.List<data.medical.Charge.TCharge> getChargeList() {
+      return charge_;
     }
     /**
-     * <code>.data.medical.TCharge charge = 1;</code>
-     * @return The charge.
+     * <pre>
+     *缴费单列表
+     * </pre>
+     *
+     * <code>repeated .data.medical.TCharge charge = 1;</code>
      */
     @java.lang.Override
-    public data.medical.Charge.TCharge getCharge() {
-      return charge_ == null ? data.medical.Charge.TCharge.getDefaultInstance() : charge_;
+    public java.util.List<? extends data.medical.Charge.TChargeOrBuilder> 
+        getChargeOrBuilderList() {
+      return charge_;
     }
     /**
-     * <code>.data.medical.TCharge charge = 1;</code>
+     * <pre>
+     *缴费单列表
+     * </pre>
+     *
+     * <code>repeated .data.medical.TCharge charge = 1;</code>
      */
     @java.lang.Override
-    public data.medical.Charge.TChargeOrBuilder getChargeOrBuilder() {
-      return charge_ == null ? data.medical.Charge.TCharge.getDefaultInstance() : charge_;
+    public int getChargeCount() {
+      return charge_.size();
+    }
+    /**
+     * <pre>
+     *缴费单列表
+     * </pre>
+     *
+     * <code>repeated .data.medical.TCharge charge = 1;</code>
+     */
+    @java.lang.Override
+    public data.medical.Charge.TCharge getCharge(int index) {
+      return charge_.get(index);
+    }
+    /**
+     * <pre>
+     *缴费单列表
+     * </pre>
+     *
+     * <code>repeated .data.medical.TCharge charge = 1;</code>
+     */
+    @java.lang.Override
+    public data.medical.Charge.TChargeOrBuilder getChargeOrBuilder(
+        int index) {
+      return charge_.get(index);
     }
 
     public static final int NAME_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private volatile java.lang.Object name_ = "";
     /**
+     * <pre>
+     *姓名
+     * </pre>
+     *
      * <code>string name = 2;</code>
      * @return The name.
      */
@@ -2407,6 +2773,10 @@ public final class Charge {
       }
     }
     /**
+     * <pre>
+     *姓名
+     * </pre>
+     *
      * <code>string name = 2;</code>
      * @return The bytes for name.
      */
@@ -2429,6 +2799,10 @@ public final class Charge {
     @SuppressWarnings("serial")
     private volatile java.lang.Object diagnosisDate_ = "";
     /**
+     * <pre>
+     *就诊日期
+     * </pre>
+     *
      * <code>string diagnosisDate = 3;</code>
      * @return The diagnosisDate.
      */
@@ -2446,6 +2820,10 @@ public final class Charge {
       }
     }
     /**
+     * <pre>
+     *就诊日期
+     * </pre>
+     *
      * <code>string diagnosisDate = 3;</code>
      * @return The bytes for diagnosisDate.
      */
@@ -2467,12 +2845,172 @@ public final class Charge {
     public static final int TOTALAMOUNT_FIELD_NUMBER = 4;
     private double totalAmount_ = 0D;
     /**
+     * <pre>
+     *合计金额
+     * </pre>
+     *
      * <code>double totalAmount = 4;</code>
      * @return The totalAmount.
      */
     @java.lang.Override
     public double getTotalAmount() {
       return totalAmount_;
+    }
+
+    public static final int OUTPATIENTNUMBER_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object outpatientNumber_ = "";
+    /**
+     * <pre>
+     *就诊号
+     * </pre>
+     *
+     * <code>string outpatientNumber = 5;</code>
+     * @return The outpatientNumber.
+     */
+    @java.lang.Override
+    public java.lang.String getOutpatientNumber() {
+      java.lang.Object ref = outpatientNumber_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        outpatientNumber_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *就诊号
+     * </pre>
+     *
+     * <code>string outpatientNumber = 5;</code>
+     * @return The bytes for outpatientNumber.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getOutpatientNumberBytes() {
+      java.lang.Object ref = outpatientNumber_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        outpatientNumber_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PAYMENTSOURCE_FIELD_NUMBER = 6;
+    private int paymentSource_ = 0;
+    /**
+     * <pre>
+     *支付渠道 1现金 2支付宝 3银豹 4飞鹰平台 5其他收费
+     * </pre>
+     *
+     * <code>int32 paymentSource = 6;</code>
+     * @return The paymentSource.
+     */
+    @java.lang.Override
+    public int getPaymentSource() {
+      return paymentSource_;
+    }
+
+    public static final int PAYMENTDATE_FIELD_NUMBER = 7;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object paymentDate_ = "";
+    /**
+     * <pre>
+     *支付时间 yyyy-mm-dd hh:mm:ss
+     * </pre>
+     *
+     * <code>string paymentDate = 7;</code>
+     * @return The paymentDate.
+     */
+    @java.lang.Override
+    public java.lang.String getPaymentDate() {
+      java.lang.Object ref = paymentDate_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        paymentDate_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *支付时间 yyyy-mm-dd hh:mm:ss
+     * </pre>
+     *
+     * <code>string paymentDate = 7;</code>
+     * @return The bytes for paymentDate.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPaymentDateBytes() {
+      java.lang.Object ref = paymentDate_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        paymentDate_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CASHIER_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object cashier_ = "";
+    /**
+     * <pre>
+     *收银员
+     * </pre>
+     *
+     * <code>string cashier = 8;</code>
+     * @return The cashier.
+     */
+    @java.lang.Override
+    public java.lang.String getCashier() {
+      java.lang.Object ref = cashier_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        cashier_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *收银员
+     * </pre>
+     *
+     * <code>string cashier = 8;</code>
+     * @return The bytes for cashier.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCashierBytes() {
+      java.lang.Object ref = cashier_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        cashier_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     private byte memoizedIsInitialized = -1;
@@ -2489,8 +3027,8 @@ public final class Charge {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (charge_ != null) {
-        output.writeMessage(1, getCharge());
+      for (int i = 0; i < charge_.size(); i++) {
+        output.writeMessage(1, charge_.get(i));
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, name_);
@@ -2501,6 +3039,18 @@ public final class Charge {
       if (java.lang.Double.doubleToRawLongBits(totalAmount_) != 0) {
         output.writeDouble(4, totalAmount_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNumber_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, outpatientNumber_);
+      }
+      if (paymentSource_ != 0) {
+        output.writeInt32(6, paymentSource_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(paymentDate_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, paymentDate_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(cashier_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, cashier_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -2510,9 +3060,9 @@ public final class Charge {
       if (size != -1) return size;
 
       size = 0;
-      if (charge_ != null) {
+      for (int i = 0; i < charge_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, getCharge());
+          .computeMessageSize(1, charge_.get(i));
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, name_);
@@ -2523,6 +3073,19 @@ public final class Charge {
       if (java.lang.Double.doubleToRawLongBits(totalAmount_) != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeDoubleSize(4, totalAmount_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNumber_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, outpatientNumber_);
+      }
+      if (paymentSource_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(6, paymentSource_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(paymentDate_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, paymentDate_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(cashier_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, cashier_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -2539,11 +3102,8 @@ public final class Charge {
       }
       data.medical.Charge.PrintingResponse other = (data.medical.Charge.PrintingResponse) obj;
 
-      if (hasCharge() != other.hasCharge()) return false;
-      if (hasCharge()) {
-        if (!getCharge()
-            .equals(other.getCharge())) return false;
-      }
+      if (!getChargeList()
+          .equals(other.getChargeList())) return false;
       if (!getName()
           .equals(other.getName())) return false;
       if (!getDiagnosisDate()
@@ -2551,6 +3111,14 @@ public final class Charge {
       if (java.lang.Double.doubleToLongBits(getTotalAmount())
           != java.lang.Double.doubleToLongBits(
               other.getTotalAmount())) return false;
+      if (!getOutpatientNumber()
+          .equals(other.getOutpatientNumber())) return false;
+      if (getPaymentSource()
+          != other.getPaymentSource()) return false;
+      if (!getPaymentDate()
+          .equals(other.getPaymentDate())) return false;
+      if (!getCashier()
+          .equals(other.getCashier())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -2562,9 +3130,9 @@ public final class Charge {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasCharge()) {
+      if (getChargeCount() > 0) {
         hash = (37 * hash) + CHARGE_FIELD_NUMBER;
-        hash = (53 * hash) + getCharge().hashCode();
+        hash = (53 * hash) + getChargeList().hashCode();
       }
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
@@ -2573,6 +3141,14 @@ public final class Charge {
       hash = (37 * hash) + TOTALAMOUNT_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           java.lang.Double.doubleToLongBits(getTotalAmount()));
+      hash = (37 * hash) + OUTPATIENTNUMBER_FIELD_NUMBER;
+      hash = (53 * hash) + getOutpatientNumber().hashCode();
+      hash = (37 * hash) + PAYMENTSOURCE_FIELD_NUMBER;
+      hash = (53 * hash) + getPaymentSource();
+      hash = (37 * hash) + PAYMENTDATE_FIELD_NUMBER;
+      hash = (53 * hash) + getPaymentDate().hashCode();
+      hash = (37 * hash) + CASHIER_FIELD_NUMBER;
+      hash = (53 * hash) + getCashier().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -2704,14 +3280,20 @@ public final class Charge {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        charge_ = null;
-        if (chargeBuilder_ != null) {
-          chargeBuilder_.dispose();
-          chargeBuilder_ = null;
+        if (chargeBuilder_ == null) {
+          charge_ = java.util.Collections.emptyList();
+        } else {
+          charge_ = null;
+          chargeBuilder_.clear();
         }
+        bitField0_ = (bitField0_ & ~0x00000001);
         name_ = "";
         diagnosisDate_ = "";
         totalAmount_ = 0D;
+        outpatientNumber_ = "";
+        paymentSource_ = 0;
+        paymentDate_ = "";
+        cashier_ = "";
         return this;
       }
 
@@ -2738,18 +3320,26 @@ public final class Charge {
       @java.lang.Override
       public data.medical.Charge.PrintingResponse buildPartial() {
         data.medical.Charge.PrintingResponse result = new data.medical.Charge.PrintingResponse(this);
+        buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
+      private void buildPartialRepeatedFields(data.medical.Charge.PrintingResponse result) {
+        if (chargeBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0)) {
+            charge_ = java.util.Collections.unmodifiableList(charge_);
+            bitField0_ = (bitField0_ & ~0x00000001);
+          }
+          result.charge_ = charge_;
+        } else {
+          result.charge_ = chargeBuilder_.build();
+        }
+      }
+
       private void buildPartial0(data.medical.Charge.PrintingResponse result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.charge_ = chargeBuilder_ == null
-              ? charge_
-              : chargeBuilder_.build();
-        }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.name_ = name_;
         }
@@ -2758,6 +3348,18 @@ public final class Charge {
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.totalAmount_ = totalAmount_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.outpatientNumber_ = outpatientNumber_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.paymentSource_ = paymentSource_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.paymentDate_ = paymentDate_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.cashier_ = cashier_;
         }
       }
 
@@ -2805,8 +3407,31 @@ public final class Charge {
 
       public Builder mergeFrom(data.medical.Charge.PrintingResponse other) {
         if (other == data.medical.Charge.PrintingResponse.getDefaultInstance()) return this;
-        if (other.hasCharge()) {
-          mergeCharge(other.getCharge());
+        if (chargeBuilder_ == null) {
+          if (!other.charge_.isEmpty()) {
+            if (charge_.isEmpty()) {
+              charge_ = other.charge_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+            } else {
+              ensureChargeIsMutable();
+              charge_.addAll(other.charge_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.charge_.isEmpty()) {
+            if (chargeBuilder_.isEmpty()) {
+              chargeBuilder_.dispose();
+              chargeBuilder_ = null;
+              charge_ = other.charge_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              chargeBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getChargeFieldBuilder() : null;
+            } else {
+              chargeBuilder_.addAllMessages(other.charge_);
+            }
+          }
         }
         if (!other.getName().isEmpty()) {
           name_ = other.name_;
@@ -2820,6 +3445,24 @@ public final class Charge {
         }
         if (other.getTotalAmount() != 0D) {
           setTotalAmount(other.getTotalAmount());
+        }
+        if (!other.getOutpatientNumber().isEmpty()) {
+          outpatientNumber_ = other.outpatientNumber_;
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
+        if (other.getPaymentSource() != 0) {
+          setPaymentSource(other.getPaymentSource());
+        }
+        if (!other.getPaymentDate().isEmpty()) {
+          paymentDate_ = other.paymentDate_;
+          bitField0_ |= 0x00000040;
+          onChanged();
+        }
+        if (!other.getCashier().isEmpty()) {
+          cashier_ = other.cashier_;
+          bitField0_ |= 0x00000080;
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -2848,10 +3491,16 @@ public final class Charge {
                 done = true;
                 break;
               case 10: {
-                input.readMessage(
-                    getChargeFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000001;
+                data.medical.Charge.TCharge m =
+                    input.readMessage(
+                        data.medical.Charge.TCharge.parser(),
+                        extensionRegistry);
+                if (chargeBuilder_ == null) {
+                  ensureChargeIsMutable();
+                  charge_.add(m);
+                } else {
+                  chargeBuilder_.addMessage(m);
+                }
                 break;
               } // case 10
               case 18: {
@@ -2869,6 +3518,26 @@ public final class Charge {
                 bitField0_ |= 0x00000008;
                 break;
               } // case 33
+              case 42: {
+                outpatientNumber_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 42
+              case 48: {
+                paymentSource_ = input.readInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 48
+              case 58: {
+                paymentDate_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 58
+              case 66: {
+                cashier_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 66
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2886,118 +3555,311 @@ public final class Charge {
       }
       private int bitField0_;
 
-      private data.medical.Charge.TCharge charge_;
-      private com.google.protobuf.SingleFieldBuilderV3<
-          data.medical.Charge.TCharge, data.medical.Charge.TCharge.Builder, data.medical.Charge.TChargeOrBuilder> chargeBuilder_;
-      /**
-       * <code>.data.medical.TCharge charge = 1;</code>
-       * @return Whether the charge field is set.
-       */
-      public boolean hasCharge() {
-        return ((bitField0_ & 0x00000001) != 0);
+      private java.util.List<data.medical.Charge.TCharge> charge_ =
+        java.util.Collections.emptyList();
+      private void ensureChargeIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          charge_ = new java.util.ArrayList<data.medical.Charge.TCharge>(charge_);
+          bitField0_ |= 0x00000001;
+         }
       }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          data.medical.Charge.TCharge, data.medical.Charge.TCharge.Builder, data.medical.Charge.TChargeOrBuilder> chargeBuilder_;
+
       /**
-       * <code>.data.medical.TCharge charge = 1;</code>
-       * @return The charge.
+       * <pre>
+       *缴费单列表
+       * </pre>
+       *
+       * <code>repeated .data.medical.TCharge charge = 1;</code>
        */
-      public data.medical.Charge.TCharge getCharge() {
+      public java.util.List<data.medical.Charge.TCharge> getChargeList() {
         if (chargeBuilder_ == null) {
-          return charge_ == null ? data.medical.Charge.TCharge.getDefaultInstance() : charge_;
+          return java.util.Collections.unmodifiableList(charge_);
         } else {
-          return chargeBuilder_.getMessage();
+          return chargeBuilder_.getMessageList();
         }
       }
       /**
-       * <code>.data.medical.TCharge charge = 1;</code>
+       * <pre>
+       *缴费单列表
+       * </pre>
+       *
+       * <code>repeated .data.medical.TCharge charge = 1;</code>
        */
-      public Builder setCharge(data.medical.Charge.TCharge value) {
+      public int getChargeCount() {
+        if (chargeBuilder_ == null) {
+          return charge_.size();
+        } else {
+          return chargeBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       *缴费单列表
+       * </pre>
+       *
+       * <code>repeated .data.medical.TCharge charge = 1;</code>
+       */
+      public data.medical.Charge.TCharge getCharge(int index) {
+        if (chargeBuilder_ == null) {
+          return charge_.get(index);
+        } else {
+          return chargeBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       *缴费单列表
+       * </pre>
+       *
+       * <code>repeated .data.medical.TCharge charge = 1;</code>
+       */
+      public Builder setCharge(
+          int index, data.medical.Charge.TCharge value) {
         if (chargeBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          charge_ = value;
+          ensureChargeIsMutable();
+          charge_.set(index, value);
+          onChanged();
         } else {
-          chargeBuilder_.setMessage(value);
+          chargeBuilder_.setMessage(index, value);
         }
-        bitField0_ |= 0x00000001;
-        onChanged();
         return this;
       }
       /**
-       * <code>.data.medical.TCharge charge = 1;</code>
+       * <pre>
+       *缴费单列表
+       * </pre>
+       *
+       * <code>repeated .data.medical.TCharge charge = 1;</code>
        */
       public Builder setCharge(
+          int index, data.medical.Charge.TCharge.Builder builderForValue) {
+        if (chargeBuilder_ == null) {
+          ensureChargeIsMutable();
+          charge_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          chargeBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *缴费单列表
+       * </pre>
+       *
+       * <code>repeated .data.medical.TCharge charge = 1;</code>
+       */
+      public Builder addCharge(data.medical.Charge.TCharge value) {
+        if (chargeBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureChargeIsMutable();
+          charge_.add(value);
+          onChanged();
+        } else {
+          chargeBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *缴费单列表
+       * </pre>
+       *
+       * <code>repeated .data.medical.TCharge charge = 1;</code>
+       */
+      public Builder addCharge(
+          int index, data.medical.Charge.TCharge value) {
+        if (chargeBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureChargeIsMutable();
+          charge_.add(index, value);
+          onChanged();
+        } else {
+          chargeBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *缴费单列表
+       * </pre>
+       *
+       * <code>repeated .data.medical.TCharge charge = 1;</code>
+       */
+      public Builder addCharge(
           data.medical.Charge.TCharge.Builder builderForValue) {
         if (chargeBuilder_ == null) {
-          charge_ = builderForValue.build();
+          ensureChargeIsMutable();
+          charge_.add(builderForValue.build());
+          onChanged();
         } else {
-          chargeBuilder_.setMessage(builderForValue.build());
+          chargeBuilder_.addMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
-        onChanged();
         return this;
       }
       /**
-       * <code>.data.medical.TCharge charge = 1;</code>
+       * <pre>
+       *缴费单列表
+       * </pre>
+       *
+       * <code>repeated .data.medical.TCharge charge = 1;</code>
        */
-      public Builder mergeCharge(data.medical.Charge.TCharge value) {
+      public Builder addCharge(
+          int index, data.medical.Charge.TCharge.Builder builderForValue) {
         if (chargeBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
-            charge_ != null &&
-            charge_ != data.medical.Charge.TCharge.getDefaultInstance()) {
-            getChargeBuilder().mergeFrom(value);
-          } else {
-            charge_ = value;
-          }
+          ensureChargeIsMutable();
+          charge_.add(index, builderForValue.build());
+          onChanged();
         } else {
-          chargeBuilder_.mergeFrom(value);
+          chargeBuilder_.addMessage(index, builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
-        onChanged();
         return this;
       }
       /**
-       * <code>.data.medical.TCharge charge = 1;</code>
+       * <pre>
+       *缴费单列表
+       * </pre>
+       *
+       * <code>repeated .data.medical.TCharge charge = 1;</code>
+       */
+      public Builder addAllCharge(
+          java.lang.Iterable<? extends data.medical.Charge.TCharge> values) {
+        if (chargeBuilder_ == null) {
+          ensureChargeIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, charge_);
+          onChanged();
+        } else {
+          chargeBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *缴费单列表
+       * </pre>
+       *
+       * <code>repeated .data.medical.TCharge charge = 1;</code>
        */
       public Builder clearCharge() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        charge_ = null;
-        if (chargeBuilder_ != null) {
-          chargeBuilder_.dispose();
-          chargeBuilder_ = null;
+        if (chargeBuilder_ == null) {
+          charge_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          chargeBuilder_.clear();
         }
-        onChanged();
         return this;
       }
       /**
-       * <code>.data.medical.TCharge charge = 1;</code>
+       * <pre>
+       *缴费单列表
+       * </pre>
+       *
+       * <code>repeated .data.medical.TCharge charge = 1;</code>
        */
-      public data.medical.Charge.TCharge.Builder getChargeBuilder() {
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return getChargeFieldBuilder().getBuilder();
+      public Builder removeCharge(int index) {
+        if (chargeBuilder_ == null) {
+          ensureChargeIsMutable();
+          charge_.remove(index);
+          onChanged();
+        } else {
+          chargeBuilder_.remove(index);
+        }
+        return this;
       }
       /**
-       * <code>.data.medical.TCharge charge = 1;</code>
+       * <pre>
+       *缴费单列表
+       * </pre>
+       *
+       * <code>repeated .data.medical.TCharge charge = 1;</code>
        */
-      public data.medical.Charge.TChargeOrBuilder getChargeOrBuilder() {
-        if (chargeBuilder_ != null) {
-          return chargeBuilder_.getMessageOrBuilder();
-        } else {
-          return charge_ == null ?
-              data.medical.Charge.TCharge.getDefaultInstance() : charge_;
+      public data.medical.Charge.TCharge.Builder getChargeBuilder(
+          int index) {
+        return getChargeFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       *缴费单列表
+       * </pre>
+       *
+       * <code>repeated .data.medical.TCharge charge = 1;</code>
+       */
+      public data.medical.Charge.TChargeOrBuilder getChargeOrBuilder(
+          int index) {
+        if (chargeBuilder_ == null) {
+          return charge_.get(index);  } else {
+          return chargeBuilder_.getMessageOrBuilder(index);
         }
       }
       /**
-       * <code>.data.medical.TCharge charge = 1;</code>
+       * <pre>
+       *缴费单列表
+       * </pre>
+       *
+       * <code>repeated .data.medical.TCharge charge = 1;</code>
        */
-      private com.google.protobuf.SingleFieldBuilderV3<
+      public java.util.List<? extends data.medical.Charge.TChargeOrBuilder> 
+           getChargeOrBuilderList() {
+        if (chargeBuilder_ != null) {
+          return chargeBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(charge_);
+        }
+      }
+      /**
+       * <pre>
+       *缴费单列表
+       * </pre>
+       *
+       * <code>repeated .data.medical.TCharge charge = 1;</code>
+       */
+      public data.medical.Charge.TCharge.Builder addChargeBuilder() {
+        return getChargeFieldBuilder().addBuilder(
+            data.medical.Charge.TCharge.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *缴费单列表
+       * </pre>
+       *
+       * <code>repeated .data.medical.TCharge charge = 1;</code>
+       */
+      public data.medical.Charge.TCharge.Builder addChargeBuilder(
+          int index) {
+        return getChargeFieldBuilder().addBuilder(
+            index, data.medical.Charge.TCharge.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *缴费单列表
+       * </pre>
+       *
+       * <code>repeated .data.medical.TCharge charge = 1;</code>
+       */
+      public java.util.List<data.medical.Charge.TCharge.Builder> 
+           getChargeBuilderList() {
+        return getChargeFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
           data.medical.Charge.TCharge, data.medical.Charge.TCharge.Builder, data.medical.Charge.TChargeOrBuilder> 
           getChargeFieldBuilder() {
         if (chargeBuilder_ == null) {
-          chargeBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+          chargeBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               data.medical.Charge.TCharge, data.medical.Charge.TCharge.Builder, data.medical.Charge.TChargeOrBuilder>(
-                  getCharge(),
+                  charge_,
+                  ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
                   isClean());
           charge_ = null;
@@ -3007,6 +3869,10 @@ public final class Charge {
 
       private java.lang.Object name_ = "";
       /**
+       * <pre>
+       *姓名
+       * </pre>
+       *
        * <code>string name = 2;</code>
        * @return The name.
        */
@@ -3023,6 +3889,10 @@ public final class Charge {
         }
       }
       /**
+       * <pre>
+       *姓名
+       * </pre>
+       *
        * <code>string name = 2;</code>
        * @return The bytes for name.
        */
@@ -3040,6 +3910,10 @@ public final class Charge {
         }
       }
       /**
+       * <pre>
+       *姓名
+       * </pre>
+       *
        * <code>string name = 2;</code>
        * @param value The name to set.
        * @return This builder for chaining.
@@ -3053,6 +3927,10 @@ public final class Charge {
         return this;
       }
       /**
+       * <pre>
+       *姓名
+       * </pre>
+       *
        * <code>string name = 2;</code>
        * @return This builder for chaining.
        */
@@ -3063,6 +3941,10 @@ public final class Charge {
         return this;
       }
       /**
+       * <pre>
+       *姓名
+       * </pre>
+       *
        * <code>string name = 2;</code>
        * @param value The bytes for name to set.
        * @return This builder for chaining.
@@ -3079,6 +3961,10 @@ public final class Charge {
 
       private java.lang.Object diagnosisDate_ = "";
       /**
+       * <pre>
+       *就诊日期
+       * </pre>
+       *
        * <code>string diagnosisDate = 3;</code>
        * @return The diagnosisDate.
        */
@@ -3095,6 +3981,10 @@ public final class Charge {
         }
       }
       /**
+       * <pre>
+       *就诊日期
+       * </pre>
+       *
        * <code>string diagnosisDate = 3;</code>
        * @return The bytes for diagnosisDate.
        */
@@ -3112,6 +4002,10 @@ public final class Charge {
         }
       }
       /**
+       * <pre>
+       *就诊日期
+       * </pre>
+       *
        * <code>string diagnosisDate = 3;</code>
        * @param value The diagnosisDate to set.
        * @return This builder for chaining.
@@ -3125,6 +4019,10 @@ public final class Charge {
         return this;
       }
       /**
+       * <pre>
+       *就诊日期
+       * </pre>
+       *
        * <code>string diagnosisDate = 3;</code>
        * @return This builder for chaining.
        */
@@ -3135,6 +4033,10 @@ public final class Charge {
         return this;
       }
       /**
+       * <pre>
+       *就诊日期
+       * </pre>
+       *
        * <code>string diagnosisDate = 3;</code>
        * @param value The bytes for diagnosisDate to set.
        * @return This builder for chaining.
@@ -3151,6 +4053,10 @@ public final class Charge {
 
       private double totalAmount_ ;
       /**
+       * <pre>
+       *合计金额
+       * </pre>
+       *
        * <code>double totalAmount = 4;</code>
        * @return The totalAmount.
        */
@@ -3159,6 +4065,10 @@ public final class Charge {
         return totalAmount_;
       }
       /**
+       * <pre>
+       *合计金额
+       * </pre>
+       *
        * <code>double totalAmount = 4;</code>
        * @param value The totalAmount to set.
        * @return This builder for chaining.
@@ -3171,12 +4081,336 @@ public final class Charge {
         return this;
       }
       /**
+       * <pre>
+       *合计金额
+       * </pre>
+       *
        * <code>double totalAmount = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearTotalAmount() {
         bitField0_ = (bitField0_ & ~0x00000008);
         totalAmount_ = 0D;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object outpatientNumber_ = "";
+      /**
+       * <pre>
+       *就诊号
+       * </pre>
+       *
+       * <code>string outpatientNumber = 5;</code>
+       * @return The outpatientNumber.
+       */
+      public java.lang.String getOutpatientNumber() {
+        java.lang.Object ref = outpatientNumber_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          outpatientNumber_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *就诊号
+       * </pre>
+       *
+       * <code>string outpatientNumber = 5;</code>
+       * @return The bytes for outpatientNumber.
+       */
+      public com.google.protobuf.ByteString
+          getOutpatientNumberBytes() {
+        java.lang.Object ref = outpatientNumber_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          outpatientNumber_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *就诊号
+       * </pre>
+       *
+       * <code>string outpatientNumber = 5;</code>
+       * @param value The outpatientNumber to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOutpatientNumber(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        outpatientNumber_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *就诊号
+       * </pre>
+       *
+       * <code>string outpatientNumber = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOutpatientNumber() {
+        outpatientNumber_ = getDefaultInstance().getOutpatientNumber();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *就诊号
+       * </pre>
+       *
+       * <code>string outpatientNumber = 5;</code>
+       * @param value The bytes for outpatientNumber to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOutpatientNumberBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        outpatientNumber_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+
+      private int paymentSource_ ;
+      /**
+       * <pre>
+       *支付渠道 1现金 2支付宝 3银豹 4飞鹰平台 5其他收费
+       * </pre>
+       *
+       * <code>int32 paymentSource = 6;</code>
+       * @return The paymentSource.
+       */
+      @java.lang.Override
+      public int getPaymentSource() {
+        return paymentSource_;
+      }
+      /**
+       * <pre>
+       *支付渠道 1现金 2支付宝 3银豹 4飞鹰平台 5其他收费
+       * </pre>
+       *
+       * <code>int32 paymentSource = 6;</code>
+       * @param value The paymentSource to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPaymentSource(int value) {
+
+        paymentSource_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *支付渠道 1现金 2支付宝 3银豹 4飞鹰平台 5其他收费
+       * </pre>
+       *
+       * <code>int32 paymentSource = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPaymentSource() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        paymentSource_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object paymentDate_ = "";
+      /**
+       * <pre>
+       *支付时间 yyyy-mm-dd hh:mm:ss
+       * </pre>
+       *
+       * <code>string paymentDate = 7;</code>
+       * @return The paymentDate.
+       */
+      public java.lang.String getPaymentDate() {
+        java.lang.Object ref = paymentDate_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          paymentDate_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *支付时间 yyyy-mm-dd hh:mm:ss
+       * </pre>
+       *
+       * <code>string paymentDate = 7;</code>
+       * @return The bytes for paymentDate.
+       */
+      public com.google.protobuf.ByteString
+          getPaymentDateBytes() {
+        java.lang.Object ref = paymentDate_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          paymentDate_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *支付时间 yyyy-mm-dd hh:mm:ss
+       * </pre>
+       *
+       * <code>string paymentDate = 7;</code>
+       * @param value The paymentDate to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPaymentDate(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        paymentDate_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *支付时间 yyyy-mm-dd hh:mm:ss
+       * </pre>
+       *
+       * <code>string paymentDate = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPaymentDate() {
+        paymentDate_ = getDefaultInstance().getPaymentDate();
+        bitField0_ = (bitField0_ & ~0x00000040);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *支付时间 yyyy-mm-dd hh:mm:ss
+       * </pre>
+       *
+       * <code>string paymentDate = 7;</code>
+       * @param value The bytes for paymentDate to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPaymentDateBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        paymentDate_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object cashier_ = "";
+      /**
+       * <pre>
+       *收银员
+       * </pre>
+       *
+       * <code>string cashier = 8;</code>
+       * @return The cashier.
+       */
+      public java.lang.String getCashier() {
+        java.lang.Object ref = cashier_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          cashier_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *收银员
+       * </pre>
+       *
+       * <code>string cashier = 8;</code>
+       * @return The bytes for cashier.
+       */
+      public com.google.protobuf.ByteString
+          getCashierBytes() {
+        java.lang.Object ref = cashier_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          cashier_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *收银员
+       * </pre>
+       *
+       * <code>string cashier = 8;</code>
+       * @param value The cashier to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCashier(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        cashier_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *收银员
+       * </pre>
+       *
+       * <code>string cashier = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCashier() {
+        cashier_ = getDefaultInstance().getCashier();
+        bitField0_ = (bitField0_ & ~0x00000080);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *收银员
+       * </pre>
+       *
+       * <code>string cashier = 8;</code>
+       * @param value The bytes for cashier to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCashierBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        cashier_ = value;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -9861,46 +11095,48 @@ public final class Charge {
       "e/api/annotations.proto\"/\n\016RefundsReques" +
       "t\022\017\n\007orderId\030\001 \001(\t\022\014\n\004type\030\002 \001(\005\"$\n\021GetT" +
       "ChargeRequest\022\017\n\007orderId\030\001 \001(\t\"+\n\026Printi" +
-      "ngTChargeRequest\022\021\n\tpaymentId\030\001 \001(\t\" \n\016C" +
-      "hargeResponse\022\016\n\006result\030\001 \001(\005\"s\n\020Printin" +
-      "gResponse\022%\n\006charge\030\001 \001(\0132\025.data.medical" +
-      ".TCharge\022\014\n\004name\030\002 \001(\t\022\025\n\rdiagnosisDate\030" +
-      "\003 \001(\t\022\023\n\013totalAmount\030\004 \001(\001\"\360\002\n\007TCharge\022\n" +
-      "\n\002id\030\001 \001(\003\022\017\n\007orderId\030\002 \001(\t\022\021\n\torderName" +
-      "\030\003 \001(\t\022\024\n\014retailAmount\030\004 \001(\001\022\030\n\020receivab" +
-      "leAmount\030\005 \001(\001\022\026\n\016discountAmount\030\006 \001(\001\022\025" +
-      "\n\rpaymentStatus\030\007 \001(\005\022\025\n\rpaymentSource\030\010" +
-      " \001(\005\022\023\n\013paymentDate\030\t \001(\t\022\021\n\torderType\030\n" +
-      " \001(\005\022\030\n\020outpatientNumber\030\013 \001(\t\022\017\n\007cashie" +
-      "r\030\014 \001(\t\022\016\n\006remark\030\r \001(\t\022\020\n\010discount\030\016 \001(" +
-      "\t\022\021\n\tpaymentId\030\017 \001(\t\022\022\n\ncreateTime\030\020 \001(\t" +
-      "\022\022\n\nupdateTime\030\021 \001(\t\022\017\n\007thirdId\030\022 \001(\t\"\241\001" +
-      "\n\023QueryTChargeRequest\022\030\n\020outpatientNumbe" +
-      "r\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\r\n\005phone\030\003 \001(\t\022\021\n\t" +
-      "startTime\030\004 \001(\t\022\017\n\007endTime\030\005 \001(\t\022\017\n\007page" +
-      "Num\030\006 \001(\005\022\020\n\010pageSize\030\007 \001(\005\022\014\n\004code\030\010 \001(" +
-      "\t\"9\n\021ListChargeRequest\022$\n\005items\030\001 \003(\0132\025." +
-      "data.medical.TCharge\":\n\022ListChargeRespon" +
-      "se\022$\n\005items\030\001 \003(\0132\025.data.medical.TCharge" +
-      "2\213\005\n\rChargeService\022X\n\nGetTCharge\022\037.data." +
-      "medical.GetTChargeRequest\032\025.data.medical" +
-      ".TCharge\"\022\202\323\344\223\002\014\022\n/v1/charge\022[\n\rCreateTC" +
-      "harge\022\025.data.medical.TCharge\032\034.data.medi" +
-      "cal.ChargeResponse\"\025\202\323\344\223\002\017\"\n/v1/charge:\001" +
-      "*\022n\n\016PaymentTCharge\022\037.data.medical.ListC" +
-      "hargeRequest\032\034.data.medical.ChargeRespon" +
-      "se\"\035\202\323\344\223\002\027\032\022/v1/charge/payment:\001*\022s\n\020Que" +
-      "ryTChargeInfo\022!.data.medical.QueryTCharg" +
-      "eRequest\032 .data.medical.ListChargeRespon" +
-      "se\"\032\202\323\344\223\002\024\"\017/v1/charge/list:\001*\022h\n\016Refund" +
-      "sTCharge\022\034.data.medical.RefundsRequest\032\034" +
-      ".data.medical.ChargeResponse\"\032\202\323\344\223\002\024\022\022/v" +
-      "1/charge/refunds\022t\n\017PrintingTCharge\022$.da" +
-      "ta.medical.PrintingTChargeRequest\032\036.data" +
-      ".medical.PrintingResponse\"\033\202\323\344\223\002\025\022\023/v1/c" +
-      "harge/printingB>\n\014data.medicalB\006ChargeZ&" +
-      "gitlab.yzygs.com/physician/idl/go/datab\006" +
-      "proto3"
+      "ngTChargeRequest\022\021\n\tpaymentId\030\001 \001(\t\"1\n\016C" +
+      "hargeResponse\022\016\n\006result\030\001 \001(\005\022\017\n\007message" +
+      "\030\002 \001(\t\"\312\001\n\020PrintingResponse\022%\n\006charge\030\001 " +
+      "\003(\0132\025.data.medical.TCharge\022\014\n\004name\030\002 \001(\t" +
+      "\022\025\n\rdiagnosisDate\030\003 \001(\t\022\023\n\013totalAmount\030\004" +
+      " \001(\001\022\030\n\020outpatientNumber\030\005 \001(\t\022\025\n\rpaymen" +
+      "tSource\030\006 \001(\005\022\023\n\013paymentDate\030\007 \001(\t\022\017\n\007ca" +
+      "shier\030\010 \001(\t\"\360\002\n\007TCharge\022\n\n\002id\030\001 \001(\003\022\017\n\007o" +
+      "rderId\030\002 \001(\t\022\021\n\torderName\030\003 \001(\t\022\024\n\014retai" +
+      "lAmount\030\004 \001(\001\022\030\n\020receivableAmount\030\005 \001(\001\022" +
+      "\026\n\016discountAmount\030\006 \001(\001\022\025\n\rpaymentStatus" +
+      "\030\007 \001(\005\022\025\n\rpaymentSource\030\010 \001(\005\022\023\n\013payment" +
+      "Date\030\t \001(\t\022\021\n\torderType\030\n \001(\005\022\030\n\020outpati" +
+      "entNumber\030\013 \001(\t\022\017\n\007cashier\030\014 \001(\t\022\016\n\006rema" +
+      "rk\030\r \001(\t\022\020\n\010discount\030\016 \001(\t\022\021\n\tpaymentId\030" +
+      "\017 \001(\t\022\022\n\ncreateTime\030\020 \001(\t\022\022\n\nupdateTime\030" +
+      "\021 \001(\t\022\017\n\007thirdId\030\022 \001(\t\"\241\001\n\023QueryTChargeR" +
+      "equest\022\030\n\020outpatientNumber\030\001 \001(\t\022\014\n\004name" +
+      "\030\002 \001(\t\022\r\n\005phone\030\003 \001(\t\022\021\n\tstartTime\030\004 \001(\t" +
+      "\022\017\n\007endTime\030\005 \001(\t\022\017\n\007pageNum\030\006 \001(\005\022\020\n\010pa" +
+      "geSize\030\007 \001(\005\022\014\n\004code\030\010 \001(\t\"9\n\021ListCharge" +
+      "Request\022$\n\005items\030\001 \003(\0132\025.data.medical.TC" +
+      "harge\":\n\022ListChargeResponse\022$\n\005items\030\001 \003" +
+      "(\0132\025.data.medical.TCharge2\213\005\n\rChargeServ" +
+      "ice\022X\n\nGetTCharge\022\037.data.medical.GetTCha" +
+      "rgeRequest\032\025.data.medical.TCharge\"\022\202\323\344\223\002" +
+      "\014\022\n/v1/charge\022[\n\rCreateTCharge\022\025.data.me" +
+      "dical.TCharge\032\034.data.medical.ChargeRespo" +
+      "nse\"\025\202\323\344\223\002\017\"\n/v1/charge:\001*\022n\n\016PaymentTCh" +
+      "arge\022\037.data.medical.ListChargeRequest\032\034." +
+      "data.medical.ChargeResponse\"\035\202\323\344\223\002\027\032\022/v1" +
+      "/charge/payment:\001*\022s\n\020QueryTChargeInfo\022!" +
+      ".data.medical.QueryTChargeRequest\032 .data" +
+      ".medical.ListChargeResponse\"\032\202\323\344\223\002\024\"\017/v1" +
+      "/charge/list:\001*\022h\n\016RefundsTCharge\022\034.data" +
+      ".medical.RefundsRequest\032\034.data.medical.C" +
+      "hargeResponse\"\032\202\323\344\223\002\024\022\022/v1/charge/refund" +
+      "s\022t\n\017PrintingTCharge\022$.data.medical.Prin" +
+      "tingTChargeRequest\032\036.data.medical.Printi" +
+      "ngResponse\"\033\202\323\344\223\002\025\022\023/v1/charge/printingB" +
+      ">\n\014data.medicalB\006ChargeZ&gitlab.yzygs.co" +
+      "m/physician/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -9930,13 +11166,13 @@ public final class Charge {
     internal_static_data_medical_ChargeResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_ChargeResponse_descriptor,
-        new java.lang.String[] { "Result", });
+        new java.lang.String[] { "Result", "Message", });
     internal_static_data_medical_PrintingResponse_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_data_medical_PrintingResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_PrintingResponse_descriptor,
-        new java.lang.String[] { "Charge", "Name", "DiagnosisDate", "TotalAmount", });
+        new java.lang.String[] { "Charge", "Name", "DiagnosisDate", "TotalAmount", "OutpatientNumber", "PaymentSource", "PaymentDate", "Cashier", });
     internal_static_data_medical_TCharge_descriptor =
       getDescriptor().getMessageTypes().get(5);
     internal_static_data_medical_TCharge_fieldAccessorTable = new

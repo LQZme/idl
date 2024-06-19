@@ -21395,8 +21395,13 @@
 		},
 		"medicalChargeResponse": {
 			"properties": {
+				"message": {
+					"title": "成功/失败原因",
+					"type": "string"
+				},
 				"result": {
 					"format": "int32",
+					"title": "返回结果 1 成功 2 失败",
 					"type": "integer"
 				}
 			},
@@ -25368,17 +25373,42 @@
 		},
 		"medicalPrintingResponse": {
 			"properties": {
+				"cashier": {
+					"title": "收银员",
+					"type": "string"
+				},
 				"charge": {
-					"$ref": "#/definitions/medicalTCharge"
+					"items": {
+						"$ref": "#/definitions/medicalTCharge",
+						"type": "object"
+					},
+					"title": "缴费单列表",
+					"type": "array"
 				},
 				"diagnosisDate": {
+					"title": "就诊日期",
 					"type": "string"
 				},
 				"name": {
+					"title": "姓名",
 					"type": "string"
+				},
+				"outpatientNumber": {
+					"title": "就诊号",
+					"type": "string"
+				},
+				"paymentDate": {
+					"title": "支付时间 yyyy-mm-dd hh:mm:ss",
+					"type": "string"
+				},
+				"paymentSource": {
+					"format": "int32",
+					"title": "支付渠道 1现金 2支付宝 3银豹 4飞鹰平台 5其他收费",
+					"type": "integer"
 				},
 				"totalAmount": {
 					"format": "double",
+					"title": "合计金额",
 					"type": "number"
 				}
 			},

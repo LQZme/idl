@@ -222,7 +222,12 @@
       "properties": {
         "result": {
           "type": "integer",
-          "format": "int32"
+          "format": "int32",
+          "title": "返回结果 1 成功 2 失败"
+        },
+        "message": {
+          "type": "string",
+          "title": "成功/失败原因"
         }
       }
     },
@@ -256,17 +261,42 @@
       "type": "object",
       "properties": {
         "charge": {
-          "$ref": "#/definitions/medicalTCharge"
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalTCharge"
+          },
+          "title": "缴费单列表"
         },
         "name": {
-          "type": "string"
+          "type": "string",
+          "title": "姓名"
         },
         "diagnosisDate": {
-          "type": "string"
+          "type": "string",
+          "title": "就诊日期"
         },
         "totalAmount": {
           "type": "number",
-          "format": "double"
+          "format": "double",
+          "title": "合计金额"
+        },
+        "outpatientNumber": {
+          "type": "string",
+          "title": "就诊号"
+        },
+        "paymentSource": {
+          "type": "integer",
+          "format": "int32",
+          "title": "支付渠道 1现金 2支付宝 3银豹 4飞鹰平台 5其他收费"
+        },
+        "paymentDate": {
+          "type": "string",
+          "title": "支付时间 yyyy-mm-dd hh:mm:ss"
+        },
+        "cashier": {
+          "type": "string",
+          "title": "收银员"
         }
       }
     },
