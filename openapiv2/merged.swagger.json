@@ -4137,7 +4137,7 @@
 				"parameters": [
 					{
 						"in": "query",
-						"name": "orderId",
+						"name": "paymentId",
 						"required": false,
 						"type": "string"
 					}
@@ -26034,7 +26034,7 @@
 					"type": "string"
 				},
 				"paymentId": {
-					"title": "缴费批次id",
+					"title": "支付id",
 					"type": "string"
 				},
 				"paymentSource": {

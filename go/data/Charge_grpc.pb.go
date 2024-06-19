@@ -33,7 +33,7 @@ type ChargeServiceClient interface {
 	// 取消/退费
 	RefundsTCharge(ctx context.Context, in *RefundsRequest, opts ...grpc.CallOption) (*ChargeResponse, error)
 	// 打印凭条
-	PrintingTCharge(ctx context.Context, in *GetTChargeRequest, opts ...grpc.CallOption) (*PrintingResponse, error)
+	PrintingTCharge(ctx context.Context, in *PrintingTChargeRequest, opts ...grpc.CallOption) (*PrintingResponse, error)
 }
 
 type chargeServiceClient struct {
@@ -89,7 +89,7 @@ func (c *chargeServiceClient) RefundsTCharge(ctx context.Context, in *RefundsReq
 	return out, nil
 }
 
-func (c *chargeServiceClient) PrintingTCharge(ctx context.Context, in *GetTChargeRequest, opts ...grpc.CallOption) (*PrintingResponse, error) {
+func (c *chargeServiceClient) PrintingTCharge(ctx context.Context, in *PrintingTChargeRequest, opts ...grpc.CallOption) (*PrintingResponse, error) {
 	out := new(PrintingResponse)
 	err := c.cc.Invoke(ctx, "/data.medical.ChargeService/PrintingTCharge", in, out, opts...)
 	if err != nil {
@@ -113,7 +113,7 @@ type ChargeServiceServer interface {
 	// 取消/退费
 	RefundsTCharge(context.Context, *RefundsRequest) (*ChargeResponse, error)
 	// 打印凭条
-	PrintingTCharge(context.Context, *GetTChargeRequest) (*PrintingResponse, error)
+	PrintingTCharge(context.Context, *PrintingTChargeRequest) (*PrintingResponse, error)
 	mustEmbedUnimplementedChargeServiceServer()
 }
 
@@ -136,7 +136,7 @@ func (UnimplementedChargeServiceServer) QueryTChargeInfo(context.Context, *Query
 func (UnimplementedChargeServiceServer) RefundsTCharge(context.Context, *RefundsRequest) (*ChargeResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method RefundsTCharge not implemented")
 }
-func (UnimplementedChargeServiceServer) PrintingTCharge(context.Context, *GetTChargeRequest) (*PrintingResponse, error) {
+func (UnimplementedChargeServiceServer) PrintingTCharge(context.Context, *PrintingTChargeRequest) (*PrintingResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method PrintingTCharge not implemented")
 }
 func (UnimplementedChargeServiceServer) mustEmbedUnimplementedChargeServiceServer() {}
@@ -243,7 +243,7 @@ func _ChargeService_RefundsTCharge_Handler(srv interface{}, ctx context.Context,
 }
 
 func _ChargeService_PrintingTCharge_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(GetTChargeRequest)
+	in := new(PrintingTChargeRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -255,7 +255,7 @@ func _ChargeService_PrintingTCharge_Handler(srv interface{}, ctx context.Context
 		FullMethod: "/data.medical.ChargeService/PrintingTCharge",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ChargeServiceServer).PrintingTCharge(ctx, req.(*GetTChargeRequest))
+		return srv.(ChargeServiceServer).PrintingTCharge(ctx, req.(*PrintingTChargeRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }

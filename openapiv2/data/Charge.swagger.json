@@ -164,7 +164,7 @@
         },
         "parameters": [
           {
-            "name": "orderId",
+            "name": "paymentId",
             "in": "query",
             "required": false,
             "type": "string"
@@ -375,7 +375,7 @@
         },
         "paymentId": {
           "type": "string",
-          "title": "缴费批次id"
+          "title": "支付id"
         },
         "createTime": {
           "type": "string",

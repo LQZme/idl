@@ -1338,6 +1338,558 @@ public final class Charge {
 
   }
 
+  public interface PrintingTChargeRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:data.medical.PrintingTChargeRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string paymentId = 1;</code>
+     * @return The paymentId.
+     */
+    java.lang.String getPaymentId();
+    /**
+     * <code>string paymentId = 1;</code>
+     * @return The bytes for paymentId.
+     */
+    com.google.protobuf.ByteString
+        getPaymentIdBytes();
+  }
+  /**
+   * Protobuf type {@code data.medical.PrintingTChargeRequest}
+   */
+  public static final class PrintingTChargeRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:data.medical.PrintingTChargeRequest)
+      PrintingTChargeRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use PrintingTChargeRequest.newBuilder() to construct.
+    private PrintingTChargeRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private PrintingTChargeRequest() {
+      paymentId_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new PrintingTChargeRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return data.medical.Charge.internal_static_data_medical_PrintingTChargeRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return data.medical.Charge.internal_static_data_medical_PrintingTChargeRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              data.medical.Charge.PrintingTChargeRequest.class, data.medical.Charge.PrintingTChargeRequest.Builder.class);
+    }
+
+    public static final int PAYMENTID_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object paymentId_ = "";
+    /**
+     * <code>string paymentId = 1;</code>
+     * @return The paymentId.
+     */
+    @java.lang.Override
+    public java.lang.String getPaymentId() {
+      java.lang.Object ref = paymentId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        paymentId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string paymentId = 1;</code>
+     * @return The bytes for paymentId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPaymentIdBytes() {
+      java.lang.Object ref = paymentId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        paymentId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(paymentId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, paymentId_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(paymentId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, paymentId_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof data.medical.Charge.PrintingTChargeRequest)) {
+        return super.equals(obj);
+      }
+      data.medical.Charge.PrintingTChargeRequest other = (data.medical.Charge.PrintingTChargeRequest) obj;
+
+      if (!getPaymentId()
+          .equals(other.getPaymentId())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + PAYMENTID_FIELD_NUMBER;
+      hash = (53 * hash) + getPaymentId().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static data.medical.Charge.PrintingTChargeRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.Charge.PrintingTChargeRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.Charge.PrintingTChargeRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.Charge.PrintingTChargeRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.Charge.PrintingTChargeRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.Charge.PrintingTChargeRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.Charge.PrintingTChargeRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.Charge.PrintingTChargeRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static data.medical.Charge.PrintingTChargeRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static data.medical.Charge.PrintingTChargeRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static data.medical.Charge.PrintingTChargeRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.Charge.PrintingTChargeRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(data.medical.Charge.PrintingTChargeRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code data.medical.PrintingTChargeRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:data.medical.PrintingTChargeRequest)
+        data.medical.Charge.PrintingTChargeRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return data.medical.Charge.internal_static_data_medical_PrintingTChargeRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return data.medical.Charge.internal_static_data_medical_PrintingTChargeRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                data.medical.Charge.PrintingTChargeRequest.class, data.medical.Charge.PrintingTChargeRequest.Builder.class);
+      }
+
+      // Construct using data.medical.Charge.PrintingTChargeRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        paymentId_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return data.medical.Charge.internal_static_data_medical_PrintingTChargeRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public data.medical.Charge.PrintingTChargeRequest getDefaultInstanceForType() {
+        return data.medical.Charge.PrintingTChargeRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public data.medical.Charge.PrintingTChargeRequest build() {
+        data.medical.Charge.PrintingTChargeRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public data.medical.Charge.PrintingTChargeRequest buildPartial() {
+        data.medical.Charge.PrintingTChargeRequest result = new data.medical.Charge.PrintingTChargeRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(data.medical.Charge.PrintingTChargeRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.paymentId_ = paymentId_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof data.medical.Charge.PrintingTChargeRequest) {
+          return mergeFrom((data.medical.Charge.PrintingTChargeRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(data.medical.Charge.PrintingTChargeRequest other) {
+        if (other == data.medical.Charge.PrintingTChargeRequest.getDefaultInstance()) return this;
+        if (!other.getPaymentId().isEmpty()) {
+          paymentId_ = other.paymentId_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                paymentId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object paymentId_ = "";
+      /**
+       * <code>string paymentId = 1;</code>
+       * @return The paymentId.
+       */
+      public java.lang.String getPaymentId() {
+        java.lang.Object ref = paymentId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          paymentId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string paymentId = 1;</code>
+       * @return The bytes for paymentId.
+       */
+      public com.google.protobuf.ByteString
+          getPaymentIdBytes() {
+        java.lang.Object ref = paymentId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          paymentId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string paymentId = 1;</code>
+       * @param value The paymentId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPaymentId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        paymentId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string paymentId = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPaymentId() {
+        paymentId_ = getDefaultInstance().getPaymentId();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string paymentId = 1;</code>
+       * @param value The bytes for paymentId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPaymentIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        paymentId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:data.medical.PrintingTChargeRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:data.medical.PrintingTChargeRequest)
+    private static final data.medical.Charge.PrintingTChargeRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new data.medical.Charge.PrintingTChargeRequest();
+    }
+
+    public static data.medical.Charge.PrintingTChargeRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<PrintingTChargeRequest>
+        PARSER = new com.google.protobuf.AbstractParser<PrintingTChargeRequest>() {
+      @java.lang.Override
+      public PrintingTChargeRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<PrintingTChargeRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<PrintingTChargeRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public data.medical.Charge.PrintingTChargeRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface ChargeResponseOrBuilder extends
       // @@protoc_insertion_point(interface_extends:data.medical.ChargeResponse)
       com.google.protobuf.MessageOrBuilder {
@@ -3076,7 +3628,7 @@ public final class Charge {
 
     /**
      * <pre>
-     *缴费批次id
+     *支付id
      * </pre>
      *
      * <code>string paymentId = 15;</code>
@@ -3085,7 +3637,7 @@ public final class Charge {
     java.lang.String getPaymentId();
     /**
      * <pre>
-     *缴费批次id
+     *支付id
      * </pre>
      *
      * <code>string paymentId = 15;</code>
@@ -3618,7 +4170,7 @@ public final class Charge {
     private volatile java.lang.Object paymentId_ = "";
     /**
      * <pre>
-     *缴费批次id
+     *支付id
      * </pre>
      *
      * <code>string paymentId = 15;</code>
@@ -3639,7 +4191,7 @@ public final class Charge {
     }
     /**
      * <pre>
-     *缴费批次id
+     *支付id
      * </pre>
      *
      * <code>string paymentId = 15;</code>
@@ -5419,7 +5971,7 @@ public final class Charge {
       private java.lang.Object paymentId_ = "";
       /**
        * <pre>
-       *缴费批次id
+       *支付id
        * </pre>
        *
        * <code>string paymentId = 15;</code>
@@ -5439,7 +5991,7 @@ public final class Charge {
       }
       /**
        * <pre>
-       *缴费批次id
+       *支付id
        * </pre>
        *
        * <code>string paymentId = 15;</code>
@@ -5460,7 +6012,7 @@ public final class Charge {
       }
       /**
        * <pre>
-       *缴费批次id
+       *支付id
        * </pre>
        *
        * <code>string paymentId = 15;</code>
@@ -5477,7 +6029,7 @@ public final class Charge {
       }
       /**
        * <pre>
-       *缴费批次id
+       *支付id
        * </pre>
        *
        * <code>string paymentId = 15;</code>
@@ -5491,7 +6043,7 @@ public final class Charge {
       }
       /**
        * <pre>
-       *缴费批次id
+       *支付id
        * </pre>
        *
        * <code>string paymentId = 15;</code>
@@ -9246,6 +9798,11 @@ public final class Charge {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_data_medical_GetTChargeRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_data_medical_PrintingTChargeRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_data_medical_PrintingTChargeRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_data_medical_ChargeResponse_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -9287,45 +9844,46 @@ public final class Charge {
       "\n\021data/Charge.proto\022\014data.medical\032\034googl" +
       "e/api/annotations.proto\"/\n\016RefundsReques" +
       "t\022\017\n\007orderId\030\001 \001(\t\022\014\n\004type\030\002 \001(\t\"$\n\021GetT" +
-      "ChargeRequest\022\017\n\007orderId\030\001 \001(\t\" \n\016Charge" +
-      "Response\022\016\n\006result\030\001 \001(\t\"s\n\020PrintingResp" +
-      "onse\022%\n\006charge\030\001 \001(\0132\025.data.medical.TCha" +
-      "rge\022\014\n\004name\030\002 \001(\t\022\025\n\rdiagnosisDate\030\003 \001(\t" +
-      "\022\023\n\013totalAmount\030\004 \001(\001\"\337\002\n\007TCharge\022\n\n\002id\030" +
-      "\001 \001(\003\022\017\n\007orderId\030\002 \001(\t\022\021\n\torderName\030\003 \001(" +
-      "\t\022\024\n\014retailAmount\030\004 \001(\001\022\030\n\020receivableAmo" +
-      "unt\030\005 \001(\001\022\026\n\016discountAmount\030\006 \001(\001\022\025\n\rpay" +
-      "mentStatus\030\007 \001(\005\022\025\n\rpaymentSource\030\010 \001(\005\022" +
-      "\023\n\013paymentDate\030\t \001(\t\022\021\n\torderType\030\n \001(\005\022" +
-      "\030\n\020outpatientNumber\030\013 \001(\t\022\017\n\007cashier\030\014 \001" +
-      "(\t\022\016\n\006remark\030\r \001(\t\022\020\n\010discount\030\016 \001(\t\022\021\n\t" +
-      "paymentId\030\017 \001(\t\022\022\n\ncreateTime\030\020 \001(\t\022\022\n\nu" +
-      "pdateTime\030\021 \001(\t\"\241\001\n\023QueryTChargeRequest\022" +
-      "\030\n\020outpatientNumber\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022" +
-      "\r\n\005phone\030\003 \001(\t\022\021\n\tstartTime\030\004 \001(\t\022\017\n\007end" +
-      "Time\030\005 \001(\t\022\017\n\007pageNum\030\006 \001(\005\022\020\n\010pageSize\030" +
-      "\007 \001(\005\022\014\n\004code\030\010 \001(\t\"9\n\021ListChargeRequest" +
-      "\022$\n\005items\030\001 \003(\0132\025.data.medical.TCharge\":" +
-      "\n\022ListChargeResponse\022$\n\005items\030\001 \003(\0132\025.da" +
-      "ta.medical.TCharge2\206\005\n\rChargeService\022X\n\n" +
-      "GetTCharge\022\037.data.medical.GetTChargeRequ" +
-      "est\032\025.data.medical.TCharge\"\022\202\323\344\223\002\014\022\n/v1/" +
-      "charge\022[\n\rCreateTCharge\022\025.data.medical.T" +
-      "Charge\032\034.data.medical.ChargeResponse\"\025\202\323" +
-      "\344\223\002\017\"\n/v1/charge:\001*\022n\n\016PaymentTCharge\022\037." +
-      "data.medical.ListChargeRequest\032\034.data.me" +
-      "dical.ChargeResponse\"\035\202\323\344\223\002\027\032\022/v1/charge" +
-      "/payment:\001*\022s\n\020QueryTChargeInfo\022!.data.m" +
-      "edical.QueryTChargeRequest\032 .data.medica" +
-      "l.ListChargeResponse\"\032\202\323\344\223\002\024\"\017/v1/charge" +
-      "/list:\001*\022h\n\016RefundsTCharge\022\034.data.medica" +
-      "l.RefundsRequest\032\034.data.medical.ChargeRe" +
-      "sponse\"\032\202\323\344\223\002\024\022\022/v1/charge/refunds\022o\n\017Pr" +
-      "intingTCharge\022\037.data.medical.GetTChargeR" +
-      "equest\032\036.data.medical.PrintingResponse\"\033" +
-      "\202\323\344\223\002\025\022\023/v1/charge/printingB>\n\014data.medi" +
-      "calB\006ChargeZ&gitlab.yzygs.com/physician/" +
-      "idl/go/datab\006proto3"
+      "ChargeRequest\022\017\n\007orderId\030\001 \001(\t\"+\n\026Printi" +
+      "ngTChargeRequest\022\021\n\tpaymentId\030\001 \001(\t\" \n\016C" +
+      "hargeResponse\022\016\n\006result\030\001 \001(\t\"s\n\020Printin" +
+      "gResponse\022%\n\006charge\030\001 \001(\0132\025.data.medical" +
+      ".TCharge\022\014\n\004name\030\002 \001(\t\022\025\n\rdiagnosisDate\030" +
+      "\003 \001(\t\022\023\n\013totalAmount\030\004 \001(\001\"\337\002\n\007TCharge\022\n" +
+      "\n\002id\030\001 \001(\003\022\017\n\007orderId\030\002 \001(\t\022\021\n\torderName" +
+      "\030\003 \001(\t\022\024\n\014retailAmount\030\004 \001(\001\022\030\n\020receivab" +
+      "leAmount\030\005 \001(\001\022\026\n\016discountAmount\030\006 \001(\001\022\025" +
+      "\n\rpaymentStatus\030\007 \001(\005\022\025\n\rpaymentSource\030\010" +
+      " \001(\005\022\023\n\013paymentDate\030\t \001(\t\022\021\n\torderType\030\n" +
+      " \001(\005\022\030\n\020outpatientNumber\030\013 \001(\t\022\017\n\007cashie" +
+      "r\030\014 \001(\t\022\016\n\006remark\030\r \001(\t\022\020\n\010discount\030\016 \001(" +
+      "\t\022\021\n\tpaymentId\030\017 \001(\t\022\022\n\ncreateTime\030\020 \001(\t" +
+      "\022\022\n\nupdateTime\030\021 \001(\t\"\241\001\n\023QueryTChargeReq" +
+      "uest\022\030\n\020outpatientNumber\030\001 \001(\t\022\014\n\004name\030\002" +
+      " \001(\t\022\r\n\005phone\030\003 \001(\t\022\021\n\tstartTime\030\004 \001(\t\022\017" +
+      "\n\007endTime\030\005 \001(\t\022\017\n\007pageNum\030\006 \001(\005\022\020\n\010page" +
+      "Size\030\007 \001(\005\022\014\n\004code\030\010 \001(\t\"9\n\021ListChargeRe" +
+      "quest\022$\n\005items\030\001 \003(\0132\025.data.medical.TCha" +
+      "rge\":\n\022ListChargeResponse\022$\n\005items\030\001 \003(\013" +
+      "2\025.data.medical.TCharge2\213\005\n\rChargeServic" +
+      "e\022X\n\nGetTCharge\022\037.data.medical.GetTCharg" +
+      "eRequest\032\025.data.medical.TCharge\"\022\202\323\344\223\002\014\022" +
+      "\n/v1/charge\022[\n\rCreateTCharge\022\025.data.medi" +
+      "cal.TCharge\032\034.data.medical.ChargeRespons" +
+      "e\"\025\202\323\344\223\002\017\"\n/v1/charge:\001*\022n\n\016PaymentTChar" +
+      "ge\022\037.data.medical.ListChargeRequest\032\034.da" +
+      "ta.medical.ChargeResponse\"\035\202\323\344\223\002\027\032\022/v1/c" +
+      "harge/payment:\001*\022s\n\020QueryTChargeInfo\022!.d" +
+      "ata.medical.QueryTChargeRequest\032 .data.m" +
+      "edical.ListChargeResponse\"\032\202\323\344\223\002\024\"\017/v1/c" +
+      "harge/list:\001*\022h\n\016RefundsTCharge\022\034.data.m" +
+      "edical.RefundsRequest\032\034.data.medical.Cha" +
+      "rgeResponse\"\032\202\323\344\223\002\024\022\022/v1/charge/refunds\022" +
+      "t\n\017PrintingTCharge\022$.data.medical.Printi" +
+      "ngTChargeRequest\032\036.data.medical.Printing" +
+      "Response\"\033\202\323\344\223\002\025\022\023/v1/charge/printingB>\n" +
+      "\014data.medicalB\006ChargeZ&gitlab.yzygs.com/" +
+      "physician/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -9344,38 +9902,44 @@ public final class Charge {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_GetTChargeRequest_descriptor,
         new java.lang.String[] { "OrderId", });
-    internal_static_data_medical_ChargeResponse_descriptor =
+    internal_static_data_medical_PrintingTChargeRequest_descriptor =
       getDescriptor().getMessageTypes().get(2);
+    internal_static_data_medical_PrintingTChargeRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_data_medical_PrintingTChargeRequest_descriptor,
+        new java.lang.String[] { "PaymentId", });
+    internal_static_data_medical_ChargeResponse_descriptor =
+      getDescriptor().getMessageTypes().get(3);
     internal_static_data_medical_ChargeResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_ChargeResponse_descriptor,
         new java.lang.String[] { "Result", });
     internal_static_data_medical_PrintingResponse_descriptor =
-      getDescriptor().getMessageTypes().get(3);
+      getDescriptor().getMessageTypes().get(4);
     internal_static_data_medical_PrintingResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_PrintingResponse_descriptor,
         new java.lang.String[] { "Charge", "Name", "DiagnosisDate", "TotalAmount", });
     internal_static_data_medical_TCharge_descriptor =
-      getDescriptor().getMessageTypes().get(4);
+      getDescriptor().getMessageTypes().get(5);
     internal_static_data_medical_TCharge_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_TCharge_descriptor,
         new java.lang.String[] { "Id", "OrderId", "OrderName", "RetailAmount", "ReceivableAmount", "DiscountAmount", "PaymentStatus", "PaymentSource", "PaymentDate", "OrderType", "OutpatientNumber", "Cashier", "Remark", "Discount", "PaymentId", "CreateTime", "UpdateTime", });
     internal_static_data_medical_QueryTChargeRequest_descriptor =
-      getDescriptor().getMessageTypes().get(5);
+      getDescriptor().getMessageTypes().get(6);
     internal_static_data_medical_QueryTChargeRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_QueryTChargeRequest_descriptor,
         new java.lang.String[] { "OutpatientNumber", "Name", "Phone", "StartTime", "EndTime", "PageNum", "PageSize", "Code", });
     internal_static_data_medical_ListChargeRequest_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(7);
     internal_static_data_medical_ListChargeRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_ListChargeRequest_descriptor,
         new java.lang.String[] { "Items", });
     internal_static_data_medical_ListChargeResponse_descriptor =
-      getDescriptor().getMessageTypes().get(7);
+      getDescriptor().getMessageTypes().get(8);
     internal_static_data_medical_ListChargeResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_ListChargeResponse_descriptor,
