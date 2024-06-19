@@ -41,6 +41,7 @@ message ListResponse {
 message AppointmentCheckIn {
   int64 id = 1;
   string appointment_id = 2; // 预约号
+  string patient_id = 19; // 患者id
   string patient_name = 3; // 患者信息
   int64 gender = 4; // 性别：1男 2女
   int64 age = 5; // 年龄
