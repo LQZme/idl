@@ -348,9 +348,9 @@
     "appointment_check_inUpdateStatusRequest": {
       "type": "object",
       "properties": {
-        "id": {
+        "appointment_id": {
           "type": "string",
-          "format": "int64"
+          "title": "预约号"
         },
         "appointment_status": {
           "type": "string",

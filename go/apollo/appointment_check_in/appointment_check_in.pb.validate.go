@@ -590,7 +590,7 @@ func (m *UpdateStatusRequest) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Id
+	// no validation rules for AppointmentId
 
 	// no validation rules for AppointmentStatus
 
