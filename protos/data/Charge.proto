@@ -9,34 +9,55 @@ import "google/api/annotations.proto";
 
 //收费管理
 service ChargeService {
-  //查询收费单/打印凭条
-  rpc GetTCharge(GetTChargeRequest) returns (ChargePrintingResponse) {
+  //通过orderId查询缴费单
+  rpc GetTCharge(GetTChargeRequest) returns (TCharge) {
     option (google.api.http) = {
-      get: "/v1/algo/record"
+      get: "/v1/charge"
     };
   };
   // 创建收费单
   rpc CreateTCharge(TCharge) returns (ChargeResponse) {
     option (google.api.http) = {
-      post: "/v1/algo/record"
+      post: "/v1/charge"
       body: "*"
     };
   };
-  // 批量更新收费单
-  rpc UpdateTCharge(ListChargeRequest) returns (ChargeResponse) {
+  // 批量缴费
+  rpc PaymentTCharge(ListChargeRequest) returns (ChargeResponse) {
     option (google.api.http) = {
-      put: "/v1/algo/record"
+      put: "/v1/charge/payment"
       body: "*"
     };
   };
-  // 分页查询算法记录
+  // 分页查询缴费单
   rpc QueryTChargeInfo(QueryTChargeRequest) returns (ListChargeResponse) {
     option (google.api.http) = {
-      post: "/v1/algo/record/list"
+      post: "/v1/charge/list"
       body: "*"
     };
   };
 
+  //取消/退费
+   rpc RefundsTCharge(RefundsRequest) returns (ChargeResponse){
+     option (google.api.http) = {
+       get: "/v1/charge/refunds"
+     };
+   }
+
+  //打印凭条
+  rpc PrintingTCharge(PrintingTChargeRequest) returns (PrintingResponse){
+    option (google.api.http) = {
+      get: "/v1/charge/printing"
+    };
+  }
+}
+
+
+message RefundsRequest{
+  //订单id
+  string orderId = 1;
+  //1取消 2退款
+  int32 type = 2;
 }
 
 
@@ -44,14 +65,20 @@ message GetTChargeRequest{
   string orderId = 1;
 }
 
-
-message GetTChargeByOidRequest{
-  string outpatientNumber = 1;
+message PrintingTChargeRequest{
+  string paymentId = 1;
 }
 
 
 message ChargeResponse{
   string result = 1;
+}
+
+message PrintingResponse{
+  TCharge charge = 1;
+  string name = 2;
+  string diagnosisDate = 3;
+  double totalAmount = 4;
 }
 
 message TCharge {
@@ -81,10 +108,14 @@ message TCharge {
   string cashier = 12;
   //备注
   string remark =13;
+  //折扣
+  string discount = 14;
+  //支付id
+  string paymentId = 15;
   //创建时间
-  string createTime = 14;
+  string createTime = 16;
   //更新时间
-  string updateTime = 15;
+  string updateTime = 17;
 
 }
 
@@ -110,15 +141,6 @@ message QueryTChargeRequest {
 message ListChargeRequest {
   //list
   repeated TCharge items =1 ;
-}
-
-
-message ChargePrintingResponse{
-
-  TCharge charge = 1;
-  string name = 2;
-  string diagnosisDate = 3;
-  double totalAmount = 4;
 }
 
 message ListChargeResponse {

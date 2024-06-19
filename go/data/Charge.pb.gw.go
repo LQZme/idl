@@ -101,7 +101,7 @@ func local_request_ChargeService_CreateTCharge_0(ctx context.Context, marshaler 
 
 }
 
-func request_ChargeService_UpdateTCharge_0(ctx context.Context, marshaler runtime.Marshaler, client ChargeServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func request_ChargeService_PaymentTCharge_0(ctx context.Context, marshaler runtime.Marshaler, client ChargeServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq ListChargeRequest
 	var metadata runtime.ServerMetadata
 
@@ -113,12 +113,12 @@ func request_ChargeService_UpdateTCharge_0(ctx context.Context, marshaler runtim
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
-	msg, err := client.UpdateTCharge(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
+	msg, err := client.PaymentTCharge(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
 	return msg, metadata, err
 
 }
 
-func local_request_ChargeService_UpdateTCharge_0(ctx context.Context, marshaler runtime.Marshaler, server ChargeServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func local_request_ChargeService_PaymentTCharge_0(ctx context.Context, marshaler runtime.Marshaler, server ChargeServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq ListChargeRequest
 	var metadata runtime.ServerMetadata
 
@@ -130,7 +130,7 @@ func local_request_ChargeService_UpdateTCharge_0(ctx context.Context, marshaler 
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
-	msg, err := server.UpdateTCharge(ctx, &protoReq)
+	msg, err := server.PaymentTCharge(ctx, &protoReq)
 	return msg, metadata, err
 
 }
@@ -169,6 +169,78 @@ func local_request_ChargeService_QueryTChargeInfo_0(ctx context.Context, marshal
 
 }
 
+var (
+	filter_ChargeService_RefundsTCharge_0 = &utilities.DoubleArray{Encoding: map[string]int{}, Base: []int(nil), Check: []int(nil)}
+)
+
+func request_ChargeService_RefundsTCharge_0(ctx context.Context, marshaler runtime.Marshaler, client ChargeServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq RefundsRequest
+	var metadata runtime.ServerMetadata
+
+	if err := req.ParseForm(); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	}
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_ChargeService_RefundsTCharge_0); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	}
+
+	msg, err := client.RefundsTCharge(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
+	return msg, metadata, err
+
+}
+
+func local_request_ChargeService_RefundsTCharge_0(ctx context.Context, marshaler runtime.Marshaler, server ChargeServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq RefundsRequest
+	var metadata runtime.ServerMetadata
+
+	if err := req.ParseForm(); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	}
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_ChargeService_RefundsTCharge_0); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	}
+
+	msg, err := server.RefundsTCharge(ctx, &protoReq)
+	return msg, metadata, err
+
+}
+
+var (
+	filter_ChargeService_PrintingTCharge_0 = &utilities.DoubleArray{Encoding: map[string]int{}, Base: []int(nil), Check: []int(nil)}
+)
+
+func request_ChargeService_PrintingTCharge_0(ctx context.Context, marshaler runtime.Marshaler, client ChargeServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq PrintingTChargeRequest
+	var metadata runtime.ServerMetadata
+
+	if err := req.ParseForm(); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	}
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_ChargeService_PrintingTCharge_0); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	}
+
+	msg, err := client.PrintingTCharge(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
+	return msg, metadata, err
+
+}
+
+func local_request_ChargeService_PrintingTCharge_0(ctx context.Context, marshaler runtime.Marshaler, server ChargeServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq PrintingTChargeRequest
+	var metadata runtime.ServerMetadata
+
+	if err := req.ParseForm(); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	}
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_ChargeService_PrintingTCharge_0); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	}
+
+	msg, err := server.PrintingTCharge(ctx, &protoReq)
+	return msg, metadata, err
+
+}
+
 // RegisterChargeServiceHandlerServer registers the http handlers for service ChargeService to "mux".
 // UnaryRPC     :call ChargeServiceServer directly.
 // StreamingRPC :currently unsupported pending https://github.com/grpc/grpc-go/issues/906.
@@ -183,7 +255,7 @@ func RegisterChargeServiceHandlerServer(ctx context.Context, mux *runtime.ServeM
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.ChargeService/GetTCharge", runtime.WithHTTPPathPattern("/v1/algo/record"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.ChargeService/GetTCharge", runtime.WithHTTPPathPattern("/v1/charge"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -208,7 +280,7 @@ func RegisterChargeServiceHandlerServer(ctx context.Context, mux *runtime.ServeM
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.ChargeService/CreateTCharge", runtime.WithHTTPPathPattern("/v1/algo/record"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.ChargeService/CreateTCharge", runtime.WithHTTPPathPattern("/v1/charge"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -225,7 +297,7 @@ func RegisterChargeServiceHandlerServer(ctx context.Context, mux *runtime.ServeM
 
 	})
 
-	mux.Handle("PUT", pattern_ChargeService_UpdateTCharge_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("PUT", pattern_ChargeService_PaymentTCharge_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -233,12 +305,12 @@ func RegisterChargeServiceHandlerServer(ctx context.Context, mux *runtime.ServeM
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.ChargeService/UpdateTCharge", runtime.WithHTTPPathPattern("/v1/algo/record"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.ChargeService/PaymentTCharge", runtime.WithHTTPPathPattern("/v1/charge/payment"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := local_request_ChargeService_UpdateTCharge_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		resp, md, err := local_request_ChargeService_PaymentTCharge_0(annotatedContext, inboundMarshaler, server, req, pathParams)
 		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
@@ -246,7 +318,7 @@ func RegisterChargeServiceHandlerServer(ctx context.Context, mux *runtime.ServeM
 			return
 		}
 
-		forward_ChargeService_UpdateTCharge_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_ChargeService_PaymentTCharge_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
@@ -258,7 +330,7 @@ func RegisterChargeServiceHandlerServer(ctx context.Context, mux *runtime.ServeM
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.ChargeService/QueryTChargeInfo", runtime.WithHTTPPathPattern("/v1/algo/record/list"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.ChargeService/QueryTChargeInfo", runtime.WithHTTPPathPattern("/v1/charge/list"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -272,6 +344,56 @@ func RegisterChargeServiceHandlerServer(ctx context.Context, mux *runtime.ServeM
 		}
 
 		forward_ChargeService_QueryTChargeInfo_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+
+	})
+
+	mux.Handle("GET", pattern_ChargeService_RefundsTCharge_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+		ctx, cancel := context.WithCancel(req.Context())
+		defer cancel()
+		var stream runtime.ServerTransportStream
+		ctx = grpc.NewContextWithServerTransportStream(ctx, &stream)
+		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
+		var err error
+		var annotatedContext context.Context
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.ChargeService/RefundsTCharge", runtime.WithHTTPPathPattern("/v1/charge/refunds"))
+		if err != nil {
+			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
+			return
+		}
+		resp, md, err := local_request_ChargeService_RefundsTCharge_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
+		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
+		if err != nil {
+			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
+			return
+		}
+
+		forward_ChargeService_RefundsTCharge_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+
+	})
+
+	mux.Handle("GET", pattern_ChargeService_PrintingTCharge_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+		ctx, cancel := context.WithCancel(req.Context())
+		defer cancel()
+		var stream runtime.ServerTransportStream
+		ctx = grpc.NewContextWithServerTransportStream(ctx, &stream)
+		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
+		var err error
+		var annotatedContext context.Context
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.ChargeService/PrintingTCharge", runtime.WithHTTPPathPattern("/v1/charge/printing"))
+		if err != nil {
+			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
+			return
+		}
+		resp, md, err := local_request_ChargeService_PrintingTCharge_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
+		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
+		if err != nil {
+			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
+			return
+		}
+
+		forward_ChargeService_PrintingTCharge_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
@@ -322,7 +444,7 @@ func RegisterChargeServiceHandlerClient(ctx context.Context, mux *runtime.ServeM
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.ChargeService/GetTCharge", runtime.WithHTTPPathPattern("/v1/algo/record"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.ChargeService/GetTCharge", runtime.WithHTTPPathPattern("/v1/charge"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -344,7 +466,7 @@ func RegisterChargeServiceHandlerClient(ctx context.Context, mux *runtime.ServeM
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.ChargeService/CreateTCharge", runtime.WithHTTPPathPattern("/v1/algo/record"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.ChargeService/CreateTCharge", runtime.WithHTTPPathPattern("/v1/charge"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -360,25 +482,25 @@ func RegisterChargeServiceHandlerClient(ctx context.Context, mux *runtime.ServeM
 
 	})
 
-	mux.Handle("PUT", pattern_ChargeService_UpdateTCharge_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("PUT", pattern_ChargeService_PaymentTCharge_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.ChargeService/UpdateTCharge", runtime.WithHTTPPathPattern("/v1/algo/record"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.ChargeService/PaymentTCharge", runtime.WithHTTPPathPattern("/v1/charge/payment"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := request_ChargeService_UpdateTCharge_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		resp, md, err := request_ChargeService_PaymentTCharge_0(annotatedContext, inboundMarshaler, client, req, pathParams)
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
 			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
 			return
 		}
 
-		forward_ChargeService_UpdateTCharge_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_ChargeService_PaymentTCharge_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
@@ -388,7 +510,7 @@ func RegisterChargeServiceHandlerClient(ctx context.Context, mux *runtime.ServeM
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.ChargeService/QueryTChargeInfo", runtime.WithHTTPPathPattern("/v1/algo/record/list"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.ChargeService/QueryTChargeInfo", runtime.WithHTTPPathPattern("/v1/charge/list"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -404,17 +526,65 @@ func RegisterChargeServiceHandlerClient(ctx context.Context, mux *runtime.ServeM
 
 	})
 
+	mux.Handle("GET", pattern_ChargeService_RefundsTCharge_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+		ctx, cancel := context.WithCancel(req.Context())
+		defer cancel()
+		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
+		var err error
+		var annotatedContext context.Context
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.ChargeService/RefundsTCharge", runtime.WithHTTPPathPattern("/v1/charge/refunds"))
+		if err != nil {
+			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
+			return
+		}
+		resp, md, err := request_ChargeService_RefundsTCharge_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
+		if err != nil {
+			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
+			return
+		}
+
+		forward_ChargeService_RefundsTCharge_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+
+	})
+
+	mux.Handle("GET", pattern_ChargeService_PrintingTCharge_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+		ctx, cancel := context.WithCancel(req.Context())
+		defer cancel()
+		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
+		var err error
+		var annotatedContext context.Context
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.ChargeService/PrintingTCharge", runtime.WithHTTPPathPattern("/v1/charge/printing"))
+		if err != nil {
+			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
+			return
+		}
+		resp, md, err := request_ChargeService_PrintingTCharge_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
+		if err != nil {
+			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
+			return
+		}
+
+		forward_ChargeService_PrintingTCharge_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+
+	})
+
 	return nil
 }
 
 var (
-	pattern_ChargeService_GetTCharge_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "algo", "record"}, ""))
+	pattern_ChargeService_GetTCharge_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "charge"}, ""))
 
-	pattern_ChargeService_CreateTCharge_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "algo", "record"}, ""))
+	pattern_ChargeService_CreateTCharge_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "charge"}, ""))
 
-	pattern_ChargeService_UpdateTCharge_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "algo", "record"}, ""))
+	pattern_ChargeService_PaymentTCharge_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "charge", "payment"}, ""))
 
-	pattern_ChargeService_QueryTChargeInfo_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"v1", "algo", "record", "list"}, ""))
+	pattern_ChargeService_QueryTChargeInfo_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "charge", "list"}, ""))
+
+	pattern_ChargeService_RefundsTCharge_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "charge", "refunds"}, ""))
+
+	pattern_ChargeService_PrintingTCharge_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "charge", "printing"}, ""))
 )
 
 var (
@@ -422,7 +592,11 @@ var (
 
 	forward_ChargeService_CreateTCharge_0 = runtime.ForwardResponseMessage
 
-	forward_ChargeService_UpdateTCharge_0 = runtime.ForwardResponseMessage
+	forward_ChargeService_PaymentTCharge_0 = runtime.ForwardResponseMessage
 
 	forward_ChargeService_QueryTChargeInfo_0 = runtime.ForwardResponseMessage
+
+	forward_ChargeService_RefundsTCharge_0 = runtime.ForwardResponseMessage
+
+	forward_ChargeService_PrintingTCharge_0 = runtime.ForwardResponseMessage
 )

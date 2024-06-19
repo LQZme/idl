@@ -4003,6 +4003,205 @@
 				]
 			}
 		},
+		"/v1/charge": {
+			"get": {
+				"operationId": "ChargeService_GetTCharge",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "orderId",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalTCharge"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "通过orderId查询缴费单",
+				"tags": [
+					"ChargeService"
+				]
+			},
+			"post": {
+				"operationId": "ChargeService_CreateTCharge",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalTCharge"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalChargeResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建收费单",
+				"tags": [
+					"ChargeService"
+				]
+			}
+		},
+		"/v1/charge/list": {
+			"post": {
+				"operationId": "ChargeService_QueryTChargeInfo",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalQueryTChargeRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalListChargeResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "分页查询缴费单",
+				"tags": [
+					"ChargeService"
+				]
+			}
+		},
+		"/v1/charge/payment": {
+			"put": {
+				"operationId": "ChargeService_PaymentTCharge",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalListChargeRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalChargeResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "批量缴费",
+				"tags": [
+					"ChargeService"
+				]
+			}
+		},
+		"/v1/charge/printing": {
+			"get": {
+				"operationId": "ChargeService_PrintingTCharge",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "paymentId",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalPrintingResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "打印凭条",
+				"tags": [
+					"ChargeService"
+				]
+			}
+		},
+		"/v1/charge/refunds": {
+			"get": {
+				"operationId": "ChargeService_RefundsTCharge",
+				"parameters": [
+					{
+						"description": "订单id",
+						"in": "query",
+						"name": "orderId",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "1取消 2退款",
+						"format": "int32",
+						"in": "query",
+						"name": "type",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalChargeResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "取消/退费",
+				"tags": [
+					"ChargeService"
+				]
+			}
+		},
 		"/v1/check_dict": {
 			"get": {
 				"operationId": "CheckDictService_List",
@@ -21063,24 +21262,6 @@
 			},
 			"type": "object"
 		},
-		"medicalChargePrintingResponse": {
-			"properties": {
-				"charge": {
-					"$ref": "#/definitions/medicalTCharge"
-				},
-				"diagnosisDate": {
-					"type": "string"
-				},
-				"name": {
-					"type": "string"
-				},
-				"totalAmount": {
-					"format": "double",
-					"type": "number"
-				}
-			},
-			"type": "object"
-		},
 		"medicalChargeResponse": {
 			"properties": {
 				"result": {
@@ -25053,6 +25234,24 @@
 			},
 			"type": "object"
 		},
+		"medicalPrintingResponse": {
+			"properties": {
+				"charge": {
+					"$ref": "#/definitions/medicalTCharge"
+				},
+				"diagnosisDate": {
+					"type": "string"
+				},
+				"name": {
+					"type": "string"
+				},
+				"totalAmount": {
+					"format": "double",
+					"type": "number"
+				}
+			},
+			"type": "object"
+		},
 		"medicalQueryTAlgoRecordRequest": {
 			"properties": {
 				"checkId": {
@@ -25800,6 +25999,10 @@
 					"title": "创建时间",
 					"type": "string"
 				},
+				"discount": {
+					"title": "折扣",
+					"type": "string"
+				},
 				"discountAmount": {
 					"format": "double",
 					"title": "折让金额",
@@ -25829,6 +26032,10 @@
 				},
 				"paymentDate": {
 					"title": "支付时间 yyyy-mm-dd hh:mm:ss",
+					"type": "string"
+				},
+				"paymentId": {
+					"title": "支付id",
 					"type": "string"
 				},
 				"paymentSource": {
@@ -35432,6 +35639,10 @@
 					"title": "创建人",
 					"type": "string"
 				},
+				"cure_minute": {
+					"title": "治疗分钟",
+					"type": "string"
+				},
 				"id": {
 					"format": "int64",
 					"type": "string"
@@ -35461,10 +35672,6 @@
 				"status": {
 					"format": "int64",
 					"title": "状态， 1启用  -1停用",
-					"type": "string"
-				},
-				"time_unit": {
-					"title": "时间单位",
 					"type": "string"
 				},
 				"update_time": {

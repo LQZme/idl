@@ -69,7 +69,7 @@ func (m *ServiceProject) validate(all bool) error {
 
 	// no validation rules for ServiceName
 
-	// no validation rules for TimeUnit
+	// no validation rules for CureMinute
 
 	// no validation rules for Price
 

@@ -35,6 +35,110 @@ var (
 	_ = sort.Sort
 )
 
+// Validate checks the field values on RefundsRequest with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *RefundsRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on RefundsRequest with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in RefundsRequestMultiError,
+// or nil if none found.
+func (m *RefundsRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *RefundsRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for OrderId
+
+	// no validation rules for Type
+
+	if len(errors) > 0 {
+		return RefundsRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// RefundsRequestMultiError is an error wrapping multiple validation errors
+// returned by RefundsRequest.ValidateAll() if the designated constraints
+// aren't met.
+type RefundsRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m RefundsRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m RefundsRequestMultiError) AllErrors() []error { return m }
+
+// RefundsRequestValidationError is the validation error returned by
+// RefundsRequest.Validate if the designated constraints aren't met.
+type RefundsRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e RefundsRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e RefundsRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e RefundsRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e RefundsRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e RefundsRequestValidationError) ErrorName() string { return "RefundsRequestValidationError" }
+
+// Error satisfies the builtin error interface
+func (e RefundsRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sRefundsRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = RefundsRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = RefundsRequestValidationError{}
+
 // Validate checks the field values on GetTChargeRequest with the rules defined
 // in the proto definition for this message. If any rules are violated, the
 // first error encountered is returned, or nil if there are no violations.
@@ -139,44 +243,44 @@ var _ interface {
 	ErrorName() string
 } = GetTChargeRequestValidationError{}
 
-// Validate checks the field values on GetTChargeByOidRequest with the rules
+// Validate checks the field values on PrintingTChargeRequest with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
-func (m *GetTChargeByOidRequest) Validate() error {
+func (m *PrintingTChargeRequest) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on GetTChargeByOidRequest with the rules
+// ValidateAll checks the field values on PrintingTChargeRequest with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the result is a list of violation errors wrapped in
-// GetTChargeByOidRequestMultiError, or nil if none found.
-func (m *GetTChargeByOidRequest) ValidateAll() error {
+// PrintingTChargeRequestMultiError, or nil if none found.
+func (m *PrintingTChargeRequest) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *GetTChargeByOidRequest) validate(all bool) error {
+func (m *PrintingTChargeRequest) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
 
 	var errors []error
 
-	// no validation rules for OutpatientNumber
+	// no validation rules for PaymentId
 
 	if len(errors) > 0 {
-		return GetTChargeByOidRequestMultiError(errors)
+		return PrintingTChargeRequestMultiError(errors)
 	}
 
 	return nil
 }
 
-// GetTChargeByOidRequestMultiError is an error wrapping multiple validation
-// errors returned by GetTChargeByOidRequest.ValidateAll() if the designated
+// PrintingTChargeRequestMultiError is an error wrapping multiple validation
+// errors returned by PrintingTChargeRequest.ValidateAll() if the designated
 // constraints aren't met.
-type GetTChargeByOidRequestMultiError []error
+type PrintingTChargeRequestMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m GetTChargeByOidRequestMultiError) Error() string {
+func (m PrintingTChargeRequestMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -185,11 +289,11 @@ func (m GetTChargeByOidRequestMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m GetTChargeByOidRequestMultiError) AllErrors() []error { return m }
+func (m PrintingTChargeRequestMultiError) AllErrors() []error { return m }
 
-// GetTChargeByOidRequestValidationError is the validation error returned by
-// GetTChargeByOidRequest.Validate if the designated constraints aren't met.
-type GetTChargeByOidRequestValidationError struct {
+// PrintingTChargeRequestValidationError is the validation error returned by
+// PrintingTChargeRequest.Validate if the designated constraints aren't met.
+type PrintingTChargeRequestValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -197,24 +301,24 @@ type GetTChargeByOidRequestValidationError struct {
 }
 
 // Field function returns field value.
-func (e GetTChargeByOidRequestValidationError) Field() string { return e.field }
+func (e PrintingTChargeRequestValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e GetTChargeByOidRequestValidationError) Reason() string { return e.reason }
+func (e PrintingTChargeRequestValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e GetTChargeByOidRequestValidationError) Cause() error { return e.cause }
+func (e PrintingTChargeRequestValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e GetTChargeByOidRequestValidationError) Key() bool { return e.key }
+func (e PrintingTChargeRequestValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e GetTChargeByOidRequestValidationError) ErrorName() string {
-	return "GetTChargeByOidRequestValidationError"
+func (e PrintingTChargeRequestValidationError) ErrorName() string {
+	return "PrintingTChargeRequestValidationError"
 }
 
 // Error satisfies the builtin error interface
-func (e GetTChargeByOidRequestValidationError) Error() string {
+func (e PrintingTChargeRequestValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -226,14 +330,14 @@ func (e GetTChargeByOidRequestValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sGetTChargeByOidRequest.%s: %s%s",
+		"invalid %sPrintingTChargeRequest.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = GetTChargeByOidRequestValidationError{}
+var _ error = PrintingTChargeRequestValidationError{}
 
 var _ interface {
 	Field() string
@@ -241,7 +345,7 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = GetTChargeByOidRequestValidationError{}
+} = PrintingTChargeRequestValidationError{}
 
 // Validate checks the field values on ChargeResponse with the rules defined in
 // the proto definition for this message. If any rules are violated, the first
@@ -345,6 +449,141 @@ var _ interface {
 	ErrorName() string
 } = ChargeResponseValidationError{}
 
+// Validate checks the field values on PrintingResponse with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *PrintingResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on PrintingResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// PrintingResponseMultiError, or nil if none found.
+func (m *PrintingResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *PrintingResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	if all {
+		switch v := interface{}(m.GetCharge()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, PrintingResponseValidationError{
+					field:  "Charge",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, PrintingResponseValidationError{
+					field:  "Charge",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetCharge()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return PrintingResponseValidationError{
+				field:  "Charge",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
+
+	// no validation rules for Name
+
+	// no validation rules for DiagnosisDate
+
+	// no validation rules for TotalAmount
+
+	if len(errors) > 0 {
+		return PrintingResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// PrintingResponseMultiError is an error wrapping multiple validation errors
+// returned by PrintingResponse.ValidateAll() if the designated constraints
+// aren't met.
+type PrintingResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m PrintingResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m PrintingResponseMultiError) AllErrors() []error { return m }
+
+// PrintingResponseValidationError is the validation error returned by
+// PrintingResponse.Validate if the designated constraints aren't met.
+type PrintingResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e PrintingResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e PrintingResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e PrintingResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e PrintingResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e PrintingResponseValidationError) ErrorName() string { return "PrintingResponseValidationError" }
+
+// Error satisfies the builtin error interface
+func (e PrintingResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sPrintingResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = PrintingResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = PrintingResponseValidationError{}
+
 // Validate checks the field values on TCharge with the rules defined in the
 // proto definition for this message. If any rules are violated, the first
 // error encountered is returned, or nil if there are no violations.
@@ -391,6 +630,10 @@ func (m *TCharge) validate(all bool) error {
 	// no validation rules for Cashier
 
 	// no validation rules for Remark
+
+	// no validation rules for Discount
+
+	// no validation rules for PaymentId
 
 	// no validation rules for CreateTime
 
@@ -726,143 +969,6 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = ListChargeRequestValidationError{}
-
-// Validate checks the field values on ChargePrintingResponse with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *ChargePrintingResponse) Validate() error {
-	return m.validate(false)
-}
-
-// ValidateAll checks the field values on ChargePrintingResponse with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the result is a list of violation errors wrapped in
-// ChargePrintingResponseMultiError, or nil if none found.
-func (m *ChargePrintingResponse) ValidateAll() error {
-	return m.validate(true)
-}
-
-func (m *ChargePrintingResponse) validate(all bool) error {
-	if m == nil {
-		return nil
-	}
-
-	var errors []error
-
-	if all {
-		switch v := interface{}(m.GetCharge()).(type) {
-		case interface{ ValidateAll() error }:
-			if err := v.ValidateAll(); err != nil {
-				errors = append(errors, ChargePrintingResponseValidationError{
-					field:  "Charge",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
-			}
-		case interface{ Validate() error }:
-			if err := v.Validate(); err != nil {
-				errors = append(errors, ChargePrintingResponseValidationError{
-					field:  "Charge",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
-			}
-		}
-	} else if v, ok := interface{}(m.GetCharge()).(interface{ Validate() error }); ok {
-		if err := v.Validate(); err != nil {
-			return ChargePrintingResponseValidationError{
-				field:  "Charge",
-				reason: "embedded message failed validation",
-				cause:  err,
-			}
-		}
-	}
-
-	// no validation rules for Name
-
-	// no validation rules for DiagnosisDate
-
-	// no validation rules for TotalAmount
-
-	if len(errors) > 0 {
-		return ChargePrintingResponseMultiError(errors)
-	}
-
-	return nil
-}
-
-// ChargePrintingResponseMultiError is an error wrapping multiple validation
-// errors returned by ChargePrintingResponse.ValidateAll() if the designated
-// constraints aren't met.
-type ChargePrintingResponseMultiError []error
-
-// Error returns a concatenation of all the error messages it wraps.
-func (m ChargePrintingResponseMultiError) Error() string {
-	var msgs []string
-	for _, err := range m {
-		msgs = append(msgs, err.Error())
-	}
-	return strings.Join(msgs, "; ")
-}
-
-// AllErrors returns a list of validation violation errors.
-func (m ChargePrintingResponseMultiError) AllErrors() []error { return m }
-
-// ChargePrintingResponseValidationError is the validation error returned by
-// ChargePrintingResponse.Validate if the designated constraints aren't met.
-type ChargePrintingResponseValidationError struct {
-	field  string
-	reason string
-	cause  error
-	key    bool
-}
-
-// Field function returns field value.
-func (e ChargePrintingResponseValidationError) Field() string { return e.field }
-
-// Reason function returns reason value.
-func (e ChargePrintingResponseValidationError) Reason() string { return e.reason }
-
-// Cause function returns cause value.
-func (e ChargePrintingResponseValidationError) Cause() error { return e.cause }
-
-// Key function returns key value.
-func (e ChargePrintingResponseValidationError) Key() bool { return e.key }
-
-// ErrorName returns error name.
-func (e ChargePrintingResponseValidationError) ErrorName() string {
-	return "ChargePrintingResponseValidationError"
-}
-
-// Error satisfies the builtin error interface
-func (e ChargePrintingResponseValidationError) Error() string {
-	cause := ""
-	if e.cause != nil {
-		cause = fmt.Sprintf(" | caused by: %v", e.cause)
-	}
-
-	key := ""
-	if e.key {
-		key = "key for "
-	}
-
-	return fmt.Sprintf(
-		"invalid %sChargePrintingResponse.%s: %s%s",
-		key,
-		e.field,
-		e.reason,
-		cause)
-}
-
-var _ error = ChargePrintingResponseValidationError{}
-
-var _ interface {
-	Field() string
-	Reason() string
-	Key() bool
-	Cause() error
-	ErrorName() string
-} = ChargePrintingResponseValidationError{}
 
 // Validate checks the field values on ListChargeResponse with the rules
 // defined in the proto definition for this message. If any rules are
