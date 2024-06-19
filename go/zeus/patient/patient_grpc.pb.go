@@ -29,8 +29,8 @@ type PatientServiceClient interface {
 	OutpatientMedicalRecordList(ctx context.Context, in *OutpatientMedicalRecordListRequest, opts ...grpc.CallOption) (*OutpatientMedicalRecordListResponse, error)
 	// 获取患者门诊病历详情
 	OutpatientMedicalRecordInfo(ctx context.Context, in *OutpatientMedicalRecordInfoRequest, opts ...grpc.CallOption) (*OutpatientMedicalRecord, error)
-	// 添加患者基本信息数据
-	CreatePatientInfo(ctx context.Context, in *data.CreateTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*data.CreateTMedicalRecordUserInfoResponse, error)
+	// 新建患者档案
+	CreatePatientArchives(ctx context.Context, in *data.CreateTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*data.CreateTMedicalRecordUserInfoResponse, error)
 }
 
 type patientServiceClient struct {
@@ -68,9 +68,9 @@ func (c *patientServiceClient) OutpatientMedicalRecordInfo(ctx context.Context, 
 	return out, nil
 }
 
-func (c *patientServiceClient) CreatePatientInfo(ctx context.Context, in *data.CreateTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*data.CreateTMedicalRecordUserInfoResponse, error) {
+func (c *patientServiceClient) CreatePatientArchives(ctx context.Context, in *data.CreateTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*data.CreateTMedicalRecordUserInfoResponse, error) {
 	out := new(data.CreateTMedicalRecordUserInfoResponse)
-	err := c.cc.Invoke(ctx, "/zeus.patient.PatientService/CreatePatientInfo", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/zeus.patient.PatientService/CreatePatientArchives", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -87,8 +87,8 @@ type PatientServiceServer interface {
 	OutpatientMedicalRecordList(context.Context, *OutpatientMedicalRecordListRequest) (*OutpatientMedicalRecordListResponse, error)
 	// 获取患者门诊病历详情
 	OutpatientMedicalRecordInfo(context.Context, *OutpatientMedicalRecordInfoRequest) (*OutpatientMedicalRecord, error)
-	// 添加患者基本信息数据
-	CreatePatientInfo(context.Context, *data.CreateTMedicalRecordUserInfoRequest) (*data.CreateTMedicalRecordUserInfoResponse, error)
+	// 新建患者档案
+	CreatePatientArchives(context.Context, *data.CreateTMedicalRecordUserInfoRequest) (*data.CreateTMedicalRecordUserInfoResponse, error)
 	mustEmbedUnimplementedPatientServiceServer()
 }
 
@@ -105,8 +105,8 @@ func (UnimplementedPatientServiceServer) OutpatientMedicalRecordList(context.Con
 func (UnimplementedPatientServiceServer) OutpatientMedicalRecordInfo(context.Context, *OutpatientMedicalRecordInfoRequest) (*OutpatientMedicalRecord, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method OutpatientMedicalRecordInfo not implemented")
 }
-func (UnimplementedPatientServiceServer) CreatePatientInfo(context.Context, *data.CreateTMedicalRecordUserInfoRequest) (*data.CreateTMedicalRecordUserInfoResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method CreatePatientInfo not implemented")
+func (UnimplementedPatientServiceServer) CreatePatientArchives(context.Context, *data.CreateTMedicalRecordUserInfoRequest) (*data.CreateTMedicalRecordUserInfoResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CreatePatientArchives not implemented")
 }
 func (UnimplementedPatientServiceServer) mustEmbedUnimplementedPatientServiceServer() {}
 
@@ -175,20 +175,20 @@ func _PatientService_OutpatientMedicalRecordInfo_Handler(srv interface{}, ctx co
 	return interceptor(ctx, in, info, handler)
 }
 
-func _PatientService_CreatePatientInfo_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _PatientService_CreatePatientArchives_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(data.CreateTMedicalRecordUserInfoRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(PatientServiceServer).CreatePatientInfo(ctx, in)
+		return srv.(PatientServiceServer).CreatePatientArchives(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/zeus.patient.PatientService/CreatePatientInfo",
+		FullMethod: "/zeus.patient.PatientService/CreatePatientArchives",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(PatientServiceServer).CreatePatientInfo(ctx, req.(*data.CreateTMedicalRecordUserInfoRequest))
+		return srv.(PatientServiceServer).CreatePatientArchives(ctx, req.(*data.CreateTMedicalRecordUserInfoRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -213,8 +213,8 @@ var PatientService_ServiceDesc = grpc.ServiceDesc{
 			Handler:    _PatientService_OutpatientMedicalRecordInfo_Handler,
 		},
 		{
-			MethodName: "CreatePatientInfo",
-			Handler:    _PatientService_CreatePatientInfo_Handler,
+			MethodName: "CreatePatientArchives",
+			Handler:    _PatientService_CreatePatientArchives_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

@@ -12296,9 +12296,9 @@
 				]
 			}
 		},
-		"/v1/patient/create/patient_info": {
+		"/v1/patient/archives/creat": {
 			"post": {
-				"operationId": "PatientService_CreatePatientInfo",
+				"operationId": "PatientService_CreatePatientArchives",
 				"parameters": [
 					{
 						"in": "body",
@@ -12323,7 +12323,7 @@
 						}
 					}
 				},
-				"summary": "添加患者基本信息数据",
+				"summary": "新建患者档案",
 				"tags": [
 					"PatientService"
 				]

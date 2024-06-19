@@ -102,10 +102,10 @@
         ]
       }
     },
-    "/v1/patient/create/patient_info": {
+    "/v1/patient/archives/creat": {
       "post": {
-        "summary": "添加患者基本信息数据",
-        "operationId": "PatientService_CreatePatientInfo",
+        "summary": "新建患者档案",
+        "operationId": "PatientService_CreatePatientArchives",
         "responses": {
           "200": {
             "description": "A successful response.",

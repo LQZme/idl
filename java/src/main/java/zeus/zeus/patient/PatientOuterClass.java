@@ -19140,7 +19140,7 @@ public final class PatientOuterClass {
       "name\030& \001(\t\022\033\n\023tmc_use_method_name\030\' \001(\t\"" +
       "a\n\024MedicalRecordInspect\0229\n\014inspect_info\030" +
       "\001 \001(\0132#.data.medical.TMedicalRecordInspe" +
-      "ct\022\016\n\006status\030\002 \001(\0032\241\005\n\016PatientService\022l\n" +
+      "ct\022\016\n\006status\030\002 \001(\0032\240\005\n\016PatientService\022l\n" +
       "\013PatientList\022 .zeus.patient.PatientListR" +
       "equest\032!.zeus.patient.PatientListRespons" +
       "e\"\030\202\323\344\223\002\022\022\020/v1/patient/list\022\266\001\n\033Outpatie" +
@@ -19153,13 +19153,13 @@ public final class PatientOuterClass {
       "ordInfoRequest\032%.zeus.patient.Outpatient" +
       "MedicalRecord\"F\202\323\344\223\002@\022>/v1/outpatient/me" +
       "dical_record/{patient_id}/{medical_recor" +
-      "d_id}\022\246\001\n\021CreatePatientInfo\0221.data.medic" +
-      "al.CreateTMedicalRecordUserInfoRequest\0322" +
-      ".data.medical.CreateTMedicalRecordUserIn" +
-      "foResponse\"*\202\323\344\223\002$\"\037/v1/patient/create/p" +
-      "atient_info:\001*BQ\n\014zeus.patientB\021PatientO" +
-      "uterClassZ.gitlab.yzygs.com/physician/id" +
-      "l/go/zeus/patientb\006proto3"
+      "d_id}\022\245\001\n\025CreatePatientArchives\0221.data.m" +
+      "edical.CreateTMedicalRecordUserInfoReque" +
+      "st\0322.data.medical.CreateTMedicalRecordUs" +
+      "erInfoResponse\"%\202\323\344\223\002\037\"\032/v1/patient/arch" +
+      "ives/creat:\001*BQ\n\014zeus.patientB\021PatientOu" +
+      "terClassZ.gitlab.yzygs.com/physician/idl" +
+      "/go/zeus/patientb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
