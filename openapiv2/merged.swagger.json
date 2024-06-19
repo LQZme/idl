@@ -702,6 +702,38 @@
 				]
 			}
 		},
+		"/infrared-check/clinicCheck/refundCheck": {
+			"get": {
+				"operationId": "CheckService_RefundCheck",
+				"parameters": [
+					{
+						"description": "检查id",
+						"in": "query",
+						"name": "checkId",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceRefundCheckResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "判断检查是否符合退款条件",
+				"tags": [
+					"CheckService"
+				]
+			}
+		},
 		"/infrared-check/deviceCheck/createRecord": {
 			"post": {
 				"operationId": "CheckService_CreateDeviceCheckRecord",
@@ -18199,6 +18231,15 @@
 				}
 			},
 			"title": "红外图像上传返回参数",
+			"type": "object"
+		},
+		"deviceRefundCheckResponse": {
+			"properties": {
+				"result": {
+					"format": "int32",
+					"type": "integer"
+				}
+			},
 			"type": "object"
 		},
 		"deviceSnCodesQueryRequest": {
