@@ -138,6 +138,43 @@
       }
     },
     "/v1/system_rbac/resource/{code}": {
+      "get": {
+        "summary": "GetResource 获取资源详情",
+        "operationId": "SystemRBACService_GetResource",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/apollosystem_rbacResource"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "code",
+            "description": "资源code",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "org_code",
+            "description": "资源所属机构。目前非必填，默认为全局机构",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "SystemRBACService"
+        ]
+      },
       "delete": {
         "summary": "DeleteResources 删除资源",
         "operationId": "SystemRBACService_DeleteResources",
