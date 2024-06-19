@@ -8,7 +8,7 @@ option java_outer_classname = "AppointmentCheckInOuterClass";
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
 import "apollo/appointment_check_in/appointment_check_in.proto";
-import "apollo/patient/patient.proto";
+import "apollo/medical_record/medical_record.proto";
 
 service AppointmentCheckInService {
   // 查询预约列表
@@ -34,7 +34,7 @@ service AppointmentCheckInService {
   };
 
   // 修改预约的状态
-  rpc UpdateStatus(apollo.appointment_check_in.UpdateStatusRequest) returns(google.protobuf.Empty) {
+  rpc UpdateStatus(apollo.appointment_check_in.UpdateStatusRequest) returns(apollo.medical_record.MedicalRecord) {
     option (google.api.http) = {
       put: "/v1/appointment_check_in"
       body: "*"
