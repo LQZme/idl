@@ -294,6 +294,37 @@ public final class OrderServiceGrpc {
     return getInvalidMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloOrderService.OrderCheckRequest,
+      thallo.ThalloOrderService.OrderCheckResponse> getOrderCheckMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "OrderCheck",
+      requestType = thallo.ThalloOrderService.OrderCheckRequest.class,
+      responseType = thallo.ThalloOrderService.OrderCheckResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<thallo.ThalloOrderService.OrderCheckRequest,
+      thallo.ThalloOrderService.OrderCheckResponse> getOrderCheckMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloOrderService.OrderCheckRequest, thallo.ThalloOrderService.OrderCheckResponse> getOrderCheckMethod;
+    if ((getOrderCheckMethod = OrderServiceGrpc.getOrderCheckMethod) == null) {
+      synchronized (OrderServiceGrpc.class) {
+        if ((getOrderCheckMethod = OrderServiceGrpc.getOrderCheckMethod) == null) {
+          OrderServiceGrpc.getOrderCheckMethod = getOrderCheckMethod =
+              io.grpc.MethodDescriptor.<thallo.ThalloOrderService.OrderCheckRequest, thallo.ThalloOrderService.OrderCheckResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "OrderCheck"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloOrderService.OrderCheckRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloOrderService.OrderCheckResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new OrderServiceMethodDescriptorSupplier("OrderCheck"))
+              .build();
+        }
+      }
+    }
+    return getOrderCheckMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -432,6 +463,16 @@ public final class OrderServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getInvalidMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 外治订单下是否存在执行中(及已完成)项目
+     * </pre>
+     */
+    public void orderCheck(thallo.ThalloOrderService.OrderCheckRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloOrderService.OrderCheckResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getOrderCheckMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -497,6 +538,13 @@ public final class OrderServiceGrpc {
                 thallo.ThalloOrderService.InvalidRequest,
                 com.google.protobuf.Empty>(
                   this, METHODID_INVALID)))
+          .addMethod(
+            getOrderCheckMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                thallo.ThalloOrderService.OrderCheckRequest,
+                thallo.ThalloOrderService.OrderCheckResponse>(
+                  this, METHODID_ORDER_CHECK)))
           .build();
     }
   }
@@ -613,6 +661,17 @@ public final class OrderServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getInvalidMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 外治订单下是否存在执行中(及已完成)项目
+     * </pre>
+     */
+    public void orderCheck(thallo.ThalloOrderService.OrderCheckRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloOrderService.OrderCheckResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getOrderCheckMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -717,6 +776,16 @@ public final class OrderServiceGrpc {
     public com.google.protobuf.Empty invalid(thallo.ThalloOrderService.InvalidRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getInvalidMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 外治订单下是否存在执行中(及已完成)项目
+     * </pre>
+     */
+    public thallo.ThalloOrderService.OrderCheckResponse orderCheck(thallo.ThalloOrderService.OrderCheckRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getOrderCheckMethod(), getCallOptions(), request);
     }
   }
 
@@ -832,6 +901,17 @@ public final class OrderServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getInvalidMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 外治订单下是否存在执行中(及已完成)项目
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloOrderService.OrderCheckResponse> orderCheck(
+        thallo.ThalloOrderService.OrderCheckRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getOrderCheckMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_CREATE = 0;
@@ -843,6 +923,7 @@ public final class OrderServiceGrpc {
   private static final int METHODID_PRINT_SITUATION = 6;
   private static final int METHODID_GET_EXEC_RECORD = 7;
   private static final int METHODID_INVALID = 8;
+  private static final int METHODID_ORDER_CHECK = 9;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -896,6 +977,10 @@ public final class OrderServiceGrpc {
         case METHODID_INVALID:
           serviceImpl.invalid((thallo.ThalloOrderService.InvalidRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
+        case METHODID_ORDER_CHECK:
+          serviceImpl.orderCheck((thallo.ThalloOrderService.OrderCheckRequest) request,
+              (io.grpc.stub.StreamObserver<thallo.ThalloOrderService.OrderCheckResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -967,6 +1052,7 @@ public final class OrderServiceGrpc {
               .addMethod(getPrintSituationMethod())
               .addMethod(getGetExecRecordMethod())
               .addMethod(getInvalidMethod())
+              .addMethod(getOrderCheckMethod())
               .build();
         }
       }

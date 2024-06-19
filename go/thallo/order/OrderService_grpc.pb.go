@@ -41,6 +41,8 @@ type OrderServiceClient interface {
 	GetExecRecord(ctx context.Context, in *GetExecRecordRequest, opts ...grpc.CallOption) (*GetExecRecordResponse, error)
 	// 作废
 	Invalid(ctx context.Context, in *InvalidRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 外治订单下是否存在执行中(及已完成)项目
+	OrderCheck(ctx context.Context, in *OrderCheckRequest, opts ...grpc.CallOption) (*OrderCheckResponse, error)
 }
 
 type orderServiceClient struct {
@@ -132,6 +134,15 @@ func (c *orderServiceClient) Invalid(ctx context.Context, in *InvalidRequest, op
 	return out, nil
 }
 
+func (c *orderServiceClient) OrderCheck(ctx context.Context, in *OrderCheckRequest, opts ...grpc.CallOption) (*OrderCheckResponse, error) {
+	out := new(OrderCheckResponse)
+	err := c.cc.Invoke(ctx, "/thallo.OrderService/OrderCheck", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // OrderServiceServer is the server API for OrderService service.
 // All implementations must embed UnimplementedOrderServiceServer
 // for forward compatibility
@@ -154,6 +165,8 @@ type OrderServiceServer interface {
 	GetExecRecord(context.Context, *GetExecRecordRequest) (*GetExecRecordResponse, error)
 	// 作废
 	Invalid(context.Context, *InvalidRequest) (*emptypb.Empty, error)
+	// 外治订单下是否存在执行中(及已完成)项目
+	OrderCheck(context.Context, *OrderCheckRequest) (*OrderCheckResponse, error)
 	mustEmbedUnimplementedOrderServiceServer()
 }
 
@@ -187,6 +200,9 @@ func (UnimplementedOrderServiceServer) GetExecRecord(context.Context, *GetExecRe
 }
 func (UnimplementedOrderServiceServer) Invalid(context.Context, *InvalidRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Invalid not implemented")
+}
+func (UnimplementedOrderServiceServer) OrderCheck(context.Context, *OrderCheckRequest) (*OrderCheckResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method OrderCheck not implemented")
 }
 func (UnimplementedOrderServiceServer) mustEmbedUnimplementedOrderServiceServer() {}
 
@@ -363,6 +379,24 @@ func _OrderService_Invalid_Handler(srv interface{}, ctx context.Context, dec fun
 	return interceptor(ctx, in, info, handler)
 }
 
+func _OrderService_OrderCheck_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(OrderCheckRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OrderServiceServer).OrderCheck(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.OrderService/OrderCheck",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OrderServiceServer).OrderCheck(ctx, req.(*OrderCheckRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // OrderService_ServiceDesc is the grpc.ServiceDesc for OrderService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -405,6 +439,10 @@ var OrderService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "Invalid",
 			Handler:    _OrderService_Invalid_Handler,
+		},
+		{
+			MethodName: "OrderCheck",
+			Handler:    _OrderService_OrderCheck_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
