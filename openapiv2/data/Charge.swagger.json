@@ -253,7 +253,40 @@
             "type": "object",
             "$ref": "#/definitions/medicalTCharge"
           },
-          "title": "list"
+          "title": "缴费列表"
+        },
+        "outpatientItems": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalOutpatientItem"
+          },
+          "title": "就诊列表"
+        }
+      }
+    },
+    "medicalOutpatientItem": {
+      "type": "object",
+      "properties": {
+        "outpatientNumber": {
+          "type": "string",
+          "title": "就诊号"
+        },
+        "name": {
+          "type": "string",
+          "title": "姓名"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        },
+        "departmentName": {
+          "type": "string",
+          "title": "就诊科室"
+        },
+        "doctor": {
+          "type": "string",
+          "title": "就诊医生"
         }
       }
     },

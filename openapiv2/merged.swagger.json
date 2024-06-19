@@ -25078,7 +25078,15 @@
 						"$ref": "#/definitions/medicalTCharge",
 						"type": "object"
 					},
-					"title": "list",
+					"title": "缴费列表",
+					"type": "array"
+				},
+				"outpatientItems": {
+					"items": {
+						"$ref": "#/definitions/medicalOutpatientItem",
+						"type": "object"
+					},
+					"title": "就诊列表",
 					"type": "array"
 				}
 			},
@@ -25367,6 +25375,31 @@
 			"properties": {
 				"patient": {
 					"$ref": "#/definitions/medicalTMedicalRecordOutpatient"
+				}
+			},
+			"type": "object"
+		},
+		"medicalOutpatientItem": {
+			"properties": {
+				"departmentName": {
+					"title": "就诊科室",
+					"type": "string"
+				},
+				"doctor": {
+					"title": "就诊医生",
+					"type": "string"
+				},
+				"name": {
+					"title": "姓名",
+					"type": "string"
+				},
+				"outpatientNumber": {
+					"title": "就诊号",
+					"type": "string"
+				},
+				"phone": {
+					"title": "手机号",
+					"type": "string"
 				}
 			},
 			"type": "object"
