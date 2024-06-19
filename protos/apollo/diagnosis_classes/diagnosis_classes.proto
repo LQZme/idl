@@ -1,0 +1,95 @@
+syntax = "proto3";
+
+package apollo.diagnosis_classes;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/diagnosis_classes";
+option java_package = "apollo.diagnosis_classes";
+option java_outer_classname = "DiagnosisClassesOuterClass";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+service DiagnosisClassesService {
+
+  // 获取班次列表
+  rpc List(ListClassesRequest) returns(ListClassesResponse) {
+    option (google.api.http) = {
+      get: "/v1/diagnosis_classes/list"
+    };
+  };
+  // 班次 启用、停用
+  rpc ChangeClassesStatus(ChangeClassesStatusRequest) returns(google.protobuf.Empty){
+    option (google.api.http) = {
+      put: "/v1/diagnosis_classes/classes_status/change"
+      body: "*"
+    };
+  };
+
+  // 班次 引用状态批量修改
+  rpc BathChangeReferenceStatus(batchChangeReferenceStatusRequest) returns(google.protobuf.Empty){
+    option (google.api.http) = {
+      put: "/v1/diagnosis_classes/reference_status/bath_change"
+      body: "*"
+    };
+  };
+
+  // 创建 班次
+  rpc Create(DiagnosisClassesInfo) returns(DiagnosisClassesInfo) {
+    option (google.api.http) = {
+      post: "/v1/diagnosis_classes/create"
+      body: "*"
+    };
+  };
+  // 更新 班次
+  rpc Update(DiagnosisClassesInfo) returns(DiagnosisClassesInfo) {
+    option (google.api.http) = {
+      put: "/v1/diagnosis_classes/update"
+      body: "*"
+    };
+  };
+}
+
+
+
+// 诊断班次表
+message DiagnosisClassesInfo {
+  int64 id = 1; // 主键
+  string classes_code = 2; //  班次code
+  string classes_name = 3; //  班次名称
+  string work_begin_time = 4; // 工作开始时间
+  string work_end_time = 5; // 工作截止时间
+  string rest_begin_time = 6; // 休息开始时间
+  string rest_end_time = 7; // 休息截止时间
+  int32 diagnosis_cost = 8; // 单时间段诊断时间
+  int32 diagnosis_nums = 9; // 单时间段诊断人数
+  int32 classes_status = 10; // 班次状态 （1:启用；2:停用）
+  int32 reference_status = 11; // 引用状态 （1:引用；2:未引用）
+  string mechanism_code = 12; // 机构code
+  string creator = 13; // 操作人
+  string create_time = 14; // 创建时间
+  string updater = 15; // 修改人
+  string update_time = 16; // 更新时间
+}
+
+message ListClassesRequest{
+  string room_name = 1; // 诊室名称
+  int32 room_status = 2; // 诊室状态 （1:启用；2:停用）
+  string mechanism_code = 3; // 机构code
+  int64 page = 4;
+  int64 page_size = 5;
+}
+message ListClassesResponse{
+  int64 total = 1;
+  repeated DiagnosisClassesInfo items = 2; //班次列表
+}
+
+message ChangeClassesStatusRequest{
+  int64 id = 1; // 主键
+  int64 room_status = 2; // 班次状态 （1:启用；2:停用）
+  string updater = 3; //更新人
+}
+
+message batchChangeReferenceStatusRequest{
+  repeated int64 ids = 1; // 主键
+  int64 reference_status = 2; // 班次状态 （1:启用；2:停用）
+  string updater = 3; //更新人
+}
