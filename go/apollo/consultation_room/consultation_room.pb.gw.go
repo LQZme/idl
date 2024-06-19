@@ -233,7 +233,7 @@ func RegisterConsultationRoomServiceHandlerServer(ctx context.Context, mux *runt
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.consultation_room.ConsultationRoomService/Create", runtime.WithHTTPPathPattern("/v1/consultation_room"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.consultation_room.ConsultationRoomService/Create", runtime.WithHTTPPathPattern("/v1/consultation_room/create"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -258,7 +258,7 @@ func RegisterConsultationRoomServiceHandlerServer(ctx context.Context, mux *runt
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.consultation_room.ConsultationRoomService/Update", runtime.WithHTTPPathPattern("/v1/consultation_room"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.consultation_room.ConsultationRoomService/Update", runtime.WithHTTPPathPattern("/v1/consultation_room/update"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -366,7 +366,7 @@ func RegisterConsultationRoomServiceHandlerClient(ctx context.Context, mux *runt
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.consultation_room.ConsultationRoomService/Create", runtime.WithHTTPPathPattern("/v1/consultation_room"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.consultation_room.ConsultationRoomService/Create", runtime.WithHTTPPathPattern("/v1/consultation_room/create"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -388,7 +388,7 @@ func RegisterConsultationRoomServiceHandlerClient(ctx context.Context, mux *runt
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.consultation_room.ConsultationRoomService/Update", runtime.WithHTTPPathPattern("/v1/consultation_room"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.consultation_room.ConsultationRoomService/Update", runtime.WithHTTPPathPattern("/v1/consultation_room/update"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -412,9 +412,9 @@ var (
 
 	pattern_ConsultationRoomService_ChangeStatus_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "consultation_room", "change_status"}, ""))
 
-	pattern_ConsultationRoomService_Create_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "consultation_room"}, ""))
+	pattern_ConsultationRoomService_Create_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "consultation_room", "create"}, ""))
 
-	pattern_ConsultationRoomService_Update_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "consultation_room"}, ""))
+	pattern_ConsultationRoomService_Update_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "consultation_room", "update"}, ""))
 )
 
 var (

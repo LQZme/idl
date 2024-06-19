@@ -4276,7 +4276,41 @@
 				]
 			}
 		},
-		"/v1/consultation_room": {
+		"/v1/consultation_room/change_status": {
+			"put": {
+				"operationId": "ConsultationRoomService_ChangeStatus",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/consultation_roomChangeRoomStatusRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "诊室 启用、停用",
+				"tags": [
+					"ConsultationRoomService"
+				]
+			}
+		},
+		"/v1/consultation_room/create": {
 			"post": {
 				"operationId": "ConsultationRoomService_Create",
 				"parameters": [
@@ -4306,104 +4340,6 @@
 				"summary": "创建诊室",
 				"tags": [
 					"ConsultationRoomService"
-				]
-			},
-			"put": {
-				"operationId": "ConsultationRoomService_Update",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/consultation_roomConsultationRoom"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/consultation_roomConsultationRoom"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "更新诊室",
-				"tags": [
-					"ConsultationRoomService"
-				]
-			}
-		},
-		"/v1/consultation_room/change_status": {
-			"put": {
-				"operationId": "GlobalConsultationRoomService_ChangeStatus",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/consultation_roomChangeRoomStatusRequest"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "诊室 启用、停用",
-				"tags": [
-					"GlobalConsultationRoomService"
-				]
-			}
-		},
-		"/v1/consultation_room/create": {
-			"post": {
-				"operationId": "GlobalConsultationRoomService_Create",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/consultation_roomConsultationRoom"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/consultation_roomConsultationRoom"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "创建诊室",
-				"tags": [
-					"GlobalConsultationRoomService"
 				]
 			}
 		},
@@ -4468,70 +4404,9 @@
 				]
 			}
 		},
-		"/v1/consultation_room/room_list": {
-			"get": {
-				"operationId": "GlobalConsultationRoomService_List",
-				"parameters": [
-					{
-						"description": "诊室名称",
-						"in": "query",
-						"name": "room_name",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "诊室状态 （1:启用；2:停用）",
-						"format": "int32",
-						"in": "query",
-						"name": "room_status",
-						"required": false,
-						"type": "integer"
-					},
-					{
-						"description": "机构code",
-						"in": "query",
-						"name": "mechanism_code",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"format": "int64",
-						"in": "query",
-						"name": "page",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"format": "int64",
-						"in": "query",
-						"name": "page_size",
-						"required": false,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/consultation_roomListRoomResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "获取方案列表",
-				"tags": [
-					"GlobalConsultationRoomService"
-				]
-			}
-		},
 		"/v1/consultation_room/update": {
 			"put": {
-				"operationId": "GlobalConsultationRoomService_Update",
+				"operationId": "ConsultationRoomService_Update",
 				"parameters": [
 					{
 						"in": "body",
@@ -4558,7 +4433,7 @@
 				},
 				"summary": "更新诊室",
 				"tags": [
-					"GlobalConsultationRoomService"
+					"ConsultationRoomService"
 				]
 			}
 		},

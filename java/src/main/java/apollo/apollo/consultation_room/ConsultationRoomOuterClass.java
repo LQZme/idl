@@ -4510,7 +4510,7 @@ public final class ConsultationRoomOuterClass {
       "onse\022\r\n\005total\030\001 \001(\003\0229\n\005items\030\002 \003(\0132*.apo" +
       "llo.consultation_room.ConsultationRoom\"K" +
       "\n\027ChangeRoomStatusRequest\022\n\n\002id\030\001 \001(\003\022\023\n" +
-      "\013room_status\030\002 \001(\003\022\017\n\007updater\030\003 \001(\t2\263\004\n\027" +
+      "\013room_status\030\002 \001(\003\022\017\n\007updater\030\003 \001(\t2\301\004\n\027" +
       "ConsultationRoomService\022\201\001\n\004List\022).apoll" +
       "o.consultation_room.ListRoomRequest\032*.ap" +
       "ollo.consultation_room.ListRoomResponse\"" +
@@ -4518,17 +4518,17 @@ public final class ConsultationRoomOuterClass {
       "ChangeStatus\0221.apollo.consultation_room." +
       "ChangeRoomStatusRequest\032\026.google.protobu" +
       "f.Empty\".\202\323\344\223\002(\032#/v1/consultation_room/c" +
-      "hange_status:\001*\022\202\001\n\006Create\022*.apollo.cons" +
+      "hange_status:\001*\022\211\001\n\006Create\022*.apollo.cons" +
       "ultation_room.ConsultationRoom\032*.apollo." +
-      "consultation_room.ConsultationRoom\" \202\323\344\223" +
-      "\002\032\"\025/v1/consultation_room:\001*\022\202\001\n\006Update\022" +
-      "*.apollo.consultation_room.ConsultationR" +
-      "oom\032*.apollo.consultation_room.Consultat" +
-      "ionRoom\" \202\323\344\223\002\032\032\025/v1/consultation_room:\001" +
-      "*Br\n\030apollo.consultation_roomB\032Consultat" +
-      "ionRoomOuterClassZ:gitlab.yzygs.com/phys" +
-      "ician/idl/go/apollo/consultation_roomb\006p" +
-      "roto3"
+      "consultation_room.ConsultationRoom\"\'\202\323\344\223" +
+      "\002!\"\034/v1/consultation_room/create:\001*\022\211\001\n\006" +
+      "Update\022*.apollo.consultation_room.Consul" +
+      "tationRoom\032*.apollo.consultation_room.Co" +
+      "nsultationRoom\"\'\202\323\344\223\002!\032\034/v1/consultation" +
+      "_room/update:\001*Br\n\030apollo.consultation_r" +
+      "oomB\032ConsultationRoomOuterClassZ:gitlab." +
+      "yzygs.com/physician/idl/go/apollo/consul" +
+      "tation_roomb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
