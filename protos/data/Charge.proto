@@ -45,7 +45,7 @@ service ChargeService {
    }
 
   //打印凭条
-  rpc PrintingTCharge(GetTChargeRequest) returns (PrintingResponse){
+  rpc PrintingTCharge(PrintingTChargeRequest) returns (PrintingResponse){
     option (google.api.http) = {
       get: "/v1/charge/printing"
     };
@@ -63,6 +63,10 @@ message RefundsRequest{
 
 message GetTChargeRequest{
   string orderId = 1;
+}
+
+message PrintingTChargeRequest{
+  string paymentId = 1;
 }
 
 
@@ -106,7 +110,7 @@ message TCharge {
   string remark =13;
   //折扣
   string discount = 14;
-  //缴费批次id
+  //支付id
   string paymentId = 15;
   //创建时间
   string createTime = 16;
