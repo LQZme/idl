@@ -21265,7 +21265,8 @@
 		"medicalChargeResponse": {
 			"properties": {
 				"result": {
-					"type": "string"
+					"format": "int32",
+					"type": "integer"
 				}
 			},
 			"type": "object"

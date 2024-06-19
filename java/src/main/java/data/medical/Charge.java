@@ -1803,16 +1803,10 @@ public final class Charge {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string result = 1;</code>
+     * <code>int32 result = 1;</code>
      * @return The result.
      */
-    java.lang.String getResult();
-    /**
-     * <code>string result = 1;</code>
-     * @return The bytes for result.
-     */
-    com.google.protobuf.ByteString
-        getResultBytes();
+    int getResult();
   }
   /**
    * Protobuf type {@code data.medical.ChargeResponse}
@@ -1827,7 +1821,6 @@ public final class Charge {
       super(builder);
     }
     private ChargeResponse() {
-      result_ = "";
     }
 
     @java.lang.Override
@@ -1851,42 +1844,14 @@ public final class Charge {
     }
 
     public static final int RESULT_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object result_ = "";
+    private int result_ = 0;
     /**
-     * <code>string result = 1;</code>
+     * <code>int32 result = 1;</code>
      * @return The result.
      */
     @java.lang.Override
-    public java.lang.String getResult() {
-      java.lang.Object ref = result_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        result_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string result = 1;</code>
-     * @return The bytes for result.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getResultBytes() {
-      java.lang.Object ref = result_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        result_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public int getResult() {
+      return result_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -1903,8 +1868,8 @@ public final class Charge {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(result_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, result_);
+      if (result_ != 0) {
+        output.writeInt32(1, result_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -1915,8 +1880,9 @@ public final class Charge {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(result_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, result_);
+      if (result_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(1, result_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -1933,8 +1899,8 @@ public final class Charge {
       }
       data.medical.Charge.ChargeResponse other = (data.medical.Charge.ChargeResponse) obj;
 
-      if (!getResult()
-          .equals(other.getResult())) return false;
+      if (getResult()
+          != other.getResult()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1947,7 +1913,7 @@ public final class Charge {
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + RESULT_FIELD_NUMBER;
-      hash = (53 * hash) + getResult().hashCode();
+      hash = (53 * hash) + getResult();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -2079,7 +2045,7 @@ public final class Charge {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        result_ = "";
+        result_ = 0;
         return this;
       }
 
@@ -2162,10 +2128,8 @@ public final class Charge {
 
       public Builder mergeFrom(data.medical.Charge.ChargeResponse other) {
         if (other == data.medical.Charge.ChargeResponse.getDefaultInstance()) return this;
-        if (!other.getResult().isEmpty()) {
-          result_ = other.result_;
-          bitField0_ |= 0x00000001;
-          onChanged();
+        if (other.getResult() != 0) {
+          setResult(other.getResult());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -2193,11 +2157,11 @@ public final class Charge {
               case 0:
                 done = true;
                 break;
-              case 10: {
-                result_ = input.readStringRequireUtf8();
+              case 8: {
+                result_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 10
+              } // case 8
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2215,74 +2179,34 @@ public final class Charge {
       }
       private int bitField0_;
 
-      private java.lang.Object result_ = "";
+      private int result_ ;
       /**
-       * <code>string result = 1;</code>
+       * <code>int32 result = 1;</code>
        * @return The result.
        */
-      public java.lang.String getResult() {
-        java.lang.Object ref = result_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          result_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public int getResult() {
+        return result_;
       }
       /**
-       * <code>string result = 1;</code>
-       * @return The bytes for result.
-       */
-      public com.google.protobuf.ByteString
-          getResultBytes() {
-        java.lang.Object ref = result_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          result_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string result = 1;</code>
+       * <code>int32 result = 1;</code>
        * @param value The result to set.
        * @return This builder for chaining.
        */
-      public Builder setResult(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setResult(int value) {
+
         result_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>string result = 1;</code>
+       * <code>int32 result = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearResult() {
-        result_ = getDefaultInstance().getResult();
         bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string result = 1;</code>
-       * @param value The bytes for result to set.
-       * @return This builder for chaining.
-       */
-      public Builder setResultBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        result_ = value;
-        bitField0_ |= 0x00000001;
+        result_ = 0;
         onChanged();
         return this;
       }
@@ -9754,7 +9678,7 @@ public final class Charge {
       "t\022\017\n\007orderId\030\001 \001(\t\022\014\n\004type\030\002 \001(\005\"$\n\021GetT" +
       "ChargeRequest\022\017\n\007orderId\030\001 \001(\t\"+\n\026Printi" +
       "ngTChargeRequest\022\021\n\tpaymentId\030\001 \001(\t\" \n\016C" +
-      "hargeResponse\022\016\n\006result\030\001 \001(\t\"s\n\020Printin" +
+      "hargeResponse\022\016\n\006result\030\001 \001(\005\"s\n\020Printin" +
       "gResponse\022%\n\006charge\030\001 \001(\0132\025.data.medical" +
       ".TCharge\022\014\n\004name\030\002 \001(\t\022\025\n\rdiagnosisDate\030" +
       "\003 \001(\t\022\023\n\013totalAmount\030\004 \001(\001\"\337\002\n\007TCharge\022\n" +
