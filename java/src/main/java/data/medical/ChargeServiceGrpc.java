@@ -173,27 +173,27 @@ public final class ChargeServiceGrpc {
     return getRefundsTChargeMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<data.medical.Charge.GetTChargeRequest,
+  private static volatile io.grpc.MethodDescriptor<data.medical.Charge.PrintingTChargeRequest,
       data.medical.Charge.PrintingResponse> getPrintingTChargeMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "PrintingTCharge",
-      requestType = data.medical.Charge.GetTChargeRequest.class,
+      requestType = data.medical.Charge.PrintingTChargeRequest.class,
       responseType = data.medical.Charge.PrintingResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<data.medical.Charge.GetTChargeRequest,
+  public static io.grpc.MethodDescriptor<data.medical.Charge.PrintingTChargeRequest,
       data.medical.Charge.PrintingResponse> getPrintingTChargeMethod() {
-    io.grpc.MethodDescriptor<data.medical.Charge.GetTChargeRequest, data.medical.Charge.PrintingResponse> getPrintingTChargeMethod;
+    io.grpc.MethodDescriptor<data.medical.Charge.PrintingTChargeRequest, data.medical.Charge.PrintingResponse> getPrintingTChargeMethod;
     if ((getPrintingTChargeMethod = ChargeServiceGrpc.getPrintingTChargeMethod) == null) {
       synchronized (ChargeServiceGrpc.class) {
         if ((getPrintingTChargeMethod = ChargeServiceGrpc.getPrintingTChargeMethod) == null) {
           ChargeServiceGrpc.getPrintingTChargeMethod = getPrintingTChargeMethod =
-              io.grpc.MethodDescriptor.<data.medical.Charge.GetTChargeRequest, data.medical.Charge.PrintingResponse>newBuilder()
+              io.grpc.MethodDescriptor.<data.medical.Charge.PrintingTChargeRequest, data.medical.Charge.PrintingResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "PrintingTCharge"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  data.medical.Charge.GetTChargeRequest.getDefaultInstance()))
+                  data.medical.Charge.PrintingTChargeRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   data.medical.Charge.PrintingResponse.getDefaultInstance()))
               .setSchemaDescriptor(new ChargeServiceMethodDescriptorSupplier("PrintingTCharge"))
@@ -310,7 +310,7 @@ public final class ChargeServiceGrpc {
      *打印凭条
      * </pre>
      */
-    public void printingTCharge(data.medical.Charge.GetTChargeRequest request,
+    public void printingTCharge(data.medical.Charge.PrintingTChargeRequest request,
         io.grpc.stub.StreamObserver<data.medical.Charge.PrintingResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getPrintingTChargeMethod(), responseObserver);
     }
@@ -356,7 +356,7 @@ public final class ChargeServiceGrpc {
             getPrintingTChargeMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                data.medical.Charge.GetTChargeRequest,
+                data.medical.Charge.PrintingTChargeRequest,
                 data.medical.Charge.PrintingResponse>(
                   this, METHODID_PRINTING_TCHARGE)))
           .build();
@@ -440,7 +440,7 @@ public final class ChargeServiceGrpc {
      *打印凭条
      * </pre>
      */
-    public void printingTCharge(data.medical.Charge.GetTChargeRequest request,
+    public void printingTCharge(data.medical.Charge.PrintingTChargeRequest request,
         io.grpc.stub.StreamObserver<data.medical.Charge.PrintingResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getPrintingTChargeMethod(), getCallOptions()), request, responseObserver);
@@ -519,7 +519,7 @@ public final class ChargeServiceGrpc {
      *打印凭条
      * </pre>
      */
-    public data.medical.Charge.PrintingResponse printingTCharge(data.medical.Charge.GetTChargeRequest request) {
+    public data.medical.Charge.PrintingResponse printingTCharge(data.medical.Charge.PrintingTChargeRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getPrintingTChargeMethod(), getCallOptions(), request);
     }
@@ -603,7 +603,7 @@ public final class ChargeServiceGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<data.medical.Charge.PrintingResponse> printingTCharge(
-        data.medical.Charge.GetTChargeRequest request) {
+        data.medical.Charge.PrintingTChargeRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getPrintingTChargeMethod(), getCallOptions()), request);
     }
@@ -654,7 +654,7 @@ public final class ChargeServiceGrpc {
               (io.grpc.stub.StreamObserver<data.medical.Charge.ChargeResponse>) responseObserver);
           break;
         case METHODID_PRINTING_TCHARGE:
-          serviceImpl.printingTCharge((data.medical.Charge.GetTChargeRequest) request,
+          serviceImpl.printingTCharge((data.medical.Charge.PrintingTChargeRequest) request,
               (io.grpc.stub.StreamObserver<data.medical.Charge.PrintingResponse>) responseObserver);
           break;
         default:

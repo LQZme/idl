@@ -210,7 +210,7 @@ var (
 )
 
 func request_ChargeService_PrintingTCharge_0(ctx context.Context, marshaler runtime.Marshaler, client ChargeServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq GetTChargeRequest
+	var protoReq PrintingTChargeRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
@@ -226,7 +226,7 @@ func request_ChargeService_PrintingTCharge_0(ctx context.Context, marshaler runt
 }
 
 func local_request_ChargeService_PrintingTCharge_0(ctx context.Context, marshaler runtime.Marshaler, server ChargeServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq GetTChargeRequest
+	var protoReq PrintingTChargeRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
