@@ -281,6 +281,46 @@
         "address": {
           "type": "string",
           "title": "详细地址"
+        },
+        "education": {
+          "type": "string",
+          "title": "文化程度编码GB/T4658"
+        },
+        "birthPlace": {
+          "type": "string",
+          "title": "出生地"
+        },
+        "hometown": {
+          "type": "string",
+          "title": "籍贯"
+        },
+        "currentAddress": {
+          "type": "string",
+          "title": "现地址"
+        },
+        "currentAddressAdd": {
+          "type": "string",
+          "title": "现地址(补充)"
+        },
+        "hometownAddress": {
+          "type": "string",
+          "title": "户籍地址"
+        },
+        "hometownAddressAdd": {
+          "type": "string",
+          "title": "户籍地址（补充）"
+        },
+        "nationality": {
+          "type": "string",
+          "title": "国籍"
+        },
+        "email": {
+          "type": "string",
+          "title": "邮箱"
+        },
+        "relationship": {
+          "type": "string",
+          "title": "关系编码GB/T4761"
         }
       }
     },
@@ -348,6 +388,10 @@
         "name": {
           "type": "string",
           "title": "姓名"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
         }
       }
     },
@@ -490,6 +534,46 @@
         "address": {
           "type": "string",
           "title": "详细地址"
+        },
+        "education": {
+          "type": "string",
+          "title": "文化程度编码GB/T4658"
+        },
+        "birthPlace": {
+          "type": "string",
+          "title": "出生地"
+        },
+        "hometown": {
+          "type": "string",
+          "title": "籍贯"
+        },
+        "currentAddress": {
+          "type": "string",
+          "title": "现地址"
+        },
+        "currentAddressAdd": {
+          "type": "string",
+          "title": "现地址(补充)"
+        },
+        "hometownAddress": {
+          "type": "string",
+          "title": "户籍地址"
+        },
+        "hometownAddressAdd": {
+          "type": "string",
+          "title": "户籍地址（补充）"
+        },
+        "nationality": {
+          "type": "string",
+          "title": "国籍"
+        },
+        "email": {
+          "type": "string",
+          "title": "邮箱"
+        },
+        "relationship": {
+          "type": "string",
+          "title": "关系编码GB/T4761"
         }
       }
     },
@@ -624,6 +708,46 @@
         "address": {
           "type": "string",
           "title": "详细地址"
+        },
+        "education": {
+          "type": "string",
+          "title": "文化程度编码GB/T4658"
+        },
+        "birthPlace": {
+          "type": "string",
+          "title": "出生地"
+        },
+        "hometown": {
+          "type": "string",
+          "title": "籍贯"
+        },
+        "currentAddress": {
+          "type": "string",
+          "title": "现地址"
+        },
+        "currentAddressAdd": {
+          "type": "string",
+          "title": "现地址(补充)"
+        },
+        "hometownAddress": {
+          "type": "string",
+          "title": "户籍地址"
+        },
+        "hometownAddressAdd": {
+          "type": "string",
+          "title": "户籍地址（补充）"
+        },
+        "nationality": {
+          "type": "string",
+          "title": "国籍"
+        },
+        "email": {
+          "type": "string",
+          "title": "邮箱"
+        },
+        "relationship": {
+          "type": "string",
+          "title": "关系编码GB/T4761"
         }
       }
     },

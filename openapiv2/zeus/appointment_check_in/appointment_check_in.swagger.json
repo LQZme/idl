@@ -82,60 +82,6 @@
         ]
       }
     },
-    "/v1/appointment_check_in/info": {
-      "get": {
-        "summary": "查询预约用户信息",
-        "operationId": "AppointmentCheckInService_Info",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/appointment_check_inInfoResponse"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "patient_name",
-            "description": "姓名",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "phone",
-            "description": "手机号",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "id_card",
-            "description": "身份证号",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "is_mechanism",
-            "description": "是否仅显示本机构档案：1是 0否",
-            "in": "query",
-            "required": false,
-            "type": "string",
-            "format": "int64"
-          }
-        ],
-        "tags": [
-          "AppointmentCheckInService"
-        ]
-      }
-    },
     "/v1/appointment_check_in/list": {
       "get": {
         "summary": "查询预约列表",
@@ -393,19 +339,6 @@
         "updater": {
           "type": "string",
           "title": "更新人"
-        }
-      }
-    },
-    "appointment_check_inInfoResponse": {
-      "type": "object",
-      "properties": {
-        "patient_info": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/patientPatient"
-          },
-          "title": "患者信息"
         }
       }
     },
