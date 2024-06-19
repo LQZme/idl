@@ -1030,29 +1030,28 @@ public final class AppointmentCheckInOuterClass {
       "check_in.proto\022\031zeus.appointment_check_i" +
       "n\032\033google/protobuf/empty.proto\032\034google/a" +
       "pi/annotations.proto\0326apollo/appointment" +
-      "_check_in/appointment_check_in.proto\032*ap" +
-      "ollo/medical_record/medical_record.proto" +
-      "\"3\n\027RemainingTicketsRequest\022\030\n\020appointme" +
-      "nt_date\030\001 \001(\t\"\032\n\030RemainingTicketsRespons" +
-      "e2\323\004\n\031AppointmentCheckInService\022\202\001\n\004List" +
-      "\022(.apollo.appointment_check_in.ListReque" +
-      "st\032).apollo.appointment_check_in.ListRes" +
-      "ponse\"%\202\323\344\223\002\037\022\035/v1/appointment_check_in/" +
-      "list\022\257\001\n\020RemainingTickets\0222.zeus.appoint" +
-      "ment_check_in.RemainingTicketsRequest\0323." +
-      "zeus.appointment_check_in.RemainingTicke" +
-      "tsResponse\"2\202\323\344\223\002,\022*/v1/appointment_chec" +
-      "k_in/remaining_tickets\022q\n\006Create\022*.apoll" +
-      "o.appointment_check_in.CreateRequest\032\026.g" +
-      "oogle.protobuf.Empty\"#\202\323\344\223\002\035\"\030/v1/appoin" +
-      "tment_check_in:\001*\022\213\001\n\014UpdateStatus\0220.apo" +
-      "llo.appointment_check_in.UpdateStatusReq" +
-      "uest\032$.apollo.medical_record.MedicalReco" +
-      "rd\"#\202\323\344\223\002\035\032\030/v1/appointment_check_in:\001*B" +
-      "v\n\031zeus.appointment_check_inB\034Appointmen" +
-      "tCheckInOuterClassZ;gitlab.yzygs.com/phy" +
-      "sician/idl/go/zeus/appointment_check_inb" +
-      "\006proto3"
+      "_check_in/appointment_check_in.proto\"3\n\027" +
+      "RemainingTicketsRequest\022\030\n\020appointment_d" +
+      "ate\030\001 \001(\t\"\032\n\030RemainingTicketsResponse2\336\004" +
+      "\n\031AppointmentCheckInService\022\202\001\n\004List\022(.a" +
+      "pollo.appointment_check_in.ListRequest\032)" +
+      ".apollo.appointment_check_in.ListRespons" +
+      "e\"%\202\323\344\223\002\037\022\035/v1/appointment_check_in/list" +
+      "\022\257\001\n\020RemainingTickets\0222.zeus.appointment" +
+      "_check_in.RemainingTicketsRequest\0323.zeus" +
+      ".appointment_check_in.RemainingTicketsRe" +
+      "sponse\"2\202\323\344\223\002,\022*/v1/appointment_check_in" +
+      "/remaining_tickets\022q\n\006Create\022*.apollo.ap" +
+      "pointment_check_in.CreateRequest\032\026.googl" +
+      "e.protobuf.Empty\"#\202\323\344\223\002\035\"\030/v1/appointmen" +
+      "t_check_in:\001*\022\226\001\n\014UpdateStatus\0220.apollo." +
+      "appointment_check_in.UpdateStatusRequest" +
+      "\032/.apollo.appointment_check_in.Appointme" +
+      "ntCheckIn\"#\202\323\344\223\002\035\032\030/v1/appointment_check" +
+      "_in:\001*Bv\n\031zeus.appointment_check_inB\034App" +
+      "ointmentCheckInOuterClassZ;gitlab.yzygs." +
+      "com/physician/idl/go/zeus/appointment_ch" +
+      "eck_inb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1060,7 +1059,6 @@ public final class AppointmentCheckInOuterClass {
           com.google.protobuf.EmptyProto.getDescriptor(),
           com.google.api.AnnotationsProto.getDescriptor(),
           zeus.appointment_check_in.AppointmentCheckInOuterClass.getDescriptor(),
-          apollo.medical_record.MedicalRecordOuterClass.getDescriptor(),
         });
     internal_static_zeus_appointment_check_in_RemainingTicketsRequest_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -1082,7 +1080,6 @@ public final class AppointmentCheckInOuterClass {
     com.google.protobuf.EmptyProto.getDescriptor();
     com.google.api.AnnotationsProto.getDescriptor();
     zeus.appointment_check_in.AppointmentCheckInOuterClass.getDescriptor();
-    apollo.medical_record.MedicalRecordOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

@@ -9,7 +9,6 @@ package appointment_check_in
 import (
 	context "context"
 	appointment_check_in "gitlab.yzygs.com/physician/idl/go/apollo/appointment_check_in"
-	medical_record "gitlab.yzygs.com/physician/idl/go/apollo/medical_record"
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
@@ -32,7 +31,7 @@ type AppointmentCheckInServiceClient interface {
 	// 预约登记
 	Create(ctx context.Context, in *appointment_check_in.CreateRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 修改预约的状态
-	UpdateStatus(ctx context.Context, in *appointment_check_in.UpdateStatusRequest, opts ...grpc.CallOption) (*medical_record.MedicalRecord, error)
+	UpdateStatus(ctx context.Context, in *appointment_check_in.UpdateStatusRequest, opts ...grpc.CallOption) (*appointment_check_in.AppointmentCheckIn, error)
 }
 
 type appointmentCheckInServiceClient struct {
@@ -70,8 +69,8 @@ func (c *appointmentCheckInServiceClient) Create(ctx context.Context, in *appoin
 	return out, nil
 }
 
-func (c *appointmentCheckInServiceClient) UpdateStatus(ctx context.Context, in *appointment_check_in.UpdateStatusRequest, opts ...grpc.CallOption) (*medical_record.MedicalRecord, error) {
-	out := new(medical_record.MedicalRecord)
+func (c *appointmentCheckInServiceClient) UpdateStatus(ctx context.Context, in *appointment_check_in.UpdateStatusRequest, opts ...grpc.CallOption) (*appointment_check_in.AppointmentCheckIn, error) {
+	out := new(appointment_check_in.AppointmentCheckIn)
 	err := c.cc.Invoke(ctx, "/zeus.appointment_check_in.AppointmentCheckInService/UpdateStatus", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -90,7 +89,7 @@ type AppointmentCheckInServiceServer interface {
 	// 预约登记
 	Create(context.Context, *appointment_check_in.CreateRequest) (*emptypb.Empty, error)
 	// 修改预约的状态
-	UpdateStatus(context.Context, *appointment_check_in.UpdateStatusRequest) (*medical_record.MedicalRecord, error)
+	UpdateStatus(context.Context, *appointment_check_in.UpdateStatusRequest) (*appointment_check_in.AppointmentCheckIn, error)
 	mustEmbedUnimplementedAppointmentCheckInServiceServer()
 }
 
@@ -107,7 +106,7 @@ func (UnimplementedAppointmentCheckInServiceServer) RemainingTickets(context.Con
 func (UnimplementedAppointmentCheckInServiceServer) Create(context.Context, *appointment_check_in.CreateRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Create not implemented")
 }
-func (UnimplementedAppointmentCheckInServiceServer) UpdateStatus(context.Context, *appointment_check_in.UpdateStatusRequest) (*medical_record.MedicalRecord, error) {
+func (UnimplementedAppointmentCheckInServiceServer) UpdateStatus(context.Context, *appointment_check_in.UpdateStatusRequest) (*appointment_check_in.AppointmentCheckIn, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method UpdateStatus not implemented")
 }
 func (UnimplementedAppointmentCheckInServiceServer) mustEmbedUnimplementedAppointmentCheckInServiceServer() {

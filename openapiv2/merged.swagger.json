@@ -3616,7 +3616,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/medical_recordMedicalRecord"
+							"$ref": "#/definitions/appointment_check_inAppointmentCheckIn"
 						}
 					},
 					"default": {
