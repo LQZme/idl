@@ -15,7 +15,243 @@
   "produces": [
     "application/json"
   ],
-  "paths": {},
+  "paths": {
+    "/v1/appointment_check_in": {
+      "post": {
+        "summary": "预约登记",
+        "operationId": "AppointmentCheckInService_Create",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/appointment_check_inCreateRequest"
+            }
+          }
+        ],
+        "tags": [
+          "AppointmentCheckInService"
+        ]
+      },
+      "put": {
+        "summary": "修改预约的状态",
+        "operationId": "AppointmentCheckInService_UpdateStatus",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/appointment_check_inAppointmentCheckIn"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/appointment_check_inUpdateStatusRequest"
+            }
+          }
+        ],
+        "tags": [
+          "AppointmentCheckInService"
+        ]
+      }
+    },
+    "/v1/appointment_check_in/Info": {
+      "get": {
+        "summary": "查询个人预约信息",
+        "operationId": "AppointmentCheckInService_Info",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/appointment_check_inListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "patient_id",
+            "description": "患者id",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "appointment_status",
+            "description": "预约状态：1已预约 2已签到 -1已取消",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "mechanism_code",
+            "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "AppointmentCheckInService"
+        ]
+      }
+    },
+    "/v1/appointment_check_in/list": {
+      "get": {
+        "summary": "查询预约列表",
+        "operationId": "AppointmentCheckInService_List",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/appointment_check_inListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "page",
+            "description": "页数",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "page_size",
+            "description": "页大小",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "patient_name",
+            "description": "患者姓名",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "phone",
+            "description": "手机号",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "department",
+            "description": "就诊科室",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "start_time",
+            "description": "开始时间",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "end_time",
+            "description": "结束时间",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "appointment_status",
+            "description": "预约状态：0全部 1已预约 2已签到 -1已取消",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "mechanism_code",
+            "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "AppointmentCheckInService"
+        ]
+      }
+    },
+    "/v1/appointment_check_in/remaining_tickets": {
+      "get": {
+        "summary": "获取余票",
+        "operationId": "AppointmentCheckInService_RemainingTickets",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/appointment_check_inRemainingTicketsResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "appointment_date",
+            "description": "预约日期",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "AppointmentCheckInService"
+        ]
+      }
+    }
+  },
   "definitions": {
     "appointment_check_inAppointmentCheckIn": {
       "type": "object",
@@ -99,9 +335,107 @@
         "update_time": {
           "type": "string",
           "title": "修改时间"
+        },
+        "cost_strategy": {
+          "type": "string",
+          "title": "费用策略"
+        },
+        "patient_source": {
+          "type": "string",
+          "title": "患者来源"
+        },
+        "expected_arrival_time_period": {
+          "type": "string",
+          "title": "预计到诊时间段"
+        },
+        "remark": {
+          "type": "string",
+          "title": "说明"
+        },
+        "consultation_room": {
+          "type": "string",
+          "title": "诊室"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "mechanism_name": {
+          "type": "string",
+          "title": "机构name"
         }
       },
       "title": "预约签到表"
+    },
+    "appointment_check_inCreateRequest": {
+      "type": "object",
+      "properties": {
+        "appointment_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "patient_info": {
+          "$ref": "#/definitions/medicalTMedicalRecordUserInfo",
+          "title": "患者信息"
+        },
+        "expected_arrival_time": {
+          "type": "string",
+          "title": "预计到诊时间"
+        },
+        "department": {
+          "type": "string",
+          "title": "就诊科室"
+        },
+        "doctor": {
+          "type": "string",
+          "title": "就诊医生"
+        },
+        "service_item": {
+          "type": "string",
+          "title": "服务项目"
+        },
+        "price": {
+          "type": "number",
+          "format": "float",
+          "title": "价格"
+        },
+        "creator": {
+          "type": "string",
+          "title": "创建人"
+        },
+        "updater": {
+          "type": "string",
+          "title": "更新人"
+        },
+        "cost_strategy": {
+          "type": "string",
+          "title": "费用策略"
+        },
+        "patient_source": {
+          "type": "string",
+          "title": "患者来源"
+        },
+        "expected_arrival_time_period": {
+          "type": "string",
+          "title": "预计到诊时间段"
+        },
+        "remark": {
+          "type": "string",
+          "title": "说明"
+        },
+        "consultation_room": {
+          "type": "string",
+          "title": "诊室"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "mechanism_name": {
+          "type": "string",
+          "title": "机构name"
+        }
+      }
     },
     "appointment_check_inListResponse": {
       "type": "object",
@@ -118,6 +452,32 @@
             "$ref": "#/definitions/appointment_check_inAppointmentCheckIn"
           },
           "title": "患者预约信息"
+        }
+      }
+    },
+    "appointment_check_inRemainingTicketsResponse": {
+      "type": "object",
+      "title": "todo:等逯秋志定义好排班信息直接用 排班信息"
+    },
+    "appointment_check_inUpdateStatusRequest": {
+      "type": "object",
+      "properties": {
+        "appointment_id": {
+          "type": "string",
+          "title": "预约号"
+        },
+        "appointment_status": {
+          "type": "string",
+          "format": "int64",
+          "title": "预约状态：2签到 -1取消"
+        },
+        "creator": {
+          "type": "string",
+          "title": "创建人"
+        },
+        "updater": {
+          "type": "string",
+          "title": "更新人"
         }
       }
     },

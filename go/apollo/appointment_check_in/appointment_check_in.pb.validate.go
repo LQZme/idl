@@ -73,6 +73,8 @@ func (m *ListRequest) validate(all bool) error {
 
 	// no validation rules for AppointmentStatus
 
+	// no validation rules for MechanismCode
+
 	if len(errors) > 0 {
 		return ListRequestMultiError(errors)
 	}
@@ -345,6 +347,20 @@ func (m *AppointmentCheckIn) validate(all bool) error {
 
 	// no validation rules for UpdateTime
 
+	// no validation rules for CostStrategy
+
+	// no validation rules for PatientSource
+
+	// no validation rules for ExpectedArrivalTimePeriod
+
+	// no validation rules for Remark
+
+	// no validation rules for ConsultationRoom
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for MechanismName
+
 	if len(errors) > 0 {
 		return AppointmentCheckInMultiError(errors)
 	}
@@ -425,6 +441,111 @@ var _ interface {
 	ErrorName() string
 } = AppointmentCheckInValidationError{}
 
+// Validate checks the field values on InfoRequest with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *InfoRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on InfoRequest with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in InfoRequestMultiError, or
+// nil if none found.
+func (m *InfoRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *InfoRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for PatientId
+
+	// no validation rules for AppointmentStatus
+
+	// no validation rules for MechanismCode
+
+	if len(errors) > 0 {
+		return InfoRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// InfoRequestMultiError is an error wrapping multiple validation errors
+// returned by InfoRequest.ValidateAll() if the designated constraints aren't met.
+type InfoRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m InfoRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m InfoRequestMultiError) AllErrors() []error { return m }
+
+// InfoRequestValidationError is the validation error returned by
+// InfoRequest.Validate if the designated constraints aren't met.
+type InfoRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e InfoRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e InfoRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e InfoRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e InfoRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e InfoRequestValidationError) ErrorName() string { return "InfoRequestValidationError" }
+
+// Error satisfies the builtin error interface
+func (e InfoRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sInfoRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = InfoRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = InfoRequestValidationError{}
+
 // Validate checks the field values on CreateRequest with the rules defined in
 // the proto definition for this message. If any rules are violated, the first
 // error encountered is returned, or nil if there are no violations.
@@ -491,6 +612,20 @@ func (m *CreateRequest) validate(all bool) error {
 	// no validation rules for Creator
 
 	// no validation rules for Updater
+
+	// no validation rules for CostStrategy
+
+	// no validation rules for PatientSource
+
+	// no validation rules for ExpectedArrivalTimePeriod
+
+	// no validation rules for Remark
+
+	// no validation rules for ConsultationRoom
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for MechanismName
 
 	if len(errors) > 0 {
 		return CreateRequestMultiError(errors)
@@ -679,3 +814,209 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = UpdateStatusRequestValidationError{}
+
+// Validate checks the field values on RemainingTicketsRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *RemainingTicketsRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on RemainingTicketsRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// RemainingTicketsRequestMultiError, or nil if none found.
+func (m *RemainingTicketsRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *RemainingTicketsRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for AppointmentDate
+
+	if len(errors) > 0 {
+		return RemainingTicketsRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// RemainingTicketsRequestMultiError is an error wrapping multiple validation
+// errors returned by RemainingTicketsRequest.ValidateAll() if the designated
+// constraints aren't met.
+type RemainingTicketsRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m RemainingTicketsRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m RemainingTicketsRequestMultiError) AllErrors() []error { return m }
+
+// RemainingTicketsRequestValidationError is the validation error returned by
+// RemainingTicketsRequest.Validate if the designated constraints aren't met.
+type RemainingTicketsRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e RemainingTicketsRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e RemainingTicketsRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e RemainingTicketsRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e RemainingTicketsRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e RemainingTicketsRequestValidationError) ErrorName() string {
+	return "RemainingTicketsRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e RemainingTicketsRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sRemainingTicketsRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = RemainingTicketsRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = RemainingTicketsRequestValidationError{}
+
+// Validate checks the field values on RemainingTicketsResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *RemainingTicketsResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on RemainingTicketsResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// RemainingTicketsResponseMultiError, or nil if none found.
+func (m *RemainingTicketsResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *RemainingTicketsResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	if len(errors) > 0 {
+		return RemainingTicketsResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// RemainingTicketsResponseMultiError is an error wrapping multiple validation
+// errors returned by RemainingTicketsResponse.ValidateAll() if the designated
+// constraints aren't met.
+type RemainingTicketsResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m RemainingTicketsResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m RemainingTicketsResponseMultiError) AllErrors() []error { return m }
+
+// RemainingTicketsResponseValidationError is the validation error returned by
+// RemainingTicketsResponse.Validate if the designated constraints aren't met.
+type RemainingTicketsResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e RemainingTicketsResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e RemainingTicketsResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e RemainingTicketsResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e RemainingTicketsResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e RemainingTicketsResponseValidationError) ErrorName() string {
+	return "RemainingTicketsResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e RemainingTicketsResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sRemainingTicketsResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = RemainingTicketsResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = RemainingTicketsResponseValidationError{}
