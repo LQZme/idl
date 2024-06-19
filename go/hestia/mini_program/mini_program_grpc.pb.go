@@ -26,7 +26,7 @@ type MiniProgramServiceClient interface {
 	// 小程序登录
 	Login(ctx context.Context, in *LoginParams, opts ...grpc.CallOption) (*LoginResponse, error)
 	// 获取用户信息
-	UserInfo(ctx context.Context, in *UserInfoParams, opts ...grpc.CallOption) (*data.TResidentHealthRecordsUserInfo, error)
+	UserInfo(ctx context.Context, in *UserInfoParams, opts ...grpc.CallOption) (*data.TMedicalRecordUserInfo, error)
 }
 
 type miniProgramServiceClient struct {
@@ -46,8 +46,8 @@ func (c *miniProgramServiceClient) Login(ctx context.Context, in *LoginParams, o
 	return out, nil
 }
 
-func (c *miniProgramServiceClient) UserInfo(ctx context.Context, in *UserInfoParams, opts ...grpc.CallOption) (*data.TResidentHealthRecordsUserInfo, error) {
-	out := new(data.TResidentHealthRecordsUserInfo)
+func (c *miniProgramServiceClient) UserInfo(ctx context.Context, in *UserInfoParams, opts ...grpc.CallOption) (*data.TMedicalRecordUserInfo, error) {
+	out := new(data.TMedicalRecordUserInfo)
 	err := c.cc.Invoke(ctx, "/hestia.mini_program.MiniProgramService/UserInfo", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -62,7 +62,7 @@ type MiniProgramServiceServer interface {
 	// 小程序登录
 	Login(context.Context, *LoginParams) (*LoginResponse, error)
 	// 获取用户信息
-	UserInfo(context.Context, *UserInfoParams) (*data.TResidentHealthRecordsUserInfo, error)
+	UserInfo(context.Context, *UserInfoParams) (*data.TMedicalRecordUserInfo, error)
 	mustEmbedUnimplementedMiniProgramServiceServer()
 }
 
@@ -73,7 +73,7 @@ type UnimplementedMiniProgramServiceServer struct {
 func (UnimplementedMiniProgramServiceServer) Login(context.Context, *LoginParams) (*LoginResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Login not implemented")
 }
-func (UnimplementedMiniProgramServiceServer) UserInfo(context.Context, *UserInfoParams) (*data.TResidentHealthRecordsUserInfo, error) {
+func (UnimplementedMiniProgramServiceServer) UserInfo(context.Context, *UserInfoParams) (*data.TMedicalRecordUserInfo, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method UserInfo not implemented")
 }
 func (UnimplementedMiniProgramServiceServer) mustEmbedUnimplementedMiniProgramServiceServer() {}
