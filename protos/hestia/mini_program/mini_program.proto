@@ -12,14 +12,16 @@ service MiniProgramService {
     //小程序登录
     rpc Login(LoginParams) returns (LoginResponse){
       option (google.api.http) = {
-        get: "/v1/login"
+        post: "/v1/login"
+        body: "*"
       };
     }
 
     //获取用户信息
     rpc UserInfo(UserInfoParams) returns (data.medical.TMedicalRecordUserInfo) {
       option (google.api.http) = {
-        get: "/v1/user"
+        post: "/v1/user"
+        body: "*"
       };
     }
 }
