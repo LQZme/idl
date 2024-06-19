@@ -1,0 +1,280 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "gaea/medicament_config.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "MedicamentConfigService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/medicationManagement/queryConfig": {
+      "get": {
+        "summary": "获取药品配置",
+        "operationId": "MedicamentConfigService_GetConfig",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaeaConfigResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "mechanismCode",
+            "description": "机构code\n@gotags: binding:\"required\"",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "medicamentCode",
+            "description": "药材编码\n@gotags: binding:\"required\"",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "MedicamentConfigService"
+        ]
+      }
+    },
+    "/medicationManagement/queryDefaultConfig": {
+      "get": {
+        "summary": "获取机构药品默认配置",
+        "operationId": "MedicamentConfigService_GetDefaultConfig",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaeaDefaultConfigResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "mechanismCode",
+            "description": "机构code\n@gotags: binding:\"required\"",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "MedicamentConfigService"
+        ]
+      }
+    },
+    "/medicationManagement/updateConfig": {
+      "post": {
+        "summary": "更新药品配置",
+        "operationId": "MedicamentConfigService_UpdateConfig",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaeaFlagResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/gaeaUpdateConfigRequest"
+            }
+          }
+        ],
+        "tags": [
+          "MedicamentConfigService"
+        ]
+      }
+    },
+    "/medicationManagement/updateDefaultConfig": {
+      "post": {
+        "summary": "更新机构药品默认配置",
+        "operationId": "MedicamentConfigService_UpdateDefaultConfig",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaeaFlagResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/gaeaUpdateDefaultConfigRequest"
+            }
+          }
+        ],
+        "tags": [
+          "MedicamentConfigService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "gaeaConfigResponse": {
+      "type": "object",
+      "properties": {
+        "validPeriodWarn": {
+          "type": "integer",
+          "format": "int32",
+          "title": "有效期预警天数"
+        },
+        "totalQuantityWarn": {
+          "type": "integer",
+          "format": "int32",
+          "title": "库存预警数量"
+        },
+        "unitSalePrice": {
+          "type": "string",
+          "title": "售价"
+        },
+        "medicamentCode": {
+          "type": "string",
+          "title": "药材编码"
+        }
+      }
+    },
+    "gaeaDefaultConfigResponse": {
+      "type": "object",
+      "properties": {
+        "validPeriodWarn": {
+          "type": "integer",
+          "format": "int32",
+          "title": "有效期预警天数"
+        },
+        "totalQuantityWarn": {
+          "type": "integer",
+          "format": "int32",
+          "title": "库存预警数量"
+        }
+      }
+    },
+    "gaeaFlagResponse": {
+      "type": "object",
+      "properties": {
+        "flag": {
+          "type": "boolean",
+          "title": "状态"
+        }
+      }
+    },
+    "gaeaUpdateConfigRequest": {
+      "type": "object",
+      "properties": {
+        "mechanismCode": {
+          "type": "string",
+          "title": "机构code\n@gotags: binding:\"required\""
+        },
+        "medicamentCode": {
+          "type": "string",
+          "title": "药材编码\n@gotags: binding:\"required\""
+        },
+        "unitSalePrice": {
+          "type": "string",
+          "title": "售价"
+        },
+        "validPeriodWarn": {
+          "type": "integer",
+          "format": "int32",
+          "title": "有效期预警天数"
+        },
+        "totalQuantityWarn": {
+          "type": "integer",
+          "format": "int32",
+          "title": "库存预警数量"
+        }
+      }
+    },
+    "gaeaUpdateDefaultConfigRequest": {
+      "type": "object",
+      "properties": {
+        "mechanismCode": {
+          "type": "string",
+          "title": "机构code\n@gotags: binding:\"required\""
+        },
+        "validPeriodWarn": {
+          "type": "integer",
+          "format": "int32",
+          "title": "有效期预警天数"
+        },
+        "totalQuantityWarn": {
+          "type": "integer",
+          "format": "int32",
+          "title": "库存预警数量"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}

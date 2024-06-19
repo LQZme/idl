@@ -1077,6 +1077,8 @@ func (m *ListChargeResponse) validate(all bool) error {
 
 	}
 
+	// no validation rules for Count
+
 	if len(errors) > 0 {
 		return ListChargeResponseMultiError(errors)
 	}

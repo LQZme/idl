@@ -262,6 +262,11 @@
             "$ref": "#/definitions/medicalOutpatientItem"
           },
           "title": "就诊列表"
+        },
+        "count": {
+          "type": "string",
+          "format": "int64",
+          "title": "总数"
         }
       }
     },
