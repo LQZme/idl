@@ -25021,6 +25021,11 @@
 		},
 		"medicalListChargeResponse": {
 			"properties": {
+				"count": {
+					"format": "int64",
+					"title": "总数",
+					"type": "string"
+				},
 				"items": {
 					"items": {
 						"$ref": "#/definitions/medicalTCharge",

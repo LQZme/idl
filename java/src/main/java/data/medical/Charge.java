@@ -10234,6 +10234,16 @@ public final class Charge {
      */
     data.medical.Charge.OutpatientItemOrBuilder getOutpatientItemsOrBuilder(
         int index);
+
+    /**
+     * <pre>
+     *总数
+     * </pre>
+     *
+     * <code>int64 count = 3;</code>
+     * @return The count.
+     */
+    long getCount();
   }
   /**
    * Protobuf type {@code data.medical.ListChargeResponse}
@@ -10394,6 +10404,21 @@ public final class Charge {
       return outpatientItems_.get(index);
     }
 
+    public static final int COUNT_FIELD_NUMBER = 3;
+    private long count_ = 0L;
+    /**
+     * <pre>
+     *总数
+     * </pre>
+     *
+     * <code>int64 count = 3;</code>
+     * @return The count.
+     */
+    @java.lang.Override
+    public long getCount() {
+      return count_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -10414,6 +10439,9 @@ public final class Charge {
       for (int i = 0; i < outpatientItems_.size(); i++) {
         output.writeMessage(2, outpatientItems_.get(i));
       }
+      if (count_ != 0L) {
+        output.writeInt64(3, count_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -10430,6 +10458,10 @@ public final class Charge {
       for (int i = 0; i < outpatientItems_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(2, outpatientItems_.get(i));
+      }
+      if (count_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(3, count_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -10450,6 +10482,8 @@ public final class Charge {
           .equals(other.getItemsList())) return false;
       if (!getOutpatientItemsList()
           .equals(other.getOutpatientItemsList())) return false;
+      if (getCount()
+          != other.getCount()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -10469,6 +10503,9 @@ public final class Charge {
         hash = (37 * hash) + OUTPATIENTITEMS_FIELD_NUMBER;
         hash = (53 * hash) + getOutpatientItemsList().hashCode();
       }
+      hash = (37 * hash) + COUNT_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getCount());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -10614,6 +10651,7 @@ public final class Charge {
           outpatientItemsBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);
+        count_ = 0L;
         return this;
       }
 
@@ -10669,6 +10707,9 @@ public final class Charge {
 
       private void buildPartial0(data.medical.Charge.ListChargeResponse result) {
         int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.count_ = count_;
+        }
       }
 
       @java.lang.Override
@@ -10767,6 +10808,9 @@ public final class Charge {
             }
           }
         }
+        if (other.getCount() != 0L) {
+          setCount(other.getCount());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -10819,6 +10863,11 @@ public final class Charge {
                 }
                 break;
               } // case 18
+              case 24: {
+                count_ = input.readInt64();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 24
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -11458,6 +11507,50 @@ public final class Charge {
           outpatientItems_ = null;
         }
         return outpatientItemsBuilder_;
+      }
+
+      private long count_ ;
+      /**
+       * <pre>
+       *总数
+       * </pre>
+       *
+       * <code>int64 count = 3;</code>
+       * @return The count.
+       */
+      @java.lang.Override
+      public long getCount() {
+        return count_;
+      }
+      /**
+       * <pre>
+       *总数
+       * </pre>
+       *
+       * <code>int64 count = 3;</code>
+       * @param value The count to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCount(long value) {
+
+        count_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *总数
+       * </pre>
+       *
+       * <code>int64 count = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCount() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        count_ = 0L;
+        onChanged();
+        return this;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -12932,30 +13025,31 @@ public final class Charge {
       "\022\017\n\007endTime\030\005 \001(\t\022\017\n\007pageNum\030\006 \001(\005\022\020\n\010pa" +
       "geSize\030\007 \001(\005\022\014\n\004code\030\010 \001(\t\"9\n\021ListCharge" +
       "Request\022$\n\005items\030\001 \003(\0132\025.data.medical.TC" +
-      "harge\"q\n\022ListChargeResponse\022$\n\005items\030\001 \003" +
-      "(\0132\025.data.medical.TCharge\0225\n\017outpatientI" +
-      "tems\030\002 \003(\0132\034.data.medical.OutpatientItem" +
-      "\"o\n\016OutpatientItem\022\030\n\020outpatientNumber\030\001" +
-      " \001(\t\022\014\n\004name\030\002 \001(\t\022\r\n\005phone\030\003 \001(\t\022\026\n\016dep" +
-      "artmentName\030\004 \001(\t\022\016\n\006doctor\030\005 \001(\t2\213\005\n\rCh" +
-      "argeService\022X\n\nGetTCharge\022\037.data.medical" +
-      ".GetTChargeRequest\032\025.data.medical.TCharg" +
-      "e\"\022\202\323\344\223\002\014\022\n/v1/charge\022[\n\rCreateTCharge\022\025" +
-      ".data.medical.TCharge\032\034.data.medical.Cha" +
-      "rgeResponse\"\025\202\323\344\223\002\017\"\n/v1/charge:\001*\022n\n\016Pa" +
-      "ymentTCharge\022\037.data.medical.ListChargeRe" +
-      "quest\032\034.data.medical.ChargeResponse\"\035\202\323\344" +
-      "\223\002\027\032\022/v1/charge/payment:\001*\022s\n\020QueryTChar" +
-      "geInfo\022!.data.medical.QueryTChargeReques" +
-      "t\032 .data.medical.ListChargeResponse\"\032\202\323\344" +
-      "\223\002\024\"\017/v1/charge/list:\001*\022h\n\016RefundsTCharg" +
-      "e\022\034.data.medical.RefundsRequest\032\034.data.m" +
-      "edical.ChargeResponse\"\032\202\323\344\223\002\024\022\022/v1/charg" +
-      "e/refunds\022t\n\017PrintingTCharge\022$.data.medi" +
-      "cal.PrintingTChargeRequest\032\036.data.medica" +
-      "l.PrintingResponse\"\033\202\323\344\223\002\025\022\023/v1/charge/p" +
-      "rintingB>\n\014data.medicalB\006ChargeZ&gitlab." +
-      "yzygs.com/physician/idl/go/datab\006proto3"
+      "harge\"\200\001\n\022ListChargeResponse\022$\n\005items\030\001 " +
+      "\003(\0132\025.data.medical.TCharge\0225\n\017outpatient" +
+      "Items\030\002 \003(\0132\034.data.medical.OutpatientIte" +
+      "m\022\r\n\005count\030\003 \001(\003\"o\n\016OutpatientItem\022\030\n\020ou" +
+      "tpatientNumber\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\r\n\005ph" +
+      "one\030\003 \001(\t\022\026\n\016departmentName\030\004 \001(\t\022\016\n\006doc" +
+      "tor\030\005 \001(\t2\213\005\n\rChargeService\022X\n\nGetTCharg" +
+      "e\022\037.data.medical.GetTChargeRequest\032\025.dat" +
+      "a.medical.TCharge\"\022\202\323\344\223\002\014\022\n/v1/charge\022[\n" +
+      "\rCreateTCharge\022\025.data.medical.TCharge\032\034." +
+      "data.medical.ChargeResponse\"\025\202\323\344\223\002\017\"\n/v1" +
+      "/charge:\001*\022n\n\016PaymentTCharge\022\037.data.medi" +
+      "cal.ListChargeRequest\032\034.data.medical.Cha" +
+      "rgeResponse\"\035\202\323\344\223\002\027\032\022/v1/charge/payment:" +
+      "\001*\022s\n\020QueryTChargeInfo\022!.data.medical.Qu" +
+      "eryTChargeRequest\032 .data.medical.ListCha" +
+      "rgeResponse\"\032\202\323\344\223\002\024\"\017/v1/charge/list:\001*\022" +
+      "h\n\016RefundsTCharge\022\034.data.medical.Refunds" +
+      "Request\032\034.data.medical.ChargeResponse\"\032\202" +
+      "\323\344\223\002\024\022\022/v1/charge/refunds\022t\n\017PrintingTCh" +
+      "arge\022$.data.medical.PrintingTChargeReque" +
+      "st\032\036.data.medical.PrintingResponse\"\033\202\323\344\223" +
+      "\002\025\022\023/v1/charge/printingB>\n\014data.medicalB" +
+      "\006ChargeZ&gitlab.yzygs.com/physician/idl/" +
+      "go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -13015,7 +13109,7 @@ public final class Charge {
     internal_static_data_medical_ListChargeResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_ListChargeResponse_descriptor,
-        new java.lang.String[] { "Items", "OutpatientItems", });
+        new java.lang.String[] { "Items", "OutpatientItems", "Count", });
     internal_static_data_medical_OutpatientItem_descriptor =
       getDescriptor().getMessageTypes().get(9);
     internal_static_data_medical_OutpatientItem_fieldAccessorTable = new
