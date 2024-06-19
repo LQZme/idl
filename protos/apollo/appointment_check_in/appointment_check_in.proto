@@ -79,3 +79,7 @@ message UpdateStatusRequest {
   string updater = 4; // 更新人
 }
 
+message UpdateStatusResponse {
+  AppointmentCheckIn appointment_info = 1; // 患者预约信息-
+}
+
