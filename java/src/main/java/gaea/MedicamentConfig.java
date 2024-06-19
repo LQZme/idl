@@ -4884,6 +4884,503 @@ public final class MedicamentConfig {
 
   }
 
+  public interface FlagResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:gaea.FlagResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 状态
+     * </pre>
+     *
+     * <code>bool flag = 1;</code>
+     * @return The flag.
+     */
+    boolean getFlag();
+  }
+  /**
+   * Protobuf type {@code gaea.FlagResponse}
+   */
+  public static final class FlagResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:gaea.FlagResponse)
+      FlagResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use FlagResponse.newBuilder() to construct.
+    private FlagResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private FlagResponse() {
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new FlagResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return gaea.MedicamentConfig.internal_static_gaea_FlagResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return gaea.MedicamentConfig.internal_static_gaea_FlagResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              gaea.MedicamentConfig.FlagResponse.class, gaea.MedicamentConfig.FlagResponse.Builder.class);
+    }
+
+    public static final int FLAG_FIELD_NUMBER = 1;
+    private boolean flag_ = false;
+    /**
+     * <pre>
+     * 状态
+     * </pre>
+     *
+     * <code>bool flag = 1;</code>
+     * @return The flag.
+     */
+    @java.lang.Override
+    public boolean getFlag() {
+      return flag_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (flag_ != false) {
+        output.writeBool(1, flag_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (flag_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(1, flag_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof gaea.MedicamentConfig.FlagResponse)) {
+        return super.equals(obj);
+      }
+      gaea.MedicamentConfig.FlagResponse other = (gaea.MedicamentConfig.FlagResponse) obj;
+
+      if (getFlag()
+          != other.getFlag()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + FLAG_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getFlag());
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static gaea.MedicamentConfig.FlagResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.MedicamentConfig.FlagResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.MedicamentConfig.FlagResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.MedicamentConfig.FlagResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.MedicamentConfig.FlagResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.MedicamentConfig.FlagResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.MedicamentConfig.FlagResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.MedicamentConfig.FlagResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static gaea.MedicamentConfig.FlagResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static gaea.MedicamentConfig.FlagResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static gaea.MedicamentConfig.FlagResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.MedicamentConfig.FlagResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(gaea.MedicamentConfig.FlagResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code gaea.FlagResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:gaea.FlagResponse)
+        gaea.MedicamentConfig.FlagResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return gaea.MedicamentConfig.internal_static_gaea_FlagResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return gaea.MedicamentConfig.internal_static_gaea_FlagResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                gaea.MedicamentConfig.FlagResponse.class, gaea.MedicamentConfig.FlagResponse.Builder.class);
+      }
+
+      // Construct using gaea.MedicamentConfig.FlagResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        flag_ = false;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return gaea.MedicamentConfig.internal_static_gaea_FlagResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public gaea.MedicamentConfig.FlagResponse getDefaultInstanceForType() {
+        return gaea.MedicamentConfig.FlagResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public gaea.MedicamentConfig.FlagResponse build() {
+        gaea.MedicamentConfig.FlagResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public gaea.MedicamentConfig.FlagResponse buildPartial() {
+        gaea.MedicamentConfig.FlagResponse result = new gaea.MedicamentConfig.FlagResponse(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(gaea.MedicamentConfig.FlagResponse result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.flag_ = flag_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof gaea.MedicamentConfig.FlagResponse) {
+          return mergeFrom((gaea.MedicamentConfig.FlagResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(gaea.MedicamentConfig.FlagResponse other) {
+        if (other == gaea.MedicamentConfig.FlagResponse.getDefaultInstance()) return this;
+        if (other.getFlag() != false) {
+          setFlag(other.getFlag());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                flag_ = input.readBool();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private boolean flag_ ;
+      /**
+       * <pre>
+       * 状态
+       * </pre>
+       *
+       * <code>bool flag = 1;</code>
+       * @return The flag.
+       */
+      @java.lang.Override
+      public boolean getFlag() {
+        return flag_;
+      }
+      /**
+       * <pre>
+       * 状态
+       * </pre>
+       *
+       * <code>bool flag = 1;</code>
+       * @param value The flag to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFlag(boolean value) {
+
+        flag_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 状态
+       * </pre>
+       *
+       * <code>bool flag = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFlag() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        flag_ = false;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:gaea.FlagResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:gaea.FlagResponse)
+    private static final gaea.MedicamentConfig.FlagResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new gaea.MedicamentConfig.FlagResponse();
+    }
+
+    public static gaea.MedicamentConfig.FlagResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<FlagResponse>
+        PARSER = new com.google.protobuf.AbstractParser<FlagResponse>() {
+      @java.lang.Override
+      public FlagResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<FlagResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<FlagResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public gaea.MedicamentConfig.FlagResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_gaea_GetDefaultConfigRequest_descriptor;
   private static final 
@@ -4914,6 +5411,11 @@ public final class MedicamentConfig {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_gaea_UpdateConfigRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_gaea_FlagResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_gaea_FlagResponse_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -4939,22 +5441,23 @@ public final class MedicamentConfig {
       "teConfigRequest\022\025\n\rmechanismCode\030\001 \001(\t\022\026" +
       "\n\016medicamentCode\030\002 \001(\t\022\025\n\runitSalePrice\030" +
       "\003 \001(\t\022\027\n\017validPeriodWarn\030\004 \001(\005\022\031\n\021totalQ" +
-      "uantityWarn\030\005 \001(\0052\374\003\n\027MedicamentConfigSe" +
-      "rvice\022\200\001\n\020GetDefaultConfig\022\035.gaea.GetDef" +
-      "aultConfigRequest\032\033.gaea.DefaultConfigRe" +
-      "sponse\"0\202\323\344\223\002*\022(/medicationManagement/qu" +
-      "eryDefaultConfig\022d\n\tGetConfig\022\026.gaea.Get" +
-      "ConfigRequest\032\024.gaea.ConfigResponse\")\202\323\344" +
-      "\223\002#\022!/medicationManagement/queryConfig\022\205" +
-      "\001\n\023UpdateDefaultConfig\022 .gaea.UpdateDefa" +
-      "ultConfigRequest\032\026.google.protobuf.Empty" +
-      "\"4\202\323\344\223\002.\")/medicationManagement/updateDe" +
-      "faultConfig:\001*\022p\n\014UpdateConfig\022\031.gaea.Up" +
-      "dateConfigRequest\032\026.google.protobuf.Empt" +
-      "y\"-\202\323\344\223\002\'\"\"/medicationManagement/updateC" +
-      "onfig:\001*BR\n\004gaeaB\020MedicamentConfigZ8gitl" +
-      "ab.yzygs.com/physician/idl/go/gaea/medic" +
-      "ament_configb\006proto3"
+      "uantityWarn\030\005 \001(\005\"\034\n\014FlagResponse\022\014\n\004fla" +
+      "g\030\001 \001(\0102\364\003\n\027MedicamentConfigService\022\200\001\n\020" +
+      "GetDefaultConfig\022\035.gaea.GetDefaultConfig" +
+      "Request\032\033.gaea.DefaultConfigResponse\"0\202\323" +
+      "\344\223\002*\022(/medicationManagement/queryDefault" +
+      "Config\022d\n\tGetConfig\022\026.gaea.GetConfigRequ" +
+      "est\032\024.gaea.ConfigResponse\")\202\323\344\223\002#\022!/medi" +
+      "cationManagement/queryConfig\022\201\001\n\023UpdateD" +
+      "efaultConfig\022 .gaea.UpdateDefaultConfigR" +
+      "equest\032\022.gaea.FlagResponse\"4\202\323\344\223\002.\")/med" +
+      "icationManagement/updateDefaultConfig:\001*" +
+      "\022l\n\014UpdateConfig\022\031.gaea.UpdateConfigRequ" +
+      "est\032\022.gaea.FlagResponse\"-\202\323\344\223\002\'\"\"/medica" +
+      "tionManagement/updateConfig:\001*BR\n\004gaeaB\020" +
+      "MedicamentConfigZ8gitlab.yzygs.com/physi" +
+      "cian/idl/go/gaea/medicament_configb\006prot" +
+      "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -4998,6 +5501,12 @@ public final class MedicamentConfig {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_UpdateConfigRequest_descriptor,
         new java.lang.String[] { "MechanismCode", "MedicamentCode", "UnitSalePrice", "ValidPeriodWarn", "TotalQuantityWarn", });
+    internal_static_gaea_FlagResponse_descriptor =
+      getDescriptor().getMessageTypes().get(6);
+    internal_static_gaea_FlagResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_gaea_FlagResponse_descriptor,
+        new java.lang.String[] { "Flag", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

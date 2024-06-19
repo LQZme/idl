@@ -95,8 +95,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "type": "object",
-              "properties": {}
+              "$ref": "#/definitions/gaeaFlagResponse"
             }
           },
           "default": {
@@ -129,8 +128,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "type": "object",
-              "properties": {}
+              "$ref": "#/definitions/gaeaFlagResponse"
             }
           },
           "default": {
@@ -192,6 +190,15 @@
           "type": "integer",
           "format": "int32",
           "title": "库存预警数量"
+        }
+      }
+    },
+    "gaeaFlagResponse": {
+      "type": "object",
+      "properties": {
+        "flag": {
+          "type": "boolean",
+          "title": "状态"
         }
       }
     },

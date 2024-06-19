@@ -1250,8 +1250,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"properties": {},
-							"type": "object"
+							"$ref": "#/definitions/gaeaFlagResponse"
 						}
 					},
 					"default": {
@@ -1284,8 +1283,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"properties": {},
-							"type": "object"
+							"$ref": "#/definitions/gaeaFlagResponse"
 						}
 					},
 					"default": {
@@ -20395,6 +20393,15 @@
 				"unit": {
 					"title": "单位",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaFlagResponse": {
+			"properties": {
+				"flag": {
+					"title": "状态",
+					"type": "boolean"
 				}
 			},
 			"type": "object"

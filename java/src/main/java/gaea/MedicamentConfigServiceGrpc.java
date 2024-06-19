@@ -78,28 +78,28 @@ public final class MedicamentConfigServiceGrpc {
   }
 
   private static volatile io.grpc.MethodDescriptor<gaea.MedicamentConfig.UpdateDefaultConfigRequest,
-      com.google.protobuf.Empty> getUpdateDefaultConfigMethod;
+      gaea.MedicamentConfig.FlagResponse> getUpdateDefaultConfigMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "UpdateDefaultConfig",
       requestType = gaea.MedicamentConfig.UpdateDefaultConfigRequest.class,
-      responseType = com.google.protobuf.Empty.class,
+      responseType = gaea.MedicamentConfig.FlagResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<gaea.MedicamentConfig.UpdateDefaultConfigRequest,
-      com.google.protobuf.Empty> getUpdateDefaultConfigMethod() {
-    io.grpc.MethodDescriptor<gaea.MedicamentConfig.UpdateDefaultConfigRequest, com.google.protobuf.Empty> getUpdateDefaultConfigMethod;
+      gaea.MedicamentConfig.FlagResponse> getUpdateDefaultConfigMethod() {
+    io.grpc.MethodDescriptor<gaea.MedicamentConfig.UpdateDefaultConfigRequest, gaea.MedicamentConfig.FlagResponse> getUpdateDefaultConfigMethod;
     if ((getUpdateDefaultConfigMethod = MedicamentConfigServiceGrpc.getUpdateDefaultConfigMethod) == null) {
       synchronized (MedicamentConfigServiceGrpc.class) {
         if ((getUpdateDefaultConfigMethod = MedicamentConfigServiceGrpc.getUpdateDefaultConfigMethod) == null) {
           MedicamentConfigServiceGrpc.getUpdateDefaultConfigMethod = getUpdateDefaultConfigMethod =
-              io.grpc.MethodDescriptor.<gaea.MedicamentConfig.UpdateDefaultConfigRequest, com.google.protobuf.Empty>newBuilder()
+              io.grpc.MethodDescriptor.<gaea.MedicamentConfig.UpdateDefaultConfigRequest, gaea.MedicamentConfig.FlagResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "UpdateDefaultConfig"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   gaea.MedicamentConfig.UpdateDefaultConfigRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  com.google.protobuf.Empty.getDefaultInstance()))
+                  gaea.MedicamentConfig.FlagResponse.getDefaultInstance()))
               .setSchemaDescriptor(new MedicamentConfigServiceMethodDescriptorSupplier("UpdateDefaultConfig"))
               .build();
         }
@@ -109,28 +109,28 @@ public final class MedicamentConfigServiceGrpc {
   }
 
   private static volatile io.grpc.MethodDescriptor<gaea.MedicamentConfig.UpdateConfigRequest,
-      com.google.protobuf.Empty> getUpdateConfigMethod;
+      gaea.MedicamentConfig.FlagResponse> getUpdateConfigMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "UpdateConfig",
       requestType = gaea.MedicamentConfig.UpdateConfigRequest.class,
-      responseType = com.google.protobuf.Empty.class,
+      responseType = gaea.MedicamentConfig.FlagResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<gaea.MedicamentConfig.UpdateConfigRequest,
-      com.google.protobuf.Empty> getUpdateConfigMethod() {
-    io.grpc.MethodDescriptor<gaea.MedicamentConfig.UpdateConfigRequest, com.google.protobuf.Empty> getUpdateConfigMethod;
+      gaea.MedicamentConfig.FlagResponse> getUpdateConfigMethod() {
+    io.grpc.MethodDescriptor<gaea.MedicamentConfig.UpdateConfigRequest, gaea.MedicamentConfig.FlagResponse> getUpdateConfigMethod;
     if ((getUpdateConfigMethod = MedicamentConfigServiceGrpc.getUpdateConfigMethod) == null) {
       synchronized (MedicamentConfigServiceGrpc.class) {
         if ((getUpdateConfigMethod = MedicamentConfigServiceGrpc.getUpdateConfigMethod) == null) {
           MedicamentConfigServiceGrpc.getUpdateConfigMethod = getUpdateConfigMethod =
-              io.grpc.MethodDescriptor.<gaea.MedicamentConfig.UpdateConfigRequest, com.google.protobuf.Empty>newBuilder()
+              io.grpc.MethodDescriptor.<gaea.MedicamentConfig.UpdateConfigRequest, gaea.MedicamentConfig.FlagResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "UpdateConfig"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   gaea.MedicamentConfig.UpdateConfigRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  com.google.protobuf.Empty.getDefaultInstance()))
+                  gaea.MedicamentConfig.FlagResponse.getDefaultInstance()))
               .setSchemaDescriptor(new MedicamentConfigServiceMethodDescriptorSupplier("UpdateConfig"))
               .build();
         }
@@ -213,7 +213,7 @@ public final class MedicamentConfigServiceGrpc {
      * </pre>
      */
     public void updateDefaultConfig(gaea.MedicamentConfig.UpdateDefaultConfigRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+        io.grpc.stub.StreamObserver<gaea.MedicamentConfig.FlagResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getUpdateDefaultConfigMethod(), responseObserver);
     }
 
@@ -223,7 +223,7 @@ public final class MedicamentConfigServiceGrpc {
      * </pre>
      */
     public void updateConfig(gaea.MedicamentConfig.UpdateConfigRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+        io.grpc.stub.StreamObserver<gaea.MedicamentConfig.FlagResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getUpdateConfigMethod(), responseObserver);
     }
 
@@ -248,14 +248,14 @@ public final class MedicamentConfigServiceGrpc {
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 gaea.MedicamentConfig.UpdateDefaultConfigRequest,
-                com.google.protobuf.Empty>(
+                gaea.MedicamentConfig.FlagResponse>(
                   this, METHODID_UPDATE_DEFAULT_CONFIG)))
           .addMethod(
             getUpdateConfigMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 gaea.MedicamentConfig.UpdateConfigRequest,
-                com.google.protobuf.Empty>(
+                gaea.MedicamentConfig.FlagResponse>(
                   this, METHODID_UPDATE_CONFIG)))
           .build();
     }
@@ -303,7 +303,7 @@ public final class MedicamentConfigServiceGrpc {
      * </pre>
      */
     public void updateDefaultConfig(gaea.MedicamentConfig.UpdateDefaultConfigRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+        io.grpc.stub.StreamObserver<gaea.MedicamentConfig.FlagResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getUpdateDefaultConfigMethod(), getCallOptions()), request, responseObserver);
     }
@@ -314,7 +314,7 @@ public final class MedicamentConfigServiceGrpc {
      * </pre>
      */
     public void updateConfig(gaea.MedicamentConfig.UpdateConfigRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+        io.grpc.stub.StreamObserver<gaea.MedicamentConfig.FlagResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getUpdateConfigMethod(), getCallOptions()), request, responseObserver);
     }
@@ -359,7 +359,7 @@ public final class MedicamentConfigServiceGrpc {
      * 更新机构药品默认配置
      * </pre>
      */
-    public com.google.protobuf.Empty updateDefaultConfig(gaea.MedicamentConfig.UpdateDefaultConfigRequest request) {
+    public gaea.MedicamentConfig.FlagResponse updateDefaultConfig(gaea.MedicamentConfig.UpdateDefaultConfigRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getUpdateDefaultConfigMethod(), getCallOptions(), request);
     }
@@ -369,7 +369,7 @@ public final class MedicamentConfigServiceGrpc {
      * 更新药品配置
      * </pre>
      */
-    public com.google.protobuf.Empty updateConfig(gaea.MedicamentConfig.UpdateConfigRequest request) {
+    public gaea.MedicamentConfig.FlagResponse updateConfig(gaea.MedicamentConfig.UpdateConfigRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getUpdateConfigMethod(), getCallOptions(), request);
     }
@@ -416,7 +416,7 @@ public final class MedicamentConfigServiceGrpc {
      * 更新机构药品默认配置
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> updateDefaultConfig(
+    public com.google.common.util.concurrent.ListenableFuture<gaea.MedicamentConfig.FlagResponse> updateDefaultConfig(
         gaea.MedicamentConfig.UpdateDefaultConfigRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getUpdateDefaultConfigMethod(), getCallOptions()), request);
@@ -427,7 +427,7 @@ public final class MedicamentConfigServiceGrpc {
      * 更新药品配置
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> updateConfig(
+    public com.google.common.util.concurrent.ListenableFuture<gaea.MedicamentConfig.FlagResponse> updateConfig(
         gaea.MedicamentConfig.UpdateConfigRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getUpdateConfigMethod(), getCallOptions()), request);
@@ -466,11 +466,11 @@ public final class MedicamentConfigServiceGrpc {
           break;
         case METHODID_UPDATE_DEFAULT_CONFIG:
           serviceImpl.updateDefaultConfig((gaea.MedicamentConfig.UpdateDefaultConfigRequest) request,
-              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+              (io.grpc.stub.StreamObserver<gaea.MedicamentConfig.FlagResponse>) responseObserver);
           break;
         case METHODID_UPDATE_CONFIG:
           serviceImpl.updateConfig((gaea.MedicamentConfig.UpdateConfigRequest) request,
-              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+              (io.grpc.stub.StreamObserver<gaea.MedicamentConfig.FlagResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();

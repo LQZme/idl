@@ -11,7 +11,6 @@ import (
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
-	emptypb "google.golang.org/protobuf/types/known/emptypb"
 )
 
 // This is a compile-time assertion to ensure that this generated file
@@ -28,9 +27,9 @@ type MedicamentConfigServiceClient interface {
 	// 获取药品配置
 	GetConfig(ctx context.Context, in *GetConfigRequest, opts ...grpc.CallOption) (*ConfigResponse, error)
 	// 更新机构药品默认配置
-	UpdateDefaultConfig(ctx context.Context, in *UpdateDefaultConfigRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	UpdateDefaultConfig(ctx context.Context, in *UpdateDefaultConfigRequest, opts ...grpc.CallOption) (*FlagResponse, error)
 	// 更新药品配置
-	UpdateConfig(ctx context.Context, in *UpdateConfigRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	UpdateConfig(ctx context.Context, in *UpdateConfigRequest, opts ...grpc.CallOption) (*FlagResponse, error)
 }
 
 type medicamentConfigServiceClient struct {
@@ -59,8 +58,8 @@ func (c *medicamentConfigServiceClient) GetConfig(ctx context.Context, in *GetCo
 	return out, nil
 }
 
-func (c *medicamentConfigServiceClient) UpdateDefaultConfig(ctx context.Context, in *UpdateDefaultConfigRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
-	out := new(emptypb.Empty)
+func (c *medicamentConfigServiceClient) UpdateDefaultConfig(ctx context.Context, in *UpdateDefaultConfigRequest, opts ...grpc.CallOption) (*FlagResponse, error) {
+	out := new(FlagResponse)
 	err := c.cc.Invoke(ctx, "/gaea.MedicamentConfigService/UpdateDefaultConfig", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -68,8 +67,8 @@ func (c *medicamentConfigServiceClient) UpdateDefaultConfig(ctx context.Context,
 	return out, nil
 }
 
-func (c *medicamentConfigServiceClient) UpdateConfig(ctx context.Context, in *UpdateConfigRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
-	out := new(emptypb.Empty)
+func (c *medicamentConfigServiceClient) UpdateConfig(ctx context.Context, in *UpdateConfigRequest, opts ...grpc.CallOption) (*FlagResponse, error) {
+	out := new(FlagResponse)
 	err := c.cc.Invoke(ctx, "/gaea.MedicamentConfigService/UpdateConfig", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -86,9 +85,9 @@ type MedicamentConfigServiceServer interface {
 	// 获取药品配置
 	GetConfig(context.Context, *GetConfigRequest) (*ConfigResponse, error)
 	// 更新机构药品默认配置
-	UpdateDefaultConfig(context.Context, *UpdateDefaultConfigRequest) (*emptypb.Empty, error)
+	UpdateDefaultConfig(context.Context, *UpdateDefaultConfigRequest) (*FlagResponse, error)
 	// 更新药品配置
-	UpdateConfig(context.Context, *UpdateConfigRequest) (*emptypb.Empty, error)
+	UpdateConfig(context.Context, *UpdateConfigRequest) (*FlagResponse, error)
 	mustEmbedUnimplementedMedicamentConfigServiceServer()
 }
 
@@ -102,10 +101,10 @@ func (UnimplementedMedicamentConfigServiceServer) GetDefaultConfig(context.Conte
 func (UnimplementedMedicamentConfigServiceServer) GetConfig(context.Context, *GetConfigRequest) (*ConfigResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetConfig not implemented")
 }
-func (UnimplementedMedicamentConfigServiceServer) UpdateDefaultConfig(context.Context, *UpdateDefaultConfigRequest) (*emptypb.Empty, error) {
+func (UnimplementedMedicamentConfigServiceServer) UpdateDefaultConfig(context.Context, *UpdateDefaultConfigRequest) (*FlagResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method UpdateDefaultConfig not implemented")
 }
-func (UnimplementedMedicamentConfigServiceServer) UpdateConfig(context.Context, *UpdateConfigRequest) (*emptypb.Empty, error) {
+func (UnimplementedMedicamentConfigServiceServer) UpdateConfig(context.Context, *UpdateConfigRequest) (*FlagResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method UpdateConfig not implemented")
 }
 func (UnimplementedMedicamentConfigServiceServer) mustEmbedUnimplementedMedicamentConfigServiceServer() {
