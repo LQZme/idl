@@ -27,14 +27,14 @@ service ConsultationRoomService {
   // 创建诊室
   rpc Create(ConsultationRoom) returns(ConsultationRoom) {
     option (google.api.http) = {
-      post: "/v1/consultation_room"
+      post: "/v1/consultation_room/create"
       body: "*"
     };
   };
   // 更新诊室
   rpc Update(ConsultationRoom) returns(ConsultationRoom) {
     option (google.api.http) = {
-      put: "/v1/consultation_room"
+      put: "/v1/consultation_room/update"
       body: "*"
     };
   };
