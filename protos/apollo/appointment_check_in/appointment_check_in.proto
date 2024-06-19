@@ -12,13 +12,41 @@ import "data/TMedicalRecordUserInfo.proto";
 
 service AppointmentCheckInService {
   // 查询预约列表
-  rpc List(ListRequest) returns(ListResponse) {};
+  rpc List(ListRequest) returns(ListResponse) {
+    option (google.api.http) = {
+      get: "/v1/appointment_check_in/list"
+    };
+  };
+
+  // 查询个人预约信息
+  rpc Info(InfoRequest) returns(ListResponse) {
+    option (google.api.http) = {
+      get: "/v1/appointment_check_in/Info"
+    };
+  };
+
+  // 获取余票
+  rpc RemainingTickets(RemainingTicketsRequest) returns(RemainingTicketsResponse) {
+    option (google.api.http) = {
+      get: "/v1/appointment_check_in/remaining_tickets"
+    };
+  };
 
   // 预约登记
-  rpc Create(CreateRequest) returns(google.protobuf.Empty) {};
+  rpc Create(CreateRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/appointment_check_in"
+      body: "*"
+    };
+  };
 
   // 修改预约的状态
-  rpc UpdateStatus(UpdateStatusRequest) returns(AppointmentCheckIn) {};
+  rpc UpdateStatus(UpdateStatusRequest) returns(AppointmentCheckIn) {
+    option (google.api.http) = {
+      put: "/v1/appointment_check_in"
+      body: "*"
+    };
+  };
 }
 
 message ListRequest {
@@ -30,6 +58,7 @@ message ListRequest {
   string start_time = 6; // 开始时间
   string end_time = 7; // 结束时间
   int64 appointment_status = 8; // 预约状态：0全部 1已预约 2已签到 -1已取消
+  string mechanism_code = 9; // 机构code
 }
 
 message ListResponse {
@@ -67,6 +96,12 @@ message AppointmentCheckIn {
   string mechanism_name = 26; // 机构name
 }
 
+message InfoRequest {
+  string patient_id = 1; // 患者id
+  int64 appointment_status = 2; // 预约状态：1已预约 2已签到 -1已取消
+  string mechanism_code = 3; // 机构code
+}
+
 message CreateRequest {
   int64 appointment_id = 1;
   data.medical.TMedicalRecordUserInfo patient_info = 2; // 患者信息
@@ -93,3 +128,10 @@ message UpdateStatusRequest {
   string updater = 4; // 更新人
 }
 
+message RemainingTicketsRequest {
+  string appointment_date = 1; // 预约日期
+}
+
+message RemainingTicketsResponse {
+  // todo:等逯秋志定义好排班信息直接用 排班信息
+}
