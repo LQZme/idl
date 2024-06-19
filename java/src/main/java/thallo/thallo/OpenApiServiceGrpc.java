@@ -232,6 +232,37 @@ public final class OpenApiServiceGrpc {
     return getExternalTreatmentExecPlanCreateMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloOrderService.InvalidRequest,
+      com.google.protobuf.Empty> getExternalTreatmentExecPlanCancelMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "ExternalTreatmentExecPlanCancel",
+      requestType = thallo.ThalloOrderService.InvalidRequest.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<thallo.ThalloOrderService.InvalidRequest,
+      com.google.protobuf.Empty> getExternalTreatmentExecPlanCancelMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloOrderService.InvalidRequest, com.google.protobuf.Empty> getExternalTreatmentExecPlanCancelMethod;
+    if ((getExternalTreatmentExecPlanCancelMethod = OpenApiServiceGrpc.getExternalTreatmentExecPlanCancelMethod) == null) {
+      synchronized (OpenApiServiceGrpc.class) {
+        if ((getExternalTreatmentExecPlanCancelMethod = OpenApiServiceGrpc.getExternalTreatmentExecPlanCancelMethod) == null) {
+          OpenApiServiceGrpc.getExternalTreatmentExecPlanCancelMethod = getExternalTreatmentExecPlanCancelMethod =
+              io.grpc.MethodDescriptor.<thallo.ThalloOrderService.InvalidRequest, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ExternalTreatmentExecPlanCancel"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloOrderService.InvalidRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenApiServiceMethodDescriptorSupplier("ExternalTreatmentExecPlanCancel"))
+              .build();
+        }
+      }
+    }
+    return getExternalTreatmentExecPlanCancelMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -350,6 +381,16 @@ public final class OpenApiServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getExternalTreatmentExecPlanCreateMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 作废外治外治执行记录
+     * </pre>
+     */
+    public void externalTreatmentExecPlanCancel(thallo.ThalloOrderService.InvalidRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getExternalTreatmentExecPlanCancelMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -401,6 +442,13 @@ public final class OpenApiServiceGrpc {
                 thallo.ThalloOrderService.OrderCreateRequest,
                 thallo.ThalloOrderService.ExternalTreatmentOrder>(
                   this, METHODID_EXTERNAL_TREATMENT_EXEC_PLAN_CREATE)))
+          .addMethod(
+            getExternalTreatmentExecPlanCancelMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                thallo.ThalloOrderService.InvalidRequest,
+                com.google.protobuf.Empty>(
+                  this, METHODID_EXTERNAL_TREATMENT_EXEC_PLAN_CANCEL)))
           .build();
     }
   }
@@ -495,6 +543,17 @@ public final class OpenApiServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getExternalTreatmentExecPlanCreateMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 作废外治外治执行记录
+     * </pre>
+     */
+    public void externalTreatmentExecPlanCancel(thallo.ThalloOrderService.InvalidRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getExternalTreatmentExecPlanCancelMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -579,6 +638,16 @@ public final class OpenApiServiceGrpc {
     public thallo.ThalloOrderService.ExternalTreatmentOrder externalTreatmentExecPlanCreate(thallo.ThalloOrderService.OrderCreateRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getExternalTreatmentExecPlanCreateMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 作废外治外治执行记录
+     * </pre>
+     */
+    public com.google.protobuf.Empty externalTreatmentExecPlanCancel(thallo.ThalloOrderService.InvalidRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getExternalTreatmentExecPlanCancelMethod(), getCallOptions(), request);
     }
   }
 
@@ -672,6 +741,17 @@ public final class OpenApiServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getExternalTreatmentExecPlanCreateMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 作废外治外治执行记录
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> externalTreatmentExecPlanCancel(
+        thallo.ThalloOrderService.InvalidRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getExternalTreatmentExecPlanCancelMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_EXTERNAL_TREATMENT_PLAN_TYPE_GET = 0;
@@ -681,6 +761,7 @@ public final class OpenApiServiceGrpc {
   private static final int METHODID_EXTERNAL_TREATMENT_PLAN_CREATE = 4;
   private static final int METHODID_EXTERNAL_TREATMENT_PLAN_CANCEL = 5;
   private static final int METHODID_EXTERNAL_TREATMENT_EXEC_PLAN_CREATE = 6;
+  private static final int METHODID_EXTERNAL_TREATMENT_EXEC_PLAN_CANCEL = 7;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -726,6 +807,10 @@ public final class OpenApiServiceGrpc {
         case METHODID_EXTERNAL_TREATMENT_EXEC_PLAN_CREATE:
           serviceImpl.externalTreatmentExecPlanCreate((thallo.ThalloOrderService.OrderCreateRequest) request,
               (io.grpc.stub.StreamObserver<thallo.ThalloOrderService.ExternalTreatmentOrder>) responseObserver);
+          break;
+        case METHODID_EXTERNAL_TREATMENT_EXEC_PLAN_CANCEL:
+          serviceImpl.externalTreatmentExecPlanCancel((thallo.ThalloOrderService.InvalidRequest) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -795,6 +880,7 @@ public final class OpenApiServiceGrpc {
               .addMethod(getExternalTreatmentPlanCreateMethod())
               .addMethod(getExternalTreatmentPlanCancelMethod())
               .addMethod(getExternalTreatmentExecPlanCreateMethod())
+              .addMethod(getExternalTreatmentExecPlanCancelMethod())
               .build();
         }
       }

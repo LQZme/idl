@@ -4,7 +4,7 @@
 // - protoc             v4.23.4
 // source: thallo/allocation/allocation.proto
 
-package thallo
+package allocation
 
 import (
 	context "context"

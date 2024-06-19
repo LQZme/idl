@@ -857,6 +857,8 @@ func (m *Item) validate(all bool) error {
 
 	// no validation rules for Sex
 
+	// no validation rules for Single
+
 	if len(errors) > 0 {
 		return ItemMultiError(errors)
 	}
@@ -1298,7 +1300,7 @@ func (m *Recommend) validate(all bool) error {
 
 	}
 
-	for idx, item := range m.GetDiaplayPrescriptionInfo() {
+	for idx, item := range m.GetDisplayPrescriptionInfo() {
 		_, _ = idx, item
 
 		if all {
@@ -1306,7 +1308,7 @@ func (m *Recommend) validate(all bool) error {
 			case interface{ ValidateAll() error }:
 				if err := v.ValidateAll(); err != nil {
 					errors = append(errors, RecommendValidationError{
-						field:  fmt.Sprintf("DiaplayPrescriptionInfo[%v]", idx),
+						field:  fmt.Sprintf("DisplayPrescriptionInfo[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -1314,7 +1316,7 @@ func (m *Recommend) validate(all bool) error {
 			case interface{ Validate() error }:
 				if err := v.Validate(); err != nil {
 					errors = append(errors, RecommendValidationError{
-						field:  fmt.Sprintf("DiaplayPrescriptionInfo[%v]", idx),
+						field:  fmt.Sprintf("DisplayPrescriptionInfo[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -1323,7 +1325,7 @@ func (m *Recommend) validate(all bool) error {
 		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
 				return RecommendValidationError{
-					field:  fmt.Sprintf("DiaplayPrescriptionInfo[%v]", idx),
+					field:  fmt.Sprintf("DisplayPrescriptionInfo[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
 				}
@@ -1446,6 +1448,112 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = RecommendValidationError{}
+
+// Validate checks the field values on DisplayPrescriptionInfo with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *DisplayPrescriptionInfo) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on DisplayPrescriptionInfo with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// DisplayPrescriptionInfoMultiError, or nil if none found.
+func (m *DisplayPrescriptionInfo) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *DisplayPrescriptionInfo) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Name
+
+	// no validation rules for Data
+
+	if len(errors) > 0 {
+		return DisplayPrescriptionInfoMultiError(errors)
+	}
+
+	return nil
+}
+
+// DisplayPrescriptionInfoMultiError is an error wrapping multiple validation
+// errors returned by DisplayPrescriptionInfo.ValidateAll() if the designated
+// constraints aren't met.
+type DisplayPrescriptionInfoMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m DisplayPrescriptionInfoMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m DisplayPrescriptionInfoMultiError) AllErrors() []error { return m }
+
+// DisplayPrescriptionInfoValidationError is the validation error returned by
+// DisplayPrescriptionInfo.Validate if the designated constraints aren't met.
+type DisplayPrescriptionInfoValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e DisplayPrescriptionInfoValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e DisplayPrescriptionInfoValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e DisplayPrescriptionInfoValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e DisplayPrescriptionInfoValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e DisplayPrescriptionInfoValidationError) ErrorName() string {
+	return "DisplayPrescriptionInfoValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e DisplayPrescriptionInfoValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sDisplayPrescriptionInfo.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = DisplayPrescriptionInfoValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = DisplayPrescriptionInfoValidationError{}
 
 // Validate checks the field values on DiagnosisItem with the rules defined in
 // the proto definition for this message. If any rules are violated, the first
@@ -2348,3 +2456,516 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = ParticipleResponseValidationError{}
+
+// Validate checks the field values on ChiefComplaintSplitWordRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ChiefComplaintSplitWordRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ChiefComplaintSplitWordRequest with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// ChiefComplaintSplitWordRequestMultiError, or nil if none found.
+func (m *ChiefComplaintSplitWordRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ChiefComplaintSplitWordRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetWord() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, ChiefComplaintSplitWordRequestValidationError{
+						field:  fmt.Sprintf("Word[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, ChiefComplaintSplitWordRequestValidationError{
+						field:  fmt.Sprintf("Word[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return ChiefComplaintSplitWordRequestValidationError{
+					field:  fmt.Sprintf("Word[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return ChiefComplaintSplitWordRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// ChiefComplaintSplitWordRequestMultiError is an error wrapping multiple
+// validation errors returned by ChiefComplaintSplitWordRequest.ValidateAll()
+// if the designated constraints aren't met.
+type ChiefComplaintSplitWordRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ChiefComplaintSplitWordRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ChiefComplaintSplitWordRequestMultiError) AllErrors() []error { return m }
+
+// ChiefComplaintSplitWordRequestValidationError is the validation error
+// returned by ChiefComplaintSplitWordRequest.Validate if the designated
+// constraints aren't met.
+type ChiefComplaintSplitWordRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ChiefComplaintSplitWordRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ChiefComplaintSplitWordRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ChiefComplaintSplitWordRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ChiefComplaintSplitWordRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ChiefComplaintSplitWordRequestValidationError) ErrorName() string {
+	return "ChiefComplaintSplitWordRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ChiefComplaintSplitWordRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sChiefComplaintSplitWordRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ChiefComplaintSplitWordRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ChiefComplaintSplitWordRequestValidationError{}
+
+// Validate checks the field values on ChiefComplaintSplitWordResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ChiefComplaintSplitWordResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ChiefComplaintSplitWordResponse with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// ChiefComplaintSplitWordResponseMultiError, or nil if none found.
+func (m *ChiefComplaintSplitWordResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ChiefComplaintSplitWordResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetResult() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, ChiefComplaintSplitWordResponseValidationError{
+						field:  fmt.Sprintf("Result[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, ChiefComplaintSplitWordResponseValidationError{
+						field:  fmt.Sprintf("Result[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return ChiefComplaintSplitWordResponseValidationError{
+					field:  fmt.Sprintf("Result[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return ChiefComplaintSplitWordResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// ChiefComplaintSplitWordResponseMultiError is an error wrapping multiple
+// validation errors returned by ChiefComplaintSplitWordResponse.ValidateAll()
+// if the designated constraints aren't met.
+type ChiefComplaintSplitWordResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ChiefComplaintSplitWordResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ChiefComplaintSplitWordResponseMultiError) AllErrors() []error { return m }
+
+// ChiefComplaintSplitWordResponseValidationError is the validation error
+// returned by ChiefComplaintSplitWordResponse.Validate if the designated
+// constraints aren't met.
+type ChiefComplaintSplitWordResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ChiefComplaintSplitWordResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ChiefComplaintSplitWordResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ChiefComplaintSplitWordResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ChiefComplaintSplitWordResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ChiefComplaintSplitWordResponseValidationError) ErrorName() string {
+	return "ChiefComplaintSplitWordResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ChiefComplaintSplitWordResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sChiefComplaintSplitWordResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ChiefComplaintSplitWordResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ChiefComplaintSplitWordResponseValidationError{}
+
+// Validate checks the field values on SplitWord with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *SplitWord) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on SplitWord with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in SplitWordMultiError, or nil
+// if none found.
+func (m *SplitWord) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *SplitWord) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Name
+
+	// no validation rules for Code
+
+	for idx, item := range m.GetWord() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, SplitWordValidationError{
+						field:  fmt.Sprintf("Word[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, SplitWordValidationError{
+						field:  fmt.Sprintf("Word[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return SplitWordValidationError{
+					field:  fmt.Sprintf("Word[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return SplitWordMultiError(errors)
+	}
+
+	return nil
+}
+
+// SplitWordMultiError is an error wrapping multiple validation errors returned
+// by SplitWord.ValidateAll() if the designated constraints aren't met.
+type SplitWordMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m SplitWordMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m SplitWordMultiError) AllErrors() []error { return m }
+
+// SplitWordValidationError is the validation error returned by
+// SplitWord.Validate if the designated constraints aren't met.
+type SplitWordValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e SplitWordValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e SplitWordValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e SplitWordValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e SplitWordValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e SplitWordValidationError) ErrorName() string { return "SplitWordValidationError" }
+
+// Error satisfies the builtin error interface
+func (e SplitWordValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sSplitWord.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = SplitWordValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = SplitWordValidationError{}
+
+// Validate checks the field values on Word with the rules defined in the proto
+// definition for this message. If any rules are violated, the first error
+// encountered is returned, or nil if there are no violations.
+func (m *Word) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on Word with the rules defined in the
+// proto definition for this message. If any rules are violated, the result is
+// a list of violation errors wrapped in WordMultiError, or nil if none found.
+func (m *Word) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *Word) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Name
+
+	// no validation rules for Code
+
+	if len(errors) > 0 {
+		return WordMultiError(errors)
+	}
+
+	return nil
+}
+
+// WordMultiError is an error wrapping multiple validation errors returned by
+// Word.ValidateAll() if the designated constraints aren't met.
+type WordMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m WordMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m WordMultiError) AllErrors() []error { return m }
+
+// WordValidationError is the validation error returned by Word.Validate if the
+// designated constraints aren't met.
+type WordValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e WordValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e WordValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e WordValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e WordValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e WordValidationError) ErrorName() string { return "WordValidationError" }
+
+// Error satisfies the builtin error interface
+func (e WordValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sWord.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = WordValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = WordValidationError{}

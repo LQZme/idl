@@ -22,6 +22,11 @@ import "zeus/medical_record/medical_record.proto";
 import "apollo/report/report.proto";
 import "device/check.proto";
 import "apollo/mechanism_config/mechanism_config.proto";
+import "thallo/openapi/openApi.proto";
+import "thallo/plan/plan.proto";
+import "thallo/plantype/plantype.proto";
+import "thallo/medicaladvice/MedicalAdviceService.proto";
+import "thallo/order/OrderService.proto";
 
 service Openapi{
   //认证
@@ -176,38 +181,38 @@ service Openapi{
 
   //外治
   //获取全部外治类型
-  rpc ExternalTreatmentPlanTypeGet(google.protobuf.Empty) returns(apollo.external_treatment_plan.ExternalTreatmentPlanTypeResp){
+  rpc ExternalTreatmentPlanTypeGet(google.protobuf.Empty) returns(thallo.ExternalTreatmentPlanTypeResp){
     option (google.api.http) = {
       get: "/openapi/v1/external_treatment_plan/type"
     };
   }
   //获取机构支持的外治方案列表
-  rpc ExternalTreatmentPlanMechanism(apollo.external_treatment_medical_advice.SearchPlanRequest) returns (apollo.external_treatment_medical_advice.SearchPlanResponse) {
+  rpc ExternalTreatmentPlanMechanism(thallo.SearchPlanRequest) returns (thallo.SearchPlanResponse) {
     option (google.api.http) = {
       get: "/openapi/v1/external_treatment_plan/mechanism"
     };
   };
   // 搜索外治方案
-  rpc ExternalTreatmentPlanList(apollo.external_treatment_plan.ListPlanRequest) returns(apollo.external_treatment_plan.ListPlanResponse) {
+  rpc ExternalTreatmentPlanList(thallo.ListPlanRequest) returns(thallo.ListPlanResponse) {
     option (google.api.http) = {
       get: "/openapi/v1/external_treatment_plan/list"
     };
   };
   //获取机构支持的外治详情
-  rpc ExternalTreatmentPlanInfo(apollo.external_treatment_plan.ExternalTreatmentPlanInfoReq) returns(apollo.external_treatment_plan.ListPlanResponse) {
+  rpc ExternalTreatmentPlanInfo(thallo.ExternalTreatmentPlanInfoReq) returns(thallo.ListPlanResponse) {
     option (google.api.http) = {
       get: "/openapi/v1/external_treatment_plan/info"
     };
   };
   //创建外治方案
-  rpc ExternalTreatmentPlanCreate(apollo.external_treatment_plan.ExternalTreatmentPlan) returns(apollo.external_treatment_plan.ExternalTreatmentPlan) {
+  rpc ExternalTreatmentPlanCreate(thallo.ExternalTreatmentPlan) returns(thallo.ExternalTreatmentPlan) {
     option (google.api.http) = {
       post: "/openapi/v1/external_treatment_plan"
       body: "*"
     };
   };
   //停用外治方案
-  rpc ExternalTreatmentPlanCancel(apollo.external_treatment_plan.ExternalTreatmentPlanCancelReq) returns(google.protobuf.Empty) {
+  rpc ExternalTreatmentPlanCancel(thallo.ExternalTreatmentPlanCancelReq) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       put: "/openapi/v1/external_treatment_plan/cancel/{code}"
     };
@@ -221,7 +226,7 @@ service Openapi{
 //  };
 
   // 作废外治外治执行记录
-  rpc ExternalTreatmentExecPlanCancel(apollo.external_treatment_execution_plan.InvalidRequest) returns(google.protobuf.Empty) {
+  rpc ExternalTreatmentExecPlanCancel(thallo.InvalidRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       post: "/openapi/v1/external_treatment_execution_plan/record/invalid"
       body: "*"

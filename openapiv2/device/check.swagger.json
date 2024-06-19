@@ -16,6 +16,39 @@
     "application/json"
   ],
   "paths": {
+    "/infrared-check/UpdateContentByCheckId": {
+      "post": {
+        "summary": "根据检查id修改检查内容",
+        "operationId": "CheckService_UpdateContentByCheckId",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/deviceCheckIdStatusResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/deviceCheckIdContentRequest"
+            }
+          }
+        ],
+        "tags": [
+          "CheckService"
+        ]
+      }
+    },
     "/infrared-check/clinicCheck/createRecord": {
       "post": {
         "summary": "外部his,素问检查创建接口",
@@ -41,6 +74,39 @@
             "required": true,
             "schema": {
               "$ref": "#/definitions/deviceCheckRecord"
+            }
+          }
+        ],
+        "tags": [
+          "CheckService"
+        ]
+      }
+    },
+    "/infrared-check/clinicCheck/getCheckListByCheckIds": {
+      "post": {
+        "summary": "根据checkIds批量获取检查列表信息",
+        "operationId": "CheckService_GetCheckListByCheckIds",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/deviceCheckInfoListVoResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/deviceCheckIdsRequest"
             }
           }
         ],
@@ -332,6 +398,39 @@
         ]
       }
     },
+    "/infrared-check/infrared/saveInfraredTemp": {
+      "post": {
+        "summary": "保存红外图像温窗温宽",
+        "operationId": "CheckService_SaveInfraredTemp",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/deviceSaveInfraredTempResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/deviceSaveInfraredTempRequest"
+            }
+          }
+        ],
+        "tags": [
+          "CheckService"
+        ]
+      }
+    },
     "/infrared-check/infrared/upload": {
       "post": {
         "summary": "红外图像上传处理接口",
@@ -452,6 +551,42 @@
         }
       }
     },
+    "deviceCheckAssociationReport": {
+      "type": "object",
+      "properties": {
+        "checkId": {
+          "type": "string"
+        },
+        "reportId": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "checkStatus": {
+          "type": "string",
+          "format": "int64",
+          "title": "检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布"
+        }
+      }
+    },
+    "deviceCheckIdContentRequest": {
+      "type": "object",
+      "properties": {
+        "checkId": {
+          "type": "string",
+          "title": "检查id"
+        },
+        "content": {
+          "type": "string",
+          "title": "content内容"
+        },
+        "reportId": {
+          "type": "string",
+          "title": "当前报告id"
+        }
+      }
+    },
     "deviceCheckIdStatusRequest": {
       "type": "object",
       "properties": {
@@ -462,7 +597,7 @@
         "checkStatus": {
           "type": "string",
           "format": "int64",
-          "title": "检查状态  检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布"
+          "title": "检查状态  检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布"
         }
       }
     },
@@ -472,6 +607,17 @@
         "flag": {
           "type": "boolean",
           "title": "修改成功与否"
+        }
+      }
+    },
+    "deviceCheckIdsRequest": {
+      "type": "object",
+      "properties": {
+        "checkIds": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
         }
       }
     },
@@ -503,6 +649,19 @@
         }
       },
       "title": "红外舌面检查列表返回vo"
+    },
+    "deviceCheckInfoListVoResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/deviceCheckAssociationReport"
+          },
+          "title": "数组"
+        }
+      }
     },
     "deviceCheckRecord": {
       "type": "object",
@@ -557,7 +716,7 @@
         "checkStatus": {
           "type": "string",
           "format": "int64",
-          "title": "检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布"
+          "title": "检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布"
         },
         "inspectProjectCode": {
           "type": "string",
@@ -640,7 +799,7 @@
         "checkStatus": {
           "type": "string",
           "format": "int64",
-          "title": "检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布"
+          "title": "检查状态 0 待检查 10 已检查  11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布"
         },
         "applicationTime": {
           "type": "string",
@@ -735,6 +894,10 @@
         "projectName": {
           "type": "string",
           "title": "检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别) 10 脉诊检查(脉诊检查类别)"
+        },
+        "content": {
+          "type": "string",
+          "title": "content 脑卒中/乳腺初始化结构数据"
         }
       },
       "title": "检查记录信息"
@@ -757,11 +920,15 @@
         "checkStatus": {
           "type": "string",
           "format": "int64",
-          "title": "检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布"
+          "title": "检查状态 0 待检查 10 已检查 11 待评估 20 已取消 30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布"
         },
         "clinicCode": {
           "type": "string",
           "title": "机构code"
+        },
+        "inspectProjectCode": {
+          "type": "string",
+          "title": "检查类型编码  调用机构管理相关配置获取对应编码"
         },
         "inspectTypeCode": {
           "type": "string",
@@ -784,6 +951,14 @@
           "type": "integer",
           "format": "int32",
           "title": "每页显示条数  必填"
+        },
+        "orderBy": {
+          "type": "string",
+          "title": "排序字段 年龄：age 申请时间：applicationTime"
+        },
+        "ascFlag": {
+          "type": "boolean",
+          "title": "排序规则 默认降序 false"
         }
       },
       "title": "素问前台红外舌面检查请求参数"
@@ -833,7 +1008,7 @@
         "checkStatus": {
           "type": "string",
           "format": "int64",
-          "title": "检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布"
+          "title": "检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布"
         },
         "startTime": {
           "type": "string",
@@ -1062,6 +1237,32 @@
         }
       },
       "title": "红外图像上传返回参数"
+    },
+    "deviceSaveInfraredTempRequest": {
+      "type": "object",
+      "properties": {
+        "checkId": {
+          "type": "string",
+          "title": "检查ID\n@gotags: binding:\"required\""
+        },
+        "warmWidth": {
+          "type": "string",
+          "title": "温宽\n@gotags: binding:\"required\""
+        },
+        "warmWindow": {
+          "type": "string",
+          "title": "温窗\n@gotags: binding:\"required\""
+        }
+      }
+    },
+    "deviceSaveInfraredTempResponse": {
+      "type": "object",
+      "properties": {
+        "flag": {
+          "type": "boolean",
+          "title": "创建成功与否"
+        }
+      }
     },
     "protobufAny": {
       "type": "object",

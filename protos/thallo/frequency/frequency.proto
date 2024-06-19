@@ -2,7 +2,7 @@ syntax = "proto3";
 
 package thallo;
 
-option go_package = "gitlab.yzygs.com/physician/idl/go/thallo";
+option go_package = "gitlab.yzygs.com/physician/idl/go/thallo/frequency";
 option java_package = "thallo";
 option java_outer_classname = "ThalloFrequency";
 

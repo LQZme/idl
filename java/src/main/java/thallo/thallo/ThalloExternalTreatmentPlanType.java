@@ -25,7 +25,7 @@ public final class ThalloExternalTreatmentPlanType {
     int getPage();
 
     /**
-     * <code>int32 pageSize = 2;</code>
+     * <code>int32 page_size = 2;</code>
      * @return The pageSize.
      */
     int getPageSize();
@@ -97,10 +97,10 @@ public final class ThalloExternalTreatmentPlanType {
       return page_;
     }
 
-    public static final int PAGESIZE_FIELD_NUMBER = 2;
+    public static final int PAGE_SIZE_FIELD_NUMBER = 2;
     private int pageSize_ = 0;
     /**
-     * <code>int32 pageSize = 2;</code>
+     * <code>int32 page_size = 2;</code>
      * @return The pageSize.
      */
     @java.lang.Override
@@ -232,7 +232,7 @@ public final class ThalloExternalTreatmentPlanType {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + PAGE_FIELD_NUMBER;
       hash = (53 * hash) + getPage();
-      hash = (37 * hash) + PAGESIZE_FIELD_NUMBER;
+      hash = (37 * hash) + PAGE_SIZE_FIELD_NUMBER;
       hash = (53 * hash) + getPageSize();
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
@@ -561,7 +561,7 @@ public final class ThalloExternalTreatmentPlanType {
 
       private int pageSize_ ;
       /**
-       * <code>int32 pageSize = 2;</code>
+       * <code>int32 page_size = 2;</code>
        * @return The pageSize.
        */
       @java.lang.Override
@@ -569,7 +569,7 @@ public final class ThalloExternalTreatmentPlanType {
         return pageSize_;
       }
       /**
-       * <code>int32 pageSize = 2;</code>
+       * <code>int32 page_size = 2;</code>
        * @param value The pageSize to set.
        * @return This builder for chaining.
        */
@@ -581,7 +581,7 @@ public final class ThalloExternalTreatmentPlanType {
         return this;
       }
       /**
-       * <code>int32 pageSize = 2;</code>
+       * <code>int32 page_size = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearPageSize() {
@@ -4711,7 +4711,7 @@ public final class ThalloExternalTreatmentPlanType {
      * 名称
      * </pre>
      *
-     * <code>string name = 3;</code>
+     * <code>string name = 1;</code>
      * @return The name.
      */
     java.lang.String getName();
@@ -4720,7 +4720,7 @@ public final class ThalloExternalTreatmentPlanType {
      * 名称
      * </pre>
      *
-     * <code>string name = 3;</code>
+     * <code>string name = 1;</code>
      * @return The bytes for name.
      */
     com.google.protobuf.ByteString
@@ -4728,19 +4728,19 @@ public final class ThalloExternalTreatmentPlanType {
 
     /**
      * <pre>
-     * 创建人
+     * 操作人
      * </pre>
      *
-     * <code>string userName = 5;</code>
+     * <code>string userName = 2;</code>
      * @return The userName.
      */
     java.lang.String getUserName();
     /**
      * <pre>
-     * 创建人
+     * 操作人
      * </pre>
      *
-     * <code>string userName = 5;</code>
+     * <code>string userName = 2;</code>
      * @return The bytes for userName.
      */
     com.google.protobuf.ByteString
@@ -4783,7 +4783,7 @@ public final class ThalloExternalTreatmentPlanType {
               thallo.ThalloExternalTreatmentPlanType.CreateExternalTreatmentPlanType.class, thallo.ThalloExternalTreatmentPlanType.CreateExternalTreatmentPlanType.Builder.class);
     }
 
-    public static final int NAME_FIELD_NUMBER = 3;
+    public static final int NAME_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private volatile java.lang.Object name_ = "";
     /**
@@ -4791,7 +4791,7 @@ public final class ThalloExternalTreatmentPlanType {
      * 名称
      * </pre>
      *
-     * <code>string name = 3;</code>
+     * <code>string name = 1;</code>
      * @return The name.
      */
     @java.lang.Override
@@ -4812,7 +4812,7 @@ public final class ThalloExternalTreatmentPlanType {
      * 名称
      * </pre>
      *
-     * <code>string name = 3;</code>
+     * <code>string name = 1;</code>
      * @return The bytes for name.
      */
     @java.lang.Override
@@ -4830,15 +4830,15 @@ public final class ThalloExternalTreatmentPlanType {
       }
     }
 
-    public static final int USERNAME_FIELD_NUMBER = 5;
+    public static final int USERNAME_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private volatile java.lang.Object userName_ = "";
     /**
      * <pre>
-     * 创建人
+     * 操作人
      * </pre>
      *
-     * <code>string userName = 5;</code>
+     * <code>string userName = 2;</code>
      * @return The userName.
      */
     @java.lang.Override
@@ -4856,10 +4856,10 @@ public final class ThalloExternalTreatmentPlanType {
     }
     /**
      * <pre>
-     * 创建人
+     * 操作人
      * </pre>
      *
-     * <code>string userName = 5;</code>
+     * <code>string userName = 2;</code>
      * @return The bytes for userName.
      */
     @java.lang.Override
@@ -4892,10 +4892,10 @@ public final class ThalloExternalTreatmentPlanType {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, name_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, name_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userName_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, userName_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, userName_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -4907,10 +4907,10 @@ public final class ThalloExternalTreatmentPlanType {
 
       size = 0;
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, name_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, name_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userName_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, userName_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, userName_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -5200,16 +5200,16 @@ public final class ThalloExternalTreatmentPlanType {
               case 0:
                 done = true;
                 break;
-              case 26: {
+              case 10: {
                 name_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 26
-              case 42: {
+              } // case 10
+              case 18: {
                 userName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 42
+              } // case 18
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -5233,7 +5233,7 @@ public final class ThalloExternalTreatmentPlanType {
        * 名称
        * </pre>
        *
-       * <code>string name = 3;</code>
+       * <code>string name = 1;</code>
        * @return The name.
        */
       public java.lang.String getName() {
@@ -5253,7 +5253,7 @@ public final class ThalloExternalTreatmentPlanType {
        * 名称
        * </pre>
        *
-       * <code>string name = 3;</code>
+       * <code>string name = 1;</code>
        * @return The bytes for name.
        */
       public com.google.protobuf.ByteString
@@ -5274,7 +5274,7 @@ public final class ThalloExternalTreatmentPlanType {
        * 名称
        * </pre>
        *
-       * <code>string name = 3;</code>
+       * <code>string name = 1;</code>
        * @param value The name to set.
        * @return This builder for chaining.
        */
@@ -5291,7 +5291,7 @@ public final class ThalloExternalTreatmentPlanType {
        * 名称
        * </pre>
        *
-       * <code>string name = 3;</code>
+       * <code>string name = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearName() {
@@ -5305,7 +5305,7 @@ public final class ThalloExternalTreatmentPlanType {
        * 名称
        * </pre>
        *
-       * <code>string name = 3;</code>
+       * <code>string name = 1;</code>
        * @param value The bytes for name to set.
        * @return This builder for chaining.
        */
@@ -5322,10 +5322,10 @@ public final class ThalloExternalTreatmentPlanType {
       private java.lang.Object userName_ = "";
       /**
        * <pre>
-       * 创建人
+       * 操作人
        * </pre>
        *
-       * <code>string userName = 5;</code>
+       * <code>string userName = 2;</code>
        * @return The userName.
        */
       public java.lang.String getUserName() {
@@ -5342,10 +5342,10 @@ public final class ThalloExternalTreatmentPlanType {
       }
       /**
        * <pre>
-       * 创建人
+       * 操作人
        * </pre>
        *
-       * <code>string userName = 5;</code>
+       * <code>string userName = 2;</code>
        * @return The bytes for userName.
        */
       public com.google.protobuf.ByteString
@@ -5363,10 +5363,10 @@ public final class ThalloExternalTreatmentPlanType {
       }
       /**
        * <pre>
-       * 创建人
+       * 操作人
        * </pre>
        *
-       * <code>string userName = 5;</code>
+       * <code>string userName = 2;</code>
        * @param value The userName to set.
        * @return This builder for chaining.
        */
@@ -5380,10 +5380,10 @@ public final class ThalloExternalTreatmentPlanType {
       }
       /**
        * <pre>
-       * 创建人
+       * 操作人
        * </pre>
        *
-       * <code>string userName = 5;</code>
+       * <code>string userName = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearUserName() {
@@ -5394,10 +5394,10 @@ public final class ThalloExternalTreatmentPlanType {
       }
       /**
        * <pre>
-       * 创建人
+       * 操作人
        * </pre>
        *
-       * <code>string userName = 5;</code>
+       * <code>string userName = 2;</code>
        * @param value The bytes for userName to set.
        * @return This builder for chaining.
        */
@@ -5493,6 +5493,26 @@ public final class ThalloExternalTreatmentPlanType {
      * @return The status.
      */
     int getStatus();
+
+    /**
+     * <pre>
+     * 操作人
+     * </pre>
+     *
+     * <code>string userName = 3;</code>
+     * @return The userName.
+     */
+    java.lang.String getUserName();
+    /**
+     * <pre>
+     * 操作人
+     * </pre>
+     *
+     * <code>string userName = 3;</code>
+     * @return The bytes for userName.
+     */
+    com.google.protobuf.ByteString
+        getUserNameBytes();
   }
   /**
    * Protobuf type {@code thallo.ChangeExternalTreatmentPlanTypeStatusRequest}
@@ -5507,6 +5527,7 @@ public final class ThalloExternalTreatmentPlanType {
       super(builder);
     }
     private ChangeExternalTreatmentPlanTypeStatusRequest() {
+      userName_ = "";
     }
 
     @java.lang.Override
@@ -5555,6 +5576,53 @@ public final class ThalloExternalTreatmentPlanType {
       return status_;
     }
 
+    public static final int USERNAME_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object userName_ = "";
+    /**
+     * <pre>
+     * 操作人
+     * </pre>
+     *
+     * <code>string userName = 3;</code>
+     * @return The userName.
+     */
+    @java.lang.Override
+    public java.lang.String getUserName() {
+      java.lang.Object ref = userName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        userName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 操作人
+     * </pre>
+     *
+     * <code>string userName = 3;</code>
+     * @return The bytes for userName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUserNameBytes() {
+      java.lang.Object ref = userName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        userName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -5575,6 +5643,9 @@ public final class ThalloExternalTreatmentPlanType {
       if (status_ != 0) {
         output.writeInt32(2, status_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, userName_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -5591,6 +5662,9 @@ public final class ThalloExternalTreatmentPlanType {
       if (status_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(2, status_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, userName_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -5611,6 +5685,8 @@ public final class ThalloExternalTreatmentPlanType {
           != other.getId()) return false;
       if (getStatus()
           != other.getStatus()) return false;
+      if (!getUserName()
+          .equals(other.getUserName())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -5626,6 +5702,8 @@ public final class ThalloExternalTreatmentPlanType {
       hash = (53 * hash) + getId();
       hash = (37 * hash) + STATUS_FIELD_NUMBER;
       hash = (53 * hash) + getStatus();
+      hash = (37 * hash) + USERNAME_FIELD_NUMBER;
+      hash = (53 * hash) + getUserName().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -5759,6 +5837,7 @@ public final class ThalloExternalTreatmentPlanType {
         bitField0_ = 0;
         id_ = 0;
         status_ = 0;
+        userName_ = "";
         return this;
       }
 
@@ -5797,6 +5876,9 @@ public final class ThalloExternalTreatmentPlanType {
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.status_ = status_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.userName_ = userName_;
         }
       }
 
@@ -5850,6 +5932,11 @@ public final class ThalloExternalTreatmentPlanType {
         if (other.getStatus() != 0) {
           setStatus(other.getStatus());
         }
+        if (!other.getUserName().isEmpty()) {
+          userName_ = other.userName_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -5886,6 +5973,11 @@ public final class ThalloExternalTreatmentPlanType {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
+              case 26: {
+                userName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -5975,6 +6067,98 @@ public final class ThalloExternalTreatmentPlanType {
       public Builder clearStatus() {
         bitField0_ = (bitField0_ & ~0x00000002);
         status_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object userName_ = "";
+      /**
+       * <pre>
+       * 操作人
+       * </pre>
+       *
+       * <code>string userName = 3;</code>
+       * @return The userName.
+       */
+      public java.lang.String getUserName() {
+        java.lang.Object ref = userName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          userName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 操作人
+       * </pre>
+       *
+       * <code>string userName = 3;</code>
+       * @return The bytes for userName.
+       */
+      public com.google.protobuf.ByteString
+          getUserNameBytes() {
+        java.lang.Object ref = userName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          userName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 操作人
+       * </pre>
+       *
+       * <code>string userName = 3;</code>
+       * @param value The userName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUserName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        userName_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 操作人
+       * </pre>
+       *
+       * <code>string userName = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUserName() {
+        userName_ = getDefaultInstance().getUserName();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 操作人
+       * </pre>
+       *
+       * <code>string userName = 3;</code>
+       * @param value The bytes for userName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUserNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        userName_ = value;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -8332,6 +8516,1964 @@ public final class ThalloExternalTreatmentPlanType {
 
   }
 
+  public interface GetAuthTypeRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:thallo.GetAuthTypeRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string mechanismCode = 1;</code>
+     * @return The mechanismCode.
+     */
+    java.lang.String getMechanismCode();
+    /**
+     * <code>string mechanismCode = 1;</code>
+     * @return The bytes for mechanismCode.
+     */
+    com.google.protobuf.ByteString
+        getMechanismCodeBytes();
+  }
+  /**
+   * Protobuf type {@code thallo.GetAuthTypeRequest}
+   */
+  public static final class GetAuthTypeRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:thallo.GetAuthTypeRequest)
+      GetAuthTypeRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetAuthTypeRequest.newBuilder() to construct.
+    private GetAuthTypeRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetAuthTypeRequest() {
+      mechanismCode_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetAuthTypeRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return thallo.ThalloExternalTreatmentPlanType.internal_static_thallo_GetAuthTypeRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return thallo.ThalloExternalTreatmentPlanType.internal_static_thallo_GetAuthTypeRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest.class, thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest.Builder.class);
+    }
+
+    public static final int MECHANISMCODE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismCode_ = "";
+    /**
+     * <code>string mechanismCode = 1;</code>
+     * @return The mechanismCode.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismCode() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string mechanismCode = 1;</code>
+     * @return The bytes for mechanismCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismCodeBytes() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, mechanismCode_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, mechanismCode_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest)) {
+        return super.equals(obj);
+      }
+      thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest other = (thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest) obj;
+
+      if (!getMechanismCode()
+          .equals(other.getMechanismCode())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + MECHANISMCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismCode().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code thallo.GetAuthTypeRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:thallo.GetAuthTypeRequest)
+        thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return thallo.ThalloExternalTreatmentPlanType.internal_static_thallo_GetAuthTypeRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return thallo.ThalloExternalTreatmentPlanType.internal_static_thallo_GetAuthTypeRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest.class, thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest.Builder.class);
+      }
+
+      // Construct using thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        mechanismCode_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return thallo.ThalloExternalTreatmentPlanType.internal_static_thallo_GetAuthTypeRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest getDefaultInstanceForType() {
+        return thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest build() {
+        thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest buildPartial() {
+        thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest result = new thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.mechanismCode_ = mechanismCode_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest) {
+          return mergeFrom((thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest other) {
+        if (other == thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest.getDefaultInstance()) return this;
+        if (!other.getMechanismCode().isEmpty()) {
+          mechanismCode_ = other.mechanismCode_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                mechanismCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object mechanismCode_ = "";
+      /**
+       * <code>string mechanismCode = 1;</code>
+       * @return The mechanismCode.
+       */
+      public java.lang.String getMechanismCode() {
+        java.lang.Object ref = mechanismCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string mechanismCode = 1;</code>
+       * @return The bytes for mechanismCode.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismCodeBytes() {
+        java.lang.Object ref = mechanismCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string mechanismCode = 1;</code>
+       * @param value The mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string mechanismCode = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismCode() {
+        mechanismCode_ = getDefaultInstance().getMechanismCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string mechanismCode = 1;</code>
+       * @param value The bytes for mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:thallo.GetAuthTypeRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:thallo.GetAuthTypeRequest)
+    private static final thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest();
+    }
+
+    public static thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetAuthTypeRequest>
+        PARSER = new com.google.protobuf.AbstractParser<GetAuthTypeRequest>() {
+      @java.lang.Override
+      public GetAuthTypeRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetAuthTypeRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetAuthTypeRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public thallo.ThalloExternalTreatmentPlanType.GetAuthTypeRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GetAuthTypeResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:thallo.GetAuthTypeResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>repeated .thallo.GetAuthTypeResponse.GetAuthTypeList list = 1;</code>
+     */
+    java.util.List<thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList> 
+        getListList();
+    /**
+     * <code>repeated .thallo.GetAuthTypeResponse.GetAuthTypeList list = 1;</code>
+     */
+    thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList getList(int index);
+    /**
+     * <code>repeated .thallo.GetAuthTypeResponse.GetAuthTypeList list = 1;</code>
+     */
+    int getListCount();
+    /**
+     * <code>repeated .thallo.GetAuthTypeResponse.GetAuthTypeList list = 1;</code>
+     */
+    java.util.List<? extends thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeListOrBuilder> 
+        getListOrBuilderList();
+    /**
+     * <code>repeated .thallo.GetAuthTypeResponse.GetAuthTypeList list = 1;</code>
+     */
+    thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeListOrBuilder getListOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code thallo.GetAuthTypeResponse}
+   */
+  public static final class GetAuthTypeResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:thallo.GetAuthTypeResponse)
+      GetAuthTypeResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetAuthTypeResponse.newBuilder() to construct.
+    private GetAuthTypeResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetAuthTypeResponse() {
+      list_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetAuthTypeResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return thallo.ThalloExternalTreatmentPlanType.internal_static_thallo_GetAuthTypeResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return thallo.ThalloExternalTreatmentPlanType.internal_static_thallo_GetAuthTypeResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.class, thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.Builder.class);
+    }
+
+    public interface GetAuthTypeListOrBuilder extends
+        // @@protoc_insertion_point(interface_extends:thallo.GetAuthTypeResponse.GetAuthTypeList)
+        com.google.protobuf.MessageOrBuilder {
+
+      /**
+       * <code>int32 type = 1;</code>
+       * @return The type.
+       */
+      int getType();
+
+      /**
+       * <code>string name = 2;</code>
+       * @return The name.
+       */
+      java.lang.String getName();
+      /**
+       * <code>string name = 2;</code>
+       * @return The bytes for name.
+       */
+      com.google.protobuf.ByteString
+          getNameBytes();
+    }
+    /**
+     * Protobuf type {@code thallo.GetAuthTypeResponse.GetAuthTypeList}
+     */
+    public static final class GetAuthTypeList extends
+        com.google.protobuf.GeneratedMessageV3 implements
+        // @@protoc_insertion_point(message_implements:thallo.GetAuthTypeResponse.GetAuthTypeList)
+        GetAuthTypeListOrBuilder {
+    private static final long serialVersionUID = 0L;
+      // Use GetAuthTypeList.newBuilder() to construct.
+      private GetAuthTypeList(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+        super(builder);
+      }
+      private GetAuthTypeList() {
+        name_ = "";
+      }
+
+      @java.lang.Override
+      @SuppressWarnings({"unused"})
+      protected java.lang.Object newInstance(
+          UnusedPrivateParameter unused) {
+        return new GetAuthTypeList();
+      }
+
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return thallo.ThalloExternalTreatmentPlanType.internal_static_thallo_GetAuthTypeResponse_GetAuthTypeList_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return thallo.ThalloExternalTreatmentPlanType.internal_static_thallo_GetAuthTypeResponse_GetAuthTypeList_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList.class, thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList.Builder.class);
+      }
+
+      public static final int TYPE_FIELD_NUMBER = 1;
+      private int type_ = 0;
+      /**
+       * <code>int32 type = 1;</code>
+       * @return The type.
+       */
+      @java.lang.Override
+      public int getType() {
+        return type_;
+      }
+
+      public static final int NAME_FIELD_NUMBER = 2;
+      @SuppressWarnings("serial")
+      private volatile java.lang.Object name_ = "";
+      /**
+       * <code>string name = 2;</code>
+       * @return The name.
+       */
+      @java.lang.Override
+      public java.lang.String getName() {
+        java.lang.Object ref = name_;
+        if (ref instanceof java.lang.String) {
+          return (java.lang.String) ref;
+        } else {
+          com.google.protobuf.ByteString bs = 
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          name_ = s;
+          return s;
+        }
+      }
+      /**
+       * <code>string name = 2;</code>
+       * @return The bytes for name.
+       */
+      @java.lang.Override
+      public com.google.protobuf.ByteString
+          getNameBytes() {
+        java.lang.Object ref = name_;
+        if (ref instanceof java.lang.String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          name_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+
+      private byte memoizedIsInitialized = -1;
+      @java.lang.Override
+      public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
+      }
+
+      @java.lang.Override
+      public void writeTo(com.google.protobuf.CodedOutputStream output)
+                          throws java.io.IOException {
+        if (type_ != 0) {
+          output.writeInt32(1, type_);
+        }
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+          com.google.protobuf.GeneratedMessageV3.writeString(output, 2, name_);
+        }
+        getUnknownFields().writeTo(output);
+      }
+
+      @java.lang.Override
+      public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        if (type_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeInt32Size(1, type_);
+        }
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+          size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, name_);
+        }
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+      }
+
+      @java.lang.Override
+      public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+         return true;
+        }
+        if (!(obj instanceof thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList)) {
+          return super.equals(obj);
+        }
+        thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList other = (thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList) obj;
+
+        if (getType()
+            != other.getType()) return false;
+        if (!getName()
+            .equals(other.getName())) return false;
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+      }
+
+      @java.lang.Override
+      public int hashCode() {
+        if (memoizedHashCode != 0) {
+          return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        hash = (37 * hash) + TYPE_FIELD_NUMBER;
+        hash = (53 * hash) + getType();
+        hash = (37 * hash) + NAME_FIELD_NUMBER;
+        hash = (53 * hash) + getName().hashCode();
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+      }
+
+      public static thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList parseFrom(
+          java.nio.ByteBuffer data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList parseFrom(
+          java.nio.ByteBuffer data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList parseFrom(
+          com.google.protobuf.ByteString data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList parseFrom(
+          com.google.protobuf.ByteString data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList parseFrom(byte[] data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList parseFrom(
+          byte[] data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList parseFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseWithIOException(PARSER, input);
+      }
+      public static thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList parseFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      public static thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList parseDelimitedFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseDelimitedWithIOException(PARSER, input);
+      }
+
+      public static thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList parseDelimitedFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+      }
+      public static thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList parseFrom(
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseWithIOException(PARSER, input);
+      }
+      public static thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList parseFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      @java.lang.Override
+      public Builder newBuilderForType() { return newBuilder(); }
+      public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+      }
+      public static Builder newBuilder(thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+      }
+      @java.lang.Override
+      public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+            ? new Builder() : new Builder().mergeFrom(this);
+      }
+
+      @java.lang.Override
+      protected Builder newBuilderForType(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+      }
+      /**
+       * Protobuf type {@code thallo.GetAuthTypeResponse.GetAuthTypeList}
+       */
+      public static final class Builder extends
+          com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+          // @@protoc_insertion_point(builder_implements:thallo.GetAuthTypeResponse.GetAuthTypeList)
+          thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeListOrBuilder {
+        public static final com.google.protobuf.Descriptors.Descriptor
+            getDescriptor() {
+          return thallo.ThalloExternalTreatmentPlanType.internal_static_thallo_GetAuthTypeResponse_GetAuthTypeList_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+            internalGetFieldAccessorTable() {
+          return thallo.ThalloExternalTreatmentPlanType.internal_static_thallo_GetAuthTypeResponse_GetAuthTypeList_fieldAccessorTable
+              .ensureFieldAccessorsInitialized(
+                  thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList.class, thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList.Builder.class);
+        }
+
+        // Construct using thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+            com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+          super(parent);
+
+        }
+        @java.lang.Override
+        public Builder clear() {
+          super.clear();
+          bitField0_ = 0;
+          type_ = 0;
+          name_ = "";
+          return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+            getDescriptorForType() {
+          return thallo.ThalloExternalTreatmentPlanType.internal_static_thallo_GetAuthTypeResponse_GetAuthTypeList_descriptor;
+        }
+
+        @java.lang.Override
+        public thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList getDefaultInstanceForType() {
+          return thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList build() {
+          thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList result = buildPartial();
+          if (!result.isInitialized()) {
+            throw newUninitializedMessageException(result);
+          }
+          return result;
+        }
+
+        @java.lang.Override
+        public thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList buildPartial() {
+          thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList result = new thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList(this);
+          if (bitField0_ != 0) { buildPartial0(result); }
+          onBuilt();
+          return result;
+        }
+
+        private void buildPartial0(thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList result) {
+          int from_bitField0_ = bitField0_;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            result.type_ = type_;
+          }
+          if (((from_bitField0_ & 0x00000002) != 0)) {
+            result.name_ = name_;
+          }
+        }
+
+        @java.lang.Override
+        public Builder clone() {
+          return super.clone();
+        }
+        @java.lang.Override
+        public Builder setField(
+            com.google.protobuf.Descriptors.FieldDescriptor field,
+            java.lang.Object value) {
+          return super.setField(field, value);
+        }
+        @java.lang.Override
+        public Builder clearField(
+            com.google.protobuf.Descriptors.FieldDescriptor field) {
+          return super.clearField(field);
+        }
+        @java.lang.Override
+        public Builder clearOneof(
+            com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+          return super.clearOneof(oneof);
+        }
+        @java.lang.Override
+        public Builder setRepeatedField(
+            com.google.protobuf.Descriptors.FieldDescriptor field,
+            int index, java.lang.Object value) {
+          return super.setRepeatedField(field, index, value);
+        }
+        @java.lang.Override
+        public Builder addRepeatedField(
+            com.google.protobuf.Descriptors.FieldDescriptor field,
+            java.lang.Object value) {
+          return super.addRepeatedField(field, value);
+        }
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+          if (other instanceof thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList) {
+            return mergeFrom((thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList)other);
+          } else {
+            super.mergeFrom(other);
+            return this;
+          }
+        }
+
+        public Builder mergeFrom(thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList other) {
+          if (other == thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList.getDefaultInstance()) return this;
+          if (other.getType() != 0) {
+            setType(other.getType());
+          }
+          if (!other.getName().isEmpty()) {
+            name_ = other.name_;
+            bitField0_ |= 0x00000002;
+            onChanged();
+          }
+          this.mergeUnknownFields(other.getUnknownFields());
+          onChanged();
+          return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+          return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          if (extensionRegistry == null) {
+            throw new java.lang.NullPointerException();
+          }
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 8: {
+                  type_ = input.readInt32();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 8
+                case 18: {
+                  name_ = input.readStringRequireUtf8();
+                  bitField0_ |= 0x00000002;
+                  break;
+                } // case 18
+                default: {
+                  if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                    done = true; // was an endgroup tag
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          } finally {
+            onChanged();
+          } // finally
+          return this;
+        }
+        private int bitField0_;
+
+        private int type_ ;
+        /**
+         * <code>int32 type = 1;</code>
+         * @return The type.
+         */
+        @java.lang.Override
+        public int getType() {
+          return type_;
+        }
+        /**
+         * <code>int32 type = 1;</code>
+         * @param value The type to set.
+         * @return This builder for chaining.
+         */
+        public Builder setType(int value) {
+
+          type_ = value;
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>int32 type = 1;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearType() {
+          bitField0_ = (bitField0_ & ~0x00000001);
+          type_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private java.lang.Object name_ = "";
+        /**
+         * <code>string name = 2;</code>
+         * @return The name.
+         */
+        public java.lang.String getName() {
+          java.lang.Object ref = name_;
+          if (!(ref instanceof java.lang.String)) {
+            com.google.protobuf.ByteString bs =
+                (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            name_ = s;
+            return s;
+          } else {
+            return (java.lang.String) ref;
+          }
+        }
+        /**
+         * <code>string name = 2;</code>
+         * @return The bytes for name.
+         */
+        public com.google.protobuf.ByteString
+            getNameBytes() {
+          java.lang.Object ref = name_;
+          if (ref instanceof String) {
+            com.google.protobuf.ByteString b = 
+                com.google.protobuf.ByteString.copyFromUtf8(
+                    (java.lang.String) ref);
+            name_ = b;
+            return b;
+          } else {
+            return (com.google.protobuf.ByteString) ref;
+          }
+        }
+        /**
+         * <code>string name = 2;</code>
+         * @param value The name to set.
+         * @return This builder for chaining.
+         */
+        public Builder setName(
+            java.lang.String value) {
+          if (value == null) { throw new NullPointerException(); }
+          name_ = value;
+          bitField0_ |= 0x00000002;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>string name = 2;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearName() {
+          name_ = getDefaultInstance().getName();
+          bitField0_ = (bitField0_ & ~0x00000002);
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>string name = 2;</code>
+         * @param value The bytes for name to set.
+         * @return This builder for chaining.
+         */
+        public Builder setNameBytes(
+            com.google.protobuf.ByteString value) {
+          if (value == null) { throw new NullPointerException(); }
+          checkByteStringIsUtf8(value);
+          name_ = value;
+          bitField0_ |= 0x00000002;
+          onChanged();
+          return this;
+        }
+        @java.lang.Override
+        public final Builder setUnknownFields(
+            final com.google.protobuf.UnknownFieldSet unknownFields) {
+          return super.setUnknownFields(unknownFields);
+        }
+
+        @java.lang.Override
+        public final Builder mergeUnknownFields(
+            final com.google.protobuf.UnknownFieldSet unknownFields) {
+          return super.mergeUnknownFields(unknownFields);
+        }
+
+
+        // @@protoc_insertion_point(builder_scope:thallo.GetAuthTypeResponse.GetAuthTypeList)
+      }
+
+      // @@protoc_insertion_point(class_scope:thallo.GetAuthTypeResponse.GetAuthTypeList)
+      private static final thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList DEFAULT_INSTANCE;
+      static {
+        DEFAULT_INSTANCE = new thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList();
+      }
+
+      public static thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+      }
+
+      private static final com.google.protobuf.Parser<GetAuthTypeList>
+          PARSER = new com.google.protobuf.AbstractParser<GetAuthTypeList>() {
+        @java.lang.Override
+        public GetAuthTypeList parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.setUnfinishedMessage(builder.buildPartial());
+          } catch (com.google.protobuf.UninitializedMessageException e) {
+            throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+          } catch (java.io.IOException e) {
+            throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                .setUnfinishedMessage(builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+      };
+
+      public static com.google.protobuf.Parser<GetAuthTypeList> parser() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Parser<GetAuthTypeList> getParserForType() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+      }
+
+    }
+
+    public static final int LIST_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private java.util.List<thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList> list_;
+    /**
+     * <code>repeated .thallo.GetAuthTypeResponse.GetAuthTypeList list = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList> getListList() {
+      return list_;
+    }
+    /**
+     * <code>repeated .thallo.GetAuthTypeResponse.GetAuthTypeList list = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeListOrBuilder> 
+        getListOrBuilderList() {
+      return list_;
+    }
+    /**
+     * <code>repeated .thallo.GetAuthTypeResponse.GetAuthTypeList list = 1;</code>
+     */
+    @java.lang.Override
+    public int getListCount() {
+      return list_.size();
+    }
+    /**
+     * <code>repeated .thallo.GetAuthTypeResponse.GetAuthTypeList list = 1;</code>
+     */
+    @java.lang.Override
+    public thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList getList(int index) {
+      return list_.get(index);
+    }
+    /**
+     * <code>repeated .thallo.GetAuthTypeResponse.GetAuthTypeList list = 1;</code>
+     */
+    @java.lang.Override
+    public thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeListOrBuilder getListOrBuilder(
+        int index) {
+      return list_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      for (int i = 0; i < list_.size(); i++) {
+        output.writeMessage(1, list_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      for (int i = 0; i < list_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, list_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse)) {
+        return super.equals(obj);
+      }
+      thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse other = (thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse) obj;
+
+      if (!getListList()
+          .equals(other.getListList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (getListCount() > 0) {
+        hash = (37 * hash) + LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getListList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code thallo.GetAuthTypeResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:thallo.GetAuthTypeResponse)
+        thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return thallo.ThalloExternalTreatmentPlanType.internal_static_thallo_GetAuthTypeResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return thallo.ThalloExternalTreatmentPlanType.internal_static_thallo_GetAuthTypeResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.class, thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.Builder.class);
+      }
+
+      // Construct using thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        if (listBuilder_ == null) {
+          list_ = java.util.Collections.emptyList();
+        } else {
+          list_ = null;
+          listBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000001);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return thallo.ThalloExternalTreatmentPlanType.internal_static_thallo_GetAuthTypeResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse getDefaultInstanceForType() {
+        return thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse build() {
+        thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse buildPartial() {
+        thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse result = new thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse result) {
+        if (listBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0)) {
+            list_ = java.util.Collections.unmodifiableList(list_);
+            bitField0_ = (bitField0_ & ~0x00000001);
+          }
+          result.list_ = list_;
+        } else {
+          result.list_ = listBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse result) {
+        int from_bitField0_ = bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse) {
+          return mergeFrom((thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse other) {
+        if (other == thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.getDefaultInstance()) return this;
+        if (listBuilder_ == null) {
+          if (!other.list_.isEmpty()) {
+            if (list_.isEmpty()) {
+              list_ = other.list_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+            } else {
+              ensureListIsMutable();
+              list_.addAll(other.list_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.list_.isEmpty()) {
+            if (listBuilder_.isEmpty()) {
+              listBuilder_.dispose();
+              listBuilder_ = null;
+              list_ = other.list_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              listBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getListFieldBuilder() : null;
+            } else {
+              listBuilder_.addAllMessages(other.list_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList m =
+                    input.readMessage(
+                        thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList.parser(),
+                        extensionRegistry);
+                if (listBuilder_ == null) {
+                  ensureListIsMutable();
+                  list_.add(m);
+                } else {
+                  listBuilder_.addMessage(m);
+                }
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.util.List<thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList> list_ =
+        java.util.Collections.emptyList();
+      private void ensureListIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          list_ = new java.util.ArrayList<thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList>(list_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList, thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList.Builder, thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeListOrBuilder> listBuilder_;
+
+      /**
+       * <code>repeated .thallo.GetAuthTypeResponse.GetAuthTypeList list = 1;</code>
+       */
+      public java.util.List<thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList> getListList() {
+        if (listBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(list_);
+        } else {
+          return listBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .thallo.GetAuthTypeResponse.GetAuthTypeList list = 1;</code>
+       */
+      public int getListCount() {
+        if (listBuilder_ == null) {
+          return list_.size();
+        } else {
+          return listBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .thallo.GetAuthTypeResponse.GetAuthTypeList list = 1;</code>
+       */
+      public thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList getList(int index) {
+        if (listBuilder_ == null) {
+          return list_.get(index);
+        } else {
+          return listBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .thallo.GetAuthTypeResponse.GetAuthTypeList list = 1;</code>
+       */
+      public Builder setList(
+          int index, thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList value) {
+        if (listBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureListIsMutable();
+          list_.set(index, value);
+          onChanged();
+        } else {
+          listBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .thallo.GetAuthTypeResponse.GetAuthTypeList list = 1;</code>
+       */
+      public Builder setList(
+          int index, thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList.Builder builderForValue) {
+        if (listBuilder_ == null) {
+          ensureListIsMutable();
+          list_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          listBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .thallo.GetAuthTypeResponse.GetAuthTypeList list = 1;</code>
+       */
+      public Builder addList(thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList value) {
+        if (listBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureListIsMutable();
+          list_.add(value);
+          onChanged();
+        } else {
+          listBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .thallo.GetAuthTypeResponse.GetAuthTypeList list = 1;</code>
+       */
+      public Builder addList(
+          int index, thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList value) {
+        if (listBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureListIsMutable();
+          list_.add(index, value);
+          onChanged();
+        } else {
+          listBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .thallo.GetAuthTypeResponse.GetAuthTypeList list = 1;</code>
+       */
+      public Builder addList(
+          thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList.Builder builderForValue) {
+        if (listBuilder_ == null) {
+          ensureListIsMutable();
+          list_.add(builderForValue.build());
+          onChanged();
+        } else {
+          listBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .thallo.GetAuthTypeResponse.GetAuthTypeList list = 1;</code>
+       */
+      public Builder addList(
+          int index, thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList.Builder builderForValue) {
+        if (listBuilder_ == null) {
+          ensureListIsMutable();
+          list_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          listBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .thallo.GetAuthTypeResponse.GetAuthTypeList list = 1;</code>
+       */
+      public Builder addAllList(
+          java.lang.Iterable<? extends thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList> values) {
+        if (listBuilder_ == null) {
+          ensureListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, list_);
+          onChanged();
+        } else {
+          listBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .thallo.GetAuthTypeResponse.GetAuthTypeList list = 1;</code>
+       */
+      public Builder clearList() {
+        if (listBuilder_ == null) {
+          list_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          listBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .thallo.GetAuthTypeResponse.GetAuthTypeList list = 1;</code>
+       */
+      public Builder removeList(int index) {
+        if (listBuilder_ == null) {
+          ensureListIsMutable();
+          list_.remove(index);
+          onChanged();
+        } else {
+          listBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .thallo.GetAuthTypeResponse.GetAuthTypeList list = 1;</code>
+       */
+      public thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList.Builder getListBuilder(
+          int index) {
+        return getListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .thallo.GetAuthTypeResponse.GetAuthTypeList list = 1;</code>
+       */
+      public thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeListOrBuilder getListOrBuilder(
+          int index) {
+        if (listBuilder_ == null) {
+          return list_.get(index);  } else {
+          return listBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .thallo.GetAuthTypeResponse.GetAuthTypeList list = 1;</code>
+       */
+      public java.util.List<? extends thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeListOrBuilder> 
+           getListOrBuilderList() {
+        if (listBuilder_ != null) {
+          return listBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(list_);
+        }
+      }
+      /**
+       * <code>repeated .thallo.GetAuthTypeResponse.GetAuthTypeList list = 1;</code>
+       */
+      public thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList.Builder addListBuilder() {
+        return getListFieldBuilder().addBuilder(
+            thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .thallo.GetAuthTypeResponse.GetAuthTypeList list = 1;</code>
+       */
+      public thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList.Builder addListBuilder(
+          int index) {
+        return getListFieldBuilder().addBuilder(
+            index, thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .thallo.GetAuthTypeResponse.GetAuthTypeList list = 1;</code>
+       */
+      public java.util.List<thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList.Builder> 
+           getListBuilderList() {
+        return getListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList, thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList.Builder, thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeListOrBuilder> 
+          getListFieldBuilder() {
+        if (listBuilder_ == null) {
+          listBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList, thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeList.Builder, thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse.GetAuthTypeListOrBuilder>(
+                  list_,
+                  ((bitField0_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          list_ = null;
+        }
+        return listBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:thallo.GetAuthTypeResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:thallo.GetAuthTypeResponse)
+    private static final thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse();
+    }
+
+    public static thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetAuthTypeResponse>
+        PARSER = new com.google.protobuf.AbstractParser<GetAuthTypeResponse>() {
+      @java.lang.Override
+      public GetAuthTypeResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetAuthTypeResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetAuthTypeResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public thallo.ThalloExternalTreatmentPlanType.GetAuthTypeResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_thallo_PageRequest_descriptor;
   private static final 
@@ -8377,6 +10519,21 @@ public final class ThalloExternalTreatmentPlanType {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_thallo_ExternalTreatmentPlanType_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_thallo_GetAuthTypeRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_thallo_GetAuthTypeRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_thallo_GetAuthTypeResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_thallo_GetAuthTypeResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_thallo_GetAuthTypeResponse_GetAuthTypeList_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_thallo_GetAuthTypeResponse_GetAuthTypeList_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -8388,43 +10545,55 @@ public final class ThalloExternalTreatmentPlanType {
     java.lang.String[] descriptorData = {
       "\n\036thallo/plantype/plantype.proto\022\006thallo" +
       "\032\033google/protobuf/empty.proto\032\034google/ap" +
-      "i/annotations.proto\";\n\013PageRequest\022\014\n\004pa" +
-      "ge\030\001 \001(\005\022\020\n\010pageSize\030\002 \001(\005\022\014\n\004name\030\003 \001(\t" +
-      "\"\302\001\n\014PageResponse\022\r\n\005total\030\001 \001(\005\0224\n\005item" +
-      "s\030\002 \003(\0132%.thallo.PageResponse.PageListRe" +
-      "sponse\032m\n\020PageListResponse\022\n\n\002id\030\001 \001(\005\022\014" +
-      "\n\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\016\n\006status\030\004 \001" +
-      "(\005\022\020\n\010userName\030\005 \001(\t\022\017\n\007optTime\030\006 \001(\t\"o\n" +
-      "\014ListResponse\022+\n\004list\030\001 \003(\0132\035.thallo.Lis" +
-      "tResponse.ListItem\0322\n\010ListItem\022\n\n\002id\030\001 \001" +
-      "(\005\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\"A\n\037Create" +
-      "ExternalTreatmentPlanType\022\014\n\004name\030\003 \001(\t\022" +
-      "\020\n\010userName\030\005 \001(\t\"J\n,ChangeExternalTreat" +
-      "mentPlanTypeStatusRequest\022\n\n\002id\030\001 \001(\005\022\016\n" +
-      "\006status\030\002 \001(\005\"P\n\035ExternalTreatmentPlanTy" +
-      "peResp\022/\n\004type\030\001 \003(\0132!.thallo.ExternalTr" +
-      "eatmentPlanType\"\216\001\n\031ExternalTreatmentPla" +
-      "nType\022\n\n\002id\030\001 \001(\005\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030" +
-      "\003 \001(\t\022\016\n\006status\030\004 \001(\005\022\017\n\007creator\030\005 \001(\t\022\023" +
-      "\n\013create_time\030\006 \001(\t\022\023\n\013update_time\030\007 \001(\t" +
-      "2\347\004\n\017PlanTypeService\022`\n\004page\022\023.thallo.Pa" +
-      "geRequest\032\024.thallo.PageResponse\"-\202\323\344\223\002\'\022" +
-      "%/v1/external_treatment_plan_type/page\022|" +
-      "\n\013GetTypeList\022\026.google.protobuf.Empty\032%." +
-      "thallo.ExternalTreatmentPlanTypeResp\".\202\323" +
-      "\344\223\002(\022&/v1/external_treatment_plan/fetch/" +
-      "type\022p\n\nEnableList\022\026.google.protobuf.Emp" +
-      "ty\032\024.thallo.ListResponse\"4\202\323\344\223\002.\022,/v1/ex" +
-      "ternal_treatment_plan_type/enable/list\022v" +
-      "\n\006Create\022\'.thallo.CreateExternalTreatmen" +
-      "tPlanType\032\026.google.protobuf.Empty\"+\202\323\344\223\002" +
-      "%\" /v1/external_treatment_plan_type:\001*\022\211" +
-      "\001\n\014ChangeStatus\0224.thallo.ChangeExternalT" +
-      "reatmentPlanTypeStatusRequest\032\026.google.p" +
-      "rotobuf.Empty\"+\202\323\344\223\002%\032 /v1/external_trea" +
-      "tment_plan/{id}:\001*BS\n\006thalloB\037ThalloExte" +
-      "rnalTreatmentPlanTypeZ(gitlab.yzygs.com/" +
-      "physician/idl/go/thallob\006proto3"
+      "i/annotations.proto\"<\n\013PageRequest\022\014\n\004pa" +
+      "ge\030\001 \001(\005\022\021\n\tpage_size\030\002 \001(\005\022\014\n\004name\030\003 \001(" +
+      "\t\"\302\001\n\014PageResponse\022\r\n\005total\030\001 \001(\005\0224\n\005ite" +
+      "ms\030\002 \003(\0132%.thallo.PageResponse.PageListR" +
+      "esponse\032m\n\020PageListResponse\022\n\n\002id\030\001 \001(\005\022" +
+      "\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\016\n\006status\030\004 " +
+      "\001(\005\022\020\n\010userName\030\005 \001(\t\022\017\n\007optTime\030\006 \001(\t\"o" +
+      "\n\014ListResponse\022+\n\004list\030\001 \003(\0132\035.thallo.Li" +
+      "stResponse.ListItem\0322\n\010ListItem\022\n\n\002id\030\001 " +
+      "\001(\005\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\"A\n\037Creat" +
+      "eExternalTreatmentPlanType\022\014\n\004name\030\001 \001(\t" +
+      "\022\020\n\010userName\030\002 \001(\t\"\\\n,ChangeExternalTrea" +
+      "tmentPlanTypeStatusRequest\022\n\n\002id\030\001 \001(\005\022\016" +
+      "\n\006status\030\002 \001(\005\022\020\n\010userName\030\003 \001(\t\"P\n\035Exte" +
+      "rnalTreatmentPlanTypeResp\022/\n\004type\030\001 \003(\0132" +
+      "!.thallo.ExternalTreatmentPlanType\"\216\001\n\031E" +
+      "xternalTreatmentPlanType\022\n\n\002id\030\001 \001(\005\022\014\n\004" +
+      "code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\016\n\006status\030\004 \001(\005" +
+      "\022\017\n\007creator\030\005 \001(\t\022\023\n\013create_time\030\006 \001(\t\022\023" +
+      "\n\013update_time\030\007 \001(\t\"+\n\022GetAuthTypeReques" +
+      "t\022\025\n\rmechanismCode\030\001 \001(\t\"\177\n\023GetAuthTypeR" +
+      "esponse\0229\n\004list\030\001 \003(\0132+.thallo.GetAuthTy" +
+      "peResponse.GetAuthTypeList\032-\n\017GetAuthTyp" +
+      "eList\022\014\n\004type\030\001 \001(\005\022\014\n\004name\030\002 \001(\t2\206\007\n\017Pl" +
+      "anTypeService\022`\n\004page\022\023.thallo.PageReque" +
+      "st\032\024.thallo.PageResponse\"-\202\323\344\223\002\'\022%/v1/ex" +
+      "ternal_treatment_plan_type/page\022{\n\013GetTy" +
+      "peList\022\026.google.protobuf.Empty\032%.thallo." +
+      "ExternalTreatmentPlanTypeResp\"-\202\323\344\223\002\'\022%/" +
+      "v1/external_treatment_plan_type/list\022~\n\017" +
+      "GetAuthTypeList\022\032.thallo.GetAuthTypeRequ" +
+      "est\032\033.thallo.GetAuthTypeResponse\"2\202\323\344\223\002," +
+      "\022*/v1/external_treatment_plan_type/auth/" +
+      "list\022\217\001\n\027GetAuthTypePriorityList\022\032.thall" +
+      "o.GetAuthTypeRequest\032\033.thallo.GetAuthTyp" +
+      "eResponse\";\202\323\344\223\0025\0223/v1/external_treatmen" +
+      "t_plan_type/auth/priority/list\022p\n\nEnable" +
+      "List\022\026.google.protobuf.Empty\032\024.thallo.Li" +
+      "stResponse\"4\202\323\344\223\002.\022,/v1/external_treatme" +
+      "nt_plan_type/enable/list\022v\n\006Create\022\'.tha" +
+      "llo.CreateExternalTreatmentPlanType\032\026.go" +
+      "ogle.protobuf.Empty\"+\202\323\344\223\002%\" /v1/externa" +
+      "l_treatment_plan_type:\001*\022\227\001\n\014ChangeStatu" +
+      "s\0224.thallo.ChangeExternalTreatmentPlanTy" +
+      "peStatusRequest\032\026.google.protobuf.Empty\"" +
+      "9\202\323\344\223\0023\"./v1/external_treatment_plan_typ" +
+      "e/change/status:\001*B\\\n\006thalloB\037ThalloExte" +
+      "rnalTreatmentPlanTypeZ1gitlab.yzygs.com/" +
+      "physician/idl/go/thallo/plantypeb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -8473,7 +10642,7 @@ public final class ThalloExternalTreatmentPlanType {
     internal_static_thallo_ChangeExternalTreatmentPlanTypeStatusRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_ChangeExternalTreatmentPlanTypeStatusRequest_descriptor,
-        new java.lang.String[] { "Id", "Status", });
+        new java.lang.String[] { "Id", "Status", "UserName", });
     internal_static_thallo_ExternalTreatmentPlanTypeResp_descriptor =
       getDescriptor().getMessageTypes().get(5);
     internal_static_thallo_ExternalTreatmentPlanTypeResp_fieldAccessorTable = new
@@ -8486,6 +10655,24 @@ public final class ThalloExternalTreatmentPlanType {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_ExternalTreatmentPlanType_descriptor,
         new java.lang.String[] { "Id", "Code", "Name", "Status", "Creator", "CreateTime", "UpdateTime", });
+    internal_static_thallo_GetAuthTypeRequest_descriptor =
+      getDescriptor().getMessageTypes().get(7);
+    internal_static_thallo_GetAuthTypeRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_thallo_GetAuthTypeRequest_descriptor,
+        new java.lang.String[] { "MechanismCode", });
+    internal_static_thallo_GetAuthTypeResponse_descriptor =
+      getDescriptor().getMessageTypes().get(8);
+    internal_static_thallo_GetAuthTypeResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_thallo_GetAuthTypeResponse_descriptor,
+        new java.lang.String[] { "List", });
+    internal_static_thallo_GetAuthTypeResponse_GetAuthTypeList_descriptor =
+      internal_static_thallo_GetAuthTypeResponse_descriptor.getNestedTypes().get(0);
+    internal_static_thallo_GetAuthTypeResponse_GetAuthTypeList_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_thallo_GetAuthTypeResponse_GetAuthTypeList_descriptor,
+        new java.lang.String[] { "Type", "Name", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);
