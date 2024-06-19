@@ -25,7 +25,7 @@ service MedicamentConfigService {
   };
 
   // 更新机构药品默认配置
-  rpc UpdateDefaultConfig(UpdateDefaultConfigRequest) returns(google.protobuf.Empty) {
+  rpc UpdateDefaultConfig(UpdateDefaultConfigRequest) returns(FlagResponse) {
     option (google.api.http) = {
       post: "/medicationManagement/updateDefaultConfig"
       body: "*"
@@ -33,7 +33,7 @@ service MedicamentConfigService {
   };
 
   // 更新药品配置
-  rpc UpdateConfig(UpdateConfigRequest) returns(google.protobuf.Empty) {
+  rpc UpdateConfig(UpdateConfigRequest) returns(FlagResponse) {
     option (google.api.http) = {
       post: "/medicationManagement/updateConfig"
       body: "*"
@@ -97,4 +97,9 @@ message UpdateConfigRequest {
   int32 validPeriodWarn = 4;
   // 库存预警数量
   int32 totalQuantityWarn = 5;
+}
+
+message FlagResponse {
+  // 状态
+  bool flag = 1;
 }
