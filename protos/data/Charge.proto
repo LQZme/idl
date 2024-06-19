@@ -71,14 +71,29 @@ message PrintingTChargeRequest{
 
 
 message ChargeResponse{
+  //返回结果 1 成功 2 失败
   int32 result = 1;
+  //成功/失败原因
+  string message = 2;
 }
 
 message PrintingResponse{
-  TCharge charge = 1;
+  //缴费单列表
+  repeated TCharge charge = 1;
+  //姓名
   string name = 2;
+  //就诊日期
   string diagnosisDate = 3;
+  //合计金额
   double totalAmount = 4;
+  //就诊号
+  string outpatientNumber = 5;
+  //支付渠道 1现金 2支付宝 3银豹 4飞鹰平台 5其他收费
+  int32 paymentSource = 6;
+  //支付时间 yyyy-mm-dd hh:mm:ss
+  string paymentDate = 7;
+  //收银员
+  string cashier = 8;
 }
 
 message TCharge {
