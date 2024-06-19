@@ -303,8 +303,7 @@ service SystemRBACService {
   // GetResource 获取资源详情
   rpc GetResource(GetResourceRequest) returns(Resource) {
     option (google.api.http) = {
-      post: "/v1/system_rbac/resource/{code}"
-      body: "*"
+      get: "/v1/system_rbac/resource/{code}"
     };
   }
   // GetPermissions 获取用户在指定机构下的资源
