@@ -1,33 +1,55 @@
 syntax = "proto3";
 
-package apollo.doctor_scheduling;
+package apollo.doctor_schedule;
 
-option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/doctor_scheduling";
-option java_package = "apollo.doctor_scheduling";
-option java_outer_classname = "DoctorSchedulingClass";
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/doctor_schedule";
+option java_package = "apollo.doctor_schedule";
+option java_outer_classname = "DoctorScheduleClass";
 import "google/protobuf/empty.proto";
-import "google/protobuf/struct.proto";
 import "google/api/annotations.proto";
-import "validate/validate.proto";
 
-service DoctorSchedulingService {
+service DoctorScheduleService {
   // 排班列表
-  rpc List(ListRequest) returns(ListResponse){}
+  rpc List(ListRequest) returns(ListResponse){
+    option (google.api.http) = {
+      get: "/v1/doctor_schedule"
+    };
+  }
   // 创建排班
-  rpc Create(CreateRequest) returns(google.protobuf.Empty) {}
+  rpc Create(CreateRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/doctor_schedule"
+      body: "*"
+    };
+  }
+  // 修改排班
+  rpc Update(UpdateRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/v1/doctor_schedule"
+      body: "*"
+    };
+  }
   // 看板列表
-  rpc DashboardList(DashboardListRequest) returns(DashboardListResponse) {}
+  rpc DashboardList(DashboardListRequest) returns(DashboardListResponse) {
+    option (google.api.http) = {
+      get: "/v1/doctor_schedule/dashboard"
+    };
+  }
   // 预约-排班信息
-  rpc Appointment(AppointmentRequest) returns(AppointmentResponse) {}
+  rpc Appointment(AppointmentRequest) returns(AppointmentResponse) {
+    option (google.api.http) = {
+      get: "/v1/doctor_schedule/appointment"
+    };
+  }
 }
 
 
 // 医生排班表
-message DoctorScheduling {
+message DoctorSchedule {
   int64 id = 1;
   string clinic_code = 2; // 机构code
   string clinic_name = 3; // 机构名称
-  string doctor_id = 4; // 医生id
+  string doctor_username = 4; // 医生账号
   string doctor_name = 5; // 医生姓名
   string department_name = 6; // 科室名称
   string department_code = 7; // 科室编码
@@ -46,11 +68,11 @@ message DoctorScheduling {
 }
 
 
-// 班次信息表
-message ScheduleClassInfo {
+// 医生排班-班次信息表
+message DoctorScheduleClass {
   int64 id = 1;
-  int64 doctor_scheduling_id = 2; // 排班表id
-  string doctor_id = 3; // 医生id
+  int64 doctor_schedule_id = 2; // 排班表id
+  string doctor_username = 3; // 医生账号
   string doctor_name = 4; // 医生姓名
   string class_name = 5; // 班次名称
   string class_code = 6; // 班次编码
@@ -61,10 +83,10 @@ message ScheduleClassInfo {
   string updater = 11; // 更新人
 }
 
-// 排班具体计划表
-message SchedulePlan {
+// 医生排班-具体计划表
+message DoctorSchedulePlan {
   int64 id = 1;
-  int64 doctor_scheduling_id = 2; // 排班表id
+  int64 doctor_schedule_id = 2; // 排班表id
   string week = 3; // 星期
   string detail = 4; // 详情
   string create_time = 5; // 创建时间
@@ -80,8 +102,8 @@ message ListRequest {
 }
 
 message ScheduleShow {
-  DoctorScheduling schedule_basic_info = 1; // 排班基本信息
-  repeated ScheduleClassInfo schedule_classes = 2; // 排班班次列表
+  DoctorSchedule schedule_basic_info = 1; // 排班基本信息
+  repeated DoctorScheduleClass schedule_classes = 2; // 排班班次列表
 }
 
 message ListResponse {
@@ -89,9 +111,19 @@ message ListResponse {
 }
 
 message CreateRequest {
-  DoctorScheduling schedule_basic_info = 1; // 排班基本信息
-  repeated ScheduleClassInfo schedule_classes = 2; // 排班班次列表
-  repeated SchedulePlan plans = 3; // 具体计划列表
+  DoctorSchedule schedule_basic_info = 1; // 排班基本信息
+  repeated DoctorScheduleClass schedule_classes = 2; // 排班班次列表
+  repeated DoctorSchedulePlan plans = 3; // 具体计划列表
+}
+
+message UpdateRequest {
+  int64 id = 1;
+  string room_name = 2; // 诊室名称
+  string registration_type = 3; // 挂号类型
+  string effective_start_time = 4; // 起效开始时间
+  string effective_end_time = 5; // 起效结束时间
+  string stop_diagnosis_start_time = 6; // 停诊开始时间
+  string stop_diagnosis_end_time = 7; // 停诊结束时间
 }
 
 message DashboardListRequest {
@@ -131,6 +163,6 @@ message AppointmentResponse {
 }
 
 message AppointmentInfo {
-  DoctorScheduling schedule_basic_info = 1; // 排班基本信息
-  SchedulePlan plan = 3; // 具体计划
+  DoctorSchedule schedule_basic_info = 1; // 排班基本信息
+  DoctorSchedulePlan plan = 3; // 具体计划
 }
