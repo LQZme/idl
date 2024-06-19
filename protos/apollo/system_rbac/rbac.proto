@@ -168,13 +168,18 @@ message GetPermissionsRequest {
     int64 user_id = 2;
 }
 
+// GetPermissionsResponse 这里的资源是没有check字段的
 message GetPermissionsResponse {
   message Resource {
     string code = 1; // 资源code
-    repeated Resource children = 2; // 下级资源
-    repeated string actions = 3; // action code
+    string name = 2;
+    repeated Resource children = 3; // 下级资源
+    repeated Action actions = 4; // action code
   }
-
+  message Action {
+    string code = 1;
+    string name = 2;
+  }
   repeated Resource resources = 1;
 }
 
