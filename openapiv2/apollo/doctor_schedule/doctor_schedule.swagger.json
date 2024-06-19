@@ -213,12 +213,18 @@
             "type": "string"
           },
           {
-            "name": "range",
-            "description": "范围 1上周 2本周 3下周  11上月 12本月 13下月",
+            "name": "start_time",
+            "description": "开始时间",
             "in": "query",
             "required": false,
-            "type": "string",
-            "format": "int64"
+            "type": "string"
+          },
+          {
+            "name": "end_time",
+            "description": "结束时间",
+            "in": "query",
+            "required": false,
+            "type": "string"
           },
           {
             "name": "clinic_code",

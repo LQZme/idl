@@ -1152,7 +1152,9 @@ func (m *DashboardListRequest) validate(all bool) error {
 
 	// no validation rules for RoomName
 
-	// no validation rules for Range
+	// no validation rules for StartTime
+
+	// no validation rules for EndTime
 
 	// no validation rules for ClinicCode
 
