@@ -65,6 +65,13 @@ service CheckService {
         };
     };
 
+    // 判断检查是否符合退款条件
+    rpc RefundCheck(CheckIdRequest) returns (RefundCheckResponse) {
+        option (google.api.http) = {
+            get: "/infrared-check/clinicCheck/refundCheck"
+        };
+    };
+
     // 根据检查id修改检查状态
     rpc UpdateStatusByCheckId(CheckIdStatusRequest) returns (CheckIdStatusResponse) {
         option (google.api.http) = {
@@ -456,6 +463,11 @@ message CheckIdRequest{
     //检查id
     string checkId = 1;
 }
+
+message RefundCheckResponse{
+    int32 result = 1;
+}
+
 
 enum Check_Status{
     //待检查
