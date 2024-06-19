@@ -15723,6 +15723,10 @@
 					"format": "int64",
 					"type": "string"
 				},
+				"patient_id": {
+					"title": "患者id",
+					"type": "string"
+				},
 				"patient_name": {
 					"title": "患者信息",
 					"type": "string"

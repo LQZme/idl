@@ -28,6 +28,10 @@
           "type": "string",
           "title": "预约号"
         },
+        "patient_id": {
+          "type": "string",
+          "title": "患者id"
+        },
         "patient_name": {
           "type": "string",
           "title": "患者信息"

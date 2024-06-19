@@ -311,6 +311,8 @@ func (m *AppointmentCheckIn) validate(all bool) error {
 
 	// no validation rules for AppointmentId
 
+	// no validation rules for PatientId
+
 	// no validation rules for PatientName
 
 	// no validation rules for Gender
