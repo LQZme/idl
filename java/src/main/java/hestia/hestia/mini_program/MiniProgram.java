@@ -2656,27 +2656,26 @@ public final class MiniProgram {
   static {
     java.lang.String[] descriptorData = {
       "\n&hestia/mini_program/mini_program.proto" +
-      "\022\023hestia.mini_program\032)data/TResidentHea" +
-      "lthRecordsUserInfo.proto\032\034google/api/ann" +
-      "otations.proto\"4\n\013LoginParams\022\021\n\tauth_co" +
-      "de\030\001 \001(\t\022\022\n\nphone_code\030\002 \001(\t\"=\n\rLoginRes" +
-      "ponse\022\r\n\005token\030\001 \001(\t\022\016\n\006expire\030\002 \001(\003\022\r\n\005" +
-      "phone\030\003 \001(\t\"h\n\016UserInfoParams\022\020\n\010raw_dat" +
-      "a\030\001 \001(\t\022\021\n\tsignature\030\002 \001(\t\022\026\n\016encrypted_" +
-      "data\030\003 \001(\t\022\n\n\002iv\030\004 \001(\t\022\r\n\005phone\030\005 \001(\t2\347\001" +
-      "\n\022MiniProgramService\022`\n\005Login\022 .hestia.m" +
-      "ini_program.LoginParams\032\".hestia.mini_pr" +
-      "ogram.LoginResponse\"\021\202\323\344\223\002\013\022\t/v1/login\022o" +
-      "\n\010UserInfo\022#.hestia.mini_program.UserInf" +
-      "oParams\032,.data.medical.TResidentHealthRe" +
-      "cordsUserInfo\"\020\202\323\344\223\002\n\022\010/v1/userB7Z5gitla" +
-      "b.yzygs.com/physician/idl/go/hestia/mini" +
-      "_programb\006proto3"
+      "\022\023hestia.mini_program\032!data/TMedicalReco" +
+      "rdUserInfo.proto\032\034google/api/annotations" +
+      ".proto\"4\n\013LoginParams\022\021\n\tauth_code\030\001 \001(\t" +
+      "\022\022\n\nphone_code\030\002 \001(\t\"=\n\rLoginResponse\022\r\n" +
+      "\005token\030\001 \001(\t\022\016\n\006expire\030\002 \001(\003\022\r\n\005phone\030\003 " +
+      "\001(\t\"h\n\016UserInfoParams\022\020\n\010raw_data\030\001 \001(\t\022" +
+      "\021\n\tsignature\030\002 \001(\t\022\026\n\016encrypted_data\030\003 \001" +
+      "(\t\022\n\n\002iv\030\004 \001(\t\022\r\n\005phone\030\005 \001(\t2\337\001\n\022MiniPr" +
+      "ogramService\022`\n\005Login\022 .hestia.mini_prog" +
+      "ram.LoginParams\032\".hestia.mini_program.Lo" +
+      "ginResponse\"\021\202\323\344\223\002\013\022\t/v1/login\022g\n\010UserIn" +
+      "fo\022#.hestia.mini_program.UserInfoParams\032" +
+      "$.data.medical.TMedicalRecordUserInfo\"\020\202" +
+      "\323\344\223\002\n\022\010/v1/userB7Z5gitlab.yzygs.com/phys" +
+      "ician/idl/go/hestia/mini_programb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          data.medical.ResidentHealthRecordsUserInfo.getDescriptor(),
+          data.medical.MedicalRecordUserInfo.getDescriptor(),
           com.google.api.AnnotationsProto.getDescriptor(),
         });
     internal_static_hestia_mini_program_LoginParams_descriptor =
@@ -2702,7 +2701,7 @@ public final class MiniProgram {
     registry.add(com.google.api.AnnotationsProto.http);
     com.google.protobuf.Descriptors.FileDescriptor
         .internalUpdateFileDescriptor(descriptor, registry);
-    data.medical.ResidentHealthRecordsUserInfo.getDescriptor();
+    data.medical.MedicalRecordUserInfo.getDescriptor();
     com.google.api.AnnotationsProto.getDescriptor();
   }
 

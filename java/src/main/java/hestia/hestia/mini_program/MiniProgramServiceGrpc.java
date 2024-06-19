@@ -47,28 +47,28 @@ public final class MiniProgramServiceGrpc {
   }
 
   private static volatile io.grpc.MethodDescriptor<hestia.mini_program.MiniProgram.UserInfoParams,
-      data.medical.ResidentHealthRecordsUserInfo.TResidentHealthRecordsUserInfo> getUserInfoMethod;
+      data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> getUserInfoMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "UserInfo",
       requestType = hestia.mini_program.MiniProgram.UserInfoParams.class,
-      responseType = data.medical.ResidentHealthRecordsUserInfo.TResidentHealthRecordsUserInfo.class,
+      responseType = data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<hestia.mini_program.MiniProgram.UserInfoParams,
-      data.medical.ResidentHealthRecordsUserInfo.TResidentHealthRecordsUserInfo> getUserInfoMethod() {
-    io.grpc.MethodDescriptor<hestia.mini_program.MiniProgram.UserInfoParams, data.medical.ResidentHealthRecordsUserInfo.TResidentHealthRecordsUserInfo> getUserInfoMethod;
+      data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> getUserInfoMethod() {
+    io.grpc.MethodDescriptor<hestia.mini_program.MiniProgram.UserInfoParams, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> getUserInfoMethod;
     if ((getUserInfoMethod = MiniProgramServiceGrpc.getUserInfoMethod) == null) {
       synchronized (MiniProgramServiceGrpc.class) {
         if ((getUserInfoMethod = MiniProgramServiceGrpc.getUserInfoMethod) == null) {
           MiniProgramServiceGrpc.getUserInfoMethod = getUserInfoMethod =
-              io.grpc.MethodDescriptor.<hestia.mini_program.MiniProgram.UserInfoParams, data.medical.ResidentHealthRecordsUserInfo.TResidentHealthRecordsUserInfo>newBuilder()
+              io.grpc.MethodDescriptor.<hestia.mini_program.MiniProgram.UserInfoParams, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "UserInfo"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   hestia.mini_program.MiniProgram.UserInfoParams.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  data.medical.ResidentHealthRecordsUserInfo.TResidentHealthRecordsUserInfo.getDefaultInstance()))
+                  data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.getDefaultInstance()))
               .setSchemaDescriptor(new MiniProgramServiceMethodDescriptorSupplier("UserInfo"))
               .build();
         }
@@ -141,7 +141,7 @@ public final class MiniProgramServiceGrpc {
      * </pre>
      */
     public void userInfo(hestia.mini_program.MiniProgram.UserInfoParams request,
-        io.grpc.stub.StreamObserver<data.medical.ResidentHealthRecordsUserInfo.TResidentHealthRecordsUserInfo> responseObserver) {
+        io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getUserInfoMethod(), responseObserver);
     }
 
@@ -159,7 +159,7 @@ public final class MiniProgramServiceGrpc {
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 hestia.mini_program.MiniProgram.UserInfoParams,
-                data.medical.ResidentHealthRecordsUserInfo.TResidentHealthRecordsUserInfo>(
+                data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo>(
                   this, METHODID_USER_INFO)))
           .build();
     }
@@ -196,7 +196,7 @@ public final class MiniProgramServiceGrpc {
      * </pre>
      */
     public void userInfo(hestia.mini_program.MiniProgram.UserInfoParams request,
-        io.grpc.stub.StreamObserver<data.medical.ResidentHealthRecordsUserInfo.TResidentHealthRecordsUserInfo> responseObserver) {
+        io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getUserInfoMethod(), getCallOptions()), request, responseObserver);
     }
@@ -231,7 +231,7 @@ public final class MiniProgramServiceGrpc {
      *获取用户信息
      * </pre>
      */
-    public data.medical.ResidentHealthRecordsUserInfo.TResidentHealthRecordsUserInfo userInfo(hestia.mini_program.MiniProgram.UserInfoParams request) {
+    public data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo userInfo(hestia.mini_program.MiniProgram.UserInfoParams request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getUserInfoMethod(), getCallOptions(), request);
     }
@@ -267,7 +267,7 @@ public final class MiniProgramServiceGrpc {
      *获取用户信息
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<data.medical.ResidentHealthRecordsUserInfo.TResidentHealthRecordsUserInfo> userInfo(
+    public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> userInfo(
         hestia.mini_program.MiniProgram.UserInfoParams request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getUserInfoMethod(), getCallOptions()), request);
@@ -300,7 +300,7 @@ public final class MiniProgramServiceGrpc {
           break;
         case METHODID_USER_INFO:
           serviceImpl.userInfo((hestia.mini_program.MiniProgram.UserInfoParams) request,
-              (io.grpc.stub.StreamObserver<data.medical.ResidentHealthRecordsUserInfo.TResidentHealthRecordsUserInfo>) responseObserver);
+              (io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo>) responseObserver);
           break;
         default:
           throw new AssertionError();

@@ -61,7 +61,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/medicalTResidentHealthRecordsUserInfo"
+              "$ref": "#/definitions/medicalTMedicalRecordUserInfo"
             }
           },
           "default": {
@@ -110,187 +110,133 @@
     }
   },
   "definitions": {
-    "medicalTResidentHealthRecordsUserInfo": {
+    "medicalTMedicalRecordUserInfo": {
       "type": "object",
       "properties": {
         "id": {
           "type": "string",
           "format": "int64",
-          "title": "主键id"
+          "title": "主键"
+        },
+        "patientId": {
+          "type": "string",
+          "title": "病人id"
         },
         "healthCode": {
           "type": "string",
-          "title": "居民健康档案编号"
-        },
-        "userName": {
-          "type": "string",
-          "title": "本人姓名"
-        },
-        "sex": {
-          "type": "string",
-          "title": "性别代码GB/T2261"
-        },
-        "birthday": {
-          "type": "string",
-          "title": "生日"
+          "title": "健康档案编号"
         },
         "idCardCode": {
           "type": "string",
-          "title": "身份证类别代码CV02.01.101"
-        },
-        "idCard": {
-          "type": "string",
           "title": "身份证号"
         },
-        "companyName": {
+        "idCardType": {
           "type": "string",
-          "title": "工作单位名称"
+          "title": "身份证号类型 CV02.01.101"
         },
-        "phone": {
+        "healthCardNumber": {
           "type": "string",
-          "title": "本人电话"
+          "title": "居民健康卡号"
         },
-        "contactName": {
+        "insureType": {
           "type": "string",
-          "title": "联系人姓名"
+          "title": "医疗保险编码 CV02.01.204"
         },
-        "contactPhone": {
+        "name": {
           "type": "string",
-          "title": "联系人电话"
+          "title": "患者姓名"
         },
-        "isDomicile": {
-          "type": "integer",
-          "format": "int32",
-          "title": "常驻地址户籍标志"
+        "birthday": {
+          "type": "string",
+          "title": "患者出生年月日 yyyy-MM-dd"
+        },
+        "sex": {
+          "type": "string",
+          "title": "性别 GB/T 2261.1"
+        },
+        "maritalStatus": {
+          "type": "string",
+          "title": "婚姻状况 GB/T2261.2"
         },
         "nation": {
           "type": "string",
           "title": "民族GB/T3304"
         },
-        "abo": {
+        "employment": {
           "type": "string",
-          "title": "ABO血型代码"
+          "title": "职业GB/T2261.4"
         },
-        "rh": {
+        "companyName": {
           "type": "string",
-          "title": "RH血型代码"
+          "title": "患者所在公司名称"
         },
-        "educationCode": {
+        "companyPhone": {
           "type": "string",
-          "title": "学历代码GB/T4658"
+          "title": "患者所在公司电话(包括国际国内区号,和分机号)"
         },
-        "careerCode": {
+        "addressType": {
           "type": "string",
-          "title": "职业类别代码GB/T6565"
+          "title": "地址类别代码CV02.01.205"
         },
-        "marriageCode": {
+        "province": {
           "type": "string",
-          "title": "婚姻状况代码GB/T2261.2"
+          "title": "省(自治区,直辖市)"
         },
-        "paymentCode": {
+        "city": {
           "type": "string",
-          "title": "医疗费用支付方式代码CV07.10.003"
+          "title": "市(地区,州)"
         },
-        "isAllergy": {
-          "type": "integer",
-          "format": "int32",
-          "title": "药物过敏史标志"
-        },
-        "allergySource": {
+        "county": {
           "type": "string",
-          "title": "药物过敏原CV05.01.038"
+          "title": "县(区)"
         },
-        "riskFactorsCode": {
+        "village": {
           "type": "string",
-          "title": "环境危险因素暴露类别代码CV03.00.301"
+          "title": "乡(镇,街道办事处)"
         },
-        "diseaseHistoryCode": {
+        "hamlet": {
           "type": "string",
-          "title": "既往患病种类代码CV02.10.005"
+          "title": "村(街,路,弄等)"
         },
-        "diseaseHistoryDate": {
+        "houseNumber": {
           "type": "string",
-          "title": "既往患病确诊日期"
+          "title": "门牌号"
         },
-        "isProcedureHistory": {
-          "type": "integer",
-          "format": "int32",
-          "title": "手术史标志"
-        },
-        "procedureHistory": {
+        "postalCode": {
           "type": "string",
-          "title": "手术史"
+          "title": "邮政编码"
         },
-        "procedureDate": {
+        "phone": {
           "type": "string",
-          "title": "手术操作日期时间"
+          "title": "患者手机号"
         },
-        "isTrauma": {
-          "type": "integer",
-          "format": "int32",
-          "title": "外伤史标志"
-        },
-        "traumaName": {
+        "contactsName": {
           "type": "string",
-          "title": "外伤名称"
+          "title": "联系人姓名"
         },
-        "traumaDate": {
+        "contactsPhone": {
           "type": "string",
-          "title": "外伤发生日期时间"
+          "title": "联系人手机号"
         },
-        "isTransfusion": {
-          "type": "integer",
-          "format": "int32",
-          "title": "输血史标志"
-        },
-        "transfusionReason": {
+        "archivesDate": {
           "type": "string",
-          "title": "输血原因"
+          "title": "建档日期"
         },
-        "transfusionDate": {
+        "medicalOrganizationCode": {
           "type": "string",
-          "title": "输血日期时间"
+          "title": "建档医疗组织机构代码 WS218-2002"
         },
-        "familyDiseasesCode": {
+        "archivesUserName": {
           "type": "string",
-          "title": "家族性疾病名称代码CV02.10.005"
+          "title": "建档者姓名"
         },
-        "relationshipCode": {
+        "outpatientNumber": {
           "type": "string",
-          "title": "患者与本人关系GB/T4761"
+          "title": "门诊号"
         },
-        "geneticDiseasesHistory": {
+        "inpatientNumber": {
           "type": "string",
-          "title": "遗传性疾病史"
-        },
-        "diseaseSituationCode": {
-          "type": "string",
-          "title": "残疾情况代码CV05.10.001"
-        },
-        "isKitchenExhaust": {
-          "type": "integer",
-          "format": "int32",
-          "title": "家庭厨房排风设施标识"
-        },
-        "kitchenExhaustCode": {
-          "type": "string",
-          "title": "家庭厨房排风设施类别代码CV03.00.302"
-        },
-        "fuelCode": {
-          "type": "string",
-          "title": "家庭燃料类型类别代码CV03.00.303"
-        },
-        "potableWaterCode": {
-          "type": "string",
-          "title": "家庭饮水的类别代码CV03.00.115"
-        },
-        "toiletCode": {
-          "type": "string",
-          "title": "家庭厕所类别代码CV03.00.304"
-        },
-        "livestockCode": {
-          "type": "string",
-          "title": "1 单设 2室内 3室外"
+          "title": "住院号"
         },
         "createTime": {
           "type": "string",
@@ -299,6 +245,50 @@
         "updateTime": {
           "type": "string",
           "title": "更新时间"
+        },
+        "address": {
+          "type": "string",
+          "title": "详细地址"
+        },
+        "education": {
+          "type": "string",
+          "title": "文化程度编码GB/T4658"
+        },
+        "birthPlace": {
+          "type": "string",
+          "title": "出生地"
+        },
+        "hometown": {
+          "type": "string",
+          "title": "籍贯"
+        },
+        "currentAddress": {
+          "type": "string",
+          "title": "现地址"
+        },
+        "currentAddressAdd": {
+          "type": "string",
+          "title": "现地址(补充)"
+        },
+        "hometownAddress": {
+          "type": "string",
+          "title": "户籍地址"
+        },
+        "hometownAddressAdd": {
+          "type": "string",
+          "title": "户籍地址（补充）"
+        },
+        "nationality": {
+          "type": "string",
+          "title": "国籍"
+        },
+        "email": {
+          "type": "string",
+          "title": "邮箱"
+        },
+        "relationship": {
+          "type": "string",
+          "title": "关系编码GB/T4761"
         }
       }
     },
