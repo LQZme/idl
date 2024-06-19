@@ -308,7 +308,7 @@
           "format": "int64"
         },
         "patient_info": {
-          "$ref": "#/definitions/patientPatient",
+          "$ref": "#/definitions/medicalTMedicalRecordUserInfo",
           "title": "患者信息"
         },
         "expected_arrival_time": {
@@ -368,67 +368,151 @@
         }
       }
     },
-    "patientPatient": {
+    "medicalTMedicalRecordUserInfo": {
       "type": "object",
       "properties": {
         "id": {
           "type": "string",
-          "format": "int64"
-        },
-        "name": {
-          "type": "string",
-          "title": "姓名"
-        },
-        "phone": {
-          "type": "string",
-          "title": "手机号"
-        },
-        "gender": {
-          "type": "string",
           "format": "int64",
-          "title": "性别, 1男 2女"
+          "title": "主键"
         },
-        "id_card": {
+        "patientId": {
+          "type": "string",
+          "title": "病人id"
+        },
+        "healthCode": {
+          "type": "string",
+          "title": "健康档案编号"
+        },
+        "idCardCode": {
           "type": "string",
           "title": "身份证号"
         },
-        "card_type": {
+        "idCardType": {
           "type": "string",
-          "title": "证件类型"
+          "title": "身份证号类型 CV02.01.101"
+        },
+        "healthCardNumber": {
+          "type": "string",
+          "title": "居民健康卡号"
+        },
+        "insureType": {
+          "type": "string",
+          "title": "医疗保险编码 CV02.01.204"
+        },
+        "name": {
+          "type": "string",
+          "title": "患者姓名"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "患者出生年月日 yyyy-MM-dd"
+        },
+        "sex": {
+          "type": "string",
+          "title": "性别 GB/T 2261.1"
+        },
+        "maritalStatus": {
+          "type": "string",
+          "title": "婚姻状况 GB/T2261.2"
         },
         "nation": {
           "type": "string",
-          "title": "民族"
+          "title": "民族GB/T3304"
         },
-        "marry_status": {
+        "employment": {
           "type": "string",
-          "title": "婚姻状况"
+          "title": "职业GB/T2261.4"
         },
-        "contact": {
+        "companyName": {
           "type": "string",
-          "title": "联系人"
+          "title": "患者所在公司名称"
         },
-        "relationship": {
+        "companyPhone": {
           "type": "string",
-          "title": "关系"
+          "title": "患者所在公司电话(包括国际国内区号,和分机号)"
         },
-        "contact_phone": {
+        "addressType": {
           "type": "string",
-          "title": "联系人电话"
+          "title": "地址类别代码CV02.01.205"
+        },
+        "province": {
+          "type": "string",
+          "title": "省(自治区,直辖市)"
+        },
+        "city": {
+          "type": "string",
+          "title": "市(地区,州)"
+        },
+        "county": {
+          "type": "string",
+          "title": "县(区)"
+        },
+        "village": {
+          "type": "string",
+          "title": "乡(镇,街道办事处)"
+        },
+        "hamlet": {
+          "type": "string",
+          "title": "村(街,路,弄等)"
+        },
+        "houseNumber": {
+          "type": "string",
+          "title": "门牌号"
+        },
+        "postalCode": {
+          "type": "string",
+          "title": "邮政编码"
+        },
+        "phone": {
+          "type": "string",
+          "title": "患者手机号"
+        },
+        "contactsName": {
+          "type": "string",
+          "title": "联系人姓名"
+        },
+        "contactsPhone": {
+          "type": "string",
+          "title": "联系人手机号"
+        },
+        "archivesDate": {
+          "type": "string",
+          "title": "建档日期"
+        },
+        "medicalOrganizationCode": {
+          "type": "string",
+          "title": "建档医疗组织机构代码 WS218-2002"
+        },
+        "archivesUserName": {
+          "type": "string",
+          "title": "建档者姓名"
+        },
+        "outpatientNumber": {
+          "type": "string",
+          "title": "门诊号"
+        },
+        "inpatientNumber": {
+          "type": "string",
+          "title": "住院号"
+        },
+        "createTime": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "updateTime": {
+          "type": "string",
+          "title": "更新时间"
+        },
+        "address": {
+          "type": "string",
+          "title": "详细地址"
         },
         "education": {
           "type": "string",
-          "title": "文化程度"
+          "title": "文化程度编码GB/T4658"
         },
-        "occupation": {
-          "type": "string",
-          "title": "职业"
-        },
-        "work_unit": {
-          "type": "string",
-          "title": "工作单位"
-        },
-        "birth_place": {
+        "birthPlace": {
           "type": "string",
           "title": "出生地"
         },
@@ -436,25 +520,21 @@
           "type": "string",
           "title": "籍贯"
         },
-        "current_address": {
+        "currentAddress": {
           "type": "string",
           "title": "现地址"
         },
-        "current_address_add": {
+        "currentAddressAdd": {
           "type": "string",
           "title": "现地址(补充)"
         },
-        "hometown_address": {
+        "hometownAddress": {
           "type": "string",
           "title": "户籍地址"
         },
-        "hometown_address_add": {
+        "hometownAddressAdd": {
           "type": "string",
           "title": "户籍地址（补充）"
-        },
-        "address_type": {
-          "type": "string",
-          "title": "常住类型"
         },
         "nationality": {
           "type": "string",
@@ -464,59 +544,11 @@
           "type": "string",
           "title": "邮箱"
         },
-        "province": {
+        "relationship": {
           "type": "string",
-          "title": "省"
-        },
-        "city": {
-          "type": "string",
-          "title": "市"
-        },
-        "county": {
-          "type": "string",
-          "title": "县"
-        },
-        "province_id": {
-          "type": "string",
-          "format": "int64",
-          "title": "省id"
-        },
-        "city_id": {
-          "type": "string",
-          "format": "int64",
-          "title": "市id"
-        },
-        "county_id": {
-          "type": "string",
-          "format": "int64",
-          "title": "县id"
-        },
-        "address": {
-          "type": "string",
-          "title": "详细住址"
-        },
-        "birthday": {
-          "type": "string",
-          "title": "生日（出生日期）"
-        },
-        "create_time": {
-          "type": "string",
-          "title": "创建时间"
-        },
-        "outpatient_id": {
-          "type": "string",
-          "title": "门诊ID"
-        },
-        "inpatient_id": {
-          "type": "string",
-          "title": "住院ID"
-        },
-        "patient_id": {
-          "type": "string",
-          "title": "患者ID"
+          "title": "关系编码GB/T4761"
         }
-      },
-      "title": "患者表"
+      }
     },
     "protobufAny": {
       "type": "object",

@@ -8,6 +8,7 @@ package appointment_check_in
 
 import (
 	context "context"
+	medical_record "gitlab.yzygs.com/physician/idl/go/apollo/medical_record"
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
@@ -28,7 +29,7 @@ type AppointmentCheckInServiceClient interface {
 	// 预约登记
 	Create(ctx context.Context, in *CreateRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 修改预约的状态
-	UpdateStatus(ctx context.Context, in *UpdateStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	UpdateStatus(ctx context.Context, in *UpdateStatusRequest, opts ...grpc.CallOption) (*medical_record.MedicalRecord, error)
 }
 
 type appointmentCheckInServiceClient struct {
@@ -57,8 +58,8 @@ func (c *appointmentCheckInServiceClient) Create(ctx context.Context, in *Create
 	return out, nil
 }
 
-func (c *appointmentCheckInServiceClient) UpdateStatus(ctx context.Context, in *UpdateStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
-	out := new(emptypb.Empty)
+func (c *appointmentCheckInServiceClient) UpdateStatus(ctx context.Context, in *UpdateStatusRequest, opts ...grpc.CallOption) (*medical_record.MedicalRecord, error) {
+	out := new(medical_record.MedicalRecord)
 	err := c.cc.Invoke(ctx, "/apollo.appointment_check_in.AppointmentCheckInService/UpdateStatus", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -75,7 +76,7 @@ type AppointmentCheckInServiceServer interface {
 	// 预约登记
 	Create(context.Context, *CreateRequest) (*emptypb.Empty, error)
 	// 修改预约的状态
-	UpdateStatus(context.Context, *UpdateStatusRequest) (*emptypb.Empty, error)
+	UpdateStatus(context.Context, *UpdateStatusRequest) (*medical_record.MedicalRecord, error)
 	mustEmbedUnimplementedAppointmentCheckInServiceServer()
 }
 
@@ -89,7 +90,7 @@ func (UnimplementedAppointmentCheckInServiceServer) List(context.Context, *ListR
 func (UnimplementedAppointmentCheckInServiceServer) Create(context.Context, *CreateRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Create not implemented")
 }
-func (UnimplementedAppointmentCheckInServiceServer) UpdateStatus(context.Context, *UpdateStatusRequest) (*emptypb.Empty, error) {
+func (UnimplementedAppointmentCheckInServiceServer) UpdateStatus(context.Context, *UpdateStatusRequest) (*medical_record.MedicalRecord, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method UpdateStatus not implemented")
 }
 func (UnimplementedAppointmentCheckInServiceServer) mustEmbedUnimplementedAppointmentCheckInServiceServer() {

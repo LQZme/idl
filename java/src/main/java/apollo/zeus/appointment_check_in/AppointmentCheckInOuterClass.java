@@ -5869,7 +5869,7 @@ public final class AppointmentCheckInOuterClass {
      * 患者信息
      * </pre>
      *
-     * <code>.apollo.patient.Patient patient_info = 2;</code>
+     * <code>.data.medical.TMedicalRecordUserInfo patient_info = 2;</code>
      * @return Whether the patientInfo field is set.
      */
     boolean hasPatientInfo();
@@ -5878,18 +5878,18 @@ public final class AppointmentCheckInOuterClass {
      * 患者信息
      * </pre>
      *
-     * <code>.apollo.patient.Patient patient_info = 2;</code>
+     * <code>.data.medical.TMedicalRecordUserInfo patient_info = 2;</code>
      * @return The patientInfo.
      */
-    apollo.patient.PatientOuterClass.Patient getPatientInfo();
+    data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo getPatientInfo();
     /**
      * <pre>
      * 患者信息
      * </pre>
      *
-     * <code>.apollo.patient.Patient patient_info = 2;</code>
+     * <code>.data.medical.TMedicalRecordUserInfo patient_info = 2;</code>
      */
-    apollo.patient.PatientOuterClass.PatientOrBuilder getPatientInfoOrBuilder();
+    data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfoOrBuilder getPatientInfoOrBuilder();
 
     /**
      * <pre>
@@ -6074,13 +6074,13 @@ public final class AppointmentCheckInOuterClass {
     }
 
     public static final int PATIENT_INFO_FIELD_NUMBER = 2;
-    private apollo.patient.PatientOuterClass.Patient patientInfo_;
+    private data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo patientInfo_;
     /**
      * <pre>
      * 患者信息
      * </pre>
      *
-     * <code>.apollo.patient.Patient patient_info = 2;</code>
+     * <code>.data.medical.TMedicalRecordUserInfo patient_info = 2;</code>
      * @return Whether the patientInfo field is set.
      */
     @java.lang.Override
@@ -6092,23 +6092,23 @@ public final class AppointmentCheckInOuterClass {
      * 患者信息
      * </pre>
      *
-     * <code>.apollo.patient.Patient patient_info = 2;</code>
+     * <code>.data.medical.TMedicalRecordUserInfo patient_info = 2;</code>
      * @return The patientInfo.
      */
     @java.lang.Override
-    public apollo.patient.PatientOuterClass.Patient getPatientInfo() {
-      return patientInfo_ == null ? apollo.patient.PatientOuterClass.Patient.getDefaultInstance() : patientInfo_;
+    public data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo getPatientInfo() {
+      return patientInfo_ == null ? data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.getDefaultInstance() : patientInfo_;
     }
     /**
      * <pre>
      * 患者信息
      * </pre>
      *
-     * <code>.apollo.patient.Patient patient_info = 2;</code>
+     * <code>.data.medical.TMedicalRecordUserInfo patient_info = 2;</code>
      */
     @java.lang.Override
-    public apollo.patient.PatientOuterClass.PatientOrBuilder getPatientInfoOrBuilder() {
-      return patientInfo_ == null ? apollo.patient.PatientOuterClass.Patient.getDefaultInstance() : patientInfo_;
+    public data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfoOrBuilder getPatientInfoOrBuilder() {
+      return patientInfo_ == null ? data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.getDefaultInstance() : patientInfo_;
     }
 
     public static final int EXPECTED_ARRIVAL_TIME_FIELD_NUMBER = 3;
@@ -6971,15 +6971,15 @@ public final class AppointmentCheckInOuterClass {
         return this;
       }
 
-      private apollo.patient.PatientOuterClass.Patient patientInfo_;
+      private data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo patientInfo_;
       private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.patient.PatientOuterClass.Patient, apollo.patient.PatientOuterClass.Patient.Builder, apollo.patient.PatientOuterClass.PatientOrBuilder> patientInfoBuilder_;
+          data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.Builder, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfoOrBuilder> patientInfoBuilder_;
       /**
        * <pre>
        * 患者信息
        * </pre>
        *
-       * <code>.apollo.patient.Patient patient_info = 2;</code>
+       * <code>.data.medical.TMedicalRecordUserInfo patient_info = 2;</code>
        * @return Whether the patientInfo field is set.
        */
       public boolean hasPatientInfo() {
@@ -6990,12 +6990,12 @@ public final class AppointmentCheckInOuterClass {
        * 患者信息
        * </pre>
        *
-       * <code>.apollo.patient.Patient patient_info = 2;</code>
+       * <code>.data.medical.TMedicalRecordUserInfo patient_info = 2;</code>
        * @return The patientInfo.
        */
-      public apollo.patient.PatientOuterClass.Patient getPatientInfo() {
+      public data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo getPatientInfo() {
         if (patientInfoBuilder_ == null) {
-          return patientInfo_ == null ? apollo.patient.PatientOuterClass.Patient.getDefaultInstance() : patientInfo_;
+          return patientInfo_ == null ? data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.getDefaultInstance() : patientInfo_;
         } else {
           return patientInfoBuilder_.getMessage();
         }
@@ -7005,9 +7005,9 @@ public final class AppointmentCheckInOuterClass {
        * 患者信息
        * </pre>
        *
-       * <code>.apollo.patient.Patient patient_info = 2;</code>
+       * <code>.data.medical.TMedicalRecordUserInfo patient_info = 2;</code>
        */
-      public Builder setPatientInfo(apollo.patient.PatientOuterClass.Patient value) {
+      public Builder setPatientInfo(data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo value) {
         if (patientInfoBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -7025,10 +7025,10 @@ public final class AppointmentCheckInOuterClass {
        * 患者信息
        * </pre>
        *
-       * <code>.apollo.patient.Patient patient_info = 2;</code>
+       * <code>.data.medical.TMedicalRecordUserInfo patient_info = 2;</code>
        */
       public Builder setPatientInfo(
-          apollo.patient.PatientOuterClass.Patient.Builder builderForValue) {
+          data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.Builder builderForValue) {
         if (patientInfoBuilder_ == null) {
           patientInfo_ = builderForValue.build();
         } else {
@@ -7043,13 +7043,13 @@ public final class AppointmentCheckInOuterClass {
        * 患者信息
        * </pre>
        *
-       * <code>.apollo.patient.Patient patient_info = 2;</code>
+       * <code>.data.medical.TMedicalRecordUserInfo patient_info = 2;</code>
        */
-      public Builder mergePatientInfo(apollo.patient.PatientOuterClass.Patient value) {
+      public Builder mergePatientInfo(data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo value) {
         if (patientInfoBuilder_ == null) {
           if (((bitField0_ & 0x00000002) != 0) &&
             patientInfo_ != null &&
-            patientInfo_ != apollo.patient.PatientOuterClass.Patient.getDefaultInstance()) {
+            patientInfo_ != data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.getDefaultInstance()) {
             getPatientInfoBuilder().mergeFrom(value);
           } else {
             patientInfo_ = value;
@@ -7066,7 +7066,7 @@ public final class AppointmentCheckInOuterClass {
        * 患者信息
        * </pre>
        *
-       * <code>.apollo.patient.Patient patient_info = 2;</code>
+       * <code>.data.medical.TMedicalRecordUserInfo patient_info = 2;</code>
        */
       public Builder clearPatientInfo() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -7083,9 +7083,9 @@ public final class AppointmentCheckInOuterClass {
        * 患者信息
        * </pre>
        *
-       * <code>.apollo.patient.Patient patient_info = 2;</code>
+       * <code>.data.medical.TMedicalRecordUserInfo patient_info = 2;</code>
        */
-      public apollo.patient.PatientOuterClass.Patient.Builder getPatientInfoBuilder() {
+      public data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.Builder getPatientInfoBuilder() {
         bitField0_ |= 0x00000002;
         onChanged();
         return getPatientInfoFieldBuilder().getBuilder();
@@ -7095,14 +7095,14 @@ public final class AppointmentCheckInOuterClass {
        * 患者信息
        * </pre>
        *
-       * <code>.apollo.patient.Patient patient_info = 2;</code>
+       * <code>.data.medical.TMedicalRecordUserInfo patient_info = 2;</code>
        */
-      public apollo.patient.PatientOuterClass.PatientOrBuilder getPatientInfoOrBuilder() {
+      public data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfoOrBuilder getPatientInfoOrBuilder() {
         if (patientInfoBuilder_ != null) {
           return patientInfoBuilder_.getMessageOrBuilder();
         } else {
           return patientInfo_ == null ?
-              apollo.patient.PatientOuterClass.Patient.getDefaultInstance() : patientInfo_;
+              data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.getDefaultInstance() : patientInfo_;
         }
       }
       /**
@@ -7110,14 +7110,14 @@ public final class AppointmentCheckInOuterClass {
        * 患者信息
        * </pre>
        *
-       * <code>.apollo.patient.Patient patient_info = 2;</code>
+       * <code>.data.medical.TMedicalRecordUserInfo patient_info = 2;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.patient.PatientOuterClass.Patient, apollo.patient.PatientOuterClass.Patient.Builder, apollo.patient.PatientOuterClass.PatientOrBuilder> 
+          data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.Builder, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfoOrBuilder> 
           getPatientInfoFieldBuilder() {
         if (patientInfoBuilder_ == null) {
           patientInfoBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-              apollo.patient.PatientOuterClass.Patient, apollo.patient.PatientOuterClass.Patient.Builder, apollo.patient.PatientOuterClass.PatientOrBuilder>(
+              data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.Builder, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfoOrBuilder>(
                   getPatientInfo(),
                   getParentForChildren(),
                   isClean());
@@ -8760,50 +8760,53 @@ public final class AppointmentCheckInOuterClass {
       "\n6apollo/appointment_check_in/appointmen" +
       "t_check_in.proto\022\033apollo.appointment_che" +
       "ck_in\032\033google/protobuf/empty.proto\032\034goog" +
-      "le/api/annotations.proto\032\034apollo/patient" +
-      "/patient.proto\"\251\001\n\013ListRequest\022\014\n\004page\030\001" +
-      " \001(\003\022\021\n\tpage_size\030\002 \001(\003\022\024\n\014patient_name\030" +
-      "\003 \001(\t\022\r\n\005phone\030\004 \001(\t\022\022\n\ndepartment\030\005 \001(\t" +
-      "\022\022\n\nstart_time\030\006 \001(\t\022\020\n\010end_time\030\007 \001(\t\022\032" +
-      "\n\022appointment_status\030\010 \001(\003\"h\n\014ListRespon" +
-      "se\022\r\n\005total\030\001 \001(\003\022I\n\020appointment_info\030\002 " +
-      "\003(\0132/.apollo.appointment_check_in.Appoin" +
-      "tmentCheckIn\"\372\002\n\022AppointmentCheckIn\022\n\n\002i" +
-      "d\030\001 \001(\003\022\026\n\016appointment_id\030\002 \001(\t\022\024\n\014patie" +
-      "nt_name\030\003 \001(\t\022\016\n\006gender\030\004 \001(\003\022\013\n\003age\030\005 \001" +
-      "(\003\022\r\n\005phone\030\006 \001(\t\022\022\n\ndepartment\030\007 \001(\t\022\016\n" +
-      "\006doctor\030\010 \001(\t\022\024\n\014service_item\030\t \001(\t\022\r\n\005p" +
-      "rice\030\n \001(\002\022\035\n\025expected_arrival_time\030\013 \001(" +
-      "\t\022\032\n\022appointment_status\030\014 \001(\003\022\025\n\rcheck_i" +
-      "n_time\030\r \001(\t\022\027\n\017check_in_people\030\016 \001(\t\022\017\n" +
-      "\007creator\030\017 \001(\t\022\023\n\013create_time\030\020 \001(\t\022\017\n\007u" +
-      "pdater\030\021 \001(\t\022\023\n\013update_time\030\022 \001(\t\"\340\001\n\rCr" +
-      "eateRequest\022\026\n\016appointment_id\030\001 \001(\003\022-\n\014p" +
-      "atient_info\030\002 \001(\0132\027.apollo.patient.Patie" +
-      "nt\022\035\n\025expected_arrival_time\030\003 \001(\t\022\022\n\ndep" +
-      "artment\030\004 \001(\t\022\016\n\006doctor\030\005 \001(\t\022\024\n\014service" +
-      "_item\030\006 \001(\t\022\r\n\005price\030\007 \001(\002\022\017\n\007creator\030\010 " +
-      "\001(\t\022\017\n\007updater\030\t \001(\t\"_\n\023UpdateStatusRequ" +
-      "est\022\n\n\002id\030\001 \001(\003\022\032\n\022appointment_status\030\002 " +
-      "\001(\003\022\017\n\007creator\030\003 \001(\t\022\017\n\007updater\030\004 \001(\t2\246\002" +
-      "\n\031AppointmentCheckInService\022]\n\004List\022(.ap" +
-      "ollo.appointment_check_in.ListRequest\032)." +
-      "apollo.appointment_check_in.ListResponse" +
-      "\"\000\022N\n\006Create\022*.apollo.appointment_check_" +
-      "in.CreateRequest\032\026.google.protobuf.Empty" +
-      "\"\000\022Z\n\014UpdateStatus\0220.apollo.appointment_" +
-      "check_in.UpdateStatusRequest\032\026.google.pr" +
-      "otobuf.Empty\"\000Bx\n\031zeus.appointment_check" +
-      "_inB\034AppointmentCheckInOuterClassZ=gitla" +
-      "b.yzygs.com/physician/idl/go/apollo/appo" +
-      "intment_check_inb\006proto3"
+      "le/api/annotations.proto\032*apollo/medical" +
+      "_record/medical_record.proto\032!data/TMedi" +
+      "calRecordUserInfo.proto\"\251\001\n\013ListRequest\022" +
+      "\014\n\004page\030\001 \001(\003\022\021\n\tpage_size\030\002 \001(\003\022\024\n\014pati" +
+      "ent_name\030\003 \001(\t\022\r\n\005phone\030\004 \001(\t\022\022\n\ndepartm" +
+      "ent\030\005 \001(\t\022\022\n\nstart_time\030\006 \001(\t\022\020\n\010end_tim" +
+      "e\030\007 \001(\t\022\032\n\022appointment_status\030\010 \001(\003\"h\n\014L" +
+      "istResponse\022\r\n\005total\030\001 \001(\003\022I\n\020appointmen" +
+      "t_info\030\002 \003(\0132/.apollo.appointment_check_" +
+      "in.AppointmentCheckIn\"\372\002\n\022AppointmentChe" +
+      "ckIn\022\n\n\002id\030\001 \001(\003\022\026\n\016appointment_id\030\002 \001(\t" +
+      "\022\024\n\014patient_name\030\003 \001(\t\022\016\n\006gender\030\004 \001(\003\022\013" +
+      "\n\003age\030\005 \001(\003\022\r\n\005phone\030\006 \001(\t\022\022\n\ndepartment" +
+      "\030\007 \001(\t\022\016\n\006doctor\030\010 \001(\t\022\024\n\014service_item\030\t" +
+      " \001(\t\022\r\n\005price\030\n \001(\002\022\035\n\025expected_arrival_" +
+      "time\030\013 \001(\t\022\032\n\022appointment_status\030\014 \001(\003\022\025" +
+      "\n\rcheck_in_time\030\r \001(\t\022\027\n\017check_in_people" +
+      "\030\016 \001(\t\022\017\n\007creator\030\017 \001(\t\022\023\n\013create_time\030\020" +
+      " \001(\t\022\017\n\007updater\030\021 \001(\t\022\023\n\013update_time\030\022 \001" +
+      "(\t\"\355\001\n\rCreateRequest\022\026\n\016appointment_id\030\001" +
+      " \001(\003\022:\n\014patient_info\030\002 \001(\0132$.data.medica" +
+      "l.TMedicalRecordUserInfo\022\035\n\025expected_arr" +
+      "ival_time\030\003 \001(\t\022\022\n\ndepartment\030\004 \001(\t\022\016\n\006d" +
+      "octor\030\005 \001(\t\022\024\n\014service_item\030\006 \001(\t\022\r\n\005pri" +
+      "ce\030\007 \001(\002\022\017\n\007creator\030\010 \001(\t\022\017\n\007updater\030\t \001" +
+      "(\t\"_\n\023UpdateStatusRequest\022\n\n\002id\030\001 \001(\003\022\032\n" +
+      "\022appointment_status\030\002 \001(\003\022\017\n\007creator\030\003 \001" +
+      "(\t\022\017\n\007updater\030\004 \001(\t2\264\002\n\031AppointmentCheck" +
+      "InService\022]\n\004List\022(.apollo.appointment_c" +
+      "heck_in.ListRequest\032).apollo.appointment" +
+      "_check_in.ListResponse\"\000\022N\n\006Create\022*.apo" +
+      "llo.appointment_check_in.CreateRequest\032\026" +
+      ".google.protobuf.Empty\"\000\022h\n\014UpdateStatus" +
+      "\0220.apollo.appointment_check_in.UpdateSta" +
+      "tusRequest\032$.apollo.medical_record.Medic" +
+      "alRecord\"\000Bx\n\031zeus.appointment_check_inB" +
+      "\034AppointmentCheckInOuterClassZ=gitlab.yz" +
+      "ygs.com/physician/idl/go/apollo/appointm" +
+      "ent_check_inb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           com.google.protobuf.EmptyProto.getDescriptor(),
           com.google.api.AnnotationsProto.getDescriptor(),
-          apollo.patient.PatientOuterClass.getDescriptor(),
+          apollo.medical_record.MedicalRecordOuterClass.getDescriptor(),
+          data.medical.MedicalRecordUserInfo.getDescriptor(),
         });
     internal_static_apollo_appointment_check_in_ListRequest_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -8837,7 +8840,8 @@ public final class AppointmentCheckInOuterClass {
         new java.lang.String[] { "Id", "AppointmentStatus", "Creator", "Updater", });
     com.google.protobuf.EmptyProto.getDescriptor();
     com.google.api.AnnotationsProto.getDescriptor();
-    apollo.patient.PatientOuterClass.getDescriptor();
+    apollo.medical_record.MedicalRecordOuterClass.getDescriptor();
+    data.medical.MedicalRecordUserInfo.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

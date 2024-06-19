@@ -78,28 +78,28 @@ public final class AppointmentCheckInServiceGrpc {
   }
 
   private static volatile io.grpc.MethodDescriptor<zeus.appointment_check_in.AppointmentCheckInOuterClass.UpdateStatusRequest,
-      com.google.protobuf.Empty> getUpdateStatusMethod;
+      apollo.medical_record.MedicalRecordOuterClass.MedicalRecord> getUpdateStatusMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "UpdateStatus",
       requestType = zeus.appointment_check_in.AppointmentCheckInOuterClass.UpdateStatusRequest.class,
-      responseType = com.google.protobuf.Empty.class,
+      responseType = apollo.medical_record.MedicalRecordOuterClass.MedicalRecord.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<zeus.appointment_check_in.AppointmentCheckInOuterClass.UpdateStatusRequest,
-      com.google.protobuf.Empty> getUpdateStatusMethod() {
-    io.grpc.MethodDescriptor<zeus.appointment_check_in.AppointmentCheckInOuterClass.UpdateStatusRequest, com.google.protobuf.Empty> getUpdateStatusMethod;
+      apollo.medical_record.MedicalRecordOuterClass.MedicalRecord> getUpdateStatusMethod() {
+    io.grpc.MethodDescriptor<zeus.appointment_check_in.AppointmentCheckInOuterClass.UpdateStatusRequest, apollo.medical_record.MedicalRecordOuterClass.MedicalRecord> getUpdateStatusMethod;
     if ((getUpdateStatusMethod = AppointmentCheckInServiceGrpc.getUpdateStatusMethod) == null) {
       synchronized (AppointmentCheckInServiceGrpc.class) {
         if ((getUpdateStatusMethod = AppointmentCheckInServiceGrpc.getUpdateStatusMethod) == null) {
           AppointmentCheckInServiceGrpc.getUpdateStatusMethod = getUpdateStatusMethod =
-              io.grpc.MethodDescriptor.<zeus.appointment_check_in.AppointmentCheckInOuterClass.UpdateStatusRequest, com.google.protobuf.Empty>newBuilder()
+              io.grpc.MethodDescriptor.<zeus.appointment_check_in.AppointmentCheckInOuterClass.UpdateStatusRequest, apollo.medical_record.MedicalRecordOuterClass.MedicalRecord>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "UpdateStatus"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   zeus.appointment_check_in.AppointmentCheckInOuterClass.UpdateStatusRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  com.google.protobuf.Empty.getDefaultInstance()))
+                  apollo.medical_record.MedicalRecordOuterClass.MedicalRecord.getDefaultInstance()))
               .setSchemaDescriptor(new AppointmentCheckInServiceMethodDescriptorSupplier("UpdateStatus"))
               .build();
         }
@@ -182,7 +182,7 @@ public final class AppointmentCheckInServiceGrpc {
      * </pre>
      */
     public void updateStatus(zeus.appointment_check_in.AppointmentCheckInOuterClass.UpdateStatusRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+        io.grpc.stub.StreamObserver<apollo.medical_record.MedicalRecordOuterClass.MedicalRecord> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getUpdateStatusMethod(), responseObserver);
     }
 
@@ -207,7 +207,7 @@ public final class AppointmentCheckInServiceGrpc {
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 zeus.appointment_check_in.AppointmentCheckInOuterClass.UpdateStatusRequest,
-                com.google.protobuf.Empty>(
+                apollo.medical_record.MedicalRecordOuterClass.MedicalRecord>(
                   this, METHODID_UPDATE_STATUS)))
           .build();
     }
@@ -255,7 +255,7 @@ public final class AppointmentCheckInServiceGrpc {
      * </pre>
      */
     public void updateStatus(zeus.appointment_check_in.AppointmentCheckInOuterClass.UpdateStatusRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+        io.grpc.stub.StreamObserver<apollo.medical_record.MedicalRecordOuterClass.MedicalRecord> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getUpdateStatusMethod(), getCallOptions()), request, responseObserver);
     }
@@ -300,7 +300,7 @@ public final class AppointmentCheckInServiceGrpc {
      * 修改预约的状态
      * </pre>
      */
-    public com.google.protobuf.Empty updateStatus(zeus.appointment_check_in.AppointmentCheckInOuterClass.UpdateStatusRequest request) {
+    public apollo.medical_record.MedicalRecordOuterClass.MedicalRecord updateStatus(zeus.appointment_check_in.AppointmentCheckInOuterClass.UpdateStatusRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getUpdateStatusMethod(), getCallOptions(), request);
     }
@@ -347,7 +347,7 @@ public final class AppointmentCheckInServiceGrpc {
      * 修改预约的状态
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> updateStatus(
+    public com.google.common.util.concurrent.ListenableFuture<apollo.medical_record.MedicalRecordOuterClass.MedicalRecord> updateStatus(
         zeus.appointment_check_in.AppointmentCheckInOuterClass.UpdateStatusRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getUpdateStatusMethod(), getCallOptions()), request);
@@ -385,7 +385,7 @@ public final class AppointmentCheckInServiceGrpc {
           break;
         case METHODID_UPDATE_STATUS:
           serviceImpl.updateStatus((zeus.appointment_check_in.AppointmentCheckInOuterClass.UpdateStatusRequest) request,
-              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+              (io.grpc.stub.StreamObserver<apollo.medical_record.MedicalRecordOuterClass.MedicalRecord>) responseObserver);
           break;
         default:
           throw new AssertionError();
