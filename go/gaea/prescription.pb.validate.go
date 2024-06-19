@@ -35,27 +35,29 @@ var (
 	_ = sort.Sort
 )
 
-// Validate checks the field values on PrescriptionBasicAndDrugInfo with the
-// rules defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *PrescriptionBasicAndDrugInfo) Validate() error {
+// Validate checks the field values on PrescriptionInfo with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *PrescriptionInfo) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on PrescriptionBasicAndDrugInfo with the
-// rules defined in the proto definition for this message. If any rules are
+// ValidateAll checks the field values on PrescriptionInfo with the rules
+// defined in the proto definition for this message. If any rules are
 // violated, the result is a list of violation errors wrapped in
-// PrescriptionBasicAndDrugInfoMultiError, or nil if none found.
-func (m *PrescriptionBasicAndDrugInfo) ValidateAll() error {
+// PrescriptionInfoMultiError, or nil if none found.
+func (m *PrescriptionInfo) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *PrescriptionBasicAndDrugInfo) validate(all bool) error {
+func (m *PrescriptionInfo) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
 
 	var errors []error
+
+	// no validation rules for Id
 
 	// no validation rules for MedicalRecordId
 
@@ -71,6 +73,40 @@ func (m *PrescriptionBasicAndDrugInfo) validate(all bool) error {
 
 	// no validation rules for Desc
 
+	// no validation rules for PrescriptionNo
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for CreateTime
+
+	// no validation rules for UpdateTime
+
+	// no validation rules for DepartmentCode
+
+	// no validation rules for DepartmentName
+
+	// no validation rules for PrescriptionType
+
+	// no validation rules for PrescriptionDoctor
+
+	// no validation rules for PatientName
+
+	// no validation rules for PatientPhone
+
+	// no validation rules for PaymentTime
+
+	// no validation rules for PaymentState
+
+	// no validation rules for PrescriptionState
+
+	// no validation rules for IsAgent
+
+	// no validation rules for RejectReason
+
+	// no validation rules for RejectTime
+
+	// no validation rules for RejectUser
+
 	for idx, item := range m.GetDrugs() {
 		_, _ = idx, item
 
@@ -78,7 +114,7 @@ func (m *PrescriptionBasicAndDrugInfo) validate(all bool) error {
 			switch v := interface{}(item).(type) {
 			case interface{ ValidateAll() error }:
 				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, PrescriptionBasicAndDrugInfoValidationError{
+					errors = append(errors, PrescriptionInfoValidationError{
 						field:  fmt.Sprintf("Drugs[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
@@ -86,7 +122,7 @@ func (m *PrescriptionBasicAndDrugInfo) validate(all bool) error {
 				}
 			case interface{ Validate() error }:
 				if err := v.Validate(); err != nil {
-					errors = append(errors, PrescriptionBasicAndDrugInfoValidationError{
+					errors = append(errors, PrescriptionInfoValidationError{
 						field:  fmt.Sprintf("Drugs[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
@@ -95,7 +131,7 @@ func (m *PrescriptionBasicAndDrugInfo) validate(all bool) error {
 			}
 		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
-				return PrescriptionBasicAndDrugInfoValidationError{
+				return PrescriptionInfoValidationError{
 					field:  fmt.Sprintf("Drugs[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
@@ -105,162 +141,20 @@ func (m *PrescriptionBasicAndDrugInfo) validate(all bool) error {
 
 	}
 
-	// no validation rules for Id
-
-	// no validation rules for PrescriptionNo
-
-	// no validation rules for MechanismCode
-
 	if len(errors) > 0 {
-		return PrescriptionBasicAndDrugInfoMultiError(errors)
+		return PrescriptionInfoMultiError(errors)
 	}
 
 	return nil
 }
 
-// PrescriptionBasicAndDrugInfoMultiError is an error wrapping multiple
-// validation errors returned by PrescriptionBasicAndDrugInfo.ValidateAll() if
-// the designated constraints aren't met.
-type PrescriptionBasicAndDrugInfoMultiError []error
-
-// Error returns a concatenation of all the error messages it wraps.
-func (m PrescriptionBasicAndDrugInfoMultiError) Error() string {
-	var msgs []string
-	for _, err := range m {
-		msgs = append(msgs, err.Error())
-	}
-	return strings.Join(msgs, "; ")
-}
-
-// AllErrors returns a list of validation violation errors.
-func (m PrescriptionBasicAndDrugInfoMultiError) AllErrors() []error { return m }
-
-// PrescriptionBasicAndDrugInfoValidationError is the validation error returned
-// by PrescriptionBasicAndDrugInfo.Validate if the designated constraints
+// PrescriptionInfoMultiError is an error wrapping multiple validation errors
+// returned by PrescriptionInfo.ValidateAll() if the designated constraints
 // aren't met.
-type PrescriptionBasicAndDrugInfoValidationError struct {
-	field  string
-	reason string
-	cause  error
-	key    bool
-}
-
-// Field function returns field value.
-func (e PrescriptionBasicAndDrugInfoValidationError) Field() string { return e.field }
-
-// Reason function returns reason value.
-func (e PrescriptionBasicAndDrugInfoValidationError) Reason() string { return e.reason }
-
-// Cause function returns cause value.
-func (e PrescriptionBasicAndDrugInfoValidationError) Cause() error { return e.cause }
-
-// Key function returns key value.
-func (e PrescriptionBasicAndDrugInfoValidationError) Key() bool { return e.key }
-
-// ErrorName returns error name.
-func (e PrescriptionBasicAndDrugInfoValidationError) ErrorName() string {
-	return "PrescriptionBasicAndDrugInfoValidationError"
-}
-
-// Error satisfies the builtin error interface
-func (e PrescriptionBasicAndDrugInfoValidationError) Error() string {
-	cause := ""
-	if e.cause != nil {
-		cause = fmt.Sprintf(" | caused by: %v", e.cause)
-	}
-
-	key := ""
-	if e.key {
-		key = "key for "
-	}
-
-	return fmt.Sprintf(
-		"invalid %sPrescriptionBasicAndDrugInfo.%s: %s%s",
-		key,
-		e.field,
-		e.reason,
-		cause)
-}
-
-var _ error = PrescriptionBasicAndDrugInfoValidationError{}
-
-var _ interface {
-	Field() string
-	Reason() string
-	Key() bool
-	Cause() error
-	ErrorName() string
-} = PrescriptionBasicAndDrugInfoValidationError{}
-
-// Validate checks the field values on CreateUpdateResponse with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *CreateUpdateResponse) Validate() error {
-	return m.validate(false)
-}
-
-// ValidateAll checks the field values on CreateUpdateResponse with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the result is a list of violation errors wrapped in
-// CreateUpdateResponseMultiError, or nil if none found.
-func (m *CreateUpdateResponse) ValidateAll() error {
-	return m.validate(true)
-}
-
-func (m *CreateUpdateResponse) validate(all bool) error {
-	if m == nil {
-		return nil
-	}
-
-	var errors []error
-
-	if all {
-		switch v := interface{}(m.GetDetail()).(type) {
-		case interface{ ValidateAll() error }:
-			if err := v.ValidateAll(); err != nil {
-				errors = append(errors, CreateUpdateResponseValidationError{
-					field:  "Detail",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
-			}
-		case interface{ Validate() error }:
-			if err := v.Validate(); err != nil {
-				errors = append(errors, CreateUpdateResponseValidationError{
-					field:  "Detail",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
-			}
-		}
-	} else if v, ok := interface{}(m.GetDetail()).(interface{ Validate() error }); ok {
-		if err := v.Validate(); err != nil {
-			return CreateUpdateResponseValidationError{
-				field:  "Detail",
-				reason: "embedded message failed validation",
-				cause:  err,
-			}
-		}
-	}
-
-	// no validation rules for CreateTime
-
-	// no validation rules for UpdateTime
-
-	if len(errors) > 0 {
-		return CreateUpdateResponseMultiError(errors)
-	}
-
-	return nil
-}
-
-// CreateUpdateResponseMultiError is an error wrapping multiple validation
-// errors returned by CreateUpdateResponse.ValidateAll() if the designated
-// constraints aren't met.
-type CreateUpdateResponseMultiError []error
+type PrescriptionInfoMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m CreateUpdateResponseMultiError) Error() string {
+func (m PrescriptionInfoMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -269,11 +163,11 @@ func (m CreateUpdateResponseMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m CreateUpdateResponseMultiError) AllErrors() []error { return m }
+func (m PrescriptionInfoMultiError) AllErrors() []error { return m }
 
-// CreateUpdateResponseValidationError is the validation error returned by
-// CreateUpdateResponse.Validate if the designated constraints aren't met.
-type CreateUpdateResponseValidationError struct {
+// PrescriptionInfoValidationError is the validation error returned by
+// PrescriptionInfo.Validate if the designated constraints aren't met.
+type PrescriptionInfoValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -281,24 +175,22 @@ type CreateUpdateResponseValidationError struct {
 }
 
 // Field function returns field value.
-func (e CreateUpdateResponseValidationError) Field() string { return e.field }
+func (e PrescriptionInfoValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e CreateUpdateResponseValidationError) Reason() string { return e.reason }
+func (e PrescriptionInfoValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e CreateUpdateResponseValidationError) Cause() error { return e.cause }
+func (e PrescriptionInfoValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e CreateUpdateResponseValidationError) Key() bool { return e.key }
+func (e PrescriptionInfoValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e CreateUpdateResponseValidationError) ErrorName() string {
-	return "CreateUpdateResponseValidationError"
-}
+func (e PrescriptionInfoValidationError) ErrorName() string { return "PrescriptionInfoValidationError" }
 
 // Error satisfies the builtin error interface
-func (e CreateUpdateResponseValidationError) Error() string {
+func (e PrescriptionInfoValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -310,14 +202,14 @@ func (e CreateUpdateResponseValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sCreateUpdateResponse.%s: %s%s",
+		"invalid %sPrescriptionInfo.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = CreateUpdateResponseValidationError{}
+var _ error = PrescriptionInfoValidationError{}
 
 var _ interface {
 	Field() string
@@ -325,25 +217,24 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = CreateUpdateResponseValidationError{}
+} = PrescriptionInfoValidationError{}
 
-// Validate checks the field values on PrescriptionBasicAndDrugInfo_DrugInfo
-// with the rules defined in the proto definition for this message. If any
-// rules are violated, the first error encountered is returned, or nil if
-// there are no violations.
-func (m *PrescriptionBasicAndDrugInfo_DrugInfo) Validate() error {
+// Validate checks the field values on DrugInfo with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *DrugInfo) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on PrescriptionBasicAndDrugInfo_DrugInfo
-// with the rules defined in the proto definition for this message. If any
-// rules are violated, the result is a list of violation errors wrapped in
-// PrescriptionBasicAndDrugInfo_DrugInfoMultiError, or nil if none found.
-func (m *PrescriptionBasicAndDrugInfo_DrugInfo) ValidateAll() error {
+// ValidateAll checks the field values on DrugInfo with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in DrugInfoMultiError, or nil
+// if none found.
+func (m *DrugInfo) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *PrescriptionBasicAndDrugInfo_DrugInfo) validate(all bool) error {
+func (m *DrugInfo) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -373,20 +264,18 @@ func (m *PrescriptionBasicAndDrugInfo_DrugInfo) validate(all bool) error {
 	// no validation rules for Toxicity
 
 	if len(errors) > 0 {
-		return PrescriptionBasicAndDrugInfo_DrugInfoMultiError(errors)
+		return DrugInfoMultiError(errors)
 	}
 
 	return nil
 }
 
-// PrescriptionBasicAndDrugInfo_DrugInfoMultiError is an error wrapping
-// multiple validation errors returned by
-// PrescriptionBasicAndDrugInfo_DrugInfo.ValidateAll() if the designated
-// constraints aren't met.
-type PrescriptionBasicAndDrugInfo_DrugInfoMultiError []error
+// DrugInfoMultiError is an error wrapping multiple validation errors returned
+// by DrugInfo.ValidateAll() if the designated constraints aren't met.
+type DrugInfoMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m PrescriptionBasicAndDrugInfo_DrugInfoMultiError) Error() string {
+func (m DrugInfoMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -395,12 +284,11 @@ func (m PrescriptionBasicAndDrugInfo_DrugInfoMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m PrescriptionBasicAndDrugInfo_DrugInfoMultiError) AllErrors() []error { return m }
+func (m DrugInfoMultiError) AllErrors() []error { return m }
 
-// PrescriptionBasicAndDrugInfo_DrugInfoValidationError is the validation error
-// returned by PrescriptionBasicAndDrugInfo_DrugInfo.Validate if the
-// designated constraints aren't met.
-type PrescriptionBasicAndDrugInfo_DrugInfoValidationError struct {
+// DrugInfoValidationError is the validation error returned by
+// DrugInfo.Validate if the designated constraints aren't met.
+type DrugInfoValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -408,24 +296,22 @@ type PrescriptionBasicAndDrugInfo_DrugInfoValidationError struct {
 }
 
 // Field function returns field value.
-func (e PrescriptionBasicAndDrugInfo_DrugInfoValidationError) Field() string { return e.field }
+func (e DrugInfoValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e PrescriptionBasicAndDrugInfo_DrugInfoValidationError) Reason() string { return e.reason }
+func (e DrugInfoValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e PrescriptionBasicAndDrugInfo_DrugInfoValidationError) Cause() error { return e.cause }
+func (e DrugInfoValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e PrescriptionBasicAndDrugInfo_DrugInfoValidationError) Key() bool { return e.key }
+func (e DrugInfoValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e PrescriptionBasicAndDrugInfo_DrugInfoValidationError) ErrorName() string {
-	return "PrescriptionBasicAndDrugInfo_DrugInfoValidationError"
-}
+func (e DrugInfoValidationError) ErrorName() string { return "DrugInfoValidationError" }
 
 // Error satisfies the builtin error interface
-func (e PrescriptionBasicAndDrugInfo_DrugInfoValidationError) Error() string {
+func (e DrugInfoValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -437,14 +323,14 @@ func (e PrescriptionBasicAndDrugInfo_DrugInfoValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sPrescriptionBasicAndDrugInfo_DrugInfo.%s: %s%s",
+		"invalid %sDrugInfo.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = PrescriptionBasicAndDrugInfo_DrugInfoValidationError{}
+var _ error = DrugInfoValidationError{}
 
 var _ interface {
 	Field() string
@@ -452,4 +338,473 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = PrescriptionBasicAndDrugInfo_DrugInfoValidationError{}
+} = DrugInfoValidationError{}
+
+// Validate checks the field values on PrescriptionListRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *PrescriptionListRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on PrescriptionListRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// PrescriptionListRequestMultiError, or nil if none found.
+func (m *PrescriptionListRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *PrescriptionListRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for PrescriptionNo
+
+	// no validation rules for PatientName
+
+	// no validation rules for PatientPhone
+
+	// no validation rules for PrescriptionType
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for DepartmentCode
+
+	// no validation rules for PaymentState
+
+	// no validation rules for Page
+
+	// no validation rules for PageSize
+
+	if len(errors) > 0 {
+		return PrescriptionListRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// PrescriptionListRequestMultiError is an error wrapping multiple validation
+// errors returned by PrescriptionListRequest.ValidateAll() if the designated
+// constraints aren't met.
+type PrescriptionListRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m PrescriptionListRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m PrescriptionListRequestMultiError) AllErrors() []error { return m }
+
+// PrescriptionListRequestValidationError is the validation error returned by
+// PrescriptionListRequest.Validate if the designated constraints aren't met.
+type PrescriptionListRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e PrescriptionListRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e PrescriptionListRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e PrescriptionListRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e PrescriptionListRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e PrescriptionListRequestValidationError) ErrorName() string {
+	return "PrescriptionListRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e PrescriptionListRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sPrescriptionListRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = PrescriptionListRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = PrescriptionListRequestValidationError{}
+
+// Validate checks the field values on PrescriptionListResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *PrescriptionListResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on PrescriptionListResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// PrescriptionListResponseMultiError, or nil if none found.
+func (m *PrescriptionListResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *PrescriptionListResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Total
+
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, PrescriptionListResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, PrescriptionListResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return PrescriptionListResponseValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return PrescriptionListResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// PrescriptionListResponseMultiError is an error wrapping multiple validation
+// errors returned by PrescriptionListResponse.ValidateAll() if the designated
+// constraints aren't met.
+type PrescriptionListResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m PrescriptionListResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m PrescriptionListResponseMultiError) AllErrors() []error { return m }
+
+// PrescriptionListResponseValidationError is the validation error returned by
+// PrescriptionListResponse.Validate if the designated constraints aren't met.
+type PrescriptionListResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e PrescriptionListResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e PrescriptionListResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e PrescriptionListResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e PrescriptionListResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e PrescriptionListResponseValidationError) ErrorName() string {
+	return "PrescriptionListResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e PrescriptionListResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sPrescriptionListResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = PrescriptionListResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = PrescriptionListResponseValidationError{}
+
+// Validate checks the field values on PrescriptionGetRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *PrescriptionGetRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on PrescriptionGetRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// PrescriptionGetRequestMultiError, or nil if none found.
+func (m *PrescriptionGetRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *PrescriptionGetRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	if len(errors) > 0 {
+		return PrescriptionGetRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// PrescriptionGetRequestMultiError is an error wrapping multiple validation
+// errors returned by PrescriptionGetRequest.ValidateAll() if the designated
+// constraints aren't met.
+type PrescriptionGetRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m PrescriptionGetRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m PrescriptionGetRequestMultiError) AllErrors() []error { return m }
+
+// PrescriptionGetRequestValidationError is the validation error returned by
+// PrescriptionGetRequest.Validate if the designated constraints aren't met.
+type PrescriptionGetRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e PrescriptionGetRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e PrescriptionGetRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e PrescriptionGetRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e PrescriptionGetRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e PrescriptionGetRequestValidationError) ErrorName() string {
+	return "PrescriptionGetRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e PrescriptionGetRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sPrescriptionGetRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = PrescriptionGetRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = PrescriptionGetRequestValidationError{}
+
+// Validate checks the field values on PrescriptionUpdateStateRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *PrescriptionUpdateStateRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on PrescriptionUpdateStateRequest with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// PrescriptionUpdateStateRequestMultiError, or nil if none found.
+func (m *PrescriptionUpdateStateRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *PrescriptionUpdateStateRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for State
+
+	if len(errors) > 0 {
+		return PrescriptionUpdateStateRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// PrescriptionUpdateStateRequestMultiError is an error wrapping multiple
+// validation errors returned by PrescriptionUpdateStateRequest.ValidateAll()
+// if the designated constraints aren't met.
+type PrescriptionUpdateStateRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m PrescriptionUpdateStateRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m PrescriptionUpdateStateRequestMultiError) AllErrors() []error { return m }
+
+// PrescriptionUpdateStateRequestValidationError is the validation error
+// returned by PrescriptionUpdateStateRequest.Validate if the designated
+// constraints aren't met.
+type PrescriptionUpdateStateRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e PrescriptionUpdateStateRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e PrescriptionUpdateStateRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e PrescriptionUpdateStateRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e PrescriptionUpdateStateRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e PrescriptionUpdateStateRequestValidationError) ErrorName() string {
+	return "PrescriptionUpdateStateRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e PrescriptionUpdateStateRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sPrescriptionUpdateStateRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = PrescriptionUpdateStateRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = PrescriptionUpdateStateRequestValidationError{}
