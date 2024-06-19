@@ -7,7 +7,8 @@ option java_package = "zeus.appointment_check_in";
 option java_outer_classname = "AppointmentCheckInOuterClass";
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
-import "apollo/patient/patient.proto";
+import "apollo/medical_record/medical_record.proto";
+import "data/TMedicalRecordUserInfo.proto";
 
 service AppointmentCheckInService {
   // 查询预约列表
@@ -17,7 +18,7 @@ service AppointmentCheckInService {
   rpc Create(CreateRequest) returns(google.protobuf.Empty) {};
 
   // 修改预约的状态
-  rpc UpdateStatus(UpdateStatusRequest) returns(google.protobuf.Empty) {};
+  rpc UpdateStatus(UpdateStatusRequest) returns(apollo.medical_record.MedicalRecord) {};
 }
 
 message ListRequest {
@@ -60,7 +61,7 @@ message AppointmentCheckIn {
 
 message CreateRequest {
   int64 appointment_id = 1;
-  apollo.patient.Patient patient_info = 2; // 患者信息
+  data.medical.TMedicalRecordUserInfo patient_info = 2; // 患者信息
   string expected_arrival_time = 3; // 预计到诊时间
   string department = 4; // 就诊科室
   string doctor = 5; // 就诊医生
