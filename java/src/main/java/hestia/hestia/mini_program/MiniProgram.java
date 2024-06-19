@@ -2663,14 +2663,15 @@ public final class MiniProgram {
       "\005token\030\001 \001(\t\022\016\n\006expire\030\002 \001(\003\022\r\n\005phone\030\003 " +
       "\001(\t\"h\n\016UserInfoParams\022\020\n\010raw_data\030\001 \001(\t\022" +
       "\021\n\tsignature\030\002 \001(\t\022\026\n\016encrypted_data\030\003 \001" +
-      "(\t\022\n\n\002iv\030\004 \001(\t\022\r\n\005phone\030\005 \001(\t2\337\001\n\022MiniPr" +
-      "ogramService\022`\n\005Login\022 .hestia.mini_prog" +
+      "(\t\022\n\n\002iv\030\004 \001(\t\022\r\n\005phone\030\005 \001(\t2\345\001\n\022MiniPr" +
+      "ogramService\022c\n\005Login\022 .hestia.mini_prog" +
       "ram.LoginParams\032\".hestia.mini_program.Lo" +
-      "ginResponse\"\021\202\323\344\223\002\013\022\t/v1/login\022g\n\010UserIn" +
-      "fo\022#.hestia.mini_program.UserInfoParams\032" +
-      "$.data.medical.TMedicalRecordUserInfo\"\020\202" +
-      "\323\344\223\002\n\022\010/v1/userB7Z5gitlab.yzygs.com/phys" +
-      "ician/idl/go/hestia/mini_programb\006proto3"
+      "ginResponse\"\024\202\323\344\223\002\016\"\t/v1/login:\001*\022j\n\010Use" +
+      "rInfo\022#.hestia.mini_program.UserInfoPara" +
+      "ms\032$.data.medical.TMedicalRecordUserInfo" +
+      "\"\023\202\323\344\223\002\r\"\010/v1/user:\001*B7Z5gitlab.yzygs.co" +
+      "m/physician/idl/go/hestia/mini_programb\006" +
+      "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

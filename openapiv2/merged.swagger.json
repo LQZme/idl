@@ -8772,20 +8772,16 @@
 			}
 		},
 		"/v1/login": {
-			"get": {
+			"post": {
 				"operationId": "MiniProgramService_Login",
 				"parameters": [
 					{
-						"in": "query",
-						"name": "auth_code",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"in": "query",
-						"name": "phone_code",
-						"required": false,
-						"type": "string"
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/mini_programLoginParams"
+						}
 					}
 				],
 				"responses": {
@@ -14909,38 +14905,16 @@
 			}
 		},
 		"/v1/user": {
-			"get": {
+			"post": {
 				"operationId": "MiniProgramService_UserInfo",
 				"parameters": [
 					{
-						"in": "query",
-						"name": "raw_data",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"in": "query",
-						"name": "signature",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"in": "query",
-						"name": "encrypted_data",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"in": "query",
-						"name": "iv",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"in": "query",
-						"name": "phone",
-						"required": false,
-						"type": "string"
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/mini_programUserInfoParams"
+						}
 					}
 				],
 				"responses": {
@@ -32925,6 +32899,17 @@
 			"title": "中药服法表",
 			"type": "object"
 		},
+		"mini_programLoginParams": {
+			"properties": {
+				"auth_code": {
+					"type": "string"
+				},
+				"phone_code": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"mini_programLoginResponse": {
 			"properties": {
 				"expire": {
@@ -32935,6 +32920,26 @@
 					"type": "string"
 				},
 				"token": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"mini_programUserInfoParams": {
+			"properties": {
+				"encrypted_data": {
+					"type": "string"
+				},
+				"iv": {
+					"type": "string"
+				},
+				"phone": {
+					"type": "string"
+				},
+				"raw_data": {
+					"type": "string"
+				},
+				"signature": {
 					"type": "string"
 				}
 			},

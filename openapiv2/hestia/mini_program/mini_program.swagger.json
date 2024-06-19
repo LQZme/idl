@@ -17,7 +17,7 @@
   ],
   "paths": {
     "/v1/login": {
-      "get": {
+      "post": {
         "summary": "小程序登录",
         "operationId": "MiniProgramService_Login",
         "responses": {
@@ -36,16 +36,12 @@
         },
         "parameters": [
           {
-            "name": "auth_code",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "phone_code",
-            "in": "query",
-            "required": false,
-            "type": "string"
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mini_programLoginParams"
+            }
           }
         ],
         "tags": [
@@ -54,7 +50,7 @@
       }
     },
     "/v1/user": {
-      "get": {
+      "post": {
         "summary": "获取用户信息",
         "operationId": "MiniProgramService_UserInfo",
         "responses": {
@@ -73,34 +69,12 @@
         },
         "parameters": [
           {
-            "name": "raw_data",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "signature",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "encrypted_data",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "iv",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "phone",
-            "in": "query",
-            "required": false,
-            "type": "string"
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mini_programUserInfoParams"
+            }
           }
         ],
         "tags": [
@@ -292,6 +266,17 @@
         }
       }
     },
+    "mini_programLoginParams": {
+      "type": "object",
+      "properties": {
+        "auth_code": {
+          "type": "string"
+        },
+        "phone_code": {
+          "type": "string"
+        }
+      }
+    },
     "mini_programLoginResponse": {
       "type": "object",
       "properties": {
@@ -301,6 +286,26 @@
         "expire": {
           "type": "string",
           "format": "int64"
+        },
+        "phone": {
+          "type": "string"
+        }
+      }
+    },
+    "mini_programUserInfoParams": {
+      "type": "object",
+      "properties": {
+        "raw_data": {
+          "type": "string"
+        },
+        "signature": {
+          "type": "string"
+        },
+        "encrypted_data": {
+          "type": "string"
+        },
+        "iv": {
+          "type": "string"
         },
         "phone": {
           "type": "string"
