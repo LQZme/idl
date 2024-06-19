@@ -26094,6 +26094,10 @@
 					"title": "零售金额",
 					"type": "number"
 				},
+				"thirdId": {
+					"title": "三方业务id 处方就是处方单号 外治就是外治单号 检查就是检查单号",
+					"type": "string"
+				},
 				"updateTime": {
 					"title": "更新时间",
 					"type": "string"
