@@ -165,6 +165,8 @@ message ListChargeResponse {
  repeated TCharge items =1 ;
  //就诊列表
  repeated OutpatientItem outpatientItems = 2;
+ //总数
+ int64 count = 3;
 }
 
 message OutpatientItem{
