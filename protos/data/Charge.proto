@@ -161,7 +161,27 @@ message ListChargeRequest {
 }
 
 message ListChargeResponse {
-  //list
+  //缴费列表
  repeated TCharge items =1 ;
+ //就诊列表
+ repeated OutpatientItem outpatientItems = 2;
+}
+
+message OutpatientItem{
+
+  //就诊号
+  string outpatientNumber = 1;
+
+  //姓名
+  string name = 2;
+
+  //手机号
+  string phone =3 ;
+
+  //就诊科室
+  string departmentName = 4;
+
+  //就诊医生
+  string doctor = 5;
 }
 
