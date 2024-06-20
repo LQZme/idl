@@ -581,9 +581,9 @@ func (m *ListRequest) validate(all bool) error {
 
 	// no validation rules for DoctorName
 
-	// no validation rules for RoomName
+	// no validation rules for DepartmentName
 
-	// no validation rules for ClinicCode
+	// no validation rules for MechanismCode
 
 	if len(errors) > 0 {
 		return ListRequestMultiError(errors)
@@ -1402,13 +1402,13 @@ func (m *DashboardListRequest) validate(all bool) error {
 
 	// no validation rules for DoctorName
 
-	// no validation rules for RoomName
+	// no validation rules for DepartmentName
 
 	// no validation rules for StartTime
 
 	// no validation rules for EndTime
 
-	// no validation rules for ClinicCode
+	// no validation rules for MechanismCode
 
 	if len(errors) > 0 {
 		return DashboardListRequestMultiError(errors)
@@ -1932,7 +1932,7 @@ func (m *AppointmentRequest) validate(all bool) error {
 
 	// no validation rules for Date
 
-	// no validation rules for ClinicCode
+	// no validation rules for MechanismCode
 
 	// no validation rules for DepartmentName
 

@@ -5718,14 +5718,14 @@
 					{
 						"description": "科室名称",
 						"in": "query",
-						"name": "room_name",
+						"name": "department_name",
 						"required": false,
 						"type": "string"
 					},
 					{
 						"description": "机构编码",
 						"in": "query",
-						"name": "clinic_code",
+						"name": "mechanism_code",
 						"required": false,
 						"type": "string"
 					}
@@ -5828,7 +5828,7 @@
 					{
 						"description": "机构编码",
 						"in": "query",
-						"name": "clinic_code",
+						"name": "mechanism_code",
 						"required": false,
 						"type": "string"
 					},
@@ -5881,7 +5881,7 @@
 					{
 						"description": "科室名称",
 						"in": "query",
-						"name": "room_name",
+						"name": "department_name",
 						"required": false,
 						"type": "string"
 					},
@@ -5902,7 +5902,7 @@
 					{
 						"description": "机构编码",
 						"in": "query",
-						"name": "clinic_code",
+						"name": "mechanism_code",
 						"required": false,
 						"type": "string"
 					}
