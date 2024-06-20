@@ -235,37 +235,6 @@ public final class CheckServiceGrpc {
     return getGetRecordByIdMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<device.Check.CheckIdRequest,
-      device.Check.RefundCheckResponse> getRefundCheckMethod;
-
-  @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "RefundCheck",
-      requestType = device.Check.CheckIdRequest.class,
-      responseType = device.Check.RefundCheckResponse.class,
-      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<device.Check.CheckIdRequest,
-      device.Check.RefundCheckResponse> getRefundCheckMethod() {
-    io.grpc.MethodDescriptor<device.Check.CheckIdRequest, device.Check.RefundCheckResponse> getRefundCheckMethod;
-    if ((getRefundCheckMethod = CheckServiceGrpc.getRefundCheckMethod) == null) {
-      synchronized (CheckServiceGrpc.class) {
-        if ((getRefundCheckMethod = CheckServiceGrpc.getRefundCheckMethod) == null) {
-          CheckServiceGrpc.getRefundCheckMethod = getRefundCheckMethod =
-              io.grpc.MethodDescriptor.<device.Check.CheckIdRequest, device.Check.RefundCheckResponse>newBuilder()
-              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "RefundCheck"))
-              .setSampledToLocalTracing(true)
-              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  device.Check.CheckIdRequest.getDefaultInstance()))
-              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  device.Check.RefundCheckResponse.getDefaultInstance()))
-              .setSchemaDescriptor(new CheckServiceMethodDescriptorSupplier("RefundCheck"))
-              .build();
-        }
-      }
-    }
-    return getRefundCheckMethod;
-  }
-
   private static volatile io.grpc.MethodDescriptor<device.Check.CheckIdStatusRequest,
       device.Check.CheckIdStatusResponse> getUpdateStatusByCheckIdMethod;
 
@@ -357,6 +326,99 @@ public final class CheckServiceGrpc {
       }
     }
     return getGetLastCheckAllStatusMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<device.Check.CheckIdContentRequest,
+      device.Check.CheckIdStatusResponse> getUpdateContentByCheckIdMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "UpdateContentByCheckId",
+      requestType = device.Check.CheckIdContentRequest.class,
+      responseType = device.Check.CheckIdStatusResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<device.Check.CheckIdContentRequest,
+      device.Check.CheckIdStatusResponse> getUpdateContentByCheckIdMethod() {
+    io.grpc.MethodDescriptor<device.Check.CheckIdContentRequest, device.Check.CheckIdStatusResponse> getUpdateContentByCheckIdMethod;
+    if ((getUpdateContentByCheckIdMethod = CheckServiceGrpc.getUpdateContentByCheckIdMethod) == null) {
+      synchronized (CheckServiceGrpc.class) {
+        if ((getUpdateContentByCheckIdMethod = CheckServiceGrpc.getUpdateContentByCheckIdMethod) == null) {
+          CheckServiceGrpc.getUpdateContentByCheckIdMethod = getUpdateContentByCheckIdMethod =
+              io.grpc.MethodDescriptor.<device.Check.CheckIdContentRequest, device.Check.CheckIdStatusResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "UpdateContentByCheckId"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Check.CheckIdContentRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Check.CheckIdStatusResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new CheckServiceMethodDescriptorSupplier("UpdateContentByCheckId"))
+              .build();
+        }
+      }
+    }
+    return getUpdateContentByCheckIdMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<device.Check.CheckIdsRequest,
+      device.Check.CheckInfoListVoResponse> getGetCheckListByCheckIdsMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetCheckListByCheckIds",
+      requestType = device.Check.CheckIdsRequest.class,
+      responseType = device.Check.CheckInfoListVoResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<device.Check.CheckIdsRequest,
+      device.Check.CheckInfoListVoResponse> getGetCheckListByCheckIdsMethod() {
+    io.grpc.MethodDescriptor<device.Check.CheckIdsRequest, device.Check.CheckInfoListVoResponse> getGetCheckListByCheckIdsMethod;
+    if ((getGetCheckListByCheckIdsMethod = CheckServiceGrpc.getGetCheckListByCheckIdsMethod) == null) {
+      synchronized (CheckServiceGrpc.class) {
+        if ((getGetCheckListByCheckIdsMethod = CheckServiceGrpc.getGetCheckListByCheckIdsMethod) == null) {
+          CheckServiceGrpc.getGetCheckListByCheckIdsMethod = getGetCheckListByCheckIdsMethod =
+              io.grpc.MethodDescriptor.<device.Check.CheckIdsRequest, device.Check.CheckInfoListVoResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetCheckListByCheckIds"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Check.CheckIdsRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Check.CheckInfoListVoResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new CheckServiceMethodDescriptorSupplier("GetCheckListByCheckIds"))
+              .build();
+        }
+      }
+    }
+    return getGetCheckListByCheckIdsMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<device.Check.SaveInfraredTempRequest,
+      device.Check.SaveInfraredTempResponse> getSaveInfraredTempMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "SaveInfraredTemp",
+      requestType = device.Check.SaveInfraredTempRequest.class,
+      responseType = device.Check.SaveInfraredTempResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<device.Check.SaveInfraredTempRequest,
+      device.Check.SaveInfraredTempResponse> getSaveInfraredTempMethod() {
+    io.grpc.MethodDescriptor<device.Check.SaveInfraredTempRequest, device.Check.SaveInfraredTempResponse> getSaveInfraredTempMethod;
+    if ((getSaveInfraredTempMethod = CheckServiceGrpc.getSaveInfraredTempMethod) == null) {
+      synchronized (CheckServiceGrpc.class) {
+        if ((getSaveInfraredTempMethod = CheckServiceGrpc.getSaveInfraredTempMethod) == null) {
+          CheckServiceGrpc.getSaveInfraredTempMethod = getSaveInfraredTempMethod =
+              io.grpc.MethodDescriptor.<device.Check.SaveInfraredTempRequest, device.Check.SaveInfraredTempResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "SaveInfraredTemp"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Check.SaveInfraredTempRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Check.SaveInfraredTempResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new CheckServiceMethodDescriptorSupplier("SaveInfraredTemp"))
+              .build();
+        }
+      }
+    }
+    return getSaveInfraredTempMethod;
   }
 
   /**
@@ -482,16 +544,6 @@ public final class CheckServiceGrpc {
 
     /**
      * <pre>
-     * 判断检查是否符合退款条件
-     * </pre>
-     */
-    public void refundCheck(device.Check.CheckIdRequest request,
-        io.grpc.stub.StreamObserver<device.Check.RefundCheckResponse> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getRefundCheckMethod(), responseObserver);
-    }
-
-    /**
-     * <pre>
      * 根据检查id修改检查状态
      * </pre>
      */
@@ -518,6 +570,36 @@ public final class CheckServiceGrpc {
     public void getLastCheckAllStatus(device.Check.CheckLastRequest request,
         io.grpc.stub.StreamObserver<device.Check.CheckRecordVo> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetLastCheckAllStatusMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 根据检查id修改检查内容
+     * </pre>
+     */
+    public void updateContentByCheckId(device.Check.CheckIdContentRequest request,
+        io.grpc.stub.StreamObserver<device.Check.CheckIdStatusResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getUpdateContentByCheckIdMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 根据checkIds批量获取检查列表信息
+     * </pre>
+     */
+    public void getCheckListByCheckIds(device.Check.CheckIdsRequest request,
+        io.grpc.stub.StreamObserver<device.Check.CheckInfoListVoResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetCheckListByCheckIdsMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 保存红外图像温窗温宽
+     * </pre>
+     */
+    public void saveInfraredTemp(device.Check.SaveInfraredTempRequest request,
+        io.grpc.stub.StreamObserver<device.Check.SaveInfraredTempResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getSaveInfraredTempMethod(), responseObserver);
     }
 
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
@@ -572,13 +654,6 @@ public final class CheckServiceGrpc {
                 device.Check.CheckRecordVo>(
                   this, METHODID_GET_RECORD_BY_ID)))
           .addMethod(
-            getRefundCheckMethod(),
-            io.grpc.stub.ServerCalls.asyncUnaryCall(
-              new MethodHandlers<
-                device.Check.CheckIdRequest,
-                device.Check.RefundCheckResponse>(
-                  this, METHODID_REFUND_CHECK)))
-          .addMethod(
             getUpdateStatusByCheckIdMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
@@ -599,6 +674,27 @@ public final class CheckServiceGrpc {
                 device.Check.CheckLastRequest,
                 device.Check.CheckRecordVo>(
                   this, METHODID_GET_LAST_CHECK_ALL_STATUS)))
+          .addMethod(
+            getUpdateContentByCheckIdMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                device.Check.CheckIdContentRequest,
+                device.Check.CheckIdStatusResponse>(
+                  this, METHODID_UPDATE_CONTENT_BY_CHECK_ID)))
+          .addMethod(
+            getGetCheckListByCheckIdsMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                device.Check.CheckIdsRequest,
+                device.Check.CheckInfoListVoResponse>(
+                  this, METHODID_GET_CHECK_LIST_BY_CHECK_IDS)))
+          .addMethod(
+            getSaveInfraredTempMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                device.Check.SaveInfraredTempRequest,
+                device.Check.SaveInfraredTempResponse>(
+                  this, METHODID_SAVE_INFRARED_TEMP)))
           .build();
     }
   }
@@ -699,17 +795,6 @@ public final class CheckServiceGrpc {
 
     /**
      * <pre>
-     * 判断检查是否符合退款条件
-     * </pre>
-     */
-    public void refundCheck(device.Check.CheckIdRequest request,
-        io.grpc.stub.StreamObserver<device.Check.RefundCheckResponse> responseObserver) {
-      io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getRefundCheckMethod(), getCallOptions()), request, responseObserver);
-    }
-
-    /**
-     * <pre>
      * 根据检查id修改检查状态
      * </pre>
      */
@@ -739,6 +824,39 @@ public final class CheckServiceGrpc {
         io.grpc.stub.StreamObserver<device.Check.CheckRecordVo> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetLastCheckAllStatusMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 根据检查id修改检查内容
+     * </pre>
+     */
+    public void updateContentByCheckId(device.Check.CheckIdContentRequest request,
+        io.grpc.stub.StreamObserver<device.Check.CheckIdStatusResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getUpdateContentByCheckIdMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 根据checkIds批量获取检查列表信息
+     * </pre>
+     */
+    public void getCheckListByCheckIds(device.Check.CheckIdsRequest request,
+        io.grpc.stub.StreamObserver<device.Check.CheckInfoListVoResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetCheckListByCheckIdsMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 保存红外图像温窗温宽
+     * </pre>
+     */
+    public void saveInfraredTemp(device.Check.SaveInfraredTempRequest request,
+        io.grpc.stub.StreamObserver<device.Check.SaveInfraredTempResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getSaveInfraredTempMethod(), getCallOptions()), request, responseObserver);
     }
   }
 
@@ -831,16 +949,6 @@ public final class CheckServiceGrpc {
 
     /**
      * <pre>
-     * 判断检查是否符合退款条件
-     * </pre>
-     */
-    public device.Check.RefundCheckResponse refundCheck(device.Check.CheckIdRequest request) {
-      return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getRefundCheckMethod(), getCallOptions(), request);
-    }
-
-    /**
-     * <pre>
      * 根据检查id修改检查状态
      * </pre>
      */
@@ -867,6 +975,36 @@ public final class CheckServiceGrpc {
     public device.Check.CheckRecordVo getLastCheckAllStatus(device.Check.CheckLastRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetLastCheckAllStatusMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 根据检查id修改检查内容
+     * </pre>
+     */
+    public device.Check.CheckIdStatusResponse updateContentByCheckId(device.Check.CheckIdContentRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getUpdateContentByCheckIdMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 根据checkIds批量获取检查列表信息
+     * </pre>
+     */
+    public device.Check.CheckInfoListVoResponse getCheckListByCheckIds(device.Check.CheckIdsRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetCheckListByCheckIdsMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 保存红外图像温窗温宽
+     * </pre>
+     */
+    public device.Check.SaveInfraredTempResponse saveInfraredTemp(device.Check.SaveInfraredTempRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getSaveInfraredTempMethod(), getCallOptions(), request);
     }
   }
 
@@ -966,17 +1104,6 @@ public final class CheckServiceGrpc {
 
     /**
      * <pre>
-     * 判断检查是否符合退款条件
-     * </pre>
-     */
-    public com.google.common.util.concurrent.ListenableFuture<device.Check.RefundCheckResponse> refundCheck(
-        device.Check.CheckIdRequest request) {
-      return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getRefundCheckMethod(), getCallOptions()), request);
-    }
-
-    /**
-     * <pre>
      * 根据检查id修改检查状态
      * </pre>
      */
@@ -1007,6 +1134,39 @@ public final class CheckServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetLastCheckAllStatusMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 根据检查id修改检查内容
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<device.Check.CheckIdStatusResponse> updateContentByCheckId(
+        device.Check.CheckIdContentRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getUpdateContentByCheckIdMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * 根据checkIds批量获取检查列表信息
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<device.Check.CheckInfoListVoResponse> getCheckListByCheckIds(
+        device.Check.CheckIdsRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetCheckListByCheckIdsMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * 保存红外图像温窗温宽
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<device.Check.SaveInfraredTempResponse> saveInfraredTemp(
+        device.Check.SaveInfraredTempRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getSaveInfraredTempMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_UPLOAD_INFRARED = 0;
@@ -1016,10 +1176,12 @@ public final class CheckServiceGrpc {
   private static final int METHODID_CREATE_DEVICE_CHECK_RECORD = 4;
   private static final int METHODID_GET_DEVICE_CHECK_ALIAS = 5;
   private static final int METHODID_GET_RECORD_BY_ID = 6;
-  private static final int METHODID_REFUND_CHECK = 7;
-  private static final int METHODID_UPDATE_STATUS_BY_CHECK_ID = 8;
-  private static final int METHODID_GET_LAST_CHECK = 9;
-  private static final int METHODID_GET_LAST_CHECK_ALL_STATUS = 10;
+  private static final int METHODID_UPDATE_STATUS_BY_CHECK_ID = 7;
+  private static final int METHODID_GET_LAST_CHECK = 8;
+  private static final int METHODID_GET_LAST_CHECK_ALL_STATUS = 9;
+  private static final int METHODID_UPDATE_CONTENT_BY_CHECK_ID = 10;
+  private static final int METHODID_GET_CHECK_LIST_BY_CHECK_IDS = 11;
+  private static final int METHODID_SAVE_INFRARED_TEMP = 12;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -1066,10 +1228,6 @@ public final class CheckServiceGrpc {
           serviceImpl.getRecordById((device.Check.CheckIdRequest) request,
               (io.grpc.stub.StreamObserver<device.Check.CheckRecordVo>) responseObserver);
           break;
-        case METHODID_REFUND_CHECK:
-          serviceImpl.refundCheck((device.Check.CheckIdRequest) request,
-              (io.grpc.stub.StreamObserver<device.Check.RefundCheckResponse>) responseObserver);
-          break;
         case METHODID_UPDATE_STATUS_BY_CHECK_ID:
           serviceImpl.updateStatusByCheckId((device.Check.CheckIdStatusRequest) request,
               (io.grpc.stub.StreamObserver<device.Check.CheckIdStatusResponse>) responseObserver);
@@ -1081,6 +1239,18 @@ public final class CheckServiceGrpc {
         case METHODID_GET_LAST_CHECK_ALL_STATUS:
           serviceImpl.getLastCheckAllStatus((device.Check.CheckLastRequest) request,
               (io.grpc.stub.StreamObserver<device.Check.CheckRecordVo>) responseObserver);
+          break;
+        case METHODID_UPDATE_CONTENT_BY_CHECK_ID:
+          serviceImpl.updateContentByCheckId((device.Check.CheckIdContentRequest) request,
+              (io.grpc.stub.StreamObserver<device.Check.CheckIdStatusResponse>) responseObserver);
+          break;
+        case METHODID_GET_CHECK_LIST_BY_CHECK_IDS:
+          serviceImpl.getCheckListByCheckIds((device.Check.CheckIdsRequest) request,
+              (io.grpc.stub.StreamObserver<device.Check.CheckInfoListVoResponse>) responseObserver);
+          break;
+        case METHODID_SAVE_INFRARED_TEMP:
+          serviceImpl.saveInfraredTemp((device.Check.SaveInfraredTempRequest) request,
+              (io.grpc.stub.StreamObserver<device.Check.SaveInfraredTempResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -1150,10 +1320,12 @@ public final class CheckServiceGrpc {
               .addMethod(getCreateDeviceCheckRecordMethod())
               .addMethod(getGetDeviceCheckAliasMethod())
               .addMethod(getGetRecordByIdMethod())
-              .addMethod(getRefundCheckMethod())
               .addMethod(getUpdateStatusByCheckIdMethod())
               .addMethod(getGetLastCheckMethod())
               .addMethod(getGetLastCheckAllStatusMethod())
+              .addMethod(getUpdateContentByCheckIdMethod())
+              .addMethod(getGetCheckListByCheckIdsMethod())
+              .addMethod(getSaveInfraredTempMethod())
               .build();
         }
       }
