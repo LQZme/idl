@@ -131,8 +131,8 @@
             "type": "string"
           },
           {
-            "name": "department",
-            "description": "就诊科室",
+            "name": "dept_id",
+            "description": "就诊科室id",
             "in": "query",
             "required": false,
             "type": "string"
@@ -246,9 +246,17 @@
           "type": "string",
           "title": "手机号"
         },
-        "department": {
+        "dept_id": {
           "type": "string",
-          "title": "就诊科室"
+          "title": "就诊科室id"
+        },
+        "dept_name": {
+          "type": "string",
+          "title": "就诊科室名称"
+        },
+        "doctor_code": {
+          "type": "string",
+          "title": "医生code"
         },
         "doctor": {
           "type": "string",
@@ -355,9 +363,17 @@
           "type": "string",
           "title": "预计到诊时间"
         },
-        "department": {
+        "dept_id": {
           "type": "string",
-          "title": "就诊科室"
+          "title": "就诊科室id"
+        },
+        "dept_name": {
+          "type": "string",
+          "title": "就诊科室名称"
+        },
+        "doctor_code": {
+          "type": "string",
+          "title": "就诊医生code"
         },
         "doctor": {
           "type": "string",
