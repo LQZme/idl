@@ -5299,10 +5299,16 @@
 						"type": "string"
 					},
 					{
-						"description": "范围 1上周 2本周 3下周  11上月 12本月 13下月",
-						"format": "int64",
+						"description": "开始时间",
 						"in": "query",
-						"name": "range",
+						"name": "start_time",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "结束时间",
+						"in": "query",
+						"name": "end_time",
 						"required": false,
 						"type": "string"
 					},
