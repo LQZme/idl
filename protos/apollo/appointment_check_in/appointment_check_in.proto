@@ -61,7 +61,7 @@ message ListResponse {
 }
 
 message AppointmentInfo {
-  repeated AppointmentCheckIn appointment_check_in = 1; // 患者预约详情
+  AppointmentCheckIn appointment_check_in = 1; // 患者预约详情
   string expected_arrival_time = 2; // 预计就诊时间段
 }
 
