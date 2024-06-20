@@ -18584,12 +18584,12 @@
 					"title": "科室名称",
 					"type": "string"
 				},
-				"doctor_name": {
-					"title": "医生姓名",
+				"doctor_id": {
+					"title": "医生账号",
 					"type": "string"
 				},
-				"doctor_username": {
-					"title": "医生账号",
+				"doctor_name": {
+					"title": "医生姓名",
 					"type": "string"
 				},
 				"effective_end_time": {
@@ -18612,8 +18612,12 @@
 					"title": "职务",
 					"type": "string"
 				},
-				"registration_type": {
-					"title": "挂号类型",
+				"registration_type_code": {
+					"title": "挂号类型编码",
+					"type": "string"
+				},
+				"registration_type_name": {
+					"title": "挂号类型名称",
 					"type": "string"
 				},
 				"room_name": {
@@ -18664,15 +18668,6 @@
 				},
 				"doctor_name": {
 					"title": "医生姓名",
-					"type": "string"
-				},
-				"doctor_schedule_id": {
-					"format": "int64",
-					"title": "排班表id",
-					"type": "string"
-				},
-				"doctor_username": {
-					"title": "医生账号",
 					"type": "string"
 				},
 				"id": {

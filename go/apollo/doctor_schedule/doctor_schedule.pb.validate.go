@@ -63,7 +63,7 @@ func (m *DoctorSchedule) validate(all bool) error {
 
 	// no validation rules for ClinicName
 
-	// no validation rules for DoctorUsername
+	// no validation rules for DoctorId
 
 	// no validation rules for DoctorName
 
@@ -77,7 +77,9 @@ func (m *DoctorSchedule) validate(all bool) error {
 
 	// no validation rules for RoomName
 
-	// no validation rules for RegistrationType
+	// no validation rules for RegistrationTypeCode
+
+	// no validation rules for RegistrationTypeName
 
 	// no validation rules for EffectiveStartTime
 
@@ -196,10 +198,6 @@ func (m *DoctorScheduleClass) validate(all bool) error {
 	var errors []error
 
 	// no validation rules for Id
-
-	// no validation rules for DoctorScheduleId
-
-	// no validation rules for DoctorUsername
 
 	// no validation rules for DoctorName
 
@@ -414,6 +412,138 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = DoctorSchedulePlanValidationError{}
+
+// Validate checks the field values on DoctorSchedulePlanDetail with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *DoctorSchedulePlanDetail) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on DoctorSchedulePlanDetail with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// DoctorSchedulePlanDetailMultiError, or nil if none found.
+func (m *DoctorSchedulePlanDetail) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *DoctorSchedulePlanDetail) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for ClinicCode
+
+	// no validation rules for ClinicName
+
+	// no validation rules for DoctorId
+
+	// no validation rules for DoctorName
+
+	// no validation rules for DepartmentCode
+
+	// no validation rules for DepartmentName
+
+	// no validation rules for Day
+
+	// no validation rules for ClassCode
+
+	// no validation rules for ClassName
+
+	// no validation rules for Week
+
+	// no validation rules for CreateTime
+
+	// no validation rules for Creator
+
+	// no validation rules for UpdateTime
+
+	// no validation rules for Updater
+
+	if len(errors) > 0 {
+		return DoctorSchedulePlanDetailMultiError(errors)
+	}
+
+	return nil
+}
+
+// DoctorSchedulePlanDetailMultiError is an error wrapping multiple validation
+// errors returned by DoctorSchedulePlanDetail.ValidateAll() if the designated
+// constraints aren't met.
+type DoctorSchedulePlanDetailMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m DoctorSchedulePlanDetailMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m DoctorSchedulePlanDetailMultiError) AllErrors() []error { return m }
+
+// DoctorSchedulePlanDetailValidationError is the validation error returned by
+// DoctorSchedulePlanDetail.Validate if the designated constraints aren't met.
+type DoctorSchedulePlanDetailValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e DoctorSchedulePlanDetailValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e DoctorSchedulePlanDetailValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e DoctorSchedulePlanDetailValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e DoctorSchedulePlanDetailValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e DoctorSchedulePlanDetailValidationError) ErrorName() string {
+	return "DoctorSchedulePlanDetailValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e DoctorSchedulePlanDetailValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sDoctorSchedulePlanDetail.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = DoctorSchedulePlanDetailValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = DoctorSchedulePlanDetailValidationError{}
 
 // Validate checks the field values on ListRequest with the rules defined in
 // the proto definition for this message. If any rules are violated, the first
