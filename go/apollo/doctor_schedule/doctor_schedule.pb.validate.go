@@ -457,6 +457,8 @@ func (m *DoctorSchedulePlanDetail) validate(all bool) error {
 
 	// no validation rules for Week
 
+	// no validation rules for Detail
+
 	// no validation rules for CreateTime
 
 	// no validation rules for Creator
