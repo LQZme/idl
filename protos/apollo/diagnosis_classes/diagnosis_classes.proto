@@ -59,10 +59,10 @@ message DiagnosisClasses {
   string work_end_time = 5; // 工作截止时间
   string rest_begin_time = 6; // 休息开始时间
   string rest_end_time = 7; // 休息截止时间
-  int32 diagnosis_cost = 8; // 单时间段诊断时间
-  int32 diagnosis_nums = 9; // 单时间段诊断人数
-  int32 classes_status = 10; // 班次状态 （1:启用；2:停用）
-  int32 reference_status = 11; // 引用状态 （1:引用；2:未引用）
+  int64 diagnosis_cost = 8; // 单时间段诊断时间
+  int64 diagnosis_nums = 9; // 单时间段诊断人数
+  int64 classes_status = 10; // 班次状态 （1:启用；2:停用）
+  int64 reference_status = 11; // 引用状态 （1:引用；2:未引用）
   string mechanism_code = 12; // 机构code
   string creator = 13; // 操作人
   string create_time = 14; // 创建时间
