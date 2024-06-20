@@ -37,7 +37,6 @@ service MiniProgramService {
     rpc QueryMyVisitor(data.medical.QueryTMedicalRecordUserInfoRequest) returns (data.medical.ListMedicalRecordUserInfoResponse) {
       option (google.api.http) = {
         get: "/v1/add_visitor"
-        body: "*"
       };
     }
 }
