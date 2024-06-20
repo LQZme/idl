@@ -124,7 +124,7 @@ message TCharge {
   //备注
   string remark =13;
   //折扣
-  string discount = 14;
+  double discount = 14;
   //支付id
   string paymentId = 15;
   //创建时间
@@ -161,13 +161,22 @@ message ListChargeRequest {
 }
 
 message ListChargeResponse {
-  //缴费列表
- repeated TCharge items =1 ;
- //就诊列表
- repeated OutpatientItem outpatientItems = 2;
+  //分页列表
+ repeated pageList pageList =1 ;
  //总数
- int64 count = 3;
+ int64 count = 2;
 }
+
+
+message pageList{
+
+  //病历
+  OutpatientItem outpatientItems = 1;
+
+  repeated TCharge items =2 ;
+}
+
+
 
 message OutpatientItem{
 

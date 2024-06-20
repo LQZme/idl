@@ -247,21 +247,13 @@
     "medicalListChargeResponse": {
       "type": "object",
       "properties": {
-        "items": {
+        "pageList": {
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/medicalTCharge"
+            "$ref": "#/definitions/medicalpageList"
           },
-          "title": "缴费列表"
-        },
-        "outpatientItems": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/medicalOutpatientItem"
-          },
-          "title": "就诊列表"
+          "title": "分页列表"
         },
         "count": {
           "type": "string",
@@ -440,7 +432,8 @@
           "title": "备注"
         },
         "discount": {
-          "type": "string",
+          "type": "number",
+          "format": "double",
           "title": "折扣"
         },
         "paymentId": {
@@ -458,6 +451,22 @@
         "thirdId": {
           "type": "string",
           "title": "三方业务id 处方就是处方单号 外治就是外治单号 检查就是检查单号"
+        }
+      }
+    },
+    "medicalpageList": {
+      "type": "object",
+      "properties": {
+        "outpatientItems": {
+          "$ref": "#/definitions/medicalOutpatientItem",
+          "title": "病历"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalTCharge"
+          }
         }
       }
     },

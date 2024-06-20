@@ -1009,7 +1009,7 @@ func (m *ListChargeResponse) validate(all bool) error {
 
 	var errors []error
 
-	for idx, item := range m.GetItems() {
+	for idx, item := range m.GetPageList() {
 		_, _ = idx, item
 
 		if all {
@@ -1017,7 +1017,7 @@ func (m *ListChargeResponse) validate(all bool) error {
 			case interface{ ValidateAll() error }:
 				if err := v.ValidateAll(); err != nil {
 					errors = append(errors, ListChargeResponseValidationError{
-						field:  fmt.Sprintf("Items[%v]", idx),
+						field:  fmt.Sprintf("PageList[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -1025,7 +1025,7 @@ func (m *ListChargeResponse) validate(all bool) error {
 			case interface{ Validate() error }:
 				if err := v.Validate(); err != nil {
 					errors = append(errors, ListChargeResponseValidationError{
-						field:  fmt.Sprintf("Items[%v]", idx),
+						field:  fmt.Sprintf("PageList[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -1034,41 +1034,7 @@ func (m *ListChargeResponse) validate(all bool) error {
 		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
 				return ListChargeResponseValidationError{
-					field:  fmt.Sprintf("Items[%v]", idx),
-					reason: "embedded message failed validation",
-					cause:  err,
-				}
-			}
-		}
-
-	}
-
-	for idx, item := range m.GetOutpatientItems() {
-		_, _ = idx, item
-
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, ListChargeResponseValidationError{
-						field:  fmt.Sprintf("OutpatientItems[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, ListChargeResponseValidationError{
-						field:  fmt.Sprintf("OutpatientItems[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
-			if err := v.Validate(); err != nil {
-				return ListChargeResponseValidationError{
-					field:  fmt.Sprintf("OutpatientItems[%v]", idx),
+					field:  fmt.Sprintf("PageList[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
 				}
@@ -1158,6 +1124,168 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = ListChargeResponseValidationError{}
+
+// Validate checks the field values on PageList with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *PageList) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on PageList with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in PageListMultiError, or nil
+// if none found.
+func (m *PageList) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *PageList) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	if all {
+		switch v := interface{}(m.GetOutpatientItems()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, PageListValidationError{
+					field:  "OutpatientItems",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, PageListValidationError{
+					field:  "OutpatientItems",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetOutpatientItems()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return PageListValidationError{
+				field:  "OutpatientItems",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
+
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, PageListValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, PageListValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return PageListValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return PageListMultiError(errors)
+	}
+
+	return nil
+}
+
+// PageListMultiError is an error wrapping multiple validation errors returned
+// by PageList.ValidateAll() if the designated constraints aren't met.
+type PageListMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m PageListMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m PageListMultiError) AllErrors() []error { return m }
+
+// PageListValidationError is the validation error returned by
+// PageList.Validate if the designated constraints aren't met.
+type PageListValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e PageListValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e PageListValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e PageListValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e PageListValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e PageListValidationError) ErrorName() string { return "PageListValidationError" }
+
+// Error satisfies the builtin error interface
+func (e PageListValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sPageList.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = PageListValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = PageListValidationError{}
 
 // Validate checks the field values on OutpatientItem with the rules defined in
 // the proto definition for this message. If any rules are violated, the first
