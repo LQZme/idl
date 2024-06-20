@@ -26,7 +26,7 @@ service MiniProgramService {
     }
 
     //增加就诊人
-    rpc AddVisitor(data.medical.CreateTMedicalRecordUserInfoRequest) returns (data.medical.TMedicalRecordUserInfo) {
+    rpc AddVisitor(data.medical.CreateTMedicalRecordUserInfoRequest) returns (data.medical.CreateTMedicalRecordUserInfoResponse) {
       option (google.api.http) = {
         post: "/v1/add_visitor"
         body: "*"
