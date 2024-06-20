@@ -449,6 +449,11 @@
           "type": "string",
           "format": "int64"
         },
+        "doctor_schedule_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "排班表id"
+        },
         "doctor_name": {
           "type": "string",
           "title": "医生姓名"
