@@ -1,0 +1,129 @@
+syntax = "proto3";
+
+package gaea;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/gaea/medicament_management";
+option java_package = "gaea";
+option java_outer_classname = "MedicamentManagement";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+service MedicamentManagementService {
+
+  // 获取药品管理全部统计列表
+  rpc GetAllStatistics(MedicamentManagementRequest) returns(AllStatisticsResponse) {
+    option (google.api.http) = {
+      post: "/medicationManagement/allMedication"
+      body: "*"
+    };
+  };
+
+  // 获取库存预警列表
+  rpc GetStockWarnList(MedicamentManagementRequest) returns(StockWarnListResponse) {
+    option (google.api.http) = {
+      post: "/medicationManagement/stockWarning"
+      body: "*"
+    };
+  };
+
+  // 获取有效期预警列表
+  rpc GetValidWarnList(MedicamentManagementRequest) returns(ValidWarnListResponse) {
+    option (google.api.http) = {
+      post: "/medicationManagement/expireWarning"
+      body: "*"
+    };
+  };
+}
+
+message MedicamentManagementRequest {
+  // 药品名称
+  string medicamentName = 1;
+  // 药品类型 pieces-饮片
+  string medicamentType = 2;
+  // 药房Code
+  string departmentCode = 3;
+  // 页码
+  int32 page = 4;
+  // 每页条数
+  int32 pageSize = 5;
+  // 药品编码
+  string  medicamentCode = 6;
+}
+
+message AllStatisticsResponse {
+  // 总条数
+  int32 total = 1;
+  // 详细数据
+  repeated MedicamentItem items = 2;
+}
+
+message MedicamentItem {
+  // 药品编码
+  string medicamentCode = 1;
+  // 药品名称
+  string medicamentName = 2;
+  // 药品库存
+  int32 stock = 3;
+  // 药品售价
+  string unitSalePrice = 4;
+  // 库存预警数量
+  string earlyStock = 5;
+  // 有效期预警天数
+  int32 validPeriodWarn = 6;
+}
+
+message StockWarnListResponse {
+  // 总条数
+  int32 total = 1;
+  // 库存预警列表数据
+  repeated MedicamentStockItem items = 2;
+}
+
+message MedicamentStockItem {
+  // 药品编码
+  string medicamentCode = 1;
+  // 药品名称
+  string medicamentName = 2;
+  // 药品类型中文名称
+  string medicamentTypeStr = 3;
+  // 药品类型
+  int32 medicamentType = 4;
+  // 药品库存
+  int32 stock = 5;
+  // 药房名称
+  string departmentName = 6;
+  // 预警库存数量
+  int32 earlyStock = 7;
+}
+
+message ValidWarnListResponse {
+  // 总条数
+  int32 total = 1;
+  // 有效期预警列表数据
+  repeated ValidWarnInfo items = 2;
+}
+
+message ValidWarnInfo {
+  // 药品库存
+  int32 stock = 1;
+  // 药品批次号
+  string batchNo = 2;
+  // 生产厂家
+  string producer = 3;
+  // 产地
+  string originPlace = 4;
+  // 药库名称
+  string departmentName = 5;
+  // 有效期（年月日）
+  string expirationDate = 6;
+  // 有效期预警天数
+  int32 validPeriodWarn = 7;
+  // 药品编码
+  string medicamentCode = 8;
+  // 药品名称
+  string medicamentName = 9;
+  // 药品类型中文名称
+  string medicamentTypeStr = 10;
+  // 药品类型
+  int32 medicamentType = 11;
+}

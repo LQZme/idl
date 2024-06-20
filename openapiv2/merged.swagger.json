@@ -1328,6 +1328,72 @@
 				]
 			}
 		},
+		"/medicationManagement/allMedication": {
+			"post": {
+				"operationId": "MedicamentManagementService_GetAllStatistics",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/gaeaMedicamentManagementRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaAllStatisticsResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取药品管理全部统计列表",
+				"tags": [
+					"MedicamentManagementService"
+				]
+			}
+		},
+		"/medicationManagement/expireWarning": {
+			"post": {
+				"operationId": "MedicamentManagementService_GetValidWarnList",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/gaeaMedicamentManagementRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaValidWarnListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取有效期预警列表",
+				"tags": [
+					"MedicamentManagementService"
+				]
+			}
+		},
 		"/medicationManagement/queryConfig": {
 			"get": {
 				"operationId": "MedicamentConfigService_GetConfig",
@@ -1396,6 +1462,39 @@
 				"summary": "获取机构药品默认配置",
 				"tags": [
 					"MedicamentConfigService"
+				]
+			}
+		},
+		"/medicationManagement/stockWarning": {
+			"post": {
+				"operationId": "MedicamentManagementService_GetStockWarnList",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/gaeaMedicamentManagementRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaStockWarnListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取库存预警列表",
+				"tags": [
+					"MedicamentManagementService"
 				]
 			}
 		},
@@ -24194,6 +24293,24 @@
 			"title": "服法字典",
 			"type": "object"
 		},
+		"gaeaAllStatisticsResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/gaeaMedicamentItem",
+						"type": "object"
+					},
+					"title": "详细数据",
+					"type": "array"
+				},
+				"total": {
+					"format": "int32",
+					"title": "总条数",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
 		"gaeaConfigResponse": {
 			"properties": {
 				"medicamentCode": {
@@ -24290,6 +24407,104 @@
 				"flag": {
 					"title": "状态",
 					"type": "boolean"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaMedicamentItem": {
+			"properties": {
+				"earlyStock": {
+					"title": "库存预警数量",
+					"type": "string"
+				},
+				"medicamentCode": {
+					"title": "药品编码",
+					"type": "string"
+				},
+				"medicamentName": {
+					"title": "药品名称",
+					"type": "string"
+				},
+				"stock": {
+					"format": "int32",
+					"title": "药品库存",
+					"type": "integer"
+				},
+				"unitSalePrice": {
+					"title": "药品售价",
+					"type": "string"
+				},
+				"validPeriodWarn": {
+					"format": "int32",
+					"title": "有效期预警天数",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaMedicamentManagementRequest": {
+			"properties": {
+				"departmentCode": {
+					"title": "药房Code",
+					"type": "string"
+				},
+				"medicamentCode": {
+					"title": "药品编码",
+					"type": "string"
+				},
+				"medicamentName": {
+					"title": "药品名称",
+					"type": "string"
+				},
+				"medicamentType": {
+					"title": "药品类型 pieces-饮片",
+					"type": "string"
+				},
+				"page": {
+					"format": "int32",
+					"title": "页码",
+					"type": "integer"
+				},
+				"pageSize": {
+					"format": "int32",
+					"title": "每页条数",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaMedicamentStockItem": {
+			"properties": {
+				"departmentName": {
+					"title": "药房名称",
+					"type": "string"
+				},
+				"earlyStock": {
+					"format": "int32",
+					"title": "预警库存数量",
+					"type": "integer"
+				},
+				"medicamentCode": {
+					"title": "药品编码",
+					"type": "string"
+				},
+				"medicamentName": {
+					"title": "药品名称",
+					"type": "string"
+				},
+				"medicamentType": {
+					"format": "int32",
+					"title": "药品类型",
+					"type": "integer"
+				},
+				"medicamentTypeStr": {
+					"title": "药品类型中文名称",
+					"type": "string"
+				},
+				"stock": {
+					"format": "int32",
+					"title": "药品库存",
+					"type": "integer"
 				}
 			},
 			"type": "object"
@@ -24431,6 +24646,24 @@
 			},
 			"type": "object"
 		},
+		"gaeaStockWarnListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/gaeaMedicamentStockItem",
+						"type": "object"
+					},
+					"title": "库存预警列表数据",
+					"type": "array"
+				},
+				"total": {
+					"format": "int32",
+					"title": "总条数",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
 		"gaeaUpdateConfigRequest": {
 			"properties": {
 				"mechanismCode": {
@@ -24472,6 +24705,76 @@
 				"validPeriodWarn": {
 					"format": "int32",
 					"title": "有效期预警天数",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaValidWarnInfo": {
+			"properties": {
+				"batchNo": {
+					"title": "药品批次号",
+					"type": "string"
+				},
+				"departmentName": {
+					"title": "药库名称",
+					"type": "string"
+				},
+				"expirationDate": {
+					"title": "有效期（年月日）",
+					"type": "string"
+				},
+				"medicamentCode": {
+					"title": "药品编码",
+					"type": "string"
+				},
+				"medicamentName": {
+					"title": "药品名称",
+					"type": "string"
+				},
+				"medicamentType": {
+					"format": "int32",
+					"title": "药品类型",
+					"type": "integer"
+				},
+				"medicamentTypeStr": {
+					"title": "药品类型中文名称",
+					"type": "string"
+				},
+				"originPlace": {
+					"title": "产地",
+					"type": "string"
+				},
+				"producer": {
+					"title": "生产厂家",
+					"type": "string"
+				},
+				"stock": {
+					"format": "int32",
+					"title": "药品库存",
+					"type": "integer"
+				},
+				"validPeriodWarn": {
+					"format": "int32",
+					"title": "有效期预警天数",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaValidWarnListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/gaeaValidWarnInfo",
+						"type": "object"
+					},
+					"title": "有效期预警列表数据",
+					"type": "array"
+				},
+				"total": {
+					"format": "int32",
+					"title": "总条数",
 					"type": "integer"
 				}
 			},
