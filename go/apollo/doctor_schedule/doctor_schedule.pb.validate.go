@@ -59,9 +59,9 @@ func (m *DoctorSchedule) validate(all bool) error {
 
 	// no validation rules for Id
 
-	// no validation rules for ClinicCode
+	// no validation rules for MechanismCode
 
-	// no validation rules for ClinicName
+	// no validation rules for MechanismName
 
 	// no validation rules for DoctorId
 
@@ -96,6 +96,8 @@ func (m *DoctorSchedule) validate(all bool) error {
 	// no validation rules for UpdateTime
 
 	// no validation rules for Updater
+
+	// no validation rules for Detail
 
 	if len(errors) > 0 {
 		return DoctorScheduleMultiError(errors)
@@ -437,9 +439,11 @@ func (m *DoctorSchedulePlanDetail) validate(all bool) error {
 
 	// no validation rules for Id
 
-	// no validation rules for ClinicCode
+	// no validation rules for DoctorScheduleId
 
-	// no validation rules for ClinicName
+	// no validation rules for MechanismCode
+
+	// no validation rules for MechanismName
 
 	// no validation rules for DoctorId
 

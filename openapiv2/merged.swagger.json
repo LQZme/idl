@@ -18560,14 +18560,6 @@
 		},
 		"doctor_scheduleDoctorSchedule": {
 			"properties": {
-				"clinic_code": {
-					"title": "机构code",
-					"type": "string"
-				},
-				"clinic_name": {
-					"title": "机构名称",
-					"type": "string"
-				},
 				"create_time": {
 					"title": "创建时间",
 					"type": "string"
@@ -18582,6 +18574,10 @@
 				},
 				"department_name": {
 					"title": "科室名称",
+					"type": "string"
+				},
+				"detail": {
+					"title": "详情",
 					"type": "string"
 				},
 				"doctor_id": {
@@ -18602,6 +18598,14 @@
 				},
 				"id": {
 					"format": "int64",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"mechanism_name": {
+					"title": "机构名称",
 					"type": "string"
 				},
 				"phone": {
