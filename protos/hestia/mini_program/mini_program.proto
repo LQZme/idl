@@ -24,6 +24,22 @@ service MiniProgramService {
         body: "*"
       };
     }
+
+    //增加就诊人
+    rpc AddVisitor(data.medical.CreateTMedicalRecordUserInfoRequest) returns (data.medical.TMedicalRecordUserInfo) {
+      option (google.api.http) = {
+        post: "/v1/add_visitor"
+        body: "*"
+      };
+    }
+
+    //查询我的就诊人
+    rpc QueryMyVisitor(data.medical.QueryTMedicalRecordUserInfoRequest) returns (data.medical.ListMedicalRecordUserInfoResponse) {
+      option (google.api.http) = {
+        get: "/v1/add_visitor"
+        body: "*"
+      };
+    }
 }
 
 message LoginParams {
