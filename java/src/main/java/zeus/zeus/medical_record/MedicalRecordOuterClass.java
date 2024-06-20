@@ -2576,30 +2576,30 @@ public final class MedicalRecordOuterClass {
 
     /**
      * <pre>
-     * 外治方案
+     *  apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3; // 外治方案
      * </pre>
      *
-     * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
+     * <code>.thallo.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
      * @return Whether the externalTreatmentMedicalAdvice field is set.
      */
     boolean hasExternalTreatmentMedicalAdvice();
     /**
      * <pre>
-     * 外治方案
+     *  apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3; // 外治方案
      * </pre>
      *
-     * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
+     * <code>.thallo.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
      * @return The externalTreatmentMedicalAdvice.
      */
-    apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail getExternalTreatmentMedicalAdvice();
+    thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail getExternalTreatmentMedicalAdvice();
     /**
      * <pre>
-     * 外治方案
+     *  apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3; // 外治方案
      * </pre>
      *
-     * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
+     * <code>.thallo.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
      */
-    apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetailOrBuilder getExternalTreatmentMedicalAdviceOrBuilder();
+    thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetailOrBuilder getExternalTreatmentMedicalAdviceOrBuilder();
 
     /**
      * <pre>
@@ -2791,13 +2791,13 @@ public final class MedicalRecordOuterClass {
     }
 
     public static final int EXTERNAL_TREATMENT_MEDICAL_ADVICE_FIELD_NUMBER = 3;
-    private apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail externalTreatmentMedicalAdvice_;
+    private thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail externalTreatmentMedicalAdvice_;
     /**
      * <pre>
-     * 外治方案
+     *  apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3; // 外治方案
      * </pre>
      *
-     * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
+     * <code>.thallo.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
      * @return Whether the externalTreatmentMedicalAdvice field is set.
      */
     @java.lang.Override
@@ -2806,26 +2806,26 @@ public final class MedicalRecordOuterClass {
     }
     /**
      * <pre>
-     * 外治方案
+     *  apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3; // 外治方案
      * </pre>
      *
-     * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
+     * <code>.thallo.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
      * @return The externalTreatmentMedicalAdvice.
      */
     @java.lang.Override
-    public apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail getExternalTreatmentMedicalAdvice() {
-      return externalTreatmentMedicalAdvice_ == null ? apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail.getDefaultInstance() : externalTreatmentMedicalAdvice_;
+    public thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail getExternalTreatmentMedicalAdvice() {
+      return externalTreatmentMedicalAdvice_ == null ? thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail.getDefaultInstance() : externalTreatmentMedicalAdvice_;
     }
     /**
      * <pre>
-     * 外治方案
+     *  apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3; // 外治方案
      * </pre>
      *
-     * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
+     * <code>.thallo.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
      */
     @java.lang.Override
-    public apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetailOrBuilder getExternalTreatmentMedicalAdviceOrBuilder() {
-      return externalTreatmentMedicalAdvice_ == null ? apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail.getDefaultInstance() : externalTreatmentMedicalAdvice_;
+    public thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetailOrBuilder getExternalTreatmentMedicalAdviceOrBuilder() {
+      return externalTreatmentMedicalAdvice_ == null ? thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail.getDefaultInstance() : externalTreatmentMedicalAdvice_;
     }
 
     public static final int PATIENT_FIELD_NUMBER = 4;
@@ -3889,15 +3889,15 @@ public final class MedicalRecordOuterClass {
         return prescriptionsBuilder_;
       }
 
-      private apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail externalTreatmentMedicalAdvice_;
+      private thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail externalTreatmentMedicalAdvice_;
       private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail, apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail.Builder, apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetailOrBuilder> externalTreatmentMedicalAdviceBuilder_;
+          thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail, thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail.Builder, thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetailOrBuilder> externalTreatmentMedicalAdviceBuilder_;
       /**
        * <pre>
-       * 外治方案
+       *  apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3; // 外治方案
        * </pre>
        *
-       * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
+       * <code>.thallo.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
        * @return Whether the externalTreatmentMedicalAdvice field is set.
        */
       public boolean hasExternalTreatmentMedicalAdvice() {
@@ -3905,27 +3905,27 @@ public final class MedicalRecordOuterClass {
       }
       /**
        * <pre>
-       * 外治方案
+       *  apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3; // 外治方案
        * </pre>
        *
-       * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
+       * <code>.thallo.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
        * @return The externalTreatmentMedicalAdvice.
        */
-      public apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail getExternalTreatmentMedicalAdvice() {
+      public thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail getExternalTreatmentMedicalAdvice() {
         if (externalTreatmentMedicalAdviceBuilder_ == null) {
-          return externalTreatmentMedicalAdvice_ == null ? apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail.getDefaultInstance() : externalTreatmentMedicalAdvice_;
+          return externalTreatmentMedicalAdvice_ == null ? thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail.getDefaultInstance() : externalTreatmentMedicalAdvice_;
         } else {
           return externalTreatmentMedicalAdviceBuilder_.getMessage();
         }
       }
       /**
        * <pre>
-       * 外治方案
+       *  apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3; // 外治方案
        * </pre>
        *
-       * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
+       * <code>.thallo.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
        */
-      public Builder setExternalTreatmentMedicalAdvice(apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail value) {
+      public Builder setExternalTreatmentMedicalAdvice(thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail value) {
         if (externalTreatmentMedicalAdviceBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -3940,13 +3940,13 @@ public final class MedicalRecordOuterClass {
       }
       /**
        * <pre>
-       * 外治方案
+       *  apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3; // 外治方案
        * </pre>
        *
-       * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
+       * <code>.thallo.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
        */
       public Builder setExternalTreatmentMedicalAdvice(
-          apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail.Builder builderForValue) {
+          thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail.Builder builderForValue) {
         if (externalTreatmentMedicalAdviceBuilder_ == null) {
           externalTreatmentMedicalAdvice_ = builderForValue.build();
         } else {
@@ -3958,16 +3958,16 @@ public final class MedicalRecordOuterClass {
       }
       /**
        * <pre>
-       * 外治方案
+       *  apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3; // 外治方案
        * </pre>
        *
-       * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
+       * <code>.thallo.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
        */
-      public Builder mergeExternalTreatmentMedicalAdvice(apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail value) {
+      public Builder mergeExternalTreatmentMedicalAdvice(thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail value) {
         if (externalTreatmentMedicalAdviceBuilder_ == null) {
           if (((bitField0_ & 0x00000004) != 0) &&
             externalTreatmentMedicalAdvice_ != null &&
-            externalTreatmentMedicalAdvice_ != apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail.getDefaultInstance()) {
+            externalTreatmentMedicalAdvice_ != thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail.getDefaultInstance()) {
             getExternalTreatmentMedicalAdviceBuilder().mergeFrom(value);
           } else {
             externalTreatmentMedicalAdvice_ = value;
@@ -3981,10 +3981,10 @@ public final class MedicalRecordOuterClass {
       }
       /**
        * <pre>
-       * 外治方案
+       *  apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3; // 外治方案
        * </pre>
        *
-       * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
+       * <code>.thallo.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
        */
       public Builder clearExternalTreatmentMedicalAdvice() {
         bitField0_ = (bitField0_ & ~0x00000004);
@@ -3998,44 +3998,44 @@ public final class MedicalRecordOuterClass {
       }
       /**
        * <pre>
-       * 外治方案
+       *  apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3; // 外治方案
        * </pre>
        *
-       * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
+       * <code>.thallo.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
        */
-      public apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail.Builder getExternalTreatmentMedicalAdviceBuilder() {
+      public thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail.Builder getExternalTreatmentMedicalAdviceBuilder() {
         bitField0_ |= 0x00000004;
         onChanged();
         return getExternalTreatmentMedicalAdviceFieldBuilder().getBuilder();
       }
       /**
        * <pre>
-       * 外治方案
+       *  apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3; // 外治方案
        * </pre>
        *
-       * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
+       * <code>.thallo.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
        */
-      public apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetailOrBuilder getExternalTreatmentMedicalAdviceOrBuilder() {
+      public thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetailOrBuilder getExternalTreatmentMedicalAdviceOrBuilder() {
         if (externalTreatmentMedicalAdviceBuilder_ != null) {
           return externalTreatmentMedicalAdviceBuilder_.getMessageOrBuilder();
         } else {
           return externalTreatmentMedicalAdvice_ == null ?
-              apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail.getDefaultInstance() : externalTreatmentMedicalAdvice_;
+              thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail.getDefaultInstance() : externalTreatmentMedicalAdvice_;
         }
       }
       /**
        * <pre>
-       * 外治方案
+       *  apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3; // 外治方案
        * </pre>
        *
-       * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
+       * <code>.thallo.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail, apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail.Builder, apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetailOrBuilder> 
+          thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail, thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail.Builder, thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetailOrBuilder> 
           getExternalTreatmentMedicalAdviceFieldBuilder() {
         if (externalTreatmentMedicalAdviceBuilder_ == null) {
           externalTreatmentMedicalAdviceBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-              apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail, apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail.Builder, apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetailOrBuilder>(
+              thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail, thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail.Builder, thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetailOrBuilder>(
                   getExternalTreatmentMedicalAdvice(),
                   getParentForChildren(),
                   isClean());
@@ -4507,7 +4507,7 @@ public final class MedicalRecordOuterClass {
      * 外治方案
      * </pre>
      *
-     * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 4;</code>
+     * <code>.thallo.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 4;</code>
      * @return Whether the externalTreatmentMedicalAdvice field is set.
      */
     boolean hasExternalTreatmentMedicalAdvice();
@@ -4516,18 +4516,18 @@ public final class MedicalRecordOuterClass {
      * 外治方案
      * </pre>
      *
-     * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 4;</code>
+     * <code>.thallo.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 4;</code>
      * @return The externalTreatmentMedicalAdvice.
      */
-    apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail getExternalTreatmentMedicalAdvice();
+    thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail getExternalTreatmentMedicalAdvice();
     /**
      * <pre>
      * 外治方案
      * </pre>
      *
-     * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 4;</code>
+     * <code>.thallo.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 4;</code>
      */
-    apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetailOrBuilder getExternalTreatmentMedicalAdviceOrBuilder();
+    thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetailOrBuilder getExternalTreatmentMedicalAdviceOrBuilder();
 
     /**
      * <pre>
@@ -4707,13 +4707,13 @@ public final class MedicalRecordOuterClass {
     }
 
     public static final int EXTERNAL_TREATMENT_MEDICAL_ADVICE_FIELD_NUMBER = 4;
-    private apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail externalTreatmentMedicalAdvice_;
+    private thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail externalTreatmentMedicalAdvice_;
     /**
      * <pre>
      * 外治方案
      * </pre>
      *
-     * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 4;</code>
+     * <code>.thallo.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 4;</code>
      * @return Whether the externalTreatmentMedicalAdvice field is set.
      */
     @java.lang.Override
@@ -4725,23 +4725,23 @@ public final class MedicalRecordOuterClass {
      * 外治方案
      * </pre>
      *
-     * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 4;</code>
+     * <code>.thallo.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 4;</code>
      * @return The externalTreatmentMedicalAdvice.
      */
     @java.lang.Override
-    public apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail getExternalTreatmentMedicalAdvice() {
-      return externalTreatmentMedicalAdvice_ == null ? apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail.getDefaultInstance() : externalTreatmentMedicalAdvice_;
+    public thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail getExternalTreatmentMedicalAdvice() {
+      return externalTreatmentMedicalAdvice_ == null ? thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail.getDefaultInstance() : externalTreatmentMedicalAdvice_;
     }
     /**
      * <pre>
      * 外治方案
      * </pre>
      *
-     * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 4;</code>
+     * <code>.thallo.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 4;</code>
      */
     @java.lang.Override
-    public apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetailOrBuilder getExternalTreatmentMedicalAdviceOrBuilder() {
-      return externalTreatmentMedicalAdvice_ == null ? apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail.getDefaultInstance() : externalTreatmentMedicalAdvice_;
+    public thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetailOrBuilder getExternalTreatmentMedicalAdviceOrBuilder() {
+      return externalTreatmentMedicalAdvice_ == null ? thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail.getDefaultInstance() : externalTreatmentMedicalAdvice_;
     }
 
     public static final int PATIENT_FIELD_NUMBER = 5;
@@ -5799,15 +5799,15 @@ public final class MedicalRecordOuterClass {
         return prescriptionsBuilder_;
       }
 
-      private apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail externalTreatmentMedicalAdvice_;
+      private thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail externalTreatmentMedicalAdvice_;
       private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail, apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail.Builder, apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetailOrBuilder> externalTreatmentMedicalAdviceBuilder_;
+          thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail, thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail.Builder, thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetailOrBuilder> externalTreatmentMedicalAdviceBuilder_;
       /**
        * <pre>
        * 外治方案
        * </pre>
        *
-       * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 4;</code>
+       * <code>.thallo.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 4;</code>
        * @return Whether the externalTreatmentMedicalAdvice field is set.
        */
       public boolean hasExternalTreatmentMedicalAdvice() {
@@ -5818,12 +5818,12 @@ public final class MedicalRecordOuterClass {
        * 外治方案
        * </pre>
        *
-       * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 4;</code>
+       * <code>.thallo.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 4;</code>
        * @return The externalTreatmentMedicalAdvice.
        */
-      public apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail getExternalTreatmentMedicalAdvice() {
+      public thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail getExternalTreatmentMedicalAdvice() {
         if (externalTreatmentMedicalAdviceBuilder_ == null) {
-          return externalTreatmentMedicalAdvice_ == null ? apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail.getDefaultInstance() : externalTreatmentMedicalAdvice_;
+          return externalTreatmentMedicalAdvice_ == null ? thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail.getDefaultInstance() : externalTreatmentMedicalAdvice_;
         } else {
           return externalTreatmentMedicalAdviceBuilder_.getMessage();
         }
@@ -5833,9 +5833,9 @@ public final class MedicalRecordOuterClass {
        * 外治方案
        * </pre>
        *
-       * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 4;</code>
+       * <code>.thallo.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 4;</code>
        */
-      public Builder setExternalTreatmentMedicalAdvice(apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail value) {
+      public Builder setExternalTreatmentMedicalAdvice(thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail value) {
         if (externalTreatmentMedicalAdviceBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -5853,10 +5853,10 @@ public final class MedicalRecordOuterClass {
        * 外治方案
        * </pre>
        *
-       * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 4;</code>
+       * <code>.thallo.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 4;</code>
        */
       public Builder setExternalTreatmentMedicalAdvice(
-          apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail.Builder builderForValue) {
+          thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail.Builder builderForValue) {
         if (externalTreatmentMedicalAdviceBuilder_ == null) {
           externalTreatmentMedicalAdvice_ = builderForValue.build();
         } else {
@@ -5871,13 +5871,13 @@ public final class MedicalRecordOuterClass {
        * 外治方案
        * </pre>
        *
-       * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 4;</code>
+       * <code>.thallo.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 4;</code>
        */
-      public Builder mergeExternalTreatmentMedicalAdvice(apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail value) {
+      public Builder mergeExternalTreatmentMedicalAdvice(thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail value) {
         if (externalTreatmentMedicalAdviceBuilder_ == null) {
           if (((bitField0_ & 0x00000008) != 0) &&
             externalTreatmentMedicalAdvice_ != null &&
-            externalTreatmentMedicalAdvice_ != apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail.getDefaultInstance()) {
+            externalTreatmentMedicalAdvice_ != thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail.getDefaultInstance()) {
             getExternalTreatmentMedicalAdviceBuilder().mergeFrom(value);
           } else {
             externalTreatmentMedicalAdvice_ = value;
@@ -5894,7 +5894,7 @@ public final class MedicalRecordOuterClass {
        * 外治方案
        * </pre>
        *
-       * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 4;</code>
+       * <code>.thallo.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 4;</code>
        */
       public Builder clearExternalTreatmentMedicalAdvice() {
         bitField0_ = (bitField0_ & ~0x00000008);
@@ -5911,9 +5911,9 @@ public final class MedicalRecordOuterClass {
        * 外治方案
        * </pre>
        *
-       * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 4;</code>
+       * <code>.thallo.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 4;</code>
        */
-      public apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail.Builder getExternalTreatmentMedicalAdviceBuilder() {
+      public thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail.Builder getExternalTreatmentMedicalAdviceBuilder() {
         bitField0_ |= 0x00000008;
         onChanged();
         return getExternalTreatmentMedicalAdviceFieldBuilder().getBuilder();
@@ -5923,14 +5923,14 @@ public final class MedicalRecordOuterClass {
        * 外治方案
        * </pre>
        *
-       * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 4;</code>
+       * <code>.thallo.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 4;</code>
        */
-      public apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetailOrBuilder getExternalTreatmentMedicalAdviceOrBuilder() {
+      public thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetailOrBuilder getExternalTreatmentMedicalAdviceOrBuilder() {
         if (externalTreatmentMedicalAdviceBuilder_ != null) {
           return externalTreatmentMedicalAdviceBuilder_.getMessageOrBuilder();
         } else {
           return externalTreatmentMedicalAdvice_ == null ?
-              apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail.getDefaultInstance() : externalTreatmentMedicalAdvice_;
+              thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail.getDefaultInstance() : externalTreatmentMedicalAdvice_;
         }
       }
       /**
@@ -5938,14 +5938,14 @@ public final class MedicalRecordOuterClass {
        * 外治方案
        * </pre>
        *
-       * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 4;</code>
+       * <code>.thallo.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 4;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail, apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail.Builder, apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetailOrBuilder> 
+          thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail, thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail.Builder, thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetailOrBuilder> 
           getExternalTreatmentMedicalAdviceFieldBuilder() {
         if (externalTreatmentMedicalAdviceBuilder_ == null) {
           externalTreatmentMedicalAdviceBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-              apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail, apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail.Builder, apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetailOrBuilder>(
+              thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail, thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail.Builder, thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetailOrBuilder>(
                   getExternalTreatmentMedicalAdvice(),
                   getParentForChildren(),
                   isClean());
@@ -6252,7 +6252,7 @@ public final class MedicalRecordOuterClass {
      * 外治方案
      * </pre>
      *
-     * <code>.apollo.external_treatment_medical_advice.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
+     * <code>.thallo.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
      * @return Whether the externalTreatmentMedicalAdvice field is set.
      */
     boolean hasExternalTreatmentMedicalAdvice();
@@ -6261,18 +6261,18 @@ public final class MedicalRecordOuterClass {
      * 外治方案
      * </pre>
      *
-     * <code>.apollo.external_treatment_medical_advice.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
+     * <code>.thallo.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
      * @return The externalTreatmentMedicalAdvice.
      */
-    apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse getExternalTreatmentMedicalAdvice();
+    thallo.ThalloMedicalAdvice.CreateUpdateResponse getExternalTreatmentMedicalAdvice();
     /**
      * <pre>
      * 外治方案
      * </pre>
      *
-     * <code>.apollo.external_treatment_medical_advice.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
+     * <code>.thallo.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
      */
-    apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponseOrBuilder getExternalTreatmentMedicalAdviceOrBuilder();
+    thallo.ThalloMedicalAdvice.CreateUpdateResponseOrBuilder getExternalTreatmentMedicalAdviceOrBuilder();
 
     /**
      * <pre>
@@ -6437,13 +6437,13 @@ public final class MedicalRecordOuterClass {
     }
 
     public static final int EXTERNAL_TREATMENT_MEDICAL_ADVICE_FIELD_NUMBER = 3;
-    private apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse externalTreatmentMedicalAdvice_;
+    private thallo.ThalloMedicalAdvice.CreateUpdateResponse externalTreatmentMedicalAdvice_;
     /**
      * <pre>
      * 外治方案
      * </pre>
      *
-     * <code>.apollo.external_treatment_medical_advice.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
+     * <code>.thallo.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
      * @return Whether the externalTreatmentMedicalAdvice field is set.
      */
     @java.lang.Override
@@ -6455,23 +6455,23 @@ public final class MedicalRecordOuterClass {
      * 外治方案
      * </pre>
      *
-     * <code>.apollo.external_treatment_medical_advice.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
+     * <code>.thallo.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
      * @return The externalTreatmentMedicalAdvice.
      */
     @java.lang.Override
-    public apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse getExternalTreatmentMedicalAdvice() {
-      return externalTreatmentMedicalAdvice_ == null ? apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse.getDefaultInstance() : externalTreatmentMedicalAdvice_;
+    public thallo.ThalloMedicalAdvice.CreateUpdateResponse getExternalTreatmentMedicalAdvice() {
+      return externalTreatmentMedicalAdvice_ == null ? thallo.ThalloMedicalAdvice.CreateUpdateResponse.getDefaultInstance() : externalTreatmentMedicalAdvice_;
     }
     /**
      * <pre>
      * 外治方案
      * </pre>
      *
-     * <code>.apollo.external_treatment_medical_advice.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
+     * <code>.thallo.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
      */
     @java.lang.Override
-    public apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponseOrBuilder getExternalTreatmentMedicalAdviceOrBuilder() {
-      return externalTreatmentMedicalAdvice_ == null ? apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse.getDefaultInstance() : externalTreatmentMedicalAdvice_;
+    public thallo.ThalloMedicalAdvice.CreateUpdateResponseOrBuilder getExternalTreatmentMedicalAdviceOrBuilder() {
+      return externalTreatmentMedicalAdvice_ == null ? thallo.ThalloMedicalAdvice.CreateUpdateResponse.getDefaultInstance() : externalTreatmentMedicalAdvice_;
     }
 
     public static final int PATIENT_FIELD_NUMBER = 4;
@@ -7461,15 +7461,15 @@ public final class MedicalRecordOuterClass {
         return prescriptionsBuilder_;
       }
 
-      private apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse externalTreatmentMedicalAdvice_;
+      private thallo.ThalloMedicalAdvice.CreateUpdateResponse externalTreatmentMedicalAdvice_;
       private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse, apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse.Builder, apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponseOrBuilder> externalTreatmentMedicalAdviceBuilder_;
+          thallo.ThalloMedicalAdvice.CreateUpdateResponse, thallo.ThalloMedicalAdvice.CreateUpdateResponse.Builder, thallo.ThalloMedicalAdvice.CreateUpdateResponseOrBuilder> externalTreatmentMedicalAdviceBuilder_;
       /**
        * <pre>
        * 外治方案
        * </pre>
        *
-       * <code>.apollo.external_treatment_medical_advice.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
+       * <code>.thallo.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
        * @return Whether the externalTreatmentMedicalAdvice field is set.
        */
       public boolean hasExternalTreatmentMedicalAdvice() {
@@ -7480,12 +7480,12 @@ public final class MedicalRecordOuterClass {
        * 外治方案
        * </pre>
        *
-       * <code>.apollo.external_treatment_medical_advice.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
+       * <code>.thallo.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
        * @return The externalTreatmentMedicalAdvice.
        */
-      public apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse getExternalTreatmentMedicalAdvice() {
+      public thallo.ThalloMedicalAdvice.CreateUpdateResponse getExternalTreatmentMedicalAdvice() {
         if (externalTreatmentMedicalAdviceBuilder_ == null) {
-          return externalTreatmentMedicalAdvice_ == null ? apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse.getDefaultInstance() : externalTreatmentMedicalAdvice_;
+          return externalTreatmentMedicalAdvice_ == null ? thallo.ThalloMedicalAdvice.CreateUpdateResponse.getDefaultInstance() : externalTreatmentMedicalAdvice_;
         } else {
           return externalTreatmentMedicalAdviceBuilder_.getMessage();
         }
@@ -7495,9 +7495,9 @@ public final class MedicalRecordOuterClass {
        * 外治方案
        * </pre>
        *
-       * <code>.apollo.external_treatment_medical_advice.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
+       * <code>.thallo.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
        */
-      public Builder setExternalTreatmentMedicalAdvice(apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse value) {
+      public Builder setExternalTreatmentMedicalAdvice(thallo.ThalloMedicalAdvice.CreateUpdateResponse value) {
         if (externalTreatmentMedicalAdviceBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -7515,10 +7515,10 @@ public final class MedicalRecordOuterClass {
        * 外治方案
        * </pre>
        *
-       * <code>.apollo.external_treatment_medical_advice.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
+       * <code>.thallo.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
        */
       public Builder setExternalTreatmentMedicalAdvice(
-          apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse.Builder builderForValue) {
+          thallo.ThalloMedicalAdvice.CreateUpdateResponse.Builder builderForValue) {
         if (externalTreatmentMedicalAdviceBuilder_ == null) {
           externalTreatmentMedicalAdvice_ = builderForValue.build();
         } else {
@@ -7533,13 +7533,13 @@ public final class MedicalRecordOuterClass {
        * 外治方案
        * </pre>
        *
-       * <code>.apollo.external_treatment_medical_advice.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
+       * <code>.thallo.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
        */
-      public Builder mergeExternalTreatmentMedicalAdvice(apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse value) {
+      public Builder mergeExternalTreatmentMedicalAdvice(thallo.ThalloMedicalAdvice.CreateUpdateResponse value) {
         if (externalTreatmentMedicalAdviceBuilder_ == null) {
           if (((bitField0_ & 0x00000004) != 0) &&
             externalTreatmentMedicalAdvice_ != null &&
-            externalTreatmentMedicalAdvice_ != apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse.getDefaultInstance()) {
+            externalTreatmentMedicalAdvice_ != thallo.ThalloMedicalAdvice.CreateUpdateResponse.getDefaultInstance()) {
             getExternalTreatmentMedicalAdviceBuilder().mergeFrom(value);
           } else {
             externalTreatmentMedicalAdvice_ = value;
@@ -7556,7 +7556,7 @@ public final class MedicalRecordOuterClass {
        * 外治方案
        * </pre>
        *
-       * <code>.apollo.external_treatment_medical_advice.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
+       * <code>.thallo.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
        */
       public Builder clearExternalTreatmentMedicalAdvice() {
         bitField0_ = (bitField0_ & ~0x00000004);
@@ -7573,9 +7573,9 @@ public final class MedicalRecordOuterClass {
        * 外治方案
        * </pre>
        *
-       * <code>.apollo.external_treatment_medical_advice.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
+       * <code>.thallo.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
        */
-      public apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse.Builder getExternalTreatmentMedicalAdviceBuilder() {
+      public thallo.ThalloMedicalAdvice.CreateUpdateResponse.Builder getExternalTreatmentMedicalAdviceBuilder() {
         bitField0_ |= 0x00000004;
         onChanged();
         return getExternalTreatmentMedicalAdviceFieldBuilder().getBuilder();
@@ -7585,14 +7585,14 @@ public final class MedicalRecordOuterClass {
        * 外治方案
        * </pre>
        *
-       * <code>.apollo.external_treatment_medical_advice.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
+       * <code>.thallo.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
        */
-      public apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponseOrBuilder getExternalTreatmentMedicalAdviceOrBuilder() {
+      public thallo.ThalloMedicalAdvice.CreateUpdateResponseOrBuilder getExternalTreatmentMedicalAdviceOrBuilder() {
         if (externalTreatmentMedicalAdviceBuilder_ != null) {
           return externalTreatmentMedicalAdviceBuilder_.getMessageOrBuilder();
         } else {
           return externalTreatmentMedicalAdvice_ == null ?
-              apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse.getDefaultInstance() : externalTreatmentMedicalAdvice_;
+              thallo.ThalloMedicalAdvice.CreateUpdateResponse.getDefaultInstance() : externalTreatmentMedicalAdvice_;
         }
       }
       /**
@@ -7600,14 +7600,14 @@ public final class MedicalRecordOuterClass {
        * 外治方案
        * </pre>
        *
-       * <code>.apollo.external_treatment_medical_advice.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
+       * <code>.thallo.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse, apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse.Builder, apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponseOrBuilder> 
+          thallo.ThalloMedicalAdvice.CreateUpdateResponse, thallo.ThalloMedicalAdvice.CreateUpdateResponse.Builder, thallo.ThalloMedicalAdvice.CreateUpdateResponseOrBuilder> 
           getExternalTreatmentMedicalAdviceFieldBuilder() {
         if (externalTreatmentMedicalAdviceBuilder_ == null) {
           externalTreatmentMedicalAdviceBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-              apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse, apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse.Builder, apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponseOrBuilder>(
+              thallo.ThalloMedicalAdvice.CreateUpdateResponse, thallo.ThalloMedicalAdvice.CreateUpdateResponse.Builder, thallo.ThalloMedicalAdvice.CreateUpdateResponseOrBuilder>(
                   getExternalTreatmentMedicalAdvice(),
                   getParentForChildren(),
                   isClean());
@@ -7872,62 +7872,61 @@ public final class MedicalRecordOuterClass {
       "l_advice/external_treatment_medical_advi" +
       "ce.proto\032Bapollo/examination_medical_adv" +
       "ice/examination_medical_advice.proto\032\034ap" +
-      "ollo/patient/patient.proto\"\365\001\n\032CreateMed" +
-      "icalRecordRequest\022\014\n\004name\030\001 \001(\t\022\016\n\006gende" +
-      "r\030\002 \001(\003\022\020\n\010birthday\030\003 \001(\t\022\r\n\005phone\030\004 \001(\t" +
-      "\022\016\n\006doctor\030\005 \001(\t\022\022\n\npatient_id\030\006 \001(\t\022\025\n\r" +
-      "outpatient_id\030\007 \001(\t\022\024\n\014inpatient_id\030\010 \001(" +
-      "\t\022\017\n\007id_card\030\t \001(\t\022\014\n\004ward\030\013 \001(\t\022\024\n\014hosp" +
-      "ital_bed\030\014 \001(\t\022\022\n\ndepartment\030\r \001(\t\"\215\003\n\030G" +
-      "etMedicalRecordResponse\022<\n\016medical_recor" +
-      "d\030\001 \001(\0132$.apollo.medical_record.MedicalR" +
-      "ecord\022H\n\rprescriptions\030\002 \003(\01321.apollo.pr" +
-      "escription.PrescriptionBasicAndDrugInfo\022" +
-      "y\n!external_treatment_medical_advice\030\003 \001" +
-      "(\0132N.apollo.external_treatment_medical_a" +
-      "dvice.ExternalTreatmentMedicalAdviceDeta" +
-      "il\022(\n\007patient\030\004 \001(\0132\027.apollo.patient.Pat" +
-      "ient\022D\n\014examinations\030\005 \001(\0132..apollo.exam" +
-      "ination_medical_advice.GetResponse\"\325\002\n\032U" +
-      "pdateMedicalRecordRequest\022\n\n\002id\030\003 \001(\003\022<\n" +
-      "\016medical_record\030\001 \001(\0132$.apollo.medical_r" +
-      "ecord.MedicalRecord\022H\n\rprescriptions\030\002 \003" +
-      "(\01321.apollo.prescription.PrescriptionBas" +
-      "icAndDrugInfo\022y\n!external_treatment_medi" +
-      "cal_advice\030\004 \001(\0132N.apollo.external_treat" +
-      "ment_medical_advice.ExternalTreatmentMed" +
-      "icalAdviceDetail\022(\n\007patient\030\005 \001(\0132\027.apol" +
-      "lo.patient.Patient\"\262\002\n\033UpdateMedicalReco" +
-      "rdResponse\022<\n\016medical_record\030\001 \001(\0132$.apo" +
-      "llo.medical_record.MedicalRecord\022@\n\rpres" +
-      "criptions\030\002 \003(\0132).apollo.prescription.Cr" +
-      "eateUpdateResponse\022i\n!external_treatment" +
-      "_medical_advice\030\003 \001(\0132>.apollo.external_" +
-      "treatment_medical_advice.CreateUpdateRes" +
-      "ponse\022(\n\007patient\030\004 \001(\0132\027.apollo.patient." +
-      "Patient2\230\006\n\024MedicalRecordService\022\213\001\n\023Cre" +
-      "ateMedicalRecord\022/.zeus.medical_record.C" +
-      "reateMedicalRecordRequest\032$.apollo.medic" +
-      "al_record.MedicalRecord\"\035\202\323\344\223\002\027\"\022/v1/med" +
-      "ical_record:\001*\022\234\001\n\023UpdateMedicalRecord\022/" +
-      ".zeus.medical_record.UpdateMedicalRecord" +
-      "Request\0320.zeus.medical_record.UpdateMedi" +
-      "calRecordResponse\"\"\202\323\344\223\002\034\032\027/v1/medical_r" +
-      "ecord/{id}:\001*\022\222\001\n\020GetMedicalRecord\022..apo" +
-      "llo.medical_record.GetMedicalRecordReque" +
-      "st\032-.zeus.medical_record.GetMedicalRecor" +
-      "dResponse\"\037\202\323\344\223\002\031\022\027/v1/medical_record/{i" +
-      "d}\022\237\001\n\021GetByOutpatientNo\022/.apollo.medica" +
-      "l_record.GetByOutpatientNoRequest\032-.zeus" +
-      ".medical_record.GetMedicalRecordResponse" +
-      "\"*\202\323\344\223\002$\022\"/v1/medical_record/{outpatient" +
-      "_no}\022\233\001\n\024GetMedicalRecordList\0222.apollo.m" +
-      "edical_record.GetMedicalRecordListReques" +
-      "t\0323.apollo.medical_record.GetMedicalReco" +
-      "rdListResponse\"\032\202\323\344\223\002\024\022\022/v1/medical_reco" +
-      "rdBe\n\023zeus.medical_recordB\027MedicalRecord" +
-      "OuterClassZ5gitlab.yzygs.com/physician/i" +
-      "dl/go/zeus/medical_recordb\006proto3"
+      "ollo/patient/patient.proto\032/thallo/medic" +
+      "aladvice/MedicalAdviceService.proto\"\365\001\n\032" +
+      "CreateMedicalRecordRequest\022\014\n\004name\030\001 \001(\t" +
+      "\022\016\n\006gender\030\002 \001(\003\022\020\n\010birthday\030\003 \001(\t\022\r\n\005ph" +
+      "one\030\004 \001(\t\022\016\n\006doctor\030\005 \001(\t\022\022\n\npatient_id\030" +
+      "\006 \001(\t\022\025\n\routpatient_id\030\007 \001(\t\022\024\n\014inpatien" +
+      "t_id\030\010 \001(\t\022\017\n\007id_card\030\t \001(\t\022\014\n\004ward\030\013 \001(" +
+      "\t\022\024\n\014hospital_bed\030\014 \001(\t\022\022\n\ndepartment\030\r " +
+      "\001(\t\"\353\002\n\030GetMedicalRecordResponse\022<\n\016medi" +
+      "cal_record\030\001 \001(\0132$.apollo.medical_record" +
+      ".MedicalRecord\022H\n\rprescriptions\030\002 \003(\01321." +
+      "apollo.prescription.PrescriptionBasicAnd" +
+      "DrugInfo\022W\n!external_treatment_medical_a" +
+      "dvice\030\003 \001(\0132,.thallo.ExternalTreatmentMe" +
+      "dicalAdviceDetail\022(\n\007patient\030\004 \001(\0132\027.apo" +
+      "llo.patient.Patient\022D\n\014examinations\030\005 \001(" +
+      "\0132..apollo.examination_medical_advice.Ge" +
+      "tResponse\"\263\002\n\032UpdateMedicalRecordRequest" +
+      "\022\n\n\002id\030\003 \001(\003\022<\n\016medical_record\030\001 \001(\0132$.a" +
+      "pollo.medical_record.MedicalRecord\022H\n\rpr" +
+      "escriptions\030\002 \003(\01321.apollo.prescription." +
+      "PrescriptionBasicAndDrugInfo\022W\n!external" +
+      "_treatment_medical_advice\030\004 \001(\0132,.thallo" +
+      ".ExternalTreatmentMedicalAdviceDetail\022(\n" +
+      "\007patient\030\005 \001(\0132\027.apollo.patient.Patient\"" +
+      "\220\002\n\033UpdateMedicalRecordResponse\022<\n\016medic" +
+      "al_record\030\001 \001(\0132$.apollo.medical_record." +
+      "MedicalRecord\022@\n\rprescriptions\030\002 \003(\0132).a" +
+      "pollo.prescription.CreateUpdateResponse\022" +
+      "G\n!external_treatment_medical_advice\030\003 \001" +
+      "(\0132\034.thallo.CreateUpdateResponse\022(\n\007pati" +
+      "ent\030\004 \001(\0132\027.apollo.patient.Patient2\230\006\n\024M" +
+      "edicalRecordService\022\213\001\n\023CreateMedicalRec" +
+      "ord\022/.zeus.medical_record.CreateMedicalR" +
+      "ecordRequest\032$.apollo.medical_record.Med" +
+      "icalRecord\"\035\202\323\344\223\002\027\"\022/v1/medical_record:\001" +
+      "*\022\234\001\n\023UpdateMedicalRecord\022/.zeus.medical" +
+      "_record.UpdateMedicalRecordRequest\0320.zeu" +
+      "s.medical_record.UpdateMedicalRecordResp" +
+      "onse\"\"\202\323\344\223\002\034\032\027/v1/medical_record/{id}:\001*" +
+      "\022\222\001\n\020GetMedicalRecord\022..apollo.medical_r" +
+      "ecord.GetMedicalRecordRequest\032-.zeus.med" +
+      "ical_record.GetMedicalRecordResponse\"\037\202\323" +
+      "\344\223\002\031\022\027/v1/medical_record/{id}\022\237\001\n\021GetByO" +
+      "utpatientNo\022/.apollo.medical_record.GetB" +
+      "yOutpatientNoRequest\032-.zeus.medical_reco" +
+      "rd.GetMedicalRecordResponse\"*\202\323\344\223\002$\022\"/v1" +
+      "/medical_record/{outpatient_no}\022\233\001\n\024GetM" +
+      "edicalRecordList\0222.apollo.medical_record" +
+      ".GetMedicalRecordListRequest\0323.apollo.me" +
+      "dical_record.GetMedicalRecordListRespons" +
+      "e\"\032\202\323\344\223\002\024\022\022/v1/medical_recordBe\n\023zeus.me" +
+      "dical_recordB\027MedicalRecordOuterClassZ5g" +
+      "itlab.yzygs.com/physician/idl/go/zeus/me" +
+      "dical_recordb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -7939,6 +7938,7 @@ public final class MedicalRecordOuterClass {
           apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.getDescriptor(),
           apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.getDescriptor(),
           apollo.patient.PatientOuterClass.getDescriptor(),
+          thallo.ThalloMedicalAdvice.getDescriptor(),
         });
     internal_static_zeus_medical_record_CreateMedicalRecordRequest_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -7976,6 +7976,7 @@ public final class MedicalRecordOuterClass {
     apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.getDescriptor();
     apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.getDescriptor();
     apollo.patient.PatientOuterClass.getDescriptor();
+    thallo.ThalloMedicalAdvice.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

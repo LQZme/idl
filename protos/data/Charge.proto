@@ -45,7 +45,7 @@ service ChargeService {
    }
 
   //打印凭条
-  rpc PrintingTCharge(GetTChargeRequest) returns (PrintingResponse){
+  rpc PrintingTCharge(PrintingTChargeRequest) returns (PrintingResponse){
     option (google.api.http) = {
       get: "/v1/charge/printing"
     };
@@ -57,7 +57,7 @@ message RefundsRequest{
   //订单id
   string orderId = 1;
   //1取消 2退款
-  string type = 2;
+  int32 type = 2;
 }
 
 
@@ -65,16 +65,35 @@ message GetTChargeRequest{
   string orderId = 1;
 }
 
+message PrintingTChargeRequest{
+  string paymentId = 1;
+}
+
 
 message ChargeResponse{
-  string result = 1;
+  //返回结果 1 成功 2 失败
+  int32 result = 1;
+  //成功/失败原因
+  string message = 2;
 }
 
 message PrintingResponse{
-  TCharge charge = 1;
+  //缴费单列表
+  repeated TCharge charge = 1;
+  //姓名
   string name = 2;
+  //就诊日期
   string diagnosisDate = 3;
+  //合计金额
   double totalAmount = 4;
+  //就诊号
+  string outpatientNumber = 5;
+  //支付渠道 1现金 2支付宝 3银豹 4飞鹰平台 5其他收费
+  int32 paymentSource = 6;
+  //支付时间 yyyy-mm-dd hh:mm:ss
+  string paymentDate = 7;
+  //收银员
+  string cashier = 8;
 }
 
 message TCharge {
@@ -105,13 +124,15 @@ message TCharge {
   //备注
   string remark =13;
   //折扣
-  string discount = 14;
-  //缴费批次id
+  double discount = 14;
+  //支付id
   string paymentId = 15;
   //创建时间
   string createTime = 16;
   //更新时间
   string updateTime = 17;
+  //三方业务id 处方就是处方单号 外治就是外治单号 检查就是检查单号
+  string thirdId = 18;
 
 }
 
@@ -140,7 +161,38 @@ message ListChargeRequest {
 }
 
 message ListChargeResponse {
-  //list
- repeated TCharge items =1 ;
+  //分页列表
+ repeated pageList pageList =1 ;
+ //总数
+ int64 count = 2;
+}
+
+
+message pageList{
+
+  //病历
+  OutpatientItem outpatientItems = 1;
+
+  repeated TCharge items =2 ;
+}
+
+
+
+message OutpatientItem{
+
+  //就诊号
+  string outpatientNumber = 1;
+
+  //姓名
+  string name = 2;
+
+  //手机号
+  string phone =3 ;
+
+  //就诊科室
+  string departmentName = 4;
+
+  //就诊医生
+  string doctor = 5;
 }
 

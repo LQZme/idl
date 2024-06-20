@@ -7816,9 +7816,9 @@ public final class ThalloAllocation {
       "\n\021BatchChangeStatus\022*.thallo.AllocationB" +
       "atchChangeStatusRequest\032\026.google.protobu" +
       "f.Empty\"7\202\323\344\223\0021\032,/v1/external_treatment_" +
-      "plan_allocation/batch:\001*BD\n\006thalloB\020Thal" +
-      "loAllocationZ(gitlab.yzygs.com/physician" +
-      "/idl/go/thallob\006proto3"
+      "plan_allocation/batch:\001*BO\n\006thalloB\020Thal" +
+      "loAllocationZ3gitlab.yzygs.com/physician" +
+      "/idl/go/thallo/allocationb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -24,7 +24,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/external_treatment_execution_planListResponse"
+              "$ref": "#/definitions/thalloOrderPageResponse"
             }
           },
           "default": {
@@ -39,15 +39,15 @@
             "name": "page",
             "in": "query",
             "required": false,
-            "type": "string",
-            "format": "int64"
+            "type": "integer",
+            "format": "int32"
           },
           {
             "name": "page_size",
             "in": "query",
             "required": false,
-            "type": "string",
-            "format": "int64"
+            "type": "integer",
+            "format": "int32"
           },
           {
             "name": "order_no",
@@ -90,6 +90,21 @@
             "in": "query",
             "required": false,
             "type": "string"
+          },
+          {
+            "name": "projectName",
+            "description": "项目名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "description": "状态 1：正常 2：已完成 3：全部作废",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
           }
         ],
         "tags": [
@@ -105,7 +120,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/external_treatment_execution_planListExecRecordResponse"
+              "$ref": "#/definitions/apolloexternal_treatment_execution_planListExecRecordResponse"
             }
           },
           "default": {
@@ -181,7 +196,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/external_treatment_execution_planListExecRecordResponse"
+              "$ref": "#/definitions/thalloListExecRecordResponse"
             }
           },
           "default": {
@@ -193,20 +208,70 @@
         },
         "parameters": [
           {
-            "name": "id",
-            "description": "订单id",
+            "name": "orderNo",
+            "description": "订单编号",
             "in": "query",
             "required": false,
-            "type": "string",
-            "format": "int64"
+            "type": "string"
           },
           {
-            "name": "position",
+            "name": "status",
+            "description": "执行状态",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          },
+          {
+            "name": "mechanism_code",
+            "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "patient_name",
+            "description": "患者姓名",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "physiotherapist",
+            "description": "理疗师",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "source",
+            "description": "来源 1订单管理 2外治屏",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          },
+          {
+            "name": "page_size",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          },
+          {
+            "name": "type",
             "description": "外治订单详情列表位置，1执行列表 2历史列表",
             "in": "query",
             "required": false,
-            "type": "string",
-            "format": "int64"
+            "type": "integer",
+            "format": "int32"
           }
         ],
         "tags": [
@@ -273,68 +338,66 @@
     }
   },
   "definitions": {
-    "external_treatment_execution_planExternalTreatmentOrder": {
+    "OrderPageResponseOrderPageList": {
       "type": "object",
       "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64"
-        },
         "order_no": {
           "type": "string",
           "title": "订单编号（his接入）"
         },
         "name": {
           "type": "string",
-          "title": "姓名"
+          "title": "患者姓名"
         },
         "gender": {
+          "type": "integer",
+          "format": "int32",
+          "title": "性别"
+        },
+        "genderShow": {
           "type": "string",
-          "format": "int64",
-          "title": "1男 2女"
+          "title": "性别描述"
         },
         "age": {
-          "type": "string",
-          "format": "int64",
+          "type": "integer",
+          "format": "int32",
           "title": "年龄"
         },
         "phone": {
           "type": "string",
-          "title": "手机号"
+          "title": "手机号(脱敏)"
+        },
+        "projectNameList": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "方案名称"
         },
         "diagnosis": {
           "type": "string",
-          "title": "诊断（取自问诊病历的中医诊断）"
+          "title": "诊断"
         },
         "create_time": {
           "type": "string",
           "title": "创建时间"
         },
         "status": {
-          "type": "string",
-          "format": "int64",
-          "title": "状态 1正常 2已完成 3全作废"
+          "type": "integer",
+          "format": "int32",
+          "title": "状态"
         },
-        "doctor": {
+        "statusShow": {
           "type": "string",
-          "title": "开方医生"
+          "title": "状态描述"
         },
-        "medical_advice_time": {
+        "desensitizationPhone": {
           "type": "string",
-          "title": "医嘱开立时间"
-        },
-        "remark": {
-          "type": "string",
-          "title": "备注（取自问诊病历外治医嘱）"
-        },
-        "mechanism_code": {
-          "type": "string",
-          "title": "机构code"
+          "title": "手机号"
         }
-      },
-      "title": "外治订单表"
+      }
     },
-    "external_treatment_execution_planExternalTreatmentOrderExecRecord": {
+    "apolloexternal_treatment_execution_planExternalTreatmentOrderExecRecord": {
       "type": "object",
       "properties": {
         "id": {
@@ -412,37 +475,14 @@
       },
       "title": "外治订单项目执行记录表"
     },
-    "external_treatment_execution_planExternalTreatmentOrderProjectDetail": {
-      "type": "object",
-      "properties": {
-        "plan_code": {
-          "type": "string",
-          "title": "项目编码"
-        },
-        "plan_name": {
-          "type": "string",
-          "title": "项目名称"
-        },
-        "total_times": {
-          "type": "string",
-          "format": "int64",
-          "title": "总次数"
-        },
-        "surplus_times": {
-          "type": "string",
-          "format": "int64",
-          "title": "剩余次数"
-        }
-      }
-    },
-    "external_treatment_execution_planListExecRecordResponse": {
+    "apolloexternal_treatment_execution_planListExecRecordResponse": {
       "type": "object",
       "properties": {
         "records": {
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/external_treatment_execution_planExternalTreatmentOrderExecRecord"
+            "$ref": "#/definitions/apolloexternal_treatment_execution_planExternalTreatmentOrderExecRecord"
           },
           "title": "执行记录列表"
         },
@@ -450,41 +490,6 @@
           "type": "string",
           "format": "int64",
           "title": "总数"
-        }
-      }
-    },
-    "external_treatment_execution_planListResponse": {
-      "type": "object",
-      "properties": {
-        "total": {
-          "type": "string",
-          "format": "int64",
-          "title": "总数"
-        },
-        "items": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/external_treatment_execution_planOrderDetail"
-          },
-          "title": "外治订单详情列表"
-        }
-      }
-    },
-    "external_treatment_execution_planOrderDetail": {
-      "type": "object",
-      "properties": {
-        "basic": {
-          "$ref": "#/definitions/external_treatment_execution_planExternalTreatmentOrder",
-          "title": "基本信息"
-        },
-        "projects": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/external_treatment_execution_planExternalTreatmentOrderProjectDetail"
-          },
-          "title": "该订单下的项目详情"
         }
       }
     },
@@ -513,6 +518,146 @@
             "type": "object",
             "$ref": "#/definitions/protobufAny"
           }
+        }
+      }
+    },
+    "thalloListExecRecordResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloListExecRecordResponseExternalTreatmentOrderExecRecord"
+          },
+          "title": "执行记录列表"
+        },
+        "total": {
+          "type": "integer",
+          "format": "int32",
+          "title": "总数"
+        }
+      }
+    },
+    "thalloListExecRecordResponseExternalTreatmentOrderExecRecord": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "project_name": {
+          "type": "string",
+          "title": "项目名称"
+        },
+        "plan_name": {
+          "type": "string",
+          "title": "方案名称"
+        },
+        "treatment_room": {
+          "type": "string",
+          "title": "治疗室"
+        },
+        "doctor": {
+          "type": "string",
+          "title": "医生（开方医生）"
+        },
+        "physiotherapist": {
+          "type": "string",
+          "title": "理疗师"
+        },
+        "duration": {
+          "type": "integer",
+          "format": "int32",
+          "title": "时长(分钟)"
+        },
+        "status": {
+          "type": "integer",
+          "format": "int32",
+          "title": "状态"
+        },
+        "status_show": {
+          "type": "string",
+          "title": "状态描述"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "exec_time": {
+          "type": "string",
+          "title": "执行时间"
+        },
+        "start_time": {
+          "type": "string",
+          "title": "服务开始时间"
+        },
+        "end_time": {
+          "type": "string",
+          "title": "服务结束时间"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "patient_name": {
+          "type": "string",
+          "title": "患者姓名"
+        },
+        "invalid_status": {
+          "type": "integer",
+          "format": "int32",
+          "title": "作废状态"
+        },
+        "invalid_status_show": {
+          "type": "string",
+          "title": "作废状态描述"
+        },
+        "appointment_status": {
+          "type": "integer",
+          "format": "int32",
+          "title": "预约状态"
+        },
+        "appointment_status_show": {
+          "type": "string",
+          "title": "预约状态描述"
+        },
+        "appointment_time": {
+          "type": "string",
+          "title": "预约时间"
+        },
+        "plan_info": {
+          "type": "string",
+          "title": "方案快照"
+        },
+        "remark": {
+          "type": "string",
+          "title": "医嘱事项"
+        },
+        "service_name_list": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "服务名称集合"
+        }
+      }
+    },
+    "thalloOrderPageResponse": {
+      "type": "object",
+      "properties": {
+        "total": {
+          "type": "integer",
+          "format": "int32",
+          "title": "总数"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/OrderPageResponseOrderPageList"
+          },
+          "title": "外治订单详情列表"
         }
       }
     }

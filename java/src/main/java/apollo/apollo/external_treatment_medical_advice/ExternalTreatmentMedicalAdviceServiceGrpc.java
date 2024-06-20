@@ -15,29 +15,29 @@ public final class ExternalTreatmentMedicalAdviceServiceGrpc {
   public static final String SERVICE_NAME = "apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceService";
 
   // Static method descriptors that strictly reflect the proto.
-  private static volatile io.grpc.MethodDescriptor<apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail,
-      apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse> getCreateUpdateMethod;
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail,
+      thallo.ThalloMedicalAdvice.CreateUpdateResponse> getCreateUpdateMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "CreateUpdate",
-      requestType = apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail.class,
-      responseType = apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse.class,
+      requestType = thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail.class,
+      responseType = thallo.ThalloMedicalAdvice.CreateUpdateResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail,
-      apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse> getCreateUpdateMethod() {
-    io.grpc.MethodDescriptor<apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail, apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse> getCreateUpdateMethod;
+  public static io.grpc.MethodDescriptor<thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail,
+      thallo.ThalloMedicalAdvice.CreateUpdateResponse> getCreateUpdateMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail, thallo.ThalloMedicalAdvice.CreateUpdateResponse> getCreateUpdateMethod;
     if ((getCreateUpdateMethod = ExternalTreatmentMedicalAdviceServiceGrpc.getCreateUpdateMethod) == null) {
       synchronized (ExternalTreatmentMedicalAdviceServiceGrpc.class) {
         if ((getCreateUpdateMethod = ExternalTreatmentMedicalAdviceServiceGrpc.getCreateUpdateMethod) == null) {
           ExternalTreatmentMedicalAdviceServiceGrpc.getCreateUpdateMethod = getCreateUpdateMethod =
-              io.grpc.MethodDescriptor.<apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail, apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse>newBuilder()
+              io.grpc.MethodDescriptor.<thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail, thallo.ThalloMedicalAdvice.CreateUpdateResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CreateUpdate"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail.getDefaultInstance()))
+                  thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse.getDefaultInstance()))
+                  thallo.ThalloMedicalAdvice.CreateUpdateResponse.getDefaultInstance()))
               .setSchemaDescriptor(new ExternalTreatmentMedicalAdviceServiceMethodDescriptorSupplier("CreateUpdate"))
               .build();
         }
@@ -223,8 +223,8 @@ public final class ExternalTreatmentMedicalAdviceServiceGrpc {
      * 创建/更新外治方案
      * </pre>
      */
-    public void createUpdate(apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail request,
-        io.grpc.stub.StreamObserver<apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse> responseObserver) {
+    public void createUpdate(thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail request,
+        io.grpc.stub.StreamObserver<thallo.ThalloMedicalAdvice.CreateUpdateResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateUpdateMethod(), responseObserver);
     }
 
@@ -274,8 +274,8 @@ public final class ExternalTreatmentMedicalAdviceServiceGrpc {
             getCreateUpdateMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail,
-                apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse>(
+                thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail,
+                thallo.ThalloMedicalAdvice.CreateUpdateResponse>(
                   this, METHODID_CREATE_UPDATE)))
           .addMethod(
             getDeleteMethod(),
@@ -328,8 +328,8 @@ public final class ExternalTreatmentMedicalAdviceServiceGrpc {
      * 创建/更新外治方案
      * </pre>
      */
-    public void createUpdate(apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail request,
-        io.grpc.stub.StreamObserver<apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse> responseObserver) {
+    public void createUpdate(thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail request,
+        io.grpc.stub.StreamObserver<thallo.ThalloMedicalAdvice.CreateUpdateResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getCreateUpdateMethod(), getCallOptions()), request, responseObserver);
     }
@@ -398,7 +398,7 @@ public final class ExternalTreatmentMedicalAdviceServiceGrpc {
      * 创建/更新外治方案
      * </pre>
      */
-    public apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse createUpdate(apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail request) {
+    public thallo.ThalloMedicalAdvice.CreateUpdateResponse createUpdate(thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getCreateUpdateMethod(), getCallOptions(), request);
     }
@@ -463,8 +463,8 @@ public final class ExternalTreatmentMedicalAdviceServiceGrpc {
      * 创建/更新外治方案
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse> createUpdate(
-        apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail request) {
+    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloMedicalAdvice.CreateUpdateResponse> createUpdate(
+        thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getCreateUpdateMethod(), getCallOptions()), request);
     }
@@ -538,8 +538,8 @@ public final class ExternalTreatmentMedicalAdviceServiceGrpc {
     public void invoke(Req request, io.grpc.stub.StreamObserver<Resp> responseObserver) {
       switch (methodId) {
         case METHODID_CREATE_UPDATE:
-          serviceImpl.createUpdate((apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail) request,
-              (io.grpc.stub.StreamObserver<apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse>) responseObserver);
+          serviceImpl.createUpdate((thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail) request,
+              (io.grpc.stub.StreamObserver<thallo.ThalloMedicalAdvice.CreateUpdateResponse>) responseObserver);
           break;
         case METHODID_DELETE:
           serviceImpl.delete((apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.DeleteRequest) request,

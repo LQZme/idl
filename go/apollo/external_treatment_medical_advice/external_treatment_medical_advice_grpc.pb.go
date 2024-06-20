@@ -8,6 +8,7 @@ package external_treatment_medical_advice
 
 import (
 	context "context"
+	medicaladvice "gitlab.yzygs.com/physician/idl/go/thallo/medicaladvice"
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
@@ -24,7 +25,7 @@ const _ = grpc.SupportPackageIsVersion7
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type ExternalTreatmentMedicalAdviceServiceClient interface {
 	// 创建/更新外治方案
-	CreateUpdate(ctx context.Context, in *ExternalTreatmentMedicalAdviceDetail, opts ...grpc.CallOption) (*CreateUpdateResponse, error)
+	CreateUpdate(ctx context.Context, in *medicaladvice.ExternalTreatmentMedicalAdviceDetail, opts ...grpc.CallOption) (*medicaladvice.CreateUpdateResponse, error)
 	// 删除外治方案
 	Delete(ctx context.Context, in *DeleteRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 获取外治方案
@@ -43,8 +44,8 @@ func NewExternalTreatmentMedicalAdviceServiceClient(cc grpc.ClientConnInterface)
 	return &externalTreatmentMedicalAdviceServiceClient{cc}
 }
 
-func (c *externalTreatmentMedicalAdviceServiceClient) CreateUpdate(ctx context.Context, in *ExternalTreatmentMedicalAdviceDetail, opts ...grpc.CallOption) (*CreateUpdateResponse, error) {
-	out := new(CreateUpdateResponse)
+func (c *externalTreatmentMedicalAdviceServiceClient) CreateUpdate(ctx context.Context, in *medicaladvice.ExternalTreatmentMedicalAdviceDetail, opts ...grpc.CallOption) (*medicaladvice.CreateUpdateResponse, error) {
+	out := new(medicaladvice.CreateUpdateResponse)
 	err := c.cc.Invoke(ctx, "/apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceService/CreateUpdate", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -93,7 +94,7 @@ func (c *externalTreatmentMedicalAdviceServiceClient) SearchPlan(ctx context.Con
 // for forward compatibility
 type ExternalTreatmentMedicalAdviceServiceServer interface {
 	// 创建/更新外治方案
-	CreateUpdate(context.Context, *ExternalTreatmentMedicalAdviceDetail) (*CreateUpdateResponse, error)
+	CreateUpdate(context.Context, *medicaladvice.ExternalTreatmentMedicalAdviceDetail) (*medicaladvice.CreateUpdateResponse, error)
 	// 删除外治方案
 	Delete(context.Context, *DeleteRequest) (*emptypb.Empty, error)
 	// 获取外治方案
@@ -109,7 +110,7 @@ type ExternalTreatmentMedicalAdviceServiceServer interface {
 type UnimplementedExternalTreatmentMedicalAdviceServiceServer struct {
 }
 
-func (UnimplementedExternalTreatmentMedicalAdviceServiceServer) CreateUpdate(context.Context, *ExternalTreatmentMedicalAdviceDetail) (*CreateUpdateResponse, error) {
+func (UnimplementedExternalTreatmentMedicalAdviceServiceServer) CreateUpdate(context.Context, *medicaladvice.ExternalTreatmentMedicalAdviceDetail) (*medicaladvice.CreateUpdateResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdate not implemented")
 }
 func (UnimplementedExternalTreatmentMedicalAdviceServiceServer) Delete(context.Context, *DeleteRequest) (*emptypb.Empty, error) {
@@ -139,7 +140,7 @@ func RegisterExternalTreatmentMedicalAdviceServiceServer(s grpc.ServiceRegistrar
 }
 
 func _ExternalTreatmentMedicalAdviceService_CreateUpdate_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(ExternalTreatmentMedicalAdviceDetail)
+	in := new(medicaladvice.ExternalTreatmentMedicalAdviceDetail)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -151,7 +152,7 @@ func _ExternalTreatmentMedicalAdviceService_CreateUpdate_Handler(srv interface{}
 		FullMethod: "/apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceService/CreateUpdate",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatmentMedicalAdviceServiceServer).CreateUpdate(ctx, req.(*ExternalTreatmentMedicalAdviceDetail))
+		return srv.(ExternalTreatmentMedicalAdviceServiceServer).CreateUpdate(ctx, req.(*medicaladvice.ExternalTreatmentMedicalAdviceDetail))
 	}
 	return interceptor(ctx, in, info, handler)
 }

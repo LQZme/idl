@@ -29,6 +29,8 @@ type UserServiceClient interface {
 	OidcCallback(ctx context.Context, in *OidcCallbackRequest, opts ...grpc.CallOption) (*Info, error)
 	// 获取当前登录用户详情
 	UserInfo(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*Info, error)
+	// 获取当前命名空间和机构下的用户列表
+	ListOrganizationUsers(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*UserList, error)
 }
 
 type userServiceClient struct {
@@ -66,6 +68,15 @@ func (c *userServiceClient) UserInfo(ctx context.Context, in *emptypb.Empty, opt
 	return out, nil
 }
 
+func (c *userServiceClient) ListOrganizationUsers(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*UserList, error) {
+	out := new(UserList)
+	err := c.cc.Invoke(ctx, "/zeus_user.UserService/ListOrganizationUsers", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // UserServiceServer is the server API for UserService service.
 // All implementations must embed UnimplementedUserServiceServer
 // for forward compatibility
@@ -76,6 +87,8 @@ type UserServiceServer interface {
 	OidcCallback(context.Context, *OidcCallbackRequest) (*Info, error)
 	// 获取当前登录用户详情
 	UserInfo(context.Context, *emptypb.Empty) (*Info, error)
+	// 获取当前命名空间和机构下的用户列表
+	ListOrganizationUsers(context.Context, *emptypb.Empty) (*UserList, error)
 	mustEmbedUnimplementedUserServiceServer()
 }
 
@@ -91,6 +104,9 @@ func (UnimplementedUserServiceServer) OidcCallback(context.Context, *OidcCallbac
 }
 func (UnimplementedUserServiceServer) UserInfo(context.Context, *emptypb.Empty) (*Info, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method UserInfo not implemented")
+}
+func (UnimplementedUserServiceServer) ListOrganizationUsers(context.Context, *emptypb.Empty) (*UserList, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method ListOrganizationUsers not implemented")
 }
 func (UnimplementedUserServiceServer) mustEmbedUnimplementedUserServiceServer() {}
 
@@ -159,6 +175,24 @@ func _UserService_UserInfo_Handler(srv interface{}, ctx context.Context, dec fun
 	return interceptor(ctx, in, info, handler)
 }
 
+func _UserService_ListOrganizationUsers_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(emptypb.Empty)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(UserServiceServer).ListOrganizationUsers(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/zeus_user.UserService/ListOrganizationUsers",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(UserServiceServer).ListOrganizationUsers(ctx, req.(*emptypb.Empty))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // UserService_ServiceDesc is the grpc.ServiceDesc for UserService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -177,6 +211,10 @@ var UserService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "UserInfo",
 			Handler:    _UserService_UserInfo_Handler,
+		},
+		{
+			MethodName: "ListOrganizationUsers",
+			Handler:    _UserService_ListOrganizationUsers_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

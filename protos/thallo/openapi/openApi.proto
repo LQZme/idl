@@ -1,7 +1,7 @@
 syntax = "proto3";
 package thallo;
 
-option go_package = "gitlab.yzygs.com/physician/idl/go/thallo";
+option go_package = "gitlab.yzygs.com/physician/idl/go/thallo/openapi";
 option java_package = "thallo";
 option java_outer_classname = "ThalloOpenApi";
 
@@ -9,7 +9,7 @@ import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
 import "thallo/plan/plan.proto";
 import "thallo/plantype/plantype.proto";
-import "thallo/medicaldavice/MedicalAdviceService.proto";
+import "thallo/medicaladvice/MedicalAdviceService.proto";
 import "thallo/order/OrderService.proto";
 
 service OpenApiService{
@@ -54,6 +54,13 @@ service OpenApiService{
   rpc ExternalTreatmentExecPlanCreate(thallo.OrderCreateRequest) returns(thallo.ExternalTreatmentOrder) {
     option (google.api.http) = {
       post: "/openapi/v1/external_treatment_execution_plan"
+      body: "*"
+    };
+  };
+  // 作废外治外治执行记录
+  rpc ExternalTreatmentExecPlanCancel(thallo.InvalidRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/openapi/v1/external_treatment_execution_plan/record/invalid"
       body: "*"
     };
   };

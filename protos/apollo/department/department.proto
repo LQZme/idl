@@ -42,7 +42,7 @@ service DepartmentService {
   }
 
   // 科室详情
-  rpc DepartmentDetail(DepartmentDetailRequest) returns(Department) {
+  rpc DepartmentDetail(DepartmentDetailRequest) returns(DepartmentItem) {
     option (google.api.http) = {
       get: "/v1/department/detail/{id}"
     };
@@ -65,11 +65,6 @@ service DepartmentService {
 
 }
 
-// 属性结构
-message AttributeData {
-  string code = 1; // 属性编码
-  string name = 2; // 属性名称
-}
 
 // 科室表
 message Department {
@@ -85,7 +80,6 @@ message Department {
   string  create_time = 10; //创建时间
   string  updater = 11; //修改人
   string  update_time = 12; //修改时间
-  repeated AttributeData attribute = 13; // 关联属性
 }
 
 // 科室属性表
@@ -117,9 +111,31 @@ message DepartmentListRequest {
   int64  page_size = 7; //每页数量
 }
 
+// 属性结构
+message AttributeData {
+  string code = 1; // 属性编码
+  string name = 2; // 属性名称
+}
+
+message DepartmentItem {
+  int64 id = 1;
+  string mechanism_code = 2; // 机构code
+  string department_code = 3; // 科室编码
+  string department_name = 4; // 科室名称
+  string img = 5; // 科室图片地址
+  int64  sort = 6; //排序
+  int64  status = 7; //状态， 1启用  -1停用
+  string  remark = 8; //描述
+  string  creator = 9; //创建人
+  string  create_time = 10; //创建时间
+  string  updater = 11; //修改人
+  string  update_time = 12; //修改时间
+  repeated AttributeData attributes = 13; // 属性列表
+}
+
 // 科室列表响应
 message DepartmentListResponse {
-  repeated Department department = 1;
+  repeated DepartmentItem department = 1;
   int64 total = 2;
 }
 
@@ -144,6 +160,7 @@ message DepartmentUpdateRequest {
   int64  sort = 6; //排序
   string  remark = 7; //描述
   repeated string attributes_code = 8; // 属性编码
+  string updater = 9; //修改人
 }
 
 // 科室删除请求
@@ -165,5 +182,6 @@ message DepartmentDetailRequest {
 message DepartmentStatusRequest {
   int64 id = 1; // 科室id
   int64 status = 2; //状态， 1启用  -1停用
+  string updater = 3; //修改人
 }
 
