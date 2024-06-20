@@ -35,22 +35,22 @@ var (
 	_ = sort.Sort
 )
 
-// Validate checks the field values on DiagnosisClassesInfo with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *DiagnosisClassesInfo) Validate() error {
+// Validate checks the field values on DiagnosisClasses with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *DiagnosisClasses) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on DiagnosisClassesInfo with the rules
+// ValidateAll checks the field values on DiagnosisClasses with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the result is a list of violation errors wrapped in
-// DiagnosisClassesInfoMultiError, or nil if none found.
-func (m *DiagnosisClassesInfo) ValidateAll() error {
+// DiagnosisClassesMultiError, or nil if none found.
+func (m *DiagnosisClasses) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *DiagnosisClassesInfo) validate(all bool) error {
+func (m *DiagnosisClasses) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -90,19 +90,19 @@ func (m *DiagnosisClassesInfo) validate(all bool) error {
 	// no validation rules for UpdateTime
 
 	if len(errors) > 0 {
-		return DiagnosisClassesInfoMultiError(errors)
+		return DiagnosisClassesMultiError(errors)
 	}
 
 	return nil
 }
 
-// DiagnosisClassesInfoMultiError is an error wrapping multiple validation
-// errors returned by DiagnosisClassesInfo.ValidateAll() if the designated
-// constraints aren't met.
-type DiagnosisClassesInfoMultiError []error
+// DiagnosisClassesMultiError is an error wrapping multiple validation errors
+// returned by DiagnosisClasses.ValidateAll() if the designated constraints
+// aren't met.
+type DiagnosisClassesMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m DiagnosisClassesInfoMultiError) Error() string {
+func (m DiagnosisClassesMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -111,11 +111,11 @@ func (m DiagnosisClassesInfoMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m DiagnosisClassesInfoMultiError) AllErrors() []error { return m }
+func (m DiagnosisClassesMultiError) AllErrors() []error { return m }
 
-// DiagnosisClassesInfoValidationError is the validation error returned by
-// DiagnosisClassesInfo.Validate if the designated constraints aren't met.
-type DiagnosisClassesInfoValidationError struct {
+// DiagnosisClassesValidationError is the validation error returned by
+// DiagnosisClasses.Validate if the designated constraints aren't met.
+type DiagnosisClassesValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -123,24 +123,22 @@ type DiagnosisClassesInfoValidationError struct {
 }
 
 // Field function returns field value.
-func (e DiagnosisClassesInfoValidationError) Field() string { return e.field }
+func (e DiagnosisClassesValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e DiagnosisClassesInfoValidationError) Reason() string { return e.reason }
+func (e DiagnosisClassesValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e DiagnosisClassesInfoValidationError) Cause() error { return e.cause }
+func (e DiagnosisClassesValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e DiagnosisClassesInfoValidationError) Key() bool { return e.key }
+func (e DiagnosisClassesValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e DiagnosisClassesInfoValidationError) ErrorName() string {
-	return "DiagnosisClassesInfoValidationError"
-}
+func (e DiagnosisClassesValidationError) ErrorName() string { return "DiagnosisClassesValidationError" }
 
 // Error satisfies the builtin error interface
-func (e DiagnosisClassesInfoValidationError) Error() string {
+func (e DiagnosisClassesValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -152,14 +150,14 @@ func (e DiagnosisClassesInfoValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sDiagnosisClassesInfo.%s: %s%s",
+		"invalid %sDiagnosisClasses.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = DiagnosisClassesInfoValidationError{}
+var _ error = DiagnosisClassesValidationError{}
 
 var _ interface {
 	Field() string
@@ -167,7 +165,7 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = DiagnosisClassesInfoValidationError{}
+} = DiagnosisClassesValidationError{}
 
 // Validate checks the field values on ListClassesRequest with the rules
 // defined in the proto definition for this message. If any rules are

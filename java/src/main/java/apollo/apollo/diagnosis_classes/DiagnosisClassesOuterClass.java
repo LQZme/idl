@@ -14,8 +14,8 @@ public final class DiagnosisClassesOuterClass {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
-  public interface DiagnosisClassesInfoOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:apollo.diagnosis_classes.DiagnosisClassesInfo)
+  public interface DiagnosisClassesOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.diagnosis_classes.DiagnosisClasses)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -293,18 +293,18 @@ public final class DiagnosisClassesOuterClass {
    * 诊断班次表
    * </pre>
    *
-   * Protobuf type {@code apollo.diagnosis_classes.DiagnosisClassesInfo}
+   * Protobuf type {@code apollo.diagnosis_classes.DiagnosisClasses}
    */
-  public static final class DiagnosisClassesInfo extends
+  public static final class DiagnosisClasses extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:apollo.diagnosis_classes.DiagnosisClassesInfo)
-      DiagnosisClassesInfoOrBuilder {
+      // @@protoc_insertion_point(message_implements:apollo.diagnosis_classes.DiagnosisClasses)
+      DiagnosisClassesOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use DiagnosisClassesInfo.newBuilder() to construct.
-    private DiagnosisClassesInfo(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use DiagnosisClasses.newBuilder() to construct.
+    private DiagnosisClasses(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private DiagnosisClassesInfo() {
+    private DiagnosisClasses() {
       classesCode_ = "";
       classesName_ = "";
       workBeginTime_ = "";
@@ -322,20 +322,20 @@ public final class DiagnosisClassesOuterClass {
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new DiagnosisClassesInfo();
+      return new DiagnosisClasses();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return apollo.diagnosis_classes.DiagnosisClassesOuterClass.internal_static_apollo_diagnosis_classes_DiagnosisClassesInfo_descriptor;
+      return apollo.diagnosis_classes.DiagnosisClassesOuterClass.internal_static_apollo_diagnosis_classes_DiagnosisClasses_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return apollo.diagnosis_classes.DiagnosisClassesOuterClass.internal_static_apollo_diagnosis_classes_DiagnosisClassesInfo_fieldAccessorTable
+      return apollo.diagnosis_classes.DiagnosisClassesOuterClass.internal_static_apollo_diagnosis_classes_DiagnosisClasses_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo.class, apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo.Builder.class);
+              apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses.class, apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses.Builder.class);
     }
 
     public static final int ID_FIELD_NUMBER = 1;
@@ -1064,10 +1064,10 @@ public final class DiagnosisClassesOuterClass {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo)) {
+      if (!(obj instanceof apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses)) {
         return super.equals(obj);
       }
-      apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo other = (apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo) obj;
+      apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses other = (apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses) obj;
 
       if (getId()
           != other.getId()) return false;
@@ -1150,44 +1150,44 @@ public final class DiagnosisClassesOuterClass {
       return hash;
     }
 
-    public static apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo parseFrom(
+    public static apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo parseFrom(
+    public static apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo parseFrom(
+    public static apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo parseFrom(
+    public static apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo parseFrom(byte[] data)
+    public static apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo parseFrom(
+    public static apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo parseFrom(java.io.InputStream input)
+    public static apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo parseFrom(
+    public static apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -1195,26 +1195,26 @@ public final class DiagnosisClassesOuterClass {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo parseDelimitedFrom(java.io.InputStream input)
+    public static apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo parseDelimitedFrom(
+    public static apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo parseFrom(
+    public static apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo parseFrom(
+    public static apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -1227,7 +1227,7 @@ public final class DiagnosisClassesOuterClass {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo prototype) {
+    public static Builder newBuilder(apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -1247,26 +1247,26 @@ public final class DiagnosisClassesOuterClass {
      * 诊断班次表
      * </pre>
      *
-     * Protobuf type {@code apollo.diagnosis_classes.DiagnosisClassesInfo}
+     * Protobuf type {@code apollo.diagnosis_classes.DiagnosisClasses}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:apollo.diagnosis_classes.DiagnosisClassesInfo)
-        apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfoOrBuilder {
+        // @@protoc_insertion_point(builder_implements:apollo.diagnosis_classes.DiagnosisClasses)
+        apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return apollo.diagnosis_classes.DiagnosisClassesOuterClass.internal_static_apollo_diagnosis_classes_DiagnosisClassesInfo_descriptor;
+        return apollo.diagnosis_classes.DiagnosisClassesOuterClass.internal_static_apollo_diagnosis_classes_DiagnosisClasses_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return apollo.diagnosis_classes.DiagnosisClassesOuterClass.internal_static_apollo_diagnosis_classes_DiagnosisClassesInfo_fieldAccessorTable
+        return apollo.diagnosis_classes.DiagnosisClassesOuterClass.internal_static_apollo_diagnosis_classes_DiagnosisClasses_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo.class, apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo.Builder.class);
+                apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses.class, apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses.Builder.class);
       }
 
-      // Construct using apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo.newBuilder()
+      // Construct using apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses.newBuilder()
       private Builder() {
 
       }
@@ -1302,17 +1302,17 @@ public final class DiagnosisClassesOuterClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return apollo.diagnosis_classes.DiagnosisClassesOuterClass.internal_static_apollo_diagnosis_classes_DiagnosisClassesInfo_descriptor;
+        return apollo.diagnosis_classes.DiagnosisClassesOuterClass.internal_static_apollo_diagnosis_classes_DiagnosisClasses_descriptor;
       }
 
       @java.lang.Override
-      public apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo getDefaultInstanceForType() {
-        return apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo.getDefaultInstance();
+      public apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses getDefaultInstanceForType() {
+        return apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses.getDefaultInstance();
       }
 
       @java.lang.Override
-      public apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo build() {
-        apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo result = buildPartial();
+      public apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses build() {
+        apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -1320,14 +1320,14 @@ public final class DiagnosisClassesOuterClass {
       }
 
       @java.lang.Override
-      public apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo buildPartial() {
-        apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo result = new apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo(this);
+      public apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses buildPartial() {
+        apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses result = new apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo result) {
+      private void buildPartial0(apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.id_ = id_;
@@ -1413,16 +1413,16 @@ public final class DiagnosisClassesOuterClass {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo) {
-          return mergeFrom((apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo)other);
+        if (other instanceof apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses) {
+          return mergeFrom((apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo other) {
-        if (other == apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo.getDefaultInstance()) return this;
+      public Builder mergeFrom(apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses other) {
+        if (other == apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses.getDefaultInstance()) return this;
         if (other.getId() != 0L) {
           setId(other.getId());
         }
@@ -2860,23 +2860,23 @@ public final class DiagnosisClassesOuterClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:apollo.diagnosis_classes.DiagnosisClassesInfo)
+      // @@protoc_insertion_point(builder_scope:apollo.diagnosis_classes.DiagnosisClasses)
     }
 
-    // @@protoc_insertion_point(class_scope:apollo.diagnosis_classes.DiagnosisClassesInfo)
-    private static final apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:apollo.diagnosis_classes.DiagnosisClasses)
+    private static final apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo();
+      DEFAULT_INSTANCE = new apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses();
     }
 
-    public static apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo getDefaultInstance() {
+    public static apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<DiagnosisClassesInfo>
-        PARSER = new com.google.protobuf.AbstractParser<DiagnosisClassesInfo>() {
+    private static final com.google.protobuf.Parser<DiagnosisClasses>
+        PARSER = new com.google.protobuf.AbstractParser<DiagnosisClasses>() {
       @java.lang.Override
-      public DiagnosisClassesInfo parsePartialFrom(
+      public DiagnosisClasses parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -2895,17 +2895,17 @@ public final class DiagnosisClassesOuterClass {
       }
     };
 
-    public static com.google.protobuf.Parser<DiagnosisClassesInfo> parser() {
+    public static com.google.protobuf.Parser<DiagnosisClasses> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<DiagnosisClassesInfo> getParserForType() {
+    public com.google.protobuf.Parser<DiagnosisClasses> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo getDefaultInstanceForType() {
+    public apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -3936,24 +3936,24 @@ public final class DiagnosisClassesOuterClass {
      *班次列表
      * </pre>
      *
-     * <code>repeated .apollo.diagnosis_classes.DiagnosisClassesInfo items = 2;</code>
+     * <code>repeated .apollo.diagnosis_classes.DiagnosisClasses items = 2;</code>
      */
-    java.util.List<apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo> 
+    java.util.List<apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses> 
         getItemsList();
     /**
      * <pre>
      *班次列表
      * </pre>
      *
-     * <code>repeated .apollo.diagnosis_classes.DiagnosisClassesInfo items = 2;</code>
+     * <code>repeated .apollo.diagnosis_classes.DiagnosisClasses items = 2;</code>
      */
-    apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo getItems(int index);
+    apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses getItems(int index);
     /**
      * <pre>
      *班次列表
      * </pre>
      *
-     * <code>repeated .apollo.diagnosis_classes.DiagnosisClassesInfo items = 2;</code>
+     * <code>repeated .apollo.diagnosis_classes.DiagnosisClasses items = 2;</code>
      */
     int getItemsCount();
     /**
@@ -3961,18 +3961,18 @@ public final class DiagnosisClassesOuterClass {
      *班次列表
      * </pre>
      *
-     * <code>repeated .apollo.diagnosis_classes.DiagnosisClassesInfo items = 2;</code>
+     * <code>repeated .apollo.diagnosis_classes.DiagnosisClasses items = 2;</code>
      */
-    java.util.List<? extends apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfoOrBuilder> 
+    java.util.List<? extends apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesOrBuilder> 
         getItemsOrBuilderList();
     /**
      * <pre>
      *班次列表
      * </pre>
      *
-     * <code>repeated .apollo.diagnosis_classes.DiagnosisClassesInfo items = 2;</code>
+     * <code>repeated .apollo.diagnosis_classes.DiagnosisClasses items = 2;</code>
      */
-    apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfoOrBuilder getItemsOrBuilder(
+    apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesOrBuilder getItemsOrBuilder(
         int index);
   }
   /**
@@ -4024,16 +4024,16 @@ public final class DiagnosisClassesOuterClass {
 
     public static final int ITEMS_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private java.util.List<apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo> items_;
+    private java.util.List<apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses> items_;
     /**
      * <pre>
      *班次列表
      * </pre>
      *
-     * <code>repeated .apollo.diagnosis_classes.DiagnosisClassesInfo items = 2;</code>
+     * <code>repeated .apollo.diagnosis_classes.DiagnosisClasses items = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo> getItemsList() {
+    public java.util.List<apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses> getItemsList() {
       return items_;
     }
     /**
@@ -4041,10 +4041,10 @@ public final class DiagnosisClassesOuterClass {
      *班次列表
      * </pre>
      *
-     * <code>repeated .apollo.diagnosis_classes.DiagnosisClassesInfo items = 2;</code>
+     * <code>repeated .apollo.diagnosis_classes.DiagnosisClasses items = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfoOrBuilder> 
+    public java.util.List<? extends apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesOrBuilder> 
         getItemsOrBuilderList() {
       return items_;
     }
@@ -4053,7 +4053,7 @@ public final class DiagnosisClassesOuterClass {
      *班次列表
      * </pre>
      *
-     * <code>repeated .apollo.diagnosis_classes.DiagnosisClassesInfo items = 2;</code>
+     * <code>repeated .apollo.diagnosis_classes.DiagnosisClasses items = 2;</code>
      */
     @java.lang.Override
     public int getItemsCount() {
@@ -4064,10 +4064,10 @@ public final class DiagnosisClassesOuterClass {
      *班次列表
      * </pre>
      *
-     * <code>repeated .apollo.diagnosis_classes.DiagnosisClassesInfo items = 2;</code>
+     * <code>repeated .apollo.diagnosis_classes.DiagnosisClasses items = 2;</code>
      */
     @java.lang.Override
-    public apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo getItems(int index) {
+    public apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses getItems(int index) {
       return items_.get(index);
     }
     /**
@@ -4075,10 +4075,10 @@ public final class DiagnosisClassesOuterClass {
      *班次列表
      * </pre>
      *
-     * <code>repeated .apollo.diagnosis_classes.DiagnosisClassesInfo items = 2;</code>
+     * <code>repeated .apollo.diagnosis_classes.DiagnosisClasses items = 2;</code>
      */
     @java.lang.Override
-    public apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfoOrBuilder getItemsOrBuilder(
+    public apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesOrBuilder getItemsOrBuilder(
         int index) {
       return items_.get(index);
     }
@@ -4452,9 +4452,9 @@ public final class DiagnosisClassesOuterClass {
                 break;
               } // case 8
               case 18: {
-                apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo m =
+                apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses m =
                     input.readMessage(
-                        apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo.parser(),
+                        apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses.parser(),
                         extensionRegistry);
                 if (itemsBuilder_ == null) {
                   ensureItemsIsMutable();
@@ -4513,26 +4513,26 @@ public final class DiagnosisClassesOuterClass {
         return this;
       }
 
-      private java.util.List<apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo> items_ =
+      private java.util.List<apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses> items_ =
         java.util.Collections.emptyList();
       private void ensureItemsIsMutable() {
         if (!((bitField0_ & 0x00000002) != 0)) {
-          items_ = new java.util.ArrayList<apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo>(items_);
+          items_ = new java.util.ArrayList<apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses>(items_);
           bitField0_ |= 0x00000002;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo, apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo.Builder, apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfoOrBuilder> itemsBuilder_;
+          apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses, apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses.Builder, apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesOrBuilder> itemsBuilder_;
 
       /**
        * <pre>
        *班次列表
        * </pre>
        *
-       * <code>repeated .apollo.diagnosis_classes.DiagnosisClassesInfo items = 2;</code>
+       * <code>repeated .apollo.diagnosis_classes.DiagnosisClasses items = 2;</code>
        */
-      public java.util.List<apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo> getItemsList() {
+      public java.util.List<apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses> getItemsList() {
         if (itemsBuilder_ == null) {
           return java.util.Collections.unmodifiableList(items_);
         } else {
@@ -4544,7 +4544,7 @@ public final class DiagnosisClassesOuterClass {
        *班次列表
        * </pre>
        *
-       * <code>repeated .apollo.diagnosis_classes.DiagnosisClassesInfo items = 2;</code>
+       * <code>repeated .apollo.diagnosis_classes.DiagnosisClasses items = 2;</code>
        */
       public int getItemsCount() {
         if (itemsBuilder_ == null) {
@@ -4558,9 +4558,9 @@ public final class DiagnosisClassesOuterClass {
        *班次列表
        * </pre>
        *
-       * <code>repeated .apollo.diagnosis_classes.DiagnosisClassesInfo items = 2;</code>
+       * <code>repeated .apollo.diagnosis_classes.DiagnosisClasses items = 2;</code>
        */
-      public apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo getItems(int index) {
+      public apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses getItems(int index) {
         if (itemsBuilder_ == null) {
           return items_.get(index);
         } else {
@@ -4572,10 +4572,10 @@ public final class DiagnosisClassesOuterClass {
        *班次列表
        * </pre>
        *
-       * <code>repeated .apollo.diagnosis_classes.DiagnosisClassesInfo items = 2;</code>
+       * <code>repeated .apollo.diagnosis_classes.DiagnosisClasses items = 2;</code>
        */
       public Builder setItems(
-          int index, apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo value) {
+          int index, apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses value) {
         if (itemsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -4593,10 +4593,10 @@ public final class DiagnosisClassesOuterClass {
        *班次列表
        * </pre>
        *
-       * <code>repeated .apollo.diagnosis_classes.DiagnosisClassesInfo items = 2;</code>
+       * <code>repeated .apollo.diagnosis_classes.DiagnosisClasses items = 2;</code>
        */
       public Builder setItems(
-          int index, apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo.Builder builderForValue) {
+          int index, apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses.Builder builderForValue) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           items_.set(index, builderForValue.build());
@@ -4611,9 +4611,9 @@ public final class DiagnosisClassesOuterClass {
        *班次列表
        * </pre>
        *
-       * <code>repeated .apollo.diagnosis_classes.DiagnosisClassesInfo items = 2;</code>
+       * <code>repeated .apollo.diagnosis_classes.DiagnosisClasses items = 2;</code>
        */
-      public Builder addItems(apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo value) {
+      public Builder addItems(apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses value) {
         if (itemsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -4631,10 +4631,10 @@ public final class DiagnosisClassesOuterClass {
        *班次列表
        * </pre>
        *
-       * <code>repeated .apollo.diagnosis_classes.DiagnosisClassesInfo items = 2;</code>
+       * <code>repeated .apollo.diagnosis_classes.DiagnosisClasses items = 2;</code>
        */
       public Builder addItems(
-          int index, apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo value) {
+          int index, apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses value) {
         if (itemsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -4652,10 +4652,10 @@ public final class DiagnosisClassesOuterClass {
        *班次列表
        * </pre>
        *
-       * <code>repeated .apollo.diagnosis_classes.DiagnosisClassesInfo items = 2;</code>
+       * <code>repeated .apollo.diagnosis_classes.DiagnosisClasses items = 2;</code>
        */
       public Builder addItems(
-          apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo.Builder builderForValue) {
+          apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses.Builder builderForValue) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           items_.add(builderForValue.build());
@@ -4670,10 +4670,10 @@ public final class DiagnosisClassesOuterClass {
        *班次列表
        * </pre>
        *
-       * <code>repeated .apollo.diagnosis_classes.DiagnosisClassesInfo items = 2;</code>
+       * <code>repeated .apollo.diagnosis_classes.DiagnosisClasses items = 2;</code>
        */
       public Builder addItems(
-          int index, apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo.Builder builderForValue) {
+          int index, apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses.Builder builderForValue) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           items_.add(index, builderForValue.build());
@@ -4688,10 +4688,10 @@ public final class DiagnosisClassesOuterClass {
        *班次列表
        * </pre>
        *
-       * <code>repeated .apollo.diagnosis_classes.DiagnosisClassesInfo items = 2;</code>
+       * <code>repeated .apollo.diagnosis_classes.DiagnosisClasses items = 2;</code>
        */
       public Builder addAllItems(
-          java.lang.Iterable<? extends apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo> values) {
+          java.lang.Iterable<? extends apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses> values) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -4707,7 +4707,7 @@ public final class DiagnosisClassesOuterClass {
        *班次列表
        * </pre>
        *
-       * <code>repeated .apollo.diagnosis_classes.DiagnosisClassesInfo items = 2;</code>
+       * <code>repeated .apollo.diagnosis_classes.DiagnosisClasses items = 2;</code>
        */
       public Builder clearItems() {
         if (itemsBuilder_ == null) {
@@ -4724,7 +4724,7 @@ public final class DiagnosisClassesOuterClass {
        *班次列表
        * </pre>
        *
-       * <code>repeated .apollo.diagnosis_classes.DiagnosisClassesInfo items = 2;</code>
+       * <code>repeated .apollo.diagnosis_classes.DiagnosisClasses items = 2;</code>
        */
       public Builder removeItems(int index) {
         if (itemsBuilder_ == null) {
@@ -4741,9 +4741,9 @@ public final class DiagnosisClassesOuterClass {
        *班次列表
        * </pre>
        *
-       * <code>repeated .apollo.diagnosis_classes.DiagnosisClassesInfo items = 2;</code>
+       * <code>repeated .apollo.diagnosis_classes.DiagnosisClasses items = 2;</code>
        */
-      public apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo.Builder getItemsBuilder(
+      public apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses.Builder getItemsBuilder(
           int index) {
         return getItemsFieldBuilder().getBuilder(index);
       }
@@ -4752,9 +4752,9 @@ public final class DiagnosisClassesOuterClass {
        *班次列表
        * </pre>
        *
-       * <code>repeated .apollo.diagnosis_classes.DiagnosisClassesInfo items = 2;</code>
+       * <code>repeated .apollo.diagnosis_classes.DiagnosisClasses items = 2;</code>
        */
-      public apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfoOrBuilder getItemsOrBuilder(
+      public apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesOrBuilder getItemsOrBuilder(
           int index) {
         if (itemsBuilder_ == null) {
           return items_.get(index);  } else {
@@ -4766,9 +4766,9 @@ public final class DiagnosisClassesOuterClass {
        *班次列表
        * </pre>
        *
-       * <code>repeated .apollo.diagnosis_classes.DiagnosisClassesInfo items = 2;</code>
+       * <code>repeated .apollo.diagnosis_classes.DiagnosisClasses items = 2;</code>
        */
-      public java.util.List<? extends apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfoOrBuilder> 
+      public java.util.List<? extends apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesOrBuilder> 
            getItemsOrBuilderList() {
         if (itemsBuilder_ != null) {
           return itemsBuilder_.getMessageOrBuilderList();
@@ -4781,41 +4781,41 @@ public final class DiagnosisClassesOuterClass {
        *班次列表
        * </pre>
        *
-       * <code>repeated .apollo.diagnosis_classes.DiagnosisClassesInfo items = 2;</code>
+       * <code>repeated .apollo.diagnosis_classes.DiagnosisClasses items = 2;</code>
        */
-      public apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo.Builder addItemsBuilder() {
+      public apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses.Builder addItemsBuilder() {
         return getItemsFieldBuilder().addBuilder(
-            apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo.getDefaultInstance());
+            apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses.getDefaultInstance());
       }
       /**
        * <pre>
        *班次列表
        * </pre>
        *
-       * <code>repeated .apollo.diagnosis_classes.DiagnosisClassesInfo items = 2;</code>
+       * <code>repeated .apollo.diagnosis_classes.DiagnosisClasses items = 2;</code>
        */
-      public apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo.Builder addItemsBuilder(
+      public apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses.Builder addItemsBuilder(
           int index) {
         return getItemsFieldBuilder().addBuilder(
-            index, apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo.getDefaultInstance());
+            index, apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses.getDefaultInstance());
       }
       /**
        * <pre>
        *班次列表
        * </pre>
        *
-       * <code>repeated .apollo.diagnosis_classes.DiagnosisClassesInfo items = 2;</code>
+       * <code>repeated .apollo.diagnosis_classes.DiagnosisClasses items = 2;</code>
        */
-      public java.util.List<apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo.Builder> 
+      public java.util.List<apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses.Builder> 
            getItemsBuilderList() {
         return getItemsFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo, apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo.Builder, apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfoOrBuilder> 
+          apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses, apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses.Builder, apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesOrBuilder> 
           getItemsFieldBuilder() {
         if (itemsBuilder_ == null) {
           itemsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo, apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfo.Builder, apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesInfoOrBuilder>(
+              apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses, apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses.Builder, apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClassesOrBuilder>(
                   items_,
                   ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
@@ -6588,10 +6588,10 @@ public final class DiagnosisClassesOuterClass {
   }
 
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_apollo_diagnosis_classes_DiagnosisClassesInfo_descriptor;
+    internal_static_apollo_diagnosis_classes_DiagnosisClasses_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_apollo_diagnosis_classes_DiagnosisClassesInfo_fieldAccessorTable;
+      internal_static_apollo_diagnosis_classes_DiagnosisClasses_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_diagnosis_classes_ListClassesRequest_descriptor;
   private static final 
@@ -6624,49 +6624,49 @@ public final class DiagnosisClassesOuterClass {
       "\n0apollo/diagnosis_classes/diagnosis_cla" +
       "sses.proto\022\030apollo.diagnosis_classes\032\033go" +
       "ogle/protobuf/empty.proto\032\034google/api/an" +
-      "notations.proto\"\364\002\n\024DiagnosisClassesInfo" +
-      "\022\n\n\002id\030\001 \001(\003\022\024\n\014classes_code\030\002 \001(\t\022\024\n\014cl" +
-      "asses_name\030\003 \001(\t\022\027\n\017work_begin_time\030\004 \001(" +
-      "\t\022\025\n\rwork_end_time\030\005 \001(\t\022\027\n\017rest_begin_t" +
-      "ime\030\006 \001(\t\022\025\n\rrest_end_time\030\007 \001(\t\022\026\n\016diag" +
-      "nosis_cost\030\010 \001(\005\022\026\n\016diagnosis_nums\030\t \001(\005" +
-      "\022\026\n\016classes_status\030\n \001(\005\022\030\n\020reference_st" +
-      "atus\030\013 \001(\005\022\026\n\016mechanism_code\030\014 \001(\t\022\017\n\007cr" +
-      "eator\030\r \001(\t\022\023\n\013create_time\030\016 \001(\t\022\017\n\007upda" +
-      "ter\030\017 \001(\t\022\023\n\013update_time\030\020 \001(\t\"u\n\022ListCl" +
-      "assesRequest\022\021\n\troom_name\030\001 \001(\t\022\023\n\013room_" +
-      "status\030\002 \001(\005\022\026\n\016mechanism_code\030\003 \001(\t\022\014\n\004" +
-      "page\030\004 \001(\003\022\021\n\tpage_size\030\005 \001(\003\"c\n\023ListCla" +
-      "ssesResponse\022\r\n\005total\030\001 \001(\003\022=\n\005items\030\002 \003" +
-      "(\0132..apollo.diagnosis_classes.DiagnosisC" +
-      "lassesInfo\"N\n\032ChangeClassesStatusRequest" +
-      "\022\n\n\002id\030\001 \001(\003\022\023\n\013room_status\030\002 \001(\003\022\017\n\007upd" +
-      "ater\030\003 \001(\t\"[\n!batchChangeReferenceStatus" +
-      "Request\022\013\n\003ids\030\001 \003(\003\022\030\n\020reference_status" +
-      "\030\002 \001(\003\022\017\n\007updater\030\003 \001(\t2\233\006\n\027DiagnosisCla" +
-      "ssesService\022\207\001\n\004List\022,.apollo.diagnosis_" +
-      "classes.ListClassesRequest\032-.apollo.diag" +
-      "nosis_classes.ListClassesResponse\"\"\202\323\344\223\002" +
-      "\034\022\032/v1/diagnosis_classes/list\022\233\001\n\023Change" +
-      "ClassesStatus\0224.apollo.diagnosis_classes" +
-      ".ChangeClassesStatusRequest\032\026.google.pro" +
-      "tobuf.Empty\"6\202\323\344\223\0020\032+/v1/diagnosis_class" +
-      "es/classes_status/change:\001*\022\257\001\n\031BathChan" +
-      "geReferenceStatus\022;.apollo.diagnosis_cla" +
-      "sses.batchChangeReferenceStatusRequest\032\026" +
-      ".google.protobuf.Empty\"=\202\323\344\223\0027\0322/v1/diag" +
-      "nosis_classes/reference_status/bath_chan" +
-      "ge:\001*\022\221\001\n\006Create\022..apollo.diagnosis_clas" +
-      "ses.DiagnosisClassesInfo\032..apollo.diagno" +
-      "sis_classes.DiagnosisClassesInfo\"\'\202\323\344\223\002!" +
-      "\"\034/v1/diagnosis_classes/create:\001*\022\221\001\n\006Up" +
-      "date\022..apollo.diagnosis_classes.Diagnosi" +
-      "sClassesInfo\032..apollo.diagnosis_classes." +
-      "DiagnosisClassesInfo\"\'\202\323\344\223\002!\032\034/v1/diagno" +
-      "sis_classes/update:\001*Br\n\030apollo.diagnosi" +
-      "s_classesB\032DiagnosisClassesOuterClassZ:g" +
-      "itlab.yzygs.com/physician/idl/go/apollo/" +
-      "diagnosis_classesb\006proto3"
+      "notations.proto\"\360\002\n\020DiagnosisClasses\022\n\n\002" +
+      "id\030\001 \001(\003\022\024\n\014classes_code\030\002 \001(\t\022\024\n\014classe" +
+      "s_name\030\003 \001(\t\022\027\n\017work_begin_time\030\004 \001(\t\022\025\n" +
+      "\rwork_end_time\030\005 \001(\t\022\027\n\017rest_begin_time\030" +
+      "\006 \001(\t\022\025\n\rrest_end_time\030\007 \001(\t\022\026\n\016diagnosi" +
+      "s_cost\030\010 \001(\005\022\026\n\016diagnosis_nums\030\t \001(\005\022\026\n\016" +
+      "classes_status\030\n \001(\005\022\030\n\020reference_status" +
+      "\030\013 \001(\005\022\026\n\016mechanism_code\030\014 \001(\t\022\017\n\007creato" +
+      "r\030\r \001(\t\022\023\n\013create_time\030\016 \001(\t\022\017\n\007updater\030" +
+      "\017 \001(\t\022\023\n\013update_time\030\020 \001(\t\"u\n\022ListClasse" +
+      "sRequest\022\021\n\troom_name\030\001 \001(\t\022\023\n\013room_stat" +
+      "us\030\002 \001(\005\022\026\n\016mechanism_code\030\003 \001(\t\022\014\n\004page" +
+      "\030\004 \001(\003\022\021\n\tpage_size\030\005 \001(\003\"_\n\023ListClasses" +
+      "Response\022\r\n\005total\030\001 \001(\003\0229\n\005items\030\002 \003(\0132*" +
+      ".apollo.diagnosis_classes.DiagnosisClass" +
+      "es\"N\n\032ChangeClassesStatusRequest\022\n\n\002id\030\001" +
+      " \001(\003\022\023\n\013room_status\030\002 \001(\003\022\017\n\007updater\030\003 \001" +
+      "(\t\"[\n!batchChangeReferenceStatusRequest\022" +
+      "\013\n\003ids\030\001 \003(\003\022\030\n\020reference_status\030\002 \001(\003\022\017" +
+      "\n\007updater\030\003 \001(\t2\213\006\n\027DiagnosisClassesServ" +
+      "ice\022\207\001\n\004List\022,.apollo.diagnosis_classes." +
+      "ListClassesRequest\032-.apollo.diagnosis_cl" +
+      "asses.ListClassesResponse\"\"\202\323\344\223\002\034\022\032/v1/d" +
+      "iagnosis_classes/list\022\233\001\n\023ChangeClassesS" +
+      "tatus\0224.apollo.diagnosis_classes.ChangeC" +
+      "lassesStatusRequest\032\026.google.protobuf.Em" +
+      "pty\"6\202\323\344\223\0020\032+/v1/diagnosis_classes/class" +
+      "es_status/change:\001*\022\257\001\n\031BathChangeRefere" +
+      "nceStatus\022;.apollo.diagnosis_classes.bat" +
+      "chChangeReferenceStatusRequest\032\026.google." +
+      "protobuf.Empty\"=\202\323\344\223\0027\0322/v1/diagnosis_cl" +
+      "asses/reference_status/bath_change:\001*\022\211\001" +
+      "\n\006Create\022*.apollo.diagnosis_classes.Diag" +
+      "nosisClasses\032*.apollo.diagnosis_classes." +
+      "DiagnosisClasses\"\'\202\323\344\223\002!\"\034/v1/diagnosis_" +
+      "classes/create:\001*\022\211\001\n\006Update\022*.apollo.di" +
+      "agnosis_classes.DiagnosisClasses\032*.apoll" +
+      "o.diagnosis_classes.DiagnosisClasses\"\'\202\323" +
+      "\344\223\002!\032\034/v1/diagnosis_classes/update:\001*Br\n" +
+      "\030apollo.diagnosis_classesB\032DiagnosisClas" +
+      "sesOuterClassZ:gitlab.yzygs.com/physicia" +
+      "n/idl/go/apollo/diagnosis_classesb\006proto" +
+      "3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -6674,11 +6674,11 @@ public final class DiagnosisClassesOuterClass {
           com.google.protobuf.EmptyProto.getDescriptor(),
           com.google.api.AnnotationsProto.getDescriptor(),
         });
-    internal_static_apollo_diagnosis_classes_DiagnosisClassesInfo_descriptor =
+    internal_static_apollo_diagnosis_classes_DiagnosisClasses_descriptor =
       getDescriptor().getMessageTypes().get(0);
-    internal_static_apollo_diagnosis_classes_DiagnosisClassesInfo_fieldAccessorTable = new
+    internal_static_apollo_diagnosis_classes_DiagnosisClasses_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_apollo_diagnosis_classes_DiagnosisClassesInfo_descriptor,
+        internal_static_apollo_diagnosis_classes_DiagnosisClasses_descriptor,
         new java.lang.String[] { "Id", "ClassesCode", "ClassesName", "WorkBeginTime", "WorkEndTime", "RestBeginTime", "RestEndTime", "DiagnosisCost", "DiagnosisNums", "ClassesStatus", "ReferenceStatus", "MechanismCode", "Creator", "CreateTime", "Updater", "UpdateTime", });
     internal_static_apollo_diagnosis_classes_ListClassesRequest_descriptor =
       getDescriptor().getMessageTypes().get(1);

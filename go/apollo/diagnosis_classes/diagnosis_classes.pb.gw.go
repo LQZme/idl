@@ -136,7 +136,7 @@ func local_request_DiagnosisClassesService_BathChangeReferenceStatus_0(ctx conte
 }
 
 func request_DiagnosisClassesService_Create_0(ctx context.Context, marshaler runtime.Marshaler, client DiagnosisClassesServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq DiagnosisClassesInfo
+	var protoReq DiagnosisClasses
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -153,7 +153,7 @@ func request_DiagnosisClassesService_Create_0(ctx context.Context, marshaler run
 }
 
 func local_request_DiagnosisClassesService_Create_0(ctx context.Context, marshaler runtime.Marshaler, server DiagnosisClassesServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq DiagnosisClassesInfo
+	var protoReq DiagnosisClasses
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -170,7 +170,7 @@ func local_request_DiagnosisClassesService_Create_0(ctx context.Context, marshal
 }
 
 func request_DiagnosisClassesService_Update_0(ctx context.Context, marshaler runtime.Marshaler, client DiagnosisClassesServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq DiagnosisClassesInfo
+	var protoReq DiagnosisClasses
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -187,7 +187,7 @@ func request_DiagnosisClassesService_Update_0(ctx context.Context, marshaler run
 }
 
 func local_request_DiagnosisClassesService_Update_0(ctx context.Context, marshaler runtime.Marshaler, server DiagnosisClassesServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq DiagnosisClassesInfo
+	var protoReq DiagnosisClasses
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)

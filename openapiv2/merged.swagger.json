@@ -5084,7 +5084,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/diagnosis_classesDiagnosisClassesInfo"
+							"$ref": "#/definitions/diagnosis_classesDiagnosisClasses"
 						}
 					}
 				],
@@ -5092,7 +5092,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/diagnosis_classesDiagnosisClassesInfo"
+							"$ref": "#/definitions/diagnosis_classesDiagnosisClasses"
 						}
 					},
 					"default": {
@@ -5212,7 +5212,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/diagnosis_classesDiagnosisClassesInfo"
+							"$ref": "#/definitions/diagnosis_classesDiagnosisClasses"
 						}
 					}
 				],
@@ -5220,7 +5220,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/diagnosis_classesDiagnosisClassesInfo"
+							"$ref": "#/definitions/diagnosis_classesDiagnosisClasses"
 						}
 					},
 					"default": {
@@ -18162,7 +18162,7 @@
 			},
 			"type": "object"
 		},
-		"diagnosis_classesDiagnosisClassesInfo": {
+		"diagnosis_classesDiagnosisClasses": {
 			"properties": {
 				"classes_code": {
 					"title": "班次code",
@@ -18241,7 +18241,7 @@
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/diagnosis_classesDiagnosisClassesInfo",
+						"$ref": "#/definitions/diagnosis_classesDiagnosisClasses",
 						"type": "object"
 					},
 					"title": "班次列表",
