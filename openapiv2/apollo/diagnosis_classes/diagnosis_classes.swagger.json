@@ -265,23 +265,23 @@
           "title": "休息截止时间"
         },
         "diagnosis_cost": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
+          "format": "int64",
           "title": "单时间段诊断时间"
         },
         "diagnosis_nums": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
+          "format": "int64",
           "title": "单时间段诊断人数"
         },
         "classes_status": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
+          "format": "int64",
           "title": "班次状态 （1:启用；2:停用）"
         },
         "reference_status": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
+          "format": "int64",
           "title": "引用状态 （1:引用；2:未引用）"
         },
         "mechanism_code": {

@@ -18173,9 +18173,9 @@
 					"type": "string"
 				},
 				"classes_status": {
-					"format": "int32",
+					"format": "int64",
 					"title": "班次状态 （1:启用；2:停用）",
-					"type": "integer"
+					"type": "string"
 				},
 				"create_time": {
 					"title": "创建时间",
@@ -18186,14 +18186,14 @@
 					"type": "string"
 				},
 				"diagnosis_cost": {
-					"format": "int32",
+					"format": "int64",
 					"title": "单时间段诊断时间",
-					"type": "integer"
+					"type": "string"
 				},
 				"diagnosis_nums": {
-					"format": "int32",
+					"format": "int64",
 					"title": "单时间段诊断人数",
-					"type": "integer"
+					"type": "string"
 				},
 				"id": {
 					"format": "int64",
@@ -18205,9 +18205,9 @@
 					"type": "string"
 				},
 				"reference_status": {
-					"format": "int32",
+					"format": "int64",
 					"title": "引用状态 （1:引用；2:未引用）",
-					"type": "integer"
+					"type": "string"
 				},
 				"rest_begin_time": {
 					"title": "休息开始时间",

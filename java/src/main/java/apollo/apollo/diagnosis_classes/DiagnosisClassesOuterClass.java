@@ -153,40 +153,40 @@ public final class DiagnosisClassesOuterClass {
      * 单时间段诊断时间
      * </pre>
      *
-     * <code>int32 diagnosis_cost = 8;</code>
+     * <code>int64 diagnosis_cost = 8;</code>
      * @return The diagnosisCost.
      */
-    int getDiagnosisCost();
+    long getDiagnosisCost();
 
     /**
      * <pre>
      * 单时间段诊断人数
      * </pre>
      *
-     * <code>int32 diagnosis_nums = 9;</code>
+     * <code>int64 diagnosis_nums = 9;</code>
      * @return The diagnosisNums.
      */
-    int getDiagnosisNums();
+    long getDiagnosisNums();
 
     /**
      * <pre>
      * 班次状态 （1:启用；2:停用）
      * </pre>
      *
-     * <code>int32 classes_status = 10;</code>
+     * <code>int64 classes_status = 10;</code>
      * @return The classesStatus.
      */
-    int getClassesStatus();
+    long getClassesStatus();
 
     /**
      * <pre>
      * 引用状态 （1:引用；2:未引用）
      * </pre>
      *
-     * <code>int32 reference_status = 11;</code>
+     * <code>int64 reference_status = 11;</code>
      * @return The referenceStatus.
      */
-    int getReferenceStatus();
+    long getReferenceStatus();
 
     /**
      * <pre>
@@ -636,62 +636,62 @@ public final class DiagnosisClassesOuterClass {
     }
 
     public static final int DIAGNOSIS_COST_FIELD_NUMBER = 8;
-    private int diagnosisCost_ = 0;
+    private long diagnosisCost_ = 0L;
     /**
      * <pre>
      * 单时间段诊断时间
      * </pre>
      *
-     * <code>int32 diagnosis_cost = 8;</code>
+     * <code>int64 diagnosis_cost = 8;</code>
      * @return The diagnosisCost.
      */
     @java.lang.Override
-    public int getDiagnosisCost() {
+    public long getDiagnosisCost() {
       return diagnosisCost_;
     }
 
     public static final int DIAGNOSIS_NUMS_FIELD_NUMBER = 9;
-    private int diagnosisNums_ = 0;
+    private long diagnosisNums_ = 0L;
     /**
      * <pre>
      * 单时间段诊断人数
      * </pre>
      *
-     * <code>int32 diagnosis_nums = 9;</code>
+     * <code>int64 diagnosis_nums = 9;</code>
      * @return The diagnosisNums.
      */
     @java.lang.Override
-    public int getDiagnosisNums() {
+    public long getDiagnosisNums() {
       return diagnosisNums_;
     }
 
     public static final int CLASSES_STATUS_FIELD_NUMBER = 10;
-    private int classesStatus_ = 0;
+    private long classesStatus_ = 0L;
     /**
      * <pre>
      * 班次状态 （1:启用；2:停用）
      * </pre>
      *
-     * <code>int32 classes_status = 10;</code>
+     * <code>int64 classes_status = 10;</code>
      * @return The classesStatus.
      */
     @java.lang.Override
-    public int getClassesStatus() {
+    public long getClassesStatus() {
       return classesStatus_;
     }
 
     public static final int REFERENCE_STATUS_FIELD_NUMBER = 11;
-    private int referenceStatus_ = 0;
+    private long referenceStatus_ = 0L;
     /**
      * <pre>
      * 引用状态 （1:引用；2:未引用）
      * </pre>
      *
-     * <code>int32 reference_status = 11;</code>
+     * <code>int64 reference_status = 11;</code>
      * @return The referenceStatus.
      */
     @java.lang.Override
-    public int getReferenceStatus() {
+    public long getReferenceStatus() {
       return referenceStatus_;
     }
 
@@ -965,17 +965,17 @@ public final class DiagnosisClassesOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(restEndTime_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 7, restEndTime_);
       }
-      if (diagnosisCost_ != 0) {
-        output.writeInt32(8, diagnosisCost_);
+      if (diagnosisCost_ != 0L) {
+        output.writeInt64(8, diagnosisCost_);
       }
-      if (diagnosisNums_ != 0) {
-        output.writeInt32(9, diagnosisNums_);
+      if (diagnosisNums_ != 0L) {
+        output.writeInt64(9, diagnosisNums_);
       }
-      if (classesStatus_ != 0) {
-        output.writeInt32(10, classesStatus_);
+      if (classesStatus_ != 0L) {
+        output.writeInt64(10, classesStatus_);
       }
-      if (referenceStatus_ != 0) {
-        output.writeInt32(11, referenceStatus_);
+      if (referenceStatus_ != 0L) {
+        output.writeInt64(11, referenceStatus_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 12, mechanismCode_);
@@ -1023,21 +1023,21 @@ public final class DiagnosisClassesOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(restEndTime_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, restEndTime_);
       }
-      if (diagnosisCost_ != 0) {
+      if (diagnosisCost_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(8, diagnosisCost_);
+          .computeInt64Size(8, diagnosisCost_);
       }
-      if (diagnosisNums_ != 0) {
+      if (diagnosisNums_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(9, diagnosisNums_);
+          .computeInt64Size(9, diagnosisNums_);
       }
-      if (classesStatus_ != 0) {
+      if (classesStatus_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(10, classesStatus_);
+          .computeInt64Size(10, classesStatus_);
       }
-      if (referenceStatus_ != 0) {
+      if (referenceStatus_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(11, referenceStatus_);
+          .computeInt64Size(11, referenceStatus_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(12, mechanismCode_);
@@ -1128,13 +1128,17 @@ public final class DiagnosisClassesOuterClass {
       hash = (37 * hash) + REST_END_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getRestEndTime().hashCode();
       hash = (37 * hash) + DIAGNOSIS_COST_FIELD_NUMBER;
-      hash = (53 * hash) + getDiagnosisCost();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getDiagnosisCost());
       hash = (37 * hash) + DIAGNOSIS_NUMS_FIELD_NUMBER;
-      hash = (53 * hash) + getDiagnosisNums();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getDiagnosisNums());
       hash = (37 * hash) + CLASSES_STATUS_FIELD_NUMBER;
-      hash = (53 * hash) + getClassesStatus();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getClassesStatus());
       hash = (37 * hash) + REFERENCE_STATUS_FIELD_NUMBER;
-      hash = (53 * hash) + getReferenceStatus();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getReferenceStatus());
       hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getMechanismCode().hashCode();
       hash = (37 * hash) + CREATOR_FIELD_NUMBER;
@@ -1287,10 +1291,10 @@ public final class DiagnosisClassesOuterClass {
         workEndTime_ = "";
         restBeginTime_ = "";
         restEndTime_ = "";
-        diagnosisCost_ = 0;
-        diagnosisNums_ = 0;
-        classesStatus_ = 0;
-        referenceStatus_ = 0;
+        diagnosisCost_ = 0L;
+        diagnosisNums_ = 0L;
+        classesStatus_ = 0L;
+        referenceStatus_ = 0L;
         mechanismCode_ = "";
         creator_ = "";
         createTime_ = "";
@@ -1456,16 +1460,16 @@ public final class DiagnosisClassesOuterClass {
           bitField0_ |= 0x00000040;
           onChanged();
         }
-        if (other.getDiagnosisCost() != 0) {
+        if (other.getDiagnosisCost() != 0L) {
           setDiagnosisCost(other.getDiagnosisCost());
         }
-        if (other.getDiagnosisNums() != 0) {
+        if (other.getDiagnosisNums() != 0L) {
           setDiagnosisNums(other.getDiagnosisNums());
         }
-        if (other.getClassesStatus() != 0) {
+        if (other.getClassesStatus() != 0L) {
           setClassesStatus(other.getClassesStatus());
         }
-        if (other.getReferenceStatus() != 0) {
+        if (other.getReferenceStatus() != 0L) {
           setReferenceStatus(other.getReferenceStatus());
         }
         if (!other.getMechanismCode().isEmpty()) {
@@ -1555,22 +1559,22 @@ public final class DiagnosisClassesOuterClass {
                 break;
               } // case 58
               case 64: {
-                diagnosisCost_ = input.readInt32();
+                diagnosisCost_ = input.readInt64();
                 bitField0_ |= 0x00000080;
                 break;
               } // case 64
               case 72: {
-                diagnosisNums_ = input.readInt32();
+                diagnosisNums_ = input.readInt64();
                 bitField0_ |= 0x00000100;
                 break;
               } // case 72
               case 80: {
-                classesStatus_ = input.readInt32();
+                classesStatus_ = input.readInt64();
                 bitField0_ |= 0x00000200;
                 break;
               } // case 80
               case 88: {
-                referenceStatus_ = input.readInt32();
+                referenceStatus_ = input.readInt64();
                 bitField0_ |= 0x00000400;
                 break;
               } // case 88
@@ -2212,17 +2216,17 @@ public final class DiagnosisClassesOuterClass {
         return this;
       }
 
-      private int diagnosisCost_ ;
+      private long diagnosisCost_ ;
       /**
        * <pre>
        * 单时间段诊断时间
        * </pre>
        *
-       * <code>int32 diagnosis_cost = 8;</code>
+       * <code>int64 diagnosis_cost = 8;</code>
        * @return The diagnosisCost.
        */
       @java.lang.Override
-      public int getDiagnosisCost() {
+      public long getDiagnosisCost() {
         return diagnosisCost_;
       }
       /**
@@ -2230,11 +2234,11 @@ public final class DiagnosisClassesOuterClass {
        * 单时间段诊断时间
        * </pre>
        *
-       * <code>int32 diagnosis_cost = 8;</code>
+       * <code>int64 diagnosis_cost = 8;</code>
        * @param value The diagnosisCost to set.
        * @return This builder for chaining.
        */
-      public Builder setDiagnosisCost(int value) {
+      public Builder setDiagnosisCost(long value) {
 
         diagnosisCost_ = value;
         bitField0_ |= 0x00000080;
@@ -2246,27 +2250,27 @@ public final class DiagnosisClassesOuterClass {
        * 单时间段诊断时间
        * </pre>
        *
-       * <code>int32 diagnosis_cost = 8;</code>
+       * <code>int64 diagnosis_cost = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearDiagnosisCost() {
         bitField0_ = (bitField0_ & ~0x00000080);
-        diagnosisCost_ = 0;
+        diagnosisCost_ = 0L;
         onChanged();
         return this;
       }
 
-      private int diagnosisNums_ ;
+      private long diagnosisNums_ ;
       /**
        * <pre>
        * 单时间段诊断人数
        * </pre>
        *
-       * <code>int32 diagnosis_nums = 9;</code>
+       * <code>int64 diagnosis_nums = 9;</code>
        * @return The diagnosisNums.
        */
       @java.lang.Override
-      public int getDiagnosisNums() {
+      public long getDiagnosisNums() {
         return diagnosisNums_;
       }
       /**
@@ -2274,11 +2278,11 @@ public final class DiagnosisClassesOuterClass {
        * 单时间段诊断人数
        * </pre>
        *
-       * <code>int32 diagnosis_nums = 9;</code>
+       * <code>int64 diagnosis_nums = 9;</code>
        * @param value The diagnosisNums to set.
        * @return This builder for chaining.
        */
-      public Builder setDiagnosisNums(int value) {
+      public Builder setDiagnosisNums(long value) {
 
         diagnosisNums_ = value;
         bitField0_ |= 0x00000100;
@@ -2290,27 +2294,27 @@ public final class DiagnosisClassesOuterClass {
        * 单时间段诊断人数
        * </pre>
        *
-       * <code>int32 diagnosis_nums = 9;</code>
+       * <code>int64 diagnosis_nums = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearDiagnosisNums() {
         bitField0_ = (bitField0_ & ~0x00000100);
-        diagnosisNums_ = 0;
+        diagnosisNums_ = 0L;
         onChanged();
         return this;
       }
 
-      private int classesStatus_ ;
+      private long classesStatus_ ;
       /**
        * <pre>
        * 班次状态 （1:启用；2:停用）
        * </pre>
        *
-       * <code>int32 classes_status = 10;</code>
+       * <code>int64 classes_status = 10;</code>
        * @return The classesStatus.
        */
       @java.lang.Override
-      public int getClassesStatus() {
+      public long getClassesStatus() {
         return classesStatus_;
       }
       /**
@@ -2318,11 +2322,11 @@ public final class DiagnosisClassesOuterClass {
        * 班次状态 （1:启用；2:停用）
        * </pre>
        *
-       * <code>int32 classes_status = 10;</code>
+       * <code>int64 classes_status = 10;</code>
        * @param value The classesStatus to set.
        * @return This builder for chaining.
        */
-      public Builder setClassesStatus(int value) {
+      public Builder setClassesStatus(long value) {
 
         classesStatus_ = value;
         bitField0_ |= 0x00000200;
@@ -2334,27 +2338,27 @@ public final class DiagnosisClassesOuterClass {
        * 班次状态 （1:启用；2:停用）
        * </pre>
        *
-       * <code>int32 classes_status = 10;</code>
+       * <code>int64 classes_status = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearClassesStatus() {
         bitField0_ = (bitField0_ & ~0x00000200);
-        classesStatus_ = 0;
+        classesStatus_ = 0L;
         onChanged();
         return this;
       }
 
-      private int referenceStatus_ ;
+      private long referenceStatus_ ;
       /**
        * <pre>
        * 引用状态 （1:引用；2:未引用）
        * </pre>
        *
-       * <code>int32 reference_status = 11;</code>
+       * <code>int64 reference_status = 11;</code>
        * @return The referenceStatus.
        */
       @java.lang.Override
-      public int getReferenceStatus() {
+      public long getReferenceStatus() {
         return referenceStatus_;
       }
       /**
@@ -2362,11 +2366,11 @@ public final class DiagnosisClassesOuterClass {
        * 引用状态 （1:引用；2:未引用）
        * </pre>
        *
-       * <code>int32 reference_status = 11;</code>
+       * <code>int64 reference_status = 11;</code>
        * @param value The referenceStatus to set.
        * @return This builder for chaining.
        */
-      public Builder setReferenceStatus(int value) {
+      public Builder setReferenceStatus(long value) {
 
         referenceStatus_ = value;
         bitField0_ |= 0x00000400;
@@ -2378,12 +2382,12 @@ public final class DiagnosisClassesOuterClass {
        * 引用状态 （1:引用；2:未引用）
        * </pre>
        *
-       * <code>int32 reference_status = 11;</code>
+       * <code>int64 reference_status = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearReferenceStatus() {
         bitField0_ = (bitField0_ & ~0x00000400);
-        referenceStatus_ = 0;
+        referenceStatus_ = 0L;
         onChanged();
         return this;
       }
@@ -6629,9 +6633,9 @@ public final class DiagnosisClassesOuterClass {
       "s_name\030\003 \001(\t\022\027\n\017work_begin_time\030\004 \001(\t\022\025\n" +
       "\rwork_end_time\030\005 \001(\t\022\027\n\017rest_begin_time\030" +
       "\006 \001(\t\022\025\n\rrest_end_time\030\007 \001(\t\022\026\n\016diagnosi" +
-      "s_cost\030\010 \001(\005\022\026\n\016diagnosis_nums\030\t \001(\005\022\026\n\016" +
-      "classes_status\030\n \001(\005\022\030\n\020reference_status" +
-      "\030\013 \001(\005\022\026\n\016mechanism_code\030\014 \001(\t\022\017\n\007creato" +
+      "s_cost\030\010 \001(\003\022\026\n\016diagnosis_nums\030\t \001(\003\022\026\n\016" +
+      "classes_status\030\n \001(\003\022\030\n\020reference_status" +
+      "\030\013 \001(\003\022\026\n\016mechanism_code\030\014 \001(\t\022\017\n\007creato" +
       "r\030\r \001(\t\022\023\n\013create_time\030\016 \001(\t\022\017\n\007updater\030" +
       "\017 \001(\t\022\023\n\013update_time\030\020 \001(\t\"u\n\022ListClasse" +
       "sRequest\022\021\n\troom_name\030\001 \001(\t\022\023\n\013room_stat" +
