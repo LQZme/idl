@@ -111,6 +111,7 @@ message DoctorSchedulePlanDetail {
   string class_name = 10; // 班次名称
   string week = 11; // 星期
   string detail = 16; // 详情
+  string stop_diagnosis_detail = 18; // 停诊详情
   string create_time = 12; // 创建时间
   string creator = 13; // 创建人
   string update_time = 14; // 更新时间
@@ -180,6 +181,7 @@ message DashboardScheduleInfo {
   string date = 1; // 日期
   string week = 2; // 星期
   repeated string classes = 3; // 班次列表
+  repeated PlanInfo stop_diagnosis_infos = 4; // 停诊计划列表
 }
 
 message AppointmentRequest {
@@ -196,4 +198,12 @@ message AppointmentResponse {
 message AppointmentInfo {
   DoctorSchedule schedule_basic_info = 1; // 排班基本信息
   DoctorSchedulePlan plan = 3; // 具体计划
+}
+
+
+message PlanInfo {
+  string start_time = 1; // 开始时间
+  string end_time = 2; // 结束时间
+  int64 total = 3; // 可就诊人数
+  bool stop_diagnosis_status = 4; // 停诊状态
 }
