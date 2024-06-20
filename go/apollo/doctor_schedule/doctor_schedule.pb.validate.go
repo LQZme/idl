@@ -203,8 +203,6 @@ func (m *DoctorScheduleClass) validate(all bool) error {
 
 	// no validation rules for DoctorScheduleId
 
-	// no validation rules for DoctorName
-
 	// no validation rules for ClassName
 
 	// no validation rules for ClassCode
@@ -1149,6 +1147,112 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = CreateRequestValidationError{}
+
+// Validate checks the field values on DoctorScheduleClassShow with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *DoctorScheduleClassShow) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on DoctorScheduleClassShow with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// DoctorScheduleClassShowMultiError, or nil if none found.
+func (m *DoctorScheduleClassShow) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *DoctorScheduleClassShow) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for ClassName
+
+	// no validation rules for ClassCode
+
+	if len(errors) > 0 {
+		return DoctorScheduleClassShowMultiError(errors)
+	}
+
+	return nil
+}
+
+// DoctorScheduleClassShowMultiError is an error wrapping multiple validation
+// errors returned by DoctorScheduleClassShow.ValidateAll() if the designated
+// constraints aren't met.
+type DoctorScheduleClassShowMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m DoctorScheduleClassShowMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m DoctorScheduleClassShowMultiError) AllErrors() []error { return m }
+
+// DoctorScheduleClassShowValidationError is the validation error returned by
+// DoctorScheduleClassShow.Validate if the designated constraints aren't met.
+type DoctorScheduleClassShowValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e DoctorScheduleClassShowValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e DoctorScheduleClassShowValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e DoctorScheduleClassShowValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e DoctorScheduleClassShowValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e DoctorScheduleClassShowValidationError) ErrorName() string {
+	return "DoctorScheduleClassShowValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e DoctorScheduleClassShowValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sDoctorScheduleClassShow.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = DoctorScheduleClassShowValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = DoctorScheduleClassShowValidationError{}
 
 // Validate checks the field values on UpdateRequest with the rules defined in
 // the proto definition for this message. If any rules are violated, the first
