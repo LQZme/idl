@@ -359,11 +359,11 @@
           "type": "string",
           "format": "int64"
         },
-        "clinic_code": {
+        "mechanism_code": {
           "type": "string",
           "title": "机构code"
         },
-        "clinic_name": {
+        "mechanism_name": {
           "type": "string",
           "title": "机构名称"
         },
@@ -434,6 +434,10 @@
         "updater": {
           "type": "string",
           "title": "更新人"
+        },
+        "detail": {
+          "type": "string",
+          "title": "详情"
         }
       },
       "title": "医生排班表"
