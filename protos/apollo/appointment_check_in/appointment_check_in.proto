@@ -18,13 +18,6 @@ service AppointmentCheckInService {
     };
   };
 
-  // 查询个人预约信息
-  rpc Info(InfoRequest) returns(ListResponse) {
-    option (google.api.http) = {
-      get: "/v1/appointment_check_in/Info"
-    };
-  };
-
   // 获取余票
   rpc RemainingTickets(RemainingTicketsRequest) returns(RemainingTicketsResponse) {
     option (google.api.http) = {
@@ -59,6 +52,7 @@ message ListRequest {
   string end_time = 7; // 结束时间
   int64 appointment_status = 8; // 预约状态：0全部 1已预约 2已签到 -1已取消
   string mechanism_code = 9; // 机构code
+  string patient_id = 10; // 患者id
 }
 
 message ListResponse {
@@ -79,7 +73,6 @@ message AppointmentCheckIn {
   string doctor = 8; // 医生
   string service_item = 9; // 服务项目
   float price = 10; // 价格
-  string expected_arrival_time = 11; // 预计到诊时间
   int64 appointment_status = 12; // 预约状态：1已预约 2已签到 -1已取消
   string check_in_time = 13; // 签到时间
   string check_in_people = 14; // 签到人
@@ -89,17 +82,12 @@ message AppointmentCheckIn {
   string update_time = 18; // 修改时间
   string cost_strategy = 20; // 费用策略
   string patient_source = 21; // 患者来源
-  string expected_arrival_time_period = 22; // 预计到诊时间段
+  string expected_start_time = 11; // 预计就诊开始时间
+  string expected_end_time = 22; // 预计就诊结束时间
   string remark = 23; // 说明
   string consultation_room = 24; // 诊室
   string mechanism_code = 25; // 机构code
   string mechanism_name = 26; // 机构name
-}
-
-message InfoRequest {
-  string patient_id = 1; // 患者id
-  int64 appointment_status = 2; // 预约状态：1已预约 2已签到 -1已取消
-  string mechanism_code = 3; // 机构code
 }
 
 message CreateRequest {
