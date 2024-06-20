@@ -4,7 +4,7 @@
 // - protoc             v4.23.4
 // source: gaea/medicament_management.proto
 
-package medicament_management
+package gaea
 
 import (
 	context "context"

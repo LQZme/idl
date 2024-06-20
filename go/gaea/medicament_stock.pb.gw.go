@@ -2,11 +2,11 @@
 // source: gaea/medicament_stock.proto
 
 /*
-Package medicament_stock is a reverse proxy.
+Package gaea is a reverse proxy.
 
 It translates gRPC into RESTful JSON APIs.
 */
-package medicament_stock
+package gaea
 
 import (
 	"context"

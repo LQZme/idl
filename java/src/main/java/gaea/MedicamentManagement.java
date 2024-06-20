@@ -9269,10 +9269,9 @@ public final class MedicamentManagement {
       "nagement/stockWarning:\001*\022\202\001\n\020GetValidWar" +
       "nList\022!.gaea.MedicamentManagementRequest" +
       "\032\033.gaea.ValidWarnListResponse\".\202\323\344\223\002(\"#/" +
-      "medicationManagement/expireWarning:\001*BZ\n" +
-      "\004gaeaB\024MedicamentManagementZ<gitlab.yzyg" +
-      "s.com/physician/idl/go/gaea/medicament_m" +
-      "anagementb\006proto3"
+      "medicationManagement/expireWarning:\001*BD\n" +
+      "\004gaeaB\024MedicamentManagementZ&gitlab.yzyg" +
+      "s.com/physician/idl/go/gaeab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

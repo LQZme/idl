@@ -10231,9 +10231,9 @@ public final class GaeaPrescription {
       "nInfo\"\035\202\323\344\223\002\027\022\025/v1/prescription/{id}\022s\n\013" +
       "UpdateState\022$.gaea.PrescriptionUpdateSta" +
       "teRequest\032\026.google.protobuf.Empty\"&\202\323\344\223\002" +
-      " \032\033/v1/prescription/state/{id}:\001*BM\n\004gae" +
-      "aB\020GaeaPrescriptionZ3gitlab.yzygs.com/ph" +
-      "ysician/idl/go/gaea/prescriptionb\006proto3"
+      " \032\033/v1/prescription/state/{id}:\001*B@\n\004gae" +
+      "aB\020GaeaPrescriptionZ&gitlab.yzygs.com/ph" +
+      "ysician/idl/go/gaeab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -2,11 +2,11 @@
 // source: gaea/prescription.proto
 
 /*
-Package prescription is a reverse proxy.
+Package gaea is a reverse proxy.
 
 It translates gRPC into RESTful JSON APIs.
 */
-package prescription
+package gaea
 
 import (
 	"context"

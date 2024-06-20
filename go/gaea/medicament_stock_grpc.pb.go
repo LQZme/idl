@@ -4,7 +4,7 @@
 // - protoc             v4.23.4
 // source: gaea/medicament_stock.proto
 
-package medicament_stock
+package gaea
 
 import (
 	context "context"

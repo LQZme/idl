@@ -18859,9 +18859,9 @@ public final class MedicamentStock {
       "csListResponse\"&\202\323\344\223\002 \"\033/medicamentStock" +
       "/statistics:\001*\022U\n\tGetDetail\022\023.gaea.Detai" +
       "lRequest\032\024.gaea.DetailResponse\"\035\202\323\344\223\002\027\022\025" +
-      "/medicamentStock/infoBP\n\004gaeaB\017Medicamen" +
-      "tStockZ7gitlab.yzygs.com/physician/idl/g" +
-      "o/gaea/medicament_stockb\006proto3"
+      "/medicamentStock/infoB?\n\004gaeaB\017Medicamen" +
+      "tStockZ&gitlab.yzygs.com/physician/idl/g" +
+      "o/gaeab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
