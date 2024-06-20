@@ -120,8 +120,8 @@ message DoctorSchedulePlanDetail {
 
 message ListRequest {
   string doctor_name = 1; // 医生姓名
-  string room_name = 2; // 科室名称
-  string clinic_code = 3; // 机构编码
+  string department_name = 2; // 科室名称
+  string mechanism_code = 3; // 机构编码
 }
 
 message ScheduleShow {
@@ -159,10 +159,10 @@ message UpdateRequest {
 
 message DashboardListRequest {
   string doctor_name = 1; // 医生姓名
-  string room_name = 2; // 科室名称
+  string department_name = 2; // 科室名称
   string start_time = 3; // 开始时间
   string end_time = 4; // 结束时间
-  string clinic_code = 5; // 机构编码
+  string mechanism_code = 5; // 机构编码
 }
 
 message DashboardListResponse {
@@ -186,7 +186,7 @@ message DashboardScheduleInfo {
 
 message AppointmentRequest {
   string date = 1;// 日期
-  string clinic_code = 2; // 机构编码
+  string mechanism_code = 2; // 机构编码
   string department_name = 3; // 科室名称
   string doctor_name = 4; // 医生姓名
 }
