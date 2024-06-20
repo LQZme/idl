@@ -26344,57 +26344,167 @@ public final class DoctorSchedulingClass {
 
     /**
      * <pre>
-     * 排班基本信息
+     * 医生id
      * </pre>
      *
-     * <code>.apollo.doctor_schedule.DoctorSchedule schedule_basic_info = 1;</code>
-     * @return Whether the scheduleBasicInfo field is set.
+     * <code>string doctor_id = 1;</code>
+     * @return The doctorId.
      */
-    boolean hasScheduleBasicInfo();
+    java.lang.String getDoctorId();
     /**
      * <pre>
-     * 排班基本信息
+     * 医生id
      * </pre>
      *
-     * <code>.apollo.doctor_schedule.DoctorSchedule schedule_basic_info = 1;</code>
-     * @return The scheduleBasicInfo.
+     * <code>string doctor_id = 1;</code>
+     * @return The bytes for doctorId.
      */
-    apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedule getScheduleBasicInfo();
+    com.google.protobuf.ByteString
+        getDoctorIdBytes();
+
     /**
      * <pre>
-     * 排班基本信息
+     * 医生姓名
      * </pre>
      *
-     * <code>.apollo.doctor_schedule.DoctorSchedule schedule_basic_info = 1;</code>
+     * <code>string doctor_name = 2;</code>
+     * @return The doctorName.
      */
-    apollo.doctor_schedule.DoctorSchedulingClass.DoctorScheduleOrBuilder getScheduleBasicInfoOrBuilder();
+    java.lang.String getDoctorName();
+    /**
+     * <pre>
+     * 医生姓名
+     * </pre>
+     *
+     * <code>string doctor_name = 2;</code>
+     * @return The bytes for doctorName.
+     */
+    com.google.protobuf.ByteString
+        getDoctorNameBytes();
+
+    /**
+     * <pre>
+     * 职务
+     * </pre>
+     *
+     * <code>string postion = 3;</code>
+     * @return The postion.
+     */
+    java.lang.String getPostion();
+    /**
+     * <pre>
+     * 职务
+     * </pre>
+     *
+     * <code>string postion = 3;</code>
+     * @return The bytes for postion.
+     */
+    com.google.protobuf.ByteString
+        getPostionBytes();
+
+    /**
+     * <pre>
+     * 诊室名称
+     * </pre>
+     *
+     * <code>string room_name = 4;</code>
+     * @return The roomName.
+     */
+    java.lang.String getRoomName();
+    /**
+     * <pre>
+     * 诊室名称
+     * </pre>
+     *
+     * <code>string room_name = 4;</code>
+     * @return The bytes for roomName.
+     */
+    com.google.protobuf.ByteString
+        getRoomNameBytes();
+
+    /**
+     * <pre>
+     * 挂号类型编码
+     * </pre>
+     *
+     * <code>string registration_type_code = 5;</code>
+     * @return The registrationTypeCode.
+     */
+    java.lang.String getRegistrationTypeCode();
+    /**
+     * <pre>
+     * 挂号类型编码
+     * </pre>
+     *
+     * <code>string registration_type_code = 5;</code>
+     * @return The bytes for registrationTypeCode.
+     */
+    com.google.protobuf.ByteString
+        getRegistrationTypeCodeBytes();
+
+    /**
+     * <pre>
+     * 挂号类型名称
+     * </pre>
+     *
+     * <code>string registration_type_name = 6;</code>
+     * @return The registrationTypeName.
+     */
+    java.lang.String getRegistrationTypeName();
+    /**
+     * <pre>
+     * 挂号类型名称
+     * </pre>
+     *
+     * <code>string registration_type_name = 6;</code>
+     * @return The bytes for registrationTypeName.
+     */
+    com.google.protobuf.ByteString
+        getRegistrationTypeNameBytes();
 
     /**
      * <pre>
      * 具体计划
      * </pre>
      *
-     * <code>.apollo.doctor_schedule.DoctorSchedulePlan plan = 3;</code>
-     * @return Whether the plan field is set.
+     * <code>repeated .apollo.doctor_schedule.PlanInfo plan = 7;</code>
      */
-    boolean hasPlan();
+    java.util.List<apollo.doctor_schedule.DoctorSchedulingClass.PlanInfo> 
+        getPlanList();
     /**
      * <pre>
      * 具体计划
      * </pre>
      *
-     * <code>.apollo.doctor_schedule.DoctorSchedulePlan plan = 3;</code>
-     * @return The plan.
+     * <code>repeated .apollo.doctor_schedule.PlanInfo plan = 7;</code>
      */
-    apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedulePlan getPlan();
+    apollo.doctor_schedule.DoctorSchedulingClass.PlanInfo getPlan(int index);
     /**
      * <pre>
      * 具体计划
      * </pre>
      *
-     * <code>.apollo.doctor_schedule.DoctorSchedulePlan plan = 3;</code>
+     * <code>repeated .apollo.doctor_schedule.PlanInfo plan = 7;</code>
      */
-    apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedulePlanOrBuilder getPlanOrBuilder();
+    int getPlanCount();
+    /**
+     * <pre>
+     * 具体计划
+     * </pre>
+     *
+     * <code>repeated .apollo.doctor_schedule.PlanInfo plan = 7;</code>
+     */
+    java.util.List<? extends apollo.doctor_schedule.DoctorSchedulingClass.PlanInfoOrBuilder> 
+        getPlanOrBuilderList();
+    /**
+     * <pre>
+     * 具体计划
+     * </pre>
+     *
+     * <code>repeated .apollo.doctor_schedule.PlanInfo plan = 7;</code>
+     */
+    apollo.doctor_schedule.DoctorSchedulingClass.PlanInfoOrBuilder getPlanOrBuilder(
+        int index);
   }
   /**
    * Protobuf type {@code apollo.doctor_schedule.AppointmentInfo}
@@ -26409,6 +26519,13 @@ public final class DoctorSchedulingClass {
       super(builder);
     }
     private AppointmentInfo() {
+      doctorId_ = "";
+      doctorName_ = "";
+      postion_ = "";
+      roomName_ = "";
+      registrationTypeCode_ = "";
+      registrationTypeName_ = "";
+      plan_ = java.util.Collections.emptyList();
     }
 
     @java.lang.Override
@@ -26431,80 +26548,347 @@ public final class DoctorSchedulingClass {
               apollo.doctor_schedule.DoctorSchedulingClass.AppointmentInfo.class, apollo.doctor_schedule.DoctorSchedulingClass.AppointmentInfo.Builder.class);
     }
 
-    public static final int SCHEDULE_BASIC_INFO_FIELD_NUMBER = 1;
-    private apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedule scheduleBasicInfo_;
+    public static final int DOCTOR_ID_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object doctorId_ = "";
     /**
      * <pre>
-     * 排班基本信息
+     * 医生id
      * </pre>
      *
-     * <code>.apollo.doctor_schedule.DoctorSchedule schedule_basic_info = 1;</code>
-     * @return Whether the scheduleBasicInfo field is set.
+     * <code>string doctor_id = 1;</code>
+     * @return The doctorId.
      */
     @java.lang.Override
-    public boolean hasScheduleBasicInfo() {
-      return scheduleBasicInfo_ != null;
+    public java.lang.String getDoctorId() {
+      java.lang.Object ref = doctorId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        doctorId_ = s;
+        return s;
+      }
     }
     /**
      * <pre>
-     * 排班基本信息
+     * 医生id
      * </pre>
      *
-     * <code>.apollo.doctor_schedule.DoctorSchedule schedule_basic_info = 1;</code>
-     * @return The scheduleBasicInfo.
+     * <code>string doctor_id = 1;</code>
+     * @return The bytes for doctorId.
      */
     @java.lang.Override
-    public apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedule getScheduleBasicInfo() {
-      return scheduleBasicInfo_ == null ? apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedule.getDefaultInstance() : scheduleBasicInfo_;
-    }
-    /**
-     * <pre>
-     * 排班基本信息
-     * </pre>
-     *
-     * <code>.apollo.doctor_schedule.DoctorSchedule schedule_basic_info = 1;</code>
-     */
-    @java.lang.Override
-    public apollo.doctor_schedule.DoctorSchedulingClass.DoctorScheduleOrBuilder getScheduleBasicInfoOrBuilder() {
-      return scheduleBasicInfo_ == null ? apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedule.getDefaultInstance() : scheduleBasicInfo_;
+    public com.google.protobuf.ByteString
+        getDoctorIdBytes() {
+      java.lang.Object ref = doctorId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        doctorId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
-    public static final int PLAN_FIELD_NUMBER = 3;
-    private apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedulePlan plan_;
+    public static final int DOCTOR_NAME_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object doctorName_ = "";
+    /**
+     * <pre>
+     * 医生姓名
+     * </pre>
+     *
+     * <code>string doctor_name = 2;</code>
+     * @return The doctorName.
+     */
+    @java.lang.Override
+    public java.lang.String getDoctorName() {
+      java.lang.Object ref = doctorName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        doctorName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 医生姓名
+     * </pre>
+     *
+     * <code>string doctor_name = 2;</code>
+     * @return The bytes for doctorName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDoctorNameBytes() {
+      java.lang.Object ref = doctorName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        doctorName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int POSTION_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object postion_ = "";
+    /**
+     * <pre>
+     * 职务
+     * </pre>
+     *
+     * <code>string postion = 3;</code>
+     * @return The postion.
+     */
+    @java.lang.Override
+    public java.lang.String getPostion() {
+      java.lang.Object ref = postion_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        postion_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 职务
+     * </pre>
+     *
+     * <code>string postion = 3;</code>
+     * @return The bytes for postion.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPostionBytes() {
+      java.lang.Object ref = postion_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        postion_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int ROOM_NAME_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object roomName_ = "";
+    /**
+     * <pre>
+     * 诊室名称
+     * </pre>
+     *
+     * <code>string room_name = 4;</code>
+     * @return The roomName.
+     */
+    @java.lang.Override
+    public java.lang.String getRoomName() {
+      java.lang.Object ref = roomName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        roomName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 诊室名称
+     * </pre>
+     *
+     * <code>string room_name = 4;</code>
+     * @return The bytes for roomName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRoomNameBytes() {
+      java.lang.Object ref = roomName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        roomName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int REGISTRATION_TYPE_CODE_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object registrationTypeCode_ = "";
+    /**
+     * <pre>
+     * 挂号类型编码
+     * </pre>
+     *
+     * <code>string registration_type_code = 5;</code>
+     * @return The registrationTypeCode.
+     */
+    @java.lang.Override
+    public java.lang.String getRegistrationTypeCode() {
+      java.lang.Object ref = registrationTypeCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        registrationTypeCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 挂号类型编码
+     * </pre>
+     *
+     * <code>string registration_type_code = 5;</code>
+     * @return The bytes for registrationTypeCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRegistrationTypeCodeBytes() {
+      java.lang.Object ref = registrationTypeCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        registrationTypeCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int REGISTRATION_TYPE_NAME_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object registrationTypeName_ = "";
+    /**
+     * <pre>
+     * 挂号类型名称
+     * </pre>
+     *
+     * <code>string registration_type_name = 6;</code>
+     * @return The registrationTypeName.
+     */
+    @java.lang.Override
+    public java.lang.String getRegistrationTypeName() {
+      java.lang.Object ref = registrationTypeName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        registrationTypeName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 挂号类型名称
+     * </pre>
+     *
+     * <code>string registration_type_name = 6;</code>
+     * @return The bytes for registrationTypeName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRegistrationTypeNameBytes() {
+      java.lang.Object ref = registrationTypeName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        registrationTypeName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PLAN_FIELD_NUMBER = 7;
+    @SuppressWarnings("serial")
+    private java.util.List<apollo.doctor_schedule.DoctorSchedulingClass.PlanInfo> plan_;
     /**
      * <pre>
      * 具体计划
      * </pre>
      *
-     * <code>.apollo.doctor_schedule.DoctorSchedulePlan plan = 3;</code>
-     * @return Whether the plan field is set.
+     * <code>repeated .apollo.doctor_schedule.PlanInfo plan = 7;</code>
      */
     @java.lang.Override
-    public boolean hasPlan() {
-      return plan_ != null;
+    public java.util.List<apollo.doctor_schedule.DoctorSchedulingClass.PlanInfo> getPlanList() {
+      return plan_;
     }
     /**
      * <pre>
      * 具体计划
      * </pre>
      *
-     * <code>.apollo.doctor_schedule.DoctorSchedulePlan plan = 3;</code>
-     * @return The plan.
+     * <code>repeated .apollo.doctor_schedule.PlanInfo plan = 7;</code>
      */
     @java.lang.Override
-    public apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedulePlan getPlan() {
-      return plan_ == null ? apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedulePlan.getDefaultInstance() : plan_;
+    public java.util.List<? extends apollo.doctor_schedule.DoctorSchedulingClass.PlanInfoOrBuilder> 
+        getPlanOrBuilderList() {
+      return plan_;
     }
     /**
      * <pre>
      * 具体计划
      * </pre>
      *
-     * <code>.apollo.doctor_schedule.DoctorSchedulePlan plan = 3;</code>
+     * <code>repeated .apollo.doctor_schedule.PlanInfo plan = 7;</code>
      */
     @java.lang.Override
-    public apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedulePlanOrBuilder getPlanOrBuilder() {
-      return plan_ == null ? apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedulePlan.getDefaultInstance() : plan_;
+    public int getPlanCount() {
+      return plan_.size();
+    }
+    /**
+     * <pre>
+     * 具体计划
+     * </pre>
+     *
+     * <code>repeated .apollo.doctor_schedule.PlanInfo plan = 7;</code>
+     */
+    @java.lang.Override
+    public apollo.doctor_schedule.DoctorSchedulingClass.PlanInfo getPlan(int index) {
+      return plan_.get(index);
+    }
+    /**
+     * <pre>
+     * 具体计划
+     * </pre>
+     *
+     * <code>repeated .apollo.doctor_schedule.PlanInfo plan = 7;</code>
+     */
+    @java.lang.Override
+    public apollo.doctor_schedule.DoctorSchedulingClass.PlanInfoOrBuilder getPlanOrBuilder(
+        int index) {
+      return plan_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -26521,11 +26905,26 @@ public final class DoctorSchedulingClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (scheduleBasicInfo_ != null) {
-        output.writeMessage(1, getScheduleBasicInfo());
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctorId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, doctorId_);
       }
-      if (plan_ != null) {
-        output.writeMessage(3, getPlan());
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctorName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, doctorName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(postion_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, postion_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(roomName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, roomName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(registrationTypeCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, registrationTypeCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(registrationTypeName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, registrationTypeName_);
+      }
+      for (int i = 0; i < plan_.size(); i++) {
+        output.writeMessage(7, plan_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -26536,13 +26935,27 @@ public final class DoctorSchedulingClass {
       if (size != -1) return size;
 
       size = 0;
-      if (scheduleBasicInfo_ != null) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, getScheduleBasicInfo());
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctorId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, doctorId_);
       }
-      if (plan_ != null) {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctorName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, doctorName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(postion_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, postion_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(roomName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, roomName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(registrationTypeCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, registrationTypeCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(registrationTypeName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, registrationTypeName_);
+      }
+      for (int i = 0; i < plan_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(3, getPlan());
+          .computeMessageSize(7, plan_.get(i));
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -26559,16 +26972,20 @@ public final class DoctorSchedulingClass {
       }
       apollo.doctor_schedule.DoctorSchedulingClass.AppointmentInfo other = (apollo.doctor_schedule.DoctorSchedulingClass.AppointmentInfo) obj;
 
-      if (hasScheduleBasicInfo() != other.hasScheduleBasicInfo()) return false;
-      if (hasScheduleBasicInfo()) {
-        if (!getScheduleBasicInfo()
-            .equals(other.getScheduleBasicInfo())) return false;
-      }
-      if (hasPlan() != other.hasPlan()) return false;
-      if (hasPlan()) {
-        if (!getPlan()
-            .equals(other.getPlan())) return false;
-      }
+      if (!getDoctorId()
+          .equals(other.getDoctorId())) return false;
+      if (!getDoctorName()
+          .equals(other.getDoctorName())) return false;
+      if (!getPostion()
+          .equals(other.getPostion())) return false;
+      if (!getRoomName()
+          .equals(other.getRoomName())) return false;
+      if (!getRegistrationTypeCode()
+          .equals(other.getRegistrationTypeCode())) return false;
+      if (!getRegistrationTypeName()
+          .equals(other.getRegistrationTypeName())) return false;
+      if (!getPlanList()
+          .equals(other.getPlanList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -26580,13 +26997,21 @@ public final class DoctorSchedulingClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasScheduleBasicInfo()) {
-        hash = (37 * hash) + SCHEDULE_BASIC_INFO_FIELD_NUMBER;
-        hash = (53 * hash) + getScheduleBasicInfo().hashCode();
-      }
-      if (hasPlan()) {
+      hash = (37 * hash) + DOCTOR_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getDoctorId().hashCode();
+      hash = (37 * hash) + DOCTOR_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getDoctorName().hashCode();
+      hash = (37 * hash) + POSTION_FIELD_NUMBER;
+      hash = (53 * hash) + getPostion().hashCode();
+      hash = (37 * hash) + ROOM_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getRoomName().hashCode();
+      hash = (37 * hash) + REGISTRATION_TYPE_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRegistrationTypeCode().hashCode();
+      hash = (37 * hash) + REGISTRATION_TYPE_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getRegistrationTypeName().hashCode();
+      if (getPlanCount() > 0) {
         hash = (37 * hash) + PLAN_FIELD_NUMBER;
-        hash = (53 * hash) + getPlan().hashCode();
+        hash = (53 * hash) + getPlanList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -26719,16 +27144,19 @@ public final class DoctorSchedulingClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        scheduleBasicInfo_ = null;
-        if (scheduleBasicInfoBuilder_ != null) {
-          scheduleBasicInfoBuilder_.dispose();
-          scheduleBasicInfoBuilder_ = null;
+        doctorId_ = "";
+        doctorName_ = "";
+        postion_ = "";
+        roomName_ = "";
+        registrationTypeCode_ = "";
+        registrationTypeName_ = "";
+        if (planBuilder_ == null) {
+          plan_ = java.util.Collections.emptyList();
+        } else {
+          plan_ = null;
+          planBuilder_.clear();
         }
-        plan_ = null;
-        if (planBuilder_ != null) {
-          planBuilder_.dispose();
-          planBuilder_ = null;
-        }
+        bitField0_ = (bitField0_ & ~0x00000040);
         return this;
       }
 
@@ -26755,22 +27183,43 @@ public final class DoctorSchedulingClass {
       @java.lang.Override
       public apollo.doctor_schedule.DoctorSchedulingClass.AppointmentInfo buildPartial() {
         apollo.doctor_schedule.DoctorSchedulingClass.AppointmentInfo result = new apollo.doctor_schedule.DoctorSchedulingClass.AppointmentInfo(this);
+        buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
+      private void buildPartialRepeatedFields(apollo.doctor_schedule.DoctorSchedulingClass.AppointmentInfo result) {
+        if (planBuilder_ == null) {
+          if (((bitField0_ & 0x00000040) != 0)) {
+            plan_ = java.util.Collections.unmodifiableList(plan_);
+            bitField0_ = (bitField0_ & ~0x00000040);
+          }
+          result.plan_ = plan_;
+        } else {
+          result.plan_ = planBuilder_.build();
+        }
+      }
+
       private void buildPartial0(apollo.doctor_schedule.DoctorSchedulingClass.AppointmentInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.scheduleBasicInfo_ = scheduleBasicInfoBuilder_ == null
-              ? scheduleBasicInfo_
-              : scheduleBasicInfoBuilder_.build();
+          result.doctorId_ = doctorId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.plan_ = planBuilder_ == null
-              ? plan_
-              : planBuilder_.build();
+          result.doctorName_ = doctorName_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.postion_ = postion_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.roomName_ = roomName_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.registrationTypeCode_ = registrationTypeCode_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.registrationTypeName_ = registrationTypeName_;
         }
       }
 
@@ -26818,11 +27267,61 @@ public final class DoctorSchedulingClass {
 
       public Builder mergeFrom(apollo.doctor_schedule.DoctorSchedulingClass.AppointmentInfo other) {
         if (other == apollo.doctor_schedule.DoctorSchedulingClass.AppointmentInfo.getDefaultInstance()) return this;
-        if (other.hasScheduleBasicInfo()) {
-          mergeScheduleBasicInfo(other.getScheduleBasicInfo());
+        if (!other.getDoctorId().isEmpty()) {
+          doctorId_ = other.doctorId_;
+          bitField0_ |= 0x00000001;
+          onChanged();
         }
-        if (other.hasPlan()) {
-          mergePlan(other.getPlan());
+        if (!other.getDoctorName().isEmpty()) {
+          doctorName_ = other.doctorName_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getPostion().isEmpty()) {
+          postion_ = other.postion_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (!other.getRoomName().isEmpty()) {
+          roomName_ = other.roomName_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
+        if (!other.getRegistrationTypeCode().isEmpty()) {
+          registrationTypeCode_ = other.registrationTypeCode_;
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
+        if (!other.getRegistrationTypeName().isEmpty()) {
+          registrationTypeName_ = other.registrationTypeName_;
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
+        if (planBuilder_ == null) {
+          if (!other.plan_.isEmpty()) {
+            if (plan_.isEmpty()) {
+              plan_ = other.plan_;
+              bitField0_ = (bitField0_ & ~0x00000040);
+            } else {
+              ensurePlanIsMutable();
+              plan_.addAll(other.plan_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.plan_.isEmpty()) {
+            if (planBuilder_.isEmpty()) {
+              planBuilder_.dispose();
+              planBuilder_ = null;
+              plan_ = other.plan_;
+              bitField0_ = (bitField0_ & ~0x00000040);
+              planBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getPlanFieldBuilder() : null;
+            } else {
+              planBuilder_.addAllMessages(other.plan_);
+            }
+          }
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -26851,19 +27350,48 @@ public final class DoctorSchedulingClass {
                 done = true;
                 break;
               case 10: {
-                input.readMessage(
-                    getScheduleBasicInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
+                doctorId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
-              case 26: {
-                input.readMessage(
-                    getPlanFieldBuilder().getBuilder(),
-                    extensionRegistry);
+              case 18: {
+                doctorName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
+              } // case 18
+              case 26: {
+                postion_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
               } // case 26
+              case 34: {
+                roomName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
+              case 42: {
+                registrationTypeCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 42
+              case 50: {
+                registrationTypeName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 50
+              case 58: {
+                apollo.doctor_schedule.DoctorSchedulingClass.PlanInfo m =
+                    input.readMessage(
+                        apollo.doctor_schedule.DoctorSchedulingClass.PlanInfo.parser(),
+                        extensionRegistry);
+                if (planBuilder_ == null) {
+                  ensurePlanIsMutable();
+                  plan_.add(m);
+                } else {
+                  planBuilder_.addMessage(m);
+                }
+                break;
+              } // case 58
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -26881,188 +27409,582 @@ public final class DoctorSchedulingClass {
       }
       private int bitField0_;
 
-      private apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedule scheduleBasicInfo_;
-      private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedule, apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedule.Builder, apollo.doctor_schedule.DoctorSchedulingClass.DoctorScheduleOrBuilder> scheduleBasicInfoBuilder_;
+      private java.lang.Object doctorId_ = "";
       /**
        * <pre>
-       * 排班基本信息
+       * 医生id
        * </pre>
        *
-       * <code>.apollo.doctor_schedule.DoctorSchedule schedule_basic_info = 1;</code>
-       * @return Whether the scheduleBasicInfo field is set.
+       * <code>string doctor_id = 1;</code>
+       * @return The doctorId.
        */
-      public boolean hasScheduleBasicInfo() {
-        return ((bitField0_ & 0x00000001) != 0);
-      }
-      /**
-       * <pre>
-       * 排班基本信息
-       * </pre>
-       *
-       * <code>.apollo.doctor_schedule.DoctorSchedule schedule_basic_info = 1;</code>
-       * @return The scheduleBasicInfo.
-       */
-      public apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedule getScheduleBasicInfo() {
-        if (scheduleBasicInfoBuilder_ == null) {
-          return scheduleBasicInfo_ == null ? apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedule.getDefaultInstance() : scheduleBasicInfo_;
+      public java.lang.String getDoctorId() {
+        java.lang.Object ref = doctorId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          doctorId_ = s;
+          return s;
         } else {
-          return scheduleBasicInfoBuilder_.getMessage();
+          return (java.lang.String) ref;
         }
       }
       /**
        * <pre>
-       * 排班基本信息
+       * 医生id
        * </pre>
        *
-       * <code>.apollo.doctor_schedule.DoctorSchedule schedule_basic_info = 1;</code>
+       * <code>string doctor_id = 1;</code>
+       * @return The bytes for doctorId.
        */
-      public Builder setScheduleBasicInfo(apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedule value) {
-        if (scheduleBasicInfoBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          scheduleBasicInfo_ = value;
+      public com.google.protobuf.ByteString
+          getDoctorIdBytes() {
+        java.lang.Object ref = doctorId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          doctorId_ = b;
+          return b;
         } else {
-          scheduleBasicInfoBuilder_.setMessage(value);
+          return (com.google.protobuf.ByteString) ref;
         }
+      }
+      /**
+       * <pre>
+       * 医生id
+       * </pre>
+       *
+       * <code>string doctor_id = 1;</code>
+       * @param value The doctorId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDoctorId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        doctorId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 排班基本信息
+       * 医生id
        * </pre>
        *
-       * <code>.apollo.doctor_schedule.DoctorSchedule schedule_basic_info = 1;</code>
+       * <code>string doctor_id = 1;</code>
+       * @return This builder for chaining.
        */
-      public Builder setScheduleBasicInfo(
-          apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedule.Builder builderForValue) {
-        if (scheduleBasicInfoBuilder_ == null) {
-          scheduleBasicInfo_ = builderForValue.build();
-        } else {
-          scheduleBasicInfoBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 排班基本信息
-       * </pre>
-       *
-       * <code>.apollo.doctor_schedule.DoctorSchedule schedule_basic_info = 1;</code>
-       */
-      public Builder mergeScheduleBasicInfo(apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedule value) {
-        if (scheduleBasicInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
-            scheduleBasicInfo_ != null &&
-            scheduleBasicInfo_ != apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedule.getDefaultInstance()) {
-            getScheduleBasicInfoBuilder().mergeFrom(value);
-          } else {
-            scheduleBasicInfo_ = value;
-          }
-        } else {
-          scheduleBasicInfoBuilder_.mergeFrom(value);
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 排班基本信息
-       * </pre>
-       *
-       * <code>.apollo.doctor_schedule.DoctorSchedule schedule_basic_info = 1;</code>
-       */
-      public Builder clearScheduleBasicInfo() {
+      public Builder clearDoctorId() {
+        doctorId_ = getDefaultInstance().getDoctorId();
         bitField0_ = (bitField0_ & ~0x00000001);
-        scheduleBasicInfo_ = null;
-        if (scheduleBasicInfoBuilder_ != null) {
-          scheduleBasicInfoBuilder_.dispose();
-          scheduleBasicInfoBuilder_ = null;
-        }
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 排班基本信息
+       * 医生id
        * </pre>
        *
-       * <code>.apollo.doctor_schedule.DoctorSchedule schedule_basic_info = 1;</code>
+       * <code>string doctor_id = 1;</code>
+       * @param value The bytes for doctorId to set.
+       * @return This builder for chaining.
        */
-      public apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedule.Builder getScheduleBasicInfoBuilder() {
+      public Builder setDoctorIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        doctorId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
-        return getScheduleBasicInfoFieldBuilder().getBuilder();
-      }
-      /**
-       * <pre>
-       * 排班基本信息
-       * </pre>
-       *
-       * <code>.apollo.doctor_schedule.DoctorSchedule schedule_basic_info = 1;</code>
-       */
-      public apollo.doctor_schedule.DoctorSchedulingClass.DoctorScheduleOrBuilder getScheduleBasicInfoOrBuilder() {
-        if (scheduleBasicInfoBuilder_ != null) {
-          return scheduleBasicInfoBuilder_.getMessageOrBuilder();
-        } else {
-          return scheduleBasicInfo_ == null ?
-              apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedule.getDefaultInstance() : scheduleBasicInfo_;
-        }
-      }
-      /**
-       * <pre>
-       * 排班基本信息
-       * </pre>
-       *
-       * <code>.apollo.doctor_schedule.DoctorSchedule schedule_basic_info = 1;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedule, apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedule.Builder, apollo.doctor_schedule.DoctorSchedulingClass.DoctorScheduleOrBuilder> 
-          getScheduleBasicInfoFieldBuilder() {
-        if (scheduleBasicInfoBuilder_ == null) {
-          scheduleBasicInfoBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-              apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedule, apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedule.Builder, apollo.doctor_schedule.DoctorSchedulingClass.DoctorScheduleOrBuilder>(
-                  getScheduleBasicInfo(),
-                  getParentForChildren(),
-                  isClean());
-          scheduleBasicInfo_ = null;
-        }
-        return scheduleBasicInfoBuilder_;
+        return this;
       }
 
-      private apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedulePlan plan_;
-      private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedulePlan, apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedulePlan.Builder, apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedulePlanOrBuilder> planBuilder_;
+      private java.lang.Object doctorName_ = "";
       /**
        * <pre>
-       * 具体计划
+       * 医生姓名
        * </pre>
        *
-       * <code>.apollo.doctor_schedule.DoctorSchedulePlan plan = 3;</code>
-       * @return Whether the plan field is set.
+       * <code>string doctor_name = 2;</code>
+       * @return The doctorName.
        */
-      public boolean hasPlan() {
-        return ((bitField0_ & 0x00000002) != 0);
+      public java.lang.String getDoctorName() {
+        java.lang.Object ref = doctorName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          doctorName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
+       * 医生姓名
+       * </pre>
+       *
+       * <code>string doctor_name = 2;</code>
+       * @return The bytes for doctorName.
+       */
+      public com.google.protobuf.ByteString
+          getDoctorNameBytes() {
+        java.lang.Object ref = doctorName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          doctorName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 医生姓名
+       * </pre>
+       *
+       * <code>string doctor_name = 2;</code>
+       * @param value The doctorName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDoctorName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        doctorName_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 医生姓名
+       * </pre>
+       *
+       * <code>string doctor_name = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDoctorName() {
+        doctorName_ = getDefaultInstance().getDoctorName();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 医生姓名
+       * </pre>
+       *
+       * <code>string doctor_name = 2;</code>
+       * @param value The bytes for doctorName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDoctorNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        doctorName_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object postion_ = "";
+      /**
+       * <pre>
+       * 职务
+       * </pre>
+       *
+       * <code>string postion = 3;</code>
+       * @return The postion.
+       */
+      public java.lang.String getPostion() {
+        java.lang.Object ref = postion_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          postion_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 职务
+       * </pre>
+       *
+       * <code>string postion = 3;</code>
+       * @return The bytes for postion.
+       */
+      public com.google.protobuf.ByteString
+          getPostionBytes() {
+        java.lang.Object ref = postion_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          postion_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 职务
+       * </pre>
+       *
+       * <code>string postion = 3;</code>
+       * @param value The postion to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPostion(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        postion_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 职务
+       * </pre>
+       *
+       * <code>string postion = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPostion() {
+        postion_ = getDefaultInstance().getPostion();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 职务
+       * </pre>
+       *
+       * <code>string postion = 3;</code>
+       * @param value The bytes for postion to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPostionBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        postion_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object roomName_ = "";
+      /**
+       * <pre>
+       * 诊室名称
+       * </pre>
+       *
+       * <code>string room_name = 4;</code>
+       * @return The roomName.
+       */
+      public java.lang.String getRoomName() {
+        java.lang.Object ref = roomName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          roomName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 诊室名称
+       * </pre>
+       *
+       * <code>string room_name = 4;</code>
+       * @return The bytes for roomName.
+       */
+      public com.google.protobuf.ByteString
+          getRoomNameBytes() {
+        java.lang.Object ref = roomName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          roomName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 诊室名称
+       * </pre>
+       *
+       * <code>string room_name = 4;</code>
+       * @param value The roomName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRoomName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        roomName_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 诊室名称
+       * </pre>
+       *
+       * <code>string room_name = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRoomName() {
+        roomName_ = getDefaultInstance().getRoomName();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 诊室名称
+       * </pre>
+       *
+       * <code>string room_name = 4;</code>
+       * @param value The bytes for roomName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRoomNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        roomName_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object registrationTypeCode_ = "";
+      /**
+       * <pre>
+       * 挂号类型编码
+       * </pre>
+       *
+       * <code>string registration_type_code = 5;</code>
+       * @return The registrationTypeCode.
+       */
+      public java.lang.String getRegistrationTypeCode() {
+        java.lang.Object ref = registrationTypeCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          registrationTypeCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 挂号类型编码
+       * </pre>
+       *
+       * <code>string registration_type_code = 5;</code>
+       * @return The bytes for registrationTypeCode.
+       */
+      public com.google.protobuf.ByteString
+          getRegistrationTypeCodeBytes() {
+        java.lang.Object ref = registrationTypeCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          registrationTypeCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 挂号类型编码
+       * </pre>
+       *
+       * <code>string registration_type_code = 5;</code>
+       * @param value The registrationTypeCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRegistrationTypeCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        registrationTypeCode_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 挂号类型编码
+       * </pre>
+       *
+       * <code>string registration_type_code = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRegistrationTypeCode() {
+        registrationTypeCode_ = getDefaultInstance().getRegistrationTypeCode();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 挂号类型编码
+       * </pre>
+       *
+       * <code>string registration_type_code = 5;</code>
+       * @param value The bytes for registrationTypeCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRegistrationTypeCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        registrationTypeCode_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object registrationTypeName_ = "";
+      /**
+       * <pre>
+       * 挂号类型名称
+       * </pre>
+       *
+       * <code>string registration_type_name = 6;</code>
+       * @return The registrationTypeName.
+       */
+      public java.lang.String getRegistrationTypeName() {
+        java.lang.Object ref = registrationTypeName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          registrationTypeName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 挂号类型名称
+       * </pre>
+       *
+       * <code>string registration_type_name = 6;</code>
+       * @return The bytes for registrationTypeName.
+       */
+      public com.google.protobuf.ByteString
+          getRegistrationTypeNameBytes() {
+        java.lang.Object ref = registrationTypeName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          registrationTypeName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 挂号类型名称
+       * </pre>
+       *
+       * <code>string registration_type_name = 6;</code>
+       * @param value The registrationTypeName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRegistrationTypeName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        registrationTypeName_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 挂号类型名称
+       * </pre>
+       *
+       * <code>string registration_type_name = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRegistrationTypeName() {
+        registrationTypeName_ = getDefaultInstance().getRegistrationTypeName();
+        bitField0_ = (bitField0_ & ~0x00000020);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 挂号类型名称
+       * </pre>
+       *
+       * <code>string registration_type_name = 6;</code>
+       * @param value The bytes for registrationTypeName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRegistrationTypeNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        registrationTypeName_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+
+      private java.util.List<apollo.doctor_schedule.DoctorSchedulingClass.PlanInfo> plan_ =
+        java.util.Collections.emptyList();
+      private void ensurePlanIsMutable() {
+        if (!((bitField0_ & 0x00000040) != 0)) {
+          plan_ = new java.util.ArrayList<apollo.doctor_schedule.DoctorSchedulingClass.PlanInfo>(plan_);
+          bitField0_ |= 0x00000040;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.doctor_schedule.DoctorSchedulingClass.PlanInfo, apollo.doctor_schedule.DoctorSchedulingClass.PlanInfo.Builder, apollo.doctor_schedule.DoctorSchedulingClass.PlanInfoOrBuilder> planBuilder_;
+
+      /**
+       * <pre>
        * 具体计划
        * </pre>
        *
-       * <code>.apollo.doctor_schedule.DoctorSchedulePlan plan = 3;</code>
-       * @return The plan.
+       * <code>repeated .apollo.doctor_schedule.PlanInfo plan = 7;</code>
        */
-      public apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedulePlan getPlan() {
+      public java.util.List<apollo.doctor_schedule.DoctorSchedulingClass.PlanInfo> getPlanList() {
         if (planBuilder_ == null) {
-          return plan_ == null ? apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedulePlan.getDefaultInstance() : plan_;
+          return java.util.Collections.unmodifiableList(plan_);
         } else {
-          return planBuilder_.getMessage();
+          return planBuilder_.getMessageList();
         }
       }
       /**
@@ -27070,19 +27992,48 @@ public final class DoctorSchedulingClass {
        * 具体计划
        * </pre>
        *
-       * <code>.apollo.doctor_schedule.DoctorSchedulePlan plan = 3;</code>
+       * <code>repeated .apollo.doctor_schedule.PlanInfo plan = 7;</code>
        */
-      public Builder setPlan(apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedulePlan value) {
+      public int getPlanCount() {
+        if (planBuilder_ == null) {
+          return plan_.size();
+        } else {
+          return planBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       * 具体计划
+       * </pre>
+       *
+       * <code>repeated .apollo.doctor_schedule.PlanInfo plan = 7;</code>
+       */
+      public apollo.doctor_schedule.DoctorSchedulingClass.PlanInfo getPlan(int index) {
+        if (planBuilder_ == null) {
+          return plan_.get(index);
+        } else {
+          return planBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 具体计划
+       * </pre>
+       *
+       * <code>repeated .apollo.doctor_schedule.PlanInfo plan = 7;</code>
+       */
+      public Builder setPlan(
+          int index, apollo.doctor_schedule.DoctorSchedulingClass.PlanInfo value) {
         if (planBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          plan_ = value;
+          ensurePlanIsMutable();
+          plan_.set(index, value);
+          onChanged();
         } else {
-          planBuilder_.setMessage(value);
+          planBuilder_.setMessage(index, value);
         }
-        bitField0_ |= 0x00000002;
-        onChanged();
         return this;
       }
       /**
@@ -27090,17 +28041,17 @@ public final class DoctorSchedulingClass {
        * 具体计划
        * </pre>
        *
-       * <code>.apollo.doctor_schedule.DoctorSchedulePlan plan = 3;</code>
+       * <code>repeated .apollo.doctor_schedule.PlanInfo plan = 7;</code>
        */
       public Builder setPlan(
-          apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedulePlan.Builder builderForValue) {
+          int index, apollo.doctor_schedule.DoctorSchedulingClass.PlanInfo.Builder builderForValue) {
         if (planBuilder_ == null) {
-          plan_ = builderForValue.build();
+          ensurePlanIsMutable();
+          plan_.set(index, builderForValue.build());
+          onChanged();
         } else {
-          planBuilder_.setMessage(builderForValue.build());
+          planBuilder_.setMessage(index, builderForValue.build());
         }
-        bitField0_ |= 0x00000002;
-        onChanged();
         return this;
       }
       /**
@@ -27108,22 +28059,19 @@ public final class DoctorSchedulingClass {
        * 具体计划
        * </pre>
        *
-       * <code>.apollo.doctor_schedule.DoctorSchedulePlan plan = 3;</code>
+       * <code>repeated .apollo.doctor_schedule.PlanInfo plan = 7;</code>
        */
-      public Builder mergePlan(apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedulePlan value) {
+      public Builder addPlan(apollo.doctor_schedule.DoctorSchedulingClass.PlanInfo value) {
         if (planBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
-            plan_ != null &&
-            plan_ != apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedulePlan.getDefaultInstance()) {
-            getPlanBuilder().mergeFrom(value);
-          } else {
-            plan_ = value;
+          if (value == null) {
+            throw new NullPointerException();
           }
+          ensurePlanIsMutable();
+          plan_.add(value);
+          onChanged();
         } else {
-          planBuilder_.mergeFrom(value);
+          planBuilder_.addMessage(value);
         }
-        bitField0_ |= 0x00000002;
-        onChanged();
         return this;
       }
       /**
@@ -27131,16 +28079,92 @@ public final class DoctorSchedulingClass {
        * 具体计划
        * </pre>
        *
-       * <code>.apollo.doctor_schedule.DoctorSchedulePlan plan = 3;</code>
+       * <code>repeated .apollo.doctor_schedule.PlanInfo plan = 7;</code>
+       */
+      public Builder addPlan(
+          int index, apollo.doctor_schedule.DoctorSchedulingClass.PlanInfo value) {
+        if (planBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensurePlanIsMutable();
+          plan_.add(index, value);
+          onChanged();
+        } else {
+          planBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 具体计划
+       * </pre>
+       *
+       * <code>repeated .apollo.doctor_schedule.PlanInfo plan = 7;</code>
+       */
+      public Builder addPlan(
+          apollo.doctor_schedule.DoctorSchedulingClass.PlanInfo.Builder builderForValue) {
+        if (planBuilder_ == null) {
+          ensurePlanIsMutable();
+          plan_.add(builderForValue.build());
+          onChanged();
+        } else {
+          planBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 具体计划
+       * </pre>
+       *
+       * <code>repeated .apollo.doctor_schedule.PlanInfo plan = 7;</code>
+       */
+      public Builder addPlan(
+          int index, apollo.doctor_schedule.DoctorSchedulingClass.PlanInfo.Builder builderForValue) {
+        if (planBuilder_ == null) {
+          ensurePlanIsMutable();
+          plan_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          planBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 具体计划
+       * </pre>
+       *
+       * <code>repeated .apollo.doctor_schedule.PlanInfo plan = 7;</code>
+       */
+      public Builder addAllPlan(
+          java.lang.Iterable<? extends apollo.doctor_schedule.DoctorSchedulingClass.PlanInfo> values) {
+        if (planBuilder_ == null) {
+          ensurePlanIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, plan_);
+          onChanged();
+        } else {
+          planBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 具体计划
+       * </pre>
+       *
+       * <code>repeated .apollo.doctor_schedule.PlanInfo plan = 7;</code>
        */
       public Builder clearPlan() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        plan_ = null;
-        if (planBuilder_ != null) {
-          planBuilder_.dispose();
-          planBuilder_ = null;
+        if (planBuilder_ == null) {
+          plan_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000040);
+          onChanged();
+        } else {
+          planBuilder_.clear();
         }
-        onChanged();
         return this;
       }
       /**
@@ -27148,26 +28172,41 @@ public final class DoctorSchedulingClass {
        * 具体计划
        * </pre>
        *
-       * <code>.apollo.doctor_schedule.DoctorSchedulePlan plan = 3;</code>
+       * <code>repeated .apollo.doctor_schedule.PlanInfo plan = 7;</code>
        */
-      public apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedulePlan.Builder getPlanBuilder() {
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return getPlanFieldBuilder().getBuilder();
+      public Builder removePlan(int index) {
+        if (planBuilder_ == null) {
+          ensurePlanIsMutable();
+          plan_.remove(index);
+          onChanged();
+        } else {
+          planBuilder_.remove(index);
+        }
+        return this;
       }
       /**
        * <pre>
        * 具体计划
        * </pre>
        *
-       * <code>.apollo.doctor_schedule.DoctorSchedulePlan plan = 3;</code>
+       * <code>repeated .apollo.doctor_schedule.PlanInfo plan = 7;</code>
        */
-      public apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedulePlanOrBuilder getPlanOrBuilder() {
-        if (planBuilder_ != null) {
-          return planBuilder_.getMessageOrBuilder();
-        } else {
-          return plan_ == null ?
-              apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedulePlan.getDefaultInstance() : plan_;
+      public apollo.doctor_schedule.DoctorSchedulingClass.PlanInfo.Builder getPlanBuilder(
+          int index) {
+        return getPlanFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 具体计划
+       * </pre>
+       *
+       * <code>repeated .apollo.doctor_schedule.PlanInfo plan = 7;</code>
+       */
+      public apollo.doctor_schedule.DoctorSchedulingClass.PlanInfoOrBuilder getPlanOrBuilder(
+          int index) {
+        if (planBuilder_ == null) {
+          return plan_.get(index);  } else {
+          return planBuilder_.getMessageOrBuilder(index);
         }
       }
       /**
@@ -27175,15 +28214,58 @@ public final class DoctorSchedulingClass {
        * 具体计划
        * </pre>
        *
-       * <code>.apollo.doctor_schedule.DoctorSchedulePlan plan = 3;</code>
+       * <code>repeated .apollo.doctor_schedule.PlanInfo plan = 7;</code>
        */
-      private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedulePlan, apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedulePlan.Builder, apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedulePlanOrBuilder> 
+      public java.util.List<? extends apollo.doctor_schedule.DoctorSchedulingClass.PlanInfoOrBuilder> 
+           getPlanOrBuilderList() {
+        if (planBuilder_ != null) {
+          return planBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(plan_);
+        }
+      }
+      /**
+       * <pre>
+       * 具体计划
+       * </pre>
+       *
+       * <code>repeated .apollo.doctor_schedule.PlanInfo plan = 7;</code>
+       */
+      public apollo.doctor_schedule.DoctorSchedulingClass.PlanInfo.Builder addPlanBuilder() {
+        return getPlanFieldBuilder().addBuilder(
+            apollo.doctor_schedule.DoctorSchedulingClass.PlanInfo.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 具体计划
+       * </pre>
+       *
+       * <code>repeated .apollo.doctor_schedule.PlanInfo plan = 7;</code>
+       */
+      public apollo.doctor_schedule.DoctorSchedulingClass.PlanInfo.Builder addPlanBuilder(
+          int index) {
+        return getPlanFieldBuilder().addBuilder(
+            index, apollo.doctor_schedule.DoctorSchedulingClass.PlanInfo.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 具体计划
+       * </pre>
+       *
+       * <code>repeated .apollo.doctor_schedule.PlanInfo plan = 7;</code>
+       */
+      public java.util.List<apollo.doctor_schedule.DoctorSchedulingClass.PlanInfo.Builder> 
+           getPlanBuilderList() {
+        return getPlanFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.doctor_schedule.DoctorSchedulingClass.PlanInfo, apollo.doctor_schedule.DoctorSchedulingClass.PlanInfo.Builder, apollo.doctor_schedule.DoctorSchedulingClass.PlanInfoOrBuilder> 
           getPlanFieldBuilder() {
         if (planBuilder_ == null) {
-          planBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-              apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedulePlan, apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedulePlan.Builder, apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedulePlanOrBuilder>(
-                  getPlan(),
+          planBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.doctor_schedule.DoctorSchedulingClass.PlanInfo, apollo.doctor_schedule.DoctorSchedulingClass.PlanInfo.Builder, apollo.doctor_schedule.DoctorSchedulingClass.PlanInfoOrBuilder>(
+                  plan_,
+                  ((bitField0_ & 0x00000040) != 0),
                   getParentForChildren(),
                   isClean());
           plan_ = null;
@@ -28386,32 +29468,33 @@ public final class DoctorSchedulingClass {
       "\027\n\017department_name\030\003 \001(\t\022\023\n\013doctor_name\030" +
       "\004 \001(\t\"M\n\023AppointmentResponse\0226\n\005items\030\001 " +
       "\003(\0132\'.apollo.doctor_schedule.Appointment" +
-      "Info\"\220\001\n\017AppointmentInfo\022C\n\023schedule_bas" +
-      "ic_info\030\001 \001(\0132&.apollo.doctor_schedule.D" +
-      "octorSchedule\0228\n\004plan\030\003 \001(\0132*.apollo.doc" +
-      "tor_schedule.DoctorSchedulePlan\"^\n\010PlanI" +
-      "nfo\022\022\n\nstart_time\030\001 \001(\t\022\020\n\010end_time\030\002 \001(" +
-      "\t\022\r\n\005total\030\003 \001(\003\022\035\n\025stop_diagnosis_statu" +
-      "s\030\004 \001(\0102\201\005\n\025DoctorScheduleService\022n\n\004Lis" +
-      "t\022#.apollo.doctor_schedule.ListRequest\032$" +
-      ".apollo.doctor_schedule.ListResponse\"\033\202\323" +
-      "\344\223\002\025\022\023/v1/doctor_schedule\022g\n\006Create\022%.ap" +
-      "ollo.doctor_schedule.CreateRequest\032\026.goo" +
-      "gle.protobuf.Empty\"\036\202\323\344\223\002\030\"\023/v1/doctor_s" +
-      "chedule:\001*\022g\n\006Update\022%.apollo.doctor_sch" +
-      "edule.UpdateRequest\032\026.google.protobuf.Em" +
-      "pty\"\036\202\323\344\223\002\030\032\023/v1/doctor_schedule:\001*\022\223\001\n\r" +
-      "DashboardList\022,.apollo.doctor_schedule.D" +
-      "ashboardListRequest\032-.apollo.doctor_sche" +
-      "dule.DashboardListResponse\"%\202\323\344\223\002\037\022\035/v1/" +
-      "doctor_schedule/dashboard\022\217\001\n\013Appointmen" +
-      "t\022*.apollo.doctor_schedule.AppointmentRe" +
-      "quest\032+.apollo.doctor_schedule.Appointme" +
-      "ntResponse\"\'\202\323\344\223\002!\022\037/v1/doctor_schedule/" +
-      "appointmentBi\n\026apollo.doctor_scheduleB\025D" +
-      "octorSchedulingClassZ8gitlab.yzygs.com/p" +
-      "hysician/idl/go/apollo/doctor_scheduleb\006" +
-      "proto3"
+      "Info\"\315\001\n\017AppointmentInfo\022\021\n\tdoctor_id\030\001 " +
+      "\001(\t\022\023\n\013doctor_name\030\002 \001(\t\022\017\n\007postion\030\003 \001(" +
+      "\t\022\021\n\troom_name\030\004 \001(\t\022\036\n\026registration_typ" +
+      "e_code\030\005 \001(\t\022\036\n\026registration_type_name\030\006" +
+      " \001(\t\022.\n\004plan\030\007 \003(\0132 .apollo.doctor_sched" +
+      "ule.PlanInfo\"^\n\010PlanInfo\022\022\n\nstart_time\030\001" +
+      " \001(\t\022\020\n\010end_time\030\002 \001(\t\022\r\n\005total\030\003 \001(\003\022\035\n" +
+      "\025stop_diagnosis_status\030\004 \001(\0102\201\005\n\025DoctorS" +
+      "cheduleService\022n\n\004List\022#.apollo.doctor_s" +
+      "chedule.ListRequest\032$.apollo.doctor_sche" +
+      "dule.ListResponse\"\033\202\323\344\223\002\025\022\023/v1/doctor_sc" +
+      "hedule\022g\n\006Create\022%.apollo.doctor_schedul" +
+      "e.CreateRequest\032\026.google.protobuf.Empty\"" +
+      "\036\202\323\344\223\002\030\"\023/v1/doctor_schedule:\001*\022g\n\006Updat" +
+      "e\022%.apollo.doctor_schedule.UpdateRequest" +
+      "\032\026.google.protobuf.Empty\"\036\202\323\344\223\002\030\032\023/v1/do" +
+      "ctor_schedule:\001*\022\223\001\n\rDashboardList\022,.apo" +
+      "llo.doctor_schedule.DashboardListRequest" +
+      "\032-.apollo.doctor_schedule.DashboardListR" +
+      "esponse\"%\202\323\344\223\002\037\022\035/v1/doctor_schedule/das" +
+      "hboard\022\217\001\n\013Appointment\022*.apollo.doctor_s" +
+      "chedule.AppointmentRequest\032+.apollo.doct" +
+      "or_schedule.AppointmentResponse\"\'\202\323\344\223\002!\022" +
+      "\037/v1/doctor_schedule/appointmentBi\n\026apol" +
+      "lo.doctor_scheduleB\025DoctorSchedulingClas" +
+      "sZ8gitlab.yzygs.com/physician/idl/go/apo" +
+      "llo/doctor_scheduleb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -28520,7 +29603,7 @@ public final class DoctorSchedulingClass {
     internal_static_apollo_doctor_schedule_AppointmentInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_doctor_schedule_AppointmentInfo_descriptor,
-        new java.lang.String[] { "ScheduleBasicInfo", "Plan", });
+        new java.lang.String[] { "DoctorId", "DoctorName", "Postion", "RoomName", "RegistrationTypeCode", "RegistrationTypeName", "Plan", });
     internal_static_apollo_doctor_schedule_PlanInfo_descriptor =
       getDescriptor().getMessageTypes().get(17);
     internal_static_apollo_doctor_schedule_PlanInfo_fieldAccessorTable = new

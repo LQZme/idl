@@ -22844,13 +22844,37 @@
 		},
 		"doctor_scheduleAppointmentInfo": {
 			"properties": {
-				"plan": {
-					"$ref": "#/definitions/doctor_scheduleDoctorSchedulePlan",
-					"title": "具体计划"
+				"doctor_id": {
+					"title": "医生id",
+					"type": "string"
 				},
-				"schedule_basic_info": {
-					"$ref": "#/definitions/doctor_scheduleDoctorSchedule",
-					"title": "排班基本信息"
+				"doctor_name": {
+					"title": "医生姓名",
+					"type": "string"
+				},
+				"plan": {
+					"items": {
+						"$ref": "#/definitions/doctor_schedulePlanInfo",
+						"type": "object"
+					},
+					"title": "具体计划",
+					"type": "array"
+				},
+				"postion": {
+					"title": "职务",
+					"type": "string"
+				},
+				"registration_type_code": {
+					"title": "挂号类型编码",
+					"type": "string"
+				},
+				"registration_type_name": {
+					"title": "挂号类型名称",
+					"type": "string"
+				},
+				"room_name": {
+					"title": "诊室名称",
+					"type": "string"
 				}
 			},
 			"type": "object"

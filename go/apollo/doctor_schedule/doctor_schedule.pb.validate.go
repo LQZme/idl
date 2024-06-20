@@ -2176,62 +2176,50 @@ func (m *AppointmentInfo) validate(all bool) error {
 
 	var errors []error
 
-	if all {
-		switch v := interface{}(m.GetScheduleBasicInfo()).(type) {
-		case interface{ ValidateAll() error }:
-			if err := v.ValidateAll(); err != nil {
-				errors = append(errors, AppointmentInfoValidationError{
-					field:  "ScheduleBasicInfo",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
-			}
-		case interface{ Validate() error }:
-			if err := v.Validate(); err != nil {
-				errors = append(errors, AppointmentInfoValidationError{
-					field:  "ScheduleBasicInfo",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
-			}
-		}
-	} else if v, ok := interface{}(m.GetScheduleBasicInfo()).(interface{ Validate() error }); ok {
-		if err := v.Validate(); err != nil {
-			return AppointmentInfoValidationError{
-				field:  "ScheduleBasicInfo",
-				reason: "embedded message failed validation",
-				cause:  err,
-			}
-		}
-	}
+	// no validation rules for DoctorId
 
-	if all {
-		switch v := interface{}(m.GetPlan()).(type) {
-		case interface{ ValidateAll() error }:
-			if err := v.ValidateAll(); err != nil {
-				errors = append(errors, AppointmentInfoValidationError{
-					field:  "Plan",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
+	// no validation rules for DoctorName
+
+	// no validation rules for Postion
+
+	// no validation rules for RoomName
+
+	// no validation rules for RegistrationTypeCode
+
+	// no validation rules for RegistrationTypeName
+
+	for idx, item := range m.GetPlan() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, AppointmentInfoValidationError{
+						field:  fmt.Sprintf("Plan[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, AppointmentInfoValidationError{
+						field:  fmt.Sprintf("Plan[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
 			}
-		case interface{ Validate() error }:
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
-				errors = append(errors, AppointmentInfoValidationError{
-					field:  "Plan",
+				return AppointmentInfoValidationError{
+					field:  fmt.Sprintf("Plan[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
-				})
+				}
 			}
 		}
-	} else if v, ok := interface{}(m.GetPlan()).(interface{ Validate() error }); ok {
-		if err := v.Validate(); err != nil {
-			return AppointmentInfoValidationError{
-				field:  "Plan",
-				reason: "embedded message failed validation",
-				cause:  err,
-			}
-		}
+
 	}
 
 	if len(errors) > 0 {

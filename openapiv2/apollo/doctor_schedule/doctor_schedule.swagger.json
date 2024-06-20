@@ -244,12 +244,36 @@
     "doctor_scheduleAppointmentInfo": {
       "type": "object",
       "properties": {
-        "schedule_basic_info": {
-          "$ref": "#/definitions/doctor_scheduleDoctorSchedule",
-          "title": "排班基本信息"
+        "doctor_id": {
+          "type": "string",
+          "title": "医生id"
+        },
+        "doctor_name": {
+          "type": "string",
+          "title": "医生姓名"
+        },
+        "postion": {
+          "type": "string",
+          "title": "职务"
+        },
+        "room_name": {
+          "type": "string",
+          "title": "诊室名称"
+        },
+        "registration_type_code": {
+          "type": "string",
+          "title": "挂号类型编码"
+        },
+        "registration_type_name": {
+          "type": "string",
+          "title": "挂号类型名称"
         },
         "plan": {
-          "$ref": "#/definitions/doctor_scheduleDoctorSchedulePlan",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/doctor_schedulePlanInfo"
+          },
           "title": "具体计划"
         }
       }
