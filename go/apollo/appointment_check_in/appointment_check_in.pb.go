@@ -269,7 +269,7 @@ type AppointmentCheckIn struct {
 	DeptId            string  `protobuf:"bytes,27,opt,name=dept_id,json=deptId,proto3" json:"dept_id,omitempty"`                                    // 就诊科室id
 	DeptName          string  `protobuf:"bytes,7,opt,name=dept_name,json=deptName,proto3" json:"dept_name,omitempty"`                               // 就诊科室名称
 	DoctorCode        string  `protobuf:"bytes,28,opt,name=doctor_code,json=doctorCode,proto3" json:"doctor_code,omitempty"`                        // 医生code
-	DoctorName        string  `protobuf:"bytes,8,opt,name=doctor_name,json=doctorName,proto3" json:"doctor_name,omitempty"`                         // 医生
+	DoctorName        string  `protobuf:"bytes,8,opt,name=doctor_name,json=doctorName,proto3" json:"doctor_name,omitempty"`                         // 医生名称
 	ServiceItem       string  `protobuf:"bytes,9,opt,name=service_item,json=serviceItem,proto3" json:"service_item,omitempty"`                      // 服务项目
 	Price             float32 `protobuf:"fixed32,10,opt,name=price,proto3" json:"price,omitempty"`                                                  // 价格
 	AppointmentStatus int64   `protobuf:"varint,12,opt,name=appointment_status,json=appointmentStatus,proto3" json:"appointment_status,omitempty"`  // 预约状态：1已预约 2已签到 -1已取消

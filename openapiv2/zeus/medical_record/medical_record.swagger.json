@@ -127,7 +127,7 @@
             "in": "body",
             "required": true,
             "schema": {
-              "$ref": "#/definitions/zeusmedical_recordCreateMedicalRecordRequest"
+              "$ref": "#/definitions/apollomedical_recordCreateMedicalRecordRequest"
             }
           }
         ],
@@ -263,6 +263,84 @@
     }
   },
   "definitions": {
+    "apollomedical_recordCreateMedicalRecordRequest": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "名字"
+        },
+        "gender": {
+          "type": "string",
+          "format": "int64",
+          "title": "性别, 1男 2女"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "生日"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        },
+        "doctor_code": {
+          "type": "string",
+          "title": "医生code"
+        },
+        "doctor": {
+          "type": "string",
+          "title": "医生"
+        },
+        "patient_id": {
+          "type": "string",
+          "title": "患者id"
+        },
+        "outpatient_id": {
+          "type": "string",
+          "title": "门诊号"
+        },
+        "inpatient_id": {
+          "type": "string",
+          "title": "住院ID"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "mechanism_name": {
+          "type": "string",
+          "title": "机构名称"
+        },
+        "ward": {
+          "type": "string",
+          "title": "病区"
+        },
+        "hospital_bed": {
+          "type": "string",
+          "title": "病床号"
+        },
+        "western_medicine_diagnosis": {
+          "type": "string",
+          "title": "西医诊断"
+        },
+        "chinese_medicine_diagnosis": {
+          "type": "string",
+          "title": "中医诊断"
+        },
+        "department": {
+          "type": "string",
+          "title": "科室"
+        },
+        "dept_id": {
+          "type": "string",
+          "title": "科室id"
+        },
+        "dept_name": {
+          "type": "string",
+          "title": "科室名称"
+        }
+      }
+    },
     "apolloprescriptionCreateUpdateResponse": {
       "type": "object",
       "properties": {
@@ -1212,59 +1290,6 @@
         }
       },
       "title": "项目材料表"
-    },
-    "zeusmedical_recordCreateMedicalRecordRequest": {
-      "type": "object",
-      "properties": {
-        "name": {
-          "type": "string",
-          "title": "名字"
-        },
-        "gender": {
-          "type": "string",
-          "format": "int64",
-          "title": "性别, 1男 2女"
-        },
-        "birthday": {
-          "type": "string",
-          "title": "生日"
-        },
-        "phone": {
-          "type": "string",
-          "title": "手机号"
-        },
-        "doctor": {
-          "type": "string",
-          "title": "医生"
-        },
-        "patient_id": {
-          "type": "string"
-        },
-        "outpatient_id": {
-          "type": "string",
-          "title": "门诊ID"
-        },
-        "inpatient_id": {
-          "type": "string",
-          "title": "住院ID"
-        },
-        "id_card": {
-          "type": "string",
-          "title": "身份证号"
-        },
-        "ward": {
-          "type": "string",
-          "title": "病区"
-        },
-        "hospital_bed": {
-          "type": "string",
-          "title": "病床号"
-        },
-        "department": {
-          "type": "string",
-          "title": "科室"
-        }
-      }
     }
   }
 }

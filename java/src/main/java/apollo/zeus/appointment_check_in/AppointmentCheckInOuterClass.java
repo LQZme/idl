@@ -3988,7 +3988,7 @@ public final class AppointmentCheckInOuterClass {
 
     /**
      * <pre>
-     * 医生
+     * 医生名称
      * </pre>
      *
      * <code>string doctor_name = 8;</code>
@@ -3997,7 +3997,7 @@ public final class AppointmentCheckInOuterClass {
     java.lang.String getDoctorName();
     /**
      * <pre>
-     * 医生
+     * 医生名称
      * </pre>
      *
      * <code>string doctor_name = 8;</code>
@@ -4763,7 +4763,7 @@ public final class AppointmentCheckInOuterClass {
     private volatile java.lang.Object doctorName_ = "";
     /**
      * <pre>
-     * 医生
+     * 医生名称
      * </pre>
      *
      * <code>string doctor_name = 8;</code>
@@ -4784,7 +4784,7 @@ public final class AppointmentCheckInOuterClass {
     }
     /**
      * <pre>
-     * 医生
+     * 医生名称
      * </pre>
      *
      * <code>string doctor_name = 8;</code>
@@ -7286,7 +7286,7 @@ public final class AppointmentCheckInOuterClass {
       private java.lang.Object doctorName_ = "";
       /**
        * <pre>
-       * 医生
+       * 医生名称
        * </pre>
        *
        * <code>string doctor_name = 8;</code>
@@ -7306,7 +7306,7 @@ public final class AppointmentCheckInOuterClass {
       }
       /**
        * <pre>
-       * 医生
+       * 医生名称
        * </pre>
        *
        * <code>string doctor_name = 8;</code>
@@ -7327,7 +7327,7 @@ public final class AppointmentCheckInOuterClass {
       }
       /**
        * <pre>
-       * 医生
+       * 医生名称
        * </pre>
        *
        * <code>string doctor_name = 8;</code>
@@ -7344,7 +7344,7 @@ public final class AppointmentCheckInOuterClass {
       }
       /**
        * <pre>
-       * 医生
+       * 医生名称
        * </pre>
        *
        * <code>string doctor_name = 8;</code>
@@ -7358,7 +7358,7 @@ public final class AppointmentCheckInOuterClass {
       }
       /**
        * <pre>
-       * 医生
+       * 医生名称
        * </pre>
        *
        * <code>string doctor_name = 8;</code>
