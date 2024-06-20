@@ -18,29 +18,29 @@ public final class ExternalTreatmentAllocationServiceGrpc {
   public static final String SERVICE_NAME = "hera.external_treatment_plan.ExternalTreatmentAllocationService";
 
   // Static method descriptors that strictly reflect the proto.
-  private static volatile io.grpc.MethodDescriptor<hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest,
-      apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest> getCreateMethod;
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate,
+      thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate> getCreateMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "Create",
-      requestType = hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest.class,
-      responseType = apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest.class,
+      requestType = thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate.class,
+      responseType = thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest,
-      apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest> getCreateMethod() {
-    io.grpc.MethodDescriptor<hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest> getCreateMethod;
+  public static io.grpc.MethodDescriptor<thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate,
+      thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate> getCreateMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate, thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate> getCreateMethod;
     if ((getCreateMethod = ExternalTreatmentAllocationServiceGrpc.getCreateMethod) == null) {
       synchronized (ExternalTreatmentAllocationServiceGrpc.class) {
         if ((getCreateMethod = ExternalTreatmentAllocationServiceGrpc.getCreateMethod) == null) {
           ExternalTreatmentAllocationServiceGrpc.getCreateMethod = getCreateMethod =
-              io.grpc.MethodDescriptor.<hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest>newBuilder()
+              io.grpc.MethodDescriptor.<thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate, thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Create"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest.getDefaultInstance()))
+                  thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest.getDefaultInstance()))
+                  thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate.getDefaultInstance()))
               .setSchemaDescriptor(new ExternalTreatmentAllocationServiceMethodDescriptorSupplier("Create"))
               .build();
         }
@@ -49,29 +49,29 @@ public final class ExternalTreatmentAllocationServiceGrpc {
     return getCreateMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest,
-      apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationResponse> getListMethod;
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloMechanismExternalAuthorize.AuthorizeListRequest,
+      thallo.ThalloMechanismExternalAuthorize.AuthorizeListResponse> getListMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "List",
-      requestType = apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest.class,
-      responseType = apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationResponse.class,
+      requestType = thallo.ThalloMechanismExternalAuthorize.AuthorizeListRequest.class,
+      responseType = thallo.ThalloMechanismExternalAuthorize.AuthorizeListResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest,
-      apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationResponse> getListMethod() {
-    io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationResponse> getListMethod;
+  public static io.grpc.MethodDescriptor<thallo.ThalloMechanismExternalAuthorize.AuthorizeListRequest,
+      thallo.ThalloMechanismExternalAuthorize.AuthorizeListResponse> getListMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloMechanismExternalAuthorize.AuthorizeListRequest, thallo.ThalloMechanismExternalAuthorize.AuthorizeListResponse> getListMethod;
     if ((getListMethod = ExternalTreatmentAllocationServiceGrpc.getListMethod) == null) {
       synchronized (ExternalTreatmentAllocationServiceGrpc.class) {
         if ((getListMethod = ExternalTreatmentAllocationServiceGrpc.getListMethod) == null) {
           ExternalTreatmentAllocationServiceGrpc.getListMethod = getListMethod =
-              io.grpc.MethodDescriptor.<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationResponse>newBuilder()
+              io.grpc.MethodDescriptor.<thallo.ThalloMechanismExternalAuthorize.AuthorizeListRequest, thallo.ThalloMechanismExternalAuthorize.AuthorizeListResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "List"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest.getDefaultInstance()))
+                  thallo.ThalloMechanismExternalAuthorize.AuthorizeListRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationResponse.getDefaultInstance()))
+                  thallo.ThalloMechanismExternalAuthorize.AuthorizeListResponse.getDefaultInstance()))
               .setSchemaDescriptor(new ExternalTreatmentAllocationServiceMethodDescriptorSupplier("List"))
               .build();
         }
@@ -109,6 +109,37 @@ public final class ExternalTreatmentAllocationServiceGrpc {
       }
     }
     return getChangeStatusMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloMechanismExternalAuthorize.AuthorizeDetailRequest,
+      thallo.ThalloMechanismExternalAuthorize.MechanismExternalAuthorize> getDetailMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "Detail",
+      requestType = thallo.ThalloMechanismExternalAuthorize.AuthorizeDetailRequest.class,
+      responseType = thallo.ThalloMechanismExternalAuthorize.MechanismExternalAuthorize.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<thallo.ThalloMechanismExternalAuthorize.AuthorizeDetailRequest,
+      thallo.ThalloMechanismExternalAuthorize.MechanismExternalAuthorize> getDetailMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloMechanismExternalAuthorize.AuthorizeDetailRequest, thallo.ThalloMechanismExternalAuthorize.MechanismExternalAuthorize> getDetailMethod;
+    if ((getDetailMethod = ExternalTreatmentAllocationServiceGrpc.getDetailMethod) == null) {
+      synchronized (ExternalTreatmentAllocationServiceGrpc.class) {
+        if ((getDetailMethod = ExternalTreatmentAllocationServiceGrpc.getDetailMethod) == null) {
+          ExternalTreatmentAllocationServiceGrpc.getDetailMethod = getDetailMethod =
+              io.grpc.MethodDescriptor.<thallo.ThalloMechanismExternalAuthorize.AuthorizeDetailRequest, thallo.ThalloMechanismExternalAuthorize.MechanismExternalAuthorize>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Detail"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloMechanismExternalAuthorize.AuthorizeDetailRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloMechanismExternalAuthorize.MechanismExternalAuthorize.getDefaultInstance()))
+              .setSchemaDescriptor(new ExternalTreatmentAllocationServiceMethodDescriptorSupplier("Detail"))
+              .build();
+        }
+      }
+    }
+    return getDetailMethod;
   }
 
   /**
@@ -167,8 +198,8 @@ public final class ExternalTreatmentAllocationServiceGrpc {
      * 创建外治方案配置
      * </pre>
      */
-    public void create(hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest request,
-        io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest> responseObserver) {
+    public void create(thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate request,
+        io.grpc.stub.StreamObserver<thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateMethod(), responseObserver);
     }
 
@@ -177,8 +208,8 @@ public final class ExternalTreatmentAllocationServiceGrpc {
      * 获取列表
      * </pre>
      */
-    public void list(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest request,
-        io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationResponse> responseObserver) {
+    public void list(thallo.ThalloMechanismExternalAuthorize.AuthorizeListRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloMechanismExternalAuthorize.AuthorizeListResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getListMethod(), responseObserver);
     }
 
@@ -192,21 +223,31 @@ public final class ExternalTreatmentAllocationServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getChangeStatusMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 获取方案详情
+     * </pre>
+     */
+    public void detail(thallo.ThalloMechanismExternalAuthorize.AuthorizeDetailRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloMechanismExternalAuthorize.MechanismExternalAuthorize> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getDetailMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
             getCreateMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest,
-                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest>(
+                thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate,
+                thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate>(
                   this, METHODID_CREATE)))
           .addMethod(
             getListMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest,
-                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationResponse>(
+                thallo.ThalloMechanismExternalAuthorize.AuthorizeListRequest,
+                thallo.ThalloMechanismExternalAuthorize.AuthorizeListResponse>(
                   this, METHODID_LIST)))
           .addMethod(
             getChangeStatusMethod(),
@@ -215,6 +256,13 @@ public final class ExternalTreatmentAllocationServiceGrpc {
                 apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest,
                 com.google.protobuf.Empty>(
                   this, METHODID_CHANGE_STATUS)))
+          .addMethod(
+            getDetailMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                thallo.ThalloMechanismExternalAuthorize.AuthorizeDetailRequest,
+                thallo.ThalloMechanismExternalAuthorize.MechanismExternalAuthorize>(
+                  this, METHODID_DETAIL)))
           .build();
     }
   }
@@ -241,8 +289,8 @@ public final class ExternalTreatmentAllocationServiceGrpc {
      * 创建外治方案配置
      * </pre>
      */
-    public void create(hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest request,
-        io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest> responseObserver) {
+    public void create(thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate request,
+        io.grpc.stub.StreamObserver<thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getCreateMethod(), getCallOptions()), request, responseObserver);
     }
@@ -252,8 +300,8 @@ public final class ExternalTreatmentAllocationServiceGrpc {
      * 获取列表
      * </pre>
      */
-    public void list(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest request,
-        io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationResponse> responseObserver) {
+    public void list(thallo.ThalloMechanismExternalAuthorize.AuthorizeListRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloMechanismExternalAuthorize.AuthorizeListResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getListMethod(), getCallOptions()), request, responseObserver);
     }
@@ -267,6 +315,17 @@ public final class ExternalTreatmentAllocationServiceGrpc {
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getChangeStatusMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 获取方案详情
+     * </pre>
+     */
+    public void detail(thallo.ThalloMechanismExternalAuthorize.AuthorizeDetailRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloMechanismExternalAuthorize.MechanismExternalAuthorize> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getDetailMethod(), getCallOptions()), request, responseObserver);
     }
   }
 
@@ -292,7 +351,7 @@ public final class ExternalTreatmentAllocationServiceGrpc {
      * 创建外治方案配置
      * </pre>
      */
-    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest create(hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest request) {
+    public thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate create(thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getCreateMethod(), getCallOptions(), request);
     }
@@ -302,7 +361,7 @@ public final class ExternalTreatmentAllocationServiceGrpc {
      * 获取列表
      * </pre>
      */
-    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationResponse list(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest request) {
+    public thallo.ThalloMechanismExternalAuthorize.AuthorizeListResponse list(thallo.ThalloMechanismExternalAuthorize.AuthorizeListRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getListMethod(), getCallOptions(), request);
     }
@@ -315,6 +374,16 @@ public final class ExternalTreatmentAllocationServiceGrpc {
     public com.google.protobuf.Empty changeStatus(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getChangeStatusMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 获取方案详情
+     * </pre>
+     */
+    public thallo.ThalloMechanismExternalAuthorize.MechanismExternalAuthorize detail(thallo.ThalloMechanismExternalAuthorize.AuthorizeDetailRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getDetailMethod(), getCallOptions(), request);
     }
   }
 
@@ -340,8 +409,8 @@ public final class ExternalTreatmentAllocationServiceGrpc {
      * 创建外治方案配置
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest> create(
-        hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest request) {
+    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate> create(
+        thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getCreateMethod(), getCallOptions()), request);
     }
@@ -351,8 +420,8 @@ public final class ExternalTreatmentAllocationServiceGrpc {
      * 获取列表
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationResponse> list(
-        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest request) {
+    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloMechanismExternalAuthorize.AuthorizeListResponse> list(
+        thallo.ThalloMechanismExternalAuthorize.AuthorizeListRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getListMethod(), getCallOptions()), request);
     }
@@ -367,11 +436,23 @@ public final class ExternalTreatmentAllocationServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getChangeStatusMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 获取方案详情
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloMechanismExternalAuthorize.MechanismExternalAuthorize> detail(
+        thallo.ThalloMechanismExternalAuthorize.AuthorizeDetailRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getDetailMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_CREATE = 0;
   private static final int METHODID_LIST = 1;
   private static final int METHODID_CHANGE_STATUS = 2;
+  private static final int METHODID_DETAIL = 3;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -391,16 +472,20 @@ public final class ExternalTreatmentAllocationServiceGrpc {
     public void invoke(Req request, io.grpc.stub.StreamObserver<Resp> responseObserver) {
       switch (methodId) {
         case METHODID_CREATE:
-          serviceImpl.create((hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest) request,
-              (io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest>) responseObserver);
+          serviceImpl.create((thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate) request,
+              (io.grpc.stub.StreamObserver<thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate>) responseObserver);
           break;
         case METHODID_LIST:
-          serviceImpl.list((apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest) request,
-              (io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationResponse>) responseObserver);
+          serviceImpl.list((thallo.ThalloMechanismExternalAuthorize.AuthorizeListRequest) request,
+              (io.grpc.stub.StreamObserver<thallo.ThalloMechanismExternalAuthorize.AuthorizeListResponse>) responseObserver);
           break;
         case METHODID_CHANGE_STATUS:
           serviceImpl.changeStatus((apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
+        case METHODID_DETAIL:
+          serviceImpl.detail((thallo.ThalloMechanismExternalAuthorize.AuthorizeDetailRequest) request,
+              (io.grpc.stub.StreamObserver<thallo.ThalloMechanismExternalAuthorize.MechanismExternalAuthorize>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -466,6 +551,7 @@ public final class ExternalTreatmentAllocationServiceGrpc {
               .addMethod(getCreateMethod())
               .addMethod(getListMethod())
               .addMethod(getChangeStatusMethod())
+              .addMethod(getDetailMethod())
               .build();
         }
       }

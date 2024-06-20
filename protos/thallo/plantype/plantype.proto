@@ -2,7 +2,7 @@ syntax = "proto3";
 
 package thallo;
 
-option go_package = "gitlab.yzygs.com/physician/idl/go/thallo";
+option go_package = "gitlab.yzygs.com/physician/idl/go/thallo/plantype";
 option java_package = "thallo";
 option java_outer_classname = "ThalloExternalTreatmentPlanType";
 
@@ -19,7 +19,19 @@ service PlanTypeService {
   // 获取全部外治方案类型
   rpc GetTypeList(google.protobuf.Empty) returns(ExternalTreatmentPlanTypeResp) {
     option (google.api.http) = {
-      get: "/v1/external_treatment_plan/fetch/type"
+      get: "/v1/external_treatment_plan_type/list"
+    };
+  };
+  // 获取机构下授权外治方案类型
+  rpc GetAuthTypeList(GetAuthTypeRequest) returns(GetAuthTypeResponse) {
+    option (google.api.http) = {
+      get: "/v1/external_treatment_plan_type/auth/list"
+    };
+  };
+  // 获取机构下授权外治方案类型(优先级排序)
+  rpc GetAuthTypePriorityList(GetAuthTypeRequest) returns(GetAuthTypeResponse) {
+    option (google.api.http) = {
+      get: "/v1/external_treatment_plan_type/auth/priority/list"
     };
   };
   // 获取启用列表
@@ -38,7 +50,7 @@ service PlanTypeService {
   // 启用、停用
   rpc ChangeStatus(ChangeExternalTreatmentPlanTypeStatusRequest) returns(google.protobuf.Empty){
     option (google.api.http) = {
-      put: "/v1/external_treatment_plan/{id}"
+      post: "/v1/external_treatment_plan_type/change/status"
       body: "*"
     };
   };
@@ -46,7 +58,7 @@ service PlanTypeService {
 
 message PageRequest {
   int32 page = 1;
-  int32 pageSize = 2;
+  int32 page_size = 2;
   // 名称
   string name = 3;
 }
@@ -89,15 +101,17 @@ message ListResponse{
 
 message CreateExternalTreatmentPlanType {
   // 名称
-  string name = 3;
-  // 创建人
-  string userName = 5;
+  string name = 1;
+  // 操作人
+  string userName = 2;
 }
 
 message ChangeExternalTreatmentPlanTypeStatusRequest {
   int32 id = 1;
   // 状态 1启用 -1停用
   int32 status = 2;
+  // 操作人
+  string userName = 3;
 }
 
 message ExternalTreatmentPlanTypeResp {
@@ -121,4 +135,21 @@ message ExternalTreatmentPlanType {
   string create_time = 6;
   // 更新时间
   string update_time = 7;
+}
+
+message GetAuthTypeRequest{
+
+  string mechanismCode = 1 ;
+}
+
+message GetAuthTypeResponse{
+
+  repeated GetAuthTypeList list = 1;
+
+  message GetAuthTypeList{
+
+    int32  type = 1;
+
+    string name = 2;
+  }
 }

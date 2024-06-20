@@ -222,7 +222,12 @@
       "properties": {
         "result": {
           "type": "integer",
-          "format": "int32"
+          "format": "int32",
+          "title": "返回结果 1 成功 2 失败"
+        },
+        "message": {
+          "type": "string",
+          "title": "成功/失败原因"
         }
       }
     },
@@ -242,13 +247,43 @@
     "medicalListChargeResponse": {
       "type": "object",
       "properties": {
-        "items": {
+        "pageList": {
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/medicalTCharge"
+            "$ref": "#/definitions/medicalpageList"
           },
-          "title": "list"
+          "title": "分页列表"
+        },
+        "count": {
+          "type": "string",
+          "format": "int64",
+          "title": "总数"
+        }
+      }
+    },
+    "medicalOutpatientItem": {
+      "type": "object",
+      "properties": {
+        "outpatientNumber": {
+          "type": "string",
+          "title": "就诊号"
+        },
+        "name": {
+          "type": "string",
+          "title": "姓名"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        },
+        "departmentName": {
+          "type": "string",
+          "title": "就诊科室"
+        },
+        "doctor": {
+          "type": "string",
+          "title": "就诊医生"
         }
       }
     },
@@ -256,17 +291,42 @@
       "type": "object",
       "properties": {
         "charge": {
-          "$ref": "#/definitions/medicalTCharge"
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalTCharge"
+          },
+          "title": "缴费单列表"
         },
         "name": {
-          "type": "string"
+          "type": "string",
+          "title": "姓名"
         },
         "diagnosisDate": {
-          "type": "string"
+          "type": "string",
+          "title": "就诊日期"
         },
         "totalAmount": {
           "type": "number",
-          "format": "double"
+          "format": "double",
+          "title": "合计金额"
+        },
+        "outpatientNumber": {
+          "type": "string",
+          "title": "就诊号"
+        },
+        "paymentSource": {
+          "type": "integer",
+          "format": "int32",
+          "title": "支付渠道 1现金 2支付宝 3银豹 4飞鹰平台 5其他收费"
+        },
+        "paymentDate": {
+          "type": "string",
+          "title": "支付时间 yyyy-mm-dd hh:mm:ss"
+        },
+        "cashier": {
+          "type": "string",
+          "title": "收银员"
         }
       }
     },
@@ -372,7 +432,8 @@
           "title": "备注"
         },
         "discount": {
-          "type": "string",
+          "type": "number",
+          "format": "double",
           "title": "折扣"
         },
         "paymentId": {
@@ -390,6 +451,22 @@
         "thirdId": {
           "type": "string",
           "title": "三方业务id 处方就是处方单号 外治就是外治单号 检查就是检查单号"
+        }
+      }
+    },
+    "medicalpageList": {
+      "type": "object",
+      "properties": {
+        "outpatientItems": {
+          "$ref": "#/definitions/medicalOutpatientItem",
+          "title": "病历"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalTCharge"
+          }
         }
       }
     },

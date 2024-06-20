@@ -8,11 +8,11 @@ package fast_medical_record
 
 import (
 	context "context"
+	medicaladvice "gitlab.yzygs.com/physician/idl/go/thallo/medicaladvice"
 	medical_record "gitlab.yzygs.com/physician/idl/go/zeus/medical_record"
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
-	emptypb "google.golang.org/protobuf/types/known/emptypb"
 )
 
 // This is a compile-time assertion to ensure that this generated file
@@ -27,7 +27,7 @@ type FastMedicalRecordServiceClient interface {
 	// 快速新开检查病历
 	FastCreateCheckMedical(ctx context.Context, in *FastCreateCheckMedicalRequest, opts ...grpc.CallOption) (*medical_record.GetMedicalRecordResponse, error)
 	// 快速新开外治病历
-	FastCreateExternalTreatmentMedical(ctx context.Context, in *FastCreateExternalTreatmentMedicalRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	FastCreateExternalTreatmentMedical(ctx context.Context, in *medicaladvice.ExternalTreatmentMedicalAdviceDetail, opts ...grpc.CallOption) (*medicaladvice.CreateUpdateResponse, error)
 }
 
 type fastMedicalRecordServiceClient struct {
@@ -47,8 +47,8 @@ func (c *fastMedicalRecordServiceClient) FastCreateCheckMedical(ctx context.Cont
 	return out, nil
 }
 
-func (c *fastMedicalRecordServiceClient) FastCreateExternalTreatmentMedical(ctx context.Context, in *FastCreateExternalTreatmentMedicalRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
-	out := new(emptypb.Empty)
+func (c *fastMedicalRecordServiceClient) FastCreateExternalTreatmentMedical(ctx context.Context, in *medicaladvice.ExternalTreatmentMedicalAdviceDetail, opts ...grpc.CallOption) (*medicaladvice.CreateUpdateResponse, error) {
+	out := new(medicaladvice.CreateUpdateResponse)
 	err := c.cc.Invoke(ctx, "/apollo.fast_medical_record.FastMedicalRecordService/FastCreateExternalTreatmentMedical", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -63,7 +63,7 @@ type FastMedicalRecordServiceServer interface {
 	// 快速新开检查病历
 	FastCreateCheckMedical(context.Context, *FastCreateCheckMedicalRequest) (*medical_record.GetMedicalRecordResponse, error)
 	// 快速新开外治病历
-	FastCreateExternalTreatmentMedical(context.Context, *FastCreateExternalTreatmentMedicalRequest) (*emptypb.Empty, error)
+	FastCreateExternalTreatmentMedical(context.Context, *medicaladvice.ExternalTreatmentMedicalAdviceDetail) (*medicaladvice.CreateUpdateResponse, error)
 	mustEmbedUnimplementedFastMedicalRecordServiceServer()
 }
 
@@ -74,7 +74,7 @@ type UnimplementedFastMedicalRecordServiceServer struct {
 func (UnimplementedFastMedicalRecordServiceServer) FastCreateCheckMedical(context.Context, *FastCreateCheckMedicalRequest) (*medical_record.GetMedicalRecordResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method FastCreateCheckMedical not implemented")
 }
-func (UnimplementedFastMedicalRecordServiceServer) FastCreateExternalTreatmentMedical(context.Context, *FastCreateExternalTreatmentMedicalRequest) (*emptypb.Empty, error) {
+func (UnimplementedFastMedicalRecordServiceServer) FastCreateExternalTreatmentMedical(context.Context, *medicaladvice.ExternalTreatmentMedicalAdviceDetail) (*medicaladvice.CreateUpdateResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method FastCreateExternalTreatmentMedical not implemented")
 }
 func (UnimplementedFastMedicalRecordServiceServer) mustEmbedUnimplementedFastMedicalRecordServiceServer() {
@@ -110,7 +110,7 @@ func _FastMedicalRecordService_FastCreateCheckMedical_Handler(srv interface{}, c
 }
 
 func _FastMedicalRecordService_FastCreateExternalTreatmentMedical_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(FastCreateExternalTreatmentMedicalRequest)
+	in := new(medicaladvice.ExternalTreatmentMedicalAdviceDetail)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -122,7 +122,7 @@ func _FastMedicalRecordService_FastCreateExternalTreatmentMedical_Handler(srv in
 		FullMethod: "/apollo.fast_medical_record.FastMedicalRecordService/FastCreateExternalTreatmentMedical",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(FastMedicalRecordServiceServer).FastCreateExternalTreatmentMedical(ctx, req.(*FastCreateExternalTreatmentMedicalRequest))
+		return srv.(FastMedicalRecordServiceServer).FastCreateExternalTreatmentMedical(ctx, req.(*medicaladvice.ExternalTreatmentMedicalAdviceDetail))
 	}
 	return interceptor(ctx, in, info, handler)
 }

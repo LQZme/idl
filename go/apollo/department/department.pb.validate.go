@@ -35,110 +35,6 @@ var (
 	_ = sort.Sort
 )
 
-// Validate checks the field values on AttributeData with the rules defined in
-// the proto definition for this message. If any rules are violated, the first
-// error encountered is returned, or nil if there are no violations.
-func (m *AttributeData) Validate() error {
-	return m.validate(false)
-}
-
-// ValidateAll checks the field values on AttributeData with the rules defined
-// in the proto definition for this message. If any rules are violated, the
-// result is a list of violation errors wrapped in AttributeDataMultiError, or
-// nil if none found.
-func (m *AttributeData) ValidateAll() error {
-	return m.validate(true)
-}
-
-func (m *AttributeData) validate(all bool) error {
-	if m == nil {
-		return nil
-	}
-
-	var errors []error
-
-	// no validation rules for Code
-
-	// no validation rules for Name
-
-	if len(errors) > 0 {
-		return AttributeDataMultiError(errors)
-	}
-
-	return nil
-}
-
-// AttributeDataMultiError is an error wrapping multiple validation errors
-// returned by AttributeData.ValidateAll() if the designated constraints
-// aren't met.
-type AttributeDataMultiError []error
-
-// Error returns a concatenation of all the error messages it wraps.
-func (m AttributeDataMultiError) Error() string {
-	var msgs []string
-	for _, err := range m {
-		msgs = append(msgs, err.Error())
-	}
-	return strings.Join(msgs, "; ")
-}
-
-// AllErrors returns a list of validation violation errors.
-func (m AttributeDataMultiError) AllErrors() []error { return m }
-
-// AttributeDataValidationError is the validation error returned by
-// AttributeData.Validate if the designated constraints aren't met.
-type AttributeDataValidationError struct {
-	field  string
-	reason string
-	cause  error
-	key    bool
-}
-
-// Field function returns field value.
-func (e AttributeDataValidationError) Field() string { return e.field }
-
-// Reason function returns reason value.
-func (e AttributeDataValidationError) Reason() string { return e.reason }
-
-// Cause function returns cause value.
-func (e AttributeDataValidationError) Cause() error { return e.cause }
-
-// Key function returns key value.
-func (e AttributeDataValidationError) Key() bool { return e.key }
-
-// ErrorName returns error name.
-func (e AttributeDataValidationError) ErrorName() string { return "AttributeDataValidationError" }
-
-// Error satisfies the builtin error interface
-func (e AttributeDataValidationError) Error() string {
-	cause := ""
-	if e.cause != nil {
-		cause = fmt.Sprintf(" | caused by: %v", e.cause)
-	}
-
-	key := ""
-	if e.key {
-		key = "key for "
-	}
-
-	return fmt.Sprintf(
-		"invalid %sAttributeData.%s: %s%s",
-		key,
-		e.field,
-		e.reason,
-		cause)
-}
-
-var _ error = AttributeDataValidationError{}
-
-var _ interface {
-	Field() string
-	Reason() string
-	Key() bool
-	Cause() error
-	ErrorName() string
-} = AttributeDataValidationError{}
-
 // Validate checks the field values on Department with the rules defined in the
 // proto definition for this message. If any rules are violated, the first
 // error encountered is returned, or nil if there are no violations.
@@ -184,40 +80,6 @@ func (m *Department) validate(all bool) error {
 	// no validation rules for Updater
 
 	// no validation rules for UpdateTime
-
-	for idx, item := range m.GetAttribute() {
-		_, _ = idx, item
-
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, DepartmentValidationError{
-						field:  fmt.Sprintf("Attribute[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, DepartmentValidationError{
-						field:  fmt.Sprintf("Attribute[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
-			if err := v.Validate(); err != nil {
-				return DepartmentValidationError{
-					field:  fmt.Sprintf("Attribute[%v]", idx),
-					reason: "embedded message failed validation",
-					cause:  err,
-				}
-			}
-		}
-
-	}
 
 	if len(errors) > 0 {
 		return DepartmentMultiError(errors)
@@ -637,6 +499,268 @@ var _ interface {
 	ErrorName() string
 } = DepartmentListRequestValidationError{}
 
+// Validate checks the field values on AttributeData with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *AttributeData) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on AttributeData with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in AttributeDataMultiError, or
+// nil if none found.
+func (m *AttributeData) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *AttributeData) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Code
+
+	// no validation rules for Name
+
+	if len(errors) > 0 {
+		return AttributeDataMultiError(errors)
+	}
+
+	return nil
+}
+
+// AttributeDataMultiError is an error wrapping multiple validation errors
+// returned by AttributeData.ValidateAll() if the designated constraints
+// aren't met.
+type AttributeDataMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m AttributeDataMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m AttributeDataMultiError) AllErrors() []error { return m }
+
+// AttributeDataValidationError is the validation error returned by
+// AttributeData.Validate if the designated constraints aren't met.
+type AttributeDataValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e AttributeDataValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e AttributeDataValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e AttributeDataValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e AttributeDataValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e AttributeDataValidationError) ErrorName() string { return "AttributeDataValidationError" }
+
+// Error satisfies the builtin error interface
+func (e AttributeDataValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sAttributeData.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = AttributeDataValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = AttributeDataValidationError{}
+
+// Validate checks the field values on DepartmentItem with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *DepartmentItem) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on DepartmentItem with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in DepartmentItemMultiError,
+// or nil if none found.
+func (m *DepartmentItem) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *DepartmentItem) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for DepartmentCode
+
+	// no validation rules for DepartmentName
+
+	// no validation rules for Img
+
+	// no validation rules for Sort
+
+	// no validation rules for Status
+
+	// no validation rules for Remark
+
+	// no validation rules for Creator
+
+	// no validation rules for CreateTime
+
+	// no validation rules for Updater
+
+	// no validation rules for UpdateTime
+
+	for idx, item := range m.GetAttributes() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, DepartmentItemValidationError{
+						field:  fmt.Sprintf("Attributes[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, DepartmentItemValidationError{
+						field:  fmt.Sprintf("Attributes[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return DepartmentItemValidationError{
+					field:  fmt.Sprintf("Attributes[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return DepartmentItemMultiError(errors)
+	}
+
+	return nil
+}
+
+// DepartmentItemMultiError is an error wrapping multiple validation errors
+// returned by DepartmentItem.ValidateAll() if the designated constraints
+// aren't met.
+type DepartmentItemMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m DepartmentItemMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m DepartmentItemMultiError) AllErrors() []error { return m }
+
+// DepartmentItemValidationError is the validation error returned by
+// DepartmentItem.Validate if the designated constraints aren't met.
+type DepartmentItemValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e DepartmentItemValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e DepartmentItemValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e DepartmentItemValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e DepartmentItemValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e DepartmentItemValidationError) ErrorName() string { return "DepartmentItemValidationError" }
+
+// Error satisfies the builtin error interface
+func (e DepartmentItemValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sDepartmentItem.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = DepartmentItemValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = DepartmentItemValidationError{}
+
 // Validate checks the field values on DepartmentListResponse with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
@@ -924,6 +1048,8 @@ func (m *DepartmentUpdateRequest) validate(all bool) error {
 	// no validation rules for Sort
 
 	// no validation rules for Remark
+
+	// no validation rules for Updater
 
 	if len(errors) > 0 {
 		return DepartmentUpdateRequestMultiError(errors)
@@ -1377,6 +1503,8 @@ func (m *DepartmentStatusRequest) validate(all bool) error {
 	// no validation rules for Id
 
 	// no validation rules for Status
+
+	// no validation rules for Updater
 
 	if len(errors) > 0 {
 		return DepartmentStatusRequestMultiError(errors)

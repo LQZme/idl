@@ -2,11 +2,11 @@
 // source: thallo/frequency/frequency.proto
 
 /*
-Package thallo is a reverse proxy.
+Package frequency is a reverse proxy.
 
 It translates gRPC into RESTful JSON APIs.
 */
-package thallo
+package frequency
 
 import (
 	"context"

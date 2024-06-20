@@ -2,7 +2,7 @@ syntax = "proto3";
 
 package thallo;
 
-option go_package = "gitlab.yzygs.com/physician/idl/go/thallo";
+option go_package = "gitlab.yzygs.com/physician/idl/go/thallo/consumable";
 option java_package = "thallo";
 option java_outer_classname = "ThalloExternalConsumable";
 
@@ -12,52 +12,197 @@ import "google/api/annotations.proto";
 
 service ExternalConsumableService {
   // 获取列表
-  rpc List(google.protobuf.Empty) returns(ExternalConsumableListResponse) {
+  rpc GetList(google.protobuf.Empty) returns(ExternalConsumableListResponse) {
     option (google.api.http) = {
-      get: "/v1/external_consumable"
+      get: "/v1/external_consumable/getList"
     };
   };
+
+  //分页查询列表
+  rpc QueryPage(ExternalConsumablePageRequest) returns(ExternalConsumablePageResponse) {
+    option (google.api.http) = {
+      post: "/v1/external_consumable/queryPage"
+      body: "*"
+    };
+  };
+
   // 创建
-  rpc Create(ExternalConsumable) returns(google.protobuf.Empty) {
+  rpc Save(ExternalConsumableAddRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
-      post: "/v1/external_consumable"
+      post: "/v1/external_consumable/save"
       body: "*"
     };
   };
+
   // 更新
-  rpc Update(ExternalConsumable) returns(google.protobuf.Empty) {
+  rpc Update(ExternalConsumableModifyRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
-      put: "/v1/external_consumable"
+      put: "/v1/external_consumable/update"
       body: "*"
     };
   };
-  // 删除
-  rpc Delete(ExternalConsumableDeleteRequest) returns(google.protobuf.Empty) {
+
+  // 获取单个记录
+  rpc GetSingle(IdRequest) returns(ExternalConsumableVOResponse) {
     option (google.api.http) = {
-      delete: "/v1/external_consumable/{id}"
+      get: "/v1/external_consumable/getSingle"
+    };
+  };
+
+  //处方引用缺失耗材弹窗标识和明细
+  rpc GetLackConsumableList(ListByProjectRequest) returns(LackConsumableAllResponse) {
+    option (google.api.http) = {
+      post: "/v1/external_consumable/getLackConsumableList"
+      body: "*"
+    };
+  };
+
+  //开立外治根据方案计算耗材
+  rpc GetListByProject(ListByProjectRequest) returns(GetListByProjectResponse) {
+    option (google.api.http) = {
+      post: "/v1/external_consumable/getListByProject"
+      body: "*"
+    };
+  };
+
+  // 获取机构下授权耗材列表
+  rpc GetAuthList(GetAuthListRequest) returns(GetAuthListResponse) {
+    option (google.api.http) = {
+      get: "/v1/external_consumable/auth/list"
     };
   };
 }
+message GetAuthListRequest{
+  // 机构code
+  string mechanism_code = 1;
+}
 
-// 外治耗材表
-message ExternalConsumable {
-  // 数据id
-  int32 id = 1;
+message GetAuthListResponse{
+
+  repeated GetAuthListItem itemList = 1;
+
+  message GetAuthListItem{
+    //code(唯一)
+    string code = 1;
+    //名称
+    string name = 2;
+    //类型
+    string type = 3;
+    //单位
+    string unit = 4;
+  }
+}
+
+message LackConsumableAllResponse {
+  //true 标识弹窗 false 不弹窗
+  bool flag = 1;
+  // 耗材列表
+  repeated LackConsumable items = 2;
+}
+
+message LackConsumable {
+  // 耗材名称
+  string name = 1;
+  // 耗材类型
+  string type = 2;
+  // 耗材单位
+  string unit = 3;
   // 编码
-  string code = 2;
-  // 名称
-  string name = 3;
-  // 类型
-  string type = 4;
-  // 单位
-  string unit = 5;
+  string code = 4;
 }
 
 message ExternalConsumableListResponse {
   // 耗材列表
-  repeated ExternalConsumable items = 1;
+  repeated ExternalConsumableVOResponse items = 1;
 }
 
-message ExternalConsumableDeleteRequest {
+message GetListByProjectResponse {
+  // 耗材列表
+  repeated GetVOByProject items = 1;
+}
+
+message ExternalConsumablePageRequest{
+  //分页参数
+  int32 page = 1;
+  int32 page_size = 2;
+  //耗材名称
+  optional string name = 3;
+  //创建人
+  optional string creator = 4;
+}
+
+message ExternalConsumablePageResponse{
+  // 总数
+  int32 total = 1;
+  // 集合列表
+  repeated ExternalConsumableVOResponse items = 2;
+}
+
+message ExternalConsumableVOResponse{
   int32 id = 1;
+  //耗材编码
+  string code = 2;
+  //耗材名称
+  string name = 3;
+  //耗材单位
+  string unit = 4;
+  string createTime = 5;
+  string updateTime = 6;
+  //耗材备注
+  string remark = 7;
+  string creator = 8;
+  string updater = 9;
+  string type = 10;
+}
+
+message GetVOByProject{
+  int32 id = 1;
+  //耗材编码
+  string code = 2;
+  //耗材名称
+  string name = 3;
+  //耗材单位
+  string unit = 4;
+  string type = 5;
+}
+
+message ExternalConsumableAddRequest{
+  //耗材编码
+  optional string code = 1;
+  //耗材名称
+  optional string name = 2;
+  //类型
+  optional string type = 3;
+  //耗材单位
+  optional string unit = 4;
+  //备注
+  optional string remark = 5;
+  //创建人
+  optional string creator = 6;
+}
+
+message ExternalConsumableModifyRequest{
+  //耗材编码
+  optional string code = 1;
+  //耗材名称
+  optional string name = 2;
+  //类型
+  optional string type = 3;
+  //耗材单位
+  optional string unit = 4;
+  //备注
+  optional string remark = 5;
+  //修改人
+  optional string updater = 6;
+
+  int32 id = 7;
+}
+
+message IdRequest{
+  int32 id = 1;
+}
+
+message ListByProjectRequest{
+  string mechanismCode = 1;
+  repeated string projectCodes = 2;
 }

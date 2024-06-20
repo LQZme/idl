@@ -4,7 +4,7 @@
 // - protoc             v4.23.4
 // source: thallo/order/OrderService.proto
 
-package thallo
+package order
 
 import (
 	context "context"
@@ -28,21 +28,45 @@ type OrderServiceClient interface {
 	// 获取详情
 	Get(ctx context.Context, in *OrderGetRequest, opts ...grpc.CallOption) (*OrderDetail, error)
 	// 获取列表
-	List(ctx context.Context, in *OrderListRequest, opts ...grpc.CallOption) (*OrderListResponse, error)
+	List(ctx context.Context, in *OrderPageRequest, opts ...grpc.CallOption) (*OrderPageResponse, error)
+	// 外治订单打印
+	OrderPrint(ctx context.Context, in *OrderNoRequest, opts ...grpc.CallOption) (*OrderPrintResponse, error)
+	// 外治订单统计
+	OrderStatistic(ctx context.Context, in *OrderNoRequest, opts ...grpc.CallOption) (*OrderStatisticResponse, error)
 	// 获取各项目执行情况列表
 	ListExecRecord(ctx context.Context, in *ListExecRecordRequest, opts ...grpc.CallOption) (*ListExecRecordResponse, error)
+	// 预约列表
+	AppointmentExecPage(ctx context.Context, in *AppointmentExecPageRequest, opts ...grpc.CallOption) (*AppointmentExecPageResponse, error)
+	// 预约
+	BatchAppointment(ctx context.Context, in *BatchAppointRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 取消预约
+	AppointmentCancel(ctx context.Context, in *AppointmentCancelRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 获取该机构所有已开始的执行列表
-	ListAllExecRecord(ctx context.Context, in *ListAllRecordRequest, opts ...grpc.CallOption) (*ListExecRecordResponse, error)
+	QueryAllExecRecordPage(ctx context.Context, in *OrderAndroidPageRequest, opts ...grpc.CallOption) (*OrderAndroidPageResponse, error)
 	// 执行某项目
 	Exec(ctx context.Context, in *ExecRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 批量执行
+	BatchExec(ctx context.Context, in *BatchExecRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 获取打印时项目执行情况
 	PrintSituation(ctx context.Context, in *PrintSituationRequest, opts ...grpc.CallOption) (*PrintSituationResponse, error)
 	// 获取执行详情
 	GetExecRecord(ctx context.Context, in *GetExecRecordRequest, opts ...grpc.CallOption) (*GetExecRecordResponse, error)
 	// 作废
 	Invalid(ctx context.Context, in *InvalidRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 更新治疗状态
+	UpdateTreatmentState(ctx context.Context, in *UpdateTreatmentStateRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 获取治疗按钮状态
+	GetTreatmentBtnState(ctx context.Context, in *TreatmentBtnStateRequest, opts ...grpc.CallOption) (*TreatmentBtnStateResponse, error)
+	// 外治屏批量保存理疗师
+	UpdatePhysiotherapists(ctx context.Context, in *BatchUpdateTreatmentListRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 外治屏执行中记录更新为执行完成
+	CronJob(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 外治屏项目名称下拉选
+	AndroidSelectList(ctx context.Context, in *AndroidListRequest, opts ...grpc.CallOption) (*AndroidListResponse, error)
 	// 外治订单下是否存在执行中(及已完成)项目
-	OrderCheck(ctx context.Context, in *OrderCheckRequest, opts ...grpc.CallOption) (*OrderCheckResponse, error)
+	OrderCheck(ctx context.Context, in *OrderNoRequest, opts ...grpc.CallOption) (*OrderCheckResponse, error)
+	// 手动生成缴费单
+	CreatePayment(ctx context.Context, in *OrderNoRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
 type orderServiceClient struct {
@@ -71,9 +95,27 @@ func (c *orderServiceClient) Get(ctx context.Context, in *OrderGetRequest, opts 
 	return out, nil
 }
 
-func (c *orderServiceClient) List(ctx context.Context, in *OrderListRequest, opts ...grpc.CallOption) (*OrderListResponse, error) {
-	out := new(OrderListResponse)
+func (c *orderServiceClient) List(ctx context.Context, in *OrderPageRequest, opts ...grpc.CallOption) (*OrderPageResponse, error) {
+	out := new(OrderPageResponse)
 	err := c.cc.Invoke(ctx, "/thallo.OrderService/List", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *orderServiceClient) OrderPrint(ctx context.Context, in *OrderNoRequest, opts ...grpc.CallOption) (*OrderPrintResponse, error) {
+	out := new(OrderPrintResponse)
+	err := c.cc.Invoke(ctx, "/thallo.OrderService/OrderPrint", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *orderServiceClient) OrderStatistic(ctx context.Context, in *OrderNoRequest, opts ...grpc.CallOption) (*OrderStatisticResponse, error) {
+	out := new(OrderStatisticResponse)
+	err := c.cc.Invoke(ctx, "/thallo.OrderService/OrderStatistic", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -89,9 +131,36 @@ func (c *orderServiceClient) ListExecRecord(ctx context.Context, in *ListExecRec
 	return out, nil
 }
 
-func (c *orderServiceClient) ListAllExecRecord(ctx context.Context, in *ListAllRecordRequest, opts ...grpc.CallOption) (*ListExecRecordResponse, error) {
-	out := new(ListExecRecordResponse)
-	err := c.cc.Invoke(ctx, "/thallo.OrderService/ListAllExecRecord", in, out, opts...)
+func (c *orderServiceClient) AppointmentExecPage(ctx context.Context, in *AppointmentExecPageRequest, opts ...grpc.CallOption) (*AppointmentExecPageResponse, error) {
+	out := new(AppointmentExecPageResponse)
+	err := c.cc.Invoke(ctx, "/thallo.OrderService/AppointmentExecPage", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *orderServiceClient) BatchAppointment(ctx context.Context, in *BatchAppointRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/thallo.OrderService/BatchAppointment", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *orderServiceClient) AppointmentCancel(ctx context.Context, in *AppointmentCancelRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/thallo.OrderService/AppointmentCancel", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *orderServiceClient) QueryAllExecRecordPage(ctx context.Context, in *OrderAndroidPageRequest, opts ...grpc.CallOption) (*OrderAndroidPageResponse, error) {
+	out := new(OrderAndroidPageResponse)
+	err := c.cc.Invoke(ctx, "/thallo.OrderService/QueryAllExecRecordPage", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -101,6 +170,15 @@ func (c *orderServiceClient) ListAllExecRecord(ctx context.Context, in *ListAllR
 func (c *orderServiceClient) Exec(ctx context.Context, in *ExecRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/thallo.OrderService/Exec", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *orderServiceClient) BatchExec(ctx context.Context, in *BatchExecRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/thallo.OrderService/BatchExec", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -134,9 +212,63 @@ func (c *orderServiceClient) Invalid(ctx context.Context, in *InvalidRequest, op
 	return out, nil
 }
 
-func (c *orderServiceClient) OrderCheck(ctx context.Context, in *OrderCheckRequest, opts ...grpc.CallOption) (*OrderCheckResponse, error) {
+func (c *orderServiceClient) UpdateTreatmentState(ctx context.Context, in *UpdateTreatmentStateRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/thallo.OrderService/UpdateTreatmentState", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *orderServiceClient) GetTreatmentBtnState(ctx context.Context, in *TreatmentBtnStateRequest, opts ...grpc.CallOption) (*TreatmentBtnStateResponse, error) {
+	out := new(TreatmentBtnStateResponse)
+	err := c.cc.Invoke(ctx, "/thallo.OrderService/GetTreatmentBtnState", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *orderServiceClient) UpdatePhysiotherapists(ctx context.Context, in *BatchUpdateTreatmentListRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/thallo.OrderService/UpdatePhysiotherapists", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *orderServiceClient) CronJob(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/thallo.OrderService/cronJob", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *orderServiceClient) AndroidSelectList(ctx context.Context, in *AndroidListRequest, opts ...grpc.CallOption) (*AndroidListResponse, error) {
+	out := new(AndroidListResponse)
+	err := c.cc.Invoke(ctx, "/thallo.OrderService/AndroidSelectList", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *orderServiceClient) OrderCheck(ctx context.Context, in *OrderNoRequest, opts ...grpc.CallOption) (*OrderCheckResponse, error) {
 	out := new(OrderCheckResponse)
 	err := c.cc.Invoke(ctx, "/thallo.OrderService/OrderCheck", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *orderServiceClient) CreatePayment(ctx context.Context, in *OrderNoRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/thallo.OrderService/createPayment", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -152,21 +284,45 @@ type OrderServiceServer interface {
 	// 获取详情
 	Get(context.Context, *OrderGetRequest) (*OrderDetail, error)
 	// 获取列表
-	List(context.Context, *OrderListRequest) (*OrderListResponse, error)
+	List(context.Context, *OrderPageRequest) (*OrderPageResponse, error)
+	// 外治订单打印
+	OrderPrint(context.Context, *OrderNoRequest) (*OrderPrintResponse, error)
+	// 外治订单统计
+	OrderStatistic(context.Context, *OrderNoRequest) (*OrderStatisticResponse, error)
 	// 获取各项目执行情况列表
 	ListExecRecord(context.Context, *ListExecRecordRequest) (*ListExecRecordResponse, error)
+	// 预约列表
+	AppointmentExecPage(context.Context, *AppointmentExecPageRequest) (*AppointmentExecPageResponse, error)
+	// 预约
+	BatchAppointment(context.Context, *BatchAppointRequest) (*emptypb.Empty, error)
+	// 取消预约
+	AppointmentCancel(context.Context, *AppointmentCancelRequest) (*emptypb.Empty, error)
 	// 获取该机构所有已开始的执行列表
-	ListAllExecRecord(context.Context, *ListAllRecordRequest) (*ListExecRecordResponse, error)
+	QueryAllExecRecordPage(context.Context, *OrderAndroidPageRequest) (*OrderAndroidPageResponse, error)
 	// 执行某项目
 	Exec(context.Context, *ExecRequest) (*emptypb.Empty, error)
+	// 批量执行
+	BatchExec(context.Context, *BatchExecRequest) (*emptypb.Empty, error)
 	// 获取打印时项目执行情况
 	PrintSituation(context.Context, *PrintSituationRequest) (*PrintSituationResponse, error)
 	// 获取执行详情
 	GetExecRecord(context.Context, *GetExecRecordRequest) (*GetExecRecordResponse, error)
 	// 作废
 	Invalid(context.Context, *InvalidRequest) (*emptypb.Empty, error)
+	// 更新治疗状态
+	UpdateTreatmentState(context.Context, *UpdateTreatmentStateRequest) (*emptypb.Empty, error)
+	// 获取治疗按钮状态
+	GetTreatmentBtnState(context.Context, *TreatmentBtnStateRequest) (*TreatmentBtnStateResponse, error)
+	// 外治屏批量保存理疗师
+	UpdatePhysiotherapists(context.Context, *BatchUpdateTreatmentListRequest) (*emptypb.Empty, error)
+	// 外治屏执行中记录更新为执行完成
+	CronJob(context.Context, *emptypb.Empty) (*emptypb.Empty, error)
+	// 外治屏项目名称下拉选
+	AndroidSelectList(context.Context, *AndroidListRequest) (*AndroidListResponse, error)
 	// 外治订单下是否存在执行中(及已完成)项目
-	OrderCheck(context.Context, *OrderCheckRequest) (*OrderCheckResponse, error)
+	OrderCheck(context.Context, *OrderNoRequest) (*OrderCheckResponse, error)
+	// 手动生成缴费单
+	CreatePayment(context.Context, *OrderNoRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedOrderServiceServer()
 }
 
@@ -180,17 +336,35 @@ func (UnimplementedOrderServiceServer) Create(context.Context, *OrderCreateReque
 func (UnimplementedOrderServiceServer) Get(context.Context, *OrderGetRequest) (*OrderDetail, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Get not implemented")
 }
-func (UnimplementedOrderServiceServer) List(context.Context, *OrderListRequest) (*OrderListResponse, error) {
+func (UnimplementedOrderServiceServer) List(context.Context, *OrderPageRequest) (*OrderPageResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
+}
+func (UnimplementedOrderServiceServer) OrderPrint(context.Context, *OrderNoRequest) (*OrderPrintResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method OrderPrint not implemented")
+}
+func (UnimplementedOrderServiceServer) OrderStatistic(context.Context, *OrderNoRequest) (*OrderStatisticResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method OrderStatistic not implemented")
 }
 func (UnimplementedOrderServiceServer) ListExecRecord(context.Context, *ListExecRecordRequest) (*ListExecRecordResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ListExecRecord not implemented")
 }
-func (UnimplementedOrderServiceServer) ListAllExecRecord(context.Context, *ListAllRecordRequest) (*ListExecRecordResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method ListAllExecRecord not implemented")
+func (UnimplementedOrderServiceServer) AppointmentExecPage(context.Context, *AppointmentExecPageRequest) (*AppointmentExecPageResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method AppointmentExecPage not implemented")
+}
+func (UnimplementedOrderServiceServer) BatchAppointment(context.Context, *BatchAppointRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method BatchAppointment not implemented")
+}
+func (UnimplementedOrderServiceServer) AppointmentCancel(context.Context, *AppointmentCancelRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method AppointmentCancel not implemented")
+}
+func (UnimplementedOrderServiceServer) QueryAllExecRecordPage(context.Context, *OrderAndroidPageRequest) (*OrderAndroidPageResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method QueryAllExecRecordPage not implemented")
 }
 func (UnimplementedOrderServiceServer) Exec(context.Context, *ExecRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Exec not implemented")
+}
+func (UnimplementedOrderServiceServer) BatchExec(context.Context, *BatchExecRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method BatchExec not implemented")
 }
 func (UnimplementedOrderServiceServer) PrintSituation(context.Context, *PrintSituationRequest) (*PrintSituationResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method PrintSituation not implemented")
@@ -201,8 +375,26 @@ func (UnimplementedOrderServiceServer) GetExecRecord(context.Context, *GetExecRe
 func (UnimplementedOrderServiceServer) Invalid(context.Context, *InvalidRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Invalid not implemented")
 }
-func (UnimplementedOrderServiceServer) OrderCheck(context.Context, *OrderCheckRequest) (*OrderCheckResponse, error) {
+func (UnimplementedOrderServiceServer) UpdateTreatmentState(context.Context, *UpdateTreatmentStateRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method UpdateTreatmentState not implemented")
+}
+func (UnimplementedOrderServiceServer) GetTreatmentBtnState(context.Context, *TreatmentBtnStateRequest) (*TreatmentBtnStateResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetTreatmentBtnState not implemented")
+}
+func (UnimplementedOrderServiceServer) UpdatePhysiotherapists(context.Context, *BatchUpdateTreatmentListRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method UpdatePhysiotherapists not implemented")
+}
+func (UnimplementedOrderServiceServer) CronJob(context.Context, *emptypb.Empty) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CronJob not implemented")
+}
+func (UnimplementedOrderServiceServer) AndroidSelectList(context.Context, *AndroidListRequest) (*AndroidListResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method AndroidSelectList not implemented")
+}
+func (UnimplementedOrderServiceServer) OrderCheck(context.Context, *OrderNoRequest) (*OrderCheckResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method OrderCheck not implemented")
+}
+func (UnimplementedOrderServiceServer) CreatePayment(context.Context, *OrderNoRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CreatePayment not implemented")
 }
 func (UnimplementedOrderServiceServer) mustEmbedUnimplementedOrderServiceServer() {}
 
@@ -254,7 +446,7 @@ func _OrderService_Get_Handler(srv interface{}, ctx context.Context, dec func(in
 }
 
 func _OrderService_List_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(OrderListRequest)
+	in := new(OrderPageRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -266,7 +458,43 @@ func _OrderService_List_Handler(srv interface{}, ctx context.Context, dec func(i
 		FullMethod: "/thallo.OrderService/List",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(OrderServiceServer).List(ctx, req.(*OrderListRequest))
+		return srv.(OrderServiceServer).List(ctx, req.(*OrderPageRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _OrderService_OrderPrint_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(OrderNoRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OrderServiceServer).OrderPrint(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.OrderService/OrderPrint",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OrderServiceServer).OrderPrint(ctx, req.(*OrderNoRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _OrderService_OrderStatistic_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(OrderNoRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OrderServiceServer).OrderStatistic(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.OrderService/OrderStatistic",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OrderServiceServer).OrderStatistic(ctx, req.(*OrderNoRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -289,20 +517,74 @@ func _OrderService_ListExecRecord_Handler(srv interface{}, ctx context.Context, 
 	return interceptor(ctx, in, info, handler)
 }
 
-func _OrderService_ListAllExecRecord_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(ListAllRecordRequest)
+func _OrderService_AppointmentExecPage_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(AppointmentExecPageRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(OrderServiceServer).ListAllExecRecord(ctx, in)
+		return srv.(OrderServiceServer).AppointmentExecPage(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/thallo.OrderService/ListAllExecRecord",
+		FullMethod: "/thallo.OrderService/AppointmentExecPage",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(OrderServiceServer).ListAllExecRecord(ctx, req.(*ListAllRecordRequest))
+		return srv.(OrderServiceServer).AppointmentExecPage(ctx, req.(*AppointmentExecPageRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _OrderService_BatchAppointment_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(BatchAppointRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OrderServiceServer).BatchAppointment(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.OrderService/BatchAppointment",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OrderServiceServer).BatchAppointment(ctx, req.(*BatchAppointRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _OrderService_AppointmentCancel_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(AppointmentCancelRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OrderServiceServer).AppointmentCancel(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.OrderService/AppointmentCancel",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OrderServiceServer).AppointmentCancel(ctx, req.(*AppointmentCancelRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _OrderService_QueryAllExecRecordPage_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(OrderAndroidPageRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OrderServiceServer).QueryAllExecRecordPage(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.OrderService/QueryAllExecRecordPage",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OrderServiceServer).QueryAllExecRecordPage(ctx, req.(*OrderAndroidPageRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -321,6 +603,24 @@ func _OrderService_Exec_Handler(srv interface{}, ctx context.Context, dec func(i
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(OrderServiceServer).Exec(ctx, req.(*ExecRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _OrderService_BatchExec_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(BatchExecRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OrderServiceServer).BatchExec(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.OrderService/BatchExec",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OrderServiceServer).BatchExec(ctx, req.(*BatchExecRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -379,8 +679,98 @@ func _OrderService_Invalid_Handler(srv interface{}, ctx context.Context, dec fun
 	return interceptor(ctx, in, info, handler)
 }
 
+func _OrderService_UpdateTreatmentState_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(UpdateTreatmentStateRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OrderServiceServer).UpdateTreatmentState(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.OrderService/UpdateTreatmentState",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OrderServiceServer).UpdateTreatmentState(ctx, req.(*UpdateTreatmentStateRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _OrderService_GetTreatmentBtnState_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(TreatmentBtnStateRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OrderServiceServer).GetTreatmentBtnState(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.OrderService/GetTreatmentBtnState",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OrderServiceServer).GetTreatmentBtnState(ctx, req.(*TreatmentBtnStateRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _OrderService_UpdatePhysiotherapists_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(BatchUpdateTreatmentListRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OrderServiceServer).UpdatePhysiotherapists(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.OrderService/UpdatePhysiotherapists",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OrderServiceServer).UpdatePhysiotherapists(ctx, req.(*BatchUpdateTreatmentListRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _OrderService_CronJob_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(emptypb.Empty)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OrderServiceServer).CronJob(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.OrderService/cronJob",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OrderServiceServer).CronJob(ctx, req.(*emptypb.Empty))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _OrderService_AndroidSelectList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(AndroidListRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OrderServiceServer).AndroidSelectList(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.OrderService/AndroidSelectList",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OrderServiceServer).AndroidSelectList(ctx, req.(*AndroidListRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _OrderService_OrderCheck_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(OrderCheckRequest)
+	in := new(OrderNoRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -392,7 +782,25 @@ func _OrderService_OrderCheck_Handler(srv interface{}, ctx context.Context, dec 
 		FullMethod: "/thallo.OrderService/OrderCheck",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(OrderServiceServer).OrderCheck(ctx, req.(*OrderCheckRequest))
+		return srv.(OrderServiceServer).OrderCheck(ctx, req.(*OrderNoRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _OrderService_CreatePayment_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(OrderNoRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OrderServiceServer).CreatePayment(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.OrderService/createPayment",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OrderServiceServer).CreatePayment(ctx, req.(*OrderNoRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -417,16 +825,40 @@ var OrderService_ServiceDesc = grpc.ServiceDesc{
 			Handler:    _OrderService_List_Handler,
 		},
 		{
+			MethodName: "OrderPrint",
+			Handler:    _OrderService_OrderPrint_Handler,
+		},
+		{
+			MethodName: "OrderStatistic",
+			Handler:    _OrderService_OrderStatistic_Handler,
+		},
+		{
 			MethodName: "ListExecRecord",
 			Handler:    _OrderService_ListExecRecord_Handler,
 		},
 		{
-			MethodName: "ListAllExecRecord",
-			Handler:    _OrderService_ListAllExecRecord_Handler,
+			MethodName: "AppointmentExecPage",
+			Handler:    _OrderService_AppointmentExecPage_Handler,
+		},
+		{
+			MethodName: "BatchAppointment",
+			Handler:    _OrderService_BatchAppointment_Handler,
+		},
+		{
+			MethodName: "AppointmentCancel",
+			Handler:    _OrderService_AppointmentCancel_Handler,
+		},
+		{
+			MethodName: "QueryAllExecRecordPage",
+			Handler:    _OrderService_QueryAllExecRecordPage_Handler,
 		},
 		{
 			MethodName: "Exec",
 			Handler:    _OrderService_Exec_Handler,
+		},
+		{
+			MethodName: "BatchExec",
+			Handler:    _OrderService_BatchExec_Handler,
 		},
 		{
 			MethodName: "PrintSituation",
@@ -441,8 +873,32 @@ var OrderService_ServiceDesc = grpc.ServiceDesc{
 			Handler:    _OrderService_Invalid_Handler,
 		},
 		{
+			MethodName: "UpdateTreatmentState",
+			Handler:    _OrderService_UpdateTreatmentState_Handler,
+		},
+		{
+			MethodName: "GetTreatmentBtnState",
+			Handler:    _OrderService_GetTreatmentBtnState_Handler,
+		},
+		{
+			MethodName: "UpdatePhysiotherapists",
+			Handler:    _OrderService_UpdatePhysiotherapists_Handler,
+		},
+		{
+			MethodName: "cronJob",
+			Handler:    _OrderService_CronJob_Handler,
+		},
+		{
+			MethodName: "AndroidSelectList",
+			Handler:    _OrderService_AndroidSelectList_Handler,
+		},
+		{
 			MethodName: "OrderCheck",
 			Handler:    _OrderService_OrderCheck_Handler,
+		},
+		{
+			MethodName: "createPayment",
+			Handler:    _OrderService_CreatePayment_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

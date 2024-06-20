@@ -1,0 +1,33 @@
+syntax = "proto3";
+
+package thallo;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/thallo/syndrome";
+option java_package = "thallo";
+option java_outer_classname = "ThalloSyndrome";
+
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+service SyndromeService{
+
+  //标准证型列表
+  rpc GetList(google.protobuf.Empty) returns(SyndromeListResponse) {
+    option (google.api.http) = {
+      get: "/v1/syndrome/list"
+    };
+  };
+}
+
+message SyndromeListResponse {
+
+  //集合
+  repeated SyndromeListItem list = 1;
+
+  message SyndromeListItem {
+    // 编码
+    string code = 1;
+    // 名称
+    string name = 2;
+  }
+}

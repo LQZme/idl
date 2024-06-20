@@ -16,6 +16,39 @@
     "application/json"
   ],
   "paths": {
+    "/v1/create/payment": {
+      "get": {
+        "summary": "手动生成缴费单",
+        "operationId": "OrderService_createPayment",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "orderNo",
+            "description": "订单编码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "OrderService"
+        ]
+      }
+    },
     "/v1/data/order/check": {
       "get": {
         "summary": "外治订单下是否存在执行中(及已完成)项目",
@@ -36,7 +69,8 @@
         },
         "parameters": [
           {
-            "name": "order_no",
+            "name": "orderNo",
+            "description": "订单编码",
             "in": "query",
             "required": false,
             "type": "string"
@@ -55,7 +89,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/thalloOrderListResponse"
+              "$ref": "#/definitions/thalloOrderPageResponse"
             }
           },
           "default": {
@@ -121,6 +155,21 @@
             "in": "query",
             "required": false,
             "type": "string"
+          },
+          {
+            "name": "projectName",
+            "description": "项目名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "description": "状态 1：正常 2：已完成 3：全部作废",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
           }
         ],
         "tags": [
@@ -159,15 +208,16 @@
         ]
       }
     },
-    "/v1/external_treatment_execution_plan/all_record": {
-      "get": {
-        "summary": "获取该机构所有已开始的执行列表",
-        "operationId": "OrderService_ListAllExecRecord",
+    "/v1/external_treatment_execution_plan/appoint/cancel": {
+      "post": {
+        "summary": "取消预约",
+        "operationId": "OrderService_AppointmentCancel",
         "responses": {
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/thalloListExecRecordResponse"
+              "type": "object",
+              "properties": {}
             }
           },
           "default": {
@@ -179,42 +229,38 @@
         },
         "parameters": [
           {
-            "name": "status",
-            "description": "执行状态，1未开始 2待执行 3执行中 4已完成 5已撤回",
-            "in": "query",
-            "required": false,
-            "type": "integer",
-            "format": "int32"
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/thalloAppointmentCancelRequest"
+            }
+          }
+        ],
+        "tags": [
+          "OrderService"
+        ]
+      }
+    },
+    "/v1/external_treatment_execution_plan/appoint/record": {
+      "get": {
+        "summary": "预约列表",
+        "operationId": "OrderService_AppointmentExecPage",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/thalloAppointmentExecPageResponse"
+            }
           },
-          {
-            "name": "mechanism_code",
-            "description": "机构code",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "patient_name",
-            "description": "患者姓名",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "plan_name",
-            "description": "项目名称",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "mine",
-            "description": "是否仅看我的，1是 2否",
-            "in": "query",
-            "required": false,
-            "type": "integer",
-            "format": "int32"
-          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
           {
             "name": "page",
             "in": "query",
@@ -228,6 +274,140 @@
             "required": false,
             "type": "integer",
             "format": "int32"
+          },
+          {
+            "name": "planName",
+            "description": "方案名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "patientName",
+            "description": "患者姓名",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "description": "执行状态",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          },
+          {
+            "name": "mechanismCode",
+            "description": "机构",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "beginTime",
+            "description": "开始时间",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "endTime",
+            "description": "结束时间",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "OrderService"
+        ]
+      }
+    },
+    "/v1/external_treatment_execution_plan/batch/appoint": {
+      "post": {
+        "summary": "预约",
+        "operationId": "OrderService_BatchAppointment",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/thalloBatchAppointRequest"
+            }
+          }
+        ],
+        "tags": [
+          "OrderService"
+        ]
+      }
+    },
+    "/v1/external_treatment_execution_plan/cronJob": {
+      "get": {
+        "summary": "外治屏执行中记录更新为执行完成",
+        "operationId": "OrderService_cronJob",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "tags": [
+          "OrderService"
+        ]
+      }
+    },
+    "/v1/external_treatment_execution_plan/queryAllExecRecordPage": {
+      "post": {
+        "summary": "获取该机构所有已开始的执行列表",
+        "operationId": "OrderService_QueryAllExecRecordPage",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/thalloOrderAndroidPageResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/thalloOrderAndroidPageRequest"
+            }
           }
         ],
         "tags": [
@@ -255,16 +435,15 @@
         },
         "parameters": [
           {
-            "name": "id",
-            "description": "订单id",
+            "name": "orderNo",
+            "description": "订单编号",
             "in": "query",
             "required": false,
-            "type": "integer",
-            "format": "int32"
+            "type": "string"
           },
           {
             "name": "status",
-            "description": "执行状态，1未开始 2待执行 3执行中 4已完成 5已撤回",
+            "description": "执行状态",
             "in": "query",
             "required": false,
             "type": "integer",
@@ -280,13 +459,6 @@
           {
             "name": "patient_name",
             "description": "患者姓名",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "plan_name",
-            "description": "项目名称",
             "in": "query",
             "required": false,
             "type": "string"
@@ -321,12 +493,46 @@
             "format": "int32"
           },
           {
-            "name": "position",
+            "name": "type",
             "description": "外治订单详情列表位置，1执行列表 2历史列表",
             "in": "query",
             "required": false,
             "type": "integer",
             "format": "int32"
+          }
+        ],
+        "tags": [
+          "OrderService"
+        ]
+      }
+    },
+    "/v1/external_treatment_execution_plan/record/batch_exec": {
+      "put": {
+        "summary": "批量执行",
+        "operationId": "OrderService_BatchExec",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/thalloBatchExecRequest"
+            }
           }
         ],
         "tags": [
@@ -360,6 +566,40 @@
             "required": true,
             "type": "integer",
             "format": "int32"
+          }
+        ],
+        "tags": [
+          "OrderService"
+        ]
+      }
+    },
+    "/v1/external_treatment_execution_plan/record/exec": {
+      "put": {
+        "summary": "执行某项目",
+        "operationId": "OrderService_Exec",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/thalloExecRequest"
+            }
           }
         ],
         "tags": [
@@ -401,6 +641,72 @@
         ]
       }
     },
+    "/v1/external_treatment_execution_plan/record/treatment_btn_state": {
+      "get": {
+        "summary": "获取治疗按钮状态",
+        "operationId": "OrderService_GetTreatmentBtnState",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/thalloTreatmentBtnStateResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "exec_record_id",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "tags": [
+          "OrderService"
+        ]
+      }
+    },
+    "/v1/external_treatment_execution_plan/record/treatment_status": {
+      "put": {
+        "summary": "更新治疗状态",
+        "operationId": "OrderService_UpdateTreatmentState",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/thalloUpdateTreatmentStateRequest"
+            }
+          }
+        ],
+        "tags": [
+          "OrderService"
+        ]
+      }
+    },
     "/v1/external_treatment_execution_plan/record/{id}": {
       "get": {
         "summary": "获取打印时项目执行情况",
@@ -432,10 +738,12 @@
         "tags": [
           "OrderService"
         ]
-      },
+      }
+    },
+    "/v1/external_treatment_execution_plan/updatePhysiotherapists": {
       "put": {
-        "summary": "执行某项目",
-        "operationId": "OrderService_Exec",
+        "summary": "外治屏批量保存理疗师",
+        "operationId": "OrderService_UpdatePhysiotherapists",
         "responses": {
           "200": {
             "description": "A successful response.",
@@ -453,34 +761,11 @@
         },
         "parameters": [
           {
-            "name": "id",
-            "description": "外治订单项目执行记录id",
-            "in": "path",
-            "required": true,
-            "type": "integer",
-            "format": "int32"
-          },
-          {
             "name": "body",
             "in": "body",
             "required": true,
             "schema": {
-              "type": "object",
-              "properties": {
-                "operation": {
-                  "type": "integer",
-                  "format": "int32",
-                  "title": "操作选项， 1执行 -1取消 -2撤回 3开始 4结束"
-                },
-                "physiotherapist": {
-                  "type": "string",
-                  "title": "理疗师"
-                },
-                "treatment_room": {
-                  "type": "string",
-                  "title": "治疗室"
-                }
-              }
+              "$ref": "#/definitions/thalloBatchUpdateTreatmentListRequest"
             }
           }
         ],
@@ -520,9 +805,356 @@
           "OrderService"
         ]
       }
+    },
+    "/v1/external_treatment_order/print/{orderNo}": {
+      "get": {
+        "summary": "外治订单打印",
+        "operationId": "OrderService_OrderPrint",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/thalloOrderPrintResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "orderNo",
+            "description": "订单编码",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "OrderService"
+        ]
+      }
+    },
+    "/v1/external_treatment_order/statistic/{orderNo}": {
+      "get": {
+        "summary": "外治订单统计",
+        "operationId": "OrderService_OrderStatistic",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/thalloOrderStatisticResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "orderNo",
+            "description": "订单编码",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "OrderService"
+        ]
+      }
+    },
+    "/v1/screen/plan/name/select/list": {
+      "get": {
+        "summary": "外治屏项目名称下拉选",
+        "operationId": "OrderService_AndroidSelectList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/thalloAndroidListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "mechanismCode",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "OrderService"
+        ]
+      }
     }
   },
   "definitions": {
+    "AppointmentExecPageResponseAppointmentExecPageList": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "orderNo": {
+          "type": "string",
+          "title": "外治订单编号"
+        },
+        "projectName": {
+          "type": "string",
+          "title": "方案名称"
+        },
+        "patientName": {
+          "type": "string",
+          "title": "患者姓名"
+        },
+        "planName": {
+          "type": "string",
+          "title": "服务名称"
+        },
+        "appointmentTime": {
+          "type": "string",
+          "title": "预约时间"
+        },
+        "status": {
+          "type": "integer",
+          "format": "int32",
+          "title": "执行状态"
+        },
+        "statusShow": {
+          "type": "string",
+          "title": "执行状态描述"
+        }
+      }
+    },
+    "GetExecRecordResponseAcupoint": {
+      "type": "object",
+      "properties": {
+        "acupoint_code": {
+          "type": "string"
+        },
+        "acupoint_name": {
+          "type": "string"
+        },
+        "knowledge": {
+          "$ref": "#/definitions/GetExecRecordResponseknowledge"
+        }
+      }
+    },
+    "GetExecRecordResponseknowledge": {
+      "type": "object",
+      "properties": {
+        "position": {
+          "type": "string",
+          "title": "定位"
+        },
+        "attending": {
+          "type": "string",
+          "title": "主治"
+        },
+        "operation": {
+          "type": "string",
+          "title": "操作"
+        },
+        "taboo": {
+          "type": "string",
+          "title": "禁忌"
+        }
+      }
+    },
+    "ListExecRecordResponseExternalTreatmentOrderExecRecord": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "project_name": {
+          "type": "string",
+          "title": "项目名称"
+        },
+        "plan_name": {
+          "type": "string",
+          "title": "方案名称"
+        },
+        "treatment_room": {
+          "type": "string",
+          "title": "治疗室"
+        },
+        "doctor": {
+          "type": "string",
+          "title": "医生（开方医生）"
+        },
+        "physiotherapist": {
+          "type": "string",
+          "title": "理疗师"
+        },
+        "duration": {
+          "type": "integer",
+          "format": "int32",
+          "title": "时长(分钟)"
+        },
+        "status": {
+          "type": "integer",
+          "format": "int32",
+          "title": "状态"
+        },
+        "status_show": {
+          "type": "string",
+          "title": "状态描述"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "exec_time": {
+          "type": "string",
+          "title": "执行时间"
+        },
+        "start_time": {
+          "type": "string",
+          "title": "服务开始时间"
+        },
+        "end_time": {
+          "type": "string",
+          "title": "服务结束时间"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "patient_name": {
+          "type": "string",
+          "title": "患者姓名"
+        },
+        "invalid_status": {
+          "type": "integer",
+          "format": "int32",
+          "title": "作废状态"
+        },
+        "invalid_status_show": {
+          "type": "string",
+          "title": "作废状态描述"
+        },
+        "appointment_status": {
+          "type": "integer",
+          "format": "int32",
+          "title": "预约状态"
+        },
+        "appointment_status_show": {
+          "type": "string",
+          "title": "预约状态描述"
+        },
+        "appointment_time": {
+          "type": "string",
+          "title": "预约时间"
+        },
+        "plan_info": {
+          "type": "string",
+          "title": "方案快照"
+        },
+        "remark": {
+          "type": "string",
+          "title": "医嘱事项"
+        },
+        "service_name_list": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "服务名称集合"
+        }
+      }
+    },
+    "OrderPageResponseOrderPageList": {
+      "type": "object",
+      "properties": {
+        "order_no": {
+          "type": "string",
+          "title": "订单编号（his接入）"
+        },
+        "name": {
+          "type": "string",
+          "title": "患者姓名"
+        },
+        "gender": {
+          "type": "integer",
+          "format": "int32",
+          "title": "性别"
+        },
+        "genderShow": {
+          "type": "string",
+          "title": "性别描述"
+        },
+        "age": {
+          "type": "integer",
+          "format": "int32",
+          "title": "年龄"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号(脱敏)"
+        },
+        "projectNameList": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "方案名称"
+        },
+        "diagnosis": {
+          "type": "string",
+          "title": "诊断"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "status": {
+          "type": "integer",
+          "format": "int32",
+          "title": "状态"
+        },
+        "statusShow": {
+          "type": "string",
+          "title": "状态描述"
+        },
+        "desensitizationPhone": {
+          "type": "string",
+          "title": "手机号"
+        }
+      }
+    },
+    "OrderStatisticResponseOrderStatisticListItem": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "totalNum": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "surplusNum": {
+          "type": "integer",
+          "format": "int32"
+        }
+      }
+    },
     "protobufAny": {
       "type": "object",
       "properties": {
@@ -551,23 +1183,146 @@
         }
       }
     },
-    "thalloAcupoint": {
+    "thalloAndroidListResponse": {
       "type": "object",
       "properties": {
-        "acupoint_code": {
-          "type": "string"
-        },
-        "acupoint_name": {
-          "type": "string"
+        "planNameList": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
         }
       }
+    },
+    "thalloAppointmentCancelRequest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "format": "int32",
+          "title": "执行记录id"
+        }
+      }
+    },
+    "thalloAppointmentExecPageResponse": {
+      "type": "object",
+      "properties": {
+        "total": {
+          "type": "integer",
+          "format": "int32",
+          "title": "总数"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/AppointmentExecPageResponseAppointmentExecPageList"
+          },
+          "title": "内容"
+        }
+      }
+    },
+    "thalloBatchAppointRequest": {
+      "type": "object",
+      "properties": {
+        "idList": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "title": "执行记录id集合"
+        },
+        "appointmentTime": {
+          "type": "string",
+          "title": "预约时间(yyyy-MM-dd HH:mm:ss)"
+        }
+      }
+    },
+    "thalloBatchExecRequest": {
+      "type": "object",
+      "properties": {
+        "ids": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "title": "外治订单项目执行记录id"
+        },
+        "physiotherapist": {
+          "type": "string",
+          "title": "理疗师"
+        },
+        "treatment_room": {
+          "type": "string",
+          "title": "治疗室"
+        },
+        "bed_code": {
+          "type": "string",
+          "title": "床号"
+        }
+      }
+    },
+    "thalloBatchUpdateTreatmentListRequest": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloBatchUpdateTreatmentRequest"
+          }
+        }
+      }
+    },
+    "thalloBatchUpdateTreatmentRequest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "format": "int32",
+          "title": "订单子项的id"
+        },
+        "physiotherapist": {
+          "type": "string",
+          "title": "理疗师名称"
+        }
+      }
+    },
+    "thalloConsumable": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "format": "int32",
+          "title": "耗材id"
+        },
+        "code": {
+          "type": "string",
+          "title": "耗材编码"
+        },
+        "name": {
+          "type": "string",
+          "title": "耗材名称"
+        },
+        "type": {
+          "type": "string",
+          "title": "耗材类型"
+        },
+        "unit": {
+          "type": "string",
+          "title": "耗材单位"
+        }
+      },
+      "title": "耗材信息"
     },
     "thalloCustomStep": {
       "type": "object",
       "properties": {
         "content": {
           "type": "string",
-          "title": "项目介绍内容"
+          "title": "步骤内容"
         },
         "picture_or_video": {
           "type": "array",
@@ -575,6 +1330,34 @@
             "type": "string"
           },
           "title": "图片或视频"
+        }
+      },
+      "title": "自定义操作列表"
+    },
+    "thalloExecRequest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "format": "int32",
+          "title": "外治订单项目执行记录id"
+        },
+        "operation": {
+          "type": "integer",
+          "format": "int32",
+          "title": "操作选项， 1执行 -1取消 -2撤回 3开始 4结束"
+        },
+        "physiotherapist": {
+          "type": "string",
+          "title": "理疗师"
+        },
+        "treatment_room": {
+          "type": "string",
+          "title": "治疗室"
+        },
+        "bed_code": {
+          "type": "string",
+          "title": "床号"
         }
       }
     },
@@ -638,84 +1421,6 @@
         }
       },
       "title": "外治订单表"
-    },
-    "thalloExternalTreatmentOrderExecRecord": {
-      "type": "object",
-      "properties": {
-        "id": {
-          "type": "integer",
-          "format": "int32"
-        },
-        "order_id": {
-          "type": "integer",
-          "format": "int32",
-          "title": "订单id"
-        },
-        "plan_code": {
-          "type": "string",
-          "title": "方案编码"
-        },
-        "plan_name": {
-          "type": "string",
-          "title": "方案名称"
-        },
-        "treatment_room": {
-          "type": "string",
-          "title": "治疗室"
-        },
-        "doctor": {
-          "type": "string",
-          "title": "医生（开方医生）"
-        },
-        "physiotherapist": {
-          "type": "string",
-          "title": "理疗师"
-        },
-        "duration": {
-          "type": "integer",
-          "format": "int32",
-          "title": "时长(分钟)"
-        },
-        "status": {
-          "type": "integer",
-          "format": "int32",
-          "title": "状态 1未开始 2待执行 3执行中 4已完成 5已撤回"
-        },
-        "create_time": {
-          "type": "string",
-          "title": "创建时间"
-        },
-        "exec_time": {
-          "type": "string",
-          "title": "执行时间"
-        },
-        "start_time": {
-          "type": "string",
-          "title": "服务开始时间"
-        },
-        "end_time": {
-          "type": "string",
-          "title": "服务结束时间"
-        },
-        "step": {
-          "type": "string",
-          "title": "操作步骤详情"
-        },
-        "mechanism_code": {
-          "type": "string",
-          "title": "机构code"
-        },
-        "patient_name": {
-          "type": "string",
-          "title": "患者姓名"
-        },
-        "invalid_status": {
-          "type": "integer",
-          "format": "int32",
-          "title": "作废状态 1未作废 2已作废 3不可作废"
-        }
-      },
-      "title": "外治订单项目执行记录表"
     },
     "thalloExternalTreatmentOrderProjectDetail": {
       "type": "object",
@@ -799,7 +1504,11 @@
         "type": {
           "type": "integer",
           "format": "int32",
-          "title": "项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义"
+          "title": "项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义, 14九象疼痛调理方案（新增）"
+        },
+        "type_name": {
+          "type": "string",
+          "title": "项目名称"
         },
         "creator": {
           "type": "string",
@@ -817,6 +1526,10 @@
         "pictures": {
           "type": "string",
           "title": "配图"
+        },
+        "videos": {
+          "type": "string",
+          "title": "视频"
         },
         "remark": {
           "type": "string",
@@ -846,6 +1559,60 @@
         "service_name": {
           "type": "string",
           "title": "服务名称"
+        },
+        "display_type": {
+          "type": "integer",
+          "format": "int32",
+          "title": "展示方式 1 3d 2 图文"
+        },
+        "recommend_group": {
+          "type": "string",
+          "title": "推荐经络"
+        },
+        "recommend_action": {
+          "type": "string",
+          "title": "推荐操作"
+        },
+        "recommend_course": {
+          "type": "string",
+          "title": "推荐疗程"
+        },
+        "recommend_star": {
+          "type": "number",
+          "format": "float",
+          "title": "推荐星级"
+        },
+        "source": {
+          "type": "string",
+          "title": "出处"
+        },
+        "literature": {
+          "type": "string",
+          "title": "文献补充"
+        },
+        "pinyin_mf": {
+          "type": "string",
+          "title": "拼音声母"
+        },
+        "pinyin": {
+          "type": "string",
+          "title": "拼音全拼"
+        },
+        "mechanism_name": {
+          "type": "string",
+          "title": "机构名称"
+        },
+        "wrap_info": {
+          "$ref": "#/definitions/thalloWrapInfo",
+          "title": "裹养调理"
+        },
+        "consumable_list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloConsumable"
+          },
+          "title": "关联耗材"
         },
         "services": {
           "type": "array",
@@ -919,9 +1686,13 @@
           },
           "title": "自定义操作列表"
         },
-        "mechanism_name": {
-          "type": "string",
-          "title": "机构名称"
+        "pain_list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloPainInfo"
+          },
+          "title": "九象疼痛调理方案（新增）"
         }
       }
     },
@@ -1033,7 +1804,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/thalloAcupoint"
+            "$ref": "#/definitions/GetExecRecordResponseAcupoint"
           },
           "title": "穴位对照信息"
         },
@@ -1054,6 +1825,14 @@
         "plan_info": {
           "$ref": "#/definitions/thalloExternalTreatmentPlan",
           "title": "方案详情"
+        },
+        "detail_list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloOrderExecRecordDetailResponse"
+          },
+          "title": "执行记录详情"
         }
       }
     },
@@ -1073,11 +1852,11 @@
     "thalloListExecRecordResponse": {
       "type": "object",
       "properties": {
-        "records": {
+        "items": {
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/thalloExternalTreatmentOrderExecRecord"
+            "$ref": "#/definitions/ListExecRecordResponseExternalTreatmentOrderExecRecord"
           },
           "title": "执行记录列表"
         },
@@ -1127,7 +1906,8 @@
           "type": "string",
           "title": "配图"
         }
-      }
+      },
+      "title": "自定义操作列表"
     },
     "thalloMoxibustionStep": {
       "type": "object",
@@ -1154,6 +1934,130 @@
         }
       },
       "title": "智能红外光灸步骤表"
+    },
+    "thalloOrderAndroidExecRecord": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "plan_name": {
+          "type": "string",
+          "title": "方案名称"
+        },
+        "patient_name": {
+          "type": "string",
+          "title": "患者姓名"
+        },
+        "physiotherapist": {
+          "type": "string",
+          "title": "理疗师"
+        },
+        "duration": {
+          "type": "integer",
+          "format": "int32",
+          "title": "时长(分钟)"
+        },
+        "status": {
+          "type": "integer",
+          "format": "int32",
+          "title": "状态"
+        },
+        "status_show": {
+          "type": "string",
+          "title": "状态描述"
+        },
+        "exec_time": {
+          "type": "string",
+          "title": "执行时间"
+        },
+        "start_time": {
+          "type": "string",
+          "title": "服务开始时间"
+        },
+        "end_time": {
+          "type": "string",
+          "title": "服务结束时间"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "plan_info": {
+          "type": "string",
+          "title": "方案快照"
+        },
+        "is_contain_sub_plan": {
+          "type": "boolean",
+          "title": "是否包含子项目  true包含  false不包含"
+        },
+        "detail_list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloOrderExecRecordDetailResponse"
+          },
+          "title": "子项数据"
+        }
+      }
+    },
+    "thalloOrderAndroidPageRequest": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "integer",
+          "format": "int32",
+          "title": "执行状态，1未开始 2待执行 3执行中 4已完成 5已撤回"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "patient_name": {
+          "type": "string",
+          "title": "患者姓名"
+        },
+        "plan_name": {
+          "type": "string",
+          "title": "项目名称"
+        },
+        "mine": {
+          "type": "integer",
+          "format": "int32",
+          "title": "是否仅看我的，1是 2否"
+        },
+        "page": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "page_size": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "physiotherapist": {
+          "type": "string",
+          "title": "go处理专用字段 当mine是1时  go将当前登录人的name用该字段传到Java端  0时 不用处理"
+        }
+      }
+    },
+    "thalloOrderAndroidPageResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloOrderAndroidExecRecord"
+          },
+          "title": "执行记录列表"
+        },
+        "total": {
+          "type": "integer",
+          "format": "int32",
+          "title": "总数"
+        }
+      }
     },
     "thalloOrderCheckResponse": {
       "type": "object",
@@ -1244,7 +2148,51 @@
         }
       }
     },
-    "thalloOrderListResponse": {
+    "thalloOrderExecRecordDetailResponse": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "order_id": {
+          "type": "integer",
+          "format": "int32",
+          "title": "外治订单id"
+        },
+        "exec_record_id": {
+          "type": "integer",
+          "format": "int32",
+          "title": "订单执行记录id"
+        },
+        "name": {
+          "type": "string",
+          "title": "明细名称"
+        },
+        "state": {
+          "type": "integer",
+          "format": "int32",
+          "title": "状态 -1 待执行 1 已执行"
+        },
+        "physiotherapist": {
+          "type": "string",
+          "title": "理疗师"
+        },
+        "start_time": {
+          "type": "string",
+          "title": "开始时间"
+        },
+        "end_time": {
+          "type": "string",
+          "title": "结束时间"
+        }
+      }
+    },
+    "thalloOrderPageResponse": {
       "type": "object",
       "properties": {
         "total": {
@@ -1256,11 +2204,156 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/thalloOrderDetail"
+            "$ref": "#/definitions/OrderPageResponseOrderPageList"
           },
           "title": "外治订单详情列表"
         }
       }
+    },
+    "thalloOrderPrintResponse": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "名字"
+        },
+        "genderShow": {
+          "type": "string",
+          "title": "性别"
+        },
+        "age": {
+          "type": "integer",
+          "format": "int32",
+          "title": "年龄"
+        },
+        "phone": {
+          "type": "string",
+          "title": "电话"
+        },
+        "outpatientId": {
+          "type": "string",
+          "title": "门诊ID"
+        },
+        "inpatientId": {
+          "type": "string",
+          "title": "住院ID"
+        },
+        "outpatientNo": {
+          "type": "string",
+          "title": "门诊流水号"
+        },
+        "ward": {
+          "type": "string",
+          "title": "病区"
+        },
+        "hospitalBed": {
+          "type": "string",
+          "title": "病床"
+        },
+        "deptName": {
+          "type": "string",
+          "title": "开单科室名称"
+        },
+        "chiefComplaint": {
+          "type": "string",
+          "title": "主诉"
+        },
+        "currentMedicalHistory": {
+          "type": "string",
+          "title": "现病史"
+        },
+        "pastHistory": {
+          "type": "string",
+          "title": "既往史"
+        },
+        "pulseCondition": {
+          "type": "string",
+          "title": "脉象"
+        },
+        "tongueImage": {
+          "type": "string",
+          "title": "舌象"
+        },
+        "physicalExamination": {
+          "type": "string",
+          "title": "体格检查"
+        },
+        "auxiliaryExamination": {
+          "type": "string",
+          "title": "辅助检查"
+        },
+        "syndromeType": {
+          "type": "string",
+          "title": "证型"
+        },
+        "westernMedicineDiagnosis": {
+          "type": "string",
+          "title": "西医诊断"
+        },
+        "chineseMedicineDiagnosis": {
+          "type": "string",
+          "title": "中医诊断"
+        },
+        "therapeuticMethod": {
+          "type": "string",
+          "title": "治法"
+        },
+        "medicalAdvice": {
+          "type": "string",
+          "title": "医嘱建议"
+        },
+        "projectNameList": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "治疗项目名称"
+        }
+      }
+    },
+    "thalloOrderStatisticResponse": {
+      "type": "object",
+      "properties": {
+        "list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/OrderStatisticResponseOrderStatisticListItem"
+          }
+        }
+      }
+    },
+    "thalloPainInfo": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "服务名称"
+        },
+        "contents": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloPainInfoContent"
+          },
+          "title": "服务内容"
+        }
+      },
+      "title": "九象疼痛调理方案（新增）"
+    },
+    "thalloPainInfoContent": {
+      "type": "object",
+      "properties": {
+        "content": {
+          "type": "string",
+          "title": "服务内容"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        }
+      },
+      "title": "九象疼痛调理方案（新增） - 服务内容"
     },
     "thalloPatStep": {
       "type": "object",
@@ -1301,7 +2394,8 @@
           "type": "string",
           "title": "配图"
         }
-      }
+      },
+      "title": "自然拍打法操作列表"
     },
     "thalloPhysicalStep": {
       "type": "object",
@@ -1352,7 +2446,8 @@
           "type": "string",
           "title": "配图"
         }
-      }
+      },
+      "title": "纳米国瓷能量罐操作列表"
     },
     "thalloPrintSituationResponse": {
       "type": "object",
@@ -1386,7 +2481,85 @@
           "type": "string",
           "title": "备注"
         }
+      },
+      "title": "古法经络按摩操作列表"
+    },
+    "thalloTreatmentBtnStateResponse": {
+      "type": "object",
+      "properties": {
+        "state": {
+          "type": "integer",
+          "format": "int32",
+          "title": "按钮状态 1 开始治疗 2 结束治疗"
+        }
       }
+    },
+    "thalloUpdateTreatmentStateRequest": {
+      "type": "object",
+      "properties": {
+        "exec_record_id": {
+          "type": "integer",
+          "format": "int32",
+          "title": "exec_record 表的id"
+        },
+        "treatment_state": {
+          "type": "integer",
+          "format": "int32",
+          "title": "治疗状态 1 执行中(开始治疗) 2 治疗完成(结束治疗)"
+        }
+      }
+    },
+    "thalloWrapInfo": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "服务名称"
+        },
+        "content": {
+          "type": "string",
+          "title": "服务内容"
+        },
+        "top_energy": {
+          "type": "integer",
+          "format": "int32",
+          "title": "上仓能量"
+        },
+        "bottom_energy": {
+          "type": "integer",
+          "format": "int32",
+          "title": "下仓能量"
+        },
+        "moxibustion_energy": {
+          "type": "integer",
+          "format": "int32",
+          "title": "艾灸能量"
+        },
+        "work_time": {
+          "type": "integer",
+          "format": "int32",
+          "title": "工作时间（min)"
+        },
+        "infrared_time": {
+          "type": "integer",
+          "format": "int32",
+          "title": "远红外时间（min）"
+        },
+        "sterilize_time": {
+          "type": "integer",
+          "format": "int32",
+          "title": "杀菌时间（min）"
+        },
+        "remark": {
+          "type": "string",
+          "title": "备注"
+        },
+        "tips": {
+          "type": "string",
+          "title": "注意事项"
+        }
+      },
+      "title": "裹养调理"
     }
   }
 }

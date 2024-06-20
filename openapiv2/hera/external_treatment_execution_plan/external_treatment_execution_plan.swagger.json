@@ -105,7 +105,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/external_treatment_execution_planOrderDetail"
+              "$ref": "#/definitions/apolloexternal_treatment_execution_planOrderDetail"
             }
           },
           "default": {
@@ -131,7 +131,7 @@
     }
   },
   "definitions": {
-    "external_treatment_execution_planExternalTreatmentOrder": {
+    "apolloexternal_treatment_execution_planExternalTreatmentOrder": {
       "type": "object",
       "properties": {
         "id": {
@@ -192,7 +192,7 @@
       },
       "title": "外治订单表"
     },
-    "external_treatment_execution_planExternalTreatmentOrderProjectDetail": {
+    "apolloexternal_treatment_execution_planExternalTreatmentOrderProjectDetail": {
       "type": "object",
       "properties": {
         "plan_code": {
@@ -215,6 +215,23 @@
         }
       }
     },
+    "apolloexternal_treatment_execution_planOrderDetail": {
+      "type": "object",
+      "properties": {
+        "basic": {
+          "$ref": "#/definitions/apolloexternal_treatment_execution_planExternalTreatmentOrder",
+          "title": "基本信息"
+        },
+        "projects": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/apolloexternal_treatment_execution_planExternalTreatmentOrderProjectDetail"
+          },
+          "title": "该订单下的项目详情"
+        }
+      }
+    },
     "external_treatment_execution_planListResponse": {
       "type": "object",
       "properties": {
@@ -227,26 +244,9 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/external_treatment_execution_planOrderDetail"
+            "$ref": "#/definitions/apolloexternal_treatment_execution_planOrderDetail"
           },
           "title": "外治订单详情列表"
-        }
-      }
-    },
-    "external_treatment_execution_planOrderDetail": {
-      "type": "object",
-      "properties": {
-        "basic": {
-          "$ref": "#/definitions/external_treatment_execution_planExternalTreatmentOrder",
-          "title": "基本信息"
-        },
-        "projects": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/external_treatment_execution_planExternalTreatmentOrderProjectDetail"
-          },
-          "title": "该订单下的项目详情"
         }
       }
     },

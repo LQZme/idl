@@ -32,7 +32,7 @@ type DepartmentServiceClient interface {
 	// 科室删除
 	DepartmentDelete(ctx context.Context, in *DepartmentDeleteRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 科室详情
-	DepartmentDetail(ctx context.Context, in *DepartmentDetailRequest, opts ...grpc.CallOption) (*Department, error)
+	DepartmentDetail(ctx context.Context, in *DepartmentDetailRequest, opts ...grpc.CallOption) (*DepartmentItem, error)
 	// 科室启用、停用
 	DepartmentStatus(ctx context.Context, in *DepartmentStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 科室属性列表
@@ -83,8 +83,8 @@ func (c *departmentServiceClient) DepartmentDelete(ctx context.Context, in *Depa
 	return out, nil
 }
 
-func (c *departmentServiceClient) DepartmentDetail(ctx context.Context, in *DepartmentDetailRequest, opts ...grpc.CallOption) (*Department, error) {
-	out := new(Department)
+func (c *departmentServiceClient) DepartmentDetail(ctx context.Context, in *DepartmentDetailRequest, opts ...grpc.CallOption) (*DepartmentItem, error) {
+	out := new(DepartmentItem)
 	err := c.cc.Invoke(ctx, "/apollo.department.DepartmentService/DepartmentDetail", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -123,7 +123,7 @@ type DepartmentServiceServer interface {
 	// 科室删除
 	DepartmentDelete(context.Context, *DepartmentDeleteRequest) (*emptypb.Empty, error)
 	// 科室详情
-	DepartmentDetail(context.Context, *DepartmentDetailRequest) (*Department, error)
+	DepartmentDetail(context.Context, *DepartmentDetailRequest) (*DepartmentItem, error)
 	// 科室启用、停用
 	DepartmentStatus(context.Context, *DepartmentStatusRequest) (*emptypb.Empty, error)
 	// 科室属性列表
@@ -147,7 +147,7 @@ func (UnimplementedDepartmentServiceServer) DepartmentUpdate(context.Context, *D
 func (UnimplementedDepartmentServiceServer) DepartmentDelete(context.Context, *DepartmentDeleteRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method DepartmentDelete not implemented")
 }
-func (UnimplementedDepartmentServiceServer) DepartmentDetail(context.Context, *DepartmentDetailRequest) (*Department, error) {
+func (UnimplementedDepartmentServiceServer) DepartmentDetail(context.Context, *DepartmentDetailRequest) (*DepartmentItem, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method DepartmentDetail not implemented")
 }
 func (UnimplementedDepartmentServiceServer) DepartmentStatus(context.Context, *DepartmentStatusRequest) (*emptypb.Empty, error) {

@@ -9,6 +9,8 @@ package external_treatment_plan
 import (
 	context "context"
 	external_treatment_plan "gitlab.yzygs.com/physician/idl/go/apollo/external_treatment_plan"
+	external_authorize "gitlab.yzygs.com/physician/idl/go/thallo/external_authorize"
+	plan "gitlab.yzygs.com/physician/idl/go/thallo/plan"
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
@@ -25,14 +27,14 @@ const _ = grpc.SupportPackageIsVersion7
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type GlobalExternalTreatmentPlanServiceClient interface {
 	// 根据方案编码获取方案详情
-	GetByCode(ctx context.Context, in *external_treatment_plan.GetPlanByCodeRequest, opts ...grpc.CallOption) (*external_treatment_plan.ExternalTreatmentPlan, error)
-	List(ctx context.Context, in *external_treatment_plan.ListPlanRequest, opts ...grpc.CallOption) (*external_treatment_plan.ListPlanResponse, error)
+	GetByCode(ctx context.Context, in *plan.GetPlanByCodeRequest, opts ...grpc.CallOption) (*plan.ExternalTreatmentPlan, error)
+	List(ctx context.Context, in *plan.ListPlanRequest, opts ...grpc.CallOption) (*plan.ListPlanResponse, error)
 	// 启用、停用
-	ChangeStatus(ctx context.Context, in *external_treatment_plan.ChangePlanStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	ChangeStatus(ctx context.Context, in *plan.ChangePlanStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 创建
-	Create(ctx context.Context, in *external_treatment_plan.ExternalTreatmentPlan, opts ...grpc.CallOption) (*external_treatment_plan.ExternalTreatmentPlan, error)
+	Create(ctx context.Context, in *plan.ExternalTreatmentPlan, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 更新
-	Update(ctx context.Context, in *external_treatment_plan.ExternalTreatmentPlan, opts ...grpc.CallOption) (*external_treatment_plan.ExternalTreatmentPlan, error)
+	Update(ctx context.Context, in *plan.ExternalTreatmentPlan, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
 type globalExternalTreatmentPlanServiceClient struct {
@@ -43,8 +45,8 @@ func NewGlobalExternalTreatmentPlanServiceClient(cc grpc.ClientConnInterface) Gl
 	return &globalExternalTreatmentPlanServiceClient{cc}
 }
 
-func (c *globalExternalTreatmentPlanServiceClient) GetByCode(ctx context.Context, in *external_treatment_plan.GetPlanByCodeRequest, opts ...grpc.CallOption) (*external_treatment_plan.ExternalTreatmentPlan, error) {
-	out := new(external_treatment_plan.ExternalTreatmentPlan)
+func (c *globalExternalTreatmentPlanServiceClient) GetByCode(ctx context.Context, in *plan.GetPlanByCodeRequest, opts ...grpc.CallOption) (*plan.ExternalTreatmentPlan, error) {
+	out := new(plan.ExternalTreatmentPlan)
 	err := c.cc.Invoke(ctx, "/hera.external_treatment_plan.GlobalExternalTreatmentPlanService/GetByCode", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -52,8 +54,8 @@ func (c *globalExternalTreatmentPlanServiceClient) GetByCode(ctx context.Context
 	return out, nil
 }
 
-func (c *globalExternalTreatmentPlanServiceClient) List(ctx context.Context, in *external_treatment_plan.ListPlanRequest, opts ...grpc.CallOption) (*external_treatment_plan.ListPlanResponse, error) {
-	out := new(external_treatment_plan.ListPlanResponse)
+func (c *globalExternalTreatmentPlanServiceClient) List(ctx context.Context, in *plan.ListPlanRequest, opts ...grpc.CallOption) (*plan.ListPlanResponse, error) {
+	out := new(plan.ListPlanResponse)
 	err := c.cc.Invoke(ctx, "/hera.external_treatment_plan.GlobalExternalTreatmentPlanService/List", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -61,7 +63,7 @@ func (c *globalExternalTreatmentPlanServiceClient) List(ctx context.Context, in 
 	return out, nil
 }
 
-func (c *globalExternalTreatmentPlanServiceClient) ChangeStatus(ctx context.Context, in *external_treatment_plan.ChangePlanStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+func (c *globalExternalTreatmentPlanServiceClient) ChangeStatus(ctx context.Context, in *plan.ChangePlanStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/hera.external_treatment_plan.GlobalExternalTreatmentPlanService/ChangeStatus", in, out, opts...)
 	if err != nil {
@@ -70,8 +72,8 @@ func (c *globalExternalTreatmentPlanServiceClient) ChangeStatus(ctx context.Cont
 	return out, nil
 }
 
-func (c *globalExternalTreatmentPlanServiceClient) Create(ctx context.Context, in *external_treatment_plan.ExternalTreatmentPlan, opts ...grpc.CallOption) (*external_treatment_plan.ExternalTreatmentPlan, error) {
-	out := new(external_treatment_plan.ExternalTreatmentPlan)
+func (c *globalExternalTreatmentPlanServiceClient) Create(ctx context.Context, in *plan.ExternalTreatmentPlan, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/hera.external_treatment_plan.GlobalExternalTreatmentPlanService/Create", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -79,8 +81,8 @@ func (c *globalExternalTreatmentPlanServiceClient) Create(ctx context.Context, i
 	return out, nil
 }
 
-func (c *globalExternalTreatmentPlanServiceClient) Update(ctx context.Context, in *external_treatment_plan.ExternalTreatmentPlan, opts ...grpc.CallOption) (*external_treatment_plan.ExternalTreatmentPlan, error) {
-	out := new(external_treatment_plan.ExternalTreatmentPlan)
+func (c *globalExternalTreatmentPlanServiceClient) Update(ctx context.Context, in *plan.ExternalTreatmentPlan, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/hera.external_treatment_plan.GlobalExternalTreatmentPlanService/Update", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -93,14 +95,14 @@ func (c *globalExternalTreatmentPlanServiceClient) Update(ctx context.Context, i
 // for forward compatibility
 type GlobalExternalTreatmentPlanServiceServer interface {
 	// 根据方案编码获取方案详情
-	GetByCode(context.Context, *external_treatment_plan.GetPlanByCodeRequest) (*external_treatment_plan.ExternalTreatmentPlan, error)
-	List(context.Context, *external_treatment_plan.ListPlanRequest) (*external_treatment_plan.ListPlanResponse, error)
+	GetByCode(context.Context, *plan.GetPlanByCodeRequest) (*plan.ExternalTreatmentPlan, error)
+	List(context.Context, *plan.ListPlanRequest) (*plan.ListPlanResponse, error)
 	// 启用、停用
-	ChangeStatus(context.Context, *external_treatment_plan.ChangePlanStatusRequest) (*emptypb.Empty, error)
+	ChangeStatus(context.Context, *plan.ChangePlanStatusRequest) (*emptypb.Empty, error)
 	// 创建
-	Create(context.Context, *external_treatment_plan.ExternalTreatmentPlan) (*external_treatment_plan.ExternalTreatmentPlan, error)
+	Create(context.Context, *plan.ExternalTreatmentPlan) (*emptypb.Empty, error)
 	// 更新
-	Update(context.Context, *external_treatment_plan.ExternalTreatmentPlan) (*external_treatment_plan.ExternalTreatmentPlan, error)
+	Update(context.Context, *plan.ExternalTreatmentPlan) (*emptypb.Empty, error)
 	mustEmbedUnimplementedGlobalExternalTreatmentPlanServiceServer()
 }
 
@@ -108,19 +110,19 @@ type GlobalExternalTreatmentPlanServiceServer interface {
 type UnimplementedGlobalExternalTreatmentPlanServiceServer struct {
 }
 
-func (UnimplementedGlobalExternalTreatmentPlanServiceServer) GetByCode(context.Context, *external_treatment_plan.GetPlanByCodeRequest) (*external_treatment_plan.ExternalTreatmentPlan, error) {
+func (UnimplementedGlobalExternalTreatmentPlanServiceServer) GetByCode(context.Context, *plan.GetPlanByCodeRequest) (*plan.ExternalTreatmentPlan, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetByCode not implemented")
 }
-func (UnimplementedGlobalExternalTreatmentPlanServiceServer) List(context.Context, *external_treatment_plan.ListPlanRequest) (*external_treatment_plan.ListPlanResponse, error) {
+func (UnimplementedGlobalExternalTreatmentPlanServiceServer) List(context.Context, *plan.ListPlanRequest) (*plan.ListPlanResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
 }
-func (UnimplementedGlobalExternalTreatmentPlanServiceServer) ChangeStatus(context.Context, *external_treatment_plan.ChangePlanStatusRequest) (*emptypb.Empty, error) {
+func (UnimplementedGlobalExternalTreatmentPlanServiceServer) ChangeStatus(context.Context, *plan.ChangePlanStatusRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ChangeStatus not implemented")
 }
-func (UnimplementedGlobalExternalTreatmentPlanServiceServer) Create(context.Context, *external_treatment_plan.ExternalTreatmentPlan) (*external_treatment_plan.ExternalTreatmentPlan, error) {
+func (UnimplementedGlobalExternalTreatmentPlanServiceServer) Create(context.Context, *plan.ExternalTreatmentPlan) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Create not implemented")
 }
-func (UnimplementedGlobalExternalTreatmentPlanServiceServer) Update(context.Context, *external_treatment_plan.ExternalTreatmentPlan) (*external_treatment_plan.ExternalTreatmentPlan, error) {
+func (UnimplementedGlobalExternalTreatmentPlanServiceServer) Update(context.Context, *plan.ExternalTreatmentPlan) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Update not implemented")
 }
 func (UnimplementedGlobalExternalTreatmentPlanServiceServer) mustEmbedUnimplementedGlobalExternalTreatmentPlanServiceServer() {
@@ -138,7 +140,7 @@ func RegisterGlobalExternalTreatmentPlanServiceServer(s grpc.ServiceRegistrar, s
 }
 
 func _GlobalExternalTreatmentPlanService_GetByCode_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(external_treatment_plan.GetPlanByCodeRequest)
+	in := new(plan.GetPlanByCodeRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -150,13 +152,13 @@ func _GlobalExternalTreatmentPlanService_GetByCode_Handler(srv interface{}, ctx 
 		FullMethod: "/hera.external_treatment_plan.GlobalExternalTreatmentPlanService/GetByCode",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(GlobalExternalTreatmentPlanServiceServer).GetByCode(ctx, req.(*external_treatment_plan.GetPlanByCodeRequest))
+		return srv.(GlobalExternalTreatmentPlanServiceServer).GetByCode(ctx, req.(*plan.GetPlanByCodeRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
 func _GlobalExternalTreatmentPlanService_List_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(external_treatment_plan.ListPlanRequest)
+	in := new(plan.ListPlanRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -168,13 +170,13 @@ func _GlobalExternalTreatmentPlanService_List_Handler(srv interface{}, ctx conte
 		FullMethod: "/hera.external_treatment_plan.GlobalExternalTreatmentPlanService/List",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(GlobalExternalTreatmentPlanServiceServer).List(ctx, req.(*external_treatment_plan.ListPlanRequest))
+		return srv.(GlobalExternalTreatmentPlanServiceServer).List(ctx, req.(*plan.ListPlanRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
 func _GlobalExternalTreatmentPlanService_ChangeStatus_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(external_treatment_plan.ChangePlanStatusRequest)
+	in := new(plan.ChangePlanStatusRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -186,13 +188,13 @@ func _GlobalExternalTreatmentPlanService_ChangeStatus_Handler(srv interface{}, c
 		FullMethod: "/hera.external_treatment_plan.GlobalExternalTreatmentPlanService/ChangeStatus",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(GlobalExternalTreatmentPlanServiceServer).ChangeStatus(ctx, req.(*external_treatment_plan.ChangePlanStatusRequest))
+		return srv.(GlobalExternalTreatmentPlanServiceServer).ChangeStatus(ctx, req.(*plan.ChangePlanStatusRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
 func _GlobalExternalTreatmentPlanService_Create_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(external_treatment_plan.ExternalTreatmentPlan)
+	in := new(plan.ExternalTreatmentPlan)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -204,13 +206,13 @@ func _GlobalExternalTreatmentPlanService_Create_Handler(srv interface{}, ctx con
 		FullMethod: "/hera.external_treatment_plan.GlobalExternalTreatmentPlanService/Create",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(GlobalExternalTreatmentPlanServiceServer).Create(ctx, req.(*external_treatment_plan.ExternalTreatmentPlan))
+		return srv.(GlobalExternalTreatmentPlanServiceServer).Create(ctx, req.(*plan.ExternalTreatmentPlan))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
 func _GlobalExternalTreatmentPlanService_Update_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(external_treatment_plan.ExternalTreatmentPlan)
+	in := new(plan.ExternalTreatmentPlan)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -222,7 +224,7 @@ func _GlobalExternalTreatmentPlanService_Update_Handler(srv interface{}, ctx con
 		FullMethod: "/hera.external_treatment_plan.GlobalExternalTreatmentPlanService/Update",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(GlobalExternalTreatmentPlanServiceServer).Update(ctx, req.(*external_treatment_plan.ExternalTreatmentPlan))
+		return srv.(GlobalExternalTreatmentPlanServiceServer).Update(ctx, req.(*plan.ExternalTreatmentPlan))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -264,11 +266,13 @@ var GlobalExternalTreatmentPlanService_ServiceDesc = grpc.ServiceDesc{
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type ExternalTreatmentAllocationServiceClient interface {
 	// 创建外治方案配置
-	Create(ctx context.Context, in *CreatePlanAllocationRequest, opts ...grpc.CallOption) (*external_treatment_plan.CreatePlanAllocationRequest, error)
+	Create(ctx context.Context, in *external_authorize.AuthorizeCreate, opts ...grpc.CallOption) (*external_authorize.AuthorizeCreate, error)
 	// 获取列表
-	List(ctx context.Context, in *external_treatment_plan.ListPlanAllocationRequest, opts ...grpc.CallOption) (*external_treatment_plan.ListPlanAllocationResponse, error)
+	List(ctx context.Context, in *external_authorize.AuthorizeListRequest, opts ...grpc.CallOption) (*external_authorize.AuthorizeListResponse, error)
 	// 启用、停用
 	ChangeStatus(ctx context.Context, in *external_treatment_plan.ChangeStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 获取方案详情
+	Detail(ctx context.Context, in *external_authorize.AuthorizeDetailRequest, opts ...grpc.CallOption) (*external_authorize.MechanismExternalAuthorize, error)
 }
 
 type externalTreatmentAllocationServiceClient struct {
@@ -279,8 +283,8 @@ func NewExternalTreatmentAllocationServiceClient(cc grpc.ClientConnInterface) Ex
 	return &externalTreatmentAllocationServiceClient{cc}
 }
 
-func (c *externalTreatmentAllocationServiceClient) Create(ctx context.Context, in *CreatePlanAllocationRequest, opts ...grpc.CallOption) (*external_treatment_plan.CreatePlanAllocationRequest, error) {
-	out := new(external_treatment_plan.CreatePlanAllocationRequest)
+func (c *externalTreatmentAllocationServiceClient) Create(ctx context.Context, in *external_authorize.AuthorizeCreate, opts ...grpc.CallOption) (*external_authorize.AuthorizeCreate, error) {
+	out := new(external_authorize.AuthorizeCreate)
 	err := c.cc.Invoke(ctx, "/hera.external_treatment_plan.ExternalTreatmentAllocationService/Create", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -288,8 +292,8 @@ func (c *externalTreatmentAllocationServiceClient) Create(ctx context.Context, i
 	return out, nil
 }
 
-func (c *externalTreatmentAllocationServiceClient) List(ctx context.Context, in *external_treatment_plan.ListPlanAllocationRequest, opts ...grpc.CallOption) (*external_treatment_plan.ListPlanAllocationResponse, error) {
-	out := new(external_treatment_plan.ListPlanAllocationResponse)
+func (c *externalTreatmentAllocationServiceClient) List(ctx context.Context, in *external_authorize.AuthorizeListRequest, opts ...grpc.CallOption) (*external_authorize.AuthorizeListResponse, error) {
+	out := new(external_authorize.AuthorizeListResponse)
 	err := c.cc.Invoke(ctx, "/hera.external_treatment_plan.ExternalTreatmentAllocationService/List", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -306,16 +310,27 @@ func (c *externalTreatmentAllocationServiceClient) ChangeStatus(ctx context.Cont
 	return out, nil
 }
 
+func (c *externalTreatmentAllocationServiceClient) Detail(ctx context.Context, in *external_authorize.AuthorizeDetailRequest, opts ...grpc.CallOption) (*external_authorize.MechanismExternalAuthorize, error) {
+	out := new(external_authorize.MechanismExternalAuthorize)
+	err := c.cc.Invoke(ctx, "/hera.external_treatment_plan.ExternalTreatmentAllocationService/Detail", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // ExternalTreatmentAllocationServiceServer is the server API for ExternalTreatmentAllocationService service.
 // All implementations must embed UnimplementedExternalTreatmentAllocationServiceServer
 // for forward compatibility
 type ExternalTreatmentAllocationServiceServer interface {
 	// 创建外治方案配置
-	Create(context.Context, *CreatePlanAllocationRequest) (*external_treatment_plan.CreatePlanAllocationRequest, error)
+	Create(context.Context, *external_authorize.AuthorizeCreate) (*external_authorize.AuthorizeCreate, error)
 	// 获取列表
-	List(context.Context, *external_treatment_plan.ListPlanAllocationRequest) (*external_treatment_plan.ListPlanAllocationResponse, error)
+	List(context.Context, *external_authorize.AuthorizeListRequest) (*external_authorize.AuthorizeListResponse, error)
 	// 启用、停用
 	ChangeStatus(context.Context, *external_treatment_plan.ChangeStatusRequest) (*emptypb.Empty, error)
+	// 获取方案详情
+	Detail(context.Context, *external_authorize.AuthorizeDetailRequest) (*external_authorize.MechanismExternalAuthorize, error)
 	mustEmbedUnimplementedExternalTreatmentAllocationServiceServer()
 }
 
@@ -323,14 +338,17 @@ type ExternalTreatmentAllocationServiceServer interface {
 type UnimplementedExternalTreatmentAllocationServiceServer struct {
 }
 
-func (UnimplementedExternalTreatmentAllocationServiceServer) Create(context.Context, *CreatePlanAllocationRequest) (*external_treatment_plan.CreatePlanAllocationRequest, error) {
+func (UnimplementedExternalTreatmentAllocationServiceServer) Create(context.Context, *external_authorize.AuthorizeCreate) (*external_authorize.AuthorizeCreate, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Create not implemented")
 }
-func (UnimplementedExternalTreatmentAllocationServiceServer) List(context.Context, *external_treatment_plan.ListPlanAllocationRequest) (*external_treatment_plan.ListPlanAllocationResponse, error) {
+func (UnimplementedExternalTreatmentAllocationServiceServer) List(context.Context, *external_authorize.AuthorizeListRequest) (*external_authorize.AuthorizeListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
 }
 func (UnimplementedExternalTreatmentAllocationServiceServer) ChangeStatus(context.Context, *external_treatment_plan.ChangeStatusRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ChangeStatus not implemented")
+}
+func (UnimplementedExternalTreatmentAllocationServiceServer) Detail(context.Context, *external_authorize.AuthorizeDetailRequest) (*external_authorize.MechanismExternalAuthorize, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method Detail not implemented")
 }
 func (UnimplementedExternalTreatmentAllocationServiceServer) mustEmbedUnimplementedExternalTreatmentAllocationServiceServer() {
 }
@@ -347,7 +365,7 @@ func RegisterExternalTreatmentAllocationServiceServer(s grpc.ServiceRegistrar, s
 }
 
 func _ExternalTreatmentAllocationService_Create_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(CreatePlanAllocationRequest)
+	in := new(external_authorize.AuthorizeCreate)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -359,13 +377,13 @@ func _ExternalTreatmentAllocationService_Create_Handler(srv interface{}, ctx con
 		FullMethod: "/hera.external_treatment_plan.ExternalTreatmentAllocationService/Create",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatmentAllocationServiceServer).Create(ctx, req.(*CreatePlanAllocationRequest))
+		return srv.(ExternalTreatmentAllocationServiceServer).Create(ctx, req.(*external_authorize.AuthorizeCreate))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
 func _ExternalTreatmentAllocationService_List_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(external_treatment_plan.ListPlanAllocationRequest)
+	in := new(external_authorize.AuthorizeListRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -377,7 +395,7 @@ func _ExternalTreatmentAllocationService_List_Handler(srv interface{}, ctx conte
 		FullMethod: "/hera.external_treatment_plan.ExternalTreatmentAllocationService/List",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatmentAllocationServiceServer).List(ctx, req.(*external_treatment_plan.ListPlanAllocationRequest))
+		return srv.(ExternalTreatmentAllocationServiceServer).List(ctx, req.(*external_authorize.AuthorizeListRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -400,6 +418,24 @@ func _ExternalTreatmentAllocationService_ChangeStatus_Handler(srv interface{}, c
 	return interceptor(ctx, in, info, handler)
 }
 
+func _ExternalTreatmentAllocationService_Detail_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(external_authorize.AuthorizeDetailRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ExternalTreatmentAllocationServiceServer).Detail(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/hera.external_treatment_plan.ExternalTreatmentAllocationService/Detail",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ExternalTreatmentAllocationServiceServer).Detail(ctx, req.(*external_authorize.AuthorizeDetailRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // ExternalTreatmentAllocationService_ServiceDesc is the grpc.ServiceDesc for ExternalTreatmentAllocationService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -418,6 +454,10 @@ var ExternalTreatmentAllocationService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "ChangeStatus",
 			Handler:    _ExternalTreatmentAllocationService_ChangeStatus_Handler,
+		},
+		{
+			MethodName: "Detail",
+			Handler:    _ExternalTreatmentAllocationService_Detail_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
