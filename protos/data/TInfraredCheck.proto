@@ -21,6 +21,22 @@ service InfraredCheckService {
       body: "*"
     };
   }
+
+  // 更新红外检查数据
+  rpc UpdateTInfraredCheck(UpdateTInfraredCheckRequest) returns (UpdateTInfraredCheckResponse) {
+    option (google.api.http) = {
+      post: "/v1/infrared/check/update"
+      body: "*"
+    };
+  }
+
+  // 更新红外检查数据
+  rpc UpdateBatchTInfraredCheck(UpdateBatchTInfraredCheckRequest) returns (UpdateTInfraredCheckResponse) {
+    option (google.api.http) = {
+      post: "/v1/infrared/check/update/batch"
+      body: "*"
+    };
+  }
   // 接收红外检查完成通知
   rpc NotifyInfraredCheckFinish(InfraredCheckFinishRequest) returns (InfraredCheckFinishResponse) {
     option (google.api.http) = {
@@ -197,6 +213,9 @@ message CheckRecordVo {
 
   //检查部位备注
   optional string remark = 32;
+
+  //content 脑卒中/乳腺初始化结构数据
+  optional string content = 34;
 }
 
 message CreateTInfraredCheckResponse {
@@ -273,4 +292,57 @@ message InfraredCheckFinishRequest {
 
 message InfraredCheckFinishResponse {
   string result = 1;
+}
+
+
+message UpdateTInfraredCheckRequest {
+
+  string checkId = 1;
+
+  //体位类型
+  string positionType = 2;
+
+  //id
+  int64 id = 3;
+
+  //图像地址
+  string imageUrl = 4;
+
+  //温窗
+  string warmWindow = 5;
+  //温宽
+  string warmWidth = 6;
+
+
+
+}
+
+message UpdateTInfraredCheckResponse {
+  string result = 1;
+}
+
+
+
+
+message InfraredCheckImageInfo {
+
+
+  //体位类型
+  string positionType = 1;
+
+  //图像地址
+  string imageUrl = 2;
+
+  //温窗
+  string warmWindow = 3;
+  //温宽
+  string warmWidth = 4;
+
+
+
+}
+
+message UpdateBatchTInfraredCheckRequest {
+  string checkId = 1;
+  repeated InfraredCheckImageInfo imageList = 2;
 }

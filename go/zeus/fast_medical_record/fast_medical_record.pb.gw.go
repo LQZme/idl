@@ -15,6 +15,7 @@ import (
 
 	"github.com/grpc-ecosystem/grpc-gateway/v2/runtime"
 	"github.com/grpc-ecosystem/grpc-gateway/v2/utilities"
+	"gitlab.yzygs.com/physician/idl/go/thallo/medicaladvice"
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/grpclog"
@@ -66,7 +67,7 @@ func local_request_FastMedicalRecordService_FastCreateCheckMedical_0(ctx context
 }
 
 func request_FastMedicalRecordService_FastCreateExternalTreatmentMedical_0(ctx context.Context, marshaler runtime.Marshaler, client FastMedicalRecordServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq FastCreateExternalTreatmentMedicalRequest
+	var protoReq medicaladvice.ExternalTreatmentMedicalAdviceDetail
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -83,7 +84,7 @@ func request_FastMedicalRecordService_FastCreateExternalTreatmentMedical_0(ctx c
 }
 
 func local_request_FastMedicalRecordService_FastCreateExternalTreatmentMedical_0(ctx context.Context, marshaler runtime.Marshaler, server FastMedicalRecordServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq FastCreateExternalTreatmentMedicalRequest
+	var protoReq medicaladvice.ExternalTreatmentMedicalAdviceDetail
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)

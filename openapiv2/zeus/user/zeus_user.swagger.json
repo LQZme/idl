@@ -76,6 +76,29 @@
         ]
       }
     },
+    "/v1/user/organization_list": {
+      "get": {
+        "summary": "获取当前命名空间和机构下的用户列表",
+        "operationId": "UserService_ListOrganizationUsers",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/zeus_userUserList"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "tags": [
+          "UserService"
+        ]
+      }
+    },
     "/v1/user/password_login": {
       "post": {
         "summary": "账号密码登录接口",
@@ -228,6 +251,46 @@
         }
       },
       "title": "角色"
+    },
+    "zeus_userUserList": {
+      "type": "object",
+      "properties": {
+        "users": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/zeus_userUsers"
+          }
+        }
+      },
+      "title": "用户列表"
+    },
+    "zeus_userUsers": {
+      "type": "object",
+      "properties": {
+        "Uid": {
+          "type": "string",
+          "format": "int64",
+          "title": "用户id"
+        },
+        "Username": {
+          "type": "string",
+          "title": "用户username"
+        },
+        "Name": {
+          "type": "string",
+          "title": "用户昵称"
+        },
+        "Email": {
+          "type": "string",
+          "title": "用户邮箱"
+        },
+        "Phone": {
+          "type": "string",
+          "title": "用户手机号"
+        }
+      },
+      "title": "用户信息"
     }
   }
 }

@@ -667,28 +667,28 @@ public final class OpenapiGrpc {
   }
 
   private static volatile io.grpc.MethodDescriptor<com.google.protobuf.Empty,
-      apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanTypeResp> getExternalTreatmentPlanTypeGetMethod;
+      thallo.ThalloExternalTreatmentPlanType.ExternalTreatmentPlanTypeResp> getExternalTreatmentPlanTypeGetMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "ExternalTreatmentPlanTypeGet",
       requestType = com.google.protobuf.Empty.class,
-      responseType = apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanTypeResp.class,
+      responseType = thallo.ThalloExternalTreatmentPlanType.ExternalTreatmentPlanTypeResp.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<com.google.protobuf.Empty,
-      apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanTypeResp> getExternalTreatmentPlanTypeGetMethod() {
-    io.grpc.MethodDescriptor<com.google.protobuf.Empty, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanTypeResp> getExternalTreatmentPlanTypeGetMethod;
+      thallo.ThalloExternalTreatmentPlanType.ExternalTreatmentPlanTypeResp> getExternalTreatmentPlanTypeGetMethod() {
+    io.grpc.MethodDescriptor<com.google.protobuf.Empty, thallo.ThalloExternalTreatmentPlanType.ExternalTreatmentPlanTypeResp> getExternalTreatmentPlanTypeGetMethod;
     if ((getExternalTreatmentPlanTypeGetMethod = OpenapiGrpc.getExternalTreatmentPlanTypeGetMethod) == null) {
       synchronized (OpenapiGrpc.class) {
         if ((getExternalTreatmentPlanTypeGetMethod = OpenapiGrpc.getExternalTreatmentPlanTypeGetMethod) == null) {
           OpenapiGrpc.getExternalTreatmentPlanTypeGetMethod = getExternalTreatmentPlanTypeGetMethod =
-              io.grpc.MethodDescriptor.<com.google.protobuf.Empty, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanTypeResp>newBuilder()
+              io.grpc.MethodDescriptor.<com.google.protobuf.Empty, thallo.ThalloExternalTreatmentPlanType.ExternalTreatmentPlanTypeResp>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ExternalTreatmentPlanTypeGet"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   com.google.protobuf.Empty.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanTypeResp.getDefaultInstance()))
+                  thallo.ThalloExternalTreatmentPlanType.ExternalTreatmentPlanTypeResp.getDefaultInstance()))
               .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("ExternalTreatmentPlanTypeGet"))
               .build();
         }
@@ -697,29 +697,29 @@ public final class OpenapiGrpc {
     return getExternalTreatmentPlanTypeGetMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest,
-      apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse> getExternalTreatmentPlanMechanismMethod;
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloMedicalAdvice.SearchPlanRequest,
+      thallo.ThalloMedicalAdvice.SearchPlanResponse> getExternalTreatmentPlanMechanismMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "ExternalTreatmentPlanMechanism",
-      requestType = apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest.class,
-      responseType = apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse.class,
+      requestType = thallo.ThalloMedicalAdvice.SearchPlanRequest.class,
+      responseType = thallo.ThalloMedicalAdvice.SearchPlanResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest,
-      apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse> getExternalTreatmentPlanMechanismMethod() {
-    io.grpc.MethodDescriptor<apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest, apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse> getExternalTreatmentPlanMechanismMethod;
+  public static io.grpc.MethodDescriptor<thallo.ThalloMedicalAdvice.SearchPlanRequest,
+      thallo.ThalloMedicalAdvice.SearchPlanResponse> getExternalTreatmentPlanMechanismMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloMedicalAdvice.SearchPlanRequest, thallo.ThalloMedicalAdvice.SearchPlanResponse> getExternalTreatmentPlanMechanismMethod;
     if ((getExternalTreatmentPlanMechanismMethod = OpenapiGrpc.getExternalTreatmentPlanMechanismMethod) == null) {
       synchronized (OpenapiGrpc.class) {
         if ((getExternalTreatmentPlanMechanismMethod = OpenapiGrpc.getExternalTreatmentPlanMechanismMethod) == null) {
           OpenapiGrpc.getExternalTreatmentPlanMechanismMethod = getExternalTreatmentPlanMechanismMethod =
-              io.grpc.MethodDescriptor.<apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest, apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse>newBuilder()
+              io.grpc.MethodDescriptor.<thallo.ThalloMedicalAdvice.SearchPlanRequest, thallo.ThalloMedicalAdvice.SearchPlanResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ExternalTreatmentPlanMechanism"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest.getDefaultInstance()))
+                  thallo.ThalloMedicalAdvice.SearchPlanRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse.getDefaultInstance()))
+                  thallo.ThalloMedicalAdvice.SearchPlanResponse.getDefaultInstance()))
               .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("ExternalTreatmentPlanMechanism"))
               .build();
         }
@@ -728,29 +728,29 @@ public final class OpenapiGrpc {
     return getExternalTreatmentPlanMechanismMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanRequest,
-      apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanResponse> getExternalTreatmentPlanListMethod;
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.ListPlanRequest,
+      thallo.ThalloExternalTreatmentPlan.ListPlanResponse> getExternalTreatmentPlanListMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "ExternalTreatmentPlanList",
-      requestType = apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanRequest.class,
-      responseType = apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanResponse.class,
+      requestType = thallo.ThalloExternalTreatmentPlan.ListPlanRequest.class,
+      responseType = thallo.ThalloExternalTreatmentPlan.ListPlanResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanRequest,
-      apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanResponse> getExternalTreatmentPlanListMethod() {
-    io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanRequest, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanResponse> getExternalTreatmentPlanListMethod;
+  public static io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.ListPlanRequest,
+      thallo.ThalloExternalTreatmentPlan.ListPlanResponse> getExternalTreatmentPlanListMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.ListPlanRequest, thallo.ThalloExternalTreatmentPlan.ListPlanResponse> getExternalTreatmentPlanListMethod;
     if ((getExternalTreatmentPlanListMethod = OpenapiGrpc.getExternalTreatmentPlanListMethod) == null) {
       synchronized (OpenapiGrpc.class) {
         if ((getExternalTreatmentPlanListMethod = OpenapiGrpc.getExternalTreatmentPlanListMethod) == null) {
           OpenapiGrpc.getExternalTreatmentPlanListMethod = getExternalTreatmentPlanListMethod =
-              io.grpc.MethodDescriptor.<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanRequest, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanResponse>newBuilder()
+              io.grpc.MethodDescriptor.<thallo.ThalloExternalTreatmentPlan.ListPlanRequest, thallo.ThalloExternalTreatmentPlan.ListPlanResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ExternalTreatmentPlanList"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanRequest.getDefaultInstance()))
+                  thallo.ThalloExternalTreatmentPlan.ListPlanRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanResponse.getDefaultInstance()))
+                  thallo.ThalloExternalTreatmentPlan.ListPlanResponse.getDefaultInstance()))
               .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("ExternalTreatmentPlanList"))
               .build();
         }
@@ -759,29 +759,29 @@ public final class OpenapiGrpc {
     return getExternalTreatmentPlanListMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanInfoReq,
-      apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanResponse> getExternalTreatmentPlanInfoMethod;
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanInfoReq,
+      thallo.ThalloExternalTreatmentPlan.ListPlanResponse> getExternalTreatmentPlanInfoMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "ExternalTreatmentPlanInfo",
-      requestType = apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanInfoReq.class,
-      responseType = apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanResponse.class,
+      requestType = thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanInfoReq.class,
+      responseType = thallo.ThalloExternalTreatmentPlan.ListPlanResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanInfoReq,
-      apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanResponse> getExternalTreatmentPlanInfoMethod() {
-    io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanInfoReq, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanResponse> getExternalTreatmentPlanInfoMethod;
+  public static io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanInfoReq,
+      thallo.ThalloExternalTreatmentPlan.ListPlanResponse> getExternalTreatmentPlanInfoMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanInfoReq, thallo.ThalloExternalTreatmentPlan.ListPlanResponse> getExternalTreatmentPlanInfoMethod;
     if ((getExternalTreatmentPlanInfoMethod = OpenapiGrpc.getExternalTreatmentPlanInfoMethod) == null) {
       synchronized (OpenapiGrpc.class) {
         if ((getExternalTreatmentPlanInfoMethod = OpenapiGrpc.getExternalTreatmentPlanInfoMethod) == null) {
           OpenapiGrpc.getExternalTreatmentPlanInfoMethod = getExternalTreatmentPlanInfoMethod =
-              io.grpc.MethodDescriptor.<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanInfoReq, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanResponse>newBuilder()
+              io.grpc.MethodDescriptor.<thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanInfoReq, thallo.ThalloExternalTreatmentPlan.ListPlanResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ExternalTreatmentPlanInfo"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanInfoReq.getDefaultInstance()))
+                  thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanInfoReq.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanResponse.getDefaultInstance()))
+                  thallo.ThalloExternalTreatmentPlan.ListPlanResponse.getDefaultInstance()))
               .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("ExternalTreatmentPlanInfo"))
               .build();
         }
@@ -790,29 +790,29 @@ public final class OpenapiGrpc {
     return getExternalTreatmentPlanInfoMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan,
-      apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan> getExternalTreatmentPlanCreateMethod;
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan,
+      thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan> getExternalTreatmentPlanCreateMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "ExternalTreatmentPlanCreate",
-      requestType = apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.class,
-      responseType = apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.class,
+      requestType = thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan.class,
+      responseType = thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan,
-      apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan> getExternalTreatmentPlanCreateMethod() {
-    io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan> getExternalTreatmentPlanCreateMethod;
+  public static io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan,
+      thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan> getExternalTreatmentPlanCreateMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan, thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan> getExternalTreatmentPlanCreateMethod;
     if ((getExternalTreatmentPlanCreateMethod = OpenapiGrpc.getExternalTreatmentPlanCreateMethod) == null) {
       synchronized (OpenapiGrpc.class) {
         if ((getExternalTreatmentPlanCreateMethod = OpenapiGrpc.getExternalTreatmentPlanCreateMethod) == null) {
           OpenapiGrpc.getExternalTreatmentPlanCreateMethod = getExternalTreatmentPlanCreateMethod =
-              io.grpc.MethodDescriptor.<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan>newBuilder()
+              io.grpc.MethodDescriptor.<thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan, thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ExternalTreatmentPlanCreate"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.getDefaultInstance()))
+                  thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.getDefaultInstance()))
+                  thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan.getDefaultInstance()))
               .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("ExternalTreatmentPlanCreate"))
               .build();
         }
@@ -821,27 +821,27 @@ public final class OpenapiGrpc {
     return getExternalTreatmentPlanCreateMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanCancelReq,
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloOpenApi.ExternalTreatmentPlanCancelReq,
       com.google.protobuf.Empty> getExternalTreatmentPlanCancelMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "ExternalTreatmentPlanCancel",
-      requestType = apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanCancelReq.class,
+      requestType = thallo.ThalloOpenApi.ExternalTreatmentPlanCancelReq.class,
       responseType = com.google.protobuf.Empty.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanCancelReq,
+  public static io.grpc.MethodDescriptor<thallo.ThalloOpenApi.ExternalTreatmentPlanCancelReq,
       com.google.protobuf.Empty> getExternalTreatmentPlanCancelMethod() {
-    io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanCancelReq, com.google.protobuf.Empty> getExternalTreatmentPlanCancelMethod;
+    io.grpc.MethodDescriptor<thallo.ThalloOpenApi.ExternalTreatmentPlanCancelReq, com.google.protobuf.Empty> getExternalTreatmentPlanCancelMethod;
     if ((getExternalTreatmentPlanCancelMethod = OpenapiGrpc.getExternalTreatmentPlanCancelMethod) == null) {
       synchronized (OpenapiGrpc.class) {
         if ((getExternalTreatmentPlanCancelMethod = OpenapiGrpc.getExternalTreatmentPlanCancelMethod) == null) {
           OpenapiGrpc.getExternalTreatmentPlanCancelMethod = getExternalTreatmentPlanCancelMethod =
-              io.grpc.MethodDescriptor.<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanCancelReq, com.google.protobuf.Empty>newBuilder()
+              io.grpc.MethodDescriptor.<thallo.ThalloOpenApi.ExternalTreatmentPlanCancelReq, com.google.protobuf.Empty>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ExternalTreatmentPlanCancel"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanCancelReq.getDefaultInstance()))
+                  thallo.ThalloOpenApi.ExternalTreatmentPlanCancelReq.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   com.google.protobuf.Empty.getDefaultInstance()))
               .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("ExternalTreatmentPlanCancel"))
@@ -852,27 +852,27 @@ public final class OpenapiGrpc {
     return getExternalTreatmentPlanCancelMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.InvalidRequest,
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloOrderService.InvalidRequest,
       com.google.protobuf.Empty> getExternalTreatmentExecPlanCancelMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "ExternalTreatmentExecPlanCancel",
-      requestType = apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.InvalidRequest.class,
+      requestType = thallo.ThalloOrderService.InvalidRequest.class,
       responseType = com.google.protobuf.Empty.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.InvalidRequest,
+  public static io.grpc.MethodDescriptor<thallo.ThalloOrderService.InvalidRequest,
       com.google.protobuf.Empty> getExternalTreatmentExecPlanCancelMethod() {
-    io.grpc.MethodDescriptor<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.InvalidRequest, com.google.protobuf.Empty> getExternalTreatmentExecPlanCancelMethod;
+    io.grpc.MethodDescriptor<thallo.ThalloOrderService.InvalidRequest, com.google.protobuf.Empty> getExternalTreatmentExecPlanCancelMethod;
     if ((getExternalTreatmentExecPlanCancelMethod = OpenapiGrpc.getExternalTreatmentExecPlanCancelMethod) == null) {
       synchronized (OpenapiGrpc.class) {
         if ((getExternalTreatmentExecPlanCancelMethod = OpenapiGrpc.getExternalTreatmentExecPlanCancelMethod) == null) {
           OpenapiGrpc.getExternalTreatmentExecPlanCancelMethod = getExternalTreatmentExecPlanCancelMethod =
-              io.grpc.MethodDescriptor.<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.InvalidRequest, com.google.protobuf.Empty>newBuilder()
+              io.grpc.MethodDescriptor.<thallo.ThalloOrderService.InvalidRequest, com.google.protobuf.Empty>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ExternalTreatmentExecPlanCancel"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.InvalidRequest.getDefaultInstance()))
+                  thallo.ThalloOrderService.InvalidRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   com.google.protobuf.Empty.getDefaultInstance()))
               .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("ExternalTreatmentExecPlanCancel"))
@@ -1211,7 +1211,7 @@ public final class OpenapiGrpc {
      * </pre>
      */
     public void externalTreatmentPlanTypeGet(com.google.protobuf.Empty request,
-        io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanTypeResp> responseObserver) {
+        io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlanType.ExternalTreatmentPlanTypeResp> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getExternalTreatmentPlanTypeGetMethod(), responseObserver);
     }
 
@@ -1220,8 +1220,8 @@ public final class OpenapiGrpc {
      *获取机构支持的外治方案列表
      * </pre>
      */
-    public void externalTreatmentPlanMechanism(apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest request,
-        io.grpc.stub.StreamObserver<apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse> responseObserver) {
+    public void externalTreatmentPlanMechanism(thallo.ThalloMedicalAdvice.SearchPlanRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloMedicalAdvice.SearchPlanResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getExternalTreatmentPlanMechanismMethod(), responseObserver);
     }
 
@@ -1230,8 +1230,8 @@ public final class OpenapiGrpc {
      * 搜索外治方案
      * </pre>
      */
-    public void externalTreatmentPlanList(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanRequest request,
-        io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanResponse> responseObserver) {
+    public void externalTreatmentPlanList(thallo.ThalloExternalTreatmentPlan.ListPlanRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlan.ListPlanResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getExternalTreatmentPlanListMethod(), responseObserver);
     }
 
@@ -1240,8 +1240,8 @@ public final class OpenapiGrpc {
      *获取机构支持的外治详情
      * </pre>
      */
-    public void externalTreatmentPlanInfo(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanInfoReq request,
-        io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanResponse> responseObserver) {
+    public void externalTreatmentPlanInfo(thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanInfoReq request,
+        io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlan.ListPlanResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getExternalTreatmentPlanInfoMethod(), responseObserver);
     }
 
@@ -1250,8 +1250,8 @@ public final class OpenapiGrpc {
      *创建外治方案
      * </pre>
      */
-    public void externalTreatmentPlanCreate(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan request,
-        io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan> responseObserver) {
+    public void externalTreatmentPlanCreate(thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan request,
+        io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getExternalTreatmentPlanCreateMethod(), responseObserver);
     }
 
@@ -1260,7 +1260,7 @@ public final class OpenapiGrpc {
      *停用外治方案
      * </pre>
      */
-    public void externalTreatmentPlanCancel(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanCancelReq request,
+    public void externalTreatmentPlanCancel(thallo.ThalloOpenApi.ExternalTreatmentPlanCancelReq request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getExternalTreatmentPlanCancelMethod(), responseObserver);
     }
@@ -1270,7 +1270,7 @@ public final class OpenapiGrpc {
      * 作废外治外治执行记录
      * </pre>
      */
-    public void externalTreatmentExecPlanCancel(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.InvalidRequest request,
+    public void externalTreatmentExecPlanCancel(thallo.ThalloOrderService.InvalidRequest request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getExternalTreatmentExecPlanCancelMethod(), responseObserver);
     }
@@ -1449,48 +1449,48 @@ public final class OpenapiGrpc {
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 com.google.protobuf.Empty,
-                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanTypeResp>(
+                thallo.ThalloExternalTreatmentPlanType.ExternalTreatmentPlanTypeResp>(
                   this, METHODID_EXTERNAL_TREATMENT_PLAN_TYPE_GET)))
           .addMethod(
             getExternalTreatmentPlanMechanismMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest,
-                apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse>(
+                thallo.ThalloMedicalAdvice.SearchPlanRequest,
+                thallo.ThalloMedicalAdvice.SearchPlanResponse>(
                   this, METHODID_EXTERNAL_TREATMENT_PLAN_MECHANISM)))
           .addMethod(
             getExternalTreatmentPlanListMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanRequest,
-                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanResponse>(
+                thallo.ThalloExternalTreatmentPlan.ListPlanRequest,
+                thallo.ThalloExternalTreatmentPlan.ListPlanResponse>(
                   this, METHODID_EXTERNAL_TREATMENT_PLAN_LIST)))
           .addMethod(
             getExternalTreatmentPlanInfoMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanInfoReq,
-                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanResponse>(
+                thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanInfoReq,
+                thallo.ThalloExternalTreatmentPlan.ListPlanResponse>(
                   this, METHODID_EXTERNAL_TREATMENT_PLAN_INFO)))
           .addMethod(
             getExternalTreatmentPlanCreateMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan,
-                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan>(
+                thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan,
+                thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan>(
                   this, METHODID_EXTERNAL_TREATMENT_PLAN_CREATE)))
           .addMethod(
             getExternalTreatmentPlanCancelMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanCancelReq,
+                thallo.ThalloOpenApi.ExternalTreatmentPlanCancelReq,
                 com.google.protobuf.Empty>(
                   this, METHODID_EXTERNAL_TREATMENT_PLAN_CANCEL)))
           .addMethod(
             getExternalTreatmentExecPlanCancelMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.InvalidRequest,
+                thallo.ThalloOrderService.InvalidRequest,
                 com.google.protobuf.Empty>(
                   this, METHODID_EXTERNAL_TREATMENT_EXEC_PLAN_CANCEL)))
           .addMethod(
@@ -1764,7 +1764,7 @@ public final class OpenapiGrpc {
      * </pre>
      */
     public void externalTreatmentPlanTypeGet(com.google.protobuf.Empty request,
-        io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanTypeResp> responseObserver) {
+        io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlanType.ExternalTreatmentPlanTypeResp> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getExternalTreatmentPlanTypeGetMethod(), getCallOptions()), request, responseObserver);
     }
@@ -1774,8 +1774,8 @@ public final class OpenapiGrpc {
      *获取机构支持的外治方案列表
      * </pre>
      */
-    public void externalTreatmentPlanMechanism(apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest request,
-        io.grpc.stub.StreamObserver<apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse> responseObserver) {
+    public void externalTreatmentPlanMechanism(thallo.ThalloMedicalAdvice.SearchPlanRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloMedicalAdvice.SearchPlanResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getExternalTreatmentPlanMechanismMethod(), getCallOptions()), request, responseObserver);
     }
@@ -1785,8 +1785,8 @@ public final class OpenapiGrpc {
      * 搜索外治方案
      * </pre>
      */
-    public void externalTreatmentPlanList(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanRequest request,
-        io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanResponse> responseObserver) {
+    public void externalTreatmentPlanList(thallo.ThalloExternalTreatmentPlan.ListPlanRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlan.ListPlanResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getExternalTreatmentPlanListMethod(), getCallOptions()), request, responseObserver);
     }
@@ -1796,8 +1796,8 @@ public final class OpenapiGrpc {
      *获取机构支持的外治详情
      * </pre>
      */
-    public void externalTreatmentPlanInfo(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanInfoReq request,
-        io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanResponse> responseObserver) {
+    public void externalTreatmentPlanInfo(thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanInfoReq request,
+        io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlan.ListPlanResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getExternalTreatmentPlanInfoMethod(), getCallOptions()), request, responseObserver);
     }
@@ -1807,8 +1807,8 @@ public final class OpenapiGrpc {
      *创建外治方案
      * </pre>
      */
-    public void externalTreatmentPlanCreate(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan request,
-        io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan> responseObserver) {
+    public void externalTreatmentPlanCreate(thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan request,
+        io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getExternalTreatmentPlanCreateMethod(), getCallOptions()), request, responseObserver);
     }
@@ -1818,7 +1818,7 @@ public final class OpenapiGrpc {
      *停用外治方案
      * </pre>
      */
-    public void externalTreatmentPlanCancel(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanCancelReq request,
+    public void externalTreatmentPlanCancel(thallo.ThalloOpenApi.ExternalTreatmentPlanCancelReq request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getExternalTreatmentPlanCancelMethod(), getCallOptions()), request, responseObserver);
@@ -1829,7 +1829,7 @@ public final class OpenapiGrpc {
      * 作废外治外治执行记录
      * </pre>
      */
-    public void externalTreatmentExecPlanCancel(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.InvalidRequest request,
+    public void externalTreatmentExecPlanCancel(thallo.ThalloOrderService.InvalidRequest request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getExternalTreatmentExecPlanCancelMethod(), getCallOptions()), request, responseObserver);
@@ -2089,7 +2089,7 @@ public final class OpenapiGrpc {
      *获取全部外治类型
      * </pre>
      */
-    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanTypeResp externalTreatmentPlanTypeGet(com.google.protobuf.Empty request) {
+    public thallo.ThalloExternalTreatmentPlanType.ExternalTreatmentPlanTypeResp externalTreatmentPlanTypeGet(com.google.protobuf.Empty request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getExternalTreatmentPlanTypeGetMethod(), getCallOptions(), request);
     }
@@ -2099,7 +2099,7 @@ public final class OpenapiGrpc {
      *获取机构支持的外治方案列表
      * </pre>
      */
-    public apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse externalTreatmentPlanMechanism(apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest request) {
+    public thallo.ThalloMedicalAdvice.SearchPlanResponse externalTreatmentPlanMechanism(thallo.ThalloMedicalAdvice.SearchPlanRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getExternalTreatmentPlanMechanismMethod(), getCallOptions(), request);
     }
@@ -2109,7 +2109,7 @@ public final class OpenapiGrpc {
      * 搜索外治方案
      * </pre>
      */
-    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanResponse externalTreatmentPlanList(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanRequest request) {
+    public thallo.ThalloExternalTreatmentPlan.ListPlanResponse externalTreatmentPlanList(thallo.ThalloExternalTreatmentPlan.ListPlanRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getExternalTreatmentPlanListMethod(), getCallOptions(), request);
     }
@@ -2119,7 +2119,7 @@ public final class OpenapiGrpc {
      *获取机构支持的外治详情
      * </pre>
      */
-    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanResponse externalTreatmentPlanInfo(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanInfoReq request) {
+    public thallo.ThalloExternalTreatmentPlan.ListPlanResponse externalTreatmentPlanInfo(thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanInfoReq request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getExternalTreatmentPlanInfoMethod(), getCallOptions(), request);
     }
@@ -2129,7 +2129,7 @@ public final class OpenapiGrpc {
      *创建外治方案
      * </pre>
      */
-    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan externalTreatmentPlanCreate(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan request) {
+    public thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan externalTreatmentPlanCreate(thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getExternalTreatmentPlanCreateMethod(), getCallOptions(), request);
     }
@@ -2139,7 +2139,7 @@ public final class OpenapiGrpc {
      *停用外治方案
      * </pre>
      */
-    public com.google.protobuf.Empty externalTreatmentPlanCancel(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanCancelReq request) {
+    public com.google.protobuf.Empty externalTreatmentPlanCancel(thallo.ThalloOpenApi.ExternalTreatmentPlanCancelReq request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getExternalTreatmentPlanCancelMethod(), getCallOptions(), request);
     }
@@ -2149,7 +2149,7 @@ public final class OpenapiGrpc {
      * 作废外治外治执行记录
      * </pre>
      */
-    public com.google.protobuf.Empty externalTreatmentExecPlanCancel(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.InvalidRequest request) {
+    public com.google.protobuf.Empty externalTreatmentExecPlanCancel(thallo.ThalloOrderService.InvalidRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getExternalTreatmentExecPlanCancelMethod(), getCallOptions(), request);
     }
@@ -2427,7 +2427,7 @@ public final class OpenapiGrpc {
      *获取全部外治类型
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanTypeResp> externalTreatmentPlanTypeGet(
+    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloExternalTreatmentPlanType.ExternalTreatmentPlanTypeResp> externalTreatmentPlanTypeGet(
         com.google.protobuf.Empty request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getExternalTreatmentPlanTypeGetMethod(), getCallOptions()), request);
@@ -2438,8 +2438,8 @@ public final class OpenapiGrpc {
      *获取机构支持的外治方案列表
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse> externalTreatmentPlanMechanism(
-        apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest request) {
+    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloMedicalAdvice.SearchPlanResponse> externalTreatmentPlanMechanism(
+        thallo.ThalloMedicalAdvice.SearchPlanRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getExternalTreatmentPlanMechanismMethod(), getCallOptions()), request);
     }
@@ -2449,8 +2449,8 @@ public final class OpenapiGrpc {
      * 搜索外治方案
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanResponse> externalTreatmentPlanList(
-        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanRequest request) {
+    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloExternalTreatmentPlan.ListPlanResponse> externalTreatmentPlanList(
+        thallo.ThalloExternalTreatmentPlan.ListPlanRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getExternalTreatmentPlanListMethod(), getCallOptions()), request);
     }
@@ -2460,8 +2460,8 @@ public final class OpenapiGrpc {
      *获取机构支持的外治详情
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanResponse> externalTreatmentPlanInfo(
-        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanInfoReq request) {
+    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloExternalTreatmentPlan.ListPlanResponse> externalTreatmentPlanInfo(
+        thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanInfoReq request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getExternalTreatmentPlanInfoMethod(), getCallOptions()), request);
     }
@@ -2471,8 +2471,8 @@ public final class OpenapiGrpc {
      *创建外治方案
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan> externalTreatmentPlanCreate(
-        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan request) {
+    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan> externalTreatmentPlanCreate(
+        thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getExternalTreatmentPlanCreateMethod(), getCallOptions()), request);
     }
@@ -2483,7 +2483,7 @@ public final class OpenapiGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> externalTreatmentPlanCancel(
-        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanCancelReq request) {
+        thallo.ThalloOpenApi.ExternalTreatmentPlanCancelReq request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getExternalTreatmentPlanCancelMethod(), getCallOptions()), request);
     }
@@ -2494,7 +2494,7 @@ public final class OpenapiGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> externalTreatmentExecPlanCancel(
-        apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.InvalidRequest request) {
+        thallo.ThalloOrderService.InvalidRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getExternalTreatmentExecPlanCancelMethod(), getCallOptions()), request);
     }
@@ -2656,30 +2656,30 @@ public final class OpenapiGrpc {
           break;
         case METHODID_EXTERNAL_TREATMENT_PLAN_TYPE_GET:
           serviceImpl.externalTreatmentPlanTypeGet((com.google.protobuf.Empty) request,
-              (io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanTypeResp>) responseObserver);
+              (io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlanType.ExternalTreatmentPlanTypeResp>) responseObserver);
           break;
         case METHODID_EXTERNAL_TREATMENT_PLAN_MECHANISM:
-          serviceImpl.externalTreatmentPlanMechanism((apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest) request,
-              (io.grpc.stub.StreamObserver<apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse>) responseObserver);
+          serviceImpl.externalTreatmentPlanMechanism((thallo.ThalloMedicalAdvice.SearchPlanRequest) request,
+              (io.grpc.stub.StreamObserver<thallo.ThalloMedicalAdvice.SearchPlanResponse>) responseObserver);
           break;
         case METHODID_EXTERNAL_TREATMENT_PLAN_LIST:
-          serviceImpl.externalTreatmentPlanList((apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanRequest) request,
-              (io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanResponse>) responseObserver);
+          serviceImpl.externalTreatmentPlanList((thallo.ThalloExternalTreatmentPlan.ListPlanRequest) request,
+              (io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlan.ListPlanResponse>) responseObserver);
           break;
         case METHODID_EXTERNAL_TREATMENT_PLAN_INFO:
-          serviceImpl.externalTreatmentPlanInfo((apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanInfoReq) request,
-              (io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanResponse>) responseObserver);
+          serviceImpl.externalTreatmentPlanInfo((thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanInfoReq) request,
+              (io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlan.ListPlanResponse>) responseObserver);
           break;
         case METHODID_EXTERNAL_TREATMENT_PLAN_CREATE:
-          serviceImpl.externalTreatmentPlanCreate((apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan) request,
-              (io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan>) responseObserver);
+          serviceImpl.externalTreatmentPlanCreate((thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan) request,
+              (io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan>) responseObserver);
           break;
         case METHODID_EXTERNAL_TREATMENT_PLAN_CANCEL:
-          serviceImpl.externalTreatmentPlanCancel((apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanCancelReq) request,
+          serviceImpl.externalTreatmentPlanCancel((thallo.ThalloOpenApi.ExternalTreatmentPlanCancelReq) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_EXTERNAL_TREATMENT_EXEC_PLAN_CANCEL:
-          serviceImpl.externalTreatmentExecPlanCancel((apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.InvalidRequest) request,
+          serviceImpl.externalTreatmentExecPlanCancel((thallo.ThalloOrderService.InvalidRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_MEDICAL_REPORT_DETAIL:

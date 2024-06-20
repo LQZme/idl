@@ -27398,134 +27398,132 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       "plan\032\033google/protobuf/empty.proto\032<apoll" +
       "o/external_treatment_plan/external_treat" +
       "ment_plan.proto\032\034google/api/annotations." +
-      "proto\"\375\001\n\026ExternalTreatmentOrder\022\n\n\002id\030\001" +
-      " \001(\003\022\020\n\010order_no\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\016\n\006" +
-      "gender\030\004 \001(\003\022\013\n\003age\030\005 \001(\003\022\r\n\005phone\030\006 \001(\t" +
-      "\022\021\n\tdiagnosis\030\007 \001(\t\022\023\n\013create_time\030\010 \001(\t" +
-      "\022\016\n\006status\030\t \001(\003\022\016\n\006doctor\030\n \001(\t\022\033\n\023medi" +
-      "cal_advice_time\030\013 \001(\t\022\016\n\006remark\030\014 \001(\t\022\026\n" +
-      "\016mechanism_code\030\r \001(\t\"\353\002\n ExternalTreatm" +
-      "entOrderExecRecord\022\n\n\002id\030\001 \001(\003\022\020\n\010order_" +
-      "id\030\n \001(\003\022\021\n\tplan_code\030\013 \001(\t\022\021\n\tplan_name" +
-      "\030\002 \001(\t\022\026\n\016treatment_room\030\003 \001(\t\022\016\n\006doctor" +
-      "\030\004 \001(\t\022\027\n\017physiotherapist\030\005 \001(\t\022\020\n\010durat" +
-      "ion\030\006 \001(\003\022\016\n\006status\030\010 \001(\003\022\023\n\013create_time" +
-      "\030\t \001(\t\022\021\n\texec_time\030\017 \001(\t\022\022\n\nstart_time\030" +
-      "\014 \001(\t\022\020\n\010end_time\030\r \001(\t\022\014\n\004step\030\016 \001(\t\022\026\n" +
-      "\016mechanism_code\030\020 \001(\t\022\024\n\014patient_name\030\021 " +
-      "\001(\t\022\026\n\016invalid_status\030\022 \001(\003\"\210\002\n\rCreateRe" +
-      "quest\022\022\n\npatient_id\030\001 \001(\t\022\025\n\routpatient_" +
-      "no\030\002 \001(\t\022\025\n\rimplement_ids\030\003 \003(\003\022\020\n\010order" +
-      "_no\030\004 \001(\t\022\026\n\016mechanism_code\030\005 \001(\t\022\024\n\014pat" +
-      "ient_name\030\006 \001(\t\022\r\n\005phone\030\007 \001(\t\022\021\n\tdiagno" +
-      "sis\030\010 \001(\t\022\016\n\006doctor\030\t \001(\t\022\026\n\016diagnosis_t" +
-      "ime\030\n \001(\t\022\016\n\006remark\030\013 \001(\t\022\016\n\006gender\030\014 \001(" +
-      "\003\022\013\n\003age\030\r \001(\003\"\030\n\nGetRequest\022\n\n\002id\030\001 \001(\003" +
-      "\"\277\001\n\013OrderDetail\022O\n\005basic\030\001 \001(\0132@.apollo" +
-      ".external_treatment_execution_plan.Exter" +
-      "nalTreatmentOrder\022_\n\010projects\030\002 \003(\0132M.ap" +
-      "ollo.external_treatment_execution_plan.E" +
-      "xternalTreatmentOrderProjectDetail\"w\n#Ex" +
-      "ternalTreatmentOrderProjectDetail\022\021\n\tpla" +
-      "n_code\030\001 \001(\t\022\021\n\tplan_name\030\002 \001(\t\022\023\n\013total" +
-      "_times\030\003 \001(\003\022\025\n\rsurplus_times\030\004 \001(\003\"\233\001\n\013" +
-      "ListRequest\022\014\n\004page\030\001 \001(\003\022\021\n\tpage_size\030\002" +
-      " \001(\003\022\020\n\010order_no\030\003 \001(\t\022\014\n\004name\030\005 \001(\t\022\r\n\005" +
-      "phone\030\006 \001(\t\022\022\n\nstart_time\030\007 \001(\t\022\020\n\010end_t" +
-      "ime\030\010 \001(\t\022\026\n\016mechanism_code\030\t \001(\t\"c\n\014Lis" +
-      "tResponse\022\r\n\005total\030\001 \001(\003\022D\n\005items\030\002 \003(\0132" +
-      "5.apollo.external_treatment_execution_pl" +
-      "an.OrderDetail\"\320\001\n\025ListExecRecordRequest" +
-      "\022\n\n\002id\030\001 \001(\003\022\016\n\006status\030\002 \001(\003\022\026\n\016mechanis" +
-      "m_code\030\003 \001(\t\022\024\n\014patient_name\030\004 \001(\t\022\021\n\tpl" +
-      "an_name\030\005 \001(\t\022\027\n\017physiotherapist\030\006 \001(\t\022\016" +
-      "\n\006source\030\007 \001(\003\022\014\n\004page\030\010 \001(\003\022\021\n\tpage_siz" +
-      "e\030\t \001(\003\022\020\n\010position\030\n \001(\003\"\226\001\n\024ListAllRec" +
-      "ordRequest\022\016\n\006status\030\001 \001(\003\022\026\n\016mechanism_" +
-      "code\030\002 \001(\t\022\024\n\014patient_name\030\003 \001(\t\022\021\n\tplan" +
-      "_name\030\004 \001(\t\022\014\n\004mine\030\005 \001(\003\022\014\n\004page\030\006 \001(\003\022" +
-      "\021\n\tpage_size\030\007 \001(\003\"\204\001\n\026ListExecRecordRes" +
-      "ponse\022[\n\007records\030\001 \003(\0132J.apollo.external" +
-      "_treatment_execution_plan.ExternalTreatm" +
-      "entOrderExecRecord\022\r\n\005total\030\002 \001(\003\"]\n\013Exe" +
-      "cRequest\022\n\n\002id\030\001 \001(\003\022\021\n\toperation\030\002 \001(\003\022" +
-      "\027\n\017physiotherapist\030\003 \001(\t\022\026\n\016treatment_ro" +
-      "om\030\004 \001(\t\"#\n\025PrintSituationRequest\022\n\n\002id\030" +
-      "\001 \001(\003\"y\n\026PrintSituationResponse\022_\n\010proje" +
-      "cts\030\001 \003(\0132M.apollo.external_treatment_ex" +
-      "ecution_plan.ExternalTreatmentOrderProje" +
-      "ctDetail\"\"\n\024GetExecRecordRequest\022\n\n\002id\030\001" +
-      " \001(\003\"\367\003\n\025GetExecRecordResponse\022\n\n\002id\030\001 \001" +
-      "(\003\022\020\n\010order_id\030\n \001(\003\022\021\n\tplan_code\030\013 \001(\t\022" +
-      "\021\n\tplan_name\030\002 \001(\t\022\026\n\016treatment_room\030\003 \001" +
-      "(\t\022\016\n\006doctor\030\004 \001(\t\022\027\n\017physiotherapist\030\005 " +
-      "\001(\t\022\020\n\010duration\030\006 \001(\003\022\016\n\006status\030\010 \001(\003\022\023\n" +
-      "\013create_time\030\t \001(\t\022\021\n\texec_time\030\017 \001(\t\022\022\n" +
-      "\nstart_time\030\014 \001(\t\022\020\n\010end_time\030\r \001(\t\022\026\n\016m" +
-      "echanism_code\030\020 \001(\t\022\024\n\014patient_name\030\021 \001(" +
-      "\t\022E\n\tacupoints\030\' \003(\01322.apollo.external_t" +
-      "reatment_execution_plan.Acupoint\022\016\n\006gend" +
-      "er\030( \001(\003\022\013\n\003age\030) \001(\003\022\r\n\005phone\030* \001(\t\022H\n\t" +
-      "plan_info\030\022 \001(\01325.apollo.external_treatm" +
-      "ent_plan.ExternalTreatmentPlan\"8\n\010Acupoi" +
-      "nt\022\025\n\racupoint_code\030\001 \001(\t\022\025\n\racupoint_na" +
-      "me\030\002 \001(\t\"\275\001\n\021OrderCompensation\022\n\n\002id\030\001 \001" +
-      "(\003\022\022\n\npatient_id\030\002 \001(\t\022\025\n\routpatient_no\030" +
-      "\003 \001(\t\022\025\n\rimplement_ids\030\004 \001(\t\022\020\n\010order_no" +
-      "\030\005 \001(\t\022\016\n\006status\030\006 \001(\003\022\016\n\006result\030\007 \001(\t\022\023" +
-      "\n\013create_time\030\010 \001(\t\022\023\n\013update_time\030\t \001(\t" +
-      "\"\035\n\016InvalidRequest\022\013\n\003ids\030\001 \003(\0032\276\016\n%Exte" +
-      "rnalTreatmentExecutionPlanService\022\265\001\n\006Cr" +
-      "eate\0227.apollo.external_treatment_executi" +
-      "on_plan.CreateRequest\032@.apollo.external_" +
-      "treatment_execution_plan.ExternalTreatme" +
-      "ntOrder\"0\202\323\344\223\002*\"%/v1/external_treatment_" +
-      "execution_plan:\001*\022\246\001\n\003Get\0224.apollo.exter" +
-      "nal_treatment_execution_plan.GetRequest\032" +
-      "5.apollo.external_treatment_execution_pl" +
-      "an.OrderDetail\"2\202\323\344\223\002,\022*/v1/external_tre" +
-      "atment_execution_plan/{id}\022\244\001\n\004List\0225.ap" +
-      "ollo.external_treatment_execution_plan.L" +
-      "istRequest\0326.apollo.external_treatment_e" +
-      "xecution_plan.ListResponse\"-\202\323\344\223\002\'\022%/v1/" +
-      "external_treatment_execution_plan\022\311\001\n\016Li" +
-      "stExecRecord\022?.apollo.external_treatment" +
-      "_execution_plan.ListExecRecordRequest\032@." +
+      "proto\032\037thallo/order/OrderService.proto\"\375" +
+      "\001\n\026ExternalTreatmentOrder\022\n\n\002id\030\001 \001(\003\022\020\n" +
+      "\010order_no\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\016\n\006gender\030" +
+      "\004 \001(\003\022\013\n\003age\030\005 \001(\003\022\r\n\005phone\030\006 \001(\t\022\021\n\tdia" +
+      "gnosis\030\007 \001(\t\022\023\n\013create_time\030\010 \001(\t\022\016\n\006sta" +
+      "tus\030\t \001(\003\022\016\n\006doctor\030\n \001(\t\022\033\n\023medical_adv" +
+      "ice_time\030\013 \001(\t\022\016\n\006remark\030\014 \001(\t\022\026\n\016mechan" +
+      "ism_code\030\r \001(\t\"\353\002\n ExternalTreatmentOrde" +
+      "rExecRecord\022\n\n\002id\030\001 \001(\003\022\020\n\010order_id\030\n \001(" +
+      "\003\022\021\n\tplan_code\030\013 \001(\t\022\021\n\tplan_name\030\002 \001(\t\022" +
+      "\026\n\016treatment_room\030\003 \001(\t\022\016\n\006doctor\030\004 \001(\t\022" +
+      "\027\n\017physiotherapist\030\005 \001(\t\022\020\n\010duration\030\006 \001" +
+      "(\003\022\016\n\006status\030\010 \001(\003\022\023\n\013create_time\030\t \001(\t\022" +
+      "\021\n\texec_time\030\017 \001(\t\022\022\n\nstart_time\030\014 \001(\t\022\020" +
+      "\n\010end_time\030\r \001(\t\022\014\n\004step\030\016 \001(\t\022\026\n\016mechan" +
+      "ism_code\030\020 \001(\t\022\024\n\014patient_name\030\021 \001(\t\022\026\n\016" +
+      "invalid_status\030\022 \001(\003\"\210\002\n\rCreateRequest\022\022" +
+      "\n\npatient_id\030\001 \001(\t\022\025\n\routpatient_no\030\002 \001(" +
+      "\t\022\025\n\rimplement_ids\030\003 \003(\003\022\020\n\010order_no\030\004 \001" +
+      "(\t\022\026\n\016mechanism_code\030\005 \001(\t\022\024\n\014patient_na" +
+      "me\030\006 \001(\t\022\r\n\005phone\030\007 \001(\t\022\021\n\tdiagnosis\030\010 \001" +
+      "(\t\022\016\n\006doctor\030\t \001(\t\022\026\n\016diagnosis_time\030\n \001" +
+      "(\t\022\016\n\006remark\030\013 \001(\t\022\016\n\006gender\030\014 \001(\003\022\013\n\003ag" +
+      "e\030\r \001(\003\"\030\n\nGetRequest\022\n\n\002id\030\001 \001(\003\"\277\001\n\013Or" +
+      "derDetail\022O\n\005basic\030\001 \001(\0132@.apollo.extern" +
+      "al_treatment_execution_plan.ExternalTrea" +
+      "tmentOrder\022_\n\010projects\030\002 \003(\0132M.apollo.ex" +
+      "ternal_treatment_execution_plan.External" +
+      "TreatmentOrderProjectDetail\"w\n#ExternalT" +
+      "reatmentOrderProjectDetail\022\021\n\tplan_code\030" +
+      "\001 \001(\t\022\021\n\tplan_name\030\002 \001(\t\022\023\n\013total_times\030" +
+      "\003 \001(\003\022\025\n\rsurplus_times\030\004 \001(\003\"\233\001\n\013ListReq" +
+      "uest\022\014\n\004page\030\001 \001(\003\022\021\n\tpage_size\030\002 \001(\003\022\020\n" +
+      "\010order_no\030\003 \001(\t\022\014\n\004name\030\005 \001(\t\022\r\n\005phone\030\006" +
+      " \001(\t\022\022\n\nstart_time\030\007 \001(\t\022\020\n\010end_time\030\010 \001" +
+      "(\t\022\026\n\016mechanism_code\030\t \001(\t\"c\n\014ListRespon" +
+      "se\022\r\n\005total\030\001 \001(\003\022D\n\005items\030\002 \003(\01325.apoll" +
+      "o.external_treatment_execution_plan.Orde" +
+      "rDetail\"\320\001\n\025ListExecRecordRequest\022\n\n\002id\030" +
+      "\001 \001(\003\022\016\n\006status\030\002 \001(\003\022\026\n\016mechanism_code\030" +
+      "\003 \001(\t\022\024\n\014patient_name\030\004 \001(\t\022\021\n\tplan_name" +
+      "\030\005 \001(\t\022\027\n\017physiotherapist\030\006 \001(\t\022\016\n\006sourc" +
+      "e\030\007 \001(\003\022\014\n\004page\030\010 \001(\003\022\021\n\tpage_size\030\t \001(\003" +
+      "\022\020\n\010position\030\n \001(\003\"\226\001\n\024ListAllRecordRequ" +
+      "est\022\016\n\006status\030\001 \001(\003\022\026\n\016mechanism_code\030\002 " +
+      "\001(\t\022\024\n\014patient_name\030\003 \001(\t\022\021\n\tplan_name\030\004" +
+      " \001(\t\022\014\n\004mine\030\005 \001(\003\022\014\n\004page\030\006 \001(\003\022\021\n\tpage" +
+      "_size\030\007 \001(\003\"\204\001\n\026ListExecRecordResponse\022[" +
+      "\n\007records\030\001 \003(\0132J.apollo.external_treatm" +
+      "ent_execution_plan.ExternalTreatmentOrde" +
+      "rExecRecord\022\r\n\005total\030\002 \001(\003\"]\n\013ExecReques" +
+      "t\022\n\n\002id\030\001 \001(\003\022\021\n\toperation\030\002 \001(\003\022\027\n\017phys" +
+      "iotherapist\030\003 \001(\t\022\026\n\016treatment_room\030\004 \001(" +
+      "\t\"#\n\025PrintSituationRequest\022\n\n\002id\030\001 \001(\003\"y" +
+      "\n\026PrintSituationResponse\022_\n\010projects\030\001 \003" +
+      "(\0132M.apollo.external_treatment_execution" +
+      "_plan.ExternalTreatmentOrderProjectDetai" +
+      "l\"\"\n\024GetExecRecordRequest\022\n\n\002id\030\001 \001(\003\"\367\003" +
+      "\n\025GetExecRecordResponse\022\n\n\002id\030\001 \001(\003\022\020\n\010o" +
+      "rder_id\030\n \001(\003\022\021\n\tplan_code\030\013 \001(\t\022\021\n\tplan" +
+      "_name\030\002 \001(\t\022\026\n\016treatment_room\030\003 \001(\t\022\016\n\006d" +
+      "octor\030\004 \001(\t\022\027\n\017physiotherapist\030\005 \001(\t\022\020\n\010" +
+      "duration\030\006 \001(\003\022\016\n\006status\030\010 \001(\003\022\023\n\013create" +
+      "_time\030\t \001(\t\022\021\n\texec_time\030\017 \001(\t\022\022\n\nstart_" +
+      "time\030\014 \001(\t\022\020\n\010end_time\030\r \001(\t\022\026\n\016mechanis" +
+      "m_code\030\020 \001(\t\022\024\n\014patient_name\030\021 \001(\t\022E\n\tac" +
+      "upoints\030\' \003(\01322.apollo.external_treatmen" +
+      "t_execution_plan.Acupoint\022\016\n\006gender\030( \001(" +
+      "\003\022\013\n\003age\030) \001(\003\022\r\n\005phone\030* \001(\t\022H\n\tplan_in" +
+      "fo\030\022 \001(\01325.apollo.external_treatment_pla" +
+      "n.ExternalTreatmentPlan\"8\n\010Acupoint\022\025\n\ra" +
+      "cupoint_code\030\001 \001(\t\022\025\n\racupoint_name\030\002 \001(" +
+      "\t\"\275\001\n\021OrderCompensation\022\n\n\002id\030\001 \001(\003\022\022\n\np" +
+      "atient_id\030\002 \001(\t\022\025\n\routpatient_no\030\003 \001(\t\022\025" +
+      "\n\rimplement_ids\030\004 \001(\t\022\020\n\010order_no\030\005 \001(\t\022" +
+      "\016\n\006status\030\006 \001(\003\022\016\n\006result\030\007 \001(\t\022\023\n\013creat" +
+      "e_time\030\010 \001(\t\022\023\n\013update_time\030\t \001(\t\"\035\n\016Inv" +
+      "alidRequest\022\013\n\003ids\030\001 \003(\0032\340\r\n%ExternalTre" +
+      "atmentExecutionPlanService\022\265\001\n\006Create\0227." +
       "apollo.external_treatment_execution_plan" +
-      ".ListExecRecordResponse\"4\202\323\344\223\002.\022,/v1/ext" +
-      "ernal_treatment_execution_plan/record\022\317\001" +
-      "\n\021ListAllExecRecord\022>.apollo.external_tr" +
-      "eatment_execution_plan.ListAllRecordRequ" +
-      "est\032@.apollo.external_treatment_executio" +
-      "n_plan.ListExecRecordResponse\"8\202\323\344\223\0022\0220/" +
-      "v1/external_treatment_execution_plan/all" +
-      "_record\022\223\001\n\004Exec\0225.apollo.external_treat" +
-      "ment_execution_plan.ExecRequest\032\026.google" +
-      ".protobuf.Empty\"<\202\323\344\223\0026\0321/v1/external_tr" +
-      "eatment_execution_plan/record/{id}:\001*\022\316\001" +
-      "\n\016PrintSituation\022?.apollo.external_treat" +
-      "ment_execution_plan.PrintSituationReques" +
-      "t\032@.apollo.external_treatment_execution_" +
-      "plan.PrintSituationResponse\"9\202\323\344\223\0023\0221/v1" +
-      "/external_treatment_execution_plan/recor" +
-      "d/{id}\022\322\001\n\rGetExecRecord\022>.apollo.extern" +
-      "al_treatment_execution_plan.GetExecRecor" +
-      "dRequest\032?.apollo.external_treatment_exe" +
-      "cution_plan.GetExecRecordResponse\"@\202\323\344\223\002" +
-      ":\0228/v1/external_treatment_execution_plan" +
-      "/record/detail/{id}\022\223\001\n\025SaveOrderCompens" +
-      "ation\022;.apollo.external_treatment_execut" +
-      "ion_plan.OrderCompensation\032;.apollo.exte" +
-      "rnal_treatment_execution_plan.OrderCompe" +
-      "nsation\"\000\022\234\001\n\007Invalid\0228.apollo.external_" +
-      "treatment_execution_plan.InvalidRequest\032" +
-      "\026.google.protobuf.Empty\"?\202\323\344\223\0029\0324/v1/ext" +
-      "ernal_treatment_execution_plan/record/in" +
-      "valid:\001*B\240\001\n(apollo.external_treatment_e" +
-      "xecution_planB(ExternalTreatmentExecutio" +
-      "nPlanOuterClassZJgitlab.yzygs.com/physic" +
-      "ian/idl/go/apollo/external_treatment_exe" +
-      "cution_planb\006proto3"
+      ".CreateRequest\032@.apollo.external_treatme" +
+      "nt_execution_plan.ExternalTreatmentOrder" +
+      "\"0\202\323\344\223\002*\"%/v1/external_treatment_executi" +
+      "on_plan:\001*\022\246\001\n\003Get\0224.apollo.external_tre" +
+      "atment_execution_plan.GetRequest\0325.apoll" +
+      "o.external_treatment_execution_plan.Orde" +
+      "rDetail\"2\202\323\344\223\002,\022*/v1/external_treatment_" +
+      "execution_plan/{id}\022j\n\004List\022\030.thallo.Ord" +
+      "erPageRequest\032\031.thallo.OrderPageResponse" +
+      "\"-\202\323\344\223\002\'\022%/v1/external_treatment_executi" +
+      "on_plan\022\311\001\n\016ListExecRecord\022?.apollo.exte" +
+      "rnal_treatment_execution_plan.ListExecRe" +
+      "cordRequest\032@.apollo.external_treatment_" +
+      "execution_plan.ListExecRecordResponse\"4\202" +
+      "\323\344\223\002.\022,/v1/external_treatment_execution_" +
+      "plan/record\022\317\001\n\021ListAllExecRecord\022>.apol" +
+      "lo.external_treatment_execution_plan.Lis" +
+      "tAllRecordRequest\032@.apollo.external_trea" +
+      "tment_execution_plan.ListExecRecordRespo" +
+      "nse\"8\202\323\344\223\0022\0220/v1/external_treatment_exec" +
+      "ution_plan/all_record\022\223\001\n\004Exec\0225.apollo." +
+      "external_treatment_execution_plan.ExecRe" +
+      "quest\032\026.google.protobuf.Empty\"<\202\323\344\223\0026\0321/" +
+      "v1/external_treatment_execution_plan/rec" +
+      "ord/{id}:\001*\022\316\001\n\016PrintSituation\022?.apollo." +
+      "external_treatment_execution_plan.PrintS" +
+      "ituationRequest\032@.apollo.external_treatm" +
+      "ent_execution_plan.PrintSituationRespons" +
+      "e\"9\202\323\344\223\0023\0221/v1/external_treatment_execut" +
+      "ion_plan/record/{id}\022\322\001\n\rGetExecRecord\022>" +
+      ".apollo.external_treatment_execution_pla" +
+      "n.GetExecRecordRequest\032?.apollo.external" +
+      "_treatment_execution_plan.GetExecRecordR" +
+      "esponse\"@\202\323\344\223\002:\0228/v1/external_treatment_" +
+      "execution_plan/record/detail/{id}\022\223\001\n\025Sa" +
+      "veOrderCompensation\022;.apollo.external_tr" +
+      "eatment_execution_plan.OrderCompensation" +
+      "\032;.apollo.external_treatment_execution_p" +
+      "lan.OrderCompensation\"\000\022z\n\007Invalid\022\026.tha" +
+      "llo.InvalidRequest\032\026.google.protobuf.Emp" +
+      "ty\"?\202\323\344\223\0029\0324/v1/external_treatment_execu" +
+      "tion_plan/record/invalid:\001*B\240\001\n(apollo.e" +
+      "xternal_treatment_execution_planB(Extern" +
+      "alTreatmentExecutionPlanOuterClassZJgitl" +
+      "ab.yzygs.com/physician/idl/go/apollo/ext" +
+      "ernal_treatment_execution_planb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -27533,6 +27531,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
           com.google.protobuf.EmptyProto.getDescriptor(),
           apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.getDescriptor(),
           com.google.api.AnnotationsProto.getDescriptor(),
+          thallo.ThalloOrderService.getDescriptor(),
         });
     internal_static_apollo_external_treatment_execution_plan_ExternalTreatmentOrder_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -27656,6 +27655,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
     com.google.protobuf.EmptyProto.getDescriptor();
     apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.getDescriptor();
     com.google.api.AnnotationsProto.getDescriptor();
+    thallo.ThalloOrderService.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

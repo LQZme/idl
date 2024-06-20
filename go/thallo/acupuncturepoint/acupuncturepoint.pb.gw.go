@@ -2,11 +2,11 @@
 // source: thallo/acupuncturepoint/acupuncturepoint.proto
 
 /*
-Package thallo is a reverse proxy.
+Package acupuncturepoint is a reverse proxy.
 
 It translates gRPC into RESTful JSON APIs.
 */
-package thallo
+package acupuncturepoint
 
 import (
 	"context"

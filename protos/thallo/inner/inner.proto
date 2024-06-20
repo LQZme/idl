@@ -1,0 +1,40 @@
+syntax = "proto3";
+
+package thallo;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/thallo/inner";
+option java_package = "thallo";
+option java_outer_classname = "ThalloInner";
+
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+
+service InnerService {
+
+  // 方案穴位清洗
+  rpc ModifyAcupuncturePoint(InnerModifyRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      get: "/inner/modify/plan/acupuncture/point"
+    };
+  };
+
+  // 方案拼音补充
+  rpc ModifyPlanPinyin(InnerModifyRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      get: "/inner/modify/plan/pinyin"
+    };
+  };
+
+  // 方案名称清洗
+  rpc ModifyPlanName(InnerModifyRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      get: "/inner/modify/plan/name"
+    };
+  };
+}
+
+message InnerModifyRequest {
+  // 配置方案编码
+  string code = 1;
+}

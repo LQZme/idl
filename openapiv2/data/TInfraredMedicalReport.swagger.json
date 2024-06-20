@@ -49,6 +49,46 @@
         ]
       }
     },
+    "/v1/infrared/medical/report/delete/{check_id}": {
+      "post": {
+        "summary": "删除报告",
+        "operationId": "InfraredMedicalReportService_Delete",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalDeleteReportResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "check_id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "type": "object",
+              "title": "报告状态请求"
+            }
+          }
+        ],
+        "tags": [
+          "InfraredMedicalReportService"
+        ]
+      }
+    },
     "/v1/infrared/medical/report/detail/{report_id}": {
       "get": {
         "summary": "根据check_id获取报告摘要",
@@ -135,6 +175,92 @@
             "in": "path",
             "required": true,
             "type": "string"
+          }
+        ],
+        "tags": [
+          "InfraredMedicalReportService"
+        ]
+      }
+    },
+    "/v1/infrared/medical/report/update_fail/{check_id}": {
+      "post": {
+        "summary": "删除报告",
+        "operationId": "InfraredMedicalReportService_UpdateReportFail",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalUpdateReportFailResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "check_id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "type": "object"
+            }
+          }
+        ],
+        "tags": [
+          "InfraredMedicalReportService"
+        ]
+      }
+    },
+    "/v1/infrared/medical/report/update_status/{report_id}": {
+      "post": {
+        "summary": "更新报告状态，仅供脑卒中，乳腺报告使用，待评估状态值为：11",
+        "operationId": "InfraredMedicalReportService_UpdateReportStatus",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalUpdateReportStatusResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "report_id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "type": "object",
+              "properties": {
+                "status": {
+                  "type": "integer",
+                  "format": "int32",
+                  "title": "报告状态"
+                }
+              },
+              "title": "报告状态请求"
+            }
           }
         ],
         "tags": [
@@ -753,9 +879,22 @@
         "remark": {
           "type": "string",
           "title": "检查部位备注"
+        },
+        "content": {
+          "type": "string",
+          "title": "content 脑卒中/乳腺初始化结构数据"
         }
       },
       "title": "检查记录信息"
+    },
+    "medicalDeleteReportResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "string"
+        }
+      },
+      "title": "报告状态响应"
     },
     "medicalEnvironParamRequest": {
       "type": "object",
@@ -1604,6 +1743,23 @@
           "title": "生日"
         }
       }
+    },
+    "medicalUpdateReportFailResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "string"
+        }
+      }
+    },
+    "medicalUpdateReportStatusResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "string"
+        }
+      },
+      "title": "报告状态响应"
     },
     "protobufAny": {
       "type": "object",

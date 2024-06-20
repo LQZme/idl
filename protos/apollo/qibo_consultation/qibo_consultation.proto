@@ -50,10 +50,17 @@ service QiboConsultationService {
       get: "/v1/qibo/last_checks"
     };
   }
-  // 主诉、现病史分词
+  // 主诉、现病史分词，自己分的
   rpc Participle(ParticipleRequest) returns(ParticipleResponse) {
     option (google.api.http) = {
       get: "/v1/qibo/participle"
+    };
+  }
+  // 主诉拆词，算法分的
+  rpc ChiefComplaintSplitWord(ChiefComplaintSplitWordRequest) returns(ChiefComplaintSplitWordResponse) {
+    option (google.api.http) = {
+      post: "/v1/qibo/chief_complaint/split_word"
+      body: "*"
     };
   }
 }
@@ -108,6 +115,7 @@ message item {
   repeated item content = 7;
   int64 source = 8; // 0点选 1自由输入
   string sex = 9; // 性别
+  string single = 10; // 单选还是多选项：true是单选，false是多选
 }
 
 message TreatmentRecommendResponse {
@@ -130,7 +138,7 @@ message Recommend {
   repeated string external_treatment = 10; // 外治方案
   repeated string diet_therapy = 11; // 食疗方案
   repeated DiagnosisItem prescription_info = 12; // 处方信息
-  repeated DiagnosisItem diaplay_prescription_info = 22;
+  repeated DisplayPrescriptionInfo display_prescription_info = 22;
   float score = 13; // 分数
   repeated string main_suit = 14; // 主诉
   repeated string disease_symptom = 15; // 症状
@@ -140,6 +148,11 @@ message Recommend {
   repeated int64 coding = 20;
   repeated apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19; // 外治方案列表
   string symptom_presentation = 21; // 教科医案-症状表现
+}
+
+message DisplayPrescriptionInfo {
+  string name = 1; // 名称
+  string data = 2; // 方剂
 }
 
 message DiagnosisItem {
@@ -190,4 +203,23 @@ message ParticipleRequest {
 
 message ParticipleResponse {
   map<string, MainSuitResponse> result = 1;
+}
+
+message ChiefComplaintSplitWordRequest {
+   repeated word word = 1;
+}
+
+message ChiefComplaintSplitWordResponse {
+  repeated SplitWord result = 1;
+}
+
+message SplitWord {
+  string name =1;
+  string code = 2;
+  repeated word word = 3;
+}
+
+message word {
+  string name =1;
+  string code = 2;
 }
