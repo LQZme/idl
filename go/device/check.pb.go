@@ -99,13 +99,13 @@ type SaveInfraredTempRequest struct {
 	unknownFields protoimpl.UnknownFields
 
 	// 检查ID
-
+	 
 	CheckId string `protobuf:"bytes,1,opt,name=checkId,proto3" json:"checkId,omitempty" binding:"required"`
 	// 温宽
-
+	 
 	WarmWidth string `protobuf:"bytes,2,opt,name=warmWidth,proto3" json:"warmWidth,omitempty" binding:"required"`
 	// 温窗
-
+	 
 	WarmWindow string `protobuf:"bytes,3,opt,name=warmWindow,proto3" json:"warmWindow,omitempty" binding:"required"`
 }
 
@@ -234,10 +234,10 @@ type ClinicCheckQueryDtoRequest struct {
 	StartTime *string `protobuf:"bytes,7,opt,name=startTime,proto3,oneof" json:"startTime,omitempty"`
 	// 结束时间  2023-09-11 19:33
 	EndTime *string `protobuf:"bytes,8,opt,name=endTime,proto3,oneof" json:"endTime,omitempty"`
-
+	 
 	// 当前页  必填
 	Current int32 `protobuf:"varint,9,opt,name=current,proto3" json:"current,omitempty" binding:"required"`
-
+	 
 	// 每页显示条数  必填
 	Size int32 `protobuf:"varint,10,opt,name=size,proto3" json:"size,omitempty" binding:"required"`
 	// 排序字段 年龄：age 申请时间：applicationTime
@@ -375,6 +375,7 @@ type DeviceCheckQueryDtoRequest struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
+	 
 	// 设备sn号  必填
 	Sn string `protobuf:"bytes,1,opt,name=sn,proto3" json:"sn,omitempty" binding:"required"`
 	// 用户名
@@ -389,7 +390,7 @@ type DeviceCheckQueryDtoRequest struct {
 	StartTime *string `protobuf:"bytes,6,opt,name=startTime,proto3,oneof" json:"startTime,omitempty"`
 	// 结束时间  2023-09-11 19:33
 	EndTime *string `protobuf:"bytes,7,opt,name=endTime,proto3,oneof" json:"endTime,omitempty"`
-
+	 
 	// 当前页  必填
 	Current int32 `protobuf:"varint,8,opt,name=current,proto3" json:"current,omitempty" binding:"required"`
 	// 每页显示条数  必填
@@ -745,23 +746,23 @@ type InfraredDataRequest struct {
 	MsgId *string `protobuf:"bytes,1,opt,name=msgId,proto3,oneof" json:"msgId,omitempty"`
 	// 图像温度数组不能为空,List<int64>
 	Temperatures []int32 `protobuf:"varint,2,rep,packed,name=temperatures,proto3" json:"temperatures,omitempty"`
-
+	 
 	// 温度系数,不能为空  示例：如温度为23.35℃，  温度系数为100  则图像温度数组中的温度点为2335 温度系数为100
 	TemperatureCoefficient int32 `protobuf:"varint,3,opt,name=temperatureCoefficient,proto3" json:"temperatureCoefficient,omitempty" binding:"required"`
-
+	 
 	// 图像宽度，不能为空，单位为像素
 	ImageWidth int32 `protobuf:"varint,4,opt,name=imageWidth,proto3" json:"imageWidth,omitempty" binding:"required"`
-
+	 
 	// 图像高度，不能为空，单位为像素
 	ImageHeight int32 `protobuf:"varint,5,opt,name=imageHeight,proto3" json:"imageHeight,omitempty" binding:"required"`
-
+	 
 	// 体位类型 mianbuQian 代表 面部前位 mianbuHou 代表 面部后位 cemianZuo 代表 侧面左位 cemianYou 代表 侧面右位 jushouQian 代表 举手前位 xiongbuQian 代表 胸部前位 xiongbuHou 代表 胸部后位 jushouHou 代表 举手后位 zhengtiHou 代表 整体后位 zhengtiQian 代表 整体前位 zhengtiZuo 代表 整体左位 zhengtiYou 代表 整体右位
 	PositionType string `protobuf:"bytes,6,opt,name=positionType,proto3" json:"positionType,omitempty" binding:"required"`
 	// 采集时间 格式: yyyy-MM-dd HH:mm:ss  非必传，如果不传值默认为请求时间
 	AcquisitionTime *string `protobuf:"bytes,7,opt,name=acquisitionTime,proto3,oneof" json:"acquisitionTime,omitempty"`
 	// 环境参数类
 	EnvironParams []*EnvironParamRequest `protobuf:"bytes,8,rep,name=environParams,proto3" json:"environParams,omitempty"`
-
+	 
 	// 设备sn号
 	Sn string `protobuf:"bytes,9,opt,name=sn,proto3" json:"sn,omitempty" binding:"required"`
 	// 检查id
@@ -1590,6 +1591,7 @@ type CreateCheckRecordInsertDtoRequest struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
+	 
 	// 设备sn号  必填
 	Sn string `protobuf:"bytes,1,opt,name=sn,proto3" json:"sn,omitempty" binding:"required"`
 	// 创建实体
@@ -1887,6 +1889,7 @@ type DeviceSnRequest struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
+	 
 	// 设备sn号
 	Sn string `protobuf:"bytes,1,opt,name=sn,proto3" json:"sn,omitempty" binding:"required"`
 }
@@ -2094,9 +2097,10 @@ type CheckIdStatusRequest struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
+	 
 	// 检查id
 	CheckId string `protobuf:"bytes,1,opt,name=checkId,proto3" json:"checkId,omitempty" binding:"required"`
-
+	 
 	// 检查状态  检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
 	CheckStatus int64 `protobuf:"varint,2,opt,name=checkStatus,proto3" json:"checkStatus,omitempty" binding:"required"`
 }
@@ -2285,6 +2289,7 @@ type CheckIdRequest struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
+	 
 	// 检查id
 	CheckId string `protobuf:"bytes,1,opt,name=checkId,proto3" json:"checkId,omitempty" binding:"required"`
 }

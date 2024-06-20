@@ -9963,44 +9963,7 @@
 				]
 			}
 		},
-<<<<<<< HEAD
-		"/v1/login": {
-			"post": {
-				"operationId": "MiniProgramService_Login",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/mini_programLoginParams"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/mini_programLoginResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "小程序登录",
-				"tags": [
-					"MiniProgramService"
-				]
-			}
-		},
-		"/v1/mammary_risk": {
-=======
 		"/v1/global/external_treatment_plan/{plan_code}": {
->>>>>>> 2c77cc1d0cf0db671cbe49d59f10e349cb9ae717
 			"get": {
 				"operationId": "GlobalExternalTreatmentPlanService_GetByCode",
 				"parameters": [
@@ -11613,6 +11576,39 @@
 				"summary": "删除",
 				"tags": [
 					"InspectionTypeService"
+				]
+			}
+		},
+		"/v1/login": {
+			"post": {
+				"operationId": "MiniProgramService_Login",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/mini_programLoginParams"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/mini_programLoginResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "小程序登录",
+				"tags": [
+					"MiniProgramService"
 				]
 			}
 		},
@@ -16136,44 +16132,7 @@
 				]
 			}
 		},
-<<<<<<< HEAD
-		"/v1/user": {
-			"post": {
-				"operationId": "MiniProgramService_UserInfo",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/mini_programUserInfoParams"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/medicalTMedicalRecordUserInfo"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "获取用户信息",
-				"tags": [
-					"MiniProgramService"
-				]
-			}
-		},
-		"/v1/user/info": {
-=======
 		"/v1/report": {
->>>>>>> 2c77cc1d0cf0db671cbe49d59f10e349cb9ae717
 			"get": {
 				"operationId": "ReportService_List",
 				"responses": {
@@ -18612,6 +18571,39 @@
 				"summary": "删除",
 				"tags": [
 					"TonguePulseService"
+				]
+			}
+		},
+		"/v1/user": {
+			"post": {
+				"operationId": "MiniProgramService_UserInfo",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/mini_programUserInfoParams"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalTMedicalRecordUserInfo"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取用户信息",
+				"tags": [
+					"MiniProgramService"
 				]
 			}
 		},
@@ -38431,6 +38423,52 @@
 			"title": "中药服法表",
 			"type": "object"
 		},
+		"mini_programLoginParams": {
+			"properties": {
+				"auth_code": {
+					"type": "string"
+				},
+				"phone_code": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"mini_programLoginResponse": {
+			"properties": {
+				"expire": {
+					"format": "int64",
+					"type": "string"
+				},
+				"phone": {
+					"type": "string"
+				},
+				"token": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"mini_programUserInfoParams": {
+			"properties": {
+				"encrypted_data": {
+					"type": "string"
+				},
+				"iv": {
+					"type": "string"
+				},
+				"phone": {
+					"type": "string"
+				},
+				"raw_data": {
+					"type": "string"
+				},
+				"signature": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"multiple_symptomsDiseaseNode": {
 			"properties": {
 				"code": {
@@ -39635,57 +39673,7 @@
 			},
 			"type": "object"
 		},
-<<<<<<< HEAD
-		"mini_programLoginParams": {
-			"properties": {
-				"auth_code": {
-					"type": "string"
-				},
-				"phone_code": {
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"mini_programLoginResponse": {
-			"properties": {
-				"expire": {
-					"format": "int64",
-					"type": "string"
-				},
-				"phone": {
-					"type": "string"
-				},
-				"token": {
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"mini_programUserInfoParams": {
-			"properties": {
-				"encrypted_data": {
-					"type": "string"
-				},
-				"iv": {
-					"type": "string"
-				},
-				"phone": {
-					"type": "string"
-				},
-				"raw_data": {
-					"type": "string"
-				},
-				"signature": {
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"multiple_symptomsDiseaseNode": {
-=======
 		"perseusQueryWatchAnswerResponse": {
->>>>>>> 2c77cc1d0cf0db671cbe49d59f10e349cb9ae717
 			"properties": {
 				"checkProject": {
 					"title": "勾选检查项目 0:未勾选 1:勾选全身检查",
