@@ -81,53 +81,6 @@
         ]
       }
     },
-    "/v1/appointment_check_in/Info": {
-      "get": {
-        "summary": "查询个人预约信息",
-        "operationId": "AppointmentCheckInService_Info",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/appointment_check_inListResponse"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "patient_id",
-            "description": "患者id",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "appointment_status",
-            "description": "预约状态：1已预约 2已签到 -1已取消",
-            "in": "query",
-            "required": false,
-            "type": "string",
-            "format": "int64"
-          },
-          {
-            "name": "mechanism_code",
-            "description": "机构code",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          }
-        ],
-        "tags": [
-          "AppointmentCheckInService"
-        ]
-      }
-    },
     "/v1/appointment_check_in/list": {
       "get": {
         "summary": "查询预约列表",
@@ -209,6 +162,13 @@
           {
             "name": "mechanism_code",
             "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "patient_id",
+            "description": "患者id",
             "in": "query",
             "required": false,
             "type": "string"
@@ -303,10 +263,6 @@
           "format": "float",
           "title": "价格"
         },
-        "expected_arrival_time": {
-          "type": "string",
-          "title": "预计到诊时间"
-        },
         "appointment_status": {
           "type": "string",
           "format": "int64",
@@ -344,9 +300,13 @@
           "type": "string",
           "title": "患者来源"
         },
-        "expected_arrival_time_period": {
+        "expected_start_time": {
           "type": "string",
-          "title": "预计到诊时间段"
+          "title": "预计就诊开始时间"
+        },
+        "expected_end_time": {
+          "type": "string",
+          "title": "预计就诊结束时间"
         },
         "remark": {
           "type": "string",
