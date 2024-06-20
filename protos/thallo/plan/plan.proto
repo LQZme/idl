@@ -2,7 +2,7 @@ syntax = "proto3";
 
 package thallo;
 
-option go_package = "gitlab.yzygs.com/physician/idl/go/thallo";
+option go_package = "gitlab.yzygs.com/physician/idl/go/thallo/plan";
 option java_package = "thallo";
 option java_outer_classname = "ThalloExternalTreatmentPlan";
 
@@ -12,6 +12,35 @@ import "google/api/annotations.proto";
 
 service PlanService {
 
+  // 获取方案列表
+  rpc List(ListPlanRequest) returns(ListPlanResponse) {
+    option (google.api.http) = {
+      get: "/v1/external_treatment_plan"
+    };
+  };
+
+  // 根据方案编码获取方案详情
+  rpc GetByCode(GetPlanByCodeRequest) returns(ExternalTreatmentPlan) {
+    option (google.api.http) = {
+      get: "/v1/external_treatment_plan/{plan_code}"
+    };
+  };
+
+  // 创建
+  rpc Create(ExternalTreatmentPlan) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/external_treatment_plan"
+      body: "*"
+    };
+  };
+
+  // 更新
+  rpc Update(ExternalTreatmentPlan) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/v1/external_treatment_plan"
+      body: "*"
+    };
+  };
 
   // 获取机构支持的外治详情
   rpc GetDetails(ExternalTreatmentPlanInfoReq) returns(ListPlanResponse) {
@@ -19,18 +48,7 @@ service PlanService {
       get: "/v1/external_treatment_plan/fetch/info"
     };
   };
-  // 根据方案编码获取方案详情
-  rpc GetByCode(GetPlanByCodeRequest) returns(ExternalTreatmentPlan) {
-    option (google.api.http) = {
-      get: "/v1/external_treatment_plan/{plan_code}"
-    };
-  };
-  // 获取方案列表
-  rpc List(ListPlanRequest) returns(ListPlanResponse) {
-    option (google.api.http) = {
-      get: "/v1/external_treatment_plan"
-    };
-  };
+
   // 启用、停用
   rpc ChangeStatus(ChangePlanStatusRequest) returns(google.protobuf.Empty){
     option (google.api.http) = {
@@ -42,23 +60,15 @@ service PlanService {
   // 批量启用、停用
   rpc BatchChangeStatus(BatchChangePlanStatusRequest) returns(google.protobuf.Empty){
     option (google.api.http) = {
-      put: "/v1/external_treatment_plan/batch"
+      put: "/v1/external_treatment_plan/batch/update"
       body: "*"
     };
   };
 
-  // 创建
-  rpc Create(ExternalTreatmentPlan) returns(google.protobuf.Empty) {
+  // 分页查询机构下已启用的方案
+  rpc GetAuthorizedPlanList(ExternalTreatmentPlanInfoReq) returns(ListPlanResponse) {
     option (google.api.http) = {
-      post: "/v1/external_treatment_plan"
-      body: "*"
-    };
-  };
-  // 更新
-  rpc Update(ExternalTreatmentPlan) returns(google.protobuf.Empty) {
-    option (google.api.http) = {
-      put: "/v1/external_treatment_plan"
-      body: "*"
+      get: "/v1/external_treatment_plan/authorized"
     };
   };
 }
@@ -69,15 +79,28 @@ message GetPlanByCodeRequest {
 }
 
 message ExternalTreatmentPlanInfoReq {
-
   int32 page = 1;
-
   int32 page_size = 2;
-
   // 机构code
   string mechanism_code = 3;
-  //外治方案code
+  // 外治方案code
   string plan_code = 4;
+  // 方案名称
+  string plan_name = 5;
+  // 方案类型
+  int32  type = 6;
+  //创建人
+  string creator = 7;
+  // 病症名称
+  string disease = 8;
+  // 病症编码
+  string diseaseCode = 9;
+  // 证型名称
+  string dialecticalClassification = 10;
+  // 辩证编码
+  string dialecticalClassificationCode = 11;
+  // 外治方案类型集合
+  repeated int32 customTypeList = 12;
 }
 
 message ChangePlanStatusRequest {
@@ -101,11 +124,13 @@ message ExternalTreatmentPlan {
   string syndrome = 18; // 证候
   int32 total_duration = 6; // 总时长（分钟）
   string classic_original = 7; // 经典原文
-  int32 type = 8; // 项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义
+  int32 type = 8; // 项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义, 14九象疼痛调理方案（新增）
+  string type_name = 53; // 项目名称
   string creator = 9; // 创建人
   string create_time = 10; // 创建时间
   int32 status = 11; // 状态， 1启用 -1停用
   string pictures = 12; // 配图
+  string videos = 52; // 视频
   string remark = 19; // 备注
   string mechanism_code = 20; // 机构code
   int32 attribute = 21; // 项目属性， 1官方 2机构自定义 3知识库
@@ -113,6 +138,19 @@ message ExternalTreatmentPlan {
   string updater = 25; // 更新人
   string update_time = 26; // 更新时间
   string service_name = 35; // 服务名称
+  int32 display_type = 40; // 展示方式 1 3d 2 图文
+  string recommend_group = 41; // 推荐经络
+  string recommend_action = 42; // 推荐操作
+  string recommend_course = 43; // 推荐疗程
+  float recommend_star = 44; // 推荐星级
+  string source = 45; // 出处
+  string literature = 46; // 文献补充
+  string pinyin_mf = 47; // 拼音声母
+  string pinyin = 48; // 拼音全拼
+  string mechanism_name = 37; // 机构名称
+  WrapInfo wrap_info = 50; // 裹养调理
+
+  repeated Consumable consumable_list = 49; // 关联耗材
   repeated ServiceInfo services = 32; // 服务列表
   repeated MassageStep massage_steps = 27; // 古法经络按摩操作列表
   repeated PotStep pot_steps = 28; // 纳米国瓷能量罐操作列表
@@ -122,9 +160,16 @@ message ExternalTreatmentPlan {
   repeated FiveSStep life_energy_steps = 33; // 生命能量5S疗法操作列表
   repeated FiveSStep regulate_steps = 34; // 九象5S特色调理操作列表
   repeated CustomStep custom_steps = 36; // 自定义操作列表
-  string mechanism_name = 37; // 机构名称
+  repeated PainInfo pain_list = 51; // 九象疼痛调理方案（新增）
 }
 
+// 自定义操作列表
+message CustomStep {
+  string content = 2; // 步骤内容
+  repeated string picture_or_video = 3; // 图片或视频
+}
+
+// 古法经络按摩操作列表
 message ServiceInfo {
   string name = 1; // 服务详情
   string details = 2; // 详情
@@ -132,6 +177,7 @@ message ServiceInfo {
   string remark = 4; // 备注
 }
 
+// 自定义操作列表
 message MassageStep {
   // 步骤内容
   string content = 4;
@@ -151,6 +197,7 @@ message MassageStep {
   string pictures = 11;
 }
 
+// 纳米国瓷能量罐操作列表
 message PotStep {
   // 步骤内容
   string content = 4;
@@ -190,6 +237,7 @@ message PhysicalStep {
   string pictures = 6;
 }
 
+// 自然拍打法操作列表
 message PatStep {
   // 步骤内容
   string content = 4;
@@ -227,11 +275,39 @@ message FiveSStep {
   string pictures = 11;
 }
 
-message CustomStep {
-  // 项目介绍内容
-  string content = 1;
-  // 图片或视频
-  repeated string picture_or_video = 2;
+// 耗材信息
+message Consumable {
+  int32 id = 1; // 耗材id
+  string code = 2; // 耗材编码
+  string name = 3; // 耗材名称
+  string type = 4; // 耗材类型 
+  string unit = 5; // 耗材单位
+}
+
+// 裹养调理
+message WrapInfo {
+  string name = 1;  // 服务名称
+  string content = 2; // 服务内容
+  int32 top_energy = 3; // 上仓能量
+  int32 bottom_energy = 4; // 下仓能量
+  int32 moxibustion_energy = 5; // 艾灸能量
+  int32 work_time = 6; // 工作时间（min)
+  int32 infrared_time = 7; // 远红外时间（min）
+  int32 sterilize_time = 8; // 杀菌时间（min）
+  string remark = 9; // 备注
+  string tips = 10; // 注意事项
+}
+
+// 九象疼痛调理方案（新增）
+message PainInfo {
+  string name = 1;  // 服务名称
+  repeated PainInfoContent contents = 2; // 服务内容
+}
+
+// 九象疼痛调理方案（新增） - 服务内容
+message PainInfoContent {
+  string content = 1; // 服务内容
+  string pictures = 2; // 配图
 }
 
 message BatchChangeStatusRequest {

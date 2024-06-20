@@ -235,6 +235,37 @@ public final class QiboConsultationServiceGrpc {
     return getParticipleMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.qibo_consultation.QiboConsultationClass.ChiefComplaintSplitWordRequest,
+      apollo.qibo_consultation.QiboConsultationClass.ChiefComplaintSplitWordResponse> getChiefComplaintSplitWordMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "ChiefComplaintSplitWord",
+      requestType = apollo.qibo_consultation.QiboConsultationClass.ChiefComplaintSplitWordRequest.class,
+      responseType = apollo.qibo_consultation.QiboConsultationClass.ChiefComplaintSplitWordResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.qibo_consultation.QiboConsultationClass.ChiefComplaintSplitWordRequest,
+      apollo.qibo_consultation.QiboConsultationClass.ChiefComplaintSplitWordResponse> getChiefComplaintSplitWordMethod() {
+    io.grpc.MethodDescriptor<apollo.qibo_consultation.QiboConsultationClass.ChiefComplaintSplitWordRequest, apollo.qibo_consultation.QiboConsultationClass.ChiefComplaintSplitWordResponse> getChiefComplaintSplitWordMethod;
+    if ((getChiefComplaintSplitWordMethod = QiboConsultationServiceGrpc.getChiefComplaintSplitWordMethod) == null) {
+      synchronized (QiboConsultationServiceGrpc.class) {
+        if ((getChiefComplaintSplitWordMethod = QiboConsultationServiceGrpc.getChiefComplaintSplitWordMethod) == null) {
+          QiboConsultationServiceGrpc.getChiefComplaintSplitWordMethod = getChiefComplaintSplitWordMethod =
+              io.grpc.MethodDescriptor.<apollo.qibo_consultation.QiboConsultationClass.ChiefComplaintSplitWordRequest, apollo.qibo_consultation.QiboConsultationClass.ChiefComplaintSplitWordResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ChiefComplaintSplitWord"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.qibo_consultation.QiboConsultationClass.ChiefComplaintSplitWordRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.qibo_consultation.QiboConsultationClass.ChiefComplaintSplitWordResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new QiboConsultationServiceMethodDescriptorSupplier("ChiefComplaintSplitWord"))
+              .build();
+        }
+      }
+    }
+    return getChiefComplaintSplitWordMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -345,12 +376,22 @@ public final class QiboConsultationServiceGrpc {
 
     /**
      * <pre>
-     * 主诉、现病史分词
+     * 主诉、现病史分词，自己分的
      * </pre>
      */
     public void participle(apollo.qibo_consultation.QiboConsultationClass.ParticipleRequest request,
         io.grpc.stub.StreamObserver<apollo.qibo_consultation.QiboConsultationClass.ParticipleResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getParticipleMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 主诉拆词，算法分的
+     * </pre>
+     */
+    public void chiefComplaintSplitWord(apollo.qibo_consultation.QiboConsultationClass.ChiefComplaintSplitWordRequest request,
+        io.grpc.stub.StreamObserver<apollo.qibo_consultation.QiboConsultationClass.ChiefComplaintSplitWordResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getChiefComplaintSplitWordMethod(), responseObserver);
     }
 
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
@@ -404,6 +445,13 @@ public final class QiboConsultationServiceGrpc {
                 apollo.qibo_consultation.QiboConsultationClass.ParticipleRequest,
                 apollo.qibo_consultation.QiboConsultationClass.ParticipleResponse>(
                   this, METHODID_PARTICIPLE)))
+          .addMethod(
+            getChiefComplaintSplitWordMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.qibo_consultation.QiboConsultationClass.ChiefComplaintSplitWordRequest,
+                apollo.qibo_consultation.QiboConsultationClass.ChiefComplaintSplitWordResponse>(
+                  this, METHODID_CHIEF_COMPLAINT_SPLIT_WORD)))
           .build();
     }
   }
@@ -490,13 +538,24 @@ public final class QiboConsultationServiceGrpc {
 
     /**
      * <pre>
-     * 主诉、现病史分词
+     * 主诉、现病史分词，自己分的
      * </pre>
      */
     public void participle(apollo.qibo_consultation.QiboConsultationClass.ParticipleRequest request,
         io.grpc.stub.StreamObserver<apollo.qibo_consultation.QiboConsultationClass.ParticipleResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getParticipleMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 主诉拆词，算法分的
+     * </pre>
+     */
+    public void chiefComplaintSplitWord(apollo.qibo_consultation.QiboConsultationClass.ChiefComplaintSplitWordRequest request,
+        io.grpc.stub.StreamObserver<apollo.qibo_consultation.QiboConsultationClass.ChiefComplaintSplitWordResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getChiefComplaintSplitWordMethod(), getCallOptions()), request, responseObserver);
     }
   }
 
@@ -576,12 +635,22 @@ public final class QiboConsultationServiceGrpc {
 
     /**
      * <pre>
-     * 主诉、现病史分词
+     * 主诉、现病史分词，自己分的
      * </pre>
      */
     public apollo.qibo_consultation.QiboConsultationClass.ParticipleResponse participle(apollo.qibo_consultation.QiboConsultationClass.ParticipleRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getParticipleMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 主诉拆词，算法分的
+     * </pre>
+     */
+    public apollo.qibo_consultation.QiboConsultationClass.ChiefComplaintSplitWordResponse chiefComplaintSplitWord(apollo.qibo_consultation.QiboConsultationClass.ChiefComplaintSplitWordRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getChiefComplaintSplitWordMethod(), getCallOptions(), request);
     }
   }
 
@@ -667,13 +736,24 @@ public final class QiboConsultationServiceGrpc {
 
     /**
      * <pre>
-     * 主诉、现病史分词
+     * 主诉、现病史分词，自己分的
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<apollo.qibo_consultation.QiboConsultationClass.ParticipleResponse> participle(
         apollo.qibo_consultation.QiboConsultationClass.ParticipleRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getParticipleMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * 主诉拆词，算法分的
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.qibo_consultation.QiboConsultationClass.ChiefComplaintSplitWordResponse> chiefComplaintSplitWord(
+        apollo.qibo_consultation.QiboConsultationClass.ChiefComplaintSplitWordRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getChiefComplaintSplitWordMethod(), getCallOptions()), request);
     }
   }
 
@@ -684,6 +764,7 @@ public final class QiboConsultationServiceGrpc {
   private static final int METHODID_FEEDBACK = 4;
   private static final int METHODID_GET_LAST_CHECKS = 5;
   private static final int METHODID_PARTICIPLE = 6;
+  private static final int METHODID_CHIEF_COMPLAINT_SPLIT_WORD = 7;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -729,6 +810,10 @@ public final class QiboConsultationServiceGrpc {
         case METHODID_PARTICIPLE:
           serviceImpl.participle((apollo.qibo_consultation.QiboConsultationClass.ParticipleRequest) request,
               (io.grpc.stub.StreamObserver<apollo.qibo_consultation.QiboConsultationClass.ParticipleResponse>) responseObserver);
+          break;
+        case METHODID_CHIEF_COMPLAINT_SPLIT_WORD:
+          serviceImpl.chiefComplaintSplitWord((apollo.qibo_consultation.QiboConsultationClass.ChiefComplaintSplitWordRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.qibo_consultation.QiboConsultationClass.ChiefComplaintSplitWordResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -798,6 +883,7 @@ public final class QiboConsultationServiceGrpc {
               .addMethod(getFeedbackMethod())
               .addMethod(getGetLastChecksMethod())
               .addMethod(getParticipleMethod())
+              .addMethod(getChiefComplaintSplitWordMethod())
               .build();
         }
       }

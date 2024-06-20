@@ -1966,9 +1966,9 @@ public final class ThalloAcupuncturepoint {
       "\206\001\n\027AcupuncturePointService\022k\n\007GetList\022\026" +
       ".google.protobuf.Empty\032$.thallo.Acupunct" +
       "urePointListResponse\"\"\202\323\344\223\002\034\022\032/v1/acupun" +
-      "cture_point/listBJ\n\006thalloB\026ThalloAcupun" +
-      "cturepointZ(gitlab.yzygs.com/physician/i" +
-      "dl/go/thallob\006proto3"
+      "cture_point/listB[\n\006thalloB\026ThalloAcupun" +
+      "cturepointZ9gitlab.yzygs.com/physician/i" +
+      "dl/go/thallo/acupuncturepointb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

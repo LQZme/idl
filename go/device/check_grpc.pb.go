@@ -44,6 +44,12 @@ type CheckServiceClient interface {
 	GetLastCheck(ctx context.Context, in *CheckLastRequest, opts ...grpc.CallOption) (*CheckRecordVo, error)
 	// 根据条件查询所有状态下最近一次检查的接口
 	GetLastCheckAllStatus(ctx context.Context, in *CheckLastRequest, opts ...grpc.CallOption) (*CheckRecordVo, error)
+	// 根据检查id修改检查内容
+	UpdateContentByCheckId(ctx context.Context, in *CheckIdContentRequest, opts ...grpc.CallOption) (*CheckIdStatusResponse, error)
+	// 根据checkIds批量获取检查列表信息
+	GetCheckListByCheckIds(ctx context.Context, in *CheckIdsRequest, opts ...grpc.CallOption) (*CheckInfoListVoResponse, error)
+	// 保存红外图像温窗温宽
+	SaveInfraredTemp(ctx context.Context, in *SaveInfraredTempRequest, opts ...grpc.CallOption) (*SaveInfraredTempResponse, error)
 }
 
 type checkServiceClient struct {
@@ -153,6 +159,33 @@ func (c *checkServiceClient) GetLastCheckAllStatus(ctx context.Context, in *Chec
 	return out, nil
 }
 
+func (c *checkServiceClient) UpdateContentByCheckId(ctx context.Context, in *CheckIdContentRequest, opts ...grpc.CallOption) (*CheckIdStatusResponse, error) {
+	out := new(CheckIdStatusResponse)
+	err := c.cc.Invoke(ctx, "/device.CheckService/UpdateContentByCheckId", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *checkServiceClient) GetCheckListByCheckIds(ctx context.Context, in *CheckIdsRequest, opts ...grpc.CallOption) (*CheckInfoListVoResponse, error) {
+	out := new(CheckInfoListVoResponse)
+	err := c.cc.Invoke(ctx, "/device.CheckService/GetCheckListByCheckIds", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *checkServiceClient) SaveInfraredTemp(ctx context.Context, in *SaveInfraredTempRequest, opts ...grpc.CallOption) (*SaveInfraredTempResponse, error) {
+	out := new(SaveInfraredTempResponse)
+	err := c.cc.Invoke(ctx, "/device.CheckService/SaveInfraredTemp", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // CheckServiceServer is the server API for CheckService service.
 // All implementations must embed UnimplementedCheckServiceServer
 // for forward compatibility
@@ -179,6 +212,12 @@ type CheckServiceServer interface {
 	GetLastCheck(context.Context, *CheckLastRequest) (*CheckRecordVo, error)
 	// 根据条件查询所有状态下最近一次检查的接口
 	GetLastCheckAllStatus(context.Context, *CheckLastRequest) (*CheckRecordVo, error)
+	// 根据检查id修改检查内容
+	UpdateContentByCheckId(context.Context, *CheckIdContentRequest) (*CheckIdStatusResponse, error)
+	// 根据checkIds批量获取检查列表信息
+	GetCheckListByCheckIds(context.Context, *CheckIdsRequest) (*CheckInfoListVoResponse, error)
+	// 保存红外图像温窗温宽
+	SaveInfraredTemp(context.Context, *SaveInfraredTempRequest) (*SaveInfraredTempResponse, error)
 	mustEmbedUnimplementedCheckServiceServer()
 }
 
@@ -218,6 +257,15 @@ func (UnimplementedCheckServiceServer) GetLastCheck(context.Context, *CheckLastR
 }
 func (UnimplementedCheckServiceServer) GetLastCheckAllStatus(context.Context, *CheckLastRequest) (*CheckRecordVo, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetLastCheckAllStatus not implemented")
+}
+func (UnimplementedCheckServiceServer) UpdateContentByCheckId(context.Context, *CheckIdContentRequest) (*CheckIdStatusResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method UpdateContentByCheckId not implemented")
+}
+func (UnimplementedCheckServiceServer) GetCheckListByCheckIds(context.Context, *CheckIdsRequest) (*CheckInfoListVoResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetCheckListByCheckIds not implemented")
+}
+func (UnimplementedCheckServiceServer) SaveInfraredTemp(context.Context, *SaveInfraredTempRequest) (*SaveInfraredTempResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method SaveInfraredTemp not implemented")
 }
 func (UnimplementedCheckServiceServer) mustEmbedUnimplementedCheckServiceServer() {}
 
@@ -430,6 +478,60 @@ func _CheckService_GetLastCheckAllStatus_Handler(srv interface{}, ctx context.Co
 	return interceptor(ctx, in, info, handler)
 }
 
+func _CheckService_UpdateContentByCheckId_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(CheckIdContentRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(CheckServiceServer).UpdateContentByCheckId(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/device.CheckService/UpdateContentByCheckId",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(CheckServiceServer).UpdateContentByCheckId(ctx, req.(*CheckIdContentRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _CheckService_GetCheckListByCheckIds_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(CheckIdsRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(CheckServiceServer).GetCheckListByCheckIds(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/device.CheckService/GetCheckListByCheckIds",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(CheckServiceServer).GetCheckListByCheckIds(ctx, req.(*CheckIdsRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _CheckService_SaveInfraredTemp_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(SaveInfraredTempRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(CheckServiceServer).SaveInfraredTemp(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/device.CheckService/SaveInfraredTemp",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(CheckServiceServer).SaveInfraredTemp(ctx, req.(*SaveInfraredTempRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // CheckService_ServiceDesc is the grpc.ServiceDesc for CheckService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -480,6 +582,18 @@ var CheckService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetLastCheckAllStatus",
 			Handler:    _CheckService_GetLastCheckAllStatus_Handler,
+		},
+		{
+			MethodName: "UpdateContentByCheckId",
+			Handler:    _CheckService_UpdateContentByCheckId_Handler,
+		},
+		{
+			MethodName: "GetCheckListByCheckIds",
+			Handler:    _CheckService_GetCheckListByCheckIds_Handler,
+		},
+		{
+			MethodName: "SaveInfraredTemp",
+			Handler:    _CheckService_SaveInfraredTemp_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

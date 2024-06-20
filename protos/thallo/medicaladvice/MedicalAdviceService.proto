@@ -2,7 +2,7 @@ syntax = "proto3";
 
 package thallo;
 
-option go_package = "gitlab.yzygs.com/physician/idl/go/thallo";
+option go_package = "gitlab.yzygs.com/physician/idl/go/thallo/medicaladvice";
 option java_package = "thallo";
 option java_outer_classname = "ThalloMedicalAdvice";
 
@@ -10,7 +10,8 @@ import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
 import "thallo/plan/plan.proto";
 
-service MedicalAdviceService{
+service MedicalAdviceService {
+  
   // 保存外治方案
   rpc CreateUpdate(ExternalTreatmentMedicalAdviceDetail) returns(CreateUpdateResponse) {
     option (google.api.http) = {
@@ -18,20 +19,28 @@ service MedicalAdviceService{
       body: "*"
     };
   };
+  
   // 删除外治方案
   rpc Delete(DeleteRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       delete: "/v1/external_treatment_medical_advice/{id}"
     };
   };
+  
   // 获取外治方案
-  rpc Get(GetRequest) returns(ExternalTreatmentMedicalAdviceDetail) {};
+  rpc Get(GetRequest) returns(ExternalTreatmentMedicalAdviceDetail) {
+    option (google.api.http) = {
+      get: "/v1/external_treatment_medical_advice/{medical_record_id}"
+    };
+  };
+  
   // 获取可执行的方案列表
   rpc GetPlans(GetPlansRequest) returns (GetPlansResponse) {
     option (google.api.http) = {
       get: "/v1/external_treatment_medical_advice/plans"
     };
   };
+  
   // 搜索外治方案
   rpc SearchPlan(SearchPlanRequest) returns (SearchPlanResponse) {
     option (google.api.http) = {
@@ -69,26 +78,56 @@ message CreateUpdateResponse {
   string create_time = 2;
   // 更新时间
   string update_time = 3;
+  // 执行id列表(project detail id)
+  repeated int32 exec_ids = 4;
 }
 
 message ExternalTreatmentMedicalAdviceDetail {
   int32 id = 1;
   // 病历id
   int32 medical_record_id = 2;
+  // 患者id
+  string patient_id = 3;
+  // 开单科室名称
+  string dept_name = 4;
+  // 申请医生名称
+  string doctor_name = 5;
+  // 主诉
+  string chief_complaint = 6;
+  // 证型
+  string syndrome_type = 7;
+  // 西医诊断
+  string western_medicine_diagnosis = 8;
+  // 中医诊断
+  string chinese_medicine_diagnosis = 9;
+  // 病区
+  string ward = 10;
+  // 病床
+  string hospital_bed = 12;
   // 医嘱事项
-  string medical_advice = 3;
+  string medical_advice = 13;
   // 总价(分)
-  int32 price = 4;
+  int32 price = 14;
   // 外治项目列表
-  repeated ExternalTreatmentPlanRequest items = 5;
+  repeated ExternalTreatmentProject projects = 27;
+
+  string name = 15;  // 姓名
+  string phone = 18; // 手机号
+  int32  gender = 16; // 性别, 1男 2女
+  string id_card = 26; //身份证号
+  string birthday = 17; // 生日
+  string create_time =28; // 创建时间
+  string inpatient_id = 25; //住院ID
+  string outpatient_id = 22; //门诊号
 }
 
-message ExternalTreatmentPlanRequest {
-  // 外治项目
-  ExternalTreatmentProject external_treatment_project = 1;
-  // 材料列表
-  repeated ProjectMaterial materials = 2;
-}
+
+// message ExternalTreatmentPlanRequest {
+//   // 外治项目
+//   ExternalTreatmentProject external_treatment_project = 1;
+//   // 材料列表
+//   repeated ProjectMaterial materials = 2;
+// }
 
 // 外治医嘱表
 message ExternalTreatmentMedicalAdvice {
@@ -110,22 +149,30 @@ message ExternalTreatmentProject {
   int32 id = 1;
   // 外治医嘱id
   int32 external_treatment_medical_advice_id = 2;
-  // 项目id
-  string project_id = 3;
   // 项目名称
-  string name = 4;
-  // 项目类型
-  string type = 5;
+  string project_name = 3;
   // 频率
-  string frequency = 6;
+  string frequency = 4;
   // 天数
-  int32 days = 7;
+  int32 days = 5;
   // 总数（次）
-  int32 total = 8;
-  // 外治执行记录id
-  int32 external_treat_exec_plan_id = 9;
-  // 方案详情
-  string plan_info = 10;
+  int32 total = 6;
+
+  repeated ExternalTreatmentProjectDetail details = 7;
+  repeated ProjectMaterial materials = 8;
+}
+
+// 外治项目明细
+message ExternalTreatmentProjectDetail {
+  int32 id = 1;
+  // 项目id
+  string project_id = 2;
+  // 项目名称
+  string project_name = 3;
+  // his信息
+  string hos_code = 6;
+  // 方案信息
+  string plan_info = 7;
 }
 
 // 项目材料表
@@ -152,6 +199,5 @@ message DeleteRequest {
 }
 
 message GetRequest {
-  // 病历id
   int32 medical_record_id = 1;
 }

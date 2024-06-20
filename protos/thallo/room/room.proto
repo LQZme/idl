@@ -1,0 +1,146 @@
+syntax = "proto3";
+
+package thallo;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/thallo/room";
+option java_package = "thallo";
+option java_outer_classname = "ThalloExternalTreatmentRoom";
+
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+service RoomService {
+
+  //分页查询列表
+  rpc QueryPage(ExternalTreatmentRoomPageRequest) returns(ExternalTreatmentRoomPageResponse) {
+    option (google.api.http) = {
+      post: "/v1/external_room/queryPage"
+      body: "*"
+    };
+  };
+
+  // 创建
+  rpc Save(ExternalTreatmentRoomAddRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/external_room/save"
+      body: "*"
+    };
+  };
+
+  // 更新
+  rpc Update(ExternalTreatmentRoomModifyRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/v1/external_room/update"
+      body: "*"
+    };
+  };
+
+  rpc ChangeStatus(ChangeRoomStatusRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/v1/external_room/changeStatus"
+      body: "*"
+    };
+  };
+
+  //根据机构code查询机构下所有启用的理疗室和所对应的床位
+  rpc QueryEnableListByMechanismCode(MechanismCodeRequest) returns(EnableRoomVOListResponse) {
+    option (google.api.http) = {
+      get: "/v1/external_room/queryEnableListByMechanismCode"
+    };
+  };
+}
+
+
+message ExternalTreatmentRoomPageRequest{
+  //分页参数
+  int32 page = 1;
+  int32 page_size = 2;
+  //机构code
+  optional string mechanismCode = 3;
+  }
+
+message ExternalTreatmentRoomPageResponse{
+  // 总数
+  int32 total = 1;
+  // 集合列表
+  repeated ExternalTreatmentRoomVOResponse items = 2;
+}
+
+message ExternalTreatmentRoomVOResponse{
+  int32 id = 1;
+  //机构编码
+  string mechanismCode = 2;
+  //机构名称
+  string mechanismName = 3;
+  //理疗室编码 名称
+  string roomName = 4;
+  string roomCode = 5;
+  //状态， 1启用  -1停用
+  int32 status = 6;
+  //关联床位 多个用逗号分隔
+  string beds = 7;
+  //备注
+  string remark = 8;
+}
+
+message EnableRoomVOListResponse{
+  repeated EnableRoomVOResponse items = 1;
+}
+
+message EnableRoomVOResponse{
+  //理疗室编码 名称
+  string roomName = 1;
+  string roomCode = 2;
+  repeated EnableBedVOResponse enableBedVOS = 3;
+}
+
+message EnableBedVOResponse{
+  string code = 1;
+  string name = 2;
+}
+
+message ExternalTreatmentRoomAddRequest{
+  //机构code
+  optional string mechanismCode = 1;
+  //理疗室名称
+  optional string mechanismName = 2;
+  //理疗室编码
+  optional string roomCode = 3;
+  //理疗室名称
+  optional string roomName = 4;
+  //备注
+  optional string remark = 5;
+  //创建人
+  optional string creator = 6;
+}
+
+message ExternalTreatmentRoomModifyRequest{
+  //机构code
+  optional string mechanismCode = 1;
+  //理疗室名称
+  optional string mechanismName = 2;
+  //理疗室编码
+  optional string roomCode = 3;
+  //理疗室名称
+  optional string roomName = 4;
+  //备注
+  optional string remark = 5;
+  //修改人
+  optional string updater = 6;
+
+  int32 id = 7;
+}
+
+message ChangeRoomStatusRequest{
+  // id
+  int32 id = 1;
+  // 状态 1启用 -1停用
+  int32 status = 2;
+  //修改人
+  string userName = 3;
+}
+
+message MechanismCodeRequest{
+  string mechanism_code = 1;
+}
+
