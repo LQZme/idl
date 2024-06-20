@@ -15798,6 +15798,23 @@
 			"title": "预约签到表",
 			"type": "object"
 		},
+		"appointment_check_inAppointmentInfo": {
+			"properties": {
+				"appointment_check_in": {
+					"items": {
+						"$ref": "#/definitions/appointment_check_inAppointmentCheckIn",
+						"type": "object"
+					},
+					"title": "患者预约详情",
+					"type": "array"
+				},
+				"expected_arrival_time": {
+					"title": "预计就诊时间段",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"appointment_check_inCreateRequest": {
 			"properties": {
 				"appointment_id": {
@@ -15872,7 +15889,7 @@
 			"properties": {
 				"appointment_info": {
 					"items": {
-						"$ref": "#/definitions/appointment_check_inAppointmentCheckIn",
+						"$ref": "#/definitions/appointment_check_inAppointmentInfo",
 						"type": "object"
 					},
 					"title": "患者预约信息",

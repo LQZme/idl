@@ -327,6 +327,23 @@
       },
       "title": "预约签到表"
     },
+    "appointment_check_inAppointmentInfo": {
+      "type": "object",
+      "properties": {
+        "appointment_check_in": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/appointment_check_inAppointmentCheckIn"
+          },
+          "title": "患者预约详情"
+        },
+        "expected_arrival_time": {
+          "type": "string",
+          "title": "预计就诊时间段"
+        }
+      }
+    },
     "appointment_check_inCreateRequest": {
       "type": "object",
       "properties": {
@@ -409,7 +426,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/appointment_check_inAppointmentCheckIn"
+            "$ref": "#/definitions/appointment_check_inAppointmentInfo"
           },
           "title": "患者预约信息"
         }
