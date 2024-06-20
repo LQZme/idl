@@ -93,8 +93,8 @@
             "type": "string"
           },
           {
-            "name": "department",
-            "description": "服务科室",
+            "name": "dept_id",
+            "description": "服务科室id",
             "in": "query",
             "required": false,
             "type": "string"

@@ -4832,23 +4832,23 @@ public final class MedicalRecordOuterClass {
 
     /**
      * <pre>
-     * 服务科室
+     * 服务科室id
      * </pre>
      *
-     * <code>string department = 10;</code>
-     * @return The department.
+     * <code>string dept_id = 10;</code>
+     * @return The deptId.
      */
-    java.lang.String getDepartment();
+    java.lang.String getDeptId();
     /**
      * <pre>
-     * 服务科室
+     * 服务科室id
      * </pre>
      *
-     * <code>string department = 10;</code>
-     * @return The bytes for department.
+     * <code>string dept_id = 10;</code>
+     * @return The bytes for deptId.
      */
     com.google.protobuf.ByteString
-        getDepartmentBytes();
+        getDeptIdBytes();
   }
   /**
    * Protobuf type {@code apollo.medical_record.GetMedicalRecordListRequest}
@@ -4868,7 +4868,7 @@ public final class MedicalRecordOuterClass {
       endTime_ = "";
       mechanismCode_ = "";
       patientId_ = "";
-      department_ = "";
+      deptId_ = "";
     }
 
     @java.lang.Override
@@ -5163,47 +5163,47 @@ public final class MedicalRecordOuterClass {
       }
     }
 
-    public static final int DEPARTMENT_FIELD_NUMBER = 10;
+    public static final int DEPT_ID_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object department_ = "";
+    private volatile java.lang.Object deptId_ = "";
     /**
      * <pre>
-     * 服务科室
+     * 服务科室id
      * </pre>
      *
-     * <code>string department = 10;</code>
-     * @return The department.
+     * <code>string dept_id = 10;</code>
+     * @return The deptId.
      */
     @java.lang.Override
-    public java.lang.String getDepartment() {
-      java.lang.Object ref = department_;
+    public java.lang.String getDeptId() {
+      java.lang.Object ref = deptId_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        department_ = s;
+        deptId_ = s;
         return s;
       }
     }
     /**
      * <pre>
-     * 服务科室
+     * 服务科室id
      * </pre>
      *
-     * <code>string department = 10;</code>
-     * @return The bytes for department.
+     * <code>string dept_id = 10;</code>
+     * @return The bytes for deptId.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getDepartmentBytes() {
-      java.lang.Object ref = department_;
+        getDeptIdBytes() {
+      java.lang.Object ref = deptId_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        department_ = b;
+        deptId_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -5248,8 +5248,8 @@ public final class MedicalRecordOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 9, patientId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(department_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, department_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deptId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, deptId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -5287,8 +5287,8 @@ public final class MedicalRecordOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, patientId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(department_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, department_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deptId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, deptId_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -5321,8 +5321,8 @@ public final class MedicalRecordOuterClass {
           .equals(other.getMechanismCode())) return false;
       if (!getPatientId()
           .equals(other.getPatientId())) return false;
-      if (!getDepartment()
-          .equals(other.getDepartment())) return false;
+      if (!getDeptId()
+          .equals(other.getDeptId())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -5353,8 +5353,8 @@ public final class MedicalRecordOuterClass {
       hash = (53 * hash) + getMechanismCode().hashCode();
       hash = (37 * hash) + PATIENT_ID_FIELD_NUMBER;
       hash = (53 * hash) + getPatientId().hashCode();
-      hash = (37 * hash) + DEPARTMENT_FIELD_NUMBER;
-      hash = (53 * hash) + getDepartment().hashCode();
+      hash = (37 * hash) + DEPT_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getDeptId().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -5494,7 +5494,7 @@ public final class MedicalRecordOuterClass {
         endTime_ = "";
         mechanismCode_ = "";
         patientId_ = "";
-        department_ = "";
+        deptId_ = "";
         return this;
       }
 
@@ -5553,7 +5553,7 @@ public final class MedicalRecordOuterClass {
           result.patientId_ = patientId_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.department_ = department_;
+          result.deptId_ = deptId_;
         }
       }
 
@@ -5635,8 +5635,8 @@ public final class MedicalRecordOuterClass {
           bitField0_ |= 0x00000080;
           onChanged();
         }
-        if (!other.getDepartment().isEmpty()) {
-          department_ = other.department_;
+        if (!other.getDeptId().isEmpty()) {
+          deptId_ = other.deptId_;
           bitField0_ |= 0x00000100;
           onChanged();
         }
@@ -5707,7 +5707,7 @@ public final class MedicalRecordOuterClass {
                 break;
               } // case 74
               case 82: {
-                department_ = input.readStringRequireUtf8();
+                deptId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000100;
                 break;
               } // case 82
@@ -6296,22 +6296,22 @@ public final class MedicalRecordOuterClass {
         return this;
       }
 
-      private java.lang.Object department_ = "";
+      private java.lang.Object deptId_ = "";
       /**
        * <pre>
-       * 服务科室
+       * 服务科室id
        * </pre>
        *
-       * <code>string department = 10;</code>
-       * @return The department.
+       * <code>string dept_id = 10;</code>
+       * @return The deptId.
        */
-      public java.lang.String getDepartment() {
-        java.lang.Object ref = department_;
+      public java.lang.String getDeptId() {
+        java.lang.Object ref = deptId_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          department_ = s;
+          deptId_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -6319,20 +6319,20 @@ public final class MedicalRecordOuterClass {
       }
       /**
        * <pre>
-       * 服务科室
+       * 服务科室id
        * </pre>
        *
-       * <code>string department = 10;</code>
-       * @return The bytes for department.
+       * <code>string dept_id = 10;</code>
+       * @return The bytes for deptId.
        */
       public com.google.protobuf.ByteString
-          getDepartmentBytes() {
-        java.lang.Object ref = department_;
+          getDeptIdBytes() {
+        java.lang.Object ref = deptId_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          department_ = b;
+          deptId_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -6340,49 +6340,49 @@ public final class MedicalRecordOuterClass {
       }
       /**
        * <pre>
-       * 服务科室
+       * 服务科室id
        * </pre>
        *
-       * <code>string department = 10;</code>
-       * @param value The department to set.
+       * <code>string dept_id = 10;</code>
+       * @param value The deptId to set.
        * @return This builder for chaining.
        */
-      public Builder setDepartment(
+      public Builder setDeptId(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        department_ = value;
+        deptId_ = value;
         bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 服务科室
+       * 服务科室id
        * </pre>
        *
-       * <code>string department = 10;</code>
+       * <code>string dept_id = 10;</code>
        * @return This builder for chaining.
        */
-      public Builder clearDepartment() {
-        department_ = getDefaultInstance().getDepartment();
+      public Builder clearDeptId() {
+        deptId_ = getDefaultInstance().getDeptId();
         bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 服务科室
+       * 服务科室id
        * </pre>
        *
-       * <code>string department = 10;</code>
-       * @param value The bytes for department to set.
+       * <code>string dept_id = 10;</code>
+       * @param value The bytes for deptId to set.
        * @return This builder for chaining.
        */
-      public Builder setDepartmentBytes(
+      public Builder setDeptIdBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        department_ = value;
+        deptId_ = value;
         bitField0_ |= 0x00000100;
         onChanged();
         return this;
@@ -17210,69 +17210,69 @@ public final class MedicalRecordOuterClass {
       "spital_bed\030\014 \001(\t\022\"\n\032western_medicine_dia" +
       "gnosis\030\016 \001(\t\022\"\n\032chinese_medicine_diagnos" +
       "is\030\017 \001(\t\022\022\n\ndepartment\030\020 \001(\t\022\017\n\007dept_id\030" +
-      "\021 \001(\t\022\021\n\tdept_name\030\022 \001(\t\"\304\001\n\033GetMedicalR" +
+      "\021 \001(\t\022\021\n\tdept_name\030\022 \001(\t\"\301\001\n\033GetMedicalR" +
       "ecordListRequest\022\014\n\004page\030\001 \001(\003\022\021\n\tpage_s" +
       "ize\030\002 \001(\003\022\016\n\006filter\030\004 \001(\t\022\016\n\006status\030\007 \001(" +
       "\003\022\022\n\nstart_time\030\005 \001(\t\022\020\n\010end_time\030\006 \001(\t\022" +
       "\026\n\016mechanism_code\030\010 \001(\t\022\022\n\npatient_id\030\t " +
-      "\001(\t\022\022\n\ndepartment\030\n \001(\t\"b\n\034GetMedicalRec" +
-      "ordListResponse\022\r\n\005total\030\001 \001(\003\0223\n\005items\030" +
-      "\002 \003(\0132$.apollo.medical_record.MedicalRec" +
-      "ord\"(\n\032DeleteMedicalRecordRequest\022\n\n\002id\030" +
-      "\001 \001(\003\"\240\n\n\rMedicalRecord\022\n\n\002id\030\025 \001(\003\022\025\n\ro" +
-      "utpatient_id\030\026 \001(\t\022\024\n\014inpatient_id\030\027 \001(\t" +
-      "\022\025\n\routpatient_no\030\030 \001(\t\022\031\n\021medical_recor" +
-      "d_id\030\031 \001(\t\022\017\n\007dept_id\030\032 \001(\t\022\021\n\tdept_name" +
-      "\0304 \001(\t\022\022\n\npatient_id\030\002 \001(\t\022\014\n\004name\030\003 \001(\t" +
-      "\022\r\n\005phone\030\004 \001(\t\022\016\n\006gender\030\005 \001(\003\022\020\n\010birth" +
-      "day\030\006 \001(\t\022\016\n\006height\030\033 \001(\002\022\016\n\006weight\030\034 \001(" +
-      "\002\022\023\n\013temperature\030\035 \001(\002\022\023\n\013blood_sugar\030\036 " +
-      "\001(\002\022\031\n\021systolic_pressure\030\037 \001(\003\022\032\n\022diasto" +
-      "lic_pressure\030  \001(\003\022\016\n\006breath\030! \001(\003\022\026\n\016fa" +
-      "mily_history\030\" \001(\t\022$\n\034marital_reproducti" +
-      "ve_history\030# \001(\t\022\027\n\017allergy_history\030$ \001(" +
-      "\t\022 \n\030diagnosis_treatment_sign\030% \001(\003\022\030\n\020o" +
-      "nset_solar_term\030& \001(\t\022!\n\031treatment_recom" +
-      "mendations\030\' \001(\t\022\016\n\006doctor\030\013 \001(\t\022\027\n\017chie" +
-      "f_complaint\030\014 \001(\t\022\037\n\027current_medical_his" +
-      "tory\030\007 \001(\t\022\024\n\014past_history\030\010 \001(\t\022\027\n\017puls" +
-      "e_condition\030\t \001(\t\022\024\n\014tongue_image\030\n \001(\t\022" +
-      "\022\n\nheart_rate\030\r \001(\003\022\034\n\024physical_examinat" +
-      "ion\030\016 \001(\t\022\035\n\025auxiliary_examination\030( \001(\t" +
-      "\022\"\n\032western_medicine_diagnosis\030\017 \001(\t\022\'\n\037" +
-      "western_medicine_main_diagnosis\030) \001(\t\022\"\n" +
-      "\032chinese_medicine_diagnosis\030\020 \001(\t\022\'\n\037chi" +
-      "nese_medicine_main_diagnosis\030* \001(\t\022\025\n\rsy" +
-      "ndrome_type\030\021 \001(\t\022\032\n\022therapeutic_method\030" +
-      "\022 \001(\t\022\022\n\nvisit_time\030\023 \001(\t\022\016\n\006status\030\024 \001(" +
-      "\003\022\013\n\003age\0302 \001(\003\022\023\n\013create_time\030+ \001(\t\022\026\n\016m" +
-      "echanism_code\030, \001(\t\022\023\n\013update_time\030- \001(\t" +
-      "\022\026\n\016mechanism_name\030. \001(\t\022\023\n\013doctor_code\030" +
-      "/ \001(\t\022\021\n\tmain_suit\0300 \001(\t\022\030\n\020operation_st" +
-      "atus\0301 \001(\t\022\023\n\013qibo_status\0303 \001(\t\022\014\n\004ward\030" +
-      "6 \001(\t\022\024\n\014hospital_bed\0305 \001(\t\022\022\n\ndepartmen" +
-      "t\0307 \001(\t\022\037\n\027chief_complaint_keyword\0308 \001(\t" +
-      "2\317\005\n\024MedicalRecordService\022p\n\023CreateMedic" +
-      "alRecord\0221.apollo.medical_record.CreateM" +
-      "edicalRecordRequest\032$.apollo.medical_rec" +
-      "ord.MedicalRecord\"\000\022\201\001\n\024GetMedicalRecord" +
-      "List\0222.apollo.medical_record.GetMedicalR" +
-      "ecordListRequest\0323.apollo.medical_record" +
-      ".GetMedicalRecordListResponse\"\000\022c\n\023Updat" +
-      "eMedicalRecord\022$.apollo.medical_record.M" +
-      "edicalRecord\032$.apollo.medical_record.Med" +
-      "icalRecord\"\000\022\201\001\n\023DeleteMedicalRecord\0221.a" +
-      "pollo.medical_record.DeleteMedicalRecord" +
-      "Request\032\026.google.protobuf.Empty\"\037\202\323\344\223\002\031*" +
-      "\027/v1/medical_record/{id}\022j\n\020GetMedicalRe" +
-      "cord\022..apollo.medical_record.GetMedicalR" +
-      "ecordRequest\032$.apollo.medical_record.Med" +
-      "icalRecord\"\000\022l\n\021GetByOutpatientNo\022/.apol" +
-      "lo.medical_record.GetByOutpatientNoReque" +
-      "st\032$.apollo.medical_record.MedicalRecord" +
-      "\"\000Bi\n\025apollo.medical_recordB\027MedicalReco" +
-      "rdOuterClassZ7gitlab.yzygs.com/physician" +
-      "/idl/go/apollo/medical_recordb\006proto3"
+      "\001(\t\022\017\n\007dept_id\030\n \001(\t\"b\n\034GetMedicalRecord" +
+      "ListResponse\022\r\n\005total\030\001 \001(\003\0223\n\005items\030\002 \003" +
+      "(\0132$.apollo.medical_record.MedicalRecord" +
+      "\"(\n\032DeleteMedicalRecordRequest\022\n\n\002id\030\001 \001" +
+      "(\003\"\240\n\n\rMedicalRecord\022\n\n\002id\030\025 \001(\003\022\025\n\routp" +
+      "atient_id\030\026 \001(\t\022\024\n\014inpatient_id\030\027 \001(\t\022\025\n" +
+      "\routpatient_no\030\030 \001(\t\022\031\n\021medical_record_i" +
+      "d\030\031 \001(\t\022\017\n\007dept_id\030\032 \001(\t\022\021\n\tdept_name\0304 " +
+      "\001(\t\022\022\n\npatient_id\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\r\n" +
+      "\005phone\030\004 \001(\t\022\016\n\006gender\030\005 \001(\003\022\020\n\010birthday" +
+      "\030\006 \001(\t\022\016\n\006height\030\033 \001(\002\022\016\n\006weight\030\034 \001(\002\022\023" +
+      "\n\013temperature\030\035 \001(\002\022\023\n\013blood_sugar\030\036 \001(\002" +
+      "\022\031\n\021systolic_pressure\030\037 \001(\003\022\032\n\022diastolic" +
+      "_pressure\030  \001(\003\022\016\n\006breath\030! \001(\003\022\026\n\016famil" +
+      "y_history\030\" \001(\t\022$\n\034marital_reproductive_" +
+      "history\030# \001(\t\022\027\n\017allergy_history\030$ \001(\t\022 " +
+      "\n\030diagnosis_treatment_sign\030% \001(\003\022\030\n\020onse" +
+      "t_solar_term\030& \001(\t\022!\n\031treatment_recommen" +
+      "dations\030\' \001(\t\022\016\n\006doctor\030\013 \001(\t\022\027\n\017chief_c" +
+      "omplaint\030\014 \001(\t\022\037\n\027current_medical_histor" +
+      "y\030\007 \001(\t\022\024\n\014past_history\030\010 \001(\t\022\027\n\017pulse_c" +
+      "ondition\030\t \001(\t\022\024\n\014tongue_image\030\n \001(\t\022\022\n\n" +
+      "heart_rate\030\r \001(\003\022\034\n\024physical_examination" +
+      "\030\016 \001(\t\022\035\n\025auxiliary_examination\030( \001(\t\022\"\n" +
+      "\032western_medicine_diagnosis\030\017 \001(\t\022\'\n\037wes" +
+      "tern_medicine_main_diagnosis\030) \001(\t\022\"\n\032ch" +
+      "inese_medicine_diagnosis\030\020 \001(\t\022\'\n\037chines" +
+      "e_medicine_main_diagnosis\030* \001(\t\022\025\n\rsyndr" +
+      "ome_type\030\021 \001(\t\022\032\n\022therapeutic_method\030\022 \001" +
+      "(\t\022\022\n\nvisit_time\030\023 \001(\t\022\016\n\006status\030\024 \001(\003\022\013" +
+      "\n\003age\0302 \001(\003\022\023\n\013create_time\030+ \001(\t\022\026\n\016mech" +
+      "anism_code\030, \001(\t\022\023\n\013update_time\030- \001(\t\022\026\n" +
+      "\016mechanism_name\030. \001(\t\022\023\n\013doctor_code\030/ \001" +
+      "(\t\022\021\n\tmain_suit\0300 \001(\t\022\030\n\020operation_statu" +
+      "s\0301 \001(\t\022\023\n\013qibo_status\0303 \001(\t\022\014\n\004ward\0306 \001" +
+      "(\t\022\024\n\014hospital_bed\0305 \001(\t\022\022\n\ndepartment\0307" +
+      " \001(\t\022\037\n\027chief_complaint_keyword\0308 \001(\t2\317\005" +
+      "\n\024MedicalRecordService\022p\n\023CreateMedicalR" +
+      "ecord\0221.apollo.medical_record.CreateMedi" +
+      "calRecordRequest\032$.apollo.medical_record" +
+      ".MedicalRecord\"\000\022\201\001\n\024GetMedicalRecordLis" +
+      "t\0222.apollo.medical_record.GetMedicalReco" +
+      "rdListRequest\0323.apollo.medical_record.Ge" +
+      "tMedicalRecordListResponse\"\000\022c\n\023UpdateMe" +
+      "dicalRecord\022$.apollo.medical_record.Medi" +
+      "calRecord\032$.apollo.medical_record.Medica" +
+      "lRecord\"\000\022\201\001\n\023DeleteMedicalRecord\0221.apol" +
+      "lo.medical_record.DeleteMedicalRecordReq" +
+      "uest\032\026.google.protobuf.Empty\"\037\202\323\344\223\002\031*\027/v" +
+      "1/medical_record/{id}\022j\n\020GetMedicalRecor" +
+      "d\022..apollo.medical_record.GetMedicalReco" +
+      "rdRequest\032$.apollo.medical_record.Medica" +
+      "lRecord\"\000\022l\n\021GetByOutpatientNo\022/.apollo." +
+      "medical_record.GetByOutpatientNoRequest\032" +
+      "$.apollo.medical_record.MedicalRecord\"\000B" +
+      "i\n\025apollo.medical_recordB\027MedicalRecordO" +
+      "uterClassZ7gitlab.yzygs.com/physician/id" +
+      "l/go/apollo/medical_recordb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -17303,7 +17303,7 @@ public final class MedicalRecordOuterClass {
     internal_static_apollo_medical_record_GetMedicalRecordListRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_medical_record_GetMedicalRecordListRequest_descriptor,
-        new java.lang.String[] { "Page", "PageSize", "Filter", "Status", "StartTime", "EndTime", "MechanismCode", "PatientId", "Department", });
+        new java.lang.String[] { "Page", "PageSize", "Filter", "Status", "StartTime", "EndTime", "MechanismCode", "PatientId", "DeptId", });
     internal_static_apollo_medical_record_GetMedicalRecordListResponse_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_apollo_medical_record_GetMedicalRecordListResponse_fieldAccessorTable = new
