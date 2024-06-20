@@ -33,14 +33,14 @@ service DiagnosisClassesService {
   };
 
   // 创建 班次
-  rpc Create(DiagnosisClassesInfo) returns(DiagnosisClassesInfo) {
+  rpc Create(DiagnosisClasses) returns(DiagnosisClasses) {
     option (google.api.http) = {
       post: "/v1/diagnosis_classes/create"
       body: "*"
     };
   };
   // 更新 班次
-  rpc Update(DiagnosisClassesInfo) returns(DiagnosisClassesInfo) {
+  rpc Update(DiagnosisClasses) returns(DiagnosisClasses) {
     option (google.api.http) = {
       put: "/v1/diagnosis_classes/update"
       body: "*"
