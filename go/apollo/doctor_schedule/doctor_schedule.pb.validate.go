@@ -203,6 +203,10 @@ func (m *DoctorScheduleClass) validate(all bool) error {
 
 	// no validation rules for DoctorScheduleId
 
+	// no validation rules for MechanismCode
+
+	// no validation rules for MechanismName
+
 	// no validation rules for ClassName
 
 	// no validation rules for ClassCode

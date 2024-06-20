@@ -4201,6 +4201,46 @@ public final class DoctorSchedulingClass {
 
     /**
      * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 3;</code>
+     * @return The mechanismCode.
+     */
+    java.lang.String getMechanismCode();
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 3;</code>
+     * @return The bytes for mechanismCode.
+     */
+    com.google.protobuf.ByteString
+        getMechanismCodeBytes();
+
+    /**
+     * <pre>
+     * 机构名称
+     * </pre>
+     *
+     * <code>string mechanism_name = 4;</code>
+     * @return The mechanismName.
+     */
+    java.lang.String getMechanismName();
+    /**
+     * <pre>
+     * 机构名称
+     * </pre>
+     *
+     * <code>string mechanism_name = 4;</code>
+     * @return The bytes for mechanismName.
+     */
+    com.google.protobuf.ByteString
+        getMechanismNameBytes();
+
+    /**
+     * <pre>
      * 班次名称
      * </pre>
      *
@@ -4356,6 +4396,8 @@ public final class DoctorSchedulingClass {
       super(builder);
     }
     private DoctorScheduleClass() {
+      mechanismCode_ = "";
+      mechanismName_ = "";
       className_ = "";
       classCode_ = "";
       applyWeek_ = "";
@@ -4409,6 +4451,100 @@ public final class DoctorSchedulingClass {
     @java.lang.Override
     public long getDoctorScheduleId() {
       return doctorScheduleId_;
+    }
+
+    public static final int MECHANISM_CODE_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismCode_ = "";
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 3;</code>
+     * @return The mechanismCode.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismCode() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 3;</code>
+     * @return The bytes for mechanismCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismCodeBytes() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MECHANISM_NAME_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismName_ = "";
+    /**
+     * <pre>
+     * 机构名称
+     * </pre>
+     *
+     * <code>string mechanism_name = 4;</code>
+     * @return The mechanismName.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismName() {
+      java.lang.Object ref = mechanismName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 机构名称
+     * </pre>
+     *
+     * <code>string mechanism_name = 4;</code>
+     * @return The bytes for mechanismName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismNameBytes() {
+      java.lang.Object ref = mechanismName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int CLASS_NAME_FIELD_NUMBER = 5;
@@ -4760,6 +4896,12 @@ public final class DoctorSchedulingClass {
       if (doctorScheduleId_ != 0L) {
         output.writeInt64(2, doctorScheduleId_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, mechanismCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, mechanismName_);
+      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(className_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 5, className_);
       }
@@ -4797,6 +4939,12 @@ public final class DoctorSchedulingClass {
       if (doctorScheduleId_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(2, doctorScheduleId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, mechanismCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, mechanismName_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(className_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, className_);
@@ -4838,6 +4986,10 @@ public final class DoctorSchedulingClass {
           != other.getId()) return false;
       if (getDoctorScheduleId()
           != other.getDoctorScheduleId()) return false;
+      if (!getMechanismCode()
+          .equals(other.getMechanismCode())) return false;
+      if (!getMechanismName()
+          .equals(other.getMechanismName())) return false;
       if (!getClassName()
           .equals(other.getClassName())) return false;
       if (!getClassCode()
@@ -4869,6 +5021,10 @@ public final class DoctorSchedulingClass {
       hash = (37 * hash) + DOCTOR_SCHEDULE_ID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getDoctorScheduleId());
+      hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismCode().hashCode();
+      hash = (37 * hash) + MECHANISM_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismName().hashCode();
       hash = (37 * hash) + CLASS_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getClassName().hashCode();
       hash = (37 * hash) + CLASS_CODE_FIELD_NUMBER;
@@ -5020,6 +5176,8 @@ public final class DoctorSchedulingClass {
         bitField0_ = 0;
         id_ = 0L;
         doctorScheduleId_ = 0L;
+        mechanismCode_ = "";
+        mechanismName_ = "";
         className_ = "";
         classCode_ = "";
         applyWeek_ = "";
@@ -5067,24 +5225,30 @@ public final class DoctorSchedulingClass {
           result.doctorScheduleId_ = doctorScheduleId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.className_ = className_;
+          result.mechanismCode_ = mechanismCode_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.classCode_ = classCode_;
+          result.mechanismName_ = mechanismName_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.applyWeek_ = applyWeek_;
+          result.className_ = className_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.createTime_ = createTime_;
+          result.classCode_ = classCode_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.creator_ = creator_;
+          result.applyWeek_ = applyWeek_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.updateTime_ = updateTime_;
+          result.createTime_ = createTime_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.creator_ = creator_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.updateTime_ = updateTime_;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
           result.updater_ = updater_;
         }
       }
@@ -5139,39 +5303,49 @@ public final class DoctorSchedulingClass {
         if (other.getDoctorScheduleId() != 0L) {
           setDoctorScheduleId(other.getDoctorScheduleId());
         }
+        if (!other.getMechanismCode().isEmpty()) {
+          mechanismCode_ = other.mechanismCode_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (!other.getMechanismName().isEmpty()) {
+          mechanismName_ = other.mechanismName_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
         if (!other.getClassName().isEmpty()) {
           className_ = other.className_;
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000010;
           onChanged();
         }
         if (!other.getClassCode().isEmpty()) {
           classCode_ = other.classCode_;
-          bitField0_ |= 0x00000008;
+          bitField0_ |= 0x00000020;
           onChanged();
         }
         if (!other.getApplyWeek().isEmpty()) {
           applyWeek_ = other.applyWeek_;
-          bitField0_ |= 0x00000010;
+          bitField0_ |= 0x00000040;
           onChanged();
         }
         if (!other.getCreateTime().isEmpty()) {
           createTime_ = other.createTime_;
-          bitField0_ |= 0x00000020;
+          bitField0_ |= 0x00000080;
           onChanged();
         }
         if (!other.getCreator().isEmpty()) {
           creator_ = other.creator_;
-          bitField0_ |= 0x00000040;
+          bitField0_ |= 0x00000100;
           onChanged();
         }
         if (!other.getUpdateTime().isEmpty()) {
           updateTime_ = other.updateTime_;
-          bitField0_ |= 0x00000080;
+          bitField0_ |= 0x00000200;
           onChanged();
         }
         if (!other.getUpdater().isEmpty()) {
           updater_ = other.updater_;
-          bitField0_ |= 0x00000100;
+          bitField0_ |= 0x00000400;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -5210,39 +5384,49 @@ public final class DoctorSchedulingClass {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
+              case 26: {
+                mechanismCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 34: {
+                mechanismName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
               case 42: {
                 className_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 42
               case 50: {
                 classCode_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 50
               case 58: {
                 applyWeek_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000040;
                 break;
               } // case 58
               case 66: {
                 createTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000080;
                 break;
               } // case 66
               case 74: {
                 creator_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00000100;
                 break;
               } // case 74
               case 82: {
                 updateTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00000200;
                 break;
               } // case 82
               case 90: {
                 updater_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000100;
+                bitField0_ |= 0x00000400;
                 break;
               } // case 90
               default: {
@@ -5338,6 +5522,190 @@ public final class DoctorSchedulingClass {
         return this;
       }
 
+      private java.lang.Object mechanismCode_ = "";
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 3;</code>
+       * @return The mechanismCode.
+       */
+      public java.lang.String getMechanismCode() {
+        java.lang.Object ref = mechanismCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 3;</code>
+       * @return The bytes for mechanismCode.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismCodeBytes() {
+        java.lang.Object ref = mechanismCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 3;</code>
+       * @param value The mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismCode() {
+        mechanismCode_ = getDefaultInstance().getMechanismCode();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 3;</code>
+       * @param value The bytes for mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object mechanismName_ = "";
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 4;</code>
+       * @return The mechanismName.
+       */
+      public java.lang.String getMechanismName() {
+        java.lang.Object ref = mechanismName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 4;</code>
+       * @return The bytes for mechanismName.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismNameBytes() {
+        java.lang.Object ref = mechanismName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 4;</code>
+       * @param value The mechanismName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismName_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismName() {
+        mechanismName_ = getDefaultInstance().getMechanismName();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 4;</code>
+       * @param value The bytes for mechanismName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismName_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
       private java.lang.Object className_ = "";
       /**
        * <pre>
@@ -5393,7 +5761,7 @@ public final class DoctorSchedulingClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         className_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -5407,7 +5775,7 @@ public final class DoctorSchedulingClass {
        */
       public Builder clearClassName() {
         className_ = getDefaultInstance().getClassName();
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
       }
@@ -5425,7 +5793,7 @@ public final class DoctorSchedulingClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         className_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -5485,7 +5853,7 @@ public final class DoctorSchedulingClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         classCode_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -5499,7 +5867,7 @@ public final class DoctorSchedulingClass {
        */
       public Builder clearClassCode() {
         classCode_ = getDefaultInstance().getClassCode();
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;
       }
@@ -5517,7 +5885,7 @@ public final class DoctorSchedulingClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         classCode_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -5577,7 +5945,7 @@ public final class DoctorSchedulingClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         applyWeek_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -5591,7 +5959,7 @@ public final class DoctorSchedulingClass {
        */
       public Builder clearApplyWeek() {
         applyWeek_ = getDefaultInstance().getApplyWeek();
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000040);
         onChanged();
         return this;
       }
@@ -5609,7 +5977,7 @@ public final class DoctorSchedulingClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         applyWeek_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -5669,7 +6037,7 @@ public final class DoctorSchedulingClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         createTime_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -5683,7 +6051,7 @@ public final class DoctorSchedulingClass {
        */
       public Builder clearCreateTime() {
         createTime_ = getDefaultInstance().getCreateTime();
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000080);
         onChanged();
         return this;
       }
@@ -5701,7 +6069,7 @@ public final class DoctorSchedulingClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         createTime_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -5761,7 +6129,7 @@ public final class DoctorSchedulingClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         creator_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -5775,7 +6143,7 @@ public final class DoctorSchedulingClass {
        */
       public Builder clearCreator() {
         creator_ = getDefaultInstance().getCreator();
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;
       }
@@ -5793,7 +6161,7 @@ public final class DoctorSchedulingClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         creator_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -5853,7 +6221,7 @@ public final class DoctorSchedulingClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         updateTime_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -5867,7 +6235,7 @@ public final class DoctorSchedulingClass {
        */
       public Builder clearUpdateTime() {
         updateTime_ = getDefaultInstance().getUpdateTime();
-        bitField0_ = (bitField0_ & ~0x00000080);
+        bitField0_ = (bitField0_ & ~0x00000200);
         onChanged();
         return this;
       }
@@ -5885,7 +6253,7 @@ public final class DoctorSchedulingClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         updateTime_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -5945,7 +6313,7 @@ public final class DoctorSchedulingClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         updater_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -5959,7 +6327,7 @@ public final class DoctorSchedulingClass {
        */
       public Builder clearUpdater() {
         updater_ = getDefaultInstance().getUpdater();
-        bitField0_ = (bitField0_ & ~0x00000100);
+        bitField0_ = (bitField0_ & ~0x00000400);
         onChanged();
         return this;
       }
@@ -5977,7 +6345,7 @@ public final class DoctorSchedulingClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         updater_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -26321,86 +26689,87 @@ public final class DoctorSchedulingClass {
       "diagnosis_start_time\030\016 \001(\t\022\037\n\027stop_diagn" +
       "osis_end_time\030\017 \001(\t\022\023\n\013create_time\030\020 \001(\t" +
       "\022\017\n\007creator\030\021 \001(\t\022\023\n\013update_time\030\022 \001(\t\022\017" +
-      "\n\007updater\030\023 \001(\t\022\016\n\006detail\030\025 \001(\t\"\305\001\n\023Doct" +
+      "\n\007updater\030\023 \001(\t\022\016\n\006detail\030\025 \001(\t\"\365\001\n\023Doct" +
       "orScheduleClass\022\n\n\002id\030\001 \001(\003\022\032\n\022doctor_sc" +
-      "hedule_id\030\002 \001(\003\022\022\n\nclass_name\030\005 \001(\t\022\022\n\nc" +
-      "lass_code\030\006 \001(\t\022\022\n\napply_week\030\007 \001(\t\022\023\n\013c" +
-      "reate_time\030\010 \001(\t\022\017\n\007creator\030\t \001(\t\022\023\n\013upd" +
-      "ate_time\030\n \001(\t\022\017\n\007updater\030\013 \001(\t\"\246\001\n\022Doct" +
-      "orSchedulePlan\022\n\n\002id\030\001 \001(\003\022\032\n\022doctor_sch" +
-      "edule_id\030\002 \001(\003\022\014\n\004week\030\003 \001(\t\022\016\n\006detail\030\004" +
-      " \001(\t\022\023\n\013create_time\030\005 \001(\t\022\017\n\007creator\030\006 \001" +
-      "(\t\022\023\n\013update_time\030\007 \001(\t\022\017\n\007updater\030\010 \001(\t" +
-      "\"\353\002\n\030DoctorSchedulePlanDetail\022\n\n\002id\030\001 \001(" +
-      "\003\022\032\n\022doctor_schedule_id\030\021 \001(\003\022\026\n\016mechani" +
-      "sm_code\030\002 \001(\t\022\026\n\016mechanism_name\030\003 \001(\t\022\021\n" +
-      "\tdoctor_id\030\004 \001(\t\022\023\n\013doctor_name\030\005 \001(\t\022\027\n" +
-      "\017department_code\030\006 \001(\t\022\027\n\017department_nam" +
-      "e\030\007 \001(\t\022\013\n\003day\030\010 \001(\t\022\022\n\nclass_code\030\t \001(\t" +
-      "\022\022\n\nclass_name\030\n \001(\t\022\014\n\004week\030\013 \001(\t\022\016\n\006de" +
-      "tail\030\020 \001(\t\022\023\n\013create_time\030\014 \001(\t\022\017\n\007creat" +
-      "or\030\r \001(\t\022\023\n\013update_time\030\016 \001(\t\022\017\n\007updater" +
-      "\030\017 \001(\t\"J\n\013ListRequest\022\023\n\013doctor_name\030\001 \001" +
-      "(\t\022\021\n\troom_name\030\002 \001(\t\022\023\n\013clinic_code\030\003 \001" +
-      "(\t\"\236\001\n\014ScheduleShow\022C\n\023schedule_basic_in" +
-      "fo\030\001 \001(\0132&.apollo.doctor_schedule.Doctor" +
-      "Schedule\022I\n\020schedule_classes\030\002 \003(\0132/.apo" +
-      "llo.doctor_schedule.DoctorScheduleClassS" +
-      "how\"C\n\014ListResponse\0223\n\005items\030\001 \003(\0132$.apo" +
-      "llo.doctor_schedule.ScheduleShow\"\332\001\n\rCre" +
-      "ateRequest\022C\n\023schedule_basic_info\030\001 \001(\0132" +
-      "&.apollo.doctor_schedule.DoctorSchedule\022" +
-      "I\n\020schedule_classes\030\002 \003(\0132/.apollo.docto" +
-      "r_schedule.DoctorScheduleClassShow\0229\n\005pl" +
-      "ans\030\003 \003(\0132*.apollo.doctor_schedule.Docto" +
-      "rSchedulePlan\"V\n\027DoctorScheduleClassShow" +
-      "\022\022\n\nclass_name\030\005 \001(\t\022\022\n\nclass_code\030\006 \001(\t" +
-      "\022\023\n\013apply_weeks\030\007 \003(\t\"\374\001\n\rUpdateRequest\022" +
-      "\n\n\002id\030\001 \001(\003\022\021\n\troom_name\030\002 \001(\t\022\036\n\026regist" +
-      "ration_type_code\030\003 \001(\t\022\036\n\026registration_t" +
-      "ype_name\030\010 \001(\t\022\016\n\006detail\030\t \001(\t\022\034\n\024effect" +
-      "ive_start_time\030\004 \001(\t\022\032\n\022effective_end_ti" +
-      "me\030\005 \001(\t\022!\n\031stop_diagnosis_start_time\030\006 " +
-      "\001(\t\022\037\n\027stop_diagnosis_end_time\030\007 \001(\t\"y\n\024" +
-      "DashboardListRequest\022\023\n\013doctor_name\030\001 \001(" +
-      "\t\022\021\n\troom_name\030\002 \001(\t\022\022\n\nstart_time\030\003 \001(\t" +
-      "\022\020\n\010end_time\030\004 \001(\t\022\023\n\013clinic_code\030\005 \001(\t\"" +
-      "M\n\025DashboardListResponse\0224\n\005items\030\001 \003(\0132" +
-      "%.apollo.doctor_schedule.DashboardItem\"\247" +
-      "\001\n\rDashboardItem\022\021\n\tdoctor_id\030\001 \001(\t\022\023\n\013d" +
-      "octor_name\030\002 \001(\t\022\027\n\017department_name\030\003 \001(" +
-      "\t\022\027\n\017department_code\030\004 \001(\t\022<\n\005infos\030\005 \003(" +
-      "\0132-.apollo.doctor_schedule.DashboardSche" +
-      "duleInfo\"D\n\025DashboardScheduleInfo\022\014\n\004dat" +
-      "e\030\001 \001(\t\022\014\n\004week\030\002 \001(\t\022\017\n\007classes\030\003 \003(\t\"e" +
-      "\n\022AppointmentRequest\022\014\n\004date\030\001 \001(\t\022\023\n\013cl" +
-      "inic_code\030\002 \001(\t\022\027\n\017department_name\030\003 \001(\t" +
-      "\022\023\n\013doctor_name\030\004 \001(\t\"M\n\023AppointmentResp" +
-      "onse\0226\n\005items\030\001 \003(\0132\'.apollo.doctor_sche" +
-      "dule.AppointmentInfo\"\220\001\n\017AppointmentInfo" +
-      "\022C\n\023schedule_basic_info\030\001 \001(\0132&.apollo.d" +
-      "octor_schedule.DoctorSchedule\0228\n\004plan\030\003 " +
-      "\001(\0132*.apollo.doctor_schedule.DoctorSched" +
-      "ulePlan2\201\005\n\025DoctorScheduleService\022n\n\004Lis" +
-      "t\022#.apollo.doctor_schedule.ListRequest\032$" +
-      ".apollo.doctor_schedule.ListResponse\"\033\202\323" +
-      "\344\223\002\025\022\023/v1/doctor_schedule\022g\n\006Create\022%.ap" +
-      "ollo.doctor_schedule.CreateRequest\032\026.goo" +
-      "gle.protobuf.Empty\"\036\202\323\344\223\002\030\"\023/v1/doctor_s" +
-      "chedule:\001*\022g\n\006Update\022%.apollo.doctor_sch" +
-      "edule.UpdateRequest\032\026.google.protobuf.Em" +
-      "pty\"\036\202\323\344\223\002\030\032\023/v1/doctor_schedule:\001*\022\223\001\n\r" +
-      "DashboardList\022,.apollo.doctor_schedule.D" +
-      "ashboardListRequest\032-.apollo.doctor_sche" +
-      "dule.DashboardListResponse\"%\202\323\344\223\002\037\022\035/v1/" +
-      "doctor_schedule/dashboard\022\217\001\n\013Appointmen" +
-      "t\022*.apollo.doctor_schedule.AppointmentRe" +
-      "quest\032+.apollo.doctor_schedule.Appointme" +
-      "ntResponse\"\'\202\323\344\223\002!\022\037/v1/doctor_schedule/" +
-      "appointmentBi\n\026apollo.doctor_scheduleB\025D" +
-      "octorSchedulingClassZ8gitlab.yzygs.com/p" +
-      "hysician/idl/go/apollo/doctor_scheduleb\006" +
-      "proto3"
+      "hedule_id\030\002 \001(\003\022\026\n\016mechanism_code\030\003 \001(\t\022" +
+      "\026\n\016mechanism_name\030\004 \001(\t\022\022\n\nclass_name\030\005 " +
+      "\001(\t\022\022\n\nclass_code\030\006 \001(\t\022\022\n\napply_week\030\007 " +
+      "\001(\t\022\023\n\013create_time\030\010 \001(\t\022\017\n\007creator\030\t \001(" +
+      "\t\022\023\n\013update_time\030\n \001(\t\022\017\n\007updater\030\013 \001(\t\"" +
+      "\246\001\n\022DoctorSchedulePlan\022\n\n\002id\030\001 \001(\003\022\032\n\022do" +
+      "ctor_schedule_id\030\002 \001(\003\022\014\n\004week\030\003 \001(\t\022\016\n\006" +
+      "detail\030\004 \001(\t\022\023\n\013create_time\030\005 \001(\t\022\017\n\007cre" +
+      "ator\030\006 \001(\t\022\023\n\013update_time\030\007 \001(\t\022\017\n\007updat" +
+      "er\030\010 \001(\t\"\353\002\n\030DoctorSchedulePlanDetail\022\n\n" +
+      "\002id\030\001 \001(\003\022\032\n\022doctor_schedule_id\030\021 \001(\003\022\026\n" +
+      "\016mechanism_code\030\002 \001(\t\022\026\n\016mechanism_name\030" +
+      "\003 \001(\t\022\021\n\tdoctor_id\030\004 \001(\t\022\023\n\013doctor_name\030" +
+      "\005 \001(\t\022\027\n\017department_code\030\006 \001(\t\022\027\n\017depart" +
+      "ment_name\030\007 \001(\t\022\013\n\003day\030\010 \001(\t\022\022\n\nclass_co" +
+      "de\030\t \001(\t\022\022\n\nclass_name\030\n \001(\t\022\014\n\004week\030\013 \001" +
+      "(\t\022\016\n\006detail\030\020 \001(\t\022\023\n\013create_time\030\014 \001(\t\022" +
+      "\017\n\007creator\030\r \001(\t\022\023\n\013update_time\030\016 \001(\t\022\017\n" +
+      "\007updater\030\017 \001(\t\"J\n\013ListRequest\022\023\n\013doctor_" +
+      "name\030\001 \001(\t\022\021\n\troom_name\030\002 \001(\t\022\023\n\013clinic_" +
+      "code\030\003 \001(\t\"\236\001\n\014ScheduleShow\022C\n\023schedule_" +
+      "basic_info\030\001 \001(\0132&.apollo.doctor_schedul" +
+      "e.DoctorSchedule\022I\n\020schedule_classes\030\002 \003" +
+      "(\0132/.apollo.doctor_schedule.DoctorSchedu" +
+      "leClassShow\"C\n\014ListResponse\0223\n\005items\030\001 \003" +
+      "(\0132$.apollo.doctor_schedule.ScheduleShow" +
+      "\"\332\001\n\rCreateRequest\022C\n\023schedule_basic_inf" +
+      "o\030\001 \001(\0132&.apollo.doctor_schedule.DoctorS" +
+      "chedule\022I\n\020schedule_classes\030\002 \003(\0132/.apol" +
+      "lo.doctor_schedule.DoctorScheduleClassSh" +
+      "ow\0229\n\005plans\030\003 \003(\0132*.apollo.doctor_schedu" +
+      "le.DoctorSchedulePlan\"V\n\027DoctorScheduleC" +
+      "lassShow\022\022\n\nclass_name\030\005 \001(\t\022\022\n\nclass_co" +
+      "de\030\006 \001(\t\022\023\n\013apply_weeks\030\007 \003(\t\"\374\001\n\rUpdate" +
+      "Request\022\n\n\002id\030\001 \001(\003\022\021\n\troom_name\030\002 \001(\t\022\036" +
+      "\n\026registration_type_code\030\003 \001(\t\022\036\n\026regist" +
+      "ration_type_name\030\010 \001(\t\022\016\n\006detail\030\t \001(\t\022\034" +
+      "\n\024effective_start_time\030\004 \001(\t\022\032\n\022effectiv" +
+      "e_end_time\030\005 \001(\t\022!\n\031stop_diagnosis_start" +
+      "_time\030\006 \001(\t\022\037\n\027stop_diagnosis_end_time\030\007" +
+      " \001(\t\"y\n\024DashboardListRequest\022\023\n\013doctor_n" +
+      "ame\030\001 \001(\t\022\021\n\troom_name\030\002 \001(\t\022\022\n\nstart_ti" +
+      "me\030\003 \001(\t\022\020\n\010end_time\030\004 \001(\t\022\023\n\013clinic_cod" +
+      "e\030\005 \001(\t\"M\n\025DashboardListResponse\0224\n\005item" +
+      "s\030\001 \003(\0132%.apollo.doctor_schedule.Dashboa" +
+      "rdItem\"\247\001\n\rDashboardItem\022\021\n\tdoctor_id\030\001 " +
+      "\001(\t\022\023\n\013doctor_name\030\002 \001(\t\022\027\n\017department_n" +
+      "ame\030\003 \001(\t\022\027\n\017department_code\030\004 \001(\t\022<\n\005in" +
+      "fos\030\005 \003(\0132-.apollo.doctor_schedule.Dashb" +
+      "oardScheduleInfo\"D\n\025DashboardScheduleInf" +
+      "o\022\014\n\004date\030\001 \001(\t\022\014\n\004week\030\002 \001(\t\022\017\n\007classes" +
+      "\030\003 \003(\t\"e\n\022AppointmentRequest\022\014\n\004date\030\001 \001" +
+      "(\t\022\023\n\013clinic_code\030\002 \001(\t\022\027\n\017department_na" +
+      "me\030\003 \001(\t\022\023\n\013doctor_name\030\004 \001(\t\"M\n\023Appoint" +
+      "mentResponse\0226\n\005items\030\001 \003(\0132\'.apollo.doc" +
+      "tor_schedule.AppointmentInfo\"\220\001\n\017Appoint" +
+      "mentInfo\022C\n\023schedule_basic_info\030\001 \001(\0132&." +
+      "apollo.doctor_schedule.DoctorSchedule\0228\n" +
+      "\004plan\030\003 \001(\0132*.apollo.doctor_schedule.Doc" +
+      "torSchedulePlan2\201\005\n\025DoctorScheduleServic" +
+      "e\022n\n\004List\022#.apollo.doctor_schedule.ListR" +
+      "equest\032$.apollo.doctor_schedule.ListResp" +
+      "onse\"\033\202\323\344\223\002\025\022\023/v1/doctor_schedule\022g\n\006Cre" +
+      "ate\022%.apollo.doctor_schedule.CreateReque" +
+      "st\032\026.google.protobuf.Empty\"\036\202\323\344\223\002\030\"\023/v1/" +
+      "doctor_schedule:\001*\022g\n\006Update\022%.apollo.do" +
+      "ctor_schedule.UpdateRequest\032\026.google.pro" +
+      "tobuf.Empty\"\036\202\323\344\223\002\030\032\023/v1/doctor_schedule" +
+      ":\001*\022\223\001\n\rDashboardList\022,.apollo.doctor_sc" +
+      "hedule.DashboardListRequest\032-.apollo.doc" +
+      "tor_schedule.DashboardListResponse\"%\202\323\344\223" +
+      "\002\037\022\035/v1/doctor_schedule/dashboard\022\217\001\n\013Ap" +
+      "pointment\022*.apollo.doctor_schedule.Appoi" +
+      "ntmentRequest\032+.apollo.doctor_schedule.A" +
+      "ppointmentResponse\"\'\202\323\344\223\002!\022\037/v1/doctor_s" +
+      "chedule/appointmentBi\n\026apollo.doctor_sch" +
+      "eduleB\025DoctorSchedulingClassZ8gitlab.yzy" +
+      "gs.com/physician/idl/go/apollo/doctor_sc" +
+      "heduleb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -26419,7 +26788,7 @@ public final class DoctorSchedulingClass {
     internal_static_apollo_doctor_schedule_DoctorScheduleClass_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_doctor_schedule_DoctorScheduleClass_descriptor,
-        new java.lang.String[] { "Id", "DoctorScheduleId", "ClassName", "ClassCode", "ApplyWeek", "CreateTime", "Creator", "UpdateTime", "Updater", });
+        new java.lang.String[] { "Id", "DoctorScheduleId", "MechanismCode", "MechanismName", "ClassName", "ClassCode", "ApplyWeek", "CreateTime", "Creator", "UpdateTime", "Updater", });
     internal_static_apollo_doctor_schedule_DoctorSchedulePlan_descriptor =
       getDescriptor().getMessageTypes().get(2);
     internal_static_apollo_doctor_schedule_DoctorSchedulePlan_fieldAccessorTable = new
