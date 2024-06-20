@@ -79,7 +79,7 @@ message ListClassesRequest{
 }
 message ListClassesResponse{
   int64 total = 1;
-  repeated DiagnosisClassesInfo items = 2; //班次列表
+  repeated DiagnosisClasses items = 2; //班次列表
 }
 
 message ChangeClassesStatusRequest{
