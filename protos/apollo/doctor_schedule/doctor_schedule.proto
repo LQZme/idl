@@ -73,6 +73,7 @@ message DoctorSchedule {
 // 医生排班-班次信息表
 message DoctorScheduleClass {
   int64 id = 1;
+  int64 doctor_schedule_id = 2; // 排班表id
   string doctor_name = 4; // 医生姓名
   string class_name = 5; // 班次名称
   string class_code = 6; // 班次编码
