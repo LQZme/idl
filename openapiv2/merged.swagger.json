@@ -20157,12 +20157,12 @@
 					"title": "就诊科室名称",
 					"type": "string"
 				},
-				"doctor": {
-					"title": "医生",
-					"type": "string"
-				},
 				"doctor_code": {
 					"title": "医生code",
+					"type": "string"
+				},
+				"doctor_name": {
+					"title": "医生",
 					"type": "string"
 				},
 				"expected_end_time": {
