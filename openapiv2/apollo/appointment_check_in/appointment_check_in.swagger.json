@@ -331,11 +331,7 @@
       "type": "object",
       "properties": {
         "appointment_check_in": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/appointment_check_inAppointmentCheckIn"
-          },
+          "$ref": "#/definitions/appointment_check_inAppointmentCheckIn",
           "title": "患者预约详情"
         },
         "expected_arrival_time": {

@@ -15801,12 +15801,8 @@
 		"appointment_check_inAppointmentInfo": {
 			"properties": {
 				"appointment_check_in": {
-					"items": {
-						"$ref": "#/definitions/appointment_check_inAppointmentCheckIn",
-						"type": "object"
-					},
-					"title": "患者预约详情",
-					"type": "array"
+					"$ref": "#/definitions/appointment_check_inAppointmentCheckIn",
+					"title": "患者预约详情"
 				},
 				"expected_arrival_time": {
 					"title": "预计就诊时间段",

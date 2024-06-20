@@ -311,38 +311,33 @@ func (m *AppointmentInfo) validate(all bool) error {
 
 	var errors []error
 
-	for idx, item := range m.GetAppointmentCheckIn() {
-		_, _ = idx, item
-
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, AppointmentInfoValidationError{
-						field:  fmt.Sprintf("AppointmentCheckIn[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, AppointmentInfoValidationError{
-						field:  fmt.Sprintf("AppointmentCheckIn[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
-			if err := v.Validate(); err != nil {
-				return AppointmentInfoValidationError{
-					field:  fmt.Sprintf("AppointmentCheckIn[%v]", idx),
+	if all {
+		switch v := interface{}(m.GetAppointmentCheckIn()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, AppointmentInfoValidationError{
+					field:  "AppointmentCheckIn",
 					reason: "embedded message failed validation",
 					cause:  err,
-				}
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, AppointmentInfoValidationError{
+					field:  "AppointmentCheckIn",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
 			}
 		}
-
+	} else if v, ok := interface{}(m.GetAppointmentCheckIn()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return AppointmentInfoValidationError{
+				field:  "AppointmentCheckIn",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
 	}
 
 	// no validation rules for ExpectedArrivalTime
