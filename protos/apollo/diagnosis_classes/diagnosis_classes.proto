@@ -51,7 +51,7 @@ service DiagnosisClassesService {
 
 
 // 诊断班次表
-message DiagnosisClassesInfo {
+message DiagnosisClasses {
   int64 id = 1; // 主键
   string classes_code = 2; //  班次code
   string classes_name = 3; //  班次名称
