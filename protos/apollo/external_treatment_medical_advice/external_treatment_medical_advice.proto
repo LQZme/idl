@@ -8,11 +8,11 @@ option java_outer_classname = "ExternalTreatmentMedicalAdviceOuterClass";
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
 import "apollo/external_treatment_plan/external_treatment_plan.proto";
-
+import "thallo/medicaladvice/MedicalAdviceService.proto";
 
 service ExternalTreatmentMedicalAdviceService {
   // 创建/更新外治方案
-  rpc CreateUpdate(ExternalTreatmentMedicalAdviceDetail) returns(CreateUpdateResponse) {
+  rpc CreateUpdate(thallo.ExternalTreatmentMedicalAdviceDetail) returns(thallo.CreateUpdateResponse) {
     option (google.api.http) = {
       post: "/v1/external_treatment_medical_advice"
       body: "*"

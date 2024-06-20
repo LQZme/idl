@@ -140,28 +140,28 @@ public final class DepartmentServiceGrpc {
   }
 
   private static volatile io.grpc.MethodDescriptor<apollo.department.DepartmentClass.DepartmentDetailRequest,
-      apollo.department.DepartmentClass.Department> getDepartmentDetailMethod;
+      apollo.department.DepartmentClass.DepartmentItem> getDepartmentDetailMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "DepartmentDetail",
       requestType = apollo.department.DepartmentClass.DepartmentDetailRequest.class,
-      responseType = apollo.department.DepartmentClass.Department.class,
+      responseType = apollo.department.DepartmentClass.DepartmentItem.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<apollo.department.DepartmentClass.DepartmentDetailRequest,
-      apollo.department.DepartmentClass.Department> getDepartmentDetailMethod() {
-    io.grpc.MethodDescriptor<apollo.department.DepartmentClass.DepartmentDetailRequest, apollo.department.DepartmentClass.Department> getDepartmentDetailMethod;
+      apollo.department.DepartmentClass.DepartmentItem> getDepartmentDetailMethod() {
+    io.grpc.MethodDescriptor<apollo.department.DepartmentClass.DepartmentDetailRequest, apollo.department.DepartmentClass.DepartmentItem> getDepartmentDetailMethod;
     if ((getDepartmentDetailMethod = DepartmentServiceGrpc.getDepartmentDetailMethod) == null) {
       synchronized (DepartmentServiceGrpc.class) {
         if ((getDepartmentDetailMethod = DepartmentServiceGrpc.getDepartmentDetailMethod) == null) {
           DepartmentServiceGrpc.getDepartmentDetailMethod = getDepartmentDetailMethod =
-              io.grpc.MethodDescriptor.<apollo.department.DepartmentClass.DepartmentDetailRequest, apollo.department.DepartmentClass.Department>newBuilder()
+              io.grpc.MethodDescriptor.<apollo.department.DepartmentClass.DepartmentDetailRequest, apollo.department.DepartmentClass.DepartmentItem>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "DepartmentDetail"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   apollo.department.DepartmentClass.DepartmentDetailRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.department.DepartmentClass.Department.getDefaultInstance()))
+                  apollo.department.DepartmentClass.DepartmentItem.getDefaultInstance()))
               .setSchemaDescriptor(new DepartmentServiceMethodDescriptorSupplier("DepartmentDetail"))
               .build();
         }
@@ -326,7 +326,7 @@ public final class DepartmentServiceGrpc {
      * </pre>
      */
     public void departmentDetail(apollo.department.DepartmentClass.DepartmentDetailRequest request,
-        io.grpc.stub.StreamObserver<apollo.department.DepartmentClass.Department> responseObserver) {
+        io.grpc.stub.StreamObserver<apollo.department.DepartmentClass.DepartmentItem> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getDepartmentDetailMethod(), responseObserver);
     }
 
@@ -385,7 +385,7 @@ public final class DepartmentServiceGrpc {
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 apollo.department.DepartmentClass.DepartmentDetailRequest,
-                apollo.department.DepartmentClass.Department>(
+                apollo.department.DepartmentClass.DepartmentItem>(
                   this, METHODID_DEPARTMENT_DETAIL)))
           .addMethod(
             getDepartmentStatusMethod(),
@@ -469,7 +469,7 @@ public final class DepartmentServiceGrpc {
      * </pre>
      */
     public void departmentDetail(apollo.department.DepartmentClass.DepartmentDetailRequest request,
-        io.grpc.stub.StreamObserver<apollo.department.DepartmentClass.Department> responseObserver) {
+        io.grpc.stub.StreamObserver<apollo.department.DepartmentClass.DepartmentItem> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getDepartmentDetailMethod(), getCallOptions()), request, responseObserver);
     }
@@ -556,7 +556,7 @@ public final class DepartmentServiceGrpc {
      * 科室详情
      * </pre>
      */
-    public apollo.department.DepartmentClass.Department departmentDetail(apollo.department.DepartmentClass.DepartmentDetailRequest request) {
+    public apollo.department.DepartmentClass.DepartmentItem departmentDetail(apollo.department.DepartmentClass.DepartmentDetailRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getDepartmentDetailMethod(), getCallOptions(), request);
     }
@@ -645,7 +645,7 @@ public final class DepartmentServiceGrpc {
      * 科室详情
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<apollo.department.DepartmentClass.Department> departmentDetail(
+    public com.google.common.util.concurrent.ListenableFuture<apollo.department.DepartmentClass.DepartmentItem> departmentDetail(
         apollo.department.DepartmentClass.DepartmentDetailRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getDepartmentDetailMethod(), getCallOptions()), request);
@@ -717,7 +717,7 @@ public final class DepartmentServiceGrpc {
           break;
         case METHODID_DEPARTMENT_DETAIL:
           serviceImpl.departmentDetail((apollo.department.DepartmentClass.DepartmentDetailRequest) request,
-              (io.grpc.stub.StreamObserver<apollo.department.DepartmentClass.Department>) responseObserver);
+              (io.grpc.stub.StreamObserver<apollo.department.DepartmentClass.DepartmentItem>) responseObserver);
           break;
         case METHODID_DEPARTMENT_STATUS:
           serviceImpl.departmentStatus((apollo.department.DepartmentClass.DepartmentStatusRequest) request,

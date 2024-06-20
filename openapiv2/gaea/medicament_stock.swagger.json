@@ -1,0 +1,616 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "gaea/medicament_stock.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "MedicamentStockService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/medicamentStock/expire": {
+      "post": {
+        "summary": "获取失效明细列表",
+        "operationId": "MedicamentStockService_GetInvalidList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaeaInvalidListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/gaeaMedicamentStockRequest"
+            }
+          }
+        ],
+        "tags": [
+          "MedicamentStockService"
+        ]
+      }
+    },
+    "/medicamentStock/inPut": {
+      "post": {
+        "summary": "获取入库明细列表",
+        "operationId": "MedicamentStockService_GetInboundList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaeaInboundListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/gaeaMedicamentStockRequest"
+            }
+          }
+        ],
+        "tags": [
+          "MedicamentStockService"
+        ]
+      }
+    },
+    "/medicamentStock/info": {
+      "get": {
+        "summary": "获取库存明细详情",
+        "operationId": "MedicamentStockService_GetDetail",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaeaDetailResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "medicamentCode",
+            "description": "药品编码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "mechanismCode",
+            "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "MedicamentStockService"
+        ]
+      }
+    },
+    "/medicamentStock/outPut": {
+      "post": {
+        "summary": "获取出库明细列表",
+        "operationId": "MedicamentStockService_GetOutboundList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaeaOutboundListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/gaeaMedicamentStockRequest"
+            }
+          }
+        ],
+        "tags": [
+          "MedicamentStockService"
+        ]
+      }
+    },
+    "/medicamentStock/statistics": {
+      "post": {
+        "summary": "获取库存统计列表",
+        "operationId": "MedicamentStockService_GetStatisticsList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaeaStatisticsListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/gaeaMedicamentStockRequest"
+            }
+          }
+        ],
+        "tags": [
+          "MedicamentStockService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "gaeaDetailResponse": {
+      "type": "object",
+      "properties": {
+        "medicamentCode": {
+          "type": "string",
+          "title": "药品编码"
+        },
+        "medicamentName": {
+          "type": "string",
+          "title": "药品名称"
+        },
+        "unit": {
+          "type": "string",
+          "title": "单位"
+        },
+        "medicamentType": {
+          "type": "string",
+          "title": "药品类型"
+        },
+        "medicamentTypeStr": {
+          "type": "string",
+          "title": "药品类型-中文名称"
+        },
+        "residueStock": {
+          "type": "integer",
+          "format": "int32",
+          "title": "剩余库存"
+        },
+        "infos": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/gaeaMedicamentDetailInfo"
+          },
+          "title": "药品-药房详细信息 list"
+        }
+      }
+    },
+    "gaeaExpiredItem": {
+      "type": "object",
+      "properties": {
+        "departmentName": {
+          "type": "string",
+          "title": "药房名称"
+        },
+        "unit": {
+          "type": "string",
+          "title": "单位"
+        },
+        "createTime": {
+          "type": "string",
+          "title": "失效时间"
+        },
+        "batchNo": {
+          "type": "string",
+          "title": "药品批次"
+        },
+        "expireTotalQuantity": {
+          "type": "integer",
+          "format": "int32",
+          "title": "失效数量"
+        },
+        "producer": {
+          "type": "string",
+          "title": "生产厂家"
+        },
+        "originPlace": {
+          "type": "string",
+          "title": "产地"
+        },
+        "medicamentName": {
+          "type": "string",
+          "title": "药品名称"
+        },
+        "medicamentCode": {
+          "type": "string",
+          "title": "药品编码"
+        },
+        "medicamentTypeStr": {
+          "type": "string",
+          "title": "药品类型中文名称"
+        },
+        "medicamentType": {
+          "type": "integer",
+          "format": "int32",
+          "title": "药品类型"
+        }
+      }
+    },
+    "gaeaInboundListResponse": {
+      "type": "object",
+      "properties": {
+        "total": {
+          "type": "integer",
+          "format": "int32",
+          "title": "总条数"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/gaeaInventoryItem"
+          },
+          "title": "入库信息"
+        }
+      }
+    },
+    "gaeaInvalidListResponse": {
+      "type": "object",
+      "properties": {
+        "total": {
+          "type": "integer",
+          "format": "int32",
+          "title": "总条数"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/gaeaExpiredItem"
+          },
+          "title": "失效药品信息"
+        }
+      }
+    },
+    "gaeaInventoryItem": {
+      "type": "object",
+      "properties": {
+        "storeBatchNo": {
+          "type": "string",
+          "title": "入库单号"
+        },
+        "batchNo": {
+          "type": "string",
+          "title": "批次编码"
+        },
+        "producer": {
+          "type": "string",
+          "title": "生产厂家"
+        },
+        "originPlace": {
+          "type": "string",
+          "title": "产地"
+        },
+        "totalQuantity": {
+          "type": "integer",
+          "format": "int32",
+          "title": "入库数量"
+        },
+        "departmentName": {
+          "type": "string",
+          "title": "药房名称"
+        },
+        "unitBuyingPrice": {
+          "type": "string",
+          "title": "入库单价"
+        },
+        "unit": {
+          "type": "string",
+          "title": "单位"
+        },
+        "expirationDate": {
+          "type": "string",
+          "title": "有效期"
+        },
+        "createTime": {
+          "type": "string",
+          "title": "入库时间"
+        },
+        "medicamentName": {
+          "type": "string",
+          "title": "药品名称"
+        },
+        "medicamentCode": {
+          "type": "string",
+          "title": "药品编码"
+        },
+        "medicamentTypeStr": {
+          "type": "string",
+          "title": "药品类型中文名称"
+        },
+        "medicamentType": {
+          "type": "integer",
+          "format": "int32",
+          "title": "药品类型"
+        }
+      }
+    },
+    "gaeaInventorySummaryItem": {
+      "type": "object",
+      "properties": {
+        "departmentName": {
+          "type": "string",
+          "title": "药房名称"
+        },
+        "unit": {
+          "type": "string",
+          "title": "单位"
+        },
+        "inputTotalQuantity": {
+          "type": "integer",
+          "format": "int32",
+          "title": "入库数量"
+        },
+        "outPutTotalQuantity": {
+          "type": "integer",
+          "format": "int32",
+          "title": "出库数量"
+        },
+        "expireTotalQuantity": {
+          "type": "integer",
+          "format": "int32",
+          "title": "失效数量"
+        },
+        "residueStock": {
+          "type": "integer",
+          "format": "int32",
+          "title": "剩余库存"
+        },
+        "medicamentCode": {
+          "type": "string",
+          "title": "药品编码"
+        },
+        "medicamentName": {
+          "type": "string",
+          "title": "药品名称"
+        },
+        "medicamentTypeStr": {
+          "type": "string",
+          "title": "药品类型中文名称"
+        },
+        "medicamentType": {
+          "type": "integer",
+          "format": "int32",
+          "title": "药品类型"
+        }
+      }
+    },
+    "gaeaMedicamentDetailInfo": {
+      "type": "object",
+      "properties": {
+        "typeStr": {
+          "type": "string",
+          "title": "类型"
+        },
+        "num": {
+          "type": "string",
+          "title": "数量"
+        },
+        "departmentName": {
+          "type": "string",
+          "title": "药房"
+        },
+        "createTime": {
+          "type": "string",
+          "title": "时间"
+        },
+        "batchNo": {
+          "type": "string",
+          "title": "批次号"
+        },
+        "oddNumbers": {
+          "type": "string",
+          "title": "单号"
+        },
+        "unitBuyingPrice": {
+          "type": "number",
+          "format": "float",
+          "title": "采购金额"
+        },
+        "unitSalePrice": {
+          "type": "number",
+          "format": "float",
+          "title": "零售金额"
+        }
+      }
+    },
+    "gaeaMedicamentStockRequest": {
+      "type": "object",
+      "properties": {
+        "page": {
+          "type": "integer",
+          "format": "int32",
+          "title": "页码"
+        },
+        "pageSize": {
+          "type": "integer",
+          "format": "int32",
+          "title": "每页条数"
+        },
+        "departmentCode": {
+          "type": "string",
+          "title": "药房Code"
+        },
+        "cutOffDate": {
+          "type": "string",
+          "title": "统计截止时间"
+        },
+        "medicamentName": {
+          "type": "string",
+          "title": "药品名称"
+        },
+        "medicamentType": {
+          "type": "string",
+          "title": "药品类型 pieces-饮片"
+        }
+      }
+    },
+    "gaeaOutboundListResponse": {
+      "type": "object",
+      "properties": {
+        "total": {
+          "type": "integer",
+          "format": "int32",
+          "title": "总条数"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/gaeaSalesItem"
+          },
+          "title": "销售信息"
+        }
+      }
+    },
+    "gaeaSalesItem": {
+      "type": "object",
+      "properties": {
+        "totalQuantity": {
+          "type": "integer",
+          "format": "int32",
+          "title": "销售数量"
+        },
+        "departmentName": {
+          "type": "string",
+          "title": "药房名称"
+        },
+        "unit": {
+          "type": "string",
+          "title": "单位"
+        },
+        "createTime": {
+          "type": "string",
+          "title": "销售时间"
+        },
+        "type": {
+          "type": "string",
+          "title": "出库类型"
+        },
+        "typeStr": {
+          "type": "string",
+          "title": "出库类型中文名称"
+        },
+        "unitSalePrice": {
+          "type": "string",
+          "title": "销售单价"
+        },
+        "medicamentCode": {
+          "type": "string",
+          "title": "药品编码"
+        },
+        "medicamentName": {
+          "type": "string",
+          "title": "药品名称"
+        },
+        "medicamentTypeStr": {
+          "type": "string",
+          "title": "药品类型中文名称"
+        },
+        "medicamentType": {
+          "type": "integer",
+          "format": "int32",
+          "title": "药品类型"
+        }
+      }
+    },
+    "gaeaStatisticsListResponse": {
+      "type": "object",
+      "properties": {
+        "total": {
+          "type": "integer",
+          "format": "int32",
+          "title": "总条数"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/gaeaInventorySummaryItem"
+          },
+          "title": "库存汇总信息"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}

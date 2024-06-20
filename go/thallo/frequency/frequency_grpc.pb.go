@@ -4,7 +4,7 @@
 // - protoc             v4.23.4
 // source: thallo/frequency/frequency.proto
 
-package thallo
+package frequency
 
 import (
 	context "context"

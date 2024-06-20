@@ -2841,9 +2841,9 @@ public final class ThalloFrequency {
       "mpty\"\030\202\323\344\223\002\022\032\r/v1/frequency:\001*\022\\\n\006Delete" +
       "\022\036.thallo.FrequencyDeleteRequest\032\026.googl" +
       "e.protobuf.Empty\"\032\202\323\344\223\002\024*\022/v1/frequency/" +
-      "{id}BC\n\006thalloB\017ThalloFrequencyZ(gitlab." +
-      "yzygs.com/physician/idl/go/thallob\006proto" +
-      "3"
+      "{id}BM\n\006thalloB\017ThalloFrequencyZ2gitlab." +
+      "yzygs.com/physician/idl/go/thallo/freque" +
+      "ncyb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
