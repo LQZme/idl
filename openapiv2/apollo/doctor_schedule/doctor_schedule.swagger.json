@@ -277,7 +277,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/doctor_scheduleDoctorScheduleClass"
+            "$ref": "#/definitions/doctor_scheduleDoctorScheduleClassShow"
           },
           "title": "排班班次列表"
         },
@@ -442,22 +442,9 @@
       },
       "title": "医生排班表"
     },
-    "doctor_scheduleDoctorScheduleClass": {
+    "doctor_scheduleDoctorScheduleClassShow": {
       "type": "object",
       "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64"
-        },
-        "doctor_schedule_id": {
-          "type": "string",
-          "format": "int64",
-          "title": "排班表id"
-        },
-        "doctor_name": {
-          "type": "string",
-          "title": "医生姓名"
-        },
         "class_name": {
           "type": "string",
           "title": "班次名称"
@@ -466,28 +453,15 @@
           "type": "string",
           "title": "班次编码"
         },
-        "apply_week": {
-          "type": "string",
+        "apply_weeks": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "int64"
+          },
           "title": "适用星期"
-        },
-        "create_time": {
-          "type": "string",
-          "title": "创建时间"
-        },
-        "creator": {
-          "type": "string",
-          "title": "创建人"
-        },
-        "update_time": {
-          "type": "string",
-          "title": "更新时间"
-        },
-        "updater": {
-          "type": "string",
-          "title": "更新人"
         }
-      },
-      "title": "医生排班-班次信息表"
+      }
     },
     "doctor_scheduleDoctorSchedulePlan": {
       "type": "object",
@@ -551,7 +525,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/doctor_scheduleDoctorScheduleClass"
+            "$ref": "#/definitions/doctor_scheduleDoctorScheduleClassShow"
           },
           "title": "排班班次列表"
         }
