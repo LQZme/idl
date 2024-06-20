@@ -23047,7 +23047,6 @@
 			"properties": {
 				"apply_weeks": {
 					"items": {
-						"format": "int64",
 						"type": "string"
 					},
 					"title": "适用星期",
