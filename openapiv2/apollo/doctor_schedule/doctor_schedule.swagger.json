@@ -367,7 +367,7 @@
           "type": "string",
           "title": "机构名称"
         },
-        "doctor_username": {
+        "doctor_id": {
           "type": "string",
           "title": "医生账号"
         },
@@ -395,9 +395,13 @@
           "type": "string",
           "title": "诊室名称"
         },
-        "registration_type": {
+        "registration_type_code": {
           "type": "string",
-          "title": "挂号类型"
+          "title": "挂号类型编码"
+        },
+        "registration_type_name": {
+          "type": "string",
+          "title": "挂号类型名称"
         },
         "effective_start_time": {
           "type": "string",
@@ -440,15 +444,6 @@
         "id": {
           "type": "string",
           "format": "int64"
-        },
-        "doctor_schedule_id": {
-          "type": "string",
-          "format": "int64",
-          "title": "排班表id"
-        },
-        "doctor_username": {
-          "type": "string",
-          "title": "医生账号"
         },
         "doctor_name": {
           "type": "string",
