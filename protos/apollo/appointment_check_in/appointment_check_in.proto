@@ -47,7 +47,7 @@ message ListRequest {
   int64 page_size = 2; // 页大小
   string patient_name = 3; // 患者姓名
   string phone = 4; // 手机号
-  string department = 5; // 就诊科室
+  string dept_id = 5; // 就诊科室id
   string start_time = 6; // 开始时间
   string end_time = 7; // 结束时间
   int64 appointment_status = 8; // 预约状态：0全部 1已预约 2已签到 -1已取消
@@ -74,7 +74,9 @@ message AppointmentCheckIn {
   int64 gender = 4; // 性别：1男 2女
   int64 age = 5; // 年龄
   string phone = 6; // 手机号
-  string department = 7; // 就诊科室
+  string dept_id = 27; // 就诊科室id
+  string dept_name = 7; // 就诊科室名称
+  string doctor_code = 28; // 医生code
   string doctor = 8; // 医生
   string service_item = 9; // 服务项目
   float price = 10; // 价格
@@ -99,7 +101,9 @@ message CreateRequest {
   int64 appointment_id = 1;
   data.medical.TMedicalRecordUserInfo patient_info = 2; // 患者信息
   string expected_arrival_time = 3; // 预计到诊时间
-  string department = 4; // 就诊科室
+  string dept_id = 4; // 就诊科室id
+  string dept_name = 17; // 就诊科室名称
+  string doctor_code = 18; // 就诊医生code
   string doctor = 5; // 就诊医生
   string service_item = 6; // 服务项目
   float price = 7; // 价格
