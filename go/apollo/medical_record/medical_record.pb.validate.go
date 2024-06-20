@@ -413,6 +413,8 @@ func (m *GetMedicalRecordListRequest) validate(all bool) error {
 
 	// no validation rules for PatientId
 
+	// no validation rules for Department
+
 	if len(errors) > 0 {
 		return GetMedicalRecordListRequestMultiError(errors)
 	}
