@@ -1,0 +1,61 @@
+syntax = "proto3";
+
+package hestia.mini_program;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/hestia/mini_program";
+
+import "data/TMedicalRecordUserInfo.proto";
+import "google/api/annotations.proto";
+
+service MiniProgramService {
+
+    //小程序登录
+    rpc Login(LoginParams) returns (LoginResponse){
+      option (google.api.http) = {
+        post: "/v1/login"
+        body: "*"
+      };
+    }
+
+    //获取用户信息
+    rpc UserInfo(UserInfoParams) returns (data.medical.TMedicalRecordUserInfo) {
+      option (google.api.http) = {
+        post: "/v1/user"
+        body: "*"
+      };
+    }
+
+    //增加就诊人
+    rpc AddVisitor(data.medical.CreateTMedicalRecordUserInfoRequest) returns (data.medical.CreateTMedicalRecordUserInfoResponse) {
+      option (google.api.http) = {
+        post: "/v1/add_visitor"
+        body: "*"
+      };
+    }
+
+    //查询我的就诊人
+    rpc QueryMyVisitor(data.medical.QueryTMedicalRecordUserInfoRequest) returns (data.medical.ListMedicalRecordUserInfoResponse) {
+      option (google.api.http) = {
+        get: "/v1/add_visitor"
+      };
+    }
+}
+
+message LoginParams {
+   string auth_code = 1;
+   string phone_code =2;
+}
+
+message LoginResponse {
+  string token = 1;
+  int64 expire = 2;
+  string phone = 3;
+}
+
+message UserInfoParams {
+  string raw_data = 1;
+  string signature = 2;
+  string encrypted_data = 3;
+  string iv = 4;
+  string phone = 5;
+}

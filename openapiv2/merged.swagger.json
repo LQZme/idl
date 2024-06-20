@@ -3903,6 +3903,128 @@
 				]
 			}
 		},
+		"/v1/add_visitor": {
+			"get": {
+				"operationId": "MiniProgramService_QueryMyVisitor",
+				"parameters": [
+					{
+						"description": "主键",
+						"format": "int64",
+						"in": "query",
+						"name": "id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "病人id",
+						"in": "query",
+						"name": "patientId",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "创建日期-开始时间 yyyy-MM-dd HH:mm:ss",
+						"in": "query",
+						"name": "startTime",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "创建日期-结束时间 yyyy-MM-dd HH:mm:ss",
+						"in": "query",
+						"name": "endTime",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "页数",
+						"format": "int32",
+						"in": "query",
+						"name": "pageNum",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "条数",
+						"format": "int32",
+						"in": "query",
+						"name": "pageSize",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "身份证",
+						"in": "query",
+						"name": "idCardCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "姓名",
+						"in": "query",
+						"name": "name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "手机号",
+						"in": "query",
+						"name": "phone",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalListMedicalRecordUserInfoResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "查询我的就诊人",
+				"tags": [
+					"MiniProgramService"
+				]
+			},
+			"post": {
+				"operationId": "MiniProgramService_AddVisitor",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalCreateTMedicalRecordUserInfoRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalCreateTMedicalRecordUserInfoResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "增加就诊人",
+				"tags": [
+					"MiniProgramService"
+				]
+			}
+		},
 		"/v1/agency_push_switch": {
 			"get": {
 				"operationId": "AgencyPushSwitchService_List",
@@ -11457,6 +11579,39 @@
 				]
 			}
 		},
+		"/v1/login": {
+			"post": {
+				"operationId": "MiniProgramService_Login",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/mini_programLoginParams"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/mini_programLoginResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "小程序登录",
+				"tags": [
+					"MiniProgramService"
+				]
+			}
+		},
 		"/v1/mammary_risk": {
 			"get": {
 				"operationId": "MammaryDictService_MammaryRisk",
@@ -18416,6 +18571,39 @@
 				"summary": "删除",
 				"tags": [
 					"TonguePulseService"
+				]
+			}
+		},
+		"/v1/user": {
+			"post": {
+				"operationId": "MiniProgramService_UserInfo",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/mini_programUserInfoParams"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalTMedicalRecordUserInfo"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取用户信息",
+				"tags": [
+					"MiniProgramService"
 				]
 			}
 		},
@@ -38233,6 +38421,52 @@
 				}
 			},
 			"title": "中药服法表",
+			"type": "object"
+		},
+		"mini_programLoginParams": {
+			"properties": {
+				"auth_code": {
+					"type": "string"
+				},
+				"phone_code": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"mini_programLoginResponse": {
+			"properties": {
+				"expire": {
+					"format": "int64",
+					"type": "string"
+				},
+				"phone": {
+					"type": "string"
+				},
+				"token": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"mini_programUserInfoParams": {
+			"properties": {
+				"encrypted_data": {
+					"type": "string"
+				},
+				"iv": {
+					"type": "string"
+				},
+				"phone": {
+					"type": "string"
+				},
+				"raw_data": {
+					"type": "string"
+				},
+				"signature": {
+					"type": "string"
+				}
+			},
 			"type": "object"
 		},
 		"multiple_symptomsDiseaseNode": {
