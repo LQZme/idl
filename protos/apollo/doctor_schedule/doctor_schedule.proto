@@ -196,8 +196,13 @@ message AppointmentResponse {
 }
 
 message AppointmentInfo {
-  DoctorSchedule schedule_basic_info = 1; // 排班基本信息
-  DoctorSchedulePlan plan = 3; // 具体计划
+  string doctor_id = 1; // 医生id
+  string doctor_name = 2; // 医生姓名
+  string postion = 3; // 职务
+  string room_name = 4; // 诊室名称
+  string registration_type_code = 5; // 挂号类型编码
+  string registration_type_name = 6; // 挂号类型名称
+  repeated PlanInfo plan = 7; // 具体计划
 }
 
 
