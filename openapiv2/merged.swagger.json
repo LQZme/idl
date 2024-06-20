@@ -3321,7 +3321,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/medicalTMedicalRecordUserInfo"
+							"$ref": "#/definitions/medicalCreateTMedicalRecordUserInfoResponse"
 						}
 					},
 					"default": {

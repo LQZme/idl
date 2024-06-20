@@ -28,7 +28,7 @@ type MiniProgramServiceClient interface {
 	// 获取用户信息
 	UserInfo(ctx context.Context, in *UserInfoParams, opts ...grpc.CallOption) (*data.TMedicalRecordUserInfo, error)
 	// 增加就诊人
-	AddVisitor(ctx context.Context, in *data.CreateTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*data.TMedicalRecordUserInfo, error)
+	AddVisitor(ctx context.Context, in *data.CreateTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*data.CreateTMedicalRecordUserInfoResponse, error)
 	// 查询我的就诊人
 	QueryMyVisitor(ctx context.Context, in *data.QueryTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*data.ListMedicalRecordUserInfoResponse, error)
 }
@@ -59,8 +59,8 @@ func (c *miniProgramServiceClient) UserInfo(ctx context.Context, in *UserInfoPar
 	return out, nil
 }
 
-func (c *miniProgramServiceClient) AddVisitor(ctx context.Context, in *data.CreateTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*data.TMedicalRecordUserInfo, error) {
-	out := new(data.TMedicalRecordUserInfo)
+func (c *miniProgramServiceClient) AddVisitor(ctx context.Context, in *data.CreateTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*data.CreateTMedicalRecordUserInfoResponse, error) {
+	out := new(data.CreateTMedicalRecordUserInfoResponse)
 	err := c.cc.Invoke(ctx, "/hestia.mini_program.MiniProgramService/AddVisitor", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -86,7 +86,7 @@ type MiniProgramServiceServer interface {
 	// 获取用户信息
 	UserInfo(context.Context, *UserInfoParams) (*data.TMedicalRecordUserInfo, error)
 	// 增加就诊人
-	AddVisitor(context.Context, *data.CreateTMedicalRecordUserInfoRequest) (*data.TMedicalRecordUserInfo, error)
+	AddVisitor(context.Context, *data.CreateTMedicalRecordUserInfoRequest) (*data.CreateTMedicalRecordUserInfoResponse, error)
 	// 查询我的就诊人
 	QueryMyVisitor(context.Context, *data.QueryTMedicalRecordUserInfoRequest) (*data.ListMedicalRecordUserInfoResponse, error)
 	mustEmbedUnimplementedMiniProgramServiceServer()
@@ -102,7 +102,7 @@ func (UnimplementedMiniProgramServiceServer) Login(context.Context, *LoginParams
 func (UnimplementedMiniProgramServiceServer) UserInfo(context.Context, *UserInfoParams) (*data.TMedicalRecordUserInfo, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method UserInfo not implemented")
 }
-func (UnimplementedMiniProgramServiceServer) AddVisitor(context.Context, *data.CreateTMedicalRecordUserInfoRequest) (*data.TMedicalRecordUserInfo, error) {
+func (UnimplementedMiniProgramServiceServer) AddVisitor(context.Context, *data.CreateTMedicalRecordUserInfoRequest) (*data.CreateTMedicalRecordUserInfoResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method AddVisitor not implemented")
 }
 func (UnimplementedMiniProgramServiceServer) QueryMyVisitor(context.Context, *data.QueryTMedicalRecordUserInfoRequest) (*data.ListMedicalRecordUserInfoResponse, error) {

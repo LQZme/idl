@@ -113,7 +113,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/medicalTMedicalRecordUserInfo"
+              "$ref": "#/definitions/medicalCreateTMedicalRecordUserInfoResponse"
             }
           },
           "default": {
@@ -372,6 +372,16 @@
         "relationship": {
           "type": "string",
           "title": "关系编码GB/T4761"
+        }
+      }
+    },
+    "medicalCreateTMedicalRecordUserInfoResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "integer",
+          "format": "int32",
+          "title": "创建结果"
         }
       }
     },

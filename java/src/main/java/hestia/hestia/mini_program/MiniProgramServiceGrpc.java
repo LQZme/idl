@@ -78,28 +78,28 @@ public final class MiniProgramServiceGrpc {
   }
 
   private static volatile io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest,
-      data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> getAddVisitorMethod;
+      data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoResponse> getAddVisitorMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "AddVisitor",
       requestType = data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest.class,
-      responseType = data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.class,
+      responseType = data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest,
-      data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> getAddVisitorMethod() {
-    io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> getAddVisitorMethod;
+      data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoResponse> getAddVisitorMethod() {
+    io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest, data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoResponse> getAddVisitorMethod;
     if ((getAddVisitorMethod = MiniProgramServiceGrpc.getAddVisitorMethod) == null) {
       synchronized (MiniProgramServiceGrpc.class) {
         if ((getAddVisitorMethod = MiniProgramServiceGrpc.getAddVisitorMethod) == null) {
           MiniProgramServiceGrpc.getAddVisitorMethod = getAddVisitorMethod =
-              io.grpc.MethodDescriptor.<data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo>newBuilder()
+              io.grpc.MethodDescriptor.<data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest, data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "AddVisitor"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.getDefaultInstance()))
+                  data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoResponse.getDefaultInstance()))
               .setSchemaDescriptor(new MiniProgramServiceMethodDescriptorSupplier("AddVisitor"))
               .build();
         }
@@ -213,7 +213,7 @@ public final class MiniProgramServiceGrpc {
      * </pre>
      */
     public void addVisitor(data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest request,
-        io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> responseObserver) {
+        io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getAddVisitorMethod(), responseObserver);
     }
 
@@ -248,7 +248,7 @@ public final class MiniProgramServiceGrpc {
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest,
-                data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo>(
+                data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoResponse>(
                   this, METHODID_ADD_VISITOR)))
           .addMethod(
             getQueryMyVisitorMethod(),
@@ -303,7 +303,7 @@ public final class MiniProgramServiceGrpc {
      * </pre>
      */
     public void addVisitor(data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest request,
-        io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> responseObserver) {
+        io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getAddVisitorMethod(), getCallOptions()), request, responseObserver);
     }
@@ -359,7 +359,7 @@ public final class MiniProgramServiceGrpc {
      *增加就诊人
      * </pre>
      */
-    public data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo addVisitor(data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest request) {
+    public data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoResponse addVisitor(data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getAddVisitorMethod(), getCallOptions(), request);
     }
@@ -416,7 +416,7 @@ public final class MiniProgramServiceGrpc {
      *增加就诊人
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> addVisitor(
+    public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoResponse> addVisitor(
         data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getAddVisitorMethod(), getCallOptions()), request);
@@ -466,7 +466,7 @@ public final class MiniProgramServiceGrpc {
           break;
         case METHODID_ADD_VISITOR:
           serviceImpl.addVisitor((data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest) request,
-              (io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo>) responseObserver);
+              (io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoResponse>) responseObserver);
           break;
         case METHODID_QUERY_MY_VISITOR:
           serviceImpl.queryMyVisitor((data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest) request,
