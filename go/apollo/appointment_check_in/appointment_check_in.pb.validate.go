@@ -65,7 +65,7 @@ func (m *ListRequest) validate(all bool) error {
 
 	// no validation rules for Phone
 
-	// no validation rules for Department
+	// no validation rules for DeptId
 
 	// no validation rules for StartTime
 
@@ -456,9 +456,13 @@ func (m *AppointmentCheckIn) validate(all bool) error {
 
 	// no validation rules for Phone
 
-	// no validation rules for Department
+	// no validation rules for DeptId
 
-	// no validation rules for Doctor
+	// no validation rules for DeptName
+
+	// no validation rules for DoctorCode
+
+	// no validation rules for DoctorName
 
 	// no validation rules for ServiceItem
 
@@ -629,7 +633,11 @@ func (m *CreateRequest) validate(all bool) error {
 
 	// no validation rules for ExpectedArrivalTime
 
-	// no validation rules for Department
+	// no validation rules for DeptId
+
+	// no validation rules for DeptName
+
+	// no validation rules for DoctorCode
 
 	// no validation rules for Doctor
 
