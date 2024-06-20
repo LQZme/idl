@@ -23069,6 +23069,11 @@
 					"title": "医生姓名",
 					"type": "string"
 				},
+				"doctor_schedule_id": {
+					"format": "int64",
+					"title": "排班表id",
+					"type": "string"
+				},
 				"id": {
 					"format": "int64",
 					"type": "string"
