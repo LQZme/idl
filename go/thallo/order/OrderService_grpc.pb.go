@@ -63,6 +63,10 @@ type OrderServiceClient interface {
 	CronJob(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 外治屏项目名称下拉选
 	AndroidSelectList(ctx context.Context, in *AndroidListRequest, opts ...grpc.CallOption) (*AndroidListResponse, error)
+	// 外治订单下是否存在执行中(及已完成)项目
+	OrderCheck(ctx context.Context, in *OrderNoRequest, opts ...grpc.CallOption) (*OrderCheckResponse, error)
+	// 手动生成缴费单
+	CreatePayment(ctx context.Context, in *OrderNoRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
 type orderServiceClient struct {
@@ -253,6 +257,24 @@ func (c *orderServiceClient) AndroidSelectList(ctx context.Context, in *AndroidL
 	return out, nil
 }
 
+func (c *orderServiceClient) OrderCheck(ctx context.Context, in *OrderNoRequest, opts ...grpc.CallOption) (*OrderCheckResponse, error) {
+	out := new(OrderCheckResponse)
+	err := c.cc.Invoke(ctx, "/thallo.OrderService/OrderCheck", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *orderServiceClient) CreatePayment(ctx context.Context, in *OrderNoRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/thallo.OrderService/createPayment", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // OrderServiceServer is the server API for OrderService service.
 // All implementations must embed UnimplementedOrderServiceServer
 // for forward compatibility
@@ -297,6 +319,10 @@ type OrderServiceServer interface {
 	CronJob(context.Context, *emptypb.Empty) (*emptypb.Empty, error)
 	// 外治屏项目名称下拉选
 	AndroidSelectList(context.Context, *AndroidListRequest) (*AndroidListResponse, error)
+	// 外治订单下是否存在执行中(及已完成)项目
+	OrderCheck(context.Context, *OrderNoRequest) (*OrderCheckResponse, error)
+	// 手动生成缴费单
+	CreatePayment(context.Context, *OrderNoRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedOrderServiceServer()
 }
 
@@ -363,6 +389,12 @@ func (UnimplementedOrderServiceServer) CronJob(context.Context, *emptypb.Empty) 
 }
 func (UnimplementedOrderServiceServer) AndroidSelectList(context.Context, *AndroidListRequest) (*AndroidListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method AndroidSelectList not implemented")
+}
+func (UnimplementedOrderServiceServer) OrderCheck(context.Context, *OrderNoRequest) (*OrderCheckResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method OrderCheck not implemented")
+}
+func (UnimplementedOrderServiceServer) CreatePayment(context.Context, *OrderNoRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CreatePayment not implemented")
 }
 func (UnimplementedOrderServiceServer) mustEmbedUnimplementedOrderServiceServer() {}
 
@@ -737,6 +769,42 @@ func _OrderService_AndroidSelectList_Handler(srv interface{}, ctx context.Contex
 	return interceptor(ctx, in, info, handler)
 }
 
+func _OrderService_OrderCheck_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(OrderNoRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OrderServiceServer).OrderCheck(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.OrderService/OrderCheck",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OrderServiceServer).OrderCheck(ctx, req.(*OrderNoRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _OrderService_CreatePayment_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(OrderNoRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OrderServiceServer).CreatePayment(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.OrderService/createPayment",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OrderServiceServer).CreatePayment(ctx, req.(*OrderNoRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // OrderService_ServiceDesc is the grpc.ServiceDesc for OrderService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -823,6 +891,14 @@ var OrderService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "AndroidSelectList",
 			Handler:    _OrderService_AndroidSelectList_Handler,
+		},
+		{
+			MethodName: "OrderCheck",
+			Handler:    _OrderService_OrderCheck_Handler,
+		},
+		{
+			MethodName: "createPayment",
+			Handler:    _OrderService_CreatePayment_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

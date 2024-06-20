@@ -4940,6 +4940,39 @@
 				]
 			}
 		},
+		"/v1/create/payment": {
+			"get": {
+				"operationId": "OrderService_createPayment",
+				"parameters": [
+					{
+						"description": "订单编码",
+						"in": "query",
+						"name": "orderNo",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "手动生成缴费单",
+				"tags": [
+					"OrderService"
+				]
+			}
+		},
 		"/v1/data/infrared_check_temp_measure_mask/check/{check_id}/user/{user_id}": {
 			"delete": {
 				"operationId": "InfraredCheckTempMeasureMaskService_DeleteAll",
@@ -5261,6 +5294,38 @@
 				"summary": "更新",
 				"tags": [
 					"InfraredCheckTempMeasureMaskService"
+				]
+			}
+		},
+		"/v1/data/order/check": {
+			"get": {
+				"operationId": "OrderService_OrderCheck",
+				"parameters": [
+					{
+						"description": "订单编码",
+						"in": "query",
+						"name": "orderNo",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloOrderCheckResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "外治订单下是否存在执行中(及已完成)项目",
+				"tags": [
+					"OrderService"
 				]
 			}
 		},
@@ -42617,6 +42682,15 @@
 				"total": {
 					"format": "int32",
 					"title": "总数",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"thalloOrderCheckResponse": {
+			"properties": {
+				"result": {
+					"format": "int32",
 					"type": "integer"
 				}
 			},
