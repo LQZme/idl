@@ -22946,6 +22946,14 @@
 					"title": "日期",
 					"type": "string"
 				},
+				"stop_diagnosis_infos": {
+					"items": {
+						"$ref": "#/definitions/doctor_schedulePlanInfo",
+						"type": "object"
+					},
+					"title": "停诊计划列表",
+					"type": "array"
+				},
 				"week": {
 					"title": "星期",
 					"type": "string"
@@ -23110,6 +23118,28 @@
 						"type": "object"
 					},
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"doctor_schedulePlanInfo": {
+			"properties": {
+				"end_time": {
+					"title": "结束时间",
+					"type": "string"
+				},
+				"start_time": {
+					"title": "开始时间",
+					"type": "string"
+				},
+				"stop_diagnosis_status": {
+					"title": "停诊状态",
+					"type": "boolean"
+				},
+				"total": {
+					"format": "int64",
+					"title": "可就诊人数",
+					"type": "string"
 				}
 			},
 			"type": "object"

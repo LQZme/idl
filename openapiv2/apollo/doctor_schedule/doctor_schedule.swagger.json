@@ -349,6 +349,14 @@
             "type": "string"
           },
           "title": "班次列表"
+        },
+        "stop_diagnosis_infos": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/doctor_schedulePlanInfo"
+          },
+          "title": "停诊计划列表"
         }
       }
     },
@@ -510,6 +518,28 @@
             "type": "object",
             "$ref": "#/definitions/doctor_scheduleScheduleShow"
           }
+        }
+      }
+    },
+    "doctor_schedulePlanInfo": {
+      "type": "object",
+      "properties": {
+        "start_time": {
+          "type": "string",
+          "title": "开始时间"
+        },
+        "end_time": {
+          "type": "string",
+          "title": "结束时间"
+        },
+        "total": {
+          "type": "string",
+          "format": "int64",
+          "title": "可就诊人数"
+        },
+        "stop_diagnosis_status": {
+          "type": "boolean",
+          "title": "停诊状态"
         }
       }
     },
