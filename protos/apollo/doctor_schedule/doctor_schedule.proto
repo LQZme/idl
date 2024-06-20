@@ -74,6 +74,8 @@ message DoctorSchedule {
 message DoctorScheduleClass {
   int64 id = 1;
   int64 doctor_schedule_id = 2; // 排班表id
+  string mechanism_code = 3; // 机构code
+  string mechanism_name = 4; // 机构名称
   string class_name = 5; // 班次名称
   string class_code = 6; // 班次编码
   string apply_week = 7; // 适用星期
