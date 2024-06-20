@@ -541,9 +541,17 @@
           "type": "string",
           "title": "诊室名称"
         },
-        "registration_type": {
+        "registration_type_code": {
           "type": "string",
-          "title": "挂号类型"
+          "title": "挂号类型编码"
+        },
+        "registration_type_name": {
+          "type": "string",
+          "title": "挂号类型名称"
+        },
+        "detail": {
+          "type": "string",
+          "title": "详情"
         },
         "effective_start_time": {
           "type": "string",

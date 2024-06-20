@@ -23133,6 +23133,10 @@
 		},
 		"doctor_scheduleUpdateRequest": {
 			"properties": {
+				"detail": {
+					"title": "详情",
+					"type": "string"
+				},
 				"effective_end_time": {
 					"title": "起效结束时间",
 					"type": "string"
@@ -23145,8 +23149,12 @@
 					"format": "int64",
 					"type": "string"
 				},
-				"registration_type": {
-					"title": "挂号类型",
+				"registration_type_code": {
+					"title": "挂号类型编码",
+					"type": "string"
+				},
+				"registration_type_name": {
+					"title": "挂号类型名称",
 					"type": "string"
 				},
 				"room_name": {

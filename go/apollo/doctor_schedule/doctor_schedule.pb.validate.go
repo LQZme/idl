@@ -1280,7 +1280,11 @@ func (m *UpdateRequest) validate(all bool) error {
 
 	// no validation rules for RoomName
 
-	// no validation rules for RegistrationType
+	// no validation rules for RegistrationTypeCode
+
+	// no validation rules for RegistrationTypeName
+
+	// no validation rules for Detail
 
 	// no validation rules for EffectiveStartTime
 
