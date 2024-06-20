@@ -106,6 +106,7 @@ message DoctorSchedulePlanDetail {
   string class_code = 9; // 班次编码
   string class_name = 10; // 班次名称
   string week = 11; // 星期
+  string detail = 16; // 详情
   string create_time = 12; // 创建时间
   string creator = 13; // 创建人
   string update_time = 14; // 更新时间
