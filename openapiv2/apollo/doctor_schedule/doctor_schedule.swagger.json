@@ -456,8 +456,7 @@
         "apply_weeks": {
           "type": "array",
           "items": {
-            "type": "string",
-            "format": "int64"
+            "type": "string"
           },
           "title": "适用星期"
         }

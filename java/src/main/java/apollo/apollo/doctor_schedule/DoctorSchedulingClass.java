@@ -15630,16 +15630,17 @@ public final class DoctorSchedulingClass {
      * 适用星期
      * </pre>
      *
-     * <code>repeated int64 apply_weeks = 7;</code>
+     * <code>repeated string apply_weeks = 7;</code>
      * @return A list containing the applyWeeks.
      */
-    java.util.List<java.lang.Long> getApplyWeeksList();
+    java.util.List<java.lang.String>
+        getApplyWeeksList();
     /**
      * <pre>
      * 适用星期
      * </pre>
      *
-     * <code>repeated int64 apply_weeks = 7;</code>
+     * <code>repeated string apply_weeks = 7;</code>
      * @return The count of applyWeeks.
      */
     int getApplyWeeksCount();
@@ -15648,11 +15649,22 @@ public final class DoctorSchedulingClass {
      * 适用星期
      * </pre>
      *
-     * <code>repeated int64 apply_weeks = 7;</code>
+     * <code>repeated string apply_weeks = 7;</code>
      * @param index The index of the element to return.
      * @return The applyWeeks at the given index.
      */
-    long getApplyWeeks(int index);
+    java.lang.String getApplyWeeks(int index);
+    /**
+     * <pre>
+     * 适用星期
+     * </pre>
+     *
+     * <code>repeated string apply_weeks = 7;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the applyWeeks at the given index.
+     */
+    com.google.protobuf.ByteString
+        getApplyWeeksBytes(int index);
   }
   /**
    * Protobuf type {@code apollo.doctor_schedule.DoctorScheduleClassShow}
@@ -15669,7 +15681,8 @@ public final class DoctorSchedulingClass {
     private DoctorScheduleClassShow() {
       className_ = "";
       classCode_ = "";
-      applyWeeks_ = emptyLongList();
+      applyWeeks_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
     }
 
     @java.lang.Override
@@ -15788,17 +15801,17 @@ public final class DoctorSchedulingClass {
 
     public static final int APPLY_WEEKS_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.LongList applyWeeks_;
+    private com.google.protobuf.LazyStringArrayList applyWeeks_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <pre>
      * 适用星期
      * </pre>
      *
-     * <code>repeated int64 apply_weeks = 7;</code>
+     * <code>repeated string apply_weeks = 7;</code>
      * @return A list containing the applyWeeks.
      */
-    @java.lang.Override
-    public java.util.List<java.lang.Long>
+    public com.google.protobuf.ProtocolStringList
         getApplyWeeksList() {
       return applyWeeks_;
     }
@@ -15807,7 +15820,7 @@ public final class DoctorSchedulingClass {
      * 适用星期
      * </pre>
      *
-     * <code>repeated int64 apply_weeks = 7;</code>
+     * <code>repeated string apply_weeks = 7;</code>
      * @return The count of applyWeeks.
      */
     public int getApplyWeeksCount() {
@@ -15818,14 +15831,26 @@ public final class DoctorSchedulingClass {
      * 适用星期
      * </pre>
      *
-     * <code>repeated int64 apply_weeks = 7;</code>
+     * <code>repeated string apply_weeks = 7;</code>
      * @param index The index of the element to return.
      * @return The applyWeeks at the given index.
      */
-    public long getApplyWeeks(int index) {
-      return applyWeeks_.getLong(index);
+    public java.lang.String getApplyWeeks(int index) {
+      return applyWeeks_.get(index);
     }
-    private int applyWeeksMemoizedSerializedSize = -1;
+    /**
+     * <pre>
+     * 适用星期
+     * </pre>
+     *
+     * <code>repeated string apply_weeks = 7;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the applyWeeks at the given index.
+     */
+    public com.google.protobuf.ByteString
+        getApplyWeeksBytes(int index) {
+      return applyWeeks_.getByteString(index);
+    }
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -15841,19 +15866,14 @@ public final class DoctorSchedulingClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      getSerializedSize();
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(className_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 5, className_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(classCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 6, classCode_);
       }
-      if (getApplyWeeksList().size() > 0) {
-        output.writeUInt32NoTag(58);
-        output.writeUInt32NoTag(applyWeeksMemoizedSerializedSize);
-      }
       for (int i = 0; i < applyWeeks_.size(); i++) {
-        output.writeInt64NoTag(applyWeeks_.getLong(i));
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, applyWeeks_.getRaw(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -15873,16 +15893,10 @@ public final class DoctorSchedulingClass {
       {
         int dataSize = 0;
         for (int i = 0; i < applyWeeks_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeInt64SizeNoTag(applyWeeks_.getLong(i));
+          dataSize += computeStringSizeNoTag(applyWeeks_.getRaw(i));
         }
         size += dataSize;
-        if (!getApplyWeeksList().isEmpty()) {
-          size += 1;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        applyWeeksMemoizedSerializedSize = dataSize;
+        size += 1 * getApplyWeeksList().size();
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -16057,7 +16071,8 @@ public final class DoctorSchedulingClass {
         bitField0_ = 0;
         className_ = "";
         classCode_ = "";
-        applyWeeks_ = emptyLongList();
+        applyWeeks_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
         return this;
       }
 
@@ -16084,18 +16099,9 @@ public final class DoctorSchedulingClass {
       @java.lang.Override
       public apollo.doctor_schedule.DoctorSchedulingClass.DoctorScheduleClassShow buildPartial() {
         apollo.doctor_schedule.DoctorSchedulingClass.DoctorScheduleClassShow result = new apollo.doctor_schedule.DoctorSchedulingClass.DoctorScheduleClassShow(this);
-        buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
-      }
-
-      private void buildPartialRepeatedFields(apollo.doctor_schedule.DoctorSchedulingClass.DoctorScheduleClassShow result) {
-        if (((bitField0_ & 0x00000004) != 0)) {
-          applyWeeks_.makeImmutable();
-          bitField0_ = (bitField0_ & ~0x00000004);
-        }
-        result.applyWeeks_ = applyWeeks_;
       }
 
       private void buildPartial0(apollo.doctor_schedule.DoctorSchedulingClass.DoctorScheduleClassShow result) {
@@ -16105,6 +16111,10 @@ public final class DoctorSchedulingClass {
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.classCode_ = classCode_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          applyWeeks_.makeImmutable();
+          result.applyWeeks_ = applyWeeks_;
         }
       }
 
@@ -16165,7 +16175,7 @@ public final class DoctorSchedulingClass {
         if (!other.applyWeeks_.isEmpty()) {
           if (applyWeeks_.isEmpty()) {
             applyWeeks_ = other.applyWeeks_;
-            bitField0_ = (bitField0_ & ~0x00000004);
+            bitField0_ |= 0x00000004;
           } else {
             ensureApplyWeeksIsMutable();
             applyWeeks_.addAll(other.applyWeeks_);
@@ -16208,20 +16218,10 @@ public final class DoctorSchedulingClass {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 50
-              case 56: {
-                long v = input.readInt64();
-                ensureApplyWeeksIsMutable();
-                applyWeeks_.addLong(v);
-                break;
-              } // case 56
               case 58: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
+                java.lang.String s = input.readStringRequireUtf8();
                 ensureApplyWeeksIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  applyWeeks_.addLong(input.readInt64());
-                }
-                input.popLimit(limit);
+                applyWeeks_.add(s);
                 break;
               } // case 58
               default: {
@@ -16425,32 +16425,33 @@ public final class DoctorSchedulingClass {
         return this;
       }
 
-      private com.google.protobuf.Internal.LongList applyWeeks_ = emptyLongList();
+      private com.google.protobuf.LazyStringArrayList applyWeeks_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
       private void ensureApplyWeeksIsMutable() {
-        if (!((bitField0_ & 0x00000004) != 0)) {
-          applyWeeks_ = mutableCopy(applyWeeks_);
-          bitField0_ |= 0x00000004;
+        if (!applyWeeks_.isModifiable()) {
+          applyWeeks_ = new com.google.protobuf.LazyStringArrayList(applyWeeks_);
         }
+        bitField0_ |= 0x00000004;
       }
       /**
        * <pre>
        * 适用星期
        * </pre>
        *
-       * <code>repeated int64 apply_weeks = 7;</code>
+       * <code>repeated string apply_weeks = 7;</code>
        * @return A list containing the applyWeeks.
        */
-      public java.util.List<java.lang.Long>
+      public com.google.protobuf.ProtocolStringList
           getApplyWeeksList() {
-        return ((bitField0_ & 0x00000004) != 0) ?
-                 java.util.Collections.unmodifiableList(applyWeeks_) : applyWeeks_;
+        applyWeeks_.makeImmutable();
+        return applyWeeks_;
       }
       /**
        * <pre>
        * 适用星期
        * </pre>
        *
-       * <code>repeated int64 apply_weeks = 7;</code>
+       * <code>repeated string apply_weeks = 7;</code>
        * @return The count of applyWeeks.
        */
       public int getApplyWeeksCount() {
@@ -16461,28 +16462,42 @@ public final class DoctorSchedulingClass {
        * 适用星期
        * </pre>
        *
-       * <code>repeated int64 apply_weeks = 7;</code>
+       * <code>repeated string apply_weeks = 7;</code>
        * @param index The index of the element to return.
        * @return The applyWeeks at the given index.
        */
-      public long getApplyWeeks(int index) {
-        return applyWeeks_.getLong(index);
+      public java.lang.String getApplyWeeks(int index) {
+        return applyWeeks_.get(index);
       }
       /**
        * <pre>
        * 适用星期
        * </pre>
        *
-       * <code>repeated int64 apply_weeks = 7;</code>
+       * <code>repeated string apply_weeks = 7;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the applyWeeks at the given index.
+       */
+      public com.google.protobuf.ByteString
+          getApplyWeeksBytes(int index) {
+        return applyWeeks_.getByteString(index);
+      }
+      /**
+       * <pre>
+       * 适用星期
+       * </pre>
+       *
+       * <code>repeated string apply_weeks = 7;</code>
        * @param index The index to set the value at.
        * @param value The applyWeeks to set.
        * @return This builder for chaining.
        */
       public Builder setApplyWeeks(
-          int index, long value) {
-
+          int index, java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         ensureApplyWeeksIsMutable();
-        applyWeeks_.setLong(index, value);
+        applyWeeks_.set(index, value);
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -16491,14 +16506,16 @@ public final class DoctorSchedulingClass {
        * 适用星期
        * </pre>
        *
-       * <code>repeated int64 apply_weeks = 7;</code>
+       * <code>repeated string apply_weeks = 7;</code>
        * @param value The applyWeeks to add.
        * @return This builder for chaining.
        */
-      public Builder addApplyWeeks(long value) {
-
+      public Builder addApplyWeeks(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         ensureApplyWeeksIsMutable();
-        applyWeeks_.addLong(value);
+        applyWeeks_.add(value);
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -16507,15 +16524,16 @@ public final class DoctorSchedulingClass {
        * 适用星期
        * </pre>
        *
-       * <code>repeated int64 apply_weeks = 7;</code>
+       * <code>repeated string apply_weeks = 7;</code>
        * @param values The applyWeeks to add.
        * @return This builder for chaining.
        */
       public Builder addAllApplyWeeks(
-          java.lang.Iterable<? extends java.lang.Long> values) {
+          java.lang.Iterable<java.lang.String> values) {
         ensureApplyWeeksIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, applyWeeks_);
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -16524,12 +16542,32 @@ public final class DoctorSchedulingClass {
        * 适用星期
        * </pre>
        *
-       * <code>repeated int64 apply_weeks = 7;</code>
+       * <code>repeated string apply_weeks = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearApplyWeeks() {
-        applyWeeks_ = emptyLongList();
-        bitField0_ = (bitField0_ & ~0x00000004);
+        applyWeeks_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000004);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 适用星期
+       * </pre>
+       *
+       * <code>repeated string apply_weeks = 7;</code>
+       * @param value The bytes of the applyWeeks to add.
+       * @return This builder for chaining.
+       */
+      public Builder addApplyWeeksBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        ensureApplyWeeksIsMutable();
+        applyWeeks_.add(value);
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -25949,7 +25987,7 @@ public final class DoctorSchedulingClass {
       "ans\030\003 \003(\0132*.apollo.doctor_schedule.Docto" +
       "rSchedulePlan\"V\n\027DoctorScheduleClassShow" +
       "\022\022\n\nclass_name\030\005 \001(\t\022\022\n\nclass_code\030\006 \001(\t" +
-      "\022\023\n\013apply_weeks\030\007 \003(\003\"\307\001\n\rUpdateRequest\022" +
+      "\022\023\n\013apply_weeks\030\007 \003(\t\"\307\001\n\rUpdateRequest\022" +
       "\n\n\002id\030\001 \001(\003\022\021\n\troom_name\030\002 \001(\t\022\031\n\021regist" +
       "ration_type\030\003 \001(\t\022\034\n\024effective_start_tim" +
       "e\030\004 \001(\t\022\032\n\022effective_end_time\030\005 \001(\t\022!\n\031s" +
