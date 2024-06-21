@@ -18,7 +18,7 @@ service PrescriptionService {
   };
 
   // 根据医嘱id获取处方详情
-  rpc Get(PrescriptionGetRequest) returns(PrescriptionGetResponse) {
+  rpc GetPrescription(PrescriptionGetRequest) returns(PrescriptionGetResponse) {
     option (google.api.http) = {
       get: "/v1/prescription/{medical_record_id}"
     };
