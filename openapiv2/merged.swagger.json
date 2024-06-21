@@ -13695,6 +13695,43 @@
 					"SystemRBACService"
 				]
 			},
+			"get": {
+				"operationId": "SystemRBACService_GetResource",
+				"parameters": [
+					{
+						"description": "资源code",
+						"in": "path",
+						"name": "code",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"description": "资源所属机构。目前非必填，默认为全局机构",
+						"in": "query",
+						"name": "org_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/apollosystem_rbacResource"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "GetResource 获取资源详情",
+				"tags": [
+					"SystemRBACService"
+				]
+			},
 			"post": {
 				"operationId": "SystemRBACService_UpdateResource",
 				"parameters": [
@@ -15216,6 +15253,9 @@
 				"org_code": {
 					"type": "string"
 				},
+				"status": {
+					"type": "boolean"
+				},
 				"update_time": {
 					"type": "string"
 				},
@@ -15252,6 +15292,9 @@
 						"type": "object"
 					},
 					"type": "array"
+				},
+				"status": {
+					"type": "boolean"
 				},
 				"update_time": {
 					"type": "string"
@@ -35229,6 +35272,9 @@
 				"org_code": {
 					"title": "机构code。如果为空可以认为是全局",
 					"type": "string"
+				},
+				"status": {
+					"type": "boolean"
 				},
 				"update_time": {
 					"type": "string"

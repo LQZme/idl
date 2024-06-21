@@ -48,6 +48,8 @@ type SystemRBACServiceClient interface {
 	UpdateResource(ctx context.Context, in *CreateResourceRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// EnableResource 启停资源
 	EnableResource(ctx context.Context, in *EnableResourceRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// GetResource 获取资源详情
+	GetResource(ctx context.Context, in *GetResourceRequest, opts ...grpc.CallOption) (*Resource, error)
 	// GetPermissions 获取用户在指定机构下的资源
 	GetPermissions(ctx context.Context, in *GetPermissionsRequest, opts ...grpc.CallOption) (*GetPermissionsResponse, error)
 }
@@ -177,6 +179,15 @@ func (c *systemRBACServiceClient) EnableResource(ctx context.Context, in *Enable
 	return out, nil
 }
 
+func (c *systemRBACServiceClient) GetResource(ctx context.Context, in *GetResourceRequest, opts ...grpc.CallOption) (*Resource, error) {
+	out := new(Resource)
+	err := c.cc.Invoke(ctx, "/apollo.system_rbac.SystemRBACService/GetResource", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *systemRBACServiceClient) GetPermissions(ctx context.Context, in *GetPermissionsRequest, opts ...grpc.CallOption) (*GetPermissionsResponse, error) {
 	out := new(GetPermissionsResponse)
 	err := c.cc.Invoke(ctx, "/apollo.system_rbac.SystemRBACService/GetPermissions", in, out, opts...)
@@ -215,6 +226,8 @@ type SystemRBACServiceServer interface {
 	UpdateResource(context.Context, *CreateResourceRequest) (*emptypb.Empty, error)
 	// EnableResource 启停资源
 	EnableResource(context.Context, *EnableResourceRequest) (*emptypb.Empty, error)
+	// GetResource 获取资源详情
+	GetResource(context.Context, *GetResourceRequest) (*Resource, error)
 	// GetPermissions 获取用户在指定机构下的资源
 	GetPermissions(context.Context, *GetPermissionsRequest) (*GetPermissionsResponse, error)
 	mustEmbedUnimplementedSystemRBACServiceServer()
@@ -262,6 +275,9 @@ func (UnimplementedSystemRBACServiceServer) UpdateResource(context.Context, *Cre
 }
 func (UnimplementedSystemRBACServiceServer) EnableResource(context.Context, *EnableResourceRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method EnableResource not implemented")
+}
+func (UnimplementedSystemRBACServiceServer) GetResource(context.Context, *GetResourceRequest) (*Resource, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetResource not implemented")
 }
 func (UnimplementedSystemRBACServiceServer) GetPermissions(context.Context, *GetPermissionsRequest) (*GetPermissionsResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetPermissions not implemented")
@@ -513,6 +529,24 @@ func _SystemRBACService_EnableResource_Handler(srv interface{}, ctx context.Cont
 	return interceptor(ctx, in, info, handler)
 }
 
+func _SystemRBACService_GetResource_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetResourceRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(SystemRBACServiceServer).GetResource(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.system_rbac.SystemRBACService/GetResource",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(SystemRBACServiceServer).GetResource(ctx, req.(*GetResourceRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _SystemRBACService_GetPermissions_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(GetPermissionsRequest)
 	if err := dec(in); err != nil {
@@ -589,6 +623,10 @@ var SystemRBACService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "EnableResource",
 			Handler:    _SystemRBACService_EnableResource_Handler,
+		},
+		{
+			MethodName: "GetResource",
+			Handler:    _SystemRBACService_GetResource_Handler,
 		},
 		{
 			MethodName: "GetPermissions",

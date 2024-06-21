@@ -418,6 +418,37 @@ public final class SystemRBACServiceGrpc {
     return getEnableResourceMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.system_rbac.SystemRBACClass.GetResourceRequest,
+      apollo.system_rbac.SystemRBACClass.Resource> getGetResourceMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetResource",
+      requestType = apollo.system_rbac.SystemRBACClass.GetResourceRequest.class,
+      responseType = apollo.system_rbac.SystemRBACClass.Resource.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.system_rbac.SystemRBACClass.GetResourceRequest,
+      apollo.system_rbac.SystemRBACClass.Resource> getGetResourceMethod() {
+    io.grpc.MethodDescriptor<apollo.system_rbac.SystemRBACClass.GetResourceRequest, apollo.system_rbac.SystemRBACClass.Resource> getGetResourceMethod;
+    if ((getGetResourceMethod = SystemRBACServiceGrpc.getGetResourceMethod) == null) {
+      synchronized (SystemRBACServiceGrpc.class) {
+        if ((getGetResourceMethod = SystemRBACServiceGrpc.getGetResourceMethod) == null) {
+          SystemRBACServiceGrpc.getGetResourceMethod = getGetResourceMethod =
+              io.grpc.MethodDescriptor.<apollo.system_rbac.SystemRBACClass.GetResourceRequest, apollo.system_rbac.SystemRBACClass.Resource>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetResource"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.system_rbac.SystemRBACClass.GetResourceRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.system_rbac.SystemRBACClass.Resource.getDefaultInstance()))
+              .setSchemaDescriptor(new SystemRBACServiceMethodDescriptorSupplier("GetResource"))
+              .build();
+        }
+      }
+    }
+    return getGetResourceMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<apollo.system_rbac.SystemRBACClass.GetPermissionsRequest,
       apollo.system_rbac.SystemRBACClass.GetPermissionsResponse> getGetPermissionsMethod;
 
@@ -626,6 +657,16 @@ public final class SystemRBACServiceGrpc {
 
     /**
      * <pre>
+     * GetResource 获取资源详情
+     * </pre>
+     */
+    public void getResource(apollo.system_rbac.SystemRBACClass.GetResourceRequest request,
+        io.grpc.stub.StreamObserver<apollo.system_rbac.SystemRBACClass.Resource> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetResourceMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      * GetPermissions 获取用户在指定机构下的资源
      * </pre>
      */
@@ -727,6 +768,13 @@ public final class SystemRBACServiceGrpc {
                 apollo.system_rbac.SystemRBACClass.EnableResourceRequest,
                 com.google.protobuf.Empty>(
                   this, METHODID_ENABLE_RESOURCE)))
+          .addMethod(
+            getGetResourceMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.system_rbac.SystemRBACClass.GetResourceRequest,
+                apollo.system_rbac.SystemRBACClass.Resource>(
+                  this, METHODID_GET_RESOURCE)))
           .addMethod(
             getGetPermissionsMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -894,6 +942,17 @@ public final class SystemRBACServiceGrpc {
 
     /**
      * <pre>
+     * GetResource 获取资源详情
+     * </pre>
+     */
+    public void getResource(apollo.system_rbac.SystemRBACClass.GetResourceRequest request,
+        io.grpc.stub.StreamObserver<apollo.system_rbac.SystemRBACClass.Resource> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetResourceMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
      * GetPermissions 获取用户在指定机构下的资源
      * </pre>
      */
@@ -1043,6 +1102,16 @@ public final class SystemRBACServiceGrpc {
     public com.google.protobuf.Empty enableResource(apollo.system_rbac.SystemRBACClass.EnableResourceRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getEnableResourceMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * GetResource 获取资源详情
+     * </pre>
+     */
+    public apollo.system_rbac.SystemRBACClass.Resource getResource(apollo.system_rbac.SystemRBACClass.GetResourceRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetResourceMethod(), getCallOptions(), request);
     }
 
     /**
@@ -1212,6 +1281,17 @@ public final class SystemRBACServiceGrpc {
 
     /**
      * <pre>
+     * GetResource 获取资源详情
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.system_rbac.SystemRBACClass.Resource> getResource(
+        apollo.system_rbac.SystemRBACClass.GetResourceRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetResourceMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      * GetPermissions 获取用户在指定机构下的资源
      * </pre>
      */
@@ -1235,7 +1315,8 @@ public final class SystemRBACServiceGrpc {
   private static final int METHODID_DELETE_RESOURCES = 10;
   private static final int METHODID_UPDATE_RESOURCE = 11;
   private static final int METHODID_ENABLE_RESOURCE = 12;
-  private static final int METHODID_GET_PERMISSIONS = 13;
+  private static final int METHODID_GET_RESOURCE = 13;
+  private static final int METHODID_GET_PERMISSIONS = 14;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -1305,6 +1386,10 @@ public final class SystemRBACServiceGrpc {
         case METHODID_ENABLE_RESOURCE:
           serviceImpl.enableResource((apollo.system_rbac.SystemRBACClass.EnableResourceRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
+        case METHODID_GET_RESOURCE:
+          serviceImpl.getResource((apollo.system_rbac.SystemRBACClass.GetResourceRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.system_rbac.SystemRBACClass.Resource>) responseObserver);
           break;
         case METHODID_GET_PERMISSIONS:
           serviceImpl.getPermissions((apollo.system_rbac.SystemRBACClass.GetPermissionsRequest) request,
@@ -1384,6 +1469,7 @@ public final class SystemRBACServiceGrpc {
               .addMethod(getDeleteResourcesMethod())
               .addMethod(getUpdateResourceMethod())
               .addMethod(getEnableResourceMethod())
+              .addMethod(getGetResourceMethod())
               .addMethod(getGetPermissionsMethod())
               .build();
         }
