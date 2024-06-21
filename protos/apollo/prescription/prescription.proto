@@ -7,10 +7,11 @@ option java_package = "apollo.prescription";
 option java_outer_classname = "PrescriptionOuterClass";
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
+import "gaea/prescription.proto";
 
 service PrescriptionService {
   // 新建或更新处方
-  rpc CreateUpdatePrescription(PrescriptionBasicAndDrugInfo) returns(CreateUpdateResponse) {
+  rpc CreateUpdatePrescription(gaea.PrescriptionCreateUpdateRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       post: "/v1/prescription"
       body: "*"
