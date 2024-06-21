@@ -17239,6 +17239,73 @@
 				]
 			}
 		},
+		"/v1/store_batch/queryPage": {
+			"post": {
+				"operationId": "MedicamentStoreService_QueryPage",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/gaeaMedicamentStoreBatchPageRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaMedicamentStoreBatchPageResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "入库列表单分页查询接口",
+				"tags": [
+					"MedicamentStoreService"
+				]
+			}
+		},
+		"/v1/store_batch/save": {
+			"post": {
+				"operationId": "MedicamentStoreService_Save",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/gaeaMedicamentStoreBatchAddRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "药品入库接口",
+				"tags": [
+					"MedicamentStoreService"
+				]
+			}
+		},
 		"/v1/survey_list": {
 			"get": {
 				"operationId": "SurveyService_SurveyAll",
@@ -25452,6 +25519,177 @@
 					"format": "int32",
 					"title": "每页条数\n@gotags: binding:\"required\"",
 					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaMedicamentStoreBatchAddRequest": {
+			"properties": {
+				"creator": {
+					"title": "入库人",
+					"type": "string"
+				},
+				"departmentCode": {
+					"title": "入库药房code",
+					"type": "string"
+				},
+				"departmentName": {
+					"title": "入库药房name",
+					"type": "string"
+				},
+				"detailList": {
+					"items": {
+						"$ref": "#/definitions/gaeaMedicamentStoreDetailAddRequest",
+						"type": "object"
+					},
+					"title": "集合列表",
+					"type": "array"
+				},
+				"preparer": {
+					"title": "制单人",
+					"type": "string"
+				},
+				"storeBatchNo": {
+					"title": "入库单号",
+					"type": "string"
+				},
+				"type": {
+					"title": "入库类型",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaMedicamentStoreBatchPageRequest": {
+			"properties": {
+				"departmentCode": {
+					"title": "药房code",
+					"type": "string"
+				},
+				"page": {
+					"format": "int32",
+					"title": "分页参数",
+					"type": "integer"
+				},
+				"page_size": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"storeBatchNo": {
+					"title": "入库单号",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaMedicamentStoreBatchPageResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/gaeaMedicamentStoreBatchVOResponse",
+						"type": "object"
+					},
+					"title": "集合列表",
+					"type": "array"
+				},
+				"total": {
+					"format": "int32",
+					"title": "总数",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaMedicamentStoreBatchVOResponse": {
+			"properties": {
+				"createTime": {
+					"title": "入库时间",
+					"type": "string"
+				},
+				"creator": {
+					"title": "入库人",
+					"type": "string"
+				},
+				"departmentCode": {
+					"title": "药房code",
+					"type": "string"
+				},
+				"departmentName": {
+					"title": "药房name",
+					"type": "string"
+				},
+				"id": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"preparer": {
+					"title": "制单人",
+					"type": "string"
+				},
+				"storeBatchNo": {
+					"title": "入库单号",
+					"type": "string"
+				},
+				"type": {
+					"title": "类型",
+					"type": "string"
+				},
+				"typeName": {
+					"title": "类型名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaMedicamentStoreDetailAddRequest": {
+			"properties": {
+				"batchNo": {
+					"title": "批次号",
+					"type": "string"
+				},
+				"expirationDate": {
+					"title": "有效期至",
+					"type": "string"
+				},
+				"medicamentCode": {
+					"title": "药品code",
+					"type": "string"
+				},
+				"medicamentName": {
+					"title": "药品name",
+					"type": "string"
+				},
+				"originPlace": {
+					"title": "产地",
+					"type": "string"
+				},
+				"producer": {
+					"title": "生产厂家",
+					"type": "string"
+				},
+				"productionDate": {
+					"title": "生产日期",
+					"type": "string"
+				},
+				"totalBuyingPrice": {
+					"title": "进价总额",
+					"type": "string"
+				},
+				"totalQuantity": {
+					"title": "数量",
+					"type": "string"
+				},
+				"unit": {
+					"title": "单位",
+					"type": "string"
+				},
+				"unitBuyingPrice": {
+					"title": "单位进价",
+					"type": "string"
+				},
+				"unitSalePrice": {
+					"title": "单位售价",
+					"type": "string"
 				}
 			},
 			"type": "object"
