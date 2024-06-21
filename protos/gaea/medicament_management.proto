@@ -68,13 +68,13 @@ message MedicamentItem {
   // 药品名称
   string medicamentName = 2;
   // 药品库存
-  int32 stock = 3;
+  string stock = 3;
   // 药品售价
   string unitSalePrice = 4;
   // 库存预警数量
   string earlyStock = 5;
   // 有效期预警天数
-  int32 validPeriodWarn = 6;
+  string validPeriodWarn = 6;
 }
 
 message StockWarnListResponse {
@@ -94,11 +94,11 @@ message MedicamentStockItem {
   // 药品类型
   int32 medicamentType = 4;
   // 药品库存
-  int32 stock = 5;
+  string stock = 5;
   // 药房名称
   string departmentName = 6;
   // 预警库存数量
-  int32 earlyStock = 7;
+  string earlyStock = 7;
 }
 
 message ValidWarnListResponse {
@@ -110,7 +110,7 @@ message ValidWarnListResponse {
 
 message ValidWarnInfo {
   // 药品库存
-  int32 stock = 1;
+  string stock = 1;
   // 药品批次号
   string batchNo = 2;
   // 生产厂家
@@ -122,7 +122,7 @@ message ValidWarnInfo {
   // 有效期（年月日）
   string expirationDate = 6;
   // 有效期预警天数
-  int32 validPeriodWarn = 7;
+  string validPeriodWarn = 7;
   // 药品编码
   string medicamentCode = 8;
   // 药品名称
@@ -130,5 +130,5 @@ message ValidWarnInfo {
   // 药品类型中文名称
   string medicamentTypeStr = 10;
   // 药品类型
-  int32 medicamentType = 11;
+  string medicamentType = 11;
 }
