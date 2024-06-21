@@ -94,6 +94,7 @@ message ServiceProjectListResponse {
 message ServiceProjectChangeStatusRequest {
   int64 id = 1;
   int64 status = 2; //状态， 1启用  -1停用
+  string  updater = 3; //修改人
 }
 
 // 服务项目新增请求
