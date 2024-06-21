@@ -455,6 +455,7 @@
         },
         "cure_minute": {
           "type": "string",
+          "format": "int64",
           "title": "治疗分钟"
         },
         "price": {

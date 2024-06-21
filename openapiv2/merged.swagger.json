@@ -43600,6 +43600,7 @@
 					"type": "string"
 				},
 				"cure_minute": {
+					"format": "int64",
 					"title": "治疗分钟",
 					"type": "string"
 				},

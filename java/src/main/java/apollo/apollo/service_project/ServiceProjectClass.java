@@ -119,20 +119,10 @@ public final class ServiceProjectClass {
      *治疗分钟
      * </pre>
      *
-     * <code>string cure_minute = 7;</code>
+     * <code>int64 cure_minute = 7;</code>
      * @return The cureMinute.
      */
-    java.lang.String getCureMinute();
-    /**
-     * <pre>
-     *治疗分钟
-     * </pre>
-     *
-     * <code>string cure_minute = 7;</code>
-     * @return The bytes for cureMinute.
-     */
-    com.google.protobuf.ByteString
-        getCureMinuteBytes();
+    long getCureMinute();
 
     /**
      * <pre>
@@ -275,7 +265,6 @@ public final class ServiceProjectClass {
       dictCode_ = "";
       dictName_ = "";
       serviceName_ = "";
-      cureMinute_ = "";
       remark_ = "";
       creator_ = "";
       createTime_ = "";
@@ -518,50 +507,18 @@ public final class ServiceProjectClass {
     }
 
     public static final int CURE_MINUTE_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object cureMinute_ = "";
+    private long cureMinute_ = 0L;
     /**
      * <pre>
      *治疗分钟
      * </pre>
      *
-     * <code>string cure_minute = 7;</code>
+     * <code>int64 cure_minute = 7;</code>
      * @return The cureMinute.
      */
     @java.lang.Override
-    public java.lang.String getCureMinute() {
-      java.lang.Object ref = cureMinute_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        cureMinute_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *治疗分钟
-     * </pre>
-     *
-     * <code>string cure_minute = 7;</code>
-     * @return The bytes for cureMinute.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getCureMinuteBytes() {
-      java.lang.Object ref = cureMinute_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        cureMinute_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public long getCureMinute() {
+      return cureMinute_;
     }
 
     public static final int PRICE_FIELD_NUMBER = 8;
@@ -861,8 +818,8 @@ public final class ServiceProjectClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(serviceName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 6, serviceName_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(cureMinute_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, cureMinute_);
+      if (cureMinute_ != 0L) {
+        output.writeInt64(7, cureMinute_);
       }
       if (java.lang.Float.floatToRawIntBits(price_) != 0) {
         output.writeFloat(8, price_);
@@ -914,8 +871,9 @@ public final class ServiceProjectClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(serviceName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, serviceName_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(cureMinute_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, cureMinute_);
+      if (cureMinute_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(7, cureMinute_);
       }
       if (java.lang.Float.floatToRawIntBits(price_) != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -967,8 +925,8 @@ public final class ServiceProjectClass {
           .equals(other.getDictName())) return false;
       if (!getServiceName()
           .equals(other.getServiceName())) return false;
-      if (!getCureMinute()
-          .equals(other.getCureMinute())) return false;
+      if (getCureMinute()
+          != other.getCureMinute()) return false;
       if (java.lang.Float.floatToIntBits(getPrice())
           != java.lang.Float.floatToIntBits(
               other.getPrice())) return false;
@@ -1010,7 +968,8 @@ public final class ServiceProjectClass {
       hash = (37 * hash) + SERVICE_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getServiceName().hashCode();
       hash = (37 * hash) + CURE_MINUTE_FIELD_NUMBER;
-      hash = (53 * hash) + getCureMinute().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getCureMinute());
       hash = (37 * hash) + PRICE_FIELD_NUMBER;
       hash = (53 * hash) + java.lang.Float.floatToIntBits(
           getPrice());
@@ -1168,7 +1127,7 @@ public final class ServiceProjectClass {
         dictCode_ = "";
         dictName_ = "";
         serviceName_ = "";
-        cureMinute_ = "";
+        cureMinute_ = 0L;
         price_ = 0F;
         remark_ = "";
         status_ = 0L;
@@ -1323,10 +1282,8 @@ public final class ServiceProjectClass {
           bitField0_ |= 0x00000020;
           onChanged();
         }
-        if (!other.getCureMinute().isEmpty()) {
-          cureMinute_ = other.cureMinute_;
-          bitField0_ |= 0x00000040;
-          onChanged();
+        if (other.getCureMinute() != 0L) {
+          setCureMinute(other.getCureMinute());
         }
         if (other.getPrice() != 0F) {
           setPrice(other.getPrice());
@@ -1415,11 +1372,11 @@ public final class ServiceProjectClass {
                 bitField0_ |= 0x00000020;
                 break;
               } // case 50
-              case 58: {
-                cureMinute_ = input.readStringRequireUtf8();
+              case 56: {
+                cureMinute_ = input.readInt64();
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 58
+              } // case 56
               case 69: {
                 price_ = input.readFloat();
                 bitField0_ |= 0x00000080;
@@ -1916,60 +1873,30 @@ public final class ServiceProjectClass {
         return this;
       }
 
-      private java.lang.Object cureMinute_ = "";
+      private long cureMinute_ ;
       /**
        * <pre>
        *治疗分钟
        * </pre>
        *
-       * <code>string cure_minute = 7;</code>
+       * <code>int64 cure_minute = 7;</code>
        * @return The cureMinute.
        */
-      public java.lang.String getCureMinute() {
-        java.lang.Object ref = cureMinute_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          cureMinute_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public long getCureMinute() {
+        return cureMinute_;
       }
       /**
        * <pre>
        *治疗分钟
        * </pre>
        *
-       * <code>string cure_minute = 7;</code>
-       * @return The bytes for cureMinute.
-       */
-      public com.google.protobuf.ByteString
-          getCureMinuteBytes() {
-        java.lang.Object ref = cureMinute_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          cureMinute_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *治疗分钟
-       * </pre>
-       *
-       * <code>string cure_minute = 7;</code>
+       * <code>int64 cure_minute = 7;</code>
        * @param value The cureMinute to set.
        * @return This builder for chaining.
        */
-      public Builder setCureMinute(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setCureMinute(long value) {
+
         cureMinute_ = value;
         bitField0_ |= 0x00000040;
         onChanged();
@@ -1980,30 +1907,12 @@ public final class ServiceProjectClass {
        *治疗分钟
        * </pre>
        *
-       * <code>string cure_minute = 7;</code>
+       * <code>int64 cure_minute = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearCureMinute() {
-        cureMinute_ = getDefaultInstance().getCureMinute();
         bitField0_ = (bitField0_ & ~0x00000040);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *治疗分钟
-       * </pre>
-       *
-       * <code>string cure_minute = 7;</code>
-       * @param value The bytes for cureMinute to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCureMinuteBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        cureMinute_ = value;
-        bitField0_ |= 0x00000040;
+        cureMinute_ = 0L;
         onChanged();
         return this;
       }
@@ -10517,7 +10426,7 @@ public final class ServiceProjectClass {
       "ject\022\n\n\002id\030\001 \001(\003\022\026\n\016mechanism_code\030\002 \001(\t" +
       "\022\024\n\014service_type\030\003 \001(\003\022\021\n\tdict_code\030\004 \001(" +
       "\t\022\021\n\tdict_name\030\005 \001(\t\022\024\n\014service_name\030\006 \001" +
-      "(\t\022\023\n\013cure_minute\030\007 \001(\t\022\r\n\005price\030\010 \001(\002\022\016" +
+      "(\t\022\023\n\013cure_minute\030\007 \001(\003\022\r\n\005price\030\010 \001(\002\022\016" +
       "\n\006remark\030\t \001(\t\022\016\n\006status\030\n \001(\003\022\017\n\007creato" +
       "r\030\013 \001(\t\022\023\n\013create_time\030\014 \001(\t\022\017\n\007updater\030" +
       "\r \001(\t\022\023\n\013update_time\030\016 \001(\t\"\266\001\n\031ServicePr" +
