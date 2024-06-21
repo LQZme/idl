@@ -469,6 +469,8 @@ func (m *DoctorSchedulePlanDetail) validate(all bool) error {
 
 	// no validation rules for StopDiagnosisDetail
 
+	// no validation rules for DiagnosisDetail
+
 	// no validation rules for CreateTime
 
 	// no validation rules for Creator
@@ -1937,6 +1939,8 @@ func (m *AppointmentRequest) validate(all bool) error {
 	// no validation rules for DepartmentName
 
 	// no validation rules for DoctorName
+
+	// no validation rules for DepartmentCode
 
 	if len(errors) > 0 {
 		return AppointmentRequestMultiError(errors)

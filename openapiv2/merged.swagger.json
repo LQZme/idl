@@ -5845,6 +5845,13 @@
 						"name": "doctor_name",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "科室编码",
+						"in": "query",
+						"name": "department_code",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
