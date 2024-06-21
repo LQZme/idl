@@ -92,7 +92,7 @@ message MedicamentStockItem {
   // 药品类型中文名称
   string medicamentTypeStr = 3;
   // 药品类型
-  int32 medicamentType = 4;
+  string medicamentType = 4;
   // 药品库存
   string stock = 5;
   // 药房名称

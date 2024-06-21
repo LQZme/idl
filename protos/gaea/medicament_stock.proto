@@ -104,7 +104,7 @@ message InventoryItem {
   // 药品类型中文名称
   string medicamentTypeStr = 13;
   // 药品类型
-  int32 medicamentType = 14;
+  string medicamentType = 14;
 }
 
 message InboundListResponse {
@@ -116,7 +116,7 @@ message InboundListResponse {
 
 message SalesItem {
   // 销售数量
-  int32 totalQuantity = 1;
+  string totalQuantity = 1;
   // 药房名称
   string departmentName = 2;
   // 单位
@@ -136,7 +136,7 @@ message SalesItem {
   // 药品类型中文名称
   string medicamentTypeStr = 10;
   // 药品类型
-  int32 medicamentType = 11;
+  string medicamentType = 11;
 }
 
 message OutboundListResponse {
@@ -168,7 +168,7 @@ message ExpiredItem {
   // 药品类型中文名称
   string medicamentTypeStr = 10;
   // 药品类型
-  int32 medicamentType = 11;
+  string medicamentType = 11;
 }
 
 message InvalidListResponse {
@@ -198,7 +198,7 @@ message InventorySummaryItem {
   // 药品类型中文名称
   string medicamentTypeStr = 9;
   // 药品类型
-  int32 medicamentType = 10;
+  string medicamentType = 10;
 }
 
 message StatisticsListResponse {
@@ -220,7 +220,7 @@ message DetailResponse {
   // 药品类型-中文名称
   string medicamentTypeStr = 5;
   // 剩余库存
-  int32 residueStock = 6;
+  string residueStock = 6;
   // 药品-药房详细信息 list
   repeated MedicamentDetailInfo infos = 7;
 }
@@ -239,8 +239,8 @@ message MedicamentDetailInfo {
   // 单号
   string oddNumbers = 6;
   // 采购金额
-  float unitBuyingPrice = 7;
+  string unitBuyingPrice = 7;
   // 零售金额
-  float unitSalePrice = 8;
+  string unitSalePrice = 8;
 }
 
