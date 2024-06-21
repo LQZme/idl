@@ -20029,6 +20029,15 @@
 					"title": "订单编号（his接入）",
 					"type": "string"
 				},
+				"paymentStatusShow": {
+					"title": "付款状态描述",
+					"type": "string"
+				},
+				"payment_status": {
+					"format": "int32",
+					"title": "付款状态",
+					"type": "integer"
+				},
 				"phone": {
 					"title": "手机号(脱敏)",
 					"type": "string"
