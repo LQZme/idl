@@ -5,6 +5,8 @@ package hestia.mini_program;
 option go_package = "gitlab.yzygs.com/physician/idl/go/hestia/mini_program";
 
 import "data/TMedicalRecordUserInfo.proto";
+import "data/TInfraredMedicalReport.proto";
+import "device/check.proto";
 import "google/api/annotations.proto";
 
 service MiniProgramService {
@@ -37,6 +39,20 @@ service MiniProgramService {
     rpc QueryMyVisitor(data.medical.QueryTMedicalRecordUserInfoRequest) returns (data.medical.ListMedicalRecordUserInfoResponse) {
       option (google.api.http) = {
         get: "/v1/add_visitor"
+      };
+    }
+
+    //获取检查列表
+    rpc QueryCheckList(device.ClinicCheckQueryDtoRequest) returns(device.CheckInfoListVoPageResponse) {
+      option (google.api.http) = {
+        get: "/v1/check_list"
+      };
+    }
+
+    //获取报告内容
+    rpc GetReportInfo(data.medical.GetListRequest) returns (data.medical.GetListResponse) {
+      option (google.api.http) = {
+        get: "/v1/report"
       };
     }
 }
