@@ -26,7 +26,7 @@ type PrescriptionServiceClient interface {
 	// 新建或更新处方
 	CreateUpdate(ctx context.Context, in *PrescriptionCreateUpdateRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 根据医嘱id获取处方详情
-	Get(ctx context.Context, in *PrescriptionGetRequest, opts ...grpc.CallOption) (*PrescriptionGetResponse, error)
+	GetPrescription(ctx context.Context, in *PrescriptionGetRequest, opts ...grpc.CallOption) (*PrescriptionGetResponse, error)
 	// 获取处方明列表
 	DetailList(ctx context.Context, in *PrescriptionDetailListRequest, opts ...grpc.CallOption) (*PrescriptionDetailListResponse, error)
 	// 根据id获取药材列表
@@ -56,9 +56,9 @@ func (c *prescriptionServiceClient) CreateUpdate(ctx context.Context, in *Prescr
 	return out, nil
 }
 
-func (c *prescriptionServiceClient) Get(ctx context.Context, in *PrescriptionGetRequest, opts ...grpc.CallOption) (*PrescriptionGetResponse, error) {
+func (c *prescriptionServiceClient) GetPrescription(ctx context.Context, in *PrescriptionGetRequest, opts ...grpc.CallOption) (*PrescriptionGetResponse, error) {
 	out := new(PrescriptionGetResponse)
-	err := c.cc.Invoke(ctx, "/gaea.PrescriptionService/Get", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/gaea.PrescriptionService/GetPrescription", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -117,7 +117,7 @@ type PrescriptionServiceServer interface {
 	// 新建或更新处方
 	CreateUpdate(context.Context, *PrescriptionCreateUpdateRequest) (*emptypb.Empty, error)
 	// 根据医嘱id获取处方详情
-	Get(context.Context, *PrescriptionGetRequest) (*PrescriptionGetResponse, error)
+	GetPrescription(context.Context, *PrescriptionGetRequest) (*PrescriptionGetResponse, error)
 	// 获取处方明列表
 	DetailList(context.Context, *PrescriptionDetailListRequest) (*PrescriptionDetailListResponse, error)
 	// 根据id获取药材列表
@@ -138,8 +138,8 @@ type UnimplementedPrescriptionServiceServer struct {
 func (UnimplementedPrescriptionServiceServer) CreateUpdate(context.Context, *PrescriptionCreateUpdateRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdate not implemented")
 }
-func (UnimplementedPrescriptionServiceServer) Get(context.Context, *PrescriptionGetRequest) (*PrescriptionGetResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method Get not implemented")
+func (UnimplementedPrescriptionServiceServer) GetPrescription(context.Context, *PrescriptionGetRequest) (*PrescriptionGetResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetPrescription not implemented")
 }
 func (UnimplementedPrescriptionServiceServer) DetailList(context.Context, *PrescriptionDetailListRequest) (*PrescriptionDetailListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method DetailList not implemented")
@@ -187,20 +187,20 @@ func _PrescriptionService_CreateUpdate_Handler(srv interface{}, ctx context.Cont
 	return interceptor(ctx, in, info, handler)
 }
 
-func _PrescriptionService_Get_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _PrescriptionService_GetPrescription_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(PrescriptionGetRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(PrescriptionServiceServer).Get(ctx, in)
+		return srv.(PrescriptionServiceServer).GetPrescription(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/gaea.PrescriptionService/Get",
+		FullMethod: "/gaea.PrescriptionService/GetPrescription",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(PrescriptionServiceServer).Get(ctx, req.(*PrescriptionGetRequest))
+		return srv.(PrescriptionServiceServer).GetPrescription(ctx, req.(*PrescriptionGetRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -307,8 +307,8 @@ var PrescriptionService_ServiceDesc = grpc.ServiceDesc{
 			Handler:    _PrescriptionService_CreateUpdate_Handler,
 		},
 		{
-			MethodName: "Get",
-			Handler:    _PrescriptionService_Get_Handler,
+			MethodName: "GetPrescription",
+			Handler:    _PrescriptionService_GetPrescription_Handler,
 		},
 		{
 			MethodName: "DetailList",

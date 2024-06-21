@@ -21068,31 +21068,32 @@ public final class GaeaPrescription {
       "0\n\005items\030\001 \003(\0132!.gaea.PrescriptionOperat" +
       "ionRecord\"-\n\037PrescriptionGetPrintDataReq" +
       "uest\022\n\n\002id\030\001 \001(\005\";\n PrescriptionGetPrint" +
-      "DataResponse\022\027\n\017prescription_no\030\001 \001(\t2\362\006" +
+      "DataResponse\022\027\n\017prescription_no\030\001 \001(\t2\376\006" +
       "\n\023PrescriptionService\022j\n\014CreateUpdate\022%." +
       "gaea.PrescriptionCreateUpdateRequest\032\026.g" +
       "oogle.protobuf.Empty\"\033\202\323\344\223\002\025\"\020/v1/prescr" +
-      "iption:\001*\022p\n\003Get\022\034.gaea.PrescriptionGetR" +
-      "equest\032\035.gaea.PrescriptionGetResponse\",\202" +
-      "\323\344\223\002&\022$/v1/prescription/{medical_record_" +
-      "id}\022q\n\nDetailList\022#.gaea.PrescriptionDet" +
-      "ailListRequest\032$.gaea.PrescriptionDetail" +
-      "ListResponse\"\030\202\323\344\223\002\022\022\020/v1/prescription\022u" +
-      "\n\010DrugList\022!.gaea.PrescriptionDrugListRe" +
-      "quest\032\".gaea.PrescriptionDrugListRespons" +
-      "e\"\"\202\323\344\223\002\034\022\032/v1/prescription/drug/{id}\022s\n" +
-      "\013UpdateState\022$.gaea.PrescriptionUpdateSt" +
-      "ateRequest\032\026.google.protobuf.Empty\"&\202\323\344\223" +
-      "\002 \032\033/v1/prescription/state/{id}:\001*\022\230\001\n\022G" +
-      "etOperationRecord\022+.gaea.PrescriptionGet" +
-      "OperationRecordRequest\032,.gaea.Prescripti" +
-      "onGetOperationRecordResponse\"\'\202\323\344\223\002!\022\037/v" +
-      "1/prescription/operation/{id}\022\202\001\n\014GetPri" +
-      "ntData\022%.gaea.PrescriptionGetPrintDataRe" +
-      "quest\032&.gaea.PrescriptionGetPrintDataRes" +
-      "ponse\"#\202\323\344\223\002\035\022\033/v1/prescription/print/{i" +
-      "d}B@\n\004gaeaB\020GaeaPrescriptionZ&gitlab.yzy" +
-      "gs.com/physician/idl/go/gaeab\006proto3"
+      "iption:\001*\022|\n\017GetPrescription\022\034.gaea.Pres" +
+      "criptionGetRequest\032\035.gaea.PrescriptionGe" +
+      "tResponse\",\202\323\344\223\002&\022$/v1/prescription/{med" +
+      "ical_record_id}\022q\n\nDetailList\022#.gaea.Pre" +
+      "scriptionDetailListRequest\032$.gaea.Prescr" +
+      "iptionDetailListResponse\"\030\202\323\344\223\002\022\022\020/v1/pr" +
+      "escription\022u\n\010DrugList\022!.gaea.Prescripti" +
+      "onDrugListRequest\032\".gaea.PrescriptionDru" +
+      "gListResponse\"\"\202\323\344\223\002\034\022\032/v1/prescription/" +
+      "drug/{id}\022s\n\013UpdateState\022$.gaea.Prescrip" +
+      "tionUpdateStateRequest\032\026.google.protobuf" +
+      ".Empty\"&\202\323\344\223\002 \032\033/v1/prescription/state/{" +
+      "id}:\001*\022\230\001\n\022GetOperationRecord\022+.gaea.Pre" +
+      "scriptionGetOperationRecordRequest\032,.gae" +
+      "a.PrescriptionGetOperationRecordResponse" +
+      "\"\'\202\323\344\223\002!\022\037/v1/prescription/operation/{id" +
+      "}\022\202\001\n\014GetPrintData\022%.gaea.PrescriptionGe" +
+      "tPrintDataRequest\032&.gaea.PrescriptionGet" +
+      "PrintDataResponse\"#\202\323\344\223\002\035\022\033/v1/prescript" +
+      "ion/print/{id}B@\n\004gaeaB\020GaeaPrescription" +
+      "Z&gitlab.yzygs.com/physician/idl/go/gaea" +
+      "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -284,7 +284,7 @@
     "/v1/prescription/{medical_record_id}": {
       "get": {
         "summary": "根据医嘱id获取处方详情",
-        "operationId": "PrescriptionService_Get",
+        "operationId": "PrescriptionService_GetPrescription",
         "responses": {
           "200": {
             "description": "A successful response.",

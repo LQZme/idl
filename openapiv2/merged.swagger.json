@@ -16284,7 +16284,7 @@
 		},
 		"/v1/prescription/{medical_record_id}": {
 			"get": {
-				"operationId": "PrescriptionService_Get",
+				"operationId": "PrescriptionService_GetPrescription",
 				"parameters": [
 					{
 						"in": "path",
