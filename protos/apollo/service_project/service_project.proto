@@ -62,7 +62,7 @@ message service_project {
   string dict_code = 4; // 类型编码
   string dict_name = 5; // 类型名称
   string service_name = 6; // 服务名称
-  string cure_minute = 7; //治疗分钟
+  int64 cure_minute = 7; //治疗分钟
   float price = 8; //价格
   string remark = 9; // 描述
   int64  status = 10; //状态， 1启用  -1停用
