@@ -28,7 +28,7 @@ type GetDefaultConfigRequest struct {
 	unknownFields protoimpl.UnknownFields
 
 	// 机构code
-
+	 
 	MechanismCode string `protobuf:"bytes,1,opt,name=mechanismCode,proto3" json:"mechanismCode,omitempty" binding:"required"`
 }
 
@@ -134,10 +134,10 @@ type GetConfigRequest struct {
 	unknownFields protoimpl.UnknownFields
 
 	// 机构code
-
+	 
 	MechanismCode string `protobuf:"bytes,1,opt,name=mechanismCode,proto3" json:"mechanismCode,omitempty" binding:"required"`
 	// 药材编码
-
+	 
 	MedicamentCode string `protobuf:"bytes,2,opt,name=medicamentCode,proto3" json:"medicamentCode,omitempty" binding:"required"`
 }
 
@@ -268,7 +268,7 @@ type UpdateDefaultConfigRequest struct {
 	unknownFields protoimpl.UnknownFields
 
 	// 机构code
-
+	 
 	MechanismCode string `protobuf:"bytes,1,opt,name=mechanismCode,proto3" json:"mechanismCode,omitempty" binding:"required"`
 	// 有效期预警天数
 	ValidPeriodWarn int32 `protobuf:"varint,2,opt,name=validPeriodWarn,proto3" json:"validPeriodWarn,omitempty"`
@@ -335,10 +335,10 @@ type UpdateConfigRequest struct {
 	unknownFields protoimpl.UnknownFields
 
 	// 机构code
-
+	 
 	MechanismCode string `protobuf:"bytes,1,opt,name=mechanismCode,proto3" json:"mechanismCode,omitempty" binding:"required"`
 	// 药材编码
-
+	 
 	MedicamentCode string `protobuf:"bytes,2,opt,name=medicamentCode,proto3" json:"medicamentCode,omitempty" binding:"required"`
 	// 售价
 	UnitSalePrice string `protobuf:"bytes,3,opt,name=unitSalePrice,proto3" json:"unitSalePrice,omitempty"`

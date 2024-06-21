@@ -34,15 +34,15 @@ type MedicamentManagementRequest struct {
 	// 药房Code
 	DepartmentCode string `protobuf:"bytes,3,opt,name=departmentCode,proto3" json:"departmentCode,omitempty"`
 	// 页码
-
+	 
 	Page int32 `protobuf:"varint,4,opt,name=page,proto3" json:"page,omitempty" binding:"required"`
 	// 每页条数
-
+	 
 	PageSize int32 `protobuf:"varint,5,opt,name=pageSize,proto3" json:"pageSize,omitempty" binding:"required"`
 	// 药品编码
 	MedicamentCode string `protobuf:"bytes,6,opt,name=medicamentCode,proto3" json:"medicamentCode,omitempty"`
 	// 机构编码
-
+	 
 	MechanismCode string `protobuf:"bytes,7,opt,name=mechanismCode,proto3" json:"mechanismCode,omitempty" binding:"required"`
 }
 
