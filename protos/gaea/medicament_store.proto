@@ -13,7 +13,7 @@ service MedicamentStoreService {
   //入库列表单分页查询接口
   rpc QueryPage(MedicamentStoreBatchPageRequest) returns(MedicamentStoreBatchPageResponse) {
     option (google.api.http) = {
-      post: "v1/store_batch/queryPage"
+      post: "/v1/store_batch/queryPage"
       body: "*"
     };
   };
@@ -22,7 +22,7 @@ service MedicamentStoreService {
   //药品入库接口
   rpc Save(MedicamentStoreBatchAddRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
-      post: "v1/store_batch/save"
+      post: "/v1/store_batch/save"
       body: "*"
     };
   };
