@@ -106,6 +106,7 @@ message ServiceProjectAddRequest {
   int64 cure_minute = 6; //时间
   float price = 7; //价格
   string remark = 8; // 描述
+  string  creator = 9; //创建人
 }
 
 // 服务项目修改请求
@@ -119,6 +120,7 @@ message ServiceProjectUpdateRequest {
   int64 cure_minute = 7; //时间
   float price = 8; //价格
   string remark = 9; // 描述
+  string  updater = 10; //修改人
 }
 
 // 服务项目删除请求
