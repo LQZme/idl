@@ -111,6 +111,10 @@ message PrescriptionInfo {
   string reject_time = 25;
   // 驳回人
   string reject_user = 26;
+  // 创建人
+  string creator = 27;
+  // 更新人
+  string updater = 28;
   // 药材信息列表
   repeated DrugInfo drugs = 40;
 }
@@ -218,15 +222,6 @@ message PrescriptionDeleteRequest {
 
 message PrescriptionDeleteResponse {
   int64 id = 1;
-}
-
-message PrescriptionGetRequest {
-  int32 id = 1;
-}
-
-message PrescriptionGetResponse {
-  // 药材信息列表
-  repeated DrugInfo drugs = 40;
 }
 
 message PrescriptionGetRequest {
