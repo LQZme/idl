@@ -215,14 +215,14 @@
             "format": "int64"
           },
           {
-            "name": "code",
+            "name": "dict_code",
             "description": "类型编码",
             "in": "query",
             "required": false,
             "type": "string"
           },
           {
-            "name": "code_name",
+            "name": "dict_name",
             "description": "类型名称",
             "in": "query",
             "required": false,
@@ -292,11 +292,11 @@
                   "format": "int64",
                   "title": "服务类型 1外治2检查3问诊"
                 },
-                "code": {
+                "dict_code": {
                   "type": "string",
                   "title": "类型编码"
                 },
-                "code_name": {
+                "dict_name": {
                   "type": "string",
                   "title": "类型名称"
                 },
@@ -370,11 +370,11 @@
           "format": "int64",
           "title": "服务类型 1外治2检查3问诊"
         },
-        "code": {
+        "dict_code": {
           "type": "string",
           "title": "类型编码"
         },
-        "code_name": {
+        "dict_name": {
           "type": "string",
           "title": "类型名称"
         },
@@ -441,11 +441,11 @@
           "format": "int64",
           "title": "服务类型 1外治2检查3问诊"
         },
-        "code": {
+        "dict_code": {
           "type": "string",
           "title": "类型编码"
         },
-        "code_name": {
+        "dict_name": {
           "type": "string",
           "title": "类型名称"
         },

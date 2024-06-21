@@ -63,9 +63,9 @@ func (m *ServiceProject) validate(all bool) error {
 
 	// no validation rules for ServiceType
 
-	// no validation rules for Code
+	// no validation rules for DictCode
 
-	// no validation rules for CodeName
+	// no validation rules for DictName
 
 	// no validation rules for ServiceName
 
@@ -193,9 +193,9 @@ func (m *ServiceProjectListRequest) validate(all bool) error {
 
 	// no validation rules for ServiceType
 
-	// no validation rules for Code
+	// no validation rules for DictCode
 
-	// no validation rules for CodeName
+	// no validation rules for DictName
 
 	// no validation rules for ServiceName
 
@@ -554,9 +554,9 @@ func (m *ServiceProjectAddRequest) validate(all bool) error {
 
 	// no validation rules for ServiceType
 
-	// no validation rules for Code
+	// no validation rules for DictCode
 
-	// no validation rules for CodeName
+	// no validation rules for DictName
 
 	// no validation rules for ServiceName
 
@@ -674,9 +674,9 @@ func (m *ServiceProjectUpdateRequest) validate(all bool) error {
 
 	// no validation rules for ServiceType
 
-	// no validation rules for Code
+	// no validation rules for DictCode
 
-	// no validation rules for CodeName
+	// no validation rules for DictName
 
 	// no validation rules for ServiceName
 
