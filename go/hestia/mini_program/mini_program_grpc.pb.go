@@ -13,6 +13,7 @@ import (
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
+	emptypb "google.golang.org/protobuf/types/known/emptypb"
 )
 
 // This is a compile-time assertion to ensure that this generated file
@@ -34,6 +35,8 @@ type MiniProgramServiceClient interface {
 	GetReportInfo(ctx context.Context, in *data.GetListRequest, opts ...grpc.CallOption) (*data.GetListResponse, error)
 	// 获取票号余额
 	GetTicket(ctx context.Context, in *GetTicketParams, opts ...grpc.CallOption) (*GetTicketResponse, error)
+	// 获取可预约的机构
+	GetMechanism(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*MechanismResponse, error)
 }
 
 type miniProgramServiceClient struct {
@@ -89,6 +92,15 @@ func (c *miniProgramServiceClient) GetTicket(ctx context.Context, in *GetTicketP
 	return out, nil
 }
 
+func (c *miniProgramServiceClient) GetMechanism(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*MechanismResponse, error) {
+	out := new(MechanismResponse)
+	err := c.cc.Invoke(ctx, "/hestia.mini_program.MiniProgramService/GetMechanism", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // MiniProgramServiceServer is the server API for MiniProgramService service.
 // All implementations must embed UnimplementedMiniProgramServiceServer
 // for forward compatibility
@@ -103,6 +115,8 @@ type MiniProgramServiceServer interface {
 	GetReportInfo(context.Context, *data.GetListRequest) (*data.GetListResponse, error)
 	// 获取票号余额
 	GetTicket(context.Context, *GetTicketParams) (*GetTicketResponse, error)
+	// 获取可预约的机构
+	GetMechanism(context.Context, *emptypb.Empty) (*MechanismResponse, error)
 	mustEmbedUnimplementedMiniProgramServiceServer()
 }
 
@@ -124,6 +138,9 @@ func (UnimplementedMiniProgramServiceServer) GetReportInfo(context.Context, *dat
 }
 func (UnimplementedMiniProgramServiceServer) GetTicket(context.Context, *GetTicketParams) (*GetTicketResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetTicket not implemented")
+}
+func (UnimplementedMiniProgramServiceServer) GetMechanism(context.Context, *emptypb.Empty) (*MechanismResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetMechanism not implemented")
 }
 func (UnimplementedMiniProgramServiceServer) mustEmbedUnimplementedMiniProgramServiceServer() {}
 
@@ -228,6 +245,24 @@ func _MiniProgramService_GetTicket_Handler(srv interface{}, ctx context.Context,
 	return interceptor(ctx, in, info, handler)
 }
 
+func _MiniProgramService_GetMechanism_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(emptypb.Empty)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MiniProgramServiceServer).GetMechanism(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/hestia.mini_program.MiniProgramService/GetMechanism",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MiniProgramServiceServer).GetMechanism(ctx, req.(*emptypb.Empty))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // MiniProgramService_ServiceDesc is the grpc.ServiceDesc for MiniProgramService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -254,6 +289,10 @@ var MiniProgramService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetTicket",
 			Handler:    _MiniProgramService_GetTicket_Handler,
+		},
+		{
+			MethodName: "GetMechanism",
+			Handler:    _MiniProgramService_GetMechanism_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

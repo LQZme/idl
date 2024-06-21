@@ -170,6 +170,37 @@ public final class MiniProgramServiceGrpc {
     return getGetTicketMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<com.google.protobuf.Empty,
+      hestia.mini_program.MiniProgram.MechanismResponse> getGetMechanismMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetMechanism",
+      requestType = com.google.protobuf.Empty.class,
+      responseType = hestia.mini_program.MiniProgram.MechanismResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<com.google.protobuf.Empty,
+      hestia.mini_program.MiniProgram.MechanismResponse> getGetMechanismMethod() {
+    io.grpc.MethodDescriptor<com.google.protobuf.Empty, hestia.mini_program.MiniProgram.MechanismResponse> getGetMechanismMethod;
+    if ((getGetMechanismMethod = MiniProgramServiceGrpc.getGetMechanismMethod) == null) {
+      synchronized (MiniProgramServiceGrpc.class) {
+        if ((getGetMechanismMethod = MiniProgramServiceGrpc.getGetMechanismMethod) == null) {
+          MiniProgramServiceGrpc.getGetMechanismMethod = getGetMechanismMethod =
+              io.grpc.MethodDescriptor.<com.google.protobuf.Empty, hestia.mini_program.MiniProgram.MechanismResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetMechanism"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  hestia.mini_program.MiniProgram.MechanismResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new MiniProgramServiceMethodDescriptorSupplier("GetMechanism"))
+              .build();
+        }
+      }
+    }
+    return getGetMechanismMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -268,6 +299,16 @@ public final class MiniProgramServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetTicketMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     *获取可预约的机构
+     * </pre>
+     */
+    public void getMechanism(com.google.protobuf.Empty request,
+        io.grpc.stub.StreamObserver<hestia.mini_program.MiniProgram.MechanismResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetMechanismMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -305,6 +346,13 @@ public final class MiniProgramServiceGrpc {
                 hestia.mini_program.MiniProgram.GetTicketParams,
                 hestia.mini_program.MiniProgram.GetTicketResponse>(
                   this, METHODID_GET_TICKET)))
+          .addMethod(
+            getGetMechanismMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                com.google.protobuf.Empty,
+                hestia.mini_program.MiniProgram.MechanismResponse>(
+                  this, METHODID_GET_MECHANISM)))
           .build();
     }
   }
@@ -377,6 +425,17 @@ public final class MiniProgramServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetTicketMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     *获取可预约的机构
+     * </pre>
+     */
+    public void getMechanism(com.google.protobuf.Empty request,
+        io.grpc.stub.StreamObserver<hestia.mini_program.MiniProgram.MechanismResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetMechanismMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -441,6 +500,16 @@ public final class MiniProgramServiceGrpc {
     public hestia.mini_program.MiniProgram.GetTicketResponse getTicket(hestia.mini_program.MiniProgram.GetTicketParams request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetTicketMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *获取可预约的机构
+     * </pre>
+     */
+    public hestia.mini_program.MiniProgram.MechanismResponse getMechanism(com.google.protobuf.Empty request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetMechanismMethod(), getCallOptions(), request);
     }
   }
 
@@ -512,6 +581,17 @@ public final class MiniProgramServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetTicketMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     *获取可预约的机构
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<hestia.mini_program.MiniProgram.MechanismResponse> getMechanism(
+        com.google.protobuf.Empty request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetMechanismMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_LOGIN = 0;
@@ -519,6 +599,7 @@ public final class MiniProgramServiceGrpc {
   private static final int METHODID_QUERY_CHECK_LIST = 2;
   private static final int METHODID_GET_REPORT_INFO = 3;
   private static final int METHODID_GET_TICKET = 4;
+  private static final int METHODID_GET_MECHANISM = 5;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -556,6 +637,10 @@ public final class MiniProgramServiceGrpc {
         case METHODID_GET_TICKET:
           serviceImpl.getTicket((hestia.mini_program.MiniProgram.GetTicketParams) request,
               (io.grpc.stub.StreamObserver<hestia.mini_program.MiniProgram.GetTicketResponse>) responseObserver);
+          break;
+        case METHODID_GET_MECHANISM:
+          serviceImpl.getMechanism((com.google.protobuf.Empty) request,
+              (io.grpc.stub.StreamObserver<hestia.mini_program.MiniProgram.MechanismResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -623,6 +708,7 @@ public final class MiniProgramServiceGrpc {
               .addMethod(getQueryCheckListMethod())
               .addMethod(getGetReportInfoMethod())
               .addMethod(getGetTicketMethod())
+              .addMethod(getGetMechanismMethod())
               .build();
         }
       }

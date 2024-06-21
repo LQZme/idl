@@ -168,6 +168,29 @@
         ]
       }
     },
+    "/v1/mechanism": {
+      "get": {
+        "summary": "获取可预约的机构",
+        "operationId": "MiniProgramService_GetMechanism",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/mini_programMechanismResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "tags": [
+          "MiniProgramService"
+        ]
+      }
+    },
     "/v1/report": {
       "get": {
         "summary": "获取报告内容",
@@ -1772,6 +1795,29 @@
         }
       }
     },
+    "mini_programMechanismInfo": {
+      "type": "object",
+      "properties": {
+        "mechanism_name": {
+          "type": "string"
+        },
+        "mechanism_code": {
+          "type": "string"
+        }
+      }
+    },
+    "mini_programMechanismResponse": {
+      "type": "object",
+      "properties": {
+        "mechanism_info": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/mini_programMechanismInfo"
+          }
+        }
+      }
+    },
     "mini_programTickerTimeInfo": {
       "type": "object",
       "properties": {
@@ -1830,6 +1876,10 @@
         "registration_type_name": {
           "type": "string",
           "title": "挂号类型"
+        },
+        "room_name": {
+          "type": "string",
+          "title": "诊室"
         }
       }
     },

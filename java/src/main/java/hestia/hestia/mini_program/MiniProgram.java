@@ -4628,6 +4628,26 @@ public final class MiniProgram {
      */
     com.google.protobuf.ByteString
         getRegistrationTypeNameBytes();
+
+    /**
+     * <pre>
+     *诊室
+     * </pre>
+     *
+     * <code>string room_name = 10;</code>
+     * @return The roomName.
+     */
+    java.lang.String getRoomName();
+    /**
+     * <pre>
+     *诊室
+     * </pre>
+     *
+     * <code>string room_name = 10;</code>
+     * @return The bytes for roomName.
+     */
+    com.google.protobuf.ByteString
+        getRoomNameBytes();
   }
   /**
    * Protobuf type {@code hestia.mini_program.TicketInfo}
@@ -4651,6 +4671,7 @@ public final class MiniProgram {
       period_ = "";
       totalTicket_ = "";
       registrationTypeName_ = "";
+      roomName_ = "";
     }
 
     @java.lang.Override
@@ -5090,6 +5111,53 @@ public final class MiniProgram {
       }
     }
 
+    public static final int ROOM_NAME_FIELD_NUMBER = 10;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object roomName_ = "";
+    /**
+     * <pre>
+     *诊室
+     * </pre>
+     *
+     * <code>string room_name = 10;</code>
+     * @return The roomName.
+     */
+    @java.lang.Override
+    public java.lang.String getRoomName() {
+      java.lang.Object ref = roomName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        roomName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *诊室
+     * </pre>
+     *
+     * <code>string room_name = 10;</code>
+     * @return The bytes for roomName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRoomNameBytes() {
+      java.lang.Object ref = roomName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        roomName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -5131,6 +5199,9 @@ public final class MiniProgram {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(registrationTypeName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 9, registrationTypeName_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(roomName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, roomName_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -5168,6 +5239,9 @@ public final class MiniProgram {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(registrationTypeName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, registrationTypeName_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(roomName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, roomName_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -5201,6 +5275,8 @@ public final class MiniProgram {
           .equals(other.getTotalTicket())) return false;
       if (!getRegistrationTypeName()
           .equals(other.getRegistrationTypeName())) return false;
+      if (!getRoomName()
+          .equals(other.getRoomName())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -5232,6 +5308,8 @@ public final class MiniProgram {
       hash = (53 * hash) + getTotalTicket().hashCode();
       hash = (37 * hash) + REGISTRATION_TYPE_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getRegistrationTypeName().hashCode();
+      hash = (37 * hash) + ROOM_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getRoomName().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -5378,6 +5456,7 @@ public final class MiniProgram {
         period_ = "";
         totalTicket_ = "";
         registrationTypeName_ = "";
+        roomName_ = "";
         return this;
       }
 
@@ -5447,6 +5526,9 @@ public final class MiniProgram {
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
           result.registrationTypeName_ = registrationTypeName_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.roomName_ = roomName_;
         }
       }
 
@@ -5560,6 +5642,11 @@ public final class MiniProgram {
           bitField0_ |= 0x00000100;
           onChanged();
         }
+        if (!other.getRoomName().isEmpty()) {
+          roomName_ = other.roomName_;
+          bitField0_ |= 0x00000200;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -5639,6 +5726,11 @@ public final class MiniProgram {
                 bitField0_ |= 0x00000100;
                 break;
               } // case 74
+              case 82: {
+                roomName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -6628,6 +6720,98 @@ public final class MiniProgram {
         checkByteStringIsUtf8(value);
         registrationTypeName_ = value;
         bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object roomName_ = "";
+      /**
+       * <pre>
+       *诊室
+       * </pre>
+       *
+       * <code>string room_name = 10;</code>
+       * @return The roomName.
+       */
+      public java.lang.String getRoomName() {
+        java.lang.Object ref = roomName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          roomName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *诊室
+       * </pre>
+       *
+       * <code>string room_name = 10;</code>
+       * @return The bytes for roomName.
+       */
+      public com.google.protobuf.ByteString
+          getRoomNameBytes() {
+        java.lang.Object ref = roomName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          roomName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *诊室
+       * </pre>
+       *
+       * <code>string room_name = 10;</code>
+       * @param value The roomName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRoomName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        roomName_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *诊室
+       * </pre>
+       *
+       * <code>string room_name = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRoomName() {
+        roomName_ = getDefaultInstance().getRoomName();
+        bitField0_ = (bitField0_ & ~0x00000200);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *诊室
+       * </pre>
+       *
+       * <code>string room_name = 10;</code>
+       * @param value The bytes for roomName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRoomNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        roomName_ = value;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -7651,6 +7835,1488 @@ public final class MiniProgram {
 
   }
 
+  public interface MechanismResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:hestia.mini_program.MechanismResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>repeated .hestia.mini_program.MechanismInfo mechanism_info = 1;</code>
+     */
+    java.util.List<hestia.mini_program.MiniProgram.MechanismInfo> 
+        getMechanismInfoList();
+    /**
+     * <code>repeated .hestia.mini_program.MechanismInfo mechanism_info = 1;</code>
+     */
+    hestia.mini_program.MiniProgram.MechanismInfo getMechanismInfo(int index);
+    /**
+     * <code>repeated .hestia.mini_program.MechanismInfo mechanism_info = 1;</code>
+     */
+    int getMechanismInfoCount();
+    /**
+     * <code>repeated .hestia.mini_program.MechanismInfo mechanism_info = 1;</code>
+     */
+    java.util.List<? extends hestia.mini_program.MiniProgram.MechanismInfoOrBuilder> 
+        getMechanismInfoOrBuilderList();
+    /**
+     * <code>repeated .hestia.mini_program.MechanismInfo mechanism_info = 1;</code>
+     */
+    hestia.mini_program.MiniProgram.MechanismInfoOrBuilder getMechanismInfoOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code hestia.mini_program.MechanismResponse}
+   */
+  public static final class MechanismResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:hestia.mini_program.MechanismResponse)
+      MechanismResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use MechanismResponse.newBuilder() to construct.
+    private MechanismResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private MechanismResponse() {
+      mechanismInfo_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new MechanismResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return hestia.mini_program.MiniProgram.internal_static_hestia_mini_program_MechanismResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return hestia.mini_program.MiniProgram.internal_static_hestia_mini_program_MechanismResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              hestia.mini_program.MiniProgram.MechanismResponse.class, hestia.mini_program.MiniProgram.MechanismResponse.Builder.class);
+    }
+
+    public static final int MECHANISM_INFO_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private java.util.List<hestia.mini_program.MiniProgram.MechanismInfo> mechanismInfo_;
+    /**
+     * <code>repeated .hestia.mini_program.MechanismInfo mechanism_info = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<hestia.mini_program.MiniProgram.MechanismInfo> getMechanismInfoList() {
+      return mechanismInfo_;
+    }
+    /**
+     * <code>repeated .hestia.mini_program.MechanismInfo mechanism_info = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends hestia.mini_program.MiniProgram.MechanismInfoOrBuilder> 
+        getMechanismInfoOrBuilderList() {
+      return mechanismInfo_;
+    }
+    /**
+     * <code>repeated .hestia.mini_program.MechanismInfo mechanism_info = 1;</code>
+     */
+    @java.lang.Override
+    public int getMechanismInfoCount() {
+      return mechanismInfo_.size();
+    }
+    /**
+     * <code>repeated .hestia.mini_program.MechanismInfo mechanism_info = 1;</code>
+     */
+    @java.lang.Override
+    public hestia.mini_program.MiniProgram.MechanismInfo getMechanismInfo(int index) {
+      return mechanismInfo_.get(index);
+    }
+    /**
+     * <code>repeated .hestia.mini_program.MechanismInfo mechanism_info = 1;</code>
+     */
+    @java.lang.Override
+    public hestia.mini_program.MiniProgram.MechanismInfoOrBuilder getMechanismInfoOrBuilder(
+        int index) {
+      return mechanismInfo_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      for (int i = 0; i < mechanismInfo_.size(); i++) {
+        output.writeMessage(1, mechanismInfo_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      for (int i = 0; i < mechanismInfo_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, mechanismInfo_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof hestia.mini_program.MiniProgram.MechanismResponse)) {
+        return super.equals(obj);
+      }
+      hestia.mini_program.MiniProgram.MechanismResponse other = (hestia.mini_program.MiniProgram.MechanismResponse) obj;
+
+      if (!getMechanismInfoList()
+          .equals(other.getMechanismInfoList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (getMechanismInfoCount() > 0) {
+        hash = (37 * hash) + MECHANISM_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getMechanismInfoList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static hestia.mini_program.MiniProgram.MechanismResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static hestia.mini_program.MiniProgram.MechanismResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static hestia.mini_program.MiniProgram.MechanismResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static hestia.mini_program.MiniProgram.MechanismResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static hestia.mini_program.MiniProgram.MechanismResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static hestia.mini_program.MiniProgram.MechanismResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static hestia.mini_program.MiniProgram.MechanismResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static hestia.mini_program.MiniProgram.MechanismResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static hestia.mini_program.MiniProgram.MechanismResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static hestia.mini_program.MiniProgram.MechanismResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static hestia.mini_program.MiniProgram.MechanismResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static hestia.mini_program.MiniProgram.MechanismResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(hestia.mini_program.MiniProgram.MechanismResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code hestia.mini_program.MechanismResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:hestia.mini_program.MechanismResponse)
+        hestia.mini_program.MiniProgram.MechanismResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return hestia.mini_program.MiniProgram.internal_static_hestia_mini_program_MechanismResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return hestia.mini_program.MiniProgram.internal_static_hestia_mini_program_MechanismResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                hestia.mini_program.MiniProgram.MechanismResponse.class, hestia.mini_program.MiniProgram.MechanismResponse.Builder.class);
+      }
+
+      // Construct using hestia.mini_program.MiniProgram.MechanismResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        if (mechanismInfoBuilder_ == null) {
+          mechanismInfo_ = java.util.Collections.emptyList();
+        } else {
+          mechanismInfo_ = null;
+          mechanismInfoBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000001);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return hestia.mini_program.MiniProgram.internal_static_hestia_mini_program_MechanismResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public hestia.mini_program.MiniProgram.MechanismResponse getDefaultInstanceForType() {
+        return hestia.mini_program.MiniProgram.MechanismResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public hestia.mini_program.MiniProgram.MechanismResponse build() {
+        hestia.mini_program.MiniProgram.MechanismResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public hestia.mini_program.MiniProgram.MechanismResponse buildPartial() {
+        hestia.mini_program.MiniProgram.MechanismResponse result = new hestia.mini_program.MiniProgram.MechanismResponse(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(hestia.mini_program.MiniProgram.MechanismResponse result) {
+        if (mechanismInfoBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0)) {
+            mechanismInfo_ = java.util.Collections.unmodifiableList(mechanismInfo_);
+            bitField0_ = (bitField0_ & ~0x00000001);
+          }
+          result.mechanismInfo_ = mechanismInfo_;
+        } else {
+          result.mechanismInfo_ = mechanismInfoBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(hestia.mini_program.MiniProgram.MechanismResponse result) {
+        int from_bitField0_ = bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof hestia.mini_program.MiniProgram.MechanismResponse) {
+          return mergeFrom((hestia.mini_program.MiniProgram.MechanismResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(hestia.mini_program.MiniProgram.MechanismResponse other) {
+        if (other == hestia.mini_program.MiniProgram.MechanismResponse.getDefaultInstance()) return this;
+        if (mechanismInfoBuilder_ == null) {
+          if (!other.mechanismInfo_.isEmpty()) {
+            if (mechanismInfo_.isEmpty()) {
+              mechanismInfo_ = other.mechanismInfo_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+            } else {
+              ensureMechanismInfoIsMutable();
+              mechanismInfo_.addAll(other.mechanismInfo_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.mechanismInfo_.isEmpty()) {
+            if (mechanismInfoBuilder_.isEmpty()) {
+              mechanismInfoBuilder_.dispose();
+              mechanismInfoBuilder_ = null;
+              mechanismInfo_ = other.mechanismInfo_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              mechanismInfoBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getMechanismInfoFieldBuilder() : null;
+            } else {
+              mechanismInfoBuilder_.addAllMessages(other.mechanismInfo_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                hestia.mini_program.MiniProgram.MechanismInfo m =
+                    input.readMessage(
+                        hestia.mini_program.MiniProgram.MechanismInfo.parser(),
+                        extensionRegistry);
+                if (mechanismInfoBuilder_ == null) {
+                  ensureMechanismInfoIsMutable();
+                  mechanismInfo_.add(m);
+                } else {
+                  mechanismInfoBuilder_.addMessage(m);
+                }
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.util.List<hestia.mini_program.MiniProgram.MechanismInfo> mechanismInfo_ =
+        java.util.Collections.emptyList();
+      private void ensureMechanismInfoIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          mechanismInfo_ = new java.util.ArrayList<hestia.mini_program.MiniProgram.MechanismInfo>(mechanismInfo_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          hestia.mini_program.MiniProgram.MechanismInfo, hestia.mini_program.MiniProgram.MechanismInfo.Builder, hestia.mini_program.MiniProgram.MechanismInfoOrBuilder> mechanismInfoBuilder_;
+
+      /**
+       * <code>repeated .hestia.mini_program.MechanismInfo mechanism_info = 1;</code>
+       */
+      public java.util.List<hestia.mini_program.MiniProgram.MechanismInfo> getMechanismInfoList() {
+        if (mechanismInfoBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(mechanismInfo_);
+        } else {
+          return mechanismInfoBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .hestia.mini_program.MechanismInfo mechanism_info = 1;</code>
+       */
+      public int getMechanismInfoCount() {
+        if (mechanismInfoBuilder_ == null) {
+          return mechanismInfo_.size();
+        } else {
+          return mechanismInfoBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .hestia.mini_program.MechanismInfo mechanism_info = 1;</code>
+       */
+      public hestia.mini_program.MiniProgram.MechanismInfo getMechanismInfo(int index) {
+        if (mechanismInfoBuilder_ == null) {
+          return mechanismInfo_.get(index);
+        } else {
+          return mechanismInfoBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .hestia.mini_program.MechanismInfo mechanism_info = 1;</code>
+       */
+      public Builder setMechanismInfo(
+          int index, hestia.mini_program.MiniProgram.MechanismInfo value) {
+        if (mechanismInfoBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureMechanismInfoIsMutable();
+          mechanismInfo_.set(index, value);
+          onChanged();
+        } else {
+          mechanismInfoBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .hestia.mini_program.MechanismInfo mechanism_info = 1;</code>
+       */
+      public Builder setMechanismInfo(
+          int index, hestia.mini_program.MiniProgram.MechanismInfo.Builder builderForValue) {
+        if (mechanismInfoBuilder_ == null) {
+          ensureMechanismInfoIsMutable();
+          mechanismInfo_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          mechanismInfoBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .hestia.mini_program.MechanismInfo mechanism_info = 1;</code>
+       */
+      public Builder addMechanismInfo(hestia.mini_program.MiniProgram.MechanismInfo value) {
+        if (mechanismInfoBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureMechanismInfoIsMutable();
+          mechanismInfo_.add(value);
+          onChanged();
+        } else {
+          mechanismInfoBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .hestia.mini_program.MechanismInfo mechanism_info = 1;</code>
+       */
+      public Builder addMechanismInfo(
+          int index, hestia.mini_program.MiniProgram.MechanismInfo value) {
+        if (mechanismInfoBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureMechanismInfoIsMutable();
+          mechanismInfo_.add(index, value);
+          onChanged();
+        } else {
+          mechanismInfoBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .hestia.mini_program.MechanismInfo mechanism_info = 1;</code>
+       */
+      public Builder addMechanismInfo(
+          hestia.mini_program.MiniProgram.MechanismInfo.Builder builderForValue) {
+        if (mechanismInfoBuilder_ == null) {
+          ensureMechanismInfoIsMutable();
+          mechanismInfo_.add(builderForValue.build());
+          onChanged();
+        } else {
+          mechanismInfoBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .hestia.mini_program.MechanismInfo mechanism_info = 1;</code>
+       */
+      public Builder addMechanismInfo(
+          int index, hestia.mini_program.MiniProgram.MechanismInfo.Builder builderForValue) {
+        if (mechanismInfoBuilder_ == null) {
+          ensureMechanismInfoIsMutable();
+          mechanismInfo_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          mechanismInfoBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .hestia.mini_program.MechanismInfo mechanism_info = 1;</code>
+       */
+      public Builder addAllMechanismInfo(
+          java.lang.Iterable<? extends hestia.mini_program.MiniProgram.MechanismInfo> values) {
+        if (mechanismInfoBuilder_ == null) {
+          ensureMechanismInfoIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, mechanismInfo_);
+          onChanged();
+        } else {
+          mechanismInfoBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .hestia.mini_program.MechanismInfo mechanism_info = 1;</code>
+       */
+      public Builder clearMechanismInfo() {
+        if (mechanismInfoBuilder_ == null) {
+          mechanismInfo_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          mechanismInfoBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .hestia.mini_program.MechanismInfo mechanism_info = 1;</code>
+       */
+      public Builder removeMechanismInfo(int index) {
+        if (mechanismInfoBuilder_ == null) {
+          ensureMechanismInfoIsMutable();
+          mechanismInfo_.remove(index);
+          onChanged();
+        } else {
+          mechanismInfoBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .hestia.mini_program.MechanismInfo mechanism_info = 1;</code>
+       */
+      public hestia.mini_program.MiniProgram.MechanismInfo.Builder getMechanismInfoBuilder(
+          int index) {
+        return getMechanismInfoFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .hestia.mini_program.MechanismInfo mechanism_info = 1;</code>
+       */
+      public hestia.mini_program.MiniProgram.MechanismInfoOrBuilder getMechanismInfoOrBuilder(
+          int index) {
+        if (mechanismInfoBuilder_ == null) {
+          return mechanismInfo_.get(index);  } else {
+          return mechanismInfoBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .hestia.mini_program.MechanismInfo mechanism_info = 1;</code>
+       */
+      public java.util.List<? extends hestia.mini_program.MiniProgram.MechanismInfoOrBuilder> 
+           getMechanismInfoOrBuilderList() {
+        if (mechanismInfoBuilder_ != null) {
+          return mechanismInfoBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(mechanismInfo_);
+        }
+      }
+      /**
+       * <code>repeated .hestia.mini_program.MechanismInfo mechanism_info = 1;</code>
+       */
+      public hestia.mini_program.MiniProgram.MechanismInfo.Builder addMechanismInfoBuilder() {
+        return getMechanismInfoFieldBuilder().addBuilder(
+            hestia.mini_program.MiniProgram.MechanismInfo.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .hestia.mini_program.MechanismInfo mechanism_info = 1;</code>
+       */
+      public hestia.mini_program.MiniProgram.MechanismInfo.Builder addMechanismInfoBuilder(
+          int index) {
+        return getMechanismInfoFieldBuilder().addBuilder(
+            index, hestia.mini_program.MiniProgram.MechanismInfo.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .hestia.mini_program.MechanismInfo mechanism_info = 1;</code>
+       */
+      public java.util.List<hestia.mini_program.MiniProgram.MechanismInfo.Builder> 
+           getMechanismInfoBuilderList() {
+        return getMechanismInfoFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          hestia.mini_program.MiniProgram.MechanismInfo, hestia.mini_program.MiniProgram.MechanismInfo.Builder, hestia.mini_program.MiniProgram.MechanismInfoOrBuilder> 
+          getMechanismInfoFieldBuilder() {
+        if (mechanismInfoBuilder_ == null) {
+          mechanismInfoBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              hestia.mini_program.MiniProgram.MechanismInfo, hestia.mini_program.MiniProgram.MechanismInfo.Builder, hestia.mini_program.MiniProgram.MechanismInfoOrBuilder>(
+                  mechanismInfo_,
+                  ((bitField0_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          mechanismInfo_ = null;
+        }
+        return mechanismInfoBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:hestia.mini_program.MechanismResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:hestia.mini_program.MechanismResponse)
+    private static final hestia.mini_program.MiniProgram.MechanismResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new hestia.mini_program.MiniProgram.MechanismResponse();
+    }
+
+    public static hestia.mini_program.MiniProgram.MechanismResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<MechanismResponse>
+        PARSER = new com.google.protobuf.AbstractParser<MechanismResponse>() {
+      @java.lang.Override
+      public MechanismResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<MechanismResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<MechanismResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public hestia.mini_program.MiniProgram.MechanismResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface MechanismInfoOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:hestia.mini_program.MechanismInfo)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string mechanism_name = 1;</code>
+     * @return The mechanismName.
+     */
+    java.lang.String getMechanismName();
+    /**
+     * <code>string mechanism_name = 1;</code>
+     * @return The bytes for mechanismName.
+     */
+    com.google.protobuf.ByteString
+        getMechanismNameBytes();
+
+    /**
+     * <code>string mechanism_code = 2;</code>
+     * @return The mechanismCode.
+     */
+    java.lang.String getMechanismCode();
+    /**
+     * <code>string mechanism_code = 2;</code>
+     * @return The bytes for mechanismCode.
+     */
+    com.google.protobuf.ByteString
+        getMechanismCodeBytes();
+  }
+  /**
+   * Protobuf type {@code hestia.mini_program.MechanismInfo}
+   */
+  public static final class MechanismInfo extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:hestia.mini_program.MechanismInfo)
+      MechanismInfoOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use MechanismInfo.newBuilder() to construct.
+    private MechanismInfo(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private MechanismInfo() {
+      mechanismName_ = "";
+      mechanismCode_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new MechanismInfo();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return hestia.mini_program.MiniProgram.internal_static_hestia_mini_program_MechanismInfo_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return hestia.mini_program.MiniProgram.internal_static_hestia_mini_program_MechanismInfo_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              hestia.mini_program.MiniProgram.MechanismInfo.class, hestia.mini_program.MiniProgram.MechanismInfo.Builder.class);
+    }
+
+    public static final int MECHANISM_NAME_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismName_ = "";
+    /**
+     * <code>string mechanism_name = 1;</code>
+     * @return The mechanismName.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismName() {
+      java.lang.Object ref = mechanismName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string mechanism_name = 1;</code>
+     * @return The bytes for mechanismName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismNameBytes() {
+      java.lang.Object ref = mechanismName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MECHANISM_CODE_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismCode_ = "";
+    /**
+     * <code>string mechanism_code = 2;</code>
+     * @return The mechanismCode.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismCode() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string mechanism_code = 2;</code>
+     * @return The bytes for mechanismCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismCodeBytes() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, mechanismName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, mechanismCode_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, mechanismName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, mechanismCode_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof hestia.mini_program.MiniProgram.MechanismInfo)) {
+        return super.equals(obj);
+      }
+      hestia.mini_program.MiniProgram.MechanismInfo other = (hestia.mini_program.MiniProgram.MechanismInfo) obj;
+
+      if (!getMechanismName()
+          .equals(other.getMechanismName())) return false;
+      if (!getMechanismCode()
+          .equals(other.getMechanismCode())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + MECHANISM_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismName().hashCode();
+      hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismCode().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static hestia.mini_program.MiniProgram.MechanismInfo parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static hestia.mini_program.MiniProgram.MechanismInfo parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static hestia.mini_program.MiniProgram.MechanismInfo parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static hestia.mini_program.MiniProgram.MechanismInfo parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static hestia.mini_program.MiniProgram.MechanismInfo parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static hestia.mini_program.MiniProgram.MechanismInfo parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static hestia.mini_program.MiniProgram.MechanismInfo parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static hestia.mini_program.MiniProgram.MechanismInfo parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static hestia.mini_program.MiniProgram.MechanismInfo parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static hestia.mini_program.MiniProgram.MechanismInfo parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static hestia.mini_program.MiniProgram.MechanismInfo parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static hestia.mini_program.MiniProgram.MechanismInfo parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(hestia.mini_program.MiniProgram.MechanismInfo prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code hestia.mini_program.MechanismInfo}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:hestia.mini_program.MechanismInfo)
+        hestia.mini_program.MiniProgram.MechanismInfoOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return hestia.mini_program.MiniProgram.internal_static_hestia_mini_program_MechanismInfo_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return hestia.mini_program.MiniProgram.internal_static_hestia_mini_program_MechanismInfo_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                hestia.mini_program.MiniProgram.MechanismInfo.class, hestia.mini_program.MiniProgram.MechanismInfo.Builder.class);
+      }
+
+      // Construct using hestia.mini_program.MiniProgram.MechanismInfo.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        mechanismName_ = "";
+        mechanismCode_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return hestia.mini_program.MiniProgram.internal_static_hestia_mini_program_MechanismInfo_descriptor;
+      }
+
+      @java.lang.Override
+      public hestia.mini_program.MiniProgram.MechanismInfo getDefaultInstanceForType() {
+        return hestia.mini_program.MiniProgram.MechanismInfo.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public hestia.mini_program.MiniProgram.MechanismInfo build() {
+        hestia.mini_program.MiniProgram.MechanismInfo result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public hestia.mini_program.MiniProgram.MechanismInfo buildPartial() {
+        hestia.mini_program.MiniProgram.MechanismInfo result = new hestia.mini_program.MiniProgram.MechanismInfo(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(hestia.mini_program.MiniProgram.MechanismInfo result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.mechanismName_ = mechanismName_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.mechanismCode_ = mechanismCode_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof hestia.mini_program.MiniProgram.MechanismInfo) {
+          return mergeFrom((hestia.mini_program.MiniProgram.MechanismInfo)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(hestia.mini_program.MiniProgram.MechanismInfo other) {
+        if (other == hestia.mini_program.MiniProgram.MechanismInfo.getDefaultInstance()) return this;
+        if (!other.getMechanismName().isEmpty()) {
+          mechanismName_ = other.mechanismName_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getMechanismCode().isEmpty()) {
+          mechanismCode_ = other.mechanismCode_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                mechanismName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                mechanismCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object mechanismName_ = "";
+      /**
+       * <code>string mechanism_name = 1;</code>
+       * @return The mechanismName.
+       */
+      public java.lang.String getMechanismName() {
+        java.lang.Object ref = mechanismName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string mechanism_name = 1;</code>
+       * @return The bytes for mechanismName.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismNameBytes() {
+        java.lang.Object ref = mechanismName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string mechanism_name = 1;</code>
+       * @param value The mechanismName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismName_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string mechanism_name = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismName() {
+        mechanismName_ = getDefaultInstance().getMechanismName();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string mechanism_name = 1;</code>
+       * @param value The bytes for mechanismName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismName_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object mechanismCode_ = "";
+      /**
+       * <code>string mechanism_code = 2;</code>
+       * @return The mechanismCode.
+       */
+      public java.lang.String getMechanismCode() {
+        java.lang.Object ref = mechanismCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string mechanism_code = 2;</code>
+       * @return The bytes for mechanismCode.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismCodeBytes() {
+        java.lang.Object ref = mechanismCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string mechanism_code = 2;</code>
+       * @param value The mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string mechanism_code = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismCode() {
+        mechanismCode_ = getDefaultInstance().getMechanismCode();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string mechanism_code = 2;</code>
+       * @param value The bytes for mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:hestia.mini_program.MechanismInfo)
+    }
+
+    // @@protoc_insertion_point(class_scope:hestia.mini_program.MechanismInfo)
+    private static final hestia.mini_program.MiniProgram.MechanismInfo DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new hestia.mini_program.MiniProgram.MechanismInfo();
+    }
+
+    public static hestia.mini_program.MiniProgram.MechanismInfo getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<MechanismInfo>
+        PARSER = new com.google.protobuf.AbstractParser<MechanismInfo>() {
+      @java.lang.Override
+      public MechanismInfo parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<MechanismInfo> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<MechanismInfo> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public hestia.mini_program.MiniProgram.MechanismInfo getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_hestia_mini_program_LoginParams_descriptor;
   private static final 
@@ -7686,6 +9352,16 @@ public final class MiniProgram {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_hestia_mini_program_TickerTimeInfo_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_hestia_mini_program_MechanismResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_hestia_mini_program_MechanismResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_hestia_mini_program_MechanismInfo_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_hestia_mini_program_MechanismInfo_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -7699,40 +9375,47 @@ public final class MiniProgram {
       "\022\023hestia.mini_program\032!data/TMedicalReco" +
       "rdUserInfo.proto\032!data/TInfraredMedicalR" +
       "eport.proto\032\022device/check.proto\032\034google/" +
-      "api/annotations.proto\"4\n\013LoginParams\022\021\n\t" +
-      "auth_code\030\001 \001(\t\022\022\n\nphone_code\030\002 \001(\t\"=\n\rL" +
-      "oginResponse\022\r\n\005token\030\001 \001(\t\022\016\n\006expire\030\002 " +
-      "\001(\003\022\r\n\005phone\030\003 \001(\t\"h\n\016UserInfoParams\022\020\n\010" +
-      "raw_data\030\001 \001(\t\022\021\n\tsignature\030\002 \001(\t\022\026\n\016enc" +
-      "rypted_data\030\003 \001(\t\022\n\n\002iv\030\004 \001(\t\022\r\n\005phone\030\005" +
-      " \001(\t\"O\n\017GetTicketParams\022\026\n\016mechanism_cod" +
-      "e\030\001 \001(\t\022\017\n\007dept_id\030\002 \001(\t\022\023\n\013select_data\030" +
-      "\003 \001(\t\"I\n\021GetTicketResponse\0224\n\013ticket_inf" +
-      "o\030\001 \003(\0132\037.hestia.mini_program.TicketInfo" +
-      "\"\357\001\n\nTicketInfo\022\021\n\tdocker_id\030\001 \001(\t\022\023\n\013do" +
-      "cker_name\030\002 \001(\t\022\017\n\007postion\030\003 \001(\t\022\023\n\013dock" +
-      "er_desc\030\004 \001(\t\022\025\n\rdocker_avatar\030\005 \001(\t\0226\n\t" +
-      "time_info\030\006 \003(\0132#.hestia.mini_program.Ti" +
-      "ckerTimeInfo\022\016\n\006period\030\007 \001(\t\022\024\n\014total_ti" +
-      "cket\030\010 \001(\t\022\036\n\026registration_type_name\030\t \001" +
-      "(\t\"F\n\016TickerTimeInfo\022\022\n\nstart_time\030\001 \001(\t" +
-      "\022\020\n\010end_time\030\002 \001(\t\022\016\n\006number\030\003 \001(\t2\251\004\n\022M" +
-      "iniProgramService\022c\n\005Login\022 .hestia.mini" +
-      "_program.LoginParams\032\".hestia.mini_progr" +
-      "am.LoginResponse\"\024\202\323\344\223\002\016\"\t/v1/login:\001*\022j" +
-      "\n\010UserInfo\022#.hestia.mini_program.UserInf" +
-      "oParams\032$.data.medical.TMedicalRecordUse" +
-      "rInfo\"\023\202\323\344\223\002\r\"\010/v1/user:\001*\022q\n\016QueryCheck" +
-      "List\022\".device.ClinicCheckQueryDtoRequest" +
-      "\032#.device.CheckInfoListVoPageResponse\"\026\202" +
-      "\323\344\223\002\020\022\016/v1/check_list\022`\n\rGetReportInfo\022\034" +
-      ".data.medical.GetListRequest\032\035.data.medi" +
-      "cal.GetListResponse\"\022\202\323\344\223\002\014\022\n/v1/report\022" +
-      "m\n\tGetTicket\022$.hestia.mini_program.GetTi" +
-      "cketParams\032&.hestia.mini_program.GetTick" +
-      "etResponse\"\022\202\323\344\223\002\014\022\n/v1/ticketB7Z5gitlab" +
-      ".yzygs.com/physician/idl/go/hestia/mini_" +
-      "programb\006proto3"
+      "api/annotations.proto\032\033google/protobuf/e" +
+      "mpty.proto\"4\n\013LoginParams\022\021\n\tauth_code\030\001" +
+      " \001(\t\022\022\n\nphone_code\030\002 \001(\t\"=\n\rLoginRespons" +
+      "e\022\r\n\005token\030\001 \001(\t\022\016\n\006expire\030\002 \001(\003\022\r\n\005phon" +
+      "e\030\003 \001(\t\"h\n\016UserInfoParams\022\020\n\010raw_data\030\001 " +
+      "\001(\t\022\021\n\tsignature\030\002 \001(\t\022\026\n\016encrypted_data" +
+      "\030\003 \001(\t\022\n\n\002iv\030\004 \001(\t\022\r\n\005phone\030\005 \001(\t\"O\n\017Get" +
+      "TicketParams\022\026\n\016mechanism_code\030\001 \001(\t\022\017\n\007" +
+      "dept_id\030\002 \001(\t\022\023\n\013select_data\030\003 \001(\t\"I\n\021Ge" +
+      "tTicketResponse\0224\n\013ticket_info\030\001 \003(\0132\037.h" +
+      "estia.mini_program.TicketInfo\"\202\002\n\nTicket" +
+      "Info\022\021\n\tdocker_id\030\001 \001(\t\022\023\n\013docker_name\030\002" +
+      " \001(\t\022\017\n\007postion\030\003 \001(\t\022\023\n\013docker_desc\030\004 \001" +
+      "(\t\022\025\n\rdocker_avatar\030\005 \001(\t\0226\n\ttime_info\030\006" +
+      " \003(\0132#.hestia.mini_program.TickerTimeInf" +
+      "o\022\016\n\006period\030\007 \001(\t\022\024\n\014total_ticket\030\010 \001(\t\022" +
+      "\036\n\026registration_type_name\030\t \001(\t\022\021\n\troom_" +
+      "name\030\n \001(\t\"F\n\016TickerTimeInfo\022\022\n\nstart_ti" +
+      "me\030\001 \001(\t\022\020\n\010end_time\030\002 \001(\t\022\016\n\006number\030\003 \001" +
+      "(\t\"O\n\021MechanismResponse\022:\n\016mechanism_inf" +
+      "o\030\001 \003(\0132\".hestia.mini_program.MechanismI" +
+      "nfo\"?\n\rMechanismInfo\022\026\n\016mechanism_name\030\001" +
+      " \001(\t\022\026\n\016mechanism_code\030\002 \001(\t2\220\005\n\022MiniPro" +
+      "gramService\022c\n\005Login\022 .hestia.mini_progr" +
+      "am.LoginParams\032\".hestia.mini_program.Log" +
+      "inResponse\"\024\202\323\344\223\002\016\"\t/v1/login:\001*\022j\n\010User" +
+      "Info\022#.hestia.mini_program.UserInfoParam" +
+      "s\032$.data.medical.TMedicalRecordUserInfo\"" +
+      "\023\202\323\344\223\002\r\"\010/v1/user:\001*\022q\n\016QueryCheckList\022\"" +
+      ".device.ClinicCheckQueryDtoRequest\032#.dev" +
+      "ice.CheckInfoListVoPageResponse\"\026\202\323\344\223\002\020\022" +
+      "\016/v1/check_list\022`\n\rGetReportInfo\022\034.data." +
+      "medical.GetListRequest\032\035.data.medical.Ge" +
+      "tListResponse\"\022\202\323\344\223\002\014\022\n/v1/report\022m\n\tGet" +
+      "Ticket\022$.hestia.mini_program.GetTicketPa" +
+      "rams\032&.hestia.mini_program.GetTicketResp" +
+      "onse\"\022\202\323\344\223\002\014\022\n/v1/ticket\022e\n\014GetMechanism" +
+      "\022\026.google.protobuf.Empty\032&.hestia.mini_p" +
+      "rogram.MechanismResponse\"\025\202\323\344\223\002\017\022\r/v1/me" +
+      "chanismB7Z5gitlab.yzygs.com/physician/id" +
+      "l/go/hestia/mini_programb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -7741,6 +9424,7 @@ public final class MiniProgram {
           data.medical.InfraredMedicalReportClass.getDescriptor(),
           device.Check.getDescriptor(),
           com.google.api.AnnotationsProto.getDescriptor(),
+          com.google.protobuf.EmptyProto.getDescriptor(),
         });
     internal_static_hestia_mini_program_LoginParams_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -7777,13 +9461,25 @@ public final class MiniProgram {
     internal_static_hestia_mini_program_TicketInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_hestia_mini_program_TicketInfo_descriptor,
-        new java.lang.String[] { "DockerId", "DockerName", "Postion", "DockerDesc", "DockerAvatar", "TimeInfo", "Period", "TotalTicket", "RegistrationTypeName", });
+        new java.lang.String[] { "DockerId", "DockerName", "Postion", "DockerDesc", "DockerAvatar", "TimeInfo", "Period", "TotalTicket", "RegistrationTypeName", "RoomName", });
     internal_static_hestia_mini_program_TickerTimeInfo_descriptor =
       getDescriptor().getMessageTypes().get(6);
     internal_static_hestia_mini_program_TickerTimeInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_hestia_mini_program_TickerTimeInfo_descriptor,
         new java.lang.String[] { "StartTime", "EndTime", "Number", });
+    internal_static_hestia_mini_program_MechanismResponse_descriptor =
+      getDescriptor().getMessageTypes().get(7);
+    internal_static_hestia_mini_program_MechanismResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_hestia_mini_program_MechanismResponse_descriptor,
+        new java.lang.String[] { "MechanismInfo", });
+    internal_static_hestia_mini_program_MechanismInfo_descriptor =
+      getDescriptor().getMessageTypes().get(8);
+    internal_static_hestia_mini_program_MechanismInfo_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_hestia_mini_program_MechanismInfo_descriptor,
+        new java.lang.String[] { "MechanismName", "MechanismCode", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);
@@ -7793,6 +9489,7 @@ public final class MiniProgram {
     data.medical.InfraredMedicalReportClass.getDescriptor();
     device.Check.getDescriptor();
     com.google.api.AnnotationsProto.getDescriptor();
+    com.google.protobuf.EmptyProto.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)
