@@ -104,7 +104,7 @@ message CreateRequest {
   string dept_id = 4; // 就诊科室id
   string dept_name = 17; // 就诊科室名称
   string doctor_code = 18; // 就诊医生code
-  string doctor = 5; // 就诊医生
+  string doctor_name = 5; // 就诊医生名称
   string service_item = 6; // 服务项目
   float price = 7; // 价格
   string creator = 8; // 创建人
