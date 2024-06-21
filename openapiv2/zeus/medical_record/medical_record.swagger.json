@@ -208,9 +208,10 @@
                   "type": "array",
                   "items": {
                     "type": "object",
-                    "$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo"
+                    "$ref": "#/definitions/gaeaPrescriptionInfo"
                   },
-                  "title": "处方列表"
+                  "description": "处方列表",
+                  "title": "repeated apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2; // 处方列表"
                 },
                 "external_treatment_medical_advice": {
                   "$ref": "#/definitions/thalloExternalTreatmentMedicalAdviceDetail",

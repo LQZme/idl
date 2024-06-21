@@ -14514,11 +14514,12 @@
 									"title": "患者信息"
 								},
 								"prescriptions": {
+									"description": "处方列表",
 									"items": {
-										"$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo",
+										"$ref": "#/definitions/gaeaPrescriptionInfo",
 										"type": "object"
 									},
-									"title": "处方列表",
+									"title": "repeated apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2; // 处方列表",
 									"type": "array"
 								}
 							},
@@ -39861,11 +39862,12 @@
 					"title": "患者信息"
 				},
 				"prescriptions": {
+					"description": "处方列表",
 					"items": {
-						"$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo",
+						"$ref": "#/definitions/gaeaPrescriptionInfo",
 						"type": "object"
 					},
-					"title": "处方列表",
+					"title": "repeated apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2; // 处方列表",
 					"type": "array"
 				}
 			},
