@@ -20540,12 +20540,12 @@
 					"title": "就诊科室名称",
 					"type": "string"
 				},
-				"doctor": {
-					"title": "就诊医生",
-					"type": "string"
-				},
 				"doctor_code": {
 					"title": "就诊医生code",
+					"type": "string"
+				},
+				"doctor_name": {
+					"title": "就诊医生名称",
 					"type": "string"
 				},
 				"expected_arrival_time": {
