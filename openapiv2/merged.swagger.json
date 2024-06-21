@@ -4290,6 +4290,39 @@
 				]
 			}
 		},
+		"/v1/android/plan/list": {
+			"post": {
+				"operationId": "PlanService_AndroidPlanList",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/thalloExternalTreatmentPlanInfoAndroidReq"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloListPlanResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "外治屏上启用方案查询",
+				"tags": [
+					"PlanService"
+				]
+			}
+		},
 		"/v1/answer_info": {
 			"get": {
 				"operationId": "SurveyService_AnswerInfo",
@@ -45480,6 +45513,55 @@
 				},
 				"updater": {
 					"title": "更新人",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"thalloExternalTreatmentPlanInfoAndroidReq": {
+			"properties": {
+				"customTypeList": {
+					"items": {
+						"format": "int32",
+						"type": "integer"
+					},
+					"title": "外治方案类型集合",
+					"type": "array"
+				},
+				"dialecticalClassification": {
+					"title": "证型名称",
+					"type": "string"
+				},
+				"dialecticalClassificationCode": {
+					"title": "辩证编码",
+					"type": "string"
+				},
+				"disease": {
+					"title": "病症名称",
+					"type": "string"
+				},
+				"diseaseCode": {
+					"title": "病症编码",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"page": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"page_size": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"plan_code": {
+					"title": "外治方案code",
+					"type": "string"
+				},
+				"plan_name": {
+					"title": "方案名称",
 					"type": "string"
 				}
 			},
