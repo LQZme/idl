@@ -21091,9 +21091,8 @@ public final class GaeaPrescription {
       "ntData\022%.gaea.PrescriptionGetPrintDataRe" +
       "quest\032&.gaea.PrescriptionGetPrintDataRes" +
       "ponse\"#\202\323\344\223\002\035\022\033/v1/prescription/print/{i" +
-      "d}BM\n\004gaeaB\020GaeaPrescriptionZ3gitlab.yzy" +
-      "gs.com/physician/idl/go/gaea/prescriptio" +
-      "nb\006proto3"
+      "d}B@\n\004gaeaB\020GaeaPrescriptionZ&gitlab.yzy" +
+      "gs.com/physician/idl/go/gaeab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

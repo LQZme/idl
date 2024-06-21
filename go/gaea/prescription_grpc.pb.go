@@ -4,7 +4,7 @@
 // - protoc             v4.23.4
 // source: gaea/prescription.proto
 
-package prescription
+package gaea
 
 import (
 	context "context"
