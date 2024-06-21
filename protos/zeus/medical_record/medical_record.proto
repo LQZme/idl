@@ -78,7 +78,8 @@ message GetMedicalRecordResponse {
 message UpdateMedicalRecordRequest {
   int64 id = 3; // 病历id
   apollo.medical_record.MedicalRecord medical_record = 1; // 病历基础信息
-  repeated apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2; // 处方列表
+//  repeated apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2; // 处方列表
+  repeated gaea.PrescriptionCreateUpdateRequest prescriptions = 2; // 处方列表
   thallo.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 4; // 外治方案
   apollo.patient.Patient patient = 5; // 患者信息
 }

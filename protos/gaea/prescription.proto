@@ -66,7 +66,7 @@ message PrescriptionInfo {
   // 病历id
   int64 medical_record_id = 2;
   // 处方名称
-  string prescription_name = 3;
+  string name = 3;
   // 加工类型，中药服法id
   string machining_type = 4;
   // 总剂数
@@ -141,6 +141,8 @@ message DrugInfo {
   int64 max_limit_quantity = 10; 
   // 毒性 0无 1无毒 2小毒 3大毒 4有毒
   int64 toxicity = 11; 
+  // 价格
+  string price = 12;
 }
 
 message PrescriptionDetailListRequest {
@@ -175,7 +177,7 @@ message PrescriptionCreateUpdateRequest {
   // 处方名称
   string name = 3;
   // 加工类型，中药服法id
-  string machining_type = 4;
+  int32 machining_type = 4;
   // 总剂数
   int64 dosage_total = 5;
   // 每日剂数

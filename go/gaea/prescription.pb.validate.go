@@ -61,7 +61,7 @@ func (m *PrescriptionInfo) validate(all bool) error {
 
 	// no validation rules for MedicalRecordId
 
-	// no validation rules for PrescriptionName
+	// no validation rules for Name
 
 	// no validation rules for MachiningType
 
@@ -266,6 +266,8 @@ func (m *DrugInfo) validate(all bool) error {
 	// no validation rules for MaxLimitQuantity
 
 	// no validation rules for Toxicity
+
+	// no validation rules for Price
 
 	if len(errors) > 0 {
 		return DrugInfoMultiError(errors)

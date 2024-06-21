@@ -367,6 +367,10 @@
           "type": "string",
           "format": "int64",
           "title": "毒性 0无 1无毒 2小毒 3大毒 4有毒"
+        },
+        "price": {
+          "type": "string",
+          "title": "价格"
         }
       }
     },
@@ -387,7 +391,8 @@
           "title": "处方名称"
         },
         "machining_type": {
-          "type": "string",
+          "type": "integer",
+          "format": "int32",
           "title": "加工类型，中药服法id"
         },
         "dosage_total": {
@@ -593,7 +598,7 @@
           "format": "int64",
           "title": "病历id"
         },
-        "prescription_name": {
+        "name": {
           "type": "string",
           "title": "处方名称"
         },
