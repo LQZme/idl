@@ -4549,6 +4549,13 @@
 						"name": "appointment_date",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -21537,6 +21544,10 @@
 				},
 				"updater": {
 					"title": "修改人",
+					"type": "string"
+				},
+				"weekday": {
+					"title": "周几",
 					"type": "string"
 				}
 			},
