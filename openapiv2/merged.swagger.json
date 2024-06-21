@@ -14516,7 +14516,7 @@
 								"prescriptions": {
 									"description": "处方列表",
 									"items": {
-										"$ref": "#/definitions/gaeaPrescriptionInfo",
+										"$ref": "#/definitions/gaeaPrescriptionCreateUpdateRequest",
 										"type": "object"
 									},
 									"title": "repeated apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2; // 处方列表",
@@ -39864,7 +39864,7 @@
 				"prescriptions": {
 					"description": "处方列表",
 					"items": {
-						"$ref": "#/definitions/gaeaPrescriptionInfo",
+						"$ref": "#/definitions/gaeaPrescriptionCreateUpdateRequest",
 						"type": "object"
 					},
 					"title": "repeated apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2; // 处方列表",

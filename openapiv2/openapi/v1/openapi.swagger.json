@@ -2383,7 +2383,7 @@
         }
       }
     },
-    "gaeaPrescriptionInfo": {
+    "gaeaPrescriptionCreateUpdateRequest": {
       "type": "object",
       "properties": {
         "id": {
@@ -2400,7 +2400,8 @@
           "title": "处方名称"
         },
         "machining_type": {
-          "type": "string",
+          "type": "integer",
+          "format": "int32",
           "title": "加工类型，中药服法id"
         },
         "dosage_total": {
@@ -2425,18 +2426,6 @@
         "prescription_no": {
           "type": "string",
           "title": "处方编号"
-        },
-        "mechanism_code": {
-          "type": "string",
-          "title": "机构code"
-        },
-        "create_time": {
-          "type": "string",
-          "title": "创建时间"
-        },
-        "update_time": {
-          "type": "string",
-          "title": "更新时间"
         },
         "department_code": {
           "type": "string",
@@ -2463,15 +2452,6 @@
           "type": "string",
           "title": "患者手机号"
         },
-        "payment_time": {
-          "type": "string",
-          "title": "缴费时间"
-        },
-        "payment_state": {
-          "type": "integer",
-          "format": "int32",
-          "title": "缴费状态"
-        },
         "prescription_state": {
           "type": "integer",
           "format": "int32",
@@ -2482,17 +2462,9 @@
           "format": "int32",
           "title": "是否代煎"
         },
-        "reject_reason": {
+        "mechanism_code": {
           "type": "string",
-          "title": "驳回原因"
-        },
-        "reject_time": {
-          "type": "string",
-          "title": "驳回时间"
-        },
-        "reject_user": {
-          "type": "string",
-          "title": "驳回人"
+          "title": "机构代码"
         },
         "creator": {
           "type": "string",
@@ -5190,7 +5162,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/gaeaPrescriptionInfo"
+            "$ref": "#/definitions/gaeaPrescriptionCreateUpdateRequest"
           },
           "description": "处方列表",
           "title": "repeated apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2; // 处方列表"
