@@ -75,6 +75,8 @@ message ChargeResponse{
   int32 result = 1;
   //成功/失败原因
   string message = 2;
+  //缴费单id 支付成功有/失败没有
+  string orderId=3;
 }
 
 message PrintingResponse{
