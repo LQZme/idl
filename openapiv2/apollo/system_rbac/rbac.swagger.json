@@ -589,7 +589,60 @@
         ]
       }
     },
-    "/v1/system_rbac/users/{user_id}/organizations/{org_code}": {
+    "/v1/system_rbac/users": {
+      "get": {
+        "summary": "ListUsers 用户列表",
+        "operationId": "SystemRBACService_ListUsers",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/system_rbacListUserResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "org_code",
+            "description": "架构code。默认为全局",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "page_size",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "query",
+            "description": "查询查询（用户名、昵称和手机号）",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "SystemRBACService"
+        ]
+      }
+    },
+    "/v1/system_rbac/users/{user_id}/organizations/{org_code}/permissions": {
       "get": {
         "summary": "GetPermissions 获取用户在指定机构下的资源",
         "operationId": "SystemRBACService_GetPermissions",
@@ -685,6 +738,40 @@
     }
   },
   "definitions": {
+    "ListUserResponseUser": {
+      "type": "object",
+      "properties": {
+        "user_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "用户id"
+        },
+        "username": {
+          "type": "string",
+          "title": "用户名"
+        },
+        "name": {
+          "type": "string",
+          "title": "用户昵称"
+        },
+        "roles": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/system_rbacListUserResponseRole"
+          },
+          "title": "用户关联的角色"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
+        }
+      }
+    },
     "apollosystem_rbacAction": {
       "type": "object",
       "properties": {
@@ -1012,6 +1099,39 @@
         "total": {
           "type": "string",
           "format": "int64"
+        }
+      }
+    },
+    "system_rbacListUserResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/ListUserResponseUser"
+          }
+        },
+        "total": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "system_rbacListUserResponseRole": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "title": "角色code"
+        },
+        "name": {
+          "type": "string",
+          "title": "角色名称"
+        },
+        "org_code": {
+          "type": "string",
+          "title": "角色所属机构"
         }
       }
     },
