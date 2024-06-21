@@ -5588,10 +5588,10 @@ public final class ServiceProjectClass {
      *时间
      * </pre>
      *
-     * <code>int64 time_number = 6;</code>
-     * @return The timeNumber.
+     * <code>int64 cure_minute = 6;</code>
+     * @return The cureMinute.
      */
-    long getTimeNumber();
+    long getCureMinute();
 
     /**
      * <pre>
@@ -5870,19 +5870,19 @@ public final class ServiceProjectClass {
       }
     }
 
-    public static final int TIME_NUMBER_FIELD_NUMBER = 6;
-    private long timeNumber_ = 0L;
+    public static final int CURE_MINUTE_FIELD_NUMBER = 6;
+    private long cureMinute_ = 0L;
     /**
      * <pre>
      *时间
      * </pre>
      *
-     * <code>int64 time_number = 6;</code>
-     * @return The timeNumber.
+     * <code>int64 cure_minute = 6;</code>
+     * @return The cureMinute.
      */
     @java.lang.Override
-    public long getTimeNumber() {
-      return timeNumber_;
+    public long getCureMinute() {
+      return cureMinute_;
     }
 
     public static final int PRICE_FIELD_NUMBER = 7;
@@ -5976,8 +5976,8 @@ public final class ServiceProjectClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(serviceName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 5, serviceName_);
       }
-      if (timeNumber_ != 0L) {
-        output.writeInt64(6, timeNumber_);
+      if (cureMinute_ != 0L) {
+        output.writeInt64(6, cureMinute_);
       }
       if (java.lang.Float.floatToRawIntBits(price_) != 0) {
         output.writeFloat(7, price_);
@@ -6010,9 +6010,9 @@ public final class ServiceProjectClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(serviceName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, serviceName_);
       }
-      if (timeNumber_ != 0L) {
+      if (cureMinute_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(6, timeNumber_);
+          .computeInt64Size(6, cureMinute_);
       }
       if (java.lang.Float.floatToRawIntBits(price_) != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -6046,8 +6046,8 @@ public final class ServiceProjectClass {
           .equals(other.getDictName())) return false;
       if (!getServiceName()
           .equals(other.getServiceName())) return false;
-      if (getTimeNumber()
-          != other.getTimeNumber()) return false;
+      if (getCureMinute()
+          != other.getCureMinute()) return false;
       if (java.lang.Float.floatToIntBits(getPrice())
           != java.lang.Float.floatToIntBits(
               other.getPrice())) return false;
@@ -6075,9 +6075,9 @@ public final class ServiceProjectClass {
       hash = (53 * hash) + getDictName().hashCode();
       hash = (37 * hash) + SERVICE_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getServiceName().hashCode();
-      hash = (37 * hash) + TIME_NUMBER_FIELD_NUMBER;
+      hash = (37 * hash) + CURE_MINUTE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getTimeNumber());
+          getCureMinute());
       hash = (37 * hash) + PRICE_FIELD_NUMBER;
       hash = (53 * hash) + java.lang.Float.floatToIntBits(
           getPrice());
@@ -6223,7 +6223,7 @@ public final class ServiceProjectClass {
         dictCode_ = "";
         dictName_ = "";
         serviceName_ = "";
-        timeNumber_ = 0L;
+        cureMinute_ = 0L;
         price_ = 0F;
         remark_ = "";
         return this;
@@ -6275,7 +6275,7 @@ public final class ServiceProjectClass {
           result.serviceName_ = serviceName_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.timeNumber_ = timeNumber_;
+          result.cureMinute_ = cureMinute_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
           result.price_ = price_;
@@ -6352,8 +6352,8 @@ public final class ServiceProjectClass {
           bitField0_ |= 0x00000010;
           onChanged();
         }
-        if (other.getTimeNumber() != 0L) {
-          setTimeNumber(other.getTimeNumber());
+        if (other.getCureMinute() != 0L) {
+          setCureMinute(other.getCureMinute());
         }
         if (other.getPrice() != 0F) {
           setPrice(other.getPrice());
@@ -6415,7 +6415,7 @@ public final class ServiceProjectClass {
                 break;
               } // case 42
               case 48: {
-                timeNumber_ = input.readInt64();
+                cureMinute_ = input.readInt64();
                 bitField0_ |= 0x00000020;
                 break;
               } // case 48
@@ -6858,31 +6858,31 @@ public final class ServiceProjectClass {
         return this;
       }
 
-      private long timeNumber_ ;
+      private long cureMinute_ ;
       /**
        * <pre>
        *时间
        * </pre>
        *
-       * <code>int64 time_number = 6;</code>
-       * @return The timeNumber.
+       * <code>int64 cure_minute = 6;</code>
+       * @return The cureMinute.
        */
       @java.lang.Override
-      public long getTimeNumber() {
-        return timeNumber_;
+      public long getCureMinute() {
+        return cureMinute_;
       }
       /**
        * <pre>
        *时间
        * </pre>
        *
-       * <code>int64 time_number = 6;</code>
-       * @param value The timeNumber to set.
+       * <code>int64 cure_minute = 6;</code>
+       * @param value The cureMinute to set.
        * @return This builder for chaining.
        */
-      public Builder setTimeNumber(long value) {
+      public Builder setCureMinute(long value) {
 
-        timeNumber_ = value;
+        cureMinute_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
@@ -6892,12 +6892,12 @@ public final class ServiceProjectClass {
        *时间
        * </pre>
        *
-       * <code>int64 time_number = 6;</code>
+       * <code>int64 cure_minute = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearTimeNumber() {
+      public Builder clearCureMinute() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        timeNumber_ = 0L;
+        cureMinute_ = 0L;
         onChanged();
         return this;
       }
@@ -7206,10 +7206,10 @@ public final class ServiceProjectClass {
      *时间
      * </pre>
      *
-     * <code>int64 time_number = 7;</code>
-     * @return The timeNumber.
+     * <code>int64 cure_minute = 7;</code>
+     * @return The cureMinute.
      */
-    long getTimeNumber();
+    long getCureMinute();
 
     /**
      * <pre>
@@ -7499,19 +7499,19 @@ public final class ServiceProjectClass {
       }
     }
 
-    public static final int TIME_NUMBER_FIELD_NUMBER = 7;
-    private long timeNumber_ = 0L;
+    public static final int CURE_MINUTE_FIELD_NUMBER = 7;
+    private long cureMinute_ = 0L;
     /**
      * <pre>
      *时间
      * </pre>
      *
-     * <code>int64 time_number = 7;</code>
-     * @return The timeNumber.
+     * <code>int64 cure_minute = 7;</code>
+     * @return The cureMinute.
      */
     @java.lang.Override
-    public long getTimeNumber() {
-      return timeNumber_;
+    public long getCureMinute() {
+      return cureMinute_;
     }
 
     public static final int PRICE_FIELD_NUMBER = 8;
@@ -7608,8 +7608,8 @@ public final class ServiceProjectClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(serviceName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 6, serviceName_);
       }
-      if (timeNumber_ != 0L) {
-        output.writeInt64(7, timeNumber_);
+      if (cureMinute_ != 0L) {
+        output.writeInt64(7, cureMinute_);
       }
       if (java.lang.Float.floatToRawIntBits(price_) != 0) {
         output.writeFloat(8, price_);
@@ -7646,9 +7646,9 @@ public final class ServiceProjectClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(serviceName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, serviceName_);
       }
-      if (timeNumber_ != 0L) {
+      if (cureMinute_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(7, timeNumber_);
+          .computeInt64Size(7, cureMinute_);
       }
       if (java.lang.Float.floatToRawIntBits(price_) != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -7684,8 +7684,8 @@ public final class ServiceProjectClass {
           .equals(other.getDictName())) return false;
       if (!getServiceName()
           .equals(other.getServiceName())) return false;
-      if (getTimeNumber()
-          != other.getTimeNumber()) return false;
+      if (getCureMinute()
+          != other.getCureMinute()) return false;
       if (java.lang.Float.floatToIntBits(getPrice())
           != java.lang.Float.floatToIntBits(
               other.getPrice())) return false;
@@ -7716,9 +7716,9 @@ public final class ServiceProjectClass {
       hash = (53 * hash) + getDictName().hashCode();
       hash = (37 * hash) + SERVICE_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getServiceName().hashCode();
-      hash = (37 * hash) + TIME_NUMBER_FIELD_NUMBER;
+      hash = (37 * hash) + CURE_MINUTE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getTimeNumber());
+          getCureMinute());
       hash = (37 * hash) + PRICE_FIELD_NUMBER;
       hash = (53 * hash) + java.lang.Float.floatToIntBits(
           getPrice());
@@ -7865,7 +7865,7 @@ public final class ServiceProjectClass {
         dictCode_ = "";
         dictName_ = "";
         serviceName_ = "";
-        timeNumber_ = 0L;
+        cureMinute_ = 0L;
         price_ = 0F;
         remark_ = "";
         return this;
@@ -7920,7 +7920,7 @@ public final class ServiceProjectClass {
           result.serviceName_ = serviceName_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.timeNumber_ = timeNumber_;
+          result.cureMinute_ = cureMinute_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
           result.price_ = price_;
@@ -8000,8 +8000,8 @@ public final class ServiceProjectClass {
           bitField0_ |= 0x00000020;
           onChanged();
         }
-        if (other.getTimeNumber() != 0L) {
-          setTimeNumber(other.getTimeNumber());
+        if (other.getCureMinute() != 0L) {
+          setCureMinute(other.getCureMinute());
         }
         if (other.getPrice() != 0F) {
           setPrice(other.getPrice());
@@ -8068,7 +8068,7 @@ public final class ServiceProjectClass {
                 break;
               } // case 50
               case 56: {
-                timeNumber_ = input.readInt64();
+                cureMinute_ = input.readInt64();
                 bitField0_ |= 0x00000040;
                 break;
               } // case 56
@@ -8543,31 +8543,31 @@ public final class ServiceProjectClass {
         return this;
       }
 
-      private long timeNumber_ ;
+      private long cureMinute_ ;
       /**
        * <pre>
        *时间
        * </pre>
        *
-       * <code>int64 time_number = 7;</code>
-       * @return The timeNumber.
+       * <code>int64 cure_minute = 7;</code>
+       * @return The cureMinute.
        */
       @java.lang.Override
-      public long getTimeNumber() {
-        return timeNumber_;
+      public long getCureMinute() {
+        return cureMinute_;
       }
       /**
        * <pre>
        *时间
        * </pre>
        *
-       * <code>int64 time_number = 7;</code>
-       * @param value The timeNumber to set.
+       * <code>int64 cure_minute = 7;</code>
+       * @param value The cureMinute to set.
        * @return This builder for chaining.
        */
-      public Builder setTimeNumber(long value) {
+      public Builder setCureMinute(long value) {
 
-        timeNumber_ = value;
+        cureMinute_ = value;
         bitField0_ |= 0x00000040;
         onChanged();
         return this;
@@ -8577,12 +8577,12 @@ public final class ServiceProjectClass {
        *时间
        * </pre>
        *
-       * <code>int64 time_number = 7;</code>
+       * <code>int64 cure_minute = 7;</code>
        * @return This builder for chaining.
        */
-      public Builder clearTimeNumber() {
+      public Builder clearCureMinute() {
         bitField0_ = (bitField0_ & ~0x00000040);
-        timeNumber_ = 0L;
+        cureMinute_ = 0L;
         onChanged();
         return this;
       }
@@ -10441,13 +10441,13 @@ public final class ServiceProjectClass {
       "\022\016\n\006status\030\002 \001(\003\"\270\001\n\030ServiceProjectAddRe" +
       "quest\022\026\n\016mechanism_code\030\001 \001(\t\022\024\n\014service" +
       "_type\030\002 \001(\003\022\021\n\tdict_code\030\003 \001(\t\022\021\n\tdict_n" +
-      "ame\030\004 \001(\t\022\024\n\014service_name\030\005 \001(\t\022\023\n\013time_" +
-      "number\030\006 \001(\003\022\r\n\005price\030\007 \001(\002\022\016\n\006remark\030\010 " +
+      "ame\030\004 \001(\t\022\024\n\014service_name\030\005 \001(\t\022\023\n\013cure_" +
+      "minute\030\006 \001(\003\022\r\n\005price\030\007 \001(\002\022\016\n\006remark\030\010 " +
       "\001(\t\"\307\001\n\033ServiceProjectUpdateRequest\022\n\n\002i" +
       "d\030\001 \001(\003\022\026\n\016mechanism_code\030\002 \001(\t\022\024\n\014servi" +
       "ce_type\030\003 \001(\003\022\021\n\tdict_code\030\004 \001(\t\022\021\n\tdict" +
-      "_name\030\005 \001(\t\022\024\n\014service_name\030\006 \001(\t\022\023\n\013tim" +
-      "e_number\030\007 \001(\003\022\r\n\005price\030\010 \001(\002\022\016\n\006remark\030" +
+      "_name\030\005 \001(\t\022\024\n\014service_name\030\006 \001(\t\022\023\n\013cur" +
+      "e_minute\030\007 \001(\003\022\r\n\005price\030\010 \001(\002\022\016\n\006remark\030" +
       "\t \001(\t\")\n\033ServiceProjectDeleteRequest\022\n\n\002" +
       "id\030\001 \001(\003\")\n\033ServiceProjectDetailRequest\022" +
       "\n\n\002id\030\001 \001(\003\"U\n\034ServiceProjectDetailRespo" +
@@ -10517,13 +10517,13 @@ public final class ServiceProjectClass {
     internal_static_apollo_service_project_ServiceProjectAddRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_service_project_ServiceProjectAddRequest_descriptor,
-        new java.lang.String[] { "MechanismCode", "ServiceType", "DictCode", "DictName", "ServiceName", "TimeNumber", "Price", "Remark", });
+        new java.lang.String[] { "MechanismCode", "ServiceType", "DictCode", "DictName", "ServiceName", "CureMinute", "Price", "Remark", });
     internal_static_apollo_service_project_ServiceProjectUpdateRequest_descriptor =
       getDescriptor().getMessageTypes().get(5);
     internal_static_apollo_service_project_ServiceProjectUpdateRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_service_project_ServiceProjectUpdateRequest_descriptor,
-        new java.lang.String[] { "Id", "MechanismCode", "ServiceType", "DictCode", "DictName", "ServiceName", "TimeNumber", "Price", "Remark", });
+        new java.lang.String[] { "Id", "MechanismCode", "ServiceType", "DictCode", "DictName", "ServiceName", "CureMinute", "Price", "Remark", });
     internal_static_apollo_service_project_ServiceProjectDeleteRequest_descriptor =
       getDescriptor().getMessageTypes().get(6);
     internal_static_apollo_service_project_ServiceProjectDeleteRequest_fieldAccessorTable = new

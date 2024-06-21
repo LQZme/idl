@@ -17652,6 +17652,11 @@
 						"required": true,
 						"schema": {
 							"properties": {
+								"cure_minute": {
+									"format": "int64",
+									"title": "时间",
+									"type": "string"
+								},
 								"dict_code": {
 									"title": "类型编码",
 									"type": "string"
@@ -17680,11 +17685,6 @@
 								"service_type": {
 									"format": "int64",
 									"title": "服务类型 1外治2检查3问诊",
-									"type": "string"
-								},
-								"time_number": {
-									"format": "int64",
-									"title": "时间",
 									"type": "string"
 								}
 							},
@@ -43520,6 +43520,11 @@
 		},
 		"service_projectServiceProjectAddRequest": {
 			"properties": {
+				"cure_minute": {
+					"format": "int64",
+					"title": "时间",
+					"type": "string"
+				},
 				"dict_code": {
 					"title": "类型编码",
 					"type": "string"
@@ -43548,11 +43553,6 @@
 				"service_type": {
 					"format": "int64",
 					"title": "服务类型 1外治2检查3问诊",
-					"type": "string"
-				},
-				"time_number": {
-					"format": "int64",
-					"title": "时间",
 					"type": "string"
 				}
 			},

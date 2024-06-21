@@ -304,7 +304,7 @@
                   "type": "string",
                   "title": "服务名称"
                 },
-                "time_number": {
+                "cure_minute": {
                   "type": "string",
                   "format": "int64",
                   "title": "时间"
@@ -382,7 +382,7 @@
           "type": "string",
           "title": "服务名称"
         },
-        "time_number": {
+        "cure_minute": {
           "type": "string",
           "format": "int64",
           "title": "时间"
