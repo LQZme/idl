@@ -273,6 +273,8 @@ func (m *CreateMedicalRecordRequest) validate(all bool) error {
 
 	// no validation rules for Phone
 
+	// no validation rules for IdCard
+
 	// no validation rules for DoctorCode
 
 	// no validation rules for Doctor

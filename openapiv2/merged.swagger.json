@@ -20214,6 +20214,10 @@
 					"title": "病床号",
 					"type": "string"
 				},
+				"id_card": {
+					"title": "身份证号",
+					"type": "string"
+				},
 				"inpatient_id": {
 					"title": "住院ID",
 					"type": "string"
