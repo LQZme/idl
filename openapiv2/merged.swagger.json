@@ -26076,6 +26076,10 @@
 					"title": "集合列表",
 					"type": "array"
 				},
+				"mechanismCode": {
+					"title": "机构编号",
+					"type": "string"
+				},
 				"preparer": {
 					"title": "制单人",
 					"type": "string"
@@ -26095,6 +26099,10 @@
 			"properties": {
 				"departmentCode": {
 					"title": "药房code",
+					"type": "string"
+				},
+				"mechanismCode": {
+					"title": "机构编号",
 					"type": "string"
 				},
 				"page": {
