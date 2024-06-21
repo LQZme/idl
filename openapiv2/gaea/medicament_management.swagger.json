@@ -215,8 +215,7 @@
           "title": "药品类型中文名称"
         },
         "medicamentType": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "药品类型"
         },
         "stock": {

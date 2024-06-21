@@ -25707,9 +25707,8 @@
 					"type": "string"
 				},
 				"residueStock": {
-					"format": "int32",
 					"title": "剩余库存",
-					"type": "integer"
+					"type": "string"
 				},
 				"unit": {
 					"title": "单位",
@@ -25799,9 +25798,8 @@
 					"type": "string"
 				},
 				"medicamentType": {
-					"format": "int32",
 					"title": "药品类型",
-					"type": "integer"
+					"type": "string"
 				},
 				"medicamentTypeStr": {
 					"title": "药品类型中文名称",
@@ -25894,9 +25892,8 @@
 					"type": "string"
 				},
 				"medicamentType": {
-					"format": "int32",
 					"title": "药品类型",
-					"type": "integer"
+					"type": "string"
 				},
 				"medicamentTypeStr": {
 					"title": "药品类型中文名称",
@@ -25955,9 +25952,8 @@
 					"type": "string"
 				},
 				"medicamentType": {
-					"format": "int32",
 					"title": "药品类型",
-					"type": "integer"
+					"type": "string"
 				},
 				"medicamentTypeStr": {
 					"title": "药品类型中文名称",
@@ -26007,14 +26003,12 @@
 					"type": "string"
 				},
 				"unitBuyingPrice": {
-					"format": "float",
 					"title": "采购金额",
-					"type": "number"
+					"type": "string"
 				},
 				"unitSalePrice": {
-					"format": "float",
 					"title": "零售金额",
-					"type": "number"
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -26102,9 +26096,8 @@
 					"type": "string"
 				},
 				"medicamentType": {
-					"format": "int32",
 					"title": "药品类型",
-					"type": "integer"
+					"type": "string"
 				},
 				"medicamentTypeStr": {
 					"title": "药品类型中文名称",
@@ -26726,18 +26719,16 @@
 					"type": "string"
 				},
 				"medicamentType": {
-					"format": "int32",
 					"title": "药品类型",
-					"type": "integer"
+					"type": "string"
 				},
 				"medicamentTypeStr": {
 					"title": "药品类型中文名称",
 					"type": "string"
 				},
 				"totalQuantity": {
-					"format": "int32",
 					"title": "销售数量",
-					"type": "integer"
+					"type": "string"
 				},
 				"type": {
 					"title": "出库类型",
