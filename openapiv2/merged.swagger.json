@@ -25767,18 +25767,16 @@
 					"type": "string"
 				},
 				"stock": {
-					"format": "int32",
 					"title": "药品库存",
-					"type": "integer"
+					"type": "string"
 				},
 				"unitSalePrice": {
 					"title": "药品售价",
 					"type": "string"
 				},
 				"validPeriodWarn": {
-					"format": "int32",
 					"title": "有效期预警天数",
-					"type": "integer"
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -25825,9 +25823,8 @@
 					"type": "string"
 				},
 				"earlyStock": {
-					"format": "int32",
 					"title": "预警库存数量",
-					"type": "integer"
+					"type": "string"
 				},
 				"medicamentCode": {
 					"title": "药品编码",
@@ -25847,9 +25844,8 @@
 					"type": "string"
 				},
 				"stock": {
-					"format": "int32",
 					"title": "药品库存",
-					"type": "integer"
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -26572,9 +26568,8 @@
 					"type": "string"
 				},
 				"medicamentType": {
-					"format": "int32",
 					"title": "药品类型",
-					"type": "integer"
+					"type": "string"
 				},
 				"medicamentTypeStr": {
 					"title": "药品类型中文名称",
@@ -26589,14 +26584,12 @@
 					"type": "string"
 				},
 				"stock": {
-					"format": "int32",
 					"title": "药品库存",
-					"type": "integer"
+					"type": "string"
 				},
 				"validPeriodWarn": {
-					"format": "int32",
 					"title": "有效期预警天数",
-					"type": "integer"
+					"type": "string"
 				}
 			},
 			"type": "object"
