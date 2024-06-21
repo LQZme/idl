@@ -198,6 +198,33 @@ message PrescriptionCreateUpdateRequest {
   int32 prescription_state = 22;
   // 是否代煎
   int32 is_agent = 23;
+  // 机构代码
+  string mechanism_code = 24;
+  // 创建人
+  string creator = 25;
+  // 更新人
+  string updater = 27;
+  // 药材信息列表
+  repeated DrugInfo drugs = 40;
+}
+
+message PrescriptionCreateUpdateResponse {
+  int64 id = 1;
+}
+
+message PrescriptionDeleteRequest {
+  int32 id = 1;
+}
+
+message PrescriptionDeleteResponse {
+  int64 id = 1;
+}
+
+message PrescriptionGetRequest {
+  int32 id = 1;
+}
+
+message PrescriptionGetResponse {
   // 药材信息列表
   repeated DrugInfo drugs = 40;
 }
