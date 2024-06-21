@@ -8,6 +8,7 @@ import "data/TMedicalRecordUserInfo.proto";
 import "data/TInfraredMedicalReport.proto";
 import "device/check.proto";
 import "google/api/annotations.proto";
+import "google/protobuf/empty.proto";
 
 service MiniProgramService {
 
@@ -45,6 +46,13 @@ service MiniProgramService {
     rpc GetTicket(GetTicketParams) returns (GetTicketResponse) {
       option (google.api.http) = {
         get: "/v1/ticket"
+      };
+    }
+
+    //获取可预约的机构
+    rpc GetMechanism(google.protobuf.Empty) returns(MechanismResponse) {
+      option (google.api.http) = {
+        get: "/v1/mechanism"
       };
     }
 }
@@ -89,10 +97,20 @@ message TicketInfo {
   string period = 7; //时期，上午下午
   string total_ticket =8; //剩余总票数
   string registration_type_name = 9; //挂号类型
+  string room_name = 10; //诊室
 }
 
 message TickerTimeInfo {
   string start_time = 1; //起始时间
   string end_time = 2; //结束时间
   string number = 3; //票
+}
+
+message MechanismResponse {
+  repeated MechanismInfo mechanism_info = 1;
+}
+
+message MechanismInfo {
+  string mechanism_name = 1;
+  string mechanism_code = 2;
 }
