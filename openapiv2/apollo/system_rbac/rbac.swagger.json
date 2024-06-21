@@ -737,6 +737,9 @@
             "type": "object",
             "$ref": "#/definitions/apollosystem_rbacResource"
           }
+        },
+        "status": {
+          "type": "boolean"
         }
       }
     },
@@ -774,6 +777,9 @@
             "type": "object",
             "$ref": "#/definitions/system_rbacRoleResource"
           }
+        },
+        "status": {
+          "type": "boolean"
         }
       },
       "title": "Role 一般在角色的详情结构体中使用"
@@ -1057,6 +1063,9 @@
         "org_code": {
           "type": "string",
           "title": "机构code。如果为空可以认为是全局"
+        },
+        "status": {
+          "type": "boolean"
         }
       },
       "title": "RoleItem 一般在角色列表中使用"

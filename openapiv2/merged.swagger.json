@@ -21073,6 +21073,9 @@
 				"org_code": {
 					"type": "string"
 				},
+				"status": {
+					"type": "boolean"
+				},
 				"update_time": {
 					"type": "string"
 				},
@@ -21109,6 +21112,9 @@
 						"type": "object"
 					},
 					"type": "array"
+				},
+				"status": {
+					"type": "boolean"
 				},
 				"update_time": {
 					"type": "string"
@@ -43693,6 +43699,9 @@
 				"org_code": {
 					"title": "机构code。如果为空可以认为是全局",
 					"type": "string"
+				},
+				"status": {
+					"type": "boolean"
 				},
 				"update_time": {
 					"type": "string"

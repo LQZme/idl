@@ -106,6 +106,8 @@ func (m *Role) validate(all bool) error {
 
 	}
 
+	// no validation rules for Status
+
 	if len(errors) > 0 {
 		return RoleMultiError(errors)
 	}
@@ -220,6 +222,8 @@ func (m *RoleItem) validate(all bool) error {
 	// no validation rules for Updater
 
 	// no validation rules for OrgCode
+
+	// no validation rules for Status
 
 	if len(errors) > 0 {
 		return RoleItemMultiError(errors)
@@ -1037,6 +1041,8 @@ func (m *Resource) validate(all bool) error {
 		}
 
 	}
+
+	// no validation rules for Status
 
 	if len(errors) > 0 {
 		return ResourceMultiError(errors)
