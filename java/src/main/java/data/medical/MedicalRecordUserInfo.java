@@ -25474,7 +25474,7 @@ public final class MedicalRecordUserInfo {
 
     /**
      * <pre>
-     *省(自治区,直辖市) id
+     *户籍省(自治区,直辖市) id
      * </pre>
      *
      * <code>string domicileProvinceId = 54;</code>
@@ -25483,7 +25483,7 @@ public final class MedicalRecordUserInfo {
     java.lang.String getDomicileProvinceId();
     /**
      * <pre>
-     *省(自治区,直辖市) id
+     *户籍省(自治区,直辖市) id
      * </pre>
      *
      * <code>string domicileProvinceId = 54;</code>
@@ -25494,7 +25494,7 @@ public final class MedicalRecordUserInfo {
 
     /**
      * <pre>
-     *市(地区,州) id
+     *户籍市(地区,州) id
      * </pre>
      *
      * <code>string domicileCityId = 55;</code>
@@ -25503,7 +25503,7 @@ public final class MedicalRecordUserInfo {
     java.lang.String getDomicileCityId();
     /**
      * <pre>
-     *市(地区,州) id
+     *户籍市(地区,州) id
      * </pre>
      *
      * <code>string domicileCityId = 55;</code>
@@ -25514,7 +25514,7 @@ public final class MedicalRecordUserInfo {
 
     /**
      * <pre>
-     *县(区) id
+     *户籍县(区) id
      * </pre>
      *
      * <code>string domicileCountyId = 56;</code>
@@ -25523,7 +25523,7 @@ public final class MedicalRecordUserInfo {
     java.lang.String getDomicileCountyId();
     /**
      * <pre>
-     *县(区) id
+     *户籍县(区) id
      * </pre>
      *
      * <code>string domicileCountyId = 56;</code>
@@ -28086,7 +28086,7 @@ public final class MedicalRecordUserInfo {
     private volatile java.lang.Object domicileProvinceId_ = "";
     /**
      * <pre>
-     *省(自治区,直辖市) id
+     *户籍省(自治区,直辖市) id
      * </pre>
      *
      * <code>string domicileProvinceId = 54;</code>
@@ -28107,7 +28107,7 @@ public final class MedicalRecordUserInfo {
     }
     /**
      * <pre>
-     *省(自治区,直辖市) id
+     *户籍省(自治区,直辖市) id
      * </pre>
      *
      * <code>string domicileProvinceId = 54;</code>
@@ -28133,7 +28133,7 @@ public final class MedicalRecordUserInfo {
     private volatile java.lang.Object domicileCityId_ = "";
     /**
      * <pre>
-     *市(地区,州) id
+     *户籍市(地区,州) id
      * </pre>
      *
      * <code>string domicileCityId = 55;</code>
@@ -28154,7 +28154,7 @@ public final class MedicalRecordUserInfo {
     }
     /**
      * <pre>
-     *市(地区,州) id
+     *户籍市(地区,州) id
      * </pre>
      *
      * <code>string domicileCityId = 55;</code>
@@ -28180,7 +28180,7 @@ public final class MedicalRecordUserInfo {
     private volatile java.lang.Object domicileCountyId_ = "";
     /**
      * <pre>
-     *县(区) id
+     *户籍县(区) id
      * </pre>
      *
      * <code>string domicileCountyId = 56;</code>
@@ -28201,7 +28201,7 @@ public final class MedicalRecordUserInfo {
     }
     /**
      * <pre>
-     *县(区) id
+     *户籍县(区) id
      * </pre>
      *
      * <code>string domicileCountyId = 56;</code>
@@ -34706,7 +34706,7 @@ public final class MedicalRecordUserInfo {
       private java.lang.Object domicileProvinceId_ = "";
       /**
        * <pre>
-       *省(自治区,直辖市) id
+       *户籍省(自治区,直辖市) id
        * </pre>
        *
        * <code>string domicileProvinceId = 54;</code>
@@ -34726,7 +34726,7 @@ public final class MedicalRecordUserInfo {
       }
       /**
        * <pre>
-       *省(自治区,直辖市) id
+       *户籍省(自治区,直辖市) id
        * </pre>
        *
        * <code>string domicileProvinceId = 54;</code>
@@ -34747,7 +34747,7 @@ public final class MedicalRecordUserInfo {
       }
       /**
        * <pre>
-       *省(自治区,直辖市) id
+       *户籍省(自治区,直辖市) id
        * </pre>
        *
        * <code>string domicileProvinceId = 54;</code>
@@ -34764,7 +34764,7 @@ public final class MedicalRecordUserInfo {
       }
       /**
        * <pre>
-       *省(自治区,直辖市) id
+       *户籍省(自治区,直辖市) id
        * </pre>
        *
        * <code>string domicileProvinceId = 54;</code>
@@ -34778,7 +34778,7 @@ public final class MedicalRecordUserInfo {
       }
       /**
        * <pre>
-       *省(自治区,直辖市) id
+       *户籍省(自治区,直辖市) id
        * </pre>
        *
        * <code>string domicileProvinceId = 54;</code>
@@ -34798,7 +34798,7 @@ public final class MedicalRecordUserInfo {
       private java.lang.Object domicileCityId_ = "";
       /**
        * <pre>
-       *市(地区,州) id
+       *户籍市(地区,州) id
        * </pre>
        *
        * <code>string domicileCityId = 55;</code>
@@ -34818,7 +34818,7 @@ public final class MedicalRecordUserInfo {
       }
       /**
        * <pre>
-       *市(地区,州) id
+       *户籍市(地区,州) id
        * </pre>
        *
        * <code>string domicileCityId = 55;</code>
@@ -34839,7 +34839,7 @@ public final class MedicalRecordUserInfo {
       }
       /**
        * <pre>
-       *市(地区,州) id
+       *户籍市(地区,州) id
        * </pre>
        *
        * <code>string domicileCityId = 55;</code>
@@ -34856,7 +34856,7 @@ public final class MedicalRecordUserInfo {
       }
       /**
        * <pre>
-       *市(地区,州) id
+       *户籍市(地区,州) id
        * </pre>
        *
        * <code>string domicileCityId = 55;</code>
@@ -34870,7 +34870,7 @@ public final class MedicalRecordUserInfo {
       }
       /**
        * <pre>
-       *市(地区,州) id
+       *户籍市(地区,州) id
        * </pre>
        *
        * <code>string domicileCityId = 55;</code>
@@ -34890,7 +34890,7 @@ public final class MedicalRecordUserInfo {
       private java.lang.Object domicileCountyId_ = "";
       /**
        * <pre>
-       *县(区) id
+       *户籍县(区) id
        * </pre>
        *
        * <code>string domicileCountyId = 56;</code>
@@ -34910,7 +34910,7 @@ public final class MedicalRecordUserInfo {
       }
       /**
        * <pre>
-       *县(区) id
+       *户籍县(区) id
        * </pre>
        *
        * <code>string domicileCountyId = 56;</code>
@@ -34931,7 +34931,7 @@ public final class MedicalRecordUserInfo {
       }
       /**
        * <pre>
-       *县(区) id
+       *户籍县(区) id
        * </pre>
        *
        * <code>string domicileCountyId = 56;</code>
@@ -34948,7 +34948,7 @@ public final class MedicalRecordUserInfo {
       }
       /**
        * <pre>
-       *县(区) id
+       *户籍县(区) id
        * </pre>
        *
        * <code>string domicileCountyId = 56;</code>
@@ -34962,7 +34962,7 @@ public final class MedicalRecordUserInfo {
       }
       /**
        * <pre>
-       *县(区) id
+       *户籍县(区) id
        * </pre>
        *
        * <code>string domicileCountyId = 56;</code>

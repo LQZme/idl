@@ -1839,15 +1839,15 @@
                 },
                 "domicileProvinceId": {
                   "type": "string",
-                  "title": "省(自治区,直辖市) id"
+                  "title": "户籍省(自治区,直辖市) id"
                 },
                 "domicileCityId": {
                   "type": "string",
-                  "title": "市(地区,州) id"
+                  "title": "户籍市(地区,州) id"
                 },
                 "domicileCountyId": {
                   "type": "string",
-                  "title": "县(区) id"
+                  "title": "户籍县(区) id"
                 }
               }
             }

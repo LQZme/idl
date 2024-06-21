@@ -1471,11 +1471,11 @@ type UpdateTMedicalRecordUserInfoRequest struct {
 	CityId string `protobuf:"bytes,52,opt,name=cityId,proto3" json:"cityId,omitempty"`
 	// 县(区) id
 	CountyId string `protobuf:"bytes,53,opt,name=countyId,proto3" json:"countyId,omitempty"`
-	// 省(自治区,直辖市) id
+	// 户籍省(自治区,直辖市) id
 	DomicileProvinceId string `protobuf:"bytes,54,opt,name=domicileProvinceId,proto3" json:"domicileProvinceId,omitempty"`
-	// 市(地区,州) id
+	// 户籍市(地区,州) id
 	DomicileCityId string `protobuf:"bytes,55,opt,name=domicileCityId,proto3" json:"domicileCityId,omitempty"`
-	// 县(区) id
+	// 户籍县(区) id
 	DomicileCountyId string `protobuf:"bytes,56,opt,name=domicileCountyId,proto3" json:"domicileCountyId,omitempty"`
 }
 
