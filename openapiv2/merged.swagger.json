@@ -17686,6 +17686,10 @@
 									"format": "int64",
 									"title": "服务类型 1外治2检查3问诊",
 									"type": "string"
+								},
+								"updater": {
+									"title": "修改人",
+									"type": "string"
 								}
 							},
 							"title": "服务项目修改请求",
@@ -43520,6 +43524,10 @@
 		},
 		"service_projectServiceProjectAddRequest": {
 			"properties": {
+				"creator": {
+					"title": "创建人",
+					"type": "string"
+				},
 				"cure_minute": {
 					"format": "int64",
 					"title": "时间",

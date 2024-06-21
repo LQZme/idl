@@ -317,6 +317,10 @@
                 "remark": {
                   "type": "string",
                   "title": "描述"
+                },
+                "updater": {
+                  "type": "string",
+                  "title": "修改人"
                 }
               },
               "title": "服务项目修改请求"
@@ -395,6 +399,10 @@
         "remark": {
           "type": "string",
           "title": "描述"
+        },
+        "creator": {
+          "type": "string",
+          "title": "创建人"
         }
       },
       "title": "服务项目新增请求"
