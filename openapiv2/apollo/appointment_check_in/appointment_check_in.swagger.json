@@ -260,7 +260,7 @@
         },
         "doctor_name": {
           "type": "string",
-          "title": "医生"
+          "title": "医生名称"
         },
         "service_item": {
           "type": "string",
@@ -375,9 +375,9 @@
           "type": "string",
           "title": "就诊医生code"
         },
-        "doctor": {
+        "doctor_name": {
           "type": "string",
-          "title": "就诊医生"
+          "title": "就诊医生名称"
         },
         "service_item": {
           "type": "string",

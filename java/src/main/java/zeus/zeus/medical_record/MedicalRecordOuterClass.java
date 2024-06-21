@@ -7903,30 +7903,30 @@ public final class MedicalRecordOuterClass {
       "pollo.prescription.CreateUpdateResponse\022" +
       "G\n!external_treatment_medical_advice\030\003 \001" +
       "(\0132\034.thallo.CreateUpdateResponse\022(\n\007pati" +
-      "ent\030\004 \001(\0132\027.apollo.patient.Patient2\230\006\n\024M" +
-      "edicalRecordService\022\213\001\n\023CreateMedicalRec" +
-      "ord\022/.zeus.medical_record.CreateMedicalR" +
-      "ecordRequest\032$.apollo.medical_record.Med" +
-      "icalRecord\"\035\202\323\344\223\002\027\"\022/v1/medical_record:\001" +
-      "*\022\234\001\n\023UpdateMedicalRecord\022/.zeus.medical" +
-      "_record.UpdateMedicalRecordRequest\0320.zeu" +
-      "s.medical_record.UpdateMedicalRecordResp" +
-      "onse\"\"\202\323\344\223\002\034\032\027/v1/medical_record/{id}:\001*" +
-      "\022\222\001\n\020GetMedicalRecord\022..apollo.medical_r" +
-      "ecord.GetMedicalRecordRequest\032-.zeus.med" +
-      "ical_record.GetMedicalRecordResponse\"\037\202\323" +
-      "\344\223\002\031\022\027/v1/medical_record/{id}\022\237\001\n\021GetByO" +
-      "utpatientNo\022/.apollo.medical_record.GetB" +
-      "yOutpatientNoRequest\032-.zeus.medical_reco" +
-      "rd.GetMedicalRecordResponse\"*\202\323\344\223\002$\022\"/v1" +
-      "/medical_record/{outpatient_no}\022\233\001\n\024GetM" +
-      "edicalRecordList\0222.apollo.medical_record" +
-      ".GetMedicalRecordListRequest\0323.apollo.me" +
-      "dical_record.GetMedicalRecordListRespons" +
-      "e\"\032\202\323\344\223\002\024\022\022/v1/medical_recordBe\n\023zeus.me" +
-      "dical_recordB\027MedicalRecordOuterClassZ5g" +
-      "itlab.yzygs.com/physician/idl/go/zeus/me" +
-      "dical_recordb\006proto3"
+      "ent\030\004 \001(\0132\027.apollo.patient.Patient2\232\006\n\024M" +
+      "edicalRecordService\022\215\001\n\023CreateMedicalRec" +
+      "ord\0221.apollo.medical_record.CreateMedica" +
+      "lRecordRequest\032$.apollo.medical_record.M" +
+      "edicalRecord\"\035\202\323\344\223\002\027\"\022/v1/medical_record" +
+      ":\001*\022\234\001\n\023UpdateMedicalRecord\022/.zeus.medic" +
+      "al_record.UpdateMedicalRecordRequest\0320.z" +
+      "eus.medical_record.UpdateMedicalRecordRe" +
+      "sponse\"\"\202\323\344\223\002\034\032\027/v1/medical_record/{id}:" +
+      "\001*\022\222\001\n\020GetMedicalRecord\022..apollo.medical" +
+      "_record.GetMedicalRecordRequest\032-.zeus.m" +
+      "edical_record.GetMedicalRecordResponse\"\037" +
+      "\202\323\344\223\002\031\022\027/v1/medical_record/{id}\022\237\001\n\021GetB" +
+      "yOutpatientNo\022/.apollo.medical_record.Ge" +
+      "tByOutpatientNoRequest\032-.zeus.medical_re" +
+      "cord.GetMedicalRecordResponse\"*\202\323\344\223\002$\022\"/" +
+      "v1/medical_record/{outpatient_no}\022\233\001\n\024Ge" +
+      "tMedicalRecordList\0222.apollo.medical_reco" +
+      "rd.GetMedicalRecordListRequest\0323.apollo." +
+      "medical_record.GetMedicalRecordListRespo" +
+      "nse\"\032\202\323\344\223\002\024\022\022/v1/medical_recordBe\n\023zeus." +
+      "medical_recordB\027MedicalRecordOuterClassZ" +
+      "5gitlab.yzygs.com/physician/idl/go/zeus/" +
+      "medical_recordb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
