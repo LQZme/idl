@@ -93,8 +93,8 @@
             "type": "string"
           },
           {
-            "name": "department",
-            "description": "服务科室",
+            "name": "dept_id",
+            "description": "服务科室id",
             "in": "query",
             "required": false,
             "type": "string"
@@ -127,7 +127,7 @@
             "in": "body",
             "required": true,
             "schema": {
-              "$ref": "#/definitions/zeusmedical_recordCreateMedicalRecordRequest"
+              "$ref": "#/definitions/apollomedical_recordCreateMedicalRecordRequest"
             }
           }
         ],
@@ -263,6 +263,88 @@
     }
   },
   "definitions": {
+    "apollomedical_recordCreateMedicalRecordRequest": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "名字"
+        },
+        "gender": {
+          "type": "string",
+          "format": "int64",
+          "title": "性别, 1男 2女"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "生日"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        },
+        "id_card": {
+          "type": "string",
+          "title": "身份证号"
+        },
+        "doctor_code": {
+          "type": "string",
+          "title": "医生code"
+        },
+        "doctor": {
+          "type": "string",
+          "title": "医生"
+        },
+        "patient_id": {
+          "type": "string",
+          "title": "患者id"
+        },
+        "outpatient_id": {
+          "type": "string",
+          "title": "门诊号"
+        },
+        "inpatient_id": {
+          "type": "string",
+          "title": "住院ID"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "mechanism_name": {
+          "type": "string",
+          "title": "机构名称"
+        },
+        "ward": {
+          "type": "string",
+          "title": "病区"
+        },
+        "hospital_bed": {
+          "type": "string",
+          "title": "病床号"
+        },
+        "western_medicine_diagnosis": {
+          "type": "string",
+          "title": "西医诊断"
+        },
+        "chinese_medicine_diagnosis": {
+          "type": "string",
+          "title": "中医诊断"
+        },
+        "department": {
+          "type": "string",
+          "title": "科室"
+        },
+        "dept_id": {
+          "type": "string",
+          "title": "科室id"
+        },
+        "dept_name": {
+          "type": "string",
+          "title": "科室名称"
+        }
+      }
+    },
     "apolloprescriptionCreateUpdateResponse": {
       "type": "object",
       "properties": {
@@ -279,6 +361,60 @@
           "title": "更新时间"
         }
       }
+    },
+    "apolloprescriptionDrugInfo": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "prescription_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "处方id"
+        },
+        "his_drug_id": {
+          "type": "string",
+          "title": "药材id(his)"
+        },
+        "his_drug_name": {
+          "type": "string",
+          "title": "药材名称(his)"
+        },
+        "center_drug_id": {
+          "type": "string",
+          "title": "药材id(算法中台)"
+        },
+        "center_drug_name": {
+          "type": "string",
+          "title": "药材名称(算法中台)"
+        },
+        "unit": {
+          "type": "string",
+          "title": "单位"
+        },
+        "quantity": {
+          "type": "string",
+          "format": "int64",
+          "title": "数量"
+        },
+        "machining_type": {
+          "type": "string",
+          "title": "加工类型, 中药材煎法id"
+        },
+        "max_limit_quantity": {
+          "type": "string",
+          "format": "int64",
+          "title": "最高限制数量"
+        },
+        "toxicity": {
+          "type": "string",
+          "format": "int64",
+          "title": "毒性 0无 1无毒 2小毒 3大毒 4有毒"
+        }
+      },
+      "title": "处方药材信息表（关联表）"
     },
     "examination_medical_adviceExaminationMedicalAdvice": {
       "type": "object",
@@ -377,6 +513,188 @@
         }
       }
     },
+    "gaeaDrugInfo": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "prescription_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "处方id"
+        },
+        "his_drug_id": {
+          "type": "string",
+          "title": "药材id(his)"
+        },
+        "his_drug_name": {
+          "type": "string",
+          "title": "药材名称(his)"
+        },
+        "center_drug_id": {
+          "type": "string",
+          "title": "药材id(算法中台)"
+        },
+        "center_drug_name": {
+          "type": "string",
+          "title": "药材名称(算法中台)"
+        },
+        "unit": {
+          "type": "string",
+          "title": "单位"
+        },
+        "quantity": {
+          "type": "string",
+          "format": "int64",
+          "title": "数量"
+        },
+        "machining_type": {
+          "type": "string",
+          "title": "加工类型, 中药材煎法id"
+        },
+        "max_limit_quantity": {
+          "type": "string",
+          "format": "int64",
+          "title": "最高限制数量"
+        },
+        "toxicity": {
+          "type": "string",
+          "format": "int64",
+          "title": "毒性 0无 1无毒 2小毒 3大毒 4有毒"
+        }
+      }
+    },
+    "gaeaPrescriptionInfo": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "medical_record_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "病历id"
+        },
+        "prescription_name": {
+          "type": "string",
+          "title": "处方名称"
+        },
+        "machining_type": {
+          "type": "string",
+          "title": "加工类型，中药服法id"
+        },
+        "dosage_total": {
+          "type": "string",
+          "format": "int64",
+          "title": "总剂数"
+        },
+        "daily_dosage": {
+          "type": "string",
+          "format": "int64",
+          "title": "每日剂数"
+        },
+        "daily_frequency": {
+          "type": "string",
+          "format": "int64",
+          "title": "分几次服用"
+        },
+        "desc": {
+          "type": "string",
+          "title": "处方说明"
+        },
+        "prescription_no": {
+          "type": "string",
+          "title": "处方编号"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
+        },
+        "department_code": {
+          "type": "string",
+          "title": "科室科室编码"
+        },
+        "department_name": {
+          "type": "string",
+          "title": "科室名称"
+        },
+        "prescription_type": {
+          "type": "integer",
+          "format": "int32",
+          "title": "处方类型"
+        },
+        "prescription_doctor": {
+          "type": "string",
+          "title": "处方医生"
+        },
+        "patient_name": {
+          "type": "string",
+          "title": "患者姓名"
+        },
+        "patient_phone": {
+          "type": "string",
+          "title": "患者手机号"
+        },
+        "payment_time": {
+          "type": "string",
+          "title": "缴费时间"
+        },
+        "payment_state": {
+          "type": "integer",
+          "format": "int32",
+          "title": "缴费状态"
+        },
+        "prescription_state": {
+          "type": "integer",
+          "format": "int32",
+          "title": "处方状态"
+        },
+        "is_agent": {
+          "type": "integer",
+          "format": "int32",
+          "title": "是否代煎"
+        },
+        "reject_reason": {
+          "type": "string",
+          "title": "驳回原因"
+        },
+        "reject_time": {
+          "type": "string",
+          "title": "驳回时间"
+        },
+        "reject_user": {
+          "type": "string",
+          "title": "驳回人"
+        },
+        "creator": {
+          "type": "string",
+          "title": "创建人"
+        },
+        "updater": {
+          "type": "string",
+          "title": "更新人"
+        },
+        "drugs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/gaeaDrugInfo"
+          },
+          "title": "药材信息列表"
+        }
+      }
+    },
     "medical_recordGetMedicalRecordListResponse": {
       "type": "object",
       "properties": {
@@ -406,9 +724,10 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo"
+            "$ref": "#/definitions/gaeaPrescriptionInfo"
           },
-          "title": "处方列表"
+          "description": "处方列表",
+          "title": "repeated apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2; // 处方列表"
         },
         "external_treatment_medical_advice": {
           "$ref": "#/definitions/thalloExternalTreatmentMedicalAdviceDetail",
@@ -835,60 +1154,6 @@
       },
       "title": "患者表"
     },
-    "prescriptionDrugInfo": {
-      "type": "object",
-      "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64"
-        },
-        "prescription_id": {
-          "type": "string",
-          "format": "int64",
-          "title": "处方id"
-        },
-        "his_drug_id": {
-          "type": "string",
-          "title": "药材id(his)"
-        },
-        "his_drug_name": {
-          "type": "string",
-          "title": "药材名称(his)"
-        },
-        "center_drug_id": {
-          "type": "string",
-          "title": "药材id(算法中台)"
-        },
-        "center_drug_name": {
-          "type": "string",
-          "title": "药材名称(算法中台)"
-        },
-        "unit": {
-          "type": "string",
-          "title": "单位"
-        },
-        "quantity": {
-          "type": "string",
-          "format": "int64",
-          "title": "数量"
-        },
-        "machining_type": {
-          "type": "string",
-          "title": "加工类型, 中药材煎法id"
-        },
-        "max_limit_quantity": {
-          "type": "string",
-          "format": "int64",
-          "title": "最高限制数量"
-        },
-        "toxicity": {
-          "type": "string",
-          "format": "int64",
-          "title": "毒性 0无 1无毒 2小毒 3大毒 4有毒"
-        }
-      },
-      "title": "处方药材信息表（关联表）"
-    },
     "prescriptionPrescriptionBasicAndDrugInfo": {
       "type": "object",
       "properties": {
@@ -936,7 +1201,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/prescriptionDrugInfo"
+            "$ref": "#/definitions/apolloprescriptionDrugInfo"
           },
           "title": "药材信息列表"
         },
@@ -1212,59 +1477,6 @@
         }
       },
       "title": "项目材料表"
-    },
-    "zeusmedical_recordCreateMedicalRecordRequest": {
-      "type": "object",
-      "properties": {
-        "name": {
-          "type": "string",
-          "title": "名字"
-        },
-        "gender": {
-          "type": "string",
-          "format": "int64",
-          "title": "性别, 1男 2女"
-        },
-        "birthday": {
-          "type": "string",
-          "title": "生日"
-        },
-        "phone": {
-          "type": "string",
-          "title": "手机号"
-        },
-        "doctor": {
-          "type": "string",
-          "title": "医生"
-        },
-        "patient_id": {
-          "type": "string"
-        },
-        "outpatient_id": {
-          "type": "string",
-          "title": "门诊ID"
-        },
-        "inpatient_id": {
-          "type": "string",
-          "title": "住院ID"
-        },
-        "id_card": {
-          "type": "string",
-          "title": "身份证号"
-        },
-        "ward": {
-          "type": "string",
-          "title": "病区"
-        },
-        "hospital_bed": {
-          "type": "string",
-          "title": "病床号"
-        },
-        "department": {
-          "type": "string",
-          "title": "科室"
-        }
-      }
     }
   }
 }

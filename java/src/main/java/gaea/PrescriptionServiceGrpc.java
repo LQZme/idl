@@ -47,34 +47,34 @@ public final class PrescriptionServiceGrpc {
   }
 
   private static volatile io.grpc.MethodDescriptor<gaea.GaeaPrescription.PrescriptionGetRequest,
-      gaea.GaeaPrescription.PrescriptionGetResponse> getGetMethod;
+      gaea.GaeaPrescription.PrescriptionGetResponse> getGetPrescriptionMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "Get",
+      fullMethodName = SERVICE_NAME + '/' + "GetPrescription",
       requestType = gaea.GaeaPrescription.PrescriptionGetRequest.class,
       responseType = gaea.GaeaPrescription.PrescriptionGetResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<gaea.GaeaPrescription.PrescriptionGetRequest,
-      gaea.GaeaPrescription.PrescriptionGetResponse> getGetMethod() {
-    io.grpc.MethodDescriptor<gaea.GaeaPrescription.PrescriptionGetRequest, gaea.GaeaPrescription.PrescriptionGetResponse> getGetMethod;
-    if ((getGetMethod = PrescriptionServiceGrpc.getGetMethod) == null) {
+      gaea.GaeaPrescription.PrescriptionGetResponse> getGetPrescriptionMethod() {
+    io.grpc.MethodDescriptor<gaea.GaeaPrescription.PrescriptionGetRequest, gaea.GaeaPrescription.PrescriptionGetResponse> getGetPrescriptionMethod;
+    if ((getGetPrescriptionMethod = PrescriptionServiceGrpc.getGetPrescriptionMethod) == null) {
       synchronized (PrescriptionServiceGrpc.class) {
-        if ((getGetMethod = PrescriptionServiceGrpc.getGetMethod) == null) {
-          PrescriptionServiceGrpc.getGetMethod = getGetMethod =
+        if ((getGetPrescriptionMethod = PrescriptionServiceGrpc.getGetPrescriptionMethod) == null) {
+          PrescriptionServiceGrpc.getGetPrescriptionMethod = getGetPrescriptionMethod =
               io.grpc.MethodDescriptor.<gaea.GaeaPrescription.PrescriptionGetRequest, gaea.GaeaPrescription.PrescriptionGetResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Get"))
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetPrescription"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   gaea.GaeaPrescription.PrescriptionGetRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   gaea.GaeaPrescription.PrescriptionGetResponse.getDefaultInstance()))
-              .setSchemaDescriptor(new PrescriptionServiceMethodDescriptorSupplier("Get"))
+              .setSchemaDescriptor(new PrescriptionServiceMethodDescriptorSupplier("GetPrescription"))
               .build();
         }
       }
     }
-    return getGetMethod;
+    return getGetPrescriptionMethod;
   }
 
   private static volatile io.grpc.MethodDescriptor<gaea.GaeaPrescription.PrescriptionDetailListRequest,
@@ -295,9 +295,9 @@ public final class PrescriptionServiceGrpc {
      * 根据医嘱id获取处方详情
      * </pre>
      */
-    public void get(gaea.GaeaPrescription.PrescriptionGetRequest request,
+    public void getPrescription(gaea.GaeaPrescription.PrescriptionGetRequest request,
         io.grpc.stub.StreamObserver<gaea.GaeaPrescription.PrescriptionGetResponse> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetMethod(), responseObserver);
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetPrescriptionMethod(), responseObserver);
     }
 
     /**
@@ -360,12 +360,12 @@ public final class PrescriptionServiceGrpc {
                 com.google.protobuf.Empty>(
                   this, METHODID_CREATE_UPDATE)))
           .addMethod(
-            getGetMethod(),
+            getGetPrescriptionMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 gaea.GaeaPrescription.PrescriptionGetRequest,
                 gaea.GaeaPrescription.PrescriptionGetResponse>(
-                  this, METHODID_GET)))
+                  this, METHODID_GET_PRESCRIPTION)))
           .addMethod(
             getDetailListMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -435,10 +435,10 @@ public final class PrescriptionServiceGrpc {
      * 根据医嘱id获取处方详情
      * </pre>
      */
-    public void get(gaea.GaeaPrescription.PrescriptionGetRequest request,
+    public void getPrescription(gaea.GaeaPrescription.PrescriptionGetRequest request,
         io.grpc.stub.StreamObserver<gaea.GaeaPrescription.PrescriptionGetResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getGetMethod(), getCallOptions()), request, responseObserver);
+          getChannel().newCall(getGetPrescriptionMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -526,9 +526,9 @@ public final class PrescriptionServiceGrpc {
      * 根据医嘱id获取处方详情
      * </pre>
      */
-    public gaea.GaeaPrescription.PrescriptionGetResponse get(gaea.GaeaPrescription.PrescriptionGetRequest request) {
+    public gaea.GaeaPrescription.PrescriptionGetResponse getPrescription(gaea.GaeaPrescription.PrescriptionGetRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getGetMethod(), getCallOptions(), request);
+          getChannel(), getGetPrescriptionMethod(), getCallOptions(), request);
     }
 
     /**
@@ -612,10 +612,10 @@ public final class PrescriptionServiceGrpc {
      * 根据医嘱id获取处方详情
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<gaea.GaeaPrescription.PrescriptionGetResponse> get(
+    public com.google.common.util.concurrent.ListenableFuture<gaea.GaeaPrescription.PrescriptionGetResponse> getPrescription(
         gaea.GaeaPrescription.PrescriptionGetRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getGetMethod(), getCallOptions()), request);
+          getChannel().newCall(getGetPrescriptionMethod(), getCallOptions()), request);
     }
 
     /**
@@ -675,7 +675,7 @@ public final class PrescriptionServiceGrpc {
   }
 
   private static final int METHODID_CREATE_UPDATE = 0;
-  private static final int METHODID_GET = 1;
+  private static final int METHODID_GET_PRESCRIPTION = 1;
   private static final int METHODID_DETAIL_LIST = 2;
   private static final int METHODID_DRUG_LIST = 3;
   private static final int METHODID_UPDATE_STATE = 4;
@@ -703,8 +703,8 @@ public final class PrescriptionServiceGrpc {
           serviceImpl.createUpdate((gaea.GaeaPrescription.PrescriptionCreateUpdateRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
-        case METHODID_GET:
-          serviceImpl.get((gaea.GaeaPrescription.PrescriptionGetRequest) request,
+        case METHODID_GET_PRESCRIPTION:
+          serviceImpl.getPrescription((gaea.GaeaPrescription.PrescriptionGetRequest) request,
               (io.grpc.stub.StreamObserver<gaea.GaeaPrescription.PrescriptionGetResponse>) responseObserver);
           break;
         case METHODID_DETAIL_LIST:
@@ -789,7 +789,7 @@ public final class PrescriptionServiceGrpc {
           serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
               .setSchemaDescriptor(new PrescriptionServiceFileDescriptorSupplier())
               .addMethod(getCreateUpdateMethod())
-              .addMethod(getGetMethod())
+              .addMethod(getGetPrescriptionMethod())
               .addMethod(getDetailListMethod())
               .addMethod(getDrugListMethod())
               .addMethod(getUpdateStateMethod())

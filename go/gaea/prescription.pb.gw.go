@@ -2,11 +2,11 @@
 // source: gaea/prescription.proto
 
 /*
-Package prescription is a reverse proxy.
+Package gaea is a reverse proxy.
 
 It translates gRPC into RESTful JSON APIs.
 */
-package prescription
+package gaea
 
 import (
 	"context"
@@ -65,7 +65,7 @@ func local_request_PrescriptionService_CreateUpdate_0(ctx context.Context, marsh
 
 }
 
-func request_PrescriptionService_Get_0(ctx context.Context, marshaler runtime.Marshaler, client PrescriptionServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func request_PrescriptionService_GetPrescription_0(ctx context.Context, marshaler runtime.Marshaler, client PrescriptionServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq PrescriptionGetRequest
 	var metadata runtime.ServerMetadata
 
@@ -86,12 +86,12 @@ func request_PrescriptionService_Get_0(ctx context.Context, marshaler runtime.Ma
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "medical_record_id", err)
 	}
 
-	msg, err := client.Get(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
+	msg, err := client.GetPrescription(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
 	return msg, metadata, err
 
 }
 
-func local_request_PrescriptionService_Get_0(ctx context.Context, marshaler runtime.Marshaler, server PrescriptionServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func local_request_PrescriptionService_GetPrescription_0(ctx context.Context, marshaler runtime.Marshaler, server PrescriptionServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq PrescriptionGetRequest
 	var metadata runtime.ServerMetadata
 
@@ -112,7 +112,7 @@ func local_request_PrescriptionService_Get_0(ctx context.Context, marshaler runt
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "medical_record_id", err)
 	}
 
-	msg, err := server.Get(ctx, &protoReq)
+	msg, err := server.GetPrescription(ctx, &protoReq)
 	return msg, metadata, err
 
 }
@@ -408,7 +408,7 @@ func RegisterPrescriptionServiceHandlerServer(ctx context.Context, mux *runtime.
 
 	})
 
-	mux.Handle("GET", pattern_PrescriptionService_Get_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_PrescriptionService_GetPrescription_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -416,12 +416,12 @@ func RegisterPrescriptionServiceHandlerServer(ctx context.Context, mux *runtime.
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/gaea.PrescriptionService/Get", runtime.WithHTTPPathPattern("/v1/prescription/{medical_record_id}"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/gaea.PrescriptionService/GetPrescription", runtime.WithHTTPPathPattern("/v1/prescription/{medical_record_id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := local_request_PrescriptionService_Get_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		resp, md, err := local_request_PrescriptionService_GetPrescription_0(annotatedContext, inboundMarshaler, server, req, pathParams)
 		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
@@ -429,7 +429,7 @@ func RegisterPrescriptionServiceHandlerServer(ctx context.Context, mux *runtime.
 			return
 		}
 
-		forward_PrescriptionService_Get_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_PrescriptionService_GetPrescription_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
@@ -621,25 +621,25 @@ func RegisterPrescriptionServiceHandlerClient(ctx context.Context, mux *runtime.
 
 	})
 
-	mux.Handle("GET", pattern_PrescriptionService_Get_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_PrescriptionService_GetPrescription_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/gaea.PrescriptionService/Get", runtime.WithHTTPPathPattern("/v1/prescription/{medical_record_id}"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/gaea.PrescriptionService/GetPrescription", runtime.WithHTTPPathPattern("/v1/prescription/{medical_record_id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := request_PrescriptionService_Get_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		resp, md, err := request_PrescriptionService_GetPrescription_0(annotatedContext, inboundMarshaler, client, req, pathParams)
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
 			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
 			return
 		}
 
-		forward_PrescriptionService_Get_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_PrescriptionService_GetPrescription_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
@@ -759,7 +759,7 @@ func RegisterPrescriptionServiceHandlerClient(ctx context.Context, mux *runtime.
 var (
 	pattern_PrescriptionService_CreateUpdate_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "prescription"}, ""))
 
-	pattern_PrescriptionService_Get_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "prescription", "medical_record_id"}, ""))
+	pattern_PrescriptionService_GetPrescription_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "prescription", "medical_record_id"}, ""))
 
 	pattern_PrescriptionService_DetailList_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "prescription"}, ""))
 
@@ -775,7 +775,7 @@ var (
 var (
 	forward_PrescriptionService_CreateUpdate_0 = runtime.ForwardResponseMessage
 
-	forward_PrescriptionService_Get_0 = runtime.ForwardResponseMessage
+	forward_PrescriptionService_GetPrescription_0 = runtime.ForwardResponseMessage
 
 	forward_PrescriptionService_DetailList_0 = runtime.ForwardResponseMessage
 

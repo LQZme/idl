@@ -15,6 +15,12 @@ service MedicalRecordUserInfoService {
       get: "/v1/medical/record/user/info/{id}"
     };
   };
+  //通过主键id获取患者基本信息数据
+  rpc GetTMedicalRecordUserInfoByPid(RelationshipPatientIdRequest) returns (ListMedicalRecordUserInfoResponse) {
+    option (google.api.http) = {
+      get: "/v1/medical/record/user/relationship/{relationshipPatientId}"
+    };
+  };
   //添加患者基本信息数据
   rpc CreateTMedicalRecordUserInfo(CreateTMedicalRecordUserInfoRequest) returns (CreateTMedicalRecordUserInfoResponse) {
     option (google.api.http) = {
@@ -134,6 +140,34 @@ message TMedicalRecordUserInfo {
   string email = 43;
   //关系编码GB/T4761
   string relationship  = 44;
+  //户籍省(自治区,直辖市)
+  string domicileProvince = 45;
+  //户籍市(地区,州)
+  string domicileCity = 46;
+  //户籍县(区)
+  string domicileCounty = 47;
+  //户籍乡(镇,街道办事处)
+  string domicileVillage = 48;
+  //户籍村(街,路,弄等)
+  string domicileHamlet = 49;
+  //户籍门牌号
+  string domicileHouseNumber = 50;
+  //户籍邮政编码
+  string domicilePostalCode = 51;
+  //所属关系患者id
+  string relationshipPatientId = 52;
+  //省(自治区,直辖市) id
+  string provinceId = 53;
+  //市(地区,州) id
+  string cityId = 54;
+  //县(区) id
+  string countyId = 55;
+  //省(自治区,直辖市) id
+  string domicileProvinceId = 56;
+  //市(地区,州) id
+  string domicileCityId = 57;
+  //县(区) id
+  string domicileCountyId = 58;
 }
 
 
@@ -144,6 +178,10 @@ message GetTMedicalRecordUserInfoRequest {
 
 message UserInfoSubRequest {
   string thirdId = 1;
+}
+
+message RelationshipPatientIdRequest {
+  string relationshipPatientId = 1;
 }
 
 message CreateTMedicalRecordUserInfoRequest {
@@ -229,6 +267,34 @@ message CreateTMedicalRecordUserInfoRequest {
   string email = 40;
   //关系编码GB/T4761
   string relationship  = 41;
+  //户籍省(自治区,直辖市)
+  string domicileProvince = 42;
+  //户籍市(地区,州)
+  string domicileCity = 43;
+  //户籍县(区)
+  string domicileCounty = 44;
+  //户籍乡(镇,街道办事处)
+  string domicileVillage = 45;
+  //户籍村(街,路,弄等)
+  string domicileHamlet = 46;
+  //户籍门牌号
+  string domicileHouseNumber = 47;
+  //户籍邮政编码
+  string domicilePostalCode = 48;
+  //所属关系患者id
+  string relationshipPatientId = 49;
+  //省(自治区,直辖市) id
+  string provinceId = 50;
+  //市(地区,州) id
+  string cityId = 51;
+  //县(区) id
+  string countyId = 52;
+  //省(自治区,直辖市) id
+  string domicileProvinceId = 53;
+  //市(地区,州) id
+  string domicileCityId = 54;
+  //县(区) id
+  string domicileCountyId = 55;
 }
 
 message CreateTMedicalRecordUserInfoResponse {
@@ -322,6 +388,34 @@ message UpdateTMedicalRecordUserInfoRequest {
   string email = 41;
   //关系编码GB/T4761
   string relationship  = 42;
+  //户籍省(自治区,直辖市)
+  string domicileProvince = 43;
+  //户籍市(地区,州)
+  string domicileCity = 44;
+  //户籍县(区)
+  string domicileCounty = 45;
+  //户籍乡(镇,街道办事处)
+  string domicileVillage = 46;
+  //户籍村(街,路,弄等)
+  string domicileHamlet = 47;
+  //户籍门牌号
+  string domicileHouseNumber = 48;
+  //户籍邮政编码
+  string domicilePostalCode = 49;
+  //所属关系患者id
+  string relationshipPatientId = 50;
+  //省(自治区,直辖市) id
+  string provinceId = 51;
+  //市(地区,州) id
+  string cityId = 52;
+  //县(区) id
+  string countyId = 53;
+  //户籍省(自治区,直辖市) id
+  string domicileProvinceId = 54;
+  //户籍市(地区,州) id
+  string domicileCityId = 55;
+  //户籍县(区) id
+  string domicileCountyId = 56;
 }
 
 message UpdateTMedicalRecordUserInfoResponse {

@@ -2,7 +2,7 @@ syntax = "proto3";
 
 package gaea;
 
-option go_package = "gitlab.yzygs.com/physician/idl/go/gaea/prescription";
+option go_package = "gitlab.yzygs.com/physician/idl/go/gaea";
 option java_package = "gaea";
 option java_outer_classname = "GaeaPrescription";
 import "google/protobuf/empty.proto";
@@ -18,7 +18,7 @@ service PrescriptionService {
   };
 
   // 根据医嘱id获取处方详情
-  rpc Get(PrescriptionGetRequest) returns(PrescriptionGetResponse) {
+  rpc GetPrescription(PrescriptionGetRequest) returns(PrescriptionGetResponse) {
     option (google.api.http) = {
       get: "/v1/prescription/{medical_record_id}"
     };
@@ -111,6 +111,10 @@ message PrescriptionInfo {
   string reject_time = 25;
   // 驳回人
   string reject_user = 26;
+  // 创建人
+  string creator = 27;
+  // 更新人
+  string updater = 28;
   // 药材信息列表
   repeated DrugInfo drugs = 40;
 }
@@ -198,8 +202,26 @@ message PrescriptionCreateUpdateRequest {
   int32 prescription_state = 22;
   // 是否代煎
   int32 is_agent = 23;
+  // 机构代码
+  string mechanism_code = 24;
+  // 创建人
+  string creator = 25;
+  // 更新人
+  string updater = 27;
   // 药材信息列表
   repeated DrugInfo drugs = 40;
+}
+
+message PrescriptionCreateUpdateResponse {
+  int64 id = 1;
+}
+
+message PrescriptionDeleteRequest {
+  int32 id = 1;
+}
+
+message PrescriptionDeleteResponse {
+  int64 id = 1;
 }
 
 message PrescriptionGetRequest {
@@ -214,6 +236,7 @@ message PrescriptionGetResponse {
 message PrescriptionUpdateStateRequest {
   int32 id = 1;
   int32 state = 2;
+  string creator = 3;
 }
 
 message PrescriptionDrugListRequest {

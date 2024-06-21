@@ -119,6 +119,10 @@
             "$ref": "#/definitions/gaeaMedicamentStoreDetailAddRequest"
           },
           "title": "集合列表"
+        },
+        "mechanismCode": {
+          "type": "string",
+          "title": "机构编号"
         }
       }
     },
@@ -141,6 +145,10 @@
         "departmentCode": {
           "type": "string",
           "title": "药房code"
+        },
+        "mechanismCode": {
+          "type": "string",
+          "title": "机构编号"
         }
       }
     },

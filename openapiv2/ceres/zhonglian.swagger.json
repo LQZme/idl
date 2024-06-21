@@ -34,6 +34,60 @@
         }
       }
     },
+    "apolloprescriptionDrugInfo": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "prescription_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "处方id"
+        },
+        "his_drug_id": {
+          "type": "string",
+          "title": "药材id(his)"
+        },
+        "his_drug_name": {
+          "type": "string",
+          "title": "药材名称(his)"
+        },
+        "center_drug_id": {
+          "type": "string",
+          "title": "药材id(算法中台)"
+        },
+        "center_drug_name": {
+          "type": "string",
+          "title": "药材名称(算法中台)"
+        },
+        "unit": {
+          "type": "string",
+          "title": "单位"
+        },
+        "quantity": {
+          "type": "string",
+          "format": "int64",
+          "title": "数量"
+        },
+        "machining_type": {
+          "type": "string",
+          "title": "加工类型, 中药材煎法id"
+        },
+        "max_limit_quantity": {
+          "type": "string",
+          "format": "int64",
+          "title": "最高限制数量"
+        },
+        "toxicity": {
+          "type": "string",
+          "format": "int64",
+          "title": "毒性 0无 1无毒 2小毒 3大毒 4有毒"
+        }
+      },
+      "title": "处方药材信息表（关联表）"
+    },
     "medical_recordMedicalRecord": {
       "type": "object",
       "properties": {
@@ -444,60 +498,6 @@
       },
       "title": "患者表"
     },
-    "prescriptionDrugInfo": {
-      "type": "object",
-      "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64"
-        },
-        "prescription_id": {
-          "type": "string",
-          "format": "int64",
-          "title": "处方id"
-        },
-        "his_drug_id": {
-          "type": "string",
-          "title": "药材id(his)"
-        },
-        "his_drug_name": {
-          "type": "string",
-          "title": "药材名称(his)"
-        },
-        "center_drug_id": {
-          "type": "string",
-          "title": "药材id(算法中台)"
-        },
-        "center_drug_name": {
-          "type": "string",
-          "title": "药材名称(算法中台)"
-        },
-        "unit": {
-          "type": "string",
-          "title": "单位"
-        },
-        "quantity": {
-          "type": "string",
-          "format": "int64",
-          "title": "数量"
-        },
-        "machining_type": {
-          "type": "string",
-          "title": "加工类型, 中药材煎法id"
-        },
-        "max_limit_quantity": {
-          "type": "string",
-          "format": "int64",
-          "title": "最高限制数量"
-        },
-        "toxicity": {
-          "type": "string",
-          "format": "int64",
-          "title": "毒性 0无 1无毒 2小毒 3大毒 4有毒"
-        }
-      },
-      "title": "处方药材信息表（关联表）"
-    },
     "prescriptionPrescriptionBasicAndDrugInfo": {
       "type": "object",
       "properties": {
@@ -545,7 +545,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/prescriptionDrugInfo"
+            "$ref": "#/definitions/apolloprescriptionDrugInfo"
           },
           "title": "药材信息列表"
         },

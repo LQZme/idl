@@ -69,6 +69,10 @@ func (m *MedicamentStoreBatchPageRequest) validate(all bool) error {
 		// no validation rules for DepartmentCode
 	}
 
+	if m.MechanismCode != nil {
+		// no validation rules for MechanismCode
+	}
+
 	if len(errors) > 0 {
 		return MedicamentStoreBatchPageRequestMultiError(errors)
 	}
@@ -490,6 +494,10 @@ func (m *MedicamentStoreBatchAddRequest) validate(all bool) error {
 
 	if m.Preparer != nil {
 		// no validation rules for Preparer
+	}
+
+	if m.MechanismCode != nil {
+		// no validation rules for MechanismCode
 	}
 
 	if len(errors) > 0 {

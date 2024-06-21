@@ -28,6 +28,8 @@ type CheckServiceClient interface {
 	QueryClinicCheckList(ctx context.Context, in *ClinicCheckQueryDtoRequest, opts ...grpc.CallOption) (*CheckInfoListVoPageResponse, error)
 	// 设备端红外舌面检查列表
 	QueryDeviceCheckList(ctx context.Context, in *DeviceCheckQueryDtoRequest, opts ...grpc.CallOption) (*CheckInfoListVoPageResponse, error)
+	// 判断检查是否符合退款条件
+	RefundCheck(ctx context.Context, in *CheckIdRequest, opts ...grpc.CallOption) (*RefundCheckResponse, error)
 	// 外部his,素问检查创建接口
 	CreateClinicCheckRecord(ctx context.Context, in *CheckRecord, opts ...grpc.CallOption) (*CreateCheckResponse, error)
 	// 设备检查创建接口
@@ -79,6 +81,15 @@ func (c *checkServiceClient) QueryClinicCheckList(ctx context.Context, in *Clini
 func (c *checkServiceClient) QueryDeviceCheckList(ctx context.Context, in *DeviceCheckQueryDtoRequest, opts ...grpc.CallOption) (*CheckInfoListVoPageResponse, error) {
 	out := new(CheckInfoListVoPageResponse)
 	err := c.cc.Invoke(ctx, "/device.CheckService/QueryDeviceCheckList", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *checkServiceClient) RefundCheck(ctx context.Context, in *CheckIdRequest, opts ...grpc.CallOption) (*RefundCheckResponse, error) {
+	out := new(RefundCheckResponse)
+	err := c.cc.Invoke(ctx, "/device.CheckService/RefundCheck", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -185,6 +196,8 @@ type CheckServiceServer interface {
 	QueryClinicCheckList(context.Context, *ClinicCheckQueryDtoRequest) (*CheckInfoListVoPageResponse, error)
 	// 设备端红外舌面检查列表
 	QueryDeviceCheckList(context.Context, *DeviceCheckQueryDtoRequest) (*CheckInfoListVoPageResponse, error)
+	// 判断检查是否符合退款条件
+	RefundCheck(context.Context, *CheckIdRequest) (*RefundCheckResponse, error)
 	// 外部his,素问检查创建接口
 	CreateClinicCheckRecord(context.Context, *CheckRecord) (*CreateCheckResponse, error)
 	// 设备检查创建接口
@@ -220,6 +233,9 @@ func (UnimplementedCheckServiceServer) QueryClinicCheckList(context.Context, *Cl
 }
 func (UnimplementedCheckServiceServer) QueryDeviceCheckList(context.Context, *DeviceCheckQueryDtoRequest) (*CheckInfoListVoPageResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method QueryDeviceCheckList not implemented")
+}
+func (UnimplementedCheckServiceServer) RefundCheck(context.Context, *CheckIdRequest) (*RefundCheckResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method RefundCheck not implemented")
 }
 func (UnimplementedCheckServiceServer) CreateClinicCheckRecord(context.Context, *CheckRecord) (*CreateCheckResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateClinicCheckRecord not implemented")
@@ -314,6 +330,24 @@ func _CheckService_QueryDeviceCheckList_Handler(srv interface{}, ctx context.Con
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(CheckServiceServer).QueryDeviceCheckList(ctx, req.(*DeviceCheckQueryDtoRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _CheckService_RefundCheck_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(CheckIdRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(CheckServiceServer).RefundCheck(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/device.CheckService/RefundCheck",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(CheckServiceServer).RefundCheck(ctx, req.(*CheckIdRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -516,6 +550,10 @@ var CheckService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "QueryDeviceCheckList",
 			Handler:    _CheckService_QueryDeviceCheckList_Handler,
+		},
+		{
+			MethodName: "RefundCheck",
+			Handler:    _CheckService_RefundCheck_Handler,
 		},
 		{
 			MethodName: "CreateClinicCheckRecord",
