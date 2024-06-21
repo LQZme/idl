@@ -25100,6 +25100,10 @@
 					"title": "药房Code",
 					"type": "string"
 				},
+				"mechanismCode": {
+					"title": "机构编码\n@gotags: binding:\"required\"",
+					"type": "string"
+				},
 				"medicamentCode": {
 					"title": "药品编码",
 					"type": "string"
@@ -25114,12 +25118,12 @@
 				},
 				"page": {
 					"format": "int32",
-					"title": "页码",
+					"title": "页码\n@gotags: binding:\"required\"",
 					"type": "integer"
 				},
 				"pageSize": {
 					"format": "int32",
-					"title": "每页条数",
+					"title": "每页条数\n@gotags: binding:\"required\"",
 					"type": "integer"
 				}
 			},
@@ -25171,6 +25175,10 @@
 					"title": "药房Code",
 					"type": "string"
 				},
+				"mechanismCode": {
+					"title": "机构code\n@gotags: binding:\"required\"",
+					"type": "string"
+				},
 				"medicamentName": {
 					"title": "药品名称",
 					"type": "string"
@@ -25181,12 +25189,12 @@
 				},
 				"page": {
 					"format": "int32",
-					"title": "页码",
+					"title": "页码\n@gotags: binding:\"required\"",
 					"type": "integer"
 				},
 				"pageSize": {
 					"format": "int32",
-					"title": "每页条数",
+					"title": "每页条数\n@gotags: binding:\"required\"",
 					"type": "integer"
 				}
 			},

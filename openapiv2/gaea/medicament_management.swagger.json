@@ -184,16 +184,20 @@
         "page": {
           "type": "integer",
           "format": "int32",
-          "title": "页码"
+          "title": "页码\n@gotags: binding:\"required\""
         },
         "pageSize": {
           "type": "integer",
           "format": "int32",
-          "title": "每页条数"
+          "title": "每页条数\n@gotags: binding:\"required\""
         },
         "medicamentCode": {
           "type": "string",
           "title": "药品编码"
+        },
+        "mechanismCode": {
+          "type": "string",
+          "title": "机构编码\n@gotags: binding:\"required\""
         }
       }
     },
